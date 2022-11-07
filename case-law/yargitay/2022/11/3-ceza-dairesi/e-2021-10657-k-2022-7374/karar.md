@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2021/10657 E. , 2022/7374 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kırklareli 2. Ağır Ceza Mahkemesinin 14.02.2018 tarih ve 2017/144 - 2018/58 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 5/1. maddesi, TCK’nın 53/1-2-3, 58/9, 58/6, 63 maddeleri uyarınca verilen mahkumiyet kararının istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sair temyiz itirazlarının reddine, ancak;
+1-Sanığın ByLock iletişim sistemi kullanıcısı olduğunun belirtilmesi karşısında; Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği gözetilmekle,
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, İstinaf sonrası dosya içerisine geldiği anlaşılan ByLock tespit ve değerlendirme tutanağının duruşmada CMK’nın 217. maddesi uyarınca sanık ve müdafiine okunup ve gerekirse mahkemede dinlenilerek diyeceklerinin sorulması, 396484 ID numaralı tespit değerlendirme tutanağındaki yazışma içerikleri de gözetilerek ID’nin kişi listesinde ekli şahısların araştırılması, varsa ceza soruşturması ya da dava dosyalarının celp edilerek incelenmesi, sanık hakkında herhangi bir beyanın bulunup bulunmadığının tespit edilmesi gerekirse bu kişilerin duruşmada usulüne uygun olarak dinlenmelerinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde karar verilmesi,
+2-Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden, geçmişte suç kaydı ve sabıkası olmayan, kendisine isnat edilen suçlamalarla ilgili susma hakkı bulunan ve suçunu kabul etmeyen sanığın pişman olduğunu beyan etmesinin beklenemeyeceği, yargılama boyunca duruşmanın düzenini bozduğuna veya başkaca bir olumsuz tutum veya davranışının bulunduğuna ilişkin tutanaklara yansıyan bir durum bulunmayan sanık hakkında hükmolunan cezadan TCK'nın 62. maddesi uyarınca indirim yapılması gerekirken; yetersiz ve dosya kapsamıyla uyumlu olmayan gerekçelerle takdiri indirim yapılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5271 sayılı CMK'nın 302/2 maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Kırklareli 2. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.11.2022 tarihinde oy birliğiyle karar verildi.
