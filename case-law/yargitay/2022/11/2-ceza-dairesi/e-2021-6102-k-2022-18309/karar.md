@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/6102 E. , 2022/18309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında iş yeri dokunulmazlığını bozma suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararlara yönelik itirazın Ünye Ağır Ceza Mahkemesince incelenerek 18.07.2016 tarihli ve 2016/537 D.İş sayılı kararı ile reddine karar verildiği ve bahse konu karara itiraz incelemesinden geçmek suretiyle kesinleştiği belirlenerek sanık hakkında hırsızlık suçundan verilen mahkumiyet kararına yönelik temyiz itirazının yapılan incelemesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+1. 5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanıklara yüklenen TCK'nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli, 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK'nın 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devamla müdafii huzurunda savunması alınmadan hüküm kurularak aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+2. 5271 sayılı CMK'nın 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenleme uyarınca, 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, sanığın yakalama sureti ile başka mahkeme tarafından sorguya çekilemeyeceği gözetilmeden savunma hakkı kısıtlanarak yargılamaya devamla, mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 07.11.2022 gününde oy birliğiyle karar verildi.
