@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8038 E. , 2022/13144 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ... hakkında yapılan yargılama sırasında; Silifke 2. Asliye Ceza Mahkemesi, ... 20. Asliye Ceza Mahkemesi ve ... 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke 2. Asliye Ceza Mahkemesinin 11/02/2022 gün ve 2022/88 E. 2022/90 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/11/2022 tarihinde oy birliğiyle karar verildi.
