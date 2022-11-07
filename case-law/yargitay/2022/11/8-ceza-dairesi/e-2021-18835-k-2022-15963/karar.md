@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2021/18835 E. , 2022/15963 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+...Bölge Adliye Mahkemesi 25. Ceza Dairesince verilen hüküm, temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık ... müdafiinin suçun unsurlarının oluşmadığına ve lehe hümlerin uygulanmadığına, sanık ... müdafiinin ise suçun sübutuna, unsurlarının oluşmadığına ve beraat kararı verilmesi gerektiğine ilişkin temyiz itirazları, yerinde görülmediğinden, 5271 sayılı CMK.nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik, 5271 sayılı Kanun'un 304/1. maddesi uyarınca, dosyanın Söke 2. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin, bilgi için İzmir Bölge Adliye Mahkemesi 25 . Ceza Dairesi'ne gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 07.11.2022 gününde oybirliğiyle karar verildi.
