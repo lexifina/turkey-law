@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/12784 E. , 2022/15680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 5809 ve 5607 sayılı Kanunlara muhalefet
+HÜKÜM : 5809 sayılı Kanuna muhalefetten; Sanıklar ... ve ... haklarında Beraat, sanıklar ..., ..., ..., ..., ... ve ... haklarında hükümlülük; 5607 sayılı Kanuna muhalefetten; sanıklar ... ve ... haklarında Beraat, sanıklar ..., ..., ... ve ... haklarında hükümlülük, erteleme; müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5809 sayılı Yasaya muhalefet suçundan açılan kamu davasını takip ve hükmü temyize yetkisi bulunan Bilgi Teknolojileri ve İletişim Kurumu duruşmadan haberdar edilmeden yargılama sonlandırıldığı gibi, adı geçen kuruma gerekçeli kararın tebliğ de edilmediği ve sanık ...'ın gıyabında verilen kararın kovuşturma evresinde en son bildirdiği adresine 6099 sayılı Yasa ile değişik 7201 sayılı Tebligat Kanunu'nun 21/1. maddesi gereğince tebliğ edilmesi, tebliğin mümkün olmaması halinde Tebligat Kanunu'nun 21/2. maddesi uyarınca sanığın adres kayıt sistemindeki adresine yapılması gerekirken, sanığın son bildirdiği aynı zamanda MERNİS adresi olan adresine doğrudan Tebligat Kanunu'nun 21/2. maddesine göre yapılan tebligatın usulsüz olduğu anlaşılmakla; Bilgi Teknolojileri ve İletişim Kurumu ile sanık ...'a gıyabi kararın usulüne uygun olarak tebliğinden, temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin olarak ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 07/11/2022 tarihinde oy birliğiyle karar verildi.
