@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2021/181",
+  "karar_no": "2022/349",
+  "decision_date": "2022-11-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=885092800",
+  "source_id": "885092800",
+  "source_sha256": "a0d9a1d13a91260629054d290245d4570c8992c60bb15dab0d9776bea23a5a1e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:885092800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
