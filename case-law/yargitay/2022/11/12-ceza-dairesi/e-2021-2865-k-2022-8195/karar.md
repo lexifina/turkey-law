@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/2865 E. , 2022/8195 K.
+
+"İçtihat Metni"Mahkemesi:Ağır Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:Sanığın sevk ve idaresindeki minibüsle gündüzün meskun mahal dışındaki bölünmüş 9 metre genişliğindeki çift şeritli yolda seyri sırasında önünde aynı yönde seyretmekte olan diğer sürücü idaresindeki minibüsü sollama kurallarına aykırı şekilde oldukça yaklaşarak sola çıkmak suretiyle sollmaya çalıştığı sırada direkiyon hakimiyetini kayebederek önce yolun solundaki orta refüj kaldırımına daha sonra da diğer aracın sol arka kısmına çarpması sonucu her iki aracın da takla atarak sağdan yoldan çıkmaları sonucu araçlarda bulunan 2 kişinin öldüğü birisi nitelikli olmak üzere 7 kişinin de yaralanmasına sollama kurallarına uymaması sebebiyle tam kusurlu olarak sebebiyet verdiği olayda;Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin kusur durumuna, hükmedilen cezanın ağır olduğuna ve eksik araştırmaya, katılanlar vekillerinin ise; cezanın az olduğuna yönelik temyiz itirazlarının reddiyle hükmün istemeye uygun olarak, ONANMASINA; 08/11/2022 tarihinde oybirliğiyle karar verildi.
+
+Yazı.İşl.Md.
