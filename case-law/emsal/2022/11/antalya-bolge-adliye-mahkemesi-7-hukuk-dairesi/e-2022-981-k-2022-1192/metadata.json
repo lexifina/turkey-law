@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2022/981",
+  "karar_no": "2022/1192",
+  "decision_date": "2022-11-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=833578700",
+  "source_id": "833578700",
+  "source_sha256": "8065b6aac1bea7fe629dc0155f8972847feaf861d9ed164a5d74d769ecd82896",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:833578700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
