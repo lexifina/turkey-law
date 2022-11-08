@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2022/11683 E. , 2022/15504 K.
+
+"İçtihat Metni"
+
+Nitelikli hırsızlık suçundan sanık ... hakkında, ... 8. Asliye Ceza Mahkemesinin 2018/592 Esas, 2019/290 Karar sayılı ilamı ile verilen mahkumiyet hükmüne karşı, sanık müdafiinin CMK'nın 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; ... Bölge Adliye Mahkemesi 8. Ceza Dairesince verilen 10/12/2019 tarih ve 2019/968 Esas ve 2019/1374 Karar sayılı ilamı ile yeniden kurulan mahkumiyet hükmünün sanık müdafii tarafından temyizi üzerine Dairemizin 08/09/2022 tarih, 2022/4154 esas ve 2022/10944 karar sayılı ilamı ile sanık hakkında nitelikli hırsızlık suçundan verilen hükmün bozulmasına karar verildiği, bu karara karşı Yargıtay Cumhuriyet Başsavcılığının 27/10/2022 tarih ve KD-2022/135543 sayılı yazısı ile Dairemizin 08/09/2022 tarih, 2022/4154 esas ve 2022/10944 karar sayılı ilamında yer alan “5271 sayılı CMK'nın 304/2 maddesi uyarınca yeniden incelenmek ve hüküm verilmek üzere dosyanın ... 8. Asliye Ceza Mahkemesine” ifadesinin çıkartılması yerine “5271 sayılı CMK'nın 304/2 maddesi uyarınca yeniden incelenmek ve hüküm verilmek üzere dosyanın ... Bölge Adliye Mahkemesi 8. Ceza Dairesine” ifadesinin eklenmesi suretiyle yazım hatasının düzeltilmesi yönünde talepte bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Yargıtay Cumhuriyet Başsavcılığının 5320 sayılı Kanunun 8/1. maddesi uyarınca yapmış olduğu, 27/10/2022 tarih ve 2022/135543 sayılı maddi hatanın düzeltmesi istemi yerinde görülmüş olduğundan talebin KABULÜ ile Dairemizin 08/09/2022 tarih, 2022/4154 esas ve 2022/10944 karar sayılı kararının son paragrafında yer alan "... 8. Asliye Ceza Mahkemesine, bir örneğinin ise," ibaresinin çıkartılarak ilamın düzeltilmesine, diğer kısımların aynen bırakılmasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 08.11.2022 tarihinde oybirliği ile karar verildi.
