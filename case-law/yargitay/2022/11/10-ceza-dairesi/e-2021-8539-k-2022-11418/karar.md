@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2021/8539 E. , 2022/11418 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanıklara ait telefon görüşmelerine ilişkin iletişimin tespitine dair Antalya Sulh Ceza Mahkemesinin 2013/1288 Değişik iş nolu ve 2013/1150 Değişik iş nolu kararlarının mahkemesince temin edilerek eksikliğin giderildiği anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+1-CMK'nın 150/3. maddesi gereğince " alt sınır beş yıldan fazla hapis cezasını gerektiren suçlardan dolayı yapılan soruşturma ve kovuşturmada ikinci fıkra hükmü uygulanır." şeklindeki düzenleme karşısında, suç tarihi itibarıyla sanıkların üzerine atılı uyuşturucu madde ticareti yapma suçunun cezasının alt sınır itibarıyla zorunlu müdafii tayininin gerekmediği, ancak 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile TCK'nın 188/3. maddesinde yapılan değişiklikle hapis cezasının alt sınırının on yıl hapis cezası olarak değiştirildiği, karar verilen tarih olan 17/09/2015 tarihinde 6545 sayılı Kanun'un yürürlükte bulunduğu ve CMK'nın 150. maddesi uyarınca uyuşturucu madde ticareti yapma suçunun cezasının alt sınırı itibarıyla zorunlu müdafii tayininin gerektirdiği gözetilmeden, yargılamaya devamla yazılı şekilde karar verilerek sanıklar ..., ... ve ...'ın savunma haklarının kısıtlanması,
+2- Anayasanın 141. maddesinin 3. fıkrası ile 5271 sayılı CMK'nın 34 ve 230. maddeleri gereğince, hükmün gerekçe bölümünde sanıkların lehindeki ve aleyhindeki delillerin belirtilmesi, gerçekleşen somut olgularla bağlantısının gösterilmesi, bu kapsamda hangi sanıkların hangi tarihte kimle ne şekilde telefon konuşması yaptığının ve bu konuşmaların nasıl yorumlandığının açıklanması, tüm delillerin ayrı ayrı tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilenlerin belirlenmesi, ulaşılan kanıya göre sanıkların sabit kabul edilen fiilleri açıklanarak bunun nitelendirilmesi gerektiği gözetilmeden, yetersiz gerekçeyle CMK'nın 289. maddesine aykırı olarak hüküm kurulması,
+3- Hükümlere esas alınan iletişim tespit tutanaklarının duruşmada sanıklara okunarak diyeceklerinin sorulması, iletişim tespit tutanaklarında geçen görüşmelerin kendilerine ait olmadığını söylemeleri durumunda ses örnekleri alınarak telefon konuşmalarının sanıklara ait olup olmadığı konusunda Adli Tıp Kurumu Fizik İhtisas Dairesi veya uzman bir kurum ya da
+kuruluşa ses analizi yaptırılarak rapor alınması, sonucuna göre sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanıklar ... ve ... müdafileri ile sanıklar ..., ... ve ...'ın temyiz itirazları bu nedenle yerinde olduğundan, diğer yönleri incelenmeksizin hükümlerin BOZULMASINA, 08/11/2022 tarihinde oy birliği ile karar verildi.
