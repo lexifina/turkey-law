@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2021/6996 E. , 2022/6705 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul 25. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 30/01/2017 tarihinde verilen dilekçeyle mirasçılıktan çıkarmanın iptali talep edilmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 15/06/2017 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesince istinaf talebinin kabulü ile kararın kaldırılarak davanın yeniden görülmesi için dosyanın ilk derece mahkemesine gönderilmesine dair verilen karar davacı vekilince temyiz edilmesi üzerine Yargıtay 3. Hukuk Dairesince bozulmuştur. İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesince bozma ilamına uyularak davanın reddine dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 08/11/2022 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraf davalı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+KARAR
+Mahkemece, Yargıtay 3. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 8,400 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 08/11/2022 tarihinde oy birliğiyle karar verildi.
