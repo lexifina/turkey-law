@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/1536 E. , 2022/14113 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Adana 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın reddine dair ilk derece mahkemesi kararına karşı davacı vekilinin istinaf başvurusunun reddine dair verilen kararın Yargıtayca incelenmesi süresi içinde davacı vekili tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 12/12/2015 tarihinde sürücü ... sevk ve idaresindeki ... plaka sayılı aracı ile seyir halinde iken, sürücü...'ın sevk ve idaresindeki ... plaka sayılı araca çarpması sonucu meydana gelen trafik kazasında ... plaka sayılı araç içerisinde yolcu konumunda olan müvekkilinin yaralandığını, kazaya karışan araçların zorunlu mali sorumluluk sigortasının davalı şirketler tarafından yapıldığını ileri sürerek fazlaya ilişkin haklarının saklı kalması kaydıyla 25,00 TL geçici iş göremezlik 25,00 TL meslekte kazanma gücü kaybı olmak üzere toplamda 50,00 TL'nin davalılardan tazmin ve tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddine karar verilmesini talep etmişlerdir.
+İlk derece mahkemesince, soruşturma aşamasında uzlaşıldığı gerekçesiyle davanın usulden reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun aynı gerekçeyle esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK’nın 373. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine, aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 08/11/2022 gününde oybirliğiyle karar verildi.
