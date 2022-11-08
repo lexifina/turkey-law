@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2021/1779 E. , 2022/6684 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul 8. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 09/12/2014 tarihinde verilen dilekçeyle tapu iptali ve tescil, ikinci kademede tazminat talep edilmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 23/11/2017 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili ve davalı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf taleplerinin esastan reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi davacı ve davalı vekili tarafından istenilmekle, tayin olunan 01/11/2022 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere, tüm dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, 8.400,00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, 8.400,00 TL Yargıtay duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 08/11/2022 tarihinde oy birliği ile karar verildi.
