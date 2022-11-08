@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/14172 E. , 2022/14172 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Denizli 6. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı konusu kalmayan dava hakkında kararverilmesine yer olmadığına dair verilen hükme karşı davacı vekili ve davalılar vekili tarafından istinaf kanun yoluna başvurulması üzerine Bölge Adliye Mahkemesince tarafların istinaf başvurusunun esastan reddine, dosyanın yeniden görülmesi için ilk derece mahkemesine gönderilmesine dair verilen kararın davalı ... Sanayi ve Dış Tic. Ltd .Şti. vekili tarafından temyizi üzerine bölge adliye mahkemesince temyiz isteminin istinaf kararının kesin nitelikte olması nedeniyle HMK'nın 362/1-a maddesi uyarınca reddine dair verilen 19.07.2022 tarihli EK kararın süresi içinde davalı ... Sanayi ve Dış Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili tarafından, davalılar aleyhine açılan tasarrufun iptali davasının mahkemece yapılan yargılaması sonunda; konusu kalmayan dava hakkında karar verilmesine yer olmadığına dair karara karşı davacı vekili ve davalılar vekili tarafından yapılan istinaf başvurusu üzerine yapılan incelemede; tarafların istinaf başvurusunun esastan reddine, İlk Derece Mahkemesi kararının kaldırılmasına ve davanın yeniden görülmesi için dosyanın ilk derece mahkemesine gönderilmesine dair verilen kararın Yargıtayca incelenmesi davalı ... vekili tarafından süresi içinde istenilmiş, istinaf mahkemesince kararın kesin olarak verildiği gerekçesi ile 19.07.2022 tarihli ek karar ile temyiz isteminin reddine karar verilmiş, bu karar da aynı davalı vekilince temyiz edilmiştir.
+Bölge Adliye Mahkemesince HMK 362/1-a hükmü gereğince verilen kararın kesin olduğunun belirtilmiş olmasına göre davalı ... vekilinin temyiz isteminin reddine ilişkin 19/07/2022 tarihli EK karar usul ve yasaya uygun bulunduğundan bu karara yönelik temyiz itirazlarının reddiyle EK KARARIN ONANMASINA, dosyasının İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 08/11/2022 gününde oybirliğiyle karar verildi.
