@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/2182 E. , 2022/14156 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Samsun 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalılar vekilince istenmiş olmakla duruşma için tayin edilen 08/11/2022 Salı günü taraflar adlarına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosya incelendi gereği düşünüldü:
+KARAR
+Davacı vekili; müvekkilinin davalı ...’ten alacaklı olduğunu, davalı borçlu aleyhine takip yapıldığını, takibin kesinleştiğini, borçlunun acz halinde olduğunu, davalının mal kaçırma kasdı ile adına kayıtlı gayrımenkullerini kardeşi olan diğer davalıya devrettiğinin tespit edildiğini beyan ederek, davalılar arasındaki tasarrufların iptalini talep ve dava etmiştir.
+Davalılar davanın reddini istemiştir.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre davanın kabulüne karar verilmiş hüküm davalılar vekili tarafından istinaf edilmiş, Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, karar ilamı davalılar vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davalılar vekilinin istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına, davalı ...’ün davalı borçlunun kardeşi olması sebebi ile İİK 280/1 hükmü gereğince davalı borçlunun durumunu bilen veya bilmesi gereken kişi olduğunun anlaşılmasına, göre, davalılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine, duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti taktirine yer olmadığına ve aşağıda dökümü yazılı 14.767,30 TL kalan onama harcının temyiz eden davalılardan alınmasına 08/11/2022 gününde oybirliğiyle karar verildi.
