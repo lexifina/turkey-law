@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/9327 E. , 2022/14140 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Uyuşmazlık Hakem Heyetince davanın kısmen kabulüne dair verilen karara karşı, davalı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyeti tarafından verilen 10/04/2019 tarih 2019/İHK-3577 sayılı itirazın kısmen kabulüne dair kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+Başvuran (davacı) vekili; davalıca ... ve İMSS sigorta poliçesi ile sigortalı araçta davacının oğlu olan desteğinin yolcu konumunda olduğunu, sigortalı aracın tek taraflı trafik kazası sonucunda desteğin hayatını kaybettiğini belirterek, fazlaya dair hakları saklı kalmak kaydı ile şimdilik 10.000,00 TL bakiye destekten yoksun kalma tazminatı ile 50.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir. Davacı vekili toplam maddi tazminat talebini ıslah dilekçesiyle 54.370,00 TL destekten yoksun kalma tazminatı olarak belirlemiştir.
+Karşı taraf (davalı) vekili; davanın reddine karar verilmesini talep etmiştir.
+Uyuşmazlık Hakem Heyetince, davanın kısmen kabulü ile 54.234,00 TL destekten yoksun kalma tazminatı ve 20.000,00 TL manevi tazminatın 12/07/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine, İtiraz Hakem Heyetince davalının itirazlarının vekalet ücreti yönünden kısmen kabulüne ve diğer itirazların reddine karar verilmiş; bu karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre, davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 3.847,58 TL kalan onama harcının temyiz eden davalıdan alınmasına 08/11/2022 gününde oybirliğiyle karar verildi.
