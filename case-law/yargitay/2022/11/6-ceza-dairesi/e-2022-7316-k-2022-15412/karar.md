@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2022/7316 E. , 2022/15412 K.
+
+"İçtihat Metni"
+Konut dokunulmazlığının ihlali suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanununun 116/1, 35/2. ve 62. maddeleri gereğince 3 ay 22 gün hapis cezası ile cezalandırılmasına dair ... 23. Asliye Ceza Mahkemesinin 07/10/2015 tarihli ve 2014/276 esas, 2015/284 sayılı kararına karşı, Adalet Bakanlığının 10/12/2021 gün ve 94660652-105-34-24921-2021-Kyb sayılı yazısı ile Yargıtay Cumhuriyet Başsavcılığının 13/01/2022 gün ve 2021/155898 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+Dosya kapsamına göre, sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan mahkûmiyet hükmü yönünden, 5237 sayılı Kanunun 116/1. maddesi gereğince belirlenen 6 ay hapis cezasından, anılan Kanunun 35/2. maddesi uyarınca 3/4 oranında indirim yapılırken hesap hatası yapılarak 1 ay 15 gün hapis cezası yerine, 4 ay 15 gün hapis cezasına hükmedilmesini takiben, aynı Kanunun 62/1. maddesinin uygulanması sonucunda da 1 ay 7 gün hapis cezasına hükmedilmesi gerekirken, 3 ay 22 gün hapis cezasına karar verilmek suretiyle fazla ceza tayin edilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı incelenen dosya içeriğine göre yerinde görülmüş olduğundan kabulü ile konut dokunulmazlığının ihlali suçundan sanık ... hakkında ... 23. Asliye Ceza Mahkemesinin 07/10/2015 tarihli ve 2014/276 esas, 2015/284 sayılı karar sayılı hükümlerinin 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma uygulamaya yönelik olduğundan aynı maddenin 4. fıkrasının (d) bendi gereğince, hüküm fıkrasının 5237 sayılı TCK'nın 116/1. maddesi uyarınca iki kez 3 ay 22 gün hapis cezası ile cezalandırılması ile ilgili hüküm fıkralarından sonra gelmek üzere, sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükümlerde TCK'nın 35/2. ve 62. maddeleri ile yapılan uygulama sonucu belirlenen ''4 ay 15 gün ve 3 ay 22 gün'' ibarelerinin çıkarılarak yerlerine sırasıyla ''1 ay 15 gün ve 1 ay 7 gün'' ibarelerinin eklenmesi ve sonuç cezalarının “1 ay 7 gün hapis cezası” olarak belirlenerek cezaların bu miktar üzerinden çektirilmesine”, karardaki diğer hususların aynen yerinde bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 08/11/2022 tarihinde oy birliğiyle karar verildi.
