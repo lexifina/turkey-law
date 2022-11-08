@@ -1,0 +1,25 @@
+Danıştay 5. Daire Başkanlığı 2022/5356 E. , 2022/8241 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2022/5356
+Karar No : 2022/8241
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+Karşı Taraf (Davalı) : ... Bakanlığı
+Vekili : Av. ...
+
+İstemin Özeti : Davalı idare bünyesinde görev yapmakta iken, 701 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline ve bu işlem nedeniyle yoksun kaldığı iddia olunan özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarihli ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarihli ve E:... , K:.. sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Davacı tarafından; örgüte ait bankaya para yatırmadığı, katalog evlilik yapmadığı, örgüte ait şifreli haberleşme programını kullanmadığı, dijital veri incelemesinde herhangi bir suç unsuruna rastlanmadığı, örgütsel görev almadığı, suç oluşturacak eyleminin bulunmadığı, hakkında hükmün açıklanmasının geri bırakılması kararı verildiği, hata hükümlerinin uygulanması gerektiği, bu yapının içinde bulunduğu ancak herhangi bir suça karışmadığı, örgütle bağlantısını kestiği, savunma hakkı tanınmadan, yeterli delil toplanmadan tesis edilen kamu görevinden ihraç işleminin hukuka aykırı olduğu, hakkında verilen kararın gerekçe olarak belirtildiği, işlemin tesis edildiği tarihte bu kararın olmadığı, ceza davasında tek dayanağın kendi beyanları olduğu, delillerin hukuka uygun olarak toplanması gerektiği iddia edilmektedir.
+Davalı İdarenin Savunmasının Özeti: Davalı idare tarafından temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Diğer yandan, her ne kadar İdare Mahkemesi kararında davacının etkin pişmanlıkta bulunarak örgütle ilişkisine dair beyanlarda bulunduğu, FETÖ/PDY silahlı terör örgütüne üye olma suçunu işlediği sabit görülerek hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın kesinleştiği belirtilmiş ise de, masumiyet karinesi ilkesi gereği hükmün açıklanmasının geri bırakılması kararının, ilgilisi lehine veya aleyhine bir sonuç doğurmayacağı açık olmakla birlikte, ceza mahkemesi kararından bağımsız olarak, ceza yargılaması sırasında elde edilen delillerin, ilgililerin FETÖ/PDY silahlı terör örgütü ile iltisak veya irtibat düzeyinde bir ilişkisinin olup olmadığının belirlenmesi noktasında ayrıca değerlendirilmesi gerektiği açıktır. Bu itibarla, davacı hakkında yürütülen ceza yargılamasında, ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında; davacının FETÖ/PDY terör örgütü üyeliği suçundan mahkumiyetine karar verildiği ve TCK'nın "etkin pişmanlık" hükümleri kapsamında ceza indirimi yapılarak hükmün açıklanmasının geri bırakıldığı, etkin pişmanlıktan faydalanan davacının iltisak ve irtibat düzeyindeki ilişkisinin kendi samimi ikrarı ile ortaya konulduğu anlaşılmaktadır.
+... Bölge İdare Mahkemesi ... İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bıkarılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 08/11/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
