@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2022/12140 E. , 2022/13910 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No :
+
+Davacı, sigorta başlangıç tarihinin 01.01.1984 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme; uyulan bozma ilamı sonrası, ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 108. maddesi olup, mahkemece davanın kabulüne karar verilmiş ise de, anılan Yasanın 60/G maddesinde, “bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tâbi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen Malullük, Yaşlılık ve Ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir” hükmü karşısında, davacının, aynı Yasanın geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tabi tescilinin bulunmadığı da nazara alınarak, 01.06.1972 doğumlu olan davacı yönünden, sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 01.06.1990 tarihi olarak kabulü gerekirken, hatalı değerlendirme sonucu, yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 370. maddesi gereğince düzeltilerek onanmalıdır.
+... Anadolu 3. İş Mahkemesinin 30.06.2022 tarihli hükmünün 1. fıkrasının silinerek yerine; “ Davacının işveren ... Şirketi’ne ait işyerinde 01.01.1984 tarihinde hizmet akdine tabi olarak 1 gün süre ile çalıştığının tespiti ile 506 sayılı Yasanın 60/G maddesi uyarınca sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 01.06.1990 tarihi olduğunun ve bir günlük çalışması yönünden sigorta prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine,” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 09.11.2022 gününde oybirliğiyle karar verildi.
