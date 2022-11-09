@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2022/6702 E. , 2022/15687 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İLK DERECE MAHKEMESİ: Çatalca 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi davacı idare ve bir kısım davalı vekillerince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı davacı idare ve bir kısım davalı vekillerince yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddi ile 2942 sayılı Kanun'un 10. maddesinin 8. fıkrasının 4. cümlesinin Anayasa Mahkemesince iptal edilmesi nedeniyle hükmün faize ve ödemeye ilişkin bentleri düzeltilmek suretiyle HMK'nın 353-1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmuş olup; karar davacı idare ve bir kısım davalı vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... İli, ... İlçesi, ...Mahallesi 2024 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca net geliri esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun esastan reddi ile 2942 sayılı Kanun'un 10. maddesinin 8. fıkrasının 4. cümlesinin Anayasa Mahkemesince iptal edilmesi nedeniyle hükmün yasal faiz ve ödemeye ilişkin bentleri düzeltilmek suretiyle HMK'nın 353/1-b-2 maddesi gereğince yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazın tapu kaydında tescil edilmiş bir irtifak bulunmadığı halde, dava konusu taşınmazdan fiilen geçen irtifak hakları nedeniyle meydana gelen değer düşüklüğü bedele yansıtılmak suretiyle aza hükmedilmesi,
+2-Dava konusu taşınmaz ... Mahallesinde bulunduğu halde mahalle adı ... olarak hatalı yazıldığı gibi, yargılama sırasında dava konusu ... Mahallesi 2024 parsel sayılı taşınmazın 3402 sayılı Kadastro Kanunu'nun Ek-1 maddesi uyarınca yapılan uygulama sonucu 127 ada 989 parsel olarak tapuya tescil edildiği gözetildiğinde uygulama sonrası oluşan yeni ada/parsel numarası üzerinden karar verilmesi gerekirken, eski parsel numarası üzerinden hüküm kurulması,
+Doğru görülmemiştir.
+Davacı idare ve bir kısım davalı vekillerinin temyiz itirazları yerinde olduğundan İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi hükmünün yukarıda açıklanan gerekçelerle HMK'nın 371. maddesi uyarınca BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, 09.11.2022 tarihinde oy birliğiyle karar verildi.
