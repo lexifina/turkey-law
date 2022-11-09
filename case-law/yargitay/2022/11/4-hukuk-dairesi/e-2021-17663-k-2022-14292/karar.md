@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/17663 E. , 2022/14292 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi tazminat davası üzerine Uyuşmazlık Hakem Heyetince yapılan yargılama sonucunda; davanın kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz üzerine, İtiraz Hakem Heyetince davalı tarafın itirazının kabulü ile davanın reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+K A R A R
+Davacı vekili; 16.06.2018 tarihinde davalı ... nezdinde ... poliçesi ile sigortalı olan aracın, davacının yolcusu olduğu motosiklet ile çarpışmasına bağlı gerçekleşen trafik kazasında davacının yaralandığını ve malul kaldığını iddia ederek, fazlaya ilişkin haklarını saklı tutarak 5.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş; talebini ıslah ile toplam 153.113,64 TL'ye yükseltmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, davanın kabulü ile 144.736,45 TL sürekli iş göremezlik tazminatı 5.129,99 TL geçici iş göremezlik tazminatı, 3.247,20 TL geçici bakıcı gideri olmak üzere toplam 153.113,64 TL'nin 20.10.2020 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına davalı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince; ceza soruşturması kapsamındaki uzlaşma nedeniyle, davacının tazminat talep hakkının bulunmadığı gerekçesiyle, davalı itirazının kabulüyle kararın kaldırılmasına ve davanın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 09.11.2022 gününde oybirliğiyle karar verildi.
