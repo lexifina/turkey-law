@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2018/12814 E. , 2022/13374 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+SUÇTAN ZARAR GÖREN : Çevre, Şehircilik ve İklim Değişikliği Bakanlığı
+SUÇ : Zincirleme basit zimmet, ihmali davranışla görevi kötüye kullanma
+HÜKÜM : Sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında zincirleme basit zimmet suçundan beraat, tüm sanıklar hakkında ihmali davranışla görevi kötüye kullanma suçundan mahkumiyet
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+CMK'nın 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Çevre, Şehircilik ve İklim Değişikliği Bakanlığının kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce temyiz edilmesi ile usul hükümlerinin derhal uygulanacağı hususu karşısında, 3628 sayılı Yasa'nın 7417 sayılı Kanun'un 40. maddesiyle değişik 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde müdahil sıfatını kazandığı, keza sanık ... hakkında zimmet suçundan açılan kamu davası ve verilen hüküm bulunmadığı gözetilerek; katılan kooperatif vekilinin tüm hükümlere, katılan bakanlık vekilinin zimmet suçundan kurulan beraat hükümlerine, sanıklar ..., ... ve ... müdafin müvekkilleri hakkında, sanıklar ..., ... ve ...'in de haklarında kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarıyla sınırlı olarak yapılan incelemede;
+Sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında zincirleme basit zimmet suçundan verilen hükümlere ilişkin temyiz itirazlarının incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılanlar vekillerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanıklar hakkında görevi kötüye kullanma suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde ise;
+Sanıklara isnat edilen ihmali davranışla görevi kötüye kullanma suçunun 5237 sayılı TCK'nın 257/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli, 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, suç tarihi olan 06/07/2009 ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davalarının aynı Yasa'nın 322 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince zamanaşımı sebebiyle ayrı ayrı DÜŞMESİNE 09/11/2022 tarihinde oy birliğiyle karar verildi.
