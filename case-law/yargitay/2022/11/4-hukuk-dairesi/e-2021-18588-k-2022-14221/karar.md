@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2021/18588 E. , 2022/14221 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen itirazın reddine dair kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 19.08.2019 tarihinde davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp; fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; davanın usulden reddine karar verilmiş, anılan karara davacı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davacı vekilinin itirazının reddine karar verilmiş, karar, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarara dayalı maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının doğru biçimde belirlenmesi gereklidir. Söz konusu belirlemenin ise, haksız fiilin gerçekleştiği tarihte yürürlükte olan yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporların, 11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 tarihi ile 01.06.2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmeliği, 01/06/2015 tarihi ile 20.02.2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20.02.2019 tarihinden sonrada Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir.
+Somut olayda; İtiraz Hakem Heyeti tarafından; davacının başvuru sırasında sunduğu maluliyet raporunun yönetmeliğe uygun düzenlenmediği, Uyuşmazlık Hakem Heyetince davanın usulden reddine karar verilmiş olmasında bir isabetsizlik bulunmadığı gerekçesiyle, itirazın reddine karar verilmiş ise de kaza neticesinde davacının maruz kaldığı yaralanmaya ilişkin olarak Dicle Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 17.08.2020 tarihli raporda, davacının kaza nedeniyle oluşan maluliyeti %14 olarak belirlenmiş olup, raporun kaza tarihi itibariyle yürürlükte olan yönetmelik hükümlerine uygun biçimde, adli tıp bilirkişi heyeti tarafından ve kazadaki yaralanma ile maluliyet arasındaki illiyet bağı da kurularak düzenlendiği, karara esas alınabilir bir rapor olduğu gözetilmek suretiyle inceleme yapılması gerekirken, yanılgılı değerlendirmeyle, itirazın reddine karar verilmesi bozmayı gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 09.11.2022 gününde oy birliğiyle karar verildi.
+
+....
