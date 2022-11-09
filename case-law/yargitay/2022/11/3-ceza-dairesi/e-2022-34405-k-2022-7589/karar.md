@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2022/34405 E. , 2022/7589 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ankara 13. Ağır Ceza Mahkemesinin 11.09.2019tarih ve 2019/238 - 2019/329 sayılı kararı
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etme
+Hüküm : CMK'nın 223/2-e maddesi uyarınca beraatine ilişkinistinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+BDDK'nın 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanığın Bank ... nezdindeki 2014 yılı öncesi, geçmişe sari hesap kayıtları da getirtilip, 2014 yılı öncesi ve sonrası hesap kayıtları üzerinde bilirkişi incelenmesi yaptırılıp, her iki döneme ait hesap kayıtları kıyaslanarak 2014 ve 2015 yıllarındaki hesap açma işlemlerinin örgüt liderinin talimatı doğrultusunda ve bu talimata uygun yapılıp yapılmadığı, her türlü kuşkudan uzak olarak tespit edildikten sonra sonucuna göre sanığın suç kastının ve hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 13. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.11.2022 tarihinde oy birliğiyle karar verildi.
