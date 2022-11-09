@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2021/929 E. , 2022/11499 K.
+
+"İçtihat Metni"Mahkeme : KONYA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; Konya 5. Ağır Ceza Mahkemesinin 15.09.2020
+tarihli, 2020/145 esas ve 2020/182 sayılı kararı
+b) İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ve müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık ve müdafiinin dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+1) Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi gereğince taksitlendirilmesine karar verildikten sonra kararda "ödenmeyen para cezasının hapse çevrileceği" belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2) Sanık hakkında hükmolunan cezanın TCK'nın 58/6-7. maddeleri uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verildiği halde, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi,
+Yasaya aykırı, sanık ve müdafiinin temyiz istekleri bu nedenlerle yerinde olduğundan, CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1) Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragrafından "5275 sayılı Kanun'un 106/3. maddesi uyarınca, infaz aşamasında tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasının ödenmemesi halinde Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, iki saat çalışılması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceği, günlük çalışma süresinin, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirleneceği, hazırlanan programa ve denetimli serbestlik görevlilerinin    bu    kapsamdaki    uyarı ve önerilerine uyulmaması halinde, çalışılan günler hapis cezasından mahsup edilerek kalan kısmın tamamının açık ceza infaz kurumunda yerine getirileceğinin İHTARINA," ibaresinin çıkarılarak, yerine "ödenmeyen para cezasının hapse çevrileceğinin ihtarına" ibaresinin eklenmesi,
+2) Sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin paragrafta "mükerrirlere özgü infaz rejimine göre çektirilmesine" ibaresinden sonra gelmek üzere "ve cezasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin yazılması,
+Suretiyle, hukuka aykırılıkların DÜZELTİLEREK diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEKLERİNİN ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi uyarınca dosyanın Konya 5. Ağır Ceza Mahkemesine, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 09.11.2022 tarihinde oy birliği ile karar verildi.
