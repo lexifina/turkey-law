@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/32093 E. , 2022/18821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+...
+...
+...
+
+Sanık ... hakkında dolandırıcılık suçundan kurulan hükmü temyiz eden adı geçen sanık müdafisinin temyizine ilişkin tebliğnamede görüş bulunmadığından, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.11.2022 tarihinde oy birliğiyle karar verildi.
