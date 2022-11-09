@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/13483 E. , 2022/7542 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kayseri 4. Ağır Ceza Mahkemesinin 22.02.2018 tarih ve 2016/411 - 2018/137 sayılı kararı
+Hüküm : Sanıkların TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince mahkumiyetlerine dair istinaf başvurularının esastan reddi
+Temyiz edenler : Sanıklar müdafileri
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle; temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Sanıklar ..., ..., ... ve ... hakkında verilen mahkumiyet hükümlerinin incelenmesinde;
+Sanık ... yönünden suç tarihinin, temadinin kesildiği yakalanma tarihi olan “18.08.2016” yerine gerekçeli karar başlığında “17.08.2016” olarak gösterilmesi mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafiilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ayrı ayrı ONANMASINA,
+2- Sanık ... hakkında verilen mahkumiyet hükmünün incelenmesinde;
+Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas 2017/3 sayılı kararında ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olduğunun kabul edildiği dikkate alınarak, somut olayda sanığın bylock kullanıcısı olup olmadığının suç vasfının tayini açısından belirleyici nitelikte olması karşısında, ayrıntılı bylock tespit ve değerlendirme raporunun yeniden ilgili makamlara yazılarak dosyaya getirtilmesi, yine UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığı araştırılarak varsa beyanların aslı veya onaylı suretlerinin dosya kapsamına alınması ve istinaf aşamasında dosya içerisine gelen Kayseri Cumhuriyet Başsavcılığının 14.12.2018 ve 01.03.2019 tarihli kovuşturmaya yer olmadığına dair kararlarının tüm belgelerle birlikte CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyeceklerinin sorulması ile tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kayseri 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.11.2022 tarihinde oy birliğiyle karar verildi.
