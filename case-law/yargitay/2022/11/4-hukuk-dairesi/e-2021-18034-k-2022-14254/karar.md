@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/18034 E. , 2022/14254 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda, kararda yazılı nedenlerden dolayı Uyuşmazlık Hakem Heyetince davanın kabulüne dair verilen karara davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 18/12/2020 tarih ve 2020/İHK-28407 sayılı itirazın reddine dair kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili; 26/01/2018 tarihinde, davacının sürücü olarak bulunduğu motosiklet ile davalıya trafik sigortalı aracın karıştığı kaza neticesinde davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatının başvuru tarihi olan 13/10/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir. Bilirkişi raporu doğrultusunda dava değerini 152.384,98 TL’ye yükseltmiştir.
+Davalı vekili; maluliyet raporunu kabul etmediklerini, sigortalı araç sürüsünün kusurlu olduğu yönündeki iddiaları kabul etmediklerini, tedavi ve bakıcı giderlerinden sorumlu olmadıklarını ileri sürerek davanın reddi gerektiğini savunmuştur.
+Uyuşmazlık Hakem Heyetince, davanın kabulü ile 152.384,98 TL sürekli iş göremezlik tazminatının 29/02/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir. Karara karşı davalı vekili itiraz etmiştir. İtiraz Hakem Heyetinin itirazın reddine dair verdiği karara karşı davalı vekili temyiz yoluna başvurmuştur.
+1.Dosyadaki yazılara kararın dayandığı kanıtlarla yasaya uygun gerekçelere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bent kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2.Davalı vekilinin diğer temyiz itirazlarına gelince:
+Dava, trafik kazası sonucu yaralanma nedeniyle maddi tazminat istemine ilişkindir.
+Somut olayda; Uyuşmazlık Hakem Heyetince kendisini vekille temsil ettiren davacı yararına nispi vekalet ücretine hükmedilmiş, davalı vekilinin buna yönelik itirazı reddedilmiştir.
+5684 sayılı Sigortacılık Kanunu’nun 30/17 maddesi ve 19/01/2016 tarihli ve 29598 sayılı Resmi Gazete’de yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik’in 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrası uyarınca tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekalet ücretinin her iki taraf için AAÜT’de yer alan asliye mahkemelerinde görülen işler için hesaplanan nispi vekalet ücretinin beşte biri olacağı öngörülmüştür.
+Bu itibarla anılan kanun ve yönetmelik hükümleri ile AAÜT’nin 17. maddesi uyarınca hesaplanan vekalet ücretinin maktu ücretin altında kalmamak koşulu ile beşte biri oranında belirlenmesi gerekirken yazılı şekilde tam ve nispi vekalet ücretine hükmedilmesi doğru görülmemiştir. Ne var ki, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, kararın 6100 sayılı HMK'nın 370/2. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) nolu bentte gösterilen nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine; (2) nolu bentte gösterilen nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile Uyuşmazlık Hakem Heyeti kararının 3. bendinde yer alan "18.426,57 TL" ibaresi çıkartılarak yerine "3.685,31 TL" ibaresinin yazılmasına, kararın bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 09/11/2022 gününde oybirliğiyle karar verildi.
