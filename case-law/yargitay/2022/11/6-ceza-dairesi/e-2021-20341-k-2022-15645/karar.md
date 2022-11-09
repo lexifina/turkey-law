@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2021/20341 E. , 2022/15645 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında tekerrüre esas alınan 26/11/2012 tarihinde kesinleşen ... 2 Asliye Ceza Mahkemesinin 2009/71 esas ve 2010/399 karar sayılı ilamındaki mahkumiyetin TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçuna suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (a) bendi ile aynı maddenin 3.fıkrasında uzlaştırmaya engel olan etkin pişmanlık hükmünün kaldırılmış olması nedeniyle 5237 sayılı TCK'nın 151/1 maddesinde tanımı yapılan mala zarar verme suçunu suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz istemi yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 09.11.2022 gününde oybirliğiyle karar verildi.
