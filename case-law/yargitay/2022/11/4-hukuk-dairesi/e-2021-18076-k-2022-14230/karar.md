@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/18076 E. , 2022/14230 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 09/09/2020 tarihli dilekçe ile maddi tazminat istenmesi üzerine İtiraz Hakem Heyetince verilen 20/04/2021 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Davacı vekili; davacının sürücüsü olduğu araç ile davalı tarafça trafik sigortalı aracın karıştığı kazada davacının yaralandığını, davalı ... şirketince belirlenen %7 maluliyet oranı üzerinden 23/11/2017 tarihinde 30.000,00 TL ödeme yapıldığını, ancak davacının maluliyetinde artış meydana geldiğini, maluliyetinin %29 olarak belirlendiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 35.000,00 TL tazminatın davalıdan tahsilini talep etmiş, 25/01/2021 tarihli bedel artırım dilekçesi ile talebini 40.000,00 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince; dava konusu uyuşmazlığın daha önce mahkemeye intikal ettiği, anılan davanın feragat ile sonuçlandığını, davacının maluliyet artışını kanıtlayamadığı gerekçesiyle davanın dava şartı yokluğundan usulden reddine karar verilmiş; karara karşı davacı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince; itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 09/11/2022 gününde oybirliğiyle karar verildi.
