@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/9718 E. , 2022/14281 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili; davalı tarafın işleteni bulunduğu ... plaka sayılı aracın müvekkili şirket nezdinde sigortalandığını, sigortalı aracın 27.10.2014 tarihinde ehliyetsiz sürücü ...'ün sevk ve idaresinde iken, sürücünün asli ve tam kusuru ile kaza yaptığını, meydana gelen kazada yaya olarak bulunan ...ın vefat ettiğini, Sigorta Tahkim Komisyonu nezdinde başvuru ikame edildiğini, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti Kararı gereğince müvekkili şirketin tazminat ödemeye mahkum edildiğini, söz konusu kararın Ankara 16. İcra Müdürlüğü'nde icra takibine konu edildiğini, müvekkili şirketin 29.217,59 TL ödeme yaparak icra dosyasını kapattığını, kaza anında sigortalı aracı kullanan ...ün sürücü ehliyeti bulunmadığını, bu nedenle müvekkili şirketin meydana gelen zarardan dolayı ödediği tazminatı Trafik Sigortası Poliçesi ve Poliçe Genel Şartları uyarınca sigortalısına rücu etme hakkının bulunduğunu ileri sürerek fazlaya ilişkin tüm talep ve hakları saklı kalmak kaydıyla 29.217,59 TL'lik alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Mahkemece iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre davanın kabulüne, 29.217,59 TL'nin 11.05.2015 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.941,45 TL kalan onama harcının temyiz eden davalıdan alınmasına 09.11.2022 gününde oybirliğiyle karar verildi.
