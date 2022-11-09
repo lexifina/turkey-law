@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/9343 E. , 2022/18497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...’in adli sicil kaydının incelenmesinde, Samsun 4. Asliye Ceza Mahkemesinin 2010/101 Esas ve 2011/528 Karar sayılı 16/12/2013 kesinleşme tarihli TCK’nın 86/1, 86/3-e maddeleri uyarınca verilmiş 6.740.00 TL adli para cezasına ilişkin mahkumiyeti ile sanık ...’nin adli sicil kaydının incelenmesinde Samsun 3. Asliye Ceza Mahkemesinin 2008/600 Esas ve 2009/108 Karar sayılı 28/04/2009 kesinleşme, 22/03/2017 koşullu salıverilme tarihli TCK’nın 142/1-b, 143. maddelerı uyarınca 2 yıl 11 ay hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınabileceği ancak, Yargıtay Ceza Genel Kurulu'nun 22/01/2013 tarihli ve 2012/6-1431 E. ve 2013/18 K. sayılı kararı ile 2012/13-1444 E. ve 2013/305 K. sayılı kararında kabul edildiği üzere, hükümde sanığın mükerrir olduğunun belirtilmesinin yeterli olduğu, ayrıca tekerrüre esas alınan ilamın gösterilmesine gerek olmadığı, sanık hakkında birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde ise, bunlardan en ağırının infaz aşamasında tekerrüre esas alınması gerektiği, bu nedenle mahkemece sanıklar hakkında tekerrür hükümlerinin uygulanmasına karar verilmesine rağmen tekerrüre esas alınan ilam kararda gösterilmemiş ise de bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun'un 10. maddesi ile TCK'nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre kararda bir isabetsizlik görülmediğinden hükümlerin istem gibi ONANMASINA, 09/11/2022 tarihinde oy birliğiyle karar verildi.
