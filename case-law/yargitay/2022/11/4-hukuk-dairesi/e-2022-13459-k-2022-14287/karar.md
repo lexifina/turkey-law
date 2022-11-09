@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2022/13459 E. , 2022/14287 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Ankara 14. Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine verilen dilekçe ile trafik kazası sonucu meydana gelen hasar nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen kararın istinaf incelemesinde; davalının istinaf başvurusunun kısmen kabulüne dair verilen karar, davacı vekili tarafından süresi içinde temyiz edilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+
+6100 Sayılı Hukuk Muhakemeleri Kanunu’nun (HMK) 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanunun 44. maddesiyle HMK'ya eklenen EK-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında 2022 yılı için 107.090,00 TL’dir.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 107.090,00 TL’yi geçmeyen davalara ilişkin bölge adliye mahkemesi kararlarının temyizi kabil değildir. Kesin olan kararların temyizinin istenilmesi halinde Bölge Adliye Mahkemesi Hukuk Dairesi tarafından bu konuda temyiz dilekçesinin reddine karar verilebileceği gibi verilmemiş olması halinde Yargıtayca da temyiz isteminin reddine karar verilebilecektir.
+Somut olayda; davacı dava dilekçesinde aracının hasra uğradığı iddiası ile fazlaya ilişkin haklar saklı kalmak kaydıyla 119.546,00 TL maddi tazminatın davalılardan tahsilini talep etmiş, ıslah ile talebini 177.000,00 TL'ye yükseltmiştir. İlk Derece Mahkemesince, davanın kabulüne, 177.000,00 TL alacağın davalıdan tahsiline karar verilmiş; bu karara davalı vekilince istinaf yoluna başvurulmuştur. Bölge Adliye Mahkemesi tarafından davalının istinaf başvurusunun kısmen kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden hüküm kurulmak suretiyle davanın kısmen kabulüne, 117.500,00 TL tazminatın davalıdan tahsiline karar verilmiştir.
+Davacı vekili tarafından temyize konu edilen toplam miktar 59.500,00 TL olup yukarıda belirtilen temyiz kesinlik sınırının altında kalmaktadır. O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp davacı vekilinin temyiz dilekçesinin HMK’nın 362/1-a maddesi gereğince reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin HMK 362/1-a maddesi gereğince REDDİNE, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 09/11/2022 gününde oybirliğiyle karar verildi.
