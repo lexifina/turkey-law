@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/4215 E. , 2022/8393 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin ve katılan vekilinin sair temyiz itirazlarının reddine,ancak;
+Olay günü saat 13:30 sıralarında sanık idaresindeki kamyoneti ile tek yönlü yolda 7 metre genişliğinde,yatay güzergah hafif virajlı yolda seyir halinde iken kaza mahalline geldiği esnada kamyonetin sağ ön kısmı ile seyir istikametine göre sağ tarafında bulunan otel önünden yolun karşı tarafına geçmeye çalışan mağdur yaya Beril’e çarpması neticesi mağdur yayanın ... Adli Tıp 2. İhtisas Kurulu'nun 15/05/2020-6172 tarihli raporuna göre, iyileşme olanağı bulunmayan hastalık niteliğinde yaralandığı belirtilmiş olup; olay nedeniyle %99 oranında özürlü ve yatağa bağımlı kalan yayanın 03.08.2021 tarihinde öldüğü dosya arasında bulunan nüfus kaydından anlaşılmakla, kaza ile yayanın ölümü arasında nedensellik bağı bulunup bulunmadığı konusunda yayanın tedavi evrakının temini ile Adli Tıp Kurumundan rapor alınarak, nedensellik bağının tespit edilmesi halinde sanığın eyleminin TCK'nın 85/1. maddesi kapsamında kalacağı gözetilmeksizin eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 10/11/2022 tarihinde oybirliğiyle karar verildi.
