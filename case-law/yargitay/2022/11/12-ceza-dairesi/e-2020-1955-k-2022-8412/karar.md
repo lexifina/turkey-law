@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2020/1955 E. , 2022/8412 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü sanığın.plakalı ... ile satmak amacıyla esrar maddesi getireceği yönündeki ihbar üzerine kolluk ekiplerince bahse konu araçta arama yapıldığı, aracın bagaj kısmından dosya kapsamında bulunan bağımsız bilirkişi raporu ile 2863 sayılı Kanun kapsamında tasnif ve tescile tabi olduğu tespit edilen 3 adet eser ele geçirildiği, sanığın savunmasında; suça konu eserleri 7 sene önce denizde yüzerken bulduğunu beyan ettiği anlaşılmakla, sanığın eserleri bulmak suretiyle elde ettiğini söylemesi karşısında, eyleminin, 2863 sayılı Kanunun 67/1. maddesinde düzenlenen “haber verme sorumluluğuna aykırılık” suçunu oluşturduğu gözetilmeksizin, hatalı nitelendirme ile aynı Kanunun 70. maddesi uyarınca yazılı şekilde hüküm tesisi, Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA, 10/11/2022 tarihinde oybirliğiyle karar verildi.
