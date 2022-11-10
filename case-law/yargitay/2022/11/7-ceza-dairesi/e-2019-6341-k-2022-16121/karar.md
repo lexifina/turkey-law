@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2019/6341 E. , 2022/16121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasaya muhalefet, özel belgede sahtecilik
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra ... Milleti adına gereği görüşülüp düşünüldü;
+I- Gümrük İdaresi vekilinin temyiz istemine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Sanık ... müdafiinin temyiz istemine yönelik yapılan incelemede ise;
+Sanık hakkında isnat edilen eylemler için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK’nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, 5271 sayılı CMK’nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 21.01.2013 tarihinden itibaren denetim süresi içinde işlenen 15.03.2013 tarihli suça kadar zamanaşımı süresinin durduğu, 15.03.2013 tarihli suçun işlenmesiyle zamanaşımı süresinin işlemeye devam ettiği, suç tarihi olan 14.01.2009 tarihi itibarı ile temyiz inceleme tarihinde 12 yıllık kesintili zamanaşımı süresinin tamamlanmış bulunduğu anlaşılmakla, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca sanık ... hakkındaki kamu davalarının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, davaya konu kaçak eşyanın 5607 sayılı Yasanın 13. maddesi yollaması ile 5237 sayılı TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, 10.11.2022 tarihinde oybirliği ile karar verildi.
