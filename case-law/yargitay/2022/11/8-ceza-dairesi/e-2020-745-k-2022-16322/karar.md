@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2020/745 E. , 2022/16322 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, kasten yaralama, 6136 sayılı Yasaya aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Sanık ... hakkında kişiyi hürriyetinden yoksun kılma ve sanık ... hakkında kişiyi hürriyetinden yoksun kılma ve yaralama suçlarından verilen mahkumiyet hükümlerine yönelik sanık ... müdafiin ve sanık ...'nin temyiz istemlerinin incelenmesinde;
+Sanıkların kişiyi hürriyetinden yoksun kılma suçunu silahla ve birden fazla kişi tarafından birlikte işlemeleri karşısında, TCK'nın 3. ve 61. maddeleri gereğince temel ceza belirlenirken, aynı Kanunun 109/3-a-b maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık ... müdafiin, eksik inceleme yapıldığı, delillerin hatalı değerlendirildiği, haksız tahrik indirimi uygulanması gerektiği, fazla ceza tayin edildiğine, usul ve yasaya aykırı karar verildiğine, sanık ...'nin, somut delil olmadığı, eksik inceleme ile karar verildiğine yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanık ... hakkında 6136 sayılı Yasaya muhalefet suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz isteminin incelenmesinde;
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 10.11.2022 gününde oybirliğiyle karar verildi.
