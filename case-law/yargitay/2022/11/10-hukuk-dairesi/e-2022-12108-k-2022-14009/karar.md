@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2022/12108 E. , 2022/14009 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : .....
+
+Davacı, ölüm aylığını iptal eden Kurum işleminin iptaline, almış olduğu aylıklardan dolayı Kuruma borçlu olmadığının tespitine, kesilen aylığının tekrar bağlanmasına, ödenecek aylıkların yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
+Mahkemesince hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen kararın taraf vekilleri tarafından temyiz edilmesi üzerine karar 21.Hukuk Dairesince bozulmuş, bozma üzerine Mahkemece önceki kararında direnilerek davanın reddine karar verilmiştir.
+Yargıtay Hukuk Genel Kurulunca “... Bu durumda yukarıda yapılan açıklamalar ile somut olaya ilişkin maddi ve hukuki olgulara göre davacıya aylık bağlanabilmesi için kanun koyucu tarafından aranan tek şart “sosyal güvenlik kanunları kapsamında çalışmama, bu kapsamdaki çalışmalarından dolayı gelir veya aylık almama” koşulu olup, dosya kapsamından da davacının kendi çalışmasından dolayı gelirinin bulunmadığı anlaşılmaktadır. Hal böyle olunca davacının vefat eden babasından dolayı hak sahibi kız çocuğu sıfatıyla aylığa hak kazandığına ilişkin bozma kararı yerinde olup aksi yöndeki direnme kararının bozulması gerektiği sonucuna varılmıştır. “ denilerek direnme kararının bozulması üzerine verilen davanın kabulüne dair kararın davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 10.11.2022 gününde oybirliğiyle karar verildi.
