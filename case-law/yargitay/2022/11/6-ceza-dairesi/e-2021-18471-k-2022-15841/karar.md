@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/18471 E. , 2022/15841 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık ve mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Hükmedilen cezanın miktarı itibariyle 5271 sayılı CMK 286/2. maddesi uyarınca kesin olması sebebiyle temyiz edilemez olduğu anlaşılmakla, bu suçtan kurulan hükme yönelik sanık müdafiinin temyiz isteminin CMK 298.maddesi gereğince REDDİNE,
+2-Sanık hakkında nitelikli hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde ise;
+Müştekinin 09.02.2015 tarihli kolluk ifadesinde, “olay günü saat 20.30 sıralarında cadde üzerine parkettiği aracının yanına aynı gün saat 23.00 sıralarında geldiğinde aracın teybinin çalındığını tespit ettim” şeklinde beyanda bulunduğunun anlaşılması karşısında; teliğnamedeki görüşe iştirak edilmemiştir
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin, “..suçu işlediğine dair mahkumiyetini gerektirir yeterli delil bulunadığı beraatine karar verilmesi gerektiğine.” dair temyiz dilekçesinde gösterilen hususlar ile re’sen incelenmesi gereken konular yönünden CMK'nın 288. ve 289. maddeleri kapsamında olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+... Bölge Adliye Mahkemesi 9. Ceza Dairesinin 06.04.2017 tarihli karar başlığında, heyet üyelerinin kurum siciline yer verilip, ad ve soyadlarının gösterilmemesi 5271 sayılı CMK’nın 232/2-b maddesindeki açık düzenlemeye aykırı ise de; anılan hususun mahallinde eklenmesi olanaklı görülmüştür.
+Oluş ve dosya içeriğine göre, sanık hakkında nitelikli hırsızlık suçundan kurulan mahkumiyet hükmünde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanık müdafiinin yerinde görülmeyen temyiz isteminin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 06/04/2017 tarihli, 2017/856 E. 2017/745 K. sayılı “İstinaf Başvurusunun Esastan Reddi” kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 10.11.2022 tarihinde oy birliği ile karar verildi.
