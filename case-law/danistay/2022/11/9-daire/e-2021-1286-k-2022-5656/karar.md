@@ -1,0 +1,45 @@
+Danıştay 9. Daire Başkanlığı 2021/1286 E. , 2022/5656 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2021/1286
+Karar No : 2022/5656
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü-…
+
+KARŞI TARAF (DAVACI) : … Plastik San. ve Tic. Ltd. Şti.
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı adına, … Vergi Dairesi Müdürlüğü'nün … vergi numaralı mükellefi … Çelik Metal İnşaat ve Tic. Ltd. Şti'den aldığı faturaların sahte olduğu yolunda düzenlenen vergi inceleme raporuna dayanılarak 2016/Nisan ila Aralık dönemleri için re'sen tarh edilen katma değer vergisi ile kesilen üç kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacı hakkında düzenlenen … tarih ve … sayılı vergi inceleme raporu ile dava konusu dönemde davacıya fatura düzenleyen … Çelik Metal İnşaat ve Tic. Ltd. Şti hakkında düzenlenen … tarih ve … sayılı vergi tekniği raporundaki tespitlerin birlikte değerlendirilmesinden; anılan mükellefin düzenlediği faturaların sahte ve muhteviyatı itibarıyla yanıltıcı olduğuna yönelik hukuken itibar edilebilecek nitelikte somut tespitler olmaksızın fatura düzenlenen dönem itibarıyla, davacının bu şirketten almış olduğu faturanın sahte olduğu sonucuna ulaşılamayacağından, bu faturalardan kaynaklanan katma değer vergisi indirimlerin reddi suretiyle yapılan cezalı tarhiyatta hukuka uygunluk bulunmadığı gerekçesiyle davanını kabulüne, dava konusu vergi ziyaı cezalı katma değer vergisinin kaldırılmasına karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: … Çelik Metal İnşaat ve Tic. Ltd. Şti hakkında düzenlenen vergi tekniği raporu ile mükellefin düzenlediği tüm faturaların sahte olduğunun somut olarak ortaya koyulduğu iddiasıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davalının temyiz isteminin reddine,
+2.Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Vergi Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3.2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen dosyanın ... Vergi Mahkemesine gönderilmesine, 10/11/2022 tarihinde kesin olarak oyçokluğuyla karar verildi.
+
+(X) KARŞI OY:213 sayılı Vergi Usul Kanunu'nun 3/B maddesinde, vergilendirmede vergiyi doğuran olay ve bu olaya ilişkin muamelelerin gerçek mahiyetinin esas olduğu, 30. maddesinde, re'sen vergi tarhı, vergi matrahının tamamen veya kısmen defter, kayıt ve belgelere veya kanunî ölçülere dayanılarak tespitine imkân bulunmayan hallerde takdir komisyonları tarafından takdir edilen veya vergi incelemesi yapmaya yetkili olanlarca düzenlenmiş vergi inceleme raporlarında belirtilen matrah veya matrah kısmı üzerinden vergi tarh olunmasıdır, şeklinde tanımlanmış, inceleme raporunda bu maddeye göre belirlenen matrah veya matrah farkı re'sen takdir olunmuş sayılacağı belirtilmiş, re'sen takdir sebepleri bentler halinde sayılmış, aynı maddenin ikinci fıkrasının 4. ve 6. bentlerinde; defter kayıtları ve bunlarla ilgili vesikaların, vergi matrahının doğru ve kesin olarak tesbitine imkan vermiyecek derecede noksan, usulsüz ve karışık olması dolayısiyle ihticaca salih bulunmaması ve tutulması zorunlu olan defterlerin veya verilen beyannamelerin gerçek durumu yansıtmadığına dair delil bulunması hallerinde, vergi matrahının tamamen veya kısmen defter, kayıt ve belgelere veya kanuni ölçülere dayanılarak tespitinin mümkün olmadığının kabul edileceği düzenlenmiştir.
+3065 sayılı Katma Değer Vergisi Kanunu'nun 29. maddesinin 1. fıkrasının (a) bendinde, mükelleflerin, yaptıkları vergiye tabi işlemler üzerinden hesaplanan katma değer vergisinden, bu Kanun'da aksine hüküm olmadıkça faaliyetlerine ilişkin olarak, kendilerine yapılan teslim ve hizmetler dolayısıyla hesaplanarak düzenlenen fatura ve benzeri vesikalarda gösterilen katma değer vergisini indirebilecekleri hükmüne yer verilmiştir.
+Katma değer vergisi, bünyesinde yer alan indirim müessesesiyle yansıtılabilir bir vergidir. Katma değer vergisi sisteminde mükellef, üretim ve dağıtım kademeleri içinde, verginin tahsiline, indirimlerin yapılmasına, beyan edilip ödenmesine aracılık eder. Bu bakımdan indirim, mükellefiyete bağlı bir görev olduğu kadar aynı zamanda bir haktır. Katma değer vergisinde genel prensip, vergiye tabi teslimler üzerinden hesaplanan vergiden, alış faturalarında gösterilen verginin indirilmesidir. Katma değer vergisi indirimi hakkından yararlanabilmek için Kanun bazı şartların varlığını öngörmüştür. Bu şartların bir kısmı esasa, bir kısmı ise şekle ilişkindir. Katma değer vergisi, vergiyi doğuran olayın gerçekleşmesi halinde, zincirleme olarak kendi içinde otokontrol sistemi taşımakta, bu bağlamda, kanunda ve kanunla verilen yetkiye dayanılarak çıkarılan yasa altı düzenleyici işlemlerde öngörülen şekil şartları ile kayıt ve belge nizamına sıkı sıkıya bağlılık sözkonusu olmaktadır.
+Kayıt ve belge nizamına uyulması ve faturaların gerçek bir mal teslimi veya hizmet ifasına dayanması halinde, mal teslimi veya hizmet ifasına bağlı olarak tahsil edilen katma değer vergisinden, mükelleflerin kendilerine yapılan teslim ve ifaya ilişkin olarak ödedikleri katma değer vergisini indirmeleri mümkün olup, aksi durumda, faturaların gerçek bir mal teslimi veya hizmet ifasına dayanmadığının tespiti halinde, bu faturalarda yer alan katma değer vergisinin indirimi mümkün bulunmamaktadır.
+Buna göre, alış belgelerinde yer alan katma değer vergisinin indirim konusu yapılabilmesi için, alış faturası ya da benzeri vesikalarda ayrıca gösterilmesi ve bu vesikaların kanuni defterlere kaydedildiğinin tevsik edilmesinin yanında, söz konusu belgelerin gerçeği yansıtması da gerekmektedir.
+Davacının ilgili dönemde fatura aldığı Tepecik Vergi Dairesi mükellefi … Çelik Metal İnş. Ve Tic. Ltd. Şti. hakkında düzenlenen … tarih ve … sayılı vergi tekniği raporunun incelenmesinden, şirketin tek ortağı ve kanuni temsilcisinin ... olduğu ve 20/11/2015 tarihinde şirket adresinde yapılan yoklamada şahsi faaliyetine ait işyerindeki hurda metal ve ahşap direkleri şirkete toptan satışını yaptığının tespit edildiği, şirketin 2016 yılında toplam 22.035.331,07-TL tutarında katma değer vergisi matrahı beyan ettiği halde ödenecek katma değer vergisinin cüzi miktarda dahi bulunmadığı, tahakkuk eden vergi borçlarını ödemediği, şirketin 2016 yılındaki toplam 21.505.627,00-TL. tutarındaki alışının 21.104.739,00-TL.’lik kısmının hakkında sahte belge düzenlediği yönünde vergi tekniği raporu bulunan … Orman Ürünleri İnş.Hırd. Met. Teks. Oto Pet. Ür. Tem. Mad. Rek. San. Ve Tic. Ltd. Şti.’nden olduğu, davacı şirketin yaptığı bir kısım yüksek tutarlı ödemelerin birkaç dakika içinde nakit çekildiği ve şirketin banka hesaplarında tahsilat yaptığı görülen çalışan şahsın ifadesinde şirket yetkilisini hiç görmediği, tanımadığı sadece isim olarak bildiği, şirket işlerini başka bir şahsın yürüttüğü ve kendisine para tahsilatları için vekaletname verdiği, kendisinin şirkette sekreter olarak çalıştığı, başka çalışan olmadığı beyanında bulunduğu tespitlerinden hareketle mükellef kurumun kuruluş tarihi olan 13/01/2015 tarihinden itibaren düzenlenmiş olan tüm belgelerin sahte belge olarak değerlendirilmesi gerektiği tespitlerine yer verildiği anlaşılmaktadır.
+Yukarıda yer alan tespitlerin değerlendirilmesinden; anılan mükellefin davacı şirket adına düzenlediği faturaların sahte ve muhteviyatı itibarıyla yanıltıcı olduğu, gerçek bir mal ve hizmet teslimine dayanmadığı sonucuna varıldığından, bu mükelleften alınan faturalar nedeniyle tarh edilen katma değer vergisi ile kesilen üç kat vergi ziyaı cezasında hukuka aykırılık bulunmadığından Bölge İdare Mahkemesi kararının bozulması gerektiği oyu ile Daire kararına katılmıyorum.
