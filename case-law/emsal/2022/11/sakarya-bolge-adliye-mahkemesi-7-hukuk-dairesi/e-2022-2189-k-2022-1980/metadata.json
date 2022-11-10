@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Sakarya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2022/2189",
+  "karar_no": "2022/1980",
+  "decision_date": "2022-11-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=830576100",
+  "source_id": "830576100",
+  "source_sha256": "e434be913af672b08cf588ceb40dcfffeeb03f64b783f3c32347980da8cdbd0e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:830576100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
