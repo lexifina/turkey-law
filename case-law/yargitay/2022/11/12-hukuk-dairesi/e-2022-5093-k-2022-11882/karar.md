@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/5093 E. , 2022/11882 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı borçlular tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+6100 sayılı HMK’nin 310/3 maddesi; “Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesini içermektedir.
+Küçükçekmece 1. İcra Hukuk Mahkemesi'nin 21/01/2021 tarih 2019/395 esas 2021/38 karar sayılı kararına karşı alacaklı tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nin 28/02/2022 tarih ve 2021/1997 E.-2022/552 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-2. maddesi uyarınca kabulüne, kararın kaldırılmasına, davanın reddine karar verildiği, karara karşı borçlular vekili tarafından temyiz yoluna başvurulduktan sonra, alacaklı vekilinin 17.06.2022 tarihli beyanı ile borçlular tarafından açılan davayı kabul ettiklerini beyan ettiği anlaşıldığından, alacaklının davayı kabulü hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Alacaklının davayı kabulü hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 10/11/2022 gününde oybirliğiyle karar verildi.
