@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2021/20769 E. , 2022/15854 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ...’ün temyiz isteminin bu kapsamda olduğu belirlenerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdiri ile ... Bölge Adliye Mahkemesinin kararına göre; suçun sanık tarafından işlendiğini kabulde yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1- UYAP sisteminden alınan güneşin doğuş ve batış saatlerini gösteren çizelgeye göre, olay günü ... ilinde güneşin 17:31’de battığı ve gece vaktinin de 18:31’de başlayacağı, hırsızlık eyleminin saat 20:30 sıralarında işlendiğinin anlaşılması karşısında, gece vakti işlenen eylem nedeniyle koşulları oluştuğu halde TCK'nın 143. maddesinin uygulanmayarak eksik cezaya hükmedilmesi,
+2- 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 62. maddesi ile değişik 5237 sayılı TCK'nın 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırı dikkate alınarak, 5271 sayılı CMK’nın 150/3. ve 196/2. maddeleri uyarınca sanığa savunması alınmadan önce zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanunun 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle sanığın savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık ...’ün temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, CMK'nın 307/4. maddesi uyarına ceza miktarı yönünden sanığın kazanılmış hakkının korunmasına, 5271 sayılı CMK'nın 304/2. maddesi uyarına yeniden incelenmek ve hüküm verilmek üzere dosyanın ... 6. Asliye Ceza Mahkemesine, bir örneğinin ise ... Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 10.11.2022 tarihinde oy birliği ile karar verildi.
