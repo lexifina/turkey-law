@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/6175 E. , 2022/18724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+6352 sayılı Kanun’un yürürlüğe girdiği 05.07.2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı TCK'nın 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet Başsavcılığınca müşteki kurumun vergili ve cezasız gerçek zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilip usulüne uygun süre verilmek suretiyle “bilirkişinin hesapladığı kurumun vergili ve cezasız gerçek zararını soruşturma tamamlanmadan önce tamamen tazmin etmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun gerçek zararı soruşturma tamamlanmadan önce tamamen tazmin edilmesi halinde bu bir dava şartı olduğundan TCK'nın 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanık tarafından kovuşturma aşamasında müşteki kurumun zararının tamamen karşılanması halinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanık hakkında CMK'nın 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerektiği,
+Bu açıklamalar ışığında ve somut olayda yapılması gerekenin, sanık tarafından yapılmış bir ödeme varsa bunun miktarı müşteki kurumdan sorulup ödediği toplam miktarın bilirkişiye dosya üzerinden hesaplattırılacak olan müşteki kurumun vergili ve cezasız gerçek zararını karşılaması durumunda sanık hakkında CMK'nın 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerektiği, ödeme yapılmaması veya yapılan ödemenin zararı karşılamaması durumunda ise yargılamaya devamla dosyadaki delillere göre hüküm kurulacağı ihtarı ile makul süre verilerek sonucuna göre sanığın hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri yerinde görüldüğünden hükmün açıklanan nedenle istem gibi BOZULMASINA,10/11/2022 gününde oy birliğiyle karar verildi.
