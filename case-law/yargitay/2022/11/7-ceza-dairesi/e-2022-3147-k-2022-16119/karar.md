@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2022/3147 E. , 2022/16119 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+
+HÜKÜM : İlk derece mahkemesi kararının hüküm kısmının çıkarılarak, yerine "sanık hakkında açılan kamu davasının TCK'nun 66/1-e ve CMK'nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle düşürülmesine" ibareleri yazılmak suretiyle hükmün düzeltilerek istinaf başvurusun esastan reddine
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra ... Milleti adına gereği görüşülüp düşünüldü;
+I- Enerji Piyasası Düzenleme Kurumu vekilinin temyizine yönelik yapılan incelemede;
+Kaçağa konu eşyanın, gümrük kapısından veya sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında ele geçirilmesi halinde, eylemin Kaçakçılıkla Mücadele Kanunu kapsamında kalacağı ve katılma hakkının da Gümrük İdaresi’ne ait olacağı cihetle, suçtan doğrudan zarar görmeyen Enerji Piyasası Düzenleme Kurumu'nun davaya katılma ve hükmü temyize yetkisi bulunmadığı görülmekle Enerji Piyasası Düzenleme Kurumu vekilinin vaki temyiz talebinin CMK'nun 298. maddesi gereğince REDDİ,
+II- Katılan ... İdaresi vekilinin temyizine yönelik yapılan incelemede ise;
+5271 sayılı CMK.nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Yasanın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile katılan ... İdaresi vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun kabulü ile hükmün kaldırılarak sanık ... hakkında açılan kamu davasının düşürülmesine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, katılan ... İdaresi vekilinin temyiz isteminin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Aralık Asliye Ceza Mahkemesi'ne, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.11.2022 tarihinde oy birliğiyle karar verildi.
