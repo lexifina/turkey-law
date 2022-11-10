@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2022/10042 E. , 2022/14385 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Av. ... tarafından, davalılar ... ve diğeri aleyhine 09/06/2009 gününde verilen dilekçe ile trafik kazası sonucu yaralanma nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/12/2021 günlü kararın Yargıtay’ca incelenmesi dahili davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+Hükmüne uyulan Dairemizin 01/06/2020 tarih 2021/770 Esas 2021/2137 Karar sayılı ilamında özetle; dahili davalı ... Başkanlığı yönünden faiz başlangıç tarihinin davaya dahil edildiği tarih yerine, dava tarihi olarak kabul edilmesinin doğru görülmediği, bu nedenle ... Başkanlığına dahili dava dilekçesinin tebliğ edildiği tarih araştırılarak bu tarihten itibaren yasal faize hükmedilmek üzere kararın bozulması gerektiği hususlarına değinilmiş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiş; hüküm, dahili davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, dahili davalı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Yasası’nın 13/J maddesi uyarınca dahili davalıdan harç alınmamasına 10/11/2022 gününde oybirliğiyle karar verildi.
