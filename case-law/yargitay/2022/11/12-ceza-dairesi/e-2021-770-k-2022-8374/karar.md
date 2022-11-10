@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/770 E. , 2022/8374 K.
+
+"İçtihat Metni"Mahkemesi.:Asliye Ceza Mahkemesi
+.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 22:35 sıralarında, sanığın sevk ve idaresindeki otomobil ile meskun mahalde, gece vakti, tek yönlü bölünmüş asfalt kaplama yolda sol şeritte seyri sırasında, olay mahalli ışıklı kavşağa gelip yeşil ışıkta seyrine devam ettiğinde, kavşak çıkışında seyrine göre sağdan yola girerek karşıya geçmek isteyen yaya ...’e aracının sağ ön çamurluk ve yan ayna kesimleri ile çarpması sonucu ölümüne neden olduğu, mahkemece hükme esas alınan Adli Tıp Kurumu ... Trafik İhtisas Dairesi Başkanlığına ait 07/08/2015 tarihli rapora göre, kazanın meydana gelmesinde sanığın alt düzeyde tali kusurlu olduğunun kabul ve tespit edildiği anlaşılmakla yapılan incelemede; Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin katılanların zararının ödenmesine rağmen mahkeme tarafından bu husus araştırılmadan “zarar giderilmediğinden bahisle” CMK'nın 231. ve devamı maddelerinin müvekkil hakkında uygulanmamasının yerinde olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 10.11.2022 tarihinde oybirliğiyle karar verildi.
