@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2021/6340 E. , 2022/8038 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Samsun Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 28.06.2021 tarih ve 2021/263 E. - 2021/396 K. sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacı aleyhine davalı banka tarafından başlatılan icra takibine konu çekteki imzanın davacıya ait olmadığını ileri sürerek çeke dayalı icra takibinden dolayı borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın zamanaşımı süresinde açılmadığını, çekteki imzanın davacıya ait olduğunu belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda,çekteki imzanın davacıya ait olmadığı ve davalı bankanın çekin arkasındaki imzanın davacıya ait olmadığını bilerek takip başlattığına dair dosyada somut ve her türlü şüpheden uzak delil olmadığı gerekçesiyle davanın kabulüne, davacının, Samsun 6. İcra Dairesi'nin 2013/169 Esas sayılı takip dosyasına konu YapıKredi Bankası ...Şubesi'ne ait... numaralı, 30.09.2012 tarih ve 15.000.- TL bedelli çek sebebiyle davalıya borçlu olmadığının tespitine, 25.908,96.- TL'nin ödeme tarihi olan 20.03.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının tazminat talebinin reddine karar verilmiştir.
+Karar davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.471,20 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 10/11/2022 tarihinde oybirliğiyle karar verildi.
