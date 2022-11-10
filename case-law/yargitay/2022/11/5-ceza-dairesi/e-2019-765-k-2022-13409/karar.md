@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2019/765 E. , 2022/13409 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+CMK'nın 260/1. maddesine göre Hazinenin zimmet suçundan, Tarım ve Orman Bakanlığının ise sanıklara yüklenen tüm suçlardan katılan sıfatını alabilecek surette zarar gördükleri, kanun yoluna başvurma haklarının bulunduğu ve hükümlerin vekilleri tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce temyiz edilmesi ile usul hükümlerinin derhal uygulanacağı hususları karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca Hazinenin, 7417 sayılı Yasa'nın 40. maddesiyle değişik 18/2. madde ve fıkra hükmü uyarınca da Tarım ve Orman Bakanlığının başvuru tarihinde müdahil sıfatını kazandıkları gözetilerek ek tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Sanıklar hakkında icrai davranışla görevi kötüye kullanma suçundan verilen beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanıklara yüklenen icrai davranışla görevi kötüye kullanma suçunun 5237 sayılı TCK'nın 257/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesine göre 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 30/11/2010 tarihli sorgular ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davalarının aynı Yasa'nın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince zamanaşımı sebebiyle ayrı ayrı DÜŞMESİNE,
+Sanıklar hakkında zimmet suçundan verilen beraat hükümlerine ilişkin temyiz itirazlarının incelenmesinde ise;
+Bozmaya uyularak gereği yerine getirilmek, delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılanlar vekillerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA 10/11/2022 tarihinde oy birliğiyle karar verildi.
