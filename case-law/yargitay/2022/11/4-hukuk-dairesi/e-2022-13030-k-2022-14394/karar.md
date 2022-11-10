@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/13030 E. , 2022/14394 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının Uyuşmazlık Hakem Heyetince yapılan yargılaması sonunda davanın kabulüne dair verilen karara davalı vekili tarafından yapılan itiraz üzerine, İtiraz Hakem Heyetince itirazın reddine dair verilen kararın davalı vekili tarafından temyizi üzerine, Dairemizin 23/03/2022 tarih 2021/12264 Esas 2022/5664 Karar sayılı ilamı ile kararın bozulmasına karar verilmiş; İtiraz Hakem Heyetince, bozmaya uyularak davalı vekilinin itirazlarının kısmen kabulü ile kararın kaldırılarak davanın kısmen kabulüne dair verilen karar davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Hükmüne uyulan Dairemizin 23/03/2022 tarih 2021/12264 Esas 2022/5664 Karar sayılı ilamında; davacının yolcusu olduğu dava dışı araç sürücüsünün kazadan sonra yapılan alkol ölçümünde 283,9 promil alkollü olduğu, davacının araç sürücüsünün alkollü olduğunu bildiği halde bu araca kendi isteğiyle bindiği, bu vesileyle kendi yaralanması ile neticelenen kazada etkenliğinin olduğu anlaşıldığından, TBK'nın 52. maddesinde belirtilen uygun ölçülere göre %20 oranında bir indirim yapılması ve AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi, ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerektiği gerekçeleri ile kararın bozulmasına karar verilmiştir.
+İtiraz Hakem Heyetince, bozma ilamına uyularak yapılan yargılama sonucunda; %20 müterafik kusur indirimi uygulanarak davanın kısmen kabulüne karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 4.440,00 TL kalan onama harcının temyiz eden davalıdan alınmasına 10/11/2022 gününde oybirliğiyle karar verildi.
