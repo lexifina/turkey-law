@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/6270 E. , 2022/18661 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin 01/04/2021 tarihli ve 2020/2150 Esas - 2021/1301 Karar sayılı hükmünü temyiz etmesi üzerine 28/05/2021 tarihli ek karar ile sanığın temyiz talebinin reddine karar verildiği, ret kararının sanığa usulüne uygun şekilde 09/07/2021 tarihinde tebliğ edilmesine rağmen sanığın anılan ek kararı 5271 sayılı CMK’nın 296/2. maddesinde öngörülen 7 günlük yasal süreden sonra 16/02/2022 tarihinde temyiz etmesi nedeniyle 18.02.2022 tarihli ek karar ile sanığın temyiz isteminin süre yönünden reddine karar verildiği ve bu kararın da 01/03/2022 tarihinde usulüne uygun şekilde tebliğ edildiği ve sanığın 02.03.2022 tarihli dilekçesi ile temyiz talebinde bulunduğu anlaşılmakla; sanığın temyiz isteminin süresinde olmamasının yanında konut dokunulmalığının ihlali suçundan hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK’nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin de mümkün olmaması karşısında; temyiz isteminin reddine dair, 18/02/2022 tarihli ve 2020/2150 Esas - 2021/1301 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın istem gibi ONANMASINA, 10/11/2022 gününde oy birliğiyle karar verildi.
