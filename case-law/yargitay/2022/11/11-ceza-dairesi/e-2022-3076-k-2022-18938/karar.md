@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/3076 E. , 2022/18938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+...
+...
+...
+
+5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 310/1. maddesinde yer alan; “Temyiz talebi, hükmün tefhiminden bir hafta içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak beyanla olur. Beyan tutanağa geçirilir ve tutanak hakime tasdik ettirilir.“ şeklindeki düzenleme uyarınca; sanık ... müdafisinin 14.12.2021 tarihli son oturuma katıldığının ve hükmün yüzüne karşı tefhim edilmesi üzerine, karara karşı temyiz talebinde bulunduğunun, bu hususun avukat tarafından da imzalanan duruşma tutanağının hüküm fıkrasının yer aldığı bölümünün en altına düşülen “Sanık müdafisi Av. ... temyiz talebinde bulunmakla dosyanın ilgili ceza dairesine gönderilmesine karar verildi.“ şeklindeki şerhten anlaşılması karşısında; sanık ... müdafisinin temyizine ilişkin tebliğnamede görüş bulunmadığından, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.11.2022 tarihinde oy birliğiyle karar verildi.
