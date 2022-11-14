@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/789 E. , 2022/14631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava; hayat sigorta sözleşmesine dayalı yapılan icra takibine itirazın iptali istemine ilişkindir.
+Mahkemece hükmüne uyulan Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 27.01.2020 tarih, 2019/536 Esas ve 2020/51 Karar sayılı bozma ilamında; " davacılar murisine ait eksik kalan tüm tedavi ve hastane kayıtlarının ilgili yerlerden getirtilmesi; davacılar murisinde poliçe tanziminden önce mevcut olduğu iddia olunan hastalıklar konusunda uzman doktor bilirkişinin de yer aldığı heyetten rapor alınarak sigorta ilişkisinin kurulmasından önce sigortalı muriste bulunduğu ve sigortacıya bildirilmediği iddia olunan hastalıklar ile ölüm rizikosu arasında illiyet olup olmadığı konusunda, ayrıntılı, gerekçeli, denetime elverişli bir rapor alındıktan ve TTK 1435-1439 maddeleri irdelendikten sonra, oluşacak sonuca göre karar verilmesi" gereğine değinilmiştir.
+Mahkemece, bozmaya uyularak yapılan yargılamada toplanan delillere göre; açılan davanın kabulü ile davalının Bodrum 1. İcra Müdürlüğünün 2014/4473 sayılı dosyasından yapmış olduğu itirazın 6.926,65 TL asıl alacak yönünden iptaline ve takibin bu miktar üzerinden devamına, hüküm altına alınan 6.926,65 TL asıl alacağın %20 oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 355,70 TL kalan onama harcının temyiz eden davalıdan alınmasına 14.11.2022 gününde oybirliğiyle karar verildi.
