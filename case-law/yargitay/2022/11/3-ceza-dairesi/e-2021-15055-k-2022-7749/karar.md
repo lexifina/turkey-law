@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2021/15055 E. , 2022/7749 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İstanbul 14. Ağır Ceza Mahkemesinin 24.03.2017 tarih ve 2016/8 - 2017/43 sayılı kararı
+Suç : Terör örgütünün propagandasına dönüştürülen toplantı ve gösteri yürüyüşünde kimliklerin gizlenmesi amacıyla yüzün tamamen veya kısmen kapatılması suretiyle terör örgütü propagandası yapma
+Hüküm : 3713 sayılı Kanunun 7/2-a, 5237 sayılı TCK'nın 62/1, 53 maddeleri gereğince mahkumiyetine dair hükme yönelik istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin temyiz talebine konu edilen terör örgütünün propagandasına dönüştürülen toplantı ve gösteri yürüyüşünde kimliklerin gizlenmesi amacıyla yüzün tamamen veya kısmen kapatılması suretiyle terör örgütü propagandası yapma suçuna dair düzenlemenin, 27.03.2015 tarihinde 6638 sayılı Kanun ile yapılan değişikle 3713 sayılı Kanunun 7/2-a maddesi kapsamından çıkarılarak mezkur Kanunun 7/3. maddesi ve 2911 sayılı Kanunun 33. maddesi kapsamına alındığı, CMK'nın 286/3 maddesinde 17.10.2019 tarihli 7188 sayılı Kanun ile yapılan değişiklikle 3713 sayılı Kanunun 7. maddesinin 2. fıkrasında yer alan suçların temyizinin mümkün hale geldiği, ancak bu tarih itibariyle terör örgütünün propagandasına dönüştürülen toplantı ve gösteri yürüyüşünde kimliklerin gizlenmesi amacıyla yüzün tamamen veya kısmen kapatılması suretiyle terör örgütü propagandası yapma suçunun 3713 sayılı Kanunun 7/2 maddesi kapsamında olmadığı, ayrıca mezkur suçun yeni haliyle düzenlendiği 3713 sayılı Kanunun 7/3 ve 2911 sayılı Kanunun 33. maddesinin CMK'nın 286/3 maddesi kapsamına dahil edilmemiş olduğu anlaşılmakla; 7188 sayılı Kanun ile sanığın mahkumiyetine karar verilen bu suçun temyizi mümkün hale gelmediğinden, temyiz incelemesine yer olmadığına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 14.11.2022 tarihinde oy birliğiyle karar verildi.
