@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2021/17158 E. , 2022/16539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yalan tanıklık
+
+Gereği görüşülüp düşünüldü:
+Asliye Ceza Mahkemesince sanık hakkında yalan tanıklık suçundan yapılan yargılama sonucunda verilen mahkumiyet hükmünün....Ceza Dairesinin 11.03.2013 gün, 2012/11619 Esas ve 2013/3709 sayılı ilamıyla onanmasına karar verilip kesinleşmesinin ardından, hükümlü müdafinin yargılamanın yenilenmesi talebinde bulunduğu, mahkemece yargılamanın yenilenmesi yoluna gidilerek duruşmalı gerçekleştirilen inceleme neticesinde 5271 sayılı CMK'nın 323/1. maddesi uyarınca önceki hükmün onaylanmasına dair verilen kararın, bölge adliye mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden sonra verilmesi nedeniyle istinaf kanun yoluna tabi olduğu ve 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesindeki 20.07.2016 tarihinden önce ilk derece mahkemelerince verilen hükümlerin temyiz incelemesinde bozulması üzerine mahkemesince yapılacak yargılama sonucunda kurulacak ikinci hükümlerin de temyiz incelemesine tabi olacağı yönündeki düzenleme gözetildiğinde anılan kararın 8. madde kapsamına girmediği, bu nedenle esası incelenmeyen dosyanın yetkili ve görevli Diyarbakır Bölge Adliye Mahkemesi ilgili Ceza Dairesine gönderilmesi için, incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 14.11.2022 gününde oybirliğiyle karar verildi.
