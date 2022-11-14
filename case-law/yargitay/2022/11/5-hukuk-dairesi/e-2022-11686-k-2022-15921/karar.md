@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2022/11686 E. , 2022/15921 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında açılan davada, Kahramankazan Asliye Hukuk ile Yahyalı Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan Mahkemelerce karşılıklı olarak yetkisizlik kararı verildiğinden ve 5235 sayılı Kanun'un 36/3. maddesi gereğince Bölge Adliye Mahkemeleri Hukuk Dairelerinin görevinin yargı çevresi içerisinde bulunan Adlî Yargı İlk Derece Hukuk Mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, araç mülkiyetinin tespiti ve tescili istemine ilişkindir.
+Kahramankazan Asliye Hukuk Mahkemesince, mülkiyetinin tespitine ve tesciline karar verilmesi talep edilen iş makinesinin Kayseri İli, Yahyalı İlçesi, Karaköy Köyü, Karaçat mevkii (Özkoyuncu Madencilik Anonim Şirketi İşletme sahası)'nde bulunduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Yahyalı Asliye Hukuk Mahkemesince, somut olayda, kesin yetki halinin söz konusu olmadığı, mahkemenin HMK'nın 6. maddesi gereğince genel yetkili mahkeme konumunda da bulunmadığı, keşif mahallinde bulunmanın mahkemeyi yetkili hale getirmeyeceği gerekçesiyle yetkisizlik kararı verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Yetki itirazının ileri sürülmesi" başlıklı 19/2. maddesi; "Yetkinin kesin olmadığı davalarda, yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir. Yetki itirazında bulunan taraf, yetkili mahkemeyi; birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir. Aksi takdirde yetki itirazı dikkate alınmaz." hükmünü içermektedir. Aynı Kanun'un 116/1-a maddesinde kesin yetki kuralının bulunmadığı hâllerde yetki itirazı "ilk itiraz" olarak düzenlenmiş olup 117/1. maddesi; "İlk itirazların hepsi cevap dilekçesinde ileri sürülmek zorundadır; aksi hâlde dinlenemez." hükmünü, "Cevap dilekçesini verme süresi" başlıklı 127/1. maddesi ise; "Cevap dilekçesini verme süresi, dava dilekçesinin davalıya tebliğinden itibaren iki haftadır. Ancak, durum ve koşullara göre cevap dilekçesinin bu süre içinde hazırlanmasının çok zor yahut imkânsız olduğu durumlarda, yine bu süre zarfında mahkemeye başvuran davalıya, bir defaya mahsus olmak ve bir ayı geçmemek üzere ek bir süre verilebilir. Ek cevap süresi talebi hakkında verilen karar taraflara derhâl bildirilir." hükmünü içermektedir.
+Dosya kapsamından, davalı tarafın yetki itirazında bulunmadığı anlaşılmaktadır. Bu durumda uyuşmazlığın davanın ilk açıldığı yer olan Kahramankazan Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21. ve 22. maddeleri ile 5235 sayılı Kanun'un 36/3. maddesi gereğince; Kahramankazan Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 14.11.2022 tarihinde oy birliğiyle kesin olarak karar verildi.
