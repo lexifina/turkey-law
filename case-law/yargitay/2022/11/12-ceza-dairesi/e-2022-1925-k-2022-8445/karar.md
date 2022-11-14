@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2022/1925 E. , 2022/8445 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan "Basit Yargılama Usulü'' başlıklı 251. maddenin 1. fıkrasında yer alan ''Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.'' şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada mahkemece basit yargılama usulünün uygulanmamasına karar verilerek genel hükümlere göre yargılamaya devam edilip karar verildiği anlaşılmakla yapılan incelemede,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Söz konusu inşaatın yapımını üstlenen işveren firma, taşeron firma ve müteahhit firma yetkililerinin ve aralarındaki hukuki ilişkinin tespitinin ardından; dosya kapsamında olmayan sorumluların bulunduğu kanaatine varılırsa haklarında iddianame tanzim edilerek dava açılması sağlandıktan sonra davaların birleştirilmesi ve sanıkların kusur durumunun mahkemece tespit edilebilmesi amacıyla, alanında uzman bilirkişi heyetinden rapor alınmak suretiyle sanığın hukuki durumunun tespit ve tayin edilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması;
+Kanına aykırı olup; sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 14/11/2022 tarihinde oybirliğiyle karar verildi.
