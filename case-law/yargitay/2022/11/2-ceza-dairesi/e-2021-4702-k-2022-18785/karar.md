@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2021/4702 E. , 2022/18785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Dosya incelenerek gereği düşünüldü:
+Karar tarihinde Diyarbakır E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanık ...’ya hükmün 25.04.2016 tarihinde yüze karşı tefhim edildiği, ancak cezaevinde bulunan sanığa yasa yolu bildiriminde CMK'nın 263. maddesinde belirtilen usule göre yasa yolu başvurusunun gerçekleştirileceğinin belirtilmemesi nedeniyle, sanık ...’nın 03.08.2016 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte, hırsızlık suçu yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+I- Sanıklar hakkında iş yeri dokunulmazlığının ihlali suçundan verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik temyiz istemlerinin incelenmesinde;
+5271 sayılı CMK'nın 19/12/2006 tarihinde yürürlüğe giren 5560 sayılı Kanun ile değişik 231/12. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair kararlar itirazı kabil kararlardan olup, temyizi mümkün olmadığından sanık müdafiinin temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+II- Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+III- Sanıklar hakkında mala zarar verme suçundan verilen mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Sanıklar hakkında mala zarar verme suçundan hükmedilen erteli hapis cezalarının kısa süreli olması nedeniyle sanıklar hakkında 5237 sayılı TCK'nın 53. maddesinin 3. fıkrası da gözetilmek suretiyle anılan maddenin 1. fıkrasındaki hak yoksunluklarına hükmedilmemesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, Sanık ... müdafii ve sanık ...’nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı isteme aykırı olarak BOZULMASINA, ancak bu aykırılık yeniden yargılamayı gerektirmediğinden, aynı Kanun'un 322. maddesi uyarınca mala zarar verme suçu yönünden hükümlerden ‘’hak yoksunluğuna ilişkin kısımlar çıkarılmak suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+IV- Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen TCK'nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli, 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK'nın 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devamla müdafii huzurunda savunması alınmadan hüküm kurularak aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle istem gibi BOZULMASINA, 14.11.2022 gününde oy birliğiyle karar verildi.
