@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2021/786 E. , 2022/11730 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- İstanbul 11. Ağır Ceza Mahkemesinin 03.09.2020 tarihli,
+2020/176 esas ve 2020/211 karar sayılı mahkûmiyet hükmü
+2- İstinaf talebinin düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Temyiz incelemesinin duruşmalı olarak yapılmasına gerektiren bir sebep bulunmadığından sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanun'un 94. maddesi ile değişik CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık ve müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, 10.04.2020 tarihli eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+18.08.2019 tarihinde sanığın üst aramasında uyuşturucu maddenin ele geçirildiği olayda; suçun sübutunun tespiti amacıyla, öncelikle sanığın üst aramasını yapan ve olay tutanağında imzaları bulunan sicil numaralı görevlilerin çarşı ve mahalle bekçileri olup olmadıklarının tespiti, çarşı ve mahalle bekçileri olmaları halinde üst aramasının yapıldığı esnada aralarında polis memuru veya polis amiri konumunda bir görevlinin bulunup bulunmadığının araştırılması, üst aramasını yapanların tamamının çarşı ve mahalle bekçileri olduğunun anlaşılması halinde ise, CMK'nın 116, 117 ve 119. maddeleri ile 2559 sayılı Polis Vazife ve Salâhiyet Kanunu ve suç tarihinde yürürlükte bulunan 772 sayılı Çarşı ve Mahalle Bekçileri Kanunu'na aykırı şekilde yapılan arama sonucunda ele geçen uyuşturucu maddelerin, “suçun maddi konusu” ve “suç delili” olarak hükme esas alınamayacağının gözetilmemesi,
+Kanuna aykırı, sanık ve müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan, İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin istinaf başvurularının düzeltilerek esastan reddine dair kararı hukuka aykırı bulunduğundan, CMK'nın 302/2. maddesi uyarınca hükmün BOZULMASINA, bozma sebebine, tutuklama koşullarında bir değişiklik bulunmamasına göre sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul 11. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine, 15/11/2022 tarihinde oy birliği ile karar verildi.
