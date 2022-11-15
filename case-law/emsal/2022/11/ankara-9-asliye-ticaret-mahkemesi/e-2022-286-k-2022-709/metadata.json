@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 9. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 9. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/286",
+  "karar_no": "2022/709",
+  "decision_date": "2022-11-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=832846800",
+  "source_id": "832846800",
+  "source_sha256": "8f265ccd89f9efffde78d1e1da398ff79ef6a91d6fe3cc140a6edffdfe099f94",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:832846800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
