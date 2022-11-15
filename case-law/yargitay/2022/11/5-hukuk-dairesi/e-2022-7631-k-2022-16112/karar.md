@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2022/7631 E. , 2022/16112 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davalı idare vekilince temyiz edilmiştir.
+Dava konusu Tekirdağ İli, Çorlu İlçesi, Reşadiye Mahallesi 361 ada 42 parsel sayılı taşınmazın 154 kw Çorlu-Tegesan-Tekirdağ enerji nakil hattı nedeni ile 40350 sayılı Umumi Menfaat Kararı ile irtifak tesisine dair karar alındığı, ancak kamulaştırma evrakının usulüne uygun tebliğ edilmediği, takdir edilen bedelin ilgili bankaya bloke edildiği, taşınmazın 19.776,00 m²'lik kısmında irtifak hakkı sebebi ile Çorlu Asliye Hukuk Mahkemesinin 18.01.1984 tarihli ve 1984/80 Esas, 1984/18 Karar sayılı dosyası ile irtifak hakkının tesciline karar verildiği anlaşılmıştır.
+21.12.2019 tarihinde kabul edilerek 24.12.2019 tarihli ve 30988 sayılı Resmî Gazete'de yayımlanan 7201 sayılı Kanun'un 5., 6 ve 7. maddesi ile 2942 sayılı Kanun'a eklenen ek madde 3 ve geçici 15. maddesi ile;
+Ek madde 3: "Mülga 31/8/1956 tarihli ve 6830 sayılı İstimlâk Kanunu'nun 16 ve 17. maddeleri ile bu Kanun'un mülga 16 ve 17. maddeleri uyarınca kesinleşmiş mahkeme kararlarına istinaden idareler adına tescil edilen taşınmazların eski mâlikleri adına kamu bankalarına yatırılan ancak hak sahiplerine ödenmediği tespit edilen kamulaştırma bedelleri nedeniyle idareler aleyhine açılacak her türlü davada değer; taşınmazın idare adına tescil edildiği tarih, değerleme tarihi olarak esas alınmak ve o tarihteki nitelikleri gözetilmek suretiyle tespit edilir. Tespit edilen bu bedel, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi (Yİ-ÜFE) tablosundaki aylık değişim oranları esas alınmak suretiyle dava tarihi itibarıyla güncellenir ve ortaya çıkan bedel hak sahibine ödenir." hükmü getirilmiştir.
+
+Yine 09.06.2021 tarihinde kabul edilerek 19.06.2021 tarihli ve 31516 sayılı Resmî Gazete'de yayımlanan 7327 sayılı Kanun'un 20. maddesi ile 2942 sayılı Kanun'un Ek 3. maddesine “Bu hüküm, tebliği dâhil eksik veya hatalı kamulaştırma işlemleri bulunmasına rağmen idare adına tescil edilmiş olan taşınmazlar hakkında da uygulanır." cümlesi eklenmiştir. Aynı Kanun'un 22. maddesi ile eklenen geçici 17. maddesi ile de ''Bu maddeyi ihdas eden Kanun'la bu Kanun'un ek 3 üncü maddesine eklenen cümle, bu cümleyi ihdas eden Kanun'un yürürlüğe girdiği tarihte Kanun yolu incelemesindekiler dâhil görülmekte olan davalarda da uygulanır." hükmü getirilmiştir.
+Bu durumda yukarıda açıklanan hususta rapor alınarak sonucuna göre karar verilmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davalı idare vekilinin temyiz itirazları doğrultusunda, bozmanın niteliğine göre sair yönler incelenmeksizin hükmün HUMK'un 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve alınması gereken 397,80 TL temyize başvurma harcından peşin alınan 220,70 TL harcın mahsubu ile kalan 177,10 TL harcın alınmasına, 15.11.2022 tarihinde oy birliğiyle karar verildi.
