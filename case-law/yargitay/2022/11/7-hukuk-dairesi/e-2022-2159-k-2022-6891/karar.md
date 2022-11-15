@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2022/2159 E. , 2022/6891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 27.06.2011 ve 11.05.2011 tarihlerinde verilen dilekçeler ile asıl davada tapu iptali ve tescil, ikinci kademede tazminat; birleştirilen davada tapu iptali ve tescil talebi üzerine Yargıtay 14. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; asıl ve birleştirilen davanın kabulüne dair verilen 24.12.2021 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 15.11.2022 günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Av. ... ve davalı ... ile karşı taraftan asıl ve birleştirilen davada davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 14. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 8.400,00 TL Yargıtay duruşma vekalet ücretinin davalı ...'dan alınarak davacı ...'e verilmesine, kararın taraflara tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15/11/2022 tarihinde oy birliği ile karar verildi.
