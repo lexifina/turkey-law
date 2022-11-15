@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/5868 E. , 2022/18948 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanıkların, katılanın tarlasındaki su kuyusunun yanında bulunan 5 mt uzunluğunda, 30 cm genişliğinde olan ve katılanın beyanına göre değeri 400,00 TL olan kuyu borusunu çalmaya teşebbüs etmeleri şeklinde gerçekleşen olayda, suça konu borunun görgü tutanağına göre aşırı paslı olduğunun belirtildiği, sanıkların da sahipsiz olduğunu sanarak aldıklarını savunmaları karşısında; söz konusu borunun adet gereği açıkta bulunan eşyalardan olup olmadığının mahalli bilirkişi dinlenmek, gerektiğinde keşif yapmak suretiyle araştırılıp açıklığa kavuşturulması, sonucuna göre suçun niteliği belirlenerek 5237 sayılı TCK’nın 142/1-e veya 141/1. maddelerinden hangisinin kapsamında kaldığının değerlendirilmesi gerekirken, eksik kovuşturma ile yazılı şekilde karar verilmesi,
+2- Kabule göre de; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanıkların eylemlerine uyan 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanıkların hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, bozma sonrası kurulacak hükümlerde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 15.11.2022 gününde oybirliğiyle karar verildi.
