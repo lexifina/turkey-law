@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/16687 E. , 2022/19055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hizmet nedeniyle güveni kötüye kullanma, resmi belgede sahtecilik, iftira
+...
+...
+
+Katılanın, evinin yatak odasına bir kısım eşyalarını koyarak bu odayı kilitlediği, diğer odaları tanık ...'ın nüfus cüzdanını kullanan ve kendisini ... olarak tanıtan sanığa kiraya verdiği, sanığın ... ismiyle kira kontratını imzaladığı, sonrasında sanığın yatak odasının kapısını zorlayıp açtığı ve bir kısım eşyaları alarak ortadan kaybolduğu, katılanın şikayetçi olması üzerine gerçek ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan kamu davası açıldığı, bu şekilde sanığın resmi belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanma ve iftira suçlarını işlediği iddia ve kabul edilen olayda; nüfus müdürlüğünün maddi varlıklarından olan nüfus cüzdanının kullanıldığının iddia edilmesi karşısında sanığın eyleminin 5237 sayılı TCK'nin 158/1-d maddesinde düzenlenen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdiri ile hukuki ve fiili bağlantı nedeniyle resmi belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanma ve iftira suçlarını değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına, 15.11.2022 tarihinde oy birliğiyle karar verildi.
