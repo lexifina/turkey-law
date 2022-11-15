@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/10367 E. , 2022/18962 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz istemlerinin, “davanın konusunu oluşturan tespihe dair herhangi bir emare ve somut delil ortada bulunmadığına, müvekkiline iftira atmak ve infazını yakmak tehdidi doğrultusunda katılanın etkilediği tanıkların beyanları doğrultusunda hareket edildiğine, müvekkilin bulunan tesbihine ait cezaevinde kayıt tutulduğuna ve kayıtların yeterince incelenmediğine, hüküm kurulurken somut deliller ve tanığının beyanları üzerinde durulmadığına, hakim tarafından ceza takdir edilirken her somut olayın detaylıca incelenmesi gerektiğine, yasal ve yeterli gerekçe göstermek suretiyle yargılamanın yapılması ve cezanın fiilin ağırlığıyla orantılı bir biçimde verilmesi gerektiğine, TCK’nın 145 ve TCK 61/1. maddelerinin kararda tartışılmadığına,” ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+UYAP ortamından alınan nüfus kayıt örneğine göre, sanığın karar tarihinden sonra, 31/01/2022 tarihinde öldüğü anlaşılmakla, TCK’nın 64/1 ve CMK'nın 223/8. maddeleri uyarınca, ölüm nedeniyle hakkında düşme kararı verilip verilmeyeceğinin yerel mahkemece değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 304/2-a maddesi uyarınca dosyanın gereği için ilk derece mahkemesine, kararın bir örneğinin de İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmesine, 15.11.2022 gününde oybirliğiyle karar verildi.
