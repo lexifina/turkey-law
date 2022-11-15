@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/11580 E. , 2022/14651 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat davasının mahkemece yapılan yargılaması sonucunda; davalılardan ... dava tarihinden önce vefat ettiğinden aleyhine açılan davanın husumet nedeniyle reddine, davalılardan ... ve ... aleyhine açılan davanın husumet nedeniyle reddine dair verilen 26/11/2019 günlü kararın Yargıtayca incelenmesi bir kısım davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Hükmüne uyulan Dairemizin 06/05/2019 gün 2016/13426 E. 2019/2592 K. sayılı ilamında; “…5187 sayılı Basın Kanunu’nun hukuki sorumluluğu düzenleyen 13. maddesinde, basılmış eserler yoluyla işlenen fiillerden doğan maddi ve manevi zararlardan dolayı süreli yayınlarda, eser sahibi ile yayın sahibi ve varsa temsilcisinin, süresiz yayınlarda ise eser sahibi ile yayımcının, yayımcının belli olmaması halinde ise basımcının müştereken ve müteselsilen sorumlu olduğu düzenlenmiştir. Dava konusu haberin yayınlandığı Vakit Gazetesinin künyesinden davalılardan ...’ın haber müdürü olduğu anlaşılmaktadır. Şu durumda mahkemece, 5187 sayılı Basın Kanunu m. 13 kapsamında sorumlu kişiler arasında haber müdürü yer almadığından adı geçen davalı yönünden davanın husumet nedeniyle reddine karar verilmesi gerekirken yazılı şekilde hüküm tesis edilmiş olması doğru değildir.” denilerek hükmün bozulmasına karar verilmiştir.
+Bozmaya uygun yapılan yargılama neticesinde, mahkemece davalılardan ... dava tarihinden önce vefat ettiğinden aleyhine açılan davanın husumet nedeniyle reddine, davalılardan ... ve ... aleyhine açılan davanın husumet nedeniyle reddine karar verilmiş, söz konusu karar bir kısım davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 15/11/2022 gününde oybirliğiyle karar verildi.
