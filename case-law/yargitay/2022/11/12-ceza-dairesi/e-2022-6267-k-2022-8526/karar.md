@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/6267 E. , 2022/8526 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251. maddenin 1. fıkrasında yer alan "Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada, gerekçeli kararda basit yargılama usulüne ilişkin değerlendirme mevcut olup mahkemece, basit yargılama usulünün uygulanmasına yer olmadığına ve genel hükümlere göre yargılamaya devam edilmesine karar verildiği gözetilerek yapılan incelemede;
+Sanığın idaresindeki motosiklet ile olay tarihinde, saat 15:45 sıralarında, meskun mahalde ve tek yönlü yolda seyir halinde iken, seyrine göre yolun solundan karşıya geçen katılana, kaldırıma adımını attığı sırada emniyet şeridinde çarptığı, sanığın sağ taraftaki çöp konteynerine kağıt toplamak için kontrolsüz bir şekilde yaklaşması nedeni ile tam kusurlu olduğu, katılanın hayati tehlike geçirecek şekilde yaralandığı olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin uzlaşma hükümlerinin uygulanmadığına, katılana başka aracın çarptığına, eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 15.11.2022 tarihinde oybirliğiyle karar verildi.
