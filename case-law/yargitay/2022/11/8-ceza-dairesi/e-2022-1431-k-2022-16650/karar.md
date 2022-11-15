@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2022/1431 E. , 2022/16650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakkı olmayan yere tecavüz
+HÜKÜMLER : Beraat, mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Duruşmadan usulüne uygun haberdar edilmeyen şikayetçi Maliye Hazinesi'nin gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından, şikayetçi Kurumun 5271 sayılı CMK.nın 260/1. madde ve fikrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede:
+1-Sanıklar ..., ..., ... hakkında verilen beraat kararlarının temyiz incelemesinde;
+Sanıklara yüklenen suçların yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımı süresinin, zamanaşımını kesen ilk sorgu tarihi olan 20.05.2014 tarihinden ve sanık ...'un ilk sorgu tarihi olan 09.04.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış şikayetçi Hazine vekilinin temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi
+uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+2-Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... haklarındaki mahkumiyet hükümlerine yönelik temyizlere gelince;
+Sanıklara yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e, 67/4, maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının suç tarihi olan 04/03/2010 (iddianame tarihi) tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış şikeyetçi Hazine vekilinin ve sanıkların temyiz itirazları bu nedenle yerinde görülmekle hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+3-Sanıklar ..., ..., ... ve ... hakkında kurulan hükümlerin temyiz incelemesinde;
+UYAP ortamından alınan nüfus kayıt örneğine göre sanık ...'in 13/07/2016, ...'ın 05/01/2021, ...'nin 09/03/2021, ...'nin 04.03.2010 tarihlerinde vefat ettiklerinin belirtilmesi karşısında; bu husus araştırılarak, 5237 sayılı TCK.nın 64. maddesi gereğince sanıkların hukuki durumun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, şikayetçi Hazine vekilinin ve sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin bu sebepten 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 15.11.2022 gününde oybirliğiyle karar verildi.
