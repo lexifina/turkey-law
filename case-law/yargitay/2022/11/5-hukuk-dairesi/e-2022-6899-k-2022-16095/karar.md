@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2022/6899 E. , 2022/16095 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, karar davacı idare ve davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davacı idare ve davalı ... vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre arsa niteliğindeki İzmir İli, Bornova İlçesi, Kavaklıdere Mahallesi 798 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi gereğince emsal incelemesi yapılarak değer biçilmesi yöntem itibarıyla yasa hükümlerine uygundur. Ancak;
+Aynı mahallede yer alan, 823 parsel sayılı taşınmaza ilişkin başka bir idarenin yaptığı kamulaştırma işlemi sebebiyle açılan kamulaştırma bedelinin tespiti davasında Ağustos 2012 değerlendirme tarihi itibarıyla 106 TL/m2 değer biçildiği ve bu bedelin Dairemizin 2020/2455 Esas sayılı ilamıyla denetiminden geçtiği, aradan geçen zamanda dava konusu taşınmazın bulunduğu bölgenin sosyo ekonomik durumunda bir gerileme olduğuna dair dosyada herhangi bir veri bulunmadığı gibi, hükme esas alınan bilirkişi kurulu raporunda, aynı mahallede bulunmayan, uzak taşınmaz emsal alınarak ve dava konusu taşınmazın değerlendirmeye esas alınan emsale göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle karşılaştırma yapılmadan, soyut ifadelerle değer biçildiğinden bu rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibarıyla, emsal alınacak taşınmazın ise satış tarihi itibarıyla imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların re'sen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davacı idare ve davalı ... vekillerinin temyiz itirazları yerinde görüldüğünden hükmünün açıklanan nedenle BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, 15.11.2022 tarihinde oy birliğiyle karar verildi.
