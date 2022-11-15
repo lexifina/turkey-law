@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/11591 E. , 2022/18881 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mahkemece yapılan yargılama sonucunda sanık hakkında 5237 sayılı TCK’nın 152/1-a, 62. maddeleri gereğince 10 ay hapis cezasıyla mahkûmiyetine dair kurulan 26/02/2021 tarihli ve 2020/1303 E., 2021/295 K. sayılı hükmün sanık tarafından istinaf edilmesi üzerine, Konya Bölge Adliye Mahkemesi 4. Ceza Dairesince gerçekleştirilen inceleme neticesinde anılan mala zarar verme suçuna ilişkin hükme yönelik istinaf başvurusunun esastan reddine dair 07/07/2021 tarihli ve 2021/1129 Esas, 2021/1395 Karar sayılı kararın, 5271 sayılı CMK’nın 286/2-a maddesi uyarınca kesin olarak verilmesinin ardından sanık tarafından öğrenme üzerine sunulan 08/10/2021 tarihli dilekçeyle kendisine gerekçeli kararın tebliğ edilmediğini, bu nedenle kendisine temyiz hakkı verilerek dosyanın Yargıtay’a gönderilmesini talep etmesi üzerine ilk derece mahkemesince, Konya Bölge Adliye Mahkemesi 4. Ceza Dairesinin 07/07/2021 tarihli kararının kesin nitelikte olduğu ve temyizi mümkün olmadığı gerekçesi ile temyiz talebinin reddine dair verilen 18/10/2021 tarihli ek kararın da sanık tarafından temyiz edildiği anlaşılmakla,
+Sanığın temyiz dilekçesiyle ilgili Bölge Adliye Mahkemesince aynı Kanun’un 296/1. maddesi uyarınca değerlendirme yapılıp karar verilmesi gerekirken bu konuda ilk derece mahkemesince verilen 18/10/2021 tarihli ek kararın hukuken geçersiz olduğu ve ortada temyiz incelemesine konu bir hüküm bulunmadığı anlaşıldığından, sanığın dilekçesiyle ilgili Bölge Adliye Mahkemesince değerlendirme yapılması için dosyanın incelenmeksizin mahalline İADE edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 15/11/2022 tarihinde oybirliğiyle karar verildi.
