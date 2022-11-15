@@ -1,0 +1,57 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+20.HUKUK DAİRESİ
+
+ESAS NO : 2020/1732
+KARAR NO : 2022/1460
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA 1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 21/02/2020
+NUMARASI : 2018/180 E. - 2020/72 K.
+
+DAVACI :
+VEKİLLERİ :
+DAVALI :
+VEKİLİ :
+DAVANIN KONUSU : YİDK Kararının İptali, Marka Hükümsüzlüğü
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 21/02/2020 tarih ve 2018/180 E. - 2020/72 K. sayılı kararın Dairemizce incelenmesi davalı ... tarafından istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+
+TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ : Davacı vekili, müvekkili Şirket adına tescilli "..." ve "..." asıl unsurlu markaların olduğunu, davalı gerçek kişinin ise ... sayılı “...” ibareli marka başvurusunda bulunduğunu, müvekkilince bu başvuruya yapılan itirazın, Markalar Dairesi Başkanlığı tarafından kısmen kabul edildiğini ve başvuru kapsamından 19. sınıf mallar ile 6. ve 19. sınıf malların satışına özgülenmiş 35/5. sınıf hizmetlerin çıkarıldığını, başvurunun tümden reddi istemiyle bu karara yaptıkları itirazın ise YİDK tarafından yerinde görülmediğini, oysa davalının başvuru konusu işareti, müvekkili markaları ile aynı veya bezer ve bağlantılı sınıflar için marka olarak kullanmak istemesinin hukuka aykırı olduğunu, markaların ayırt edilemeyecek kadar benzediğini, ortalama bir tüketicinin davalı markasını müvekkilinin markalarının türevi olarak göreceğini ve karıştıracağını, davalı yanın müvekkili markalarıyla iltibas yaratacak birden çok benzer marka başvurusu yaparak müvekkili markaları ile görünüş, yazı fontu, yazı karakteri ve okunuş ile karışıklık yaratıp müvekkili şirketin çevresini ele geçirme amacında olduğunu, bu hususa ilişkin olarak davalı yana karşı müvekkili tarafından açılmış birden çok davanın bulunduğunu, müvekkili şirketin ... ve türevi markalarının yurt içinde ve yurt dışında bilinen markalar olduğunu ve davalı yanın müvekkili markalarından haksız yarar sağladığını ileri sürerek, YİDK'in 2018-M-2440 sayılı kararının iptaline, dava konusu markanın tescil edilmesi halinde hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, Kurum kararının usul ve yasaya uygun olduğunu, başvuru kapsamında kalan mal ve hizmetler yönünden dava konusu başvuru ile davacının itirazına mesnet markalar arasında karıştırılmaya yol açacak düzeyde benzerlik bulunmadığını savunarak, davanın reddini istemiştir.
+Davalı ... vekili, müvekkilinin kendi faaliyet konuları olan 17.,19. ve 35. sınıf mal ve hizmetlerde kullanılmak üzere markalarını tescil ettirdiğini, davacı yanın davasına dayanak yaptığı “..., ...” ibareli markaların 06. sınıfta tescilli olduğunu, müvekkilinin bu alanda faaliyeti olmadığı gibi davacı yanın marka korumasının 17, 19 ve 35. sınıfları kapsamadığını, müvekkili ile davacının farklı iş kollarında faaliyet gösterdiklerini, ... esas unsurunu içeren çok sayıda marka başvurusu olduğu gibi müvekkili adına da bu ibareyi taşıyan marka tescillerinin bulunduğunu, davacının sektörde bu anlamda faaliyet gösteren özgün işletmelere matbu dava dilekçesindeki ibarelerle dava açarak haksız bir menfaat arayışı içerisinde olduğunu, ... ibaresinin davacı yanın tekeline bırakılamayacağını savunarak, davanın reddini istemiştir.
+
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, ... sayılı "..." ibareli davalı marka başvurusu ile "..." ibareli davacı markaları arasında 6769 sayılı SMK’nın 6/1 maddesi anlamında benzerlik ve başvurunun kapsadığı "17/01 Kauçuk, gütaperka, lastik, amyant (asbest), mika veya bunlardan mamul toz, levha, çubuk ve folyo halinde yarı mamul sentetik malzemeler. 17/02 Yalıtım, dolgu ve tıkama malzemeleri: yalıtım amaçlı kullanılan boyalar, yalıtım için kumaşlar, yalıtım amaçlı bantlar, yalıtım için örtüler, derz dolguları, contalar, o-ringler (motor, silindir contaları ve musluklar için contalar hariç). 17/03 Lastikten, plastikten veya kauçuktan mamul bükülebilir borular, hortumlar (taşıtlar için kullanılanlar dahil), boru kılıf ve rakorları; tekstilden hortumlar, madeni olmayan boru kılıfları ve rakorları, hortum rakorları, taşıtlar için radyatör hortumları (yangın hortumları hariç). 17/04 Taşıtlar için sentetik malzemelerden mamul profil çıtalar (dekorasyon amaçlı). 35.sınıf: Müşterilerin malları elverişli bir şekilde görmesi ve satın alması için 17/01 Kauçuk, gütaperka, lastik, amyant (asbest), mika veya bunlardan mamul toz, levha, çubuk ve folyo halinde yarı mamul sentetik malzemeler. 17/02 Yalıtım, dolgu ve tıkama malzemeleri: yalıtım amaçlı kullanılan boyalar, yalıtım için kumaşlar, yalıtım amaçlı bantlar, yalıtım için örtüler, derz dolguları, contalar, o-ringler (motor, silindir contaları ve musluklar için contalar hariç). 17/03 Lastikten, plastikten veya kauçuktan mamul bükülebilir borular, hortumlar (taşıtlar için kullanılanlar dahil), boru kılıf ve rakorları; tekstilden hortumlar, madeni olmayan boru kılıfları ve rakorları, hortum rakorları, taşıtlar için radyatör hortumları (yangın hortumları hariç). 17/04 Taşıtlar için sentetik malzemelerden mamul profil çıtalar (dekorasyon amaçlı).mallarının bir araya getirilmesi hizmetleri; (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir.)” mal ve hizmetleri yönünden iltibas tehlikesi bulunduğu, başvurunun kapsadığı 35. sınıftaki diğer hizmetler bakımından ise emtia listeleri farklı olduğundan karıştırılma ihtimali bulunmadığı, "..." markasının “alüminyum” sektöründe tanınmış marka olduğu, bu tanınmışlığın 17. sınıftaki mallar ile bu malların perakende satış hizmetleri bakımından iltibas ihtimalini güçlendirdiği, ancak davalı marka başvurusunun kapsadığı 35. sınıftaki diğer hizmetler bakımından 6769 sayılı SMK’nın 6/5 maddesinde sayılan koşulların gerçekleşmediği, davacının ... ibaresi üzerinde, 17. sınıftaki mallar ile 35. sınıftaki hizmetler bakımından SMK’nın 6/3 maddesi kapsamında tescilsiz marka kullanımına dayalı üstün ve öncelikli hakkının bulunmadığı, davacının ticaret unvanının, ... markasının 17. sınıftaki mallar ile bu malların satış hizmetleri bakımından, 6769 sayılı SMK’nın 6/6 maddesi anlamında tescil engeli oluşturduğu, davalı başvurusunun kötü niyetle yapıldığı iddiasının ispatlanamadığı gerekçesiyle davanın kısmen kabulüne, YİDK'in 31/03/2018 tarih, 2018-M-2440 sayılı kararının 17. sınıftaki "Kauçuk, gütaperka, lastik, amyant (asbest), mika veya bunlardan mamul toz, levha, çubuk ve folya halinde yarı mamul sentetik malzemeler. Yalıtım, dolgu ve tıkama malzemeleri: yalıtım amaçlı kullanılan boyalar, yalıtım için kumaşlar, yalıtım amaçlı bantlar, yalıtım için örtüler, derz dolguları, çontalar, o-ringler (motor, silindir contaları ve musluklar için contalar hariç). Lastikten, plastikten veya kauçuktan mamul bükülebilir borular, hortumlar (taşıtlar için kullanılanlar dahil), boru kılıf ve rakorları; tekstilden hortumlar, madeni olmayan boru kılıfları ve rakorları, hortum rakorları, taşıtlar için radyatör hortumları (yangın hortumları hariç). Taşıtlar için sentetik malzemelerden mamul profil çıtalar (dekorasyon amaçlı)." malları ile 35. sınıftaki "Müşterilerin malları elverişli bir şekilde görmesi ve satın alması için kauçuk, gütaperka, lastik, amyant (asbest), mika veya bunlardan mamul toz, levha, çubuk ve folya halinde yarı mamul sentetik malzemeler. Yalıtım, dolgu ve tıkama malzemeleri: yalıtım amaçlı kullanılan boyalar, yalıtım için kumaşlar, yalıtım amaçlı bantlar, yalıtım için örtüler, derz dolguları, çontalar, o-ringler (motor, silindir contaları ve musluklar için contalar hariç). Lastikten, plastikten veya kauçuktan mamul bükülebilir borular, hortumlar (taşıtlar için kullanılanlar dahil), boru kılıf ve rakorları; tekstilden hortumlar, madeni olmayan boru kılıfları ve rakorları, hortum rakorları, taşıtlar için radyatör hortumları (yangın hortumları hariç). Taşıtlar için sentetik malzemelerden mamul profil çıtalar (dekorasyon amaçlı) mallarının bir araya getirilmesi hizmetleri (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir)." yönünden iptaline, YİDK kararının iptaline yönelik fazlaya dair talebin reddine, davalı adına tescilli ... sayılı markanın yukarıda sayılan mal ve hizmetler yönünden hükümsüzlüğüne ve sicilden terkinine, hükümsüzlüğe ilişkin fazlaya dair talebin reddine karar verilmiştir.
+
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davalı ... vekili, dava konusu marka kapsamında YİDK kararı sonrası kalan mal ve hizmetler ile davacının itiraza dayanak markaları arasında benzerlik ve karıştırılma ihtimali bulunmadığını, karıştırılma ihtimali yaratabilecek mal ve hizmetlerin başvurunun kapsamından zaten çıkarıldığını ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını ve davanın tümden reddine karar verilmesini istemiştir.
+
+GEREKÇE : Dava, YİDK kararının iptali ve marka hükümsüzlüğü istemlerine ilişkindir.
+İnceleme, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, "..." ibareli başvuru ile davacının itirazına mesnet "..." asıl unsurlu markalar arasında, ilk derece mahkemesi kararında belirtilen 17. sınıf mallar ve bu malların satışına özgü 35. sınıf perakendecilik hizmetleri yönünden 6769 sayılı SMK'nın 6/1 maddesi anlamında ortalama alıcılar nezdinde görsel, işitsel ve anlamsal olarak bıraktıkları genel izlenim itibariyle ilişkilendirilme ihtimalini de içerecek şekilde karıştırılma tehlikesinin bulunduğu, zira taraf markalarının asli unsurunun "..." ibaresinden oluştuğu ve bu ibarenin başvuru kapsamındaki mal ve hizmetler yönünden ayırt ediciliğinin zayıf bulunduğunun söylenemeyeceği, öte yandan davacı markalarının kapsamlarındaki mal ve hizmetlerle, dava konusu başvurunun kapsamından çıkarılan 17. sınıf mallar ve bu malların satışına özgü 35. sınıf perakendecilik hizmetleri arasında da SMK'nın 6/1 maddesi anlamında benzerlik olduğu, Yargıtay 11. Hukuk Dairesi'nin 2020/8137 E., 2022/3673 K. sayılı ilamının da bu yönde bulunduğu anlaşılmakla, davalı ... vekilinin istinaf başvurusunun esas yönünden reddine dair hüküm kurmak gerekmiştir.
+
+HÜKÜM : Gerekçesi yukarıda belirtildiği üzere;
+1-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE,
+2-Alınması gereken 80,70 TL maktu istinaf karar ve ilam harcından, davalı ... tarafından istinaf başvurusunda yatırılan 54,40 TL istinaf karar ve ilam harcının mahsubu ile bakiye 26,30 TL'nin davalı... tahsili ile hazineye irat kaydına,
+3-İstinaf aşamasında davalı ... tarafından yapılan yargılama giderlerinin uhdesinde bırakılmasına,
+4-İstinaf aşamasında duruşma açılmadığından taraflar lehine vekalet ücreti takdirine yer olmadığına,
+Dair, dosya üzerinde yapılan inceleme sonucunda oybirliği ile 15/11/2022 tarihinde HMK 361. maddesi uyarınca kararın tebliğinden itibaren iki hafta içerisinde Yargıtay temyiz yolu açık olmak üzere karar verildi.
+
+GEREKÇELİ KARARIN YAZILDIĞI TARİH : 14/12/2022
+
+Başkan
+...
+
+Üye
+...
+
+Üye
+...
+
+Katip
+...
