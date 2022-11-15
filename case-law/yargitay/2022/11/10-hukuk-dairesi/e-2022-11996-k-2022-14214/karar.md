@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2022/11996 E. , 2022/14214 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No :
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan ... Tah. Tic. Ltd. Şti vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+20.06.2005 tarihinde meydana gelen trafik kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya ödenen protez bedelinin talep edildiği anlaşılmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, Yasadan doğan kendine özgü ve sigortalı, ya da, hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında; sigortalıya yapılan yardımların ilk peşin değerinin talep edilebileceği izahtan varestedir.
+Buna göre, yukarıda belirtilen düzenlemede, “...yardımların ilk peşin değeri...”nin rücu edilebileceğinin belirtilmiş olması, bağlanan aylıkların ilk peşin sermaye değerinin rücu edilebilmesi, ikinci protez bedelinin karşılanmasının rücu edilebilecek birinci protezin ilk ve tek peşin değerini aşmak anlamına geleceği, takılan ikinci protezin birinci protezle aynı amaca yönelik olup, süren bir tedavinin parçası olarak değerlendirilemeyeceği, kazaya bağlı olarak gelişen bir durum nedeniyle yeni bir protez kullanımı gereksinimi dışında, eskimeye bağlı değiştirmelerin anılan madde kapsamında sorumluluk doğurmayacağı, bunların sosyal sigorta ilkeleri doğrultusunda Kurumca karşılanmasının gerekeceği, aksi düşüncenin sorumluluğun belirsiz koşullara bağlı olarak sürmesine yol açacağı anlaşılmakla, ikinci protez bedelinin tahsilinin mümkün olmadığının gözetilmesi gerekmektedir.
+Somut olayda, eskimeye bağlı değiştirmelerin davalı Kurumca karşılanması gereği, işverenin sorumluluğu olmadığı gözetilerek, temyiz eden ... Tah. Tic. Ltd. Şti. yönünden davanın reddine karar verilmesi gerekirken, eksik inceleme ve araştırma sonucu hüküm kurulması usul ve yasaya aykırı olup bozma sebebidir.
+Kuşkusuz hükmü temyiz etmeyen davalı yönünden davacı Kurum lehine oluşan usuli kazanımış hak durumu gözetilmelidir.
+O hâlde, davalılardan ... Tah. Tic. Ltd. Şti. vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde ilgilisine iadesine, 15.11.2022 gününde oybirliğiyle karar verildi.
