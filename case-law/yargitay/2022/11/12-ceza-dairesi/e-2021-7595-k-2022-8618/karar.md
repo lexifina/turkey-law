@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2021/7595 E. , 2022/8618 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62/1, CMK’nın 251/3-2, 50/1-a, 52/2-4, 5275 sayılı Kanunun 106/3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan ''Basit Yargılama Usulü ''başlıklı 251. maddenin 1. fıkrasında yer alan'' Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada mahkemece genel hükümlere göre yargılamaya devam edilip karar verildiği gözetildiğinde mahkemenin uygulama yapılmayacağını ilişkin takdirinin olduğu anlaşılmakla yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesi ile birlikte 5275 sayılı Kanunun 106/3. maddesinin uygulanması bozma nedeni yapılmamıştır.
+Basit yargılama usulünün uygulanmayacağı belirtildikten sonra sanık lehine olduğu belirtilerek CMK'nın 251/3 maddesi gereğince ceza miktarından indirim yapılması usul ve Yasa'ya aykırı ise de aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya içeriğine göre, olay günü sanığın sevk ve idaresindeki aracıyla seyir halindeyken yaşları küçük mağdurlara çarparak mağdurların hafif şekilde yaralanmalarına sebebiyet verdiği, mağdurların velilerinin sanıktan şikayetlerinin olmadığı, olay sonrasında sanıktan alınan numunede 219,6 mg/dl tespit edilen etanolün 2,19 promile tekabül ettiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin hükmün açıklanmasının geri bırakılması ve diğer lehe hükümlerin uygulanmadığına, eksik araştırma ile karar verildiğine yönelik temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 16.11.2022 tarihinde oy birliğiyle karar verildi.
