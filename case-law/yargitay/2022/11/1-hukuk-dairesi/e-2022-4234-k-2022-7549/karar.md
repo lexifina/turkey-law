@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2022/4234 E. , 2022/7549 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+
+Taraflar arasında birleştirilerek görülen tapu iptali ve tescil davasından dolayı yapılan yargılama sonunda, İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesinden verilen 14/03/2022 tarihli ve 2021/99 E., 2022/371 K. sayılı karar, yasal süre içerisinde davalı ... vekili tarafından temyiz edilmiş olmakla; Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR -
+
+Asıl ve birleştirilen dava, muris muvazaası hukuki sebebine dayalı miras payı oranında tapu iptali ve tescil isteğine ilişkin olup, İlk Derece Mahkemesince, muvazaa iddiasının sabit olduğu gerekçesiyle asıl ve birleştirilen davanın kabulüne karar verilmiş, İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesince, davaların kabulünün doğru olduğu ne var ki hükmün infaz kabiliyetinin olmadığı gerekçesiyle asıl ve birleştirilen davada davalı ... vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/(1).b.2 maddesi gereğince re'sen gözetilen sebeple kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve infaza elverişli yeniden hüküm tesisine karar verilmiş; karar asıl ve birleştirilen davada davalı ... tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK'nın 362. maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de “miktar veya değeri kırk bin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2022 yılı itibarıyla HMK'nın 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 107.090,00 TL olarak uygulanmaya başlanmıştır.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuki nedenine dayalı davalarda, davacılar ve davalılar arasında zorunlu dava arkadaşlığı bulunmayıp ihtiyari dava arkadaşlığı bulunduğundan, dava değerinin davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değer olacağı kuşkusuzdur.
+Somut olayda, davalı ... adına kayıtlı dava konusu 10209 parsel sayılı taşınmaz payının dava tarihi itibariyle keşfen saptanan toplam (arsa+yapı) 272.000,00 TL değeri üzerinden davacıların her birinin miras payına (3/24) karşılık gelen değer ayrı ayrı 34.000,00 TL olup, anılan değerin 2022 yılı itibarıyla temyiz kesinlik sınırı olan 107.090,00 TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 tarihli ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenlerle temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki asıl ve birleştirilen dava yönünden davalı ... vekilinin temyiz dilekçesinin değerden REDDİNE, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 16/11/2022 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
