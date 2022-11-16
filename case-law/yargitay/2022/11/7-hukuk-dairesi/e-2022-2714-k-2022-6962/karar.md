@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/2714 E. , 2022/6962 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen hüküm davalılar vekilleri tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+6100 sayılı HMK’nın 344. maddesi: "(1) İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru için gerekli harçlar ve tebliğ giderleri de dâhil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi hâlde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması hâlinde, 346'ncı maddenin ikinci fıkrası hükmü kıyas yoluyla uygulanır." hükmünü ihtiva etmektedir.
+Dava dosyasının bir kısım davalılar vekilleri tarafından temyizi üzerine mahkemece 21.02.2022 ve 04.03.2022 tarihli muhtıralar çıkarılmışsa da, muhtıraların ilgililere yahut vekillerine tebliğine dair tebligat evrakları dosyada bulunmamakta olup, ayrıca nispi temyiz harcının temyiz talebinde bulunan davalılarca yatırılıp yatırılmadığı da belirli olmayıp mahkemece de HMK’nın 344. maddesi gereğince temyiz talepleriyle ilgili karar verilmemiştir. Mahkemece yukarıda belirtildiği üzere tebligat evraklarının dosyaya alınması ve muhtıralara dayalı olarak HMK’nın 344. maddesi gereğince mahkemece bir karar verilmek üzere dosyanın MAHKEMESİNE İADESİNE, 16.11.2022 tarihinde oy birliği ile karar verildi.
