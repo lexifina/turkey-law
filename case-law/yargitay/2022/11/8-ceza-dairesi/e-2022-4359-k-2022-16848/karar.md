@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2022/4359 E. , 2022/16848 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : 6136 sayılı Yasaya aykırılık, genel güvenliğin kasten tehlikeye sokulması
+HÜKÜMLER : Düzeltilmek suretiyle sanığın beraati
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü;
+1)Sanık hakkında korku, kaygı veya panik yaratacak tarzda ateş etme suçundan kurulan beraat hükmüne ilişkin temyiz talebinin incelenmesinde;
+Sanığın olay tarihinde, aracında bulunan ve kriminal inceleme sonucu, 6136 sayılı Kanun kapsamında olduğu belirlenen yarı otomatik tabancası ile araç camından dışarı doğru ateş ettiği ve bunun neticesinde ... adlı mağdurun iş yeri camına mermi isabet ettiği olayda, sanığın eyleminin sabit olduğu gözetilmeksizin, sanığın "silahın yanlışlıkla ateş aldığı" yönündeki savunmasına itibar edilerek, mahkumiyet hükmüne yönelik istinaf başvurusunun kabulü ile sanığın beraatine karar verilmesi,
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdii edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5271 sayılı CMK.nın 302/2. maddesi uyarınca BOZULMASINA,
+
+2)Sanık hakkında 6136 sayılı yasaya muhalefet suçundan kurulan hükme ilişkin temyiz talebinin incelenmesinde;
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdii edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5271 sayılı CMK.nın 302/2. maddesi uyarınca BOZULMASINA, 5271 sayılı Kanunun 304/2. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.11.2022 gününde oybirliğiyle karar verildi.
