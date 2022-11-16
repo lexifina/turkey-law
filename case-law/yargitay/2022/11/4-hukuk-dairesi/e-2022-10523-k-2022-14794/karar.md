@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/10523 E. , 2022/14794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan bozma ilamında özetle; kaza tarihi itibari ile SSK Sağlık İşlemleri Tüzüğü yürürlükte olup, bilirkişi tarafından ilgili yönetmeliğin mi, yoksa tüzüğün mü rapora esas alındığı açık olmadığından raporun denetime elverişli olmadığı, hesaba esas alınan geçici iş göremezlik süresine ilişkin araştırmanın hüküm vermeye elverişli olmadığı, mahkemece Adli Tıp Kurumu 3. İhtisas Kurulundan davacının maluliyet durumuna ve geçici iş göremezlik süresine ilişkin kaza tarihi itibari ile yürürlükte bulunan mevzuat hükümlerine uygun yeni bir rapor alınarak sonucuna göre karar verilmesi gerektiğine, ayrıca tüm tazminata kaza tarihinden itibaren faize hükmedilmesi gerekirken, yazılı şekilde dava dilekçesi ile talep edilen kısma dava tarihinden ıslahla arttırılan kısma ıslah tarihinden itibaren faiz uygulanmasına karar verilmiş olmasının doğru olmadığına değinilmiştir.
+Mahkemece, bozmaya uyulduktan sonra yapılan yargılama sonucunda davanın kısmen kabulüne; davacının ıslah talebi de kabul edilerek 11.406,56 TL maddi tazminatın kaza tarihi olan 30/05/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, 200,00 TL tedavi giderine ilişkin maddi tazminat talebinin ispatlanamaması nedeniyle reddine, 5.000,00 TL manevi tazminatın kaza tarihi olan 30/05/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 80,70 TL onama harcının temyiz eden davacıdan alınmasına ve aşağıda dökümü yazılı 839,73 TL kalan onama harcının temyiz eden davalılardan alınmasına 16/11/2022 gününde oybirliğiyle karar verildi.
