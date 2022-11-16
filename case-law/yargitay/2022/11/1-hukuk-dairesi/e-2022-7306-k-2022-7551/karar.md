@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2022/7306 E. , 2022/7551 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki birleştirilerek görülen davadan dolayı Didim (Yenihisar ) 1. Asliye Hukuk Mahkemesinden verilen 15.06.2021 tarihli ve 2019/467 Esas - 2021/292 Karar sayılı hükmün bozulmasına ilişkin olan Dairenin 29.03.2022 tarihli ve 2021/8848 Esas - 2022/2561 Karar sayılı kararının düzeltilmesi süresinde bir kısım davacı vekili tarafından istenilmiş olmakla, dosya incelendi, gereği görüşülüp düşünüldü:
+
+-KARAR-
+Asıl ve birleştirilen dava, muris muvazaası hukuki nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
+İlk Derece Mahkemesince asıl davada davacılar Meliha ve Hatuş yönünden davanın kabulüne, asıl davada davacılar Gülay, Günay ve Emine ile birleştirilen dava yönünden feragat nedeniyle davanın reddine ilişkin verilen ilk karar davalılar vekilinin istinafı üzerine İzmir Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, davalılar vekilinin temyizi üzerine Dairece, Bölge Adliye Mahkemesi kararının ortadan kaldırılarak İlk Derece Mahkemesi kararının bozulmasına karar verilmiş, İlk Derece Mahkemesince bozmaya uyularak yapılan yargılama sonucunda asıl davada davacılar .... ve ..... ile birleştirilen dava yönünden feragat nedeniyle davanın reddine, asıl davada davalı ...’in davacılar ..... ve Meliha yönünden davayı kabulü nedeniyle asıl davada davalı ... yönünden davanın kabulüne, asıl davada davalı ... yönünden ise davanın reddine dair verilen kararın asıl davada davacılar .... ve.... vekili ile asıl davada davalı ... vekilinin temyizi üzerine İlk Derece Mahkemesinin kararı Dairenin 29.03.2022 gün ve 2021/8848 Esas-2022/2561 Karar sayılı ilamı ile bozulmuştur.
+Davacılar .... ve ... vekili, 28.09.2022 tarihli dilekçesi ile Daire kararına karşı karar düzeltme istemiştir.
+Bilindiği üzere; 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'ndan farklı olarak 01.10.2011 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanununda istinaf sisteminin yer aldığı olağan kanun yolu sisteminde Karar Düzeltme müessesesine yer verilmemiştir. Bu nedenle Bölge Adliye Mahkemelerinin denetiminden geçen karara karşı karar düzeltme yolu kapalı bulunduğuna göre bu kararların yeniden incelenmesi mümkün değildir.
+Hal böyle olunca, davacılar ... ve ... vekilinin 28.09.2022 tarihli karar düzeltme dilekçesinin REDDİNE, alınan peşin harcın istek halinde karar düzeltme talebinde bulunan davacılara geri verilmesine, 16/11/2022 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
