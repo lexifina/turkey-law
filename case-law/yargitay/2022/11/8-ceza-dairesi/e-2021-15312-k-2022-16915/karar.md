@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/15312 E. , 2022/16915 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Genel güvenliğin kasten tehlikeye sokulması, görevi yaptırmamak için direnme, hakaret, 6136 sayılı Yasaya aykırılık
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+5271 sayılı CMK'nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği, hükmolunan cezaların miktar ve türü gözetildiğinde, CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az süreli hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları kesin nitelikte olup temyizi mümkün olmadığından, genel güvenliğin tehlikeye sokulması suçu yönünden ise Bölge Adliye Mahkemesi kararının gerekçesine göre mahkumiyet kararının kaldırılarak TCK'nın 44. maddesi gereği verilen mahkumiyet kararının içerisinde bu suçun da değerlendirildiği anlaşıldığından, ceza verilmesine yer olmadığı kararının temyizinde hukuki yararı bulunmadığından, sanık müdafinin temyiz isteminin CMK'nın 298. maddesi uyarınca REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik, 5271 sayılı Kanun'un 304/1. maddesi uyarınca, dosyanın ...'ne, kararın bir örneğinin, bilgi için... Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 16.11.2022 gününde oybirliğiyle karar verildi.
