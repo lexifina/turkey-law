@@ -1,0 +1,42 @@
+Danıştay 7. Daire Başkanlığı 2019/3996 E. , 2022/4513 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2019/3996
+Karar No : 2022/4513
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, bandrolsüz sigara bulundurduğunun tespit edildiğinden bahisle, takdir komisyonu kararına dayanılarak 2016 yılının Nisan dönemi için re'sen tarh edilen özel tüketim vergisi ile gecikme faizinin tahsili amacıyla düzenlenen ödeme emrinin iptali istemiyle dava açılmıştır.
+İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, dosyanın incelenmesinden ödeme emri içeriğinde yer alan özel tüketim vergisi ve vergi ziyaı cezasına ilişkin ihbarnamenin usulüne uygun olarak tebliğ edilerek amme alacağının tarh ve tahakkuk safhasına ait işlemlerin usulüne uygun şekilde gerçekleştirildiği ve ödeme emri ile tahsil edilebilir aşamaya geldiği anlaşıldığından dava konusu ödeme emrinde hukuka aykırılık bulunmadığı, davacının ödeme emri içeriği özel tüketim vergisinin tarh, tahakkuk ve takip yetkisinin Gümrük İdaresinde olduğu iddiasını ise tarhiyat aşamasında ileri sürmesi gerektiği gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Dosyanın incelenmesinden, uyuşmazlık konusu amme alacağının, yurt dışı menşeli olduğu anlaşılan bandrolsüz sigaralardan kaynaklanması nedeniyle anılan verginin tarh, tahakkuk ve tahsil yetkisinin gümrük idaresine ait olduğu anlaşıldığından, yetkisiz idare tarafından tarh, tahakkuk ettirilen kamu alacağının tahsili amacıyla düzenlenen ödeme emrinde, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 58. maddesi kapsamında "borcum yoktur" kapsamında değerlendirilme yapılarak hukuka uygunluk görülmediği gerekçesiyle istinaf isteminin kabulü ile mahkeme kararının kaldırılmasından sonra dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : İhbarnamelerin kesinleşmesi nedeniyle düzenlenen dava konusu ödeme emrinde hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ: 4760 sayılı Özel Tüketim Vergisi Kanunu'nun 13. maddesinin 5. fıkrası ile 213 sayılı Vergi Usul Kanunu'nun mükerrer 257. maddesi ile getirilen düzenlemeler çerçevesinde yapılacak tarhiyatta ve ceza kesme işleminde Maliye Bakanlığı yetkili olduğundan, gümrük idaresi yetkili görülerek, vergi dairesi müdürlüğü tarafından re'sen tarh edilen özel tüketim vergisini iptal eden mahkeme kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE:
+İLGİLİ MEVZUAT:
+06/06/2008 tarihli ve 26898 sayılı Mükerrer Resmi Gazete'de yayımlanarak 01/07/2008 tarihinde yürürlüğe giren 5766 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunda ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun 19. maddesi ile Özel Tüketim Vergisi Kanunu'nun 13. maddesine eklenen 4. fıkra ile, 213 sayılı Vergi Usul Kanunu'nun mükerrer 257. maddesinin verdiği yetki uyarınca kullanılma zorunluluğu getirilen özel etiketi veya işareti olmayan özel tüketim vergisine tabi malları bulundurduğu tespit edilen işyeri sahibi adına, tespit tarihindeki malların emsal bedeli veya miktarı üzerinden re'sen özel tüketim vergisi tarh edileceği, tarh edilen bu verginin, asgari maktu vergi tutarına göre hesaplanacak vergiden az olamayacağı, bu tarhiyata ayrıca vergi ziyaı cezası uygulanacağı; yine anılan Kanun'un 13. maddesine 11/04/2013 tarihli ve 28615 sayılı Resmi Gazete'de yayımlanan 6455 sayılı Kanunun 33. maddesi ile eklenen 5. fıkra ile de, 213 sayılı Kanun'un mükerrer 257. maddesinin verdiği yetki uyarınca kullanılma zorunluluğu getirilen özel etiketi veya işareti olmayan özel tüketim vergisine tabi malların bulundurulduğunun tespit edilmesi halinde, bu malları bulunduranlar adına; her bir tespit için bu Kanuna ekli (III) sayılı listenin (A) cetvelinde yer alan malların 50 litreyi, (B) cetvelinde yer alan 2402.20 ve 2402.90.00.00.00 (yalnız tütün yerine geçen maddelerden yapılmış sigaralar) G.T.İ.P. numaralı malların 5.000 adedi aşması hâlinde ise müteselsilen sorumlu olmak üzere, bu malları bulunduranlar ile ithal veya imal edenlerden herhangi biri adına; malların tespit tarihindeki emsal bedeli veya miktarı üzerinden 11. maddedeki esaslara göre re'sen özel tüketim vergisi tarh edileceği, bu tarhiyata ayrıca vergi ziyaı cezası uygulanacağı düzenlemesi getirilmiştir. Madde gerekçesinde; akaryakıt, alkollü içecekler ve tütün mamulleri ve benzeri mallarla ilgili kaçakçılıkla mücadelede etkinliği arttırmak amacıyla "işyeri sahibi adına" kavramının "bulundurduğu tespit edilen" olarak değiştirildiği, ayrıca, ithal edilen ve yurt içinde üretilen ürünlerle ilgili olarak bandrolsüz ürün tespitlerinde, söz konusu ürünleri bulunduran, üreten veya ithal edenlerin de cezalı tarhiyattan müteselsilen sorumlu tutulmalarının öngörüldüğü belirtilmiştir.
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 55. maddesinin olay tarihinde yürürlükte bulunan şeklinde; amme alacağını vadesinde ödemeyenlere, 7 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları lüzumunun bir ödeme emri ile tebliğ olacağı kuralına yer verilmiş; 58. maddesinde ise; kendisine ödeme emri tebliğ olunan şahsın, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren 7 gün içinde itirazda bulunabileceği kuralına yer verilmiştir.
+HUKUKİ DEĞERLENDİRME:
+Olayda, bandrolsüz ve kaçak olduğu tespit edilen mallardan alınan numuneler üzerinde yapılan inceleme sonucunda TAPDK tarafından düzenlenen değerlendirme raporuna göre miktarı Kanun'da belirlenen sınırları aşan bandrolsüz sigaralar bakımından, tarhiyat konusunda gümrük idaresinin yetkili olduğunun kabulü suretiyle hüküm tesis edilmiş ise de, yukarıda metni verilen 4760 sayılı Kanun'un 13. maddesinin 5. fıkrasında uyarınca, özel etiketi ve işareti olmayan özel tüketim vergisine tabi malları bulundurduğu tespit edilenler için, eşyanın yurt içinde imal edilip edilmediği veya yurt dışından kaçak olarak getirilip getirilmediği hallerine ilişkin farklı koşullar öngörülmediği, bu malları bulunduranlar adına, Kanun'un 11. maddesindeki esaslara göre re'sen tarh edilecek özel tüketim vergisine ayrıca vergi ziyaı cezasının kesileceğinin belirtilmesi suretiyle söz konusu maddenin uygulamasında vergi dairesinin yetkili kılındığı anlaşıldığından vergi dairesince işlem tesis edilmesinde hukuka aykırılık görülmemiştir.
+Bu durumda, dava konusu işlemin dayanağı olan 4760 sayılı Kanunun 13. maddesinin 5. fıkrasında öngörülen verginin re'sen tarh edilmesi, vergi ziyaı cezası kesilmesi ve ödeme emri düzenlenmesi hususlarında değinilen yetki kuralları çerçevesinde yetkili idarenin vergi dairesi olduğu sonucuna ulaşıldığından, "borcum yoktur" kapsamında değerlendirme yapmak suretiyle gümrük idaresinin yetkili olduğu gerekçesiyle dava konusu işlemin iptaline ilişkin kararda hukuka uygunluk görülmemiştir. Bununla birlikte UYAP kayıtlarının tetkikinden, 03/04/2016 tarihinde yapılan denetimlerde davacının yolcu olarak bulunduğu araçta ele geçirilen kaçak sigaralarla ilgili olarak araç sürücüsü ... adına da re'sen vergi tarhı yapıldığı ve ödeme emri düzenlediği, anılan ödeme emrinin iptali istemiyle açılan davada verilen kararın Dairemizin 2021/1854 Esasında temyizen incelendiği tespit edilmiş olup, anılan dosyada verilen kararın da dikkate alınması suretiyle dava konusu ödeme emrinin hukuka uygunluğu hususunda yapılacak değerlendirme sonucuna göre yeniden karar verilmek üzere temyize konu kararın bozulması gerekmiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin kabulüne,
+2…. Bölge İdare Mahkemesi Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Daireye gönderilmesine,
+4. 492 sayılı Harçlar Kanunu'nun 13. maddesinin (j) bendi parantez içi hükmü uyarınca alınması gereken harç dahil olmak üzere, yargılama giderlerinin yeniden verilecek kararda karşılanması gerektiğine, 17/11/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
