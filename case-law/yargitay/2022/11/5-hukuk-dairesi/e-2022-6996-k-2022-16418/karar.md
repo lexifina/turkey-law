@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2022/6996 E. , 2022/16418 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece bozma ilamına uyularak hüküm kurulmuş, karar davacı idare vekilince temyiz edilmiştir.
+Arsa niteliğindeki Haliliye İlçesi, Sırrın Mahallesi 2429 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde yöntem olarak bir isabetsizlik görülmemiştir. Ancak;
+1)Dairemizce yapılan 07.06.2016 tarihli ve 18.09.2018 tarihli bozmalarda; hükme esas alınan bilirkişi raporunda taşınmazın değerinin tespitinde emsal olarak incelenen taşınmazın emlak vergi değeri ile dava konusu taşınmazın emlak vergi değerinin karşılaştırmasında emsal taşınmazın daha değerli olduğu anlaşıldığı halde ters orantı kurularak dava konusu taşınmazın emsal taşınmazdan daha değerli olduğu kabul edilmek suretiyle bedel belirlendiğinden rapor hüküm kurmaya elverişli olmadığı belirtildiği halde, bozma sonrası alınan ve ters orantı kurulmak suretiyle bedel belirleyen rapora göre hüküm kurulması nedeniyle rapor inandırıcı bulunmamıştır.
+Bu durumda; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibarıyla, emsal alınacak taşınmazın ise satış tarihi itibarıyla imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve belediye, adliye, hükümet konağı, okul, hastane gibi yerlere olan mesafesini de gösterir krokisi fen bilirkişisine işaretlettirilip, dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu ile mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Dava konusu taşınmazda 3194 sayılı İmar Kanunu'nun 18. madde uygulaması yapıldığı ve yeni tapu kayıtlarının tescil edilmiş olduğu anlaşıldığından, oluşan yeni tapu kayıtları ilgili tapu müdürlüğünden, kadastro krokileri ilgili kadastro müdürlüğünden, 18. madde uygulamasına ilişkin tüm bilgi ve belgeler ise ilgili belediye başkanlığından temin edildikten sonra yeni tapu kayıtlarına göre davalının maliklik durumu da dikkate alınıp, kamulaştırma krokisi yeni oluşan taşınmazlara uygulanıp sonucuna göre karar verilmesi gerektiğinin dikkate alınmaması,
+3)Mahkemece verilen 2. kararı sadece davacı idarenin temyiz ettiği gözetildiğinde 2. kararla hükmedilen bedelin idare yararına usuli kazanılmış hak oluşturacağı gözetilmeksizin fazla bedele hükmedilmesi, Doğru görülmemiştir.
+Davacı idare vekilinin vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK'un 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, 17.11.2022 tarihinde oy birliğiyle karar verildi.
