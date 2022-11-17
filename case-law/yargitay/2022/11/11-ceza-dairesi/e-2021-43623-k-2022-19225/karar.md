@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/43623 E. , 2022/19225 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR : ...
+SUÇ : Vergi Usul Kanunu'na aykırılık
+...
+...
+
+Katılan vekilinin usulüne uygun şekilde 16.11.2020 tarihinde tebliğ olunan İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararını CMK'nin 291/1. maddesinde düzenlenen yasal 15 günlük süreden sonra 06.01.2021 tarihinde temyiz ettiği, aynı Mahkemenin 13.01.2021 tarihli ek kararı ile CMK'nin 296/1. maddesi uyarınca süre yönünden temyiz isteminin reddine karar verildiği anlaşılmakla, temyiz isteminin CMK'nin 296/2 ve 298. maddeleri gereğince REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 17.11.2022 tarihinde oy birliğiyle karar verildi.
