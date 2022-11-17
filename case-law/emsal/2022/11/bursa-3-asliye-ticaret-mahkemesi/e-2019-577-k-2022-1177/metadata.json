@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/577",
+  "karar_no": "2022/1177",
+  "decision_date": "2022-11-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=845833800",
+  "source_id": "845833800",
+  "source_sha256": "e75e9e81734db0ee7cc729b59d932a6a3b063ce9635e27a6823188f58952a294",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:845833800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
