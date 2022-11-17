@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2021/9807 E. , 2022/14865 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : İzmir 4. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının kısmen kabulüne dair verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun esastan reddine ilişkin verilen kararın süresi içinde davacı vekili tarafından temyizi istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü:
+
+K A R A R
+
+Davacı vekili, 23/01/2015 tarihinde davalıya trafik sigorta poliçesi (zorunlu mali sorumluluk sigorta) ile sigortalı aracın davacının kullandığı araca tam kusurla çarpmasıyla meydana gelen çift taraflı trafik kazasında davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 100,00 TL kalıcı iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 200,00 TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsilini talep etmiştir.
+Davalı ... şirketi vekili, sigorta şirketinin poliçeden kaynaklanan sorumluluğunun azami teminat limiti dahilinde gerçek zarar ve sigortalı araç sürücüsünün kusur oranı ile sınırlı olduğunu belirterek davanın reddini savunmuştur.
+İlk derece mahkemesi tarafından yapılan yargılamada toplanan delillere göre; davacının kaza nedeniyle sürekli iş göremezliği oluşmadığı gerekçesiyle sürekli iş göremezlik tazminat talebinin reddine, geçici iş göremezlik tazminat talebinin kabulü ile dava dilekçesindeki taleple bağlı kalınarak 100,00 TL geçici iş göremezlik tazminatının dava tarihi olan 06/07/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline dair verilen karara karşı, davacı vekili tarafından istinaf yoluna başvurulmuş; Bölge Adliye Mahkemesi tarafından, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; karar, davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri re’sen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul
+ve kanuna uygun olan hükmün HMK'nın 370/1. maddesi gereğince ONANMASINA; HMK'nın 373. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 17/11/2022 tarihinde kesin olarak oy birliğiyle karar verildi.
