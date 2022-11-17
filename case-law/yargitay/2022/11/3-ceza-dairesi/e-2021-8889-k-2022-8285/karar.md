@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/8889 E. , 2022/8285 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Gümüşhane Ağır Ceza Mahkemesinin 30.05.2017 tarih ve 2016/90–2017/84 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 5237 sayılı TCK'nın 314/2, 62/1, 63, 53/1-2-3, 58/9 ve 3713 sayılı TMK’ nın 3. ve 5/1. maddeleri uygulanarak verilen mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-UYAP’ta oluşturulan örgütlü suçlar bilgi bankası üzerinde araştırma yapılıp sanıkla ilgili bilgi veya beyan bulunup bulunmadığı araştırılarak varsa söz konusu kişilerin aşama beyanlarının aslının veya onaylı suretlerinin getirtilmesi ve gerek görüldüğü takdirde mahkemede tanık olarak dinlenmeleri, istinaf ve temyiz aşamalarında dosyaya eklenen 19701 ID numaralı ByLock tespit ve değerlendirme tutanağının, 19.10.2017 tarihli veri inceleme raporunun, veri inceleme raporuna dayanak delilin elde edilişine dair gizli tanık Garson’un daha önce hakim huzurunda alınan ifade tutanağı ve 5271 sayılı CMK’nın 134. maddesine göre alınan mahkeme kararı ve varsa ayrıntılı analiz raporunun, 03.07.2018 tarihli Export (Çıkarım) raporu ile 25.09.2018 ve 18.02.2019 tarihli Export (Döküm) inceleme tutanaklarının 5271 sayılı CMK’nın 217. maddesi uyarınca sanık ve müdafiine duruşmada okunarak diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması zorunluluğu,
+2-BDDK'nın 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası A.Ş'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanığın soruşturma aşamasında alınan beyanında, 2011 yılında eşinin o dönem en düşük faiz oranı ile ev kredisi veren bankanın Bank ... olması sebebi ile ev almak için 100.000 TL kredi çektiğini ifade etmesi karşısında; söz konusu hesabın sanığın eşine ait olup olmadığı hususunda araştırma yapılmadan eksik inceleme ile kabule esas alınması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Gümüşhane Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.11.2022 tarihinde oy birliğiyle karar verildi.
