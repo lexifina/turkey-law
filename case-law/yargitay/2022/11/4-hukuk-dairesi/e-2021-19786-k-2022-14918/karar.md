@@ -1,0 +1,23 @@
+4. Hukuk Dairesi 2021/19786 E. , 2022/14918 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; İtiraz Hakem Heyetince verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 20.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan delillere göre; davanın kabulü ile 217.488,00 TL maddi tazminatın davalıdan tahsiline karar verilmiş, karara davalı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince davalı vekilinin itirazının reddine karar verilmiş, İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan bedensel zarar nedeni ile maddi tazminat istemine ilişkindir.
+Davacı vekili, davacının meydana gelen kazada yaralandığını ve malul kaldığını açıklayıp tazminat talebinde bulunmuştur.
+Dosyanın incelenmesinde, davacının polis memuru olduğu ve görev esnasında davalıya sigortalı araç sürücüsünün çarpması sonucu yaralandığı anlaşılmaktadır.
+2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun’un “Nakdi tazminat ve aylığın etkisi” başlıklı 6. maddesinde “Bu Kanun hükümlerine göre ödenecek nakdi tazminat ile bağlanacak emekli aylığı uğranılan maddi ve manevi zararların karşılığıdır.
+Yargı mercilerinde maddi ve manevi zararlar karşılığı olarak kurumların ödemekle yükümlü tutulacakları tazminatın hesabında bu kanun hükümlerine göre ödenen nakdi tazminat ile bağlanmış bulunan aylıklar göz önünde tutulur.” düzenlemesi yapılmiştır.
+Şu durumda; 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkındaki Kanun gereğince ödemede bulunulup bulunulmadığı hususu araştırılarak bu ödemenin zarar verene rücu olanağı bulunduğundan tazminat miktarından düşülmesi gerekir. İtiraz Hakem Heyetince bu konuda araştırma yapılarak sonucuna göre karar verilmesi gerekirken eksik araştırma sonucu karar verilmiş olması doğru görülmemiş ve kararın açıklanan nedenle bozulması gerekmiştir.
+3-Uyuşmazlık Hakem Heyeti tarafından, davanın kabulüne ve kendisini vekille temsil ettiren davacı yararına tam nispi vekalet ücretine karar verilmiş; davalının bu yöne ilişkin itirazı da reddedilmiştir.
+5684 Sayılı Sigortacılık Kanunu'nun 30. maddesinin (17) numaralı fıkrası ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 6. maddesi ile adı geçen Yönetmeliğin 16. maddesine eklenen 13. fıkra uyarınca tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir.
+Karar tarihinde yürürlükte bulunan AAÜT 17. maddesi (2) numaralı fıkrasına göre de Sigorta Tahkim Komisyonları, vekalet ücretine hükmederken, Tarifenin ikinci kısmının ikinci bölümünde asliye mahkemeleri için öngörülen ücretin altında kalmamak kaydıyla Tarifenin üçüncü kısmına göre avukatlık ücretine hükmeder. Tarifenin üçüncü kısmına göre nispi avukatlık ücretine hükmedilen durumlarda da talebi kısmen ya da tamamen reddedilenler aleyhine tarifeye göre hesaplanan nispi ücretin beşte birine hükmedilir.
+Açıklanan nedenlerle; İtiraz Hakem Heyetince davacı lehine hükmedilecek vekalet ücretine ilişkin olarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasının uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi ve AAÜT'nin 17. maddesi gereğince, maktu vekalet ücretinin altında kalmamak kaydıyla, hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken yazılı şekilde karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıda (1) numaralı bentte gösterilen nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde gösterilen nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 17.11.2022 gününde oybirliğiyle karar verildi.
