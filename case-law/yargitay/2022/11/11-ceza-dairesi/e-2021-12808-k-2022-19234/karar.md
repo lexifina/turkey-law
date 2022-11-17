@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/12808 E. , 2022/19234 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, özel belgede sahtecilik
+...
+...
+...
+
+Sanıklar hakkında özel belgede sahtecilik suçundan kurulan beraat hükümlerini de temyiz eden katılan Gıda Tarım ve Hayvancılık Müdürlüğü vekilinin temyizi ile sanık ... hakkındaki hükümleri temyiz eden Maliye Hazinesi vekilinin temyizine ilişkin tebliğnamede görüş bulunmadığından, bu hususta ek tebliğname düzenlendikten sonra iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.11.2022 tarihinde oy birliğiyle karar verildi.
