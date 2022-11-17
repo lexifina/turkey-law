@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2022/7145 E. , 2022/16407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davanın yapılan yargılaması sonunda; Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+Dava, çekişmeli taşınmazın kesinleşen orman tahdidi içinde bırakılması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece bozma ilamına uyularak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Kocaeli İli, Karamürsel İlçesi, Karaahmetli Mahallesi 110 ada 35 parsel sayılı, 2214,56 m² yüzölçümlü, tarla vasıflı taşınmazın 1957 yılında yapılan arazi kadastrosu sebebiyle dava dışı Abdurrahman Akın adına tespit ve tescil edildiği, 04.02.2011 tarihinde satış yoluyla davacıya devredildiği, bölgede orman kadastrosu çalışmalarının 15.09.1982 tarihinde ilanını müteakip 6831 sayılı Yasa'nın 4999 sayılı Kanun'la değişik 9. maddesi kapsamında yapılan fenni hataların düzeltilmesi çalışması kapsamında kesinleştiği ve kök parsel olan 528 parsel sayılı taşınmaza 15.11.2018 tarihinde "Tamamı orman sınırları içerisindedir." şerhinin konulduğu, eldeki davanın 18.01.2019 tarihinde 10 yıllık zamanaşımı süresi içerisinde açıldığı anlaşılmıştır.
+Arazi niteliğindeki Kocaeli İli, Karamürsel İlçesi, Karaahmetli Mahallesi 110 ada 35 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde alınan rapor uyarınca belirlenen gerçek bedelin davalı Hazine'den tahsilinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmamasına, davacıdan peşin alınan temyiz harcının Hazine'ye irad kaydedilmesine, 17.11.2022 tarihinde oy birliğiyle karar verildi.
