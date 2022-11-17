@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2022/2555 E. , 2022/14929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili; davacıların murisi tarafından Akbank T.A.Ş Niksar şubesine kredi başvurusunda bulunulduğunu, kendisinin yaşının ilerlemiş olması nedeniyle mevcut kredi riskine karşılık kredili hayat sigortası yaptırılması konusunda şarta zorlanıldığını, akdedilen hayat sigorta poliçesinden bir yıl sonra murisin vefat ettiğini, davacıların poliçeye dayanak murisin kredi borcunu kapattıklarını, ödeme nedeniyle davalıya yapılan başvurunun ise reddedildiğini belirterek davalı borçlunun İstanbul 22. İcra Müdürlüğünün 2013/4880 Esas Sayılı dosyasındaki itirazının iptali ile takibin devamına ve %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+Davalı vekili; davacı yan murisinin kanuni ve sözleşmesel yükümlülüklerine aykırı davranarak sözleşmenin vuku bulması sırasında haiz olduğu hastalığı davalı şirkete bildirip bildirmediğinin tespit edilmesi gerektiğini, müteveffanın haiz olduğu hastalıkları kasıtlı şekilde gizlediğini belirterek yetkisiz ve görevsiz mahkemeye açılan, zamanaşımı süresi dolan, hukuki dayanaktan yoksun olan davanın reddine karar verilmesini talep etmiştir.
+Mahkemece hükmüne uyulan bozma ilamında; sigortalı murise ait geçmişe dönük ilaç ve tedavi kayıtlarının getirtilerek uzman doktor bilirkişi heyetinden murisin ölüm sebebi olan hastalık konusunda poliçe tanziminden önce konulmuş bir teşhis olup olmadığı, sigorta ilişkisinin kurulmasından önce sigortalı muriste bulunan ve sigortacıya bildirilmeyen hastalıklar ile ölüm rizikosu arasında illiyet olup olmadığı hususlarında ayrıntılı, gerekçeli, denetime elverişli bir rapor alındıktan sonra, oluşacak sonuca göre karar verilmesi gereğine değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde; davalının İstanbul 22. İcra Müdürlüğü'nün 2013/4880 sayılı dosyasına yaptığı itirazın iptali ile takibin devamına, davacının inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+SONUÇ: Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı temyiz karar harcının davalıdan alınmasına, 17.11.2022 gününde oybirliğiyle karar verildi.
