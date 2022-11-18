@@ -1,0 +1,43 @@
+.....
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ
+BAŞKANLIĞI GEREKÇELİ KARAR
+ESAS NO : 2022/925 Esas
+KARAR NO : 2022/1106
+
+BAŞKAN :.....
+ÜYE : .....
+ÜYE :.....
+KATİP .....
+
+DAVACILAR :1- .....
+2- .....
+VEKİLİ :Av.....
+DAVALI .....
+DAVA : Ticari Şirket (Fesih İstemli)
+DAVA TARİHİ : 08/08/2022
+KARAR TARİHİ : 18/11/2022
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 25/11/2022
+Mahkememizde görülmekte olan Ticari Şirket (Fesih İstemli) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin UYAP sisteminden gönderdiği 07/11/2022 tarihli dilekçesi ile davadan feragat ettiğini ve dava konusu çeke ilişkin konulan ödeme yasağının kaldırılmasını talep etmişlerdir.
+Dava açıldıktan sonra davadan feragat edilebilir. Davadan feragat, iki taraftan birinin (davacının) talep sonucundan vazgeçmesidir (HMK m. 307).
+Davadan feragat kesin bir hükmün hukuki sonuçlarını doğurur.(HMK m.311)
+Davacının davasından (tamamen) feragat etmesi üzerine, mahkeme, davanın feragat nedeniyle reddine kararını verir.
+Açıklanan yasal ve hukuksal olgu göz önüne alınarak, davanın feragat nedeniyle reddine karar vermek gerekmiştir.
+HÜKÜM:Yukarıda açıklanan gerekçe ve nedenlerle;
+1-Davanın feragat nedeniyle REDDİNE,
+2-Harçlar Yasası gereğince alınması gereken 80,70 TL harç peşin alındığından başkaca harç alınmasına yer olmadığına,
+3-Davacı tarafından yatırılan gider avansının artan kısmının hüküm kesinleştiğinde ve istek halinde yatırana iadesine,
+Dair tarafların yokluğunda gerekçeli kararın tebliğinden itibaren iki haftalık yasal sürede Bursa Bölge Adliye Mahkemelerinde İstinaf yargı yolu açık olmak üzere dosya üzerinden yapılan inceleme sonucunda karar verildi.. 18/11/2022
+Başkan .....
+e-imza
+Üye .....
+e-imza
+Üye .....
+e-imza
+Katip .....
+e-imza
