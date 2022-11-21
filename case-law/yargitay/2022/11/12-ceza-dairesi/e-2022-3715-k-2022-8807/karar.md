@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2022/3715 E. , 2022/8807 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava Tarihi : 05/02/2016
+Hüküm : Davacının davasının kısmen kabulü ile 3.977,05 TL maddi,7.500,00 TL manevi tazminatın davalıHazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Bursa 15. Asliye Ceza Mahkemesinin 2015/299 esas, 2015/856 karar sayılı dava dosyasının incelenmesinde; davacının dolandırıcılık suçundan 18.02.2015-25.06.2015 tarihleri arasında 127 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 03.02.2016 tarihinde kesinleştiği, tazminat davasının CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemede açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 10.000,00 TL maddi ve 20.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 4.048,64 TL maddi, 6.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede, maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "3.977,05" TL yerine, hatalı hesap yapılarak bu miktarın üstünde kalacak şekilde "4.048,64" TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması, gerekçeleri ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 3.977,05 TL maddi, 7.500,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 21.11.2022 tarihinde oybirliğiyle karar verildi.
