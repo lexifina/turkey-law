@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8549 E. , 2022/13498 K.
+
+"İçtihat Metni"7258 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 22. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 22. Asliye Ceza Mahkemesinin 31/08/2022 gün ve 2022/182 E. 2022/452 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/11/2022 tarihinde oy birliğiyle karar verildi.
