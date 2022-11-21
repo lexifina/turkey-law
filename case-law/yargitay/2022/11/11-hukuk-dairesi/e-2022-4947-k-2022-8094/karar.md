@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/4947 E. , 2022/8094 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11.HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Malatya 1. Asliye Hukuk Mahkemesince verilen 13.02.2020 tarih ve 2018/528 E-2020/67 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nce verilen 12.05.2022 tarih ve 2021/120 –2022/851 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olup, davacı asılın 10.11.2022 tarihli dilekçesi ile temyizden feragat ettiğini Dairemize bildirmesi üzerine dosyanın incelenmeksizin iadesinin istendiği gözlenmiş olmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İstinaf Mahkemesince verilen karar, davacı vekilince temyiz edilmiş ise de, davacı asıl tarafından ibraz edilen 10/11/2022 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. HMK’nın 307. (HUMK’nın 91'inci) maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 21/11/2022 tarihinde oybirliğiyle karar verildi.
