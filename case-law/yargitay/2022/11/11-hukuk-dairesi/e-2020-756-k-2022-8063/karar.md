@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/756 E. , 2022/8063 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 4. Asliye Ticaret Mahkemesi'nce verilen 02.05.2018 gün ve 2017/1090 - 2018/595 sayılı kararı reddeden - onayan Daire'nin 12.11.2019 gün ve 2019/222 - 2019/7124 sayılı kararı aleyhinde davalı müflis ... iflas idaresi ve fer'i müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01/01/2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ne yükseltilmiş olmasına ve somut olayda ise, davacı tarafça 6.984,78 TL alacak istemi ile açılan işbu davada mahkemece davanın kısmen kabulüne dair verilen kararın davalılar vekillerinin temyizi üzerine Dairemizce onanmış olmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 12.11.2019 tarihli kararına yönelik karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı müflis ... iflas idaresi ve fer’i müdahil TMSF vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı müflis ... İflas İdaresi'ne iadesine, 21/11/2022 tarihinde oybirliğiyle karar verildi.
