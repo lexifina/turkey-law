@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/12914 E. , 2022/8137 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İzmir 13. Ağır Ceza Mahkemesinin 13.03.2018 tarih ve 2017/231 - 2018/145 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanık hakkında TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53, 58/9, 63. maddeleri uyarınca verilen mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddine dair karar
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre belirlenerek yapılan incelemede;
+İlk derece mahkemesi karar başlığında tahliye tarihinin "30.05.2017" yerine "13/03/2018" şeklinde yazılması, mahallinde düzeltilebilir bir maddi hata olarak değerlendirilmiştir.
+5235 sayılı Kanunun 33. maddesi gereğince adli yargı ilk derece mahkemelerince verilen ve kesin olmayan hüküm ve kararlara karşı yapılacak başvuruları inceleyip karara bağlamakla görevli olan bölge adliye mahkemelerinin, adli yargı ilk derece mahkemelerine ve sulh ceza hakimliklerine nazaran yüksek görevli mahkeme olduğunda tereddüt bulunmamasına, 5320 sayılı Kanunun 11. maddesinin CMK'nın 23/2 maddesinin uygulanma alanı ile ilgili olmasına, bir karar veya hükme katılan hakimin, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamayacağına ilişkin aynı yasanın 23/1 maddesi sarahatine ve Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 04.02.2014 tarih 1-538, 29 sayılı kararlarına nazaran; soruşturma aşamasında sulh ceza hakimi sıfatıyla İzmir 6. Sulh Ceza Hakimliğinin 02.02.2017 tarihli 2017/588 değişik iş sayılı kararı ile sanığın tutukluluk halinin devamına karar veren 39888 sicil numaralı Hakim Kenan Türkmen'in, mahkemenin kanuna uygun şekilde teşekkül ettirilmemesi sonucunu doğuracak biçimde (CMK. m. 289/1-a) İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinde yapılan istinaf incelemesine üye hakim sıfatıyla katılması suretiyle 5271 sayılı CMK'nın 23/1 maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeplerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca bozma sebebi de gözetilerek dosyanın İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.11.2022 tarihinde oy birliği ile karar verildi.
