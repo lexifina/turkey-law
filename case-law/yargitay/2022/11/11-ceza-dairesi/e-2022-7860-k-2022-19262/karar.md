@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/7860 E. , 2022/19262 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR TARİHİ : ...
+SUÇ : Resmi belgede sahtecilik
+...
+...
+
+5271 sayılı CMK'nin 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığı bu itibarla Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin 05.05.2022 tarihli temyiz isteminin reddine ilişkin ek kararında hukuka aykırılık bulunmadığından, sanığın temyiz isteminin CMK’nin 296/2 ve 298. maddeleri gereğince REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi’ne gönderilmesine, 21.11.2022 tarihinde oy birliğiyle karar verildi.
