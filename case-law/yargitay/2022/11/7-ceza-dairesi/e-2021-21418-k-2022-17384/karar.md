@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/21418 E. , 2022/17384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra ... Milleti adına gereği görüşülüp düşünüldü;
+6455 sayılı Yasanın 54. maddesiyle 5607 sayılı Yasanın 3. maddesine eklenen 14. fıkrası, "Kaçak akaryakıt veya sahte ulusal marker elde etmeye, satmaya ya da herhangi bir piyasa faaliyetine konu etmeye yarayacak şekilde lisansa esas teşkil eden belgelerde belirlenenlere aykırı olarak ... ya da seyyar tank, düzenek veya ekipman bulunduranlar iki yıldan beş yıla kadar hapis ve yirmibin güne kadar adli para cezası ile cezalandırılır" şeklinde düzenlenmiştir.
+5607 sayılı Yasanın 3/14. maddesinde tanımlanan suçun oluşabilmesi için Enerji Piyasası Düzenleme Kurulu'ndan alınan izin belgesine (lisansa) esas teşkil eden belgelerde belirlenenlere aykırı olarak yapılan ya da bulundurulan ... veya seyyar tank, düzenek yahut ekipman bulundurulması ile suçun gerçekleşeceği anlaşılmaktadır.
+Yukarıda açıklanan nedenlerle, "... İnşaat" isimli firmaya ait şantiyede bulunan yakıt tankı içerisinde akaryakıt ele geçirilmesi şeklinde gerçekleşen olayda, suça konu akaryakıtın bulundurulduğu yerin Enerji Piyasası Düzenleme Kurulundan lisans alınması zorunlu olan bir işyeri vasfında olmadığı anlaşılmakla, sanıkların üzerine yüklenen 5607 sayılı Yasanın 3/14. maddesinde düzenlenen suçun yasal unsurlarının oluşmadığı ve bu gerekçeyle sanıkların beraatine karar verilmesi gerekirken, dosya kapsamına uygun olmayan gerekçeyle beraat kararı verilmesi sonuca etkili görülmediğinden, katılan ... İdaresi vekilinin temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün ONANMASINA, 21/11/2022 tarihinde oy birliğiyle karar verildi.
