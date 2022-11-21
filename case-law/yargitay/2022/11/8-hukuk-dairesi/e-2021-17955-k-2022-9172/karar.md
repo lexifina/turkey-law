@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/17955 E. , 2022/9172 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+DAVA TÜRÜ : 3402Sayılı Kanun'un Ek 1. Maddesi Uyarınca Yapılan Sayısallaştırma İşlemine İtiraz
+İLK DERECE MAHKEMESİ : Sakarya Kadastro Mahkemesi
+
+Taraflar arasında Sakarya Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davalı Hazine vekili tarafından istinaf yoluna başvurulması üzerine Sakarya Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davalı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla, dosya incelendi, gereği düşünüldü:
+K A R A R
+Sakarya İli Hendek İlçesi ....., Mahallesinde 3402 sayılı Kadastro Kanunu'nun Ek 1. maddesi uyarınca yapılan sayısallaştırma çalışmaları sonucunda, tapuda ... adına kayıtlı bulunan eski 759 parsel sayılı 8.500 metrekare yüzölçümündeki taşınmaz, 201 ada 1 parsel numarasıyla ve 7.735,81 metrekare yüzölçümlü olarak hesaplanmış ve ilana çıkartılmıştır.
+Davacı ..., adına kayıtlı taşınmazın yüzölçümünün küçüldüğünü öne sürerek, eski hale getirilmesi istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne, çekişmeli 201 ada 4 parsele ilişkin sayılaştırma raporundaki tespitin iptali ile 11.09.2019 tarihli ek bilirkişi raporunda B harfi ile gösterilen 271,02 metrekarelik kısmın 201 ada 4 parselden ifrazı ile ve A harfi ile gösterilen 340,87 metrekarelik kısmın 201 ada 1 parsel sayılı taşınmaza eklenerek yüzölçümünün 8.347,70 metrekare olarak tapuya tesciline, 201 ada 4 nolu parselin 6.937,84 metrekare olarak tapuya kayıt ve tesciline karar verilmiş, hükme karşı davalı Hazine vekili tarafından istinaf yoluna başvurulması üzerine Sakarya Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine şeklinde hüküm kurulmuş olup, bu kez davalı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, 21.11.2022 tarihinde oy birliğiyle karar verildi.
