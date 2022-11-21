@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8600 E. , 2022/13558 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 7. Asliye Ceza Mahkemesiyle ... 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK 18/2. maddesi hükmüne ve ... 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 22. Asliye Ceza Mahkemesinin 27/05/2022 gün ve 2019/1070 E. 2022/325 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/11/2022 tarihinde oy birliğiyle karar verildi.
