@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/18693 E. , 2022/15026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce davanın kabulüne dair verilen karara taraf vekillerince itiraz edilmesi üzerine, İtiraz Hakem Heyeti tarafından verilen 15.11.2020 tarih, 2020/İHK-25255 sayılı davalı vekilinin itirazının reddine, davacı vekilinin faiz türüne yönelik itirazının kabulüne, diğer itirazlarının reddine dair kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+KARAR
+Davacı vekili, 03.01.2018 tarihinde, davalının zorunlu mali mesuliyet sigortası ile sigortaladığı aracın karıştığı trafik kazasında davacının desteğinin vefat ettiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 1.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle tahsilini istemiş; 28.08.2020 tarihli dilekçesi ile talebini 46.123,47 TL olarak artırmıştır.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Uyuşmazlık Hakem Heyetince, davanın kabulü ile 46.123,47 TL'nin 23.02.2020 tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmiş; hükme karşı taraf vekilleri itiraz yoluna başvurmuştur. İtiraz Hakem Heyetince; davalı vekilinin itirazının reddine, davacı vekilinin itirazının kısmen kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılarak, davanın kabulüne ve 46.123,47 TL'nin 23.02.2020 tarihinden itibaren işleyecek avans faiziyle tahsiline dair verilen karara karşı davacı vekili temyiz yoluna başvurmuştur.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 26,30 TL kalan onama harcının temyiz eden davacıdan alınmasına 21.11.2022 gününde oybirliğiyle karar verildi.
