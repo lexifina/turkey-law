@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/9467 E. , 2022/15022 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 9. Asliye Ticaret Mahkemesi
+
+K A R A R
+
+7201 sayılı Tebligat Kanunu'nun 10. maddesinin 1. fıkrasına göre tebligat, muhatabın bilinen en son adresine yapılır. Aynı maddenin, 6099 sayılı Kanun ile eklenen 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır. Aynı Kanun’un 21. maddesinde ise muhatabın adresinde bulunmaması halinde yapılacak işlemler ve bu kapsamda 21/1 maddesinde muhatabın adresten geçici olarak ayrılmış olması halinde tebligat usulü, 21/2 maddesinde ise mernis adresine tebligat usulü düzenlenmiştir. Bu yasal düzenlemeler kapsamında tebligatın öncelikle bilinen en son adrese çıkartılması, bu adreste tebliğ edilemeyerek iade edilmesi halinde ise mernis adresine çıkartılması gerekmektedir.
+Davalılardan ...’e yapılan Bölge Adliye Mahkemesi gerekçeli kararı tebliğinin, yukarıda açıklanan tebligat aşamaları izlenmeksizin doğrudan mernis şerhli olarak Tebligat Kanunu'nun 21/2. maddesine göre yapılması usule aykırıdır. Şu durumda; adı geçen davalıya gerekçeli kararın ve davacılar vekilinin temyiz dilekçesinin öncelikle bilinen adresine tebliğe çıkartılması, bu tebligatın yapılamaması ve muhatabın adres kayıt sistemindeki adresinin farklı olması halinde "mernis adresi" şerhi verilerek tebligat çıkartılması ve yasal temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere yeniden Yargıtay'a gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE 21.11.2022 tarihinde oybirliğiyle karar verildi.
