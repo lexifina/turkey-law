@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8593 E. , 2022/13552 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma ve mühür bozma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 21/02/2022 gün ve 2022/287 E. 2022/138 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/11/2022 tarihinde oy birliğiyle karar verildi.
