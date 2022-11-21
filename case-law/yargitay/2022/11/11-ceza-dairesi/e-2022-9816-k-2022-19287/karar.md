@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2022/9816 E. , 2022/19287 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+...
+
+Sanığın hükmün açıklandığı tarihte başka suçtan cezaevinde hükümlü olarak bulunması nedeniyle, Mahkemece hüküm fıkrasına "5271 sayılı CMK'nin 263/1. maddesi gereğince cezaevinde bulunan sanığın tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta dilekçe vererek kanun yoluna başvurabileceğinin" de yazılması gerektiği halde, bu hususun hüküm fıkrasına yazılmamış olması ile 22.12.2014 tarihli tebliğ-tebellüğ belgesine göre, CMK'nin 35/3. maddesindeki "İlgili taraf ... olmayan bir kişi veya tutuklu ise tebliğ edilen karar, kendisine okunup anlatılır." şeklindeki düzenlemeye uygun olarak cezaevindeki sanığa kararın okunarak anlatılmadığı anlaşılmakla, sanığın 05.11.2021 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulama yönünden Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Adli Emanetin 2013/1897 sırasında kayıtlı suça konu nüfus cüzdanının dosyada delil olarak saklanması yerine, 5237 sayılı TCK'nin 54. maddesi gereğince müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "Emanetin 2013/1897 sırasına alınan nüfus cüzdanının suçta kullanılmış olması dikkate alınarak 5237 sayılı Yasanın 54. maddesi uyarınca MÜSADERESİNE“ ilişkin cümlenin çıkartılarak yerine "Adli Emanetin 2013/1897 sırasında kayıtlı suça konu nüfus cüzdanının dosyada delil olarak saklanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.11.2022 tarihinde oy birliğiyle karar verildi.
