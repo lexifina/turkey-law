@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/7262 E. , 2022/8933 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 223/2-e. maddesi gereğince beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, sanık ...'nun % 68 engelli ve sürekli olarak işitme ve konuşma yetisini kaybetmiş olmasına, trafik esnasında korna, ... sesi, insan sesi gibi dış etkenleri duyabilme ve trafik akışını buna göre seyrettirme yetisine sahip olmadan emniyetli bir şekilde ... sevk ve idare edecek halde olmamasına rağmen sürücü belgesiz (ehliyetsiz) olarak trafiğe çıkması sonucu direksiyon hakimiyetini kaybederek maddi hasarlı trafik kazasına sebebiyet verdiği olayda; TCK'nın 179/2. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçu tehlike suçu olup, sanığın durumunda trafiğe çıkmanın kişilerin hayat, ... veya malvarlığı açısından tehlike arz edeceği gözetilmeksizin, sanığın mahkumiyeti yerine, yazılı şekilde beraatine karar verilmesi,
+Kabule göre de;
+Bozma ilamına uyulduğu takdirde, sanığa isnat edilen trafiği tehlikeye sokma suçu için TCK'nın 179. maddesinin 3. fıkrası delaleti ile aynı maddenin 2. fıkrasında öngörülen temel ceza miktarı itibariyle, 5271 sayılı CMK'nın 17.10.2019 tarihli ve 7188 sayılı Kanunun 24. maddesi ile yeniden düzenlenmiş olan 251. maddesinin 1. fıkrasında yer alan ''Basit yargılama usulü'' düzenlemesine tabi olacağı; Anayasa Mahkemesinin 19.08.2020 tarihli 31218 sayılı Resmi Gazetede yayınlanan, 25.06.2020 tarihli ve 2020/16 Esas - 2020/33 Karar sayılı iptal kararı ile kovuşturma evresine geçilmiş olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanunun 5. maddesinin 1-d bendinde yer alan düzenlemenin iptal edildiği anlaşıldığından; Anayasa Mahkemesinin anılan iptal kararı doğrultusunda CMK'nın 251. maddesi hükümlerinin değerlendirilmesi gerekmesi,
+Bozmayı gerektirmiş olup, mahalli Cumhuriyet savcısının temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 22/11/2022 tarihinde oybirliğiyle karar verildi.
