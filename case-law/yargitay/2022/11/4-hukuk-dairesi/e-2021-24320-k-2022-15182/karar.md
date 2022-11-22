@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/24320 E. , 2022/15182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekilince istenmiş olmakla duruşma için tayin edilen 22.12.2020 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacılar vekili Av. ... ile karşı taraf davalılardan ... vekili Av. ... geldi. Diğer davalı adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra eksiklik nedeniyle iade edilen dosya ikmal edilmiş olup sehven tekrar açılan duruşma için tayin edilen 22.11.2022 Salı günü davacılar vekili Av. ... geldi. Davalılar adına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacılar vekili dinlendikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay (Kapatılan) 17. Hukuk Dairesinin 15.02.2018 tarih 2015/18539 Esas ve 2018/990 Karar sayılı ilamında; “..Tarafların sosyal ve ekonomik durumları, olayın meydana geliş şekli göz önünde tutularak, davacılar için takdir olunan manevi tazminatın bir miktar düşük olduğu görülmüş ve hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın tüm davacılar yararına bozulması gerekmiştir..” gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda; davanın kısmen kabulü ile her bir davacı için 40.000,00 TL olmak üzere toplam 80.000,00 TL manevi tazminatın kaza tarihi olan 07.06.2014 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara verilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisinde, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacıların yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, 2.540,00 TL vekalet ücretinin davacılardan alınarak duruşmada vekille temsil olunan davalı ...'a verilmesine ve aşağıda dökümü yazılı 36,30 TL kalan onama harcının temyiz eden davacılardan alınmasına 22.11.2022 tarihinde oybirliğiyle karar verildi.
