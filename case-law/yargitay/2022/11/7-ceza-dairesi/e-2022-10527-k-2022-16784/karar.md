@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2022/10527 E. , 2022/16784 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümlü hakkında 4733 sayılı Yasaya muhalefet suçundan İstanbul Anadolu 7. Asliye Ceza Mahkemesince 25/09/2014 tarih, 2011/9 Esas, 2014/160 Karar sayılı kararı ile mahkumiyet kararı verildiği ve anılan kararın temyiz edilmeksizin kesinleştiği, kesinleşme tarihinden sonra yasa değişiklikleri nedeniyle uyarlama yargılaması yapıldığı ve devamında da temyize konu edilen hükmün kurulmuş olduğu dosya kapsamından anlaşılmakla;
+Uyarlama kararına konu olan mahkumiyet hükmünün, 5252 sayılı Yasanın yürürlük tarihi olan 01.06.2005 tarihinden sonra kesinleştiği gözetilerek, bu tarihten sonra yapılan uyarlama yargılaması sonunda verilen kararlara karşı 5275 sayılı CGİK'nun 101/3. maddesi gereğince itiraz yolu açık olduğundan, katılan ... Bakanlığı ile Gümrük İdaresi vekilinin dilekçeleri hakkında itiraz merciince işin esasına ilişkin bir karar verilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 22/11/2022 tarihinde oy birliği ile karar verildi.
