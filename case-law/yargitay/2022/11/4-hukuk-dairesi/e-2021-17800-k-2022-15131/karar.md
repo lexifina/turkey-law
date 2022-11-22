@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/17800 E. , 2022/15131 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı, Uyuşmazlık Hakem Heyetince davanın reddine dair verilen karara davacılar vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyeti tarafından verilen 09/04/2021 tarih ve 2021/İHK-5565 sayılı itirazın kabulü ile davanın kısmen kabulüne dair kararın süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili; davacılardan ...’in eşi, diğer davacıların babası olan muris ...’in sürücüsü olduğu davalıca ... poliçesi ile sigortalı araç ile dava dışı aracın karıştığı çift taraflı trafik kazası sonucunda davacılar murisinin vefat ettiğini, davacıların murisin desteğinden yoksun kaldıklarını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 39.000,00 TL, diğer davacıların her biri için 200,00 TL olmak üzere toplam 40.000,00 TL destekten yoksun kalma tazminatının olay tarihinden itibaren avans faiz ile beraber davalıdan tahsilini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince; murisin davaya konu olayda asli kusuruyla kazaya sebebiyet vermiş olması, olayın eski genel şartlar yürürlükte iken meydana gelmiş olması, davacıların 3.kişi olarak kabul edilemeyeceği gerekçesiyle, davanın reddine karar verilmiş; Uyuşmazlık Hakem Heyeti kararına davacılar vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince; itirazın kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, yeninden hüküm tesis edilerek davanın taleple bağlı kalınarak kabulüne, davacı ... için 39.000,00 TL, davacı ... için 200,00 TL destekten yoksun kalma tazminatının 15.06.2020 tarihinden itibaren işleyecek yasal faiziyle birlikte tahsili ile adı geçen davacılara verilmesine; diğer davacılar ..., ..., ... ve ....’in tazminat taleplerinin reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacılardan alınmasına 22/11/2022 gününde oybirliğiyle karar verildi.
