@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2022/8568 E. , 2022/16786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın mahkumiyetine karar verildiği 16/05/2013 tarihi itibarıyla öngörülen 8 yıllık asli dava zamanaşımının hüküm tarihine kadar gerçekleştiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan madde ve 5271 sayılı CMK’un 223/8. maddesi gereğince sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1.maddesi yollamasıyla TCK’nun 54/4.maddesi uyarınca MÜSADERESİNE, 79 AS 194 ve 79 DD 422 plakalı araçların hak sahiplerine İADESİNE, 22/11/2022 tarihinde oy birliği ile karar verildi.
