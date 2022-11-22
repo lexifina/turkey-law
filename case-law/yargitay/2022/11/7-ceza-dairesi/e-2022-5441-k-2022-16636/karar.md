@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2022/5441 E. , 2022/16636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği, etkin pişmanlık hususunda soruşturma aşamasında Cumhuriyet Savcısına ihtarat yükümlülüğü getirildiği ve soruşturma ve kovuşturma evreleri için ayrı indirim oranları düzenlendiği, somut olayımızda sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı, bu nedenle kovuşturma aşamasında gümrüklenmiş değerin 2 katı tutarı yatıran sanığın cezasında soruşturma aşamasında ödeme yapmışcasına 1/2 indirim yapılması gerekirken 1/3 oranında indirim yapılması suretiyle sanık hakkında fazla ceza tayini,
+2- 5237 sayılı TCK’nun 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile anılan maddede yapılan değişiklik nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Dava konusu eşyanın müsaderesi sırasında uygulama maddesi olan TCK.nun 54/4. madde ve fıkrası yerine TCK.nun 54. maddesinin gösterilmesi suretiyle CMK.nun 232/6. maddesine muhalefet edilmesi,
+4- Duruşmadan haberdar olduğu halde, usulüne uygun olarak düzenlenmiş dilekçe ile veya duruşmada sözlü beyanda bulunarak 5271 sayılı CMK.nun 237. ve 238. maddelerine göre katılan sıfatını almayan Gümrük İdaresi'nin karar başlığında katılan olarak gösterilerek lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanığın itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22/11/2022 tarihinde oy birliğiyle karar verildi.
