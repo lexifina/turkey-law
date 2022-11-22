@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/13958 E. , 2022/19450 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+Bozma öncesi yapılan yargılamada, sanığın neticeten hırsızlık suçundan 11 ay 20 gün, mala zarar verme suçundan 3 ay 10 gün ve iş yeri dokunulmazlığını ihlal etme suçundan 10 ay hapis cezası ile cezalandırıldığı ve anılan hüküm aleyhine bir temyiz istemi bulunmadığı, sanık hakkında CMUK'un 326/son maddesi uyarınca kazanılmış hak gereği hükmedilen cezanın sonuç olarak hırsızlık suçundan 11 ay 20 gün, mala zarar verme suçundan 3 ay 10 gün ve iş yeri dokunulmazlığını ihlal etme suçundan 10 ay hapis cezası üzerinden infazının yapılmasına karar verilmesi gerektiği gözetilmeden, hırsızlık suçundan 11 ay 20 gün, mala zarar verme suçundan 3 ay 10 gün ve iş yeri dokunulmazlığını ihlal etme suçundan 10 ay hapis cezası ile cezalandırılmasına karar verilmesi ve kazanılmış hak nedeniyle uygulama maddesinin 1412 sayılı CMUK'un 326/son maddesi yerine “CMK'nın 283. maddesi” olarak gösterilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından "CMK’nın 283. maddesi uyarınca kazanılmış hak gözetilerek sanığın neticeten hırsızlık suçundan 11 ay 20 gün, mala zarar verme suçundan 3 ay 10 gün ve iş yeri dokunulmazlığını ihlal etme suçundan 10 ay hapis cezası ile cezalandırılmasına" ibaresi çıkarılarak yerine "CMUK 326/son maddesi uyarınca kazanılmış hak nedeniyle sanığın hırsızlık suçundan 11 ay 20 gün, mala zarar verme suçundan 3 ay 10 gün ve iş yeri dokunulmazlığını ihlal etme suçundan 10 ay hapis cezası üzerinden infazına" ibaresi eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 22/11/2022 tarihinde oy birliğiyle karar verildi.
