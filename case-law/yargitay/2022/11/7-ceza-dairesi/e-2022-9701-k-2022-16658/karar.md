@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/9701 E. , 2022/16658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suça konu 2007 33223 tescil numaralı “Dodomes” ve 2007 33222 tescil numaralı “... Arc” markalarının, marka tescil belgelerinin incelenmesinde; marka hakkı sahibinin ... Tarım Gıda İnşaat Özel Eğitim Emlak Otomotiv Mimarlık Danışmanlık Sanayi ve Ticaret A.Ş. olduğu ve sanık hakkında vekili aracılığı ile şikayette bulunan ... Grup Gıda Özel Eğitim İnş. Müh. Hizm. Mob. Turz. Teks. Ulaş. Day. Tük. Mal. Danış. Enerji Tarım San ve Tic. A.Ş’nin marka hakkı sahibi şirket adına, sanık hakkında şikayette bulunma hak ve yetkisi olduğunu gösteren dosya içinde mevcut herhangi bir belge bulunmadığı gibi, marka hakkı sahibi ... Tarım Gıda İnşaat Özel Eğitim Emlak Otomotiv Mimarlık Danışmanlık Sanayi ve Ticaret A.Ş. firmasının sanık hakkında şikayet tarihi itibarıyla hukuken geçerli bir şikâyetinin bulunmadığı gözetilmeden, sanığın mahkumiyetine hükmolunması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 22.11.2022 tarihinde oy birliğiyle karar verildi.
