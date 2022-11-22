@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/8116 E. , 2022/19425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+25/01/2013 tarihinde işlenen suç nedeniyle sanık hakkında 08/03/2013 tarihli iddianame ile hırsızlık ve mala zarar verme suçlarından açılan davada sanığın hırsızlık ve mala zarar verme suçlarından beraatine, suç eşyasının satın alınması veya kabul edilmesi suçundan hakkında suç duyurusunda bulunulmasına dair İstanbul 13. Asliye Ceza Mahkemesinin 2013/128 Esas, 2014/14 Karar sayılı ve 28/02/2014 tarihli kararının temyiz edilmeksizin kesinleşmesi üzerine sanık hakkında mahkemece yapılan suç duyurusu sonucunda sanığın TCK’nın 165, 53 maddeleri uyarınca cezalandırılması talebiyle 08/05/2014 tarihli iddianamenin düzenlendiği, yapılan yargılama sonucunda sanığın TCK’nın 165/1 maddesi uyarınca mahkumiyetine ilişkin hükmün Yargıtay 17. Ceza Dairesinin 2017/4913 Esas, 2018/17065 Karar sayılı ilamı ile sanığın savunma hakkının kısıtlanması sebebiyle bozulduğu, bozma üzerine mahkemece suç eşyasının satın alınması veya kabul edilmesi suçundan verilen mahkumiyet hükmüne dair ikinci kararın ise Yargıtay 17. Ceza Dairesinin 2020/142 Esas, 2020/3433 Karar sayılı ilamı ile sanığın eyleminin TCK’nın 142/1-b maddesinde düzenlenen suça uyduğunun gözetilmemesi sebebiyle bozulması üzerine İstanbul 13. Asliye Ceza Mahkemesinin 20/04/2021 tarih ve 2020/226 Esas, 2021/146 Karar sayılı kararı ile sanığın TCK’nın 142/1-b, 62. maddeleri uyarınca mahkumiyetine karar verildiği anlaşılmış ise de; sanığın yargılama konusu eylemine dair İstanbul 13. Asliye Ceza Mahkemesinin 2013/128 Esas, 2014/14 Karar sayılı ve 28/02/2014 tarihli ilamıyla hırsızlık suçundan beraatine dair verilen hükmün kesinleşmiş olması karşısında aynı suça ilişkin kesin hüküm nedeniyle davanın reddi gerekirken yazılı şekilde mahkumiyet hükmü kurulması,
+
+Bozmayı gerektirmiş, sanığın temyiz talebi bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 22/11/2022 gününde oybirliğiyle karar verildi.
