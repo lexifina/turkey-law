@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/8117 E. , 2022/19397 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR TARİHİ : ...
+SUÇLAR : Resmi belgede sahtecilik, Nitelikli dolandırıcılık
+...
+...
+
+5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığı ve bu itibarla, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesinin 11.03.2020 tarihli temyiz isteminin reddine ilişkin ek kararında hukuka aykırılık bulunmadığından sanığın temyiz istemlerinin 5271 sayılı CMK'nin 296/2 ve 298. maddeleri gereğince REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmesine, 22.11.2022 tarihinde oy birliğiyle karar verildi.
