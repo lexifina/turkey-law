@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8645 E. , 2022/13616 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 8. Asliye Ceza Mahkemesiyle ... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve ... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Asliye Ceza Mahkemesinin 21/06/2022 gün ve 2022/127 E. 2022/440 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/11/2022 tarihinde oy birliğiyle karar verildi.
