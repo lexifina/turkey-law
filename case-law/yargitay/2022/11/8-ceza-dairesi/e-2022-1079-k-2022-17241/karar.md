@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2022/1079 E. , 2022/17241 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Sanığın eylemine uyan 6136 sayılı yasanın 13/1. maddesinde düzenlenen suçun gerektirdiği cezanın miktarı itibarıyla tabi olduğu 5237 sayılı TCK'nın 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık olağanüstü zamanaşımı süresinin hükmün açıklanmasının geri bırakılması kararı nedenli durma süresi suç tarihi olan 09.10.2009 tarihine eklendiğinde inceleme tarihine kadar dolmadığı gibi; sanık hakkında 09.10.2009 tarihinde işlediği suç nedenli iddianame düzenlenme tarihinin 14.12.2009 olduğu ve 23.12.2015 ile 27.10.2021 tarihlerinde verilen mahkumiyet kararlarının da 8 yıllık olağan zamanaşımı süresini kesmesi nedenli dolmadığı anlaşıldığından bozma düşüncesine iştirak edilmemiştir.
+Anayasa Mahkemesi'nin, 02/08/2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21/04/2022 gün ve 2020/87 esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17/10/2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan ''...kovuşturma evresine geçilmiş, hükme bağlanmış...'' ibaresinin ''... Seri muhakeme usulü...'' yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri yargılama usulüne tabi olması karşısında sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen Seri Yargılama Usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığına tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 22.11.2022 gününde oybirliğiyle karar verildi.
