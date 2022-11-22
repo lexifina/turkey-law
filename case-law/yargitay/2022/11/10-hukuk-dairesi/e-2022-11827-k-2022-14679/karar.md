@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2022/11827 E. , 2022/14679 K.
+
+"İçtihat Metni"... adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 07/03/2019 günlü ve 2018/88-2019/65 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 33. Hukuk Dairesinin 30/09/2020 gün ve 2019/833-2020/1298 sayılı hükmün, Dairemizin 29/03/2022 tarih 2020/10707-2022/4531 sayılı ilamı ile bozulmasına karar verilmiştir. Davacı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı yeni İş Mahkemeleri Kanunu'nun 7. maddenin 3. fıkrasına göre "12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun kanun yollarına ilişkin hükümleri, İş Mahkemelerince verilen kararlar hakkında da uygulanır." Geçici 1. maddenin 4. fıkrasına göre de " İlk Derece Mahkemeleri tarafından bu Kanunun yürürlüğe girdiği tarihten önce verilen kararlar, karar tarihindeki Kanun yoluna ilişkin hükümlere tabidir."
+Dairemiz kararında maddi hata bulunmadığı gibi 6100 sayılı Hukuk Muhakemeleri Kanunu'nda Yargıtay kararlarına karşı karar düzeltme yoluna başvurulabileceğine ilişkin bir hüküm bulunmadığı da dikkate alınarak, davacı vekilinin dilekçesinin reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, 22/11/2022 gününde oybirliği ile karar verildi.
