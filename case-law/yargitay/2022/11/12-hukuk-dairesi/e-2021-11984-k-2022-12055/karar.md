@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2021/11984 E. , 2022/12055 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : Alacaklıyı zarara uğratmak için mevcudu eksiltmek
+HÜKÜM : Beraat
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Ceza muhakemesinin amacının hukuken geçerli kanıtlarla hiç bir duraksamaya yer vermeden maddi gerçeğin ortaya çıkarılması olması ve temyiz kanun yolundaki hukuki denetimin maddi gerçeğin tespitinde muhakeme ve mantık kurallarına, bilimsel gerçeklik ve bulgulara uyulup uyulmadığını da kapsadığı gözetilerek yapılan incelemede,
+İlk derece mahkemesince sanıkların eylemlerinin sübut bulduğundan bahisle sanıkların mahkumiyetlerine dair karar verildiği, kararın istinaf edilmesi sonucu, Bölge Adliye Mahkmesince, istinaf başvurusunun kabulü ile sanıkların ayrı ayrı beraatine karar verildiği anlaşılmaktadır.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanıkların üzerlerine atılı bulunan İİK'nın 331. maddesinin birinci fıkrasında düzenlenen takibi şikayete bağlı olan bu suçun; "Haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl içinde borçlu; alacaklısını zarara sokmak maksadıyla, mallarını veya bunlardan bir kısmını mülkünden çıkararak, telef ederek veya kıymetten düşürerek, hakiki surette yahut gizleyerek muvazaa yoluyla başkasının uhdesine geçirerek, asıl olmayan borçlar ikrar ederek mevcudunu suni surette eksilterek” şeklinde sıralanan seçimlik hareketlerden herhangi birisinin işlenmesiyle, diğer koşulların da (alacaklının, borçlu aleyhine aciz belgesi aldığını veya alacağını alamadığını ispat ettiği takdirde) gerçekleşmesi halinde oluşacağının yerleşik uygulamalarda benimsenmiş olması, somut olayımızda; oluşa göre sanıkların üzerlerine atılı suçun unsurlarının oluştuğu ve bu haliyle alacaklıyı zarara uğratmak için mevcudu eksiltmek suçunu işlediği sabit olan sanıklar hakkında İlk Derece Mahkemesince mahkumiyet kararı verilmesi yerinde olup, Bölge Adliye Mahkemesince; istinaf başvurusunun esastan reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz olup,
+Bozmayı gerektirmiş ve müşteki vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, ... Bölge Adliye Mahkemesi 16. Ceza Dairesinin 2020/1879 E.- 2020/3682
+K. sayılı kararının 5271 sayılı CMK'nin 302/2 ve 28.02.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Yasa ile değişik CMK'nin 304. maddeleri gereğince tebliğnameye aykırı olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın ... Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne gönderilmesine, 22/11/2022 tarihinde oy birliğiyle karar verildi.
