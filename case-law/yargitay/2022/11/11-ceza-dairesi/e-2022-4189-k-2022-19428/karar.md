@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2022/4189 E. , 2022/19428 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+...
+
+Gerekçeli karar başlığında 08.06.2009 şeklinde gösterilen suç tarihinin 13.05.2009 tarihi olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1) Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 21.11.2017 tarihinden, denetim süresi içinde ikinci suçun işlendiği 19.10.2020 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığın katılan hakkında yaptığı icra takibinde haciz işlemleri tatbik edildiği cihetle suçun tamamlandığı gözetilmeden teşebbüs hükümleri uygulanmak suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafiin temyiz nedenleri yerinde görülmediğinden, eleştiri dışında usul ve yasaya uygun bulunan hükmün ONANMASINA,
+2) Resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Bozma öncesinde resmi belgede sahtecilik suçundan 01.07.2011 tarihli mahkumiyet hükmü verildiği halde aynı suça ilişkin tekrar verilen 01.03.2012 tarihli mahkumiyet hükmü ile 12.10.2017 tarihli hükmün açıklanmasının geri bırakılması ve 30.12.2021 tarihli hükmün açıklanması kararlarının hukuki değerden yoksun ve yok hükmünde oldukları belirlenerek yapılan incelemede;
+Sanığa yüklenen resmi belgede sahtecilik suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık hakkında mahkumiyet hükmünün kurulduğu 01.07.2011 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafiin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 22.11.2022 tarihinde oy birliğiyle karar verildi.
