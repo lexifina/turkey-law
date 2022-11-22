@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/11751 E. , 2022/19370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Karar tarihinde ... 2 No’lu T Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan temyiz dışı sanık ...’in yüzüne karşı verilen 27/04/2017 tarihli kararda, sanığa yapılan yasa yolu bildiriminde CMK'nın 263. maddesine göre, sanığın bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmediğinin anlaşılması karşısında, gerekçeli kararın sanık ...’e usulüne uygun şekilde (Sanığın cezaevinde olması halinde cezaevinde 5271 sayılı CMK'nın 35/3. ve 263. maddelerine uygun olarak bizzat kendisine okunup anlatılmak suretiyle tebliği, aksi halde sanığın son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22/11/2022 tarihinde oybirliğiyle karar verildi.
