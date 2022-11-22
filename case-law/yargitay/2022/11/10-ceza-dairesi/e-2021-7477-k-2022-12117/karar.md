@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2021/7477 E. , 2022/12117 K.
+
+"İçtihat Metni"Mahkeme : ERZURUM Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1) Mahkûmiyet; Erzurum 1. Ağır Ceza Mahkemesinin 18/11/2020 tarihli, 2019/408 esas ve 2020/310 sayılı kararı
+2- a) İstinaf başvurusunun esastan reddi (eleştirili); Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin 25/02/2021 tarihli 2021/125 esas ve 2021/395 sayılı kararı (sanıklar ..., ..., ... ve ... hakkında)
+b) İstinaf başvurusunun düzeltilerek esastan reddi suretiyle duruşma açılmadan verilen "beraat" kararı;
+Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin 25/02/2021 tarihli 2021/125 esas ve 2021/395 sayılı kararı (sanık ... hakkında)
+
+Bölge Adliye Mahkemesince verilen hükümler Cumhuriyet savcısı ile sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvurularının süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A- Sanıklar ..., ..., ... ve ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlerin incelenmesinde:
+Sanıklar müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca, takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin dilekçelerinde belirttiği temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlere ilişkin yapılan istinaf başvurusunun esastan reddine dair Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin eleştirili kararı hukuka uygun bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanıklar ... ve ... hakkındaki tahliye taleplerinin reddine,
+B- Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükmün incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, Cumhuriyet savcısının dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+CMK'nın 280/1-a maddesi gereğince Bölge Adliye Mahkemesince "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303. maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verilebileceği düzenlenmiş olup, bölge adliye mahkemesince, ilk derece mahkemesinin maddi vakanın sübutuna ilişkin kabulü kaldırılarak delil takdiri yapılmak suretiyle "sanık hakkında beraat kararı verilebilmesi" için CMK'nın 280/1-g maddesi uyarınca duruşma açılarak delil değerlendirilmesi yapıldıktan sonra hüküm kurulması gerektiği gözetilmeyerek, duruşma açılmadan istinaf başvurusunun düzeltilerek esastan reddine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde olup, Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin 25/02/2021 tarih, 2021/125 esas ve 2021/395 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca diğer yönleri incelenmeksizin BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/2. maddesi uyarınca, dosyanın Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesine, kararın bir örneğinin ise Erzurum 1. Ağır Ceza Mahkemesine gönderilmesine,
+22.11.2022 tarihinde oy birliği ile karar verildi.
