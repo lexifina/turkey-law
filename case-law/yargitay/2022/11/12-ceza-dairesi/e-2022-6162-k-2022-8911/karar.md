@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2022/6162 E. , 2022/8911 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 16/06/2022
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1-3, 58. maddelerine göre mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK’nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251. maddenin 1. fıkrasında yer alan "Asliye Ceza Mahkemesince, iddianamenin kabulünden sonra para cezasının ve/veya üst sınırın 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verebilir" şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada mahkemece basit yargılama usulü uygulanarak karar verildiği, ancak sanığın bu karara itiraz etmesi üzerine, genel hükümlere göre yargılama yapılıp karar verildiği anlaşılmakla yapılan incelemede;
+5275 sayılı Kanunun 108/3. maddesi hükmü uyarınca, ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, trafik güvenliğini tehlikeye sokma suçundan kurulan hükümde sanığa ait tekerrüre esas alınan, Kahramanmaraş 1. Asliye Ceza Mahkemesinin 10.06.2014 tarihli, 2014/128 Esas ve 2014/449 Karar sayılı 7 ay 15 gün hapis cezası ile mahkumiyetine ilişkin ilamında TCK'nın 58. maddesinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanık hakkında hükmedilen cezanın, ikinci kez mükerrir olduğu belirtilmeksizin mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi ile yetinilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Olay günü, sanığın 2,05 promil alkollü vaziyette sevk ve idaresindeki ... ile seyir halindeyken, kolluk kuvvetlerince yakalandığı olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın beraatine karar verilmesi gerektiğine, fazla ceza tayin edildiğine, haksız tahrik hükümlerinin uygulanması gerektiğine, suçun sübutu için yeterli ve inandırıcı delil bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 22/11/2022 tarihinde oybirliğiyle karar verildi.
