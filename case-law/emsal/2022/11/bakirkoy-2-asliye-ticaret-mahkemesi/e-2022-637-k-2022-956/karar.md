@@ -1,0 +1,33 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/637 Esas
+KARAR NO : 2022/956
+
+DAVA : İflas (Doğrudan Alacaklı Tarafından Talep Edilen İflas (İİK 177))
+DAVA TARİHİ : 05/07/2022
+KARAR TARİHİ : 23/11/2022
+KARARIN YAZILDIĞI
+TARİH : 23/11/2022
+
+DAVA; Davacı vekili tarafından davalı aleyhine açılan iş bu davanın dava dilekçesinde özetle; Bakırköy Tüketici Mahkemesinde açılan davanın kabul edildiğini, kararın icra takibine konu edildiğini, ödeme yapılmadığını belirterek davanın kabulü ile İİK m.177/4 gereğince davalının iflasına karar verilmesini talep ve dava etmiştir.
+CEVAP; Davalı vekili tarafından sunulan cevap dilekçesinde özetle; delillerin kendilerine tebliğ edilmediğini, iflas yoluyla başlatılmış takibin bulunmadığını, dava şartları gerçekleşmediğinden reddinin gerektiğini, davacı tarafın arabuluculuğa başvurmadığını, müvekkili şirketin aciz durumda bulunmadığını, iflas koşullarının oluşmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava, İİK m.177/4 maddesi hükmüne göre açılan doğrudan doğruya iflas istemine ilişkin olup, uyuşmazlığın ilama müstenit alacağın icra emriyle istendiği halde ödenip ödenmediği, doğrudan iflas koşullarının oluşup oluşmadığı hususlarına ilişkin olduğu anlaşılmıştır.
+Davacı vekili mahkememizin 23/11/2022 tarihli duruşmasında dava konusu miktarın ödendiğini beyan etmekle davanın konusuz kaldığı anlaşılmakla karar verilmesine yer olmadığına kararı verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:
+Dava konusuz kalmış olmakla KARAR VERİLMESİNE YER OLMADIĞINA,
+1-Alınması gereken harç peşin alındığından yeniden alınmasına yer olmadığına,
+2-Davacı tarafça yatırılan ilk dava açılış harç gideri 161,40 TL ile davetiye, müzekkeri ve ilan gideri 1.307,68 TL olmak üzere toplam 1.469,08 TL'nin davalıdan alınarak davacıya verilmesine,
+3-Davacı kendini vekil ile temsil ettirdiğinden AAÜT'ne göre takdir olunan 9.200 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafça dosyaya yatırılan ve kullanılmayan bakiye gider avansı ve iflas avansının karar kesinleştiğinde davacı tarafa iadesine,
+
+Dair, taraf vekillerinin yüzüne karşı, yapılan yargılama neticesinde kararın tebliğ tarihinden itibaren 10 gün içerisinde mahkememize müracaatla İstanbul Bölge Adliye Mahkemesi istinaf yolu açık olmak üzere oybirliğiyle verilen karar açıkça okunup, anlatıldı. . 23/11/2022
+
+Başkan ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Katip ...
+¸e-imzalıdır
