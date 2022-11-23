@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2021/21327 E. , 2022/8301 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Manisa 2. Ağır Ceza Mahkemesinin 24.12.2018 tarih ve 2018/472 - 2018/839 sayılı kararı
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etme
+Hüküm : TCK'nın 314/3 ve 220/7 delaletiyle TCK'nın 314/2, 220/7-2.cümle, 3713 sayılı Kanunun 5/1, 62, 53, 63 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ayrıntıları Dairemizin 2015/3 esas sayılı kararında ve dairemizce de benimsenen, istikrar kazanmış yargısal kararlarda açıklandığı üzere;
+Örgüte yardım suçunda kast unsuru yönünden, Yargıtay uygulamaları ve öğretideki görüşler incelendiğinde; bir suçun kanuni tanımında "bilerek", "bildiği halde", "bilmesine rağmen" gibi ifadelere açıkça yer veren suçlar olası kastla işlenemez (Prof.Dr. İzzet ÖZGENÇ, TCK Genel Hükümler, 7. Baskı, s. 241).
+Kişi, örgütün işlediği somut fiili bilmese de terör örgütü olduğunu, sağladığı yardımın örgütün yararına kullanılacağını bilmeli ve bu irade ile hareket etmelidir. İnsani mülahazalarla yapılan yardımlar örgüte yardım suçunu oluşturmaz. Yapılacak her türlü yardımın suç olarak değerlendirilmemesi gerekir (Prof.Dr. A. Caner Yenidünya - Arşt.Görv. Zafer İçer, Suç İşlemek Amacıyla Örgüt Kurma, 1. Baskı, s. 56).
+Örgüte yardım suçunda manevi unsurun oluşması için genel kasıt yeterli değildir. Özel kasıt ile işlenen bir suçtur. Fail örgütün amacını gerçekleştirmesine katkı sağlamak kastı ile hareket etmelidir (Yrd.Doç.Dr. ..., Örgütlü Suçlar ve Terör Suçları, s. 164).
+Suç işlemek amacıyla kurulmuş örgüte bilerek ve isteyerek yardım edilmiş olması gerekir. Başka bir ifadeyle, yardım fiilinin örgütün suç işlemek amacıyla kurulmuş bir örgüt olduğu bilinerek gerçekleştirilmiş olması gerekir. Fıkra metninde geçen "bilerek" ibaresi doğrudan kastı ifade eder. Doğrudan örgüte değil de örgüt mensuplarına yardım edilmesi halinde, yardım edilen kişilerin suç işlemek amacıyla kurulmuş bir örgüt mensubu olduklarının da bilinmesi gerekmektedir. Örgüt mensuplarına yapılan yardım, aynı zamanda örgüte yapılan yardım olarak değerlendirmek gerekir. Ancak, bu yardımın örgütün amacını gerçekleştirmeye hizmet eden bir yardım olması gerekmektedir (Prof.Dr.İzzet ÖZGENÇ, Suç Örgütleri, 7. Baskı, s. 38-39).
+Yukarıda yer verilen öğretideki görüşler ve Yargıtay yüksek 9. ve 16. Ceza Dairesinin geçmişteki uygulamaları göz önüne alındığında; suç örgütleri veya silahlı terör örgütlerine yardım suçunun ancak doğrudan kastla işlenebileceği, yardımın örgütün amacını gerçekleştirmeye hizmet etmesi gerektiği, örgüt üyelerine yapılan yardımın da örgüte yapılmış gibi kabul edilmekle birlikte örgüt üyesinin mensup olduğu örgütün bilinmesi ve bu yardımın da insani mülahazalarla değil örgütün amaçlarını gerçekleştirme gayesiyle yapılması hususunda ortak bir kanaat mevcuttur.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Örgüte müzahir Aktif-Sen üyeliğinden 12 Kasım 2015 tarihinde ayrılmak için istifa dilekçesi sunan, örgüte müzahir Demirci Eğitim ve Kültür Derneğinden 25 Mart 2015 tarihinde üyeliği sona eren, talimat döneminin devam ettiği 16 Aralık 2014 tarihinde örgüte müzahir Bank ... da bulunan tüm mevduatını çeken sanığın, savunmasının aksine örgütle iltisaklı Bank ... isimli bankaya talimatla para yatırdığına, silahlı terör örgütüne yardım kastıyla hareket ettiğine dair her türlü şüpheden uzak mahkumiyetini gerektirir yeterli delil bulunmadığı gözetilerek beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz talebi bu itibarla yerinde görülmüş olduğundan, bu sebeple hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Manisa 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.11.2022 tarihinde oy birliğiyle karar verildi.
