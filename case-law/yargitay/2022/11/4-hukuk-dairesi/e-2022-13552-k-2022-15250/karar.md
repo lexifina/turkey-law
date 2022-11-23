@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/13552 E. , 2022/15250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İİK 277 ve devamı maddelerine dayalı olarak açılan tasarrufun iptali davasında davanın usulden reddine dair verilen karar davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay (kapatılan) 17. Hukuk Dairesi’nin 09/12/2020 gün, 2020/ 9551 E- 2020/8258 K sayılı ilamında; “ .... bononun tanzim tarihi olan 05/05/2012'de davacının davalı borçludan alacaklı olup olmadığı, davalı borçlu ile ticari ilişkinin söz konusu tarihten önceye dayalı olup olmadığının araştırılması, takip dayanağı bononun hangi ticari ilişkiye dayalı olarak düzenlendiğinin belirlenmesi, bononun düzenleme tarihinde herhangi bir ticari ilişkinin bulunmadığının anlaşılması halinde davanın dava şartı yokluğundan (tasarruf tarihinin borcun doğumundan önce yapılmış olması gerekçesi ile) davanın reddine karar verilip davacı aleyhine maktu vekalet ücretine hükmedilmesi gerekirken eksik araştırma ve incelemeye dayalı olarak karar verilmesinin doğru olmadığı” gerekçesi ile hükmün bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde, davanın ön koşul yokluğundan reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına, dava konusu tasarrufun dava konusu borcun doğumundan önce yapılmış olduğunun anlaşılmış olmasına, göre davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 80,70 TL peşin alınan harcın onama harcına mahsubuna 23/11/2022 gününde oybirliğiyle karar verildi.
