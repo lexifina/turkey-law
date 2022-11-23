@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/7705 E. , 2022/19521 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR : ...
+SUÇ : Resmi belgede sahtecilik
+...
+...
+
+Sanığın tefhim ile 30.06.2021 tarihli celsede yüzüne karşı verilen hükmü CMK’nin 291/1. maddesinde öngörülen 15 günlük süreden sonra, 25.10.2021 tarihli dilekçe ile temyiz ettiği bu itibarla Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin 01.11.2021 tarihli temyiz isteminin reddine ilişkin ek kararında hukuka aykırılık bulunmadığından, sanığın temyiz isteminin CMK’nin 296/2 ve 298. maddeleri gereğince REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Konya Bölge Adliye Mahkemesi 8.Ceza Dairesine gönderilmesine 23.11.2022 tarihinde oy birliğiyle karar verildi.
