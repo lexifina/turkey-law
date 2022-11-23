@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/19576 E. , 2022/15325 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Isparta 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İlk Derece Mahkemesinde görülen trafik kazası sonucu yaralama nedeniyle maddi ve manevi tazminat davasında verilen davanın reddine ilişkin hüküm hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davacı vekilinin istinaf talebinin esastan reddine dair verilen kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili; 16.04.2018 tarihinde, davalının sevk ve idaresinde bulunan araç ile müvekkilinin yönetimindeki motosikletin çarpışması sonucu yaralamalı ve maddi hasarlı trafik kazası meydana geldiğini, kaza sonucu müvekkilinin vücutta kemik kırılmasına neden olacak ölçüde yaralandığını ve çalışma gücünün azaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10,00 TL maddi ve 5.000,00 TL manevi tazminatın kaza tarihinden işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davaya konu kazanın oluşumunda müvekkilinin herhangi bir kusurunun bulunmadığını belirterek davanın reddini talep etmiştir.
+İlk Derece Mahkemesince; iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre ceza yargılamasında davalı hakkında kovuşturma yapılmasına yer olmadığına karar verildiği, hem kaza tespit tutanağında hem de Adli Tıp Kurumu raporunda kazanın meydana gelmesinde davacının asli ve tam kusurlu olduğu, davalının ise kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yoluna başvurulmuş; Bölge Adliye Mahkemesince, davacı tarafın istinaf başvurusunun esastan reddine karar verilmiştir. Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerekçeye ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre davacının yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 23.11.2022 gününde oybirliğiyle karar verildi.
