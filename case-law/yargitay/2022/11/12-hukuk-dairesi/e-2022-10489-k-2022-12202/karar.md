@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2022/10489 E. , 2022/12202 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 18/05/2022 tarih ve 2022/2912 Esas - 2022/5978 Karar sayılı Daire ilamının tashihen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlunun karar düzeltme isteminin incelenmesinde;
+Borçlu tarafından icra mahkemesine yapılan başvurunun kabulüne ilişkin kararın Dairemizce bozulması üzerine, borçlunun bozma ilamı hakkında karar düzeltme talebinde bulunduğu, mahkemece, borçlunun karar düzeltme isteminin süresinde olmadığı gerekçesiyle karar düzeltme isteminin reddine karar verildiği anlaşılmaktadır.
+Karar düzeltme isteminin yerinde olup olmadığını inceleme görevi Yargıtay'a ait olup, temyiz hakkındaki İİK'nun 365. maddesi hükmüne benzer bir düzenleme, karar düzeltme hakkında mevcut olmadığından, mahkemenin karar düzeltme dilekçesini reddetme yetkisi yoktur. Bu nedenle ... 1. İcra Hukuk Mahkemesinin karar düzeltme talebinin reddine dair 08/09/2022 tarih ve 2018/716 E. - 2021/527 K. sayılı ek kararının oy birliği ile kaldırılmasına karar verildikten sonra, borçlunun Dairemizin 18/05/2022 tarih ve 2022/2912 Esas - 2022/5978 Karar sayılı bozma ilamına yönelik karar düzeltme isteminin incelenmesine geçildi:
+Yargıtay ilamı, kararın düzeltilmesini isteyen borçlu ... vekilinin elektronik adresine 30/07/2022 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 07/09/2022 tarihinde verilip kaydettirilmiştir.
+Karar düzeltme isteminin süre aşımı bakımından REDDİNE,
+2- Alacaklının karar düzeltme istemine gelince;
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında istek yerinde görülmediği gibi, HUMK'nin 440. maddesinde yazılı dört halden hiç birine de uymadığından karar düzeltme isteminin İİK'nin 366. ve HUMK'nin 442. maddeleri uyarınca REDDİNE, takdiren 660,00 TL para cezasının karar düzeltme isteyenden alınmasına, 168,30 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 23/11/2022 gününde oybirliğiyle karar verildi.
