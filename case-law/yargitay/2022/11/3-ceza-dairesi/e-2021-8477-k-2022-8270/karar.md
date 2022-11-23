@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/8477 E. , 2022/8270 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :Hatay 3. Ağır Ceza Mahkemesinin 15.03.2018 tarih ve 2018/125 - 2018/286 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62, 53, 58/9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet kararlarına ilişkin istinaf başvurularının düzeltilerek esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Sanık ve müdafiinin duruşmalı inceleme isteminin, sanık hakkında tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği gözetilmekle,
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun vasfının tayini açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporu getirtilip değerlendirilerek, istinaf aşamasında dosyaya geldiği anlaşılan Emniyet Mahrem Yapılanması soruşturması kapsamında veri inceleme raporu ve bu rapora dayanak delilin elde edilişine ilişkin gizli tanık Garson'un beyanları ile CMK'nın 134. maddesine göre alınan mahkeme kararı ve temyiz aşamasında dosyaya geldiği anlaşılan başka dosya şüphelisi ....ve ...’a ait ifade tutanakları ile elde edilecek tüm bu delillerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyeceklerinin sorulması ve gerektiği takdirde tanıkların duruşmada dinlenilmesi ile tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+2-Kabul ve uygulamaya göre;
+Sanığın çocuğunu örgüt ile iltisaklı okula göndermesinin örgütsel bir faaliyet olarak değerlendirilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olmakla, sanık müdafiisinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan bu sebepten dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Hatay 3. Ağır Ceza Mahkemesine, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.11.2022 tarihinde oy birliğiyle karar verildi.
