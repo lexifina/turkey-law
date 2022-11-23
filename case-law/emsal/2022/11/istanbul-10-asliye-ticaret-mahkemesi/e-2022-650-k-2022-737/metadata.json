@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/650",
+  "karar_no": "2022/737",
+  "decision_date": "2022-11-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=833780700",
+  "source_id": "833780700",
+  "source_sha256": "57203a85ba9a0e72f702b21099d1fbe5bb1fea4e319c0c7637717995e4f0642b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:833780700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
