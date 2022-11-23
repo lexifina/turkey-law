@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/7749 E. , 2022/19528 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR : ...
+SUÇ : Güveni kötüye kullanma
+...
+...
+
+Katılan vekilinin 12.06.2021 tarihinde usulüne uygun olarak tebliğ edilen hükmü CMK’nin 291/1. maddesinde öngörülen 15 günlük süreden sonra, 01.10.2021 tarihli dilekçe ile temyiz ettiği bu itibarla Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesinin 02.12.2021 tarihli temyiz isteminin reddine ilişkin ek kararında hukuka aykırılık bulunmadığından, katılan vekilinin temyiz isteminin CMK’nin 296/2 ve 298. maddeleri gereğince REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Ankara Bölge Adliye Mahkemesi 10.Ceza Dairesine gönderilmesine 23.11.2022 tarihinde oy birliğiyle karar verildi.
