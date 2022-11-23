@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2022/4974 E. , 2022/8834 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki menfi tespit davasının mahkemece yapılan yargılaması sonucunda, davanın açılmamış sayılmasına yönelik olarak verilen hükmün, süresi içinde davacı vasisi tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyanın incelenmesinde; davacı vasisinin mahkemece verilen 25/03/2021 tarihli kararı adli yardım talepli temyizi üzerine, adli yardım isteminin değerlendirme yetkisi Dairemize ait olmasına rağmen, mahkemece hatalı değerlendirme ile 29/03/2021 tarihli ek karar ile bu taleple ilgili değerlendirme yapılmış olması doğru görülmediğinden Dairece verilen 27/12/2021 tarih ve 2021/7938 E. 2021/13672 K. sayılı ilam ile, mahkemenin 29/03/2021 tarihli ek kararının kaldırılmasına ve davacı vasisinin adli yardım talebinin reddine karar verildiği ve temyiz harç ve giderlerinin tamamlanması için dosyanın mahkemesine iade edildiği; adli yardım talebinin reddine ilişkin karara karşı davacı vasisi tarafından itiraz edilmesi üzerine, itirazın incelenmesi için dosyanın Yargıtay 4. Hukuk Dairesine gönderildiği, Yargıtay 4. Hukuk Dairesinin 06/10/2022 tarih ve 2022/7 D.iş sayılı kararıyla itirazın kesin olarak reddine karar verildiği anlaşılmaktadır.
+Buna göre; mahkemece, temyiz harçlarının bir haftalık kesin süre içerisinde tamamlanması, aksi halde temyiz başvurusundan vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirilmesi, verilen kesin süre içinde temyiz harçları tamamlanmadığı takdirde temyiz başvurusunun yapılmamış sayılmasına karar verilerek ilgilisine tebliğ edilmesi, verilen kesin süre içinde temyiz harçlarının tamamlanması veya temyiz başvurusunun yapılmamış sayılmasına dair verilen kararın tebliği tarihinden itibaren bir hafta içinde temyiz edilmesi halinde, temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23/11/2022 tarihinde oy birliği ile karar verildi.
