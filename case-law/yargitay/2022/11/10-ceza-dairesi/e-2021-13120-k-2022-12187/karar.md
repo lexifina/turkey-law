@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2021/13120 E. , 2022/12187 K.
+
+"İçtihat Metni"Mahkeme : BURSA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1. Mahkûmiyet; Bursa 13. Ağır Ceza Mahkemesinin 09/12/2020 tarihli, 2020/230 esas ve 2020/436 sayılı kararı
+2. İstinaf başvurusunun esastan reddi; Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesinin 09/03/2021 tarihli, 2021/414 esas ve 2021/605 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Adli para cezasının ödenmemesi halinde infazı kısıtlar şekilde "yasal ihtara rağmen ödenmeyen adli para cezasının öncelikle 5275 sayılı Kanun'un 106/3. maddesi gereğince Cumhuriyet Savcılığının kararı ile hapse çevrilerek kamuya yararlı bir işte çalıştırılma kararı verilerek bu karar doğrultusunda infazına, bu karara ilişkin infaz şekline de uyulmaması halinde hapis cezası olarak infazına karar verileceğinin sanığa ihtarına" karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde olduğundan hükmün CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragrafında yer alan " yasal ihtara rağmen ödenmeyen adli para cezasının öncelikle 5275 Sayılı Kanun'un 106/3. maddesi gereğince Cumhuriyet Savcılığının kararı ile hapse çevrilerek kamuya yararlı bir işte çalıştırılma kararı verilerek bu karar doğrultusunda
+infazına, bu karara ilişkin infaz şekline de uyulmaması halinde hapis cezası olarak infazına karar verileceğinin sanığa ihtarına, " ibaresinin çıkarılması ve “...tamamının tahsiline” ibaresinden sonra gelmek üzere “ve ödenmeyen para cezasının hapse çevrileceğinin sanığa ihtarına” ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEMLERİNİN DÜZELTİLEREK ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+CMK'nın 304. maddesi uyarınca dosyanın Bursa 13. Ağır Ceza Mahkemesine, kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 23/11/2022 tarihinde oy birliği ile karar verildi.
