@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2022/2378 E. , 2022/17490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : 6136 sayılı Yasaya aykırılık, genel güvenliğin kasten tehlikeye sokulması
+HÜKÜMLER : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 6136 sayılı Yasaya muhalefet ve genel güvenliğin kasten tehlikeye sokulması suçlarından kurulan hükümlere yönelik yapılan temyiz incelemesinde,
+Karar sanığın yüzüne karşı tefhim edilmesine rağmen, hüküm kısmında temyiz süresinin gerekçeli kararın tebliğinden itibaren başlayacağının belirtildiği, ancak sanığa gerekçeli kararın tebliğ edilmediği anlaşıldığından, sanığın temyiz süresinin başlangıcına ilişkin yanıltıldığı gözetilmekle, hükümlünün öğrenme üzerine müdafii aracılığıyla sunduğu 28.03.2022 tarihli eski hale getirme ve temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen suçların Yasa maddelerinde öngörülen cezalarının türü ve üst sınırları itibariyle 5237 sayılı TCK.nın 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olduğundan; sanık müdafinin temyiz itirazı bu nedenle yerinde görülmekle, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, adli emanetin 2010/4348 sırasında kayıtlı tabanca ve eklerinin TCK.nın 54/4. maddesi uyarınca MÜSADERESİNE, 23.11.2022 gününde oybirliğiyle karar verildi.
