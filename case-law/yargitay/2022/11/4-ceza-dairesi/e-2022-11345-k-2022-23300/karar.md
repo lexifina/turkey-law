@@ -1,0 +1,19 @@
+4. Ceza Dairesi 2022/11345 E. , 2022/23300 K.
+
+"İçtihat Metni"KARAR
+
+Kamu görevlisine görevinden dolayı hakaret suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/3-a-son, 125/4, 43/1 ve 62. maddeleri gereğince 1 yıl 2 ay 22 gün hapis cezası ile cezalandırılmasına, anılan Kanun'un 51/1. maddesi uyarınca cezasının ertelenmesine dair ... Asliye Ceza Mahkemesinin 30/10/2015 tarihli ve 2014/222 esas, 2015/748 sayılı kararını kapsayan dosya incelendi.
+İstem yazısında; "Dosya kapsamına göre, sanık hakkında kamu görevlilerine karşı görevinden dolayı hakaret suçundan hüküm kurulurken, 5237 sayılı Kanun'un 125/1, 125/3-a-son,125/4 ve 43/1. maddeleri gereğince 1 yıl 5 ay 15 gün hapis cezası belirlenmesini müteakip, belirlenen bu cezadan anılan Kanun'un 62/1. maddesi uyarınca 1/6 oranında indirim yapılırken hesap hatası yapılarak 1 yıl 2 ay 17 gün hapis cezası yerine, 1 yıl 2 ay 22 gün hapis cezasına hükmedilmek suretiyle fazla ceza tayin olunmasında isabet görülmemiştir. " denilmektedir.
+Hukuksal Değerlendirme:
+5271 sayılı CMK’nın 309. maddesi uyarınca hâkim veya mahkemece verilip istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümlerde, maddî hukuka veya yargılama hukukuna ilişkin hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtay’ca bozulması istemini, yasal nedenlerini açıklayarak Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirecektir. Bunun üzerine Yargıtay Cumhuriyet Başsavcılığı da hükmün veya kararın bozulması istemini içeren yazısına bu nedenleri aynen yazarak, Yargıtay ceza dairesine verecek, ileri sürülen nedenlerin Yargıtay’ca yerinde görülmesi halinde karar veya hüküm yasa yararına bozulacak, yerinde görülmezse istem reddedilecektir.
+Buna göre hâkim veya mahkemece verilen karar veya hükümlerin kanun yararına bozma konusu yapılabilmesi için istinaf veya temyiz incelemesinden geçmeksizin kesinleşmesi gerekmektedir.
+5271 Sayılı Ceza Muhakemesi Kanunu'nun "Kararların Açıklanması Ve Tebliği" başlıklı 35. maddesi;
+"1) İlgili tarafın yüzüne karşı verilen karar kendisine açıklanır ve isterse kararın bir örneği de verilir.
+2) Koruma tedbirlerine ilişkin olanlar hariç, aleyhine kanun yoluna başvurulabilecek hâkim veya mahkeme kararları, (…) (1) hazır bulunamayan ilgilisine tebliğ olunur. (1)
+3) İlgili taraf serbest olmayan bir kişi veya tutuklu ise tebliğ edilen karar, kendisine okunup anlatılır." biçimindedir.
+İncelenen dosyada; sanık ...'in yokluğunda verilen kararın sanığa cezaevinde 20/11/2015 tarihinde "okumak/almak" suretiyle tebliğ edildiği anlaşılmıştır.
+CMK'nın 35/3. maddesinde tebliğ yapılacak muhatabın serbest olmayan bir kişi veya tutuklu olması halinde tebliğ edilen kararın, kendisine okunup anlatılacağının düzenlenmesi, sanığın tebliğ tarihinde cezaevinde bulunması, gerekçeli kararın sanığa cezaevinde 20/11/2015 tarihinde "okumak/almak" suretiyle tebliğ edilmesi, gerekçeli kararın sanığa okunup anlatılmadan usulsüz tebliğ edilmesi nedeniyle henüz kesinleşmediği anlaşılmakla, bu aşamada kanun yararına bozma yoluyla incelenmesi mümkün görülmemiştir.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+1- Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemi doğrultusunda düzenlediği tebliğnamedeki düşünce, hükmün henüz kesinleşmemiş olması nedeniyle yerinde görülmediğinden, CMK'nın 309. maddesi uyarınca KANUN YARARINA BOZMA İSTEMİNİN REDDİNE,
+2- Dosyanın, kanun yolu bildiriminin başvuru mercii, süresi ve yöntemi açısından şerhli davetiye ile sanık ...'e usule uygun bildirilip, tebligat eksikliğinin ikmali ile süresinde başvuruda bulunulması halinde kanun yolu incelemesi için ilgili merciye gönderilmesini, aksi takdirde usulünce kesinleştirme işlemi yapılarak, bu aşamadan sonra kanun yararına bozma isteminde bulunulmasını teminen mahkemesine iadesine, dosyanın Adalet Bakanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 23/11/2022 tarihinde oy birliğiyle karar verildi.
