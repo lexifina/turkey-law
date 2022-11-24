@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/9859 E. , 2022/17139 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra ... Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde, ihbar üzerine "... MADENİ YAĞ" adlı ... yerine gidildiğinde, ... yeri çalışanı olan sanık ...'nın dosya içerisinde yer alan ... Üniversitesi ... raporuna göre "mineral yağ ve uçucu madde" karışımından oluşan 1982 lt akaryakıt haline getirilmiş ... türevi ele geçirildiği cihetle, her ne kadar mahkemece sanığın, diğer sanıkların yanında işçi olarak çalıştığı ve eylemlerine iştirak ettiğine dair delil bulunmadığı gerekçesiyle beraat kararı verilmiş ise de, somut olayda sanık ...'in olay yerinde bulunan 58 HK 054 plakalı otobüsün yakıt deposuna suça konu ürünün aparat yardımı ile aktarımını yaparken suç üstü yakalanması, sanık savunmasında patronlarının emri doğrultusunda hareket ettiğini ve suç işleme kastının bulunmadığını belirtmiş ise de, eyleminin suç olduğunu bilerek hareket ettiği ... olduğundan suç kastını ortadan kaldırmayacağı gibi, ele geçen ürüne ilişkin dosya içerisinde yer alan analiz raporu, kaçak eşyanın miktarı ve suçun işleniş şekli nazara alındığında sanığın atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24/11/2022 tarihinde oy birliğiyle karar verildi.
