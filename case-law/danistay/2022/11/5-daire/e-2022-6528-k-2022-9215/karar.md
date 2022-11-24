@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2022/6528 E. , 2022/9215 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2022/6528
+Karar No : 2022/9215
+
+Temyiz İsteminde Bulunan (Davacı) : ...
+Karşı Taraf (Davalı) : ... Bakanlığı
+Vekili : Av. ...
+
+İstemin Özeti : ... Adliyesi İcra Müdürlüğünde zabıt katibi olarak görev yapan davacının, 375 sayılı Kanun Hükmünde Kararname'nin geçici 35/B maddesi uyarınca kamu görevinden çıkarılmasına ilişkin Adalet Bakanlığının ... tarih ve ... sayılı işleminin iptali ile bu işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesi ve özlük haklarının iadesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: ByLock kullanıcısı olmadığı, Mahkeme kararında yer alan ByLock kullanım tespitlerinin şüpheli olduğu, ByLock'a ilişkin Tespit ve Değerlendirme Tutanağı ile görüşme ve mesaj içeriklerinin bulunamadığı, ByLock'un münhasıran FETÖ/PDY'nin bir kısım mensupları tarafından kullanılan bir ağ olduğu iddiasının temelsiz olduğu, Milli İstihbarat Teşkilatı tarafından elde edilen istihbari nitelikteki ByLock verilerinin yasa dışı delil niteliğinde olması nedeniyle hiçbir yargılamada kullanılamayacağı, çekişmeli yargılama ve silahların eşitliği ilkelerine riayet edilmediği, söz konusu yapının terör örgütü olarak ilan edildiği tarihten önceki yasal olan faaliyetlerinden dolayı terör örgütü üyeliği ile suçlanamayacağı iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeyerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Her ne kadar İdare Mahkemesi kararının gerekçesinde, "...davacının FETÖ/PDY terör örgütü üyesi olduğunun ... Ağır Ceza Mahkemesi kararı ile sabit olduğu tespitine yer verilmesi nedeniyle davalı idarece 375 sayılı Kanun hükmünde Kararname'nin geçici 35. maddesi uyarınca davacının kamu görevinden çıkarılmasına yönelik dava konusu işlemde hukuka aykırılık bulunmadığı..." belirtilerek hüküm kurulmuş ise de; davacının mahkumiyet kararı kesinleşmemiş olduğundan, yargılama süreci devam eden ceza davasının davacı aleyhine bir durum olarak değerlendirilmesi; bu ceza yargılamasının konusunun davacının terör örgütü üyeliğine ilişkin bulunması nedeniyle masumiyet karinesi gereğince mümkün değildir.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında yer alan; "...Tespit ve Değerlendirme Tutanağı incelendiğinde sanığın kullandığına dair tespit yapılan Bylock programının ID numarasının "..." olduğu, kullanıcı adının sanığın ismi ve doğum tarihi kullanılarak "..." şeklinde oluşturulduğu, kullanıcı şifresinin, sanığın isim ve doğum tarihi arasına nokta eklemek suretiyle "..." şeklinde oluşturulduğu; söz konusu bylock programından ... isimli şahsın arandığı, ...'nın soruşturma aşamasındaki beyanında, bylock programında ekli olarak görünen kişinin Aydın Adliyesinde Zabıt Katibi olarak bildiği dosyamız sanığın ... olduğuna dair beyanda bulunduğu..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, örgütün gizli haberleşme programı olan Bylock programını kullandığı tespit edilen davacının, FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+... Bölge İdare Mahkemesi ... İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, davacının adli yardım istemi kabul edildiğinden, adli yardım kararından dolayı tahsili ertelenmiş olan temyiz aşamasındaki yargılama giderlerinin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesi, 1. fıkrası uyarınca, davacıdan tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 24/11/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
