@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2022/1822 E. , 2022/17634 K.
+
+"İçtihat Metni"
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımının, hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki 4 yıl 5 ay 17 günlük durma süresi de belirtilen olağan zamanaşımı süresine eklendikten sonra, zamanaşımını kesen son işlem olan 13.12.2007 tarihli mahkumiyet tarihinden 25.11.2021 tarihli hüküme kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, Adli Emanetin 2007/582 sırasında kayıtlı tabanca ve şarjörün TCK.nın 54/4. maddesi uyarınca müsaderesine, 24.11.2022 gününde oybirliğiyle karar verildi.
