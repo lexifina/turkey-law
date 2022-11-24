@@ -1,0 +1,7 @@
+Hukuk Genel Kurulu 2022/1068 E. , 2022/1580 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “rücuen tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla İzmir 10. Asliye Hukuk Mahkemesince verilen 04.04.2019 tarihli ve 2019/118 E. 2019/175 K. sayılı kararın uygun bulunmasına ilişkin Yargıtay Hukuk Genel Kurulunun 15.06.2022 tarihli ve 2020/(17)4-265 E. 2022/916 K. sayılı kararının, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla, Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun kararında yer alan açıklamalara göre, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE,
+Aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 660TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 24.11.2022 tarihinde oy çokluğu ile kesin olarak karar verildi.
