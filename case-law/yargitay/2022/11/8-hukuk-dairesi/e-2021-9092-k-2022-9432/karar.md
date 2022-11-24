@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2021/9092 E. , 2022/9432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün Orman İdaresi vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Mahkemenin verdiği karar Yargıtay tarafından, ...., Köyü çalışma alanında ve davalı adına kayıtlı bulunan 1362 ada 12 parsel sayılı taşınmazın bulunduğu yöredeki OTS 45, 46, 47, 48, 49 ve 50 noktalarını gösterir şekilde orman tahdit haritasının orijinalinden çekilmiş renkleri fotokopi örneği, yöreye ait en eski tarihli ve 1979 yılında yapılıp kesinleşen orman kadastro tutanaklarının düzenlenmesine esas alının hava fotoğrafları ve memleket haritaları, komşu taşınmazlar için açılan dava dosyaları da getirtildikten sonra yapılacak keşif sonucuna göre karar verilmesi gereğine değinilerek bozulmuş olup; Mahkemece bozma kararına uyulduktan sonra yapılan yargılama neticesinde; davanın reddine karar verilmiş olup; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına, 24.11.2022tarihinde oy birliğiyle karar verildi.
