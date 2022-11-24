@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/6433 E. , 2022/19698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali, kasten yaralama, hakaret
+HÜKÜM : Beraat, düşme
+
+Dosya incelenerek gereği düşünüldü:
+O yer Cumhuriyet savcısının temyiz isteminin sanıklar hakkında katılanlara yönelik kasten yaralama suçundan kurulan beraat hükümlerine yönelik olduğu belirlenerek yapılan incelemede;
+1- Sanıklar hakkında kasten yaralama ve konut dokunulmazlığının ihlali suçlarından kurulan beraat hükümlerine yönelik temyizin incelenmesinde;
+Sanıklar hakkında kasten yaralama ve konut dokunulmazlığının ihlali suçlarından 5271 sayılı CMK’nin 223/2-e gereği beraat kararı verilmesi gerekirken aynı Kanun’un 223/2-b maddesi gereğince beraat kararı verilmesi sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2- Sanıklar hakkında hakaret suçundan kurulan düşme hükümlerine yönelik temyizin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı Kanun'un 129/1. maddesinde yer alan, “Hakaret suçunun haksız bir fiile tepki olarak işlenmesi hâlinde, verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir. Bu suçun, kasten yaralama suçuna tepki olarak işlenmesi halinde, kişiye ceza verilmez. Hakaret suçunun karşılıklı olarak işlenmesi halinde, olayın mahiyetine göre, taraflardan her ikisi veya biri hakkında verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir” şeklindeki hüküm ve aynı Kanun’un 73. maddesinin 4. fıkrasında düzenlenen, “Kovuşturma yapılabilmesi şikayete bağlı suçlarda kanunda aksi yazılı olmadıkça suçtan zarar gören kişinin vazgeçmesi davayı düşürür." hükümleri gözetildiğinde, sanıkların katılanlara yönelik atılı hakaret suçu bakımından katılanların şikayetçi olduğunun ve hakartet suçunun karşılıklı işlendiğinin kabulü karşısında, sanıklar hakkında TCK’nın 129/1. maddesi delaletiyle CMK’nın 223/4-c maddesi uyarınca ceza verilmesine yer olmadığına karar verilmesi gerekirken TCK'nın 73/4, 129/1 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince düşürülmesine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekili ile katılan ...‘in temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı CMUK`un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, buna ilişkin 2-a ve 3-a no’lu hüküm fıkralarından “5237 sayılı TCK' nın 73/4, 129/1 ve 5271 sayılı CMK' nın 223/8 maddeleri gereğince DÜŞÜRÜLMESİNE,” ilişkin bölümün çıkartılarak yerine "TCK’nın 129/1. maddesi delaletiyle CMK’nın 223/4-c maddesi uyarınca ceza verilmesine yer olmadığına" ibaresinin eklenmesi sureti ile diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 24/11/2022 gününde oybirliğiyle karar verildi.
