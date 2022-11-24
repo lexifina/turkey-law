@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/4960 E. , 2022/19683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik, suç işlemek amacıyla örgüt kurma ve örgüte üye olma
+...
+...
+...
+
+Temyiz incelenmesine konu gerekçeli kararın; kamu davasına katılan sıfatı ile taraf olan hükmü temyize hak ve yetkisi bulunan ...'a tebliğ edilmediği anlaşıldığından, gerekçeli kararın katılana usûlüne uygun şekilde tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi halinde temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmekle kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.11.2022 tarihinde oy birliğiyle karar verildi.
