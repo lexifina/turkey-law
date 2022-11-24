@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2022/9669 E. , 2022/16941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra ... Milleti adına gereği görüşülüp düşünüldü;
+1- 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında ... pişmanlık uygulamasının olanaklı hale geldiği, sanığa soruşturma aşamasında ... pişmanlık konusunda ihtarat yapılmadığı, bu cihetle kovuşturma aşamasında sanığa yapılan ödeme ihtaratına indirim oranının 1/2 olarak bildirilmesi gerekirken yazılı şekilde 1/3 olarak bildirilerek sanığın yanıltılması ve hakkında ödemediğinden bahisle ... pişmanlık hükümlerinin uygulanmaması,
+2-5271 sayılı CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin objektif koşulları bakımından engel hali bulunmadığı gibi sanığın hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak istediğini belirtmesine rağmen dosya arasında kaçak eşyaya mahsus tespit varakasının bulunmadığı bu sebeple sanığın zarardan haberdar olmadığı anlaşılmakla, kaçak eşyaya mahsus tespit varakası dosyaya celbedilerek dava konusu eşyanın "ithalinde öngörülen gümrük vergileri ile diğer eş etkili vergiler ile mali yükler" toplam tutarı olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre gerektiğinde 5271 sayılı CMK'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, sanığın kamu zararını gidermediği şeklindeki gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Kısa süreli olmayan hapis cezası ertelenen sanık hakkında TCK'nun 53. maddesi gereğince hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+4-Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesi yerine sadece numune alınan ve Gümrük Müdürlüğüne teslim edilen sigaraların müsaderesine hükmedilmesi,
+Kanuna aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 24.11.2022 tarihinde oy birliğiyle karar verildi.
