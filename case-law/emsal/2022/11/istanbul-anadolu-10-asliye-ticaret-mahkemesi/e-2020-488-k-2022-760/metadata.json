@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/488",
+  "karar_no": "2022/760",
+  "decision_date": "2022-11-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=847806000",
+  "source_id": "847806000",
+  "source_sha256": "fd8237c9263b411668761ff0de4b424669c4b82fe34287ee287ef7eec69a96ec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:847806000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
