@@ -1,0 +1,14 @@
+{
+  "court": "Adana 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Adana 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/438",
+  "karar_no": "2022/1056",
+  "decision_date": "2022-11-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1175598100",
+  "source_id": "1175598100",
+  "source_sha256": "f624caab78a5a8a5fe2ec0205548f3743cbaf1cc6d82bea9339a3deec547f242",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1175598100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
