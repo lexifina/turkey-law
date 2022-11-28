@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2022/6847 E. , 2022/8391 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Dava dosyası Yüksek 4. Hukuk Dairesi'nin görevsizlik kararı ile Dairemize gönderilmiştir.
+Taraflar arasındaki uyuşmazlık Yargıtay Hukuk Daireleri Başkanlar Kurulu'nun 15/12/2011 tarih ve 2011/801 E.-2011/1041 K. sayılı kararı ile davanın tasarrufun iptali istemine ilişkin olduğu, dosyanın temyiz inceleme görevinin Yargıtay 17.Hukuk Dairesi'ne ait olduğu belirtilmiş, bu daire tarafından yapılan temyiz incelemesi neticesinde bozma kararı verilmiştir. Daire bozma kararı sonrası verilen karar tekrar temyiz edilmiş ve bu kez Yargıtay Hukuk İşbölümü İnceleme Kurulu'nun 19/02/2020 tarihli kararı ile dosyanın temyiz incelemesinin Yargıtay 17. Hukuk Dairesi tarafından yapılması gerektiği belirtilmiştir. Hal böyle iken dosya Dairemize Yargıtay 4. Hukuk Dairesi tarafından aidiyet olarak gönderilmiş olup, mevcut kararlar ve Yargıtay 17. Hukuk Dairesinin (Kapatılan) bozma ilamı bulunmasına göre, dosyanın temyiz incelemesini yapmak görevi Yargıtay Yüksek 4. Hukuk Dairesi'ne aittir. 23.07.2016 tarih ve 6723 sayılı Kanun'un 21. maddesi ile eklenen 2. fıkra uyarınca, dairelerce görevsizlik kararı verildiğinde, ikinci dairece başka bir daireye gönderme kararı verilmeden dosyanın temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz incelemesi ile görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 28/11/2022 gününde oybirliğiyle karar verildi.
