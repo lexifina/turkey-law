@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2022/6584 E. , 2022/9084 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile; TCK'nın 179/3-2, 62/1. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62/1. maddesi gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Avanos Asliye Ceza Mahkemesinin 10/04/2019 tarihli ve 2019/42 esas, 2019/360 karar sayılı kararının 26/06/2019 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 01/03/2020 tarihinde TCK'nın 86/2 ve 86/3-a maddelerinde düzenlenen hali ile kasten yaralama suçunu işlediği ve Avanos Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 02/12/2020 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Avanos Asliye Ceza Mahkemesinin 22/11/2021 tarihli ve 2021/431 Esas, 2021/592 Karar sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre; 1,30 promil alkollü vaziyette ... kullanmak suretiyle trafik güvenliğini tehlikeye soktuğu tespit edilen sanık hakkında;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın alkol oranının saate göre azaldığı göz önünde bulundurulduğunda yasal sınırın altında kaldığına, verilen cezanın kaldırılması gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 28/11/2022 tarihinde oybirliğiyle karar verildi.
