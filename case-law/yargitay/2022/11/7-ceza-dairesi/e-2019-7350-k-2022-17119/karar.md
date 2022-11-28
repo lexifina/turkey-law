@@ -1,0 +1,5 @@
+7. Ceza Dairesi 2019/7350 E. , 2022/17119 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmü temyiz etmeyen sanığın gıyabında verilen kararın, dosya kapsamına göre sanığın bilinen en son adresi olan ve yargılama aşamasında bildirilen adresinde 26/05/2015 tarihinde tebliğine ilişkin tebligat parçasında “aynı çatı altında ...'e” tebliğ edildiği belirtilmiş ise de; tebligat parçasında tebligatı almaya ehil olup olmadığı ve sanığın adreste bulunmama sebebine dair şerh bulunmadığından yapılan tebligat usulsüz olduğundan; sanığa gerekçeli kararın 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğame de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 28/11/2022 tarihinde oy birliğiyle karar verildi.
