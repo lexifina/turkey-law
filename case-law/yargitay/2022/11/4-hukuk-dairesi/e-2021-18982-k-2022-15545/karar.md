@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/18982 E. , 2022/15545 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... vekili Av. ... tarafından, davalı .... aleyhine 28/09/2020 tarihli dilekçe ile trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istenmesi üzerine Uyuşmazlık Hakem Heyetince yapılan inceleme sonucunda; başvurunun kabulüne dair verilen kararın davalı vekilinin başvurusu üzerine yapılan itiraz incelemesinde; İtiraz Hakem Heyetince davalı vekilinin itirazının reddine dair verilen 11/05/2021 tarih ve 2021/İHK-13916 sayılı kararın davalı vekilince süresi içinde temyiz edilmesi üzerine dosya incelendi, gereği görüşüldü.
+KARAR
+6100 sayılı HMK’nın 314. maddesinin 2. fıkrası uyarınca; “Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir.
+28/07/2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 30. maddesi ile HMK’nın 314. maddesine eklenen 3. fıkraya göre ise; ‘‘Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.'' hükmünü içermektedir.
+Karar, davalı vekilince temyiz edilmiş, dosya temyiz incelemesine gönderildikten sonra davacı vekili Av. ... 24/11/2022 tarihli dilekçesinde; davalı vekili ile varılan mutabakat neticesinde sulh olduklarını ve davalının sorumlu olduğu kısım yönünden davanın konusuz kaldığını beyan etmiştir.
+Bu itibarla, taraf vekillerinin vekaletnamelerinde sulh yetkisi bulunup bulunmadığı da denetlenmek ve sulhe ilişkin belgeler değerlendirilmek suretiyle Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince vaki sulh nedeniyle ek karar verilmesi için dosyanın, İtiraz Hakem Heyetine iletilmek üzere dosyanın saklanması kararını veren İstanbul Anadolu 11. Asliye Ticaret Mahkemesine İŞLEMSİZ İADESİNE, davalının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına 28/11/2022 gününde oybirliğiyle karar verildi.
