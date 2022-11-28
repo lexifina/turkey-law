@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2021/19152 E. , 2022/15642 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasında İtiraz Hakem Heyetince verilen kararın davalı vekili tarafından süresi içinde temyizi istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Davacı vekili, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp maddi tazminatın tahsiline karar verilmesini talep etmiş; ıslahla talebini yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile 40.827,00 TL’nin tahsiline karar verilmiş, anılan karara karşı davalı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince davalı vekilinin itirazının reddine karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre,davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası sonucu oluşan cismani zarar nedeniyle, sürekli işgöremezlik tazminatı istemine ilişkindir.
+Somut olayda Uyuşmazlık Hakem Heyetince alınan kusur raporunda zincirleme kaza meydana geldiği, davacının sevk ve idaresindeki aracın kusursuz olduğu, davalı tarafından sigortalı aracın kusurlu olduğu belirtilmiştir. Kaza tespit tutanağında ise, sürücülerin takip ettikleri öndeki araca arkadan çarpması neticesinde zincirleme kaza meydana geldiği davacı da dahil diğer sürücülerin asli kusurlu olduğu ifade edilmiştir. Şu halde, varsa ceza dosyasının getirtilerek, tüm deliller toplandıktan sonra Adli Tıp Kurumu Trafik İhtisas Dairesi, İTÜ Karayolları Kürsüsü veya Karayolları Genel Müdürlüğü Fen Heyetinden seçilecek uzman bilirkişi kurulundan kusur dağılımına ilişkin, önceki kusur raporları ve tüm dosyadaki delillerin değerlendirildiği, gerekçeli, denetime elverişli ve çelişkileri giderici kusur raporu alınarak sonucuna göre karar verilmesi gerekirken, eksik inceleme sonucu karar verilmesi doğru görülmemiştir.
+3-Uyuşmazlık Hakem Heyeti tarafından, kendisini vekille temsil ettiren davacı yararına nispi vekalet ücretine hükmedilmiş, davalı yanın bu yöne ilişkin itirazları da reddedilmiştir.
+Sigortacılık Yasası 30/17 madde ve 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+Uyuşmazlık Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi, ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) ve (3) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 28.11.2022 gününde oybirliğiyle karar verildi.
