@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/12947 E. , 2022/19687 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemini engelleme, bozma, verileri yok etme veya değiştirme
+...
+
+Gaziantep Cumhuriyet Başsavcılığının 05.12.2013 tarihli ve 2013/39151 Soruşturma sayılı kararı ile “kamu kurum ve kuruluşlarının zararına dolandırıcılık“ suçundan ek kovuşturma yer olmadığına dair karar verildiği ve bu karara yönelik itirazın Kahramanmaraş 2. Ağır Ceza Mahkemesinin 25.04.2014 tarihli ve 2014/983 D.İş sayılı kararı ile reddedilerek kesinleştiği; 05.12.2013 tarihli, 2013/39151 Soruşturma ve 2013/22885 Esas sayılı iddianame ile sanıklar hakkında yalnızca 5237 sayılı TCK‘nin 244/2. maddesi uyarınca “bilişim sistemini engelleme, bozma, verileri yok etme veya değiştirme“ suçundan kamu davası açıldığı belirlenerek yapılan incelemede;
+Sanıklara yüklenen “bilişim sistemini engelleme, bozma, verileri yok etme veya değiştirme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıkların sorgularının yapıldığı 16.09.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 28.11.2022 tarihinde oy birliğiyle karar verildi.
