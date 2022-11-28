@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2022/4878 E. , 2022/17147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+7242 Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesinde “Yedinci fıkrası hariç, 3'üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine;
+a) Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında,
+b) Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır.” düzenlemesi karşısında, bozma sonrası savunması alınamayan sanığa gönderilen davetiyenin bila-tebliğ iade edildiği, dolayısıyla etkin pişmanlık ihtarının yapılamadığı cihetle, soruşturma aşamasında ihtar yapılmayan sanığa gümrüklenmiş değerinin iki katı tutarını ödemesi halinde, cezasında 1/2 oranında indirim yapılacağı ihtar edilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, sanığa usulüne uygun ihtarat yapılmadan etkin pişmanlıktan yararlanmadığından bahisle yazılı şekilde hüküm tesisi,
+Kabule göre ise;
+1. Sanık hakkında neticeten 10 ay hapis cezası ve 20,00 TL adli para cezasına hükmedildiği halde 5237 sayılı TCK'nun 51. maddesine göre sadece hapis cezalarının ertelenebildiği gözetilmeden, erteleme hükümlerinin uygulanmasına karar verilirken hiçbir ayrım yapılmaksızın "verilen cezanın" TCK'nun 51. maddesi gereğince ertelenmesine karar verilmesi,
+2. 5237 sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve hapis cezası ertelenen sanık hakkında TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağına karar verilmemesi,
+Yasaya aykırı, sanık ...'nun temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.11.2022 tarihinde oy birliğiyle karar verildi.
