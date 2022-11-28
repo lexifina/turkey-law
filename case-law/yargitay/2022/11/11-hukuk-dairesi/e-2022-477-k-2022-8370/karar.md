@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/477 E. , 2022/8370 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Ankara 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 10.09.2020 gün ve 2020/143 E. - 2020/202 K. sayılı hükmün Yargıtayca incelenmesi davalılar vekilleri tarafından istenmiş, UYAP sistemi üzerinden 23.11.2022 tarihinde davacı vekili tarafından verilen davadan feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacının vekili marifetiyle davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, davacı vekilinin dosyada bulunan vekaletnamesinde HMK’nın 74. maddesi gereğince feragate ilişkin yetkisinin bulunduğu anlaşılmakla HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca Ankara 2. Fikrî ve Sinaî Haklar Hukuk Mahkemesi’ne TETKİKSİZ İADESİNE, ödedikleri peşin temyiz harcının istekleri halinde temyiz eden davalılara iadesine, 28/11/2022 tarihinde oybirliğiyle karar verildi.
