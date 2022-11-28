@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/5058 E. , 2022/19748 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Sahte fatura kullanma
+...
+...
+
+Sanığa yüklenen “2007 ve 2008 takvim yıllarında sahte fatura kullanma” suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği yönündeki hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, katılan vekili ve sanık müdafisinin temyiz nedenleri yerinde görülmediğinden, temyiz istemlerinin 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Adana Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmesine, 28.11.2022 tarihinde oy birliğiyle karar verildi.
