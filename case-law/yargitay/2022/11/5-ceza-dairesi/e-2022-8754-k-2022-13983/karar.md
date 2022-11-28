@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8754 E. , 2022/13983 K.
+
+"İçtihat Metni"Şantaj ve bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma, sisteme veri yerleştirme suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 8. Asliye Ceza Mahkemesiyle ... ... 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 21. Asliye Ceza Mahkemesinin 30/05/2022 gün ve 2022/968 E. 2022/821 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/11/2022 tarihinde oy birliğiyle karar verildi.
