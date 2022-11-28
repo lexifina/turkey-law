@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/19719 E. , 2022/16475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜMLER : Düzeltilerek istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıklar müdafii tarafından temyiz dilekçelerinde ileri sürülen sebeplere yönelik yapılarak incelemede;
+I-Sanıklar ... ve ... hakkında kurulan mahkumiyet hükümlerine yönelik temyiz taleplerinin incelenmesinde:
+Gerekçeli karar içeriğinde; sanık ...’in 04.12.2015 tarihli oturumdaki “sanık ...'tan soruldu; görüntülerdeki kadın ...'dır, İstanbulda tanıştığım İtalyan şahıs o sırada kapıda bekliyordu,” şeklindeki savunmasının sanık ... ... savunmasının içerisinde gösterilmesi maddi yazım hatası olarak kabul edilip bozma nedeni yapılmamıştır.
+Oluş ve dosya içeriğine göre, sanıklar ... ve ... hakkında nitelikli hırsızlık suçundan kurulan mahkumiyet hükümlerinde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanıklar müdafiilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ONANMASINA;
+II-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde:
+Her ne kadar müşteki tarafından sanık teşhis edilmiş ise de; sanığın kovuşturma aşamasında alınan savunmasında Türkiye’ye suç tarihinden sonra giriş yaptığını belirterek suçlamayı reddettiği, dosya içerisinde bulunan ... İl Emniyet Müdürlüğünün 05.05.2016 tarihli yazısına göre de sanığın Türkiye’ye 06.06.2015 tarihinde giriş yaptığı dikkate alındığında; öncelikle olarak sanığın suç tarihinde Türkiye’de bulunup bulunmadığı yönünde tüm duraksamalar giderildikten sonra sanığın hukuki durumun değerlendirilmesi gerektiği düşünülmeden eksik soruşturma ile yetinilip yargılamaya devamla yazılı şekilde karar verilmesi;
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarına yeniden incelenmek ve hüküm verilmek üzere dosyanın ... Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmesine 28.11.2022 tarihinde oy birliği ile karar verildi.
