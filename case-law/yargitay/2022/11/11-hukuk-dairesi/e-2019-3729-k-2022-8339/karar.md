@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2019/3729 E. , 2022/8339 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 8. Tüketici Mahkemesi'nce verilen 25.01.2018 gün ve 2016/1141 - 2018/92 sayılı kararı düzelterek onayan Daire'nin 10.06.2019 gün ve 2018/2651 - 2019/4211 sayılı kararı aleyhinde davalı vekili ile fer'i müdahil ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+HUMK'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2019 tarihinden sonra karar düzeltme sınırı 19.680,00 TL'ye yükseltilmiştir.
+Somut olayda, davacı vekili 5.000 USD’nin tahsilini talep etmiş, mahkemece davanın kabulü ile 5.000,00 USD’nin tahsiline karar verilmiştir. Bu kararın davalı ve fer’i müdahil ... vekillerince temyiz edilmesi üzerine karar, Dairemizin 10.06.2019 tarihli ilamıyla onanmıştır. Onama ilamına karşı davalı vekili ve fer’i müdahil ... vekilince karar düzeltme talebinde bulunulmuş ise de, dava tarihi olan 27.02.2015 tarihli Merkez Bankası USD efektif satış kuru olan 2,5161 TL dikkate alınarak yapılan hesaplamada 5.000,00 USD’nin karşılığının 12.580,50 TL’ye tekabül ettiği, bu itibarla yukarıda belirtilen karar düzeltme sınırının altında kaldığı anlaşıldığından davalı vekilinin ve fer’i müdahil ... vekilinin karar düzeltme dilekçesinin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin ve fer’i müdahil ... vekilinin karar düzeltme dilekçesinin miktar yününden REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 28/11/2022 tarihinde oybirliğiyle karar verildi.
