@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/14361 E. , 2022/19692 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+...
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 254/2. maddesinde yer alan, "Uzlaşma gerçekleştiği takdirde, mahkeme, uzlaşma sonucunda sanığın edimini def'aten yerine getirmesi halinde, davanın düşmesine karar verir. Edimin yerine getirilmesinin ileri tarihe bırakılması, takside bağlanması veya süreklilik arzetmesi halinde; sanık hakkında, 231. maddedeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilir. Geri bırakma süresince zamanaşımı işlemez. Hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, uzlaşmanın gereklerinin yerine getirilmemesi halinde, mahkeme tarafından, 231. maddenin onbirinci fıkrasındaki şartlar aranmaksızın, hüküm açıklanır." şeklindeki düzenleme karşısında; dosya içerisinde bulunan 08.08.2018 tarihli uzlaştırma raporuna göre, sanıklar müdafileri ve katılan arasında yapılan uzlaştırma görüşmeleri neticesinde, sanık ...‘nin edimini ileri bir tarihte yerine getirmesinin, sanık ...‘in ediminin ise taksitler halinde yerine getirilmesinin kararlaştırılması nedeniyle, Mahkemece sanıklar hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekirken, uzlaşmanın gerçekleştiğinden bahisle kamu davasının düşmesine karar verilmesi,
+Yasaya aykırı, katılanın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 28.11.2022 tarihinde oy birliğiyle karar verildi.
