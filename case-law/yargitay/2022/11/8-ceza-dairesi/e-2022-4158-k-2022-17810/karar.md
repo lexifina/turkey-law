@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2022/4158 E. , 2022/17810 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Suç işlemeye tahrik
+HÜKÜM : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü:
+Sanık hakkında TCK.nın 216. maddesinde düzenlenen haklı kin ve düşmanlığa tahrik veya aşağılama suçundan bir kez cezalandırılması istemiyle kamu davası açıldığı, ilk derece mahkemesi ise; tek suçtan dava açılmasına karşın yapılan paylaşım sayısınca iki kez TCK.nın 216. maddesi uyarınca mahkumiyet hükmü kurulduğu ve Bölge Adliye Mahkemesince yerel mahkemenin mahkumiyet hükümleri kaldırılarak sanığın eylemine uyan TCK.nın 214. maddesi gereğince hüküm kurulduğu, TCK.nın 216. maddesine ilişkin ayrı bir hüküm kurulmadığından temyiz incelemesi suç işlemeye tahrik suçuna ilişkin olduğu tespit edilerek yapılan temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, Cumhuriyet Savcısı'nın TCK.nın 216/2. maddesinden de ceza verilmesi gerektiğine, sanığın ise suçun unsurlarının oluşmadığına, beraat kararı verilmesine yönelik temyiz itirazları yerinde görülmediğinden 5271 sayılı CMK.nın 302/1. maddesi uyarınca temyiz isteminin esastan reddi ile hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Eskişehir 7. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.11.2022 gününde oybirliğiyle karar verildi.
