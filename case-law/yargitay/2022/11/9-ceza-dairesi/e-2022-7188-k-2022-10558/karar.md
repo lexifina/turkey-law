@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2022/7188 E. , 2022/10558 K.
+
+"İçtihat Metni"Talep Eden : Yargıtay Cumhuriyet Başsavcılığı
+Talepte Bulunulan İlgili Daire Kararı : Yargıtay 14.(Kapatılan) Ceza Dairesi'nin 26/12/2012 tarihli ve 2011/14990 Esas, 2012/13733 Karar sayılı temyiz isteminin reddi ve onama kararı
+Taleple İlgili Mahkeme Kararı : (Kapatılan) Kartal 2. Asliye Ceza Mahkemesinin 29/05/2008 gün ve 2007/634 Esas, 2008/373 Karar sayılı kararı
+Suç : Kişi hürriyetinden yoksun kılma ve Kasten Yaralama
+
+Kişi hürriyetinden yoksun kılma ve kasten yaralama suçundan sanık ... hakkında yapılan yargılama sonunda; atılı suçlardan mahkumiyetine dair (kapatılan) Kartal 2. Asliye Ceza Mahkemesinin 29/05/2008 tarih ve 2007/634 Esas, 2008/373 Karar sayılı kararı ile verilen mahkumiyet hükmünün sanık tarafından temyiz edilmesi üzerine, Yargıtay 14.(Kapatılan) Ceza Dairesi'nin 26/12/2012 tarihli ve 2011/14990 Esas, 2012/13733 karar sayılı ilamı ile temyiz isteminin reddi yönündeki kararına karşı Yargıtay C.Başsavcılığının 20/04/2022 tarihli ve KD-2021/159898 sayılı itirazının muhtevası ve inceleme tarihine kadar getirilen kanuni düzenlemeler nazara alınarak dosya tetkik edildi, gereği görüşüldü:
+İtirazın kapsamına ve tarihine, mahkeme hükmüne, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulunun 28.01.2022 tarihli 31733 sayılı Resmi Gazetede yayımlanarak 01.02.2022 tarihinde yürürlüğe giren 26.01.2022 tarihli 2022/1 sayılı iş bölümü kararına ve anılan kararın Yargıtay Ceza Daireleri Ortak Hükümler kısmında yer alan 4. ve 7. madde düzenlemelerine göre, temyiz incelemesini yapma görevi incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli Yargıtay 8. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmesine, 28.11.2022 tarihinde oy birliğiyle karar verildi.
