@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/32272 E. , 2022/19777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+EK KARAR TARİHİ : ...
+SUÇ : Dolandırıcılık
+...
+...
+
+Temyiz talebinin süre yönünden reddine ilişkin ek kararın sanığa 06.09.2016 tarihinde usulüne uygun olarak tebliğ edildiği ve sanığın 1412 sayılı CMUK’nin 315/2. maddesinde öngörülen bir haftalık yasal süresinden sonra 26.09.2016 tarihli dilekçe ile ek kararı temyiz ettiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca REDDİNE, 29.11.2022 tarihinde oy birliğiyle karar verildi.
