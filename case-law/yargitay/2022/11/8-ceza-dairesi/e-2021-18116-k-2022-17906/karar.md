@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/18116 E. , 2022/17906 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Suçluyu kayırma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen suçların yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle 5237 sayılı TCK.nın 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olduğundan; sanık müdafinin temyiz itirazları bu nedenle yerinde görülmekle, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 29.11.2022 gününde oybirliğiyle karar verildi.
