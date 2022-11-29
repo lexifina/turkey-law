@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/12275 E. , 2022/8589 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Diyarbakır 9. Ağır Ceza Mahkemesinin 11.09.2017 tarih ve 2017/60-2017/1 sayılı kararı
+Suç : Terör örgütü propagandası yapmak
+Hüküm : 3713 sayılı Kanunun 7/2, 7/2-2. cümle, TCK’nın 62, 53/1-2-3 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete’de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede;
+Sanığın kendisine ait sosyal medya hesabından herkesin göreceği şekilde terör örgütü lideri ...'a ait fotoğrafı ve yazı içerikleri paylaştığının anlaşıldığı somut olayda;
+Ayrıntıları Dairemizin 09.02.2016 tarih, 2015/7466 E. 2016/1025 K. sayılı kararında açıklandığı üzere, olay tarihi ve yeri, sanığın muhatap kitle üzerindeki etkisi, paylaşımın terör örgütünün cebir, şiddet ve tehdit içeren yöntemlerini öven, meşru gösteren ya da bu yöntemlere başvurulmasını teşvik eden bir muhteva da içermediğinin anlaşılması karşısında; terör örgütünün propagandasını yapmak suçunun unsurlarının oluşmadığı ancak; Yargıtay Ceza Genel Kurulunun 2007/9-69-99 sayılı ve Yargıtay 8. Ceza Dairesinin 05.06.2002 tarih 5079-6668 sayılı kararlarında da işaret olunduğu üzere TCK'nın 215. maddesinde düzenlenen "kamu düzeni açısından açık ve yakın bir tehlikenin ortaya çıkması halinde suçu ve suçluyu övme" suçunun oluşacağı, bu husustaki takdir ve değerlendirmenin mahkemeye ait olduğu da gözetilerek, TCK’nın 215. maddesinde tanımlanan suçu ve suçluyu övme suçunun unsurları ve cezalandırılma şartlarının gerçekleşip gerçekleşmediği tartışılarak sanığın hukuki durumunun takdir ve tayini yerine yerinde olmayan gerekçe ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Diyarbakır 9. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.11.2022 tarihinde oy birliğiyle karar verildi.
