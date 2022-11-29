@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2022/5592 E. , 2022/7285 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Ankara 14. Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 04.10.2019 tarihinde verilen dilekçeyle ortaklığın giderilmesi talep edilmesi üzerine yapılan duruşma sonunda, davanın kabulüne dair verilen 26.11.2020 tarihli hükmün istinaf yoluyla incelenmesi davalı ... vekili tarafından talep edilmiştir. Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen 12.04.2022 tarihli karara karşı davalı ... vekilince bu kez maddi hatanın düzeltilmesi talebinde bulunulmuş; Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesinin 25.05.2022 tarihli ek kararı ile davalı vekilinin talebinin reddine karar verilmiştir. Davalı ... vekili tarafından 12.04.2022 tarihli hükmün ve 25.05.2022 tarihli ek kararın temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü:
+
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle 6100 sayılı HMK'nın temyiz edilemeyen kararlar başlıklı 362/1-b maddesinde "4 üncü maddede gösterilen davalar ile (23/06/1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunundan doğup taşınmazın aynına ilişkin olan davalar hariç) özel kanunlarda sulh hukuk mahkemesinin görevine girdiği belirtilen davalarla ilgili kararlar" hükmü dikkate alındığında, davalı vekilinin yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesinin ek kararının ONANMASINA, onama harcı peşin alındığından yeniden alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 29.11.2022 tarihinde kesin olarak oy birliğiyle karar verildi.
