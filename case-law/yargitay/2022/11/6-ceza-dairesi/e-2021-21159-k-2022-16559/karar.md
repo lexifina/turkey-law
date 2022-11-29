@@ -1,0 +1,19 @@
+6. Ceza Dairesi 2021/21159 E. , 2022/16559 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mağdur ...’a yönelik nitelikli hırsızlık suçundan kurulan hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, etkin pişmanlık ve diğer lehe hükümlerin uygulanması gerektiğine ilişkin olduğu belirlenerek, anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanık hakkında nitelikli hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli hırsızlık suçundan kurulan hükümde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanığın yerinde görülmeyen TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA,
+II-Sanık hakkında mağdur ...’ye yönelik nitelikli hırsızlık suçundan kurulan hükmün incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda
+belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, etkin pişmanlık ve diğer lehe hükümlerin uygulanması gerektiğine ilişkin olduğu belirlenerek, anılan sebeplere yönelik yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdiri ile Bölge Adliye Mahkemesinin kararına göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz istemleri de yerinde görülmemiştir.
+Ancak;
+Sanığın soruşturma aşamasında ... - ... seferini yapan araçta yakalandığında, polisleri görünce mağdur ...’e ait cüzdanı koltuğun arkasına sakladığı, üst aramasında mağdur ...’e ait 400 TL’nin ele geçirildiği, suça konu cüzdanın sanığın sakladığı yeri söylemesi neticesinde soruşturma aşamasında mağdura iade edildiğinin anlaşılması karşısında; mağdurun kısmi iade nedeniyle ceza indirimine rızası olup olmadığı sorularak, sonucuna göre sanık hakkında 5237 sayılı TCK'nın 168/1-4. maddesinde tanımlanan etkin pişmanlık hükmünün uygulaması gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanığın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle CMK'nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için ... 2. Asliye Ceza Mahkemesine gönderilmesine, 29/11/2022 tarihinde oybirliği ile karar verildi.
