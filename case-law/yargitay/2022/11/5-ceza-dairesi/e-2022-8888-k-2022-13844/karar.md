@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/8888 E. , 2022/13844 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 11. Ağır Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 12/10/2022 gün ve 2022/549 E. 2022/499 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/11/2022 tarihinde oy birliğiyle karar verildi.
