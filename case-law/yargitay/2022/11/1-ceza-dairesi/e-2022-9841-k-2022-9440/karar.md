@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2022/9841 E. , 2022/9440 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli kasten yaralama
+HÜKÜMLER :1)... 3. Asliye Ceza Mahkemesinin 24/09/2019 tarih ve 2018/856 Esas - 2019/652 Karar sayılı kararı ile sanık hakkında nitelikli kasten yaralama suçundan açılan kamu davasında; sanığın eyleminin taksirle yaralama suçunu oluşturduğu kabul edilerek, 5237 sayılı CMK’nin 223/8. maddesi gereğince açılan kamu davasının düşürülmesine dair kararı;
+2)... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 06/10/2021 tarih ve 2020/966 Esas - 2021/1323 Karar sayılı kararı ile istinaf başvurusu kabul edilerek ilk derece kararının kaldırılması ve yeniden hüküm kurulması suretiyle, sanığın nitelikli kasten yaralama suçundan 5237 sayılı TCK’nin 86/1, 86/3-e, 87/1-d-son, 62, 53, 54. ve 63. maddeleri gereğince 4 yıl 2 ay hapis cezası ile mahkumiyetine dair kararı;
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 06/10/2021 tarih ve 2020/966 Esas - 2021/1323 Karar sayılı kararının, sanık müdafii ve o yer Cumhuriyet savcısı tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık müdafiinin duruşmalı inceleme isteminin 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca reddiyle, incelemenin dosya üzerinden yapılması uygun görülmekle;
+Sanık hakkında nitelikli kasten yaralama suçundan açılan kamu davasında, ilk derece mahkemesince sanığın eyleminin taksirle yaralama suçunu oluşturduğu kabul edilerek 5237 sayılı CMK’nin 223/8. maddesi gereğince düşme kararı verildiği, ... Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından ise eylemin nitelikli kasten yaralama suçunu oluşturduğu gerekçesiyle mahkumiyet kararı verildiği, Ceza Genel Kurulunun 20.03.2018 tarihli, 2018/11-38 Esas ve 2018/113 Karar sayılı kararı uyarınca yerel mahkemece verilen düşme kararı, istinaf mercii tarafından mahkumiyet kararı verilerek hüküm türü değiştirildiğinden kararın temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 06/10/2021 tarih ve 2020/966 Esas - 2021/1323 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın nitelikli kasten yaralama suçundan mahkumiyetine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından, sanık müdafiinin; eksik incelemeye, beraat kararı verilmesi gerektiğine, o yer Cumhuriyet savcısının; haksız tahrik hükümlerinin tartışılması gerektiğine yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... 3. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.11.2022 gününde oy birliğiyle karar verildi.
