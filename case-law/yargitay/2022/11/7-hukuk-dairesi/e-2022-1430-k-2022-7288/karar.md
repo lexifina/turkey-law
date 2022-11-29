@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2022/1430 E. , 2022/7288 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul 6. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 30.03.2016 tarihinde verilen dilekçeyle el atmanın önlenmesi ve ecrimisil talep edilmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 13.06.2017 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin esastan kabulü ile hükmün kaldırılmasına, davanın kısmen kabulüne dair verilen kararın Yargıtay 8. Hukuk Dairesince bozulması üzerine, İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesince davanın reddine dair verilen 17.11.2021 tarihli kararın Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 29.11.2022 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... .... Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere, tüm dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, Yargıtay duruşma vekalet ücreti takdirine yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 29/11/2022 tarihinde oy birliği ile karar verildi.
