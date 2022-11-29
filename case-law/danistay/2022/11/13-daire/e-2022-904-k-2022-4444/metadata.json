@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "13. Daire",
+  "chamber_as_listed": "13. Daire",
+  "esas_no": "2022/904",
+  "karar_no": "2022/4444",
+  "decision_date": "2022-11-29",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=875362800",
+  "source_id": "875362800",
+  "source_sha256": "70ac73269418869986387f38072d2ef1325ae2c35d9df1012bd62eeab67aa38b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:875362800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
