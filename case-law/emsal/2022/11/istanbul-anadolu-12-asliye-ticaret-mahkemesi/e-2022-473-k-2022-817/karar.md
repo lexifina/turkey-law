@@ -1,0 +1,27 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/473 Esas
+KARAR NO : 2022/817
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 04/07/2022
+KARAR TARİHİ : 29/11/2022
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA
+Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile davalı şirket arasında tarihlerinde kumaş alım-satımı ticareti yapıldığını, bunun üzerine davalının satım konusu mallar sebebiyle 429.758,99 TL borcu doğduğunu, davalının, müvekkil şirketin tüm girişimlerine rağmen borcunu ödememiş bunun üzerine -----İcra Dairesinin ------- Esas sayılı icra takibine girişildiğini, davalı tarafından itiraz edilerek, takibin durduğunu, yapılan arabuluculuk görüşmelerinden de bir sonuç alınamadığını beyanla; davanın kabulü ile itirazı iptaline ve takibin devamına, davalı aleyhine %20'den az olmamak kaydı ile icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
+SAVUNMA
+Davalı yan kendisine yapılan usulüne uygun tebliğe rağmen davacı yanın dava dilekçesine cevap vermemiştir.
+İNCELEME VE GEREKÇE: Dava hukuki niteliği itibariyle------- sayılı icra takibine davalının yapmış olduğu itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.
+İİK. mad. 67/I -III, V‟de düzenlenmiş bulunan itirazın iptali davası, borçlunun itirazının hükümsüz kılınarak, itiraz ile duran ilâmsız takibe konu olan alacağın varlığının saptanarak, icra takibinin devam etmesini (ve bu suretle, takip konusu alacağın borçludan alınmasını) sağlamak amacı ile açılır.
+İtirazın iptali davası açılabilmesi için; a) Yetkili icra dairesinde yapılmış geçerli bir ilamsız icra takibi bulunmalıdır. İtirazın iptal davası, icra takibi ile bağlantılı olduğundan, davalı aleyhine yapılmış geçerli bir icra takibi bulunmadıkça, itirazın iptali davası dinlenmez. Yetkili icra dairesinde yapılmış usulüne uygun bir icra takibi bulunmadıkça, itirazın iptali davası açılamaz. Eğer, icra mahkemesince “ödeme emrinin iptaline” ya da “icra takibinin iptaline” karar verilmişse, iptal davası konusuz kalır.
+b) Borçlu tarafından süresi içinde yapılmış -ve hakkındaki takibi durdurmuş olan- geçerli bir itiraz bulunmalıdır.
+Borçlu tarafından süresinden sonra ödeme emrine itiraz edilmiş olduğu için ya da süresi içinde olmakla beraber yanlış (yetkisiz/görevsiz) yere itiraz edildiği için takip kesinleşmisse veya takip, borçlunun itirazı nedeniyle değil de icra mahkemesinin kararıyla durdurulmuşsa bu gibi durumlarda itirazın iptali davası açmakta hukuki yarar bulunmayacaktır.
+c) Alacaklı tarafından, borçlunun itirazının kendisine tebliğinden itibaren bir yıl içinde itirazın iptali davasının açılmış olması gerekir. Alacaklının, “itirazın kendisine tebliğinden itibaren” bir yıl içinde borçlunun itiraz ettiği alacağının tespiti ve itirazın iptali dileğiyle açtığı dava “itirazın iptali” davası niteliğini taşır. Bu davanın açılabildiği, “bir yıllık süre” hak düşürücü süredir. Bir yıllık dava açma süresinin başlangıcı, “itirazın alacaklıya tebliğ tarihi”dir. Bu halde; borçlunun itirazı, alacaklıya tebliğ edilmemişse, bir yıllık dava açma süresi işlemeye başlamayacaktır. Davacının, itirazı herhangi bir şekilde öğrenip öğrenmemesi de sürenin başlamasını gerektirmez. İtirazın iptali istemine konu, ------sayılı takip dosyasının incelenmesinde; davacı alacaklının, davalı borçlu aleyhine genel haciz yolu ile icra takibinde buluduğu, ödeme emrinin borçluya 30/05/2019 tarihinde tebliğ edildiği; borçlu tarafından 10/06/2019 havale tarihli itiraz dilekçesinde borca itiraz edildiği anlaşılmıştır. -------Hukuk Dairesi'nin 15/05/2012 tarih ------ Karar sayılı ilamı ve benzer pek çok ilamda belirtildiği gibi idari izin nedeni ile itiraz süresi uzamaz. Buna göre davacı borçlu tarafından bayram tatili sonrası idari izin verilen 07/06/2019 tarihi geçilerek 10/06/2019 tarihinde yapılan itirazın süresinde olmadığı anlaşılmaktadır.------- Sayılı kararlarında da aynı doğrultudadır. Borçlu tarafından sürse içinde itiraz dilekçesi sunmaması sebebiyle usulüne uygun olarak durdurulmuş bir icra takibi olmadığından, icra takibinin devam durmadığı dikkate alınarak davacı tarafın durmamış bir takip hakkında itirazın iptali davası açmakta hukuki yararı bulunmadığından davanın reddine karar vermek gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davacı tarafın dava açmakta hukuki yararı bulunmadığından davanın reddine,
+2-Karar harcı 80,70-TL 'den davacı tarafça peşin olarak yatırılan 5.190,42 TL harcın mahsubu ile artan 5.109,72-TL harcın, karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+5-Davacı tarafından dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde davacı tarafa iadesine,
+6-Arabuluculuk Kanunu'nun 18/A-(13) maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Yönetmeliğinin 26/2 maddeleri ile Arabuluculuk Asgari Ücret Tarifesi uyarınca ------bütçesinden ödenen 1.320-TL arabuluculuk ücretinin davacıdan tahsili ile Hazineye Gelir Kaydına,Dair; davacı vekili yüzüne karşı ile davalı tarafın yokluğunda gerekçeli kararın taraflara tebliğinden itibaren iki hafta içinde------Bölge Adliye Mahkemesinde istinaf yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
