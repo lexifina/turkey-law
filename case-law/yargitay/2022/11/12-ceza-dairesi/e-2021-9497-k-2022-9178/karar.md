@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/9497 E. , 2022/9178 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Dosya kapsamından, sanığın 18/07/2019 tarihli dilekçesi ile yukarıda tarih ve numarası belirtilen ... 5. Asliye Ceza Mahkemesinin TCK’nın 179/3-2, 62/1, 53/1, 58/6-7. maddeleri uyarınca 3 ay 10 gün hapis cezasına mahkumiyetine ilişkin hükmün bozulması talebi ile istinaf kanun yoluna başvurduğu, ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 19/09/2019 tarihli kararı ile istinaf başvurusunun esastan reddine CMK’nın 286/2-a maddesi gereğince kesin olarak karar verildiği, sanığın 30/10/2019 tarihli dilekçesi ile 24.10.2019 tarihinde yayımlanarak yürürlüğe giren 7188 sayılı yasadan yararlanarak, hükmü temyiz ettiğini belirtmesi üzerine ... 5. Asliye Ceza Mahkemesi 28/11/2019 gün 2018/840 E- 2019/431 Karar sayılı ek kararı temyiz istemi yönünden değerlendirilmesi talebi ile dosyayı ... Bölge Adliye Mahkemesine gönderdiği, ... Bölge Adliye Mahkemesinin 13/12/2019 tarihli kararı ile temyiz talebinin reddine karar verildiği, bu kararı sanığa 20/12/2019 tarihinden tebliğ edildiği ve sanığın bu kararı temyiz etmediği anlaşılmakla;
+Sanığın temyiz talebinin reddine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 29.12.2022 tarihinde oybirliğiyle karar verildi.
