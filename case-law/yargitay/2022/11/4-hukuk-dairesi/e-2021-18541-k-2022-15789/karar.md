@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2021/18541 E. , 2022/15789 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen karara davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince itirazın kısmen kabulüne dair verilen kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Davacı vekili, 28.10.2018 tarihinde meydana gelen trafik kazasında polis memuru olarak görev yapan ve resmi araç içerisinde bulunduğu sırada meydana gelen çift taraflı trafik kazasında davacı ...’ın yaralandığını ve malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL sürekli iş göremezlik zararının temerrüt tarihinden itibaren yasal faizi ile davalıdan tahsilini talep etmiş, yargılama sırasında ıslahla talebini 157.398,87 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davanın kabulü ile 157.398,87 TL'nin 18.06.2020 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; karara davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince itirazın vekalet ücreti yönünden kısmen kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1)Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine karar vermek gerekmiştir.
+2)Dava, trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
+2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun’un “Nakdi tazminat ve aylığın etkisi” başlıklı 6. maddesinde “Bu Kanun hükümlerine göre ödenecek nakdi tazminat ile bağlanacak emekli aylığı uğranılan maddi ve manevi zararların karşılığıdır.
+Yargı mercilerinde maddi ve manevi zararlar karşılığı olarak kurumların ödemekle yükümlü tutulacakları tazminatın hesabında bu kanun hükümlerine göre ödenen nakdi tazminat ile bağlanmış bulunan aylıklar göz önünde tutulur.”
+Dosyanın incelenmesinde, davacının görevi nedeni ile resmi araçta bulunduğu sırada meydana gelen trafik kazasında yaralandığı ve %8 oranında malul kaldığı anlaşılmaktadır.
+Şu durumda; 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkındaki Kanun gereğince ödemede bulunulup bulunulmadığı hususu araştırılarak bu ödemenin zarar verene rücu olanağı bulunduğundan tazminat miktarından düşülmesi gerekir. İtiraz Hakem Heyetince bu konuda araştırma yapılarak gerekirse hesap bilirkişisinden ek rapor alınarak sonucuna göre karar verilmesi gerekirken eksik araştırma ile karar verilmiş olması doğru görülmemiş ve kararın açıklanan nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 29.11.2022 gününde oy birliğiyle karar verildi.
