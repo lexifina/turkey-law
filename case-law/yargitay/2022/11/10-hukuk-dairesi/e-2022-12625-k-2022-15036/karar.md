@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2022/12625 E. , 2022/15036 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+No :
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı, taraf vekilleri ve feri müdahil ... vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince, istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, taraf vekilleri ve feri müdahil ... vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre sair temyiz itirazlarının reddi gerekir.
+2-Hukuk Muhakemeleri Kanunu'nun “Onama Kararları” başlıklı 370. maddesinde; “Temyiz olunan kararın, esas yönünden kanuna uygun olup da kanunun olaya uygulanmasında hata edilmiş olmasından dolayı bozulması gerektiği ve kanuna uymayan husus hakkında yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde Yargıtay'ın, kararı düzelterek onayabileceği ile karar, usule ve kanuna uygun olup da gösterilen gerekçenin doğru bulunmaması halinde, gerekçenin değiştirilerek ve düzeltilerek onanacağı” belirtilmiştir.
+Dosya kapsamına göre, kabul edilen hizmet tespiti dönemlerinden 09.04.2007-11.04.2015 tarihleri arasında hizmet akdine tabii olarak sigorta primine esas kazancın alt sınırından çalıştığının tespitine karar verilmesi gerekirken, 09.04.2007-01.04.2015 şeklinde yazılmış olmasının maddi hatadan kaynaklandığı kabul edilerek bozma nedeni yapılmamıştır. Ancak maddi hatanın düzeltilmesi gerektiğinden, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : ... 5. İş Mahkemesinin 05.04.2019 tarih ve 2017/286-2019/173 E.K. sayılı ilamının 1. bendinin silinerek yerine; “ 1- Davanın kısmen kabul kısmen reddi ile; davacının davalıya ait 1035917 sicil sayılı işyerinde 07/10/2005-26/12/2005, 09/04/2007-11/04/2015 tarihleri arasında hizmet akdine tabii olarak sigorta primine esas kazancın alt sınırından çalıştığının tespitine” tümcesinin yazılmasına, hükmün bu biçimiyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde ilgilisine iadesine, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 29.11.2022 gününde oybirliğiyle karar verildi.
