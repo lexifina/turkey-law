@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/19416 E. , 2022/15719 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+1-Nispi harca tabi davalarda temyiz eden davalı ....’nin ilam harcının 1/4'ünü peşin olarak yatırması gerekmekte olup (10/05/1965 gün ve 1/1 sayılı İBK), dosya içerisinde nispi harcın tamamının yatırıldığına dair makbuza rastlanılmadığından, maktu harç ve eksik nisbi harç yatırarak kararı temyiz eden davalı ....’nin temyiz harcını eksik yatırdığı anlaşılmakla adı geçen davalının eksik harcı ikmal etmesi için 6100 sayılı HMK'nın 344 ve devamı maddelerine göre süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde temyiz eden davalı yönünden yasal düzenlemeler gereğince işlem yapılması, süresi içerisinde harç yatırıldığı takdirde davalının temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.
+2-İtiraz Hakem Heyetince başvurunun kabulüne, toplam 256.572,00 TL üzerinden kusur oranlarına göre 192.429,00 TL’nin davalı Güvence Hesabından, 64.143,00 TL’nin davalı ....'den 08/10/2020 tarihinden itibaren işleyecek yasal faizle davalılardan tahsiline karar verilmiş; bu karara karşı davalı .... vekili temyiz yoluna başvurmuştur.
+Dosyanın incelenmesinde, İtiraz Hakem Heyetince aleyhinde tazminata hükmedilen ve dosya kapsamında % 75 oranında kusurlu olduğu kabul edilen Güvence Hesabı’na İtiraz Hakem Heyeti kararının tebliğ edilmediği, Güvence Hesabı’na yönelik davacı tarafından yapılan başvuruya ilişkin evrakların bulunmadığı anlaşılmakla öncelikle İtiraz Hakem Heyeti kararının davalı Güvence Hesabına usule uygun tebliği sağlanarak temyiz süresi beklenilmeli, daha sonra anılan eksik evrakların tamamlanarak dosyanın Dairemize gönderilmesi gerekmekte olup, eksiklikler nedeniyle dosyanın geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılmak ve eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere dosyanın mahkemesine (İtiraz Hakem Heyeti'ne iletilmek üzere, İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'ne) GERİ ÇEVRİLMESİNE, 29/11/2022 gününde oybirliğiyle karar verildi.
