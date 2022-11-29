@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2022/1408 E. , 2022/7287 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul 1. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 14.07.2014 tarihinde verilen dilekçeyle muhdesatın tespiti, karşı davada el atmanın önlenmesi ve kal talep edilmesi üzerine yapılan duruşma sonunda; asıl davanın reddine, karşı davanın kabulüne dair verilen 07/12/2017 tarihli hükmün istinaf yoluyla incelenmesi davacı-karşı davalı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf talebinin esastan kabulü ile hükmün kaldırılmasına, asıl davanın reddine, karşı davanın kabulüne dair verilen kararın Yargıtay 8. Hukuk Dairesince bozulması üzerine, İstanbul Bölge Adliye Mahkemesi 6. Hukuk Dairesince asıl davanın reddine, karşı davanın kabulüne dair verilen 15.09.2021 tarihli kararın Yargıtayca duruşmalı olarak incelenmesi davacı-karşı davalı vekili ve duruşmasız olarak davalılar vekili tarafından istenilmekle, tayin olunan 29.11.2022 günü için yapılan tebligat üzerine temyiz eden davacı-karşı davalı vekili Av. ... ile karşı taraftan davalı-karşı davacılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+
+Yapılan yargılamaya, toplanan delillere, tüm dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 8.400,00 TL Yargıtay duruşma vekalet ücretinin davacı-karşı davalıdan alınarak davalı-karşı davacıya verilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 29/11/2022 tarihinde oy birliği ile karar verildi.
