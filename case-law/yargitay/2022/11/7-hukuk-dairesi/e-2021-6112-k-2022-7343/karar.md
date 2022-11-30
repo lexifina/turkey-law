@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2021/6112 E. , 2022/7343 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Adalar Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 24/10/2016 tarihinde verilen dilekçelerle el atmanın önlenmesi ve ecrimisil talep edilmesi üzerine yapılan duruşma sonunda; asıl ve birleştirilen davaların kabulüne dair verilen 04/03/2020 tarihli hükmün istinaf yoluyla incelenmesi davalı ... vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi davalı ... vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/(1)-2-b maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına, asıl davada davalı ... yönünden davanın kabulü ile, zemin kat 2 no'lu bağımsız bölümde kayıtlı taşınmaza davalının el atmasının önlenmesine ve tahliyesine, davalı ... yönünden açılan davanın pasif husumet yokluğu nedeni ile reddine; birleştirilen davada, davalı ... yönünden davanın kabulü ile 19/09/2013 ve 24/10/2016 tarihleri arasında toplam 86.134,17 TL haksız işgal tazminatının her dönem sonu tahakkuk edecek yasal faiz ile birlikte davalıdan alınarak davacıya verilmesine, davalı ... yönünden açılan davanın pasif husumet yokluğu nedeni ile reddine dair verilen kararın davacı ve davalı ... vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+
+KARAR
+Yapılan yargılamaya, toplanan delillere, tüm dosya içeriğine, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 30/11/2022 tarihinde oy birliğiyle karar verildi.
