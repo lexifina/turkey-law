@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/6664 E. , 2022/19939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : ...
+
+Sanık hakkında müşteki ... ile ... arasında “alım satıma ilişkin olarak taraflar arasında cayma akçesinin verilmesine dair akid” imzalandıktan sonra "Not: alıcı tarafından 1000.000,070 TL satış bedelinin %3'ü olan 32000 TL komisyon ücreti olarak ...'e ödenecektir" şeklinde ibare eklendiği ve söz konusu sözleşmenin ekleme yapılmış hali ile Ezine Asliye Hukuk Mahkemesi'nde görülmekte olan 2013/270 Esas sayılı dosyaya sunulduğundan bahisle özel belgede sahtecilik suçundan cezalandırılması istemi ile açılan kamu davasında; 5237 sayılı TCK'nin 207. maddesinde düzenlenen ''özel belgede sahtecilik'' suçunun oluşabilmesi için de sahte özel belgenin hukuki sonuç doğuracak biçimde kullanılması gerektiği, somut olayda ise soruşturma aşamasında Ezine Asliye Hukuk Mahkemesinin 2013/270 Esas sayılı dava dosyasına ilişkin yazılan müzekkereye verilen cevapta, davacı ... ile davalı ... arasında görülmekte olan davada “alım satıma ilişkin olarak imzalanan cayma akçesinin verilmesine dair akid” aslının ya da onaylı suretinin dosyaya henüz ibraz edilmediğinin bildirilmesi, sanığın söz konusu dosyada taraf sıfatı taşımaması karşısında; yüklenen özel belgede sahtecilik suçunun yasal unsurlarının oluşmadığı gözetilmeden, sanığın beraati yerine mahkûmiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 30.11.2022 tarihinde oy birliğiyle karar verildi.
