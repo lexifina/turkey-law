@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2022/8618 E. , 2022/17332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-... Bakanlığının temyiz taleplerine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliği itibarıyla suçtan doğrudan zarar görmeyen ...'nın davaya katılma ve hükmü temyize yetkisi bulunmadığı gözetilerek, ... vekilinin vaki temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+2-Sanığın temyiz taleplerine yönelik yapılan incelemede,
+Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 5/2. fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmalık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da etkin pişmalık uygulamasının olanaklı hale geldiği ve 5607 sayılı Yasanın 5/2-son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda ihtarat yapılmayan sanık hakkında, mahkemece suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde cezada yapılacak indirimin "1/2" olacağının bildirilmesi gerekirken, 1/3 oranında indirim yapılacağı belirtilmesi suretiyle sanığın yanıltıldığı gözetilerek, etkin pişmanlık hükmünün uygulanmaması,
+Kabule göre de;
+Kaçak olduğu anlaşılan sigaraların imha edilip edilmediklerine bakılmaksızın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30.11.2022 tarihinde oy birliğiyle karar verildi.
