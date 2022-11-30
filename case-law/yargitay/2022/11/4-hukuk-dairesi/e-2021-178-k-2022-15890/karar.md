@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2021/178 E. , 2022/15890 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Erzurum 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İlk Derece Mahkemesinde görülen haksız fiilden kaynaklanan maddi tazminat davasında verilen davanın kabulüne ilişkin hüküm hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; tarafların istinaf taleplerinin esastan reddine dair verilen kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+K A R A R
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 sayılı Kanunun 44. maddesiyle HMK’ya eklenen Ek-Madde 1’de öngörülen yeniden değerleme oranı dikkate alındığında 2020 yılı için 72.070,00 TL’dir.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 72.070,00 TL’yi geçmeyen davalara ilişkin Bölge Adliye Mahkeme kararlarının temyizi kabil değildir. Kesin olan kararların temyizinin istenilmesi halinde Bölge Adliye Mahkemesi Hukuk Dairesi tarafından bu konuda temyiz dilekçesinin reddine karar verilebileceği gibi, verilmemiş olması halinde Yargıtayca da temyiz isteminin reddine karar verilebilecektir.
+Somut olayda; dava dilekçesinde, fazlaya ilişkin haklar saklı tutularak 50.000,00 TL maddi tazminat isteminde bulunulmuş; İlk Derece Mahkemesince, davanın kabulü ile 50.000,00 TL’nin davalıdan tahsiline hükmedilmiştir. Taraf vekillerinin istinaf başvuruları üzerine Bölge Adliye Mahkemesince tarafların istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir. Bu karara karşı davalı vekili temyiz isteminde bulunmuştur.
+Davalı vekili tarafından temyize konu edilen miktar 50.000,00 TL olup temyiz kesinlik sınırının altında kalmaktadır. O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp davalı vekilinin temyiz dilekçesinin HMK’nın 362/1-a maddesi gereğince reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz dilekçesinin HMK 362/1-a maddesi gereğince REDDİNE, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 30.11.2022 gününde oy birliğiyle karar verildi.
