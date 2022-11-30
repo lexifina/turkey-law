@@ -1,0 +1,46 @@
+T.C. ADANA 3. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2022/879 Esas - 2022/981
+T Ü R K M İ L L E T İ A D I N A
+
+T.C.
+ADANA
+3. ASLİYE TİCARET MAHKEMESİ
+
+K A R A R
+
+ESAS NO : 2022/879
+KARAR NO : 2022/981
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+DAVACI : ... - ...
+...
+VEKİLİ : ...
+...
+DAVALI : ... - ...
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 29/11/2022
+KARAR TARİHİ : 30/11/2022
+KARAR YAZIM
+TARİHİ : ...
+
+I-DAVA
+Davacı vekili 29/11/2022 tarihli dilekçesi ile Adana 13. Asliye Hukuk Mahkemesinin 2021/... esas sayılı numarası ile görülmekte olan dava bakımından dava konusu uyuşmazlıkla sınırlı kalmak kaydıyla ... 'nin taraf teşkil edebilmesi amacıyla şirketin ihyasını ve Adana 3. Asliye Ticaret Mahkemesinin 2022/... esas sayılı dosyası ile birleştirilmesine karar verilmesini talep etmiştir.
+II-SAVUNMA
+Davalı tarafın cevapları alınmamıştır.
+III-DELİLLER VE GEREKÇE
+Mahkememizin 2022/... esas sayılı dosyasının incelenmesinden aynı davacının davalı aleyhine 01/06/2022 tarihinde aynı şirket hakkında ihya davası açtığı anlaşılmıştır.
+6100 sayılı HMK 166/1. maddesi gereğince aynı yargı çevresine aynı sıfat ve düzeydeki hukuk mahkemelerinde açılmış bulunan davalar aralarında bağlantı bulunması halinde birleştirilebilir. Somut olayda mahkememize açılan her iki davada taraflar ve talep konusu aynıdır. Her iki dava da benzer maddi vakıalara dayanmaktadır. Davalar arasında bağlantı bulunduğundan mahkememizdeki davanın ilk açılan dava olan Mahkememizin 2018/... esas sayılı dosyasındaki dava ile birleştirilmesi gerektiği kanaatine varılmıştır.
+
+H Ü K Ü M
+
+1-Dava dosyamızın mahkememizin 2022/... Esas sayılı dosyası ile BİRLEŞTİRİLMESİNE, yargılamanın önce açılan mahkememizin 2022/... esas dosyası üzerinden yürütülmesine, birleştirilen dosyada verilecek nihai hüküm ile birlikte istinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda oy birliğiyle karar verildi.
+
+Başkan ...
+
+Üye ...
+
+Üye ...
+
+Katip ...
