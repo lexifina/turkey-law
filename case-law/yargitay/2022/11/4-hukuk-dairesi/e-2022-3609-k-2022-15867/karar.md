@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/3609 E. , 2022/15867 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay (kapatılan) 17. Hukuk Dairesi'nin 18/12/2019 gün 2018/2469 E, 2019/12160 K sayılı ilamında; manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli de gözönünde tutularak, B.K.’nun 47. maddesindeki özel haller dikkate alınarak, hak ve nasafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, M.K'nun 4. maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nasafete göre hükmedeceği öngörülmüştür.
+Belirtilen hususlar dikkate alındığında, davacılar lehine takdir olunan manevi tazminatların bir miktar az olduğu görülmüş ve hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir” gerekçeleri ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma ilamına uyma kararı verilerek yapılan yargılama sonunda; tüm davacılar maddi tazminat isteklerinden feragat ettiklerinden tüm davalılar yönünden maddi tazminat talebinin feragat nedeniyle reddine, manevi tazminat istemlerinin kısmen kabulü ile davacılar .... ve ... yönünden ayrı ayrı 35.000,00 TL manevi tazminatın davalılar ... ve ...'dan talep gibi dava tarihinden itibaren yasal faiziyle birlikte müştereken ve müteselsilen tahsili ile bu davacılara verilmesine, davacı ... yönünden hem torunun vefatı hem kendisinin yararlanması nedeniyle 25.000,00 TL manevi tazminatın davalılar ... ve ...'dan talep gibi dava tarihinden itibaren yasal faiziyle birlikte müştereken ve müteselsilen tahsili ile bu davacıya verilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına, dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacılardan alınmasına 30/11/2022 gününde oybirliğiyle karar verildi.
