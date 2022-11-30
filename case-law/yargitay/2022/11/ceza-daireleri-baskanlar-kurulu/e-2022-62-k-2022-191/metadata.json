@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Ceza Daireleri Başkanlar Kurulu",
+  "esas_no": "2022/62",
+  "karar_no": "2022/191",
+  "decision_date": "2022-11-30",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=984724100",
+  "source_id": "984724100",
+  "source_sha256": "70b255520a303ab17b97c2ade888bdc2caefe89fa0e3020564b6628695ce4e05",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:984724100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
