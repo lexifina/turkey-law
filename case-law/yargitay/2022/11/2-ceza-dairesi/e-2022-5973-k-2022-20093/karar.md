@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/5973 E. , 2022/20093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit, hakaret, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Suç tarihinde uzlaşma kapsamında olmayan TCK'nın 151/1. ve 106/1-1. maddelerinde düzenlenen mala zarar verme ve tehdit suçları ile uzlaşma kapsamında olan hakaret suçunun birlikte işlenmesi nedeniyle uzlaşma hükümlerinin uygulanamayacağı, ancak hükümden sonra 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemlerine uyan TCK'nın 151/1. ve 106/1-1. maddelerinde düzenlenen mala zarar verme ve tehdit suçlarının uzlaşma kapsamına alındığı nazara alınarak, hakaret, tehdit ve mala zarar verme suçlarından uzlaştırma işlemi yapılması gerektiğinden Dairemizin 24/05/2021 tarihli 2020/23686 Esas ve 2021/10115 Karar sayılı bozma ilamı ile kararın bozulduğu, mahkemece bozma sonrası dosyanın uzlaştırma bürosuna gönderildiği, uzlaştırma bürosunca katılana yapılan ilk tebligatta “adresin kapalı olduğu, komşusu marketçi Duran Bey’in muhatabın öldüğünü sözlü olarak beyan ettiği, muhatap öldüğü için tebliğ imkansızlığından merciine iade edildiği” nin belirtildiği, MERNİS adresine gönderilen tebligatın ise Tebligat Kanununun 21/2. maddesi uyarınca tebliğ edildiği, katılan hakkında yapılan UYAP kaydında katılanın sağ olduğunun belirtildiği anlaşılmakla; katılan hakkında yapılacak araştırma sonucu öldüğünün tespiti halinde katılanın yasal mirasçıları ile uzlaştırma işlemlerinin yapılması gerektiği gözetilmeden uzlaştırma işlemlerinin teklif aşamasında kaldığından bahisle yargılamaya devam edilerek sanık hakkında hüküm kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle istem gibi BOZULMASINA, 30/11/2022 tarihinde oy birliğiyle karar verildi.
