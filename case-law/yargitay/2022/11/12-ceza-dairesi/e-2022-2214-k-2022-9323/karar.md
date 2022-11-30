@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/2214 E. , 2022/9323 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık ve sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İncelenen dosyada; 05.08.2017 tarihli ve 30145 Mükerrer sayılı Resmi Gazete'de yayımlanan 7035 sayılı Bölge Adliye ve Bölge İdare Mahkemelerinin İşleyişinde Ortaya Çıkan Sorunların Giderilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 21. maddesi ile değişik 5271 sayılı CMK'nın 291. maddesinin 1. fıkrasındaki 15 günlük sürenin istinaf mahkemelerine ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanunun 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'un 310. maddesine göre 1 hafta olduğu gözetilmeksizin, hüküm fıkrasında temyiz süresinin "15 gün" olarak belirlenmesi suretiyle sanık müdafiinin yanıltıldığı anlaşılmakla yapılan incelemede;
+Dosya içeriğine göre, gündüz vakti, meskun mahal dışında, sürücü belgesiz ve 110 promil alkollü sanığın sevk ve idaresindeki otomobil ile bölünmüş caddede seyir halindeyken sola virajı alamayıp direksiyon hakimiyetini kaybederek orta refüj taşlarına ve orta refüjdeki ağaçlara çarparak aracın karşı yöne devrilmesi sonucu bir kişinin ölmesi, bir kişinin nitelikli şekilde yaralanmasıyla sonuçlanan olayda, sanığın tamamen kusurlu olduğu anlaşılmakla,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sanığın kastı olmadığına, eksik incelemeye, takdiri indirim uygulanmadığına ilişkin temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 30.11.2022 tarihinde oy birliğiyle karar verildi.
