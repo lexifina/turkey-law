@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/7924 E. , 2022/20064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Dairemizin 21/10/2020 tarihli bozma ilamından önce verilen ve yalnızca sanıklar tarafından temyiz edilen 05/05/2015 tarihli kararda sanık ... hakkında hırsızlık suçundan 5237 sayılı TCK’nın 142/1-b, 62/1. maddeleri uyarınca hükmolunan 1 yıl 8 ay, sanık ... hakkında TCK’nın 165/1. maddesi uyarınca hükmolunan 1 yıl hapis ve 10.000 TL adli para cezasının, 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanıklar lehine infaz bakımından kazanılmış hak teşkil ettiği gözetilmeden, bozma üzerine yapılan yargılama sonucunda sanık ... hakkında 5237 sayılı TCK’nın 142/2-h, 62/1. maddeleri uyarınca verilen 4 yıl 2 ay hapis cezasının, 1 yıl 8 ay hapis cezası üzerinden infazı yerine sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına, sanık ... bakımından ise sanık hakkında TCK’nın 142/2-h maddesi uyarınca verilen 5 yıl hapis cezasının, 1 yıl hapis ve 10.000 TL adli para cezası üzerinden infazı yerine sanığın 1 yıl hapis ve 10.000 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, ancak bu aykırılıkların 1412 sayılı CMUK’nın 322. maddesine göre düzeltilmesi mümkün olduğundan, 1412 sayılı CMUK’nın 326/son maddesi uyarınca kazanılmış hak gözetilerek, sanık ... hakkında 5237 sayılı TCK’nın 142/2-h, 62/1. maddeleri uyarınca verilen 4 yıl 2 ay hapis cezasının, 1 yıl 8 ay hapis cezası üzerinden, sanık ... hakkında TCK’nın 142/2-h maddesi uyarınca verilen 5 yıl hapis cezasının, 1 yıl hapis ve 10.000 TL adli para cezası üzerinden infazının yapılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 30/11/2022 gününde oy birliğiyle karar verildi.
