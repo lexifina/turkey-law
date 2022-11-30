@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2021/17337 E. , 2022/17997 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, konut dokunulmazlığının ihlali,
+6136 sayılı Yasaya aykırılık, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1-Sanıklar ..., ... ve ... haklarında, mağdur ...'a karşı konut dokunulmazlığının ihlali; mağdurlar ..., ..., ... ve ... ... karşı 4'er kez kasten yaralama; mağdur ...'a karşı mala zarar verme suçlarından kurulan hükümlere yönelik sanıklar ile sanıklar müdafiinin temyiz taleplerinin incelenmesinde;
+Sanıklara yüklenen suçların yasa maddelerinde öngörülen cezalarının türü ve üst sınırları itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e ve 67/4. maddelerinde belirlenen 12 yıllık olağanüstü dava zamanaşımının, suçların tarihi olan 03.11.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla; sanıklar ile sanıklar müdafinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4 ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+2- Sanık ... hakkında, mağdur ...'e karşı mala zarar verme suçundan kurulan hükme yönelik sanığın temyiz talebinin incelenmesinde;
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e ve 67/4. maddelerinde belirlenen 12 yıllık olağanüstü dava zamanaşımının, suç tarihi olan 03.11.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla; sanığın temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+3- Sanık ... hakkında mağdur ...'e karşı mala zarar verme ve 6136 sayılı Yasa'ya aykırılık suçlarından kurulan hükümlere yönelik sanığın temyiz talebinin incelenmesinde;
+UYAP ortamından alınan nüfus kaydına göre, sanığın hükümden sonra 26.06.2017 tarihinde vefat ettiğinin anlaşılması karşısında, bu husus araştırılarak 5237 sayılı TCK.nın 64. maddesi gereğince hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.11.2022 gününde oybirliğiyle karar verildi.
