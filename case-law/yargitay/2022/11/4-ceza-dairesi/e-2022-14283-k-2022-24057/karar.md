@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2022/14283 E. , 2022/24057 K.
+
+"İçtihat Metni"KARAR
+
+Hakaret suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/4, 62, 52/2. maddeleri gereğince 1.740,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair ... Asliye Ceza Mahkemesinin 26/10/2021 tarihli ve 2021/893 esas, 2021/1159 sayılı kararına karşı sanık tarafından yapılan itirazın reddine ilişkin mercii ... Ağır Ceza Mahkemesinin 22/12/2021 tarihli ve 2021/959 Değişik İş sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 12/10/2022 gün ve 2022/14283 sayılı istem yazısıyla Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “Dosya kapsamına göre, somut olayda katılan vekili Avukat ...'nun UYAP üzerinden gönderdiği 16/12/2021 tarihli dilekçesinde şikayetten vazgeçtiklerini belirtmesi ve sanığın şikayetten vazgeçmeyi kabul etmediğine dair bir beyanın da bulunmaması karşısında, sanık hakkında soruşturulması ve kovuşturulması şikayete bağlı hakaret suçundan anılan Kanun'un 73/4. maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddeleri gereğince, şikayet yokluğu nedeniyle düşme kararı verilmesi gerektiği gözetilmeden, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+5237 sayılı TCK'nın 131/1. maddesinde, “Kamu görevlisine karşı görevinden dolayı işlenen hariç; hakaret suçunun soruşturulması ve kovuşturulması, mağdurun şikâyetine bağlıdır." hükmüne yer verildiği,
+Aynı Kanunun 73. maddesinin 4. fıkrasında ise, “Kovuşturma yapılabilmesi şikayete bağlı suçlarda kanunda aksi yazılı olmadıkça suçtan zarar gören kişinin vazgeçmesi davayı düşürür." hükümleri düzenlenmiştir.
+5271 sayılı CMK'nın 223. maddesinin 8. fıkrasında da, “Türk Ceza Kanununda öngörülen düşme sebeplerinin varlığı yada soruşturma ya da kovuşturma şartının gerçekleşmeyeceğinin anlaşılması hallerinde, davanın düşmesine karar verilir." hükmü yer almaktadır.
+İncelenen somut olayda; mağdur vekilinin 16/12/2021 tarihli dilekçesinde şikayetten vazgeçtiklerini belirtmesi, sanığın da 20/10/2021 tarihli talimat duruşmasında şikayetten vazgeçme olursa kabul ettiğini beyan etmesi karşısında; sanık hakkında soruşturulması ve kovuşturulması şikayete bağlı hakaret suçundan anılan Kanun'un 73/4. maddesi ile CMK'nın 223/8. maddeleri gereğince, şikayet yokluğu nedeniyle düşme kararı verilmesi gerektiği gözetilmeden, itirazın kabulü yerine reddine karar verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteği doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Sanık ... hakkında hakaret suçundan, ... Ağır Ceza Mahkemesinin 22/12/2021 tarihli ve 2021/959 Değişik İş sayılı kararının, 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2- CMK’nın 309. maddesinin 4-a fıkrası gereğince sonraki işlemlerin mahallinde tamamlanmasına, dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/11/2022 tarihinde oy birliğiyle karar verildi.
