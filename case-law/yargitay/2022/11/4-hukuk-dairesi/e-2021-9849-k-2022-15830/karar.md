@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/9849 E. , 2022/15830 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : İstanbul 3. Asliye Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; davanın kısmen kabulüne dair verilen kararın istinaf incelemesinde; istinaf başvurusunun kabulüne, kararın kaldırılmasına, davanın husumet yokluğu nedeni ile reddine dair verilen kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+K A R A R
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 sayılı Kanunun 44. maddesiyle HMK’ya eklenen Ek-Madde 1’de öngörülen yeniden değerleme oranı dikkate alındığında 2020 yılı için 72.070,00 TL’dir.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 72.070,00 TL’yi geçmeyen davalara ilişkin Bölge Adliye Mahkemesi kararlarının temyizi kabil değildir. Kesin olan kararların temyizinin istenilmesi halinde Bölge Adliye Mahkemesi Hukuk Dairesi tarafından bu konuda temyiz dilekçesinin reddine karar verilebileceği gibi, verilmemiş olması halinde Yargıtayca da temyiz isteminin reddine karar verilebilecektir.
+Temyize konu kararda, davacı yönünden ilk derece mahkemesi kararına karşı istinaf yoluna başvurulmamış olmasına göre reddedilen tazminat tutarı 9.205,77 TL olup karar anılan yasanın yürürlüğünden sonra verildiğinden davacı bakımından kesin niteliktedir. O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp davacı vekilinin temyiz dilekçesinin HMK’nın 362/1-a maddesi gereğince reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin hükmün miktar yönünden kesin olması nedeniyle REDDİNE, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 30.11.2022 gününde oybirliğiyle karar verildi.
