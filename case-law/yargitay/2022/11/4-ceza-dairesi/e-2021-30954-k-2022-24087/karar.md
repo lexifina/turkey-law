@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2021/30954 E. , 2022/24087 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme, 6136 sayılı Yasaya muhalefet
+
+KARAR
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya görüşüldü:
+6136 sayılı Yasaya muhalefet ve görevi yaptırmamak için direnme suçlarından, hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, hakaret suçu açısından ise 24/10/2019 tarihinde yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 29. maddesiyle değişik CMK'nın 286. maddesinin 3. fıkrası ve aynı Kanun'un geçici 5. maddesinin "f" fıkrasına göre, CMK'nın 286/3. maddesinde yapılan düzenlemenin, 7188 sayılı Kanun'un yayımlandığı tarihten itibaren on beş gün içerisinde talep edilmesi koşuluyla aynı suçlarla ilgili olarak bölge adliye mahkemelerince verilmiş kesin nitelikteki kararlar hakkında uygulanacağının belirtilmesi karşısında, sanığın kararı on beş günlük yasal süreden sonra temyiz ettiği anlaşılmakla, ... Bölge Adliye Mahkemesince verilen temyiz isteminin reddine ilişkin 01/10/2020 tarihli ek kararda bir isabetsizlik bulunmadığından, tebliğnameye uygun olarak, ek karara yönelik sanık ...’ın TEMYİZ İSTEMİNİN REDDİNE,
+28/02/2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi gereğince dosyanın ... Asliye Ceza Mahkemesi'ne, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmesine, 30/11/2022 tarihinde oy birliğiyle karar verildi.
