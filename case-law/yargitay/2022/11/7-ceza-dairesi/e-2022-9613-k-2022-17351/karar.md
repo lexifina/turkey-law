@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2022/9613 E. , 2022/17351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra ... Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK'nun 62/1. maddesi yerine fıkra numarası gösterilmeksizin TCK'nun 62. maddesinin yazılması, yine gün adli para cezasının paraya çevrilmesi sırasında uygulama maddesinin TCK'nun 52/2. madde ve fıkrası yerine TCK'nun 52. maddesi şeklinde gösterilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+Hapis cezası ertelenen sanık hakkında; sanığın denetim süresi içinde kasıtlı suç işlenmesi halinde ertelenen cezanın kısmen veya tamamen infaz edileceği ihtarına karar verilirken uygulama maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nun 232/6. maddesine aykırı davranılması, yine TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağı ihtarının yapılmaması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8.maddesi gereğince yürürlükte bulunan CMUK’nun 322.maddesi uyarınca,
+Hüküm fıkrasında gün adli para cezasının belirlenmesine ilişkin bentte yer alan "TCK.nın 52" ibaresi çıkartılarak yerine "TCK'nun 52/2." ibaresinin eklenmesi,
+Hükmün hapis cezası ertelenen sanığın denetim süresi içinde kasıtlı suç işlenmesi halinde ertelenen cezanın kısmen veya tamamen infaz edileceği ihtarına ilişkin kısmına "TCK'nun 51/7. maddesi gereğince" ifadesinin eklenmesi, yine sanık hakkında verilen uzun süreli hapis cezasının ertelenmesine ilişkin bendinin devamına "TCK'nun 51/8. maddesi gereğince denetim süresini iyi halli geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarına" ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30/11/2022 tarihinde oy birliğiyle karar verildi.
