@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2021/17222 E. , 2022/9617 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVACILAR : Zeliha Bayar Ve Müşterekleri
+DAVA TÜRÜ : Uygulama Kadastrosu
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece verilen davanın kısmen kabulüne dair hükmün dahili davalı ... vekili, Hazine vekili ve ... vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+K A R A R
+Uygulama kadastrosu sırasında temyize konu Alaşehir İlçesi Killik - İstiklal Mahallesi çalışma alanında bulunan ve tapuda ... ve müşterekleri adına kayıtlı eski 88 parsel sayılı 15.800,00 metrekare yüzölçümündeki taşınmaz, 346 ada 5 parsel numarasıyla ve 13.788,18 metrekare yüzölçümlü olarak; mera olarak tespit edilen eski 203 parsel sayılı 200.300,00 metrekare yüzölçümündeki taşınmaz, 346 ada 6 parsel numarasıyla ve 200.509,81 metrekare yüzölçümlü olarak tespit edilmiştir.
+Davacı ..., paydaşı olduğu 346 ada 5 parsel sayılı taşınmazın yüzölçümünün azaldığını, eksikliğin temyize konu olmayan komşu 346 ada 4 parsel sayılı taşınmazdan kaynaklandığını ileri sürerek dava açmış, yargılama sırasında komşu 346 ada 6 parsel sayılı taşınmaz davaya dahil edilmiştir.
+Mahkemece “Davacıya, paydaşı olduğu 346 ada 5 parsel sayılı taşınmazın diğer maliklerinin davaya katılımlarını sağlamak üzere süre ve imkan tanınması” gereğine değinen Yargıtay bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 346 ada 6 parsel sayılı taşınmazın 11.11.2014 havale tarihli teknik bilirkişi raporuna ekli krokide (A) harfi ile gösterilen 801,17 metrekarelik bölümünün taşınmazdan ifrazı ile 346 ada 5 parsel sayılı taşınmaza eklenmesine, böylece 346 ada 5 parsel sayılı taşınmazın 14.589,35 metrekare, 346 ada 6 parsel sayılı taşınmazın ise 199.708,64 metrekare yüzölçümüyle tesciline karar verilmiş; hüküm, dahili davalı ... vekili, Hazine vekili ve ... vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 59,30 TL peşin harcın onama harcına mahsubu ile kalan 21,40 TL'nin temyiz eden ... ve ... Büyükşehir Belediye Başkanlığından ayrı ayrı alınmasına 30.11.2022 tarihinde oy birliğiyle karar verildi.
