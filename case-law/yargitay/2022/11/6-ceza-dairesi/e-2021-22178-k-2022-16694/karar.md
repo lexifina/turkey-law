@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2021/22178 E. , 2022/16694 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Nitelikli hırsızlık suçundan hüküm kurulmasına yer olmadığına
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+... Anadolu 7. Ağır Ceza Mahkemesinin 14.06.2017 gün ve 2015/312, 2017/424 E.K. sayılı kararıyla kurulan mahkumiyet hükmünün, Yüksek Yargıtay 13. Ceza Dairesinin 12.12.2018 gün ve 2018/1957-18149 E.K. sayılı ilamı ile nitelikli hırsızlık suçunun onanmak suretiyle kesinleştiği ancak kamu malına zarar verme suçundan verilen hükmün ise bozulmasına karar verilmesi nedeniyle yapılan yargılama sonucu ... Anadolu 7. Ağır Ceza Mahkemesinin 2019/4 Esas sayılı dosyası üzerinden kamu malına zarar verme suçundan hüküm kurulmakla yetinilmesi yerine 27/03/2019 tarihli celsede kısa kararda sehven hırsızlık suçundan da yeniden hüküm kurulduğu anlaşılmakla; Yargıtay 13. Ceza Dairesinin 20.02.2020 gün ve 2020/284-2020/2298 E.-K. sayılı ilamı ile gerekçeli karar yazımı aşamasında bu yanlışlığın fark edilmesi halinde dahi hüküm fıkrasının değiştirilemeyeceği, bu hükmün yok hükmünde olduğu gerekçesiyle hükmün nitelikli hırsızlık suçundan bozulmasına karar verilmesi nedeniyle mahkemece sanık ... hakkında verilen "Nitelikli Hırsızlık" suçundan verilen 5271 sayılı CMK’nın 223/1. maddesinde belirtilen hüküm türleri arasında sayılmayan "hüküm kurulmasına yer olmadığına" dair kararın, temyiz kabiliyetinin bulunmadığının anlaşılması karşısında temyiz talebinin reddiyle dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 30.11.2022 tarihinde oybirliğiyle karar verildi.
