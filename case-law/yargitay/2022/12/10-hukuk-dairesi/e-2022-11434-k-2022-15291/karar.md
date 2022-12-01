@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2022/11434 E. , 2022/15291 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : Adana Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+No :
+
+Dava, 1 (bir) günlük sigortalılık süresinin tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne şeklinde verilen karara karşı davalı Sosyal Güvenlik Kurumu vekili tarafından istinaf yoluna başvurulması üzerine, Adana Bölge Adliye Mahkemesi 12. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Adana Bölge Adliye Mahkemesi 12.Hukuk Dairesince verilen kararın davalı Sosyal Güvenlik Kurumu vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 108. maddesi gereğince sigortalılık başlangıç tarihinin belirlenmesine ilişkin açılan her dava, sigortalılığın saptanması istemini de içerdiğinden, aynı Kanunun 79/10 maddesi kapsamında bir günlük çalışmanın belirlenmesi davasıdır. Bu nedenle hizmet tespiti davalarındaki kanıtlama yöntem ve ilkeleri benimsenip uygulanmalı, başka bir anlatımla, sigortalılıktan söz edilebilmesi için, çalışmanın varlığı, hizmet tespiti davaları yönünden kabul edilen yöntem ve ilkelere uygun biçimde saptanmalıdır.
+Davacı, 1991 yılında müfettiş tutanağına göre asgari ücretle çalışmasının tespitine karar verilmesini talep ve dava etmiştir. İlk Derece Mahkemesince davanın kabulü ile davacının 61072.01 sicil numaralı işyerinde 01.09.1991 tarihinde 1 gün süre ile hizmet akdine bağlı olarak asgari ücretle çalıştığının tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, 01.09.1991 tarihli işe giriş bildirgesinin ... işyerince düzenlenmiş olup Kurum kayıtlarına 17.01.1992 tarihinde intikal ettiği, davacının hizmet cetveline göre 506 sayılı Yasa kapsamında ilk hizmetlerinin 27.04.1994 tarihinde başladığı anlaşılmaktadır. Bu durumda eldeki davanın sigortalılık başlangıç tarihinin tespiti istemli olarak açılmış olduğunun kabulü ile Mahkemece sigortalılık başlangıç tarihinin tespitine ilişkin de bir hüküm kurulması gerekir iken yazılı şekilde kurulan hüküm usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Adana 1. İş Mahkemesi’nce kurulan hükmün 1 (bir) numaralı bendine ilave olarak “davacının sigortalılık başlangıç tarihinin 01.09.1991 tarihi olduğunun tespitine,” ibarelerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 01.12.2022 gününde oybirliğiyle karar verildi.
