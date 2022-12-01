@@ -1,0 +1,43 @@
+T.C. KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ TÜRK MİLLETİ ADINA
+2. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : ...
+VEKİLİ : Av. ...
+
+DAVA : Alacak (Kooperatif Aidat Borcundan Kaynaklanan)
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : 09/12/2022
+
+Mahkememizde görülmekte olan Alacak (Kooperatif Aidat Borcundan Kaynaklanan) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Müvekkilinin ... tarihinde yapılan genel kurul toplantısında biten ve teslim edilen konutların geçici maliyetlerinin tespiti için komisyon kurulması, belirlenen maliyetin ve şerefiye bedellerinin ilgili üyelere tebliğ edilmesi yönünde karar aldığını, söz konusu karar gereğince 196 dairenin geçici maliyetleri çıkartılarak üyelerden tahsil edildiğini, genel kurul tarafından şimdiye kadar kesin maliyet bedellerinin belirlenmesine ve üyelerden tahsiline yönelik bir karar alınmadığını, sadece 196 üyeden geçici maliyet bedeli alındığını, söz konusu geçici maliyet raporu incelendiğinde kesin maliyet raporunda bulunması gereken özelliklerin bulunmadığını, hesaplamaların eksik ve hatalı olduğunu, geçici maliyet niteliğinde olduğunu, söz konusu hesaplamada arsa sahiplerine yapılan dairelerin maliyetlerinin ortaklara pay edilmediğini, arsa sahiplerine verilecek dairelerin maliyetlerinin dairesini teslim almamış üyeler üzerine bırakıldığını, yapılan hesaplamada belirlenen kat, cephe ve şerefiye bedelinin de gerçeği yansıtmadığını, davacı tarafından bugüne kadar 196 adedi üyelere, 197 adedi arsa sahiplerine olmak üzere 393 daire teslimi yapıldığını, halihazırda 152 kooperatif üyesi ve 157 arsa sahibi olmak üzere 309 dairenin imalatının yarım kaldığını ve tesliminin yapılamadığını, daire teslimi yapılan üyelere ferdileştirme suretiyle tapularının verildiğini, ancak hesaplamanın yanlış yapılması sebebiyle kooperatif borçlarının ve arsa sahiplerine verilecek konut maliyetlerinin dairesini henüz almamış üyelere kaldığını, bu hatanın ortadan kaldırılması için kooperatifin ... tarihinde yapılan olağan genel kurul toplantısında şimdiye kadar yapılan tüm geçici/kesin maliyet bedellerinin iptali ve yeniden maliyet yapılmasına yönelik karar alındığını, bu kararın herhangi bir muhalefet şerhi olmadan oybirliği ile alındığını, genel kurul kararının iptaline yönelik bir dava açılmadığını ve kararın kesinleştiğini, yönetim kurulu tarafından kesin maliyet hesabı yapılması için süreç başlatıldığını, hesaplanan kesin maliyetlerin ana sözleşmenin 61. Maddesindeki usule uygun şekilde üyelere tebliğ edildiğini, 15 günlük itiraz süreci ve devamındaki usul uygulanarak tüm üyelere paylarına düşen kesin maliyet borcunun tebliğ edilerek ödeme yapmalarının talep edildiğini, verilen süre içinde ödemelerini yapmayan üyelerle ilgili yasal süreç başlatıldığını, davalının da verilen süreye rağmen borcunu ödemediğini, kooperatifin en yetkili organının genel kurul olduğunu ve aldığı kararların tüm üyeleri bağlayacağını, son genel kurulda alınan kararın amacının üyeler arasındaki eşitliği sağlamak olduğunu, davacı kooperatifin henüz tasfiye aşamasına girmediğini, inşaat faaliyetlerinin devam ettiğini, davacının tamamlamış olduğu daireleri ve tapusunu üyelere verdiğini, müvekkili kooperatif tarafından işbu davayla emsal Kayseri Asliye Ticaret Mahkemelerinde 160' a yakın dava açıldığını, 130' a yakınının lehlerine çıktığını, lehlerine çıkan 140' a yakın dosyanın çoğununda istinaf edildiğini, Kayseri Bölge Adliye Mahkemesinin davalıların istinaf taleplerinin esastan reddine karar verdiğini, davalıların istinaf mahkemesinin kararının birçoğunu temyiz ettiğini, dosyaların temyiz incelemesinde olduğunu, bu nedenlerle şimdilik 6,000-TL kesin maliyet bedeli alacağının davalıya tebliği ile kesinleşmesinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalı vekilinin cevap dilekçesinden özetle; mahkemenin yetkisiz olduğunu yetki nedeniyle davanın reddi gerektiğini, davaya konu talebin zamanaşımına uğradığını, zamanaşımı nedeniyle de davanın reddi gerektiğini, dosya içerisine gelen müzekkere cevaplarına bakıldığında gayrimenkullerin müvekkili adına değil müvekkilini eski eşi ... adına kayıtlı olduğunu, somut olayda davaya borçlu sıfatına sahip olmayan müvekkili ...' karşı ikame edilmiş olup asıl borçlu olan eski eş ... adına yöneltilmesi gerektiğini, tüm bu açıklanan nedenlerle, davanın öncelikle usulden reddini, aksi halde esastan reddini, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
+DELİLLER: Kooperatif ana sözleşmesi ve genel kurul karar evrakları.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, davacı kooperatif tarafından, kooperatif üyesi olan davalı aleyhine kooperatif genel kurulu kararı uyarınca oluşturulan komisyon tarafından yapılan kesin maliyet hesabı doğrultusunda davalıdan talep edilen alacağa ilişkindir.
+Davacının dosyaya sunduğu delil ve belgelerden, davalı ile davacı kooperatif arasında ortaklık/ üyelik ilişkisi bulunmadığı, davalının eski eşi olan dava dışı başka bir kişiye ait ortaklık ilişkisinin bulunduğu anlaşılmakla davanın pasif husumet yokluğu nedeniyle usulden reddine dair aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenler ile;
+1-Pasif husumet yokluğu nedeniyle davanın reddine,
+2-Alınması gereken 80,70-TL karar ve ilam harcının dava açılırken davacı tarafından yatırılan 102,47-TL peşin harçtan mahsubu ile artan 21,77-TL harcın karar kesinleştiğinde ve talebi halinde davacıya iadesine,
+3-Davacı tarafından yapılan yargılama harç ve giderlerinin kendi üzerinde bırakılmasına, lehine vekalet ücreti takdirine yer olmadığına,
+4-Davalı kendisini vekil ile temsil ettirdiğinden A.A.Ü.T. 7/2. Maddesi uyarınca belirlenen 6.000,00-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+5-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-11-13. maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 1.320,00-TL arabuluculuk ücretinin (yargılama gideri) davacıdan alınarak Hazine' ye gelir kaydına,
+6-Davacı tarafından yatırılan gider avansından artan kısmın karar kesinleştiğinde davacı tarafa iadesine,
+Dair, davalı vekilinin yüzüne karşı, davacının yokluğunda, kararın tebliğ tarihinden itibaren 2 HAFTA içerisinde mahkememize ve bulunulan yer Asliye Ticaret mahkemesine dilekçe ile başvurmak koşuluyla Kayseri BAM İstinaf yasa yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. ...
+
+Katip ...
+¸E-imzalıdır
+
+Hakim ...
+¸E-imzalıdır
