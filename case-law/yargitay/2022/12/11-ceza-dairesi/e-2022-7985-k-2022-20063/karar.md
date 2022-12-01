@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2022/7985 E. , 2022/20063 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR TARİHİ : ...
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+...
+...
+
+5271 sayılı CMK'nin 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adli para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, bu karara yönelik temyiz isteminin reddine ilişkin Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesinin 09.03.2021 tarihli ek kararına yönelik katılan vekilinin temyiz nedenleri yerinde görülmediğinden CMK'nin 296/2 ve 298. maddeleri gereğince REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmesine, 01.12.2022 tarihinde oybirliğiyle karar verildi.
+
+Yz.İşl.Md. Y.
+
+...
