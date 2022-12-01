@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2022/9381 E. , 2022/20053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+...
+
+Sanığın adresi tespit edilemediğinden bahisle yokluğunda verilen mahkumiyet hükümlerinin sanığa Resmi Gazete ile ilan edildiği, 7201 sayılı Tebligat Kanunu'nun 29.maddesinde, "ilan alakalının ıttılaına en emin bir şekilde vasıl olacağı umulan ve varsa ayrıca tebliği çıkaran merciin bulunduğu yerde intişar eden birer gazetede yapılır" hükmü mevcut olup bu düzenleme karşısında, kolayca ulaşma ve tebligatı öğrenme olanağını kısıtlayan Resmi Gazete yoluyla yapılan ilanen tebliğin usulsüz olduğu anlaşılmakla; sanığın 07.06.2017 tarihli temyiz talebinin süresinde olduğu anlaşılmakla, tebliğnamede süreden ret isteyen görüşe iştirak edilmeyerek yapılan incelemede;
+Sanığın, müşteki ...'na ait üzerinde kendi fotoğrafı bulunan sürücü belgesini kullanmak suretiyle mağdur ...'dan kiraladığı suça konu aracı hırsızlık suçunda kullandığında olayın ortaya çıktığı, bu şekilde resmi belgede sahtecilik ve dolandırıcılık suçlarını işlediği iddia olunan olayda; emniyet müdürlüğünün maddi varlıklarından olan sahte sürücü belgesi kullanılarak gerçekleştirilen eylemin 5237 sayılı TCK'nin 158/1-d bendinde düzenlenen "kamu kurum ve kuruluşlarının aracı olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturup oluşturmadığına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu, resmi belgede sahtecilik suçunun da bu suçla bağlantılı olup yargılamanın birlikte yürütülmesi gerektiği gözetilerek görevsizlik karan verilmesi gerekirken, yargılamaya devamla dolandıncılık ve resmi belgede sahtecilik suçlanndan mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ceza miktan itibarıyla sanığın kazanılmış hakkının saklı tutulmasına, UYAP sisteminden yapılan sorgulamaya göre sanığın bu suçtan hükümlü olarak bulunduğunun anlaşılması karşısında, bozma sebebine göre sanığın İNFAZIN DURDURULMASINA, başka bir suçtan hükümlü veya tutuklu değilse derhal TAHLİYESİNE, salıverilmesinin temini için ilgili Cumhuriyet Başsavcılığına yazı yazılmasına, 01.12.2022 tarihinde oy birliğiyle karar verildi.
+
+Yz.İşl.Md. Y.
+...
