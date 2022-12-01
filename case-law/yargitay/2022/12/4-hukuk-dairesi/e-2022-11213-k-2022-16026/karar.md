@@ -1,0 +1,20 @@
+4. Hukuk Dairesi 2022/11213 E. , 2022/16026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı ... tarafından verilen itirazın kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, 18.09.2016 tarihinde davalının trafik sigortacısı olduğu araç ile müvekkilinin yolcusu olarak bulunduğu aracın karıştığı trafik kazası neticesinde davacının yaralandığını belirterek, belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, talep arttırım dilekçesi ile talebini 64.643,35 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+... tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvurunun usulden reddine karar verilmiş; karara davacı vekili tarafından itiraz edilmiştir.
+... tarafından davacı vekilinin itirazın kabulü ile 64.643,35 TL sürekli iş göremezlik tazminatının 17.05.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline dair verilen karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, hakem heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemin ilişkindir.
+Haksız fiile dayalı tazminat davalarında kusurun belirlenmesi tazminatın doğru tespitinde önemli bir yer tutmaktadır.
+Dava konusu trafik kazasına ilişkin kaza sonrası düzenlenen trafik kazası tespit tutanağında; davalı sigortalı araç sürücüsünün “kontrolsüz kavşaklarda sağdan gelen araca ilk geçiş hakkını vermemek”, davacının içinde bulunduğu motosiklet sürücüsünün ise “kavşaklara yaklaşırken kavşaktaki şartlara uyacak şekilde yavaşlamamak” kusurlarının olduğu belirlenmiştir.
+Hükme esas alınan hesap raporunda, kazaya neden olan her iki aracın da kusurlu olduğu gerekçesi ile %50 kusur oranı üzerinden hesaplama yapılmıştır.
+6100 sayılı HMK'nun 266/1. maddesi "Mahkeme, çözümü hukuk dışında, hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir" düzenlemesine yer vermiştir.
+Hakem Heyetince, alanında uzman bilirkişiden kusur dağılımına ilişkin, ayrıntılı, gerekçeli ve denetime elverişli rapor alındıktan sonra çıkan sonucuna göre maddi tazminat miktarı takdiri gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması isabetli olmamıştır.
+Kabule göre, Sigortacılık Kanunu 30/17 maddesi ile 19.01.2016 tarihli ve 29598 Resmî Gazete'de yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinde "Tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir. Heyetçe verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi, ancak hesaplanan miktarın maktu vekalet ücretinin altında kalması halinde maktu vekalet ücretine hükmedilmesi gerekirken yazılı şekilde hükmedilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile ... kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 01.12.2022 gününde oybirliğiyle karar verildi.
