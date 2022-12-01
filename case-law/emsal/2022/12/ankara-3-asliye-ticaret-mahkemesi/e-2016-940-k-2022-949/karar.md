@@ -1,0 +1,34 @@
+T.C. ANKARA 3. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2022/133 Esas - 2022/1008
+T.C.
+ANKARA
+3. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : 2022/133
+KARAR NO : 2022/1008
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 24/02/2022
+KARAR TARİHİ : 22/12/2022
+K. YAZIM TARİHİ : 23/12/2022
+
+Mahkememizde görülen Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesi ile; Davacı tarafından ihyası istenen ... Termosifon Sanayi Tic. Ltd. Şti.'nin aleyhine Ankara ...İş Mahkemesi'nin ... Esas sayılı dosyası ile açılmış olan davanın yargılama sürecinde Ankara Ticaret Sicil Müdürlüğü'nün yazıları ile anılan şirketin tasfiye sonucu ticaret sicilinden terkin olunduğunun anlaşıldığını ve mahkemece ihya davası açılması için önel verildiğini belirterek ... Termosifon Sanayi Tic. Ltd. Şti.'nin ihyasına karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalıya usulüne uygun dava dilekçesi ekli duruşma gün ve saatini bildirir ihtaratlı davetiyeler tebliğ edilmiş, taraf teşkili sağlanmış, davalı Ticaret Sicil Müdürlüğü cevap dilekçesi ile özetle; Ankara Ticaret Sicil Memurluğunun ... sicil numarasına kayıtlı ... Termosifon Sanayi Tic. Ltd. Şti.'nin 09/08/1993 tarihinde ticaret sicilinde yapılan ilan ile tasfiyesinin sona erdiğini, tasfiye memurluğuna ...'ın seçildiğini ve ilan olunduğunu, terkin işleminin usulüne uygun olarak yapıldığını, şirketin borç, alacak ve davalarının müdürlüklerince bilinmesinin mümkün olmadığından Ankara Ticaret Sicil Müdürlüğünün işbu davanın açılmasına sebebiyet vermediğini, davanın açılmasına sebebiyet vermeyip de davanın niteliği gereği kendisine husumet düşen sicil memurluğunun davanın kabulüne karar verilmesi halinde yargılama giderleri ve vekalet ücretinden sorumlu tutulmasının usul ve yasaya uygun bulunmadığının belirterek davanın reddine, davanın kabulüne karar verilmesi halinde ek tasfiye memuru atanmasına karar verilmesini istemiştir.
+ÖN İNCELEME: Mahkememizde yapılan ön inceleme duruşmasında yargı hakkı, görev ve yetki hususları, dava ve taraf ehliyetleri, dava şartları ve ilk itirazlar değerlendirilmiş, Mahkememizin görevli ve yetkili olduğu ve dava şartlarının tamam olduğu anlaşılmış; tarafların anlaştıkları ve anlaşamadıkları hususlar tespit edilmiştir.
+DELİLLER: Mahkememizce ihyası istenen şirketin ticaret sicil kaydı getirtilmiş, ... Termosifon Sanayi Tic. Ltd. Şti.'nin ... sicil numarası kayıtlı olup, 09/08/1993 tarihinde yapılan ilan ile ticaret sicilinden tasfiye sonucunda kaydının silindiği anlaşılmış, Ankara ...İş Mahkemesi'nin ... Esas sayılı dosya sureti getirtilerek incelenmiş, davacı tarafından ihyası istenen şirket aleyhine dava açıldığı, dosyanın derdest olduğu, mahkemece davacı tarafa davalı şirketin ihyası yönünde dava açması için yetki ve süre verildiği anlaşılmıştır.
+Yasal hasım olması nedeniyle tasfiye memuru ... davaya dahil edilmiş, dahili davalı davaya cevap vermemiştir.
+MAHKEMENİN GEREKÇESİ: Dava, tasfiye sonucu ticaret sicilinden kaydı silinen şirketin ihyası istemine yöneliktir.
+Dava dilekçesi, ticaret sicil müdürlüğü kayıtları, Ankara ...İş Mahkemesi'nin ... Esas sayılı dosyası ile tüm dosya kapsamı dikkate alındığında; İhyası talep edilen Ankara Ticaret Sicil Müdürlüğü'nün ... sicil numarasına kayıtlı ... Termosifon Sanayi Tic. Ltd. Şti.'nin tasfiyesi nedeniyle Ticaret Sicil Müdürlüğü tarafından 09/08/1993 tarihinde yapılan ilan ile sicilden terkin edildiği belirlenmiştir. Davacı tarafından Ankara ...İş Mahkemesi'nin ... Esas sayılı dosyası ile anılan şirket hakkında dava açılmış olduğu, mahkemece davalı şirketin ihyası için dava açmak üzere davacı vekiline yetki ve süre verildiği, söz konusu davanın görülebilmesi için şirketin yeniden ihyası ve ticaret siciline tescili gerektiği tespit edilmiştir.
+Yeniden ihyası talep edilen şirketin, gerçekte tasfiye işlemlerinin tamamlanmamış ve yasal tasfiye koşullarının tamamen yerine getirilmemiş bulunduğu, dolayısıyla tasfiyenin kapatılarak ticaret sicilinden kaydının silinmesi şirketin tüzel kişiliğini sona erdirmiş gibi görünse de, eğer tasfiye işlemleri gerçek olarak tamamlanmamış ve tasfiye konusu bazı hususlar eksik bırakılmışsa tüzel kişilik ticaret sicilinden terkin edilse bile şirketin tüzel kişiliğinin sona erdiğinden söz edilemez. Başka ifade ile, tasfiyenin yasa ve usule uygun düşmemesi nedeniyle tasfiye işlemleri sırf şekil koşulları yerine getirilmiş olmakla tüzel kişilik sona ermiş sayılmaz. Tüzel kişiliğin sona erdiğinin hukuk açısından kabul edilebilmesi için tasfiye işleminin eksiksiz tamamlanması gerekir. Bu nedenlerle, ihyası talep edilen şirkette hak sahibi olduğu iddiasıyla dava açmış bulunan davacının açtığı davanın devam ettirilerek sonuçlandırılması ve bu davanın konusunun da tasfiye kapsamında işleme tabi tutulması gerektiği, böylece davacının davayı açmakta hukuki yararı bulunduğu kanaatine varılmıştır.
+Yukarıda belirtilen gerekçelerle; Davanın kabulü ile; Ankara Ticaret Sicil Memurluğunun ... sicil numarasına kayıtlı ... Termosifon Sanayi Tic. Ltd. Şti.'nin eksik tasfiye işlemleri nedeniyle Ankara ...İş Mahkemesi'nin ... Esas sayılı dosyasında temsili ve kararın infazı ile sınırlı olmak üzere TTK'nun 547.maddesi gereğince ihyasına; TTK'nun 547/2. maddesi gereğince ek tasfiye işlemlerinin yapılması için şirketin terkininden önce görevli olan ... TC kimlik no.lu ...'ın tasfiye memuru olarak atanmasına; Kararın Ticaret Siciline tesciline ve usulüne uygun olarak ilan edilmesine karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçelerle,
+Davanın KABULÜ İLE,
+Ankara Ticaret Sicil Memurluğunun ... sicil numarasına kayıtlı ... Termosifon Sanayi Tic. Ltd. Şti.'nin eksik tasfiye işlemleri nedeniyle Ankara ...İş Mahkemesi'nin ... Esas sayılı dosyasında temsili ve kararın infazı ile sınırlı olmak üzere TTK'nun 547.maddesi gereğince ihyasına,
+TTK'nun 547/2. maddesi gereğince ek tasfiye işlemlerinin yapılması için şirketin terkininden önce görevli olan ... TC kimlik no.lu ...'ın tasfiye memuru olarak atanmasına,
+Kararın Ticaret Siciline tesciline ve usulüne uygun olarak ilan edilmesine,
+Alınması gereken harç peşin alındığından başkaca harç alınmasına yer olmadığına,
+Davacı tarafından yatırılan gider avansının sarf edilmeyen kısmının karar kesinleştiğinde hesap numarası bildirmiş ise iadenin elektronik ortamda hesaba aktarılmasına, hesap numarası bildirilmemiş ise masrafın avanstan karşılanmak üzere PTT merkez ve işyerleri vasıtasıyla adreste ödemeli olarak gönderilmesine,
+Davanın mahiyeti gereği davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına ve davacı lehine vekalet ücreti takdirine yer olmadığına,
+Dair; Davacı vekilinin yüzüne karşı, davalıların yokluğunda, gerekçeli kararın tebliğ tarihinden itibaren iki hafta içinde Ankara Bölge Adliye Mahkemesi'ne başvurmak suretiyle istinaf yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup usulen anlatıldı. 22/12/2022
