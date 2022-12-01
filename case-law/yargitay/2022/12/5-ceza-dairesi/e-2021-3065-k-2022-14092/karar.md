@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/3065 E. , 2022/14092 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Suç tarihinde ... İl Emniyet Müdürlüğü Bölge Trafik Denetleme İstasyon Amirliğinde polis memuru olarak görev yapan katılanlara kendisini bırakmaları karşılığında 110 TL rüşvet teklif ettiği ancak görevlilerin bu teklifi kabul etmediği iddia ve kabul olunan somut olayda; Dairemizce de benimsenen Ceza Genel Kurulunun 26/04/2016 tarihli ve 2014/118 Esas, 2016/208 sayılı Kararında da benzer şekilde belirtildiği üzere, rüşvet suçu ile korunan hukuki yarar ve bu bağlamda suçun topluma karşı işlenen suçlar bölümünde düzenlenmiş olması karşısında, bu suçun mağdurunun toplumu oluşturan bireylerin tamamı, diğer bir ifadeyle kamu olduğu, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin suçun mağduru değil zarar göreni olacağı, keza suçun konusunun da aynı olduğu nazara alındığında sanığın eyleminin tek bir rüşvet vermeye teşebbüs suçunu oluşturduğu gözetilmeden TCK'nın 43/2-1. maddesi uyarınca zincirleme suç hükümlerinin uygulanması suretiyle sanık hakkında fazla ceza tayini,
+Suç tarihinin 02/01/2011 olduğu nazara alındığında; 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanunla TCK'nın 252. maddesinde yapılan değişiklik sebebiyle sanığın eylemine uyan TCK'nın 252/1, 252/4, 53/1. maddeleri ile değişiklik öncesi yürürlükte bulunan TCK'nın 252/1, 35/2, 53/1. maddeleri arasında TCK'nın 7/2. maddesi uyarınca lehe yasa karşılaştırılması yapılması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA 01/12/2022 tarihinde oy birliğiyle karar verildi.
