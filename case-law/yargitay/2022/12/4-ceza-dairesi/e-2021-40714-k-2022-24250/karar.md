@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2021/40714 E. , 2022/24250 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Göçmen kaçakçılığı
+
+KARAR
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebeplerine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında sanık müdafisinin belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek yapılan değerlendirmede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesi kararına yönelik, sanık müdafisinin temyizinin; sanık hakkındaki mahkûmiyet kararının eksik araştırma sonucu ve usulü eksiklikler içererek verildiği, cezada alt sınırdan uzaklaşılma sebebinin gerekçede açıklanmadığı, hükümde gerekçeler delillendirilmeden, soyut maktu ifadelerin yazıldığı, sanığın samimi beyanına rağmen haksız şekilde mahkûmiyet kararı verildiği, sanığın menfaat kazanma amacı olmadığı, göçmenlerin otostop çektiğini gören sanığın, göçmenleri aracına alması şeklindeki eylemin atılı suçu oluşturmayacağı, mahkemenin mahkûmiyet gerekçesini destekleyecek nitelikte somut bir delilin bulunmadığı, her türlü şüpheden uzak somut bir delilin bulunmaması nedeniyle hükmün bozulması talebine yönelik olduğu anlaşılmakla,
+Suçta kullanılan araç içerisinde çok sayıda göçmen bulunmasının tek başına mağdurların yaşamı bakımından tehlike oluşturacak bir hal olarak kabul edilemeyeceği gözetilmeyerek, sanık hakkında TCK'nın 79/1. maddesi uyarınca belirlenen temel cezada, TCK’nın 79/2-(a) ve (b) maddeleri birlikte uygulanmış ise de, arttırım oranının alt sınırdan yapılmış olması karşısında, 79/2-(a) maddesi uygulamasının sonuca etkili olmadığından bozmayı gerektirmediği, bu eleştiri dışında kurulan hükümde bozmayı gerektirecek bir hukuka aykırılık bulunmadığından, istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesinin kararına yönelik sanık ... müdafisinin temyiz istemi yerinde görülmediğinden, tebliğnameye uygun olarak, CMK'nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince dosyanın ... Asliye Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine GÖNDERİLMESİNE, 01/12/2022 tarihinde oy birliğiyle karar verildi.
