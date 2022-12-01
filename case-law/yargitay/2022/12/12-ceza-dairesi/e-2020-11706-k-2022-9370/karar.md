@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/11706 E. , 2022/9370 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar ... ve ... müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli kararın, depremde kızı ... ve torunu ...'ı kaybeden ve soruşturma aşamasında 02.10.2012 tarihli dilekçe ile usulüne uygun vekaletname ile ... mirasçıları olarak katılma isteminde bulunan, 13.10.2015 tarihli duruşmada da hakkında katılma kararı verilen katılan ... vekili Av....'a tebliğ edildiğine dair belgeye dosya içerisinde rastlanmadığından, gerekçeli karar katılan vekiline tebliğ edilmişse tebliğe ilişkin belgenin, tebliğ yapılmamış olması halinde ise usulüne uygun tebligat yapılıp tebliğ belgesinin;
+Depremde kızı ...'ı kaybeden ve 30.06.2015 tarihli duruşmada hakkında katılma kararı verilen katılan ...'a duruşmada beyan ettiği adres ile mernis adresi aynı olmasına rağmen, direkt mernis şerhli olarak bu adrese 7201 sayılı Tebligat Kanununun 21/2. maddesi gereğince doğrudan usulsüz tebliğ edildiği, katılanın duruşmada bildirmiş olduğu adresine Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek gerekçeli kararın tebliğe çıkartılması gerekirken, doğrudan mernis adresine aynı Kanunun 21/2. maddesi uyarınca tebliği usulsüz olduğundan, gerekçeli kararın katılana usulüne uygun olarak tebliği ile verilmesi halinde; temyiz dilekçelerinin ve temyiz istemlerine ilişkin düzenlenecek ek tebliğnamenin gönderilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.12.2022 tarihinde oybirliği ile karar verildi.
