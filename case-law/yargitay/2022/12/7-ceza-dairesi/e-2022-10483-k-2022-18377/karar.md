@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/10483 E. , 2022/18377 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığa soruşturma aşamasında etkin pişmanlık ihtaratı yapıldığı ve faydalanmak istemediğini beyan ettiği, yine sanığın 7242 sayılı Yasanın 62. maddesi ile değişik 5607 sayılı Yasanın 5/2. maddesi uyarınca kovuşturma aşamasında da etkin pişmanlıktan yararlanmak istemediğini beyan ettiği görülmekle bu nedenle tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Sanık hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK'nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK'nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı, sanık ... müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün bozulmasına, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca, hükmün tekerrüre ilişkin kısmında bulunan "cezasının" ibaresinden önce gelmek üzere "hapis" ibaresinin eklenmesine ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01/12/2022 tarihinde oy birliğiyle karar verildi.
