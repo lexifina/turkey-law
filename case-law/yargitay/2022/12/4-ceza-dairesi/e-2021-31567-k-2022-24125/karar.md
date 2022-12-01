@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2021/31567 E. , 2022/24125 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakaret
+
+KARAR
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebebine göre dosya görüşüldü:
+Temyiz isteminin reddi nedenleri bulunmadığından işin esasına geçildi.
+UYAP sisteminden alınan güncel nüfus kaydına göre, sanığın hükümden sonra 28/09/2020 tarihinde öldüğünün anlaşılması karşısında; ölümün doğruluğu kesin biçimde saptanarak, sanık hakkındaki kamu davasının 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca düşmesine karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafisinin temyiz nedenleri yerinde görülmekle, tebliğnameye uygun olarak, diğer yönleri incelenmeyen HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın, CMK'nın 304/2-a maddesi gereğince ... Asliye Ceza Mahkemesi'ne, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmesine, 01/12/2022 tarihinde oy birliğiyle karar verildi.
