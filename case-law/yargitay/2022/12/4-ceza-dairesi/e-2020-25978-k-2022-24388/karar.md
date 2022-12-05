@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2020/25978 E. , 2022/24388 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+
+K A R A R
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu’nun 10. maddesi uyarınca tebligatın, öncelikle muhatabın beyan ettiği en son adrese MERNİS şerhi olmadan yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek, Tebligat Kanunu'nun 21/2. maddesine göre MERNİS şerhi bulunan tebligatın bu adrese yapılmasında zorunluluk bulunduğu, buna karşın yokluğunda verilen gerekçeli kararın katılan ...'ın tebliğ tarihinde MERNİS adresiyle farklı olan son beyan ettiği adresine doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan tebligatın usulsüz olduğu, bununla birlikte; UYAP sisteminden alınan güncel nüfus kaydına göre katılan ...'ın hükmün temyizinden sonra 27/09/2018 tarihinde öldüğü, CMK’nın 243. maddesi gereğince katılma kararının hükümsüz kaldığı ve mirasçıların katılanın yasal haklarını takip etmek üzere davaya katılma hakları bulunduğundan, katılan ...'ın yasal mirasçıları belirlenerek, katılanın haklarını takip etmek üzere davaya katılma haklarının bulunduğu hususunu içeren açıklamalı davetiye ile gerekçeli kararın yasal mirasçılara tebliğ edilmesi, temyiz dilekçesi vermeleri halinde de dilekçelerin dosyaya eklenmesi gerektiği,
+Anlaşıldığından, sanık ...'nun temyiz davası istemi hakkında KARAR VERMEYE YER OLMADIĞINA ve dosyanın, tebliğ işlemi gerçekleştirildikten sonra tebliğ edildiğine dair evrak, verilmesi halinde temyiz dilekçesi de eklenmek ve EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 05/12//2022 tarihinde oy birliğiyle karar verildi.
