@@ -1,0 +1,5 @@
+7. Ceza Dairesi 2022/11992 E. , 2022/17614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre 6455 sayılı Yasa ile değişik 5607 sayılı Yasaya muhalefet suçundan doğrudan zarar gören ve davaya katılma hakkı bulunan Gümrük İdaresi yerine, gıyabi kararın "Ticaret Bakanlığı Döner Sermaye işletmesi Saymanlık Müdürlüğü" adına tebliğ edildiği ve anılan kurumun 06.08.2021 tarihli yazısı ile söz konusu tebligatın ilgisi olmadığından iade edildiğinin bildirildiği gözetilerek, suçtan zarar gören Gümrük İdaresine gerekçeli kararın usulüne uygun olarak tebliği ile kararın temyiz edilmesi halinde temyiz dilekçesi de eklenerek bu hususta ek tebliğname düzenlendikten sonra iade edilmek üzere mahalline gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.12.2022 tarihinde oy birliğiyle karar verildi.
