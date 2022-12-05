@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/11098 E. , 2022/20310 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen istinaf başvurusunun esastan reddine dair karara yönelik sanık müdafiinin temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+2-Sanık hakkında hırsızlık suçundan verilen istinaf başvurusunun esastan reddine dair karara yönelik sanık müdafiinin temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin sanık hakkında etkin pişmanlık hükümlerinin uygulanması gerektiğine ve sanığa üst sınırdan ceza verildiğine yönelik olduğu belirlenerek anılan sebeplerle sınırlı olarak yapılan incelemede;
+Her ne kadar tebliğnamede belirtildiği şekilde, sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Adıyaman 5. Asliye Ceza Mahkemesi’nin 2020/374 Esas - 2021/44 Karar sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınmak suretiyle yazılı şekilde hüküm kuruluş ise de; bu husus temyiz sebepleri ile sınırlı inceleme yapıldığından inceleme konusu yapılmamış, infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanıklar hakkında hırsızlık suçundan verilen istinaf başvurusunun esastan reddine dair kararda herhangi bir isabetsizlik bulunmadığı anlaşılmakla, Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesi’nin kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesi’nin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 05/12/2022 gününde oy birliğiyle karar verildi.
