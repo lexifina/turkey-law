@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2022/13038 E. , 2022/15339 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+No :
+
+Dava, sigorta primine esas kazancın tespiti istemine ilişkindir.
+İlk derece mahkemesince hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davacı vekili, davalı şirketler vekili ve davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 34. Hukuk Dairesince istinaf başvurularının esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen kararın taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemesi Kanununun geçici 3. maddesi gereğince halen uygulanmakta olan, 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak, kararı temyiz eden davalılar vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderleri ödememiş olduğu görüldüğünden, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, temyiz dilekçesinin reddi yönüne gidilirse adı geçen davalılar vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde ise doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.12.2022 gününde oybirliğiyle karar verildi.
