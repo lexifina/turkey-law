@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/7542 E. , 2022/9506 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılanlar vekilleri tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 15.20 sıralarında, sanığın sevk ve idaresindeki kamyon ile meskun mahal dışında, bölünmüş, iki şeritli il yolunda sağ şeritte seyrederken, sola dönüş yapmanın düz çizgilerle yasaklandığı yerde, sağ şeritten geniş kavisle sinyal vermeden sola döndüğü esnada, aynı istikamette sol şeritten seyreden ...’nin sevk ve idaresindeki motosikletin önünü kapayarak motosiklete çarptığı, motosikletin yolcusuyla kamyonun altına girmesi akabinde sanığın durmayarak motosiklet sürücüsü ve yolcusunun üzerinden geçerek dönüşünü tamamlayıp karşıya geçtiği, kaza nedeniyle ...’nin öldüğü, yanında yolcu olarak bulunan katılan ...’ın hayati tehlike geçirecek şekilde yaralandığı, kazanın meydana gelmesinde sanığın asli ve tam kusurlu olduğu tespit edilen olayda;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, lehe hüküm uygulanması gerektiğine, ceza miktarına, katılan ... vekilinin ceza miktarına, alt sınırdan daha fazla uzaklaşılması gerektiğine, katılanlar ..., ... vekilinin ceza miktarına, sanığın eyleminin bilinçli taksirle öldürme olduğuna ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 05.12.2022 tarihinde oy birliği ile karar verildi.
