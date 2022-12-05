@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/20870 E. , 2022/17539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya arasında bulunan karar defteri suretleri ile diğer tüm evrakların incelenmesi neticesinde, sanıkların 04/03/2012 tarihinde yönetim kurulu üyeliğine seçildikleri, 08/12/2013 tarihli toplantıda ise, yönetim kurulu üyeliğine Büyükçekmece Cumhuriyet Başsavcılığınca haklarında ek kovuşturmaya yer olmadığına dair karar verilen .... ’ın seçildikleri, Büyükçekmece Cumhuriyet Başsavcılığının 2015/10372 Esas no’lu iddianamesi ile sanıklar hakkında, suç tarihi 01/07/2014 olan 2013 hesap yılına ilişkin genel kurul toplantısının yasal süresi içerisinde yapılmadığından bahisle açılan kamu davasında, sanıkların suç tarihi itibariyle yönetim kurulu üyesi olmadıkları gerekçesiyle unsurları oluşmayan suçtan beraatlerine karar verilmesi gerekirken, mahkemenin farklı gerekçeyle verdiği beraat kararının netice itibariyle usul ve yasaya uygun olduğu anlaşılmakla;
+Gerekçeli karar başlığında suç tarihi “01/07/2014” yerine “08/12/2013” olarak yazılmışsa da, bu husus mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin, isteme uygun olarak ONANMASINA, 05/12/2022 tarihinde oy birliği ile karar verildi.
