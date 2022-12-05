@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2019/7392 E. , 2022/17576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içerdiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen Geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükmün yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. Dosya kapsamında suça konu eşya için ... varakasının bulunmaması,
+3. 5237 sayılı TCK'nun 51/7. maddesi gereğince hapis cezası ertelenen sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği ve TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde ise cezanın infaz edilmiş sayılacağı ihtaratının yapılmaması,
+4. İddianamede suça konu eşyanın müsaderesi talep edilmediği halde, ek savunma hakkı tanınmadan müsadere kararı verilmesi ile 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+5. 5237 sayılı TCK'nun 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne aykırı olarak, sanık hakkında erteli 1 yıl 8 ay hapis cezasına hükmolunduğu halde, TCK'nun 53/1. maddesi gereğince hak yoksunluklarına hükmedilmemesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 05/12/2022 tarihinde oy birliğiyle karar verildi.
