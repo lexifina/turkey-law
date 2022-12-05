@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/20857 E. , 2022/17531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gerekçeli karar başlığında suç tarihi, “01/07/2014” yerine “18/06/2013” şeklinde yazılmışsa da, bu husus mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Büyükçekmece Cumhuriyet Başsavcılığının 2015/2689 Esas sayılı iddianamesindeki anlatımına göre, dava konusu edilen 2013 hesap yılına dair kooperatif genel kurulunun kanunda öngörülen süre içerisinde yapılmadığı sabit ise de, sürenin bitiminden sonra ve makul sayılabilecek bir gecikme ile de olsa genel kurul toplantısının gerçekleştirilmiş olduğu; kooperatiflerde olağan genel kurul toplantısı yapmanın bazı usul ve şekil şartlarının bulunduğu, ilgili Bakanlığa bazı yazılı bildirimlerde bulunmanın zorunlu olduğu, 1163 sayılı Kooperatifler Kanunu'nun 87/2. maddesi gereğince ''Genel kurul toplantılarının Bakanlık temsilcisinin'' iştiraki ile yapılması gerektiği ve bunun da genel kurul toplantısı yapmak açısından yönetim kurulu üyelerinin iradesi dışında zaman açısından idarenin tensibine bağlı olması karşısında; suç işleme kastı tespit edilemeyen sanıkların beraatine karar verilmesi gerekirken, mahkemenin farklı gerekçeyle verdiği beraat kararının netice itibariyle usul ve yasaya uygun olduğu anlaşılmakla;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 05/12/2022 tarihinde oy birliği karar verildi.
