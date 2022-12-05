@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/4786 E. , 2022/8612 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 16. Asliye Ticaret Mahkemesi'nce verilen 31.03.2016 gün ve 2014/385-2016/240 sayılı kararı bozan Daire'nin 18.06.2019 gün ve 2018/5791-2019/4546 sayılı kararı aleyhinde davacılar vekili ile davalı banka vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği de anlaşılmış olmakla,
+Davacılar vekili, müvekkillerinin paralarını davalı bankaya yatırdığını ve hesap cüzdanı aldığını, daha sonra 03.07.2003 tarihli kararla bankanın TMSF’ye devredildiğini, ayrıca BDDK tarafından off-shore’ye para yatıranlara paranın ödenmeyeceği karar altına aldığını, oysa ki müvekkillerinin parayı off-shore hesabına değil davalı bankaya yatırdığını ileri sürerek 156.466,53 TL zararın faziyle birlikte davalılar Müflis T. İmar Bankası T.A.Ş. İflas İdaresi, TMSF, BDDK, ... ve ...'dan müteselsilen ve müştereken tahsilini talep ve dava etmiştir.
+Davalılar vekilleri davanın reddini istemiştir.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamı uyarınca davanın kısmen kabulüne dair verilen karar davacılar vekili, davalı TMSF vekili ile davalı ...A.Ş. İflas İdaresi vekili temyizi üzerine Dairemizce bozulmuştur.
+Davacılar vekili ve davalı Banka vekili bu kez karar düzeltme talep etmiştir.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekili ve davalı banka vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı davacılar vekili ve davalı banka vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 75,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davacılardan alınarak Hazine'ye gelir kaydedilmesine, davalı banka harçtan muaf olduğundan harç alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalı bankadan alınarak Hazine'ye gelir kaydedilmesine, 05.12.2022 tarihinde oybirliğiyle karar verildi.
