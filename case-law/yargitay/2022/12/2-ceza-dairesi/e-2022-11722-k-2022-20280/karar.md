@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/11722 E. , 2022/20280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Tebliğnamede, sanık ...’ın temyiz isteminin süresinden sonra yapıldığından ve eski hale getirme isteminin de yerinde görülmediğinden bahisle anılan istemlerin reddine karar verilmesi talep olunarak dosya Dairemize gönderilmiş ise de; hakkında temyiz talebinde bulunulan 19/09/2016 tarihli hükmün Bölge Adliye Mahkemelerinin faaliyete geçmesinden önce Yargıtay denetiminden geçmediği ve 5235 sayılı Kanun’un 25. ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07/11/2015 tarih ve 29525 sayılı Resmi Gazete’de yayımlanan karar gereğince tüm yurtta 20/07/2016 tarihinde göreve başladığı dikkate alındığında, anılan hükmün CMK’nın 272. maddesi uyarınca olağan kanun yollarından istinafa tabi olduğu, istinaf isteminin görevli ve yetkili Bölge Adliye Mahkemesi tarafından incelenmesinin gerektiği ve de CMK’nın 42. maddesinin 1. fıkrasında, “Süresi içinde usul işlemi yapılsaydı, esasa hangi mahkeme hükmedecek idiyse, eski hale getirme dilekçesi hakkında da o mahkeme karar verir.” şeklindeki düzenleme karşısında, sanık ... tarafından hükmün istinafı aşamasında ileri sürülen eski hale getirme istemi hakkında Bölge Adliye Mahkemesi ilgili ceza dairesince karar verilmesi gerektiği anlaşıldığından, sanık hakkında istinaf ve eski hale getirme istemleri ile ilgili karar verilmek üzere görevli ve yetkili Bölge Adliye Mahkemesine gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 05/12/2022 gününde oybirliğiyle karar verildi.
