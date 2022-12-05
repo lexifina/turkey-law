@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/9799 E. , 2022/14223 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 21/09/2022 gün ve 2022/585 E. 2022/541 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/12/2022 tarihinde oy birliğiyle karar verildi.
