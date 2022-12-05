@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2021/12339 E. , 2022/14229 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+
+HÜKÜM : Sanıklar ... ve ... hakkında hükmün açıklanmasının geri bırakılması, sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında beraat
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar ... ve ... hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararlara yönelik sanıklar müdafi tarafından yapılan itirazın ... 1. Ağır Ceza Mahkemesinin 30/06/2016 tarihli ve 2016/603 Değişik ... sayılı Kararı ile değerlendirilip gerekli kararın verildiği gözetilerek incelemenin katılan ... vekilinin sanıklar hakkında verilen beraat kararlarına ve sanıklar müdafin de vekalet ücretine münhasır temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Dava konusu ihaleler nedeniyle kurum zararı oluşmadığının anlaşılması karşısında; sanıklara isnat edilen eylemlerin sübutu halinde 5237 sayılı TCK'nın 6459 sayılı Yasa'nın 12. maddesiyle değişik 235/3-b maddesinde düzenlenen ihaleye fesat karıştırma suçunu oluşturacağı ve bu suçun söz konusu maddede öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, 15/05/2007 olan suç tarihi ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından hükümlerin 5237 sayılı TCK'nın 7/2 ile 5320 sayılı Kanun'un 8/1. maddeleri de gözetilmek suretiyle CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 05/12/2022 tarihinde oy birliğiyle karar verildi.
