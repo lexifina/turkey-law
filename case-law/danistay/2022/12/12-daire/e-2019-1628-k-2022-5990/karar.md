@@ -1,0 +1,51 @@
+Danıştay 12. Daire Başkanlığı 2019/1628 E. , 2022/5990 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2019/1628
+Karar No : 2022/5990
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …, Av. …
+
+KARŞI TARAF (DAVALI) : … Belediye Başkanlığı
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: …Belediye Başkanlığında çözümleyici kadrosunda görev yapan davacının; atanma şartlarını taşımadığından bahisle 657 sayılı Devlet Memurları Kanunu'nun 98/b maddesi uyarınca görevine son verilmesine ilişkin … tarih ve … sayılı işlemin iptaline karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Mahalli İdareler Personelinin Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Yönetmeliğin, davacının ilk kez kadroya atandığı 15/09/2013 tarihinde yürürlükte olan 7'inci maddesinin 1'inci fıkrasının "e" bendinde, "Fakülte ya da en az dört yıllık yüksekokul mezunu olup Milli Eğitim Bakanlığından onaylı programcı sertifikasına sahip olmak ve en az iki bilgisayar işletim sisteminin uygulamasını bildiğini belgelemek" şartlarının, çözümleyici kadrosuna atanmak için getirilmiş özel şartlar olduğu, Bitlis Eren Üniversitesi Tatvan Meslek Yüksek Okulu (2 yıllık) işletme bölümünden ve Anadolu Üniversitesi İşletme Fakültesi'nden mezun olan davacının, bu haliyle Yönetmelikte aranan "fakülte" den mezun olma şartını taşıdığı, Bitlis Eren Üniversitesi Tatvan Meslek Yüksek Okulu'nda "Bilgisayara Giriş", Bilgisayar Büro Programcılığı" ve "Bilgisayarlı Muhasebe" derslerini aldığı, ancak davacının özlük dosyası içerisinde Milli Eğitim Bakanlığı'ndan onaylı "programcı sertifikasının" bulunmadığının görüldüğü; bunun üzerine, 23/06/2017 tarihli ara kararı gereği davacı tarafından gönderilen bilgi ve belgelerden de, davacının Milli Eğitim Bakanlığı'ndan alınmış onaylı programcı sertifikasının bulunmadığının anlaşıldığı; bu haliyle, davacının kadroya atandığı tarih itibariyle yürürlükte olan yönetmelik hükmü uyarınca çözümleyici kadrosuna atanmak için gerekli olan "programcı sertifikasına sahip olmak ve en az iki işletim sisteminin uygulamasını bildiğini belgelemek" şartını taşımadığından bahisle 657 sayılı Kanun'un 98/b maddesi uyarınca tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar vermiştir.
+Bölge İdare Mahkemesi kararının özeti: …Bölge İdare Mahkemesi … İdari Dava Dairesince; istinaf başvurusuna konu … İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacının, sözleşmeli personel olarak kadrolu memurluğa yapılacak geçiş işlemlerinde hiç bir etkisi ya da müdahale yetkisi olmadığı, kusurunun bulunmadığı işlemden kaynaklı olarak kadrosunun iptal edilmesinin hukuka ve mevzuata aykırı olduğu, davacı ile üç defa sözleşme yapıldığı ve hiç birinin İçişleri Bakanlığı Mahalli İdareler Müdürlüğü tarafından iade edilmediği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ :Temyiz isteminin kabulü ile usul ve yasaya aykırı olan Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesinin ikinci fıkrası uyarınca davacının duruşma istemi yerinde görülmeyerek gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+…Belediye Başkanlığında çözümleyici kadrosunda sözleşmeli personel olarak görev yapan davacının, 657 sayılı Devlet Memurları Kanunu'nun Geçici 41'inci maddesi doğrultusunda 15/09/2013 tarihi itibarıyla aynı yerde çözümleyici kadrosuna atandığı, sonradan İçişleri Bakanlığı Mülkiye Müfettişliği'nin … tarih ve … sayılı inceleme raporuna istinaden, memurluğa alınma şartlarından herhangi birini taşımadığının sonradan anlaşıldığı gerekçesiyle hakkında 657 sayılı Kanun'un 98/b maddesi uyarınca işlem tesis edilmesi gerektiğinin belirtilmesi üzerine, Cizre Belediye Başkanlığının … tarih ve … sayılı işlemi ile davacının görevine son verilmesi üzerine bakılan davanın açıldığı anlaşılmaktadır.
+
+İLGİLİ MEVZUAT:
+657 sayılı Devlet Memurları Kanunu'nun, Devlet memurluğuna alınacaklarda aranan genel ve özel şartların düzenlendiği 48. maddesinin birinci fıkrasının (A) bendinin (5) numaralı alt bendinde, "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak." hükmüne yer verilmiştir.
+Aynı Kanunun 98. maddesinin birinci fıkrasının (b) bendinde, Devlet memurlarının, memurluğa alınma şartlarından her hangi birini taşımadığının sonradan anlaşılması veya memurlukları sırasında bu şartlardan herhangi birini kaybetmesi halinde memurluğunun sona ereceği kurala bağlanmıştır.
+Anılan Kanun'a, 02/08/2013 tarihinde 28726 sayılı Resmi Gazete'de yayımlanan 6495 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanunun 9. maddesi ile eklenen geçici 41. maddeni birinci fıkrasının (b) bendinde; "İl özel idaresi, belediye ve bağlı kuruluşları ile mahalli idare birliklerinde 3/7/2005 tarihli ve 5393 sayılı Belediye Kanununun 49 uncu maddesinin üçüncü fıkrası çerçevesinde 25/6/2013 tarihi itibarıyla çalışmakta olan ve 48 inci maddede belirtilen genel şartları taşıyanlardan, bu maddenin yürürlüğe girdiği tarihten itibaren otuz gün içinde yazılı olarak başvuranlar, sözleşmeli personel olarak çalıştırılmalarına esas alınan memur kadrolarına, bu maddenin yürürlüğe girdiği tarihten itibaren doksan gün içinde kurumlarınca atanırlar." hükmüne yer verilmiştir.
+5393 sayılı Belediye Kanunu'nun 49. maddesinin 3. fıkrasında; "Belediye ve bağlı kuruluşlarında, norm kadroya uygun olarak çevre, sağlık, veterinerlik, teknik, hukuk, ekonomi, bilişim ve iletişim, plânlama, araştırma ve geliştirme, eğitim ve danışmanlık alanlarında avukat, mimar, mühendis, şehir ve bölge plâncısı, çözümleyici ve programcı, tabip, uzman tabip, ebe, hemşire, veteriner, kimyager, teknisyen ve tekniker gibi uzman ve teknik personel yıllık sözleşme ile çalıştırılabilir. Sözleşmeli personel eliyle yürütülen hizmetlere ilişkin boş kadrolara ayrıca atama yapılamaz. Bu personelin, yürütecekleri hizmetler için ihdas edilmiş kadro unvanının gerektirdiği nitelikleri taşımaları şarttır. Bu fıkra uyarınca sözleşmeli olarak istihdam edileceklere ödenecek net ücret, söz konusu kadro unvanı için birinci derecenin birinci kademesi esas alınmak suretiyle 657 sayılı Devlet Memurları Kanununa göre tespit edilecek her türlü ödemeler toplamının net tutarının yüzde 25 fazlasını geçmemek üzere belediye meclisi kararıyla belirlenir. Genel hükümlere göre birinci dereceden kadro ihdas edilemeyen kadro unvanları için ise o kadro unvanından ihdası yapılmış en yüksek kadro derecesinin birinci kademesi esas alınır ve yapılacak ödemenin azami tutarı yukarıda belirtilen usûle göre tespit olunur. Bu fıkra hükümlerine göre çalıştırılacak personel için İçişleri Bakanlığı unvanlar itibarıyla sınırlama getirebilir." hükmüne yer verilmiştir.
+04/07/2009 tarih ve 27278 sayılı Mahalli İdareler Personelinin Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Yönetmeliğin, davacıyla ilk sözleşmenin yapıldığı tarihte yürürlükte olan 7. maddesinin birinci fıkrasının (e) bendinde; programcı kadrosuna atanabilmek için; "Fakülte ya da en az dört yıllık yüksekokul mezunu olup Milli Eğitim Bakanlığından onaylı programcı sertifikasına sahip olmak ve en az iki bilgisayar işletim sisteminin uygulamasını bildiğini belgelemek" hükmüne yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Davacının; sözleşmeli olarak istihdam edildiği tarihte yürürlükte bulunan Mahalli İdareler Personelinin Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Yönetmeliğinin 7.maddesinin birinci fıkrasının (e) bendi ile Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Sözleşmeli Personel Unvanları ile Asgari Nitelikleri Gösterir A Cetvelinde programcı olarak istihdam edilebilmek için öngörülen en az iki bilgisayar işletim sisteminin uygulamasını bildiğini belgelemek şartını sağlamadığından bahisle görevine son verilmiş ise de; 6495 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanunun 9. maddesi ile 657 sayılı Kanun'a eklenen geçici 41. maddenin birinci fıkrasının (b) bendinde; 657 sayılı Kanunun 48. maddesinde belirtilen genel şartları taşıyanların memuriyet kadrosuna atanacağının düzenlendiği, anılan Kanunda yer alan genel şartları taşıdığı açıkça belirtilerek 15/09/2013 tarihinde memuriyet kadrosuna atanan davacının, atamasının üzerinden üç yılı aşkın bir süre geçtikten sonra, sözleşmeli personel olarak istihdam edilmesine ilişkin mevzuat hükümleri dikkate alınarak görevine son verilmesine ilişkin işlemde hukuka uygunluk görülmemiştir.
+Bu itibarla, davanın reddine ilişkin … İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın … Bölge İdare Mahkemesi … Dava Dairesine gönderilmesine, kesin olarak 05/12/2022 tarihinde oybirliğiyle karar verildi.
