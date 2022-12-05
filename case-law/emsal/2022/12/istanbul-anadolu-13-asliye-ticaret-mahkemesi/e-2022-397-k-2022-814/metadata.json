@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 13. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 13. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/397",
+  "karar_no": "2022/814",
+  "decision_date": "2022-12-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=839176700",
+  "source_id": "839176700",
+  "source_sha256": "b250c0a98be79a787f65f5734c9de83a9931c858b6f55634715a1b622fbe602c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:839176700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
