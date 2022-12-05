@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/7054 E. , 2022/8626 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 43. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 11. Asliye Ticaret Mahkemesince verilen 08.11.2018 tarih ve 2014/318 E. - 2018/1089 K. sayılı kararın taraf vekilleri tarafından istinaf edilmesi üzerine, istinaf istemlerinin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi'nce verilen 20.09.2022 tarih ve 2020/826 E- 2022/952 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Bölge Adliye Mahkemesince verilen hüküm davacı vekiline 09.10.2022 tarihinde tebliğ edilmiş, davacı vekili temyiz süre sonu olan 24/10/2022 tarihinden sonra 25/10/2022 tarihinde hükmü temyiz etmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 tarihli ve 1989/3 E. – 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da karar verilebileceğinden, davacı vekilinin temyiz süresi geçtikten sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin süreden REDDİNE, işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 05/12/2022 tarihinde oybirliğiyle karar verildi.
