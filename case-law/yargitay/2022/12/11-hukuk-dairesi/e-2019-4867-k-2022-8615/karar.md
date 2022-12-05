@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/4867 E. , 2022/8615 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 12. Tüketici Mahkemesi'nce verilen 09.02.2018 gün ve 2016/804 - 2018/135 sayılı kararı onayan Daire'nin 13.05.2019 gün ve 2018/2080 - 2019/3642 sayılı kararı aleyhinde davalı vekili ile feri müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacının 8.000,13 USD parasını vadeli olarak Yurtbank A.Ş. ...Şubesi’ne yatırdığını, Yurtbank A.Ş’ye BDDK tarafından el konulduğunu ve bankanın en son davalıya devredildiğini, paraların off shore hesaba aktarılmış gibi gösterilerek banka ortaklarınca kullanıldığını ileri sürerek 8.000,13 USD'nin 06.12.1999 tarihinden vade tarihi olan 12.01.2000 tarihine kadar %20 akdi faizi ile birlikte vade tarihinden itibaren ise 3095 sayılı Yasa'nın 4/a maddesi uyarınca hesaplanacak faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili ve fer’i müdahil vekilleri davanın reddini istemiştir
+Mahkemece yapılan yargılamada iddia, savunma ve tüm dosya kapsamı uyarınca davanın kabulüne dair verilen karar davalı vekili ve fer’i müdahiller vekilleri temyizi üzerine Dairemizce onanmıştır.
+Davalı Banka vekili ve fer’i müdahil TMSF vekili bu kez karar düzeltme talep etmiştir.
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01/01/2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ne yükseltilmiş olmasına ve somut olayda davacı tarafça 8.000 USD (29.12.2014 dava tarihindeki Merkez Bankası efektif satış kuru TL karşılığı18.607,50 TL) alacak için açılan işbu davada mahkemece davanın kabulüne dair verilen kararın davalı Banka ve fer’i müdahiller TMSF ve OYAK vekillerinin temyizi üzerine Dairemizce onanmış olmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 13.05.2019 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı Banka ve fer’i müdahil TMSF vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 05/12/2022 tarihinde oybirliğiyle karar verildi.
