@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2022/13336 E. , 2022/16231 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+5684 sayılı Sigortacılık Kanunu’nun 30/12. maddesinde “…Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir. … İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir.…Beşbin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararları bu madde uyarınca süresinde itiraz başvurusunda bulunulmaması hâlinde kesinleşir. Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir. Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir.” hükmü düzenlenmiştir.
+Dosya kapsamından, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından temyiz yolu açık olmak üzere kesin olarak başvurunun reddine karar verildiği, anılan kararın davacı vekilince temyiz edildiği anlaşılmıştır.
+Davacı vekilince 100,00 TL tazminat talebinde bulunulurken fazlaya dair haklar saklı tutulmuş olup davada talep edilecek üst sınır tazminat miktarı da belli olmadığından Uyuşmazlık Hakem Heyetince verilen karar talebin içeriğine ve HMK hükümlerine göre itirazı kabil kararlardandır. Dosya kapsamından İtiraz Hakem Heyetince verilen bir kararın da bulunmadığı anlaşılmıştır.
+Şu durumda temyiz incelemesinin yapılabilmesi için Tahkim Komisyonu İtiraz Hakem Heyetince bir karar verilmesi gerektiğinden, öncelikle, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince davacı vekilinin itirazı hakkında işin esasına girilerek bir karar verilmesi, kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 05/12/2022 tarihinde oybirliğiyle karar verildi.
