@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2022/2196 E. , 2022/9783 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı ... vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+K A R A R
+... ili Merkez /..., Mahallesi çalışma alanında 1979 yılında yapılan kadastro sırasında, 429 ada 3 parsel sayılı 1.331 metrekare yüzölçümündeki taşınmaz, fındık bahçesi vasfı ile Hazine adına tespit edildikten sonra, tespite yapılan itiraz üzerine Kadastro Komisyonunun 07.12.1981 tarihli kararıyla, taşınmazın mezarlık sahası içinde kalması nedeni ile ... Belediye Başkanlığı adına tespitine karar verilmiştir.
+Davacı ... ve arkadaşları, 25.12.1981 tarihinde, Kadastro Mahkemesi sıfatıyla Asliye Hukuk Mahkemesinde, kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın adlarına tespit ve tesciline karar verilmesi istemiyle dava açmışlardır.
+Mahkemece verilen, davanın açılmamış sayılmasına ilişkin hüküm, davacılar vekilinin temyizi üzerine Yargıtay (Kapatılan) 16. Hukuk Dairesinin 19.02.2021 tarih ve 2018/4680 Esas, 2021/1425 Karar sayılı ilamıyla; "davada Kadastro Mahkemesinin görevli olduğu belirtilerek, görevsizlik kararı verilmesi" gereğine değinilerek bozulmuş ve bu bozma ilamı doğrultusunda görevsizlik kararı verilerek dava dosyası Kadastro Mahkemesine gönderilmiştir.
+Kadastro Mahkemesince yapılan yargılama sonunda, davacıların davalarının kabulü ile ... ili ilçesi ...Mahallesi 429 ada 3 parsel sayılı taşınmazın kadastro komisyon kararının iptali ile tamamı 320 pay kabul edilerek ... ve müşterekleri adına paylı mülkiyet halinde ve fındık bahçesi vasfıyla güncelleme tutanağındaki yüzölçümü olan 1.408,14 metrekare olarak tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... ve davalı ... tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 80.70 TL peşin harcın onama harcına mahsubuna, 05.12.2022 tarihinde oy birliğiyle karar verildi.
