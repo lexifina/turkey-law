@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2021/21161 E. , 2022/17594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi'nin temyiz isteminin, sanıklar ... ve ... hakkında verilen beraat kararlarına yönelik olduğu anlaşılmış olup, katılan vekilinin beraat kararlarına; sanık ... müdafiinin de sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz istemleri incelenmiştir.
+I) Sanık ... müdafiinin sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz isteminin incelenmesinde;
+Hüküm tarihinde yürürlükte olan 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca, hükmün açıklanmasının geri bırakılması kararlarına karşı itiraz yasa yoluna başvurulması mümkün olup kararın temyizi olanaklı bulunmadığından, itiraz merciince de talebin gereği yerine getirilmiş olduğundan, dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+II) Katılan ... İdaresi'nin, sanıklar ... ve ... hakkında verilen beraat kararlarına yönelik temyiz istemlerinin incelenmesinde ise;
+Zamanaşımını kesen son işlem tarihinin sanık ... hakkında savunmasının alındığı tarih olan 30/05/2014; sanık ... hakkında savunmasının alındığı tarih olan 30/06/2014 olduğu anlaşılmış olup, temyiz inceleme gününde 5237 sayılı TCK’nun 66. ve 67. maddeleri uyarınca öngörülen 8 yıllık olağan zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, 05/12/2022 tarihinde oy birliğiyle karar verildi.
