@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/943",
+  "karar_no": "2022/964",
+  "decision_date": "2022-12-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=843515100",
+  "source_id": "843515100",
+  "source_sha256": "d303e3233d2a923d1f0c0accad51f9b8257ca01c7bd45e2573f0773b6776d774",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:843515100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
