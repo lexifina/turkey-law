@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/14845 E. , 2022/8949 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İzmir 16.Ağır Ceza Mahkemesinin 07.02.2018 tarih ve 2018/44- 2018/30 sayılı kararı
+Suç : Suçu ve suçluyu övme
+Hüküm : 3713 sayılı Kanunun 7/2-1. cümle, 2. cümle, TCK'nın 43/1, 62/1 ve 51/1 maddeleri uyarınca mahkumiyetine yönelik istinaf talebinin kabulüyle hükmün kaldırılarak sanığın; 5237 sayılı TCK'nın 215/1, 43/1, 62, 53, 63, 51/1-3. maddeleri gereğince mahkumiyetine dair karar
+
+Bölge adliye mahkemesince sanık hakkında; suçu ve suçluyu övme suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen 5.maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyizin sebeplerine göre dosya incelendi gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanıyı oluşturan duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın dosya içerisinde yer alan Facebook paylaşımlarının incelenmesi neticesinde; yapmış olduğu paylaşımların, muhatap kitle üzerindeki etkisi ve norm ile korunan değerler üzerinde yakın ve açık bir tehlike riski nazara alındığında, terör örgütünün cebir, şiddet ve tehdit içeren yöntemlerini öven, meşru gösteren ya da bu yöntemlere başvurulmasını teşvik eden bir muhteva içermediği gibi Yargıtay Ceza Genel Kurulunun 2007/9-69-99 sayılı ve Yargıtay 8. Ceza Dairesinin 05.06.2002 tarih 5079-6668 sayılı kararlarında da işaret olunduğu üzere TCK'nın 215. maddesinde düzenlenen, "kamu düzeni açısından açık ve yakın bir tehlikenin ortaya çıkması halinde suçu ve suçluyu övme" suçunu oluşturacağı gözetildiğinde sanığın paylaşımlarının kamu düzeni açısından yakın ve açık bir tehlike arz etmediğinin anlaşılması karşısında; unsurları itibari ile oluşmayan müsnet suçtan beraatine karar vermek gerekirken yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle CMK'nın 302/2 maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 16. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.12.2022 tarihinde oy birliğiyle karar verildi.
