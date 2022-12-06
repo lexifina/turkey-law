@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/10748 E. , 2022/17784 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İlk derece Mahkemesi tarafından verilen beraat kararı aleyhine istinaf talebi üzerine Bölge Adliye Mahkemesi tarafından beraate ilişkin karar kaldırılarak verilen mahkumiyet hükmünün temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığı’nın 02.06.2020 tarihli yazısı ile 7242 sayılı Yasa ile değişik 5607 sayılı Yasanın 63. maddesi ile eklenen 5607 sayılı Yasanın geçici 12/2. maddesi uyarınca dosyanın ilk derece Mahkemesine iade edilmesi üzerine temyize konu hükmün kurulduğu,
+İlk derece Mahkemesi tarafından beraat kararı verilmiş olduğundan, 7242 sayılı Yasanın 61. ve 62. maddeleri ile yapılan değişiklik uyarınca 5607 sayılı Yasanın 3/22. ve 5/2. maddelerinin ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de mahkumiyet kararı veren Bölge Adliye Mahkemesine ait olduğu ve Bölge Adliye Mahkemesinin 27.04.2021 tarihli hükmünün hukuki değerden yoksun kılınamayacağı cihetle;
+Bölge Adliye Mahkemesinin 27.04.2021 tarihli hükmüne yönelik katılan ... İdaresi vekilinin temyiz talebine ilişkin tebliğnamede görüş bulunmadığı anlaşılmakla, bu hususta ek tebliğname düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 06.12.2022 tarihinde oy birliğiyle karar verildi.
