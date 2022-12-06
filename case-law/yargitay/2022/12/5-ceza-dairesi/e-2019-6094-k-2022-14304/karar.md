@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2019/6094 E. , 2022/14304 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+... ile ...'nın sanıklara isnat edilen suçtan doğrudan zarar görmedikleri, mahkemece usulsüz olarak verilen katılma kararlarının da hükmü temyiz hakkı vermeyeceği, bu itibarla sanıklar hakkında verilen hükümleri temyiz haklarının bulunmadığı nazara alınarak temyiz istemlerinin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'un 317. maddesi uyarınca REDDİNE, CMK'nın 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce temyiz edilmesi karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde müdahil sıfatını kazandığı ve suçtan zarar gören ... vekilinin 04/01/2017 havale tarihli dilekçesiyle temyizden vazgeçtiği gözetilerek, incelemenin katılan Hazine vekilinin temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan Hazine vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA 06/12/2022 tarihinde oy birliğiyle karar verildi.
