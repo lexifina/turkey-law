@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2022/4438 E. , 2022/9564 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan ''Basit Yargılama Usulü'' başlıklı 251. maddenin 1. fıkrasında yer alan ''Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir'' şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada mahkemece 04.11.2021 tarihli tensip zaptında basit yargılama usulünün uygulanmaması gerekçelerinin açıklanarak, genel hükümlere göre yargılamaya devam edilip karar verildiği gözetilerek yapılan incelemede;
+Sanığın 1.57 promil alkollü olarak, idaresindeki araçla seyir halinde iken, direksiyon hakimiyetini kaybederek kaldırıma çarptığı olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, alkolmetre ile ölçümün hatalı olduğuna, kan tahlili yapılması gerektiğine ilişkin temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 06.12.2022 tarihinde oybirliğiyle karar verildi.
