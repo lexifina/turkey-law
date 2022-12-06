@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/6603 E. , 2022/20372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanık ... ile katılan ...’in aile nüfus kayıt tablosuna göre kardeş olduklarının anlaşılması karşısında, sanık ... hakkında 5237 sayılı TCK'nın 86/3-a. maddesi uyarınca hükmolunan cezadan artırım yapılması gerektiğinin gözetilmemesi,
+2- Hükümden sonra, 02/12/2016 tarihinde Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaşma hükümleri yeniden düzenlenmiş olup, sanık ...’in eylemine uyan 5237 sayılı TCK'nın 151. maddesinde düzenlenen mala zarar verme suçunun uzlaşma kapsamına alındığı, aynı Yasa'nın 86/2. maddesinde yer alan kasten yaralama suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında sanık ...’e kasten yaralama suçu yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla; kasten yaralama ve mala zarar verme suçları yönünden uzlaştırma işlemi yapılıp sonucuna göre sanık ...’in hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+3- 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarihli ve 7188 sayılı Kanun’un 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 E., 2021/4 K. sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, CMK'nın 251/1. maddesi kapsamına giren sanıklar ... ile ... hakkında katılana yönelik kasten yaralama suçları yönünden; Anayasa’nın 38. maddesiyle 5237 sayılı TCK'nın 7 ve CMK'nın 251. maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunması,
+4- Sanıklar hakkında kasten yaralama suçundan adli para cezasına hükmedildiği halde tekerrüre esas mahkumiyetleri nedeniyle 5237 sayılı TCK'nın 58. maddesi gereğince tekerrür hükümlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, yeni kurulacak hükümde sanık ... yönünden 1412 sayılı CMUK'un 326/son maddesinin gözetilmesine 06.12.2022 tarihinde oybirliğiyle karar verildi.
