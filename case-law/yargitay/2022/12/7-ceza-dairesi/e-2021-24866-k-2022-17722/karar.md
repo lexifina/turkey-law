@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/24866 E. , 2022/17722 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+05.08.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanunun 21. maddesi ile 5271 sayılı CMK'nun 291. maddesinin 1. fıkrasında düzenlenen ve bölge adliye mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nun 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden temyiz süresinin 15 gün olduğu belirtilmek suretiyle sanığın yanıltıldığı cihetle; sanığın temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede;
+Gerekçeli karar başlığında sanığın yolda ve gözetim altında geçirdiği sürelerin gösterilmemesi mahallinde ikmali mümkün eksiklik olarak görülmüş, suç tarihlerinin sanığın izin tecavüzünde bulunduğu tarihleri kapsayacak şekilde 05.08.2010-27.08.2010 şeklinde gösterilmesi yerine 05.08.2010 şeklinde gösterilmesi ise mahallinde düzeltilmesi mümkün yazım hatası kabul edilmiştir.
+TCK'nun 53. maddesinin uygulanması ile ilgili olarak; 7242 sayılı Kanun'la yapılan değişikliklerin, infaz aşamasında gözetilebileceği değerlendirilmiştir.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.12.2022 tarihinde oy birliğiyle karar verildi.
