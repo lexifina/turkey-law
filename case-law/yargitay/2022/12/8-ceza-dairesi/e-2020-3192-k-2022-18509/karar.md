@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2020/3192 E. , 2022/18509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, iftira
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nın 231/8. maddesinde hükmün açıklanmasının geri bırakılması kararının verilmesi halinde sanığın beş yıl süreyle denetim süresine tâbi tutulacağı belirtilmiş olup, bu denetim süresi hükmün açıklanmasının geri bırakılması kararının usulüne uygun olarak kesinleşmesi üzerine başlamaktadır.
+Sanığın yerleşim yeri adresinin "..." olduğu, gıyabında verilen 25.03.2014 tarihli açıklanması geri bırakılan hükmün sanığa usulüne uygun şekilde tebliğ edilmediğinden, hükmün usulen kesinleşmediği, Yargıtay Ceza Genel Kurulu'nun 04.10.2018 tarihli ve 2017/8-952 Esas, 2018/403 sayılı kararında da açıklandığı üzere; verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı ve denetim süresinin başlamayacağı, denetim süresi başlamadığı için de denetim süresi içerisinde kasıtlı bir suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanma koşullarının bulunmadığı cihetle, yerel mahkemece verilen hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkûmiyet kararının dava zamanaşımını kesmeyeceği, bu nedenle dava zamanaşımını kesen son işlemin, sanığın 28.02.2013 tarihli sorgusunun olduğu ve 5237 sayılı TCK'nın 66/1-e, maddesinde öngörülen 8 yıllık olağan dava zamanaşımının sorgu tarihinden inceleme tarihine kadar gerçekleştiği anlaşılmakla; sanığın ve Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye
+dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 06.12.2022 gününde oybirliğiyle karar verildi.
