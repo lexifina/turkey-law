@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2022/4589 E. , 2022/7474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl davada davacılar, birleştirilen davada davalılar tarafından; asıl davada davalı, birleştirilen davada davacı aleyhine 29/07/2013 gününde verilen dilekçe ile ecrimisil; asıl davada davalı birleştirilen davada davacı tarafından asıl davada davacılar birleştirilen davada davalılar aleyhine 03/04/2014 tarihli dilekçe ile alacak istenmesi üzerine mahkemece asıl davanın kısmen kabulüne, birleştirilen davanın reddine dair verilen hükmün istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesince yapılan istinaf incelemesi sonucunda asıl davada davalı-birleştirilen davada davacı vekilinin istinaf talebinin esastan reddine dair verilen kararın Yargıtay 8. Hukuk Dairesince bozulması üzerine, mahkemece verilen 14/04/2022 günlü hükmün asıl davada davalı, birleştirilen davada davacı vekili tarafından temyiz incelemesi istenilmekle; dosya 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 373. maddesinin 4. fıkrası uyarınca Dairemize gönderilmiştir. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 8. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 06/12/2022 tarihinde oy birliği ile karar verildi.
