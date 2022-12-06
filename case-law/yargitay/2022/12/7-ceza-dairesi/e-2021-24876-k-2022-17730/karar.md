@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/24876 E. , 2022/17730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümlü hakkında izin tecavüzü suçundan dolayı (Kapatılan) 3.Kolordu Komutanlığı Askeri Mahkemesince 18.04.2011 tarih, 2011/224 Esas, 2011/151 Karar sayılı kararı ile mahkumiyet kararı verildiği ve anılan kararın hükümlü tarafından temyiz edilmesi üzerine Askeri Yargıtay 1. Dairesi'nin 18.04.2012 tarih, 2012/551 Esas, 2012/527 Karar sayılı kararı ile düzeltilerek onanmak suretiyle kesinleştiği, kesinleşme tarihinden sonra yasa değişiklikleri nedeniyle uyarlama yargılaması yapıldığı ve devamında da temyize konu edilen hükmün kurulmuş olduğu dosya kapsamından anlaşılmakla;
+Uyarlama kararına konu olan mahkumiyet hükmünün, 5252 sayılı Yasanın yürürlük tarihi olan 01/06/2005 tarihinden sonra kesinleştiği gözetilerek, bu tarihten sonra yapılan uyarlama yargılaması sonunda verilen kararlara karşı 5275 sayılı CGİK'nun 101/3. maddesi gereğince itiraz yolu açık olduğundan, hükümlü müdafiinin 21.01.2020 havale tarihli dilekçesi hakkında itiraz merciince işin esasına ilişkin bir karar verilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06/12/2022 tarihinde oy birliğiyle karar verildi.
