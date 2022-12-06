@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/9406 E. , 2022/20334 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince sanık hakkında karşılıksız yararlanma suçundan 5237 sayılı TCK’nın 163/3. maddesi gereğince erteli 3 ay 10 gün hapis cezasına hükmedildiği, sanığın istinaf talebi üzerine İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince ilk derece mahkemesinin mahkumiyet hükmü kaldırılarak sanık hakkında düşme kararı verildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin, katılan şirket zararının giderilip giderilmediği araştırılmadan hüküm tesis edildiğine ve katılan şirket lehine vekalet ücretine hükmedilmemesinin usul ve yasaya aykırı olduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+TCK’nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma koşulunun sonuçları benzer sonuçları doğurması nedeni ile düşme kararı verilmesi karşısında, karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne gönderilmesine karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hükme "karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğüne mahkemesince gönderilmesine" cümlesi eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 06.12.2022 gününde oybirliğiyle karar verildi.
