@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2022/6223 E. , 2022/9630 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜMLER :1)Adıyaman 1. Ağır Ceza Mahkemesinin 27/11/2018 tarih ve 2018/103 Esas - 2018/484 Karar sayılı kararı ile sanığın nitelikli kasten yaralama suçundan 5237 sayılı TCK’nin 86/1, 86/3-e, 87/1-c-d, 29, 62, 53, 54. ve 63. maddeleri gereğince 3 yıl 4 ay hapis cezasıile mahkumiyetine dair kararı;
+2)... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 09/12/2019 tarih ve 2019/265 Esas - 2019/1691 Karar sayılı kararı ile istinaf başvurusu kabul edilerek ilk derece kararının kaldırılması ve yeniden hüküm kurulması suretiyle, sanığın kasten öldürmeye teşebbüs suçundan 5237 sayılı TCK’nin 81/1, 35, 29, 62, 53, 54. ve 63. maddeleri gereğince 6 yıl 8 ay hapis cezası ile mahkumiyetine, kazanılmış hak hükümleri gereği CMK'nin 283/1. maddesi gözetilerek sanığın cezasının 3 yıl 4 ay hapis cezası üzerinden infazına dair kararı;
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 09/12/2019 tarih ve 2019/265 Esas - 2019/1691 Karar sayılı kararının, sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin sanık hakkında kasten yaralama suçundan 5237 sayılı TTCK’nin 86/1, 86/3-e, 87/1-c-d, 29, 62, 53, 54. ve 63. maddeleri gereğince 3 yıl 4 ay hapis cezası ile cezalandırılmasına dair kararının bölge adliye mahkemesince kaldırılarak sanık hakkında kasten öldürmeye teşebbüs suçundan 5237 sayılı TCK’nin 81/1, 35, 29, 62, 53, 54. ve 63. maddeleri gereğince 6 yıl 8 ay hapis cezası ile mahkumiyetine karar verilerek, aleyhe istinaf başvurusunun bulunmaması nedeniyle 5271 sayılı CMK’nin 283/1. maddesi gereği sanığın kazanılmış hakkı gözetilmek suretiyle netice ceza 3 yıl 4 ay hapis cezası olarak belirlenmis ise de; bu hususun infaza ilişkin olduğu, Bölge Adliye Mahkemesince sanık hakkında hükmedilen hapis cezasının artırılmış olduğu, kararın bu haliyle 5271 sayılı CMK’nin 286/2-b maddesi gereği temyiz kanun yoluna tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 09/12/2019 tarih ve 2019/265 Esas - 2019/1691 Karar sayılı “istinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten öldürmeye teşebbüs suçundan mahkumiyetine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından, sanık müdafiinin; suç vasfına, tahrikin yüksek oranda uygulanması gerektiğine, meşru müdafaanın ile meşru müdafaa sınırın aşılmasının varlığına yönelen ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Adıyaman 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.12.2022 gününde oy birliğiyle karar verildi.
