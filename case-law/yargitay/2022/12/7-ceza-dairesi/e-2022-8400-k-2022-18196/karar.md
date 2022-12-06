@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/8400 E. , 2022/18196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamının incelenmesinde; olay tarihinde önleme arama kararına istinaden sanığın sürücülüğünü yaptığı 27 GB 330 plakalı kamyonda 56.500 paket kaçak sigaranın ele geçirildiği, Dairemizin bozma ilamı sonrasında sanığın alınan savunmasında kaçak sigaraların araç sahibi ...'a ait olduğunu beyan etmesi üzerine mahkemece sanık hakkında hüküm kurulurken, araç sahibi ... hakkında da suç duyurusunda bulunulmasına karar verildiği, 27.05.2021 tarih, 2021/3226 soruşturma numarası ile ... hakkında Bolu Cumhuriyet Başsavcılığınca düzenlenen iddianame ile dava açıldığı, dosyanın Gaziantep 1. Asliye Ceza Mahkemesi’nin 2021/412 Esas sayısında derdest olduğu anlaşılmakla iş bu dosya ile birleştirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması,
+Kabule göre de,
+Sanık hakkında temel cezanın tayin edilmesinden sonra, 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/10. maddesi ilk cümlesi gereği ½ oranda artırım yapıldığında hapis cezasının “1 yıl 10 ay 15 gün” olarak belirlenmesi gerekirken, hesap hatası sonucu “2 yıl 6 ay” olarak belirlenmesi,
+Bozmayı gerektirmiş, sanık, malen sorumlu ... ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 06.12.2022 tarihinde oy birliğiyle karar verildi.
