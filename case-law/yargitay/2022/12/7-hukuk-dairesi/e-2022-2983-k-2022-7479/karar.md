@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2022/2983 E. , 2022/7479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 23/03/2015 tarihinde verilen dilekçeyle harici satıma dayalı tapu iptali ve tescil ya da tazminat, menfi tespit ve alacak; birleştirilen davada 14/11/2016 gününde verilen dilekçe ile menfi tespit talep edilmesi üzerine Yargıtay 14. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; asıl davanın kısmen kabulüne, birleştirilen davanın reddine dair verilen 27/01/2022 tarihli hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 06/12/2022 günü için yapılan tebligat üzerine temyiz eden asıl ve birleştirilen davada davacı vekili Av. .... Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı fazla alınan onama harcının davacıya iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06/12/2022 tarihinde oy birliği ile karar verildi.
