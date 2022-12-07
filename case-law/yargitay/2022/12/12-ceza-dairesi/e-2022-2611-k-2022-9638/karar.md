@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2022/2611 E. , 2022/9638 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 23.01.2018 tarihli, 2017/463 esas, 2018/20 karar sayılı ve 23.01.2018 tarihli, 2015/962 esas, 2018/16 karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. madde ve fıkrasının yanı sıra 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. maddesinin uygulanması, bozma nedeni yapılmamıştır
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan ''Basit Yargılama Usulü ''başlıklı 251. maddenin 1. fıkrasında yer alan ''Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, Dairemizin 08/12/2021 tarihli bozma ilamına uyularak yapılan yargılamada, ... 2. Asliye Ceza Mahkemesinin 01/03/2022 tarihli kararı ile basit yargılama usulü hükümlerinin uygulanmasına karar verildiği ancak sanık müdafii tarafından itiraz edilmesi üzerine mahkemece genel hükümlere göre yargılamaya devam edilerek karar verildiği anlaşılmakla yapılan incelemede;
+Dosya içeriğine göre; olay günü güvenli sürüş yeteneğini ortadan kaldıracak derecede, 2.37 promil alkollü olarak ... kullanan sanığın cezalandırılmasına yönelik mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin beraat kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 07/12/2022 tarihinde oybirliğiyle karar verildi.
