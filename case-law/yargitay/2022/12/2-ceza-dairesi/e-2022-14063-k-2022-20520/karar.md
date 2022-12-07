@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/14063 E. , 2022/20520 K.
+
+"İçtihat Metni"
+
+Suç eşyasının satın alınması suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 165/1 ve 62/1. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına dair Aliağa 1. Asliye Ceza Mahkemesinin 26/11/2020 tarihli ve 2020/287 esas, 2020/968 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 14/09/2022 gün ve 94660652-105-35-14051-2022-Kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/11/2022 gün ve 2022/123346 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+24/10/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesi ile 5271 sayılı Kanun'un 253. maddesinde yapılan değişiklik sonucu sanığın mahkumiyetine konu suç eşyasının satın alınması suçunun uzlaştırma kapsamına alınmış olması sebebiyle dosyanın uzlaştırma bürosuna gönderilmesi sonrasında, sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Dosya kapsamına göre, sanık ...’ın üzerine atılı suç eşyasının satın alınması veya kabul edilmesi suçunun, 5237 sayılı Türk Ceza Kanunu'nun 165/1. maddesinde düzenlendiği, bu madde gereğince temel cezanın altı aydan üç yıla kadar hapis ve on bin güne kadar adli para cezası olarak belirlenmiş olmasına rağmen mahkemece temel ceza olarak sadece hapis cezası verilmiş olması hususu da belirlenmiş olup, bu yönden de kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 07/12/2022 tarihinde oybirliğiyle karar verildi.
