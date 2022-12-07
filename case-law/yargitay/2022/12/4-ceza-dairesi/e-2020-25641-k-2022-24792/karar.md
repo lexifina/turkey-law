@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2020/25641 E. , 2022/24792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit, kasten yaralama
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1) Kasten yaralama suçuna ilişkin kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca, katılan ... (...) vekili ve sanık ... müdafisinin, tebliğnameye uygun olarak, TEMYİZ İSTEMLERİNİN REDDİNE,
+2) Tehdit ve hakaret suçlarından kurulan hükümlerin temyizinde ise;
+Temyiz isteminin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+a) Tehdit fiili, kişinin ruh dinginliğini bozan, iç huzurunu, bilinç ve irade özgürlüğünü ihlal eden bir olgudur. Fiilin mağdur üzerinde ciddi bir korku yaratabilmesi açısından sonuç almaya objektif olarak elverişli, yeterli ve uygun olması gerekir. Ayrıca tehdidin somut olayda muhatap üzerinde etkili olması şart değildir. Bu nedenle mağdurun korkup korkmadığının araştırılması gerekmez.
+Tehdit suçunun manevi öğesi genel kasttan ibaret olup suçun yasal tanımındaki unsurlarının bilerek ve istenerek işlenmesini ifade eder. Olayda tasarlamanın varlığı aranmadığı gibi, saikin de önemi yoktur.
+Kavga ve tartışma sırasında haksız bir fiilin kendisinde husule getirdiği şiddetli öfke ve elemin (gazabın) failin iradesini etkileyen bir etken olarak kusur yeteneğinde meydana getirdiği azalma nedeniyle koşulları varsa ancak yasal indirim nedeni olarak kabul edilebilmesi olanaklı ise de, önceden ilke boyutunda kastı kaldıran ve suçun oluşumunu engelleyen bir husus olarak kabulü mümkün değildir.
+Yargılamaya konu olayda; sanığın, olay tarihinde katılana saat 07:58 de gönderdiği cep telefonu mesajı içeriğinin objektif olarak korkutucu nitelikte bulunması nedeniyle tehdit suçunun oluşacağı gözetilmeden, "aile içi geçimsizlikten kaynaklı bir durum olduğu, atılan mesajın katılan yönünden herhangi bir korku ve endişeye sebep olmadığı,katılanın kendi isteği ile mesajdan kısa bir süre sonra sanığın yanına gelmesinden" şeklindeki kanuni olmayan gerekçeyle beraat kararı verilmesi,
+b) Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Yargılamaya konu somut olayda; sanık tarafından katılanın cep telefonuna olay günü saat 11:49’da atılan atılan mesaj içeriğinin katılanın onur, şeref ve saygınlığını rencide edici boyutta olduğu gözetilmeden, “yaşanan olaylar neticesinde bir sitem içeriği kapsamında olduğu, sanığın kastının hakaret niteliğine varmayan ağır sözler içerdiği”şeklindeki kanuni olmayan gerekçeyle beraat kararı verilmesi,
+Kanuna aykırı, katılan ... (...) vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/12/2022 tarihinde oy birliğiyle karar verildi.
