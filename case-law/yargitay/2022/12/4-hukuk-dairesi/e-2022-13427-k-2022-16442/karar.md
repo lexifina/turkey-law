@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2022/13427 E. , 2022/16442 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda;uyulan Yargıtay 4. Hukuk Dairesi'nin 2021/4506 Esas 2021/7842 Karar sayılı ve 01.11.2021 tarihli kararı sonrası İtiraz Hakem Heyetince davanın kısmen kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili;davalı ... nezdinde ... poliçesi ile sigortalı bulunan, davacının içerisinde yolcu olarak bulunduğu aracın, 12.08.2018 tarihinde yaptığı tek taraflı trafik kazası sonucunda, müvekkilinin yaralandığını ve malul kaldığını,sigorta şirketine tazminat ödenmesi talebiyle yapmış oldukları başvurunun sonuçsuz kaldığını beyanla fazlaya ilişkin haklarını saklı tutarak şimdilik 20.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş,bilirkişi raporu doğrultusunda talebini yükseltmiştir.
+Davalı vekili; davanın reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile 49.791,38 TL sürekli iş göremezlik tazminatının 20.03.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketinden alınarak davacıya ödenmesine karar verilmiş, bu karara karşı davalı vekilince İtiraz Hakem Heyeti nezdinde itiraz edilmiştir.
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince, davalı vekilinin itirazının kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılarak, davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiş, İtiraz Hakem Heyeti kararı davacı vekili tarafından süresi içerisinde temyiz edilmiştir. Yargıtay 4. Hukuk Dairesi'nin 2021/4506 Esas 2021/7842 Karar sayılı ve 01.11.2021 tarihli kararı ile İtiraz Hakem Heyetinin bu kararı bozulmuştur.
+Uyulan bozma kararı sonrası İtiraz Hakem Heyetince; Uyuşmazlık Hakem Heyeti'nin 25.07.2019 tarih ve 2019/K-59385 sayılı kararının kaldırılmasına, yeniden hüküm kurulmasına, başvuranın talebinin kısmen kabulü ile 49.791,38 TL tazminatın 20/03/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketinden tahsili ile davacıya ödenmesine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA; dosyanın, hakem dosyasının saklanması kararını veren İstanbul Anadolu 12. Asliye Ticaret Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 07.12.2022 gününde oy birliğiyle karar verildi.
