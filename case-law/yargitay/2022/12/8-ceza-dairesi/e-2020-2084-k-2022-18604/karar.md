@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/2084 E. , 2022/18604 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, iftira
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Oluşa, dosya kapsamına, sanığın savunmasına ve adli rapora göre; Jandarma Uzman Çavuşu olan sanığın, Jandarma Eri ... ile, olay günü gece vakti hayvan kaçakçılığını önlemek üzere görev yerine geldiklerinde, kaçakçılık yapan kalabalık bir grup tarafından sopalarla darp edilmelerinin ardından kendilerine yönelik işlenen görevi yaptırmamak için direnme ve kasten yaralama suçlan ile ilgili olarak başlatılan soruşturma kapsamında, ... İlçe Jandarma Komutanlığı tarafından tanzim edilen 12.03.2013 tarihli teşhis tutanağında, nüfus müdürlüğünden temin edilen olayın şüphelisi oldukları düşünülen şahıslara ait kimlik fotokopilerinin gösterilmesi suretiyle teşhis işlemi yaptırıldığı sanık ve ... tarafından müştekiler olayın failleri olarak teşhis edildiği ve müştekilerin 19.04.2013 tarihinde tutuklandıkları anlaşılmakla; sanığın 13.05.2013 tarihinde savcılığa verdiği dilekçesinde, olayın gece vakti yaşanması nedeniyle faillerin yüzlerini tam olarak seçemediğini, jandarmada gösterilen fotokopi kimlikler üzerinden yaptırılan teşhis işleminin sağlıklı olmadığını ve müştekilerden emin olmadığını, vicdanen rahatsız olduğunu belirttiği anlaşıldığından, sanığın iftira kastıyla yetkili mercilere müracaat ettiği yolunda her türlü şüpheden uzak delil elde edilemediği gözetilmeden unsurları itibariyle oluşmayan atılı suçlardan sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 07.12.2022 gününde oybirliğiyle karar verildi.
