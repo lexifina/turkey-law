@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/19222 E. , 2022/16454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim yargılaması sonucunda ... ... tarafından verilen başvurunun kabulüne dair karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince verilen 30/05/2021 tarih 2021/İHK-16168 karar sayılı itirazın kısmen kabulüne dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili; müvekkilinin yolcu olarak bulunduğu davalıya sigortalı aracın karıştığı kaza neticesinde yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren avans faizi ile birlikte tahsili ve 1.250,00 TL rapor ücreti, 12,30 TL baro pulu, 7,80 TL vekalet harcının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; maluliyet raporunun yönetmelik hükümlerine aykırı tanzim edildiğini, usule uygun rapor sunulmadığından başvurunun usulden reddine karar verilmesi gerektiğini, kusur oranını kabul etmediklerini, kusur raporu alınmasını talep ettiklerini, avans faizi ve rapor ücreti taleplerinin reddi ile asliye mahkemelerinde belirlenen vekalet ücretinin 1/5 miktarı kadar vekalet ücreti belirlenmesi gerektiğini ileri sürerek başvurunun reddine karar verilmesini talep etmiştir.
+... Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 68.318,00 TL sürekli iş göremezlik tazminatının 04/10/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiş, davalı vekilinin karara itirazı üzerine İtiraz Hakem Heyetince itirazın vekalet ücreti yönünden kısmen kabulüne dair verilen karara karşı davalı vekili tarafından temyiz yoluna başvurulmuştur.
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyetinin kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davalıdan alınmasına 07/12/2022 gününde oybirliğiyle karar verildi.
