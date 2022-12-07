@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2021/13752 E. , 2022/17948 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Zamanaşımını kesen son işlem niteliğindeki savunma tarihi olan 22.11.2013 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde, 5237 sayılı TCK'nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi dolmuş bulunduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 07.12.2022 tarihinde oy birliğiyle karar verildi.
