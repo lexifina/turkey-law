@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/10312 E. , 2022/20460 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf isteminin esastan reddi, temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Her ne kadar Yargıtay Cumhuriyet Başsavcılığının 03/10/2022 tarihli, 2021/161283 sayılı tebliğnamesinin başlık kısmında, incelemeye konu karar tarih ve numarası olarak “23/11/2021 gün ve 2021/3294 E. 2021/3637 K.” yazılı ise de, dosya kapsamından yapılan incelemede, sanıklar hakkında İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin 17/09/2021 tarihli, 2021/2614 Esas, 2021/2726 Karar sayılı kararında, sanık ... müdafiinin ve sanık ...’in istinaf istemlerinin esastan reddine karar verildiği, sanıklar müdafiilerince temyiz isteminde bulunulması üzerine, 26/10/2021 tarihli ve 11/01/2022 tarihli ek kararlar ile temyiz istemlerinin reddine karar verildiği, anılan Dairenin 23/11/2021 tarihli ve 2021/3294 Esas, 2021/3637 Karar sayılı kararında, önceki esasın kapatılıp dosyanın 2021/3294 Esas olarak yeni esasa kaydedildiği ve dosyanın Yargıtay’a gönderilmesine karar verildiği belirlenerek yapılan incelemede;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; temyiz istemlerinin reddine dair 26/10/2021 tarihli ve 2021/2614 Esas, 2021/2726 Karar sayılı ek karar ile 11/01/2022 tarihli ve 2021/2614 Esas, 2021/2726 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu ek kararlara yönelik temyiz itirazlarının reddiyle, temyiz istemlerinin reddine dair ek kararların istem gibi ONANMASINA, 07/12/2022 gününde oy birliğiyle karar verildi.
