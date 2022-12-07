@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/9408 E. , 2022/17834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) Suç tarihi itibariyle suça konu 618 karton kaçak sigaranın tespit edilen gümrüklenmiş değerinin hafif olduğu gözetilerek, 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması hâlinde ise üçte birine kadar indirilir." şeklindeki düzenleme gereğince sanıklar hakkında verilecek cezada indirim yapılması gerektiğinin gözetilmemesi,
+2) 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği, sanıklara soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı, bu cihetle kovuşturma aşamasında sanığa yapılan ödeme ihtaratında indirim oranının 1/2 olarak bildirilmesi gerekirken yazılı şekilde 1/3 olarak bildirilerek sanıkların yanıltılması ve haklarında ödemediklerinden bahisle etkin pişmanlık hükümlerinin uygulanmaması,
+Yasaya aykırı, sanıklar ... ve ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07/12/2022 tarihinde oy birliğiyle karar verildi.
