@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2020/318",
+  "karar_no": "2022/199",
+  "decision_date": "2022-12-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=847288000",
+  "source_id": "847288000",
+  "source_sha256": "870f901a5edff7b7c14a58051c7398f608af5e5da3c3c755a96c8d1859ec087a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:847288000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
