@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2020/27149 E. , 2022/24723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1-6763 sayılı Kanunun 34. maddesi ile değişik CMK’nın 253/1. maddesinin birinci fıkrasına eklenen (b) bendi uyarınca, TCK’nın 106/1-1 maddesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alındığı anlaşılmakla, TCK’nın 2 ve 7. maddeleri de gözetilip, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Bir önceki bentte belirtilen bozma nedeni uyarınca taraflar arasında uzlaştırma sağlanamaması halinde, 17.10.2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1 maddesi kapsamına giren suç yönünden; Anayasa'nın 38. maddesi ile TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+3-Taraflar arasında mağdurun, sanıktan devraldığı fırının işletilmesinden kaynaklanan sorunlar olması, bundan dolayı sanık hakkında tehdit suçundan açılmış başkaca davaların bulunması, iddianame ile hukuki kesintinin gerçekleşmemiş olması ve isnadın sübutu halinde zincirleme suç hükümlerinin uygulanma ihtimalinin bulunması karşısında, diğer dosyaların incelenerek, bu dosyalarda karar verilip verilmediğinin tespit edilmesi, karar verilmesi ve kesinleşmiş olması halinde dosyanın tasdikli bir suretinin dosya arasına alınması, derdest olması halindeyse birleştirme kararı verilip oluşacak yeni duruma göre TCK’nın 43/1. maddesinde düzenlenen zincirleme suç hükümleri de dikkate alınarak, sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/12/2022 tarihinde oy birliğiyle karar verildi.
