@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2022/14399 E. , 2022/24755 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Göçmen kaçakçılığı
+
+KARAR
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebebine göre, sanık müdafisinin duruşmalı inceleme isteminin CMK'nn 299. maddesi uyarınca takdiren REDDİNE karar verilerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında sanık müdafisinin belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın atılı suçlamayı reddetmesi, diğer suç failleri ile ifadeleri alınan göçmenlerin, sanığın suça iştirak ettiğine dair bir beyanlarının bulunmaması, sanığın hakkındaki mahkumiyet kararı kesinleşen sanık ...’ın eşi olması ve bu sanıkla birlikte aynı evde yaşaması, kaçak göçmenlerin bir kısmının bu evin müştemilatında yakalanması, göçmenleri karşılayan ve buraya yerleştiren kişinin sanık ... olması, bu durumun alınan göçmen beyanları ile yaptırılan teşhis işleminden anlaşılması, bir kısım göçmenin ele geçirildiği sanığın oturduğu evin karşısındaki inşaat halindeki binanın ise sanık ve eşine ait olmaması, burada ele geçen göçmenlerinde sanık hakkında bir beyanlarının bulunmaması, 07.08.2021 tarihli ihbarda, sanığın eşi ... ile yargılama neticesinde hakkında beraat kararı verilen sanığın oğlu ...’ın göçmen barındırdığının bildirilmiş olması karşısında, sanığın atılı suçu işlediğine dair yeterli ve kesin nitelikte delil bulunmadığı halde mahkumiyet kararı verilmesi,
+Kanuna aykırı ve sanık ... müdafisinin temyiz nedenleri yerinde görülmekle, tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA, CMUK’nın 306. maddesi uyarınca kararın temyiz isteminde bulunmayan sanık ...’a sirayeti hususunun mahkemesince değerlendirilmesine, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın, 28/02/2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/2-b maddesi gereğince, ... Asliye Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmesine, 07/12/2022 tarihinde oy birliğiyle karar verildi.
