@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2022/11416 E. , 2022/17668 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+İLK DERECE
+MAHKEMESİ : Yalova 3. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi davacı idare istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+
+02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 6100 sayılı Kanun’un Geçici 4. maddesi uyarınca yapılan incelemede;
+Mahkemece, Dairemizin 10.02.2022 tarihli, 2021/7955 Esas, 2022/1953 Karar sayılı bozma ilamına karşı direnilmiş, direnme kararı davacı idare vekili tarafından temyiz edilmiştir.
+Dosyadaki kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu taşınmazın olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değer tespit edilmesinde isabetsizlik bulunmadığından, Bölge Adliye Mahkemesince verilen direnme kararı yerindedir.
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurularının Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesince esastan reddi ile, HMK'nın 355. maddesi gereği kamu düzeni ilkesi resen gözetilerek 6100 sayılı HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; taraf vekillerinin istinaf başvurularının esastan reddi ile ilk derece mahkemesi kararı kaldırılarak; arazi niteliğindeki Bursa İli, Çiftlikköy İlçesi, Laledere Köyü 162 ada 13 parsel sayılı taşınmazın 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden, bilimsel yolla değerinin tespit edilmesinde ve karar kesinleştiğinde ödenmek üzere üçer aylık vadeli hesapta nemalandırılan kısmın derhal ödenmesi yönünden hükmün düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazı yerinde görülmediğinden hükmün HMK'nın 370 inci maddesi uyarınca ONANMASINA, peşin alınan temyiz harcının Hazine'ye irat kaydedilmesine, 07.12.2022 tarihinde oy birliğiyle karar verildi.
