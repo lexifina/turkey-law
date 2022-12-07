@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2019/8880 E. , 2022/17958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+30.12.2014 tarihinde, sanığın işlettiği ...Tekel Büfe isimli iş yerinde kaçak sigara satıldığına dair ihbar üzerine Maliye Bakanlığı görevlilerince yapılan denetimde 1.000 adet doldurma sigara ele geçirildiği olayda,
+5271 sayılı Ceza Muhakemesi Kanunu'nun 206/2-a, 271/2, 230/1. maddeleri fıkraları da hukuka uygun surette elde edilen delillerin kullanılabileceğini, kanuna aykırı elde edilenlerin ise hükme esas alınamayacağı şeklinde açık düzenlemeleri içermektedir.
+Adli aramaların nasıl yapılacağını düzenleyen 5271 sayılı CMK'nun 116. maddesi arama kararı verilebilmesi için makul şüphenin bulunması ve aynı Yasanın 119. maddesi aramanın, hakim kararı üzerine veya gecikmesinde sakınca bulunan hallerde Cumhuriyet Savcısına ulaşılamadığı takdirde, kolluk amirinin yazılı emri ile kolluk görevlilerince yapılabileceği biçimindedir.Bu koşullara uyulmadan yapılan arama kanuna aykırıdır.
+Dosya kapsamına göre; Sulh Ceza Mahkemesi'nden alınan arama kararı olmadığı gibi, Cumhuriyet Savcısı tarafından gecikmesinde sakınca bulunduğundan bahisle verilmiş yazılı bir arama izni bulunmadığı, usulüne uygun arama kararı alınmadan kolluk gücü tarafından yapılan aramanın usul ve yasaya aykırı olduğu, sanığın aşamalardaki savunmalarında doldurma sigaraları içmek için bulundurduğunu beyan etmiş olup usulsüz arama sonucu kanuna aykırı olarak elde edilen delil (eşya) dışında sanığın mahkumiyetini gerektirecek başka bir delil de elde edilemediği gözetilerek, sanığın beraati yerine yazılı gerekçeyle mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07/12/2022 tarihinde oy birliğiyle karar verildi.
