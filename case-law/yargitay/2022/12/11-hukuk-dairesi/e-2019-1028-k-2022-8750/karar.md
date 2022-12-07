@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/1028 E. , 2022/8750 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi'nce verilen 27.01.2016 gün ve 2015/1005 - 2016/134 sayılı kararı onayan Daire'nin 06.12.2018 gün ve 2016/14256 - 2018/7699 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirket temsilcileri tarafından parasını istediği an geri alabileceği ve yüksek oranda kar verileceği vaadiyle davalılara 103.000 DEM verdiğini, davalıların yasalara aykırı şekilde müvekkilinden para tahsil ettiklerini, müvekkilinin ortak olma iradesinin bulunmadığını ileri sürerek, müvekkilinin ortak olmadığının tesbiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 112.335,57 TL’nin faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; davanın kısmen kabulü ile davacıyla davalı şirket arasında geçerli bir ortaklık ilişkisi bulunmadığının tespitine, 110.450,25 TL'nin dava tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline dair verilen hüküm taraf vekillerinin temyiz itirazları üzerine Dairemizce onanmıştır.
+Bu kez davalılar vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 75,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak Hazine'ye gelir kaydedilmesine, 07/12/2022 tarihinde oybirliğiyle karar verildi.
