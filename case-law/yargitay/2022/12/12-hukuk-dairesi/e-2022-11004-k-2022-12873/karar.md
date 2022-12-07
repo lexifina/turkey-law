@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/11004 E. , 2022/12873 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Bayat (...) İcra Hukuk Mahkemesi'nin 12/10/2021 tarih ve 2021/15 E. 2021/23 K. sayılı kararına karşı davacılar vekili tarafından istinaf yoluna başvurulduğu, Samsun Bölge Adliye Mahkemesi'nin 09/06/2022 tarih ve 2022/1322 E. 2022/2144 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacılar vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 30/11/2022 ve 02/12/2022 havale tarihli dilekçeleri ile davadan ve temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nun 20/09/1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacılar vekili davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 07/12/2022 gününde oybirliğiyle karar verildi.
