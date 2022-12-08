@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2019/7430 E. , 2022/18114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan vekilinin temyiz isteminin, nakil aracına hasredildiği gözetilerek yapılan incelemede;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı (sanığa soruşturma aşamasında etkin pişmanlık ihtaratı yapılmadığı, bu cihetle kovuşturma aşamasında yapılacak ihtaratın sanık lehine olarak değerlendirilmek suretiyle indirim oranının 1/2 olarak bildirilmesi gerektiği göz önünde tutulmak suretiyle) anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre ise;
+1-Dava konusu cep telefonlarının gümrüklenmiş değeri fahiş olduğu halde sanık hakkında belirlenen temel cezada 5607 sayılı Yasanın 3/22. maddesi gereği artırım yapılmaması,
+2- 5237 sayılı TCK'nun 51. maddesinin 1.fıkrasının (a) bendinde; sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması koşulları getirilmiş olmakla, mevcut adli sicil kaydına göre ertelemeye engel sabıkası olmayan sanık hakkında ''katılan kurumun zararını gidermediği'' şeklindeki yasal olmayan gerekçeyle cezanın ertelenmesine yer olmadığına karar verilmesi,
+2-Dava konusu 949 adet cep telefonunun sanığın sevk ve idaresindeki aracın kayıt maliki olan malen sorumlu tarafından yapılan ve zula tabir edilen gizli bölmesinde ele geçirilmesi, dava konusu kaçak eşyanın miktarı itibarıyla nakil aracı ile taşınmasının zorunlu olması, yine araç ve eşyanın değeri itibarıyla aracın müsaderesinin 5237 sayılı TCK'nun 54/3. maddesi gereğince işlenen suça nazaran daha ağır sonuçlar doğurmayacağı gibi hakkaniyete de aykırılık oluşturmayacağı anlaşılmakla, nakil aracının müsaderesine karar verilmesi yerine yetersiz gerekçe ile "aracın ruhsat sahibine iadesine" şeklinde karar verilmesi,
+
+3-Suça konu kaçak eşyaların 5607 sayılı Kanunun 13/1. maddesi delaletiyle 5237 sayılı TCK’nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+4-Suçta kullanılan aracın kayıt maliki olan malen sorumlu lehine vekalet ücretine hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, yeniden kurulacak hükümde CMUK'nun 326/son uyarınca sanığın kazanılmış hakkının gözetilmesine 08.12.2022 tarihinde oy birliğiyle karar verildi.
