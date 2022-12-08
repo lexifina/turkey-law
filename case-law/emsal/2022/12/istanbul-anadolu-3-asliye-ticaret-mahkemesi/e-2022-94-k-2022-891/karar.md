@@ -1,0 +1,27 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/94 Esas
+KARAR NO : 2022/891
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 07/02/2022
+KARAR TARİHİ : 08/12/2022
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davalının ------- plakalı aracı ile davacı --------- tarafından --------- ücretlerini ödemeden ihlalli geçiş yaptığını, geçiş ücretlerinin tahsili için -----------sayılı dosyası ile icra takibine geçildiğini, borçlu davalının takibe kötü niyetli ve haksız olarak itiraz ettiğini, açıklanan nedenlerle, borçlunun itirazının iptaline, icra inkar tazminata hükmedilmesine karar verilmesin talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; Dava konusu ----------- üzerinde ----- mevcut olduğunu,------------- tahsil edilmesinin gerektiğini,-------------dönem dönem bakiye yüklemesi yapıldığını, ------------ görüldüğünü, bakiyenin mevcut olduğu ---------tahsilatın yapılmamasının davalının sorumlu olmadığını, geçiş sırasında tahsilat yapmasa bile cezai işlem uygulamadan önce ihtar yapmasının gerektiğini, açıklanan nedenlerden dolayı davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ettiği anlaşılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, hukuki niteliği itibariyle; davalıya---------- davacı ----- bulunan --------geçişleri sonrası geçiş bedellerini ödemediği iddiasıyla davacı tarafça başlatılan -------- takibine davalının yapmış olduğu itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.
+Mahkememizce ----- dava konusu ----- ruhsat kayıtları celp edilmiş, gelen yazı cevabından aracın davalıya ait olduğu tespit edilmiştir.
+Bilindiği üzere 6001 sayılı Karayolları ----- Hizmetleri Hakkında Kanun'un 30. Maddesinin 1.fıkrası: "-------uygulandığı ------için belirlenen geçiş ücretlerini ödemeden geçiş yaptığı tespit edilen ---- ----- tarafından, geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücretinin dört katı tutarında idarî para cezası verilir. " hükmünü haizdir. İlgili maddenin devamında düzenlenen 5,6,7. Fıkrası ise: "4046, 3465 ve 3996 sayılı kanunlar çerçevesinde ---- verilen veya --------- erişme kontrolünün uygulandığı ----- geçiş ücretlerini ödemeden geçiş yapan --------- tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edilir. 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı --- ücretsiz geçiş yapan araçlar, --------- tarafından bu maddenin yedinci fıkrasında öngörülen sürenin bitimini takip eden------- kuruluşuna bildirilir. Geçiş ücretlerini ödemeden geçiş yapanlardan, ödemesiz geçiş tarihini izleyen on beş gün içinde yükümlü olduğu geçiş ücretini usulüne uygun olarak ödeyenlere, bu maddenin birinci fıkrası ile beşinci fıkrasında belirtilen cezalar uygulanmaz. (Ek cümle: 16/5/2018-7144/18 md.)" hükmünü haizdir.
+Madde metninden anlaşılacağı üzere davacının işletiminde bulunan --------geçiş bedeli ödemeden geçen araçların 15 gün içerisinde geçiş bedelini ödememesi halinde geçiş ücreti ile birlikte bu tutarın 4 katı tutarında ceza sorumlulukları mevcuttur. Davacı tarafça dosyaya sunulan geçiş görüntülerinden davalıya ait aracın takip talebinde belirtilen tarihlerde geçiş yaptığı belirlenmiştir. Noterler birliğinden gelen yazı cevabından da geçiş yapan aracın davalıya ait olduğu sabittir. Davalı taraf dosyanın gelinen aşaması itibariyle geçiş bedellerini 15 gün içerisinde ödediğini ispat edememiş, ihtara rağmen -------- bildirmemiştir. Davacı tarafın başlattığı takibin en son geçiş tarihinden itibaren 15 günden uzun zaman geçtikten sonra olduğu anlaşılmıştır. Bu nedenle yasa kapsamında davacının geçiş ücreti ve ceza tutarı talep etme hakkının bulunduğu anlaşılmıştır. Takip talebinde belirtilen tutarın geçiş miktarları ile uyumlu olduğu anlaşıldığından davanın kabulüne, davalı tarafça yapılan itirazın iptaline karar vermek gerekmiş, alacak likit ve belirlenebilir olduğundan icra inkar tazminatına hükmedilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile,------------ sayılı takip dosyasına davalının yapmış olduğu itirazın iptaline, takibin aynen devamına,
+2-Kabul edilen ------ üzerinden hesaplanacak %20 icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-Alınması gerekli harç dava açılırken alındığından bu konuda karar verilmesine yer olmadığına,
+4-Davacı tarafından dava açılırken yatırılan 80,70 TL başvurma harcı, 80,70 TL peşin harç toplamı olan 161,40 TL'nin davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından yapılan 20,10 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+6-Kullanılmayan gider avansının karar kesinleştikten sonra talep halinde yatıran tarafa iadesine,
+7-Davacı kendisini vekille temsil ettirdiğinden kabul edilen kısım yönünden ------ göre hesaplanan 364,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+8-6325 sayılı Kanun'un 18-A/13. bendi uyarınca ---- zorunlu arabuluculuk ücretinin davalıdan alınarak Hazineye gelir olarak kaydedilmesine,
+Dair, davacı vekilinin yüzüne karşı diğer tarafın yokluğunda miktar itibariyle KESİN olmak üzere verilen karar açıkça okunup anlatıldı.
