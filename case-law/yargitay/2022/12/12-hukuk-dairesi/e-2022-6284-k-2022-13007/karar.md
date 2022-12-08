@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2022/6284 E. , 2022/13007 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+02/03/2005 tarih ve 5311 sayılı Kanunun 24.maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 363/1. maddesine göre; istinaf yoluna başvuru süresi, tefhim veya tebliğden itibaren on gündür.
+Somut olayda; ilk derece mahkemesince kararın davacı asilin yüzüne karşı 12/10/2021 tarihinde tefhim edildiği, davacı adına 02/11/2021 tarihinde vekaletname sunulduğu, mahkemece gerekçeli kararın davacı vekiline tebliğ edildiği, istinaf dilekçesinin asile tefhim tarihinden itibaren başlayan yasal 10 günlük süreden sonra 22/12/2021 tarihinde sunulduğu, bu nedenle istinaf isteminin süresinde olmadığı tespit edilmiştir.
+O halde, Bölge Adliye Mahkemesince, İİK'nun 365/3. maddesi gereğince istinaf isteminin süre aşımından reddine karar verilmesi gerekirken, işin esasının incelenmesi doğru değil ise de, sonuçta istem reddedildiğinden, sonucu itibariyle doğru olan Bölge Adliye Mahkemesi kararının onanması gerekmiştir.
+SONUÇ: Davacının temyiz itirazlarının reddi ile sonucu doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddesi uyarınca (ONANMASINA), alınması gereken 80,70 TL temyiz harcından, evvelce alınan harç varsa muhsubu ile eksik harcın temyiz edenden tahsiline, 08.12.2022 tarihinde oy birliğiyle karar verildi.
