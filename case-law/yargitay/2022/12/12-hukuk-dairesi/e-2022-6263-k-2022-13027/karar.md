@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2022/6263 E. , 2022/13027 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekili tarafından icra müdürlüğüne sunulan 02.3.2020 tarihli borca itiraz dilekçesi ekinde bulunan, ... 2. Noterliği’nce düzenlenen 18.8.2011 tarih ve 014018 yevmiye numaralı vekaletnamenin incelenmesinde; vekaletin, borçlu ... adına Ali İhsan İlkbahar ve Harun Yıldırım tarafından verildiği, 08.7.2011 tarihli Türkiye Ticaret Sicili Gazetesi’nin ilgili nüshasına göre, borçlu şirketin temsilinin A ve B grubu hissedarlardan birer kişinin imzası ile olacağının ilan edildiği, söz konusu vekaletnamede adı geçen Ali İhsan İlkbahar ile Harun Yıldırım’ın her ikisinin de A grubu hissedar olduğu anlaşılmakla birlikte, vekalet eksikliğinin sonradan tamamlanabilir bir eksiklik olduğu nazara alınarak, Av. ...’nun borçlu ...'ni temsile yetkili kişilerce verilmiş vekaletnamesinin bulunup bulunmadığının tespiti ile sunulması halinde birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.12.2022 gününde oy birliğiyle karar verildi.
