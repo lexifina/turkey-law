@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2022/5625 E. , 2022/9691 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+12/03/2015 tarihinde Müze Müdürlüğüne yapılan bir ihbarda,... Mahallesi, 16 pafta, 653 ada, 5 parselde izinsiz inşai ve fiziki müdahalede bulunulduğunun bildirilmesi üzerine aynı gün suça konu parsele giden müze görevlileri tarafından yapılan incelemelerde, ... Kültür Varlıklarını Koruma Kurulunun 29/04/2010 tarih ve 5925 sayılı kararı ile tescilli 3. derece arkeolojik sit alanı olarak tescilli 5 parselde tek katlı bir yapı inşa edildiğinin, 1. derece arkeolojik sit alanında kalan 6 parsele ise güneş enerjisi depoları konulduğunun tespit edildiği, sanığın aşamalardaki savunmalarında, izinsiz inşai ve fiziki faaliyetleri kaldırdığını beyan ettiği, dosya kapsamında mevcut bilirkişi raporları ve tüm fotoğraflar incelendiğinde, suça konu tüm müdahalelerin kaldırılmış olduğu, bilirkişi raporlarında müdahalelerin kaldırılması ile arkeolojik sit alanına zarar verildiğine dair bir tespitin bulunmadığı anlaşılmakla, sanığın atılı suçtan beraatine karar verilmesinde isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılama sonunda, atılı suçun unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 08/12/2022 tarihinde oybirliğiyle karar verildi.
