@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/10791 E. , 2022/9698 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, katılan vekili ve sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 16.00 sıralarında ... - Karayolu.... yol kavşağı ...Merası meviinde kaçak kazı yapıldığı ihbarının alınması üzerine olay yerine giden kolluk kuvvetlerinin, sanıklar ..., ... ve ...’yu ... elbiseleri ile çalıştıkları sırada gördükleri, sanıklar ... ve ...’nun kazının yapıldığı tünel başında beklediklerinin, tünelin üzerinin branda ile kapatılmış olduğunun, tünel içerisinde kazma ve kürek bulunduğunun, tünelin içerisindeki suyun, su motoru ile dışarıya aktarıldığının, sanık ...’in, ... içerisinde beklemek suretiyle diğer sanıkların emniyetini sağladığının belirlendiği, kazının 2 metre derinliğinde yapıldığının tespit edildiği, dosya kapsamında mevcut fen ve arkeolog bilirkişi raporlarında, suça konu yerin mera vasfında olduğunun, arkeolojik sit alanı içerisinde kaldığının ve 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli kültür varlığı niteliğini haiz su kanalı olduğunun tespit edildiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin, bir nedene dayanmayan, sanıkların, atılı suçu işlemediklerine, eksik inceleme ile hüküm tesis edildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 08/12/2022 tarihinde oybirliğiyle karar verildi.
