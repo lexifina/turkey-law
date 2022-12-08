@@ -1,0 +1,31 @@
+Danıştay 5. Daire Başkanlığı 2019/5576 E. , 2022/10027 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2019/5576
+Karar No : 2022/10027
+
+Temyiz İsteminde Bulunan (Davacı) : …'a vesayeten …
+
+Karşı Taraf (Davalı) : … Bakanlığı / ANKARA
+Vekili : Hukuk Müşaviri …
+
+İstemin Özeti : Davalı idare bünyesinde görev yapmakta iken, 672 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun açıklamalı, İdare Mahkemesi kararının vekalet ücretine ilişkin kısmının ise düzeltilerek reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Bir daha kamu görevinde çalışamayacak şekilde kamu görevine son verilmesi neticesinde Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinde güvence altına alınan ilke ve hakların ihlal edildiği, kanun hükmünde kararname eki listesinde ismine yer verilmek suretiyle masumiyet karinesi yok sayılarak idare tarafından terör örgütü üyesi olmakla suçlandığı, ayrımcılık yasağının ve özel hayata saygı hakkının ihlal edildiği, söz konusu yapının terör örgütü olarak ilan edildiği tarihten önceki yasal olan faaliyetlerinden dolayı terör örgütü üyeliği ile suçlanamayacağı, kanunsuz suç ve ceza olmaz ilkesinin ihlal edildiği, sürekli olarak kamu görevinden çıkarılması neticesinde mesleki yeterliliğini gösteren tüm belgelerin geçersiz kılındığı, eğitim hakkının ihlal edildiği, bir daha kamu görevine dönmemek üzere memurluktan çıkarılması nedeniyle maaş, emeklilik ve sosyal güvence haklarından mahrum bırakıldığı, mülkiyet hakkının ihlal edildiği, Anayasa'nın 129. maddesine aykırı olarak savunma hakkı tanınmadığı, FETÖ/PDY örgütü ile herhangi bir ilişkisinin olmadığı, Milli İstihbarat Teşkilatı tarafından elde edilen istihbari nitelikteki bilgilerin delil olarak kullanılamayacağı, ByLock kullanıcısı olmadığı, Bank Asya hesabındaki işlemlerinin olağan bankacılık faaliyeti olduğu, bankanın TMSF'ye devrinden sonra da bankacılık işlemlerini devam ettirdiği, yetkili makamların izinleri ile faaliyet gösteren bir bankaya para yatırmasının suç teşkil etmediği, yasal bir davranış olduğu, mahkumiyetine ilişkin ceza mahkemesi kararının kesinleşmediği, masumiyet karinesine aykırı hareket edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra ... Sulh Hukuk Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …'un (TC:…) davacıya vasi olarak atandığı ve anılan kararın 01/06/2022 tarihinde kesinleştiği görüldüğünden, davaya vasi yoluyla devam edilmesine karar verilerek ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesinin ikinci fıkrası uyarınca davacının duruşma istemi yerinde görülmeyerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde verilen ve Bölge Adliye Mahkemesi ile Yargıtay incelemesinden geçmek suretiyle kesinleşen ... Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararında yer alan;
+"...Bu kapsamda; sanığın Bylock uygulamasını kullandığının teknik verilerle tespit edilmesinin gerektiği somut olayda sanığın 532...51 telefon hattı ve ...@ttnet nolu internet hattında İd; …, kullanıcı adı;... şifre;… kayıtlı bilgileri ile bylock programına bağlantı sağlayarak kullanması ve örgütsel yazışmalarının olması, içeriklerde kakao ... şeklinde yazışma bulunması da dikkate alındığında Yargıtay ... Ceza Dairesinin … tarih … esas … karar sayılı kararında ve … tarih … sayılı ilamında açıklandığı üzere; oluşturulması, dahil olunması, kullanılması ve teknik özellikleri itibariyle münhasıran FETÖ/PDY Silahlı terör örgütü mensuplarınca kullanılan kriptolu iletişim ağı ByLock'u kullanması,
+Tanık ... alınan ifadesinde; Sanığın FETÖ/PDY terör örgütünün Bursa Yapılanmasında Avukat ve Noterlerden sorumlu olduğunu beyan etmesi,
+Tanık ... alınan ifadesinde; Sanığın … kod ismini kullanan … olduğunu ve avukatlardan sorumlu imam olduğunu beyan etmesi,
+Tanık ... alınan beyanında ifadesinde; Sanığın … kod olarak bildiğini ve sohbet düzenlediğini beyan etmesi,..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, örgütün gizli haberleşme programı olan ByLock programını kullandığı tespit edilen davacının, FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+… Bölge İdare Mahkemesi ... İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 08/12/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
