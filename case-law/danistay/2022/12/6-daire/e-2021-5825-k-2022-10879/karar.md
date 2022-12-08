@@ -1,0 +1,25 @@
+Danıştay 6. Daire Başkanlığı 2021/5825 E. , 2022/10879 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2021/5825
+Karar No : 2022/10879
+
+TEMYİZ EDEN (DAVALILAR) : 1- ... Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av...
+2- ... Beldiye Başkanlığı
+VEKİLİ : Av....
+KARŞI TARAF (DAVACI) : ... Site Yönetimi Adına Başkan ...
+VEKİLİ : Av...
+İSTEMİN ÖZETİ :... ili, ... ilçesi, ... ve ... Mahallesi, ... ada, ... ve ... parsel ile ... Ada ... parsel sayılı taşınmaza yönelik Kartepe Belediye Meclisinin ... tarih, .... sayılı ve Kocaeli Büyükşehir Belediye Meclisinin ... tarih, ... sayılı kararlarıyla onaylanan 1/1000 ölçekli uygulama imar planı revizyonunun iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... tarih ve E..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMANIN ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ ...'İN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi İdari Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Uyuşmazlıkta dava konusu 1/1000 ölçekli uygulama imar planının dayanağı 1/5000 ölçekli nazım imar planının bütününe yönelik plan yapım yöntem ve tekniklerine aykırılıklar bulunduğundan bahisle 1/5000 ölçekli nazım imar planının ve buna dayalı olarak 1/1000 ölçekli uygulama imar planının hukuka aykırı olduğu gerekçesiyle iptali gerektiği sonucuna ulaşıldığından dava konusu 1/1000 ölçekli uygulama imar planına ilişkin fonksiyon ve diğer hususlar yönünden değerlendirme yapılmadığının, idarece iptal kararının uygulanmasına yönelik yeni işlem tesis edilirken göz önünde bulundurulacağı açıktır.
+Bölge İdare Mahkemesi İdari Dava Dairelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... K:...sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine 08/12/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
