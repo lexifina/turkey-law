@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/6817 E. , 2022/9747 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 10:05 sıralarında sanık sürücü ...'in sevk ve idaresindeki otomobil ile meskun mahalde, refüjle bölünmüş tek yönlü düz asfalt kaplama yolda seyir halindeyken, olay mahalli kavşak alanına geldiğinde, karşıdan karşıya geçmek üzere yola giren yaya .’e aracının ön kısmı ile çarpması sonucu ölümüne neden olduğu, mahkemece hükme esas alınan Karayolları Genel Müdürlüğü Trafik Fen heyetine ait 02/12/2015 havale tarihli bilirkişi heyet raporuna göre, kazanın meydana gelmesinde sanığın tali kusurlu olduğunun kabul ve tespit edildiği olayda; Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur tespitine, müteveffanın tamamen kusurlu olduğuna, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına, beraat kararı verilmesi gerekirken, mahkumiyet kararı verilmesinin usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 08/12/2022 tarihinde oybirliğiyle karar verildi.
