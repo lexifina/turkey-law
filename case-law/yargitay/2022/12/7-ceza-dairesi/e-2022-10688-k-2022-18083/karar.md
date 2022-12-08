@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2022/10688 E. , 2022/18083 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : CMK 280/2 maddesi gereğince Derik Asliye Ceza Mahkemesi'nin 2016/144 esas 2017/21 sayılı kararının kaldırılmasına, sanık hakkında hükümlülük, erteleme, müsadere
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hakimin hüküm verip işten el çektikten sonra, tavzih yoluyla gerekçeli kararı değiştirmesi mümkün olmadığından 04/02/2021 tarihli tavzih kararının yok hükmünde olduğu, hükümde yasa yolu gösterilirken, 15 günlük temyiz süresinin 7 gün olarak gösterilmesi suretiyle tarafların yanıltıldığı, sanık müdafiinin ve katılan vekilinin temyiz taleplerinin öğrenme üzerine süresinde olduğu kabul edilerek yapılan incelemede;
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafiinin ve katılan vekilinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde kaçakçılık suçundan verilen beraat hükmüne ilişkin istinaf başvurusunun kabulü ile anılan hükmün kaldırılarak sanığın mahkumiyetine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, katılan vekilinin ve sanık müdafiinin temyiz istemlerinin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Derik 1. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 13. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.12.2022 tarihinde oy birliğiyle karar verildi.
