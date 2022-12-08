@@ -1,0 +1,12 @@
+7. Hukuk Dairesi 2021/7125 E. , 2022/7592 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Talep eden tarafından vasiyetnamenin açılması istenmesinden dolayı mahal mahkemesinden verilen hüküm mirasçılardan ... ve ...'nin ortak vekilleri tarafından ayrı ayrı temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+7201 sayılı Tebligat Kanunu, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunla değiştirildikten sonra, gerçek kişilere yapılacak tebligatla ilgili olarak iki aşamalı bir yol benimsenmiştir.
+1) Muhataba çıkarılan ilk tebligat, öncelikle bilinen veya gösterilen en son adresine, mavi renkli zarf kullanılmaksızın ve adres kayıt sistemindeki adres olduğuna ilişkin şerh verilmeksizin Kanunun 10. maddesine göre normal bir şekilde çıkarılmalıdır. Muhatabın bu adreste bulunmaması durumunda, tebliğ memurunca Kanunun 20 ve 21. maddesinin birinci fıkrası ile Tebligat Yönetmeliğinin 29. maddesi uyarınca, muhatap lehine olan araştırmalar yapılarak tebligatın kendisine ulaşması ve bilgilendirme işlemlerinin yerine getirilmesi gerekir.
+2) Muhatabın gösterilen adresten sürekli olarak ayrılması ve yeni adresinin de tebliğ memurunca tespit edilememesi durumunda, tebliğ evrakının tebligatı çıkaran mercie geri gönderilmesi gerekir. Ancak bu aşamadan sonra, Kanunun 10/2 ve Yönetmeliğin 16/2. maddeleri nazara alınarak, tebliğ evrakının açık mavi renkli zarfla, adresin muhatabın adres kayıt sistemindeki yerleşim yeri adresi olduğu belirtilerek, Kanunun 21/2. maddesine göre tebliği mümkün olabilecektir.
+Yukarıda açıklanan ilkeler ışığında somut olaya gelince;
+Mahkemenin eldeki yargılamayla ilgili 22.10.2015 tarihli gerekçeli kararına yönelik çıkarılan tebligat, çekişmesiz yargı işini talep edenler arasında bulunan ...’a “muhatabın ismen tanınmadığı” gerekçesiyle yapılamadığından 19.08.2021 tarihli tebligat mazbatası iade edilmiş olup daha sonra adı geçen adına çıkarılan 05.09.2021 tarihli tebligat mazbatasında muhataba ulaşılıp ulaşılamadığı, muhatabın nerede olduğu, muhatabın nerede olduğunun en yakın komşusuna sorulup sorulmadığı ve Tebligat Kanununun 21/2. maddesine göre yapılıp yapılmadığı hususları belirtilmemiştir. Tüm bu nedenlerle, ... adına çıkarılan gerekçeli karar tebligatı geçersiz olduğundan adı geçene yukarıda açıklanan ilkeler uyarınca usulüne uygun olarak gerekçeli karar tebligatının tekrar çıkarılması gerekmektedir.
+Belirtilen eksiklik giderildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 08.12.2022 tarihinde oy birliği ile karar verildi.
