@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2019/767 E. , 2022/14341 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre ihaleye fesat karıştırma suçundan açılan kamu davasında katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve vekilinin 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce katılma talebini içerir dilekçe sunması karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca katılan sıfatını kazandığının kabulüne ancak Hazine vekilinin 06/12/2018 havale tarihli dilekçesinin aleyhe temyiz iradesi içermediği, katılma istemine yönelik olduğu nazara alınarak incelemenin sanık müdafin temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Anayasa Mahkemesinin TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının infaz aşamasında nazara alınması mümkün görülmüş, sanık hakkında 4734 sayılı Kamu İhale Kanunu'nun 17/a maddesi yollamasıyla anılan Yasa'nın 59/1. maddesi gereğince yasaklama kararına hükmedilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafin temyiz itirazlarının reddiyle eleştirilen husus dışında usul ve kanuna uygun olan hükmün ONANMASINA 08/12/2022 tarihinde oy birliğiyle karar verildi.
