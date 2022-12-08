@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/21597 E. , 2022/16584 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Uyuşmazlık Hakem Heyetince başvurunun kısmen kabulüne dair karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 29/06/2021 tarih 2021/İHK-19980 sayılı itirazın kabulü ile başvurunun reddine dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+
+5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrası gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi 01.06.1990 tarih, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da temyiz isteminin reddine karar verilebilir.
+Somut olayda; başvuru dilekçesinde, 19/06/2016 tarihli trafik kazası sonucu yaralanma nedeniyle fazlaya ilişkin haklar saklı kalmak kaydıyla 5.000.00 TL maddi tazminatın davalıdan tahsili talep edilmiş; 22/03/2021 tarihli dilekçe ile dava değeri 55.050,26 TL olarak artırılmıştır. Uyuşmazlık Hakem Heyetince başvurunun kısmen kabulü ile 34.533,54 TL’nin davalıdan tahsiline karar verilmiş, bu karara karşı davacı taraf itiraz hakkını kullanmayarak bu başvuru için talebini 34.533,54 TL ile sınırlamıştır. İtiraz Hakem Heyetince davalının itirazının kabulü ile başvurunun reddine karar verilmiştir. Talebini 34.533,54 TL ile sınırlayan temyiz eden davacı aleyhine reddedilen miktar 40.000,00 TL'lik kesinlik sınırının altındadır. Bu nedenle davacı vekilinin temyiz dilekçesinin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin İtiraz Hakem Heyeti kararının miktar itibariyle kesin olması nedeniyle REDDİNE ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 08.12.2022 gününde oybirliğiyle karar verildi.
