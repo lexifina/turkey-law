@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "esas_no": "2019/2236",
+  "karar_no": "2022/1525",
+  "decision_date": "2022-12-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=842115100",
+  "source_id": "842115100",
+  "source_sha256": "42c88933993fd8c5698fcdd651a296a2ce88957e29135ea1adeeee7ab9047904",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:842115100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
