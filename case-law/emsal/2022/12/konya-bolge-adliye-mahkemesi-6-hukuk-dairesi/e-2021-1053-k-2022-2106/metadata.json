@@ -1,0 +1,14 @@
+{
+  "court": "Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2021/1053",
+  "karar_no": "2022/2106",
+  "decision_date": "2022-12-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=847609200",
+  "source_id": "847609200",
+  "source_sha256": "d8eb638a6ba26b352fcd07d917aaa2d34d2d66536a3bba92252c493b742c7310",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:847609200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
