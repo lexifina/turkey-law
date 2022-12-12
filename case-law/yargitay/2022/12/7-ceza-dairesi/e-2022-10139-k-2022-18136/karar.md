@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2022/10139 E. , 2022/18136 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5411 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesi kararının düzeltilerek istinaf başvurusunun esastan reddine
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafiinin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun düzeltilerek esastan reddine dair kurulan hükmün sanık müdafii tarafından temyizi üzerine yapılan incelemede;
+1- 5271 sayılı CMK'nun 280/1-a maddesinde, bölge adliye mahkemesinin "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303'üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verebileceği şeklinde düzenleme yapılmış olup, bölge adliye mahkemesince, sanık hakkında ilk derece mahkemesinin tayin ettiği ceza miktarı da dikkate alınarak TCK'nun 3. ve 61. maddeleri kapsamında "temel cezanın indirilmesi" hususunda karar verilebilmesi için CMK'nun 280/1-g maddesi uyarınca duruşma açılarak, delil değerlendirmesi yapıldıktan sonra istinaf başvurusun kabulü ile ilk derece mahkemesi hükmünün kaldırılarak yeniden hüküm kurulması gerektiği gözetilmeden, CMK'nun 280/1-a maddesi kapsamına girmediği halde, duruşma açılmadan yazılı şekilde karar verilmesi,
+2- Sanık hakkında 5237 sayılı TCK'nun 43/1. maddesinin uygulanmasında gerekçe gösterilmemesi,
+
+Kanuna aykırı, sanık ... (...) müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Trabzon Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.12.2022 tarihinde oy birliğiyle karar verildi.
