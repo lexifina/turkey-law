@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2022/33952 E. , 2022/9300 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edelerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Sanık ... müdafiinin duruşmalı inceleme isteminin, ilk derece ve bölge adliye mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın ... şekilde kullandırılmış olması, temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede;
+Karar tarihinin, 26.04.2022 yerine karar başlığında hatalı olarak 13.02.2019 olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ... sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafiilerinin temyiz dilekçelerinde ... sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davalarının esastan reddiyle hükümlerin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın ... 9. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.12.2022 tarihinde oy birliğiyle karar verildi.
