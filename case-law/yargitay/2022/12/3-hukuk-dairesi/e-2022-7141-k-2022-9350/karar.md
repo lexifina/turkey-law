@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2022/7141 E. , 2022/9350 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 24. HUKUK DAİRESİ
+İLK DERECE MAHKEMESİ : ANKARA 25. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen itirazın iptali davasının reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı ve davalının ayrı ayrı istinaf yoluna başvurulması üzerine, davalı tarafın istinaf başvurusunun HMK'nın 353/1-b.1.maddesi gereğince esastan reddine, davacı vekilinin istinaf başvurusunun kısmen kabulü ile Ankara 25. Asliye Hukuk Mahkemesinin 06/07/2020 tarih, 2019/59 E.- 2020/343 K. sayılı kararının kaldırılmasına, davanın kısmen kabulüne, davalının Ankara 10. İcra Müdürlüğünün 2018/14214 E. sayılı dosyası ile aleyhine başlatılan icra takibine vaki itirazının alacağın satış bedeline ilişkin 25.000,00 TL'lik kısmı yönünden iptal edilerek bu miktar yönünden takibin devamına, davalı daha evvel temerrüde düşürülmediği için söz konusu miktara takip tarihinden itibaren yasal faiz işletilmesine, fazlaya ilişkin talebin reddine, yasal şartlar oluşmadığından, davacının icra inkâr tazminatı talebinin reddine, yönelik olarak verilen kararın, süresi içinde davalı vekili tarafından duruşma talepli temyiz edilmiş olup, temyize konu edilen kararda dava değeri, duruşma sınırının altında olduğundan, duruşma isteğinin miktar yönünden reddiyle; temyiz isteğinin incelemesinin evrak üzerinde yapılmasına karar verilerek dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, 1.280,80 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 12/12/2022 tarihinde oy birliği ile karar verildi.
