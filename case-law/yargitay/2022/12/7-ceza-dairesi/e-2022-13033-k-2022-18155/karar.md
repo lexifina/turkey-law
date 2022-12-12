@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/13033 E. , 2022/18155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı cihetle, suça konu eşyanın gümrüklenmiş değerinin iki katındaki tutarın sanık tarafından ödendiği halde, belirlenen ceza miktarından 5607 sayılı Yasanın 5/2. maddesi uyarınca 1/2 oranında indirim yapılması gerekirken, yazılı şekilde 1/3 oranında indirim yapılmak suretiyle fazla ceza tayini,
+2.5271 sayılı CMK'nun 226. maddesi uyarınca ek savunma hakkı tanınmadan, sanık hakkında 5237 sayılı TCK'nun 58. maddesi gereğince tekerrür hükümlerinin uygulanması suretiyle savunma hakkının kısıtlanması,
+3.Sanık hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK'nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde, tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK'nun 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/12/2022 tarihinde oy birliğiyle karar verildi.
