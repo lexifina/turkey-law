@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/20125 E. , 2022/16665 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kısmen kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 17.03.2021 tarih 2021/İHK-7434 sayılı itirazın kısmen kabulü ile başvurunun kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+K A R A R
+5684 sayılı Sigortacılık Kanunu'nun 30/12. maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+Davacı vekili tahkime başvuru dilekçesinde fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 4.000,00 TL sürekli işgöremezlik tazminatı, 500,00 TL geçici işgöremezlik tazminatı ve 500,00 TL bakıcı gideri tazminatı olmak üzere toplam 5.000,00 TL tazminatın faiziyle birlikte davalıdan tahsilini istemiş, ıslah dilekçesi ile talebini toplam 90.834,27 TL’ye arttırmıştır.
+Uyuşmazlık Hakem Heyetince; başvurunun kısmen kabulü ile 60.954,09 TL tazminatın faiziyle birlikte davalıdan tahsiline karar verilmiştir. Anılan karara karşı davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının kısmen kabulüne, kararın kaldırılmasına, başvurunun kısmen kabulü ile 35.105,00 TL tazminatın faiziyle birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiştir. Karar davalı vekili tarafından temyiz edilmiştir.
+Şu durumda; davalının aleyhine hükmedilen miktar 40.000,00 TL'lik kesinlik sınırının altında kaldığından karar kesin niteliktedir. Davalı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin hakem kararının kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 12.12.2022 gününde oybirliğiyle karar verildi.
