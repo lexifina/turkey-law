@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/9277 E. , 2022/14485 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 14. Asliye Ceza Mahkemesiyle ... 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 22/06/2022 gün ve 2022/787 E. 2022/765 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/12/2022 tarihinde oy birliğiyle karar verildi.
