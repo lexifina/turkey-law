@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2021/1667 E. , 2022/9843 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin ...Asliye Ceza Mahkemesinin 14.11.2018 tarihli 2018/155 Esas - 2018/391 Karar sayılı hükmüne yönelik istinaf başvurusunun hükmün kaldırılarak sanığın mahkumiyetine dair ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 27.11.2019 tarihli 2019/217 E. 2019/3058 K. sayılı kararına karşı yapılan temyiz isteminin reddine ilişkin 13.05.2020 tarihli ek kararı, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yüzüne karşı 27.11.2019 tarihinde verilen ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 2019/217 E. 2019/3058 K. sayılı hükmünü, 5271 sayılı CMK'nın 291/1. maddesinde öngörülen 15 günlük süre geçtikten sonra 16.03.2020 tarihinde temyiz ettiğinin anlaşılması karşısında ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 13.05.2020 tarihli temyiz isteminin reddine ilişkin ek kararında isabetsizlik görülmemiş olup, kararın CMK’nın 286/2. maddesi uyarınca temyizi kabil olmadığı da değerlendirilerek 5271 sayılı CMK'nın 298/1. maddesi uyarınca temyiz isteminin isteme uygun olarak REDDİNE; dosyanın gereği için ...Asliye Ceza Mahkemesi'ne; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 3. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE; 12.12.2022 tarihinde oybirliğiyle karar verildi.
