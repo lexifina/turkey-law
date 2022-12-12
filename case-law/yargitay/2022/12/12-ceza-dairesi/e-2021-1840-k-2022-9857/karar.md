@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/1840 E. , 2022/9857 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Sanığın TCK'nın 179/3-2, 62 53, 58. maddeleri gereğince mahkumiyetine ilişkin ... 8. Asliye Ceza Mahkemesinin 27/04/2018 tarih ve 2017/546 Esas ve 2018/360 Karar sayılı hükmüne yönelik İstinaf başvurusunun esastan reddi kararına karşı yapılan temyiz isteminin reddine ilişkin ... Bölge Adliye Mahkemesi 16. Ceza Dairesinin 05.11.2020 tarihli Ek Kararı
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin ... 8. Asliye Ceza Mahkemesinin 27/04/2018 tarih ve 2017/546 Esas ve 2018/360 Karar sayılı hükmüne yönelik istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 16. Ceza Dairesinin 02.07.2018 tarihli 2018/1854 Esas - 2018/1928 Karar sayılı kararına karşı yapılan temyiz isteminin reddine ilişkin 05.11.2020 tarihli ek kararı, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkındaki mahkumiyet hükmüne yönelik, sanığın istinaf başvurusunun esastan reddine karşı yapılan temyiz başvurusunun, hükmün kesin kararlardan olduğu gerekçesiyle reddine ilişkin ... Bölge Adliye Mahkemesi 16. Ceza Dairesinin 05.11.2020 tarihli ek kararında herhangi bir isabetsizlik görülmemiş olup, usul ve Kanuna uygun bulunan ... Bölge Adliye Mahkemesi 16. Ceza Dairesinin 02.07.2018 tarihli 2018/1854 Esas - 2018/1928 Karar sayılı kararına yönelik temyiz isteminin reddine ilişkin ek kararına karşı yapılan temyiz isteminin 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... 8. Asliye Ceza Mahkemesine, kararın bir örneğinin de ... Bölge Adliye Mahkemesi 16. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 12.12.2022 tarihinde oy birliğiyle karar verildi.
