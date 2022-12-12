@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2021/22457 E. , 2022/17332 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Nitelikli yağma ve kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen Silifke 1. Asliye Ceza Mahkemesi'nin 2014/12 Esas ve 2014/629 Karar sayılı ilamıyla sanığın 5237 sayılı TCK'nın 151/1. maddesi gereğince "mala zarar verme" suçundan cezalandırılmasına karar verildiği ancak; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, tekerrüre esas alınan suçun da uzlaşma kapsamına alındığı; Uyap sisteminden yapılan kontrolde, bu suça ilişkin dosyanın uzlaştırma bürosuna gönderildiği ve tarafların uzlaşması nedeniyle, aynı mahkemenin 23.11.2021 tarihli ek kararı ile söz konusu kamu davasının uzlaşma nedeniyle düşmesine karar verildiği anlaşılmakla; bu hükmün tekerrüre esas alınamayacağı ve sanığın tekerrüre esas olabilecek başka ilamının da bulunmadığı gözetilmeksizin, mükerrir kabul edilerek, verilen hapis cezasının TCK'nın 58/6-7. maddeleri gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “Tekerrür uygulamasına” ilişkin bölümün çıkartılması suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 12.12.2022 tarihinde oy birliği ile karar verildi.
