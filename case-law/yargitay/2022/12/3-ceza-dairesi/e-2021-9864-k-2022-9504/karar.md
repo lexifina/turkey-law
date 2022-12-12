@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/9864 E. , 2022/9504 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı kararında, "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olacağı''nın kabul edildiği dikkate alınarak, atılı suçun sübutu açısından belirleyici nitelikte olan hükümden sonra gelen detaylı Bylock tespit ve değerlendirme tutanağını, HTS analiz raporu, mali analiz raporu, dijital materyal inceleme raporunu ile UYAP'ta oluşturulan örgütlü suçlar bilgi bankası üzerinden sanıkla ilgili beyan bulunup bulunmadığı da sorulmak suretiyle bulunması halinde onaylı suretleri dosyaya getirtilip CMK'nın 217. maddesi uyarınca duruşmada okunup tartışılmasından ve gerekirse şahsın/şahısların tanık olarak usulüne uygun biçimde dinlenmesinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve yetersiz belge ile yazılı şekilde karar verilmesi,
+2-Kabul ve uygulamaya göre de;
+a.Suç tarihinin temadinin kesildiği tarihi olan “28.03.2017” tarihi yerine ilk derece mahkemesi gerekçeli karar başlığında “28.03.2016” olarak hatalı gösterilmesi,
+b.Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken yazılı şekilde karar verilmesi,
+c.Sanık hakkında adli kontrol kararı verilirken uygulanan kanun adının 5271 sayılı CMK yerine yazılı şekilde yazılması,
+Kanuna aykırı, sanık ve müdafiinin temyiz talebi bu nedenle yerinde görülmüş olduğundan hükmün belirtilen sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Hatay 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.12.2022 tarihinde oy birliğiyle karar verildi.
