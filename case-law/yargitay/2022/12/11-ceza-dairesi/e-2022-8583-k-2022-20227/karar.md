@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/8583 E. , 2022/20227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen hükme ilişkin gerekçeli karar tebliğinin, daha önceden usulüne uygun tebligat yapılmamış olan '' ...'' adresine 04.06.2004 tarihinde Tebligat Kanunu'nun 35. Maddesine göre yapılması işlemi usule aykırı ise de; dosyada mevcut infaz evraklarından ve UYAP kayıtlarından sanığın bu suçundan dolayı 2012 yılında cezaevine girdiği ve infaza başlandığı, para cezasının da hapis cezasına çevrildiği, 2017 yılında ikametgah adresine uzlaştırma işlemleri ile ilgili davetiyenin tebliğ edilmesine rağmen sanığın uzlaştırma işlemi için geri dönüş yapmadığı, halen cezasının infazının devam ettiği ve sanığın cezaevinden yargılamanın yenilenmesi ve kanun yararına bozma talepli birden çok dilekçeler gönderdiği, bu dilekçelerinin reddine ilişkin ek kararın sanığa tebliğ edildiği, sanığın 02.06.2022 tarihli dilekçesi ile eski hale iade ve temyiz talebinde bulunmasına rağmen geçirilen safahat itibariyle sanığın Tebligat Kanunu'nun 32. maddesi uyarınca hakkında mahkumiyet hükmüne ve karara muttali olduğu anlaşıldığından, sanığın yasal süresi geçtikten sonra 02.06.2022 havale tarihli dilekçe ile yaptığı eski hale getirme ve temyiz talebinin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi gereğince REDDİNE, 12.12.2022 tarihinde oy birliğiyle karar verildi.
