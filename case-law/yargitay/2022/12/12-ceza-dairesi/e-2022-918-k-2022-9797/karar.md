@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2022/918 E. , 2022/9797 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 12. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 23.11.2020 tarihli, 2020/438 Esas, 2020/2742 Karar sayılı "düzeltilerek istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1- Davacı vekilinin temyiz isteminin incelenmesinde;
+Davacı asil tarafından hükmün temyizinden sonra dosyaya sunulan 22.11.2022 tarihli dilekçe ile temyiz isteminden vazgeçtiğini bildirmesi karşısında TEMYİZ İNCELEMESİ YAPILMASINA YER OLMADIĞINA, davacı vekilinin temyiz istemi ile ilgili olarak dosyanın incelenmeksizin mahalline (... Batı 2. Ağır Ceza Mahkemesine) iade edilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE;
+2- Davalı vekilinin temyiz isteminin incelenmesine gelince;
+Karar tarihi itibariyle temyiz kesinlik sınırının 72.070 TL olduğu ve ... silahlı terör örgütüne üye olma suçundan 12.08.2016 – 28.04.2017 tarihleri arasında 259 gün gözaltında ve tutuklu kalan davacının 100.000 TL maddi ve 400.000 TL manevi tazminat talebinin kısmen kabulü ile İlk Derece Mahkemesince 10.857,88 TL maddi ve 33.000 TL manevi tazminat takdir edilmesi üzerine Bölge Adliye Mahkemesince maddi tazminata ilişkin bölümün hükümden çıkartılması suretiyle düzeltilerek istinaf başvurusunun esastan reddine karar verilmesi nedeniyle toplam 33.000 TL tazminata ilişkin hükmün davalı açısından kesin olduğu görülmekle;
+Davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın 24.11.2016 tarih ve 6763 sayılı Kanunun 42. maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve kabul edilen tazminat miktarına göre hükmün kesin olması nedeniyle, davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince isteme uygun olarak REDDİNE; dosyanın gereği için ... Batı 2. Ağır Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 12. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 12.12.2022 tarihinde oybirliğiyle karar verildi.
