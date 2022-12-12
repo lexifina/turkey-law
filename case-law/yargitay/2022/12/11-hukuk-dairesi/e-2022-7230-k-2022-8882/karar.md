@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2022/7230 E. , 2022/8882 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Antalya 4. Asliye Ticaret Mahkemesi’nce verilen 27.04.2021 tarih ve 2019/402 E- 2021/292 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nce verilen 24.10.2022 tarih ve 2022/2392 E- 2022/1470 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın yapılan ilk incelemesinde; kararı temyiz eden davalı vekili tarafından 5.274,64 TL nispi temyiz karar harcı ile 397,80 TL temyiz yoluna başvurma harcı yatırılması gerekirken her iki harcın da yatırılmadığı anlaşılmakla davalı vekilinin temyiz itirazlarının incelenmesi amacıyla, eksik yatırılan 5.274,64 TL nispi temyiz karar harcı ile 397,80 TL temyiz başvuru harcının ikmali için 1086 sayılı HUMK'nın 5236 sayılı Kanun ile değişiklikten önceki 434/3 ve 432. maddeleri uyarınca gerekli meşruhatı taşıyan davetiyenin usulüne uygun bir şekilde davalı vekiline tebliği ve sonucuna göre işlem yapılması ile her halükarda davacı vekilinin temyiz isteminin incelenmesi için iade edilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının yerel mahkemeye GERİ ÇEVRİLMESİNE, 12.12.2022 tarihinde oybirliğiyle karar verildi.
