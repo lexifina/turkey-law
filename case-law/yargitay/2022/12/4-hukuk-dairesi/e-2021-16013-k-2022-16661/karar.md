@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2021/16013 E. , 2022/16661 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+1-Dosyanın incelemesinde; kararın davalı vekili tarafından temyiz edildiği, davalıya eksik temyiz harcını tamamlaması için 7 günlük kesin süre veren 23/09/2020 tarihli muhtıranın mahkemece davalı vekiline tebliğ edildiği, süresinde harcın ikmal edilmemesi üzerine mahkemece 12/11/2021 tarihli ek karar ile davalı vekilinin temyiz kanun yoluna başvuru hakkından vazgeçmiş sayılmasına karar verildiği, davalı vekilince ek kararın temyiz edildiği anlaşılmıştır.
+Dosya kapsamından mahkemece, dava nispi harca tabi olmasına karşın maktu harç yatırılması yönünde 23/09/2020 tarihli muhtıranın davalı vekiline gönderildiği, buna göre mahkemece davalı vekiline gönderilen muhtıranın usulüne uygun olmadığı anlaşılmakla, 12/11/2021 tarihli davalı vekilinin temyiz kanun yoluna başvuru hakkından vazgeçmiş sayılmasına dair verilen ek kararın kaldırılmasına karar verilmiştir.
+2-Nispi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'nü peşin olarak yatırması gerekir (10/05/1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı). Dosya içerisinde nispi harcın eksiksiz olarak yatırıldığına dair makbuza rastlanılmamış olup temyiz eden davalı vekilinin peşin temyiz harcını düşük miktarda eksik olarak yatırdığı anlaşılmaktadır. Bu durumda davalı vekiline eksik nispi harcı ikmal etmesi için HMK'nun 344. maddesi uyarınca mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın saklayan mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 12/11/2021 tarihli ek kararın kaldırılmasına, (2) nolu bentte açıklanan nedenlerle dosyanın saklama kararını veren mahkemeye GERİ ÇEVRİLMESİNE 12.12.2022 tarihinde oybirliğiyle karar verildi.
