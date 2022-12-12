@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/2303 E. , 2022/16637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Av. ... tarafından, davalı ... vd aleyhine 29/07/2002 gününde verilen dilekçe ile kurum zararından kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; davanın kabulüne dair verilen 14/07/2009 günlü kararın Yargıtayca incelenmesi davalılardan ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Hükmüne uyulan Yargıtay (Kapatılan) 15. Hukuk Dairesinin 17/11/2008 tarihli 2008/6196 esas ve 2008/6842 karar sayılı ilamında “davalılardan ...’nın İzmir .... Noterliğinde düzenlenen 05/09/1985 gün 35919 yevmiye nolu taahhütnameyle borçlu şirketin tahakkuk etmiş ve edecek KDV borçları için dava konusu taşınmaz üzerine haciz konulmasını kabul ve taahhüt ettiğinden BK’nın 110. maddesinde düzenlenen başkasının fiilini taahhüt hükümleri uyarınca borçtan sorumlu olması nedeniyle davalılardan ...’nın taşınmazına haciz konulmasında yasaya aykırı bir durum bulunmadığı, bu durumda haczi şerhi mevcut olup devam ettiğinden davalı belediyenin taşınmazın kamulaştırma bedelini haczi koyduran tahsil dairesine depo etmesi gerekirken tapu kayıt malikine vermesi nedeniyle kusurlu olduğu, verdiği taahhütname nedeniyle KDV alacağından dolayı dava dışı borçlu şirketin borcunu üstlenen davalı ...’nın da borçtan sorumlu olduğu, davalı ...’ya ödendiği uyuşmazlık konusu olmayan bedelin davalılardan müştereken ve müteselsilen tahsiline karar verilmesi gerektiği” gerekçesiyle bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne ve 5.915,01 TL'nin faiziyle davalılardan müteselsilen tahsiline karar verilmiştir.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 84,64 TL kalan onama harcının temyiz eden davalı ... Başkanlığından alınmasına 12.12.2022 gününde oybirliğiyle karar verildi.
