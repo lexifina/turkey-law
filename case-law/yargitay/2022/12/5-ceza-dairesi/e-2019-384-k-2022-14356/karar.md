@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2019/384 E. , 2022/14356 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+KATILANLAR : Hazine, ..., ..., ..., ...
+SUÇ : Suç işlemek amacıyla örgüt kurma (sanıklar ..., ..., ..., ... ve ... hakkında), suç işlemek amacıyla kurulan örgüte üye olma (sanıklar ..., ..., ..., ... ve ... hakkında), suç işlemek amacıyla kurulan örgüte üye olmamakla birlikte örgüt adına suç işleme (sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında), edimin ifasına fesat karıştırma (sanıklar ..., ..., ..., ..., ..., ..., ... ve ... hakkında), kamu görevlisinin resmi belgede zincirleme sahteciliği (sanıklar ..., ..., ..., ... ve ... hakkında), kamu görevlisinin resmi belgede sahteciliği (sanıklardan ... hakkında iki kez, ... hakkında bir kez), resmi belgede zincirleme sahtecilik (sanıklar ..., ..., ... ve ... hakkında), özel belgede zincirleme sahtecilik (sanıklar ..., ... ve ... hakkında), zincirleme nitelikli dolandırıcılık (sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında), zincirleme hırsızlık (sanıklar ..., ... ve ... hakkında), zincirleme biçimde bozulmuş veya değiştirilmiş gıda ticareti (sanıklar ..., ..., ..., ..., ..., ..., ... ve ... hakkında), nitelikli zimmet (sanıklar ..., ..., ... ve ... hakkında), icrai davranışla görevi kötüye kullanma (sanıklar ..., ... ve ... hakkında), suçluyu kayırma (sanıklar ... ve ... hakkında)
+HÜKÜM : Beraat
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında verilen beraat hükümlerinin katılan Hazine adına vekili tarafından temyiz edilmesine rağmen bu hususta 28/11/2018 tarihli tebliğnamede görüş bulunmadığının anlaşılması karşısında, anılan noksanlığın giderilerek ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİNE 12/12/2022 tarihinde oy birliğiyle karar verildi.
