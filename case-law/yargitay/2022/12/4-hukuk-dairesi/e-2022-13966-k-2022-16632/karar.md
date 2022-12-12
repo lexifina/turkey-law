@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2022/13966 E. , 2022/16632 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında, ... ... tarafından verilen 29/08/2022, KIT-2022/1270 sayılı kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan bozma ilamında özetle; kusurun tazminat hesabının temel unsurlarından olup doğru olarak ve hakkaniyete uygun şekilde tespit edilmesi gerektiğine, somut davada, desteğin yaşı, olayın meydana geldiği yer ve gelişim şekli birlikte gözetildiğinde, küçük üzerinde bakım ve gözetim görevi olan davacı annenin olayın meydana gelmesinde kusuru olup olmadığının tespiti için; ceza dava dosyası da dosya içine alınarak tüm dosya kapsamı ile 6100 sayılı HMK’nın 266-287 maddeleri gereğince seçilecek uzman bilirkişi aracılığıyla, 2918 sayılı KTK’nın 83. maddesi gereği, duraksamaya yer vermeyecek şekilde ayrıntılı, gerekçeli ve denetime elverişli kusur raporu alınması ve ardından dosyadaki tüm deliller birlikte değerlendirilip varılacak sonuca göre karar verilmesi gerektiğine değinilmiştir.
+İtiraz Hakem Heyetince; bozma ilamına uyulmasına karar verilerek, başkaca bir araştırma ve inceleme yapılmaksızın davalı itirazının kısmen kabulü ve davacının itirazının kabulü ile başvurunun kabulüne karar verilmiş; karar, davalı vekilince temyiz edilmiştir.
+İtiraz Hakem Heyetince bozmaya uyulmasına karar verildiği halde bozmanın gereği yerine getirilmemiştir. Şöyle ki; Dairemiz bozma ilamında açıkça ceza dava dosyasının dosya içine alınmasının ardından dosyanın bilirkişiye tevdi ederek, henüz iki yaşındaki bebeğin vefatıyla sonuçlanan kazada başvuran anneye atfedilebilir bir kusur olup olmadığının incelenmesi gereği vurgulandığı halde, sadece bozma öncesinde dosya içinde bulunan ceza mahkemesi kararı ve bir kısım ifade suretlerine göre yazılı şekilde karar verilmiştir.
+Bu durumda, İtiraz Hakem Heyetince yargılamanın daha fazla uzamaması ve usul ekonomisi de gözetilerek, ceza dava dosyası aslı ya da eksiksiz sureti dosya içine alınarak 6100 sayılı HMK’nın 266-287 maddeleri gereğince seçilecek uzman bilirkişi aracılığıyla, 2918 sayılı KTK’nın 83. maddesi gereği, duraksamaya yer vermeyecek şekilde ayrıntılı, gerekçeli ve denetime elverişli kusur raporu alınması ve ardından dosyadaki tüm deliller birlikte değerlendirilip varılacak sonuca göre karar verilmek üzere ... kararının bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle, davalı vekilinin temyiz itirazlarının kabulü ile ... kararının BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 12/12/2022 gününde oybirliğiyle karar verildi.
