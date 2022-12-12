@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2021/20271 E. , 2022/16706 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı ... Uyuşmazlık Hakem Heyetince davanın usulden reddine dair verilen karara davacı vekili tarafından itiraz edilmesi üzerine ... tarafından 11.06.2021 tarih 2021/İHK-18092 sayılı davacı vekilinin itirazlarının reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Davacı vekili, 01.10.2017 tarihinde müvekkilinin kullandığı aracın başka iki araç ile karıştığı çok taraflı trafik kazasında müvekkilinin yaralandığını ve malul kaldığını, sigorta şirketince yapılan ödemenin zararı karşılamadığını, bu nedenle bakiye zararın giderilmesi için sigorta şirketine başvuru yapıldığı ancak başvuruya olumlu yanıt alınamadığından huzurdaki başvuruyu yapmak durumunda kaldıklarını iddia ederek, oluşan zararlarının tazmini için fazlaya ilişkin hakları saklı kalmak kaydıyla, 4.000,00 TL sürekli iş göremezlik, 1.000,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta ... tarafından, talebin usulden reddine karar verilmiş; karara davacı vekili tarafından itiraz edilmiştir.
+Sigorta ... tarafından, davacı vekilinin itirazlarının reddine dair verilen karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle davacının dava konusu olay nedeniyle aynı maluliyet raporuna dayalı olarak daha önce yaptığı başvurunun Uyuşmazlık Hakem Heyetince raporun usulüne uygun olmadığı gerekçesi ile reddine karar verilmiş olmasına rağmen bu defa aynı raporla eldeki başvuruyu yapmış bulunmasına, Uyuşmazlık Hakem Heyetince davacının yaralanmalarından biri de alt ekstremiteye ait olması nedeniyle ve maluliyet raporu ile kaza tarihi arasında bir yıllık iyileşme süreci dolmaması karşısında süre verilip maluliyet raporu alınması istenmiş olmasına, davacı tarafından verilen süreye rağmen maluliyet raporu sunulmaması ve kesin hüküm oluşturmasa da sonucu itibariyle usulden ret kararının doğru olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 12.12.2022 gününde oybirliğiyle karar verildi.
