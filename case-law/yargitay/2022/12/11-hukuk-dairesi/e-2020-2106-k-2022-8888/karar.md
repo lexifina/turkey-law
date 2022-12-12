@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/2106 E. , 2022/8888 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 7. Asliye Ticaret Mahkemesi'nce verilen 28.05.2019 gün ve 2018/739 - 2019/374 sayılı kararı reddeden - bozan Daire'nin 05.02.2020 gün ve 2019/3638 - 2020/987 sayılı kararı aleyhinde davalı banka vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin birikimi olan 100.000 DM'yi Kayseri Egebank A.Ş. Şubesi'ne yıllık %25 akti faizle 03.11.1999 tarihi itibariyle yatırdığını, mevduatının Off Shore Banka gönderildiği iddiasıyla bütün çabalarına rağmen parasını bankadan geri alamadığını ileri sürerek asıl davada alacağın 1.000.- TL'lik kısmının 03.11.1999 tarihinden itibaren işleyecek %25 akdi faiziyle birlikte tahsilini talep ve dava etmiş, birleşen davada 100.000 DM olan alacağın hesabın açıldığı tarih olan 03.11.1999 dan itibaren %25 akdi faiziyle 01.01.2002 tarihine kadar DM olarak ve 01.01.2002'den sonra Euro olarak tahsilini istemiştir.
+Davalı ING Bank A.Ş. ve fer’i müdahiller vekilleri, husumet, zamanaşımı, hak düşürücü süre ve esasa ilişkin savunmalarda bulunarak davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen kararın davalı vekili ve fer’i müdahiller vekilleri tarafından temyizi üzerine, dairemizce kararın bozulmasına karar verilmiştir.
+Bu kez, davalı banka vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı banka vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı banka vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı bankaya iadesine, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 709,50 TL para cezasının karar düzeltilmesini isteyen davalı bankadan alınarak Hazine’ye gelir kaydedilmesine, 12/12/2022 tarihinde oybirliğiyle karar verildi.
