@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2022/2803 E. , 2022/7697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 30/03/2012 gününde verilen dilekçe ile tenkis istenmesi üzerine Yargıtay 1. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 19/01/2021 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacılar vekili ve davalı vekili tarafından istenilmekle tayin olunan 08/11/2022 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... ile duruşmasız temyiz eden davalı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği görüşülüp düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 1. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 8.400,00 TL Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalıya verilmesine, 8.400,00 TL Yargıtay duruşma vekalet ücretinin davalıdan alınarak davacılara verilmesine, onama harcı davalıdan peşin alındığından yeniden alınmasına yer olmadığına, aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 13/12/2022 tarihinde oybirliği ile karar verildi.
