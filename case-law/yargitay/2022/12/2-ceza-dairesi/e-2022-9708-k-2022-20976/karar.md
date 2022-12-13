@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/9708 E. , 2022/20976 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+18.06.2014 tarihinde kabul edilip 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeden, sanık hakkında yazılı şekilde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına karar verilmemesi yasaya uygun olduğundan, tebliğnamedeki bu yönden bozma isteyen düşünce benimsenmemiştir.
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir.Ancak;
+Lehe bozma sonrası yapılan yargılama giderlerinin sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hükümden yargılama giderine ilişkin kısım çıkartılarak yerine "Bozma kararı öncesi ilk kararda belirtilen sanığın sebebiyet verdiği yargılama giderinin ayrı ayrı, ortak yargılama giderlerinin ise payı oranında sorumlu tutulmasına, bozma kararı sonrası yapılan yargılama giderinin ise lehe bozma olması sebebiyle Devlet Hazinesi üzerinde bırakılmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/12/2022 tarihinde oybirliğiyle karar verildi.
