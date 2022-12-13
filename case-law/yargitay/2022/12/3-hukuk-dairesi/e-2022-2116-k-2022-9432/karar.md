@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2022/2116 E. , 2022/9432 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında birleştirilerek görülen alacak davasının mahkemece yapılan yargılaması sonucunda, asıl dava yönünden 23/10/2015 tarihli hüküm Yargıtay denetiminden geçmek suretiyle kesinleştiğinden bu hususta yeniden karar verilmesine yer olmadığına; birleşen dava yönünden davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hüküm, asıl ve birleşen dosya davacısı vekili tarafından duruşmasız, birleşen dosya davalısı ... vekili tarafından duruşmalı olarak temyiz edilmekle; duruşma günü olarak belirlenen 13/12/2022 tarihinde asıl ve birleşen davada davacı vekili Av. ... ile birleşen davada davalı ... vekili Av. ... geldiler. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 8.400 TL Yargıtay duruşması vekalet ücretinin birleşen davada davalı ...'dan alınıp asıl ve birleşen davada davacıya verilmesine, 8.400 TL Yargıtay duruşması vekalet ücretinin asıl ve birleşen davada davacıdan alınıp birleşen davada davalı ...'a verilmesine, 2.934,00 TL bakiye temyiz harcının temyiz edenlerden birleşen davada davalı ...'a yükletilmesine, 6100 sayılı HMK'nın Geçici Madde 3 atfıyla 1086 sayılı HUMK'nın 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 13/12/2022 tarihinde oy birliği ile karar verildi.
