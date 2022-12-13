@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2019/9005 E. , 2022/18331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümde yasa yolu gösterilirken, sanık ...'nun yüzüne karşı verilen kararda 7 günlük temyiz süresinin tefhim tarihinden itibaren başlayacağının açıkça belirtilmesi gerekirken, “tebliğ tarihinden” itibaren başlayacağı belirtilerek sanığın yasa yolunda yanıltıldığı ve gerekçeli kararın, dosya kapsamına göre bilinen en son adresi olan ve yargılama aşamasında en son bildirdiği ".... Millet Cad. No:25 İç Kapı No:9 Gebze/ KOCAELİ " adresine tebliğ edilmesi, tebligatın bila-tebliğ iade olması halinde 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerekirken, bu hususa uyulmadan doğrudan MERNİS adresine yapılan tebligat usulsüz olduğu cihetle, sanık ...'na gerekçeli kararın 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 13/12/2022 tarihinde oy birliğiyle karar verildi.
