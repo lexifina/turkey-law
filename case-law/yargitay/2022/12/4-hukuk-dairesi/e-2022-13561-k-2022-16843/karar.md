@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/13561 E. , 2022/16843 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda;uyulan Yargıtay 4. Hukuk Dairesi'nin 2021/4617 Esas 2021/7920 Karar sayılı 02/11/2021 tarihli bozma kararı sonrası İtiraz Hakem Heyetince davanın kısmen kabulüne dair verilen kararın süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, 27/11/2016 tarihinde davalıya ... poliçesi ile sigortalı ... plakalı davacının yolcu olarak bulunduğu aracın yapmış olduğu tek taraflı trafik kazasında müvekkili davacının yaralandığını belirterek ve fazlaya ilişkin haklarını saklı tutarak 5.100,00 TL kalıcı ve geçici iş göremezlik tazminatı ve bakıcı gideri talep etmiştir. Davacı vekili bedel artırım dilekçesi ile talebini 204.332,18 TL'ye yükseltmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile 183.154,43 TL sürekli ve geçici iş göremezlik ve 21.177,75 TL bakıcı gideri tazminatı olmak üzere toplam 204.332,18 TL tazminatın 12/12/2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya verilmesine karar verilmiş, karara davalı vekili tarafından itiraz edilmiş, İtiraz Hakem Heyetince davalının itirazının kısmen kabulüne, davanın kısmen kabulü ile 183.154,43 TL'nin 12.12.2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesi kararı davalı vekili tarafından temyiz edilmesi üzerine Yargıtay 4. Hukuk Dairesi'nin 2021/4617 Esas 2021/7920 Karar sayılı 02/11/2021 tarihli kararı ile karar bozulmuştur. Bozma kararına uyulması sonucu İtiraz Hakem Heyeti tarafından, davanın kısmen kabulü ile 110.333,72 TL sürekli iş göremezlik tazminatının 12/12/2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA aşağıda dökümü yazılı 80,70 TL temyiz peşin harcının onama harcına mahsubuna 13/12/2022 gününde oybirliğiyle karar verildi.
