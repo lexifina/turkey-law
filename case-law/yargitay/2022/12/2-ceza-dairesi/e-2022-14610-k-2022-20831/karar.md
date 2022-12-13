@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/14610 E. , 2022/20831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Afyonkarahisar 2. Asliye Ceza Mahkemesince 04.02.2016 tarihli, 2014/123 E - 2016/53 K sayılı karar ile sanıklar hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından mahkumiyet hükümleri kurulduğu, o yer Cumhuriyet savcısının sanıklar hakkında sadece hırsızlık suçundan kurulan hükümlere yönelik temyiz talebinde bulunduğu, sanıkların temyiz istemlerinin ise haklarında tüm suçlardan kurulan mahkumiyet hükümlerini kapsadığı, Yargıtay Cumhuriyet Başsavcılığının 05.02.2020 tarihli 2016/99217 nolu tebliğnamesine istinaden dairemizin 10.05.2022 tarihli 2020/28182 E – 2020/8866 K sayılı ilamı ile sanıklar hakkında hırsızlık suçundan kurulan hükümlere yönelik temyiz istemleri incelenerek hükümlerin düzeltilerek onanmasına karar verildiği anlaşılmakla; Yargıtay Cumhuriyet Başsavcılığının 16.11.2022 tarihli 2-2022/115161 sayılı yazısı ile sanıklar hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemlerine ilişkin karar verilmek üzere tebliğname düzenlenmeksizin dosya dairemize gönderilmiş ise de, 05.02.2020 tarihli 2016/99217 nolu tebliğnamede bu suçlar yönünden kurulan hükümlere ilişkin görüş belirtilmediği anlaşıldığından, sanıklar hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemleri ile ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 13.12.2022 gününde oy birliğiyle karar verildi.
