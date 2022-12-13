@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/10529 E. , 2022/18590 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+17/01/2016 tarihinde önleme araması kararına istinaden oluşturulan uygulama noktasında sanık ...'un kullandığı ... plaka sayılı Çekici'nin yatak kısmında yapılan aramada her biri 1'er litrelik ... marka yabancı menşeili, bandrolsüz 27 şişe viskinin ele geçirildiği, sanığın aşamalarda verdiği savunmalarında ele geçirilen eşyayı Bulgaristan'dan aldığını beyan ettiği, sanığın yurda giriş çıkış kayıtlarından 11/02/2016 tarihinde çıkış, 15/02/2016 tarihinde giriş yaptığı anlaşılmakla,
+Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/1. maddesi uyarınca temel ceza belirlendikten sonra aynı Yasanın 3/10. madde ve fıkrası gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18'in ilk cümlesi uyarınca temel cezanın belirlenmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Antalya Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/12/2022 tarihinde oy birliğiyle karar verildi.
