@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Gaziantep 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/668",
+  "karar_no": "2022/1009",
+  "decision_date": "2022-12-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=843747500",
+  "source_id": "843747500",
+  "source_sha256": "2ff0b64378f25366ded3c61fbe5682d95295da11d1f3ff23cb126e335a0cc3f2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:843747500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
