@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/19378 E. , 2022/18446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Davanın dayanağını oluşturan, aksi sabit oluncaya kadar geçerli bulunan suç tutanağına göre orman sayılan yerde 2-3 yaşlarında zeytin fidanı dikilerek açma yapıldığının tespiti üzerine sanık hakkında suç tutanağının düzenlenmesi, sanığın suçlamayı reddederek zeytin fidanlarını vefat eden eşinin diktiğini ve kendisinin fidanlar ile hiç ilgilenmediğini savunması, mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporunda suça konu yerde orman diri örtüsünün 2010 yılında kaldırılarak açma yapıldığının, 2-3 yaşlarında zeytin fidanı dikili olup, fidanların bakımsız halde olduğunun, bir kısmının kurumaya başladığının ve toprağın işlenmediğinin tespiti ve UYAP aile nüfus kaydına göre sanığın eşinin 01/04/2010 tarihinde öldüğünün anlaşılması karşısında, sanığın savunmasının aksine mahkumiyetine yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilerek beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 13/12/2022 tarihinde oy birliğiyle karar verildi.
