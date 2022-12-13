@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/12808 E. , 2022/18345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Gümrük İdaresi vekilinin temyiz talebinin incelenmesinde;
+Suç tarihine ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen Gümrük İdaresi vekilinin hükmü temyize hakkı bulunmadığından temyiz talebinin reddine dair İstanbul 56. Asliye Ceza Mahkemesinin 08/12/2021 tarih, 2021/635 Esas, 2021/1269 Karar sayılı ek kararı yasaya uygun bulunduğundan, Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle temyiz isteminin reddine dair ek kararın ONANMASINA,
+II-Katılan ... vekilinin temyiz taleplerinin incelenmesinde;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanık ... Kılıç'ın savunmasının alındığı 08/06/2014 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki davaların zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, ele geçen kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 13.12.2022 tarihinde oy birliğiyle karar verildi.
