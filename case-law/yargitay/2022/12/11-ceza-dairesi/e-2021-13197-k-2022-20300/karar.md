@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/13197 E. , 2022/20300 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık
+HÜKÜM : Beraat
+
+Sanığın, temyiz dışı sanıklar ... ve ... ile birlikte Cep Telefonu Marketi isimli internet sitesinde cep telefonu satış ilanı verdikleri, şikayetçinin ilanı görerek irtibat numarasını arayıp verilen posta çeki hesabına 650 TL para gönderdiği, ancak cep telefonunun gönderilmeyerek haksız menfaat temin edildiği iddiasıyla basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçundan açılan kamu davasında; sanığın soruşturma evresinde; ... isimli kişinin iş yerinde çalıştığını, ...’in internet üzerinden cep telefonu sattığını, kendisinin de sipariş edilen cep telefonlarını kolileyerek müşterilere gönderdiğini, katılan ...’a da sipariş ettiği telefonun gönderilmiş olması gerektiğini beyan etmesi, sanığın Mahkemedeki savunmasında; internet üzerinden cep telefonu satışı yaptığını, zaman zaman da ...’e de cep telefonu sattığı olduğunu beyan etmesi, ...’in savunmasında; ... ve ... ile birlikte çalıştığını beyan etmesi karşısında; sanığın dolandırıcılık suçunu işlediği ve eylemin TCK’nin 158/1-f maddesinde düzenlenen bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturduğu, sanığın belirtilen suçtan mahkumiyetine karar verilmesi gerekirken dosya kapsamına uygun olmayan ve yetersiz gerekçe ile beraatine hükmolunması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 13.12.2022 tarihinde oy birliğiyle karar verildi.
