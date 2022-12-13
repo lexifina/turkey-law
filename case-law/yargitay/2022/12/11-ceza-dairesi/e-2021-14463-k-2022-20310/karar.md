@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2021/14463 E. , 2022/20310 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+...
+...
+
+1) Dolandırıcılık suçundan kurulan hükümlere yönelik temyizin incelenmesinde;
+Sanıklar hakkında, hükmolunan adli para cezasının ödenmemesi halinde 5237 sayılı TCK'nin 52/4. maddesi uyarınca infazda yetkiyi kısıtlayacak şekilde "ödenmeyen adli para cezasının hapse çevrileceği" şeklinde karar verilmiş ise de, Dairemizcede benimsenen, Yargıtay Ceza Genel Kurulunun 23.01.2018 tarihli, 2017/463 Esas ve 2018/20 Karar sayılı ve 23.01.2018 tarihli, 2015/962 Esas ve 2018/16 Karar sayılı ilamlarında da belirtildiği üzere; hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun'un 106/3. maddesinde, 28.06.2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişikliğin ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmalarda ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanıkların temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2) Resmi belgede sahtecilik suçundan kurulan hükümlere yönelik temyiz incelemesinde;
+Sanıkların ağır hasarlı ... plakalı aracın şasi numarasını, üzerinde haciz ve yakalama kaydı bulunan ... plakalı araca naklederek aracı noter satış sözleşmesi ile şikayetçi ...’e sattıklarının iddia ve kabul olunması karşısında, suça konu vekaletnamenin kanun hükmü gereğince sahteliği sabit oluncaya kadar geçerli belgelerden olup, sanıklara yüklenen sahtecilik eyleminin 5237 sayılı TCK'nin 204/1-3 maddesinde düzenlenen suçu oluşturduğu gözetilmeden aynı Kanun’un 204/1. maddesinden hüküm kurulmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanıkların diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Suça konu aracın akıbeti hakkında karar verilmemiş olması,
+Yasaya aykırı, sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasına “suça konu aracın 2918 sayılı KTK’nin 32. maddesinde belirtilen işlemler tamamlandıktan sonra hak sahibine iade edilmek üzere Trafik Tescil Şube Müdürlüğüne teslimine” ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 13.12.2022 tarihinde oy birliğiyle karar verildi.
+
+...
