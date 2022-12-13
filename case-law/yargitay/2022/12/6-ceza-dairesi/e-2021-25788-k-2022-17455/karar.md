@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2021/25788 E. , 2022/17455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu malına zarar verme, görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret suçlarına yönelik ... vekilinin temyiz isteminin incelenmesinde;
+Kamu görevlisine karşı görevinden dolayı hakaret ve görevi yaptırmamak için direnme suçlarından doğrudan zarar görmeyen ...’nın davaya katılma ve hükmü temyiz hakkı bulunmadığından; temyiz isteminin 5320 sayılı Kanun’un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+II-Sanık hakkında görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret suçlarına yönelik temyiz istemlerinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık müdafiinin temyiz istemleri yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III-Sanık hakkında kamu malına zarar verme suçuna yönelik temyiz isteminin incelenmesine gelince;
+Açılan davadan haberdar edilmeyen, kamu malına zarar verme suçundan katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan müşteki ... Emniyet Genel Müdürlüğünün 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkı bulunduğundan ve temyiz yetkisi bulunduğunun anlaşılması karşısında; Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 19.10.2010 tarih, 2010/9-149 Esas ve 2010/205 Karar sayılı kararında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görüldüğünden, CMK'nın 237/2. maddesi uyarınca suçtan zarar gören müşteki ... Emniyet Genel Müdürlüğü’nün davaya kamu malına zarar verme suçundan katılan sıfatının kabulüne karar verilmekle yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Mahkumiyet kararı verildiği halde kendisini avukat ile temsil ettiren katılan lehine maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin ve katılan vekilinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında sanığın mahkumiyetine karar verilen bölümden hemen sonra gelmek üzere "katılan kurum kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre 1.500,00 TL maktu vekalet ücretinin sanıktan alınarak katılana verilmesi" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/12/2022 tarihinde oy birliğiyle karar verildi.
