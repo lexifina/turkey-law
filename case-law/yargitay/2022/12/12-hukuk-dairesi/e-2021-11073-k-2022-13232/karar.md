@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2021/11073 E. , 2022/13232 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+SUÇ :Gerçeğe aykırı beyanda bulunmak
+HÜKÜM : Beraat ve Tazminat talebinin reddi
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+1-) “Gerçeğe aykırı beyanda bulunmak” suçuna ilişkin olarak kurulan hükme yönelik yapılan incelemede;
+Sanıkların eylemlerinin 2004 sayılı İİK'nın 338. maddesi kapsamında olduğu, suç tarihinin 04/12/2012 tarihi olduğu, suçun gerektirdiği cezanın türü ve üst sınırına göre davanın 5237 sayılı TCK’nın 66/1-e ve 67. maddelerinde öngörülen 8 yıllık olağan zamanaşımı süresine tabi bulunduğu, sanıklar hakkında zamanaşımını kesen herhangi bir hüküm ve işlem bulunmaması nedeniyle, 8 yıllık olağan zamanaşımı süresinin 04/12/2020 tarihinde yargılama sırasında gerçekleşmiş bulunduğunun anlaşılması,
+Bozmayı gerektirmiş, şikayetçi vekilinin temyiz nedenleri ile tebliğnameye uygun olarak hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı kanunun 322.maddesi uyarınca, sanıklar hakkındaki davanın gerçekleşen zamanaşımı nedeniyle 5271 Sayılı CMK'nın 223/8. maddesi uyarınca ayrı ayrı DÜŞÜRÜLMESİNE,
+2-) Tazminata ilişkin olarak kurulan hükme yönelik yapılan incelemede;
+Somut uyuşmazlıkta, şikayete dayanak olan icra takip dosyasında ödeme emrinin borçlu şirkete 27/11/2012 tarihinde tebliğ edildiği ,89/1 haciz ihbarnamesinin ise henüz takip kesinleşmeden 29/11/2012 tarihinde 3. kişiye tebliğ edildiğinin anlaşıldığı , bu haliyle yapılan icra takibinin birinci haciz ihbarnamesinin tebliğ tarihinde kesinleşmediği anlaşılmakla, gönderilen birinci haciz ihbarnamesine 04/12/2012 tarihinde verilen cevabın gerçeğe aykırı beyanda bulunma suçunu oluşturmayacağı, gerçeğe aykırı beyanda bulunmak
+suçu ile birlikte İİK'nın 89/4. maddesi uyarınca talep edilen tazminat isteminin haksız fiile dayalı bir tazminat olduğu, gerçeğe aykırı beyanda bulunma suçunun oluşmaması durumunda, ortada bir haksız fiil bulunmadığından tazminat isteminin de reddi gerektiğinin anlaşılması karşısında, bu gerekçe ile tazminat talebinin reddi kararı verilmesi gerekirken, tazminat koşullarının oluşmaması gerekçesiyle tazminat isteminin reddine karar verilmiş ise de, tazminat talebinin farklı gerekçe ile reddi sonucu itibariyle doğru olduğundan, eyleme ve yükletilen suça yönelik şikayetçi vekilinin temyiz nedenleri yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, ilamın tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine,13/12/2022 tarihinde oy birliğiyle karar verildi.
