@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2022/7176 E. , 2022/20340 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+...
+...
+
+Bozmadan sonra verilen kararların temyiz incelemesinin Yargıtay tarafından yapılması ve temyiz süresinin 1412 sayılı CMUK'nin 310. maddesine göre belirlenmesi gerekirken hüküm fıkrasında temyiz süresinin 15 gün olduğu belirtilerek tarafların süre konusunda yanıltılması nedeniyle, katılan vekilinin temyizinin süresinde olduğu kabul edilerek yapılan incelemede;
+Temyiz dışı sanık ... ... ile katılan arasında, katılana ait binanın kiralanmasına ilişkin kira sözleşmesi bulunduğu, söz konusu sözleşmeye istinaden kira bedeline karşılık temyiz dışı sanık ... ... tarafından katılana muhtelif tarih ve meblağlarda senetlerin verildiği, suça konu senedin de katılan tarafından cirolanarak tahsil için bankaya teslim edildiği, daha sonra taraflar arasındaki kira sözleşmesinin feshedildiği, suça konu senedin katılana ait ciro iptal edilmeksizin temyiz dışı sanık ... ...'ya teslim edildiği, sanık ... ... tarafından sözkonusu senedin sanık ...'ya verildiği, sanık ... tarafından da suça konu senedin icra takibine konu edildiği iddia olunan somut olayda; banka çalışanınca katılana ait tahsil cirosu iptal edilmeksizin hukuka aykırı bir şekilde temyiz dışı sanık ... ...'ya teslim edilen suça konu senet üzerinde ciro yapma yetkileri olmadığı halde ciro yapmak suretiyle katılanı borçlu hale getirdikleri ve katılan aleyhine icra takibine konu ettikleri dosya kapsamı ile sabit olmakla, sanığın eyleminin 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen "kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturduğu halde suç vasfının tayininde hataya düşülerek bedelsiz senedi kullanma suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, katılan vekili ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 13.12.2022 tarihinde oy birliğiyle karar verildi.
