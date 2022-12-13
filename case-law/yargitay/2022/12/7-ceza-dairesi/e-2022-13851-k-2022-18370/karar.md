@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2022/13851 E. , 2022/18370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağına göre ele geçen yakıtın ham petrol olması nedeniyle 5607 sayılı Yasanın 3/13. maddesi kapsamında olduğu anlaşılmakla;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (c) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan mahkumiyetin verildiği 27.10.2014 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanıklar ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, suça konu kaçak akaryakıtın, suçta kullanılan yer altı tankının, sayaçlı santrifüjün ve 1 adet hortumlu akaryakıt dolum tabancasının 5607 sayılı Yasanın 13/1. maddesinin yollamasıyla TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE, 13/12/2022 tarihinde oy birliğiyle karar verildi.
