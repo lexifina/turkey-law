@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2021/25817 E. , 2022/16907 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 13.12.2022 salı günü taraflar adlarına gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 17. Hukuk Dairesinin 2019/4070 Esas 2020/8096 Karar sayılı ilamı ile "Trafik kazalarında istiap haddinin (taşıma sınırı kapasitesi) aşılıp aşılmadığının tespiti uzmanlığı gerektiren konulardan olduğu, yalnızca hasar tutarına ilişkin alınan rapora dayanılarak hüküm kurulmasının doğru görülmediği, mahkemece İTÜ veya Karayolları Trafik Fen Heyeti gibi kurumlardan seçilecek uzman bilirkişi kurulundan dosya içerisinde bulunan, araçta taşınan mermer miktarı, sevk irsaliyeleri, ceza dosyası ve diğer delillerde dikkate alınarak, araçta taşınan mermerler nedeniyle istiap haddinin aşılıp aşılmadığı, istiap haddi aşılmış ise, kazanın yalnızca istiap haddinin aşılmış olması nedeniyle meydana gelip gelmediği, kaza ile istiap haddinin aşılması arasında uygun illiyet bağının bulunup bulunmadığı, Kasko Sigortası Genel Şartları gereği istiap haddi aşımının olayda münhasıran etkili olup olmadığı, kazanın münhasıran istihap haddinin aşılmasından mı meydana geldiği, yoksa başka etkenlerin de etkili olup olmadığı konularında ayrıntılı, gerekçeli ve denetime açık rapor alınarak sonucuna göre bir karar verilmesi gerektiği" hususlarına değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılamada davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, duruşmada vekille temsil olunmayan davalı yararına vekalet ücreti takdirine yer olmadığına ve aşağıda dökümü yazılı 21,40 TL kalan onama harcının temyiz eden davacıdan alınmasına 13.12.2022 gününde oybirliğiyle karar verildi.
