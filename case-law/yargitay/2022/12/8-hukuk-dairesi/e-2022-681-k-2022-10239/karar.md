@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2022/681 E. , 2022/10239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Uygulama Kadastrosu
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü.
+
+K A R A R
+Uygulama kadastrosu sonucunda,...., İlçesi ...., Köyü çalışma alanında bulunan ve tapuda davacılar ... ve müştereklerinin murisi olan ... ... adına kayıtlı bulunan eski 1362 parsel sayılı 307,00 metrekare yüzölçümündeki taşınmaz, 185 ada 12 parsel numarasıyla ve 377,52 metrekare yüzölçümlü olarak; davacılar ... ve müşterekleri adına kayıtlı bulunan eski 65 parsel sayılı 2.900,00 metrekare yüzölçümündeki taşınmaz, 185 ada 17 parsel numarasıyla ve 3.876,39 metrekare yüzölçümlü olarak; davalı ... adına kayıtlı bulunan eski 1363 parsel sayılı 306,00 metrekare yüzölçümündeki taşınmaz, 185 ada 13 parsel numarasıyla ve 692,66 metrekare yüzölçümlü olarak ve yine eski 64 parsel sayılı 1.778,00 metrekare yüzölçümündeki taşınmaz, 185 ada 14 parsel numarasıyla ve 2.026,55 metrekare yüzölçümlü olarak tespit ve tescil edilmiştir. Davacılar ... ve müşterekleri, uygulama kadastrosu sonucunda adlarına kayıtlı bulunan 185 ada 12 ve 17 parsel sayılı taşınmazlar ile davalı adına kayıtlı aynı ada 13 ve 14 parsel sayılı taşınmazların sınırlarının yanlış tespit edildiğini ileri sürerek dava açmışlardır.
+Mahkemece usule ilişin bozma ilamına uyularak yapılan yargılama sonunda; dava ve temyize konu 185 ada 12 parsel yönünden davanın kabulüne, 02.07.2021 tarihli bilirkişi kurulu raporunun ek kroki 9'da 185 ada 13 parsel içinde kalan (H) harfi ile gösterilen 157,57 metrekare miktarındaki kısmın davalıya ait 185 ada 13 parselden iptali ile davacıya ait 185 ada 12 parsele eklenerek tesciline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+85,50 TL peşin harcın onama harcına mahsubu ile kalan 256,05 TL'nin temyiz eden davalıdan alınmasına 14.12.2022 tarihinde oy birliğiyle karar verildi.
