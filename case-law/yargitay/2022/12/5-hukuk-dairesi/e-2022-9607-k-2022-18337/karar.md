@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2022/9607 E. , 2022/18337 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Gaziantep 5. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi davacı idare vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı davacı idare vekili tarafından yapılan istinaf başvurusunun Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş, hüküm davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Gaziantep 5. Asliye Hukuk Mahkemesinin 2019/106 Esas, 2019/579 Karar sayılı kararı incelendiğinde;
+Kapama bağ niteliğindeki Gaziantep İli, Şahinbey İlçesi, Sarıbaşak Mahallesi, 103 ada 41 parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Dosya içerisindeki bilgi ve belgelerden; dava konusu taşınmazda 3402 sayılı Kadastro Kanunu’nun 41. maddesi uyarınca yapılan düzeltme sonucu dava konusu taşınmazın yüzölçümü ve irtifak alanlarının değiştiği anlaşılmakta olup, Kadastro Kanunu’nun 41. maddesi uyarınca yapılan düzeltme sonrası kamulaştırılan alanların ölçekli kroki üzerinde gösterilmesi için fen bilirkişisinden ek rapor alındıktan sonra, bu alanların değiştiğinin tespit edilmesi halinde yenileme sonrası oluşan yüzölçümüne göre kamulaştırma bedelinin yeniden tespiti için bilirkişi kurulundan ek rapor alınması sağlanmadan eksik incelemeyle karar verilmesi,
+2- Dava konusu taşınmazın tapu kaydında TEDAŞ lehine 2.318,34 metrekarelik eski irtifak hakkı tesis edildiği anlaşıldığından, bu irtifak hakkı nedeniyle taşınmaz üzerinde meydana gelecek değer düşüklüğü oranı belirlenerek hükmedilen bedele yansıtılması gerektiğinin düşünülmemesi,
+3- Doğru olmadığı gibi;
+Anayasa Mahkemesinin 27.11.2020 tarihli ve 31317 sayılı Resmî Gazete'de yayımlanan 16.07.2020 tarih 2018/104 Esas, 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunu'nun 10/8. fıkrasının dördüncü cümlesi; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak hüküm kurulması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare vekilinin temyiz isteminin kabulü ile Gaziantep 5. Asliye Hukuk Mahkemesi’nin 2019/106 Esas, 2019/579 Karar sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesine GÖNDERİLMESİNE, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine, 14.12.2022 tarihinde oy birliğiyle karar verildi.
