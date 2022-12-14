@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2022/528 E. , 2022/10241 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı ... tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düünüldü
+K A R A R
+Mahkemenin verdiği önceki karar Yargıtay tarafından bozulmuş olup, uyulan bozma ilamında özetle; "Dosya içeriğine, kararın dayandığı delillere, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazlarının yerinde olmadığı, ancak dava, mirasçılar arasında miras payına yönelik olarak açılmış olup, davacının çekişmeli taşınmazların veraset ilamındaki payı oranında adına tescili isteminde bulunduğu, miras bırakanlar ... ve...’nın mirasçılarından ...’ın ise dava açmadığı ve davacının açtığı davaya da usulüne uygun şekilde katılmadığı, bu durumda bu kişinin payının dava konusu olduğundan söz edilemeyeceği açıklanarak, davacının miras payı ile sınırlı olarak görülmesi gerektiği gözardı edilerek yazılı şekilde karar verilmesinin isabetsizliğine," değinilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davanın kabulüne, dava ve temyize konu çekişmeli 155 ada 49, 57, 58, 159 ada 6, 162 ada 54, 61 parsel sayılı taşınmazların kadastro tespit tutanaklarının ayrı ayrı iptali ile taşınmazların 1920 hisse kabul edilerek 348/1920 hissesinin davacı ..., kalan 1572/1920 hissenin ... adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, Mahkemece bozma gereklerine uygun biçimde hüküm verildiğine göre, yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 59.30 TL peşin harcın onama harcına mahsubu ile kalan 21.40 TL'nin temyiz eden davalıdan alınmasına, 14.12.2022 tarihinde oy birliğiyle karar verildi.
