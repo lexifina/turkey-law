@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/369",
+  "karar_no": "2022/364",
+  "decision_date": "2022-12-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=971159800",
+  "source_id": "971159800",
+  "source_sha256": "d651f0348ffb113e4434eda835ff49f74372b315466c6cebbd7dece8b159f672",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:971159800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
