@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2022/8099 E. , 2022/9526 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Davacı şirket; davalılardan ... İnşaat ve Ticaret A.Ş. (unvan değişikliği ile ... Yatırım A.Ş.) ile kurmuş oldukları iş ortaklığının, diğer davalı Amerika Birleşik Devletlerine karşı ihale ile üstlenmiş olduğu, ... Beldesi ... Mahallesinde yapılacak olan 100 adet dubleks villanın inşasına ilişkin sözleşmenin, davalı işveren Amerika Birleşik Devletleri tarafından feshedilerek, hak edişlerinin ödenmediği belirtilmek suretiyle uğramış olduğu zararın tazminini talep etmiştir.
+Davacı ile davalı Amerika Birleşik Devletleri arasındaki ilişkinin eser sözleşmesinden kaynaklandığı gözetilerek mahkemece verilen ilk hükmün temyiz incelemesi Yargıtay (kapatılan) 15. Hukuk Dairesi tarafından yapılmış ve hükmün bozulmasına karar verilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonucunda, davalı Amerika Birleşik Devletleri yönünden davanın feragat nedeni ile reddine, davalı şirket yönünden ise davacı ile aralarındaki adi ortaklığın fesih ve tasfiyesi ile tazminat talebinin kısmen kabulüne karar verilmiş olup, mahkemece verilen kararın, davacı tarafça, davalı Amerika Birleşik Devletleri yönünden kurulan feragat hükmüne yönelik olarak da temyiz edilmiş olduğu dikkate alındığında hükmün temyizen inceleme görevi Yargıtay 6. Hukuk Dairesinindir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 6. Hukuk Dairesinindir.
+Dosya, Yargıtay 6. Hukuk Dairesinin görevsizlik ilamı ile Dairemize gönderilmiş olduğundan, 23/07/2016 tarihinde yürürlüğe giren 6723 sayılı Yasanın 21. maddesi ile değiştirilen 2797 sayılı Yargıtay Kanunu'nun 60/3 maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine, 14/12/2022 tarihinde oy birliği ile karar verildi.
