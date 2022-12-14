@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2022/1016 E. , 2022/10229 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacı Hazine vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Mahkemenin verdiği önceki karar Yargıtay tarafından bozulmuş olup, bozma ilamında özetle; “Davacı Hazinenin sair temyiz itirazları yerinde olmadığı, ancak Mahkemece, davacı Hazinenin çekişmeli taşınmazın beyanlar hanesinde bulunan muhdesata ilişkin şerhin terkini istemiyle açtığı dava reddedildiği ve şerh sahibi davalı ... tarafından taşınmaz üzerinde bulunan ve beyanlar hanesinde gösterilmeyen diğer muhdesatların şerhi istemiyle açılmış bir dava bulunmadığı halde, taşınmaza ait kadastro tespit tutanağının beyanlar hanesinde muhtesat olarak gösterilen zeytin ağaçları dışındaki ağaçlar yönünden davalı yararına şerh verilmiş olmasının hatalı olduğu açıklanarak, çekişmeli taşınmazın kadastro tutanağının beyanlar hanesinde yer alan zeytin ağaçlarının yaş ve adet olarak gösterilmesiyle yetinilmesi" gereğine değinilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davanın reddine, çekişmeli 138 ada 2 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, bozma ilamına uyulduğu halde, bozma ilamının gerekleri tam olarak yerine getirilmemiştir. Bozma ilamına uyulmakla taraflar lehine usuli kazanılmış hak oluşacağından, bu hakkın ihlal edilmemesi için bozma gereklerinin tam ve eksiksiz olarak yerine getirilmesi gerekir. Hükmüne uyulan bozma ilamında, çekişmeli taşınmazın kadastro tutanağının beyanlar hanesinde yer alan “zeytin ağaçlarının” yaş ve adet olarak gösterilmesiyle yetinilmesi gereğine değinilmesine rağmen, zeytin ağaçlarının yaşları ve adedi belirtilmeksizin hüküm kurulmuş olması usul ve yasaya uygun bulunmamaktadır.
+Hal böyle olunca; Mahkemece, önceki tarihli bozma ilamında da belirtildiği üzere, dava konusu taşınmazın kadastro tutanağının beyanlar hanesinde yer alan “zeytin ağaçlarının” yaş ve adetleri yazılmak suretiyle gösterilmesi gerekirken, yazılı şekilde karar verilmesi isabetsiz olup hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı Hazine vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nın Geçici 3. maddesi yollamasıyla uygulanacak olan 1086 sayılı HUMK'nun 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 14.12.2022 tarihinde oy birliğiyle karar verildi.
