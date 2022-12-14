@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2022/12204 E. , 2022/16999 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.03.2020 tarihli dilekçe ile maddi tazminat istenmesi üzerine İtiraz Hakem Heyetince verilen 17.01.2021 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+K A R A R
+
+Davacı vekili, davacıya ait davalı tarafından kasko sigorta poliçesi ile sigortalı bulunan aracın karıştığı kazada hasara uğradığını ve aracın perte ayrıldığını, trafikten çekilme belgesinin davalıya iletilmesine rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ÖTV indirimi yapılmaksızın daha sonra arttırılmak üzere 5.000,00 TL tazminatın davalıdan tahsilini talep etmiş, 17.08.2020 tarihli ıslah dilekçesi ile talebini 210.000,00 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince; başvuru sahibinin talebinin kabulüne 210.000,00 TL tazminatın 24.02.2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile başvurana ödenmesine, karar verilmiş; karara karşı davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince; aracın tam hasarlı olması halinde sigortalıya aracın ilk ediniminde istisna edilen vergi ve benzeri tutarlar aracın hasar anındaki rayiç bedelinden düşülerek tazminat ödemesi gerçekleştirileceğine dair poliçede kloz bulunması gerekçesi ile sigorta şirketinin ...'nin 30.10.2020 - K- 2020/84445 sayılı karara vaki davalı vekilinin yapmış olduğu itirazının kısmen kabulüne, kararın kaldırılmasına yeniden hüküm kurulmasına; başvuru sahibinin talebinin kısmen kabulü ile 152.000,00 TL sigorta tazminatının 24.02.2020 tarihinden itibaren işleyecek avans faizi ile birlikte davalı ...den alınarak başvuru sahibine ödenmesine, karar verilmiş; ... kararı, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, ... kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan ... kararının ONANMASINA, ve aşağıda dökümü yazılı 919,30 TL fazla alınan temyiz harcının temyiz eden davacıya geri verilmesine 14.12.2022 gününde oy birliğiyle karar verildi.
