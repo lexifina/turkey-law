@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2022/8848 E. , 2022/16950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İİK 277 ve devamı maddelerine dayalı tasarrufun iptali davasının yargılaması neticesinde davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 17. Hukuk Dairesi’nin 13.07.2020 gün, 2018/5702 E- 2020/4741 K sayılı ilamında; “ ..... vergi borçlusu ... Tic. A.Ş. olup icra takibinin adı geçen borçlu aleyhine yapılmış olduğu, iptali istenen tasarrufun ise borçlu şirketin ortağı ve yönetim kurulu üyesi olan davalı ... tarafından yapılmış olduğu, ... aleyhine 6183 sayılı yasanın 35. maddesi, 213 sayılı Vergi Usul Yasasının 10/2 maddesi ve TTK'nun 317. maddeleri gereğince yapılmış bir icra takibi olmadığından anılan maddeler gereğince borçlu şirket ortağı ve yönetim kurulu üyesi olan ... yönünden 6183 sayılı yasanın 27, 30 ve 35 maddeleri ile 213 sayılı Vergi Usul Kanunun 10/2, Türk Ticaret Kanunun 317 maddelerinde belirtilen dava koşulları oluşmadığından bu nedenle davanın reddi gerektiği ...” gerekçesi ile hükmün bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde, davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına, tasarruf işlemini yapan ... aleyhine kesinleşmiş bir takip bulunmamasına göre davacı vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına, 14.12.2022 gününde oy birliğiyle karar verildi.
