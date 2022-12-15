@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2019/7457 E. , 2022/18491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde yolcu otobüsünde yapılan aramada sanığa ait bagajlarda 140 karton kaçak sigara ele geçirildiği olayda, sanığın aşamalarda çuval ve koli içinde ele geçen eşyaları kendisine Adana otogarında iş takipçiliği yapan Vedat isimli kişinin verdiğini içinde kaçak sigara bulunduğunu bilmediğini beyan ettiği, 11.05.2015 tarihli tarihli tutanak içeriğinden Adana otogarında iş takipçiliği yapan ...isminde bir kişi olduğu ve bu kişinin adres ve telefon bilgilerinin tespit edildiğinin anlaşılması karşısında; ...isimli kişinin tanık sıfatıyla beyanı alınarak, olayla ilgisinin tespit edilmesi halinde hakkında suç duyurusunda bulunulmasına, dava açılması halinde davalar birleştirilerek delillerin birlikte değerlendirilmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kabule göre de;
+Davaya konu kaçak eşyanın bizatihi suç eşyası olması sebebiyle 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.12.2022 tarihinde oy birliğiyle karar verildi.
