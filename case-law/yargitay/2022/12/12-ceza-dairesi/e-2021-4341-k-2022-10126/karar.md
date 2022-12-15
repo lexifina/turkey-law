@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/4341 E. , 2022/10126 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Dairemizin 05/10/2020 tarih, 2019/11719 esas ve 2020/4810 karar sayılı kararı ile sanık hakkında "TCK'nın 7. maddesi ile CMK'nın 251. maddesi hükümleri gözetilmek suretiyle, sanık lehine olan uygulamanın belirlenerek yerine getirilmesi ve gereği için dosyanın, ''Basit Yargılama Usulü'' yönünden yeniden değerlendirilmesinde zorunluluk bulunması gerekçesi ile bozma kararı verildiği ve mahkemece takdiren basit yargılama hükümleri uygulanmamak suretiyle sanık hakkında hüküm verildiği anlaşılarak yapılan incelemede;
+Olay tarihinde, saat gece 01:00 sıralarında, sanığın idaresindeki ... ile seyir halinde iken, polisin megafonla yaptığı "dur" ikazına uymayarak, kaçtığı, polisin siren ve ... lambası ile sanığı takibe aldığı, araca yaklaşınca, aracını polis aracının önüne kırdığı, ...pa kavşağında, kırmızı ışık ihlali yaparak, ... Caddesi istikametine kaçmaya devam ettiği, ... Caddesi kavşağına hızlı girdiği için, direksiyon hakimiyetini kaybederek kaldırıma çıkarak durduğu olayda; alkolmetre ile yapılan ölçümde 0,74 promil alkollü olduğunun tespit edildiği, ifadesinde 2 saat önce alkol aldığını beyan ettiği, sanığın güvenli sürüş yeteneğini ortadan kaldıracak şekilde alkollü olduğunun tespit edildiği olayda,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın cezanın fazla olduğuna ilişkin temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 15.12. 2022 tarihinde oybirliğiyle karar verildi.
