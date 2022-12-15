@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/7202 E. , 2022/21047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Oluşa, kararda gösterilen gerekçeye ve dosya içeriğine uygun mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki “1. no’lu” bozma düşüncesine iştirak edilmemiş; konut dokunulmazlığının ihlali suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanığa verilen cezanın 5237 sayılı TCK'nın 119/1-c. maddesi uyarınca artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nın 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15/04/2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan Bakırköy 6. Çocuk Mahkemesinin 18/04/2013 tarihli, 2013/28 Esas, 2013/352 Karar sayılı kararına konu suçları işlediği sırada sanığın on sekiz yaşını tamamlamadığı, 5237 sayılı TCK'nın 58/5. maddesi hükmüne göre anılan karar nedeniyle sanığın mükerrir sayılamayacağı, sanığın suç tarihi itibariyle de adli sicil kaydında başkaca tekerrüre esas olabilecek bir mahkumiyet kaydının bulunmadığı gözetilmeden, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılmasına karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 15/12/2022 gününde oy birliğiyle karar verildi.
