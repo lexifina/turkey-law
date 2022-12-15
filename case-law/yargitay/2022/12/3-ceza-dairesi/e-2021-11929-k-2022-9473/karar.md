@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2021/11929 E. , 2022/9473 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :... 3. Ağır Ceza Mahkemesinin 01.03.2018 tarih ve 2017/692 - 2018/155 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-TCK’nın 221/4. fıkrasının 2. cümlesi kapsamında ... pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında ... pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; TCK’nın 221/4-2. cümlesinde öngörülen ... pişmanlık şartlarını taşıdığı kabul edilen sanığın incelenen dosya kapsamı ve delillere göre, gerek soruşturma gerekse kovuşturma aşamasında örgütte kaldığı süre ve konumu itibarıyla, örgütün yapısı, faaliyetleri ve diğer örgüt mensupları ile ilgili verdiği bilgilerin, örgütteki konumu ve faaliyetleri de nazara alındığında, verilen bilgilerin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere faydalılık derecesi ve yargılama sürecinde ... pişmanlıkta bulunulan aşama gözetildiğinde, uygulanan kanun maddesinin amaç ve gerekçesi ile orantılılık ilkesi çerçevesinde belirlenen ceza üzerinden dosya kapsamına ve hakkaniyete uygun üst hadden indirim yapılması gerekirken yazılı şekilde uygulama ile fazla ceza tayini,
+2-Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden suç tarihinin “28.09.2017” yerine, ilk derece gerekçeli karar başlığında “2017”, bölge adliye mahkemesi gerekçeli karar başlığında ise "29.09.2017" olarak yazılması,
+3-Tayin edilen temel cezadan 3713 sayılı Terörle Mücadele Kanununun 5. maddesi uyarınca artırım yapılırken 3713 sayılı Kanunun 5. maddesinin 1. fıkrası uyarınca artırım yapıldığının belirtilmesi gerektiği gözetilmeden uygulama maddesinin yalnızca 3713 sayılı Kanunun 5. maddesi olarak gösterilmesiyle yetinilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın ... 3. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.12.2022 tarihinde oy birliği ile karar verildi.
