@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/12715 E. , 2022/18527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığa isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e maddesi gereğince eylemin 8 yıllık asli dava zamanaşımı süresine tabi bulunduğu, zamanaşımını kesen en son işlem olan sanığın mahkumiyetine karar verilen 21.04.2014 tarihi itibarıyla öngörülen 8 yıllık asli dava zamanaşımının 24.05.2022 tarihli mahkumiyet hükmünden önce gerçekleştiği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nun 223/8. maddesi gereğince sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, ele geçirilen kaçak akaryakıtın 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, suçta kullanılan 31 R 9174 plakalı aracın üzerindeki tedbir şerhi kaldırılarak sahibine İADESİNE, 15/12/2022 tarihinde oy birliğiyle karar verildi.
