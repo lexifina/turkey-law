@@ -1,0 +1,5 @@
+12. Ceza Dairesi 2019/12955 E. , 2022/10018 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:Olay günü kaçak kazı yapıldığı yönündeki ihbar üzerine kolluk ekiplerince olay yerine intikal edildiği, temyize konu sanıklar .ve temyiz dışı, haklarında hükmün açıklanmasının geri bırakılmasına karar verilen sanıklar., . ve .’in kazma ve küreklerle kazı yapar halde yakalandıkları, 2x2 m genişliğinde, 1,5 m derinliğinde kazı çukuru tespit edildiği ve kazıya yarar aletlerin ele geçirildiği, dosya kapsamında bulunan bilirkişi raporu ile dava konusu alanın sit alanı ya da 2863 sayılı Kanunun 6. maddesi kapsamındaki yerlerden olmadığının tespit edildiği anlaşılmakla,Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin bir nedene dayanmayan temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA,15/12/2022 tarihinde oybirliği ile karar verildi.
