@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2022/6072 E. , 2022/10007 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 22/3, 63. maddeleri gereğince mahkumiyet
+Temyiz edenler : Sanık müdafii, katılanlar vekilleri
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hükmün, ... Bölge Adliye Mahkemesi 16. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 10/05/2022 gün ve 2022/619- 2022/1012 sayılı "istinaf başvuralarının esastan reddine" ilişkin hüküm, katılanlar vekilleri ile sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık müdafinin duruşmalı inceleme talebinin, 7079 sayılı Kanunun 94. maddesiyle değişik 5271 sayılı Kanunun 299. maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle yapılan incelemede;
+Sanığın, 20.4 promil alkollü halde idaresindeki aracı ile gece vakti saat 04.25 sıralarında aydınlatmanın bulunduğu meskun mahalde bölünmüş yolda seyri esnasında önünde seyreden motora, aracının sol ön kısımları ile arkadan çarpması neticesinde motosiklet sürücüsünün ve yolcusunun öldüğü olayda, ilk derece Mahkemesince kabul edilen olay ve olgularda, bir isabetsizlik bulunmadığı anlaşılmakla, tebliğnamede bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, cezanın üst hadden tayin edildiğine, katılanlar vekillerinin, cezanın alt hadden tayin edildiğine, olası kast hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan ... Bölge Adliye Mahkemesi 16. Ceza Dairesinin 10/05/2022 gün ve 2022/619- 2022/1012 Karar sayılı istinaf başvurusunun esastan reddi kararına ilişkin yapılan temyiz isteminin isteme aykırı olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... 1. Ağır Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 16. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 15.12.2022 tarihinde oy birliğiyle karar verildi.
