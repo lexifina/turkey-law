@@ -1,0 +1,26 @@
+Danıştay 9. Daire Başkanlığı 2022/4455 E. , 2022/6472 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2022/4455
+Karar No : 2022/6472
+
+TEMYİZ EDEN (DAVALI): … Vergi Dairesi Başkanlığı
+VEKİLİ: Av. …
+
+KARŞI TARAF (DAVACILAR):
+1- … Altyapı Üstyapı San. Ve Tic. A. Ş. (Eski Ünvan: … Demiryolu Ray Sis. Mak. Müh. İnş. Mad. Pet. San. Ve Tic. A. Ş.)
+
+2- … Yapı İnşaat A. Ş. (Eski Ünvan: … Asfalt İnş. Mad. Nak. İth. İhr. Tic. ve San. A. Ş.)
+VEKİLİ: Av. …
+
+İSTEMİN KONUSU: Davacılar tarafından, İzmir Büyükşehir Belediye Banliyo ve Raylı Sistem Yatırımları Dairesi Başkanlığınca davacıların oluşturduğu iş ortaklığına ihale edilen … ihale kayıt numaralı "İzmir Hafif Raylı Sistemi İlave Araçlara Ait Halkpınar Yeraltı Yeni Depolama Tesisleri Yapılması İşi'ne İlişkin alınan ihale kararı ve düzenlenen sözleşme nedeniyle ihtirazı kayıtla ödenen damga vergisinin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte iadesi istemiyle açılan davayı reddeden Vergi Mahkemesi kararına yönelik davacı tarafından istinaf başvurusunu; Danıştay Dokuzuncu Dairesince verilen bozma kararına uymak suretiyle kabul ederek, Vergi Mahkemesi kararının kaldırılmasına, davanın kabulüne, dava konusu işlemin iptaline, ödenen tutarın ödeme tarihinden itibaren işleyecek tecil faizi oranında hesaplanacak faiziyle birlikte davacıya iadesine karar veren … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, dilekçede ileri sürülen iddialarla temyizen incelenerek bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Yasal dayanaktan yoksun olan temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi kararlarının Danıştay tarafından bozulması halinde yeniden verilecek kararlara karşı yapılacak temyiz başvuruları, bölge idare mahkemesince bozma esaslarına uyulmuş olup olmadığı yönünden incelenebileceğinden ve olayda, Bölge İdare Mahkemesince bozma kararına uyularak karar verildiği anlaşıldığından, temyiz isteminin reddine ve kararın onanmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen, dosyanın ... Vergi Mahkemesine gönderilmesine, 15/12/2022 tarihinde kesin olarak oybirliğiyle karar verildi.
