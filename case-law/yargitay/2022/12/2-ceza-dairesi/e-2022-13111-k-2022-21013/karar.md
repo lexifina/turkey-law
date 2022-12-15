@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/13111 E. , 2022/21013 K.
+
+"İçtihat Metni"
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan mahkumiyetine ilişkin Antalya 3. Asliye Ceza Mahkemesi'nin 29/11/2013 tarihli, 2015/484 esas sayılı kararının, sanık ve o yer Cumhuriyet savcısı tarafından temyiz edilmesi üzerine, Dairemiz’in 06/04/2022 tarihli ve 2020/25893 Esas 2022/6764 Karar sayılı ilamı ile onama kararı verildiği, bilahare Yargıtay Cumhuriyet Başsavcılığı’nın 02.11.2022 tarihli itirazı üzerine dosya Dairemize gönderilmekle, 5271 sayılı Ceza Muhakemesi Kanunu'nun 308. maddesinin, 6352 sayılı Kanun'un 99. maddesi ile eklenen 3. fıkrası uyarınca yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığının 02/11/2022 tarih ve KD-2022/117970 sayılı itirazının KABULÜNE, sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan Dairemiz tarafından verilen 06.04.2022 tarihli ve 2020/25893 Esas - 2022/6764 Karar sayılı onama kararının KALDIRILMASINA, karar verilerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında aynı eylem ile ilgili olarak, Antalya 5. Asliye Ceza Mahkemesinin 05.05.2014 tarihli ve 2014/121 E – 2014/337 K sayılı kararı ile başkasının kimlik bilgilerini kullanma suçundan mahkumiyet kararı verildiği ve kararın temyiz edilmesi üzerine Yargıtay 13. Ceza Dairesinin 08.06.2015 tarihli 2015/11135 Esas, 2015/10466 Karar sayılı ilamı ile kesinleştiği, Dairemizin 06/04/2022 gün ve 2020/25893 Esas- 2022/6764 Karar sayılı ilamı ile de hükmün onanmasına karar verildiği anlaşılmakla, aynı eylem nedeniyle açılan ve Antalya 3. Asliye Ceza Mahkemesince görülüp sonuçlandırılan ikinci davanın “mükerrer dava” niteliğinde olduğunun anlaşılması karşısında 5271 sayılı CMK’nın 223/7. maddesi gereğince mükerrer olan davanın reddine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 15/12/2022 gününde oy birliğiyle karar verildi.
