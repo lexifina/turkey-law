@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/4576 E. , 2022/10069 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydında yer alan ... 1. Asliye Ceza Mahkemesinin 2005/121, 2008/640 esas - karar sayılı 765 sayılı TCK’nın 455/2. maddesi gereğince hükmedilen 1 yıl 6 ay hapis cezası mahkumiyeti 10.11.2010 tarihinde kesinleşmiş olup TCK’nın 58. maddesi gereğince tekerrüre esas olduğunun gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanık ...'ın müteahhiti olduğu, MKS inşaat firmasına ait binanın inşaatının dış cephesinin boyanma işlemi sırasında inşaatta çalışan işçilerden ... ve üç işçi binanın altıncı katında asansörlü iskele üzerinde boya yaptıkları esnada, iskelenin çatıda bulunan demir sehpaya bağlı halatlarından birisinin kopması sonucu malzemeler ile birlikte zemine düştükleri, meydana gelen ... kazası sonucunda İnan'ın öldüğü, üç işçinin ise ağır 6 kemik kırığı ve hayati tehlike geçirecek şekilde yaralandığı ve sanıktan şikayetçi oldukları olayda; olayın meydana geldiği inşaatta şantiye şefi görevlendirmeyen, dış cephe boyama işinde,yeterli önlem alınmadan işçileri asma iskeleye çıkartarak çalışma yaptıran, kişisel güvenlik malzemeleri vererek kullanımını sağlamayan, ... güvenliği eğitimi verilmesini sağlamayan sanığın tam kusurlu olarak kazaya sebebiyet verdiğini kabul edilmekle;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, eksik incelemeye ilişkin temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 15.12.2022 tarihinde oybirliğiyle karar verildi.
