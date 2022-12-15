@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2022/7919 E. , 2022/20492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+...
+...
+
+Bölge Adliye Mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtaydan geçen dosyalar hakkında 5320 sayılı Kanun'un 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nin 305 ila 326. maddelerinin uygulanması gerektiği ve 1412 sayılı CMUK'nin 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden temyiz süresinin 15 gün olduğu belirtilmek suretiyle yanıltıcı ifade kullanılmış olması nedeniyle katılan ...'ın temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede:
+Sanıklara yüklenen “dolandırıcılık” suçuna ilişkin dava zamanaşımının, ilk uzlaştırma teklifinin yapıldığı 19.10.2017 tarihinden uzlaşmanın sağlanamadığına ilişkin raporun uzlaştırma bürosuna verildiği 07.12.2017 tarihine kadar 5271 sayılı CMK'nin 253/21 ve Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 34. maddeleri uyarınca zamanaşımı süresinin durduğu da gözetilerek, en aleyhe kabulle 19.12.2007 olan suç tarihinden hüküm tarihine kadar dolmadığı gözetilmeden, kamu davalarının zamanaşımı nedeniyle düşmesine karar verilmesi,
+Yasaya aykırı, katılan ... vekili ve katılan ...'ın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak, sanıklara yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı Kanun’un 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu hususun yeniden yargılama yapılmasını gerektirmediği anlaşılmakla, 1412 sayılı CMUK’nin 322. maddesinde öngörülen yetkiye dayanılarak, kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 15.12.2022 tarihinde oy birliğiyle karar verildi.
