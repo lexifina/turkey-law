@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2022/2455 E. , 2022/10101 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesine yönelik uygulama bozma nedeni yapılmamıştır.
+Dosya içeriğine göre; 17/08/2014 günü saat 07:50 sıralarında sanığın sevk ve idaresindeki otomobile ile meskun mahal dışı, hız sınırını 110 km/saat olduğu, bölünmüş, iki şeritli, düz ve eğimsiz yolda seyir halindeyken direksiyon hakimiyetini kaybederek, emniyet şeridinde park halinde bulunan sürücü ...'in yönetimindeki otomobile arkadan çarpması şeklinde meydana gelen ve katılanlar ... ile ... basit tıbbi müdahale ile iyileşemeyecek ve vücudunda 2. derecede kemik kırığı oluşacak şekilde, ... ile ... ise basit tıbbi müdahale ile iyileşebilecek şekilde yaralandıkları olayda,
+Kaza tespit tutanağı ile Adli Tıp Kurumu ... Trafik İhtisas Dairesi tarafından tanzim edilen 06/10/2015 tarihli raporda: sanığın dikkatsiz ve tedbirsiz şekilde ... kullanarak emniyet şeridinde park halinde olan araca çarpması sebebiyle asli kusurlu olduğu, ...'in herhangi bir kusurunun bulunmadığı belirtildiği, hükme esas alınan bu raporların oluş ve dosya kapsamına uygun olduğu anlaşılmakla, yerel mahkemenin kabul ve takdirinde bir isabetsizlik bulunmamıştır.
+Bozma ilamına uyularak, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın eksik incelemeye, kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 15/12/2022 tarihinde oybirliğiyle karar verildi.
