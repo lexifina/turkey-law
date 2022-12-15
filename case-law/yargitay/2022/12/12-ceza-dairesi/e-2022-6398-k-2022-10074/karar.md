@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2022/6398 E. , 2022/10074 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin ... 33. Asliye Ceza Mahkemesinin 26/02/2021 gün 2021/54 esas, 2021/111 karar sayılı kararına yönelik istinaf incelemesi sonucunda, istinaf talebinin kabulü ile ilk derece mahkemesi hükmünün ortadan kaldırılarak sanığın TCK’nın 179/2, 62, 50/1-a maddeleri gereğince mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan açılan kamu davasının yapılan yargılaması sonucunda, ilk derece mahkemesi tarafından beraatine karar verilen sanığın, istinaf kanun yolu incelemesi sonucunda mahkumiyetine karar verilmesi karşısında; Yargıtay Ceza Genel Kurulunun 20.03.2018 tarihli ve 2018/11-38 Esas – 2018/113 Karar sayılı ilamı da gözetildiğinde, söz konusu mahkumiyet hükmünün 5271 sayılı CMK'nın 286. maddesinin 2. fıkrasında sınırlı şekilde sayılan ''temyiz edilemez'' nitelikteki kararlardan olmadığı ve istinaf mahkemesi hükmünün temyizi kabil olduğu anlaşılarak yapılan incelemede;
+Olay gecesi idaresindeki ... ile kırmızı ışık ihlali yaparak Hayrullah Turan'ın yönetimindeki araçla çarpıştığı anlaşılmakla, kırmızı ışık ihlali yapmak suretiyle trafik güvenliğini kasten tehlikeye düşüren sanık hakkında TCK'nın 179/2.maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçunun oluştuğu kabul edilmekle,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yüklenen suçun oluşmadığına ilişkin temyiz sebeplerinin reddiyle, usul ve Kanuna uygun bulunan ... Bölge Adliye Mahkemesi 11. Ceza Dairesinin 01/12/2021 tarih, 2021/876– 2021/3345 Karar sayılı mahkumiyete ilişkin karara karşı yapılan temyiz isteminin 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... 33. Asliye Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 11. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 15/12/2022 tarihinde oybirliğiyle karar
+verildi.
