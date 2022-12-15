@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/3045 E. , 2022/10140 K.
+
+"İçtihat Metni"Mahkemesi:Ağır Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:Olay tarihinde, şehirler arası yolcu otobüsü şoförü olan sanığın, idaresindeki yolcu otobüsü ile meskun mahalde, gece vakti saat 03:15 sıralarında, aydınlatma olan, 14 metre genişliğindeki tek yönlü ve dört şeritli yolda seyir halinde iken, önünde aynı istikamette seyreden sürücü ..., sevk ve idaresindeki kamyonun arka kasa sol kısımlarına arkadan çarpması sonucu, hostes koltuğunda oturan muavin ...’un öldüğü ve otobüs içindeki şikayetçi olan 10 kişinin basit tıbbi müdahale ile giderilebilecek şekilde, bir kişinin ise hayat fonksiyonlarına etkisi 1. derece kemik kırığı olacak şekilde yaralandığı ve sanığın tam kusurlu olduğu ve kabul edildiği olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin cezanın fazla olduğuna ve paraya çevrilmediğine, eksik inceleme ile hüküm kurulduğuna ilişkin temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 15.12.2022 tarihinde oybirliğiyle karar verildi.
