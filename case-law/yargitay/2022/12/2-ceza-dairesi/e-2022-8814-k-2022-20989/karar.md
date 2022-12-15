@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/8814 E. , 2022/20989 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü:
+1- Katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve 5271 sayılı CMK'nın 260/1. maddesi uyarınca hükmü temyiz hakkı bulunduğu belirlenen müşteki Aile ve Sosyal Hizmetler Bakanlığının duruşmadan usulüne uygun haberdar edilmediği, yapılan iade işlemi üzerine müşteki ... vekilinin 02.09.2022 tarihli dilekçesi ile sanıklar ..., ... ve ... hakkında verilen beraat kararlarını, sanık ... hakkında da verilen mahkumiyet kararını temyiz ettiği anlaşılmakla, müşteki kurumun 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Suçtan zarar gören kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanıkların hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK’nın 233 ve 234. maddelerine aykırı davranılması,
+2-Yargıtay Ceza Genel Kurulunun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı ilamı uyarınca aynı yargı çevresindeki ceza infaz kurumunda, yine Yargıtay Ceza Genel Kurulunun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı ilamı uyarınca da farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü/tutuklu olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde de bulunmayan sanığın, Cumhuriyet savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mahkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca, başka suçtan İskenderun T Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan ve duruşmalardan vareste tutulmaya dair talebi de bulunmayan sanık ...’in kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... ve müşteki ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı kısmen istem gibi BOZULMASINA, 15.12.2022 gününde oy birliğiyle karar verildi.
