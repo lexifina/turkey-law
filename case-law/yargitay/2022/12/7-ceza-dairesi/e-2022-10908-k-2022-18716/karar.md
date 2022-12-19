@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/10908 E. , 2022/18716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇLAR : 5015 sayılı Yasaya muhalefet, suç işlemek amacıyla örgüt kurma ve suç işlemek amacıyla kurulan örgüte üye olma
+HÜKÜMLER : 5015 sayılı Yasaya muhalefet ve suç işlemek amacıyla örgüt kurma suçlarından sanık ...'un vefat etmesi nedeniyle hakkındaki davaların ayrı ayrı düşmesine; 5015 sayılı Yasaya muhalefet, suç işlemek amacıyla örgüt kurma ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanıklar ..., ..., ..., ..., ... ve ... hakkında beraat
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Gümrük İdaresi vekili ile EPDK vekilinin suç işlemek amacıyla örgüt kurma ile suç işlemek amacıyla kurulan örgüte üye olma suçlarından ve yine Gümrük İdaresi vekilinin 5015 sayılı Yasaya muhalefet suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Gümrük İdaresi vekili ile EPDK vekilinin suç işlemek amacıyla örgüt kurma ile suç işlemek amacıyla kurulan örgüte üye olma ve yine Gümrük İdaresi vekilinin 5015 sayılı Yasaya muhalefet suçlarından doğrudan zarar görmemeleri nedeniyle, davaya katılma ve hükmü temyize yetkileri bulunmadığı gibi katılmalarına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, EPDK vekili ve Gümrük İdaresi vekilinin vaki temyiz taleplerinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II. Katılan EPDK vekilinin sanık ... hakkında 5015 sayılı Yasaya muhalefet suçundan kurulan düşme kararına yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, katılan EPDK vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+III. Katılan EPDK vekilinin, sanıklar ..., ..., ..., ..., ... ve ... hakkında 5015 sayılı Yasaya muhalefet suçundan kurulan beraat hükümlerine yönelik temyiz isteminin incelenmesinde;
+Zamanaşımını kesen son işlem olan sanıklar hakkında mahkumiyet kararının verildiği 08/07/2014 tarihi itibarıyla temyiz inceleme gününde 5237 sayılı TCK'nun 66 ve 67. maddeleri uyarınca öngörülen 8 yıllık asli zamanaşımı süresi gerçekleşmiş bulunduğundan, katılan EPDK vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler ve 5271 sayılı CMK'nun 223/8. maddesi gereğince sanıklar ..., ..., ..., ..., ... ve ... hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 19/12/2022 tarihinde oy birliğiyle karar verildi.
