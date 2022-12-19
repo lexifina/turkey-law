@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2022/12675 E. , 2022/18507 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Diyarbakır Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+İLK DERECE
+MAHKEMESİ : Şirvan Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi davalı idare vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+Dava, 2942 sayılı Kamulaştırma Kanunu'nun 31/b maddesi gereğince taşınmazın tapu kaydına konulan şerhin terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun Diyarbakır Bölge Adliye Mahkemesi 3. Hukuk Dairesince esastan reddine karar verilmiş olup, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan delil ve belgelere, kararın dayandığı gerekçelere göre, davalı idare lehine Kamulaştırma Kanunu'nun 31/b maddesi uyarınca satılamaz şerhinin konulması doğru olmadığından, tapu sicilindeki şerhin terkinine ilişkin ilk derece mahkemesinden verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA, peşin alınan temyiz harcının Hazine'ye irat kaydedilmesine, 19.12.2022 tarihinde oy birliğiyle karar verildi.
