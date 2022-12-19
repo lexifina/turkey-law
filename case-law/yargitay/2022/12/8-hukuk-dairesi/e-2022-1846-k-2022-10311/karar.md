@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2022/1846 E. , 2022/10311 K.
+
+"İçtihat Metni"MAHKEMESİ : Diyarbakır Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+DAVA TÜRÜ : Tespite itiraza ilişkin
+İLK DERECE MAHKEMESİ : ... Kadastro Mahkemesi
+
+Taraflar arasında ... Kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine Diyarbakır Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup, bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro Kanunu'nun Geçici 8. maddesi gereğince yapılan kadastro sırasında, ... İli ...., İlçesi ..., Mahallesi çalışma alanında bulunan 109 ada 33 parsel sayılı 2.488,55 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir.
+Davacı Hazine, çekişmeli taşınmazın imar - ihya edilmediği gibi davalı taraf yararına iktisap koşullarının da gerçekleşmediğini ileri sürerek dava açmıştır. Yargılama sırasında ..., kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli 109 ada 33 parsel sayılı taşınmazın kadastro tespitinin iptaline, 02.11.2020 tarihli fen raporunda B harfi ile gösterilen kısmın ifrazı ile "Hali arazi" vasfıyla Hazine adına, A2 harfi ile gösterilen kısmın ifrazı ile ... adına tesciline, geriye kalan A1 ve C harfi ile gösterilen kısımlarının tespit gibi tapuya kayıt ve tesciline karar verilmiş; hükmün davacı Hazine vekili tarafından istinaf edilmesi üzerine, Diyarbakır Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf başvurusu esastan reddedilmiş, bu karar, davacı Hazine vekili tarafından çekişmeli taşınmazın fen raporunda A1, A2 ve C harfleri ile gösterilen kısımlarına yönelik olarak temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, 19.12.2022 tarihinde oy birliğiyle karar verildi.
