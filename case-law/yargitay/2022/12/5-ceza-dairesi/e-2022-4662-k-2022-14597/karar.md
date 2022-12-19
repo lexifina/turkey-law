@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2022/4662 E. , 2022/14597 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : Zincirleme olarak 213 sayılı Kanun'a muhalefet ve 5464 sayılı Kanun'a muhalefet ile tefecilik
+HÜKÜM : 1)... 5. Asliye Ceza Mahkemesinin 02/06/2021 tarihli ve 2014/277 Esas, 2021/341 sayılı Kararı ile; atılı suçlardan mahkumiyet,
+2)... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 27/10/2021 tarihli ve 2021/1302 Esas, 2021/1966 sayılı Kararı ile; sanıklar hakkında zincirleme tefecilik ve 2009 takvim yılına ilişkin 213 sayılı Kanun'a muhalefet suçlarından kurulan mahkumiyet hükümlerine yönelik istinaf başvurusunun ayrı ayrı esastan reddi, 2008 takvim yılına ilişkin 213 sayılı Kanun'a muhalefet suçundan kurulan mahkumiyet hükümlerinin kaldırılarak zamanaşımı nedeniyle düşme ve 5464 sayılı Kanun'a muhalefet suçundan kurulan mahkumiyet hükümlerinin kaldırılarak hüküm kurulmasına yer olmadığına şeklinde hükümlerin düzeltilerek istinaf başvurusunun esastan reddi,
+3)... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 12/11/2021 tarihli ve 2021/1302 Esas, 2021/1966 sayılı Ek Kararı ile; temyiz isteminin reddi.
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İddianame içeriğine, sevklere, mahkeme hükmündeki nitelenen suçlara, temyizin kapsamına, 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 01/02/2022 tarihi itibarıyla uygulanmaya başlanan 26/01/2022 tarihli ve 2022/1 sayılı ... bölümü kararına, tebliğnamenin düzenlendiği tarihte yaptırımı en ağır olan suçun 213 sayılı Kanun'un 359/b maddesine muhalefet olmasına ve yürürlükte bulunan Yargıtay Kanunu'nun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 11. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın ilgili Daireye GÖNDERİLMESİNE 19/12/2022 tarihinde oy birliğiyle karar verildi.
