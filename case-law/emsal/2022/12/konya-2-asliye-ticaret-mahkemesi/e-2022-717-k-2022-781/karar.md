@@ -1,0 +1,50 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ
+YÜCE TÜRK MİLLETİ ADINA KARAR
+T.C.
+KONYA
+. ASLİYE TİCARET MAHKEMESİ
+ESAS NO :
+KARAR NO:
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ... ...
+VEKİLİ :
+DAVALI : ... - ... ...
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ :
+KARAR TARİHİ :
+GEREKÇE YAZIM TARİHİ:
+Davacı taraf vekilinin davalı taraf aleyhine açtığı işbu dava mahkememizin ... Esas sırasına kaydedilmekle, mahkememizce duruşma yapılmaksızın evrak üzerinden yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesi ile özetle; Müvekkili şirketin ... isimli markanın cilt bakım ürünlerini satmakta olduğunu, davalı tarafın ise işletmiş olduğu güzellik merkezi için müvekkili şirketten bu markaya ait birçok ürün aldığını, taraflar arasındaki bu ürün alışverişi sebebiyle tanzim edilen faturaların bedellerinin davalı tarafınca ödenmemiş olduğunu, faturalar ile sabit bakiye kalan 73.030,27 TL bedelli borçlarının tahsili amacıyla Konya . İcra Müdürlüğü ... E. sayılı dosyası ile ilamsız icra takibi başlattıklarını, başlatılan ilamsız icra takibinde ödeme emrinin usulüne uygun şekilde tebliğ edildiğini, davalı tarafından yapılan haksız itiraz sonucu takibin durduğunu, haksız, kötüniyetli ve mesnetsiz olarak yapılan itirazın iptalinini gerektiğini, bu nedenlerle davanın kabulü ile ilgili icra dosyasındaki itirazın iptalini ve icra takibinin devamını, davalının haksız ve kötüniyetle yaptığı itirazı nedeniyle İİK m.67 hükmü kapsamında hükmolunacak alacağın %20 sinden az olmamak üzere icra-inkar tazminatına hükmedilmesini, yargılama giderleri ile vekalet ücretinin davalı tarafa yüklenilmesine karar verilmesini talep etmiştir.
+Davalıya dava dilekçesi ekli meşruhatlı davetiye tebliğ edildiği halde cevap dilekçesi vermemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+I.DAVANIN NİTELENDİRİLMESİ
+Taraflar arasında görülmekte olan davanın, davacı tarafından taraflar arasındaki ticari ilişkiye istinaden düzenlendiği iddia edilen faturaya dayalı başlatılan icra takibine vaki itirazın iptali davası olduğu, taraflar arasındaki ihtilafın ise takip ve dava konusu faturalar dolayısıyla davacının davalıdan herhangi bir alacağı olup olmadığı, var ise miktarının ne olduğu hususlarında olduğu anlaşılmıştır.
+II.HÜKME EMSAL ALINAN YÜKSEK MAHKEME İLAMLARI
+1.T.C. Konya Bölge Adliye Mahkemesi . Hukuk Dairesinin 09/04/2021 Tarih ve ... Esas-... Karar sayılı ilamında;
+"Her ne kadar davalı şirket ise de davacının gerçek kişi olduğu, tacir kaydının bulunmadığı, 6102 sayılı TTK 11/2 maddesi ile Esnaf ve Sanatkarlar ile Tacir ve Sanayicinin Ayrımına İlişkin 18/06/2007 tarihli Bakanlar Kurulu Kararı gereğince 2013 sayılı VUK mükerrer 177.maddesi gereğince bilanço hesabı esasına göre defter tutma hadlerine göre esnaf olduğu, işletme hesabına göre defter tuttuğu, bu sebeple davanın TTK 4.maddesi gereğince ticari dava niteliğinde olmadığı anlaşılmıştır.
+Bu itibarla Konya Asliye . Ticaret Mahkemesince açılan davada genel hükümlere göre Asliye Hukuk Mahkemesinin görevli olduğundan bahisle davanın usulden reddine karar verilmesi usul ve yasaya uygun olduğundan, davalının istinaf kanun yoluna başvuru talebinin HMK'nın 353/1.b.1 maddesi gereğince esastan reddi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur." denilmiştir.
+2.T.C. Yargıtay . Hukuk Dairesinin 03/10/2019 Tarih ve ... Esas-... Karar Sayılı İlamında;
+"Dosya içeriğinden, davalı kiracı ... gerçek kişi olduğundan tacir olup olmadığı anlaşılamamaktadır. Mahkemece, yukarıda açıklanan hususlar kamu düzenine ilişkin olduğu halde davalının Ticaret Sicili ve Odasında kaydının bulunup bulunmadığı, Vergi Dairesi veya Mal Müdürlüğünden bilanço esasına göre defter tutup tutmadığı hususları sorulup gerektiğinde davalının ticari defterleri üzerinde bilirkişi incelemesi yaptırılarak Türk Ticaret Kanunu’na göre tacir olup olmadığı araştırılmamıştır." denilmiştir.
+III.DEĞERLENDİRME VE NETİCE
+1.Taraflar arasında görülmekte olan davanın fatura içeriğinde yer alan ürünlerin satışına ilişkin olması ve satış sözleşmesinin 6098 Sayılı TBK'nın 207 ve devamı maddelerinde düzenlenmiş olması sebebiyle 6102 Sayılı TTK'nın 5. maddesinden kaynaklanan mutlak ticari dava mahiyetinde değildir.
+2.Dava dosyasının incelenmesinde davacı ... Ticaret Ltd. Şti'nin 6100 Sayılı Kanunun 16/1 maddesi gereğince özel hukuk tüzel kişi tacir olduğu anlaşılmaktadır.
+3.Davacının gerçek kişi olduğunun anlaşılması üzerine tacir sıfatı bulunup bulunmadığının tespiti amacıyla ilgili kurum ve kuruluşlara müzekkere yazılmıştır.
+4.Dosya içerisinde yer alan T.C. Gelir İdaresi Başkanlığı Malatya/Beydağı Vergi Dairesi Müdürlüğünün 14/11/2022 tarihli müzekkere cevabında davacının gerçek usulde vergi mükellefi olduğu ve işletme hesabı esasına göre defter tuttuğu bildirilmiş, ilgili müzekkere ekinde yıllık gelir vergisi beyannameleri de gönderilmiştir.
+5.T.C. Malatya Ticaret Sicil Müdürlüğünün 10/11/2022 tarihli müzekkere cevabında davacının tacir kaydının bulunmadığı bildirilmiştir.
+6.Bir davanın ticari dava olup olmadığı 6100 Sayılı TTK'nın 4. maddesinde gösterilen ilkelere göre belirlenmekte olup, ticari davalar kendi aralarında mutlak ticari davalar ve nispi ticari davalar olmak üzere ikiye ayrılmaktadır. Mutlak ticari davalar için tarafların sıfatlarına ve dava konusunun ticari işletme ile ilgili olup olmadığına bakılmazken, nispi ticari davalarda dava konusunun ticari işletme ile ilgili olup olmadığı kriter olarak kabul edilmiştir.
+7.Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın sırf dava konusunun TTK'da düzenlenmesi nedeniyle ticari sayılan davalardır. Mutlak ticari davalar TTK'nın 4/1. maddesinde bentler hâlinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra ve İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu gruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+8.Nispi ticari davalar ise, her iki tarafın ticari işletmesiyle ilgili olması hâlinde ticari nitelikte sayılan davalardır. TTK'nın 4/1.maddesine göre her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hâl böyle olunca, işin ticari nitelikte olması davayı ticari dava hâline getirmez.
+9.Yukarıda yapılan açıklamalar ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; Her ne kadar davacı tüzel kişi tacir ise de davalının gerçek kişi olduğu, tacir kaydının bulunmadığı, 6102 sayılı TTK 11/2 maddesi ile Esnaf ve Sanatkarlar ile Tacir ve Sanayicinin Ayrımına İlişkin 18/06/2007 tarihli Bakanlar Kurulu Kararı gereğince 2013 sayılı VUK mükerrer 177.maddesi gereğince bilanço hesabı esasına göre defter tutma hadlerine göre esnaf olduğu, işletme hesabına göre defter tuttuğu, bu sebeple davanın TTK 4.maddesi gereğince TİCARİ DAVA NİTELİĞİNDE OLMADIĞI anlaşılmakla Davanın 6100 sayılı HMK m. 114/1-c maddesi gereğince mahkememizin görevli olmadığı anlaşıldığından dava şartı yokluğundan usulden reddine, davaya bakmakla görevli Mahkemenin T.C. Konya Nöbetçi Asliye Hukuk Mahkemesi olduğunun tespitine karar verilerek Mahkememizde oluşan vicdani kanaatin tezahürü olarak aşağıdaki hüküm tesis edilmiştir.
+TÜRK MİLLETİ ADINA
+HÜKÜM: Gerekçesi yukarıda izah edildiği üzere;
+1-Davanın 6100 sayılı HMK m. 114/1-c maddesi gereğince mahkememizin görevli olmadığı anlaşıldığından dava şartı yokluğundan USULDEN REDDİNE, davaya bakmakla görevli Mahkemenin T.C. KONYA NÖBETÇİ ASLİYE HUKUK MAHKEMESİ OLDUĞUNUN TESPİTİNE,
+2-Görevsizlik Kararımız Kesinleştiğinde ve Mahkememizin görevsiz olduğu yönünde hüküm kurulması durumunda; 6100 Sayılı Kanunun 20/1. Maddesi gereğince iki haftalık yasal süre içerisinde Mahkememize başvurularak dava dosyasının görevli mahkemeye gönderilmesini talepte bulunulması halinde DOSYANIN GÖREVLİ T.C. KONYA NÖBETÇİ ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE, aksi takdirde dava açılmamış sayılacağının ve bu konuda resen karar verileceğinin İHTARINA,
+3-6100 Sayılı Kanunun 331/2. Maddesi gereğince yargılama giderlerinin GÖREVLİ VE YETKİLİ MAHKEMECE DEĞERLENDİRİLMESİNE,
+4-6100 Sayılı HMK'nın 323–333. maddeleri gereğince hükmün verilmesinden kesinleşmesine kadar olan dönemde davacının sorumlu olduğu yargılama giderleri de ödendikten sonra var ise karar kesinleştiğinde; Kullanılamayan ve bakiye kalan gider avansının Hukuk Muhakemeleri Kanunun Gider Avansı Tarifesinin 5. Maddesi gereğince hükmün kesinleşmesinden sonra talep eden tarafından hesap numarası bildirilmiş ise iade elektronik ortamda hesaba aktarmak suretiyle, talep eden tarafından hesap numarası bildirilmemiş ise masrafı avanstan karşılanmak suretiyle PTT merkez ve işyerleri vasıtasıyla adreste ödemeli olarak İADESİNE,
+DAİR; Tarafların yokluğunda, kararın 7201 Sayılı Kanununun 11. Maddesi gereğince taraf vekillerine tebliğinden itibaren 2 haftalık yasal süre içerisinde T.C. Konya Bölge Adliye Mahkemeleri nezdinden istinaf kanun yoluna müracaat etme hakları açık olmak üzere Türk Milleti adına verilen karar açıkça okunup usulen anlatıldı. 19/12/2022
+
+Katip ... Hakim ...
