@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/6401 E. , 2022/14608 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Suçun 5237 sayılı TCK'nın 53/1-e madde-fıkra-bendindeki hak ve yetkilerin kötüye kullanılması suretiyle işlendiği kabul edilmesine rağmen, aynı Kanun'un 53/5. maddesinin uygulanması sırasında, bu hak ve yetkilerin kullanılmasının yasaklanmasına karar verilmesi gerekirken hangi hak ve yetkiye ilişkin olduğu gösterilmeksizin infazda tereddüt oluşturacak biçimde hüküm kurulması,
+Hükümden önce 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Yasa'nın 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 53/5. maddenin uygulanmasına ilişkin bendin "Yüklenen suçu 5237 sayılı TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanığın aynı Kanun'un 53/5. madde ve fıkrası gereğince, ayrıca, adli para cezasının tamamen infazından itibaren işlemeye başlamak üzere TCK'nın 53/1-e madde-fıkra-bendinde belirtilen hak ve yetkileri kullanmaktan 75 gün süreyle yasaklanmasına," şeklinde değiştirilmesi ve hüküm fıkrasından "ve ödenmeyen adli para cezasının hapse çevrilmesine," şeklindeki ibarenin çıkarılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA 19/12/2022 tarihinde oy birliğiyle karar verildi.
