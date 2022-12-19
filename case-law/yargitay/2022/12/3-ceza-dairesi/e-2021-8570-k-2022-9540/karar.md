@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2021/8570 E. , 2022/9540 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kahramanmaraş 2. Ağır Ceza Mahkemesinin 17.01.2018 tarih ve 2017/186 - 2018/16 sayılı kararı
+Suç : Silahlı terör örgütüne yardım etme
+
+Bölge adliye mahkemesince sanık hakkında silahlı terör örgütüne yardım etme suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanuna eklenen geçici 5. maddenin 1/f bendinde öngörülen süre içinde temyiz edilmekle,
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre sanığın çocuğunu örgütle iltisaklı okula göndermenin mahkumiyet hükmüne esas alınmasının müsnet suç yönünden örgütsel delil ya da faaliyet olarak kabul edilemeyeceği belirlenerek yapılan incelemede;
+Sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçundan kurulan mahkumiyet hükmünde TCK'nın 220/7 maddesi gereğince 2/3 indirim yapılarak 1 yıl 18 ... hapis cezası belirlendikten sonra TCK'nun 62. maddesi uyarınca da 1/6 oranında indirim yapıldıktan sonra sonuç cezanın ''1 yıl 13 ...'' hapis cezası olarak belirlenmesi gerekirken yazılı şekilde ''2 yıl 1 ...'' olarak hatalı hesaplanması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz istemleri bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün 3. fıkrasından “2 yıl 6 ...” ibaresinin çıkartılarak yerine “1 yıl 18 ...”, yine hükmün 4. Fıkrasından ''2 yıl 1 ...'' ibaresinin çıkartılarak ''1 yıl 13 ...'' ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kahramanmaraş 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2022 tarihinde oy birliğiyle karar verildi.
