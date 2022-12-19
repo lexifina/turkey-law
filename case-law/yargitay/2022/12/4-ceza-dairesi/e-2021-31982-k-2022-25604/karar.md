@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2021/31982 E. , 2022/25604 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Tehdit, kasten yaralama, 6136 sayılı Yasaya muhalefet
+
+K A R A R
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya görüşüldü:
+1- Kasten yaralama ve 6136 sayılı Yasaya muhalefet suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 6136 sayılı Yasaya muhalefet suçu yönünden, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına karşı istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının ve kasten yaralama suçu yönünden ise CMK'nın 286/-d maddesi uyarınca ilk defa Bölge Adliye Mahkemesince verilen ve 272 nci maddenin üçüncü fıkrası kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, bu kararlara yönelik sanık ...'un tebliğnameye uygun olarak TEMYİZ İSTEMİNİN REDDİNE,
+2- Tehdit suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından, CMK'nın 288 ve 294. maddeleri kapsamında sanık ...'un belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek yapılan değerlendirmede:
+Sanık hakkında tehdit suçundan kurulan hükümde temel ceza üzerinden suçun birden fazla müştekiye yönelik tek fiille işlenmesi dolayısıyla TCK'nın 43/2. maddesi delaletiyle 43/1. maddesi uyarınca artırım yapıldıktan sonra suçun değişik zamanlarda birden fazla kez işlenmesi dolayısıyla TCK'nın 43/1.maddesi uyarınca 1/4 oranında artırım yapılırken artırımın temel ceza üzerinden değil de artırılmış ceza üzerinden yapılması gerektiği gözetilmemiş ve eksik ceza tayin edilmiş ise de aleyhe temyiz olmadığından bozma yapılmamıştır.
+Sanığın temyizinin; somut delil bulunmadığına, teşdit gerekçesinin yetersiz olduğuna ve kararın usul ve Yasaya aykırı olduğuna yönelik olduğu, ancak kurulan hükümde bozmayı gerektirecek bir hukuka aykırılık bulunmadığından, düzeltilerek istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesinin kararına yönelik sanık ...'un temyiz istemi yerinde görülmediğinden, tebliğnameye uygun olarak, CMK'nın 302/1. maddesi uyarınca TEMYİZ İSTEMİNİN ESASTAN REDDİNE,
+7165 sayılı Kanun’un 8. maddesi ile değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince dosyanın ... Asliye Ceza Mahkemesi'ne, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 6. Ceza Dairesi'ne gönderilmesine, 19/12/2022 tarihinde oy birliğiyle karar verildi.
