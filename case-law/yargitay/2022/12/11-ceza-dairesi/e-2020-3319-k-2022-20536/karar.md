@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2020/3319 E. , 2022/20536 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında “2011“ şeklinde eksik gösterilen suç tarihinin, “Nisan/2011“ olarak mahallinde düzeltilmesi ve 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafisinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+TCK‘nin 51/7. maddesi gereğince sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiğinin belirtilmesi karşısında, infazı kısıtlayacak şekilde, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamının infaz kurumunda çektirilmesine karar verilmesi,
+Yasaya aykırı, sanık müdafisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun‘un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “5237 sayılı Türk Ceza Kanununun 51. maddesinin 7. fıkrası uyarınca sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine“ ilişkin bölümün çıkartılarak yerine, “5237 sayılı Türk Ceza Kanunu‘nun 51/7. maddesi uyarınca, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine“ cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.12.2022 tarihinde oy birliğiyle karar verildi.
