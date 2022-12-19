@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2022/15443 E. , 2022/13441 K.
+
+"İçtihat Metni"Mahkeme : VAN Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1. Mahkûmiyet; Van 6. Ağır Ceza Mahkemesinin 04/12/2020 tarih, 2020/62 esas ve 2020/426 sayılı kararı
+2. Sanık ... hakkında istinaf başvurusunun reddi ile sanıklar ... ve ... hakkında istinaf başvurusunun esastan reddi; Van Bölge Adliye Mahkemesi 3. Ceza Dairesinin 23/03/2021 tarih, 2021/408 esas ve 2021/630 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1- Sanık ... hakkındaki temyiz talebinin incelenmesinde;
+5271 sayılı CMK'nın 266/1 ve 279/2. maddeleri uyarınca sanığın istinaf başvurusunun reddine; itiraz yolu açık olmak üzere karar verildiği, sanığın dilekçeleri üzerine itiraz mercii olan Van Bölge Adliye Mahkemesi 4. Ceza Dairesinin 2021/38 değişik sayı ile 28/04/2021 tarihinde kesin olmak üzere itirazın reddine karar verildiği ve bu tarihte sanık hakkındaki hükmün kesinleştirildiği; "istinaf başvurunun süre yönünden reddine" ilişkin kararın, CMK'nın 279/1-son cümlesi uyarınca itiraza tabi olup itiraz üzerine verilen "red" kararının ise CMK'nın 271/4. maddesi uyarınca kesin nitelikte olduğu ve temyiz edilemeyeceği anlaşılmakla, sanığın 27/12/2021 tarihli temyiz ve eski hale getirme isteğinin CMK’nın 298/1. maddesi gereğince REDDİNE,
+2- Sanıklar ... ve ... hakkındaki hükümlerin incelenmesinde;
+Sanıklar müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazların reddine, ancak;
+Sanıklar hakkında verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca taksitlendirilmesine ve taksitlerden birisini zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğine karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceği ihtarına” yer verilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, CMK'nın 302. maddesi gereğince hükümlerin BOZULMASINA, ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+Hüküm fıkrasının, sanıklara verilen adli para cezasının taksitlendirilmesine ilişkin bölümlerinde “ …geri kalan kısmın tamamının tahsil edileceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen adlî para cezasının hapse çevrileceğinin ” ibaresinin yazılması,
+Suretiyle, hukuka aykırılığın DÜZELTİLEREK diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEKLERİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık ... hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Van 6. Ağır Ceza Mahkemesine, kararın bir örneğinin Van Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine,
+19/12/2022 tarihinde oy birliği ile karar verildi.
