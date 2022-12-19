@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2021/1409 E. , 2022/13448 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Iğdır 1. Ağır Ceza Mahkemesinin 16/10/2020 tarih, 2020/71 esas ve 2020/285 sayılı kararı
+2- İstinaf başvurusunun düzeltilerek esastan reddi; Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin 14/12/2020 tarih, 2020/1582 esas ve 2020/2358 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin temyiz dilekçelerindeki sebeplerin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesinde yer alan “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir...” şeklindeki düzenleme ve TCK‘nın 52/4. maddesinde yer alan “...ödenmeyen adli para cezasının hapse çevrileceği belirtilir.” ibaresi birlikte dikkate alındığında, ilk derece mahkemesince yapılan "ödenmeyen adli para cezasının hapse çevrileceğine " ilişkin ihtarın, mevcut yasal düzenlemelerle çelişmediği ve infazı kısıtlamadığı gözetilmeden, Bölge Adliye Mahkemesince hüküm fıkrasından çıkarılarak, yerine "ödenmeyen adli para cezasının, 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesinde belirtilen yönteme uygun biçimde infazına" ibaresinin eklenmesi,
+2) Suç tarihlerinin "01/07/2019-02/08/2019" olarak yazılması gerekirken ilk derece ve Bölge Adliye Mahkemesinin gerekçeli karar başlıklarında "02/08/2019" olarak yazılması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin 14/12/2020 tarihli, 2020/1582 esas ve 2020/2358 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+1- Bölge Adliye Mahkemesi hükmünün;
+3. paragrafında yer alan "sair istinaf itirazlarının reddine," ibaresi ile 4, 5 ve 6 paragraflarının tamamen çıkarılarak yerlerine "istinaf itirazlarının CMK'nın 280/1-a maddesi gereğince ESASTAN REDDİNE, tahliye talebinin reddine," ibaresinin yazılması,
+2- İlk derece ve bölge adliye mahkemesi hükmünde;
+Gerekçeli karar başlıklarında suç tarihlerinin "01/07/2019-02/08/2019" olarak yazılması,
+Suretiyle hukuka aykırılıkların DÜZELTİLEREK, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEKLERİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Iğdır 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 19/12/2022 tarihinde oy birliği ile karar verildi.
