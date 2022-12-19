@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/7735 E. , 2022/9149 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 12. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi'ince ilk derece sıfatı ile verilen 08.07.2021 tarih ve 2019/4 E. -2021/7 K. sayılı kararın duruşmalı olarak Yargıtayca incelenmesi davalı vekili tarafından istenilmiş olup, davalı vekilinin 13/12/2022 tarihli dilekçesi ile temyizden feragat ettiğini Dairemize bildirmesi üzerine dosyanın incelenmeksizin iadesinin istendiği gözlenmiş olmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İstinaf Mahkemesince verilen karar, davalı vekilince temyiz edilmiş ise de, davalı vekili tarafından ibraz edilen 13/12/2022 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davalı vekili tarafından ibraz edilen dosyada mevcut vekaletname örneği incelendiğinde vekile temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. (HUMK’nın 91'inci) maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davalı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 19.12.2022 tarihinde oybirliğiyle karar verildi.
