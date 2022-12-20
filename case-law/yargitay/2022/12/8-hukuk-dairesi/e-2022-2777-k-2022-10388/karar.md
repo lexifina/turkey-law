@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2022/2777 E. , 2022/10388 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+DAVA TÜRÜ : Kadastro Tespitine İtiraz
+İLK DERECE MAHKEMESİ : Çorum Kadastro Mahkemesi
+
+Taraflar arasında Çorum kadastro Mahkemesinde görülen dava sonucunda verilen hükme karşı davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş olup bu kez davacı Hazine vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Kadastro sırasında, Çorum İli Merkez İlçesi Kalehisar Köyü çalışma alanında bulunan 217 ada 2,4,5 parsel sayılı sırası ile; 11545,85, 3683,42, 3205,90 metrekare yüzölçümündeki taşınmazlar, Geçici 8. madde uyarınca kazandırıcı zamanaşımı zilyetliğine dayalı olarak tarla vasfıyla sırası ile ..., ...-... adına tespit edilmiştir.
+Davacı Hazine vekili, bölgede 766 sayılı kanuna göre yapılan kadastro çalışmaları sırasında taşınmazların orman olması nedeniyle tespit dışı bırakıldığını, orman tahdidinde her ne kadar orman sınırları dışında bırakılmışsa da, bu tarihten önceki zilyetliğe değer verilemeyeceği, devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle taşınmazların Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda davanın kısmen kabul kısmen reddine, 217 ada 2 parsel sayılı taşınmazın tespit gibi tesciline, 217 ada 4 parselin ise 30.09.2020 tarihli raporunda A harfi ile gösterilen 21792,05 metrekare kısmının davalı ... adına tespit ve tesciline, 217 ada 5 parselin aynı raporda A harfli 2340,07 metrekare kısmının davalı ... adına, her iki parselin B harfli kısımlarının se orman vasfı ile tescillerine karar verilmiş; hükme karşı, davacı Hazine vekili tarafından istinaf yoluna başvurulması üzerine Samsun Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, bu kez davacı Hazine vekili tarafından Samsun Bölge Adliye Mahkemesi kararı temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nın 370. maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına 20.12.2022 tarihinde oy birliğiyle karar verildi.
