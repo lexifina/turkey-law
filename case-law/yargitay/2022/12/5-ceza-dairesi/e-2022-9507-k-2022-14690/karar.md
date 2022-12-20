@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2022/9507 E. , 2022/14690 K.
+
+"İçtihat Metni" 5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Asliye Ceza Mahkemesinin 27.09.2022 tarih 2018/447 Esas, 2022/731 sayılı Kararının birleştirme kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Asliye Ceza Mahkemesinin 2018/447 Esas sayılı davası ile ... Asliye Ceza Mahkemesinin 2017/321 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın ... Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/12/2022 tarihinde oy birliğiyle karar verildi.
