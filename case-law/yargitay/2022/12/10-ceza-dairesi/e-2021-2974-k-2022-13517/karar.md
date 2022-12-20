@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2021/2974 E. , 2022/13517 K.
+
+"İçtihat Metni"Mahkeme : ANKARA Bölge Adliye Mahkemesi 18. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1-) Ankara Batı 2. Ağır Ceza Mahkemesinin 23.07.2019 tarih, 2019/179 esas ve 2019/243 sayılı mahkûmiyet hükmü
+2-) İlk derece mahkemesi mahkûmiyet hükmünün kaldırılarak sanığın mahkûmiyetine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Olay tutanağı ile dosya kapsamına göre; sanığın haklarında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yürütülen kullanıcıların aracına binip kısa bir süre sonra inmek suretiyle uyuşturucu madde satışının araç içinde gerçekleştiği anlaşılmakla, özel araçların, “umumi veya umuma açık yer” kapsamında olmadığı, dolayısı ile TCK’nın 188/4-b maddesinin uygulanma koşulları bulunmadığı gözetilmeden, sanık hakkında hükmedilen temel ceza üzerinden TCK’nın 188/4-b maddesi uyarınca artırım yapılması ve TCK’nın 61. maddesi uyarınca “birden fazla nitelikli halin bulunması” gerekçesiyle sanık hakkındaki temel cezanın aşağı hadden uzaklaşılarak belirlenmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan hükmün BOZULMASINA, tutuklama koşullarında değişiklik olmaması ve tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/2. maddesi uyarınca dosyanın Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesine, kararın bir örneğinin Ankara Batı 2. Ağır Ceza Mahkemesine gönderilmesine, 20.12.2022 tarihinde Üye ...'in karşı oyu ve oy çokluğuyla karar verildi.
+
+KARŞI OY;
+
+Yargıtay Ceza Genel Kurulunun 30.03.2021 tarihli 2020/327 esas ve 2021/145 sayılı kararı gereğince özel araçların "umumi veya umuma açık yer" kapsamında olmadığı, bu sebeple dosyamızda TCK'nın 188/4-b maddesinin uygulanma koşulları bulunmadığı şeklindeki çoğunluk görüşüne; yasa koyucunun fıkrada belirtilen kurumların özelliğini ve burada verilen hizmetin niteliğini gözeterek söz konusu düzenlemeyi yapmış olması, sözü edilen kurumlara 200 metreden daha yakın mesafede aracın uyuşturucu satışı için tezgah gibi kullanılması halinde satıcının araca uyuşturucu almak için binip inecek şahısları denetleyerek ve aralarında ayrım da yapmayacak olması, aracın satış sırasında özel amaçla kullanılmıyor olması hususları nazara alındığında umumiyet hususunun da gerçekleştiği, kaldı ki sanığın kullanıcıların aracına bineceği nokta itibariyle TCK'nın 188/4-b maddesi kapsamındaki yere 200 metreden daha az mesafede TCK'nın 188/3. maddesindeki seçimlik hareketlerden satışa arzın da gerçekleştiği, bu nedenle TCK'nın 188/4-b maddesi ile arttırım yapılmasının yasa koyucunun amacına uygun olduğu gerekçesiyle çoğunluk görüşe katılmıyorum. 20.12.2022
