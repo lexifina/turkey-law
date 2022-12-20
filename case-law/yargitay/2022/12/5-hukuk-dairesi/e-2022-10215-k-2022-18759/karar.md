@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2022/10215 E. , 2022/18759 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+BÖLGE ADLİYE
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+Taraflar arasındaki davanın yapılan yargılaması sonunda; Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+Dava, tapu kaydının mahkeme kararıyla iptal edilmesi nedeniyle uğranılan zararın TMK'nun 1007. maddesi uyarınca tazmini istemine ilişkindir..
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince kabulü ile kapitalizasyon faizinin yüzde beş alınması suretiyle, metrekare birim fiyatının 17,32 TL olarak kabul edilerek tespit edilen bedel üzerinden, HMK'nın 353/1-b-2 maddesi gereğince yeniden esas hakkında hüküm kurulmasına dair verilen kararın Dairemizin 07.12.2021 tarihli ve 2020/8469 Esas, 2021/14575 Karar sayılı ilâmı ile bozulmasına karar verildiği, ilk derece mahkemesince Dairemiz bozma ilamına uyarak davanın kabulüne karar verildiği anlaşılmıştır.
+Dosya kapsamındaki bilgi ve belgelere göre; ilk derece mahkemesi kararının istinaf incelemesi sonucu bölge adliye mahkemesince HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında hüküm kurulduğu, bu durumda HMK’nın 353, 361 ve 362. maddeleri gereği temyiz incelemesine konu kararın bölge adliye mahkemesi hükmü olduğu, Bölge Adliye Mahkemesi kararının bozulmasına karar verildiği, ilk derece mahkemesince bozma ilâmına uyularak karar verilmiş ise de artık görevli olmadığından bu mahkemece verilen nihai kararın yok hükmünde olduğu anlaşılmakla Dairemizin 07.12.2021 tarihli ve 2020/8469 Esas, 2021/14575 Karar sayılı bozma ilamı gereklerinin yerine getirilmesi için dosyanın ... Bölge Adliye Mahkemesi 6. Hukuk Dairesine gönderilmek üzere ilgili mahkemesine İADESİNE, 20.12.2022 tarihinde oy birliğiyle karar verildi.
