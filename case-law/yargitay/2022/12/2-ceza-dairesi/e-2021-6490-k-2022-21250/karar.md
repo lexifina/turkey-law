@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/6490 E. , 2022/21250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali, hakaret, yaralama
+HÜKÜM : Beraat, mahkumiyet, ceza verilmesine yer olmadığı
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanık ... hakkında hakaret ve yaralama suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II- Katılan sanık ... hakkında yaralama ve konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür, dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında TCK’nın 116/4.,151/1.,86/2,125/1 maddelerinde düzenlenen konut dokunulmazlığının ihlali, mala zarar verme, yaralama ve hakaret suçlarından kamu davası açıldığı, mahkemenin temyiz kapsamı dışında bulunan mala zarar verme suçundan beraat, temyiz kapsamı dışında bulunan hakaret suçundan ceza verilmesine yer olmadığına kararı verip yaralama ve konut dokunulmazlığının ihlali suçlarından mahkumiyet hükmü kurduğu, beraat kararı verilmiş olması, ayrıca suç tarihinde uzlaşma kapsamında olmayan mala zarar verme suçu ile uzlaşma kapsamında olan konut dokunulmazlığının ihlali ve yaralama suçunun birlikte işlenmesi nedeniyle uzlaşma hükümlerinin uygulanamayacağı, ancak hükümden sonra 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, CMK’nın 253/3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metninden çıkarılmakla mala zarar verme suçunun da uzlaşma kapsamına alındığı nazara alınarak, atılı konut dokunulmazlığının ihlali ve yaralama suçları yönünden usulüne uygun uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan sanık ... Çoşkun müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, 20/12/2022 tarihinde oybirliğiyle karar verildi.
