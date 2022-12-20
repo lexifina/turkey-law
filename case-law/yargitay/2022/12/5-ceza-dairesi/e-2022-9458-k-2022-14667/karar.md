@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/9458 E. , 2022/14667 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 1. Asliye Ceza Mahkemesince kamu davasının karara bağlandığı anlaşılmakla, ... 1. Asliye Ceza Mahkemesinin 2022/1172 Esas sayılı davası ile ... 1. Asliye Ceza Mahkemesinin 2021/1148 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 1. Asliye Ceza Mahkemesinin 14/10/2022 gün ve 2022/1172 E. 2022/1428 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/12/2022 tarihinde oy birliğiyle karar verildi.
