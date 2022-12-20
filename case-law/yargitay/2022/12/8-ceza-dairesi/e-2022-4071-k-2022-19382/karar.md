@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2022/4071 E. , 2022/19382 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat, düzeltilerek istinaf başvurusunun esastan reddi
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği görüşülüp düşünüldü;
+1- Oluşa, dosya kapsamına, mahkemece yapılan keşfe, keşifte dinlenen mahalli bilirkişi beyanlarına ve bilirkişi raporlarına göre, sanığın, köylünün ortak kullanımında bulunan meraya doğal toprak yapısını tesviye ederek bozarak sabit ev yapmak suretiyle tecavüz ettiğinin anlaşılması karşısında, üzerine atılı suçtan mahkumiyeti yerine, yazılı şekilde beraatine karar verilmesi yasaya aykırı,
+2- Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 5271 sayılı CMK.nın 302/1. maddesi gereğince BOZULMASINA, 5271 sayılı Kanunun 304/2. maddesi uyarınca dosyanın ... Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2022 gününde oybirliğiyle karar verildi.
