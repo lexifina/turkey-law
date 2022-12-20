@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/7175 E. , 2022/13635 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+6100 sayılı HMK’nin 310/3 maddesi; “Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesini içermektedir.
+... 9. İcra Hukuk Mahkemesi'nin 23/06/2021 tarih ve 2021/308 E. 2021/414 K. sayılı kararına karşı alacaklı tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 06/04/2022 tarih ve 2021/2691 E. 2022/822 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-2. maddesi uyarınca kabulüne, kararın kaldırılmasına, şikayetin kısmen kabulüne karar verildiği, karara karşı alacaklı vekili tarafından temyiz yoluna başvurulduktan sonra, alacaklının 09.05.2022 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Alacaklının davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 20.12.2022 gününde oybirliğiyle karar verildi.
