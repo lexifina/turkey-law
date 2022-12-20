@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2022/13216 E. , 2022/17695 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli hırsızlık, işyeri dokunulmazlığının ihlali ve mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme ve işyeri dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Hükmolunan cezaların miktarları ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, sanık müdafiinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında nitelikli hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin bu kapsamda olduğu belirlenerek yapılan incelemede;
+Sanık hakkında ikinci kez mükerrerliğe esas alınan ... 26. Asliye Ceza Mahkemesinin 2014/402 Esas sayılı mahkumiyetinin mala zarar verme suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan ''etkin pişmanlık hükümlerine yer verilen suçlar ile'' ibaresinin madde metninden çıkarıldığı, 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek sanığın eylemine uyan 5237 sayılı 151. maddesinde tanımı yapılan mala zarar verme suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre, sanığın hukuki durumunun yeniden değerlendirilip ikinci kez mükererrlik hükümlerinin uygulanıp uygulanmayacağı hususu infaz aşamasında gözetilmesi olanaklı kabul edilerek bozma nedeni yapılmamıştır.
+Oluş ve dosya içeriğine göre, sanık hakkında nitelikli hırsızlık suçundan kurulan hükümde, eleştiri dışında herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli hırsızlık suçundan kurulan hükümde ileri sürülen temyiz sebebi yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanık müdafiinin yerinde görülmeyen TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 20.12.2022 tarihinde oy birliği ile karar verildi.
