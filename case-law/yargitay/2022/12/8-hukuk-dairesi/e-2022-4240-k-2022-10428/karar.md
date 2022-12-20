@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2022/4240 E. , 2022/10428 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA TÜRÜ : Kadastro
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davaların kısmen kabul kısmen reddine dair kararın ...., ..., Darende Belediye Başkanlığı vekili, Hazine vekili, davacılar ...ün bir kısım mirasçıları ve arkadaşları vekili, , ..., ... vekili, ... vekili tarafından temyiz edilmesi üzerine Yargıtay (kapatılan) 16.Hukuk Dairesinin 22.10.2019 tarihli ve 2016/17281 Esas, 2019/6707 Karar sayılı ilamı ile bir kısım taşınmazlar yönünden onanmasına, bir kısım taşınmazlar yönünden düzeltilerek onanmasına; bir kısım taşınmazlar yönünden ise bozulmasına karar verilmiştir. Bu kez de; ... mirasçısı ..., ..., ...mirasçısı ... ile ....., ve ... tarafından tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü.
+K A R A R
+Dosya muhtevasına, dava evrakı ile tutanaklar münderecatına ve Yargıtay ilâmında açıklanan gerektirici sebeplere göre yerinde olmayan ve HUMK'un 440. maddesinde yazılı hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, anılan Kanun'un 442. maddesi uyarınca (6100 sayılı HMK'nın Geçici 3. maddesi gereğince 1086 sayılı HUMK'un 427 ila 454. maddeleri yürürlükte bulunduğundan) takdiren 660,00'ar TL para cezasının karar düzeltme isteyenler ... mirasçısı ..., ..., ...mirasçısı ... ile ...., ve ...'dan ayrı ayrı alınarak Hazineye irad kaydına ve 113,30 TL'şer peşin harcın red harcına mahsubu ile kalan 55,00'şer TL’nin karar düzeltme isteyenler ... mirasçısı ..., ..., ...mirasçısı ... ile .....ve ...'dan ayrı ayrı alınmasına 20.12.2022 tarihinde oy birliğiyle karar verildi.
