@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/24918 E. , 2022/18838 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Beraat eden ve kendisini vekille temsil ettiren sanık lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ve katılan vekili ile sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5271 sayılı CMK'nun 303/1. maddesi uyarınca, hüküm fıkrasına ''Beraat eden ve kendisini vekille temsil ettiren sanık lehine, ilk derece mahkemesinin karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.362,00 TL maktu vekalet ücreti takdiri ile Hazineden alınarak sanığa verilmesine" ifadesinin eklenmesi, diğer kısımlarının aynen bırakılarak, isteme uygun olarak hukuka aykırılığın DÜZELTİLMESİ SURETİYLE TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 28/02/2019 tarihinde yürürlüğe giren 20/02/2019 tarih ve 7165 sayılı Yasanın 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Samsun 10.Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 20.12.2022 tarihinde oy birliğiyle karar verildi.
