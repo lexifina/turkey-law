@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/7752 E. , 2022/21235 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan ... 4. Asliye Ceza Mahkemesinin 26/04/2007 tarihli 2007/352 Esas ve 2007/318 Karar sayılı ilamına konu hırsızlık suçundan TCK’nın 142/1-b, 143 ve 35. maddeleri uyarınca verilmiş 2 yıl 6 ay hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerektiği gözetilmeden, ... 1. Asliye Ceza Mahkemesinin 12/07/2007 tarihli 2006/1114 Esas ve 2007/614 Karar sayılı ilamına konu hırsızlık suçundan TCK’nın 142/1-b ve 62. maddeleri uyarınca verilmiş 1 yıl 8 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkralarından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümlerin çıkartılarak ... 4. Asliye Ceza Mahkemesinin 26/04/2007 tarihli 2007/352 Esas ve 2007/318 Karar sayılı ilamına konu hırsızlık suçundan TCK’nın 142/1-b, 143 ve 35. maddeleri uyarınca verilmiş 2 yıl 6 ay hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas alınması ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, ... 1. Asliye Ceza Mahkemesinin 12/07/2007 tarihli 2006/1114 Esas ve 2007/614 Karar sayılı ilamına konu hırsızlık suçundan TCK’nın 142/1-b ve 62. maddeleri uyarınca verilmiş 1 yıl 8 ay hapis cezası esas alınarak belirlenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 20.12.2022 gününde oy birliğiyle karar verildi.
