@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/9522 E. , 2022/14705 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Asliye Ceza Mahkemesinin 01/12/2021 gün ve 2021/693 E. 2021/619 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/12/2022 tarihinde oy birliğiyle karar verildi.
