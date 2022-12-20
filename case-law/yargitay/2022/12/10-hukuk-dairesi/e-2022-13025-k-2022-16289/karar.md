@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2022/13025 E. , 2022/16289 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+No :
+
+Dava, sigortalılık başlangıç tarihinin tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 34. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 34. Hukuk Dairesi'nce verilen kararın davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, davalı Kurum'da işlem gören Muammer Susuzlu adına tescilli işyeri nezdinde çalıştığından, sigorta başlangıç tarihinin 01/05/1986 tarihi olduğunun tespitini talep ve dava etmiştir.
+İlk Derece Mahkemesince “[TCKN] T.C kimlik numaralı davacının; Dava dışı 453569 sicil numaralı Muammer Susuzlu adlı işyerinde 01/05/1986 tarihinde 1 gün süre ile asgari ücret üzerinden hizmet aktine dayalı olarak çalıştığının tespitine,” karar verilmiştir.
+506 sayılı Kanunun 108. maddesi gereğince sigortalılık başlangıç tarihinin belirlenmesine ilişkin açılan her dava, sigortalılığın saptanması istemini de içerdiğinden, aynı Kanunun 79/10 maddesi kapsamında bir günlük çalışmanın belirlenmesi davasıdır. Bu nedenle hizmet tespiti davalarındaki kanıtlama yöntem ve ilkeleri benimsenip uygulanmalı, başka bir anlatımla, sigortalılıktan söz edilebilmesi için, çalışmanın varlığı, hizmet tespiti davaları yönünden kabul edilen yöntem ve ilkelere uygun biçimde saptanmalıdır.
+Dosyadaki kayıt ve belgelerden, davacının sigortalılık başlangıç tespiti isteminde bulunduğu, 01/05/1986 tarihli ilk işe giriş bildirgesinin 453569 sicil numaralı Muammer Sususzlu-Göksun Kimya ünvanlı işyerince düzenlenmiş olup Kurum kayıtlarına 01/05/1986 tarihinde intikal ettiği, davacı tarafından ilk işe giriş bildirgesinin düzenlendiği işyerine husumetin yöneltilmediği, davacının hizmet cetveline göre 506 sayılı Yasa kapsamında ilk hizmetlerinin 01.06.2002 tarihinde başladığı anlaşılmaktadır. Bu durumda eldeki davanın sigortalılık başlangıç tarihinin tespiti istemli olarak açılmış olduğunun anlaşılmasına göre Mahkemece sigortalılık başlangıç tarihinin tespitine ilişkin hüküm kurulması gerekir iken hatalı değerlendirme sonucu yazılı şekilde kurulan hüküm usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : ... 20. İş Mahkemesi hükmünün 1. bendinin tümüyle silinmek suretiyle yerine gelmek üzere “davanın kabulü ile, davacının sigorta başlangıç tarihinin 01/05/1986 tarihi olduğunun tespitine” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 20.12.2022 gününde oybirliğiyle karar verildi.
