@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2020/26583 E. , 2022/25708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Terk, aile hukukundan kaynaklanan yükümlülüğün ihlali
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A-Sanık ... hakkında aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan verilen beraat hükmü bakımından;
+Eyleme ve yükletilen suça yönelik, katılan ... vekilinin temyiz iddiaları yerinde görülmediğinden, tebliğnameye uygun olarak TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+B-Sanık ... hakkında terk suçundan verilen mahkumiyet hükmünün temyizine gelince;
+1-Terk suçunun maddi unsuru yaşı veya hastalığı dolayısıyla kendini idare edemeyecek durumda olan ve bu nedenle koruma ve gözetim yükümlülüğü altında bulunan mağdurun “kendi haline terk edilmesidir”. Suç bağlamında “kendi haline terk”, failin, mağdurla olan fiili ilişkisini geçici ya da sürekli şekilde kesmesi ve mağduru egemenlik alanının dışına çıkarması, bu bağlamda kendi haline bırakmasıdır. Bu suç “kendi haline terk” gerçekleştiği anda tamamlanır. Terk süresi uzun veya kısa olabilir. Burada önem taşıyan husus, terk süresinin mağdur için tehlike yaratma hususunda yeterli olup olmadığıdır. Kişinin kendi haline terk edilmesi, koruma ve gözetim altında bulunanın, bu yükümlülüğü olan kişi tarafından herhangi bir yerde korumadan yoksun bırakılmasıdır.Suçun oluşması için, failin mağduru, koruma ve gözetim yükümlülüğü üstlenebilecek durumdaki bir kişi veya kurumun kontrolüne bırakmaksızın “terk” fiilini gerçekleştirmesi veya terk anı itibariyle bu yükümlülüklerin kim tarafından taşınacağının belirsiz olması gerekir.
+Yargılamaya konu somut olayda; sanık ...'in çocuğu olan küçük katılanı, çocuğun babası olduğunu iddia ettiği ...'ın evinin kapısının önüne bıraktığı, bu olayı ...'ın kızının görerek babasına haber verdiği, suçun yasal unsuru olan, “kendi haline terk” unsuru gerçekleşmediği halde yerinde olmayan gerekçeyle sanık hakkında mahkumiyet kararı verilmesi,
+2-Kabule göre;17.10.2019 gün ve 7188 sayılı Kanunun 24. maddesiyle değişik CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, CMK'ya 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve CMK’nın 251/1 maddesi kapsamına giren suç yönünden; Anayasa'nın 38. maddesi ile TCK'nın 7 ve CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...'in temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20/12/2022 tarihinde oy birliğiyle karar verildi.
