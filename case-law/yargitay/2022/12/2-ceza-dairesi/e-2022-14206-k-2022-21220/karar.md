@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/14206 E. , 2022/21220 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 20/12/2022 gününde oy birliğiyle karar verildi.
