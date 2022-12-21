@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2022/12986 E. , 2022/10491 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2022/12986
+Karar No : 2022/10491
+
+Temyiz İsteminde Bulunan (Davacı): ...
+
+Karşı Taraf (Davalı) : ...Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : Davalı idare bünyesinde görev yapmakta iken, 677 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ...Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Savunma hakkı tanınmadan ve adil bir disiplin süreci işletilmeden kamu görevinden çıkarılmasına karar verildiği, eğitim hakkının ihlal edildiği, 677 sayılı Kanun Hükmünde Kararname'nin Anayasa'nın 121. ve TBMM İç Tüzüğü'nün 128. maddelerine göre 30 gün içerisinde TBMM Genel Kurulunda görüşülmediği, Bakanlar Kurulunun kaynağını Anayasa'dan almayan bir Devlet yetkisi kullandığı, kamu görevinden çıkarma işleminin tesisi için Anayasa'da ve kanunlarda öngörülen usul ve esaslara riayet edilmediği, Anayasa'ya aykırılık iddiasının Mahkemece değerlendirilmediği, silahların eşitliği ilkesinin gereklerine uyulmadığı, dava konusu işlemin unsurları yönünden hukuka aykırı olduğu, temyize konu Bölge İdare Mahkemesi kararının bozulması gerektiği iddia edilmektedir.
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı ve davacının temyiz iddialarının 2577 sayılı Kanun'un 49. maddesinde sayılan sebeplerden hiçbirisine uymadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek işin gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte, dava dosyasında yer alan davacı hakkındaki tespitler ile davacı hakkında yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesi'nin ... tarih ve E:..., K: ... sayılı kararında yer alan;
+"...Dosyada mevcut Bylock Sistem Sorgu Tasnif Tutanağı, 24/07/2017 tarihli Bylock içeriklerinin yer aldığı Bylock Tespit ve Değerlendirme Tutanağı ve 26/09/2018 tarihli Bylock İçeriği İnceleme Tutanağına göre sanığın bylock uygulamasını kullandığı, bylock programı üzerinde sanık için oluşturulan profil bilgilerinin; "ID numarasının ..., Kullanıcı adının; ..., şifresinin; ..." şeklinde olduğu ve ... nolu GSM hattı ile giriş yaptığı, ...ID numarasını ekleyen ... isimli şahsın bu ID numarasına verdiği ismin, ... şeklinde olduğu, 26/09/2018 tarihli Bylock İçeriği İnceleme Tutanağında Genel Değerlendirme başlığı altında sanığın rehberinde kayıtlı kişilerin FETÖ/PDY silahlı örgüt üyeliğinden işlem gördükleri, ...TC. kimlik numaralı ... isimli şahıs ile ilgili gönderilen verilere ait tespitlerde şahsın FETÖ/PDY silahlı terör örgütü içinde, imajı alınan hardiskte bağlı bulunduğu büyük bölgenin Gaziantep, bağlı bulunduğu ilin Diyarbakır, kod adının ...olduğu, göz önüne alındığında ...ID numaralı bylock hesabının sanığa aidiyeti konusunda mahkememizde kanaat oluştuğu, sanığın bu gizli haberleşme programını kullandığı..." tespitleri dikkate alındığında davacının örgütün gizli haberleşme programı olan Bylock programını kullandığı ve FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Açıklanan nedenlerle, … Bölge İdare Mahkemesi ... İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 21/12/2022 tarihinde oybirliğiyle kesin olarak karar verildi.
