@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2021/11339 E. , 2022/9694 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Sanık ... hakkında tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık ... müdafiinin duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Suç tarihinin sanıklar ..., ..., ..., ..., ..., ..., ... bakımından ilk yakalama tarihi olan 18.07.2016, sanık ... bakımından ilk yakalama tarihi olan 27.07.2016, sanık ... bakımından ilk yakalanma tarihi olan 08.08.2016 olarak ayrı ayrı belirtilmesi gerekirken ... suç tarihi olarak 16.07.2016 olarak kabul edilmesi mahalinde düzeltilebilir hata olduğu kabul edilmiş, sanıklar ..., ... ve ... yönünden dosyadaki diğer deliller nazara alındığında suçun sübutu için yeterli görülmekle; ByLock tespit ve değerlendirme tutanakları bulunmadan karar verilmesi sonuca etkili görülmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ... sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar ..., ..., ..., ..., ... ve ... müdafii, sanık ... müdafii, sanık ..., sanık ... müdafii, sanık ..., sanık ...'nın temyiz dilekçesinde ... sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Tokat 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.12.2022 tarihinde oy birliğiyle karar verildi.
