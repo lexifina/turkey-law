@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/9167 E. , 2022/20848 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : ...
+
+Sanık hakkında ilk derece mahkemesi tarafından 06.10.2015 tarihinde resmi belgede sahtecilik suçundan hapis cezasına hükmedildiği, bu cezanın 15.12.2015 tarihinde temyiz edilmeden kesinleştiği, sanığın 23.02.2016 tarihli dilekçesi ile mahkeme kararının kendisine tebliğ edilmediğinden bahisle infazın durdurulmasını talep ettiği, bu talebin mahkemenin 26.02.2016 tarihli ek kararı ile reddine karar karar verildiği, sanığın 20.11.2020 tarihli dilekçesi ile de benzer mahiyette talepte bulunduğu, bu talebin de 16.12.2020 tarihli ek karar ile reddedildiği, sanığın 23.08.2022 tarihli dilekçesi ile infaz durdurma ve dosyanın yeniden açılması talebini yinelediği, mahkemenin 01.09.2022 tarihli ek kararı ile talebin reddedildiği, sanığın 05.09.2022 tarihli dilekçesi ile ek karara itirazen eski hale iade ve infazın durdurulmasını talep ettiği, itiraz merciince dilekçe içeriğinden talebin eski hale getirme ile birlikte temyiz olduğu kabulü ile infaz durdurma talebinin reddine, eski hale getirme ve temyiz talebi yönünden dosyanın yetkili Yargıtay Dairesine gönderilmesine karar verildiği anlaşılan dosyada yapılan incelemede;
+Sanığın yokluğunda verilip usulüne uygun olarak 07.12.2015 tarihinde tebliğ olunan hükmün, sanık tarafından 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra temyiz edildiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE, 21.12.2022 tarihinde oy birliğiyle karar verildi.
