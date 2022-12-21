@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/30738 E. , 2022/20820 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet, beraat
+TEMYİZ EDENLER : Cumhuriyet savcısı, sanık ... müdafii, sanık ...
+TEBLİĞNAMEDEKİ DÜŞÜNCELER : Onama, bozma
+
+Mağdur ... 'ın suça konu senedi sanık ...'dan 2010 yılı Aralık ayının başında aldığını beyan etmesi karşısında, gerekçeli karar başlığında 20.01.2011 tarihi olarak gösterilen suç tarihinin, 01.12.2010 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+A)Nitelikli dolandırıclık suçundan sanıklar ... ve ... hakkında verilen beraat hükümlerine yönelik Cumhuriyet savcısının; sanık ... hakkında verilen mahkumiyet hükmüne yönelik sanık ...'ın temyizlerinin incelenmesinde;
+5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren Mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden, tebliğnamedeki sanıklar ... ve ... hakkında verilen hükümler yönünden bozma isteyen düşünceye iştirak edilmemiştir.
+Sanık ...'In üzerine atılı nitelikli dolandırıcılık suçu yönünden, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık ... tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı; sanıklar ... ve ...'ın üzerine atılı nitelikli dolandırıcılık suçu yönünden ise yüklenen suçun sanıklar ... ve ... tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, Cumhuriyet savcısı ve sanık ...'In temyiz nedenleri yerinde görülmediğinden mahkûmiyet ve beraate ilişkin hükümlerin ONANMASINA,
+B)Sanık ... hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik sanık müdafiinin temyizinin incelenmesinde;
+Sanığa yüklenen resmi belgede sahtecilik suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 01.12.2010 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafiinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 21.12.2022 tarihinde oy birliğiyle karar verildi.
