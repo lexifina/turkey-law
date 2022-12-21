@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/1944 E. , 2022/10406 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gece 03.30 sıralarında yerleşim yeri içi, azami hız sınırının 50 km/saat olduğu, bölünmüş, asfalt kaplama, aydınlatmanın bulunduğu cadde üzerinde, seyir halinde bulunan 2.29 promil alkollü sanık ...'ün idaresindeki otomobilin direksiyon hakimiyetini kaybetmesiyle yol kenarında park halinde bulunan araçlara çarpması sonucu sanığın asli ve tam kusuru ile katılan ...'in hayati tehlikeye neden olmaz, basit tıbbi müdahale ile giderilemez ve kırığın hayati fonksiyonlara etkisinin orta (2) derece olacak nitelikte yaralanmasına neden olduğu olayda; Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bilinçli taksir unsurlarının bulunmadığına, fazla cezaya, lehe hükümlere ve sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 21/12/2022 tarihinde oybirliğiyle karar verildi.
