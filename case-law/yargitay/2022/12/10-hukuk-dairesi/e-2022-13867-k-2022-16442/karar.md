@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2022/13867 E. , 2022/16442 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No :
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrası davanın konusuz kalması nedeniyle esas hakkında karar verilmesine yer olmadığına dair karar verilmiştir.
+Hükmün, davalılardan.... ve Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+7326 sayılı Yasa kapsamında yapılan yapılandırma sonucu işbu davanın konusuz kaldığı anlaşılmakla, anılan Yasanın 9. maddesi 13. bendi (ç) alt bendinde düzenlenen; "Bu Kanun hükümlerinden yararlanılmak üzere vazgeçilen davalarda verilen kararlar ile hükmedilen yargılama gideri, avukatlık ücreti ve fer’ileri talep edilmez ve bu alacaklar için icra takibi yapılamaz. Vazgeçme tarihinden önce ödenmiş olan yargılama giderleri ve avukatlık ücretleri geri alınmaz." düzenlemesi gereği, davacı ... lehine vekalet ücreti ve yargılama giderlerine hükmedilmemesi gerekirken yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu aykırılığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hükmün “3-Davacı tarafından yargıtay bozma ilamı öncesi yapılan tebligat ve müzekkere masrafı toplamı 1.594,00.TL ile yargıtay bozma ilamı sonrası yapılan 20 tebligat gideri 520 TL, 24 e-tebligat 132, talimat ve müzekkere ücretleri toplamı 3.850 TL'nin toplamı olan 6.096,00 TL yargılama giderinin davalılardan müştereken ve müteselsilen alınarak davacı tarafa verilmesine” ile “4-Davacı kendisini vekille temsil ettiğinden A.A.Ü.T. 6. ve 13/1-2. maddeleri gereğince dava değeri olan 47.476,94.TL üzerinden hesaplanan 6.972,00.TL vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak davacı tarafa ödenmesine,” ibarelerinin tamamen silinerek hüküm fıkrasından çıkarılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde ilgilisine iadesine, 21.12.2022 gününde oy birliğiyle karar verildi.
