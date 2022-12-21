@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2022/11527 E. , 2022/13650 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı asıl ve ek mahkeme kararlarının müddeti içinde temyizen tetkiki bir kısım davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Davalı ...’ın 24.08.2022 Tarihli Bölge Adliye Mahkemesinin Ek Kararının temyizinin incelenmesi neticesinde;
+Somut olayda; Bölge Adliye Mahkeme’sinin 21.06.2022 tarihli kararının 31.07.2022 tarihinde davalı ... vekiline tebliğ edildiği, davalı vekilinin 17.08.2022 tarihinde temyiz dilekçesi sunduğu dolayısı ile davalı vekilinin kararın tebliğinden itibaren yasal iki haftalık süre içerisinde temyiz dilekçesini sunmadığı görülmektedir.
+O halde; davalı ... Karamanın temyiz yoluna başvurusu süresinde olmadığından, 5311 sayılı Kanun'la değişik İİK'nın 364/2. maddesi ve 6100 sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanun'un 352. maddesi uyarınca Bölge Adliye Mahkemesinin temyiz talebinin süreden reddi kararı doğru olup, Bölge Adliye Mahkemesi ek kararının onanması gerekmiştir.
+2- Davalı ... ile davalı ...’in 21.06.2022 tarihli Asıl Bölge Adliye Mahkeme Kararının temyizinin incelenmesi neticesinde;
+SONUÇ: Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararı ile davalı ...'ın temyiz talebinin reddine ilişkin ek kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 179,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 21.12.2022 gününde oy birliğiyle karar verildi.
