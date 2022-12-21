@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/22687 E. , 2022/20809 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+...
+
+5271 sayılı Ceza Muhakemesi Kanunu’nun 193/2. maddesinde yer alan “Sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir.” ve anılan Kanun'un 195/1. maddesinde "Suç, yalnız veya birlikte adlî para cezasını veya müsadereyi gerektirmekte ise; sanık gelmese bile duruşma yapılabilir. Bu gibi hâllerde sanığa gönderilecek davetiyede gelmese de duruşmanın yapılacağı yazılır." şeklinde belirtilen ayrık durumlar dışında, sanığın sorgusu yapılmadan hüküm kurulmasının mümkün olmadığı, somut olayda; mahkemece 22.03.2013 tarihli celsede sanık ... hakkında zorla getirilmesine karar verildiği, zorla getirme müzekkeresine cevaben polis memurunca sanık ... hakkında yapılan tahkikat neticesinde şahsa ulaşılamadığına ilişkin 11.06.2013 tarihli tutanağın tutulduğu, mahkemece 12.06.2013 tarihli celsede müzekkere cevabının okunması ile yetinildiği, başkaca bir işlemin yapılmadığı, dosya içerisinde ve UYAP üzerinde yapılan incelemede de sanığın sorgusunun yapıldığına ilişkin duruşma tutanağına rastlanmadığı, hükmün sanık savunması alınmadan verildiği anlaşılmakla sanığın savunma hakkı kısıtlanmak suretiyle mahkûmiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 21.12.2022 tarihinde oy birliğiyle karar verildi.
