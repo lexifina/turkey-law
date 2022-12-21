@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/9076 E. , 2022/10297 K.
+
+"İçtihat Metni"
+Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : İlk derece mahkemesi hükmünün ortadan kaldırılarak; TCK'nın 179/3-2, 62/1, 53/1-2-3, 58/7. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin Çivril Asliye Ceza Mahkemesinin 26/12/2018 tarihli ve 2018/599 esas, 2018/1354 sayılı kararına yönelik istinaf incelemesi sonucunda, istinaf talebinin kabulü ile ilk derece mahkemesi hükmünün ortadan kaldırılarak sanığın TCK’nın 179/3-2 ,62/1, 53/1-2-3, 58/7. maddeleri gereğince mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; sanığın güvenli sürüş yeteneğini ortadan kaldıracak derecede, 2.12 promil alkollü olarak ... kullandığı olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin beraat kararı verilmesi gerektiğine ilişkin temyiz sebeplerinin reddiyle, usul ve yasaya uygun Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 04/12/2019 tarihli ve 2019/771 E. 2019/3415 karar sayılı mahkumiyet kararına karşı yapılan temyiz isteminin CMK'nın 302/1. madde ve fıkrası uyarınca ESASTAN REDDİNE;
+5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereğinin yapılması için Çivril Asliye Ceza Mahkemesine; kararın bir örneğinin de Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesi iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 21/12/2022 tarihinde oybirliğiyle karar verildi.
