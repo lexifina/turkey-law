@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/4604 E. , 2022/10404 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/1, 52/4, 53/6. maddeleri gereğince mahkumiyet
+Temyiz edenler : Sanık müdafii, mahalli Cumhuriyet savcısı
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay günü sanık sürücü ... sevk ve idaresindeki kamyonet ile meskun mahal dışında, azami hız sınırının 50 km/saat olduğu, bir geliş bir gidiş olmak üzere 6.80 metre genişliğinde, iki yönlü, asfalt kaplama devlet karayolu üzerinde gündüz vakti, ... istikametinden ... istikametine seyri esnasında olay mahalli olan ... Köprüsünü geçtiği sırada, olay yeri inceleme tutanağı ile kaza tespit tutanağı krokisinden anlaşıldığı üzere, direksiyon hakimiyetini kaybederek karşı şerit üzerinde bu şerit istikametinden gelen sürücüsü ...'nın motosikletine aracının sol ön kısmı ile çarpması sonucu sanığın motosiklet sürücüsü ...'nın ölümüne neden olduğu olayda, Adli Tıp Kurumu ... Trafik İhtisas Dairesinin 16/10/2015 tarihli raporunda sanık sürücünün asli kusurlu bulunduğunun belirtildiği anlaşılmakla; sanık hakkındaki mahkumiyet hükmüne ilişkin olarak, kusurunun derecesi dikkate alındığında sonuç ceza olarak adli para cezasına hükmedilmemesi gerektiği yönünde tebliğnamede yer alan görüşe, esas mahkemenin adli para cezasına çevirme gerekçesi ve takdiri yerinde görülmekle iştirak edilmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, eksik incelemeye, sanık hakkında lehe hükümlerin uygulanmadığına ve sair nedenlere, mahalli Cumhuriyet savcısının olayda bilinçli taksir koşullarının bulunduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 21/12/2022 tarihinde oybirliğiyle karar verildi.
