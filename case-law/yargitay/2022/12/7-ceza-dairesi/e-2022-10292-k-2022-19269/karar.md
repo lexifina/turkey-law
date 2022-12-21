@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2022/10292 E. , 2022/19269 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, eşyanın müsaderesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip, şikayetçi Bilgi Teknolojileri ve İletişim Kurumu'nun 5809 sayılı Yasaya muhalefet suçundan zarar görme olasılığına göre kurulan hükmü temyize hakkı bulunduğu cihetle, Kırıkkale 1. Asliye Ceza Mahkemesi'nin 14.07.2021 tarihli ek kararı kaldırılarak anılan Kurum vekilinin sanık hakkında 5809 sayılı Yasaya muhalefet suçundan kurulan beraat hükmüne yönelik temyizine göre yapılan incelemede;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e maddesi gereğince eylemin 8 yıllık asli dava zamanaşımı süresine tabi bulunduğu, zamanaşımını kesen en son işlem olan sanığın mahkemece savunmasının alındığı 26.11.2014 tarihi itibarıyla öngörülen 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, suçtan zarar gören Bilgi Teknolojileri ve İletişim Kurumu vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler ve 5271 sayılı CMK'nun 223/8. maddesi gereğince sanık hakkında 5809 sayılı Yasaya muhalefetten açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, dava konusu kaçak telefonların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK’nun 54/4.maddesi uyarınca MÜSADERESİNE, 21.12.2022 tarihinde oy birliğiyle karar verildi.
