@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2021/28322 E. , 2022/25895 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, Anayasanın 40/2, CMK’nın 232/6 ve 34/2 ile 1412 sayılı CMUK’nın 310. maddeleri gereğince, kararda başvurulacak kanun yolu, süresi, mercii ve şeklinin kuşkuya yer vermeyecek şekilde açıkça gösterilmesi gerektiği halde, sanığın yokluğunda verilen temyiz isteminin reddine dair 15/01/2016 tarihli ek kararın adı geçen sanığın ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunması sebebiyle, temyiz dilekçesinin cezaevi idaresi aracılığıyla da gönderilebileceğinin belirtilmemesi ve ceza infaz kurumunda bulunan sanığa yapılan tebligat sırasında, 5271 sayılı CMK'nın 35/3. maddesine göre, kararın kendisine okunup anlatılması gerektiği halde, okunup anlatılmaksızın yapılan tebligatın usulsüz olduğu, bu nedenle öğrenme üzerine sanığın ek karara yönelik temyizinin süresinde olduğu, yine sanığın yokluğunda verilen 30/04/2015 tarihli kararın, duruşmada bildirdiği en son adres ile aynı olan MERNİS adresine öncelikle Tebligat Kanunu’nun 21/1. maddesine göre tebliği, bunun mümkün olmaması durumunda ise aynı maddenin 2. fıkrası uyarınca tebliğ edilmesi gerekirken, doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan tebligatın usulsüz olduğu ve öğrenme üzerine gerçekleştirilen temyizin süresinde olduğu kabul edilerek, temyiz isteminin reddine ilişkin 15/01/2016 tarihli ek karar kaldırılarak dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Sanığa yükletilen hakaret ve görevi yaptırmamak için direnme eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Anlaşıldığından, sanık ...'ın ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA, 21/12/2022 tarihinde oy birliğiyle karar verildi.
