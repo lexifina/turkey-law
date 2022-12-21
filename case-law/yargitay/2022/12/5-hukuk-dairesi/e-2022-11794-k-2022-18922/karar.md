@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2022/11794 E. , 2022/18922 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtayca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki Behlülbey Mahallesi, 210 ada 18 parsel sayılı taşınmazın değerinin belirlenmesi için bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1)Hükme esas alınan bilirkişi kurulu raporunda, emsal taşınmazlar ile dava konusu taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m² değerleri tespit edilmeden, dava konusu taşınmazın değerlendirmeye esas alınan birden fazla emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle karşılaştırma yapılmadan, soyut ifadelerle değer biçildiğinden bu rapora göre hüküm kurulması doğru olmadığı gibi, dava konusu taşınmaz ile komşu 210 ada 23 ve 16 parsel sayılı taşınmazlara Ilgın Asliye Hukuk Mahkemesi'nin 2019/420 Esas - 2021/168 Karar ve 2019/288 Esas- 2021/162 Karar sayılı dosyasında aynı değerlendirme tarihi itibarıyla 274 ve 276 TL/m² birim fiyat takdir edildiği ve bu bedellerin Dairemizin denetiminden geçerek 2022/69E. - 2022/13083 K. ve 2022/67E- 2022/13737K sayılı ilamı ile onandığı anlaşıldığından, denetime elverişli olmayan rapor alınarak dava konusu taşınmaza değer biçilmesi inandırıcı değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibarıyla, emsal alınacak taşınmazın ise satış tarihi itibarıyla imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğü'nden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların re'sen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)2942 sayılı Kamulaştırma Kanunu'nun 10. maddesine 6459 sayılı Kanun'un 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, tespit edilen bedelden acele el koyma bedeli mahsup edildikten sonra fark bedele 19/06/2014 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesine karar verilmesi gerektiği halde infazda tereddüt oluşturacak şekilde yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK'un 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine, 21.12.2022 tarihinde oy birliğiyle karar verildi.
