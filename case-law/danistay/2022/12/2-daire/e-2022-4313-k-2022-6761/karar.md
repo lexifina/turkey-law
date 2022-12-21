@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2022/4313 E. , 2022/6761 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2022/4313
+Karar No : 2022/6761
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Emniyet Genel Müdürlüğü bünyesinde polis memuru olarak görev yapmakta iken 686 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılmasından sonra Olağanüstü Hal İşlemleri İnceleme Komisyonu kararıyla göreve iade edilen davacı … vekili Av. … tarafından, 7075 sayılı Kanun'un 10/A maddesi uyarınca Araştırma Merkezi Müdürlüğü (Hatay Valiliği Yazı İşleri Müdürlüğü İl Çalışma Grubu) emrine veri hazırlama ve kontrol işletmeni olarak atanmasına ilişkin 05/07/2021 tarihli Bakanlık Onayının iptali istemiyle … Bakanlığına karşı açılan davada; Ankara 2. İdare Mahkemesince, 2577 sayılı Kanun'un 33/1. maddesi gereğince davacının dava tarihi itibarıyla görevli bulunduğu yer idare mahkemesi olan Hatay İdare Mahkemesinin yetkisinde olduğu yolunda verilen 10/08/2021 günlü, E:2021/1539, K:2021/1286 sayılı karar ile Hatay 1. İdare Mahkemesince, davacının kadrosunun İçişleri Bakanlığı Personel Genel Müdürlüğü Araştırma Merkezinde olduğu ve uyuşmazlığın kamu görevinden çıkarılma sonrasında yeniden yapılan atama işleminden kaynaklanmış olduğu hususları göz önünde bulundurulduğunda; davanın görüm ve çözümünde yetkili mahkemenin 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesi gereğince dava konusu idari işlemi tesis eden İçişleri Bakanlığı'nın bulunduğu yer Mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 16/11/2022 günlü, E:2022/1733, K:2022/1896 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43/1-b maddesi uyarınca incelenerek gereği düşünüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33/1. maddesinde, "Kamu görevlilerinin atanması ve nakilleri ile ilgili davalarda yetkili mahkeme, kamu görevlilerinin yeni veya eski görev yeri idare mahkemesidir." hükmü yer almaktadır.
+Bu durumda; Olağanüstü Hal İşlemleri İnceleme Komisyonu kararıyla göreve iade edilen ve 30/03/2021 tarihinde İçişleri Bakanlığı Personel Genel Müdürlüğü bünyesinde kurulan Araştırma Merkezi Müdürlüğüne atanması uygun görülen davacının, Hatay Valiliği İl Yazı İşleri Müdürlüğü İl Çalışma Grubu emrine veri hazırlama ve kontrol işletmeni (Ş) olarak atanmasına ilişkin İçişleri Bakanlığının 05/07/2021 tarihli işleminin iptali istemiyle açılan davanın görüm ve çözümünde, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 33/1. maddesi uyarınca, davacının seçimlik hakkı olarak davasını açtığı yer idare mahkemesi olan Ankara 2. İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 2. İdare Mahkemesine gönderilmesine, kararın Hatay 1. İdare Mahkemesine ve taraflara bildirilmesine, 21/12/2022 tarihinde oybirliğiyle karar verildi.
