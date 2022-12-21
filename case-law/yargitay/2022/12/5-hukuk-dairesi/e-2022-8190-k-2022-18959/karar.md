@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2022/8190 E. , 2022/18959 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Küçükçekmece 5. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda; ilk derece mahkemesince verilen kararın istinaf incelemesi üzerine bölge adliye mahkemesinin yukarıda gün ve sayıları yazılı hükmünün Yargıtayca incelenmesi davalı idare vekilince istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü;
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesince kısmen kabulü ile hükmün harca ilişkin bentleri HMK'nın 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesine ilişkin karar, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan delil ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki İstanbul İli, Küçükçekmece İlçesi, Safra Mahallesi 7178 parsel (eski 3370 parsel) sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve aynı Kanun'un 11/son maddesi uyarınca taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilerek tahsiline karar verilmesinde yöntem itibarıyla bir isabetsizlik görülmemiştir. Ancak;
+1- Mahkemece hükme esas alındığı belirtilen bilirkişi raporunun seçenekli olarak düzenlendiği, zemin bedeline yapı bedeli de eklenmek suretiyle 381.177,00 TL ve yapı bedeli eklenmeden yalnızca zemin bedeli esas alınarak 302.316,00 TL irtifak bedeli hesaplandığı, mahkemece davacının ıslah talebi uyarınca 302.316,00 TL üzerinden davanın kabulüne karar verilmiş ise de tazminat bedeli yönünden hangi raporun hükme esas alındığı açıkça belirtilmeden hüküm kurularak infazda tereddüt yaratılması,
+2- Enerji nakil hattının taşınmazdan geçirildiği tarihin açık ve net bir şekilde tespiti ile dava konusu taşınmazda bulunan yapının yapım tarihinin belgelendirilmek suretiyle el atma tarihinden sonra yapıldığının anlaşılması halinde, yapı bedeli ilave edilmeden, yapının el atma tarihinden önce yapıldığının anlaşılması halinde ise dava konusu taşınmazın belirlenen zemin bedeline üzerindeki yapının resmi birim fiyatlarına göre yıpranma payı da düşülmek suretiyle tespit edilecek bedelinin ilave edilip, bedellerin toplamı üzerinden irtifak hakkından kaynaklanan değer düşüklüğü hesaplanıp, sonucuna göre karar verilmesi gerektiği düşünülmeden eksik araştırma ve inceleme sonucunda karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan İstanbul Bölge Adliye Mahkemesi 39. Hukuk Dairesinin 2021/440 Esas, 2022/798 Karar sayılı hükmünün açıklanan nedenle HMK’nın 373/1. maddesi uyarınca BOZULMASINA, davalı idareden peşin alınan temyiz harcının istenildiğinde iadesine, 21.12.2022 tarihinde oy birliğiyle karar verildi.
