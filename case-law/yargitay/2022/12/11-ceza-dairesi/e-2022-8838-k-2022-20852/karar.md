@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2022/8838 E. , 2022/20852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+EK KARAR : 19.07.2022
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+EK KARAR : Temyiz talebinin reddi
+
+5271 sayılı CMK'nin 331. maddesi ve 14.02.1934 tarih 47/1 sayılı Yargıtay İçtihadı Birleştirme Kararı gereğince, karar tebliğinin adli tatil içerisinde yapılması halinde temyiz süresinin adli tatilin bittiği günden itibaren başlaması nedeniyle sanığın 21.07.2022 tarihinde usulüne uygun olarak tebliğ edilen ek karara yönelik 08.08.2022 tarihli temyiz isteminin süresinde olduğu; Ayrıca Dairemizce de benimsenen, Yargıtay Ceza Genel Kurulunun 20.02.2007 tarih ve 5/46-39 sayılı kararında da açıklandığı üzere, mahkemece 5271 sayılı CMK'nin 232/6. maddesi uyarınca başvurulması olanaklı yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin hiçbir kuşkuya yer vermeyecek şekilde açıkça gösterilmesi zorunlu olup; kısa kararın tefhim edildiği duruşmada, hükümlü olarak ceza infaz kurumunda bulunan sanığa cezaevi idaresi aracılığı ile hükmü temyiz edebileceğinin hatırlatılmaması yasaya aykırı ise de; Akşehir T/Açık Ceza İnfaz Kurumu Müdürlüğünün 21.12.2022 tarihli cevabi yazısında sanığın 29.01.2021- 30.12.2021 tarihleri arasında covid iznine ayrıldığının belirtilmesi nedeniyle sanığın gerekçeli kararın tebliğ edildiği 04.10.2021 tarihi ile bir haftalık yasal temyiz süresinin son günü itibariyle cezaevinde olmayıp, covid izninde olduğunun anlaşılması karşısında, gerekçeli karar tebliğinin usulüne uygun olduğu kabul edilerek yapılan incelemede;
+Sanığın yokluğunda verilip usulüne uygun olarak 04.10.2021 tarihinde tebliğ olunan hükmü, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 20.06.2022 tarihinde temyiz ettiği anlaşılmakla; temyiz isteminin reddine dair Mahkemenin 19.07.2022 tarihli ek kararında bir isabetsizlik bulunmadığı ve sanığın temyiz nedenleri yerinde görülmediğinden, temyiz isteminin reddine dair ek kararın ONANMASINA, 21.12.2022 tarihinde oy birliğiyle karar verildi.
