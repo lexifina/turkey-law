@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/10766 E. , 2022/21316 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : İlk derece mahkemesinin beraat hükmünün kaldırılarak sanığın mahkumiyetine
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince sanık hakkında muhafaza görevini kötüye kullanma suçundan beraat kararı verildiği, katılan ... Factoring Finansal Hizmetler A.Ş vekilinin istinaf talebi üzerine İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesince ilk derece mahkemesinin beraat hükmü kaldırılıp sanık hakkında duruşma açılarak sanığın anılan suçtan 5237 sayılı TCK’nın 289/1, 62, 50/1-a 52/2-4 maddeleri uyarınca 740,00 TL ve 20,00 TL adli para cezası ile cezalandırılmasına karar verildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK’nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun’un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, “alacaklı firmaya olan borcunu avukata ait olan banka hesabına yatırdığı, ancak avukatın söz konusu olan parayı icra dairesine yatırmaması nedeniyle ceza aldığına, bu sebeple haksız olarak cezalandırıldığına” yönelik olduğu belirlenerek anılan sebeplere ilişkin yapılan incelemede;
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin beraat hükmünün kaldırılarak sanığın anılan suçtan mahkumiyetine dair karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 3 Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN İSTEM GİBİ ONANMASINA, 21.12.2022 tarihinde oy birliğiyle karar verildi.
