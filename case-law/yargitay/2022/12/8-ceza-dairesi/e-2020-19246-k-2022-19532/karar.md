@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2020/19246 E. , 2022/19532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Suç üstlenme, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜMLER : Beraat, hükmün açıklanmasının geri bırakılması
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan kurulan hükmün açıklanmasının geri bırakılması kararına yönelik temyiz talebinin incelenmesinde;
+Sanık ...'ın kazaya karışan aracı kendisinin kullandığını beyan etmesi şeklindeki tek eyleminin kül halinde 5237 sayılı TCK'nin 283/1.maddesinde düzenlenen suçluyu kayırma suçunu oluşturduğu ancak suça konu eylem ikiye bölünerek resmi belgenin düzenlenmesinde yalan beyan suçundan da hükmün açıklanmasının geri bırakılmasına karar verildiği, 5271 sayılı CMK.nın 231/12. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin karar itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından Cumhuriyet Savcısının temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK.nın 317. maddesi gereğince REDDİNE, merciide yanılma nedeniyle CMK.nın 264. maddesi gözetilerek istemin itiraz olarak kabulü ile gereğinin yerine getirilmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+2) Sanık hakkında suç üstlenme suçundan kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Temyiz dışı sanık ...'ın kullanımında olan araçla alkollü vaziyette seyir halinde iken, arkasından seyir halinde başka bir aracın çarpması sonucu maddi hasarlı ve yaralamalı trafik kazasının gerçekleştiği ancak sanığın kusuru bulunmadığından yalnız trafik güvenliğini tehlikeye sokmak suçundan açılan davada sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılmakla, alkolsüz olan sanık ...'ın aracı kendisinin kullandığını beyan ederek üstlendiği fiilin kendisi yönünden suç oluşturmaması hususu dikkate alındığında, sanığın eyleminin 5237 sayılı TCK.nın 283. maddesinde düzenlenen suçluyu kayırma suçunu oluşturduğu ve bu suçtan mahkumiyet kararı verilmesi gerektiği gözetilmeden, yazılı şekilde aynı Kanunun 270. maddesi uyarınca beraatine kararı verilmesi,
+
+Bozmayı gerektirmiş, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 21.12.2022 gününde oybirliğiyle karar verildi.
