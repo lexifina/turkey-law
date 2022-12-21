@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2022/12958 E. , 2022/16467 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+
+Dava, prime esas kazancın tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 9. Hukuk Dairesince istinaf başvurularının esastan reddine dair karar verilmiştir.
+... Bölge Adliye Mahkemesi 9. Hukuk Dairesince verilen kararın, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hukuk Muhakemeleri Kanununun “Onama Kararları” başlıklı 370. maddesinde; “Temyiz olunan kararın, esas yönünden kanuna uygun olup da kanunun olaya uygulanmasında hata edilmiş olmasından dolayı bozulması gerektiği ve kanuna uymayan husus hakkında yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde Yargıtay'ın, kararı düzelterek onayabileceği ile karar, usule ve Kanun'a uygun olup da gösterilen gerekçenin doğru bulunmaması halinde, gerekçenin değiştirilerek ve düzeltilerek onanacağı” belirtilmiştir.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerekçelere göre, davalılar vekillerinin sair temyiz itirazlarının reddi gerekir.
+2-5510 sayılı Kanun 82. maddede (506 s. K. m. 78) prime esas günlük kazançların alt ve üst sınırlarının ne olacağı gösterilmiştir. Günlük kazançları alt sınırın altında olan sigortalılar ile ücretsiz çalışan sigortalıların günlük kazançları alt sınır üzerinden, günlük kazançları üst sınırdan fazla olan sigortalıların günlük kazançları da üst sınır üzerinden hesaplanır.
+Prime esas kazancın tespiti istemli eldeki davada, yargılama sonucunda, mahkemece tespit edilen prime esas kazancın hüküm kurulurken tavan ücret ile sınırlı olması gerektiği gözetilmeksizin infazda tereddüt oluşturacak şekilde hüküm kurulması hatalı bulunmuştur.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle, Hüküm fıkrasının 1. numaralı bendinin silinerek yerine “Davanın kabulü ile, davacının davalı ... Hizmetleri Tic.Aş de 21.09.2011 - 25.01.2013 tarihleri arasında yasal tavan ücret ile sınırlı olmak üzere aylık net 10.080 TL prime esas kazanç ücret ile çalıştığının tespitiyle davalı işveren tarafından SGK ya eksik bildirilen prime eses kazanç tatarlarının tamamlanmasına,” cümlesinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde ilgilisine iadesine, 21.12.2022 gününde oybirliğiyle karar verildi.
