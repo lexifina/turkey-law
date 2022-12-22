@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/7509 E. , 2022/20873 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Resmi belgede sahtecilik
+...
+
+Her ne kadar Bölge Adliye Mahkemesi tarafından zamanaşımı süresi dolduğundan kamu davasının düşmesine karar verilmiş ise de sanık müdafiin temyiz dilekçesi içeriğinden, sanık hakkında beraat hükmü verilmesini talep ettiğinin anlaşılması karşısında, temyizde hukuki yararının bulunduğu kabul edilerek yapılan incelemede;
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 24.01.2013 tarihinden, denetim süresi içinde ikinci suçun işlendiği 06.08.2016 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen “Resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği yönündeki hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiin temyiz nedenleri yerinde görülmediğinden, temyiz isteminin 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, dosyanın ilk derece mahkemesine, karardan bir örneğin Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 22.12.2022 tarihinde oy birliğiyle karar verildi.
