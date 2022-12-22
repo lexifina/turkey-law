@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/8137 E. , 2022/10560 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62, 50, 52 maddeleri gereğince mahkumiyet
+
+... Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, ... 4. Asliye Ceza Mahkemesinin 12.01.2021 gün ve 2019/1090 Esas, 2021/61 sayılı kararı ile sanık hakkında trafik güvenliğini tehlikeye sokma suçundan tayin edilen beraat hükmünün ortadan kaldırılmasından sonra kurulan mahkumiyet hükmüne ilişkin 10/05/2022 tarih ve 2021/1425- 2022/1014 sayılı karar, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kolluk kuvvetleri tarafından yapılan yol kontrolü sonrasında ... kuruluşunda yapılan testte sanığın idrarında “THC” maddesinin tespit edildiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, trafiği tehlikeye düşürmediğine, beraat kararı verilmesi gerektiğine ilişkin temyiz sebeplerinin reddiyle, usul ve Kanuna uygun bulunan ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 10/05/2022 tarih ve 2021/1425- 2022/1014 Karar sayılı taksirle trafik güvenliğini tehlikeye sokma suçundan mahkumiyet hükmüne yönelik yapılan temyiz istemlerinin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... 4. Asliye Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 14. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 22.12.2022 tarihinde oybirliğiyle karar verildi.
