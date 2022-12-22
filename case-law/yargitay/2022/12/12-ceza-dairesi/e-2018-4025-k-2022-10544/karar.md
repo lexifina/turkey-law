@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2018/4025 E. , 2022/10544 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... Kültür ve Tabiat Varlıklarını Koruma Kurulunun 19/04/1992 tarih ve 2412 sayılı kararı tescil edilen 3. derece doğal sit alanı ve 22/12/2010 tarih ve 27793 sayılı Bakanlar Kurulu kararı ile ... Körfezi Özel Çevre Koruma Bölgesi içerisinde bulunan ... ilçesi, ... köyünde kain taşınmaza ilişkin olarak 06/12/2013 tarihinde yapı tespit ve durdurma zaptı düzenlendiği ve sanık hakkında, izinsiz depo inşa ettiğinden ve 1. katta bulunan balkonu kapatarak 1. kata dahil ettiğinden bahisle kamu davası açıldığı, dosya kapsamında mevcut ilan tutanaklarının, ... ilçesine bağlı köylerde yapılan ilanlara ilişkin olduğu, ancak taşınmazın ... ilçesinde bulunduğu, taşınmaza ait tapu kaydı incelendiğinde sit alanında kaldığına dair şerh bulunmadığı ve sanığın aşamalardaki savunmalarında, dava konusu taşınmazın sit alanında kaldığını bilmediğini beyan ettiği dosya kapsamında, sanığın üzerine atılı suçun unsurlarının oluşmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın mahkumiyetine karar verilmesi gerektiğine, mahalli Cumhuriyet savcısının, kararın usul ve Kanuna aykırı olduğuna, sanığın cezalandırılması gerektiğine ilişkin temyiz sebeplerinin reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 22/12/2022 tarihinde oybirliğiyle karar verildi.
