@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/69 E. , 2022/10481 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 06.11.2/19 tarihli ve 2019/579 Esas, 2019/2043 Karar sayılı ek kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde, gereği düşünüldü:
+Sanık hakkında, ... 2. Asliye Ceza Mahkemesi'nin TCK'nın 179/3-2, 62/1, 53/1, 58/6-7. maddeleri uyarınca 5 ay hapis cezası ile mahkumiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine, ... Bölge Adliye Mahkemesi 14. Ceza Dairesince verilen 17.05.2019 tarihli esastan ret kararı ve bu karara yönelik sanık müdafinin temyiz başvurusu üzerine ... Bölge Adliye Mahkemesi 14. Ceza Dairesince verilen 06.11.2019 tarihli temyiz talebinin 5271 sayılı CMK'nın 296/1. maddesi uyarınca REDDİNE dair ek karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanununun 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen "İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanunun 286 ncı maddenin üçüncü fıkra kapsamında da bulunmadığı dikkate alındığında, sanık müdafinin temyiz isteminin, 5271 sayılı Kanunun 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname'ye uygun olarak, oy birliğiyle ESASTAN REDDİNE,
+Dava dosyasının, 5271 sayılı Kanunun 304 üncü maddesinin birinci fıkrası uyarınca ... 2. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22.12.2022 tarihinde karar verildi.
