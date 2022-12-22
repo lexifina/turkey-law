@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2022/13084 E. , 2022/19120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemenin 21/10/2014 tarih 2014/256 Esas, 2014/384 Karar sayılı kararı ile suçta kullanılan nakil aracının müsaderesine yer olmadığına hükmedildiği, hükmün temyizi üzerine araç hakkındaki hükmün Yargıtay 19. Ceza Dairesi'nin 25/11/2020 tarihli 2019/22550 Esas - 2020/16935 karar sayılı ilamı ile onanmasına karar verilmek suretiyle kesinleştiği, araçla ilgili temyize konu bir hüküm bulunamayacağı gözetilerek katılan ... İdaresi vekilinin temyiz talebinin incelenmesinde;
+CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan ve suçtan doğan zararı hükümden önce 13.01.2022 tarihinde Maliye Hazinesine ödemek suretiyle karşılayan sanık hakkında yeniden suç işleyip işlemeyeceği değerlendirilerek sonucuna göre karar verilmesi gerekirken kamu zararını gidermediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22/12/2022 tarihinde oy birliğiyle karar verildi.
