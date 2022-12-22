@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/1832 E. , 2022/10491 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62/1, 53/1, 58/6-8. maddeleri gereğince mahkumiyet
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+5271 sayılı CMK’nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesinde yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251. maddenin 1. fıkrasında yer alan "Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı ve bozma ilamına uyularak yapılan yargılamada basit yargılama usulüne göre verilen karara sanık tarafından itiraz edilmesi üzerine karar kaldırılarak genel hükümlere göre yargılama yapılıp karar verildiği anlaşılmakla yapılan incelemede;
+Sanığın, idaresindeki motosiklet ile seyir halinde iken, güvenli sürüş yeteneğini ortadan kaldıracak şekilde 2,07 promil alkollü halde, yol kenarında ışıkları yanık ancak hareketsiz halde duran ... isimli kişiye ait traktör ve arkasına takılı römorku fark etmeyerek, sanığın kullandığı motorsikletle römorkun kenarına çarparak yaralandığı olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün usul ve yasaya aykırı olduğuna ilişkin temyiz sebeplerinin reddi ile hükmün isteme aykırı olarak ONANMASINA, 22.12.2022 tarihinde oybirliğiyle karar verildi.
