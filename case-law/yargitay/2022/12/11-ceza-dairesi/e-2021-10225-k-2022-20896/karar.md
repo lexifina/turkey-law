@@ -1,0 +1,26 @@
+11. Ceza Dairesi 2021/10225 E. , 2022/20896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Mahkumiyet, beraat
+TEMYİZ EDENLER : Katılan vekili, sanık ... müdafii
+
+I-Sanık ... hakkında 2009, 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenleme suçlarından kurulan beraat hükümlerine yönelik katılan vekilinin temyizinin incelenmesinde;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+II-Sanık ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+Sanığa yüklenen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+III- Sanık ... hakkında 2008, 2009, 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçlarından kurulan beraat hükümlerine yönelik katılan vekilinin, sanık ... hakkında kurulan beraat ve mahkumiyet hükümlerine yönelik sanık müdafii ve katılan vekilinin temyizinin incelenmesinde;
+A-Sanık ... yönünden;
+Sanık hakkında “2008, 2009, 2010 ve 2011 takvim yılında sahte fatura düzenleme“ suçundan açılan kamu davasında; sanığın savunmasında, şirket işleri ile rahmetli eşinin uğraştığını, sahte fatura düzenlemediğini beyan ederek atılı suçlamayı kabul etmemesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1)Suça konu faturaların sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2)Sanık ... sanığın vefat eden eşinin temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3)Faturalardaki yazı ve imzaların sanığa ya da bu kişiye ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+B-Sanık ... yönünden;
+1) Sanık hakkında birleşen İzmir 30. Asliye Ceza Mahkemesinin 2014/776 Esas, 2016/82 Karar sayılı ilamındaki eylemi hakkında kurulan beraat hükmüne yönelik katılan vekilinin temyiz talebi hakkında;
+Sanık hakkında İzmir Cumhuriyet Başsavcılığının 08.12.2014 tarih ve 2014/36274 Esas sayılı iddianamesiyle 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçundan kamu davası açıldığı halde sanık hakkında 2012 takvim yılında vergi kaçırdığından bahisle beraat kararı verilerek açılmayan dava hakkında karar verilmesi yasaya aykırı,
+2) Sanık ... hakkında suçların sübutu halinde, sanık ... hakkında kurulan mahkumiyet hükümleri yönünden ise hükümlerden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK’nin 7/2. maddesi de gözetilerek öncelikle lehe Kanun'un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanıkların hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, belirtilen sebeplerle sanık ... hakkında sahte fatura düzenleme suçlarından kurulan hükümlerin, sanık ... yönünden diğer yönleri incelenmeyen hükümlerin, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 22.12.2022 tarihinde oy birliğiyle karar verildi.
