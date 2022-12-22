@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2019/8123 E. , 2022/19067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Dosya içinde bulunan 08.02.2015 tarihli tutanakta; yolcu otobüsünde önleyici arama kararı ile yapılan aramada, sanığa ait poşet içerisinde 2 değişik marka toplam 470 paket kaçak sigaranın ele geçirilmesi şeklinde gerçekleşen olayda; sanığın aşamalarda değişmeyen savunmalarında dava konusu sigaraları içmek için ve hediye amaçlı satın aldığını beyan etmiş ise de; Dairemizin yerleşik içtihatlarına göre dava konusu eşyanın miktar itibarıyla kişisel kullanım sınırının üstünde, ticari miktar ve mahiyette olduğunun anlaşılması karşısında; tüm dosya kapsamına göre sanığın atılı suçtan mahkumiyeti yerine suçtan kurtulmaya yönelik savunmasına itibar edilerek, yazılı şekilde beraatine karar verilmesi,
+2- Suça konu kaçak eşyanın müsaderesi sırasında uygulama maddesi olan TCK’nun 54/4. madde ve fıkrası yerine TCK’nun 54/1. madde ve fıkrasının gösterilmesi suretiyle CMUK’nun 232/6. maddesine muhalefet edilmesi,
+Yasaya aykırı, o yer Cumhuriyet savcısı ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 22.12.2022 tarihinde oy birliğiyle karar verildi.
