@@ -1,0 +1,47 @@
+T.C. ANKARA 7. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA YARGILAMA YAPMAYA VE HÜKÜM VERMEYE YETKİLİ
+T.C.
+ANKARA GEREKÇELİ KARAR
+7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/515 Esas
+KARAR NO : 2022/805
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ...
+VEKİLİ : Av. ... -...
+DAVALI : ...
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 11/08/2022
+KARAR TARİHİ : 22/12/2022
+KARAR Y.TARİHİ :22/12/2022
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davanın yapılan açık yargılaması sonunda,
+İDDİA :
+Davacı vekili dava dilekçelerinde, davacı şirket ile ... arasındaki ticari ilişki neticesinde ... tarafından davacı şirkete 2 adet çek teslim edildiğini, keşideci ... , yetkili hamili müvekkili ... San. Ve Tic. Ltd. Şti. Olan "... Şubesi'ne ait, 30.10.2022 vadeli/ ödeme tarihli, .... çek seri numaralı, 100.000 TL bedelli çekten birinin kaybolduğunu belirterek; çekin iptalini talep etmiştir.
+SAVUNMA :
+Dava hasımsız olarak açılmıştır.
+YARGILAMA VE GEREKÇE :
+Dava; kıymetli evrakın iptali istemine ilişkindir.
+Bono sureti, ticaret sicil gazetesinde yapılan ilanlar ve diğer belgeler dosyada mevcuttur.
+Kıymetli evrak iptali veya çek iptali davalarında amaç; kıymetli evrakı ibraz mecburiyetinde olan ve çekin zilyetliğini kaybetmesi nedeniyle bu zorunluluğu yerine getiremeyen lehtar veya hamile, hakkının mevcudiyetini kanıtlamak bakımından bir imkan sunmak ve çeki ibraz edememekten dolayı alacak hakkını kullanmaktan mahrum kalmasını önlemektir.
+6102 sayılı TTK 757 madde hükmünde kıymetli evrakın iptali ve önleyici önlemler konusunda düzenleme yapılmıştır. Yapılan düzenlemede iradesi dışında poliçe elinden çıkan kişi ödeme veya hamilin yerleşim yerindeki Asliye Ticaret Mahkemesi'nden muhatabın poliçeyi ödemekten men edilmesini isteyebilir. Mahkeme, ödemeyi men eden kararında ayrıca muhataba vadenin gelmesi üzerine poliçe bedelini tevdii etmeye izin verir ve tevdii yerini gösterir. TTK. 758 madde hükmünde yapılan düzenleme uyarınca poliçeyi eline geçiren kişinin bilinmesi durumunda mahkeme dilekçe sahibine iade davası açması için uygun bir süre verir. Verilen süre içinde dava açılmazsa mahkeme muhatap hakkındaki ödeme yasağını kaldırır. TTK 759 madde hükmünde yapılan düzenleme uyarınca, poliçeyi eline geçiren kişinin bilinmemesi halinde poliçenin iptaline karar verilmesi istenebilir.
+Kıymetli evrakın iptali isteminde bulunan kişi poliçe elindeyken ziyaa uğradığını inandırıcı delillerle ispatlamak ve senedin bir suretini ibraz etmek veya senedin esas içeriği hakkında bilgi vermekle yükümlüdür. Poliçe ile ilgili yapılan bu düzenlemeler TTK 818/1.fıkra (s) bendinde yapılan düzenleme uyarınca çek hakkında ve TTK m 778/1 fıkra (ı) bendi uyarınca bono hakkında da uygulanır.
+Kıymetli evrak iptali veya çekin zayii edilmesi nedeniyle iptalini talep etme hakkı TTK 757 madde hükmünde yapılan açık düzenleme uyarınca kıymetli evrak (bono, poliçe, çek) elinden çıkan kişi yani yetkili hamil bu davayı açma hakkına sahiptir.
+Toplanan deliller, yapılan ilanlar ve tüm dosya içeriği incelendiğinde; kıymetli evrakın zayii nedeniyle açılan iptal davasında kanunda öngörülen şekilde ticaret sicil gazetesinde gerekli ilanların yapıldığı ve yasal süre içerisinde bu çek ile ilgili herhangi bir hak iddiasının yapılmadığı, mahkememize müracaat edenin olmadığı, çekin keşidecisine başvuru yapılmadığı anlaşıldığından davanın kabulüne, dava konusu kıymetli evrakın zayi nedeniyle iptaline karar vermek gerekmiştir.
+Anlatılan nedenlerle,
+HÜKÜM :
+1-Davanın Kabulüne; .... şubesine ait, 30/10/2022 tarihli, ... çek seri numaralı, 100.000,00 TL bedelli çekin zayi nedeniyle iptaline,
+2-Masrafların davacı üzerinde bırakılmasına,
+3-Arta kalan gider avansının karar kesinleştiğinde YATIRANA İADESİNE,
+4-Davacı tarafından yatırılan peşin harcın karar harcı sayılmasına, başkaca harç alınmasına yer olmadığına,
+Dair davacı vekilinin ve davalı vekilinin yüzüne karşı, kararın tebliğinden itibaren 2 haftalık sürede verilecek dilekçe ile istinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.22/12/2022
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
