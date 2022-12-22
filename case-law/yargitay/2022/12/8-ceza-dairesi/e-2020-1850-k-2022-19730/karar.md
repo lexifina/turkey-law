@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/1850 E. , 2022/19730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Oluşa ve tüm dosya kapsamına göre, sanığın mağdure ile internet ortamında tanıştığı ve görüşmeye başladıkları, sanığın olay gecesi mağdureyi görmek için mağdurenin yaşadığı ilçeye kimliği tespit edilemeyen bir şahıs ile geldiği ve sadece görüşmek maksadıyla mağdureyi arabaya davet ettiği, mağdurenin kısa bir süre sanık ile görüşmek amacıyla arabaya bindiği, ancak sanık ve kimliği tespit edilemeyen şahsın benzin alacaklarını bahane edip şehir dışına arabayı sürdükleri,mağdurenin karşı çıkması üzerine sanığın ''seni kaçırıyorum'' diyerek mağdureyi Bodrum ilçesinde bulunan ablasının evine getirdiği, tanık ...'in polise ihbarı üzerine sanığın mağdure ile birlikte Bodrum otogarında yakalandığı olayda, eylemin hile ve manevi baskı ile gerçekleştirildiği hususu mahkemece kabul edilmesine karşın, sanığın temel ceza belirlenirken, aynı Kanunun 109/3-b-f maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak kaydıyla TCK.nın 109/2,3-b,f,5 maddesinde düzenlenen cebir ve hile kullanarak, cinsel amaç ile çocuğa karşı ve birden fazla kişi ile birlikte kişiyi hürriyetinden yoksun kılma suçundan cezalandırılması yerine, temel ceza belirlenirken suç vasfının tayininde hataya düşülerek TCK.nın 109/1. maddesine göre hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, CMUK.nın 326/son maddesi gereğince ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 22.12.2022 gününde oybirliğiyle karar verildi.
