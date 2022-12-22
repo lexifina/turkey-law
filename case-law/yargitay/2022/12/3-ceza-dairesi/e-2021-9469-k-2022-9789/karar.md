@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2021/9469 E. , 2022/9789 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Konya 7. Ağır Ceza Mahkemesinin 09.10.2018 tarih ve 2017/190 – 2018/242 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 3, 5/1, TCK’nın 62/1, 53/1-2-3, 58/9-6-7, 5275 sayılı Kanunun 108/4 maddesi 63. maddeleri uyarınca verilen mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Genel kural, tanıkların mahkeme huzurunda bizzat dinlenilmesi olup bunun gerçekleşememesi halinde SEGBİS yolu ile dinlenebileceği, bu teknik imkanın bulunmaması halinde de hastalık veya malullük veya giderilmesi olanağı bulunmayan başka bir nedenle bir tanık veya bilirkişinin uzun ve önceden bilinmeyen bir zaman için duruşmada hazır bulunmasının olanaklı bulunmayacağı anlaşılırsa, mahkemece istinabe yolu ile dinlenilmesine karar verilmesi mümkündür (CMK 180/1) ancak; tanık veya bilirkişilerin dinlenmesi için belirlenen ..., Cumhuriyet savcısına, suçtan zarar görene, vekiline, sanığa ve müdafiine bildirilmelidir(CMK 181/1).
+I-Dosya kapsamına göre tanıklar ..., , ..., ı ve ...’nın beyanlarının suçun sübutu açısından belirleyici delil olması karşısında, tanıkların duruşmaya getirilerek taraflara da soru sorma hakkı tanınmak suretiyle beyanlarının tespit edilmesi gerektiği gözetilmeyerek tanıkların istinabe ile alınan beyanlarının okunulmasıyla CMK'nın 210/1 maddesine muhalefet edilmesi,
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak doğrudan ve yalnızca TCK'nın 58/9 maddesinin gösterilmesi gerekirken yazılı olduğu şekilde aynı maddenin 6-7. fıkrasının ve 5275 sayılı Kanunun 108/4. maddesinin uygulama maddesi olarak gösterilmesi,
+II-Anayasanın 138/1. maddesi hükmü, TCK'nın 61/1. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanunun 3/1. maddesi uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun bir ceza tayini gerekirken temel cezanın belirlenmesinde suçun unsurlarının teşdit sebebi olarak nazara alınamayacağı da gözetilmeden, TCK'nın 61/3. maddesine aykırı olarak alt sınırdan uzaklaşılmak suretiyle hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenlerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Konya 7. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.12.2022 tarihinde oy birliğiyle karar verildi.
