@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2022/2945 E. , 2022/10416 K.
+
+"İçtihat Metni"Mahkemesi :...
+Suç : 2863 sayılı Kanuna aykırılık, 6136 sayılı Kanuna aykırılık
+
+6136 sayılı Kanuna aykırılık suçundan sanık ...’ün mahkumiyetine, izinsiz kazı yapmak suçundan sanıklar ..., ..., ..., ..., ... ve ...’nın beraatlerine ilişkin hükümler, katılan vekili ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylemler, 2863 sayılı Kanunun 74/1. ve 6136 sayılı Kanunun 13/1. maddelerinde yaptırıma bağlanmış olup, anılan suçlar 5237 sayılı TCK'nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 67/4. maddesi uyarınca en fazla yarısına kadar uzayacağından, suç tarihi olan 05/05/2010’dan itibaren 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımı, inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de 5271 sayılı CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, hükümlerin gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanıklar hakkındaki kamu davalarının isteme aykırı olarak DÜŞMESİNE; 22/12/2022 tarihinde oybirliğiyle karar verildi.
