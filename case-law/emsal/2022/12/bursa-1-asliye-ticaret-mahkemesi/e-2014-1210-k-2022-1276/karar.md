@@ -1,0 +1,41 @@
+....
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : 2014/1210
+KARAR NO : 2022/1276
+HAKİM : ... ...
+KATİP : ... ...
+DAVACI : ... -....
+VEKİLİ : Av. .....
+DAVALI : ... ....
+DAVA İHBAR OLUNAN :....
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 16/09/2014
+KARAR TARİHİ : 22/12/2022
+KARAR YAZIM TARİHİ : 26/12/2022
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Taraflar arasında görülen dava dosyasının 30/06/2022 tarihli oturumunda, dosyanın işlemden kaldırılmasına kararı verilmiştir.
+Taraflardan biri, dosyası işlemden kaldırılmış olan bir davayı yenileyebilir. Dosyası işlemden kaldırılan bir dava, işlemden kaldırılma tarihinden itibaren üç ay içinde yenilebilir. Üç aylık yenileme istem süresi hak düşürücü niteliktedir.
+Dosyası işlemden kaldırılan bir dava, işlemden kaldırılma tarihinden itibaren üç ay içinde yenilenmezse, mahkeme, kendiliğinden (re’sen) davanın açılmamış sayılmasına karar vermekle yükümlüdür.
+Açıklanan yasal ve hukuksal olgu karşısında, davanın açılmamış sayılmasına karar verilmiştir.
+HÜKÜM:Yukarıda yazılı nedenlere,kararın dayandığı yasal ve hukuksal gerekçeye,dosyadaki kanıtlara göre;
+1-Davanın AÇILMAMIŞ SAYILMASINA,
+2-Harçlar Yasası gereğince; alınması gereken 80,70-TL harcın peşin alınan 2.121,90-TL'den mahsubu ile fazla yatırılan bakiye 2.041,20-TL harcın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+3-Davacı tarafından yapılan yargılama giderinin kendi üzerinde bırakılmasına,
+4-Karar kesinleştiğinde taraflarca yatıralan avansın kullanılmayan kısmının HMK 333.md.uyarınca yatıranlarına iadesine,
+Tarafların yokluğunda, kararın tebliğinden itibaren 2 haftalık süre içinde İstinaf yolu açık olmak üzere karar verildi. 22/12/2022
+
+Katip ...
+¸e-imzalıdır.
+
+Hakim ...
+¸e-imzalıdır.
+
+Güvenli elektronik imza ile onaylanmıştır.
+Aslının aynı olduğu tasdik olunur.
+Katip ...
+¸E-imzalıdır.
