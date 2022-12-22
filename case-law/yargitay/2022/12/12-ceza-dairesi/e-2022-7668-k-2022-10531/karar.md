@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/7668 E. , 2022/10531 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK’nın 223/2-e maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 23/09/2021 tarih, 2021/920 Esas, 2021/6217 Karar sayılı bozma kararı üzerine, mahkemece bozma ilamına uyulup uyulmadığı hususunda bir ara karar verilmemiş ise de; Ceza Genel Kurulunun kararlılık gösteren içtihatlarında da açıkça belirtildiği üzere, mahkemece bozma kararı doğrultusunda uygulama yapılması ve bozmadan sonra yapılan inceleme, araştırma ve yeni kanıtlara dayanarak hüküm kurulması karşısında, mahkemenin bozmaya eylemli olarak uyduğu değerlendirilerek yapılan incelemede;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 2863 sayılı Kanunun 65/1. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK'nın 7/2. maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, 2002 olan suç tarihinden itibaren 765 sayılı TCK'nın 102/4. maddesinde öngörülen 5 yıllık zamanaşımı 12/06/2014 tarihli iddianame tarihinden önce 2007 yılında gerçekleşmiş olmakla, dosya içeriği itibariyle de, 5271 sayılı CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, hükmün, gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK'nın 102/4 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince maddeleri gereğince sanık hakkındaki kamu davasının DÜŞMESİNE, 22/12/2022 tarihinde oy birliğiyle karar verildi.
