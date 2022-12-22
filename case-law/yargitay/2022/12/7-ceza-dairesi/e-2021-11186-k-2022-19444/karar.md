@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/11186 E. , 2022/19444 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... müdafiinin hükmolunan cezanın nevi ve miktarına göre, duruşmalı inceleme talebinin 5271 sayılı CMK'nun 299/1. maddesi gereğince reddine karar verilerek yapılan incelemede;
+Yol kontrol arama noktasında önleme arama kararına istinaden durdurulan ... Turizm'e ait yolcu otobüsünde yapılan denetimde, aracın yolcu bagaj kısmında bulunan koli içerisinde, üzerinde gönderen Yılmaz Şahin ve alıcı Hacı Tokay Esenler İstanbul yazılı 90 karton kaçak sigara ele geçirilen olayda; otobüs şoförü olan sanıklar ... ve ... ile muavin ...'ın aşamalardaki savunmalarında, tanımadıkları bir şahsın otobüs kalkmadan hemen önce gelerek içerisinde ekmek bulunduğunu belirtip suça konu koliyi verdiğini, bu nedenle kimlik fotokopisini alamadıklarını ve suça konu sigaraların kendilerine ait olmadığını beyan etmeleri karşısında, eşyanın ele geçiriliş şekli ve tüm dosya kapsamı dışında bu eşyaların içeriğinin sanıklar tarafından bilindiğine dair mahkumiyetlerini gerekli kılacak şekilde sanıkların savunmalarının aksine her türlü şüpheden uzak kesin, yeterli ve inandırıcı delil bulunmadığı gözetilerek beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Kanuna aykırı, sanık ... müdafiinin, sanıklar ... ile ...'ın ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 22.12.2022 tarihinde oy birliğiyle karar verildi.
