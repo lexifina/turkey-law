@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2019/8599 E. , 2022/19445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Bursa 1. Asliye Ceza Mahkemesinin 29.11.2011 tarih, 2010/787 Esas, 2011/721 Karar sayılı kararı ile 5607 sayılı Kanuna aykırılık suçundan sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilmiş ve sanığın denetim süresi içerisinde yeniden kasıtlı bir suç işlediği gerekçesiyle hükmün açıklanmasına karar verilmiş ise de, sanığın denetim süresi içerisinde işlediği belirtilen Kayseri 1. Asliye Ceza Mahkemesinin 31.12.2013 tarih, 2012/575 Esas, 2013/1136 Karar sayılı kararının Dairemizin 11.09.2019 tarih, 2015/21232 Esas, 2019/34398 Karar sayılı ilamı ile TCK'nun 43/1. maddesi uyarınca zincirleme suç hükümlerinin değerlendirilmesi bakımından bozulmasına karar verildiği için kesinleşmediği ve sanık hakkındaki denetim süresinin de başlamadığı, dolayısıyla sanığın 19.01.2012 tarihinde işlediği yeni suç nedeniyle açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.12.2022 tarihinde oy birliğiyle karar verildi.
