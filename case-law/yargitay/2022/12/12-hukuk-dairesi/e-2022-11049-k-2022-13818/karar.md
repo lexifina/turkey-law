@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2022/11049 E. , 2022/13818 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Gaziantep 2. İcra Hukuk Mahkemesi'nin 09/12/2021 tarih ve 2021/509 Esas 2021/730 Karar sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 06/07/2022 tarih ve 2022/277 Esas 2022/1581 Karar sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 08/12/2022 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 22/12/2022 gününde oybirliğiyle karar verildi.
