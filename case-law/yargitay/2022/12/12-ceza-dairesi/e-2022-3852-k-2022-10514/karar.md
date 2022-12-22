@@ -1,0 +1,5 @@
+12. Ceza Dairesi 2022/3852 E. , 2022/10514 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hükme yönelik temyiz talebinin reddine ilişkin ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü: Sanık ...'ın yerel mahkemenin 23/09/2021 tarih, 2020/583 Esas 2021/283 Karar sayılı kararı ile TCK'nın 179/3-2, 62, 53/1, 58. maddeleri gereğince 4 ay 5 gün hapis cezası ile cezalandırılmasına karar verildiği, karara karşı sanık tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin 31/01/2022 tarihli, 2022/291 Esas 2022/403 Karar sayılı ilamı ile istinaf başvurusunun "düzeltilerek esastan reddine" kesin olarak karar verildiği, sanığın adı geçen karara karşı yerel mahkemeye verdiği dilekçe ile temyiz isteminde bulunduğu, mahkemenin 21.03.2022 tarihli ek kararı ile istemin reddine karar verdiği anlaşılmakla, ... ... 1. Asliye Ceza Mahkemesinin 21/03/2022 tarihli ek kararında herhangi bir isabetsizlik bulunmadığından, ret kararının isteme uygun olarak ONANMASINA, 22.12.2022 tarihinde oybirliğiyle karar verildi.
