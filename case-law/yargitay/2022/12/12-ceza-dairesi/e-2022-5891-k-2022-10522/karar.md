@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/5891 E. , 2022/10522 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : ... 3. Asliye Ceza Mahkemesinin 02/12/2021 gün, 2021/76 esas 2021/622 karar sayılı ile sanığın TCK’nın 179/3-2, 53/1, 58.
+maddeleri gereğince mahkumiyetine ilişkin hükme yönelik istinaf başvurusunun kabulü ile sanığın mahkumiyeti hükmünün temyiz talebinin reddine ilişkin ek karar
+
+Trafik güvenliğini tehlikeye sokma suçundan hakkında mahkumiyet hükmü kurulan sanığın, istinaf talebinin kabulü ile sanığın mahkumiyetine ilişkin hükmün temyiz talebinin reddine ilişkin ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 30/05/2022 tarihli, 2022/676 – 2022/1476 sayılı ek kararı, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonucunda, ilk derece mahkemesince, sanığın, trafik güvenliğini tehlikeye sokma suçundan TCK’nın 179/3-2, 53/1, 58. maddeleri gereğince 1 yıl 6 ay hapis cezası ile cezalandırılmasına karar verilmiş olup, anılan karara karşı istinaf talebinin kabulü ile ... Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından 13.05.2022 tarihinde sanığın mahkumiyetine kesin olarak karar verildiği, bu karara karşı ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 30/05/2022 tarihli, 2022/676 – 2022/1476 sayılı temyiz isteminin reddine ilişkin ek kararda bir isabetsizlik bulunmaması nedeniyle sanığın temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... 3. Asliye Ceza Mahkemesine, kararın bir örneğinin de ... Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22.12.2022 tarihinde oybirliğiyle karar verildi.
