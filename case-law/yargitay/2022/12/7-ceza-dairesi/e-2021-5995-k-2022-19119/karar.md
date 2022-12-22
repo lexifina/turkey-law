@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2021/5995 E. , 2022/19119 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi itibarıyla sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e ve 67/4. maddeleri gereğince eylemin 8 yıllık olağan, 12 yıllık olağanüstü dava zamanaşımı süresine tabi bulunduğu, suçun işlendiği 19.10.2009 tarihi itibarıyla temyiz inceleme tarihinde 12 yıllık olağanüstü zamanaşımı süresinin tamamlanmış bulunduğu anlaşılmakla, sanık ve o yer Cumhuriyet savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, suça konu kaçak orman emvalinin 6831 sayılı Yasanın 108/4. maddesi delaletiyle TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, suçta kullanılan 55 LK 367 plakalı nakil vasıtasının sahibine İADESİNE, 22/12/2022 tarihinde oy birliğiyle karar verildi.
