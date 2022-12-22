@@ -1,0 +1,26 @@
+Danıştay 10. Daire Başkanlığı 2022/7709 E. , 2022/6396 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2022/7709
+Karar No : 2022/6396
+
+DAVACI : …
+VEKİLİ : Av. …
+
+DAVALI : … Bakanlığı / ANKARA
+
+DAVANIN_ÖZETİ : 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. ve 5. maddelerinin iptali ve yürütülmesinin durdurulması istenilmektedir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : 2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. maddesine uygun olmayan dava dilekçesinin reddedilmesi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlenildikten sonra, davacının yürütmenin durdurulması istemi hakkında bir karar verilmeksizin, dava dilekçesi öncelikle 2577 sayılı Kanun'un 3. maddesine uygun olup olmadığı yönünden incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. maddesinde, idari davaların, Danıştay, idare mahkemesi ve vergi mahkemesi başkanlıklarına hitaben yazılmış imzalı dilekçelerle açılacağı; dilekçelerde, tarafların ve varsa vekillerinin veya temsilcilerinin ad ve soyadları veya unvanları ve adreslerinin, davanın konusu ve sebepleri ile dayandığı delillerin, davaya konu olan idari işlemin yazılı bildirim tarihinin gösterileceği, ayrıca dava konusu kararın ve belgelerin asılları veya örneklerinin dava dilekçesine ekleneceği, dilekçeler ile bunlara ekli evrakın örneklerinin karşı taraf sayısından bir fazla olacağı hükmü yer almış; Kanun'un 14. maddesinde, dilekçelerin 3. ve 5. maddelere uygun olup olmadıkları hususu ilk inceleme konuları arasında sayılmış; 15. maddesinde de, dilekçelerin, 3. ve 5. maddelere uygun olmaması halinde uygun şekilde yeniden düzenlenmek veya noksanlıkları tamamlanmak üzere reddine karar verileceği kuralı getirilmiştir.
+Dava dilekçesinin incelenmesinden; dilekçenin konu ve sonuç kısmında, 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. ve 5. maddelerinin iptali ve yürütülmesinin durdurulması isteminin yer aldığı, yine dilekçenin içeriğinde de, 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliğinin ek 5. maddesinin birinci fıkrasının (e) bendinin (4) numaralı alt bendi ile aynı fıkranın (ı) ve (o) bentlerine yönelik hukuka aykırılık iddialarına yer verildiği görülmektedir.
+İptali istenilen 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi incelendiğinde, serbest çalışan hekimlerin muayenehanelerine müracaat eden hastalarının teşhis ve tedavilerini özel hastanelerde yaptırmalarına ilişkin Özel Hastaneler Yönetmeliğinin ek 5. maddesinin birinci fıkrasının (ı) bendinin yanı sıra, aynı fıkranın (e) bendinin (4) numaralı alt bendi ile (o) bendinin de değiştirilmiş olduğu, söz konusu hükümlerin ise doğrudan serbest çalışan hekimlere yönelik olmadığı, 2547 sayılı Yükseköğretim Kanunu kapsamında devlet üniversitelerinde profesör ve doçent olan öğretim üyeleri ile vakıf üniversitesi kadrosunda bulunan tıp ve diş hekimliği fakültelerindeki öğretim üyelerinin özel hastanelerde çalışmalarına yönelik olduğu görülmekle, dosya kapsamından, Özel Hastaneler Yönetmeliğinin ek 5. maddesinin birinci fıkrasının (e) bendinin (4) numaralı alt bendi ile aynı fıkranın (o) bendine yönelik davacının menfaatinin ne şekilde etkilendiği anlaşılamamaktadır.
+Bu haliyle dava dilekçesinin 2577 sayılı Kanun'un 3. maddesine uygun düzenlenmediği sonucuna varılmış olup, 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin hangi maddelerinin veya maddelerin hangi kısımlarının dava konusu edildiği açıkça gösterilerek, bu kısım ya da kısımlara yönelik iptal isteminde bulunulması, iptali istenilen her bir düzenlemeye yönelik hukuka aykırılık sebeplerinin ve bu düzenlemelerin davacının menfaatini ne şekilde etkilediğinin -menfaatini ortaya koyan bilgi ve belgeler de sunulmak suretiyle- farklı hususlara yönelik düzenlemeler bakımından ayrı ayrı açıklanması suretiyle 2577 sayılı Kanun'un 3. maddesine uygun olarak yenilenen, Danıştay Başkanlığına hitaben yazılmış açık ve anlaşılabilir bir dilekçeyle dava açılması gerekmektedir.
+Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin birinci fıkrasının (d) bendi uyarınca, bu kararın tebliğinden itibaren otuz (30) gün içinde 3. maddeye uygun şekilde düzenlenerek noksanı tamamlandıktan sonra dava açmakta serbest olmak üzere DAVA DİLEKÇESİNİN REDDİNE, aynı Kanun'un 15. maddesinin beşinci fıkrası hükmüne göre yeniden verilen dilekçede aynı yanlışlıklar yapıldığı takdirde davanın reddedileceğinin davacıya duyurulmasına, davanın yenilenmesi hâlinde yeniden harç alınmamasına, davanın yenilenmemesi durumunda yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, kullanılmayan ... TL yürütmeyi durdurma harcı ile posta gideri avansından artan miktarın istemi halinde davacıya iadesine, kesin olarak 22/12/2022 tarihinde oybirliğiyle karar verildi.
