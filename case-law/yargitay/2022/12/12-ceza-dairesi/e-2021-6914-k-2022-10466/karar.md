@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/6914 E. , 2022/10466 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+... Bölge Adliye Mahkemesi 19. Ceza Dairesinin 07.09.2021 tarihli ve 2020/681 Esas, 2020/2568 Karar sayılı ek kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde, gereği düşünüldü:
+Sanık hakkında, Söke 1. Asliye Ceza Mahkemesi'nin TCK'nın 179/3-2, 53/1, 58/6-7 maddeleri uyarınca neticeten 3 ay hapis cezası ile mahkumiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine, ... Bölge Adliye Mahkemesi 19. Ceza Dairesince verilen 02.12.2010 tarihli esastan ret kararı ve bu karara yönelik sanığın temyiz başvurusu üzerine ... Bölge Adliye Mahkemesi 19. Ceza Dairesince verilen 07.09.2021 tarihli temyiz talebinin 5271 sayılı CMK 296/1 maddesi uyarınca REDDİNE dair ek karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanununun 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen "İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları" nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanunun 286 ncı maddenin üçüncü fıkra kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, 5271 sayılı Kanunun 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname' ye uygun olarak, oy birliğiyle ESASTAN REDDİNE,
+Dava dosyasının, 5271 sayılı Kanunun 304 üncü maddesinin birinci fıkrası uyarınca Söke 1. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22.12.2022 tarihinde karar verildi.
