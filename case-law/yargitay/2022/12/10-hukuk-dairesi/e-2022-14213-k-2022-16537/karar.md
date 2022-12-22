@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2022/14213 E. , 2022/16537 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No :
+
+Dava, davacının hizmet başlangıç tarihinin 01/06/1985 olarak tespiti istemine ilişkindir.
+Mahkemece, (Kapatılan) 21. Hukuk Dairesi’nin bozma ilamına uyularak yapılan yargılama sonucunda davanın Kurum yönünden kabulüne, davalı ... yönünden reddine karar verilmiştir.
+Hükmün, davalılardan SGK vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6552 sayılı Kanunun 11.09.2014 günü yürürlüğe giren 64. maddesiyle 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen 4. fıkrada, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, davanın Kuruma re'sen ihbar edileceği, ihbar üzerine davaya davalı yanında fer'î müdahil olarak katılan Kurumun, yanında katıldığı taraf başvurmasa dahi kanun yoluna başvurabileceği belirtilmiştir.
+Buna karşın, eldeki dava, kanun koyucunun gerçekleştirdiği düzenlemede öngörülen hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti değil, işverence yasal süresinde verilmekle zorunlu sigortalılık tescilinin dayanağını oluşturan bildirgede işe giriş günü olarak yazılı tarihin Kurumca kabul edilmemesi neticesinde anılan 1 günlük çalışma süresinin geçerliliğinin tespiti niteliğinde olduğundan 5521 sayılı Kanunun 7/4. maddesi kapsamı dışında bulunduğu belirgin olmakla, Bölge Adliye Mahkemesince, Kurum'un karar başlığındaki sıfatının feri müdahil olarak gösterilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Orhangazi 1. Asliye Hukuk Mahkemesinin Karar başlığında Sosyal Güvenlik Kurumu Başkanlığı karşısında yer alan ''feri müdahil'' ibaresinin silinerek yerine ''davalı'' ibaresinin yazılmasına, gerekçeli karar başlığı ile hükmün bu biçimiyle DÜZELTİLEREK ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine 22.12.2022 gününde oybirliğiyle karar verildi.
