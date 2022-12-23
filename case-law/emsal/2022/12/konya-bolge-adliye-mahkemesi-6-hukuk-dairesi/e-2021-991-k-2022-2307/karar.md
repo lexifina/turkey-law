@@ -1,0 +1,69 @@
+T.C. KONYA BAM ... HUKUK DAİRESİ Esas-Karar No:
+T.C.
+KONYA
+BÖLGE ADLİYE MAHKEMESİ
+... HUKUK DAİRESİ
+
+DOSYA NO :
+KARAR NO :
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN :
+ÜYE :
+ÜYE :
+KATİP :
+
+İNCELENEN KARARIN
+MAHKEMESİ : KONYA ... ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 19/02/2020
+NUMARASI : ... Esas - ... Karar
+
+İSTİNAF EDEN
+DAVACILAR :
+
+VEKİLİ :
+İSTİNAF EDEN DAVALI :
+VEKİLİ :
+DAVA : Şirket Ortağı Olunmadığının Tespiti ve Alacak
+
+İSTİNAF KARARININ
+KARAR TARİHİ : 23/12/2022
+YAZIM TARİHİ : 27/12/2022
+Davacılar tarafından davalı aleyhine Konya Asliye ... Ticaret Mahkemesi'nin ... esas sayılı dosyası ile açılan şirket ortağı olunmadığının tespiti ve alacak davasında 19/02/2020 tarihinde tesis edilen karar verilmesine yer olmadığına ilişkin karara karşı davalının istinaf kanun yoluna başvurması üzerine dava dosyasının dairemize geldiği anlaşılmakla üye hakimin görüşleri alındıktan sonra, dosya incelendiğinde;
+DAVA: Davacılar vekili dava dilekçesinde özetle; davacıların davalı şirkete ve iştiraki olan şirketlere değişik zamanlarda yüksek oranlarda kar payı dağıtılacağı, istediği zaman parasını kısmen veya tamamen geri alabileceği yönünde güven telkin edildiği için para verildiğini, müvekkilinin defalarca istemesine rağmen yatırdığı parayı geri alamadığını, davalı şirket yetkililerinin Türk Ticaret Kanunu, Bankacılık Kanunu, Sermaye Piyasası ve sair kanun hükümlerini ihlal ettiklerini ileri sürerek, geçersiz ortaklık ilişkisi nedeniyle fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik davalı tarafa verilen 1.000,00 Euro'nun ödeme tarihten itibaren işleyecek 3095 Sayılı Kanun'un 4/a maddesi uyarınca devlet bankalarının yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+
+Davacılar vekili 17/02/2020 tarihli ıslah dilekçesi ile talep miktarını 22.000,00 Euro'ya yükseltmiştir.
+CEVAP: Davalı şirket vekili cevap dilekçesinde özetle; dosya kapsamındaki belgelere ve SPK listelerine göre davacıların müvekkili şirketin ortağı olduğunu, ihtilafın 7194 Sayılı Yasanın 41. maddesi kapsamına girdiğinden sözü geçen yasa kapsamında karar verilmesine yer olmadığına dair hüküm kurulması gerektiğini, mahkeme aksi kanaatte ise davanın zaman aşımı ve hak düşürücü süre yönünden reddedilmesi gerektiğini, taraflar arasında haksız fiil ya da sebepsiz zenginleşme ilişkisinin mevcut olmadığını, tüm bu nedenlerle davanın öncelikle 7194 Sayılı Kanunun 41. maddesi gereğince karar verilmesine yer olmadığına dair karar verilmesi aksi halde davanın esastan reddine karar verilmesi, mahkeme masrafları ve vekalet ücretinin davacılardan tahsiline karar verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda; "...Resmi Gazete' de 07/12/2019 tarihinde yürürlüğe giren Dijital Hizmet Vergisi İle Bazı Kanunlarda ve 375 Sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanun' nun 41. Maddesine eklenen geçici 4. Madde gereğince dava hakkında BİR KARAR VERİLMESİNE YER OLMADIĞINA..." karar verilmiştir.
+İSTİNAF SEBEPLERİ: Davacılar vekili istinaf dilekçesinde özetle; 7194 sayılı yasanın 41. maddesiyle; 3332 sayılı yasaya eklenen geçici 4. maddenin anayasaya aykırı olduğunu ileri sürerek, yerel mahkeme kararının kaldırılmasına davanın kabulüne karar verilmesini talep etmiştir.
+Davalı şirket vekili istinaf dilekçesinde özetle; ilk derece mahkemesince 7194 sayılı yasanın 41. maddesiyle; 3332 sayılı yasaya eklenen geçici 4. madde uyarınca açılan dava hakkında karar verilmesine yer olmadığına karar verildiği halde gerekçe kısmında zamanaşımı ve hak düşürücü itirazlarının reddine karar verilmesinin usul ve yasaya uygun olmadığını savunarak, ilk derece mahkemesi kararının kaldırılmasına karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+Dava; davalı şirkete ortak olmadığının tespiti, kar payı alınması maksadıyla verilen paranın iadesi istemine ilişkindir.
+İstinaf incelemesi; Kamu düzenini ilgilendiren konularda re'sen, diğer yönlerden HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılmıştır.
+Davaya konu ... A.Ş'nin ünvanının ... A.Ş. olarak değiştirildiği, bilahare ... A.Ş.'ye devredilmesi suretiyle birleştirilmesine ve tasfiyesiz infisahına karar verildiği ve unvanının .... olarak değiştiği dosya kapsamından anlaşıldığı,
+Sermaye Piyasasının Teşviki, Sermayenin Tabana Yaygınlaştırılması Ve Ekonomiyi Düzenlemede Alınacak Tedbirler İle 5422 Sayılı Kurumlar Vergisi Kanunu, 213 Sayılı Vergi Usul Kanunu Ve 3182 Sayılı Bankalar Kanununda Değişiklik Yapılması Hakkında Kanun,
+Geçici Madde 4- (Ek:5/12/2019-7194/41 md.)31/12/2014 tarihine kadar, pay sahibi sayısı nedeniyle payları halka arz olunmuş sayılan ve payları borsada işlem gören anonim ortaklıklar tarafından doğrudan veya dolaylı olarak nominal ya da primli değer üzerinden pay veya pay adı altında satışı yapılmış olan her türlü araç, 6/12/2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanununun kaydileştirmeye ilişkin şartlarına tabi olmaksızın 29/6/1956 tarihli ve 6762 sayılı mülga Türk Ticaret Kanunu ile 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu kapsamında pay addolunur, bu ortaklıklara yapılan ödemeler pay karşılığı yapılmış kabul edilir ve ortaklık ilişkisi kurulmuş sayılır. Bu payların kaydileştirilmemiş olması ortaklık haklarına halel getirmeyeceği gibi ortaklık ilişkisinin kurulmadığı da iddia edilemez.
+Birinci fıkra kapsamında kurulmuş olan ortaklık ilişkileri hakkında; geçerli bir ortaklık ilişkisi bulunmadığı veya primli pay satışı yapıldığı ileri sürülerek sebepsiz zenginleşme, haksız fiil, sözleşme öncesi görüşmelere aykırılık veya sözleşmeye aykırılık nedenlerine dayalı olarak açılan ve kanun yolu incelemesindekiler dahil görülmekte olan menfi tespit, tazminat veya alacak davalarında, karar verilmesine yer olmadığına dair karar verilir ve yargılama gideri ile maktu vekalet ücreti ortaklık üzerinde bırakılır.
+Öncelikle; yasal düzenlemenin taraflar arasındaki hukuki ilişkiyi kapsayıp kapsamadığı ve davalı şirketin yasal düzenlemede belirtilen şirketlerden olup olmadığı yönünden delillerin değerlendirilmesi gerekmektedir.
+Davalı şirketin yasal düzenlemede verilen 31/12/2014 tarihinden önce, BIST (İMKB) yönetim kurulunun 23/10/2012 tarihli toplantısında ortaklığın paylarının halka arz edilmeksizin 2.ulusal pazarda 23/11/2012 tarihinden itibaren işlem görmesine karar verildiği ve 23/11/2012 tarihinden itibaren işlem görmeye başladığı mevcut delillerden anlaşılmaktadır.
+Somut olayda; davacıların yatırım maksadı ile davalı şirkete para verdiğini, verilen para karşılığında kendisine "ortaklık durum belgesi" ve hisse senetleri verildiğini istenmesine rağmen parasının iade edilmediğini verdiği paranın faizi ile tahsilini, davalı tarafın ise; davacılardan davalı şirkete para verilmişse; şirkete ortak olmak maksadıyla verildiğini, kendisine verdiği para karşılığında nominal bedelli hisse senedi verildiğini, davacıların şirket pay sahibi olarak şirket kayıtlarına kaydedildiğini Anonim şirket olan davalının 6762 sayılı TK'nın 329 ve 405. maddelerindeki düzenleme gereğince kendi hisselerini temellük etmesinin ve bunun sonucu olarak yatırılan paranın iadesinin mümkün olmadığını aksinin kabulü durumunda ise; davanın süresinde açılmadığını, alacağın zamanaşımına uğradığını belirterek davanın reddini talep etmiştir.
+Yukarıda yapılan açıklama ve tespitler nazara alındığında; taraflar arasında görülmekte olan davanın 05/12/2019 tarihinde 3332 sayılı yasaya eklenen geçici 4. madde kapsamında olduğu göz önünde bulundurulduğunda;
+Davacılar vekilinin istinaf talebinin incelenmesinde, her ne kadar ilk derece mahkemesince verilen karara karşı yukarıda yazılı gerekçelerle davacılar vekili tarafından istinaf kanun yoluna başvurulmuş ise de, davacılar vekilinin 20/04/2021 tarihli dilekçesi ile istinaf talebinden feragat ettiğini bildirdiği, davacılar vekilinin vekaletnamesinde kanun yollarından feragate ilişkin hüküm bulunduğu, konu nizanın tarafların üzerinde serbestçe tasarruf edebilecekleri türden olduğu ve dosyanın henüz karara bağlanmadığı anlaşıldığından, HMK'nın 349/2 maddesi gereğince davacılar vekilinin istinaf başvuru talebinin feragat nedeniyle reddine karar vermek gerekmiştir.
+Davalı şirket vekilinin istinaf talebinin incelenmesinde, zamanaşımı def’i ile hak düşürücü süreye ilişkin itirazlarının incelenmesi sonuca etkili olmadığından; ilk derece mahkemesinin, yasal düzenleme doğrultusunda açılan dava hakkında karar verilmesine yer olmadığına yönelik delilleri takdir ve değerlendirmesinde hukuka aykırılık bulunmadığı kanaatiyle, davalı şirket vekilinin istinaf başvuru talebinin HMK'nın 353/1.b.1 maddesi gereğince esastan reddine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1- Davacılar vekilinin istinaf başvuru talebinin FERAGAT nedeniyle REDDİNE,
+2- Davalı şirket vekilinin istinaf başvuru talebinin ESASTAN REDDİNE,
+3- Alınması gereken 80,70 TL harçtan, peşin alınan 118,60 TL harcın mahsubu ile fazla yatırıldığı anlaşılan 37,90 TL harcın karar kesinleştiğinde ve talep halinde davacılara iadesine,
+4- Alınması gereken 80,70 TL harçtan, peşin alınan 59,30 TL harcın mahsubu ile bakiye 21,40 TL karar ve ilam harcının davalı şirketten tahsili ile hazineye irad kaydına,
+5- İstinaf incelemesi sırasında duruşma açılmadığından ücret-i vekalet ile ilgili hüküm kurulmasına yer olmadığına,
+6- İstinafa başvuranlar tarafından yapılan istinaf yargılama giderlerinin üzerlerinde bırakılmasına,
+7- Hukuk Muhakemeleri Kanunu’nun 359/4.maddesi gereğince kararın tebliği işlemlerinin Dairemiz tarafından yapılmasına,
+8- Kararın temyiz edilmeden kesinleşmesi halinde dava dosyasının İlk Derece Mahkemesine gönderilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda verilen kararın HMK'nın 361/1 maddesi gereğince taraflara tebliğinden itibaren iki hafta içerisinde Dairemize, temyiz edenin bulunduğu yer Bölge Adliye Mahkemesi Hukuk Dairesine veya İlk Derece Mahkemesine verilecek dilekçe ile temyiz kanun yoluna başvurma talebinde bulunulabileceğine 23/12/2022 tarihinde oybirliği ile karar verildi.
+
+Başkan ... Üye ... Üye ... Katip ...
+e-imzalıdır e-imzalıdır e-imzalıdır e-imzalıdır
+
+R.T
