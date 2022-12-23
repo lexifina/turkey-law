@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2022/6439 E. , 2022/8006 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Manisa 2. Sulh Hukuk Mahkemesi
+
+Talep eden vekili tarafından, 21.06.2022 tarihinde verilen dilekçeyle delil tespiti istenmesi üzerine yapılan inceleme sonunda; istemin hukuki yarar yokluğundan reddine dair kesin olarak verilen 22.06.2022 tarihli çekişmesiz yargı işinin İzmir Bölge Adliye Mahkemesince 1. Hukuk Dairesince istinaf yoluyla incelenmesi delil tespiti isteyen vekili tarafından talep edilmiştir. İzmir Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin 6100 sayılı HMK'nın 352. maddesi gereğince usulden reddine dair kesin olarak verilen kararın delil tespiti isteyen tarafından temyiz edilmesi üzerine İzmir Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından 18.10.2022 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın delil tespiti isteyen vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine, temyiz olunan kararda yazılı gerekçelere ve özellikle 6100 sayılı HMK'nın temyiz edilemeyen kararlar başlıklı 362/1-b. maddesinde "4 üncü maddede gösterilen davalar ile (23/06/1965 tarihli ve 634 sayılı Kat Mülkiyetleri Kanunundan doğup taşınmazın ayına ilişkin olan davalar hariç) özel kanunlarda sulh hukuk mahkemesinin görevine girdiği belirtilen davalarla ilgili kararlar" hükmü dikkate alındığında, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun İzmir Bölge Adliye Mahkemesi 1. Hukuk Dairesinin ek kararının ONANMASINA, onama harcı peşin alındığından yeniden alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 23.12.2022 tarihinde oy birliği ile karar verildi.
