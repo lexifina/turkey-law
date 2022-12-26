@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/16636 E. , 2022/10303 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İstanbul 14. Ağır Ceza Mahkemesi
+Suç : Terör örgütü propagandası yapmak
+Hüküm : 3713 sayılı Kanun 7/2 cümle, 53. maddeleri uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge adliye mahkemesince verilen hükümlerin, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-3713 sayılı Kanunun 7/2. fıkrasında tanımlanan terör örgütünün propagandasını yapma suçunun unsurları 11.4.2013 tarihli 6459 sayılı Kanunun 8. maddesi ile değiştirilerek ''Terör örgütünün, cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek şekilde'' propaganda yapmayı yaptırıma bağlamıştır.
+Terör örgütü propagandası yapma suçunun oluşması için; terör örgütü ile ilgili bir öğretinin, düşüncenin veya inancın başkalarına tanıtılması, benimsetilmesi ya da yayılması amacıyla yapılmasının yanında terör örgütünün cebir, şiddet ve tehdit içeren yöntemlerini meşru gösterecek, bu yöntemleri övecek ya da bu yöntemlere başvurmayı teşvik edecek şekilde yapılması gerekmektedir.
+Yukarıda yapılan açıklamalar ışığında; sanığın nezarethanede eli kelepçeli vaziyette bulunduğu sırada nezarethanenin duvarını elindeki çelik kelepçeyle kazımak suretiyle "DHKP/C, Elif, Şafak, Bahtiyar, Yıkılacak Saraylar!/ DEV-GENÇ" şeklinde yazı yazdığı olayda; yazının muhatap kitle üzerindeki etkisi nazara alındığında, fiilin terör örgütü ile ilgili ve bu örgütün cebir, şiddet veya tehdit içeren yöntemleri ilişkin olmakla birlikte bu yöntemleri bir başkasına tanıtmak, benimsetmek ve yaymak amacı taşımadığı anlaşılmakla 3713 sayılı Kanunun 7/2. maddesinde yazılı silahlı terör örgütünün propagandasını yapma suçunu oluşturmayacağı gözetilmeksizin, delillerin değerlendirilmesinde düşülen yanılgı neticesinde atılı suçtan beraati yerine mahkumiyetine hükmedilmesi,
+2-İstanbul Bölge Adliye Mahkemesi Ceza Dairesince 5271 sayılı duruşma açılıp sonucuna göre ilk derece mahkemesi hükmü kaldırılarak yeniden hüküm kurulması gerekirken, kanun maddesine yanlış anlam yüklenerek duruşma açılmaksızın evrak üzerinde sanık hakkında TCK'nın 44. maddesinin uygulama alanı bulunmadığı halde kamu malına zarar verme suçundan belirlenen hapis cezasının hükümden tamamen çıkarılması suretiyle CMK’nın 280/1-e maddesine muhalefet edilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.10.2022 tarihinde oy birliği ile karar verildi.
