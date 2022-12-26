@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/9977 E. , 2022/14915 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 01/06/2022 gün ve 2022/181 E. 2022/282 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/12/2022 tarihinde oy birliğiyle karar verildi.
