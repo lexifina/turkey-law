@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2022/12451 E. , 2022/19191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kabahatler Kanununun 27/7. maddesinde yer alan “Kovuşturma konusu fiilin suç değil de kabahat oluşturduğu gerekçesiyle idarî yaptırım kararı verilmesi halinde; fiilin suç oluşturmaması nedeniyle verilen beraat kararına karşı kanun yoluna gidildiği takdirde, idarî yaptırım kararına karşı itiraz da bu kanun yolu merciinde incelenir.” düzenlemesi karşısında, dava konusu makaronlar yönüyle, sanık ... hakkında beraat kararı verilmeksizin idari yaptırım kararı uygulanmasına yer olmadığına hükmedildiği ve 5326 sayılı Kabahatler Kanunun 29.maddesi uyarınca idari yaptırım uygulanmasına yer olmadığına ilişkin kararlara karşı itiraz edilmesi mümkün olup, kararın temyizi kabil olmadığından, katılan ... vekilinin bu karara yönelen temyiz istemi itiraz mahiyetinde kabul edilerek gereği mahallinde değerlendirilmek üzere incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.12.2022 tarihinde oy birliğiyle karar verildi.
