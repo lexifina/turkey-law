@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2022/12773 E. , 2022/19197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın eyleminin 4733 sayılı Yasanın 8/4. maddesinde öngörülen cezanın türü ve üst sınırı itibarıyla 5237 sayılı TCK'nun 66/1-e ve 67/2-d maddelerine göre 8 yıllık asli zamanaşımı süresine tabi olduğu, mahkemece sanığın savunmasının alındığı 31.10.2012 tarihinden itibaren 8 yıllık asli zamanaşımı süresinin dolduğu gerekçesiyle düşme kararı verilmiş ise de dava zamanaşımını kesen son işlemin sanık hakkında kurulan 05.02.2013 tarihli mahkumiyet kararı olduğu, bu nedenle anılan tarihten itibaren bozma sonrası kurulan 10.02.2022 tarihli hükme kadar 5237 sayılı TCK'nun 66/1-e ve TCK'nun 67/2-d maddelerinde öngörülen 8 yıllık asli zamanaşımı süresinin tamamlanmış olduğu gerekçesiyle düşme kararı verilmesi yerine savunma tarihinden itibaren 8 yıllık dava zamanaşımı süresinin hesaplanması suretiyle yazılı şekilde karar verilmesi sonuca etkili görülmediğinden katılan ... Bakanlığı vekilinin temyiz itirazlarının reddiyle sonucu itibarıyla doğru olan hükmün ONANMASINA, 26.12.2022 tarihinde oy birliğiyle karar verildi.
