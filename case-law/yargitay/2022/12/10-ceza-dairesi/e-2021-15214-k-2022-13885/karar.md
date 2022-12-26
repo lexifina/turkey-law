@@ -1,0 +1,23 @@
+10. Ceza Dairesi 2021/15214 E. , 2022/13885 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a)Mahkûmiyet; Osmaniye 1. Ağır Ceza Mahkemesinin 15/12/2020 tarihli, 2019/657 esas ve 2020/269 sayılı kararı
+b) İlk derece mahkemesi hükmünün düzeltilerek istinaf başvurularının esastan reddi (sanıklar ... ve ... hakkında)
+c) İstinaf başvurusunun esastan reddi (sanık ... hakkında)
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A)Sanıklar ... ve ... hakkındaki hükümlerin incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanıklar müdafilerinin dilekçelerinde belirttikleri temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanıklara verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca birer ay ara ile 20 eşit taksit ile alınmasına, taksitlerden birinin zamanında ödenmemesi halinde tamamının bir defada tahsil edileceğine karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı” hususu belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz istekleri bu nedenle yerinde olduğundan, CMK'nın 302. maddesi gereğince hükümlerin BOZULMASINA, ancak bu durumların
+yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+Hüküm fıkrasının, sanıklara verilen adli para cezasının taksitlendirilmesine ilişkin paragraflarında “... tamamının tahsil edileceğinin ” ibarelerinden sonra gelmek üzere "ve ödenmeyen adli para cezasının hapse çevrileceğinin” ibarelerinin eklenmesi suretiyle, hukuka aykırılıkların DÜZELTİLEREK, diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükümlerine yönelik temyiz isteklerinin ESASTAN REDDİNE,
+B)Sanık ... hakkındaki hükmün incelenmesinde:
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık müdafiinin dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+CMK'nın 280/1-a maddesi gereğince Bölge Adliye Mahkemesince "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303'üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verilebileceği düzenlenmiş olup,bu kapsama girmeyen şekilde bölge adliye mahkemesince, "temel cezanın tayininde alt sınırdan uzaklaşmayı gerektiren nedenlerin bulunmaması gerekçesiyle temel cezanın alt sınıra indirilmesi" ve "zincirleme suç hükümleri uygulanırken daha önce belirlenen artırım oranının değiştirilmesi" hususlarında karar verilebilmesi için, CMK'nın 280/1-g maddesi uyarınca duruşma açılarak, delil değerlendirilmesi yapıldıktan sonra hüküm kurulması gerektiği gözetilmeyerek, duruşma açılmadan istinaf başvurusunun düzeltilerek esastan reddine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, sanığın kazanılmış hakları saklı tutularak, diğer yönleri incelenmeksizin hükmün BOZULMASINA, tutuklama koşullarında değişiklik bulunmaması ve tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/2. maddesi uyarınca dosyanın Adana Bölge Adliye Mahkemesi 16. Ceza Dairesine, kararın bir örneğinin Osmaniye 1. Ağır Ceza Mahkemesine gönderilmesine,
+26.12.2022 tarihinde oy birliği ile karar verildi.
