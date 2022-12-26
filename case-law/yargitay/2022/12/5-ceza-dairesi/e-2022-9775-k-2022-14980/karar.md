@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/9775 E. , 2022/14980 K.
+
+"İçtihat Metni"Tehdit ve şantaj suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 7. Asliye Ceza Mahkemesiyle ... 10. Asliye Ceza Mahkemesi ve ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 15/09/2021 gün ve 2021/386 E. 2021/778 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/12/2022 tarihinde oy birliğiyle karar verildi.
