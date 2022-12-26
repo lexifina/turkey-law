@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2021/21705 E. , 2022/17753 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 22. fıkrasında, bu Kanun’da hüküm bulunmayan hallerde Hukuk Usulü Muhakemeleri Kanunu'nun hükümlerinin sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı belirtilmiştir. Karar tarihinde yürürlükte bulunan 6100 sayılı HMK’nın 27. maddesinde; davanın tarafları, müdahiller ve yargılamanın diğer ilgililerinin, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olduklarını ve bu hakkın yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkı ile mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içerdiği belirtilmektedir.
+Dosya kapsamından; Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının taraflara tebliğ edildiğine ilişkin tebligat parçalarının dosya içerisinde ve UYAP kaydında yer almadığı görülmüştür. Bu durumda yukarıda açıklanan hukuki dinlenilme hakkı kapsamında taraflara, İtiraz Hakem Heyeti kararının tebliğ edilip edilmediğinin belirlenerek tebliğ edilmiş ise tebligat parçasının dosya içerisine eklenmesi, tebliğ edilmemiş ise Tebligat Kanunu hükümlerine göre usulüne uygun tebliği ile temyiz süresinin beklenmesi, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi, için dosyanın İtiraz Hakem Heyeti'ne iletilmek üzere, İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 11. Asliye Ticaret Mahkemesine, GERİ ÇEVRİLMESİNE, 26.12.2022 tarihinde oybirliğiyle karar verildi.
