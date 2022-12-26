@@ -1,0 +1,56 @@
+T.C. ... BAM ... HUKUK DAİRESİ
+T.C.
+...
+BÖLGE ADLİYE MAHKEMESİ
+... HUKUK DAİRESİ
+
+DOSYA NO : ...
+KARAR NO : ...
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ... (...)
+ÜYE : ... (...)
+ÜYE : ... (...)
+KATİP : ... (...)
+
+İNCELENEN KARARIN
+MAHKEMESİ : . ASLİYE TİCARET MAHKEMESİ
+TARİHİ :.. (Ara Karar/D.İş)
+NUMARASI :...D.İş/Esas ... D.İş/Karar
+
+DAVACI : ...
+VEKİLİ : Av. ...
+.
+DAVALI : ...
+DAVANIN KONUSU : İhtiyati Haciz
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : ...
+
+Yukarıda bilgileri yazılı karara karşı yapılan istinaf başvurusu ile ilgili olarak;
+GEREĞİ DÜŞÜNÜLDÜ :
+Dosyanın yapılan incelemesinde, davacı/alacaklı ....San.Tic.A.Şirketi vekili tarafından ihtiyati haciz talebinde bulunulmuş, mahkemece ... tarih ... D.İş/Esas ... D.İş/karar sayılı kararı ile talebin reddine karar verildiği, bu karara karşı davacı/alacaklı tarafından istinaf kanun yoluna gelinmiş olduğu; ancak, mahkemece gerekçeli kararın ve davacı/alacaklıya ait istinaf başvuru dilekçesinin borçlu ...Tic.Ltd Şirketine tebliğe çıkarılmadığı görülmüştür.
+6100 sayılı HMK'nın 347-(1) maddesi uyarınca değişik iş kararının ve istinaf dilekçesinin karşı tarafa tebliği zorunludur. HMK'nın 27. maddesi gereğince de karşı tarafların hukuki dinlenilme hakkı mevcuttur.
+Değişik iş kararının ve istinaf başvuru dilekçesinin karşı tarafla tebliğ edildiğine ilişkin dosya kapsamında ve UYAP'tan yapılan incelemede herhangi bir bilgi ve belge bulunmadığı anlaşılmaktadır.
+Buna göre; değişik iş kararının ve ihtiyati haciz talep edenin istinaf talepli dilekçesinin, karşı taraflara usulünce tebliğinin ve 6100 sayılı HMK'nın 347-(1) maddesinde bahsi geçen istinaf ve istinafa cevap sürelerinin beklenmesi ve Değişik İş Kararına karşı istinaf başvurusunda bulunulması ya da talep edenin istinaf başvurusuna karşı taraflar tarafından cevap dilekçesi ibraz edilmesi halinde bu dilekçelerin de dosya kapsamına alınarak dosyanın Dairemize gönderilmesi gerekmektedir.
+HÜKÜM : Yukarıda Açıklanan Gerekçe ile;
+Yukarıda açıklanan eksiklerin giderilerek hasıl olacak sonucuna göre işlem yapıldıktan sonra dairemize gönderilmek üzere dosyanın İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE,
+İlişkin; dosya üzerinde yapılan ön inceleme sonunda HMK'nın 352. maddesi uyarınca oy birliği ile kesin olarak karar verildi...
+
+...
+Başkan
+...
+¸e-imza
+...
+Üye
+...
+¸e-imza
+...
+Üye
+...
+¸e-imza
+...
+Katip
+...
+¸e-imza
