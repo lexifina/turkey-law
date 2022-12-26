@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2020/17233 E. , 2022/13866 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine
+mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan yapılan yargılamada, 05/03/2013 tarihli karar ile verilen tedavi ve denetimli serbestlik tedbiri kararına sanık müdafiinin itiraz etmesine rağmen, Mahkemece hükmedilen tedavi ve denetimli serbestlik tedbiri kararı yönünden kesinleşme işlemi yapılarak dosyanın infazı için denetimli serbestlik müdürlüğüne gönderildiği, sanığın tedbirin gerektirdiği yükümlülüklere uymadığının bildirilmesi üzerine dosya yeniden ele alınarak 01/04/2016 tarihli karar ile sanığın mahkûmiyetine karar verildiği ancak; kullanmak için uyuşturucu madde bulundurma suçundan verilen tedavi ve denetimli serbestlik tedbiri kararına yönelik sanık müdafiinin itirazının değerlendirilmesinde, Yargıtay (Kapatılan) 20. Ceza Dairesinin 19/02/2019 tarihli 2015/10716 esas ve 2019/1005 sayılı ilamı ile itiraz kanun yoluna tabi olması nedeniyle iadesine karar verilmesinin ardından, sanık müdafiinin itirazının, Ordu 1. Ağır Ceza Mahkemesinin 2019/334 D. İş sayılı dosyası üzerinden değerlendirilerek, 03/04/2019 tarihinde itirazın reddine karar verildiği, dolayısıyla sanık hakkında verilen 05/03/2013 tarihli tedavi ve denetimli serbestlik tedbiri kararının 03/04/2019 tarihinde kesinleştiği, karar kesinleşmeden yapılan tüm işlemlerin hukuki değerden yoksun olduğu gözetilerek yapılan incelemede,
+Sanığın iddianame uyarınca sorgusunun yapıldığı 01/02/2013 tarihinden itibaren, temyiz incelemesinin yapıldığı tarihe kadar 5237 sayılı TCK’nın 66. maddesinin 1. fıkrasının (e) bendinde öngörülen 8 yıllık dava zamanaşımı süresinin dolduğu anlaşıldığından; diğer yönleri incelenmeksizin hükmün BOZULMASINA; bozma sebebine göre, 5320 sayılı Kanun'un 8. maddesinin 1. fıkrası ve 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223. maddesinin 8. fıkrası gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 26/12/2022 tarihinde oy birliği ile karar verildi.
