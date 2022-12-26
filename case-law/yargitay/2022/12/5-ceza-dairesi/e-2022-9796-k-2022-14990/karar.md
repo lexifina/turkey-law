@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/9796 E. , 2022/14990 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 24. Ağır Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 24. Ağır Ceza Mahkemesinin 19/09/2022 gün ve 2022/308 E. 2022/304 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/12/2022 tarihinde oy birliğiyle karar verildi.
