@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/5618 E. , 2022/10617 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; olay günü sanığın sürücülüğünü yaptığı, kaçak sigara taşıyan aracın polis ekiplerinin dur ihtarına uymayarak kaçtığı ihbarı üzerine tespit edilen araca polis ekiplerince yine dur ihtarında bulunulduğu, aracın ihtarlara uymayarak süratli bir şekilde ve kural ihlali yaparak kaçmaya devam ettiği, polis ekiplerince yapılan takip neticesinde yakalandığı olayda;
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan "Basit Yargılama Usulü'' başlıklı 251. maddenin 1. fıkrasında yer alan ''Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.'' şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına uyularak yapılan yargılamada mahkemece basit yargılama usulünün uygulanmamasına karar verilerek genel hükümlere göre yargılamaya devam edilip karar verildiği anlaşıldığından, tebliğnamede bozma öneren görüşe iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın suç işleme kastı ile hareket etmediğine, suçun unsurlarının oluşmadığına, ceza miktarına ve sair nedenlere ilişkin temyiz sebeplerinin reddiyle, hükmün isteme aykırı olarak ONANMASINA; 26/12/2022 tarihinde oybirliğiyle karar verildi.
