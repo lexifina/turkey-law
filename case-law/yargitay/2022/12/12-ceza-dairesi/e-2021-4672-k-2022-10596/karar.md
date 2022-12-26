@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/4672 E. , 2022/10596 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... Anadolu 4. Ağır Ceza Mahkemesinin 2014/181 Esas – 2015/145 Karar sayılı ceza dosyası kapsamında, davacının Türkiye Cumhuriyeti İcra Vekilleri Heyetini cebren ıskat veya vazife görmekten cebren men etmeye teşebbüs suçundan 11.02.2011 – 09.10.2013 tarihleri arasında 971 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 03.06.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 15.000 TL maddi, 1.000.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece maddi tazminat talebinin reddine, 130.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine, Dairemizce yapılan incelemede hükmedilen manevi tazminatın eksik olduğu gerekçesi ile hükmün bozulması üzerine, yerel mahkemece 240.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilin hükmedilen tazminat miktarının fazla olduğuna ilişkin tüm temyiz sebeplerinin reddiyle hükmün, isteme uygun olarak ONANMASINA, 26.12.2022 tarihinde oybirliğiyle karar verildi
