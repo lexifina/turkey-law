@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/6120 E. , 2022/10679 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 11.10.2018 tarihli, 2018/2219 Esas – 2018/1557 Karar sayılı "düzeltilerek istinaf başvurusunun esastan reddine" ilişkin kararı davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Davacıya ait nüfus kayıt örneğine göre, davacının dava açıldıktan sonra ancak hüküm tarihinden önce 05.11.2017 tarihinde öldüğünün anlaşılması karşısında, davacının yasal mirasçıları davadan haberdar edilip davaya devam edip etmeyecekleri sorularak sonucuna göre karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş olup, davalı vekilinin temyiz sebepleri bu nedenle yerinde görülmüş olduğundan, açıklanan nedenlerle isteme aykırı olarak, ... Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 11.10.2018 tarihli, 2018/2219 Esas – 2018/1557 Karar sayılı "düzeltilerek istinaf başvurusunun esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca sair yönler incelenmeksizin BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için ... Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 26.12.2022 tarihinde oy birliğiyle karar verildi.
