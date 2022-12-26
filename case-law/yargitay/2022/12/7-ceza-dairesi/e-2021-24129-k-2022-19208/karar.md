@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/24129 E. , 2022/19208 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nun 288 ve 294. maddeleri kapsamında sanığın belirttiği hukuka aykırılık nedenleri ile CMK’nun 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek, yapılan değerlendirmede:
+İlk derece mahkemesi tarafından verilen hükmün kaldırılarak yerine sanığın ağaç kesme suçundan mahkumiyetine dair verilen Bölge Adliye Mahkemesi kararına yönelik sanığın temyiz taleplerinin; suç tarihinde suça konu yerde olmadığı, kararın usul ve yasaya aykırı olarak verildiği, haksız teşdid yapıldığı, hakkında beraat kararı verilmesi gerektiğine yönelik olduğu ve ancak kurulan hükümde bozmayı gerektirecek bir hukuka aykırılık bulunmadığından, sanığın mahkumiyetine dair verilen karar hukuka uygun bulunmakla, sanığın temyiz isteminin, tebliğnameye aykırı olarak, CMK'nun 302/1. maddesi uyarınca ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Emirdağ Asliye Ceza Mahkemesi'ne, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 26/12/2022 tarihinde oy birliğiyle karar verildi.
