@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2022/14346 E. , 2022/19222 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi vekilinin 24.12.2020 tarihinde tebliğ edilen hükmü aynı tarihte temyiz ettiği anlaşılmakla yapılan incelemede;
+I-Sanık ... hakkında 19.03.2008 tarihinde gerçekleşen eylemleri bakımından, 04.07.2008 tarihli, 2008/219 esas sayılı iddianame ile açılan davada kurulan düşme hükümlerine yönelik incelemede;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre, katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanıklar ... ve ... hakkında 23.02.2014 tarihinde gerçekleşen eylemler bakımından, 05.04.2014 tarihli, 2014/291 esas sayılı iddianame ile açılan dava yönünden kurulan hükümlere yönelik incelemede;
+5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklindeki düzenleme karşısında; Bölge Adliye Mahkemelerinin göreve başlama tarihinden sonra 26.11.2020 tarihinde verilmiş olan hükmün istinaf kanun yoluna tabi olduğu anlaşılmakla, istinaf incelemesinin yapılması için dosyanın görevli ve yetkili Bölge Adliye Mahkemesi'nin ilgili dairesine gönderilmek üzere incelenmeksizin İADESİNE, 26.12.2022 tarihinde oy birliğiyle karar verildi.
