@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10199 E. , 2022/14805 K.
+
+"İçtihat Metni"İnfaza ilişkin karar hakkında yapılan inceleme sırasında; ... İnfaz Hakimliğiyle ... İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... İnfaz Hakimliğinin yetkisizlik kararı üzerine dosyayı ele alan ... İnfaz Hakimliği tarafından verilen yetkisizlik kararı ile dosyanın ... İnfaz Hakimliği yerine Dairemize gönderildiği, ... İnfaz Hakimliği tarafından usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 26/12/2022 tarihinde oy birliğiyle karar verildi.
