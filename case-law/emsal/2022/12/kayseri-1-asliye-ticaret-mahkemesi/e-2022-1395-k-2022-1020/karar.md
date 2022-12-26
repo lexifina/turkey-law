@@ -1,0 +1,39 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+HAKİM : ...
+KATİP : ...
+DAVACI :...
+VEKİLİ : Av. ...
+DAVALI : ...
+DAVA : Tapu İptali Ve Tescil
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 26/12/2022
+Mahkememizde görülmekte olan Tapu İptali Ve Tescil davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Müvekkilinin S.S. ... Konut Yapı Kooperatifi'nin üyesi olup tüm karşı edimlerini yerine getirdiğini, ...'ın ise kooperatifin yapmış olduğu arsa sahibi konumunda olduğunu, davalı kooperatifin KKİS gereğince diğer davalılara devri gereken daireleri devrettiğini, dava konusu dairenin yapılan sözleşme gereğince kooperatife devri gereken daireleri devrettiğini, dava konusu dairenin kooperatife devredilmesi gerektiğini, dava konusu dairenin Kayseri ... Noterliği'nin ... tarih ... numaralı kura zaptında müvekkiline isabet ettiğini, ilgili dairenin müvekkiline tahsis edildiğini ancak müvekkilinin tescil talebinin davalı kooperatifçe yerine getirilmediğini, müvekkilinin davalı kooperatife 156.750,00 TL ödeme yaptığını, müvekkilinin kooperatife en yüksek aidat ödeyen üyelerden olduğunu diğer üyelerin 115.000,00 - 150.000,00 TL arasında ödemelerinin bulunmasına rağmen dairelerinin tescil edildiğini, Kooperatifler Kanunu'nun 23. Maddesi'nin amir hükmünde olduğunu ileri sürerek; davanın Kayseri ... Asliye Ticaret Mahkemesi'nin ... esas sayılı dosyası ile birleştirilmesine, davanın kabulü ile, Kayseri ili, ... İlçesi ... Mah. ... ada ... parsel ... bağımsız bölüm numaralı dairelerin müvekkili adına tesciline, yargılama giderleri ve vekalet ücretinin davalı taraf üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE : Dava, tapu iptali ve tescil istemine ilişkindir.
+Mahkememizce yapılan değerlendirmelerde Kayseri ... Asliye Ticaret Mahkemesi'nin ... esas sayılı dava dosyası üzerinden görülen davada da davacının işbu dosya davacısı ... olduğu, davalılarının ..., ... ve S.S. ... Konut Yapı Kooperatifi olduğu, davanın Kayseri ili, ... ilçesi, ... Mah. ... ada ... parsel de bulunan ... ve ... bağımsız bölüm numaralı taşınmazların tapu kaydının iptali ve davacı adına tescili talebine ilişkin olduğu, ... esas sayılı davada yargılamaya devam edildiği, dosyanın derdest olup duruşmasının ... gününe bırakıldığı görülmüştür.
+Kayseri ... Asliye Ticaret Mahkemesi'nin ... esas sayılı davasının işbu dava dosyasından daha önce açıldığı ve her iki davada da uyuşmazlık noktalarının tapu iptali ve tescil talebinde toplandığı, delilerin birlikte toplanıp davaların birlikte görülüp sonuçlandırılmasında yargılamanın çabukluğu ve ucuzluğu ilkeleri uyarınca yarar bulunduğu, bu şekilde olası çelişkili kararların da önüne geçileceği, aralarında şahsi, fiili ve hukuki bağlantı bulunması nedeniyle davaların birleştirilerek görülmesinde pek çok yarar bulunduğu kanaatine varılmış ve tüm nedenlerle HMK'nun 166. maddesi gereğince dava dosyasının daha önce açılan Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası üzerinden birleştirilmesine, mahkememiz esasının bu şekilde kapatılmasına, yargılamaya Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası üzerinden devam edilmesine karar vermek gerekmiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere
+1-Mahkememizin işbu dosyası ile Kayseri ... Asliye Ticaret Mahkemesi'nin ... esas sayılı dosyası arasında bağlantı bulunması nedeni ile HMK'nun 166. Maddesi gereğince işbu davanın Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası üzerinde BİRLEŞTİRİLMESİNE,
+2-Birleştirme kararının HMK'nun 166/3 maddesi gereğince derhal birleştirilen dava dosyasına müzekkere ile bildirilmesine,
+3-İşbu dava dosyasının birleştirme nedeni ile kapatılmasına,
+4-Yargılamaya Kayseri ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası üzerinden devamına,
+5-Yargılama harçları, vekalet ücreti ve yargılama giderlerinin birleştirilen dosya üzerinden dikkate alınmasına,
+Dair, tarafların yokluğunda, gerekçeli kararın tebliğinden itibaren HMK'nın 341/1. maddesi uyarınca 2 haftalık yasal süre içinde Kayseri Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı. ...
+
+Katip ...
+¸e-imzalı
+
+Hakim ...
+¸e-imzalı
+
+*5070 sayılı Kanun hükümlerine uygun olarak elektronik imza ile imzalanmıştır.*
