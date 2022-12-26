@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/5040 E. , 2022/10614 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; 181 promil alkollü vaziyette ... kullanmak suretiyle trafik güvenliğini tehlikeye soktuğu tespit edilen sanık hakkında;
+5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanunun 24. maddesi yeniden düzenlenmiş olan "Basit Yargılama Usulü'' başlıklı 251. maddenin 1. fıkrasında yer alan ''Asliye Ceza Mahkemesince iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı 2 yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.'' şeklindeki düzenlemeye göre basit yargılama usulünün uygulanıp uygulanmama takdirinin mahkemeye bırakıldığı, bozma ilamına eylemli uyularak yapılan yargılamada mahkemece basit yargılama usulünün uygulanmamasına karar verilerek genel hükümlere göre yargılamaya devam edilip karar verildiği anlaşılmakla yapılan incelemede,
+Mahkemece bozmaya uyma kararı verilmeden yargılamaya devamla hüküm kurulması, yasaya aykırı olmakla birlikte ilamda gösterilen esaslara uygun karar verildiği anlaşılmakla, bu husus bozma nedeni yapılmamıştır.
+Sanığın adli sicil kaydı incelendiğinde, ... 2. Sulh Ceza Mahkemesinin 15/04/2014 tarih ve 2014/69-2014/269 sayılı ilamında TCK'nın 179/3-2 maddesi gereğince 3.000,00 TL adli para cezasına ilişkin mahkumiyetinin daha ağır cezayı içermesi sebebiyle tekerrüre esas alınması gerekirken, yazılı şekilde, Soma 2. Ceza Mahkemesinin 23/03/2015 tarih ve 2014/1074 - 2015/336 sayılı ilamındaki 500,00 TL adli para cezasına ilişkin mahkumiyetin tekerrüre esas alınması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozma ilamına eylemli uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kararın eksik inceleme ile verildiğine, usul ve yasaya aykırı olduğuna ve sair nedenlere ilişkin temyiz sebeplerinin reddiyle, hükmün isteme aykırı olarak ONANMASINA; 26/12/2022 tarihinde oybirliğiyle karar verildi.
