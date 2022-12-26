@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2021/14700 E. , 2022/13880 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL 11. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : İlamın aynen muhafazasına ve infazın devamına
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükümlü hakkında uyuşturucu madde ticareti yapma suçundan İstanbul 3 Nolu Devlet Güvenlik Mahkemesinin 08/10/1997 tarih, 1995/185 esas ve 1997/426 sayılı kararıyla 765 sayılı TCK'nın 403/5-6-7. ve 59/2. maddeleri gereğince 15 yıl hapis cezasına hükmedildiği, söz konusu cezanın Dairemizin 26/02/1998 tarih, 1997/14236 esas ve 1998/1506 sayılı ilamı ile onanarak kesinleştiği, hükmün infazı aşamasında İstanbul Cumhuriyet Başsavcılığının 25/10/2016 tarih ve 1999/1-424 sayılı yazıları ile sanık hakkındaki hükmün kesinleşmesinden sonra yürürlüğe giren 5237 sayılı TCK uyarınca tayin edilen cezanın yeniden takdir ve değerlendirme yapılmasının talep edilmesi üzerine, duruşma açılarak yapılan uyarlama yargılaması sonucunda İstanbul 11. Ağır Ceza Mahkemesinin 10/03/2017 tarih, 2016/332 esas ve 2017/66 sayılı kararı ile uyarlama talebinin reddine karar verildiği; Yargıtay Ceza Genel Kurulu'nun 27.12.2005 tarih, 2005/3-162 esas ve 2005/173 sayılı ilamında da belirtildiği üzere 5252 sayılı Kanun'un 9. maddesinin 1.fıkrasına göre, 765 sayılı Kanun döneminde işlenen suçtan sonra 5237 sayılı Kanun'un yürürlüğe girmesi nedeniyle, sonraki lehe yasa nedeniyle yapılan uyarlama yargılamasında verilen kararların hüküm niteliğinde olduğu ve bu hükümlerin itiraza kabil olmayıp temyizi mümkün kararlardan olduğu kabul edilerek yapılan incelemede;
+Kesinleşen hükme, dosyadaki delillere, 5252 sayılı Kanun'un 9. maddesine uygun biçimde değerlendirme yapılarak 765 sayılı TCK'nın lehe olduğunun belirlenmesi ve uyarlama talebinin reddi kararındaki gerekçeye göre; hükümlü müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 10/03/2017 tarihli ilamın aynen muhafazasına ve infazın devamına şeklinde verilen kararın ONANMASINA, 26/12/2022 tarihinde oy birliği ile karar verildi.
