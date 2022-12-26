@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2021/8155 E. , 2022/14791 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+HÜKÜM : 1) ... 3. Asliye Ceza Mahkemesinin 15/11/2017 tarihli ve 2015/405 Esas, 2017/710 sayılı Kararı ile; atılı suçtan beraat,
+2) ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 22/03/2018 tarihli ve 2018/44 Esas, 2018/358 sayılı Kararı ile; ilk derece mahkemesince verilen beraat hükmünün kaldırılarak zincirleme tefecilik suçundan mahkumiyet.
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelenerek gereği düşünüldü:
+Sanığa isnat edilen tefecilik suçunun suç tarihlerine göre lehe olan 7242 sayılı Kanun ile yapılan değişiklik öncesi 5237 sayılı TCK'nın 241/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun’un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, son suç tarihi olan 08/02/2010 ile inceleme günü arasında ilaveli dava zamanaşımı süresinin dolduğu anlaşıldığından hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 303/1-a ve 223/8. maddeleri gereğince zamanaşımı sebebiyle DÜŞMESİNE, dosyanın 28/02/2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi gereğince "... 3. Asliye Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere" Yargıtay C. Başsavcılığına TEVDİNE 26/12/2022 tarihinde oy birliğiyle karar verildi.
