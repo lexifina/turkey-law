@@ -1,0 +1,28 @@
+3. Ceza Dairesi 2022/13884 E. , 2022/10157 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ağır Ceza Mahkemesi
+Müştekiler : 1-Maliye Hazinesi 2-ÖSYM Başkanlığı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2 ve 3713 sayılı Kanunun 3, 5/1 maddeleri ile TCK'nın 221/4-2. cümlesi, 221/5, 62/1, 53/1-2-3, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet kararı
+Temyiz edenler : Sanık müdafii ve müştekiler vekilleri
+
+İlk derece mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü.
+ÖSYM Başkanlığı vekilinin resmi belgede sahtecilik ve kamu kurum ve kuruluşları aleyhine dolandırıcılık suçlarına ilişkin temyiz talebinde bulunduğu, anılan suçlar yönünden bozma öncesi ilk derece mahkemesice verilen beraat kararları hakkında dairemizin 21.06.2021 tarih ve 2020/4085 esas, 2021/4164 karar nolu ilamı ile kesin olarak karar verildiği anılan suçlarla ilgili yeni bir hüküm de kurulmadığı anlaşılmakla, ÖSYM Başkanlığının resmi belgede sahtecilik ve kamu kurum ve kuruluşları aleyhine dolandırıcılık suçlarına yönelik temyiz talepleri kapsam dışı bırakılarak yapılan incelemede:
+ÖSYM Başkanlığı ve Maliye Hazinesi vekillerinin silahlı terör örgütüne üye olma suçundan kurulan hükümlere yönelik temyiz itirazları ile ilgili olarak;
+Silahlı terör örgütüne üye olma suçunun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan Maliye Hazinesi ve ÖSYM Başkanlığının ilk derece mahkemesince davaya katılmalarına
+ilişkin verilen kararlar hukuki değerden yoksun olup hükmü temyiz yetkisi vermeyeceğinden CMK'nın 296/1. maddesi gereğince temyiz taleplerinin REDDİNE,
+Diğer temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık müdafiinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede:
+1-Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği, kanunda öngörülen suç tipine uyduğu anlaşılmakla sanık müdafiinin yerinde görülmeyen diğer temyiz isteminin reddine, ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu yasa dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır.
+TCK’nın 221/4. fıkrasının 2. cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 esas 2015/1292 karar 26.10.2015 tarih, 2015/1565-3464 karar).
+TCK’nın 221/4. fıkrasının 2. cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında etkin pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; samimi olarak pişmanlığını dile getirip, örgütte kaldığı süre ve konumu itibarıyla, örgütün yapısı, faaliyetleri ve örgüt mensupları ile ilgili doğru ve faydalı bilgiler verdiği savunma ve toplanan delillere de uygun biçimde kabul edilen sanık hakkında belirlenen cezadan
+TCK'nın 221/4-2. cümlesi uyarınca, hakkaniyete uygun bir indirim yapılması gerekirken, yerinde ve yeterli olmayan gerekçe ile yazılı şekilde fazla ceza tayini,
+2-Bozma öncesi hükmün sadece sanık müdafii tarafından temyiz edildiği ve Yargıtay bozma ilamının sanık lehine olduğu gözetilmeksizin, bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/4. maddesi uyarınca dosyanın Ankara 2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.12.2022 tarihinde oy birliğiyle karar verildi.
