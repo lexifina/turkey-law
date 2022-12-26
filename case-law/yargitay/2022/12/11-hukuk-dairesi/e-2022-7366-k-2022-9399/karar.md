@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2022/7366 E. , 2022/9399 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Adana 2. Asliye Ticaret Mahkemesi'nce verilen 19.11.2020 gün ve 2019/400 - 2020/641 sayılı kararı onayan Daire'nin 05.09.2022 gün ve 2021/3304 - 2022/5469 sayılı kararı aleyhinde asıl ve birleşen davalarda davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01/01/2022 tarihinden itibaren karar düzeltme sınırı 35.835,00 TL’ye yükseltilmiştir.
+Asıl dava 12.000,00 TL bedelli bonodan dolayı borçlu bulunulmadığının tespiti ile 17.000,00 TL bedelin istirdatı istemine, birleşen davalar ise 5.200,00 TL bedelli bono nedeniyle borçlu bulunulmadığının tespiti istemine ilişkin olup, mahkemece davanın kabulüne dair verilen karar, asıl ve birleşen davalarda davalı vekilinin temyiz istemi üzerine dairenin 05/09/2022 günlü ilamıyla onanmıştır. Onama ilamına karşı asıl ve birleşen davalarda davalı vekili tarafından karar düzeltme isteminde bulunulmuş ise de, dava değerleri nazara alınarak kabul edilen miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından asıl ve birleşen davalarda davalı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen davalarda davalı vekilinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 26.12.2022 tarihinde oybirliğiyle karar verildi.
