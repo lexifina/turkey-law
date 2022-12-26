@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2022/10132 E. , 2022/14804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ: Tefecilik
+HÜKÜM : Zincirleme tefecilik suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+YCGK'nın 05/07/2011 tarihli, 2011/2-148 Esas ve 2011/155 sayılı Kararında ayrıntısı açıklandığı üzere; CMK'nın 34/2, 231/2 ve 232/6. maddeleri gereğince gerek yüze karşı gerekse gıyapta verilen hükümlerde başvurulabilecek yasa yolu, süresi, merci ve şekillerinin açıkça gösterilmesi gerektiği, aksi halde aynı Yasa'nın 40. maddesi uyarınca eski hale getirme nedenlerinin oluşacağı, 09/03/2022 tarihli kararda ise sanık müdafin yokluğunda verilen hükme yönelik temyiz süresinin 5320 sayılı Kanun'un 8/1 ve CMUK'un 310. maddelerine göre hükmün tebliğinden itibaren bir hafta olmasına karşın "tebliğ tarihinden itibaren 15 gün içerisinde" olduğu belirtilmek suretiyle tarafların yanıltıldığı ve bu itibarla sanık müdafin 01/07/2022 havale tarihli temyiz isteminin süresinde olduğu anlaşılmakla, esasın incelenmesine karar verildikten sonra gereği düşünüldü:
+Sanığa yüklenen tefecilik suçunun suç tarihlerine göre lehe olan 7242 sayılı Kanun ile yapılan değişiklik öncesi 5237 sayılı TCK'nın 241/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesinde belirlenen 8 yıllık asli dava zamanaşımına tabi bulunduğu ve zamanaşımını kesen son işlem olan ilk mahkumiyet hükmünün verildiği 06/11/2013 tarihinden son hüküm tarihine kadar bu sürenin gerçekleştiği nazara alınarak kamu davasının düşmesine karar verilmesi gerektiği halde yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususta bir karar verilmesi yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 26/12/2022 tarihinde oy birliğiyle karar verildi.
