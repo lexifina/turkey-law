@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2022/3186 E. , 2022/9396 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bursa 2. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 28.10.2021 tarih ve 2021/216-2021/893 sayılı kararın Yargıtay'ca incelenmesi taraf vekilleri tarafından istenmiş ise de 19.12.2022 tarihinde davacı vekili tarafından verilen dilekçe ile taraflar arasında varılan sulh gereğince karar verilmesinin talep edildiği gözlenmiş olmakla, dosya re’sen ele alındı, gereği görüşülüp, düşünüldü:
+6100 sayılı HMK'nun 314. maddesi "Sulh, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/30 md.) Sulh, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince sulh doğrultusunda ek karar verilir.(3)(Ek:22/7/2020-7251/30 md.) Sulh, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" düzenlemesini içermektedir.
+Davacı vekili, dosya temyiz incelemesine gönderildikten sonra sulh sözleşmesi gereği tarafların sulh olduğunu bildiren 19/12/2022 tarihli dilekçeyi dosyaya sunmuştur. Tarafların sulh olduğu bildirilip sulh protokolü sunulduğundan davanın tümü yönünden ek karar verilmesi için HMK’nın 314/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının sulhe ilişkin ek karar verilmek üzere HMK’nun 314/3. maddesi uyarınca Bursa 2. Asliye Ticaret Mahkemesi'ne TETKİKSİZ İADESİNE, ödedikleri peşin temyiz harcının istekleri halinde temyiz edenlere iadesine, 26.12.2022 tarihinde oybirliğiyle karar verildi.
