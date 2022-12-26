@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/4947 E. , 2022/10581 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin reddine ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 21.06.2018 tarihli, 2018/1034 Esas, 2018/1205 Karar sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Davacı tarafça beraat kararının kesinleşmesi üzerine 20.09.2019 tarihinde aynı nedenlere dayalı olarak açılan davanın ... 2. Ağır Ceza Mahkemesinin 28.01.2020 tarih, 2019/316 Esas, 2020/44 Karar saylı ilamı ile kısmen kabulüne karar verildiği ve yapılan temyiz incelemesi üzerine Dairemizin 26.12.2022 tarih, 2022/195 Esas, 2022/10580 Karar sayılı ilamı ile kesinleştiği görülmekle;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tüm temyiz sebeplerinin reddiyle, usul ve Kanuna uygun bulunan ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 21.06.2018 tarihli, 2018/1034 Esas, 2018/1205 Karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için ... Ağır Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 26.12.2022 tarihinde oybirliğiyle karar verildi.
