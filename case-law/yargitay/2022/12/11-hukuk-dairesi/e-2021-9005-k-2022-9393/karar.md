@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/9005 E. , 2022/9393 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 13. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi’nce verilen 04/11/2021 tarih ve 2021/1240 E. –2021/1556 K. sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmiş olup, davalı vekilinin 21/12/2022 tarihli dilekçesi ile temyizden feragat ettiğini Dairemize bildirmesi üzerine dosyanın incelenmeksizin iadesinin istendiği gözlenmiş olmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İstinaf Mahkemesince verilen karar, davalı vekilince temyiz edilmiş ise de, davalı vekili tarafından ibraz edilen 21/12/2022 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davalı vekili tarafından ibraz edilen dosyada mevcut vekaletname örneği incelendiğinde vekile temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. (HUMK’nın 91'inci) maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davalı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 26.12.2022 tarihinde oybirliğiyle karar verildi.
