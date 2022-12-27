@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2021/11115 E. , 2022/16781 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+No :
+
+Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davacılar, davalı ... ... A.Ş., davalı ... A.Ş., davalı ... Ltd. Şti., davalı ... Sig. A.Ş. tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince davalı ... ... A.Ş., davalı ... A.Ş. ve davalı ... Ltd. Şti.‘nin istinaf başvurularının esastan reddine, davacılar ile diğer davalı ... Sig. A.Ş.‘nin istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına davanın kısmen kabulüne karar verilmiştir.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen kararın, davacılar, davalı ... ... A.Ş., davalı ... A.Ş., davalı ... Ltd. Şti., davalı ... Sig. A.Ş. tarafından temyiz edilmesi üzerine temyiz istemlerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Vekil ile takip edilen davalarda vekaletnamenin ibrazını düzenleyen 6100 sayılı HMK’nun 76. ve dava şartlarını düzenleyen HMK’nun 114/f maddeleri uyarınca usûlüne uygun düzenlenmiş vekaletnamenin dosya içerisinde bulunması zorunludur.
+Davalılar ... A.Ş. ile ... Ltd. Şti.’nin oluşturduğu adi ortaklığın işçisi olan davacılar murisinin vefatından dolayı açılan eldeki dava dosyasının içerisinde davalı ... A.Ş. şirketi tarafından Av....’ya verilmiş ayrı bir vekaletname var ise de aynı avukatın ... Ltd. Şti. adına ibraz ettiği vekaletnamenin münferiden ... şirketi tarafından değil ... adi ortaklığı tarafından verilen vekaletname olduğu anlaşıldığına göre Av. ...’ya davalı ... Ltd. Şti. vekili olduğuna dair vekaletname ibraz etmesi için kesin süre içerir muhtıra tebliğ edilip, vekâletname sunulmaması halinde karar ilamının adı geçen davalı asilin varsa vekaletnamesi bulunan diğer bir vekiline yoksa davalı asile tebliğ edilmesi, temyiz süresi geçtikten sonra gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 27/12/2022 gününde oybirliğiyle karar verildi.
