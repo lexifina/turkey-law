@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2020/6635 E. , 2022/21057 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Sahte fatura düzenleme, Defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : Beraat, mahkûmiyet, hükmün açıklanmasının geri bırakılması
+TEMYİZ EDENLER : Sanık ..., katılan vekili
+TEBLİĞNAMEDEKİ DÜŞÜNCELER : İade, onama
+
+I. Sanık ... hakkında “Defter, kayıt ve belgeleri gizleme” suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik sanığın temyizinin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Kanun ile değişik 5271 sayılı CMK’nın 231/12. maddesi uyarınca temyizi mümkün olmayıp itiraz yoluna tabi olduğundan; sanığın temyiz talebinin itiraz dilekçesi olarak kabulü ile merciinde incelenmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+II. Sanık ... hakkında “2011 takvim yılında sahte fatura düzenleme” suçundan kurulan mahkûmiyet hükmüne yönelik sanık ...’ün; sanık ... hakkında aynı suçtan kurulan beraat hükmüne yönelik katılan vekilinin temyizinin incelenmesinde;
+1. 5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün olmadığı; Adana Cumhuriyet Başsavcılığının 22.07.2013 tarih ve 2013/17247 Esas sayılı iddianamesiyle sanık ... hakkında sadece “defter, kayıt ve belgeleri gizleme” suçundan kamu davası açıldığı, “sahte fatura düzenleme” suçundan açılmış bir davanın bulunmadığı gözetilmeden iddianame dışına çıkılarak sanık ... hakkında sahte fatura düzenleme suçundan hüküm kurulması,
+2. Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine imkân sağlayacak biçimde açık ve gerekçeli olması; gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden ve temyiz incelemesine imkân verecek şekilde tartışılmadan sanıklar hakkında gerekçesiz hüküm kurulması yasaya aykırı,
+
+3. Kabule göre ise; sanık ... hakkında kurulan hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4 ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359 maddesinin 3,4,5 ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nın 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, 27.12.2022 tarihinde oy birliğiyle karar verildi.
