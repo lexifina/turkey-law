@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2021/8320 E. , 2022/15115 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+HÜKÜM : 1-... 7. Asliye Ceza Mahkemesinin 31/01/2017 tarihli ve 2014/618 Esas, 2017/39 sayılı Kararı ile; atılı suçtan beraat,
+2-... BAM 10. Ceza Dairesinin 22/11/2017 tarihli ve 2017/1171 Esas, 2017/1819 sayılı Kararı ile; ilk derece mahkemesince verilen beraat hükmünün kaldırılarak sanık hakkında zincirleme tefecilik suçundan mahkumiyet.
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelenerek gereği düşünüldü:
+Sanığın 2011 yılı Temmuz ayı sonuna kadar kazanç elde etmek amacıyla ... yerinde bulunan POS cihazlarından gerçek bir mal veya hizmet alım satımına dayanmayacak şekilde faiz karşılığı birden çok kişiye ait kredi kartından çekim yaptığı kabul edilerek mahkumiyetine karar verilmiş ise de; aşamalardaki savunmasında üzerine atılı suçu işlemediğini, pos cihazı kullanılarak yapılan harcamaların gerçek işlemlere dayandığını beyan etmesi karşısında, maddi gerçeğin hiçbir kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanığın tefecilik yapıp yapmadığı hususunda kolluk marifetiyle araştırma yaptırılması, vergi incelemesi raporunda 1.000 TL üzeri miktarlarda kredi kartından çekim yaptırdığı belirlenen şahıslardan suçu aydınlatmaya yeterli olacak kadarının tanık sıfatıyla beyanlarının alınması sonrasında hasıl olacak sonuca göre hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik incelemeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5271 sayılı CMK'nın 302/2 ve 307/5. maddeleri uyarınca BOZULMASINA, bozmaya konu kararın niteliği de nazara alınarak aynı Kanun'un 304/2-b maddesi gereğince dosyanın ... Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 27/12/2022 tarihinde oy birliğiyle karar verildi.
