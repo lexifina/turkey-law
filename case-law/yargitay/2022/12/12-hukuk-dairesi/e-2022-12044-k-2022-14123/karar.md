@@ -1,0 +1,19 @@
+12. Hukuk Dairesi 2022/12044 E. , 2022/14123 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki 3. Kişi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İhalenin feshi istemiyle icra mahkemesine başvurulduğu, mahkemece; davanın reddine, ihale bedelinin %10'u oranında para cezasına hükmedildiği, şikayetçi tarafından karara karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun ilk derece mahkeme kararının kaldırılmasına, davanın aktif husumet yokluğu nedeniyle reddine, şikayetçi aleyhine ihale bedelinin %1'i oranında para cezasına hükmedildiği anlaşılmaktadır.
+2004 sayılı İcra ve İflas Kanunu’na göre yapılan ihalenin feshine ilişkin hususlar bahsi geçen Kanunun 134. maddesinde düzenlenmiştir.
+İhalenin feshi davaları daha önce başvuranın kim olduğuna bakılmaksızın maktu harca tabi iken, 2004 sayılı İ.İ.K.’nın 134. maddesinde değişiklik yapan ve 30.11.2021 tarihinde yürürlüğe giren 7343 sayılı kanunun 27/4. maddesi ile davayı “ Satış isteyen alacaklı, borçlu, resmî sicilde kayıtlı ilgililer ile sınırlı ayni hak sahipleri dışında kalan kişilerin" açması halinde ihale bedeli üzerinden nispi harca tabi kılınmıştır. Bu harcın yarısı talepte bulunulurken peşin olarak yatırılmak zorundadır.
+Ayrıca 7343 sayılı Kanunun 27/5. maddesi ile davayı “ Satış isteyen alacaklı, borçlu, resmî sicilde kayıtlı ilgililer ile sınırlı ayni hak sahipleri dışında kalan kişiler" açması halinde teminat gösterme zorunluğu da getirilmiştir. İlgili kişilerin muhtemel zararına karşılık olmak üzere ihale bedelinin yüzde beşi oranında teminat gösterilmesi şarttır.
+Harca tabi bir davanın yürütülmesi kanunda belirtilen harcın yatırılmasına bağlıdır. Harçlar kanununun 30. maddesine göre harç yatırılmadıkça müteakip işlemler yapılamaz.
+Bu düzenlemenin sonucu olarak " davayı yürütmeye yönelik hiç bir işlem yapılamaz, diğer dava şartları incelenemez. "
+Dava harcı diğer dava şartlarından önce gelir.
+Dava harcının yatırılması sağlanmadığında teminatın yatırılıp, yatırılmamasının hukuki sonucu yoktur.
+Somut olayda, ihalenin feshi talebinde bulunan şikayetçi, satış isteyen alacaklı ya da borçlu olmayıp, pey sürmek suretiyle de ihaleye iştirak etmemiştir. Şikayetçi, dava dışı ipotekli taşınmazın maliki olup feshi istenen taşınmazın resmi sicilindeki ilgililerden değildir.
+Yukarıda yer alan yasal düzenlemeler çerçevesinde; İhalenin feshi talebinin 30.11.2021 tarihinden sonra, kanunda belirtilen istisnai taraflar dışında kalan gerçek ya da tüzel kişiler
+
+tarafından yapılması halinde ihale bedeli üzerinden nispi harca tabi olduğu ve nispi harcın yarısının peşin yatırılacağı, ihale bedelinin yüzde beşi oranında teminat gösterilmesi tartışmasızdır.
+Mahkemece, Harçlar Kanunu'nun 30.maddesindeki usul uygulanarak nispi harç alınmadan ve harcın tamamlanması halinde teminat gösterilmesi şartı yerine getirilmeden sonuca gidilmesi, Bölge Adliye Mahkemesince bu hususlar gözden kaçırılarak yazılı şekilde hüküm tesisi hatalı olup, Bölge Adliye Mahkemesi kararının bozulmasını gerektirmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 15.09.2022 tarih ve 2020/1470 E.-2022/2164 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 27/12/2022 tarihinde oy birliğiyle karar verildi.
