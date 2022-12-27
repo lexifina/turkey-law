@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/3868 E. , 2022/10722 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Suç : Taksirle öldürme, görevi kötüye kullanma
+
+Taksirle öldürme ve görevi kötüye kullanma suçlarından sanığın beraatine ilişkin hükümler, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ölen ...'un olay tarihinde arkadaşları ..., ..., ..., ... ve ... ile birlikte ...'den ...'e geldikleri, saat 10.00 sıralarında denize girmek üzere ... Plajı'na indikleri, ..., ..., ... ve müteveffa ...'un denize girdikleri, ... ve ...'ın eşyaların yanında sahilde bekledikleri, denize girenlerden ..., ... ve ...'in 15 dakika sonra çıktıkları, müteveffa ...'un bir süre daha yüzmek istediğini söylediği, aradan 45 dakika daha geçtiği, ...'un denizden çıkmaması üzerine arkadaşlarının telaşlandıkları, şahsı aramaya başladıkları, ... Heykeli'nin 50 metre kadar ilerisinde şahsı yüzüstü halde gördükleri, plajda bulunanların yardımıyla ...'un kıyıya çıkartıldığı, ilk yardım yapılmasına karşın hayata döndürülemediği ve suda boğulma sonucu öldüğü olayda; sanığın olay tarihinde ... Belediyesi Zabıta Amir vekili olarak görev yaptığı, 12/10/2015 tarihli bilirkişi heyet raporunu hükme esas alan mahkemenin taksirle öldürme ve görevi kötüye kullanma suçlarından sanığın beraatine ilişkin kabul ve uygulaması yerinde görülmekle yapılan incelemede;
+Yapılan yargılama sonunda, sanığa yüklenen suçların unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekilinin sanığın mahkumiyetine karar verilmesi gerektiğine, bilirkişi raporları arasındaki çelişkinin giderilmediğine, beraat kararının yasa ve usule aykırı olduğuna ilişkin temyiz sebeplerinin reddiyle, beraate ilişkin hükümlerin kısmen isteme uygun olarak ONANMASINA, 27/12/2022 tarihinde oybirliğiyle karar verildi.
