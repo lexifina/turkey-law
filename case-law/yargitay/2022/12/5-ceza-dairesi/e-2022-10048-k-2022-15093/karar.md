@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10048 E. , 2022/15093 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat talebine ilişkin yapılan inceleme sırasında; ... 20. Ağır Ceza Mahkemesiyle ... 24. Ağır Ceza Mahkemesi ve ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 20. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine, ... Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 27/12/2022 tarihinde oy birliğiyle karar verildi.
