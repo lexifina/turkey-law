@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/6441 E. , 2022/10708 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hükme yönelik, ... Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 05.03.2019 tarihli, 2017/2951 Esas, 2019/877 Karar sayılı "ilk derece mahkemesi kararı kaldırılarak davanın kısmen kabulüne" ilişkin karar davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Karar tarihi itibariyle temyiz kesinlik sınırının 58.800 TL olduğu ve uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 10/11/2016-09/12/2016 tarihleri arasında 29 gün tutuklu kalan kalan davacının 100.000 TL maddi ve 120.000 TL manevi tazminat talebinin kısmen kabulü ile İlk Derece Mahkemesince 3.616,66 TL maddi ve 4.000 TL manevi tazminat takdir edilmesi üzerine Bölge Adliye Mahkemesince ilk derece mahkemesi kararı kaldırılarak 1.257,62 TL maddi, 2.000 TL manevi tazminatın davalıdan alınarak davacıyla ödenmesine karar verilmesi nedeniyle toplam 3.257,62 TL tazminata ilişkin hükmün davalı açısından kesin olduğu görülmekle;
+6100 sayılı HMK’nın 24.11.2016 tarih ve 6763 sayılı Kanun'un 42. maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve kabul edilen tazminat miktarına göre hükmün kesin olması nedeniyle, davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince isteme uygun olarak REDDİNE; dosyanın gereği için ... Ağır Ceza Mahkemesine; kararın bir örneğinin de ... Bölge Adliye Mahkemesi 14. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 27/12/2022 tarihinde oybirliğiyle karar verildi.
