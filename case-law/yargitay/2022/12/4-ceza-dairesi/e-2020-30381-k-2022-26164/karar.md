@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2020/30381 E. , 2022/26164 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakaret
+
+KARAR
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebebine göre, sanık hakkında görevi yaptırmamak için direnme suçundan verilen istinaf başvurusunun esastan reddi kararına yönelik temyiz isteminin reddine ilişkin 30/12/2019 tarihli ek kararın sanık müdafisine 18/01/2020 tarihinde tebliğ edildiği ve söz konusu ek karara yönelik herhangi bir temyiz başvurusunun bulunmadığı, sanık müdafisinin temyizinin sanık hakkında hakaret suçundan verilen hükme yönelik olduğu belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında sanık müdafisinin belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek; TCK'nın 58. maddesi uygulanırken, 5275 sayılı Kanunun 108/2. maddesi uyarınca en ağır cezayı içeren mahkumiyetin tekerrüre esas alınması gerektiği gözetilmeden, daha az cezayı içeren ilam tekerrüre esas alınmış ise de aleyhe temyiz olmadığından bozma yapılamayacağı belirlenerek yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanığın aracının kapısını açmaya çalışan polis memuru müşteki ...'e yumruk vurup kafa attığı, kelepçe takılmaya çalışıldığı sırada ise diğer müşteki ...'nun sol elini ısırıp tekme attığı ve müştekilere hitaben "bunu savunma, savunursan seni yaşatmam, sivilde seni yaşatmam, sivilde seni bulacağım yerde delik deşik edeceğim, senin ananı, bacını, yedi sülaleni s...m merak etme" dediğinin anlaşılması karşısında, sanık tarafından söylenen bu ifadelerin bir bütün halinde görevi yaptırmamak için direnme suçunun unsuru olan tehdit niteliğinde olduğu ve müşteki ...’e söylenen “lan” ifadesinin de müştekinin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba, nezaket dışı davranış niteliğinde olması nedeniyle hakaret suçunun unsurlarının oluşmadığı gözetilmeden, sanık hakkında ayrıca hakaret suçundan mahkumiyet hükmü kurulması,
+Kabule göre de;
+2- Hakaret suçunda haksız tahrik hükümlerinin uygulanmasına karar verilmiş ise de, özel hüküm olan ve daha lehe düzenleme içeren TCK'nın 129. maddesi yerine genel tahrik kurumuna ilişkin aynı Kanunun 29. maddesinin uygulanması,
+Kanuna aykırı, sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA,yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın ... Asliye Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne gönderilmesine, 27/12/2022 tarihinde oy birliğiyle karar verildi.
