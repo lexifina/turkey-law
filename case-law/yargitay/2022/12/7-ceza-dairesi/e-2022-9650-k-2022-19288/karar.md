@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2022/9650 E. , 2022/19288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın 24.09.2013-25.09.2013 tarihleri arasında gözaltında geçirdiği sürenin TCK'nun 63. maddesi uyarınca verilen ceza süresinden mahsubunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+1- Hükmolunan sonuç cezanın adli para cezası olması sebebiyle hapis cezasına mahkumiyetin kanuni sonucu olan TCK'nun 53. maddesinde düzenlenen hak yoksunluğu hükümlerinin sanık hakkında uygulanamayacağının gözetilmemesi,
+2- Bozma öncesi hükmün sadece sanık tarafından temyiz edildiği ve Yargıtay bozma ilamının sanık lehine olduğu gözetilmeksizin, bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline karar verilmesi,
+Yasaya aykırı ve sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1-Hükmün TCK'nun 53.maddesinin uygulanmasına ilişkin 1. maddesinin 8. fıkrasının hükümden çıkartılması,
+2-Hükmün yargılama giderine ilişkin 4. maddesinde yer alan "Yargılama sırasında yapılan sanığın sarfına sebep olduğu bozma öncesi 26,70 TL ile bozma sonrası yapılan tebligat gideri 58,00 TL, posta gideri 10,00 TL olmak üzere toplam 94,70 TL yargılama giderinin sanıktan tahsiline," ibaresinin hükümden çıkartılarak yerine gelmek üzere "Yargılama gideri olarak bozma ilamı öncesi yapılan 26,70-TL'nin sanıktan tahsiline, bozma ilamından sonraki yargılama gideri olan 29,00-TL'nin Hazine üzerinde bırakılmasına," ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27.12.2022 tarihinde oy birliğiyle karar verildi.
