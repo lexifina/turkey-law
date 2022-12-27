@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2022/7698 E. , 2022/10743 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1,TCK’nın 62/1, 51/1-3-7-8. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ... Turizm Bakanlığı vekilinin 25/04/2022 havale tarihli temyiz dilekçesi ile ... 1. Asliye Ceza Mahkemesinin 06/10/2009 tarih, 2008/419 Esas, 2009/654 Karar sayılı, sanık ... hakkında hükmedilen erteli mahkumiyet hükmünü temyiz ettiği, ancak 27/09/2022 tarihli tebliğnamede, sanık ... hakkında ... Bölge Adliye Mahkemesi 5. Ceza Dairesinin istinaf talebinin esastan reddine ilişkin kararına yönelik görüş bildirildiği anlaşılmakla,
+Yargıtay Kanununun 28. ve Yargıtay İç Yönetmeliğinin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, katılan kurum vekili tarafından 25/04/2022 havale tarihli dilekçe ile ... 1. Asliye Ceza Mahkemesinin 06/10/2009 tarih, 2008/419 Esas, 2009/654 Karar sayılı, sanık ... hakkında hükmedilen erteli mahkumiyet hükmüne karşı temyiz isteminde bulunulduğu, ancak, 27/09/2022 tarihli tebliğnamede katılan kurum vekilinin, ... 1. Asliye Ceza Mahkemesinin 06/10/2009 tarih, 2008/419 Esas, 2009/654 Karar sayılı, sanık ... hakkında hükmedilen erteli mahkumiyet hükmüne yönelik temyiz istemi ile ilgili olarak görüş belirtilmediği anlaşıldığından; bahse konu temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 27/12/2022 tarihinde oybirliğiyle karar verildi.
