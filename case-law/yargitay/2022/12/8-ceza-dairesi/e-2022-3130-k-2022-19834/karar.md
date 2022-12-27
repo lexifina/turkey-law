@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2022/3130 E. , 2022/19834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Mahkemenin 29.03.2017 tarih, 2013/368 E. - 2017/343 K. sayılı kararı ile sanık hakkında başkasına ait kimlik veya kimlik bilgilerini kullanma suçundan verilen mahkumiyet hükmünün temyiz edilmeden kesinleştiği, infaz aşamasında sanığın, kırmızı bülten ile uluslararası seviyede aranmakta iken Gürcistan adli makamlarının talebi ve Adalet Bakanlığının yazıları üzerine suçluların iadesine dair Avrupa Sözleşmesi ek 2. protokolünün 3. maddesi ve 3732 sayılı Yasanın 3. maddesi uyarınca yeniden yargılama teminatı verildiği ve mahkemece yeniden yargılama yapılarak sanığın mahkumiyetine dair verilen 09.02.2022 tarihli ek kararın temyiz edildiği anlaşıldığından TCK.nın 66/5. maddesinde yer alan düzenleme dikkate alınarak zamanaşımının henüz gerçekleşmediği belirlenerek yapılan incelemede;
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdi edilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 27.12.2022 gününde oybirliğiyle karar verildi.
