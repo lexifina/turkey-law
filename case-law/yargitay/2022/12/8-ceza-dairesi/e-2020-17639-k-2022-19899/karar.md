@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2020/17639 E. , 2022/19899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç uydurma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Mahkemenin sübuta ilişkin kabulünde bir isabetsizlik görülmediğinden, Tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Suç uydurma suçunun oluşabilmesi için, işlenmediğini bildiği bir suçu yetkili mercilere işlenmiş gibi ihbar etmek ya da işlenmeyen bir suçun delil veya emarelerini soruşturma yapılmasını sağlayacak biçimde uydurmak gerekmekte olup ayrıca bir kişiye isnatta bulunulmaması gerekmektedir. Uydurulan suçun faili olarak gerçek bir kişi gösterilmiş ise, fiil iftira suçunu oluşturur.
+Sanığın şikayetçi sıfatıyla 20.04.2015 tarihinde ...Cumhuriyet Başsavcılığı'na vermiş olduğu şikayet dilekçesi ile Cumhuriyet savcısı tarafından müşteki sıfatıyla alınan aynı tarihli beyanında, 0 538 596 97 34 numaralı hattın adına kayıtlı olduğunu öğrendiğini, bu hattı kendisinin çıkarmadığını, kimlik bilgileri kullanarak ve imzasının taklit ederek hat çıkarıldığını iddia ederek şikayetçi olduğu somut olayda, grafoloji ve sahtecilik uzmanı bilirkişi raporuna göre, hattın abonelik sözleşmelerindeki sanığın ismine atfen atılan imza ile sanıktan alınan örnek imzaların yapılan karşılaştırmasında, abonelik sözleşmelerindeki imzaların sanığın eli ürünü olduğunun anlaşıldığı, şikayet edilen şahsın isimleri belirlenebilecek olması ve sanığın şikayeti üzerine abonelik sözleşmesinin düzenlendiği Eyican İletişim yetkilisi olan ... hakkında özel belgede sahtecilik suçundan kovuşturmaya yer olmadığı kararı verilmesi nedeniyle sanığın yetkili makamlara şikayette bulunarak işlemediğini bildiği halde, soruşturma ve kovuşturma başlatılmasını sağlamak amacıyla hukuka aykırı bir fiil isnat etmesi karşısında iftira suçundan mahkumiyeti yerine suç vasfında hataya düşülerek suç uydurma suçundan mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. ve 326/son maddeleri uyarınca kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 27.12.2022 gününde oybirliğiyle karar verildi.
