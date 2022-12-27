@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2021/24970 E. , 2022/19290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemesince, sanığın firar eylemini yakalanmakla sona erdirdiği halde kendiliğinden katılmakla sona erdirdiği kabul edilerek hakkında ASCK'nun 66/1-a, 73 ve TCK'nun 62/1. maddeleri uygulanarak 5 ay hapis cezası verildiği ve verilen bu hapis cezasının da 3000 TL. adli para cezasına çevrildiği, bu kararın sadece sanık tarafından temyiz edilmesi üzerine (Kapatılan) Askeri Yargıtay 4. Dairesinin 10.05.2016 tarihli kararı ile ASCK'nun 73. maddesinin uygulanmasındaki hataya işaret edilerek eksik soruşturmadan bozulduğu, Mahkemesince, bozma sonrası sanık hakkında sübut bulan eyleminden dolayı TCK'nun 61. maddesi uyarınca, ASCK'nun 66/1-a ve TCK'nun 62/1. maddeleri uyarınca hüküm kurulup netice ceza belirlendikten sonra sanığın 1412 sayılı CMUK'nun 326/son maddesi gereğince kazanılmış hakkı gözetilerek önceki hükümde verilen 3000 TL adli para cezası üzerinden cezanın infazına karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.12.2022 tarihinde oy birliğiyle karar verildi.
