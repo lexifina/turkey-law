@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2021/12391 E. , 2022/16779 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+No :
+
+Dava, iş kazasından kaynaklanan manevi tazminat istemlerine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı ... Genel Müdürlüğü tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 9. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 9. Hukuk Dairesince verilen kararın, davalı ... Genel Müdürlüğü tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosya kapsamından hüküm altına alınan tazminatlardan sorumlu tutulan davalı ...Ş.’nin bölge adliye mahkemesi kararından önce 17/06/2021 tarihinde iflasına karar verildiği, bölge adliye mahkemesi karar ilamının davalı asil ... A.Ş.’ne 25/09/2021 tarihinde tebliğ edildiği anlaşılmaktadır.
+Somut olayda karar ilamının 25/09/2021 tarihi itibariyle davalı asile tebliği o tarihten önce iflasına karar verilmiş olması nedeniyle usulsüz olmuştur.
+Yapılacak iş, öncelikle ... 2. İflas Dairesi’nden (2021/12 İflas) iflas kararının kanun yolu incelemesi neticesinde kaldırılıp kaldırılmadığı, iflas tasfiyesinin devam edip etmediği sorularak iflas kararının kanun yolu aşamasında kaldırıldığı, tasfiyenin devam etmediğinin anlaşılması halinde, her ne kadar davalı asile daha önceden tebligat yapılmış ise de tebliğ tarihi itibariyle bu tebligatın usulsüz olduğunu gözeterek“ bölge adliye mahkemesi karar ilamının davalı asil ... A.Ş.‘ne, iflas kararının kaldırılmadığının ve tasfiyenin devam ettiğinin anlaşılması halindeyse birinci alacaklılar toplantısı yapılıp iflas idare memurlarının belirlenip belirlenmediğinin yine ... 2. İflas Dairesi’nden (2021/12 İflas) sorularak, belirlenmiş ise karar ilamının iflas idare memurlarına tebliğ edilmesi, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366.maddesindeki düzenleme gereği, uygulanma imkanı bulunan 346. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın bölge adliye mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 27/12/2022 gününde oybirliğiyle karar verildi.
