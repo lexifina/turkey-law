@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/13934 E. , 2022/21747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I)Sanıklar ... ve ... hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçları bakımından kurulan hükümlerin temyiz incelemesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15/04/2020 gün ve 31100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun'un 10.maddesi ile TCK'nın 53.maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan yargılamaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle, hükümlerin istem gibi ONANMASINA,
+II)Sanıklar ... ve ... hakkında hırsızlık, sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+1)Yargıtay Ceza Genel Kurulunun 03/04/2018 tarihli ve 2014/851 Esas, 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda yine Yargıtay Ceza Genel Kurulu'nun 15/11/2018 tarihli ve 2018/339 Esas, 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü/tutuklu olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın, kararın verildiği son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca başka suçtan Gebze Kadın Kapalı Ceza İnfaz Kurumunda hükümlü olan ve duruşmalardan vareste tutulmaya dair de bir talebi bulunmayan sanık ...’in kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK’nın 196. maddesine aykırı davranılması,
+2)Sanıkların hırsızlık suçundan cezalandırılmaları talebiyle TCK'nın 142/1-b maddesinin uygulanması istemli kamu davası açıldığı, dosya kapsamının incelenmesinde sanıkların eyleminin TCK’nın 142/1-b maddesinde düzenlenen hırsızlık suçuna uyduğu halde, sanıkların eylemlerinin kanun maddesinde belirtilen nitelikli hallerden hangisini ihlal ettiğine dair değerlendirme yapılmadan, sanıklar hakkında TCK'nın 141/1-e maddesinde tanımlı bir suç olmadığı halde yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu itibarla yerinde görülmüş olduğundan (Sanık ... Demir bakımından diğer yönleri incelenmeyen) hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, 28/12/2022 tarihinde oy birliğiyle karar verildi.
