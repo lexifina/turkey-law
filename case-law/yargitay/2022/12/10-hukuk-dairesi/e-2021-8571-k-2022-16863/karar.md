@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2021/8571 E. , 2022/16863 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No :
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne, kısmen reddine dair karar verilmiştir.
+Hükmün, davacı Kurum, davalı ..., davalı ... ve davalı ... tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davacı SGK ve davalı ...’ın temyizleri yönünden; dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, temyiz itirazlarının reddi gerekir.
+2-Davalı ... ve davalı ... temyizleri yönünden yapılan incelemede; dava, 22.10.2007 tarihli iş kazasında, vefat eden sigortalının hak sahiplerine bağlanan gelirlerin tahsili istemine ilişkin olup, 5510 sayılı Kanunun 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Kanunun yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı gözetildiğinde, davanın yasal dayanağı 506 sayılı Kanunun 26. maddesidir. Peşin değer, gelecekte ödenecek gelirlerin, yaş, kesilme ihtimali ve Kurumca belirlenecek iskonto oranı dikkate alınarak hesaplanan tutarını ifade etmekte olup, Kurum iş kazası ya da meslek hastalığı ile malullük sonucu sigortalılara ve bunların ölümü halinde hak sahiplerine yaptığı her türlü ödemelerle bağlamış bulunduğu gelirin başladığı tarihteki ilk peşin sermaye değerini, zarara sebep olan işveren ya da üçüncü kişilere rücu etmektedir. Kurumun, sigortalı veya hak sahiplerine bağladığı ilk peşin sermaye değerli gelirden fazlasını isteme hakkı bulunmadığı gibi, Kurumun ödemediği veya ödemeyecek olduğu gelir kesimini rücuan isteyemeyeceği yönü de, tazmine yönelik davada gözetilmesi gereken genel ilkeler arasında bulunmaktadır.
+Eldeki davada, belediye tarafından gönderilen kapalı pazar yeri kiracı listesi ve de yine kapalı pazar yerindeki dükkanlara ait her bir dükkan için yapılan ayrı ayrı sözleşmeler irdelendiğinde; davalılar ... ile ... olay tarihinde kiracı olmadıklarından, tazminattan sorumlu tutulmaları hatalı bulunmuştur. Bu kapsamda iş bu davalıların tazmin ile sorumlu olmadıkları hususu değerlendirilerek, karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı ... ve davalı ...’nın bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde ilgililere iadesine, aşağıda yazılı temyiz harcının davalılardan Ali Alkılıç'tan alınmasına,
+28.12.2022 gününde oybirliği ile karar verildi.
