@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2022/15673 E. , 2022/17954 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+KARAR
+
+6100 sayılı HMK’nın 310.maddesi “(1) Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve İlk Derece Mahkemesi veya Bölge Adliye Mahkemesince feragat veya kabul doğrultusunda ek karar verilir. (3) (Ek:22/7/2020-7251/29 md.) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” şeklinde düzenlenmiştir.
+Dosyanın incelemesinde; hükümden sonra davalı vekili Avukat ... tarafından sunulan 29/11/2021 tarihli dilekçede, 29/11/2021 tarihinde davacı vekiline 87.919,88-TL ödeme yapıldığını, davacı ile sulh olunduğu, davacıdan dava konusu olaya ilişkin ibraname alındığı, bu nedenle davanın konusuz kaldığı belirtilerek "ibraname ve feragatname başlıklı belge sunulmuş olup, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince sulh konusundaki ödeme, ibra belgeleri ile sulh mutabakatnamesinin de dosya arasına alınarak denetlenmesi suretiyle ek karar verilmek üzere dosyanın İtiraz Hakem Heyeti'ne iletilmek üzere, İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'ne 2. KEZ İŞLEMSİZ İADESİNE, davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına gününde 28.12.2022 oy birliğiyle karar verildi.
