@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2021/15388 E. , 2022/10042 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Muğla 2. Ağır Ceza Mahkemesinin 15.09.2017 tarih ve 2016/280 - 2017/215 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 221/4, 3713 sayılı Kanunun 5/1,TCK'nın 62/1, 53, 58/9, 63 maddeleri uyarıncamahkumiyetine ilişkin istinaf başvurusunun esastanreddi
+
+Bölge adliye mahkemesince sanık hakkında kesin olarak verilen hükme ilişkin, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında silahlı terör örgütüne üye olma suçundan kurulan hükümde, TCK'nın 314/2. maddesi gereğince belirlenen temel cezadan 3713 sayılı Kanunun 5/1. maddesi gereğince 1/2 oranında artırım yapıldıktan sonra TCK'nın 221/4. maddesi uyarınca indirim yapılması ile neticeten 3 yıl 1 ay 15 ... hapis cezasına hükmedilmesi gerekirken, mahkemece TCK'nın 314/2. maddesi gereğince belirlenen temel cezadan önce TCK'nın 221/4. maddesi uyarınca indirim yapıldıktan sonra aynı Kanunun 5/1. maddesi gereğince artırım yapılmakla sonuç cezanın mahkemenin uygulamasına göre 3 yıl 1 ay 15 ... hapis cezası olarak belirlenmesi, sonuç cezanın doğru hesaplanması karşısında bozma nedeni yapılmamıştır.
+Yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla, sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden reddine, ancak;
+1- Etkin pişmanlıktan yararlanan sanık hakkında TCK’nın 221/5 maddesi uyarınca bir yıl süreyle denetimli serbestlik tedbirine hükmedilmesi gerektiğinin gözetilmemesi,
+2- Silahlı terör örgütüne üye olma suçunda suç tarihinin temadinin kesildiği yakalanma tarihi olan "26.07.2016" tarihi yerine gerekçeli karar başlıklarında "15.07.2016" olarak yazılması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeplerle BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların CMK’nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün ilgili fıkrasından sonra gelmek üzere “Sanık hakkında TCK’nın 221/5. maddesi uyarınca 1 yıl süreyle denetimli serbestlik tedbirine hükmolunmasına” ibaresinin eklenmesi ve gerekçeli karar başlıklarında suç tarihi olarak belirtilen "15.07.2016" tarihi çıkarılarak yerine "26.07.2016" tarihinin yazılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Muğla 2. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.12.2022 tarihinde oy birliğiyle karar verildi.
