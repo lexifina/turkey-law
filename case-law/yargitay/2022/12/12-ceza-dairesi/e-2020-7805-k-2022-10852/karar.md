@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/7805 E. , 2022/10852 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 223/2-e maddesi gereğince beraat
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın olay tarihinde akşam saatlerinde alkol aldıktan sonra bisikletine binip evine giderken alkolün de etkisiyle bisikletinden düşüp yaralandığı ve hakkında adli rapor tanzim edildiği, alkol muayenesinin direnmesi nedeniyle yapılamadığı, bununla birlikte sanığın alkol alarak bisikletine bindiğini ikrar ettiği gibi kendisini dahi sevk ve idare edemeyecek, neticede yaralayacak ve hatta düşme anını hatırlayamayacak şekilde bisikletine bindiği, alkol etkisiyle emniyetli bir şekilde ... sevk ve idare edemeyecek halde olmasına rağmen ... kullanarak müsnet suçu işlediği iddiasıyla hakkında dava açılan olayda, sanık hakkında alkol ölçümü yapılamadığı ve düzenlenen tutanak içeriğinde sanığın idaresindeki aracı kişilerin hayat, ... veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare ettiğine dair tespitler bulunmaması karşısında üzerine atılı suçu işlediğinin sabit olmadığından hakkında beraat kararı verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının sanık hakkında yetersiz gerekçe ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 28.12.2022 tarihinde oybirliğiyle karar verildi.
