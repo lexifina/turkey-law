@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 13. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 13. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/594",
+  "karar_no": "2022/966",
+  "decision_date": "2022-12-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=852555000",
+  "source_id": "852555000",
+  "source_sha256": "8e77473a7ed5bac1cdf6e686431eb0442caf6448760c4fce6f6c9f3c3641eb29",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:852555000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
