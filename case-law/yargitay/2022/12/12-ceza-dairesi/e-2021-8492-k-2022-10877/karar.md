@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2021/8492 E. , 2022/10877 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince TCK’nın 179/2, 62/1, 52/3, 52/4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında ... 2. Sulh Ceza Mahkemesinin 14.04.2014 tarihli kararı ile trafik güvenliğini tehlikeye sokma suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, açıklanması geri bırakılan kararın ... 6. Asliye Ceza Mahkemesinin 28.09.2017 tarihli 2016/327 Esas - 2017/740 Karar sayılı kararı ile açıklanarak sanığın mahkumiyetine karar verildiği, kararın sanık tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesinin 16.11.2017 tarihli 2017/3038 Esas, 2017/2718 Karar sayılı kararı ile bozulmasına karar verildiği, istinaf mahkemesince verilen bozma kararı üzerine ... 6. Asliye Ceza Mahkemesinin 23/09/2021 tarih, 2018/6 Esas 2021/532 Karar sayılı kararı ile sanık hakkında trafik güvenliği tehlikeye sokma suçundan verilen mahkumiyet kararının sanık müdafii tarafından temyiz edilmesi üzerine dosya incelenmek üzere Dairemize gönderilmiş ise de, ilk derece mahkemesince verilen hükmün 5271 sayılı CMK'nın 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu anlaşılmakla, sanık müdafinin istemi hakkında dosyanın incelenmeksizin görevli ve yetkili Bölge Adliye Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.12.2022 tarihinde oybirliğiyle karar verildi.
