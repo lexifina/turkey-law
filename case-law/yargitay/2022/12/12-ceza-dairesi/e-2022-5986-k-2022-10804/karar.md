@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/5986 E. , 2022/10804 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+5271 sayılı CMK’nın 17.10.2019 tarihli ve 7188 sayılı Kanunun 25. maddesi ile değişik 252. maddesinin 1. fıkrasındaki; “251. madde uyarınca verilen hükümlere karşı itiraz edilebilir. Süresi içinde itiraz edilmeyen hükümler kesinleşir.” şeklindeki düzenleme karşısında, bozma ilamı sonrası sanık hakkında CMK’nın 251. madde hükmüne göre basit yargılama usulü uygulanarak verilen mahkumiyet hükmünün itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda merciide yanılmanın başvuranın hakkını ortadan kaldırmayacağı, mahkemece verilen kararın temyize değil, itiraza tabi olduğu nazara alınarak, sanık müdafinin temyiz isteminin itiraz mahiyetinde olduğu değerlendirilerek CMK'nın 264/2. maddesi uyarınca dosyanın merciine gönderilmesi gerektiği, bu aşamada Dairemizce incelenecek bir hüküm bulunmadığı anlaşılmakla, dosyanın isteme aykırı olarak incelenmeksizin mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28/12/2022 tarihinde oybirliğiyle karar verildi.
