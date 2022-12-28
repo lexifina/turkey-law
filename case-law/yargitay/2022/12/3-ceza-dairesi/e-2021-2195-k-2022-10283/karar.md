@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2021/2195 E. , 2022/10283 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Elazığ 2. Ağır Ceza Mahkemesinin 22.02.2019 tarih ve 2018/275 - 2019/66 sayılı kararı
+Suçlar :Devletin birliğini ve ülke bütünlüğünü bozma, Kişiyi hürriyetinden yoksun kılma, kasten öldürmeye teşebbüs, trafik güvenliğini tehlikeye sokma
+Hüküm : 1-Tüm sanıklar hakkında Devletin birliğini ve ülke bütünlüğünü bozmak suçundan ayrı ayrı olmak üzere; TCK'nın 302/1, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurusunun esastan reddine
+2-Tüm sanıklar hakkında kasten öldürmeye teşebbüs suçundan ayrı ayrı olmak üzere; TCK'nın 81/1, 3713 sayılı Kanunun 5/1,TCK'nın 35/2, 62, 53, 58/9, 63. maddeleri uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurusunun esastan reddine,
+3-Tüm sanıklar hakkında katılan ..., müştekiler ..., ..., ..., ..., ... ve ...'e karşı işledikleri kişiyi hürriyetinden yoksun kılma suçundan ayrı ayrı olmak üzere; 7'şer kez TCK'nın 109/2, 3-a-b, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurusunun esastan reddine
+4-Tüm sanıklar hakkında müştekiler ... ve ...'a karşı işledikleri kişiyi hürriyetinden yoksun kılma suçundan ayrı ayrı olmak üzere; TCK'nın 109/2, 3-a-b, 3713 sayılı Kanunun 5/1, TCK'nın 43, 62, 53, 58/9, 63. maddeleri uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurusunun esastan reddine
+5-Tüm sanıklar hakkında trafik güvenliğini kasten tehlikeye sokma suçundan ayrı ayrı olmak üzere; TCK'nın 179/1, 62, 53, 63. maddeleri uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurusunun esastan reddine
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Kişiyi hürriyetinden yoksun kılma suçu yönünden ceza süresi yönünden yasal şartları oluşmadığından; Devletin birliğini ve ülke bütünlüğünü bozma ve kasten öldürmeye teşebbüs suçları yönünden takdiren, sanıklar ..., ..., ... ve ... müdafilerinin duruşmalı inceleme taleplerinin CMK'nın 299. maddesi uyarınca takdiren REDDİNE,
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+I-)Sanıklar hakkında trafik güvenliğini tehlikeye sokma suçu yönünden kurulan mahkumiyet kararlarına ilişkin temyiz taleplerinin incelenmesinde;
+Sanıklar hakkında trafik güvenliğini tehlikeye sokma suçu yönünden bölge adliye mahkemesinin kararının, verilen cezanın tür ve süresine göre 5271 sayılı CMK'nın 286/2-a maddesi gereğince temyiz edilemez nitelikte olduğundan anılan suçtan kurulan mahkumiyet hükümlerine yönelik istinaf başvurusunun (kesin olarak) esastan reddine dair bölge adliye mahkemesinin kararına karşı sanıklar müdafilerinin temyiz isteminin aynı Kanunun 298. maddesi gereğince REDDİNE,
+II-)Sanıklar hakkında Devletin birliğini ve ülke bütünlüğünü bozma, kişiyi hürriyetinden yoksun kılma ve kasten öldürmeye teşebbüs suçları yönünden kurulan mahkumiyet kararlarına ilişkin temyiz taleplerinin incelenmesinde;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sonunda toplanan deliller karar yerinde incelenip sanıkların üyesi bulunduğu silahlı terör örgütünün Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayı gerçekleştirdikleri, sübutu kabul olunan eylemlerinin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ve ülke genelindeki organik bütünlüğüne göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, Devletin birliğini ve ülke bütünlüğünü bozma, kişiyi hürriyetinden yoksun kılma ve kasten öldürmeye teşebbüs suçlarının kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, sübutları kabul edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosya kapsamına göre verilen hükümlerde bir isabetsizlik görülmemiş olduğu anlaşılmakla; sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle mahkumiyetlerine ilişkin hükümlerin ayrı ayrı ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Elazığ 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.12.2022 tarihinde oy birliği ile karar verildi.
