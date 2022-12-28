@@ -1,0 +1,22 @@
+3. Ceza Dairesi 2021/15360 E. , 2022/10035 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Adıyaman 2. Ağır Ceza Mahkemesinin 22.03.2018 tarih ve 2018/9 - 2018/160 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 7/1 ve TCK'nın 314/2, 221/4-son, 3713 sayılı Kanunun 5/1, TCK'nın 62/1,53/1-2-3, 63/1, 58/9, 221/5 maddeleri uyarınca mahkumiyetine ilişkin istinaf başvurusunun esastanreddi
+Temyiz edenler : Sanık ve müdafii
+
+Bölge adliye mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığı görüldü,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında silahlı terör örgütüne üye olma suçundan kurulan hükümde, TCK'nın 314/2. maddesi gereğince belirlenen temel cezadan 3713 sayılı Kanunun 5/1. maddesi gereğince 1/2 oranında artırım yapıldıktan sonra TCK'nın 221/4. maddesi uyarınca indirim yapılması ile neticeten 2 yıl 1 ay hapis cezasına hükmedilmesi gerekirken, mahkemece TCK'nın 314/2. maddesi gereğince belirlenen temel cezadan önce TCK'nın 221/4. maddesi uyarınca indirim yapıldıktan sonra aynı Kanunun 5/1. maddesi gereğince artırım yapılmakla sonuç cezanın mahkemenin uygulamasına göre hesap hatası ile 2 yıl 1 ay hapis cezası yerine 1 yıl 13 hapis cezası olarak belirlenmesi gerektiği anlaşılmış ise de; sonuç cezanın türü ve miktarı gözetildiğinde, bu husus sonuca etkili görülmeyerek tebliğnamedeki düzeltilerek onama düşüncesine iştirak edilmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçesinde ileri sürdüğü sair temyiz taleplerinin reddine; ancak,
+1-Hüküm fıkrasında atıf maddesi olarak silahlı terör örgütlerine uygulama imkanı bulunmayan 3713 sayılı Kanunun 7/1 maddesinin gösterilmesi,
+2-Sanığın sarfına sebebiyet verdiği 14,00 TL değerindeki yargılama giderinin, 6352 sayılı Kanunun 100. maddesi ile 5271 sayılı CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+3- Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden, suç tarihinin gerekçeli karar başlıklarında "08.09.2017" yerine "06.09.2017" olarak yazılması,
+Kanuna aykırı, sanık ve müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün belirtilen nedenlerle BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun 5271 sayılı CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün 1. fıkrasında yer alan " 3713 sayılı Kanunun 7/1 ve" ibaresinin çıkartılması, yargılama giderine ilişkin fıkrası bütünüyle çıkarılarak yerine "Sanığın yapılmasına sebebiyet verdiği 14,00 TL değerindeki yargılama giderinin terkin sınırının altında kalması sebebiyle kamu üzerinde bırakılmasına” ibaresinin eklenmesi ve suç tarihinin gerekçeli karar başlıklarında "08.09.2017" olarak yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun
+304. maddesi uyarınca dosyanın Adıyaman 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.12.2022 tarihinde oy birliğiyle karar verildi.
