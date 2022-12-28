@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2021/15381 E. , 2022/10039 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Gaziantep 10. Ağır Ceza Mahkemesi'nin 24.05.2018tarih ve 2017/447 - 2018/376 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, 221/4-2.cümlesi, 62/1, 53, 58/9, 221/5, 63 maddeleriuyarınca mahkumiyetine ilişkin istinaf başvurusununesastan reddi
+
+Bölge adliye mahkemesince sanık hakkında kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine, anılan Kanuna eklenen 5. maddenin 1/f bendinde belirlenen süre içerisinde temyiz edilmekle incelendi;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen tehlike ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç, saik ve dosya kapsamına göre alt sınırdan ceza tayini gerekirken, temel cezanın teşdiden tayini suretiyle fazla cezaya hükmedilmesi,
+2- Silahlı terör örgütüne üye olduğu ve TCK’nın 221/4-2. cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanık hakkında; incelenen dosya kapsamı, deliller ve mahkeme kabulüne göre, yakalandıktan sonra soruşturma ve yargılama aşamasında örgütte kaldığı süre ve konumu itibarıyla, örgütün yapısı, faaliyetleri ve diğer örgüt mensupları ile ilgili verdiği bilgilerin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere faydalılık derecesi ve yargılama sürecinde etkin pişmanlıkta bulunulan aşama gözetildiğinde, uygulanan kanun maddesinin amaç ve gerekçesi ile orantılılık ilkesi çerçevesinde belirlenen ceza üzerinden dosya kapsamına ve hakkaniyete uygun daha makul bir indirim yapılması gerekirken indirimin derecesinde yanılgıya düşülerek yazılı şekilde fazla ceza tayini,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Gaziantep 10. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.12.2022 tarihinde oy birliğiyle karar verildi.
