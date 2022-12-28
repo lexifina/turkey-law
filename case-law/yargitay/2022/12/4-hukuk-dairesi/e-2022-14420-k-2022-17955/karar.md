@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2022/14420 E. , 2022/17955 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 28.01.2021 - 2021/İHK-2795 sayılı kararın süresi içinde davalı ... vekili ve Neova Sigorta A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+KARAR
+Dairemizin 15.06.2022 gün ve 2021/12974 - 2022/8815 sayılı ilamı ile temyiz incelemesi için ihtiyaç duyulan ve dosya kapsamında bulunmadığı anlaşılan Sigorta Tahkim Komisyonu nezdinde 2018/84115 sayılı başvuru dosyasının aslı veya eksiksiz onaylı tüm örneğinin dosyasına eklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için geri çevirme kararı verildiği, söz konusu dosyanın eklenerek gönderildiği ancak yapılan incelemede Sigorta Tahkim Komisyonunun 2018/84115 sayılı dosyasının itiraz hakem heyeti tarafından verilen kararına karşı tarafların temyiz isteminde bulunup bulunmadıkları hususunda herhangi bir evrak eklenmediği anlaşılmış olup, bu nedenle Sigorta Tahkim Komisyonunun 2018/84115 sayılı dosyasının kesinleşme şerhini de içerir eksiksiz tüm evraklarının temini ile dosyasına eklendikten sonra temyiz incelemesi yapılmak üzere yeniden gönderilmesi için Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine iletilmek üzere saklayan İstanbul Anadolu 1. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 28.12.2022 gününde oybirliğiyle karar verildi.
