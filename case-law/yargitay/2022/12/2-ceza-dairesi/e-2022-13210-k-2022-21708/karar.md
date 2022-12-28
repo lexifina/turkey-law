@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2022/13210 E. , 2022/21708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Eski hale getirme talebinin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın isteminin eski hale getirme ve temyiz mahiyetinde olduğu ve CMK'nın 42. maddesine göre hükmün temyizi aşamasında ileri sürülen eski hale getirme istemi hakkında Dairemizce ve öncelikle karar verilmesi gerektiği ve 15/09/2022 tarihli ek kararın yok hükmünde olduğu belirlenerek;
+16/06/2017 tarihinde ceza infaz kurumunda yapılan tebliğ işleminde gerekçeli kararın içeriği okunup, anlatılmak suretiyle tebliğ edilmesinde yasal zorunluluk bulunmasına rağmen cezaevi idaresince kararın bir suretini okumak/almak suretiyle tebliğ edildiği, bu şekilde yapılan tebliğin CMK'nın 35/3. maddesinde öngörülen usule uygun olmayıp geçersiz olduğu anlaşılmış ise de, dosya kapsamından sanığın cezaevinden gönderdiği 23.08.2021, 09.09.2021, 10.09.2021, 04.10.2021, 05.10.2021, 11.10.2021, 12.10.2021 tarihli dilekçelerinde cezaevinde çekmeye devam ettiği cezasını belirterek herhangi bir temyiz isteminde bulunulmadan Anayasa Mahkemesi kararı ve 7188 sayılı kanun uyarınca hapis cezasının adli para cezasına çevrilmesini ve 4. yargı paketinden faydalanmak istediğini talep ettiği, 06.12.2021, 07.12.2021 tarihli dilekçelerinden itibaren ise temyiz hakkını talep ettiği, mahkeme tarafından 11/08/2022 tarihli ek karar ile taleplerin reddine, 15.09.2022 tarihli ek karar ile eski hale getirme talebinin reddine karar verildiğinin anlaşılması karşısında, en geç 23.08.2021 tarihi itibariyle öğrendiği kararı, 1412 sayılı CMUK'nın 310. maddesinde öngörülen bir haftalık yasal süreden sonra ilk kez 06/12/2021 tarihinde temyiz eden sanığın temyiz isteminin ve yerinde görülmeyen eski hale getirme isteminin aynı Kanun'un 317. maddesi gereğince REDDİNE, 28.12.2022 gününde oy birliğiyle karar verildi.
