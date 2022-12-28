@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2022/8530 E. , 2022/10806 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; 18/06/2012 günü saat 20:50 sıralarında sanığın sevk ve idaresindeki kamyonet ile meskun mahal içi, tek yönlü, üç şeritli, 11 metre genişliğindeki yolda seyir halindeyken, kaza mahali olan kontrollü kavşağa geldiğinde kırmızı ışık ihlali yaparak, yeşil ışıkta geçmekte olan katılan ...'ın sevk ve idaresindeki motosiklete çarpması neticesinde motosiklet sürücüsü olan ... ve motosikletin arkasında yolcu olan ...'in basit tıbbi müdahale ile iyileşebilecek şekilde yaralandıkları olayda,Adli Tıp Kurumu ... Trafik İhtisas Dairesi tarafından tanzim edilen 18/08/2015 tarihli raporda: sanığın, kırmızı ışık kuralına uymaması sebebiyle asli ve tam kusurlu, katılan ...'ın ise kırmızı ışıkta geçmek suretiyle kavşağa giren sanık sürücü idaresindeki kamyonet ile çarpışmasında kusurunun bulunmadığı belirtildiği, hükme esas alınan bu raporun oluş ve dosya kapsamına uygun olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik bulunmamıştır.
+Bozma ilamına uyularak, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye ve sair nedenlere ilişkin temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 28/12/2022 tarihinde oybirliğiyle karar verildi.
