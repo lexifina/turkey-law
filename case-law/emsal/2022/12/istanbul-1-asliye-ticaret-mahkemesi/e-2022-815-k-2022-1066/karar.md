@@ -1,0 +1,40 @@
+T.C.
+İSTANBUL
+1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/815
+KARAR NO : 2022/1066
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 25/10/2022
+KARAR TARİHİ : 29/12/2022
+
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkillerinin ...Tic. A.Ş.'yi hasım göstererek ... 4. Asliye Hukuk Mahkemesi nezdinde ... E. sayılı dosya ile ipoteğin iptali davası açtığını, ...Tic. A.Ş. adli şirketin ticaret sicilinden resen terkin edildiğini yapılan yargılamada öğrendiklerini, Asliye Hukuk Mahkemesinde açılan davada taraf teşkilinin sağlanması açısından ... 4. Asliye Hukuk Mahkemesince işbu davayı açmak için süre tarafına süre verildiğini, ... Tic. A.Ş'nin ticaret sicilinden terkin edilmeden önceki merkez adresinin ... olduğunu, şirketin ticaret sicilinden 07/07/2014 tarihinde resen silindiğini, bu nedenle ...nün sicilinde kayıtlı ... A.Ş. unvanlı şirketin tüzel kişiliğinin ihyasına karar verilmesini talep ve dava etmiştir.
+Davalı ... Sicil Müdürlüğü cevap dilekçesinde özetle; Ticaret Sicili Müdürlüğünün, TTK.m.32 ve Ticaret Sicili Yönetmeliği m.34 hükmü çerçevesinde işlem yaptığını, Ticaret Sicili’ne tescil konusundaki taleplerinin, ilgili yasanın kendisine verdiği yetki ve görev alanı içinde değerlendirip ve sonuca bağladığını, yargı merci gibi hareket edemeyeceğini, “..Sicil müdürü tescil için aranan kanuni şartların var olup olmadığını incelemekle yükümlüdür. Tüzel kişilerin tescilinde, özellikle şirket sözleşmesinin, emredici hükümlere aykırı olup olmadığı ve söz konusu sözleşmenin kanunun bulunmasını zorunluluk olarak öngördüğü hükümleri içerip içermediği incelenir. Tescil edilecek hususların gerçeği tam olarak yansıtmaları, üçüncü kişilerde yanlış izlenim yaratacak nitelik taşımamaları ve kamu düzenine aykırı olmamaları şarttır.” (TTK.m.32). Yasal şartlar oluşmuşsa yapılan işlemle ilgili tescil kararı vereceğini, aksi halde, tescil talebini gerekçe göstererek reddedeceğini, müvekkili Ticaret Sicili Müdürlüğünün resen terkin işlemi, “6102 sayılı Kanunun Geçici 7’nci maddesi”, “Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ’in 5’inci maddesi”, “6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 20/1 maddesi” ve “Anonim ve Limited Şirketlerin Sermayelerini Yeni Asgari Tutarlara Yükseltmelerine ve kuruluşu ve Esas Sözleşme Değişikliği İzne Tabi Anonim Şirketlerin Belirlenmesine İlişkin Tebliğ’in 7. maddesi” kapsamında olduğunu, tesis edilen işlemde hukuka aykırılık bulunmadığını, müvekkili Ticaret Sicili Müdürlüğüne 320853 ticaret sicil numarası ile kayıtlı bulunan Tasfiye Halinde Universal Müzik Yapım Organizasyon Sanayi ve Ticaret Anonim Şirketi’nin dosyasında yapılan incelemede, şirketin 6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 20/1 maddesi ve Anonim ve Limited Şirketlerin Sermayelerini Yeni Asgari Tutarlara Yükseltmelerine ve kuruluşu ve Esas Sözleşme Değişikliği İzne Tabi Anonim Şirketlerin Belirlenmesine İlişkin Tebliğ’in 7. maddesi kapsamında; “(Anonim ve) Limited şirketlerin sermayelerini asgari tutara yükseltmeleri için son tarih olan 14.02.2014 tarihine kadar sermayesini artırmayarak infisah etmiş olduğu” nun tespit edilmesinin ardından, 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7’nci maddesi ile “Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ”in 5’inci maddesi gereğince resen terkin kapsamına alındığını, tebligat ve ilan prosedürlerinin yerine getirilmesinin ardından 07.07.2014 tarihinde sicil kaydının resen terkin edildiğini, müvekkilinin davanın açılmasına sebebiyet vermediğini, bu nedenle “yargılama giderleri” ve “vekalet ücreti”nden sorumlu tutulamayacağını, bu nedenlerle; müvekkili Müdürlük aleyhine yargılama giderleri ve vekâlet ücretine hükmedilmemesine karar verilmesini talep etmiştir.
+... 4. Asliye Hukuk Mahkemesine yazılan müzekkereye ikmalen cevap verildiği, dosyanın UYAP üzerinden gönderildiği, ... Ticaret Sicil Müdürlüğüne yazılan müzekkereye ikmalen cevap verildiği, ihyası istenen şirketin re'sen terkin edildiğine dair tescilin 07/07/2014 tarihinde yaptırılması sebebi ile sicilden terkin edildiğinin bildirildiği anlaşıldı.
+Tüm Dosya Kapsamı Birlikte Değerlendirildiğinde,
+Dava; TTK'nun geçici 7. maddesi uyarınca resen terkin edilen şirketin TTK 547. maddesine dayanan ek tasfiye amacıyla yeniden tescili davasıdır.
+TTK'nun 547. maddesinde "Tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa, son tasfiye memurlarının, yönetim kurulu üyelerinin, pay sahibi veya alacaklıların ,şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden bu ek işlemler tamamlanıncaya kadar şirketin yeniden tescilini isteyebilecekleri, mahkemenin istemin yerinde olduğuna kanaat getirirse ek tasfiye için yeniden tesciline ve bu işlemleri yapmaları için tasfiye memuru atayacağı düzenlenmiştir.
+Belirtilen yasa maddesinde açıkça düzenlendiği üzere; tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa davaya dayanak olan işlemlerin sonuçlandırılmasına münhasır olarak şirketin yeniden tescili talebi ile işbu davanın açılıp görülmesi mümkündür. Somut olayda davacı ile ihyası talep edilen şirketin taraf olduğu dosyanın görülüp sonuçlandırılması için terkin edilmiş şirketin yeniden tescili zorunludur. Davacının açtığı dava sonucunda davanın kabulüne karar verildiği taktirde tasfiye işlemlerinin eksiksiz olarak tamamlandığından bahsedilemeyecektir. (Yargıtay 11. Hukuk Dairesi 2015/1277 E.) TTK 547. maddesi kapsamında açılan davada ise zamanaşımı veya hak düşürücü süre söz konusu değildir.
+İhyası istenen ... A.Ş.'nin 6102 Sayılı TTK geçici 7. Maddesi ile 30.12.2012 tarih 28513 sayılı Resmi Gazetede yayınlanan ''Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler ile Kooperatiflerinden Tasfiyelerine Ve Ticaret Sicil Kayıtlarının Silinmesine İlişkin'' tebliğin 5.1-b bendi uyarınca sicil kaydının 07/07/2014 tarihinde resen terkin edildiği anlaşılmıştır.
+Somut olayda, davacı tarafından ... 4.Asliye Hukuk Mahkemesinin ... Esas sayılı dosyasında terkin edilen şirket aleyhine ipoteğin terkini davası ikame edilmiş olduğu, davacının dosyada verilecek hükmün infazı için ihya talep etmekte menfaatinin bulunduğu ve davacının TTK 547. Maddesi gereği ek tasfiye için ihya talep edebileceği anlaşılmakla ek tasfiye amacıyla şirketin ihyasına, sicile tescil ve ilanına ve yargılama neticesinde ek tasfiye işlemlerinin yerine getirilmesini teminen tasfiye memuru atanmasına ve bu hususunda sicile tescil ve ilanına karar verilmesi gerekmiş, davalı sicilin yasal hasım olması nedeniyle yargılama giderleri ve vekalet ücretinden sorumlu tutulması mümkün görülmemiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜNE,
+2-... Ticaret Sicil Müdürlüğünün ... sicil numarasına kayıtlı TASFİYE HALİNDE ... ŞİRKETİ'nin TTK. 547. maddesi uyarınca ... 4. Asliye Hukuk Mahkemesi'nin ... Esas sayılı dosyası ile ilgili verilecek kararların infazı amacıyla ek tasfiyesi için İHYASINA,
+Tasfiye memuru olarak ...'un atanmasına,
+Kararın tescil ve ilanına,
+3-Peşin harcın mahsubu ile başkaca harç alınmasına yer olmadığına,
+4-Davalı yasal hasım olduğundan aleyhine vekalet ücreti takdirine yer olmadığına,
+5-Yargılama giderlerinin davacı üzerinde bırakılmasına,
+6-Gider avansının kalan kısmının karar kesinleştiğinde yatıran taraflara iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalının yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren 2 haftalık süre içerisinde Bölge Adliye Mahkemesinde İstinaf yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup anlatıldı. 29/12/2022
+
+BAŞKAN ...
+
+ÜYE ...
+
+ÜYE ...
+
+KATİP ...
