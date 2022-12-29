@@ -1,0 +1,59 @@
+T.C. ...BAM ...HUKUK DAİRESİ
+T.C.
+BURSA BÖLGE ADLİYE MAHKEMESİ
+... HUKUK DAİRESİ
+
+T Ü R K M İ L L E T İ A D I N A
+G E R E K Ç E L İ İ S T İ N A F K A R A R I
+
+DOSYA NO : ...
+KARAR NO :...
+
+BAŞKAN : ... (...)
+ÜYE : ... (...)
+ÜYE : ... (...)
+KATİP : ... (...)
+
+İNCELENEN KARARIN
+MAHKEMESİ : ...
+TARİHİ : ...
+NUMARASI : ... Esas ... Karar
+
+DAVACI : ...
+VEKİLLERİ : Av. ..., Av. ...
+Av. ...
+DAVALILAR : 1 -...-...
+: 2 -... -...
+DAVANIN KONUSU : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+
+6100 Sayılı Hukuk Muhakemeleri Kanunun 22/2 maddesi gereğince dosya yargı yerinin belirlenmesi için dairemize gönderilmekle dosya içindeki tüm belgeler ile dairemiz üyesi tarafından hazırlanan ön inceleme raporu incelendi.
+GEREĞİ DÜŞÜNÜLDÜ
+Davacı vekili dava dilekçesinde; ... tarihinde müvekkili şirkete Kasko sigortalı ...plakalı araca ... plakalı çekici ve buna bağlı ... plakalı yarı römork ile kusurlu olarak çarpılması suretiyle maddi hasarlı trafik kazası meydana geldiğini, kazanın oluşumunda ... plakalı çekici ve buna bağlı...plakalı yarı römork araç sürücüsünün % 50 kusurlu olduğunun tespit edildiğini, kaza neticesinde sigortalı araç maliki ile...-TL'lik hasar tutarında mutabakata varıldığını, bununla birlikte ... TL sovtaj ödemesi yapıldığını, sigortalıya ödenen bedelden sovtaj bedeli düşüldükten sonra bakiye ... TL müvekkil şirket tarafından davalıya ödendiğini, davalının % 50 kusuruna karşılık gelen... için davalıya başvurma zorunluluğu doğduğunu, davalının sigortacısı müvekkili şirkete ... TL ödeme yaptığını, buna göre bakiye ... TL için kazada %50 kusurlu bulunanlara rücu etme zorunluluğunun hasıl olduğunu, belirtilen sebeplerle, % 50 ve asli kusuru ile kazaya sebebiyet veren araç maliki/sürücüsü hakkında .... İcra Dairesi'nin ... E. sayılı dosyası ile icra takibi başlatılmış olup borçluya ödeme emrinin gönderildiğini ancak borçlular/davalıların ilgili takibe haksız olarak itiraz ederek takibi durdurduğunu belirterek... İcra Dairesi'nin ... E. sayılı dosyasına borçlu tarafından yapılan itiraz haksız olduğundan, itirazın iptaline, takibin devamına karar verilmesini, yargılama giderleri ve vekâlet ücretinin ise davalı borçlulara yüklenmesini talep etmiştir.
+... Asliye Hukuk Mahkemesince ... tarihli ...Esas, ... Karar sayılı karar ile, HMK 114/1-c maddesine göre aynı zamanda bir dava şartı olduğu, HMK 115/1. maddesi uyarınca da mahkemece dava şartlarının mevcut olup olmadığı, davanın her aşamasında kendiliğinden araştırılacağı gibi taraflarda dava şartı noksanlığını her zaman ileri sürebildiği, bu nedenlerle mahkemelerinin görevsizliğine karar verilmiştir.
+
+...Asliye Ticaret Mahkemesince, Haksız fiil sorumluluğunun somut olayda ticari iş mahiyeti bulunmadığı, nispi ticari dava koşullarının oluşmadığı, haksız fiil ve kusur sorumluluğundan kaynaklanan uyuşmazlığın asliye hukuk mahkemesince görülüp sonuçlandırılması gerektiği gerekçesiyle karşı görevsizlik kararı verilmiştir
+DELİLLERİN DEĞERLENDİRİLMESİ ve GEREKÇE:
+HMK 23/1 maddesinde yargı yerinin belirlenmesine ilişkin incelemenin dosya üzerinden yapılabileceği düzenlenmektedir. Bu nedenle dairemizce dosya üzerinden yapılan incelemede;
+Somut olayda; davanın, davacı ... tarafından dava dışı sigortalıya ödenen hasar bedelinin davalıdan tahsiline dair itirazın iptali davası olduğu, halefiyet ilkesine dayalı açıldığı, sigortalının ticaret sicil kaydının ve esnaf kaydının olmadığı, görevli mahkemenin asliye hukuk mahkemesi olduğu,... Asliye Hukuk Mahkemesi'nin YARGI YERİ olarak belirlenmesi gerektiği anlaşılmıştır.
+KARAR : Yukarıda açıklanan nedenlerle;
+6100 Sayılı HMK’nun 21. ve 22. maddeleri gereğince...Asliye Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE,
+Dava dosyasının, dosyayı dairemize gönderen mahkemeye iadesine,
+Dosya üzerinden yapılan inceleme sonucunda,... tarihinde oy birliği ile karar verildi.
+KANUN YOLU : HMK'nun 362/1 maddesi uyarınca kesin olmak üzere
+GEREKÇELİ KARARIN YAZILDIĞI TARİHİ : ...
+
+...
+Başkan
+...
+e-imza
+...
+Üye
+...
+e-imza
+...
+Üye -...
+e-imza
+...
+Katip
+...
+e-imza
