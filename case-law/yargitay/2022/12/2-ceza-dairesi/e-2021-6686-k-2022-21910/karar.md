@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/6686 E. , 2022/21910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararların, 5271 sayılı CMK’nın 231/12. maddesi uyarınca itiraza tabi olduğu, bu kararın temyizi mümkün olmadığından, 5271 sayılı CMK’nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, sanığın talebi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın incelenmeksizin istem gibi mahalline İADESİNE,
+2-Sanık ... hakkında hırsızlık suçundan, sanık ... hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların, müştekiye ait tekstil atölyesinden 33 top kumaş ve 265 adet eteği araçlarına yükledikten sonra olay yerinden ayrıldıkları araç, seyir halinde iken şüphe üzerine polis tarafından durdurulmaya çalışıldığı, kesintisiz takip olmadan yakalanmaları şeklinde gerçekleşen olayda; hırsızlık eyleminin tamamlandığı gözetilmeden teşebbüs aşamasında kaldığı kabul edilerek eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, iş yeri dokunulmazlığının ihlali suçundan kurulan hükümde uygulama maddesinin, TCK’nın 116/2.maddesi yerine 116/3 şeklinde gösterilmesi, mahallinde düzeltilebilir yazım hatası olarak kabul edilmiş, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 29/12/2022 gününde oybirliğiyle karar verildi.
