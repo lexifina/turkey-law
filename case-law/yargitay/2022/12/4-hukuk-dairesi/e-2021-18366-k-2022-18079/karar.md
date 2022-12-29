@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2021/18366 E. , 2022/18079 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan yargılaması sonunda; ... İtiraz Hakem Heyetince verilen kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, davalıya kasko sigortalı aracın çıkan yangın sonucunda hasarlandığını açıklayıp 128.522,77 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan delillere göre; davanın kısmen kabulü ile 43.605,66 TL maddi tazminatın davalıdan tahsiline karar verilmiş, karara davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetince davalı vekilinin itirazının reddine karar verilmiş, ... kararı davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazının reddine karar vermek gerekmiştir.
+2-Dava, kasko sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.
+... ... tarafından, başvurunun kabulüne ve kendisini vekille temsil ettiren davacı yararına tam nisbi vekalet ücretine karar verilmiş; davalının bu yöne ilişkin itirazı reddedilmiştir.
+5684 Sayılı Sigortacılık Kanunu'nun 30. maddesinin (17) numaralı fıkrası ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 6. maddesi ile adı geçen Yönetmelik'in 16. maddesine eklenen 13. fıkra uyarınca tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir.
+Karar tarihinde yürürlükte bulunan AAÜT 17.maddesi (2) numaralı fıkrasına göre de Sigorta Tahkim Komisyonları, vekalet ücretine hükmederken, Tarifenin ikinci kısmının ikinci bölümünde asliye mahkemeleri için öngörülen ücretin altında kalmamak kaydıyla Tarifenin üçüncü kısmına göre avukatlık ücretine hükmeder. Tarifenin üçüncü kısmına göre nisbi avukatlık ücretine hükmedilen durumlarda da talebi kısmen ya da tamamen reddedilenler aleyhine tarifeye göre hesaplanan nisbi ücretin beşte birine hükmedilir.
+Açıklanan nedenlerle; İtiraz Hakem Heyetince davacı lehine hükmedilecek vekalet ücretine ilişkin olarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasının uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi ve AAÜT'nin 17. Maddesi gereğince, maktu vekalet ücretinin altında kalmamak kaydıyla, hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken yazılı şekilde karar verilmesi doğru olmamıştır. Ne var ki belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, kararın 6100 sayılı HMK'nun 370/2.maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) numaralı bentte gösterilen nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte gösterilen nedenle davalı vekilinin temyiz itirazlarının kabulüyle, ... ... kararının, vekalet ücretine ilişkin bendindeki “... 6.469,00 TL...” ibaresinin çıkarılarak, yerine “...4.080,00 TL..." ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 29.12.2022 gününde oybirliğiyle karar verildi.
