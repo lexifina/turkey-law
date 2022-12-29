@@ -1,0 +1,18 @@
+5. Ceza Dairesi 2021/6176 E. , 2022/15169 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Zincirleme biçimde icrai davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tebliğnamede temyiz eden olarak adına yer verilen katılan vekilinin temyiz talebinin bulunmadığı gözetilerek yapılan incelemede;
+Kamu görevlisinin tanımının yapıldığı 5237 sayılı TCK'nın 6/1-c maddesinin gerekçesinde yer alan "kamusal faaliyet, Anayasa ve kanunlarda belirlenmiş olan usullere göre verilmiş olan bir siyasal kararla, bir hizmetin kamu adına yürütülmesidir" ve "kamusal bir faaliyetin yürütülmesinin ihaleye dayalı olarak özel hukuk kişilerince üstlenilmesi durumunda, bu kişilerin kamu görevlisi sayılamayacağı" şeklindeki açıklamalar karşısında; Gaziantep ... Müdürlüğünde yüklenici firma elemanı olarak istihdam edilen sanığın kamu görevlisi tarafından işlenebilen özgü suç niteliğindeki görevi kötüye kullanma suçunun faili olamayacağı gözetildiğinde; 5237 sayılı TCK'nın 257. maddesinde düzenlenen görevi kötüye kullanma suçunun unsurları itibarıyla oluşmadığı ve sanığın beraatine karar verilmesi gerektiği halde yanılgılı değerlendirme sonucu yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+Hakkında mahkumiyet hükmü kurulan sanığın yargılama konusu eyleminin 5237 sayılı TCK'nın 257/1. maddesi kapsamında yer alan görevi kötüye kullanma suçuna ilişkin olduğu, yüklenici firma elemanı olan sanık hakkındaki soruşturma ve kovuşturmanın izne tabi olmadığı, 17/10/2019 tarihli ve 7188 sayılı Kanun’un 24. maddesiyle yeniden düzenlenen 5271 sayılı CMK’nın 251/1. maddesi ile basit yargılama usulünün getirildiği ancak Anayasa Mahkemesinin 16/03/2021 tarihli ve 31425 sayılı Resmi Gazete’de yayımlanan 14/01/2021 tarihli, 2020/81 Esas ve 2021/4 sayılı Kararı ile yargılama aşamasında olup henüz “kesinleşmiş hükümle sonuçlanmamış” dosyalar açısından Anayasa'nın 38. maddesine aykırı olduğu gerekçesiyle 5271 sayılı Kanun'a 17/10/2019 tarihli ve 7188 sayılı Yasa'nın 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...hükme bağlanmış..." ibaresinin "basit yargılama usulü" bakımından iptal edildiği ve bu kararın sonuçları itibarıyla maddi ceza hukukuna ilişkin olduğu anlaşılmakla, TCK'nın 7/2 ve CMK’nın 251. maddeleri gereğince “Basit Yargılama Usulü" yönünden yeniden değerlendirme yapılması lüzumu,
+Sanık hakkında tayin edilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında uygulama maddesi olan TCK'nın 52/2. madde ve fıkrası ile adli para cezasına esas alınan tam gün sayısının hüküm fıkrasında gösterilmemesi suretiyle TCK'nın 52/3 ve CMK'nın 232/6. maddelerine muhalefet edilmesi,
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Yasa'nın 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına karar verilmesi,
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanun'un 53/5. maddesi gereğince, ayrıca, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasından yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA 29/12/2022 tarihinde oy birliğiyle karar verildi.
