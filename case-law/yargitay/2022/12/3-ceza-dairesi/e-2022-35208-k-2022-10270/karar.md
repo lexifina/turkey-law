@@ -1,0 +1,24 @@
+3. Ceza Dairesi 2022/35208 E. , 2022/10270 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, Anayasal düzeni
+ortadan kaldırmaya teşebbüs etme, Anayasal düzeni ortadan kaldırmaya teşebbüs etmeye yardım etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, Türkiye Cumhuriyeti Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme
+Hüküm :1-)Sanıklar ..., ..., ..., ... ve ... hakkında;
+a-TCK'nın 309/1, 3713 sayılı Kanunun 5/1, TCK'nın 39/ 2-c yollamasıyla 39/1, 62, 53, 58/9 ve 63 maddeleri uyarınca ayrı ayrı mahkumiyetlerine dair
+b- Silahlı terör örgütüne üye olma suçundan CMK'nın 223/2-e maddesi uyarınca ayrı ayrı beraatlerine dair
+2-)Sanıklar ... ve ... hakkında;
+Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, Türkiye Cumhuriyeti Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarından CMK'nın 223/2-e maddesi uyarınca ayrı ayrı beraatlerine dair
+3-)Sanık ... hakkında;
+TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9 ve 63 maddeleri uyarınca mahkumiyetine dair
+4-)Sanık ... hakkında;
+TCK'nın 314/3 yollamasıyla 221/4, 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 221/4, 221/5, 62, 53, 58/9 ve 63 maddeleri uyarınca mahkumiyetine dair
+Temyiz Edenler :Sanıklar müdafileri ve katılan T.C. Cumhurbaşkanlığı vekili
+
+Bozma üzerine ilk derece mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Bir kısım sanıklar müdafiilerinin ilk derece mahkemesinde silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda savunmaya yeterli imkânın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, istinaf aşaması ve temyiz denetiminde sınırsız şekilde yazılı savunma imkânının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+Sanıklar ..., ..., ..., ... ve ... hakkında Anayasal düzeni ortadan kaldırmaya teşebbüs etmeye yardım etme suçundan kurulan mahkumiyet hükümleri; sanıklar ... ve ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükümleri ile sanıklar ... ve ... hakkında Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, Türkiye Cumhuriyeti Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarından kurulan beraat hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, Anayasal düzeni ortadan kaldırmaya teşebbüs etmeye yardım etme suçundan mahkumiyetlerine karar verilen sanıklar ..., ..., ..., ... ve ... ile silahlı terör örgütüne üye olma suçundan mahkumiyetine karar verilen ... ile ilgili olarak hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı; Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs Etme, Türkiye Cumhuriyeti Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarından beraatlerine karar verilen sanıklar ... ve ... ile ilgili olarak ise yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğu anlaşılmakla; sanıklar müdafiileri ile katılan T.C. Cumhurbaşkanlığı vekilinin temyiz dilekçesinde ileri sürdükleri nedenler yerinde görülmediğinden CMK'nın 302/1 maddesi gereğince temyiz davalarının esastan reddiyle beraat kararları ile mahkumiyet hükümlerinin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Isparta 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.12.2022 tarihinde oy birliğiyle karar verildi.
