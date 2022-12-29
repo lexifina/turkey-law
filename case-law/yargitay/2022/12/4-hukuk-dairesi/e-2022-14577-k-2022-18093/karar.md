@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2022/14577 E. , 2022/18093 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 10.04.2022, KIT/2022-419 sayılı kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Dairemizin 27.05.2021 tarih 2021/2683 Esas 2021/1909 Karar sayılı ilamında; “21.02.2017 kaza tarihi itibari ile Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri yürürlükte olup davacı tarafından dosyaya ibraz edilen 10.10.2019 tarihli raporun kaza tarihinde yürürlükte olmayan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre düzenlendiği anlaşılmakla, davacı tarafa kaza tarihinde yürürlükte olan Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine uygun olarak tanzim edilmiş maluliyet raporunu sunması için süre verilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir denilerek İtiraz Hakem Heyeti kararı bozulmuştur.
+İtiraz Hakem Heyetince; bozma ilamına uyularak yapılan yargılama sonucunda, 01.08.2022 tarihinde bozma ilamında belirtilen şekilde maluliyet raporu sunulmak üzere davacı vekiline üç haftalık süre verildiğine dair ara kararın taraflar vekillerinin mail adreslerine tebliğ edildiği, davacı vekilince süresi içinde her hangi bir maluliyet raporunun dosyaya sunulmadığı, ara karar gereğinin yerine getirilmesi için ikinci kez 29.08.2022 tarihinde davacı vekiline mail atıldığı, ancak davacı vekilinin vekilliklerinin devam ettiğine dair beyanı dışında maluliyete ilişkin bir raporun dosyaya sunulmadığı anlaşıldığından dosyadan el çekilmesine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan İtiraz Hakem Heyeti kararının ONANMASINA ve aşağıda dökümü yazılı 80,70 TL peşin alınan harcın onama harcına mahsubuna 29.12.2022 gününde oybirliğiyle karar verildi.
