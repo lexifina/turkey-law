@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/12169 E. , 2022/10970 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm...sanıklar ..................... ve ... müdafii ile sanık ... tarafından temyiz edilmekle...dosya incelenerek gereği düşünüldü:
+1...Sanıklar ............... ve ... müdafinin ve sanık ...’in...adı geçen sanıkların mahkumiyetlerine ilişkin hükme yönelik temyiz istemlerinin incelenmesinde:
+Sanıklar tarafından yapılan izinsiz kazı nedeniyle...... Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 23/12/2004 tarihli ve 179 sayılı kararı ile arkeolojik sit alanı olarak tescilli . Mağarası'nın iç kısmında yer alan apsis ve fresklerin tahribata uğratıldığının...vaftiz havuzunun tamamen yok edildiğinin tespit edildiği olayda...sanıkların “korunması gerekli taşınmaz kültür ve tabiat varlığına kasten zarar verme...suçundan mahkumiyetlerine karar verilmesinde isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya...toplanıp karar yerinde gösterilen delillere...mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine...incelenen dosya kapsamına göre...sanıklar müdafinin...kararın usul ve yasaya aykırı olduğuna...lehe hükümlerin uygulanmadığına...sanık ...’in...atılı suçu işlediğine dair mahkumiyetine yeterli delil bulunmadığına ilişkin temyiz sebeplerinin reddiyle...hükmün isteme uygun olarak ONANMASINA,
+2...Sanık ... müdafinin...adı geçen sanığın mahkumiyetine ilişkin hükme yönelik temyiz isteminin incelenmesine gelince:
+UYAP sisteminden temin edilen nüfus kayıt örneğinde sanık ...’un 20/01/2021 tarihinde temyiz aşamasında öldüğünün tespit edilmiş olması karşısında...sanık hakkında açılan kamu davasının 5237 sayılı TCK’nın 64/1...maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması nedeniyle...hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302...maddesinin 2...fıkrası gereğince isteme aykırı olarak BOZULMASINA...29/12/2022 tarihinde oybirliğiyle karar verildi.
