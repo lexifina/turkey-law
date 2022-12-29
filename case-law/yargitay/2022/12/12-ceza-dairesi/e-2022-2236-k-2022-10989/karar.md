@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2022/2236 E. , 2022/10989 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, ... 2. Asliye Ceza Mahkemesinin 25/11/2015 tarihli ve 2015/44 E 2015/609 K sayılı kararı ile sanığın TCK'nın 179/3-2, 62/1, 50/1-a, 52/4. maddeleri gereğince 2000-TL adli para cezası ile cezalandırılmasına karar verildiği ilgili kararın sanık tarafından temyizi ile Dairemizin 12/01/2021 tarihli ve 2020/2155 E - 2021/90 K sayılı ilamı ile bozma kararı verildiği, bozma üzerine yapılan yargılama sonucunda ... 2. Asliye Ceza Mahkemesinin 28/12/2021 tarihli ve 2021/310 E - 2021/1417 K sayılı kararı ile sanık hakkında mahkumiyet hükmü ve sanık tarafından 29/12/2021 tarihinde temyiz edildiği anlaşılmakla, 12/04/2022 tarihli tebliğnamede temyiz konusu ilam hakkında görüş bildirilmediğinden sanığın ... 2. Asliye Ceza Mahkemesinin 28/12/2021 tarihli ve 2021/310 E - 2021/1417 K sayılı kararı ile verilen mahkumiyet hükmüne ilişkin temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 29/12/2022 tarihinde oybirliğiyle karar verildi.
