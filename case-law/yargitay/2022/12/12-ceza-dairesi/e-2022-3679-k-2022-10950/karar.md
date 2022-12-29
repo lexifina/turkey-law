@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2022/3679 E. , 2022/10950 K.
+
+"İçtihat Metni"Mahkemesi:Ağır Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki otomobil ile gece vakti, saat 22.30 sıralarında ... istikametinden, ... istikametine seyir halindeyken , kamera görüntülerinden anlaşıldığı üzere kavşağa hız azaltarak yaklaşmadığı, seyir hızıyla Konutkent ışıklı kavşağına kırmızı ışık ihlali yaparak girdiği esnada, ... yönünden gelip Konutkent istikametine sola dönüş yapmak isteyen ve yeşil ışıkta kurallara uygun bir şekilde kavşağa giren, sürücü ... idaresindeki otomobil ile çarpışması sonucu savrulan aracın solunda bulunan ve yine kavşakta dönüş yapan sürücü ... idaresindeki otomobil ile çarpıştıkları, otomobil sürücüsü ... ve aracında yolcu olarak bulunan iki kızının öldüğü, otomobil sürücüsü ...'nun basit tıbbi müdahale ile giderilebilecek şekilde yaralandığı, sanığın tam kusurlu olarak kazaya sebebiyet verdiği olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye,fazla ceza verildiğine,bilinçli taksirde artırım oranının fazla olduğuna ilişkin temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 29.12.2022 tarihinde oybirliğiyle karar verildi.
