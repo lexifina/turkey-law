@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2020/4619 E. , 2022/11026 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre sanığın sevk idaresindeki motosiklet ile gece 00.30 sıralarında, aydınlatmanın olduğu, meskun mahalde, bölünmüş caddede sol şeritte seyir halindeyken olay mahalline geldğinde, seyir istikametine göre sağ taraftan kaplamaya girerek karşıdan karşıya geçmekte olan ...'a çarpması akabinde orta refüjde bulunan ağaca çarparak karşı şeride geçmesi şeklinde meydana gelen olayda, sanığın kaza tespit tutanağı ve ... Trafik İhtisas Dairesi raporlarına göre, yola gereken dikkati verip süratini far ışıkları altındaki görüş alanına göre ayarlaması gerekirken bu hususlara riayet etmemesi, görüş alanını yeterince kontrol altında tutmadan seyrettiğinden geçiş yapmakta olan yayayı farkedemediği ve önlemsiz şekilde çarpması nedeniyle tali kusurlu olduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ceza miktarına, CMK’nın 231. maddesinin uygulanmamasına, süre tutum dilekçesi vererek kararı temyiz eden katılan vekilinin eksik incelemeye yönelik temyiz sebeplerinin reddi ile hükmün isteme uygun olarak ONANMASINA, 30.12.2022 tarihinde oy birliğiyle karar verildi.
