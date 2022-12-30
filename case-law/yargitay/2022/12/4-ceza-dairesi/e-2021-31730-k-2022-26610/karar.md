@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2021/31730 E. , 2022/26610 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Tehdit, mala zarar verme
+
+KARAR
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında sanık ... müdafileri, sanık ... müdafisi ile katılan vekilinin belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek yapılan incelemede:
+Bölge Adliye Mahkemesi kararına yönelik sanık ... müdafisinin temyizinin; kararın usul ve yasaya aykırı olduğuna ilişkin olduğu, sanık ... müdafilerinin temyizinin; savunma sırasında bazı hususların tutanağa geçirilmediği, ses kaydı dinletme taleplerinin ret edildiği, CD kaydı incelenmeden hüküm kurulduğu, sanık ...’in savunmalarının çelişkili olması nedeniyle itibar edilmemesi gerektiği, tanık dinletme isteklerinin değerlendirilmediği, asıl faillerin araştırılmadığı, müvekkilinin cezalandırılması için yeterli, kesin bir delil bulunmadığı, ilk derece Mahkemesince uygulanan iyi hal indiriminin kaldırılmasının usul ve Yasaya aykırı olduğu hususlarına ilişkin olduğu, katılan vekilinin temyizinin; sanıkların üst hadden cezalandırılması ve sanıklar hakkında nitelikli yağma suçundan hüküm kurulması gerektiğine yönelik olduğu, ancak kurulan hükümlerde bozmayı gerektirecek bir hukuka aykırılık bulunmadığından, istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 1. Ceza Dairesi’nin kararına yönelik sanık ... müdafisi, sanık ... müdafileri ve katılan ... vekilinin temyiz istemleri yerinde görülmediğinden, tebliğnameye uygun olarak, CMK'nın 302/1. maddesi uyarınca TEMYİZ İSTEMLERİNİN ESASTAN REDDİNE,
+7165 sayılı Kanun’un 8. maddesiyle değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince dosyanın ... Ağır Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine GÖNDERİLMESİNE, 30/12/2022 tarihinde oy birliğiyle karar verildi.
