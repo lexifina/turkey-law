@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2022/7080 E. , 2023/3 K.
+
+"İçtihat Metni"
+
+Davacı vekili tarafından, davalılar aleyhine 06/03/2017 tarihinde verilen dilekçeyle tapu iptali ve tescil ile ipotek şerhinin terkini talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 31/10/2017 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili, davalı Banka vekili tarafından talep edilmiştir. ...Bölge Adliye Mahkemesi 1. Hukuk Dairesince davacı vekilinin istinaf talebinin reddine, davalı Banka vekilinin talebinin kabulüne karar verilmiş, karar davacı vekili tarafından temyiz edilmiş, Yargıtay 14. Hukuk Dairesinin 23.02.2021 gün ve 2020/1795 Esas-2021/1170 Karar sayılı ilamıyla bozulmuştur. ...Bölge Adliye Mahkemesi 1. Hukuk Dairesince bozmaya uyularak davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Davacı vekili Av. ... 30.12.2022 tarihli dilekçesi ile davadan feragat etmiş, dosyada mevcut 01.03.2017 tarihli vekaletnamesinde davadan feragate yetkili bulunduğu anlaşılmıştır.
+SONUÇ: 28.07.2020 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun'un 29. maddesinin 3. fıkrasıyla 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 310. maddesinde yapılan değişiklik uyarınca davacı vekilinin feragat dilekçesi hususunda ek karar verilmek üzere dosyanın tetkiksiz ...Bölge Adliye Mahkemesi 1. Hukuk Dairesine İADESİNE, 04.01.2023 tarihinde oy birliğiyle karar verildi.
