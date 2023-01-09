@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2019/7811 E. , 2023/85 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... ve ... hakkında beraat, sanık ... hakkında hükümlülük; kaçak eşyaların müsaderesine, ... ve ... plakalı araçların müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin sanıklar ..., ... hakkında verilen beraat kararları ile ... plakalı nakil aracının iadesine yönelik temyiz isteminin incelenmesinde;
+Suçta kullanılan ... plakalı nakil aracının beraat eden sanık ...'ya ait olduğu anlaşıldığından, 5607 sayılı Yasanın 13/1 ve 5237 sayılı TCK'nun 54. maddeleri uyarınca ... plakalı aracın iadesine ilişkin karar ile sanıkların beraatine ilişkin yerel mahkeme kararı usul ve yasaya uygun bulunduğundan katılan ... İdaresi vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun hükümlerin ONANMASINA,
+
+II) Katılan ... İdaresi vekilinin sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 5607 sayılı Yasanın 3/1. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile atılı suça ilişkin düzenlemenin 5607 sayılı Yasanın 3/18. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Yasa ile değişik 3/1. maddesi ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek,
+Suç tarihinde yürürlükte olan 5607 sayılı Yasanın 3/1. maddesi ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/1, 3/10, 3/22, 5/2. maddelerinin somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+
+2-24.11.2015 tarihli 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesi’nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK’nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Dava konusu kaçak eşyanın miktarı itibarıyla nakil aracı ile taşınmasının zorunlu olması, yine araç ve eşyanın değeri itibarıyla aracın müsaderesinin 5237 sayılı TCK’nun 54/3. maddesi gereğince işlenen suça nazaran daha ağır sonuçlar doğurmayacağı gibi hakkaniyete de aykırılık oluşturmayacağı gözetilerek; sanığa haricen satıldığı anlaşılan ... plakalı nakil aracının müsadere koşulları oluştuğundan TCK'nun 54/1. maddesi uyarınca müsaderesi yerine, yerinde olmayan gerekçe ile iadesine karar verilmesi,
+4-Ele geçen kaçak eşyanın, 5607 sayılı Kanun'un 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken TCK’nun 54. maddesi gereğince yazılı şekilde müsaderesine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.01.2023 tarihinde oy birliğiyle karar verildi.
