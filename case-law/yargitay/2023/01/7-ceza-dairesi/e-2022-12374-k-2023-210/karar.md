@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2022/12374 E. , 2023/210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yokluğunda verilen mahkumiyet kararını temyiz etmeyen sanık ...'e gerekçeli kararın dosya kapsamına göre bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine Tebligat Kanunu'nun 21/1. maddesi gereğince tebliğ edilmesi, bu adrese çıkartılacak tebligatın bila-tebliğ iade edilmesi halinde ise 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerektiği anlaşılmakla; 7201 sayılı Tebligat Kanunu'na aykırı olarak sanık ... yokluğunda verilen kararın dosyada bilinen son adresi olan "... 41. Sok Tutku Apartmanı K:2 No:9" adresi yerine "... Mah. 41. Sok No:36 İç Kapıno:9 .../ ..." adresine tebliğ edildiği, adreste tanınmadığından bila-tebliğ iade edilmesi üzerine bilinen adresinden farklı MERNİS adresine 7201 sayılı Yasanın 21/2. maddesi uyarınca tebligat yapıldığı ve sanığa yapılan tebligat işlemleri usulsüz olduğundan, sanığa gerekçeli kararın 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde temyiz dilekçesi eklenip bu hususta ek tebliğname düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 09.01.2023 tarihinde oy birliğiyle karar verildi.
