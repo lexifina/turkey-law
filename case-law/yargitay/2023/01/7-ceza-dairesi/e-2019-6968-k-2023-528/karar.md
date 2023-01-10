@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2019/6968 E. , 2023/528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında ölüm nedeniyle kamu davasının düşmesine, sanık ... hakkında hükümlülük, kaçak akaryakıtın müsaderesine, aracın müsadere talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... idaresi temsilcisinin temyiz isteminin nakil aracının iadesi kararına münhasır olduğu gözetilerek yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün nakil aracının iadesine ilişkin kısmının ONANMASINA,
+II) Sanık müdafiinin temyiz istemine göre yapılan incelemede;
+1- Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 5015 sayılı Yasanın Ek 5/1. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile 5015 sayılı Yasanın Ek 5/1. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Yasanın 3/11. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Yasa ile değişik 3/11. maddesi ile de aynı düzenlemenin korunduğu cihetle,
+10.12.2022 tarihli Resmi Gazete'de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Yasanın 8.maddesi ile 5607 sayılı Yasanın 3. maddesinin 22. fıkrasının "23 üncü" fıkrası olarak değiştirildiği gözetilerek, hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık/sanıklar lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 5015 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/11. maddesinin yollamasıyla 3/1 ya da 3/5, 3/10, 3/22, 5/2 veya aynı Yasanın 3/12. maddesi somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+
+2- Gün para cezasının adli para cezasına çevrilmesine ilişkin sevk maddesi olarak TCK'nun 52/2. maddesinin gösterilmemesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3- Kaçak olduğu anlaşılan suça konu kaçak eşyalar ile ilgili 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi uyarınca müsadere kararı verilmesi gerekirken yazılı şekilde TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10/01/2023 tarihinde oy birliği ile karar verildi.
