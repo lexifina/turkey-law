@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2022/12675 E. , 2023/64 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Temyiz itirazları yerinde değil ise de;
+Borçlunun ihalenin feshi istemi ile icra mahkemesine başvurduğu, İlk Derece Mahkemesince şikayetin hukuki yarar yokluğu sebebiyle usulden reddine, işin esasına girilmediğinden para cezası verilmesine yer olmadığına hükmedildiği karara karşı borçlunun istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince istinaf başvurusu esastan reddedilmiştir.
+7343 sayılı kanun ile değişik İİK'nın 134. maddesinin 5. fıkrasının 3. bendi uyarınca; icra mahkemesi işin esasına girerek talebin reddine karar verirse ihalenin feshini talep edeni feshi istenen ihale bedelinin yüzde onuna kadar para cezasına mahkum eder.
+Yasa'nın para cezasına ilişkin bu hükmü emredici nitelikte olup, kamu düzenine ilişkin bulunduğundan re’sen uygulanmalıdır. Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 Esas sayılı kararında da benimsendiği üzere; kamu düzenine aykırılıkta aleyhe bozma ilkesi nazara alınamaz.
+İİK'nın 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Yerleşik Yargıtay uygulamasına göre, ihale bedelinin, en az muhammen bedel kadar olması halinde, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir.
+Somut olayda, şikayet konusu taşınmazın muhammen bedelinin 550.000,00 TL, ihale bedelinin 339.000,00 TL olduğu, bu suretle ihale bedeli muhammen bedelin altında olduğundan zarar unsurunun bulunduğu görülmektedir.
+O halde, şikayetin esastan reddine ve 7343 Sayılı Kanun'la değişik İİK'nın 134/5-3 maddesi gereğince fesih gerekçeleri ve Anayasa'nın 13. maddesinde düzenlenen ölçülülük ilkesi de nazara alınarak ihale bedeli üzerinden para cezasına hükmedilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz olup Bölge Adliye Mahkemesi kararının kaldırılarak İlk Derece Mahkemesi kararının bozulması gerekmiştir.
+
+SONUÇ : Yukarıda yazılı nedenlerle ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 29/09/2022 tarih ve 2022/2054 E. 2022/2146 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK’nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca KALDIRILMASINA, ... 2. İcra Hukuk Mahkemesinin 09/02/2022 tarih ve 2021/604 E.-2022/91K. Sayılı kararının BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, dosyanın kararı veren İlk Derece Mahkemesi’ne, kararın bir örneğinin de Bölge Adliye Mahkemesi'ne gönderilmesine 10.01.2023 gününde oy birliğiyle karar verildi.
