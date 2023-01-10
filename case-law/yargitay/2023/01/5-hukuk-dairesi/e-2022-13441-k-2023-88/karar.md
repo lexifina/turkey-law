@@ -1,0 +1,57 @@
+5. Hukuk Dairesi 2022/13441 E. , 2023/88 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Çorlu 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+
+Kararın davacı idare vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı idare vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle ... Mahallesi,335 ada 4 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın yol olarak tapudan terkinini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde özetle; dava konusu taşınmazın değerinin kıymet takdir komisyonu raporunda düşük hesaplandığını, taşınmazın arsa niteliğinde olup aynı kamulaştırma kapsamındaki taşınmazlara göre yeri ve konumu itibarıyla daha değerli olduğunu, dava konusu taşınmaz ticari alanda kaldığından gerçek bedelinin yüksek oranda ticari faizi ile birlikte ödenmesinini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile kamulaştırma bedelinin verilen süreler içerisinde depo edilmemesi nedeniyle davanın reddine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı idare vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davacı idare vekili istinaf dilekçesinde özetle, depo kararının ödenek yetersizliği nedeniyle yerine getirilemediğini, ek süre verilmesi gerektiğini, davanın reddi kararının usul ekonomisine, kanuna ve Yargıtay içtihatlarına aykırı olduğunu ileri sürmüştür.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ilet tespit edilen kamulaştırma bedelinin bankaya yatırılması yönünde İlk Derece Mahkemesince 2942 sayılı Kanunu 10.maddesi gereği usulüne uygun iki kez 15 günlük süre verildiği buna rağmen kamulaştırma bedelinin depo edilmediği, böylece davanın usulden reddine yönelik mahkeme kararının usul ve esas yönünden hukuka uygun olduğu gerekçesiyle davacı idare vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı idare vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davacı idare vekili temyiz dilekçesinde özetle; depo kararının ödenek yetersizliği nedeniyle yerine getirilmediğini, karardan sonra 15.09.2022 tarihinde depo kararının gereğini yerine getirdiklerini belirterek, bedelin depo edildiğini gösteren banka dekontlarını dilekçesi ekinde dosyaya sunmuştur.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, temel olarak davacı idare ile davalı tapu malikleri arasında kamulaştırma bedelinin tespiti istemine ilişkindir.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+2. 2942 sayılı Kanun'un 10 uncu maddesinin sekizinci fıkrası
+
+3. Değerlendirme
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davacı idare vekilinin aşağıdaki paragrafın kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+
+2. Tespit edilen kamulaştırma bedelinin bloke edilmesi için davacı idare vekiline verilen süreler içerisinde kamulaştırma bedeli depo edilmemiş ise de sunulan banka dekontuna göre davacı idarenin Bölge Adliye Mahkemesinin karar tarihinden sonra 15.09.2022 tarihinde depo kararını yerine getirdiği anlaşıldığından usul ekonomisi gözetilerek davalı tarafın da beyanı alınmak suretiyle sonucuna göre işin esasına girilip bir karar verilmesi gerektiğinden bu husus bozmayı gerektirmiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+1. Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+2. İlk Derece Mahkemesi kararının BOZULMASINA,
+
+Dosyayı kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,10.01.2023 tarihinde oy birliğiyle karar verildi.
