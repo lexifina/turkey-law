@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2022/15454 E. , 2023/232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 11.10.2021 tarihli ve 2021/9784 Esas ve 2021/12185 Karar sayılı ilamı ile “Cumhuriyet Savcısı tarafından gecikmesinde sakınca bulunduğundan bahisle verilmiş yazılı bir arama izni bulunmasına rağmen arama kararında gecikmesinde sakınca bulunan halin gerekçesinin belirtilmediği, dosya içerisinde bulunan 04.11.2013 tarihli arama tutanağının tarih ve saati incelendiğinde aramanın hafta içi mesai saatleri içerisinde yapılmış olması nedeniyle arama kararının savcılık tarafından verilemeyeceği, buna göre yapılan aramanın usul ve yasaya aykırı olduğu, sanığın aşamalardaki savunmasında ise suça konu sigarayı ticari amaçla bulundurmadığını beyan etmiş olup usulsüz arama sonucu kanuna aykırı olarak elde edilen delil (eşya) dışında sanığın mahkumiyetini gerektirecek başka bir delil de elde edilemediği gözetildiğinde, beraati yerine yazılı gerekçeyle mahkumiyetine karar verilmesi,” nedenleriyle bozulmasına karar verildiği, bozma sonrası yapılan yargılamada sanığın 04.04.2022 tarihli savunmasında; sigaraların kendisine ait olup sigaraları satmak için bulundurduğunu ikrar ettiği cihetle, mahkumiyeti yerine beraatine hükmedilmesi,
+Kabule göre ;
+Suça konu sigaraların 5607 sayılı Yasanın 13/1. maddesi atfı yapılmadan müsaderesine karar verilmesi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 10.01.2023 tarihinde oy birliğiyle karar verildi.
