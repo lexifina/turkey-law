@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10263 E. , 2023/71 K.
+
+"İçtihat Metni"Çocukların kullanıldığı müstehcen yayınları ülkeye sokma, çoğaltma, satma, nakletme, ihraç etme suçundan sanık ... hakkında yapılan yargılama sırasında; Bursa 23. Asliye Ceza Mahkemesiyle Çumra Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çumra Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 23. Asliye Ceza Mahkemesinin 06/10/2022 gün ve 2022/711 E. 2022/751 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11.01.2023 tarihinde oy birliğiyle karar verildi.
