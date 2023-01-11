@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10153 E. , 2023/20 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Denizli 6. Ağır Ceza Mahkemesiyle Mardin 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 5. Ağır Ceza Mahkemesinin 01/06/2022 gün ve 2022/200 E. 2022/179 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/01/2023 tarihinde oy birliğiyle karar verildi.
