@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/15014 E. , 2023/417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, kaçak eşyaların müsaderesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5, 3/10. madde ve fıkraları kapsamında bulunduğu nazara alınarak; suç tarihinde yürürlükte olan 6455 sayılı Yasa'nın 3/18. maddesi ile 6545, 7242 ve 7424 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/23, 5/2. maddelerinin somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken karma uygulama yapılarak yazılı şekilde hüküm tesis edilmesi,
+2- Sanığa verilen gün adli para cezasının paraya çevrilmesi sırasında adli para cezasının bir gün karşılığı belirlenirken 5237 sayılı TCK'nın 52/2. maddesi yerine 52. maddesinin yazılması suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+3- Sanık hakkında verilen hapis cezasının ertelenmesi üzerine TCK'nun 51/7-8 fıkralarının ihtaratına karar verildiği halde uygulama maddesinin gösterilmemesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+4- 5271 sayılı CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin objektif koşulları bakımından engel hali bulunmadığı gibi sanığın hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak istediğini söylemesine rağmen mahkemece ... varakasında yer alan gümrüklenmiş değer dahil olan dava konusu eşyanın “ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde 5271 sayılı CMK'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, kurum zararının karşılanmadığı şeklindeki gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11/01/2023 tarihinde oy birliğiyle karar verildi.
