@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10280 E. , 2023/88 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 22. Asliye Ceza Mahkemesiyle Şiran Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şiran Asliye Ceza Mahkemesinin 29/03/2022 gün ve 2022/68 E. 2022/63 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11.01.2023 tarihinde oy birliğiyle karar verildi.
