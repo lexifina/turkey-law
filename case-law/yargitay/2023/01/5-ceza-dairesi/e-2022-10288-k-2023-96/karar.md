@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10288 E. , 2023/96 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ... hakkında yapılan yargılama sırasında; Aydın 3. Asliye Ceza Mahkemesiyle Gaziantep 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aydın 3. Asliye Ceza Mahkemesinin 12/10/2022 gün ve 2022/1511 E. 2022/1555 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11.01.2023 tarihinde oy birliğiyle karar verildi.
