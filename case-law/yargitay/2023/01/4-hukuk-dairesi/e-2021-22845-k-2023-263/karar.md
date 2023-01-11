@@ -1,0 +1,22 @@
+4. Hukuk Dairesi 2021/22845 E. , 2023/263 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkındaki Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 11.08.2021 tarih, 2021/İHK-25677 sayılı kararının davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili 05.07.2009 tarihinde meydana gelen çift taraflı kazada davalının zorunlu mali sorumluluk sigortası (ZMSS) olduğu araçta yolcu konumunda olan müvekkilinin desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.001,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiş, ıslah ile talebini 138.416,97 TL'ye yükseltmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Sigorta Uyuşmazlık Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre başvuru sahibinin ıslah ile artırılmış talebinin kabulü ile başvuru sahibi için 138.416,97 TL destekten yoksun kalma tazminatının 27.01.2021 tarihinden itibaren işleyecek avans faiziyle davalıdan alınarak başvuru sahibine verilmesine karar verilmiş, karara davalı vekili tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından itirazın reddine dair verilen karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, itiraz hakem heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı vekilinin aşağıdaki bentler kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazası sonucu oluşan ölüm nedeniyle destekten yoksun kalma tazminatı istemine ilişkindir.
+Davalı ... kazaya neden olan aracın zorunlu mali mesuliyet sigortacısı olup, 2918 sayılı Karayolları Trafik Kanunu’nun 85 ve 91’inci maddesi uyarınca işletenin sorumluluğunu üzerine almış bulunmasına göre, sigortalı aracın işletilmesi nedeni ile zarar görenlere ödemekle yükümlü olduğu tazminatı ve faizi ödemesi gerekir. Somut olayda hakem heyetince, aracın ticari kullanım niteliğinde olduğu belirtilerek avans faize hükmedilmiş olup, davalı vekili tarafından yasal faiz uygulanması gerektiği itirazında bulunulmuştur.
+Bu durumda öncelikle aracın ruhsat bilgilerinin getirtilerek aracın ticari olup olmadığının belirlenmesi, araç ticari kullanım niteliğinde ise avans faize hükmedilmesi, değil ise yasal faize hükmedilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi doğru görülmemiştir.
+3- 5684 sayılı Sigortacılık Kanunu'nun 30/17 md. ve 19.01.2016 tarihli ve 29598 sayılı Resmi Gazete'de yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 6. maddesi ile Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 13. fıkrasına "tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf
+
+için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir" hükmü eklenmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin (AAÜT) 17/2 nci maddesinde ise "Sigorta Tahkim Komisyonları, vekalet ücretine hükmederken, Tarifenin ikinci kısmının ikinci bölümünde asliye mahkemeleri için öngörülen ücretin altında kalmamak kaydıyla Tarifenin üçüncü kısmına göre avukatlık ücretine hükmeder. Tarifenin üçüncü kısmına göre nisbi avukatlık ücretine hükmedilen durumlarda da talebi kısmen ya da tamamen reddedilenler aleyhine tarifeye göre hesaplanan nisbi ücretin beşte birine hükmedilir" düzenlemesi yapılmıştır.
+Açıklanan nedenlerle; İtiraz Hakem Heyetince davacı lehine hükmedilecek vekalet ücretine ilişkin olarak Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16 ncı maddesinin (13) numaralı fıkrasının uygulanması gerektiği göz önüne alınarak AAÜT'nin 13 üncü maddesi ve AAÜT'nin 17 nci maddesi gereğince, maktu vekalet ücretinin altında kalmamak kaydıyla, hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken, fazla vekalet ücretine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin, temyiz itirazlarının kabulü ile kararın BOZULMASINA, peşin alınan temyiz harcının istek hâlinde davalıya iadesine, dosyanın Mahkemesine gönderilmesine, 11.01.2023 gününde oybirliğiyle karar verildi.
