@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10248 E. , 2023/56 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 21. Asliye Ceza Mahkemesiyle Kadirli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadirli 3. Asliye Ceza Mahkemesinin 10/11/2021 gün ve 2021/656 E. 2021/727 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/01/2023 tarihinde oy birliğiyle karar verildi.
