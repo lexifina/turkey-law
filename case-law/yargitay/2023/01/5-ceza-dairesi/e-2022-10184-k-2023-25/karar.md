@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10184 E. , 2023/25 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 15. Asliye Ceza Mahkemesiyle Konya 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 12. Asliye Ceza Mahkemesinin 31/03/2022 gün ve 2022/230 E. 2022/275 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/01/2023 tarihinde oy birliğiyle karar verildi.
