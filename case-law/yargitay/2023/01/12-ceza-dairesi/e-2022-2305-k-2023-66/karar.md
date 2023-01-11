@@ -1,0 +1,38 @@
+12. Ceza Dairesi 2022/2305 E. , 2023/66 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Trafik güvenliğini tehlikeye sokma
+
+Yargıtay 12. Ceza Dairesinin, 07.06.2016 tarihli ve 2015/14856 Esas, 2016/9636 Karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının, 28.04.2022 tarihli ve 12-2022/17421 sayılı itirazı üzerine yapılan inceleme neticesinde;
+
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun’un) 308 inci maddesinin birinci fıkrasında belirtilen kanunî süresinde yapılan aleyhe itiraz başvurusu üzerine dava dosyası, aynı Kanun’un 308 inci maddesinin ikinci fıkrası gereği Dairemize gönderilmekle, gereği düşünüldü:
+
+I. İTİRAZ SEBEPLERİ
+Simav Asliye Ceza Mahkemesinin 21/04/2015 tarihli karar duruşmasına sanığın katıldığı ancak sanığa son sözü sorulmadan hüküm verilerek sanığın savunma hakkının kısıtlandığından bahisle düzelterek onama ilâmının kaldırılmasına ve hükmün bozulmasına karar verilmesi talebine ilişkindir.
+
+II. GEREKÇE
+1.1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 Sayılı Kanun) 251 inci maddesine benzer hükümler içeren 5271 sayılı Ceza Muhakemesi Kanun'nun (5271 Sayılı Kanun) “Delillerin tartışılması” başlıklı 216 ncı maddesinin üçüncü fıkrasında; “Hükümden önce son söz, hazır bulunan sanığa verilir.” düzenlemesi yer almaktadır. Bu hüküm uyarınca katılmış olduğu takdirde son söz mutlaka sanığa verilerek duruşma bitirilecektir. Ceza muhakemesinde sanığın en önemli haklarından biri de savunma hakkı olup, hazır bulunduğu oturumda son söz sanığa verilmeden hüküm kurulması, savunma hakkının kısıtlanması sonucunu doğuracaktır.
+
+Yargıtay Ceza Genel Kurulunun 16.02.2021 tarihli, 2021/21-2021/37 sayılı ve süreklilik arz eden çok sayıdaki kararlarında açıkça belirtildiği üzere, savunma hakkı ile yakından ilgili olan son sözün sanığa ait bulunduğuna ilişkin usul kuralı emredici nitelikte olup, bu kurala uyulmaması hukuka kesin aykırılık oluşturmaktadır.
+
+Kovuşturmanın sona erdirilip hükmün kurulması ve tefhimine geçilmesinden önce son söz alan tarafın sanık olması gerektiği şeklinde anlaşılması gereken “son sözün sanığa verilmesi” kuralına uyulmaması hali, gerek “savunma hakkının sınırlandırılamayacağı” ilkesine gerek 5271 Sayılı Kanun'un 216 ncı maddesinin üçüncü fıkrasına açık aykırılık teşkil edecek ve bu durum temyiz incelemesi aşamasında hükmün esasına geçilmeden önce bozma nedeni kabul edilecektir.
+
+Açıklanan gerekçelerle, 21/04/2015 tarihli karar duruşmasına yalnızca sanığın katıldığı, sorgu ve savunmasının tespiti sonrasında nüfus kayıtları ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanıp uygulanmaması yönündeki kabulünün sorulduğu ancak hüküm kurulmadan evvel sanığa son sözünün sorulmaması nedeniyle, Yargıtay Cumhuriyet Başsavcılığı itirazının yerinde olduğu sonucuna varılmıştır.
+
+2. Sanığa isnat edilen eylemin, 5237 sayılı Kanun'un 89 uncu maddesinin ikinci fıkrasında düzenlenen ''taksirle yaralama'' suçuna ilişkin olduğu, taksirle bir kişinin yaralanmasına sebebiyet verilmesi halinde gerçekleşecek olan taksirle yaralama suçu için TCK'nın 89 uncu maddesinin birinci fıkrasında temel ceza miktarının ''üç aydan bir yıla kadar hapis veya adli para cezası'' olarak belirlendiği; 5271 sayılı CMK nın, 17.10.2019 tarihli ve 7188 sayılı Kanunun 24. maddesi ile başlığı ile birlikte yeniden düzenlenmiş olan ''Basit Yargılama Usulü'' başlıklı 251 inci maddesinin birinci fıkrasında yer alan; ''Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.'' şeklindeki düzenlemeye, 7188 sayılı Kanun un geçici 5 inci maddesinin birinci fıkrasının d bendinde yer alan ''01/01/2020 tarihi itibarıyla kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz.'' şeklindeki düzenleme ile sınırlama getirilmiş ise de; Anayasa Mahkemesinin 19.08.2020 tarihli 31218 sayılı Resmi Gazete'de yayımlanan 25.06.2020 tarihli ve 2020/16 Esas-2020/33 Karar sayılı ve 16.03.2021 tarihli 31425 sayılı Resmi Gazete'de yayımlanan 14.01.2021 tarihli ve 2020/81 Esas-2021/4 Karar sayılı iptal kararları ile ''...kovuşturma evresine geçilmiş..., ...hükme bağlanmış...'' ibarelerinin, aynı bentte yer alan ''...basit yargılama usulü...'' yönünden Anayasa'ya aykırı bulunarak iptaline karar verilmesi sebebiyle;
+Kovuşturma evresine geçilmiş veya hükme bağlanmış olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanunun 5 inci maddesinin birinci fıkrasının d bendinde yer alan kesinleşmiş hükümler haricindeki düzenlemelerin iptal edildiği anlaşıldığından; Anayasa Mahkemesi kararlarının geriye yürümesi mümkün olmayıp, Ceza Muhakemesi Kanununda yapılan değişikliklerin ise derhal uygulanması gerekmekle birlikte, basit yargılama usulü uygulanan olaylarda CMK'nın 251 inci maddesinin üçüncü fıkrasına göre; ''mahkûmiyet kararı verildiği takdirde sonuç ceza dörtte bir oranında indirilir.'' şeklindeki düzenleme karşısında, Anayasa Mahkemesinin anılan iptal kararlarının neticeleri itibariyle maddi ceza hukukuna ilişkin ve CMK nın 251 inci maddesinin üçüncü fıkrasında yer alan düzenlemenin sanık lehine sonuç doğurabilecek nitelikte olduğunun anlaşılması karşısında, 5237 sayılı Kanun'un 7 inci maddesi ile CMK nın 251 inci maddesi hükümleri gözetilmek suretiyle, sanık lehine olan uygulamanın belirlenerek yerine getirilmesi ve gereği için dosyanın, 'Basit Yargılama Usulü' yönünden yeniden değerlendirilmesinde zorunluluk bulunması gerektiğinin gözetilmemesi, kesin yasaya aykırılık hali olarak saptanmıştır.
+
+3. Sanık hakkında tekerrüre esas alınan ... 1. Ağır Ceza Mahkemesi'nin 2010/158 esas, 2011/68 karar sayılı ilamındaki mahkumiyetin, 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının birinci cümlesinde düzenlenen tehdit suçuna ilişkin olması ve hükümden sonra, 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının birinci cümlesinde tanımı yapılan tehdit suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı Kanun'un 7 nci maddesinin ikinci fıkrası uyarınca, “Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü de gözetilerek 6763 sayılı Kanunun 35 inci maddesi ile değişik 5271 sayılı Kanun'un 254 üncü maddesi uyarınca, aynı Kanunun 253 üncü maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri ilgili mahkemece yerine getirildikten sonra sonucuna göre sanık hakkında bahsedilen ilam esas alınarak 5237 sayılı Kanun'un 58 inci maddesinin uygulanıp uygulanmayacağı hususunun değerlendirilmesinde zorunluluk bulunması gerektiğinin gözetilmemesi hukuka aykırı bulunmuştur.
+
+III. KARAR
+1. Gerekçe bölümünde belirtilen nedenle Yargıtay Cumhuriyet Başsavcılığı İTİRAZININ KABULÜNE,
+
+2. 5271 sayılı Kanun’un 308 inci maddesinin ikinci fıkrası gereği Yargıtay 12. Ceza Dairesinin, 07.06.2016 tarihli ve 2015/14856 Esas, 2016/9636 Karar sayılı düzelterek onama ilâmının KALDIRILMASINA,
+
+3. Simav Asliye Ceza Mahkemesinin, 21.04.2015 tarihli ve 2015/35 Esas, 2015/348 Karar sayılı kararının, gerekçe bölümünde açıklanan nedenlerle, 1412 sayılı Kanun’un 321 inci maddesi gereği, oybirliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+11.01.2023 tarihinde karar verildi.
