@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10149 E. , 2023/16 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle Kırıkhan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkhan Ağır Ceza Mahkemesinin 05/11/2021 gün ve 2021/355 E. 2021/393 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/01/2023 tarihinde oy birliğiyle karar verildi.
