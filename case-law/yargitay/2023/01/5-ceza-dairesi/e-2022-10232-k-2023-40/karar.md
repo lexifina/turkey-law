@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10232 E. , 2023/40 K.
+
+"İçtihat Metni" Tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 9. Asliye Ceza Mahkemesiyle Gaziantep 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 6. Asliye Ceza Mahkemesinin 03/06/2022 gün ve 2022/428 E. 2022/435 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/01/2023 tarihinde oy birliğiyle karar verildi.
