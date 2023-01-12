@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2022/12382 E. , 2023/605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, kaçak eşyaların müsaderesine, nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1)7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesinde “Yedinci fıkrası hariç, 3'üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine;
+a)Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında,
+b)Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır.” düzenlemesi karşısında, etkin pişmanlık hükümlerinin kovuşturma aşamasında uygulanmasının mümkün olduğu ve soruşturma aşamasında 5607 sayılı Yasanın 5/2. maddesi uyarınca daha önce sanığa bu hususta ihtar yapılmamış olduğu da gözetilerek cezasında 1/2 oranında indirim yapılması gerektiği cihetle, duruşmaya gelen sanığa kaçak eşyanın gümrüklenmiş değerinin iki katı tutarı ödemesi halinde 5607 sayılı Yasanın 5/2. maddesi uyarınca cezasında ½ oranda indirim yapılabileceği ihtarı yapılarak, sonucuna göre hukuki durumunun değerlendirilmesi gerekirken, etkin pişmanlık hükmünün mahiyeti açıkça anlatılmadan yazılı şekilde hüküm tesisi,
+2)Malen sorumlu beyanlarında aracı haricen sattığı ve bu sebeple sanığın kullanımında olduğu anlaşılan nakil aracının taşıma kapasitesine göre miktar veya hacim bakımından ele geçirilen kaçak eşyanın taşınmasında ağırlıklı bölümünü oluşturduğunun anlaşılması karşısında; 5607 sayılı Yasanın 13/a-b madde ve fıkralarında belirtilen şartların oluştuğu ve müsaderenin TCK'nun 54. maddesinde belirtilen hakkaniyete de aykırı olmadığı gözetilmeden nakil vasıtasının müsaderesi yerine iadesine karar verilmesi,
+3)Sanık hakkında, adli sicil kaydında yer alan “hükmün açıklanmasının geri bırakılmasına” ilişkin karar için 5271 sayılı CMK'nun 231/11. maddesi uyarınca mahkemesine yerinde ihbarda bulunulmaması,
+
+Bozmayı gerektirmiş ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/01/2023 tarihinde oy birliğiyle karar verildi.
