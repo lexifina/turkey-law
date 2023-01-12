@@ -1,0 +1,37 @@
+T.C. BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/1168 Esas
+KARAR NO : 2023/23
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 26/12/2022
+KARAR TARİHİ : 12/01/2023
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :19/01/2023
+
+TALEP:
+Davacı vekili tarafından 26/12/2022 harçlandırma tarihinde sunulan dava dilekçesinde; müvekkilinin yetkili/meşru hamili olduğu dava konusu; ...., .... .... Şubesi, .... seri no.lu, 30.12.2022 keşide tarihli, 50.000,00TL bedelli çekin kaybolduğunu beyanla tedbiren ödeme yasağı konulmasını, yargılama sonunda zayi nedeniyle çekin iptalini talep ve dava etmiştir.
+DELİLLER VE GEREKÇE:
+Davacı vekili 10/01/2023 havale tarihli dilekçesi ile davadan feragat ettiğini bildirmiştir.
+HMK'nın 307. maddesine göre; "Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir."
+HMK'nın 309. maddesine göre; "Feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. (2) Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. (3) Kısmen feragat veya kabulde, feragat edilen veya kabul edilen kısmın, dilekçede yahut tutanakta açıkça gösterilmesi gerekir.(4) Feragat ve kabul, kayıtsız ve şartsız olmalıdır. "
+HMK'nın 310. maddesine göre; "Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. "
+HMK'nın 311. maddesine göre; "Feragat ve kabul, kesin hüküm gibi hukuki sonuç doğurur. İrade bozukluğu hâllerinde, feragat ve kabulün iptali istenebilir."
+Dosya ve tüm deliller birlikte değerlendirildiğinde; Davadan feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir. Davadan feragat, davacının mahkemeye karşı yapacağı tek taraflı bir irade beyanı olup feragatın geçerliliği için feragatin mahkeme tarafından kabul edilmesine veya davalının muvafakat etmesine gerek yoktur. Somut olayda, davacı vekilinin feragat beyanı nedeniyle 6100 Sayılı HMK'nın 307-312. maddeleri gereğince davanın reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki gibi hüküm fıkrası oluşturulmuştur.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+
+1-AÇILAN DAVANIN FERAGAT NEDENİ İLE REDDİNE,
+2-Feragat beyanı davanın ilk celsesinden önce bildirildiğinden Harçlar Kanunu'nun 22. maddesi uyarınca alınması gereken 26,90 TL peşin harcın mahsubu ile fazla alınan 53,80 TL harcın istek halinde davacıya iadesine,
+3- Davacının yaptığı yargılama giderlerinin kendi üzerinde BIRAKILMASINA,
+4-Davacı tarafından .... özel seri nolu makbuz ile yatırılan 7.500,00 TL tutarındaki teminatın kararın kesinleşmesinden itibaren 1 ay içinde tazminat davası açılmaması halinde davacıya iadesine dair,
+
+5-İlgili bankaya müzekkere yazılarak çek hakkındaki ödeme yasağına ilişkin kararın kaldırılmasına,
+6- Sarf olunmayan delil/gider avanslarının karar kesinleştiğinde ilgili tarafa iadesine,
+
+Dair; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 341. ile 360. madde hükümleri uyarınca mahkememize veya aynı sıfattaki başka bir mahkemeye verilecek dilekçe ile kararın tebliğinden itibaren iki hafta içerisinde veya istinaf dilekçesi kendisine tebliğ edilen taraf, başvuru hakkı bulunmasa veya başvuru süresini geçirmiş olsa bile mahkememize veya aynı sıfattaki başka bir mahkemeye vereceği cevap dilekçesi ile iki hafta içerisinde İSTİNAF yolu açık olmak üzere davacının yokluğunda dosya üzerinde karar verildi.12/01/2023
+
+Katip ...
+☪e-imzalıdır.☪
+
+Hakim ...
+☪e-imzalıdır.☪
