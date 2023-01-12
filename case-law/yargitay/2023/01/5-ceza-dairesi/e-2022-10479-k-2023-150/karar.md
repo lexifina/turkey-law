@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10479 E. , 2023/150 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Balıkesir 3. Ağır Ceza Mahkemesiyle Çankırı Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çankırı Ağır Ceza Mahkemesinin 27/09/2022 gün ve 2022/291 E. 2022/225 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12.01.2023 tarihinde oy birliğiyle karar verildi.
