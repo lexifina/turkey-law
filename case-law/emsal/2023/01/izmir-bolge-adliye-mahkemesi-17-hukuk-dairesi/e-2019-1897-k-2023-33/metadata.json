@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "esas_no": "2019/1897",
+  "karar_no": "2023/33",
+  "decision_date": "2023-01-12",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=856117100",
+  "source_id": "856117100",
+  "source_sha256": "60f7ca793d70c1d12a758ff7a1f64ce3af64cea3a3f40a4f524e5b7c0eb8e318",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:856117100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
