@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2019/10170 E. , 2023/475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, kaçak eşyaların müsaderesine
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ...'un hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+UYAP sisteminden alınan güncellenmiş nüfus kayıt örneğine göre sanığın, hükümden sonra 05.09.2022 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II-Sanıklar ... ve ...'un haklarında kurulan mahkumiyet hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+1-10.12.2022 tarihli Resmi Gazete’de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Yasanın 8. maddesi ile 5607 sayılı Yasanın 3. maddesinin 22. fıkrasının “23 üncü” fıkrası olarak değiştirildiği gözetilerek, hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada indirim uygulanacağının hüküm altına alındığı gözetilerek, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası kapsamında ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2-Sanıkların kaçakçılık eylemine fikir ve eylem birliği içerisinde katıldığının anlaşılması karşısında; 5607 sayılı Yasanın 4/2. maddesinde düzenlenen suçun üç veya fazla kişi tarafından birlikte işlenmesi koşulunun gerçekleştiği ve sanıkların eyleminin toplu kaçakçılık suçunu oluşturduğu gözetilmeden yazılı şekilde bireysel kaçakçılık suçundan hüküm tesisi,
+
+3-24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4-5237 sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin ihtarına karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanıkların denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infazına karar verilmesi,
+5-Suça konu kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi yerine TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+6-Gümrük İdaresi davaya katılan olarak kabul edildiği halde, dava ile ilgisi bulunmayan Maliye Hazinesi lehine vekalet ücretine hükmedilmesi,
+7-Sanıklar hakkında iddianamede sevk maddeleri arasında, 5809 sayılı Yasanın 63/9. maddesine aykırılık nedeniyle kamu davası açıldığı halde bu hususta hüküm kurulmaması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'un temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/01/2023 tarihinde oy birliğiyle karar verildi.
