@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10497 E. , 2023/168 K.
+
+"İçtihat Metni"İftira suçundan sanık ... hakkında yapılan yargılama sırasında; Çanakkale 2. Asliye Ceza Mahkemesiyle İstanbul Anadolu 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 35. Asliye Ceza Mahkemesinin 01/12/2021 gün ve 2021/1644 E. 2021/1388 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12.01.2023 tarihinde oy birliğiyle karar verildi.
