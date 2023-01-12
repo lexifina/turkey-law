@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2022/10556 E. , 2023/427 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Müşteki Gümrük İdaresi vekilinin katılma talebi hakkında karar verilmemiş ise de, 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip, şikayetçi kurumun suçtan zarar görme olasılığına göre sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenerek yapılan incelemede;
+1- 26.12.2016 tarihli olay tutanağının aslı veya örneğinin ilgili kolluktan getirmeksizin, yazılı şekilde hüküm hüküm tesisi,
+2- Dosya kapsamındaki tutanağa göre, 26.12.2016 tarihinde, saat 01.43 sıralarında Şemdinli Cumhuriyet Başsavcılığının 25.12.2016 tarih ve 2016/824 sayılı arama kararına davalı sanığa ait evde ve eklentisinde yapılan aramada 16 adet 20 litrelik, 1 adet 25 litrelik, 1 adet 50 litrelik varil içerisinde toplam 395 litre kaçak motorin ele geçirilmesi şeklinde gerçekleşen olayda; arama işlemine dayanak olarak gösterilen Şemdinli Cumhuriyet Başsavcılığı’nın 25.12.2016 tarih. 2016/824 sayılı arama kararı denetime olanak verecek şekilde dosyaya getirtilmeden eksik araştırma ile karar verilmesi,
+Bozmayı gerektirmiş, müşteki Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın gereği için Erzurum Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.01.2023 tarihinde oy birliğiyle karar verildi.
