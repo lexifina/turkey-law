@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10451 E. , 2023/122 K.
+
+"İçtihat Metni" Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 42. Asliye Ceza Mahkemesiyle Bolu 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 3. Asliye Ceza Mahkemesinin 09/03/2022 gün ve 2022/196 E. 2022/115 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/01/2023 tarihinde oy birliğiyle karar verildi.
