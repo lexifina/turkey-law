@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10444 E. , 2023/115 K.
+
+"İçtihat Metni" Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Acıpayam 2. Asliye Ceza Mahkemesiyle İstanbul 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Acıpayam 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 32. Asliye Ceza Mahkemesinin 30/05/2022 gün ve 2022/326 E. 2022/310 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/01/2023 tarihinde oy birliğiyle karar verildi.
