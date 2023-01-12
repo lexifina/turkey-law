@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO: 2022/1984 Esas
+KARAR NO: 2023/18
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 4. Asliye Ticaret Mahkemesi
+TARİHİ: 15/09/2021
+NUMARASI: 2016/250 Esas, 2021/597 Karar
+DAVA: İFLAS (İflasın Ertelenmesi)
+KARAR TARİHİ: 12/01/2023
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2016/250 Esas, 2021/597 Karar ve 15.09.2021 tarihli kararına karşı istinaf kanun yoluna başvurulmuş olup, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir. Dosyanın incelenmesinden, her iki davacı için 05.07.2017 tarihli dilekçe ile istinaf kanun yoluna başvurulmuş olmasına rağmen , istinaf kanun yoluna başvuru harcı İle istinaf karar harcının yalnızca, davacı ... Tic. Ltd. Şti. adına 26/11/2021 tarihli mutemet alındısı ile yatırıldığı, istinaf talebinde bulunan diğer davacı ... Dış Tic A.ş. adına gerekli olan harcın ve istinaf kanun yolu için alınması gereken gider avansının, gerek dosya üzerinde gerçekleştirilen fiziki inceleme sonucunda, gerekse de sistemde yapılan inceleme sonucunda yatırıldığına dair herhangi bir makbuza veya bilgi belgeye rastlanmamıştır. 6100 sayılı Hukuk Muhakemeleri Kanununun 344 maddesinde ,istinaf dilekçesi verilirken, istinaf kanun yoluna başvuru için gerekli harçların ve tebliğ giderleride dahil olmak üzere tüm giderlerlerin ödeneceği, bunların hiç ödenmediği veya eksik ödenmiş olduğunun sonradan anlaşılması halinde, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususunun başvurana yazılı olarak bildirileceği, verilen kesin süre içinde harç ve giderlerin tamamlanmadığı takdirde , mahkemece başvurunun yapılmamış sayılmasına karar verileceği düzenlenmiştir. Somut olayda, istinaf kanun yoluna başvuran davacılar birden fazla olup aralarında zorunlu dava arkadaşlığı bulunmamaktadır. Grup şirket olmaları halinde dahi, Yargıtay’ın birçok kararında belirtildiği üzere ayrı ayrı harç ve gerekli giderleri karşılamaları gerekmektedir. Mahkemece, açıklanan hususlar gözetilerek 6100 sayılı Hukuk Muhakemeleri Kanunun 344/1 maddesinde gösterilen usule uygun şekilde istinaf kanun yoluna başvuran davacı tarafa muhtıra çıkarılmamıştır. Bu durumda, öncelikle kararı istinaf eden ancak gerekli harçları yatırmadığı anlaşılan, davacı ... Tic A.Ş.‘nin 6100 sayılı Hukuk Muhakemeleri Kanunun 344. maddesi gereğince, maktu başvuru harcı İle maktu istinaf karar harcının ikmali ve ayrıca her iki davacı için alınması gereken gider avansının tamamlanması için her iki şirkete, aynı yasal düzenleme kapsamında, bir haftalık kesin süre içerisinde gerekli harç ve gider avansının tamamlanması için yazılı bildirim yapılmasına, yazıda, aksi halde başvurudan vazgeçmiş sayılacakları hususunun belirtilmesine ve sonrasında eksikliklerin ikmali halinde dosyanın istinaf incelemesi yapılmak üzere dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine dair karar verilmesine dair aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Yukarıda açıklanan eksikliklerin ikmali amacıyla Dosyanın mahalline geri ÇEVRİLMESİNE, 2- Eksiklikler tamamlandıktan ve dosyanın Dairemize yeniden gelmesi ile birlikte istinaf başvurusunun İNCELENMESİNE, 6100 sayılı Hukuk Muhakemeleri Kanununun 352/1. maddesi gereğince dosya üzerinde yapılan ön inceleme sonucunda oybirliği ile karar verildi.12/01/2023
