@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2021/1635 E. , 2023/442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, eşyaların müsaderesine, nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan ... İdaresi vekilinin sanık ... hakkındaki beraat hükmü ile nakil aracının iadesine yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ve nakil aracına yönelik hükmün ONANMASINA,
+II- Sanık ... ile katılan ... İdaresi vekilinin mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde ise;
+10.12.2022 tarihli Resmi Gazete’de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Yasanın 8. maddesi ile 5607 sayılı Yasanın 3. maddesinin 22. fıkrasının “23 üncü” fıkrası olarak değiştirildiği gözetilerek, hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/23. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de;
+1- Ana dosyada suç tarihinin 12.01.2015, iddianame düzenleme tarihinin ise 21.01.2015 olduğu, birleşen 2015/186 Esas sayılı dosyada suç tarihinin 22.01.2015, iddianame düzenleme tarihinin ise 30.01.2015 olduğu, 21.01.2015 tarihli iddianamenin düzenlenmesiyle olaylar arasında hukuki kesinti oluştuğu da gözetilerek sanığın 12.01.2015 ve 22.01.2015 tarihli olaylar için 5607 sayılı Yasaya muhalefet suçundan ayrı ayrı cezalandırılmasına karar verilmesi yerine yazılı şekilde hüküm tesisi,
+
+2- TCK'nun 53. maddesinin uygulanması açısından 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E. - 2015/85 K. sayılı kararı gözönünde bulundurularak hüküm oluşturulmasının gerektiğinin gözetilmemesi,
+3- Sanık hakkında hem hapis, hem de adli para cezasına hükmedilmesi karşısında, TCK'nun 58. maddesinin uygulanmasında adli para cezalarında mükerrirlere özgü infaz rejimi uygulanmasına yasal olanak bulunmadığı halde hiçbir ayrım yapılmaksızın sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+4- Suça konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+5- Sanığın eylemlerinin TCK'nun 43/1. maddesi kapsamında zincirleme suç olarak kabulü ile Gümrük İdaresi lehine tek vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde iki kez vekalet ücretine hükmedilmesi,
+Yasaya aykırı, sanık ... ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12.01.2023 tarihinde oy birliği ile karar verildi.
