@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2022/13652 E. , 2023/358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, kaçak sigaraların müsaderesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin, 6545 sayılı Yasanın 89. maddesi ile değişik 5607 sayılı Yasada hüküm altına alınması nedeniyle, suç tarihinde yürürlükte olan 6455 sayılı Yasanın 3/18. maddesi ile sonradan yürürlüğe giren 6545 sayılı Yasanın 3/18. maddesi delaletiyle 3/5, 3/10, 3/22, 5/2. maddeleri ayrı ayrı uygulanarak lehe Yasanın tespiti yerine, 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddesine göre belirlenen temel cezayla birlikte 7242 sayılı Yasa ile değiştirilen 3/22. maddenin uygulanması suretiyle karma uygulama yapılması,
+2) Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli, 2013/7-591 Esas, 2014/171 Karar ve 16.05.2017 tarih, 2015/398 Esas ve 2017/272 Karar sayılı kararlarında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerinin bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve haklarında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 12.09.2013, iddianame düzenleme tarihinin ise 19.12.2013 olduğu,
+Yapılan UYAP sorgulamasında, derdest olan Van 1. Asliye Ceza Mahkemesi'nin 2020/1122 Esas, sayılı dosyasında suç tarihinin 07.11.2013, iddianame düzenleme tarihinin ise 05.05.2014 olduğu
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+
+3) Kısa süreli hapis cezası ertelenen sanık hakkında, TCK'nun 53/4. fıkrası uyarınca 1. fıkradaki hak yoksunluklarının uygulanamayacağı gözetilmeden sanık hakkında TCK'nun 53/1. maddesi uyarınca hak yoksunluğuna hükmedilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/01/2023 tarihinde oy birliğiyle karar verildi.
