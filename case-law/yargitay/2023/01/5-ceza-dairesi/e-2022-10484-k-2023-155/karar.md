@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2022/10484 E. , 2023/155 K.
+
+"İçtihat Metni" Hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesiyle Trabzon Bölge Adliye Mahkemesi 4. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon Bölge Adliye Mahkemesi 4. Ceza Dairesinin 03/02/2021 gün ve 2020/1722 E. 2021/154 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/01/2023 tarihinde oy birliğiyle karar verildi.
