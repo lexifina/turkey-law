@@ -1,0 +1,41 @@
+1. Ceza Dairesi 2022/10714 E. , 2023/131 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ağır Ceza Mahkemesi
+KARAR : İtirazın reddine
+
+Silahlı terör örgütüne üye olma suçundan ... 13. Ağır Ceza Mahkemesinin, 28.04.2017 tarihli ve 2017/83 Esas, 2019/157 Karar sayılı kararı ile 7 yıl 6 ay hapis cezasına hükümlü ...'ın bu cezasının, Sincan T Tipi Kapalı Ceza İnfaz Kurumunda infazı sırasında, hükümlünün terör örgütünden ayrıldığı konusunda samimi olduğuna dair bir düşünce ve kanaat oluşmaması sebebiyle 3 ay (04.04.2022) süre ile tekrar değerlendirilmesine dair anılan Ceza İnfaz Kurumu Müdürlüğü İdare ve Gözlem Kurulu Başkanlığının, 04.01.2022 tarihli ve 2022/13 sayılı kararına karşı yapılan şikayetin, hükümlünün 3 ay süre ile değerlendirmeye tabi tutulmasına ilişkin kararın, somut ve objektif kriterlere dayanmadığından bahisle kabulü ile anılan İdare ve Gözlem Kurulu kararının kaldırılmasına ilişkin ... 2. İnfaz Hâkimliğinin 18.01.2022 tarihli ve 2022/301 Esas, 2022/356 Karar sayılı kararına yönelik itirazın reddine dair merci ... 1. Ağır Ceza Mahkemesinin, 07.02.2022 tarihli ve 2022/1497 değişik iş sayılı kararı ile ilgili olarak;
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin birinci fıkrası uyarınca, 25.07.2022 tarihli ve 94660652-105-06-6827-2022-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen Yargıtay Cumhuriyet Başsavcılığının, 11.10.2022 tarihli ve 2022/109673 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü :
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 11.10.2022 tarihli ve 2022/109673 sayılı kanun yararına bozma isteminin;
+“5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un “Hükümlülerin gruplandırılması” başlıklı 24. maddesinde yer alan, “ (1) Hükümlüler; a) İlk defa suç işleyenler, mükerrirler, itiyadî suçlular veya suç işlemeyi meslek edinenler, b) Aklî ve bedensel durumları nedeniyle veya yaşları itibarıyla özel bir infaz rejimine tâbi tutulması gerekenler, c) Tehlike hâli taşıyanlar, d) Terör suçluları, e) Suç örgütlerine veya çıkar amaçlı suç örgütlerine mensup olan suçlular gibi gruplara ayrılırlar.'' şeklindeki,
+Gözlem ve Sınıflandırma Merkezleri ile Hükümlülerin Değerlendirilmesine Dair Yönetmeliğin hükümlülerin gruplandırılması başlıklı 19. maddesinde yer alan ''Hükümlüler, bulundukları veya gönderildikleri ceza infaz kurumlarında; a) İlk defa suç işleyenler, mükerrirler, itiyadî suçlular veya suç işlemeyi meslek edinenler, b) Zihinsel ve bedensel durumları nedeniyle veya yaşları itibarıyla özel bir infaz rejimine tâbi tutulması gerekenler, c) Tehlike hâli taşıyanlar, ç) Terör suçluları, d) Suç örgütlerine veya çıkar amaçlı suç örgütlerine mensup olan suçlular, e) Gözlem sürecinin devamına karar verilenler, gibi gruplara ayrılırlar.'' şeklindeki,
+Anılan Yönetmeliğin 24. maddesinde yer alan ''..19 uncu maddenin birinci fıkrasının (ç) ve (d) bentlerinde belirtilen suçlular ayrıca; a) Örgüt lideri olanlar, b) Aktif örgüt üyesi olanlar, c) Örgütten ayrılanlar, ç) Tarafsız olanlar şeklinde gruplandırmaya tâbi tutulurlar..'' şeklindeki,
+
+Adı geçen Yönetmeliğin 36. maddesinde yer alan '' Hükümlülerin açık ceza infaz kurumuna ayrılmalarına, denetimli serbestlik tedbiri uygulanarak cezalarının infaz edilmesine ve ceza infaz kurumlarından doğrudan koşullu salıverilmelerine ilişkin talebi üzerine, ilgili talebin mevzuatta belirtilen süre ve kaldırılmamış disiplin cezasının bulunmaması gibi şartları taşıyıp taşımadığı idare tarafından araştırılır, gerekli şartları taşımayan talep reddedilerek hükümlüye tebliğ edilir. (2) Talebin bulunması, süre şartını sağlaması ve kaldırılmamış disiplin cezası bulunmaması gibi mevzuatta belirtilen şekil şartlarını taşıyan dosyalar; idare ve gözlem kurulu sekretaryası tarafından işleme alınarak ilgili hakkında gözlem ve değerlendirme dosyası hazırlanır. Dosyanın 5275 sayılı Kanun'un 89 uncu maddesinin üçüncü fıkrası kapsamında bulunup bulunmadığı belirlenerek müteakip işlemlerin ikmali sağlanır...'' şeklindeki,
+Açık Ceza İnfaz Kurumlarına Ayrılma Yönetmeliğinin 6/2-ç maddesinde yer alan, “Terör ve örgütlü suçlardan hükümlü olup, mensup oldukları örgütten ayrıldıkları idare ve gözlem kurulu kararıyla tespit edilenlerin koşullu salıverilme tarihine bir yıldan az süre kalması şartı aranır.” şeklindeki düzenlemeler birlikte değerlendirildiğinde,
+Terör ve örgütlü suçlardan hükümlü olanların açık ceza infaz kurumuna ayrılabilmeleri için, koşullu salıverilme tarihlerine bir yıldan az süre kalması, mensup oldukları örgütten ayrıldıklarının idare ve gözlem kurulu kararıyla tespit edilmesi ve iyi halli olmaları şartlarının birlikte gerçekleşmesi gerektiği,
+Somut olayda, hükümlünün mensup olduğu örgütten ayrıldığının idare ve gözlem kurulu kararıyla tespit edilmesi gerektiği, bu doğrultuda hükümlünün örgütten ayrıldığına ilişkin samimi eylemlerinin yanında, ceza infaz kurumu yetkilileri tarafından yapılacak gözlem ve denetimlerle hükümlünün örgütten ayrıldığına dair yeterli kanaatin de oluşmasının gerektiği, idare tarafından hükümlü hakkında yapılacak işlemler boyunca ise, hükümlü hakkında bahsedilen kanaate ulaşılması bakımından hükümlünün bağımsız koğuşa alınarak değerlendirilmesinin zorunluluk arz etmediği gibi, ceza infaz kurumlarına böyle bir yükümlülük yüklenemeyeceği, nitekim; silahlı terör örgütüne üye olduğu mahkeme kararı ile tespit edilerek cezalandırılan hükümlünün, 14.07.2021 tarihli dilekçesi ile söz konusu örgüt ile bağının kalmadığını beyan ederek tarafsız koğuşa geçme talebinde bulunduğu, bunun üzerine hükümlünün mevcut durumunun, ilk olarak adı geçen Ceza İnfaz Kurumu İdare ve Gözlem Kurulunun 08.06.2021 tarihli ve 2021/1565 sayılı kararı ile hükümlünün durumunun gözlemlenerek değerlendirilmesine karar verildiği, belirtilen süre boyunca hükümlünün Kurum görevlileri ile görüştüğü ve gözlemlendiği, ancak hükümlünün terör örgütünden ayrıldığı konusunda samimi olduğuna dair bir düşünce ve kanaat oluşmaması üzerine de hükümlünün denemeye tâbi tutulmasına dair kararların verildiği, söz konusu değerlendirmenin cezanın infazı sırasında idarece yapılan görüşmelere ve gözleme dayanılarak verildiği gibi, örgüt ile bağının ve mensubiyetinin bulunmadığını beyan eden hükümlünün söz konusu örgüte dair
+
+herhangi bir bilgi paylaşımında da bulunmadığı anlaşılmakla, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+5271 sayılı Kanun'un 309 uncu maddesine göre;
+"(1) Hâkim veya mahkeme tarafından verilen ve istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümde hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirir.
+(2) Yargıtay Cumhuriyet Başsavcısı, bu nedenleri aynen yazarak karar veya hükmün bozulması istemini içeren yazısını Yargıtayın ilgili ceza dairesine verir.
+(3) Yargıtayın ceza dairesi ileri sürülen nedenleri yerinde görürse, karar veya hükmü kanun yararına bozar."
+
+Terör ve örgütlü suçlardan hükümlü olanların açık ceza infaz kurumuna ayrılabilmesi için, koşullu salıverilme tarihlerine bir yıldan az süre kalması, mensup oldukları örgütten ayrıldıklarının idare ve gözlem kurulu kararıyla tespit edilmesi ve iyi hâlli olmaları şartlarının birlikte gerçekleşmesi gerektiği, hükümlünün örgütten ayrıldığına ilişkin samimi beyan ve eylemlerinin yanında, ceza infaz kurumu yetkilileri tarafından yapılacak gözlem ve denetimler sonucu hükümlünün örgütten ayrıldığına dair yeterli kanaatin oluşmasının gerektiği ve bu amaca yönelik olarak yeniden değerlendirme kararı verildiği anlaşılmakla, kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen Tebliğname'deki bozma isteği, incelenen dosya kapsamına göre yerinde görülmüştür.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. ... 1. Ağır Ceza Mahkemesinin, 07.02.2022 tarihli ve 2022/1497 değişik iş sayılı kararının, 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+13.01.2023 tarihinde karar verildi.
