@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "4. Daire",
+  "chamber_as_listed": "4. Daire",
+  "esas_no": "2020/5546",
+  "karar_no": "2023/176",
+  "decision_date": "2023-01-16",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=962959700",
+  "source_id": "962959700",
+  "source_sha256": "494d1a90ea2bd4278bc133790bdcebb8df4272de81591d652614d8792ad829e4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:962959700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
