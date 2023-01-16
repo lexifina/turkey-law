@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2022/10596 E. , 2023/514 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 6831 sayılı Yasaya muhalefet
+HÜKÜM : İlk derece mahkemesinin sanığın beraatine ilişkin hükmün kaldırılarak sanık hakkında hükümlülük,
+
+Bölge Adliye mahkemesince verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nun 288 ve 294. maddeleri kapsamında sanık ile Bölge Adliye Mahkemesi Cumhuriyet savcısının belirttiği hukuka aykırılık nedenleri ile CMK’nun 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek, yapılan değerlendirmede:
+İlk derece mahkemesi tarafından sanık hakkında kurulan beraat hükmünün kaldırılarak yerine sanığın taksirle orman yangınına neden olma suçundan mahkumiyetine dair verilen Bölge Adliye Mahkemesi kararına yönelik, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz talebinin alt hadden uzaklaşılma nedeninin ayrıntılı belirtilmediğine, sanığın temyiz taleplerinin ise; kararın usul ve yasaya aykırı olarak verildiği, hakkında beraat kararı verilmesi gerektiğine yönelik olduğu ve ancak kurulan hükümde bozmayı gerektirecek bir hukuka aykırılık bulunmadığından, sanığın mahkumiyetine dair verilen karar hukuka uygun bulunmakla, Bölge Adliye Mahkemesi Cumhuriyet savcısı ile sanığın temyiz istemlerinin, tebliğnameye uygun olarak, CMK'nun 302/1. maddesi uyarınca ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Aydın 2. Asliye Ceza Mahkemesi'ne, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 11/01/2023 tarihinde oy birliğiyle karar verildi.
