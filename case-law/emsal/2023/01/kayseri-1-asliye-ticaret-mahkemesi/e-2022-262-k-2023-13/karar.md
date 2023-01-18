@@ -1,0 +1,49 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA GEREKÇELİ KARAR
+
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : 1- ...
+VEKİLLERİ : Av. ...
+Av. ...
+DAVALI : 2- ...
+DAVA : Tazminat (Ölüm ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : 19/01/2023
+
+Mahkememize açılan Tazminat (Ölüm ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; davalı sürücü ...'ın sevk ve idaresindeki ... plakalı aracı ile ... tarihinde yaralamalı trafik kazası meydana geldiğini ve araçta yolcu olarak bulunan müvekkilinin yaralandığını, kaza sebebiyle müvekkilinde kemik kırıkları oluştuğunu ve yüzünde sabit iz kaldığını davalı ... adına kayıtlı aracın diğer davalı ...'den ZMMS kapsamında sigortalı olduğunu, müvekkilinden meydana gelen zararlardan davalıların sorumlu olduğundan bahisle fazlaya ilişkin hakları saklı kalmak kaydıyla sürekli iş göremezlik tazminatı olarak şimdilik 40,00-TL, geçici iş göremezlik tazminatı olarak şimdilik 20,00-TL, bakıcı ücreti olarak şimdilik 20,00-TL ve yüzdeki sabit iz sebebiyle şimdilik 20,00-TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte sigorta şirketi yönünden poliçe limitleriyle sınırlı olmak üzere tüm davalılardan müştereken ve müteselsilen tahsiline karar verilmesini dava ve talep etmiştir.
+CEVAP : Davalı ... vekili dosyaya sunduğu cevap dilekçesinde; sigorta şirketine usulüne uygun başvuru olmaması nedeniyle davanın usulden reddinin gerektiğini, müvekkili sigorta şirketinin sorumluluğunun davalı sürücünün kusuru oranında olduğunu, müvekkili şirket tarafından sigortalı ... plakalı araç sürücüsünün dava konusu kazanın meydana gelmesinde kusurunun bulunduğunun davacı tarafça ispatlanması gerektiğini, adli tıp kurumundan rapor alınması taleplerinin bulunduğunu, geçici iş göremezlik ve bakıcı giderine ilişkin tazminat taleplerinin sigorta poliçesi teminatı dışında kaldığını, davacının kaza nedeniyle elde ettiği gelir ve tazminatların mahsubunun gerektiğinden bahisle davanın reddi ile yargılama giderlerinin davacı tarafa tahmiline karar verilmesini talep etmiştir.
+YARGILAMA VE GEREKÇE:
+6102 sayılı Türk Ticaret Kanunun 4/1-a maddesine göre davaya bakmaya Mahkememiz görevlidir.
+6545 sayılı yasanın 45/3. maddesi uyarınca yargılama Tek Hakim tarafından yürütülmüş ve sonuçlandırılmıştır.
+Mahkememizde açılan ve sonuçlanan davada dava değeri 500 Bin TL'nin altında olması nedeniyle 7251 sayılı kanunla değişik 6102 Türk Ticaret Kanununun 4/2. maddesi uyarınca basit yargılama usulü uygulanmıştır.
+Dava şartı arabuluculuk faaaliyeti kapsamında taraflar görüşmüş ancak anlaşmaya varamamışlardır.
+Dava, trafik kazası nedeniyle bir kısım maddi tazminat talebine ilişkindir.
+Davacı vekili ... tarihli duruşmada; açtıkları davadan feragat ettiklerini bildirmiştir.
+Davacı vekilinin vekaletnamesinde davadan feragat etme yetkisinin bulunduğu görüldü.
+HMK'nun 307-312. maddelerinde düzenlenen, davacının feragati nedeni ile davanın reddine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Açılan davanın feragat nedeniyle reddine,
+2-492 sayılı Harçlar Kanunu'na ekli (1) sayılı tarife gereğince alınması gerekli 179,90-TL ilam harcından, dava açılışı sırasında tahsil edilen 80,70-TL peşin harcın mahsubuna, bakiye 99,20-TL harcın davacıdan alınarak hazineye gelir kaydına,
+3-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-13. maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 1.320,00-TL arabuluculuk ücretinin davacıdan alınarak hazineye gelir kaydına,
+4-Davacı tarafın yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+5-6100 sayılı HMK 120 ve 333. maddeleri gereğince taraflarca yatırılan gider avansının kalan kısmının kararın kesinleşmesi halinde tarafça numarası bildirilen veya bildirilecek hesaba, hesap numarası bildirilmediği takdirde adreslerine ödemeli olarak re'sen gönderilmesine,
+6-Karar tarihinde yürürlükte bulunan AAÜT'nin 13/2. maddesi uyarınca 100,00-TL vekalet ücretinin davacıdan alınarak kendisini vekille temsil eden davalı ...'ye ödenmesine,
+7-Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına,
+Dair, davacı vekilinin yüzüne karşı, davalıların yokluğunda gerekçeli kararın tebliğ tarihinden itibaren yasal iki haftalık süresi içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf kanun yolu açık olmak üzere verilen karar açıkca okunup usulen anlatıldı. ...
+
+Katip ...
+
+Hakim ...
