@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2021/1158 E. , 2023/95 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Temyiz incelemesine konu eylem için iddianamede açıklanan eylemlere, sevk maddelerine ve Tebliğname tarihine ve temyizin kapsamına göre, sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 188 nci maddesinin üçüncü fıkrası kapsamında uyuşturucu madde ticareti, aynı Kanunun 297 nci maddesinin birinci fıkrasının son cümlesi uyarınca infaz kurumuna veya tutukevine yasak eşya sokma suçundan kamu davası açılmış bulunmakla, en ağır cezayı içeren suçun uyuşturucu madde ticareti suçu olması nedeniyle temyiz başvurusunun incelenmesine ilişkin görev ve yetkinin, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 ... maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 23.01.2020 tarihli ve 2020/1 sayılı kararı uyarınca Yüksek Yargıtay 10. Ceza Dairesine ait oduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, oy birliğiyle, 18.01.2023 gününde oy birliğiyle karar verildi.
