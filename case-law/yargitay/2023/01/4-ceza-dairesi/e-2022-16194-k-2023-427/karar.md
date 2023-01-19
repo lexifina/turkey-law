@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2022/16194 E. , 2023/427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret, mala zarar verme, kasten yaralama
+
+Yukarıda tarih ve sayısı belirtilen incelemeye konu ... Asliye Ceza Mahkemesinin kararının, şikayetçi sanık tarafından temyizi üzerine, kasten yaralama suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında kurulan beraat hükümleri açısından yapılan ön inceleme neticesinde, Ulusal Yargı Ağı Bilişim Sisteminden temin edilen güncel nüfus kayıt örneğine göre, temyiz talebinde bulunan katılan ...'nin, karar tarihinden sonra 22.05.2016 tarihinde vefat ettiği, bu nedenle 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 243 üncü maddesi gereğince katılma kararının hükümsüz kaldığı, ölenin mirasçılarının da karar tebliğine rağmen şikayetçinin haklarını takip etmek üzere davaya katılmadıkları anlaşılmıştır.
+Sanık ... hakkında hakaret suçundan kurulan ceza verilmesine yer olmadığına dair hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanunun 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde, sanık ...'nin, Ulusal Yargı Ağı Bilişim Sisteminden temin olunan güncel nüfus kayıt örneğine göre, hükümler tarihinden sonra 22.05.2016 tarihinde vefat ettiğinin anlaşılması karşısında, bu durumun Mahkemece araştırılarak 5237 sayılı Kanun'un 64 üncü maddesinin 1 inci fıkrası uyarınca sanık hakkında açılan kamu davalarının düşürülüp düşürülmeyeceğinin karar yerinde değerlendirilmesinde zorunluluk bulunduğu anlaşılmıştır.
+KARAR
+A. Sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... Hakkında Kasten Yaralama Suçundan Kurulan Hükümler Yönünden
+Açıklanan nedenle yukarıda tarih ve sayısı belirtilen incelemeye konu ... Asliye Ceza Mahkemesinin kararına yönelik şikayetçi ...'nin temyiz isteğinin, 1412 sayılı Kanun'un 317 nci maddesi gereği, Tebliğname'ye aykırı olarak, oy birliğiyle REDDİNE,
+B. Sanık ... Hakkında Hakaret Suçundan Kurulan Hükümler Yönünden
+Açıklanan nedenle yukarıda tarih ve sayısı belirtilen incelemeye konu ... Asliye Ceza Mahkemesinin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+19.01.2023 tarihinde karar verildi.
