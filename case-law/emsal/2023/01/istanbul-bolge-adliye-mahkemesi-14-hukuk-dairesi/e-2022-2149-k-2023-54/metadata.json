@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi",
+  "esas_no": "2022/2149",
+  "karar_no": "2023/54",
+  "decision_date": "2023-01-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=860674400",
+  "source_id": "860674400",
+  "source_sha256": "14ce44dd8452cd3fcfdb2131819686fda3c6292f523e339b0a4607beb78cab24",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:860674400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
