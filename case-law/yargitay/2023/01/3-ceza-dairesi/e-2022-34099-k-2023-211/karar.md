@@ -1,0 +1,48 @@
+3. Ceza Dairesi 2022/34099 E. , 2023/211 K.
+
+"İçtihat Metni" T U T U K L U
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/709 E., 2022/923 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+Sanık müdafiin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği yasal şartları oluşmadığından reddine karar verilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. İzmir 13. Ağır Ceza Mahkemesinin, 31.03.2022 tarihli ve 2021/488 Esas, 2022/172 Karar sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun(5237 sayılı Kanun) 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun(3713 sayılı Kanun) 5 inci maddesinin birinci fıkrası ve 5327 sayılı Kanun'un 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları uyarınca 6 yıl 5 ay 15 ... hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+2. İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 02.06.2022 tarihli ve 2022/709 Esas, 2022/923 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığı'nca tanzim olunan 12/08/2022 tarihli onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle; tanık anlatımlarının 17-25 Aralık 2013 tarihi öncesine ilişkin olmasından dolayı bu beyanların sanık aleyhine örgütsel faaliyet olarak değerlendirilemeyeceğine, sanık hakkında ByLock'ta yazışma yapan üçüncü kişilerden tanık olarak dinlenenlerin bu yazışmalarda adı geçen kişinin sanık olduğunu teyit etmediklerine, ByLock tespit ve değerlendirme tutanağı olmayan sanık hakkında irtibat analiz raporlaması yapılmaması eksik araştırma olduğuna, sanığın eylen ve irtibatlarının sempati ve iltisak boyutunu aşarak örgütün hiyerarşisine dahil olma düzeyinde olmadığına, çelişkili tanık beyanının hükme esas alınmasının bozma sebebi olduğuna, tanık İ.E'ye sorguya çekme ve soru sorma hakkı kullandırılmadığından savunma hakkının kısıtlandığına, tanık İ.E sanığın ... Güzelleştirme ve Yaşatma Derneği'ndeki sohbetlere katıldığını söylemişse de bu sohbetlerin örgütsel sohbet olduğunu söylemediği için tanığın kast ettiği sohbet kavramını gündelik hayata ilişkin sohbet manasında kullandığına, sanığın ... İş Adamları Derneği'ne ticari saiklerle üye olduğuna, dernek üyeliğinin atılı suçun delili olarak kabul edilemeyeceğine, ByLock delilinin hukuka aykırı delil olduğuna, sanığın suç işleme kastı ile hareket etmediğine, sanığın beraatine ve tahliyesine karar verilmesi gerektiğine ve sair sebeplere ilişkindir.
+
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+FETÖ/PDY terör örgütünün her üyesine yüklenmeyen ByLock isimli programın sanığın telefonuna yüklenmiş ve sanık tarafından kullanılmış olması, tanıklar İ.E ve E.C'nin beyanları ile ByLock yazışma içeriklerine göre sanığın örgüt içerisinde mütevelli konumunda olduğunun, örgüte yüklü miktarlarda para temin ettiğinin, örgüt adına dernek faaliyetlerini takip ettiğinin, örgütün yayın organlarından olan Ekoloji dergisine üye olduğunun anlaşılmış olması, örgüt bağlantılı iki farklı dernekte üye olduğu ve birinin yönetim kurulu başkanlığını da yaptığının tespit edilmiş olması hususları dikkate alındığında üzerine atılı FETÖ/PDY silahlı terör örgütüne üye olma suçunun sabit olduğu mahkememizce kabul edilmiş, sanığın tamamen inkara yönelik olan savunmasına yukarıda açıklandığı üzere delillerin mahiyeti ve ispat gücü anlamında mahkememizde bir tereddüt yaşanmadığından itibar edilmemiştir.
+Sanığın suçun işleniş şekli, ByLock yazışma içeriklerine göre aktif bir örgüt üyesi olması ve suç işleme kastı göz önüne alınarak başkaca örgüt üyesiyle aynı seviye ve şartlarda değerlendirilmesinin adalete ve hakkaniyete aykırı olacağı kanaatine varılarak ceza tayin edilirken alt sınırdan uzaklaşılması gerektiği sonucuna varılmıştır.
+Sanığın duruşmalardaki saygılı tutum ve davranışları, sabıkasız geçmişi, verilecek cezanın geleceği üzerindeki olası etkileri lehine takdiri indirim gerekçesi kabul edilerek cezasından TCK'nın 62. maddesinde düzenlenen takdiri indirimin uygulanması gerektiği vicdani kanaatine varılmış ve yukarıdaki açıklamaların ışığı altında hüküm kurulmuştur.
+
+B. Bölge Adliye Mahkemesinin Kabulü
+Bölge Adliye Mahkemesince, incelenen dosya kapsamına ve gerekçeye göre İlk Derece Mahkemesince kabul edilen olay ve olgular ile hukuki vasıflandırma ve cezanın kişiselleştirilmesi yönünden hükümde herhangi bir isabetsizlik görülmediğinden sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+
+IV. GEREKÇE
+a) Amacı, yapılanması ve faaliyet yöntemlerine ilişkin ayrıntıları, Yargıtay Ceza Genel Kurulu'nun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Yargıtay (Kapatılan)16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 Karar sayılı kararında ve Dairemizin müstakar kararlarında açıklandığı üzere, FETÖ/PDY, cebir ve şiddet kullanarak Türkiye Cumhuriyeti Anayasasının öngördüğü düzeni ortadan kaldırmayı ve yerine başka bir düzen getirmeyi amaçlayan bir terör örgütüdür.
+b) Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Yargıtay (Kapatılan)16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 Karar sayılı kararında ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespit edilmesi halinde sanığın örgütle bağlantısını gösteren bir delil olarak kabul edilmesi mümkündür.
+c) Diğer delillerin suçun sübutu, vasfının tayini ve cezanın kişiselleştirilmesi için yeterli olduğu görüldüğünden, sanığın ByLock kullandığına ilişkin ayrıntılı ByLock tespit ve değerlendirme tutanağının getirtilmemesi ile örgütle iltisaklı Ekoloji Dergisine abone olmanın müsnet suç bakımından delil ya da örgütsel faaliyet olarak değerlendirilemeyeceğinin gözetilmemesi sonuca etkili görülmemiş,
+Beyanların kapsam ve mahiyeti itibariyle belirleyici delil niteliği taşıyan tanık E.C'nin mahkeme tarafından doğrudan usulüne uygun biçimde dinlenmiş olması ve diğer deliller itibariyle tanık İ.E'nin dinlenme usulüne ilişkin savunma itirazı yerinde bulunmamıştır.
+c) Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, 667 sayılı Kanun Hükmünde Kararname ile kapatılan örgütle iltisaklı ... İş Adamları Derneği'nde(...) yönetim kurulu asil üyelik görevini yürüten, mütevelli olarak örgütsel toplantılara ve gezilere katılan, örgüte maddi yardımda bulunan, ByLock iletişim sistemini örgütsel iletişim amacıyla kullandığına ilişkin emareler tespit edilen sanığın anılan örgütün hiyerarşik yapısına organik bağla katılıp süreklilik, çeşitlilik ve yoğunluluk arz eden faaliyetlerde bulunmak suretiyle üyesi olduğuna dair kabulde bir isabetsizlik görülmemiştir.
+d) Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, temyiz dilekçesinde ileri sürülen esasa müessir savunmaların özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla, incelenen hükümde hukuka aykırılık saptanmamıştır.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 02.06.2022 tarihli ve 2022/709 Esas, 2022/923 sayılı Kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İzmir 13. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+23.01.2023 tarihinde karar verildi.
