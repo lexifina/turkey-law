@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2019/11476 E. , 2023/261 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : Resmi belgede sahtecilik
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. GEREKÇE
+Sanığın, ... Yargı Ağı Bilişim Sistemi’nden temin olunan güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 27.09.2021 tarihinde öldüğünün anlaşılması karşısında, bu durumun Mahkemece araştırılarak 5237 sayılı ... Ceza Kanunu’nun 64 üncü maddesinin 1 inci fıkrası uyarınca sanık hakkında açılan kamu davasının düşürülüp düşürülmeyeceğinin karar yerinde değerlendirilmesinde zorunluluk bulunduğu anlaşılmıştır.
+
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle ... ... 23. Asliye Ceza Mahkemesinin, 09.09.2015 tarihli ve 2015/229 Esas, 2015/575 Karar sayılı kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+23.01.2023 tarihinde karar verildi.
