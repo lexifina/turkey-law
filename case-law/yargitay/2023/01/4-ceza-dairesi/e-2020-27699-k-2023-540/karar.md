@@ -1,0 +1,32 @@
+4. Ceza Dairesi 2020/27699 E. , 2023/540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Yukarıda tarih ve sayısı belirtilen incelemeye konu ... Asliye Ceza Mahkemesinin kararı ile sanık hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının a bendi, anılan maddenin dördüncü fıkrası, 43 üncü maddesinin ikinci fıkrası, 62 nci maddesinin birinci fıkrası , 53 üncü maddesi ve 58 inci maddesinin altıncı fıkrası gereğince 1 yıl 2 ay 17 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve sanığa verilen cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+2. Yukarıda tarih ve sayısı belirtilen incelemeye konu ... Asliye Ceza Mahkemesinin kararı ile sanık hakkında tehdit suçundan 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının ikinci cümlesi, 43 üncü maddesinin ikinci fıkrası, 62 nci maddesinin birinci fıkrası, 53 üncü maddesi, 58 inci maddesinin altıncı fıkrası gereğince 1 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve sanığa verilen cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyizinin, verilen hükümlerin usul ve yasaya aykırı olduğuna bu nedenle ve re'sen tespit edilecek nedenlerle hükümlerin lehine bozulması talebine yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Olay günü tanık ...'nin sanıktan şikayetçi olması üzerine müşteki polis memurlarının olay yerine geldikleri, müşteki polis memurlarınca sanığa hakkında şikayet bulunduğu anlatılıp, kimliğinin istenilmesi ve ifadesinin alınması için ekip aracına davet edilmesi üzerine sanığın müşteki polis memurlarına hitaben "Beni götüremezsiniz, kimliğime bakamazsınız, şerefsizler, köpekler, ben teröristimiyim beni alamazsınız." şeklinde sözler söyleyerek hakaret ettiği, sanığın zorla araca bindirilerek polis merkezi amirliğine getirildiği, agresif hareketlerine devam ederek, müştekileri ''Sizinle uğraşacağım, siz görürsünüz." demek suretiyle tehdit ettiği ve böylece sanığın üzerine atılı hakaret ve basit tehdit suçlarını işlediği Yerel Mahkemece kabul olunmuştur.
+IV. GEREKÇE
+A. Sanık Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+Tüm dosya kapsamı, müştekilerin aşamalarda değişmeyen istikrarlı anlatımları, olay tutanağı ve tanık beyanları ile sanığın üzerine atılı hakaret suçunu işlediği sabit görülmekle, hakkında mahkûmiyet kararı verilmesinde,
+Sanığın adli sicil kaydı incelendiğinde, sanığın geçmişteki hali ile dosyaya yansıyan kişilik özellikleri dikkate alındığında tekrar suç işlemeyeceği konusunda olumlu kanaat edinilmediğinden, sanığın dosyaya yansıyan kişilik özellikleri dikkate alındığında, sanık hakkında, 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca hükmün açıklanmasının geri bırakılması kararı uygulanmaması yönünde ve 5237 sayılı Kanun'un 50 nci ve 51 inci maddesinin uygulanmasına yer olmadığına dair, Mahkemesinin takdir ve gerekçesinde hukuka aykırılık bulunmadığı anlaşılmıştır.
+B. Sanık Hakkında Tehdit Suçundan Kurulan Hüküm Yönünden
+Sanığın bozma sebebi dışındaki temyiz istemleri ile vesair nedenler yerinde görülmemiştir. Ancak,
+1. Sanığın müşteki polis memurlarına yönelik söylediği kabul edilen "Sizinle uğraşacağım, siz görürsünüz...." biçimindeki sözlerinin sanığın aşamalarda atılı suçlamayı kabul etmeyerek sadece kolunu büken polis memurundan davacı olacağını söylediği şeklindeki beyanda bulunması karşısında, bir bütün olarak Anayasal şikâyet hakkını kullanacağını bildirme niteliğinde olduğu ve tehdit eylemi olarak sayılamayacağı gözetilmeden, yerinde olmayan gerekçeyle mahkumiyet kararı verilmesi,
+2. Sözlerin tehdit olarak kabulü halinde ise,
+Sanığın ifadesi alınmak üzere götürüldüğü polis merkezinde müştekilere tehditte bulunması şeklinde gerçekleşen eyleminde, müşteki polis memurlarına söylediği kabul edilen tehdit sözlerinin görevi yapmaya engel olmak amacıyla söylendiği ve eylemin 5237 sayılı Kanun'un 265 inci maddesinde düzenlenen görevi yaptırmamak için direnme suçunu oluşturacağı gözetilmeden, suçun niteliğinin belirlenmesinde yanılgıya düşülerek sanığın tehdit suçundan cezalandırılmasına karar verilmesi,
+Hukuka aykırı bulunmuştur.
+C. Sair Temyiz Sebepleri Yönünden
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, hakaret eylemine uyan suç vasfı ile yaptırımın doğru biçimde belirlendiği anlaşıldığından, sanığın bozma sebebi dışındaki temyiz istemleri ile vesair nedenler yerinde görülmemiştir.
+V. KARAR
+A. Sanık Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (A) bendinde açıklanan nedenle ... Asliye Ceza Mahkemesinin kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+B. Sanık Hakkında Tehdit Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (B) bendinde açıklanan nedenle Yerel Mahkemenin, kararına yönelik sanığın temyiz istemleri yerinde görüldüğünden hükmün, 1412 sayılı Kanunun 321 inci maddesi gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA, yeniden hüküm kurulurken 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte olan 1412 sayılı Kanun'un 326/son maddesi uyarınca cezayı aleyhe değiştirme yasağının gözetilmesine,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.01.2023 tarihinde karar verildi.
