@@ -1,0 +1,81 @@
+6. Hukuk Dairesi 2022/682 E. , 2023/233 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi
+SAYISI : 2020/160 E., 2021/1214 K.
+DAVA TARİHİ : 27.03.2017
+HÜKÜM/KARAR : İstinaf Başvurusunun Esastan Reddine
+İLK DERECE MAHKEMESİ : Ankara 2. Asliye Ticaret Mahkemesi
+SAYISI : 2017/230 E., 2019/882 K.
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+Belli edilen günde davalı vekili Avukat ... ile davacı şirket yetkilisi ... ve Avukat ...'ın gelmiş olmalarıyla duruşmada hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için Tetkik Hâkimi tarafından hazırlanan rapor dinlenerek dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+
+Davacı vekili dava dilekçesinde; müvekkili şirketin davalı ile Ankara’nın muhtelif ilçelerinin Doğalgaz Altyapı Yapım işi konulu 26/09/2011 tarihli sözleşmeyi imzaladığını, müvekkilinin dava konusu sözleşmeler kapsamında tüm işleri eksiksiz bir şekilde yapıp teslim ettiğini, bu kapsamda işin geçici kabulünün 10/09/2012 tarihinde, kesin kabulünün ise 25/10/2016 tarihinde yapıldığını, işin yapıldığı süreçte 9 adet hak ediş düzenlendiğini, ancak davalıya yapılan tüm başvuru ve ihtarnamelere rağmen kesin hak edişin yapılmadığını, fittingslerin ölçümlendirilmesine ilişkin yapılan yazılı taleplerine cevap verilmediğini, nihayet 09/01/2017 tarihli ihtarnameye davalı tarafından 27/01/2017 tarihli ihtarname ile cevap verildiğini, düzenlenen 9 adet hak edişin tamamı için servis hatları, izolesiz çelik doğalgaz borusu döşenmesi işlerinde eksik ölçülendirme nedeniyle 121.500,00 TL (faizler hariç) eksik ödeme yapıldığını, ara hak edişlerin içerisinde ve ekinde idare ile yüklenici tarafından onaylı saha metrajlarının ayrı ayrı kayıt altına alındığını, davalı yanca eksik ödeme yapıldığı gibi teminat mektubunun 252.000,00 TL'lik kısmının da usul ve hukuka aykırı olarak nakde çevrildiğini, usulsüz bir şekilde nakde çevrilen teminat mektubu nedeniyle müvekkili şirketin zarara uğradığını, muhatap banka tarafından faiz uygulandığı gibi müvekkili şirketin ticari itibarındaki zararların da davalı yanca tazmini gerektiğini, bir an için davalının teminat mektubunun tazmininin usulsüz olmadığı düşünülse dahi, 252.000,00 TL teminat mektubu + 43.000,00 TL müvekkili şirketin nakdi ödemesi toplamının 295.000,00 TL olup, bu bedelden davalı yan iddiaları tenzili sonucu 33.033,04 TL Aykome Ceza Bedeli + 178.833,74 TL Fatura Bedeli toplamı 211.866,78 TL olup, bu durumda dahi müvekkili şirketten 83.133,22 TL (yukarıda belirtilen fitingslerin eksik ölçümlendirmesinden doğacak müvekkili şirket bakiye alacağı hariç olmak üzere) fazladan usulsüz tahsilat yapılmış olduğunu belirterek; fazlaya ilişkin hakları saklı kalmak üzere 50.000,00 TL alacağın; 30/05/2019 harç tahsil tarihli ıslah dilekçesi ile alacak talebini 142.431,42 TL arttırarak toplam 192.431,42 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
+
+II. CEVAP
+
+Davalı vekili cevap dilekçesinde; davacı yan ile imzalanan 26/09/2011 tarihli sözleşme konusu işin 15/07/2012 tarihinde geçici kabulü ve 25/10/2016 tarihinde kesin kabulünün yapıldığını, davacının sözleşme konusu işleri yaptığı süreçte Ankara Büyükşehir Belediye Başkanlığı/Fen İşleri Daire Başkanlığı tarafından AYKOME Yönetmeliğine aykırılık neticesi çeşitli idari para cezalarının kesilmesine neden olduğunu, davacının söz konusu fatura bedellerine karşılık 43.000,00 TL kısmi ödeme yaptığını, ayrıca davacı yan adına Ankara 13.İcra Müdürlüğünün 2012/11402 Esas numaralı dosyasına ödeme yapıldığını, yine davacının sözleşmeye konu çalışmalarından doğan hakediş malzeme noksanlıklarına ilişkin olarak düzenlenen 06/01/2015 tarihli faturanın elden tebliğ edildiğini, davacının bu bedellere karşılık yaptığı kısmi ödemeleri yetersiz kaldığından teminat mektubunun 09/09/2016 tarihinde nakde çevrildiğini, davacının malzeme noksanlığı ve AYKOME borçlarından doğan borçları ile faiz toplamına istinaden teminat mektubunun paraya çevrilmesinde hukuka ve maddi gerçeğe aykırılık bulunmadığını, davacının geçici ve kesin kabul aşamalarında eksik hak ediş itirazında bulunmadığını, bu husustaki talebini müvekkili şirkete 12/01/2017 tarihinde tebliğ edilen Ankara 16. Noterliğinin 00558 yevmiye numaralı ihtarname ile ileri sürdüğünü, imalat üzerinden uzun süre geçmiş olmasından dolayı halen toprak altında olan imalatların ölçümünün yapılmasının olanaksız olduğunu, davacının iddialarını tevsik edecek belgelerin bulunmadığını, iddiaların dayanaksız ve temelsiz olduğunu belirterek; davanın reddini savunmuştur.
+
+III. İLK DERECE MAHKEMESİ KARARI
+
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, "davanın eser sözleşmesinden kaynaklanan alacak istemine ilişkin olup, taraflar arasındaki uyuşmazlığın, 26/09/2011 tarihli sözleşme gereğince davacı yanın üstlendiği edimleri gereği gibi yerine getirip getirmediği, davalı yanca eksik ödeme yapılıp yapılmadığı, iş bu sözleşme kapsamında davacı tarafça davalıya verilen teminat mektubunun nakde çevrilmesinin usul ve sözleşme kapsamına aykırı olup olmadığı, bu suretle davacı yanın iş bu sözleşmeden kaynaklı bakiye alacağı bulunup bulunmadığı hususlarından kaynaklandığı, 05/02/2019 tarihli kök bilirkişi kurul raporu ile 15/05/2019 tarihli bilirkişi kurulu ek raporu doğrultusunda, tarafların ticari defterlerinde, her iki tarafça onaylanmış saha metraj tutanakları, ataşmanlar, AYKOME Şube Müdürlüğü'ne ait yazılar ve taraf delilleri incelendiğinde, davacı yüklenicinin davalıdan 192.431,42 TL alacaklı olduğunun tespit edildiği" gerekçesiyle; davanın kabulüne 192.431,42 TL'nin (50.000,00TL'sine dava tarihi olan 27/03/2017, 142,431,42 TL'sine ıslah tarihi olan 30/05/2019 tarihinden itibaren işleyecek avans faizi ile birlikte) davalıdan alınarak davacıya verilmesine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+
+Davalı vekili istinaf başvurusunda; davacının iddiasının, sözleşmenin ifası sırasında yüklenici olarak tarafların nizasız imzasını havi metraj tutanaklarında yazandan aslında daha fazla malzeme kullanıldığı ve teminat mektubundan artan bedelin iade edilmediği olduğunu, davacının ilk iddiasının, sözleşme ve şartname kapsamında ilk bilirkişi heyetince yerinde bulunmadığını, ancak yeni bir heyetin görevlendirilmesiyle, sahada hiç bir ölçümleme yapılmadan tamamen davacı tarafından dosyaya sunulan tabloda yer alan büyüklüklerle hazırlanan ikinci bilirkişi heyeti raporuna uygun olarak karar verildiğini, mahkemenin iki ayrı heyet raporu arasındaki çelişkiyi dahi giderme gereği duymadığını, geçici ve kesin kabul işlemlerinden sonra ileri sürülen bu talebin reddine karar verilmesi, aksi kanaatte dahi saha ölçümlemesi yapılarak teknik değerlendirmeyle yeniden hesaplama yapılması gerekirken kabulünün usul ve yasaya aykırı olduğunu, mahkeme kararının denetlenebilir nitelikte olmayan ve saha ölçümü yapılmadan tamamen davacının afaki olarak verdiği metrajlarla hazırlanan 2. bilirkişi heyeti ek raporuna dayandığını, her ne kadar mahkeme gerekçesinde bilirkişi raporunun ataşman ve saha metraj tutanaklarını dikkate aldığı ifade edilse de bu hususun hatalı olduğunu, zira ataşmanlarda büyüklük (metraj bilgisi) yer almadığı gibi, saha metraj tutanaklarının da zaten hakedişlerle yapılan ödemelerin dayanağı olarak doğrudan davacıyı yanlışladığını, yani saha metraj tutanakları ölçü bilgileri esas alınsaydı zaten bu talebin reddine karar verilmesi gerektiğini, dava konusu işin geçici kabulünün 15/07/2012 tarihinde yapılmış olup, bu hususun 06/09/2012 tarihinde taraflarca tutanak altına alındığını, devamında, davacı tarafından yine herhangi bir ihtirazi kayıt konmadan 25/10/2016 tarihinde kesin kabul tutanağı düzenlenip imzalandığını, davacının gerek saha metraj tutanaklarında gerekse geçici ve kesin kabul tutanaklarında ileri sürmediği "eksik malzeme" iddiasını, kesin kabulden 3 ay önce harici bir dilekçeyle ileri sürdüğünü ancak kesin kabul tutanağını itirazsız imzalayıp iş bitimini sağladığını, davacının iddiasını kanıtlar nitelikte, ileri sürülen metraj/nicelik hesabının yapılabileceği herhangi bir ölçüm çizimi/ kroki sunmadığını, taraflar arasında düzenlenen hakediş evraklarının itirazsız imzalanmasının zaten dava konusu iddiayı çürütmek için yeterli olduğunu, davacının imzaladığı toplamda binden fazla metraj tutanağının hiçbirinde itiraz kaydı olmadığını, ancak gerek hesaplama esnasında 2. bilirkişi heyeti, gerekse karar aşamasında mahkemenin, davacının iş bitiminden 4 yıl sonra verdiği dilekçeyi açık şartname hükmü karşısında yeterli gördüğünü, davacının saha metraj tutanaklarını ihtirazi kayıtsız imzalandıktan sonra verdiği dilekçelerdeki beyanlarının sözleşme ve Şartname hükümlerinin önüne geçirilmesinin kabul edilemez olduğunu, davacının hakkedişlerin hiçbirinde Yapım İşleri Genel Şartnamesi hükümlerine göre,ihtirazi kaydı bulunmadığını, bilirkişi heyetinin bu hususu da dikkate almadığını, hükme esas alınan 2. Bilirkişi Heyeti Ek Raporunda davacı yanın eksik ölçümleme iddiasının ispatına ilişkin hiç bir somut veri olmamakla birlikte, raporun 2. sayfasında kullanılan ve daha önce bilirkişilerce yerinde tutanak ve ataşman incelenmeden hazırlanan kök rapordaki aynı tablonun sanki incelenen evraklardan temin edilerek oluşturulmuş gibi verildiğini, oysa ilgili tablonun, kök raporda da yer aldığı üzere davacı tarafın müvekkiline verdiği 07/05/2016 tarihli yazıda yer alan tablonun aynısı olduğunu, 2. bilirkişi heyetinin herhangi bir metraj tutanağına veya ataşmana veya başka bir belgeye atıf yapmadan sadece davacının 2016 yılına ait dilekçesinde iddia ettiği büyüklükleri ve bedeli esas aldığını, davacının bu iddiasının/ hesabının eldeki hangi verilerle doğrulandığına dair hiç bir açıklama olmadığını, yerinde inceleme yetkisine binaen incelenen klasörlerin içerisindeki hangi ataşman defterinde hangi ölçümleme ve/veya malzemenin ne şekilde eksik yer aldığının hiç bir suretle açıklanmadığını, dayanak hiç bir somut veriye yer verilmediğini, dilekçe ekinde yer alan temel altyapı enstrümanlarına ait çap ve sair nicelik bilgileri dahi dikkate alındığında, davacının iddia ettiği ve bilirkişilerin hesaplama için sorgusuz kabul ettiği değerlerin afaki olduğunun ve fahiş bir alacak bedeline ulaşıldığının görüldüğünü, davacının müvekkili şirkete olan 31/12/2014 tarihli 178.833,74 TL’lik malzeme bedeli borcuna dair faturanın 06/01/2015 tarihinde davacının kaşesi ile davacıya elden tebliğ edildiğini, buna rağmen tebliğ edilen faturaya 30/01/2017 tarihinden itibaren faiz hesaplaması yapılmasının da hatalı ve hakkaniyete aykırı olduğunu belirterek; eksik incelemeye ve denetlenebilir olmayan, birbiri ile çelişkileri giderilmemiş raporlara dayanılarak verilen kararın kaldırılmasını, davanın reddine karar verilmesini talep etmiştir.
+
+C. Gerekçe ve Sonuç
+
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile " hükme esas alınan Makine Mühendisi ... ... .... ve Hukukçu-Bankacı bilirkişi ... İçensel tarafından düzenlenen 05/02/2019 tarihli kök ve 15/05/2019 tarihli ek raporda; yüklenicinin sahada kullanacağı tüm fittingslerin (ek parçaların) bedelinin birim fiyat tariflerinde verilen boru döşeme fiyatlarının içerisinde olduğu, yüklenicinin, kullanacağı fittingslerin bedelini iş sahibinden talep edemeyeceği, ancak sözleşme eki birim fiyat tariflerine göre boru boyunun kullanılan fittingsler ölçülerek metraj ve hesaplara dahil edilmesi gerektiği, fakat "Saha Metraj Tutanakları"na göre hazırlanan ödemeye esas geçici hakediş raporlarında "Saha Metraj Tutanakları"nda yer alan çelik boru servis hatlarındaki fittings ve diğer ek parçalarının metraj hesaplarına dahil edilmediği, yüklenicinin, fittings ve diğer ek parçaların boru metraj hesabına dahil edilmemesi nedeniyle düzenlenen tablodaki miktar kadar alacaklı olduğu belirtilmiş; bilirkişi heyeti kök ve ek raporundaki açıklama, tespit ve hesaplamaların dosya içeriğine uygun ve denetlenebilir olduğu anlaşılmıştır. Yargıtay Yüksek (Kapatılan) 15. Hukuk Dairesi'nin 12/04/2018 tarih ve 2016/6170 Esas- 2018/1538 Karar sayılı kararına göre metraj eksikliği için geçici hakedişlerde ihtirazi kayda gerek olmamasına, taraflar arasında düzenlenen 26/09/2011 tarihli sözleşmenin eki olan Birim Fiyat Tariflerine göre yapım işi kapsamında hakedişe girecek metraj ölçümlerinin fittings uzunlukları ile beraber boru ekseni boyunca yapılacağının kabul edilmesine, hükme esas alınan bilirkişi raporunda, düzenlenen hakedişlerin fittings malzeme miktarı dikkate alınmaksızın yapıldığının tespit edilerek bu imalatlar incelenip değerlendirilerek rapor düzenlenmesine göre, davalı vekilinin istinaf başvurusunun yerinde olmadığı" gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+
+Davalı vekilince istinaf dilekçesinde ileri sürülen gerekçelere ek olarak "Borçlar Kanununun 121. maddesinde temerrüt faizine ayrıca temerrüt faizi yürütülemez denildiği halde, hükme esas alınan 15.05.2019 tarihli bilirkişi raporunda 121.469,20 TL hakediş bedelinin eksik hesap edildiği iddia edilerek bu bedele 08.06.2016 tarihinden dava tarihi olan 28.03.2017 tarihine kadar faiz işletildiği ve işletilen bu faiz ana paraya eklenerek 131.455,46 TL bulunduğu, yerel mahkemece bilirkişi raporunda ana paraya eklenen faiz dikkate alınmadan toplam bedel üzerinden faizle birlikte alacağın tahsiline karar verildiği, bu nedenle hesaplanan faize ayrıca faiz işletilmesi yönünden kararın yasaya aykırı olduğu" belirtilerek kararın bozulması talep edilmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+
+Uyuşmazlık, eser sözleşmesinden kaynaklanmış olup, hakedişlere giren imalattaki metraj eksikliği ile nakde çevrilen teminat mektubu ve alacak istemine ilişkindir.
+
+2. İlgili Hukuk
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, ...
+
+3. Değerlendirme
+
+1.Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Davalı vekili temyiz dilekçesinde "Yerel mahkemece bilirkişi raporundaki ana paraya eklenen faiz dikkate alınmadan toplam bedel üzerinden faiz ile birlikte tahsiline karar verildiğini, bu nedenle hesaplanan faize ayrıca faiz işletilmesi yönünden verilen kararın yasaya aykırı olduğunu" ileri sürmüşse de davalı vekilinin istinaf dilekçesinde bu husus ileri sürülmemiş olup, istinaf dilekçesinde ileri sürülmeyen bir sebebin temyizde incelenmesi mümkün olmadığından davalı vekilinin bu itirazı yerinde görülmemiştir.
+
+3.Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davalı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle
+
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 8.400,00 TL duruşma vekalet ücretinin davalıdan alınarak Yargıtay duruşmasında vekille temsil olunan davacıya verilmesine
+
+Aşağıda yazılı harcın temyiz eden davalıdan alınmasına,
+
+24.01.2023 tarihinde oy birliğiyle karar verildi.
