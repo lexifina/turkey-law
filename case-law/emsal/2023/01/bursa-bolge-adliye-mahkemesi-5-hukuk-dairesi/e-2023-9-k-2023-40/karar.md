@@ -1,0 +1,56 @@
+T.C. BURSA BAM 5. HUKUK DAİRESİ Esas-Karar No:.. -....
+T.C.
+BURSA
+BÖLGE ADLİYE MAHKEMESİ
+5. HUKUK DAİRESİ
+
+DOSYA NO :...
+KARAR NO : ....
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ....
+ÜYE : ...
+ÜYE : ......
+KATİP : .......
+
+İNCELENEN KARARIN
+MAHKEMESİ : BURSA ... ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 09/11/2022
+NUMARASI : ... Esas . Karar
+
+DAVACI : .........
+VEKİLİ : Av. ...
+
+DAVANIN KONUSU : Öz Sermaye Tespiti
+KARAR TARİHİ : 24/01/2023
+KARAR YAZIM TARİHİ : 24/01/2023
+Yukarıda bilgileri yazılı karara karşı yapılan istinaf başvurusunun incelenmesi neticesinde;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı şirket ayni sermaye olarak konulmasına karar verilen 49 adet taşınmazın değerinin tespitini talep etmiştir.
+İlk derece mahkemesince yapılan yargılama neticesinde, davanın reddine karar verilmiş, davacı tarafından istinaf yoluna gelinmiştir.
+6102 sayılı TTK'nun 343.maddesine göre ayni sermaye değer tespiti hakkında ilk derece mahkemelerince verilen kararlar kesin olup, istinaf yolu kapalıdır (Emsal; Yargıtay 11.Hukuk Daireis 17.06.2019 tarih 2018/3089 Esas 2019/4431 sayılı karar).
+İlk derece mahkemesi kararının kesin olması nedeni ile davacının istinaf başvurusunun usulden reddine karar verilmiştir.
+HÜKÜM:Yukarıda açıklanan gerekçe ile;
+1-Davacının istinaf başvurusunun USULDEN REDDİNE,
+2-Davacı tarafından yatırılan istinaf kanun yoluna başvuru harcı ile istinaf karar harcının istek halinde kendisine iadesine,
+3-Davacı tarafından istinaf yargılama gideri yapılmadığından, bu hususta karar verilmesine yer olmadığına,
+4-Kararın tebliği ve harç işlemlerinin ilk derece mahkemesince yerine getirilmesine,
+Dair dosya üzerinden yapılan inceleme sonucu oy birliği ile kesin olarak karar verildi. 24/01/2023
+
+....
+Başkan
+....
+¸e-imza
+....
+Üye
+...
+¸e-imza
+....
+Üye
+....
+¸e-imza
+...
+Katip
+....
+¸e-imza
