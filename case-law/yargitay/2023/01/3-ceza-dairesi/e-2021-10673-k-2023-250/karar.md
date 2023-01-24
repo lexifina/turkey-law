@@ -1,0 +1,40 @@
+3. Ceza Dairesi 2021/10673 E. , 2023/250 K.
+
+"İçtihat Metni"T. C.
+Y A R G I T A Y
+3. C E Z A D A İ R E S İ
+
+T Ü R K M İ L L E T İ A D I N A
+Y A R G I T A Y İ L Â M I
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/2163, 2018/394
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İlk derece mahkemesince verilen mahkumiyet kararına yönelik
+istinaf başvurusunun esastan reddi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 5271 sayılı Kanun’un 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+I. HUKUKÎ SÜREÇ
+1. Diyarbakır 8. Ağır Ceza Mahkemesinin, 17.10.2017 tarihli ve 2017/325 Esas, 2017/368 sayılı Kararı ile sanık hakkında "Silahlı Terör Örgütüne Üye Olmak" suçundan 5237 sayılı TCK'nun 314/2 inci maddesi gereği 5 yıl hapis cezasıyla cezalandırılmasına, 3713 sayılı Kanun'un 5. maddesi gereğince cezasından 1/2 oranında artırım yapılarak 7 yıl 6 ay hapis cezasıyla cezalandırılmasına, TCK 62/1 maddesi gereği cezasından taktiren 1/6 oranında indirim yapılarak neticeten 6 yıl 3 ay hapis cezasıyla cezalandırılmasına, hak mahrumiyetlerine ve tahliyesine karar verilmiştir.
+2. Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 22.02.2018 tarihli ve 2017/2163 Esas, 2018/394 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Yargıtay Cumhuriyet Başsavcılığınca özet olarak; temyiz sebepleri yerinde görülmediğinden 5271 sayılı Kanun’un 302 inci maddesinin birinci fıkrası gereğince temyiz davasının esastan reddine karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi; tanık beyanlarının soyut oluğuna, eksik inceleme ve araştırmayla karar verildiğine, mahkumiyete yeterli delil bulunmadığına, suçun unsurlarının oluşmadığına vs. ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Teknik özellikleri, indirme ve kullanma yöntemi, kullanıcıları ve muhtevası itibariyle münhasıran FETÖ/PDY silahlı terör örgütü mensuplarının kullanması amacıyla oluşturulan ve münhasıran bu suç örgüt mensupları tarafından kullanıldığı tespit edilen ByLock iletişim sisteminine bu özelliğini bilerek dahil olan ve bu sistemi bir çok kez kullanan, 15 Temmuz darbe girişimine kadar sözde meşruiyetini toplum nezdinde dini zemini, kamu otoritesi nezdinde ise hukuki zemini istismar ederek sağlayagelen örgütün, talimat ve haberleşmesinin tam bir örgütsel gizlilik ve kripto yöntemine dayanması ve tanık Z.G.'nin " E. O. bizimle beraber kaldığında bekardı. Ev abisi E. O idi. Ev abisi evin düzeninden sorumludur, bizden sorumludur. Bizden sorumlu imam R. Ç. isimli ... diye bildiğimiz şahıs zaman zaman gelip bize sohbet veriyordu." şeklindeki beyanı, dijital materyal incelemesine ilişkin bilirkişi raporu, ByLock içerik dökümü ve sorgu tasnif tutanakları, BTİK'dan gelen sanığın kullandığını beyan ettiği 0507...... numaralı hatta ve hattın takılı olduğu cihazların bylock programının servis edildiği server bağlantısına ve hts kayıtlarına ilişkin cevabi hep birlikte değerlendirildiğinde, sanığın üzerine atılı FETÖ/PDY silahlı terör örgütüne üye olma suçunu işlediği sabit görülmüştür şeklindedir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Mahkemenin kararında usule ve esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığı, delillerde ve işlemlerde herhangi bir eksiklik olmadığı, ispat bakımından değerlendirmenin yerinde olduğu, eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu, cezaların kanuni bağlamda uygulandığı anlaşıldığından, sanık müdafiinin istinaf başvurusunun esastan reddine karar verilmiştir, şeklindedir.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+a) Amacı, yapılanması ve faaliyet yöntemlerine ilişkin ayrıntıları, Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı Kararı ile onanarak kesinleşen, Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 sayılı Kararında açıklandığı üzere, FETÖ/PDY, cebir ve şiddet kullanarak Türkiye Cumhuriyeti Anayasasının öngördüğü düzeni ortadan kaldırmayı ve yerine başka bir düzen getirmeyi amaçlayan bir terör örgütüdür.
+b)Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 Karar sayılı kararında ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespit edilmesi halinde sanığın örgütle bağlantısını gösteren bir delil olarak kabul edilmesi mümkündür.
+c)Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, ... ID numarası üzerinden Bylock programını örgütsel iletişim amacıyla kullanan, örgütün il yapılanmasında bekar polislerin kaldığı örgüt evinde ev abisi olarak faaliyet yürütüp 2016 ve öncesinde düzenli olarak örgütsel toplantılara katılan ve organize eden sanığın anılan örgütün hiyerarşik yapısına organik bağla katılıp süreklilik, çeşitlilik ve yoğunluluk arz eden faaliyetlerde bulunmak suretiyle üyesi olduğuna dair kabulde bir isabetsizlik görülmemiştir.
+d)Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, temyiz dilekçesinde ileri sürülen esasa müessir olabilecek savunmaların özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın düzeltme dışında kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmaktadır. Ancak;
+Yargıtay tarafından düzeltilmesi mümkün görülen, sanığa silahlı terör örgütüne üye olma suçundan verilen temel cezanın 3713 sayılı Kanun'un 5/1. maddesi ile artırılması sırasında artırım oranının doğru uygulanmasına karşın uygulanan kanun maddesinin fıkra belirtilmeksizin aynı kanunun 5. maddesi olarak gösterilmesi usul ve yasaya aykırıdır.
+V. KARAR
+Gerekçe bölümünün (d) bendinde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden hükmün 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303 üncü maddesinin birinci fıkrasının (c) bendi gereği ilk derece mahkemesi hükmünün ikinci paragrafındaki "5 maddesi" ibaresinin çıkartılarak yerine "5/1. maddesi" ibaresinin yazılması suretiyle, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Diyarbakır 8. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.01.2023 tarihinde karar verildi.
