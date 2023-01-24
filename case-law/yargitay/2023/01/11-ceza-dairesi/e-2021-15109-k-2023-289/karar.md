@@ -1,0 +1,24 @@
+11. Ceza Dairesi 2021/15109 E. , 2023/289 K.
+
+"İçtihat Metni" B O Z M A Ü Z E R İ N E
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. ... 53. Asliye Ceza Mahkemesinin, 27.02.2014 tarihli ve 2012/384 Esas, 2014/49 Karar sayılı kararı ile sanık hakkında dolandırıcılık suçundan, 5237 sayılı ... Ceza Kanunu’nun (5237 sayılı Kanun) 157 inci maddesinin birinci fıkrası, 52 inci maddenin ikinci fıkrası ve 51 inci maddeleri 1 yıl 6 ... hapis cezası ve 2.500,00 TL adli para cezası ile cezalandırılmasına ve cezanın ertelenmesine karar verilmiştir.
+2. ... 53. Asliye Ceza Mahkemesinin, 27.02.2014 tarihli ve 2012/384 Esas, 2014/49 Karar sayılı kararının sanık tarafından temyizi üzerine Yargıtay 15. Ceza Dairesinin 13.....2017 tarihli ve 2017/13590 Esas, 2017/14788 Karar sayılı kararı ile "Sanığa yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. üncü maddesi ile değişik 5271 sayılı CMK'nın 253 üncü ve 254 üncü madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu" nedeniyle bozulmasına karar verilmiştir.
+3. ... 53. Asliye Ceza Mahkemesinin ,25.09.2018 tarihli ve 2017/326 Esas, 2018/435 Karar sayılı kararı ile sanık hakkında dolandırıcılık suçundan, 5237 sayılı Kanun’un 157 inci maddesinin birinci fıkrası, 52 inci maddesinin ikinci fıkrası, 53 üncü ve 51 inci maddeleri uyarınca 1 yıl 6 ... hapis cezası ve 2.500,00 TL adli para cezası ile cezalandırılmasına, cezanın ertelenmesine, bir yıl altı ... denetim süresi belirlenmesine ve hak yoksunluklarına karar verilmiştir.
+4. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 27.01.2019 tarihli ve 2019/2925 sayılı, onama görüşlü Tebliğname ile Daireye tevdi olunmuştur.
+
+II. GEREKÇE
+Ceza Muhakemesinde Uzlaştırma Yönetmeliği ve 7201 sayılı Tebligat Kanunu hükümleri uyarınca kendisine uzlaştırma işlemlerini gerçekleştirmek üzere dosya tevdi edilen uzlaştırmacının öncelikle uzlaştırma teklifi yapılacak ilgililere telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle uzlaşma teklifi yapmak üzere ... yapması, şayet belirtilen şekilde ... yapılamaz ise bu defa uzlaştırmacının ilgili savcılık nezdinde kurulmuş uzlaştırma bürosundan uzlaşma teklifi yapılmasını talep etmesi gerektiği, böyle bir taleple karşılaşan büronun da muhatabına ulaşamaması durumunda öncelikle muhatabın bilinen son adresine tebliğ yapması, tebligatı yapılmadan iade edilmesi durumunda muhatabın MERNİS adresinin tespit edilerek MERNİS şerhi ile Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrasına göre tebliğ edilmesi, MERNİS adresinin bulunmaması halinde ise kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan Kanun'un 35 inci maddesine göre tebliği gerektiği nazara alındığında; katılanın zararının giderilmesi halinde uzlaşma teklifini kabul ettiği halde, sanığa usulüne uygun olarak tebliğ yapılmadan, bila tebliğ dönen tebligattan sonra uzlaştırma işlemlerinin sonlandırıldığı, mahkemece de tarafların uzlaşamadığı şeklinde usulsüz düzenlenmiş rapora istinaden karar verildiğinin anlaşılması karşısında; 5271 sayılı CMK'nın 253 üncü maddesi ile ilgili yönetmelik hükümleri çerçevesinde, sanığa usulüne uygun olarak uzlaşma davetiyesinin tebliği ile sanığa yüklenen dolandırıcılık suçu nedeniyle uzlaştırma işlemlerinin yapılmasından sonra, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, usul ve yasaya aykırı uzlaştırma işlemlerine dayalı olarak hüküm kurulması nedeniyle hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... 53. Asliye Ceza Mahkemesinin, 25.09.2018 tarihli ve 2017/326 Esas, 2018/435 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden diğer yönleri incelenmeyen hükmün, 1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+24.01.2023 tarihinde karar verildi.
