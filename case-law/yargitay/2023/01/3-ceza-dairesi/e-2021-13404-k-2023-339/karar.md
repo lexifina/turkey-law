@@ -1,0 +1,39 @@
+3. Ceza Dairesi 2021/13404 E. , 2023/339 K.
+
+"İçtihat Metni"T. C.
+Y A R G I T A Y
+3. C E Z A D A İ R E S İ
+
+T Ü R K M İ L L E T İ A D I N A
+Y A R G I T A Y İ L Â M I
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2447 - 2019/981
+SUÇ : Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kesin kararın; 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29 ncu maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyize tabi hale gediği, anılan Kanuna eklenen geçici 5 nci maddenin 1/f bendinde belirtilen süre içerisinde temyiz talebinde bulunduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Isparta 3. Ağır Ceza Mahkemesinin, 18.05.2018 tarihli ve 2017/196 Esas, 2018/210 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314/3 üncü ve 220/7 nci maddeleri delaletiyle 314 üncü maddesinin ikinci fıkrası, 220 nci maddesinin yedinci fıkrasının ikinci cümlesi, 3713 sayılı Terörle Mücadele Kanunu'nun 5 nci maddesi, 5237 sayılı Türk Ceza Kanunu’nun 62 nci maddesi, 53 üncü maddesinin birinci, ikinci, üçüncü fıkraları ve 63 üncü maddesi uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 23.05.2019 tarihli ve 2018/2447 Esas, 2019/981 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafi ve o yer Cumhuriyet Savcısının istinaf başvurularının 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 14.09.2021 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle; Bank Asyada hesap açmanın suç sayılmadığına, sanığın hesap açma tarihinin devletin Bankaya el koyma tarihinden sonra olduğuna, sanığın Zaman Gazetesi aboneliğini 17-25 Aralık olaylarından sonra sonlandırdığına, bylock kullanmadığına ve sanığın beraatine karar verilmesi gerektiğine ve sair sebeplere ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Sanığa isnat edilen örgüt üyeliği suçlaması yönünden başkaca eylem bulunmadığı, zira sanığın bylock kullanıcısı olmadığı, örgüt tarafından gerçekleştirilen protestolara katılan şahıslardan olduğuna dair bir kayda rastlanmadığı, örgütle irtibatlı ve iltisaklı kurumlarda çalışma kaydına rastlanmadığı, KHK ile kapatılan okullarda kendisinin ve aile fertlerinin öğrenim görmediği, KHK ile kapatılan sendika ve derneklerde üye kaydına rastlanmadığı, silahlı terör örgütü üyeliği suçu bakımından eylem çeşitliliği unsuru gerçekleşmediği anlaşılmakla bu suçun sanık aleyhine oluşmadığı kabul edilmiştir. Diğer yandan sanığın eylemini silahlı terör örgütüne bilerek ve isteyerek yardım etme suçu bakımından irdelemek gerekirse; tanık beyanlarına göre sanığın örgüte yardım toplaması, örgütün düzenlediği sohbetlere katılması, Bank Asyada örgüt tarafından bankaya destek çağrısının yapıldığı talimat dönemlerinde işlem yapması, örgüte müzahir yayınları takip etmesi gibi hususlar birlikte değerlendirildiğinde sanığın eylemlerinin örgüt üyeliğine konu olabilecek derecede çeşitlilik arz etmediği, sanığın örgüt içerisindeki hiyerarşik yapıya dahil olmamakla birlikte bilerek ve isteyerek örgütün amacına hizmet ettiği bir başka deyişle örgütün işleyişini kolaylaştırıcı faaliyette bulunduğu ve iddia makamının da mütalaasında bildirdiği üzere sanığın eylemlerinin iddianameye konu silahlı terör örgütü üyeliği suçunu oluşturmadığı, bu haliyle silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunu oluşturduğu ve sanığın bu suçtan cezalandırılması gerektiği anlaşılmıştır.
+B. Bölge Adliye Mahkemesinin Kabulü
+Dosya içerisindeki mevcut delil durumuna göre sanığın silahlı terör örgütüne üye olmak suçundan cezalandırılmasına karar verilmesi gerekirken yazılı şekilde hüküm kurulması aleyhe istinaf bulunmadığından davanın yeniden görülmesi nedeni yapılmamıştır.
+Sanık hakkında yapılan yargılama sonunda; eyleminin oluşa, soruşturma ve kovuşturma sonuçlarına uygun şekilde belirlenip suç niteliğinin tayin edildiği, sanığın savunmalarının yeterli yasal gerekçe gösterilerek reddedildiği, verilen hükmün usul ve yasaya uygun olduğu, cezanın kanuni sınırlar içinde uygulandığı anlaşılmakla;
+O yer Cumhuriyet savcısı ve sanık müdafiinin ileri sürdüğü istinaf istemi yerinde görülmediğinden, CMK'nun 280/1-a. maddesi ilk cümlesi uyarınca istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
+IV. GEREKÇE
+Oluş, iddia, mahkeme kabulü, sanık müdafiinin temyizinin kapsamı ve tüm dosya kapsamı nazara alındığında;
+BDDK'nun 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası A.Ş hesabına örgüt liderinin talimat verdiği tarihle uyumlu olacak şekilde 23.02.2015 tarihinde hesap açılışı yaparak 1000 TL kasadan para yatıran ve gram altın alımı yapan sanığın, tanık beyanlarına göre sohbetlere katılması, gençlere yönelik sohbetler düzenlemesi, örgüt adına yardım toplamasından ibaret dosya kapsamına yansıyan eylemlerinin silahlı terör örgütüne üye olma suçunu oluşturduğu, ancak aleyhe istinaf bulunmadığından silahlı terör örgütüne yardım etme suçundan kurulan hükme ilişkin istinaf başvurusunun reddine dair Bölge adliye mahkemesi kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; incelenen hükümde hukuka aykırılık saptanmamıştır.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 23.05.2019 tarihli ve 2018/2447 Esas, 2019/981 sayılı Kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Isparta 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+25.01.2023 tarihinde karar verildi.
