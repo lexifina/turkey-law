@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2020/29165 E. , 2023/612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+
+... Asliye Ceza Mahkemesi, 29.12.2015 tarihli ve 2014/512 Esas, 2015/1206 Karar sayılı kararının temyizi üzerine yapılan ön inceleme neticesinde;
+7201 sayılı Tebligat Kanunu'nun 10 uncu maddesine göre tebligatın öncelikle muhatabın beyan ettiği en son adrese yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi bilinen en son adresi olarak kabul edilip bu adrese tebligatın yapılması bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres esas alınarak, Tebligat Kanunu'nun 21/1 inci maddesine göre tebligat çıkarılıp, çıkarılan tebligatın iade edilmesi halinde, aynı Kanun'un 21/2 nci maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek merci tarafından tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2 nci maddesi hükümlerine göre "Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan tebliğ imkansızlığı durumunda tebligatın, Tebligat Kanunu'nun 21/2 nci maddesine göre bu adrese yapılması." gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerekmektedir.
+Bu açıklamalar ışığında; yokluğunda verilen kararın katılan ...'in duruşmada bildirdiği adres ile farklı olan MERNİS adresine doğrudan Tebligat Kanunu'nun 21/2 nci maddesi gereğince yapılan tebligatın usulsüz olduğu,
+Anlaşıldığından, sanık müdafiinin temyiz davası isteği hakkında KARAR VERMEYE YER OLMADIĞINA, dosyanın katılan ...'e gerekçeli kararın tebliğ işlemleri gerçekleştirildikten sonra ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 25.01.2023 tarihinde karar verildi.
