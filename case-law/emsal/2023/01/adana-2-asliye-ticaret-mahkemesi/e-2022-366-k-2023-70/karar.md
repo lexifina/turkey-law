@@ -1,0 +1,47 @@
+T.C. ADANA 2. ASLİYE TİCARET MAHKEMESİ
+T.C.
+ADANA
+2. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+
+ESAS NO : 2022/366 Esas
+KARAR NO : 2023/70
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ...
+VEKİLİ : ...
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 18/05/2022
+KARAR TARİHİ : 27/01/2023
+YAZIM TARİHİ : ...
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA:
+Davacı vekili tarafından verilen dava dilekçesi ile; Keşidecisi ... Şti. Olan ve lehtarı ... Şti olan, ... Bankası A.Ş. Çukurova/Adana şubesine ait ... numaralı, 62.837,00 TL bedelli, 31/05/2022 vade tarihli çekin müvekkilinin uhdesinde iken kaybolduğu, tüm aramalara rağmen bulunamadığı, çekin kötü niyetli üçüncü kişilerin eline geçerek müvekkilinin zararına işlem yapılmaması için davanın kabulü ile çekin iptaline karar verilmesi talep edilmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Davanın çek iptali davası olduğu, dava konusu çekin T.Ticaret Sicil Gazetesinde kayıp ilanının yayımlandığı görülmüştür.
+Keşidecisi ... Şti. Olan ve lehtarı ... Şti olan, ... Bankası A.Ş. Çukurova/Adana şubesine ait ... numaralı, 62.837,00 TL bedelli, 31/05/2022 vade tarihli çeki kaybettiği, bu nedenlerle zayi olan çekin 3. Şahısların veya kötü niyetli şahısların eline geçmesi nedeniyle zayi kararı verilmesi talep edilmiştir.
+Davacı tarafından hasımsız olarak kayıp nedeniyle kıymetli evrak iptali davası açılmıştır.
+6102 sayılı TTK'nın 651. maddesi gereğince; kıymetli evrak zayi olduğu takdirde, mahkeme tarafından iptaline karar verilebilir. Kıymetli evrakın zayi olduğu veya ziyanın ortaya çıktığı anda senet üzerinde hak sahibi olan kişi, senedin iptaline karar verilmesini isteyebilir. 653. maddede çeşitli kıymetli evraka ilişkin özel hükümlerin saklı olduğu belirtilmiştir. TTK'nın 657. maddesinde nama yazılı senetlerin iptali, 661 vd. maddelerinde hamile yazılı senetlerin iptali düzenlenmiştir. TTK'nın 818/1-S maddesinde çekler için, 778/1-I maddesinde de bonolar için, TTK'nın poliçeye ilişkin 757 vd. maddelerine atıf yapılmıştır.
+TTK'nın 790. maddesinde "Cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır" düzenlemesi bulunmaktadır.
+
+Ticaret sicil Gazetesinde çek iptali için Mahkememize dava açıldığı, ilgili çeki elinde bulunduran varsa mahkememize başvurması gerektiğine ilişkin olmak üzere çeke ilişkin 3 kez ilan yaptırılmış olmasına rağmen mahkememize herhangi bir başvuru yapılmadığı anlaşılmıştır.
+Yukarıda açıklanan nedenlerle; dava dışı 3. Kişi tarafından keşide edilen çeklerin davacının elinde iken kaybolduğu ve yapılan ilanlara rağmen çeklerin ibraz edilmediği, keşide tarihide nazara alınarak ibraz sürelerinin dolduğu, anlaşıldığından TTK'nın 757 ve devamı maddeleri gereğince davanın kabulüne karar vermek gerekmiş aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda gerekçesi açıklandığı üzere;
+Davanın KABULÜ İLE,
+... Bankası A.Ş Çukurova Şubesi'ne ait keşidecisİ ... Şirketi, lehtarı ... Şti. Olan, keşide tarihi 31.05.2022 olan ... Seri Numaralı ve 62.837,00 TL bedelli çekin ZAYİ OLMASI NEDENİYLE İPTALİNE,
+Karar ve ilam harcı olarak hesaplanan 179,90 TL harçtan peşin olarak alınan 80,70 TL harcın mahsubu ile bakiye 99,20 TL'nin davacıdan tahsili ile hazineye irad kaydına,
+Davacının yapmış olduğu yargılama giderlerinin davacı üzerinde bırakılmasına,
+Karar kesinleştiğinde davacı tarafından yatırılan teminatın ve gider avansından artan kısmın davacıya iadesine,
+İlişkin davacı tarafın yüzüne karşı kararın taraflara tebliğ tarihinden itibaren 2 haftalık süre içerisinde İstinaf yolu açık olmak üzere verilen karar usulen açıkça okunup anlatıldı.
+
+Katip ...
+E İmzalıdır
+
+Hakim ...
+E İmzalıdır
