@@ -1,0 +1,32 @@
+T.C.
+İSTANBUL
+1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/834
+KARAR NO : 2023/41
+
+DAVA : İflas (İflasın Kapanması (İİK 254))
+DAVA TARİHİ : 31/10/2022
+KARAR TARİHİ : 30/01/2023
+
+Mahkememizde görülmekte olan İflasın Kapatılması davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İflasın kapatılmasını talep eden tarafından verilen dava dilekçesinde özetle; ... 9. Asliye Ticaret Mahkemesi Başkanlığının ... tarih ve ... Esas sayılı yazıları ile ... Ticaret Sicil Memurluğunun ... sicil numarasında kayıtlı ve ... adresinde kurulu ...Şirketinin (... vergi nolu ) 26.10.2017 günü saat 15:09 itibariyle iflasına karar verilerek; iflas tasfiyesi Müdürlüğün... İflas dosyasından yürütüldüğünü, ... 9. Asliye Ticaret Mahkemesinin ...Esas ... Karar sayılı dosyasının 31.05.2022 tarihinde kesinleştiğinin bildirildiğini, iflasın açıldığı Türkiye Genelinde yayın yapan ve trajı 50.000 üzerinde olan ... Gazetesi 29/10/2017 tarihinde ve Ticaret Sicil Gazetesinin 03.11.2017 tarihinde ilan ettirildiğini, müflis şirket adına kayıtlı marka bulunmadığını, ... Ticaret Sicili kayıtlarından tespit edilen şirket yetkilisinin sorgusunun yapıldığını, ibraz ettiği ticari defterlerin bilirkişiye tevdi edildiğini, bilirkişi raporunda İİK.310/31 |.maddelerinde tadadı yapılan taksirli ve hileli iflas durumunun mevcut olduğu yönünde görüş bildirdiğini, müflis şirket yetkilisi hakkında Savcılığa suç duyurusunda bulunulduğunu; Tasfiyenin İİK.218.m.göre basit usulde yürütülmesine karar verildiğini, 17.01.2018 tarihli ... tarihli ... Gazetesinde ve ... tarihli Türkiye Ticaret Sicili Gazetesinde ilan yapıldığını; İflas masasına kayıt yaptıran alacaklılardan 1 ila 22 arası alacaklar hakkında düzenlenen sıra cetvelinin ... tarihli ...Gazetesinde, 01.08.2018 tarihli Türkiye Ticaret Sicili Gazetesinde ilan edildiğini; alacağı ret edilen 13 numarada kayıtlı alacaklı ... tarafından açılan kayıt kabul davasının ... 2.Asliye Ticaret Mahkemesinin ...E-...K.sayı ve 07.02.2019 tarihli kararı ile davanın sonuçlandığı, bu kararın 02.04.2019 tarihinde kesinleştiğini, alacağın ise ... Aş.ye temlik edildiği; ... 19.İcra Hukuk Mahkemesinde görülen istihkak davasının mahkemenin ....sayı ve 07.11.2019 tarihli ilamı ile davanın reddine karar verildiği, davanın ... 36.İcra Müdürlüğünün ... E.sayılı dosyası üzerinden iflas öncesi bir tarihte yapılan haciz işlemi nedeniyle açıldığının anlaşıldığını(2/97)mahkeme veznesinde bulunan 10.000,00TL. Teminat tutarının 23.09.2022 gün ve 1679 tarihi ile kasaya alındığını (2/109);istihkaka konu malların dosyaya bildirilmemesi üzerine alacaklılara 19.08.2022 tarihli kararlarının tebliğ edildiğini, İİK.245.maddesi kapsamında ... 36. İcra Müdürlüğünün ...E.dosyasındaki hak ve alacakları ile alacağının masa mal varlığından çıkartılmasına, isteyen alacaklıya devrine karar verildiğinin bildirildiğini; müflis şirketin bir kısım araçlarına iflas/ yakalama şerhi konulmasına rağmen araçların yakalanmadığını, yerlerinin tespitinin mümkün olmadığını emsal yargı kararlarını sunarak - söz konusu araçların iflasın kapanmasından sonra bulunması halinde İİK.255.m.kapsamında satışının yapılabileceğini, satış bedelinin sıra cetvelinde yer alan alacaklılara dağıtılabileceğini; alacaklılara aciz belgesi gönderildiğini belirterek müflis şirket hakkındaki iflasın İİK.254.maddesi gereği kapatılmasına karar verilmesi istenmiştir.
+Dava, İİK'nun 254. maddesine dayalı iflasın kapatılması davasıdır.
+Basit yargılama usulüne göre dosya üzerinde yapılan inceleme evresinde, iflasın kapatılması için yasal koşulların olup oluşmadığı hususunda 04/11/2022 tarihli tensip kararı uyarınca bilirkişiler ..., ... ve ... 'den rapor alınmıştır.
+... Ticaret Sicil Müdürlüğünün ... sicil numarasında kayıtlı ...Şirketi hakkında ... 9. Asliye Ticaret Mahkemesinin ... Esas, ... Karar sayılı dosyasından 26/10/2017 tarihi itibariyle iflas kararı verildiği, iflas kararının iflas müdürlüğüne bildirildiği, ... 1. İflas Müdürlüğünce ... iflas sayılı dosyasından tasfiye işlemlerine başlanılmış olduğu, İİK.166 m. gereğince iflasın açıldığının ... Gazetesinin ... tarihli nüshasında ilan edildiği, Türkiye Ticaret Sicil Gazetesinin 03.11.2017 tarihli nüshasında da iflasın ilan edildiği, iflas kararının 31/05/2022 tarihinde kesinleştiği, iflas müdürlüğünce masaya kayıtlı 1-22 nolu alacak kayıtları hakkında karar verilerek İİK.232.-İİK.236. maddelerine göre sıra cetvelleri düzenlendiği sıra cetvellerinin İİK. 235/166.m. göre ilan edildiği, İİK.235.m. göre açılmış kayıt kabul davası bulunmadığı, müflisin taraf olduğu ve devam eden dava bulunmadığı, iflas masasında kayıtlı İİK. 184. maddesine göre haczi kabil ekonomik değer ifade eden malvarlığı bulunmadığından bakiye alacaklar için iflas alacaklılarına aciz belgesi düzenlenerek gönderildiği, tasfiyede yapılacak başkaca işlem kalmadığı, müflis masasında paraya çevrilecek mal bulunmadığı, gelecekte tasfiye harici kalmış mal varlığının tespiti halinde İİK. 255 maddesi gereği işlem yapılabileceği, alacaklılara İİK 251. maddesine göre düzenlenen aciz belgelerinin gönderildiği bilirkişi raporu ve dosya kapsamından tespit edilmiştir.
+Somut olay bakımından, müflis hakkında verilen iflas kararı kesinleşmiş olup, masada mal ve sonucu beklenecek dava bulunmadığı, iflas tasfiye işlemlerinde adi tasfiye usulünün takip edildiği ve bu tasfiye usulünün iflas idaresi tarafından gereği gibi yerine getirilmiş olduğu, masada tasfiyeyi gerektirecek başkaca bir işlem kalmadığı, İİK 254. maddesi uyarınca iflasın kapatılması şartlarının oluştuğunun bilirkişi raporu ile de saptandığı anlaşıldığından Müflis ... Şirketinin iflasının kapatılmasına karar verilmesi gerekmiş ve aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda gerekçesi açıklanan nedenlerle:
+1-... Asliye Ticaret Mahkemesinin ... Esas ... Karar sayılı dosyasından 26/10/2017 tarihinde iflasına karar verilen ... Ticaret Sicil Müdürlüğü ... sicil numarasında kayıtlı ... ŞİRKETİ HAKKINDAKİ İFLASIN İİK 254. MADDESİ UYARINCA KAPATILMASINA,
+2-Mahkeme masraflarının müflis üzerinde bırakılmasına,
+3-Kararın İİK m.254/son ve m.166. hükmü uyarınca iflas idaresi tarafından ilan ettirilmesine,
+4- İflas kararının bildirildiği yerlere iflasın kapatıldığının bildirilmesine,
+Dosya üzerinde yapılan inceleme sonucu, HMK 341 ve İİK 254/son maddeleri gereğince gerekçeli kararın tebliğ tarihinden itibaren 10 gün içerisinde İstinaf yolu açık olmak üzere oy birliği ile karar verildi. 30/01/2023
+
+BAŞKAN
+
+ÜYE
+
+ÜYE
+
+KATİP
