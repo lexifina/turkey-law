@@ -1,0 +1,28 @@
+8. Ceza Dairesi 2021/16410 E. , 2023/257 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 ... maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 ... maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Antalya Cumhuriyet Başsavcılığının 11.05.2015 tarihli iddianamesi ile sanık hakkında hükümlü veya tutuklunun kaçması suçundan 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un (5275 sayılı Kanun) 105 ... maddesinin (a) bendi delaletiyle 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 292 nci maddesinin birinci fıkrası, 53 üncü ve 58 ... maddeleri uyarınca cezalandırılması talebi ile dava açılmıştır.
+
+2. Antalya 27. Asliye Ceza Mahkemesinin, 08.07.2015 tarihli kararı ile sanık hakkında hükümlü veya tutuklunun kaçması suçundan, 5237 sayılı Kanun'un 292 nci maddesinin birinci fıkrası, 62 nci maddesi, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları ve 58 ... maddesinin altıncı fıkrası uyarınca 5 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+3. Antalya 27. Asliye Ceza Mahkemesinin, 08.07.2015 tarihli kararının sanık tarafından temyizi üzerine Yargıtay 8. Ceza Dairesinin 13.04.2021 tarihli ve 2019/15824 Esas, 2021/9790 Karar sayılı kararı ile ''....Anayasa Mahkemesinin 14.01.2021 ... ve 2020/81 Esas, 2021/4 sayılı Kararı ile 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin '...01.01.2020 tarihi itibariyle hükme bağlanmış ve kesinleşmiş dosyalarda basit yargılama usulü uygulanmaz...' bölümündeki hükme bağlanmış ibaresinin Anayasanın 38. maddesine aykırı olduğuna ve iptal kararı gözetilerek basit yargılama usulü yönünden mahkemesince yeniden değerlendirme yapılması zorunluluğu....'' nedeniyle bozulmasına karar verilmiştir.
+4. Yargıtay bozma ilamına uyularak yapılan yargılamada; Antalya 27. Asliye Ceza Mahkemesinin, 13.07.2021 tarihli kararı ile sanık hakkında basit yargılama usûlünün uygulanmasına yer olmadığı kararı verilmekle hükümlü veya tutuklunun kaçması suçundan, 5237 sayılı Kanun'un 292 nci maddesinin birinci fıkrası, 62 nci maddesi, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları ve 58 ... maddesinin altıncı fıkrası uyarınca 5 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi somut bir nedene dayanmamaktadır.
+
+III. OLAY VE OLGULAR
+1. Dava konusu olay; hakkında denetimli serbestlik kararı verilen sanığın denetim planına uymamakta ısrar etmesi nedeniyle kapalı ceza infaz kurumuna iadesine karar verildiği, kararın usulüne uygun tebliğ edildiği, kararın kesinleşmesine rağmen sanığın iki ... içerisinde teslim olmadığı iddiasına ilişkindir.
+2. Antalya İnfaz Hakimliği tarafından verilen 10.03.2015 tarihli kapalı ceza infaz kurumuna iade kararının, 16.04.2015 tarihinde sanığa usulüne uygun tebliğ edildiği, sanığın itiraz hakkını kullanmadığı, kararın 24.04.2015 tarihinde kesinleştiği anlaşılmıştır.
+
+IV. GEREKÇE
+1. Sanığa, kapalı ceza infaz kurumuna iade kararının usulüne uygun tebliğ edildiğine dair belge ve sanığın ikrarı karşısında sanığın somut bir nedene dayanmayan temyiz gerekçeleri yerinde görülmemiştir.
+2. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın temyiz itirazı reddedilmiştir.
+3. Antalya 27. Asliye Ceza Mahkemesinin, 13.07.2021 tarihli, 2021/330 Esas, 2021/585 Karar sayılı kararında, Yargıtay tarafından düzeltilmesi mümkün görülen, sanık hakkında 5237 sayılı Kanun'un 292 nci maddesi birinci fıkrası uyarınca uygulama yapılırken bu hükme yollama yapan 5275 sayılı Kanun'un 105/A maddesinin sekizinci fıkrası gösterilmemesi suretiyle 5271 sayılı Kanun'un 232 nci maddesinin altıncı fıkrasına aykırı davranılmasının dışında bir hukuka aykırılık görülmemiştir.
+V. KARAR
+Gerekçe bölümünde (3) numaralı bentte açıklanan nedenle Antalya 27. Asliye Ceza Mahkemesinin, 13.07.2021 tarihli, 2021/330 Esas, 2021/585 Karar sayılı kararına yönelik sanığın temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 ... maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesi gereği; hükmün birinci fıkrasında eylemine uyan ibaresinden sonra gelmek üzere “5275 sayılı Kanun' un 105/A maddesinin sekizinci fıkrası yollamasıyla” ibaresinin eklenmesi suretiyle hükmün, Tebliğnameye uygun olarak, DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.01.2023 tarihinde oy birliğiyle karar verildi.
