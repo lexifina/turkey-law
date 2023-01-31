@@ -1,0 +1,46 @@
+...
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : 2023/93 Esas
+KARAR NO : 2023/114
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ... -
+VEKİLİ : Av. ....
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 23/01/2023
+KARAR TARİHİ : 31/01/2023
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 31/01/2023
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Türk Ekonomi Bankası A.Ş. Demirtaş Organize Sanayi/BURSA Şubesi'ne ait ... çek seri numaralı, keşidecisi ... ... olan 21/01/2023 keşide tarihli, 580.000 TL çekin müvekkilinin işyerinden kaybolduğunu, hala BULUNAMADIĞINI, zayi edilen çekin 3. Şahısları ellerine geçmesi halinde müvekkil mağdur olacağını, bu nedenle kötü niyetli 3. Kişilerin haksız şekilde yaralanarak sebepsiz zenginleşmesine mahal vermemek ve müvekkilin mağdur olmaması için ihtiyati tedbir kararı verilerek ödeme yasağı konulmasına ve çekin kayıp nedeniyle iptaline karar verilmesini talep etmiştir.
+Davacı vekilinin UYAP sisteminden gönderdiği 27/01/2023 tarihli dilekçesi ile davadan feragat ettiğini ve dava konusu çeke ilişkin konulan ödeme yasağının kaldırılmasını talep etmişlerdir.
+Dava açıldıktan sonra davadan feragat edilebilir. Davadan feragat, iki taraftan birinin (davacının) talep sonucundan vazgeçmesidir (HMK m. 307).
+Davadan feragat kesin bir hükmün hukuki sonuçlarını doğurur.(HMK m.311)
+Davacının davasından (tamamen) feragat etmesi üzerine, mahkeme, davanın feragat nedeniyle reddine kararını verir.
+Açıklanan yasal ve hukuksal olgu göz önüne alınarak, davanın feragat nedeniyle reddine karar vermek gerekmiştir.
+HÜKÜM:Yukarıda açıklanan gerekçe ve nedenlerle;
+1-Davanın feragat nedeniyle reddine,
+2-Harçlar Yasası gereğince alınması gereken 179,90 TL harç peşin alındığından başkaca harç alınmasına yer olmadığına,
+3-Davacı tarafından yatırılan gider avansının artan kısmının hüküm kesinleştiğinde ve istek halinde yatırana iadesine,
+
+4-Mahkememizce çek yönünden konulan tedbir kararının kaldırılmasına, gereği için ilgili bankaya müzekkere yazılmasına,
+Dair tarafların yokluğunda gerekçeli kararın tebliğinden itibaren iki haftalık yasal sürede Bursa Bölge Adliye Mahkemelerinde İstinaf yargı yolu açık olmak üzere dosya üzerinden yapılan inceleme sonucunda karar verildi. 31/01/2023
+
+Başkan ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Katip ...
+e-imzalıdır
