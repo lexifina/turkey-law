@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F M A H K E M E S İ K A R A R I
+DOSYA NO: 2023/187
+KARAR NO: 2023/69
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 11. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 09/03/2022
+NUMARASI: 2018/1160 Esas - 2022/237 Karar
+DAVANIN KONUSU: Araç Değer Kaybının Tazmini
+İSTİNAF KARAR TARİHİ: 02/02/2023
+Yukarıda bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı istinaf yasa yoluna başvurulması üzerine; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355.maddesindeki düzenleme gereğince, istinaf edenin sıfatına, istinaf nedenlerine ve kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde;
+K A R A R Eldeki dava, trafik kazasına bağlı araç değer kaybı bedelinin; zarara sebep olan aracın sürücüsü, işleteni ve ZMM sigortacısından tahsili istemine ilişkin olup, ilk derece mahkemesince yapılan yargılama neticesinde; davanın kısmen kabulü ile; 2.300,00-TL araç değer kaybı tazminatının davalılardan ... ve ... yönünden kaza tarihi olan 24/12/2016 tarihinden itibaren, diğer davalı ... Sigorta Şirketi yönünden ise dava tarihi olan 07/12/2018 tarihinden itibaren işleyecek yıllık %9 oranında yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine, davacının fazlaya ilişkin isteminin ise reddine karar verilmiş, verilen karara karşı davalı İstanbul Valiliği Emniyet Müdürlüğü vekili tarafından; ilk derece mahkemesinin kararının usul ve yasaya aykırı olduğu belirtilerek, yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur. Eldeki davada, harçlandırılmış dava değeri 10.500,00 TL olup, ilk derece mahkemesince 2.300,00 TL araç değer kaybı bedelinin müştereken ve müteselsilen davalılardan tahsiline karar verilmiştir. Dolayısıyla istinaf eden davalının istinaf istemine konu ve aleyhine hüküm altına alınan alacak toplam miktarı 2.300,00 TL dir. 29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2.madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalarda ilk derece mahkemesince verilen karar kesin olup, hüküm tarihi olan 2022 yılı itibariyle kesinlik sınırı 8.000,00-TL'ye çıkartılmıştır. HMK'nın 346/1.maddesi hükmü uyarınca, ilk derece mahkemesi kararının miktarı itibariyle kesin olduğu durumlarda usulden red kararının yerel mahkemesince verilmesi gerekli ise de, temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davalı vekilinin istinaf dilekçesinin ve isteminin; HMK'nın 346/1 ve 352. maddeleri gereğince ilk derece mahkemesinin kararının, kesin olması nedeniyle usulden reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
+GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesince verilen karara yönelik davalı vekilinin istinaf başvurusunun HMK'nın 346/1 ve 352.madde hükümleri uyarınca USULDEN REDDİNE, 2/İstinaf aşamasında yatırılan harçların istek halinde istinaf eden davalıya İADESİNE,3/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA,4/İstinaf yasa yoluna başvuran davalı tarafından yapılan giderlerin kendi üzerinde bırakılmasına, Dosya üzerinde HMK'nın 352. madde hükmü uyarınca yapılan inceleme sonucunda ve HMK'nın 362/1-a maddesi gereğince miktar itibariyle kesin olmak üzere oy birliğiyle karar verildi. 02/02/2023
