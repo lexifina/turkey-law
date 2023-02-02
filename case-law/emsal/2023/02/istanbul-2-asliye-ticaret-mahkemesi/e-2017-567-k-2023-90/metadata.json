@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/567",
+  "karar_no": "2023/90",
+  "decision_date": "2023-02-02",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=867801900",
+  "source_id": "867801900",
+  "source_sha256": "41d41d7a385499b7e496025173dcc699d4c71356d2ae883286e431e97571bfeb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:867801900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
