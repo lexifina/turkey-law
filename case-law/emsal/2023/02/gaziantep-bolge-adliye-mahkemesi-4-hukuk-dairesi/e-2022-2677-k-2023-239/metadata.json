@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Gaziantep Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2022/2677",
+  "karar_no": "2023/239",
+  "decision_date": "2023-02-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=872598900",
+  "source_id": "872598900",
+  "source_sha256": "cf85321f575f56a55d07ffa97efda1737f0bda1742fc3c03cb5ddb2c78087310",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:872598900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
