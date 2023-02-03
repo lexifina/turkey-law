@@ -1,0 +1,30 @@
+T.C.
+ANTALYA
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/502 Esas
+KARAR NO : 2023/69
+DAVA : İtirazın İptali
+DAVA TARİHİ : 01/08/2022
+KARAR TARİHİ : 03/02/2023
+
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkili şirketin ... tarihli ... irsaliye numaralı fatura içeriğinde yer alan nakliye bedeli ile davalı tarafla nakliye hizmeti konusunda anlaşıltıklarını, anlaşma gereğini yerine getirdiklerini, fatura tanzim edildiğini, ancak davalı şirketin ...-TL borçlandığını, borcunu ödemediğini, Antalya ... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibi başlattıklarını, davalının takibe itiraz etmesi üzerine takibin durduğunu belirterek davalının itirazının iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
+Davacı vekili ... tarihli beyan dilekçesi ile; davadan feragat ettiklerini bildirmiştir.
+Davalı şirket yetkilisi ... tarihli beyan dilekçesi ile; davacının feragat talebine muvafakat ettiklerini, herhangi bir yargılama gideri taleplerinin bulunmadığını beyan etmiştir.
+Davadan feragat HMK'nın 307 vd. maddelerinde düzenlenmiştir. Yasada yer alan ilgili düzenlemelerde feragat ve kabul beyanının dilekçeyle veya yargılama sırasında sözlü olarak yapılabileceği, feragatın ve kabulün hüküm kesinleşinceye kadar her zaman yapılabileceği, feragat ve kabulün kesin hüküm gibi hukuki sonuç doğuracağı belirtilmiştir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; davacının davadan feragat ettiği anlaşıldığından feragatin yargılamaya tek yönlü olarak son veren ve kesin bir hükmün sonuçlarını doğuran taraf işlemi olması nedeniyle davanın feragat nedeniyle reddine karar vermek gerektiği sonuç ve kanaatine varılarak aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçeleri yukarıda açıklandığı üzere;
+1-Davanın FERAGAT NEDENİYLE REDDİNE,
+2-Harçlar Kanunu'nun 22. maddesi ve Harçlar Tarifesi gereğince feragatin gerçekleştiği aşama dikkate alınarak alınması gerekli maktu red harcının 2/3'ü olan ...-TL harçtan peşin alınan ...-TL harcın mahsubu ile bakiye ...-TL HARCIN DAVACIDAN ALINARAK HAZİNEYE GELİR KAYDINA,
+3-Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, davalı tarafça yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+4-Davacı tarafça Mahkememiz veznesine depo edilen ve kullanılmayan gider avansının karar kesinleştiğinde davacıya İADESİNE,
+5-Zorunlu arabuluculuğa ilişkin dava şartı nedeniyle kamu tarafından yapılan ...-TL yargılama giderinin 6325 sayılı HUAK'ın 18/A-13. maddesi gereğince davacıdan alınarak HAZİNEYE GELİR KAYDINA,
+Dair; tarafların yokluğunda, dosya üzerinden yapılan inceleme sonucunda miktar itibariyle kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı. 03/02/2023
+
+Katip ...
+¸e-imza
+
+Hakim ...
+¸e-imza
