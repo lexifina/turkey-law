@@ -1,0 +1,40 @@
+T.C. İstanbul Anadolu 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/766 Esas
+KARAR NO : 2023/112
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 29/09/2022
+KARAR TARİHİ : 07/02/2023
+
+Mahkememizde görülmekte olan itirazın iptali (hizmet sözleşmesinden kaynaklanan) davasının yapılan açık yargılaması sonunda;
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle, ----- yapımı ve işletmesi, 3996 sayılı Bazı Yatırım ve Hizmetlerin Yap-İşlet-Devret Modeli Çerçevesinde Yaptırılması Hakkında Kanun çerçevesinde müvekkili tarafından gerçekleştirildiğini, davalının sahibi olduğu ----- plakalı araç ile müvekkili şirket tarafından işletilen ------- 30.04.2021- 28.12.2021 tarihleri arasında geçiş ücretlerini ödemeden (ihlalli) geçiş yaptığını; ihlalli geçiş tarihinden itibaren on beş(15) günlük süre içerisinde de geçiş ücretlerini ödemediğinden bu geçiş ücreti tutarlarına dört katı oranında ceza işletildiğini, davalı aleyhinde -------sayılı dosyası ile icra takibine başlandığını, ödeme emrinin davalıya tebliğ edildiğini, ödeme emrinin kendisine tebliği üzerine ve süresi içerisinde dosyaya sunmuş olduğu dilekçe ile icra takibine itiraz ettiği ve takibin durduğunu, davanın kabulüne ile davalı tarafından ------- sayılı dosyasına yapılan itirazın iptalini, haksız ve kötü niyetli itiraz nedeniyle davalının aleyhine asıl alacağın %20'sinden az olmamak kaydı ile icra inkar tazminatına hükmedilmesini, yargılama gideri ve vekalet ücretinin davalı üzerinde bırakılmasını dava ve talep etmiştir.Davalıya usulüne uygun tebligat yapılmasına rağmen mahkememiz dosyasına cevap dilekçesi sunulmamıştır.Hukuki Nitelendirme, Delillerin Değerlendirilmesi ve NeticeDava, Karayolları Genel Müdürlüğü Teşkilat Yasasının 30/5 ve 7 nci maddesi uyarınca geçiş ücretinin ve cezanın ödenmemesi nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Uyuşmazlık, davacının işlettiği otoyoldan davalıya ait aracın ihlalli geçiş yapıp yapmadığı geçiş ücreti ve eklenen cezadan davalı tarafın bir sorumluluğunun bulunup bulunmadığı noktasındadır.
+İcra dosyası tetkikinde, davacı alacaklı şirket tarafından otoyol kullanım ücreti ve ceza bedeline ilişkin alacağın tahsili için takip yapıldığı, borçlunun süresi içinde borca itiraz ettiği, süresinde takibe itiraz neticesinde takibin durduğu, itiraz dilekçesinin davacı/alacaklıya tebliğ edilmediği anlaşılmıştır. İİK madde 67 gereğince, itirazın iptali davasının itirazın tebliğinden itibaren, 1 yıl içinde açılması gerekir. Hak düşürücü süreler, dava şartı olup taraflar ileri sürmese de mahkemece resen gözetilir. Somut olayda icra takibindeki, itiraz dilekçesinin davacı alacaklıya tebliğ edilmemesi nedeniyle İİK nun 67 nci maddesinde belirtilen bir yıllık hak düşürücü sürenin başlamadığı anlaşıldığından, davanın süresi içinde açıldığı kabul edilmiştir.Tensip doğrultusunda, takip alacaklısı davacı şirkete,-----İlçe Emniyet Müdürlüğü'ne ayrı ayrı müzekkere yazılmış, içerikleri temin edilip dosya arasına alınmıştır.
+Davacının İhlalli Geçiş Ücreti ve Dört Katı Tutarındaki Ceza Bedeli Talebi Yönünden Yapılan Değerlendirmede;
+Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un 30/5. maddesine göre; 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında cezanın, genel hükümlere göre tahsil edileceği,Davalıya ait ------plaka sayılı aracın 30/4/2021-28/12/2021 tarihlerinde davacı şirketin işlettiği otoyoldan geçiş yaptığının, davacı vekilince sunulan ihlalli geçiş listesi ve kamera görüntüleri ile sabit olduğu,Davalının, ödemesiz geçiş yaptığı gün ve devam eden on beş gün içerisinde, otoyol kullanımına dair borcunu davacı şirkete ait ------bulunan hesaplara yatırdığına dair herhangi bir delil sunmadığı, keza ihlalli geçişten sonra, davalının ihlalli geçiş tarihinden sonraki 15 gün içinde ------hesabında yeterli bakiye bulundurmadığı anlaşılmıştır.
+Yıllara göre tarifeye göre ------ geçiş ücretleri;
+2016 yılı için otomobil geçiş ücreti 15,00 TL minübüs geçiş ücreti 22.50 TL,
+2017 yılı için otomobil geçiş ücreti 16.60 TL minübüs geçiş ücreti 24.90 TL,
+2018 yılı için otomobil geçiş ücreti 23.30 TL minübüs geçiş ücreti 34.90 TL,
+2019 yılı için otomobil geçiş ücreti 32.10 TL, minübüs geçiş ücreti 48.10 TL,
+2020 yılı için otomobil geçiş ücreti 36.40 TL, minübüs geçiş ücreti 54.70 TL,
+2021 yılı için otomobil geçiş ücreti 46.00 TL, minübüs geçiş ücreti 69.00 TL,
+2022 yılı için otomobil geçiş ücreti gündüz 53 TL, gece 26.50 TL, minübüs geçiş ücreti gündüz 79.50 TL, gece 39.75 TL'dir. -----aralığı 3.20 metreden küçük iki ----- araçlar otomobil, -----aralığı 3.20 metre ve üstünde olan iki akslı araçlar minibüs tarifesinden ücretlendirilir.Davalı şirkete ait aracın, davacının işletmekte olduğu otoyoldan ihlalli geçiş yaptığı, Anayasa Mahkemesi'nin 18/01/2018 tarihli ----- Esas, ------- Karar sayılı kararı dikkate alındığında davacı tarafından ihlalli geçiş bildiriminde bulunulmasının zorunlu olmadığı, ihlalli geçiş bildiriminde belirtilen geçiş ücret(ler)inin Karayolları Genel Müdürlüğünce yayınlanan köprü ve otoyollar ücret tarifesine uygun olduğu, davalı araç sürücüsünün otoyolda ödemesiz geçiş yaptığı ve devam eden 15 gün içinde de geçiş ücretini ödemediği anlaşılmakla, geçiş ücreti ve 6001 sayılı kanunun 30/5 maddesine göre tahakkuk ettirilen geçiş ücretini dört katı tutarındaki cezanın yerinde olduğu anlaşılmakla, davanın kabulüne karar verilmiştir.
+İcra İnkar Tazminatı Yönünden Yapılan Değerlendirmede;
+İİK’nın 67. maddesinin 2.fıkrası hükmünce, icra-inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması ve alacağın likit ve belli olması gerekir. Daha geniş bir açıklama ile borçlu tarafından alacağın gerçek miktarı belli, sabit ve belirlenmek için bütün unsurlar bilinmesi mümkün nitelikle olması yeterlidir. Borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise, alacağın likit ve muayyen olduğunun kabulü zorunludur. Öte yandan, alacağın muhakkak bir belgeye bağlı olması da şart değildir. ----HD ----)
+Bu kapsamda somut olayda, alacağın likit olduğu ve diğer icra inkar tazminatına hükmedilebilmesi şartları gerçekleştiği anlaşılmakla, hükmolunan asıl alacağın %20’si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1.Davanın KABULÜ ile,
+a)Takip borçlusu davalı tarafından-----. İcra Müdürlüğü'nün ------esas sayılı takip dosyasına yapılan itirazın iptaline, takibin kaldığı yerden devamına,
+b)Alacağın mahiyeti ve nevi göz önünde bulundurularak likit olduğu anlaşılmakla, asıl alacağın %20 si olan 184,00.-TL inkar tazminatının davalıdan alınarak davacıya verilmesine,
+2.Alınması gerekli karar ve ilam harcı olan 179,90.-TL'den dava açılırken yatırılan 80,70 TL peşin harcın mahsubu ile eksik bakiye 99,20.-TL harcın davalıdan tahsili ile hazineye irat kaydına,
+3.Davacı tarafça dava açılırken yatırılan 80,70 TL peşin harç ve 80,70 TL başvurma harcı olmak üzere olmak üzere toplam 161,40 TL harcın davalıdan alınarak davacıya verilmesine,
+4.6325 Sayılı Kanunun 18/A maddesi gereği Arabuluculuk sürecinde düzenlenmiş sarf kararında yer alan 1.560,00.-TL'nin davalıdan tahsili ile hazineye irat kaydına,
+5.Davacı tarafından yapılan 161,00 TL posta giderinin davalıdan alınarak davacıya verilmesine,
+6.Davalı tarafından yapılan yargılama giderleri bulunmadığından bu konuda karar verilmesine yer olmadığına,
+7.Davacı kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan AAÜT'ye göre belirlenen 920,00-TL vekalet ücretinin davalıdan tahsili davacıya verilmesine,
+8.Kararın kesinleşmesi halinde kullanılmayan gider avansının davacı tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı miktar itibari ile kesin olmak üzere verilen karar açıkça okundu.
