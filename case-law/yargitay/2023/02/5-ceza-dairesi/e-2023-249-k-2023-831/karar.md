@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2023/249 E. , 2023/831 K.
+
+"İçtihat Metni"
+
+İdari para cezasına itiraz üzerine yapılan inceleme sırasında; Kayseri 1. Sulh Ceza Hakimliğiyle Tavşanlı Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı ve olumsuz yetki uyuşmazlığının doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Tavşanlı Sulh Ceza Hakimliği kararındaki gerekçeye göre yerinde görülmeyen Kayseri 1. Sulh Ceza Hakimliğinin 14.06.2022 tarih ve 2022/6231 Değişik İş sayılı YETKİSİZLİK kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+07.02.2023 tarihinde karar verildi.
