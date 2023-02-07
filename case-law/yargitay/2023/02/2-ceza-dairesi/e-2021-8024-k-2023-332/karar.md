@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/8024 E. , 2023/332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+
+... Asliye Ceza Mahkemesinin, 08.04.2016 tarihli ve 2016/157 Esas, 2016/476 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Temyiz incelemesine konu gerekçeli kararın, kamu davasına katılan sıfatı ile taraf olan ve hükmü temyize hak ve yetkisi bulunan ...'ya tebliğe çıkarıldığı ancak tebligat mazbatası üzerinde yapılan inceleme neticesinde bahse konu tebliğ işleminin 7201 sayılı Tebligat Kanunu (7201 sayılı Kanun) hükümlerine uygun olmadığı anlaşılmıştır.
+Şöyle ki;
+7201 sayılı Kanun'un 10 uncu maddesinin ikinci fıkrasında, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, 7201 sayılı Kanun'un 21. maddesinin birinci fıkrasına göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, 7201 sayılı Kanun'un 21. maddesinin ikinci fıkrası uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerekmektedir.
+Mezkûr hüküm gereği yapılan inceleme neticesinde; katılanın, dava dosyasında bilinen en son adresi ile aynı olan MERNİS adresi esas alınarak ve tebligat mazbatası üzerine “MERNİS” şerhi düşülerek tebliğ yoluna gidildiği ve evrakın doğrudan 7201 sayılı Kanun'un 21. maddesinin ikinci fıkrasına göre tebliğ edildiği saptanmıştır.
+Mevcut açıklamalar ışığında, inceleme konusu gerekçeli kararın adı geçen katılana usûlüne uygun şekilde tebliği ile tebliğ ve tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 07.02.2023 tarihinde karar verildi.
