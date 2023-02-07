@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2023/90 Esas
+KARAR NO : 2023/77
+
+DAVA : Tapu İptali Ve Tescil (Satın Almaya Dayalı)
+DAVA TARİHİ : 03/02/2023
+KARAR TARİHİ : 07/02/2023
+
+Mahkememizde görülmekte olan Tapu İptali Ve Tescil (Satın Almaya Dayalı) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkil şirket adına----aleyhine ---- dosyasıyla icra takibi başlatıldığını ve takibin kesinleştiğini, haciz yazısı yazılmışsa da alacağın tahsili sağlanamadığını, davalı şirket ile müvekkil arasında taşeron sözleşmesi bulunduğunu, İş bu sözleşmenin 4. Maddesine göre; ---- bölümdeki ---- karşılığı iş bu------- üstlendiğini, davalı şirket ile yapılan sözleşme doğrultusunda müvekkil, inşaatın işlerini tamamlamış ve gerektiği gibi sözleşmeyi ifa ettiğini tüm bu nedenlerle açılan davanın kabulüne, kesinleşen ----. sayılı dosyası sayılı dosyası alacağının iik 94/II maddesi uyarınca alınan yetki belgesine istinaden yüklenici borçlunun taraf olduğu düzenleme şeklinde ----satış vaadi ve ---- sözleşmesinden yüklenici borçluya isabet eden hakların------- tesciline, davalı arsa malikleri adına kayıtlı olan tapuların iptali ile düzenleme şeklinde ---- vaadi ve kat karşılığı inşaat sözleşmelerine konu arsa payı ve dairelerin kat irtifakının kurularak ---- ve ---- kayıt ve tesciline mümkün olmaması halinde arsa paylarının---------adına kayıt ve tesciline, --------- göre yüklenici borçluya ----- bağımsız bölüm üzerine veya mahkemeniz aksi kanaatte ise müvekkilin alacağına----------- üzerine huzurdaki davanın konusuz ve ---- kalmaması, müvekkilin hak ve menfaatlerinin zedelenmemesi ve ileride verilecek bir kararın ----- kabiliyetinin ortadan kalmaması adına 3. kişilere satışının önüne geçmek için taşınmaz üzerine öncelikle teminatsız olarak, mahkemeniz aksi kanaatteyse teminat belirlenerek ihtiyati tedbir konulmasına, her halükarda ihtiyati tedbir verilmemesi halinde iyi niyetli üçüncü şahıslar davadan zarar görmemesi adına---------------------- yüklenici borçluya ---------------davalıdır şerhinin işlenmesine karar verilmesini yargılama giderleri ile vekalet ücretinin karşı taraf üzerinde bırakılmasına karar verilmesini beyan ve talep etmiştir
+Dava,----- satış vaadi ve---- sözleşmesinden kaynaklanan tapu iptali ve tescil istemine ilişkindir.
+----- tarihinde yürürlüğe giren 6102 sayılı TTK'nın 5/1. maddesi uyarınca, ticari davalara bakmak görevi, asliye ticaret mahkemesine aittir. Ticari davalar, mutlak ve nispi ticari davalar olarak ikiye ayrılmaktadır. Nispi ticari davalar, TTK'nın 4/1. maddesinin ilk cümlesinde tarif edilmiş olup, her iki tarafın da "Ticari işletmesiyle ilgili hususlardan kaynaklanan" hukuk davalarıdır. Mutlak ticari davalar ise tarafların tacir olup olmadıklarına ve uyuşmazlığın tarafların ticari işletmeleri ile ilgili bulunup bulunmadığına bakılmaksızın yasa gereği ticari dava sayılan uyuşmazlıklardır. TTK'nın 4/1-a ve devamı bentlerinde yazılan uyuşmazlıklar ile diğer kanunlarda ticari dava olduğu belirtilen uyuşmazlıklar, mutlak ticari davalardır.
+Somut uyuşmazlıkta, davacı ve davalı asil olan gerçek kişiler tacir olmayıp kat karşılığı inşaat sözleşmeleri Türk Ticaret Kanunu 4. maddesinde yer alan mutlak ticari davalardan da bulunmadığından davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesince görülüp sonuçlandırılması gerekir. HMK 1. maddesinde de görev kamu düzenine ilişkin olup taraflarca her zaman ileri sürülebileceği gibi mahkemesince de resen dikkate alınmalıdır.
+Tüm bu yapılan açıklamalar neticesinde, görev hususu dava şartı olduğundan, ------------ ilamı doğrultusunda dosya üzerinden yapılan inceleme neticesinde 6100 sayılı HMK'nın 114/1-c ve 115/2 maddesine göre mahkememizin görevsizliğine ve davanın dava şartı yokluğu nedeniyle usulden reddine dair tensiben aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-) DAVANIN GÖREVSİZLİK NEDENİYLE USULDEN REDDİNE,
+2-) Kararın kesinleşmesinden itibaren 2 hafta içinde talep edilmesi halinde dosyanın görevli ve -------------HUKUK MAHKEMESİNE GÖNDERİLMESİNE,
+3-) 6100 sayılı HMK md. 331/2 uyarınca harç ve yargılama giderlerinin görevli mahkemede hüküm altına alınmasına ancak Mahkememiz görevsizlik kararı sonrasında görevli ve yetkili mahkemede yargılamaya devam edilmemesi ve bu durum belirtilerek Mahkememizden talepte bulunulması durumunda harç ve yargılama giderleri konusunda Mahkememizce karar verilmesine,
+4-)Davacı vekilinin dava dilekçesindeki ihtiyati tedbir talebinin görevli mahkemece değerlendirilmesine,
+Dair; tarafların yokluğunda gerekçeli kararın taraflara tebliğinden itibaren iki hafta içinde İstanbul Bölge Adliye Mahkemesinde istinaf yasa yolu açık olmak üzere tensiben karar verildi.
