@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/15851 E. , 2023/356 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Sakarya Bölge Adliye Mahkemesi (2). Ceza Dairesinin, 18.12.2018 tarihli ve 2018/223 Esas, 2018/194 Karar sayılı kararının, 5271 sayılı CMK'nın 286 ncı maddesinin ikinci fıkrası, Bölge Adliye Mahkemesi Ceza Dairelerinin hangi kararlarının kesin nitelikli olup temyize konu edilemeyeceğini belirtmekte olup aynı Yasa'nın 24.10.2019 tarih, 30928 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Yasa ile değişik 286 ncı maddesinin üçüncü fıkrası ile (2) nci bendinde belirtilen temyiz edilebilecek kararlar kapsamında bulunduğu anlaşılmakla şikayetçi dernek vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Yargılama konusu "halkı kin ve düşmanlığa alenen tahrik etme" suçu yönünden şikayetçi derneğin suçtan zarar gören sıfatının, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237 nci maddesinin birinci fıkrası uyarınca mezkûr suçtan açılan kamu davasına suçtan doğrudan zarar görmemesi nedeni ile katılma hakkının ve aynı Kanun'un 260 ıncı maddesinin birinci fıkrası gereği bu suçtan kurulan hükmü temyize hak ve yetkisinin bulunmadığı anlaşılmakla, şikayetçi dernek vekilinin temyiz isteminin, 5271 sayılı Kanun'un 298 ... maddesinin birinci fıkrası uyarınca, Tebliğnameye uygun olarak, oy birliğiyle REDDİNE,
+
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca Sakarya 2. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.02.2023 tarihinde karar verildi.
