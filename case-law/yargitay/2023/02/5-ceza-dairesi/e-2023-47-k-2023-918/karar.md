@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2023/47 E. , 2023/918 K.
+
+"İçtihat Metni"
+Hükümlü ... tarafından disiplin affından yararlandırılmadığı, koşullu salıverilmediği, hükmen tutukluluk kararının infaz görmediğine ilişkin verilen dilekçe üzerine yapılan inceleme sırasında; İstanbul Anadolu 2. İnfaz Hakimliğiyle Çorum İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle dosyanın dairemizce dosya içeriğine aykırı olarak idari para cezasına itirazla ilgili Kayseri 1. Sulh Ceza Hakimliğiyle İstanbul Anadolu 1. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığı hakkında karar verilmek suretiyle maddi hata yapıldığı, maddi hatanın düzeltilmesi istemiyle Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Dairemize gönderilmiştir.
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, Yargıtay Cumhuriyet Başsavcılığının maddi hatanın düzeltilmesine yönelik talebi yerinde görüldüğünden İSTEMİN KABULÜNE, Dairemizin 21/11/2022 tarih ve 2022/8554 Esas, 2022/13503 Karar sayılı ilamının "incelenen dosya içeriğine, talebin niteliğine ve İstanbul Anadolu 2. İnfaz Hakimliğinin kararındaki gerekçeye göre, yerinde görülmeyen Çorum İnfaz Hakimliğinin 26.09.2022 tarih ve 2022/4178 İnfaz Hakimliği Dosyası, 2022/4358 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA," şeklinde değiştirilmek suretiyle MADDİ HATANIN DÜZELTİLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+08.02.2023 tarihinde oy birliğiyle karar verildi.
