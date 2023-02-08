@@ -1,0 +1,59 @@
+T.C. SAKARYA BÖLGE ADLİYE MAHKEMESİ 7. HUKUK DAİRESİ Esas-Karar No: 2023/246 - 2023/95
+T.C.
+SAKARYA
+BÖLGE ADLİYE MAHKEMESİ
+7. HUKUK DAİRESİ
+
+DOSYA NO : 2023/246
+KARAR NO : 2023/95
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ...
+ÜYE : ...
+ÜYE : ...
+KATİP : ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : KOCAELİ 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 18/10/2022
+NUMARASI : 2021/626 Esas - 2022/598 Karar
+
+DAVACILAR : 1-...
+2-...
+3-...
+4-...
+VEKİLİ : Av. ...
+
+DAVALI : TÜRKİYE HALK BANKASI ANONİM ŞİRKETİ
+
+VEKİLİ : Av. ...
+DAVANIN KONUSU : Menfi Tespit
+DAVA TARİHİ : 22/11/2021
+
+KARAR TARİHİ : 08/02/2023
+KR. YAZIM TARİHİ : 10/02/2023
+
+6100 sayılı HMK'nın 352. maddesi gereğince, istinaf incelemesine konu dosya üzerinde yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Yukarıda esas-karar numarası yazılı yerel mahkeme kararına karşı istinaf kanun yoluna başvurulması üzerine dosya istinaf incelemesi için dairemize gönderilmiştir.
+Dosyanın incelenmesinde; davacı ... vekili tarafından; dosyaya ibraz edilen vekaletnamenin süreli vekaletname olduğu; ibraz edilen vekaletnamenin süresinin 03/09/2021 tarihinde dolduğu; bu tarihten sonrası için, adı geçen davacı tarafından davayı takip eden avukata verilen harçlandırılmış usulüne uygun vekaletnameye de dosyada rastlanmamıştır. Usulüne uygun vekaletnamenin varlığı; HMK'nın 114-(1)-f) maddesi gereğince; dava şartıdır. Yapılacak iş; adı geçen davacıyı temsil eden avukata, yeni vekaletname verilmiş ise; sunulması için adı vekaletnamede geçen avukat ya da avukatlara muhtıra tebliğ edilerek; muhtırada belirtilen sürede yeni vekaletname sunulur ise; dosyanın yeniden istinaf incelemesi için gönderilmesi; yeni vekaletname sunulmaz ise; gerekçeli karar ile istinaf dilekçesinin davacıya tebliğ edilerek; istinaf süresi beklenerek yeniden istinaf incelemesi için dosyanın Dairemize gönderilmesinden ibarettir. Bu eksikliğin giderilmesi için; HMK'nın 352. maddesi gereğince; dosyanın ilk derece mahkemesine geri çevrilmesine, karar vermek gerekmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+Yukarıda gösterilen eksikliklerin giderilerek hasıl olacak sonucuna göre işlem yapıldıktan sonra Dairemize gönderilmek üzere dosyanın İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE,
+İlişkin; dosya üzerinde yapılan ön inceleme sonunda HMK'nın 352. maddesi uyarınca oybirliği ile KESİN olarak karar verildi.08/02/2023
+
+...
+Başkan ...
+¸e-imzalıdır.
+...
+Üye ...
+¸e-imzalıdır.
+...
+Üye ...
+¸e-imzalıdır.
+...
+Katip ...
+¸e-imzalıdır.
+
+* Bu belge, 5070 sayılı Kanun hükümlerine uygun olarak elektronik imza ile imzalanmıştır.*
