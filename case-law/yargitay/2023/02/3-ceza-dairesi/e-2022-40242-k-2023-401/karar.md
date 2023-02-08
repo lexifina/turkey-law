@@ -1,0 +1,31 @@
+3. Ceza Dairesi 2022/40242 E. , 2023/401 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1781 E., 2021/1441 K.
+SUÇ : Silahlı terör örgütüne yardım etme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği hükmü temyize hak ve yetkisinin bulunduğu, 291 nci maddesinin birinci fıkrası gereği temyiz isteğinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Ankara 20. Ağır Ceza Mahkemesinin 13.11.2019 tarihli ve 2018/528 Esas, 2019/421 sayılı Kararı ile sanık hakkında silahlı terör örgütüne yardım etme suçundan 5271 Sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+2.Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesinin 28.09.2021 tarihli ve 2019/1781 Esas, 2021/1441 sayılı Kararı ile 5271 Sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca istinaf başvurusunun esastan reddine karar verilmiştir.
+3.Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 21.11.2022 tarihli, temyiz isteminin esastan reddi ile hükmün onanması görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz istemi sanığın Bank ... nezinde bulunun hesabına 05.05.2014 tarihinde 1.000 Euro yatırarak katılım hesabı açtığı, bu nedenle silahlı terör örgütüne üye olma suçunu işlediğinin sabit olduğuna, bu nedenle sanık hakkında verilen kararın bozulmasına ilişkindir.
+III. OLAY VE OLGULAR
+A. İlk Derece Mahkemesinin Kabulü
+Ankara 20. Ağır Ceza Mahkemesinin 13.11.2019 tarihli ve 2018/528 Esas, 2019/421 sayılı Kararı ile sanık hakkında tanzim olunan iddianamede; sanığın FETÖ/PDY silahlı terör örgütü ile bağlantılı Bank ... isimli bankada hesabının bulunduğu ve 05.05.2014 tarihinde 1000 Euro'luk katılım hesabı açtığı iddiasıyla yargılanarak cezalandırılmasının talep edildiği, ancak sanık aşamalardaki istikrarlı savunmalarında söz konusu parayı o tarihte yurtdışında okuyan oğluna en az masrafla göndermek için bu bankayı tercih ettiğini, bu yolla gönderemeyince de çektiğini beyan ettiği, alınan bilirkişi raporunda söz konusu tutarın 2014 yılı Mayıs ayında hesaba yatırıldığı ve aynı ay içerisinde çekildiği, bir sonraki ay hesapta 429,93 TL bakiye kaldığının görüldüğü, yine sanık tarafından dosyaya ibraz edilen başka bankalara ait işlem dekontlarından sanığın benzer şekilde yurt dışına para transfer işlemi yaptığı, yapılan yargılama ve toplanan delillere göre, sanığın atılı suçtan cezalandırılmasını gerektirir kesin ve inandırıcı delil elde edilemediği gerekçeleriyle sanık hakkında silahlı terör örgütüne yardım etme suçundan 5271 Sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+
+B. Bölge Adliye Mahkemesinin Kabulü
+Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 28.09.2021 tarihli ve 2019/1781 Esas, 2021/1441 sayılı Kararı ile yapılan yargılamaya, dosya ve duruşma tutanakları içeriğine, karar yerinde gösterilip incelenerek tartışılan delillerin hükümlülüğe yeter nitelikte bulunmadığı, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre verilen hükümde bir isabetsizlik bulunmadığı belirtilmek suretiyle Cumhuriyet savcısının istinaf talebi yerinde görülmeyerek 5271 Sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca istinaf başvurusunun esastan reddine karar verilmiştir.
+
+IV. GEREKÇE
+Oluş, iddia, mahkeme kabulü, Cumhuriyet savcısının temyizinin kapsamın kapsamı ve tüm dosya kapsamına göre; BDDK'nın 29.05.2015 tarihli Kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli Kararı ile de 5411 Sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası A.Ş.'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; kovuşturma aşamasında alınan bilirkişi raporu ve sanığın savunmaları nazara alındığında sanık tarafından FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası A.Ş.'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etme kapsamında değerlendirilemeyeceği, bu nedenle sanığın silahlı terör örgütüne yardım etme suçunu işlediği hususunda her türlü şüpheden uzak kesin delil bulunmaması karşısında; sanık hakkında verilen beraat hükmünde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 28.09.2021 tarihli ve 2019/1781 Esas, 2021/1441 sayılı Kararında Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinini birinci fıkrası uyarınca uyarınca Ankara 20. Ağır Ceza Mahkemesine, Yargıtay İlamının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+08.02.2023 tarihinde karar verildi.
