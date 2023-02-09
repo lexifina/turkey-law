@@ -1,0 +1,53 @@
+Danıştay 10. Daire Başkanlığı 2021/4912 E. , 2023/448 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2021/4912
+Karar No : 2023/448
+
+TEMYİZ EDEN (DAVALILAR) : 1- … Bakanlığı / ANKARA
+VEKİLİ: Av. …
+2- … Valiliği
+VEKİLİ: Av. …
+
+KARŞI TARAF (DAVACILAR) : 1- … A.Ş.
+VEKİLİ : Av. …
+2- …
+
+İSTEMİN_KONUSU : … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı şirket tarafından, tıbbi onkoloji yan dal uzmanlığı bulunan diğer davacı ...'in, ... Hastanesinde ana dalı olan iç hastalıkları alanında kadrolu, tıbbi onkoloji alanında ise Özel Hastaneler Yönetmeliğinin ek 5. maddesinin (f) bendi kapsamında çalıştırılması istemiyle yapılan başvurunun reddine ilişkin Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğünün … tarih ve … sayılı işlemi ile Sivas Valiliği İl Sağlık Müdürlüğünün … tarih ve … sayılı işleminin iptali istenilmektedir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararıyla; davacı Şirket'in çalıştırmak istediği uzman hekimin 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'un 12. maddesindeki sınırlamalara bağlı kalmak suretiyle çalışma hakkına sahip olduğu, Özel Hastaneler Yönetmeliğinin 19. maddesi uyarınca davacı Şirket'in isteminin reddine karar verilmiş ise de, öncelikle her bir yan dal uzmanlık alanında ülkedeki ve ildeki eğitim kurumlarının tıpta uzmanlık eğitimini sağlayacak şekilde Bakanlıkça belirlenmiş bir sayının bulunmadığı anlaşıldığından, davacı hekimin sahip olduğu ana dal uzmanlık alanında çalışma hakkını ortadan kaldıracak şekilde tesis edilen dava konusu işlemlerde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
+
+Bölge Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu Sivas İdare Mahkemesi kararının hukuka ve usule uygun olduğu gerekçesiyle davalı idarelerin istinaf başvurularının reddine karar verilmiştir.
+
+TEMYİZ_EDENLERİN_İDDİALARI : Davalı … Bakanlığı tarafından, hekim planlaması kapsamında Bakanlıkça yapılan değerlendirme sonucunda özellikle yan dal uzmanlarının sayısal olarak kamu sağlık hizmetlerinin yürütülmesinde yetersiz kaldığının tespit edilmesi üzerine, ülke genelinde kamu ve özel sağlık kuruluşlarında hekim dağılımında dengenin sağlanması ve ihtiyaç bulunan yerlerde istihdamın sağlanması bakımından verilen yetkiye dayanılarak ana dal ve yan dallarda planlama yapıldığı, Özel Hastaneler Yönetmeliğinin 19. maddesinde yan dal uzmanı olanların ana dalda başlatılabilmesinin "Bakanlığın uygun görüşü ile" mümkün olacağının öngörüldüğü, Bakanlığın bu yetkisini … tarih ve … sayılı Makam Onayı ile teşkil olunan Kapasite Değerlendirme Komisyonunca yapılan değerlendirme sonucunda kullandığı, planlamanın teknik niteliği de göz önünde bulundurulduğunda dava konusu işlemin mevzuata ve hizmet gereklerine uygun olduğu belirtilerek temyiz isteminin kabulü ile kararın bozulması gerektiği ileri sürülmektedir.
+Davalı Sivas Valiliği tarafından, yan dal uzmanlığı bulunan hekimin çalıştırılmasına izin verilmesi istemiyle davacı Şirket tarafından yapılan başvurunun Özel Hastaneler Yönetmeliğinin 19. maddesi ve Sağlık Bakanlığı Kapasite Değerlendirme Komisyonu'nun … tarih ve … sayılı Bakanlık makam oluru ile aldığı prensip kararları uyarınca değerlendirilerek ana dalda çalıştırılmasının uygun görülmediği gerekçesiyle reddine ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı, davacı hekimin uzmanlık alanı olan tıbbi onkoloji alanında Sivas Numune Hastanesinde PDC'de 2 iken, çalışan uzman sayısının 1 olduğu, Sivas ilinde tıbbi onkoloji uzmanına ihtiyaç duyulan sayının zaten karşılanamadığı, bu durumun davacı hekimin uzmanlık alanında Sivas ilinde kendisine ihtiyaç duyulduğunu açıkça gösterdiği ileri sürülmektedir.
+
+KARŞI_TARAFIN_SAVUNMALARI : Davacılar tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : Temyiz istemlerinin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, Üye …'in, 2577 sayılı İdari Yargılama Usulü Kanunu'nun "Temyiz" başlıklı 46. maddesinin birinci fıkrasının (d) bendinde, belli bir ticari faaliyetin icrasını süresiz veya otuz gün yahut daha uzun süreyle engelleyen işlemlere karşı açılan iptal davaları hakkında verilen kararların Danıştayda kararın tebliğinden itibaren otuz gün içinde temyiz edilebileceğinin kurala bağlandığı, yan dal uzmanlığı bulunan davacının bir hastanede ana dalında çalışması istemiyle yapılan başvurunun reddine ilişkin dava konusu işlemde, belli bir ticari faaliyetin engellenmesi söz konusu olmayıp, bu ticari faaliyet kapsamında yürütülen bir işe yönelik işlem tesisi söz konusu olduğundan, anılan işlemin 2577 sayılı Kanun'un 46. maddesi kapsamında olmadığı, bu nedenle, Bölge İdare Mahkemesinin temyiz yolu açık olmayan "kesin" kararlarından olduğu ve temyizen incelenmesine hukukî olanak bulunmadığı oyuna karşılık, temyize konu Bölge İdare Mahkemesi kararının temyize tabi olduğuna oy çokluğuyla karar verilerek işin esasına geçildi, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden davalı … Bakanlığının yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+… Hastanesi Mesul Müdürlüğünce, tıbbi onkoloji yan dal uzmanlığı bulunan ...'in hastanelerinde, ana dalı olan iç hastalıkları alanında kadrolu, tıbbi onkoloji alanında ise Özel Hastaneler Yönetmeliğinin ek 5. maddesinin (f) bendi kapsamında çalıştırılmasına izin verilmesi istemiyle 24/09/2020 tarihinde davalı idarelerden Sivas Valiliğine başvuruda bulunulmuştur.
+Bu başvuru Sivas Valiliği İl Sağlık Müdürlüğünce Sağlık Bakanlığına iletilmiş, Sağlık Bakanlığının … tarih ve … sayılı yazısında, "başvurunun, Özel Hastaneler Yönetmeliğinin 19. maddesinin 2. fıkrası hükmü ile 25/04/2017 tarih ve 1168 sayılı Bakanlık Oluru ile yürürlüğe giren Kapasite Değerlendirme Komisyonu (KDK/2) toplantısı Prensip Kararları A/1/c 'Kamu Hastaneleri ve Üniversitelerden (Devlet veya Vakıf) 21/03/2014-17/09/2016 tarihleri arasında kurumu ile ilişiği kalmayan yan dal uzmanlarının planlama kapsamındaki özel sağlık kuruluşlarının ana dal uzmanlık kadrolarında meri mevzuata uygun olmak kaydı ile çalışabilir.' kararı çerçevesinde değerlendirildiği, Sivas Numune Hastanesinden 08/01/2019 tarihinde istifa ederek ayrıldığı tespit edilen Dr. ...'in, … Hastanesinde ana dalında çalışma talebinin uygun bulunmadığı" Sivas Valiliğine bildirilmiş, bu yazının Sivas Valiliği İl Sağlık Müdürlüğünün … tarih ve … sayılı işlemi ile adı geçen özel hastaneye bildirilmesi üzerine davalı Sağlık Bakanlığı ve Sivas Valiliğinin anılan işlemlerinin iptali istemiyle davacılar tarafından görülmekte olan dava açılmıştır.
+
+İLGİLİ MEVZUAT :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesinin 3. fıkrasının (a) bendinde, dava dilekçelerinin görev ve yetki yönünden ilk incelemeye tabi tutulacağı; 15. maddesinin 1. fıkrasında, Danıştay veya idare ve vergi mahkemelerince 14. maddenin üçüncü fıkrasının (a) bendine aykırılık görülmesi halinde, idari yargının görevli olduğu konularda görevli veya yetkili olmayan mahkemeye açılan davanın görev veya yetki yönünden reddedilerek dava dosyasının görevli veya yetkili mahkemeye gönderilmesine karar verileceği; 32. maddesinin 1. fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla bu Kanun'da veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesi olduğu kurala bağlanmıştır.
+27/03/2002 tarih ve 24708 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinin 19. maddesinin 2. fıkrasında -başvurunun yapıldığı tarihte yürürlükte olan haliyle- "(Değişik fıkra:RG-25/8/2016-29812) Çalışanların işten ayrılışları, en geç beş iş günü içinde müdürlüğe bildirilir ve çalışma belgesi iptal edilir. Ayrılanın yerine aynı uzmanlık dalında hekim başlatılabilir, ancak yan dal uzmanlığı bulunanlar Bakanlığın uygun görüşü ile ana dalda başlatılabilir. Bakanlık yan dal değerlendirmesini her bir yan dal uzmanlık alanında, ülkedeki ve ildeki eğitim kurumlarının tıpta uzmanlık eğitimini sağlayacak şekilde yan dal uzmanı bulunup bulunmadığı çerçevesinde yapar. Başlatılacak personel için mesul müdür tarafından personel çalışma belgesi düzenlenerek müdürlüğe en geç beş iş günü içinde onaylatılır. Ayrılanın yerine başlayış dışındaki her türlü personel başlayışlarında ise, öncelikle mesul müdür tarafından başlayacak personele çalışma belgesi düzenlenerek müdürlüğe onaylatılır ve çalışma belgesi onaylandığı tarihten itibaren personel hastanede çalışabilir." hükmüne yer verilmiş olup, anılan hüküm ile yan dal uzmanlığı bulunan hekimlerin, ancak Sağlık Bakanlığının uygun görüşü ile ana dalda başlatılabileceği düzenlenmiştir.
+HUKUKİ DEĞERLENDİRME:
+Yukarıda yer verilen mevzuat hükmü uyarınca, bakılan davanın konusunu oluşturan, yan dal uzmanlığı bulunan hekimin ana dalda çalışabilmesine ilişkin işlem tesis etme yetkisinin Sağlık Bakanlığına ait olduğu, nitekim uyuşmazlıkta da davacı özel hastane tarafından yapılan başvurunun, Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğünden alınan yazı doğrultusunda reddedildiği görüldüğünden, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinin 1. fıkrası uyarınca işbu davanın görüm ve çözümünde, dava konusu işlemi tesis eden idarenin bulunduğu yerdeki Ankara İdare Mahkemesi yetkili bulunmaktadır.
+Bu durumda, Sivas İdare Mahkemesi nezdinde açılan işbu davada, İdare Mahkemesince, davanın yetki yönünden reddedilerek, dosyanın yetkili Ankara İdare Mahkemesine gönderilmesine karar verilmesi gerekirken, uyuşmazlığın esasının incelenerek karara bağlanmasında, yetki dışındaki bir işe bakılmış olması sebebiyle usul hükümlerine uyarlık bulunmadığından bu karara karşı yapılan istinaf başvurusunun da Bölge İdare Mahkemesince esastan incelenmesinde hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarelerin temyiz istemlerinin KABULÜNE,
+2. Dava konusu işlemlerin iptaline ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın … Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 09/02/2023 tarihinde kesin olarak oy birliğiyle karar verildi.
