@@ -1,0 +1,40 @@
+Danıştay 12. Daire Başkanlığı 2022/1693 E. , 2023/455 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/1693
+Karar No : 2023/455
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av…
+KARŞI TARAF (DAVALI) : … Valiliği
+VEKİLİ : Av. …
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:… sayılı 2577 sayılı İdari Yargılama Usulü Kanunu'nun 48. maddesinin altıncı fıkrası uyarınca verilen temyiz isteminin reddine ilişkin kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacının, kendisiyle aynı durumda olan işçilerin açtıkları davalar sonucunda verilen emsal nitelikteki yargı kararları doğrultusunda, 375 sayılı Kanun Hükmünde Kararname'nin geçici 23. maddesi uyarınca sürekli işçi kadrosuna geçirilmesi talebiyle yapılan başvurusunun reddine ilişkin … tarih ve E…. sayılı işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ….İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; 375 sayılı Kanun Hükmünde Kararname'nin geçici 23. maddesinde, sürekli işçi kadrolarında istihdam edilmek üzere yapılacak başvurular için bu fıkranın yürürlüğe girdiği 24/12/2017 tarihinden itibaren on gün içinde başvuru hakkının kullanılması gerektiği ve kadroya geçirilmesine ilişkin sürecin doksan gün içinde idarelerce sonuçlandırılacağının açıkça düzenlendiği, bu durumda, anılan Kanun'un yürürlüğe girmesinden sonra 03/01/2018 tarihinde davalı idareye yaptığı başvurusu 05/03/2018 tarihinde tebliğ edilen 22/02/2018 tarihli işlemle reddedilen ve bu işleme karşı süresinde hak takibinde bulunmadığı anlaşılan davacının, bu süreç kesinleştikten sonra yaptığı ikinci başvurunun değerlendirilmesi mümkün olmadığından, dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarihli, E:…, K:… sayılı kararıyla, İdare Mahkemesi kararında hukuka aykırılık bulunmadığından istinaf başvurusunun reddine kesin olarak karar verilmiştir.
+Davacı tarafından, anılan kararın temyiz edilmesi üzerine, ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin temyize konu kararıyla; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 48. maddesinin altıncı fıkrasında yer alan, temyizin kesin bir karar hakkında olması halinde, kararı veren mercinin, temyiz isteminin reddine karar vereceğine ilişkin düzenleme uyarınca davacının temyiz isteminin reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, dava konusu işlem, belli bir meslekten ve kamu görevinden çıkarılması sonucunu doğurduğu için temyiz incelemesine konu kararın kesin nitelikte olmadığı, 20/11/2019 tarihinde yaptığı başvurunun 2577 sayılı İdari Yargılama Usulü Kanunu'nun 10. maddesi kapsamında olduğu ileri sürülerek Bölge İdare Mahkemesi kararının bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan temyize konu kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesinin ikinci fıkrası uyarınca davacının duruşma istemi yerinde görülmeyerek işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine,
+2. Yukarıda özetlenen gerekçeyle temyiz isteminin reddine ilişkin … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarihli ve E:… sayılı temyize konu kararın ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 2577 sayılı Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi … İdari Dava Dairesine gönderilmesini teminen dosyanın …. İdare Mahkemesine gönderilmesine, 09/02/2023 tarihinde kesin olarak oybirliğiyle karar verildi.
