@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/293 E. , 2023/440 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Sanık hakkında, ... Cumhuriyet Başsavcılığınca tanzim olunan, 08.10.2014 tarihli ve 2014/129732 soruşturma numaralı iddianame ile; 5237 sayılı Türk Ceza Kanunu’nun 142/2-h, 53/1. maddeleri uyarınca hırsızlık suçundan cezalandırılması talebiyle kamu davası açılmıştır.
+2. ... Asliye Ceza Mahkemesinin, 31.03.2016 tarihli ve 2014/1765 Esas, 2016/432 Karar sayılı kararı ile sanık hakkında hırsızlık suçundan, 5237 sayılı Türk Ceza Kanunu’nun 142/2-h, 168/2, 62/1. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebebi, hakkında hükmedilen cezayı temyiz etme iradesinden ibarettir.
+III. OLAY VE OLGULAR
+Sanığın, katılanın oğlu ile arkadaş olduğu ve olay zamanı katılanın evinde kaldığı, katılanın sabah uyandığında cep telefonunu bulamadığını beyan ederek şikayetçi olduğu ve sanıktan şüphelendiğini belirttiği, sanık savunmasında sabah saat 10:00 sıralarında katılanın evinden çıkarken borçları olması nedeniyle suça konu cep telefonunu alarak 2. el cep telefonu satan ... 'e sattığını beyan edip atılı suçu kabul ederek, kovuşturma aşamasında katılanın zararını gidermiştir.
+IV. GEREKÇE
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görülmüş, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, herhangi bir hukuka aykırılık bulunmayan hükme yönelik, sanığın yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... Asliye Ceza Mahkemesinin, 31.03.2016 tarihli ve 2014/1765 Esas, 2016/432 Karar sayılı kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle hükmün ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.02.2023 tarihinde oybirliğiyle karar verildi.
