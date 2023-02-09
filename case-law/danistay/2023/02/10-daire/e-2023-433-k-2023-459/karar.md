@@ -1,0 +1,27 @@
+Danıştay 10. Daire Başkanlığı 2023/433 E. , 2023/459 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2023/433
+Karar No : 2023/459
+
+DAVACILAR : 1- ...
+2- ...
+VEKİLLERİ : Av....
+
+DAVALI : ... Bakanlığı / ANKARA
+
+DAVANIN_ÖZETİ : 07/01/2023 tarih ve 32066 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren "Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"in 1. maddesiyle değiştirilen Özel Hastaneler Yönetmeliğinin Ek 5. maddesi, 1. fıkrası, (ı) bendinin 1. cümlesinde yer alan "yıllık sözleşme yapmak suretiyle ilgili branşta boş uzman hekim kadrosu olması halinde" ibaresi ile 2., 3. ve 4. cümlelerinin yürütmesinin durdurulması ve iptali istenilmektedir.
+
+DANIŞTAY TETKİK HAKİMİ :..
+DÜŞÜNCESİ :..2577 sayılı Kanun'un 3. maddesine uygun bulunmayan dava dilekçesinin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca hazırlanan Tetkik Hakiminin raporu ve sözlü açıklamaları dinlenildikten sonra davacının yürütmenin durdurulması istemi hakkında bir karar verilmeksizin dava dilekçesi öncelikle 2577 sayılı Kanun'un 3. maddesine uygun olup olmadığı yönünden incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. maddesinde; idari davaların, Danıştay, idare mahkemesi ve vergi mahkemesi başkanlıklarına hitaben yazılmış imzalı dilekçelerle açılacağı; dilekçelerde, tarafların ve varsa vekillerinin veya temsilcilerinin ad ve soyadları veya unvanları ve adreslerinin, davanın konusu ve sebepleri ile dayandığı delillerin, davaya konu olan idari işlemin yazılı bildirim tarihinin gösterileceği; ayrıca dava konusu kararın ve belgelerin asılları veya örneklerinin dava dilekçesine ekleneceği; dilekçeler ile bunlara ekli evrakın örneklerinin karşı taraf sayısından bir fazla olacağı hükmü yer almış; Kanun'un 14. maddesinde, dilekçelerin 3. ve 5. maddelere uygun olup olmadıkları hususu ilk inceleme konuları arasında sayılmış, Kanun'un 15. maddesinde de, dilekçelerin, 3. ve 5. maddelere uygun olmaması halinde, otuz gün içinde anılan maddelere uygun şekilde yeniden düzenlenmek veya noksanlıkları tamamlanmak üzere reddine karar verileceği kuralı getirilmiştir.
+Dava dilekçesinin incelenmesinden, dilekçenin "konu" ve "sonuç ve talep" kısımlarında, 07/01/2023 tarih ve 32066 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile ana Yönetmeliğin Ek 5. maddesi, 1. fıkrası, (ı) bendinin 1. cümlesinde yer alan "yıllık sözleşme yapmak suretiyle ilgili branşta boş uzman hekim kadrosu olması halinde" ibaresinin iptalinin istenildiği, ancak anılan bendin 1. cümlesinde bu şekilde bir ibarenin bulunmadığı, bu ibarenin 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan "Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"in 3. maddesinde yer aldığı; ayrıca dilekçenin içeriğinde, 07/01/2023 tarih ve 32066 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren "Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"in 2. maddesiyle ana Yönetmeliğe eklenen geçici 20. maddesi ile ilgili hukuka aykırılık iddialarına yer verilmiş olmakla birlikte, dilekçenin "konu" ve "sonuç ve talep" kısımlarında anılan düzenlemenin iptalinin istenilmediği anlaşılmaktadır.
+Bu hâliyle dava dilekçesinin konu ve sonuç kısmıyla içeriği arasında çelişki bulunduğu ve dava konusu edilen Yönetmelik değişikliğinin tam olarak hangi hükümlerinin iptalinin istenildiğinin açıkça anlaşılamadığı, dava dilekçesinin bir bütün hâlinde uyumlu olmadığı, böylece dava konusu istemin tereddüte yer bırakılmayacak şekilde ifade edilmediği anlaşılmaktadır.
+Bu durumda, dava dilekçesinin 2577 sayılı Kanun'un 3. maddesine uygun düzenlenmediği sonucuna varılmış olup, 07/01/2023 tarih ve 32066 sayılı Resmî Gazete'de yayımlanan "Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"in hangi maddelerinin veya maddelerin hangi kısımlarının dava konusu edildiği açıkça gösterilerek, bu kısım ya da kısımlara yönelik iptal isteminde bulunulması, iptali istenilen her bir düzenlemeye yönelik hukuka aykırılık sebeplerinin ve bu düzenlemelerin davacının menfaatini ne şekilde etkilediğinin farklı hususlara yönelik düzenlemeler bakımından ayrı ayrı açıklanması, istemin dava dilekçesinin konu, içerik ve sonuç kısımlarında uyumlu bir şekilde belirtilmesi suretiyle 2577 sayılı Kanun'un 3. maddesine uygun olarak yenilenen, Danıştay Başkanlığına hitaben yazılmış açık ve anlaşılabilir bir dilekçeyle dava açılması gerekmektedir.
+Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesi, 1. fıkrası, (d) bendi uyarınca, bu kararın tebliğinden itibaren 30 (otuz) gün içinde, yukarıda belirtilen eksiklik giderilmek suretiyle ıslak veya elektronik imzalı dilekçe ile dava açmakta serbest olmak üzere DAVA DİLEKÇESİNİN REDDİNE, aynı Kanun'un 15. maddesi, 5. fıkrasına göre dilekçenin reddi üzerine yeniden verilecek dilekçede de aynı yanlışlıkların yapılması halinde davanın reddedileceğinin davacıya duyurulmasına, davanın yenilenmesi hâlinde yeniden harç alınmamasına, davanın yenilenmemesi durumunda ise yargılama giderlerinin davacı üzerinde bırakılmasına ve kullanılmayan ...TL yürütmenin durdurulması harcı ile posta gideri avansından artan miktarın istemi halinde davacıya iadesine, 09/02/2023 tarihinde oy birliğiyle kesin olarak karar verildi.
