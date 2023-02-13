@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2019/9585 E. , 2023/1173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, kaçak eşyaların müsaderesine, nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Suçta kullanılan nakil vasıtasının iadesine yönelik temyiz talebinin incelenmesinde;
+Suçta kullanılan nakil vasıtasının iadesine yönelik katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+II-Katılan ... İdaresi vekilinin sanık ... hakkında verilen beraat kararına ilişkin temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+III-Katılan ... İdaresi vekilinin sanık ... hakkında verilen beraat kararına ilişkin temyiz talebinin incelenmesinde;
+Olay tutanağına göre, 13/03/2014 günü saat 12:40 civarında açık kasa İsuzu marka 50 NC araç kasası içerisinde sigara kolilerinin olduğu görülerek aracın takip edildiği, ancak aracın gözden kaçırılması üzerine çevrede arama yapıldığı, Zernek köprüsü mevkiinde bir mahalleye girildiğinde araç izlerinin görüldüğü, yapılan araştırmada sanık ...'a ait garaj içerisinde ...resmi plakalı ambulansın içinde sigara kolilerinin olduğunun görüldüğü, bunun üzerine Gürpınar Sulh Ceza Mahkemesinin 2014/65 D.İş nolu arama kararına binaen yapılan aramada toplamda 30.000 paket sigara geçirildiği olayda, sanık ...'in söz konusu garajın kendisine ait olduğunu, olay günü Van ilinde taziyede olduğunu, kaçak sigaraların kendisine ait olmadığını beyan ettiği, alınan HTS kayıtlarından da sanığın olay günü Van ilinde olduğunun tespit edildiği, ancak 13.03.2014 tarihli olay yeri inceleme raporuna göre iç tarafı kapalı giriş kısmı mavi branda ile kapatılmış, garaj olarak kullanılan bölümde, 3 adet traktör ve 1 adet ambulansın bulunduğu, içerisinde sigara bulunan ve gerçek plakasının ...olan ambulans üzerinde yapılan incelemede, garajın giriş kısmındaki zeminin ıslak ve çamur olduğu, ancak ıslak zemin üzerinde ambulansa ait lastik izinin olmadığı, ambulansın lastikleri üzerinde bulunan çamurların kurumuş durumda olduğunun tespit edildiği, dinlenen tanıkların beyanlarında da söz konusu ambulansın uzun süreden beri orda olduğuna dair beyanları göz önüne alındığında, sanığın kullandığı ve diğer araçlarını bulundurduğu garajda dava konusu kaçak sigaralardan haberdar olmamasının mümkün olmaması birlikte değerlendirildiğinde sanığın atılı suçtan mahkumiyeti yerine dosya kapsamına uygun olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.02.2023 tarihinde oy birliğiyle karar verildi.
