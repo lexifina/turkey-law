@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2022/13560 E. , 2023/508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+... Asliye Ceza Mahkemesinin, 25.05.2022 tarihli ve 2021/934 Esas, 2022/491 Karar sayılı kararının sanık tarafından temyiz edildiğinin belirtilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanığın yüzüne karşı verilip 25.05.2022 tarihinde usûlüne uygun şekilde tefhim edilen karar sonrasında, 01.06.2022 tarihli dilekçesinde, "Almış olduğum adli para cezasını temyiz edebilmem için gerekçeli kararın tarafıma gelinceye kadar süre tutumu verilmesini istiyorum" şeklindeki ifade kullandığı, gerekçeli kararın cezaevinde bulunan sanığa 03.06.2022 tarihinde tebliğ edildiği, 17.10.2022 tarihli dilekçesinde de, temyiz incelemesine gönderilen dosyanın akıbeti hakkında bilgi isteyerek ve "Dosyayı temyiz etmedim" biçiminde ifade kullandığı anlaşılmakla, 01.06.2022 tarihli süre tutum dilekçesinden sonraki 17.10.2022 tarihli dilekçe de eklenmek suretiyle, sanıktan dilekçesine konu istemin temyizden vazgeçme niteliğinde olup olmadığı hususu sorulup, açıklattırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.02.2023 tarihinde oy birliğiyle karar verildi.
