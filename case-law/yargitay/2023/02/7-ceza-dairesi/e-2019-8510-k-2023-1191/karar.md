@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2019/8510 E. , 2023/1191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, kaçak eşyaların müsaderesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ...'ın temyiz talebinin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 22.06.2010 tarih, 2010/1-119 Esas ve 2010/155 Karar sayılı ilamında da belirtildiği üzere; 5271 sayılı CMK'nin 39/2. maddesinde; “süre hafta olarak belirlenmişse, tebligatın yapıldığı günün son haftada isim itibarıyla karşılığı olan günün mesai bitiminde sona erer”, aynı maddenin 4. fıkrasında ise; “son günün tatile rastlaması durumunda sürenin, tatilin ertesi günü sona ereceği” hükme bağlanmıştır. Ulusal Bayram ve Genel Tatiller Hakkındaki 2429 sayılı Kanun'un 2/B-2. maddesi; “Kurban Bayramı; Arefe günü saat 13.00'ten itibaren 4,5 gündür” şeklindedir. Bu bilgiler ışığında somut olay değerlendirildiğinde; hükmün sanık ...'ın yüzüne 14/09/2015 tarihinde usulüne uygun şekilde tefhim edildiği, temyiz süresinin son gününün 21/09/2015 günü olduğu, Başbakanlığın Genelgesi uyarınca 21.09.2015, 22.09.2015, 23.09.2015 tarihlerinin hizmetlerin aksamaması açısından gerekli tedbirin alınması ve asgari seviyede personelin bulundurulması kaydıyla tam gün idari izin günü olarak belirlendiği anlaşılmakta ise de, idari izin günlerinin resmi tatil olmadığı bu sebeple, sürelerin ve bu bağlamda temyiz süresinin işlemeye devam ettiği, sanığın 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 28/09/2015 tarihinde hükmü temyiz ettiği görülmekle, sanık ...'ın temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Katılan Gümrük İdaresi vekilinin münhasıran sanık ... hakkındaki beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13/02/2023 tarihinde oy birliğiyle karar verildi.
