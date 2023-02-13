@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2022/15698 E. , 2023/490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+
+... Asliye Ceza Mahkemesinin, 20.09.2022 tarihli ve 2022/492 E., 2022/560 K. sayılı kararının şikayetçi ... Holding vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 01.12.2022 tarihli ve 2022/136807 numaralı Tebliğname’de, sanık ... hakkında ... Asliye Ceza Mahkemesinin 28.09.2021 tarihli ve 2020/383 E., 2021/393 K. sayılı kararına yönelik şikayetçi ve katılanın temyiz istemlerine yönelik görüş bildirildiği, ancak anılan karara yönelik temyiz isteminin Yargıtay 2. Ceza Dairesinin 25.04.2022 tarihli ve 2022/3086 E., 2022/8122 K. sayılı kararıyla incelenip, kararın bozulmasına karar verildiği, bozma kararından sonra da sanık hakkında ... Asliye Ceza Mahkemesinin 20.09.2022 tarihli ve 2022/492 E., 2022/560 K. sayılı kararıyla düşme kararı verildiği ve bu kararında şikayetçi ... vekilince temyiz edildiği anlaşıldığından, sanık hakkında ... Asliye Ceza Mahkemesinin 20.09.2022 tarihli ve 2022/492 E., 2022/560 K. sayılı düşme kararına yönelik şikayetçi ... vekilinin temyizi yönünden herhangi bir görüş bildirilmediği anlaşılmakla, anılan karara ve temyiz istemine ilişkin ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.02.2023 tarihinde oybirliğiyle karar verildi.
