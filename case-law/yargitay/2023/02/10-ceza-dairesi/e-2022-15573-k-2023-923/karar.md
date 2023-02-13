@@ -1,0 +1,23 @@
+10. Ceza Dairesi 2022/15573 E. , 2023/923 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Hassa Sulh Ceza Mahkemesinin, 02.04.2010 tarihli ve 2009/82 Esas, 2010/63 Karar sayılı kararı ile sanığın Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası, 62 nci maddesinin birinci fıkrası uyarınca 10 ay hapis cezası ve 191 inci maddesinin ikinci fıkrası uyarınca tedavi ve denetimli serbestlik tedbirine karar verilmiştir.
+B. Yargıtay (Kapatılan) 20. Ceza Dairesinin 18.12.2017 tarih, 2017/3469 Esas, 2017/7088 Karar sayılı ilamı ile bozma kararı verilerek bozma sonrası yapılan yargılama ile Hassa Asliye Ceza Mahkemesinin 01.06.2018 tarihli, 2018/39 Esas, 2018/312 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, 6545 sayılı Kanun'un 85 inci maddesi ile eklenen 5320 sayılı Kanun'un geçici 7 nci maddesinin ikinci fıkrası çerçevesinde suç tarihi itibarıyla lehine olan 5560 sayılı Kanun ile değişik 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi ve 53 üncü maddesi uyarınca takdir edilen 10 ay hapis cezası ile hak yoksunluğuna dair hükmün açıklanmasının geri bırakılması ile birlikte tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilmiştir. Karar 11.09.2018 tarihinde itiraz edilmeksizin kesinleşmiştir.
+C. Sanığın 17.09.2019 ve 13.11.2019 tarihli eylemleri nedeni ile hakkında Kırıkhan Ağır Ceza Mahkemesinin 2020/12 Esas, 2020/184 Karar sayılı dosyası ile uyuşturucu madde ticareti yapma suçundan açılan davada eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğu ve 01.06.2018 tarihli hükmün açıklanmasının geri bırakılması kararının ihlali olarak değerlendirilerek ihbarda bulunulmuştur. Dosya yeniden ele alınarak yapılan yargılama sonucunda, Hassa Asliye Ceza Mahkemesinin, 13.12.2021 tarihli ve 2021/679 Esas, 2021/1062 Karar sayılı kararı ile 5271 sayılı Kanun'un 231 inci maddesinin onbirinci fıkrası uyarınca hüküm açıklanarak, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan lehine olan 5237 sayılı Kanun'un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası uyarınca 10 ay hapis cezası ile hak yoksunluğuna karar verilmiştir.
+D. Yargıtay Cumhuriyet Başsavcılığınca hükmün bozulması yönünde karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri, kararın usul ve yasaya aykırı olduğuna ilişkindir.
+
+III. GEREKÇE
+Suç tarihinden inceleme tarihine kadar olağanüstü zamanaşımının dolduğu belirlenmekle, Tebliğname görüşüne iştirak olunmamıştır.
+Suç tarihinden itibaren, temyiz incelemesinin yapıldığı tarihe kadar 5237 sayılı 5237 sayılı Kanun'un 66 ıncı maddesinin 1 inci fıkrasının (e) bendi ve 67 inci maddesinin dördüncü fıkrası nazara alındığında öngörülen 12 yıllık uzatmalı dava zamanaşımı süresinin hükmün açıklanmasının geri bırakılması kararının kesinleştiği 11.09.2018 tarihi ile hükmün açıklanmasının geri bırakılması kararının ihlali niteliğindeki eylemin gerçekleştiği tarih olan 17.09.2019 tarihi arasındaki duran süreler de eklendikten sonra zamanaşımı süresinin dolduğu anlaşılmıştır
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle Hassa Asliye Ceza Mahkemesinin 13.12.2021 tarihli, 2021/679 Esas, 2021/1062 Karar sayılı kararına yönelik sanığın temyiz talebi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereğince BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+13.02.2023 tarihinde karar verildi.
