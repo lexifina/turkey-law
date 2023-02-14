@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/8122 E. , 2023/559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+... Cumhuriyet Başsavcılığının 17.11.2015 tarihli iddianamesi ile katılanın ikametinde 11.06.2014 tarihinde saat 03:00-07:00 arasında belirlenemeyen zaman diliminde hırsızlık eyleminin meydana geldiği, olay yerinden elde edilen parmak izinin sanığa ait olduğunun tespit edilmesi nedeniyle, sanığın hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/1-b, 143, 53 ve 58. maddeleri uyarınca cezalandırılması talebiyle açılan kamu davası sonucunda ... Asliye Ceza Mahkemesinin 30.06.2016 tarihli ve 2015/724 Esas, 2016/408 Karar sayılı Kararı ile sanık hakkında 5237 sayılı Kanunu'nun 142/1-b, 143, 168/2, 62/1, 53 ve 58. maddeleri uyarınca 1 yıl 5 ay 15 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. GEREKÇE
+Yargıtay Ceza Genel Kurulunun, 03.04.2018 tarihli ve 2014/851 Esas, 2018/144 Karar sayılı kararında belirtildiği üzere, aynı yargı çevresindeki ceza infaz kurumunda, yine Yargıtay Ceza Genel Kurulu'nun 15.11.2018 tarih 2018/339 Esas ve 2018/536 Karar sayılı ilamı uyarınca da farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü/tutuklu olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde de bulunmayan sanığın, hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mahkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca, başka suçtan ... E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan ve duruşmalardan bağışık tutulma talebi de bulunmayan sanığın hüküm duruşmasına getirtilmeden ya da SEGBİS sistemi aracılığıyla duruşmada hazır edilmeden hakkında mahkûmiyet hükmü kurulmak suretiyle savunma hakkı kısıtlanarak 5271 sayılı Kanun'un 196. maddesinin ihlâli, hukuka aykırı bulunmuştur.
+III. KARAR
+Başkaca yönleri incelenmeyen ... Asliye Ceza Mahkemesinin, 30.06.2016 tarihli ve 2015/724 Esas, 2016/408 Karar sayılı kararına yönelik temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321. maddesi gereği BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.02.2023 tarihinde oybirliğiyle karar verildi.
