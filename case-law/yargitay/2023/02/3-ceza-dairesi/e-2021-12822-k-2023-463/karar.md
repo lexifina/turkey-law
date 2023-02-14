@@ -1,0 +1,32 @@
+3. Ceza Dairesi 2021/12822 E. , 2023/463 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/2031 E., 2018/300 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 24.10.2019 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29 uncu maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu'nun 286 ncı maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine, anılan Kanuna eklenen 5 inci maddenin birinci fıkrasının (f) bendinde belirlenen süre içerisinde temyiz edildiği, 260 ncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Adıyaman 2. Ağır Ceza Mahkemesinin, 30.10.2017 tarihli ve 2017/277 Esas, 2017/215 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 5327 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının son cümlesi, 3713 sayılı Terörle Mücadele Kanunu'nun(3713 sayılı Kanun) 5 inci maddesi, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 08.02.2018 tarihli ve 2017/2031 Esas, 2018/300 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik O yer Cumhuriyet savcısı ve sanık müdafiinin istinaf başvurularının 5271 sayılı Kanun’un 273 üncü maddesinin birinci fıkrası, 280 inci maddesinin birinci fıkrasının (a) bendi ve 286 ncı maddesinin ikinci fıkrasının (a) bendi uyarınca reddine kesin olarak karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 09.09.2021 tarih ve düzeltilerek onama görüşünü içerir Tebliğname ile Daireye tevdii olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle, yerel mahkeme ve istinaf kararlarının eksik inceleme sonucu alındığı, usul ve yasaya aykırı olduğu, sanık hakkında etkin pişmanlık hükümlerinin en üst düzeyden uygulanması gerektiği, müvekkilin hata hükümlerinden faydalanması gerektiği, örgüt içerisinde hiyerarşik bir konumu bulunmadığı, FETÖ/PDY'nin asıl amacını bilmeden, tamamen Allah rızası için örgütün faaliyetlerine katıldığı, müvekkilin yargılama sürecinde zorunlu müdafi atanmadan ifadesinin alındığı ve karar verildiği, bu durumun istinaf aşamasında da dikkate alınmadığına ve sair nedenlere ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Sanığın örgüt içerisinde bahçıvan mesulü ve talebe mesulü olarak görev yaptığı, örgüte müzahir derneklere üye olduğu, ByLock, Kakao Talk ve Eagle kullanıcısı olduğu, örgüte müzahir kurumlarda çalıştığı ve 15 Temmuza kadar örgüt içinde görev ve sorumluluk aldığı, sanığın bu eylem ve davranışları itibariyle sanığın süreklilik, yoğunluk ve çeşitlilik arzedecek şekilde örgütsel faaliyette bulunarak örgüt hiyerarşisi içerisinde yer aldığı tespit edilmiş olmakla ilgili sevk maddeleri gereğince cezalandırılmasına karar verildiği,
+Sanığın örgütle ilk temasının nasıl gerçekleştiğini, tanıdığı örgüt mensuplarını ve kullandıkları kod isimleri ile eylemlerini bildirmesi, bildirdiği bazı örgüt mensuplarının etkin pişmanlık kapsamındaki beyanlarının da sanığı doğrulaması, göstermiş olduğu etkin pişmanlığın derecesi, Adıyaman İl Emniyet Müdürlüğünün yazısı ile sanığın ifadesinde geçen kişiler hakkında soruşturma yapıldığının belirtilmesi dikkate alındığında sanığın ikrarının samimi olduğu, beyanlarının birbiriyle bağlantılı, tutarlı ve kesintisiz olduğu, netice itibariyle sanığın FETÖ/PDY silahlı terör örgütünün yapısı ve faaliyeti çerçevesinde sonuca etkili bilgiler verdiği, teşhislerde bulunduğu ve sanığın tanık olarak mahkemenin bir çok dosyasında dinlendiği ve doğruluğunda şüpheye mahal bırakmayacak nitelikte beyanlarda bulunduğu ve beyanlarının ilk beyanlarıyla ve mahkemenin örgütle ilgili edinmiş olduğu genel bilgilerle çelişmediği anlaşılmakla sanığın beyanlarının etkin pişmanlık kapsamında kaldığı ve sanığın samimi olarak pişmanlık gösterdiği görülmüştür.
+
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+Kovuşturma aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi 5271 sayılı Kanun'un 156 ncı maddesi uyarınca da hakkında re'sen bir müdafii görevlendirilmeyen sanığın, silahlı terör örgütü üyeliği suçundan yargılanması yapıldığı dikkate alındığında, anılan Kanun'un 150 nci maddesinin ikinci ve üçüncü fıkraları uyarınca hakkında müdafii görevlendirilmesinin zorunlu olduğu, Anayasanın 36 ve Avrupa İnsan Hakları Sözleşmesinin 6 ncı maddelerinde teminat altına alınan adil yargılanma ilkesine aykırı olacak ve savunma hakkının kısıtlanmasını doğuracak biçimde kovuşturmada müdafii hazır bulundurulmaksızın hakkında mahkumiyet hükmü kurulmak suretiyle 5271 sayılı Kanun'un 150 nci maddesinin üçüncü, 188 inci maddesinin birinci, 197 nci maddesinin birinci ve 289 uncu maddesinin birinci fıkrasının (a) ve (e) bentlerine muhalefet edilmesi nedeniyle, sanık hakkında kurulan hüküm hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden sair yönleri incelenmeyen Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 08.02.2018 tarihli ve 2017/2031 Esas, 2018/300 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Adıyaman 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.02.2023 tarihinde karar verildi.
