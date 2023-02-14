@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2021/7818 E. , 2023/529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 inci maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.... Cumhuriyet Başsavcılığı'nın 24.12.2014 tarihli ve 2014/22156 Esas, 2014/13787 İddianame numaralı iddianamesi ile sanığın hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 142/2-d, 143/1 inci maddeleri gereğince, konut dokunulmazlığının ihlali suçundan 5237 sayılı Kanun'un 116/4, 119/1-c maddeleri gereğince cezalandırılması ve 53 üncü maddesindeki hak yoksunluklarına hükmedilmesi talebiyle kamu davası açılmıştır.
+2.... Asliye Ceza Mahkemesinin, 10.06.2016 tarihli ve 2015/16 Esas, 2016/342 Karar sayılı kararı ile sanık hakkında hırsızlık suçundan, 5237 sayılı Kanun'un 142/2-d, 143/1 inci maddeleri uyarınca 7 yıl 6 ay hapis cezası ile cezalandırılmasına, aynı Kanun'un 53/1 inci maddesi uyarınca hak yoksunluklarına ve aynı Kanun'un 58 inci maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine; temyiz kapsamı dışında olan konut dokunulmazlığının ihlali suçundan ise beraatine karar verilmiştir.
+II. GEREKÇE
+1.5237 sayılı Kanun'un 142 nci maddesinde, 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62 nci maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca 5237 sayılı Kanun'un 142/2-d ve 143 üncü maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulu, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun'un 150/3 üncü maddesi uyarınca sanığa zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devam edilerek 5271 sayılı Kanun'un 188/1 ve 289/1 inci maddelerine aykırı davranılması suretiyle hırsızlık suçu bakımından sanığın savunma hakkının kısıtlanması hukuka aykırı bulunmuştur.
+2.Hüküm tarihinde ... E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanığa, duruşmadan bağışık tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün açıklandığı 10.06.2016 tarihli duruşmada hazır edilmeyerek hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı Kanun'un 196 ncı maddesine aykırı olarak savunma hakkının kısıtlanması hukuka aykırı görülmüştür.
+III. KARAR
+Başkaca yönleri incelenmeyen ... Asliye Ceza Mahkemesinin, 10.06.2016 tarihli ve 2015/16 Esas, 2016/342 Karar sayılı kararının, gerekçe bölümünde açıklanan nedenlerle 1412 sayılı Kanun’un 321 inci maddesi gereği, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.02.2023 tarihinde karar verildi.
