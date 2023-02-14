@@ -1,0 +1,43 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+HAKİM :...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : ...
+DAVA : 3. Şahıs Tarafından Açılan Menfi Tespit
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 16/02/2023
+Mahkememizde görülmekte olan 3. Şahıs Tarafından Açılan Menfi Tespit davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Davalı tarafından dava dışı ... ve ... Gayrimenkul Yatırımları İnş. Tic. Ve San. A.Ş.aleyhine Kayseri ... Müdürlüğü'nün Müdürlüğü'nün ...esas sayılı dosyası ile kambiyo senetlerine özgü haciz yolu ile icra takibi başlatıldığını, söz konusu takipten müvekkili şirkete 89/1 haciz ihbarnamesi ile ... yönünden maaş haciz müzekkeresi gönderildiğini, ...'ın ... tarihinden işten ayrıldığının bildirildiğini, bunuz üzerine alacaklı tarafından ... tarihinde 89/2 haciz ihbarnamesi gönderildiğini, söz konusu ikinci haciz ihbarnamesine karşı itiraz edilmediğinden bu sefer işbu eldeki davanın ikame edilmesine n8eden olan ... tarihli 89/3 haciz ihbarnamesinin ... tarihinde tebellüğ edildiğini, müvekkili ile dosya borçluları arasında herhangi bir ticari ilişki bulunmadığını, nitekim borçlu ...'a ait işten ayrılış bildirgesinin icra dosyasına sunulduğunu ileri sürerek; davanın kabulü ile müvekkilinin Kayseri ... Müdürlüğü'nün ...esas sayılı dosyasından borçlu olmadığının tespitine, yargılama giderleri ve vekalet ücretinin davalı taraf üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalı tarafa dava dilekçesi ve ekleri tebliğe çıkarılmamış bu nedenle davalı tarafın davaya cevap vermesi için yasal 2 haftalık süre henüz başlamamıştır.
+GEREKÇE: Dava, İİK'nın 89/3 maddesi gereğince menfi tespit istemine ilişkindir.
+6102 sayılı TTK'nın 4. maddesinde, bu hükümde sayılan mutlak ticari davaların yanısıra "Her iki tarafın da ticari işletmesi ile ilgili hususlardan doğan hukuk davaları ticari dava sayılır." hükmü ile nispi ticari davaya ilişkin de düzenleme yapılmış olup, buna göre tarafların her ikisinin de tacir olması ve uyuşmazlık konusu işin tarafların ticari işletmesi ile ilgili olması gerekir.
+İİK'nın 89/3. maddesinin, üçüncü cümlesi, "..İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü şahsa onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması, aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağı bildirilir. Bu bildirimi alan üçüncü şahıs, icra takibinin yapıldığı veya yerleşim yerinin bulunduğu yer mahkemesinde süresi içinde menfi tespit davası açtığına dair belgeyi bildirimin yapıldığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde, hakkında yürütülen cebri icra işlemleri menfi tespit davası sonunda verilen kararın kesinleşmesine kadar durur..." hükmünü içermektedir. Bu hükümde belirtilen mahkemenin hangi mahkeme olduğu konusunda bir açıklık bulunmamakla birlikte İİK'nın 235/1. maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için Ticaret Mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından bu mahkemenin Asliye Hukuk Mahkemesi olduğunun kabulü gerekir. Yargıtay 19. Hukuk Dairesinin 12.04.2016 tarih ve 3568 E., 6425 K. ve 17.12.2015 tarih ve 7065 E., 17162 K., sayılı ilamları da bu yöndedir.
+Somut olayda, taraflar arasında doğrudan bir ticari ilişki bulunmadığı gibi uyuşmazlık davalı alacaklı tarafından başlatılan icra takibinde, borçluya borçlu olduğu gerekçesiyle çıkarılan haciz ihbarnamelerine itiraz edilmemesi nedeniyle yedinde sayılan borçtan dolayı borçlu olmadığının tespiti istenmektedir.
+01.10.2011 tarihinden sonra açılan menfi tespit davaları için görevli mahkeme, HMK'nın 2. maddesi uyarınca Asliye Hukuk Mahkemesidir. (Prof. Dr. Baki Kuru, İcra ve İflas Hukuku El Kitabı, Ankara 2013, sh:476)
+İİK'nın 89/3. maddesine dayalı olarak açılan davada, Asliye Hukuk Mahkemesinin görevli olduğu gözetilerek, HMK'nın 114/(1)-c ve 115/(2). maddeleri uyarınca mahkemenin görevine ilişkin dava şartı noksanlığı bulunduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
+HÜKÜM: Yukarıda Açıklanan Nedenlerle:
+1-H.M.K'nın 114/1-c ve 115/2 maddeleri gereğince göreve ilişkin dava şartı yokluğu nedeni ile davanın USULDEN REDDİNE,
+2-Hüküm kesinleştiğinde ve istek halinde dava dosyasının görevli KAYSERİ NÖBETÇİ ASLİYE HUKUK MAHKEMESİ'NE gönderilmesine,
+3-HMK.'nun 20. maddesi gereği kararın kesinleştiği tarihten veya kanun yoluna başvurulursa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde taraflardan birinin mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmemesi halinde, HMK'nın 331/2. maddesi gereğince dava dosyanın re'sen mahkememizce ele alınarak davanın açılmamış sayılmasına karar verilmesine,
+4-Davaya görevli mahkemede devam edilmesi halinde, harç, vekalet ücreti ve yargılama giderlerinin görevli mahkemede hüküm altına alınmasına,
+Dair, dosya üzerinden yapılan inceleme sonucu tarafların yokluğunda gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içinde Kayseri Bölge Adliye Mahkemesi' nde İstinaf kanun yolu açık olmak üzere karar verildi....
+
+Katip ...
+¸e-imzalı
+
+Hakim ...
+¸e-imzalı
+
+*5070 sayılı Kanun hükümlerine uygun olarak elektronik imza ile imzalanmıştır.*
