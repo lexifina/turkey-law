@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/592",
+  "karar_no": "2023/117",
+  "decision_date": "2023-02-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=872909300",
+  "source_id": "872909300",
+  "source_sha256": "5604748d504de1db2451b779ca2f706f40b7161ed034e24969ffc7ac1bc00edc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:872909300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
