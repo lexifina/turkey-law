@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2019/406",
+  "karar_no": "2023/72",
+  "decision_date": "2023-02-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=929329100",
+  "source_id": "929329100",
+  "source_sha256": "3189b740b306e2d3588752194c3070b034a1768a2209124875361e8ec60e4425",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:929329100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
