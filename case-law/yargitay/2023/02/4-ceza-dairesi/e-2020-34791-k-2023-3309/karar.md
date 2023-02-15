@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2020/34791 E. , 2023/3309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, görevi yaptırmamak için direnme
+
+... Asliye Ceza Mahkemesinin, 25.11.2015 tarihli ve 2015/606 Esas, 2015/938 Karar sayılı kararının temyizi üzerine yapılan ön inceleme neticesinde;
+I. O yer Cumhuriyet savcısının temyiz talebinde görevi yaptırmamak için direnme suçundan verilen hükmü de temyiz ettiği ancak Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan Tebliğnamede, bu hususta herhangi bir görüş bildirilmediği,
+II. 7201 sayılı Tebligat Kanunu’nun 10 uncu maddesi uyarınca tebligatın, öncelikle muhatabın beyan ettiği en son adrese Merkezî Nüfus İdare Sistemi (MERNİS) şerhi olmadan yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek, Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrasına göre MERNİS şerhi bulunan tebliğatın bu adrese yapılmasında zorunluluk bulunduğu, buna karşın katılan sıfatını alabilecek surette suçtan doğrudan zarar gören ...'a duruşma gününe ilişkin davetiyenin doğrudan Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrası gereğince yapılan tebliğinin usulsüz olduğu, bu suretle duruşmadan yöntemince haberdar edilmeyen ve kovuşturma aşamasında beyanı alınamayan ...'a, yokluğunda verilen gerekçeli kararın da doğrudan Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrası gereğince usulsüz tebliğ edildiği,
+III. İddianame anlatımı ve olay tutanağı içeriğine göre görevi yaptırmamak için direnme ve hakaret suçlarından doğrudan zarar gördüğü anlaşılan mağdur ...'un duruşmadan haberdar edilmediği ve kovuşturma aşamasında beyanının alınmadığı, temyiz iradesinin belirlenmesi bakımından yokluğunda verilen gerekçeli kararın da tebliğ edilmediği,
+Anlaşılmakla, kararın usûlüne uygun şekilde mağdurlara tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmeleri durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi ile görevi yaptırmamak için direnme suçu hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 15.02.2023 tarihinde karar verildi.
