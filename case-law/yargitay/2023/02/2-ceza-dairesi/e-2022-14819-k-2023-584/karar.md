@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2022/14819 E. , 2023/584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260./1 maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... Cumhuriyet Başsavcılığının 01.06.2011 tarihli ve 2010/1376 Soruşturma, 2011/295 Esas, 2011/122 İddianame numaralı iddianamesiyle sanık hakkında hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 141/1 ve 53. maddeleri uyarınca cezalandırılması talebiyle kamu davası açılmıştır.
+2. ... Asliye Ceza Mahkemesinin, 17.11.2011 tarihli ve 2011/155 Esas, 2011/406 Karar sayılı kararı ile sanık hakkında hırsızlık suçundan, 5271 sayılı Kanun'un 223/2-e maddesi uyarınca beraatine karar verilmiştir.
+3. ... Asliye Ceza Mahkemesinin, 17.11.2011 tarihli ve 2011/155 Esas, 2011/406 Karar sayılı kararının O yer Cumhuriyet savcısı tarafından temyizi üzerine Yargıtay 2. Ceza Dairesinin 16.01.2014 tarihli ve 2013/9518 Esas, 2014/756 Karar sayılı kararı ile eylemin suç eşyasının satın alınması veya kabul edilmesi suçuna uyması nedeniyle bozulmasına karar verilmiştir.
+4. ... Asliye Ceza Mahkemesinin, 20.09.2022 tarihli ve 2022/89 Esas, 2022/419 Karar sayılı kararı ile sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan, 5237 sayılı Kanun’un 165/1, 62/1 ve 53/1 maddeleri uyarınca 5 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği; suçu işlemediğine, ilişkindir.
+III. GEREKÇE
+1. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun’un 165/1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66/1-e maddesi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+2. 5271 sayılı Kanun'un 231/8. maddesinde hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin on birinci fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde Mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 05.04.2016 tarihi itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 04.06.2020 günü yeniden işlemeye başladığı belirlenmiştir.
+3. 5237 sayılı Kanun'un 67/2-d maddesi uyarınca zamanaşımı süresini kesen son işlemin 20.09.2022 tarihli mahkûmiyet kararı olduğu ve sanığın sorgu tarihi olan 12.09.2011 tarihi ile 20.09.2022 tarihine kadar, 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle ... Asliye Ceza Mahkemesinin, 20.09.2022 tarihli ve 2022/89 Esas, 2022/419 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1-1. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle DÜŞMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.02.2023 tarihinde oybirliğiyle karar verildi.
