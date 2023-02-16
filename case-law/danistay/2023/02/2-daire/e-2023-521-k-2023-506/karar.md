@@ -1,0 +1,13 @@
+Danıştay 2. Daire Başkanlığı 2023/521 E. , 2023/506 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/521
+Karar No : 2023/506
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+Kazım Taşkent Eskişehir Şeker Fabrikasında 4857 sayılı Kanun'a tabi olarak … kadrosunda daimi işçi statüsünde görev yapan davacı tarafından, Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın Geçici 24. maddesi uyarınca Tarım ve Orman Bakanlığı Yozgat İl Müdürlüğü Kadışehri İlçe Müdürlüğünde... olarak göreve başlatılması istemiyle yapılan başvurunun reddine ilişkin işlemin iptali istemiyle Tarım ve Orman Bakanlığına karşı açılan davada; Eskişehir 1. İdare Mahkemesince; davanın görüm ve çözümünde, 2577 sayılı Kanun'un 32/1. maddesinde yer alan genel yetki kuralı uyarınca idari işlemi tesis eden Tarım ve Orman Bakanlığının idari yargı yetkisi yönünden bağlı bulunduğu yer mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 07/12/2022 günlü, E:2022/1132, K:2022/1080 sayılı karar ile Ankara 17. İdare Mahkemesince; uyuşmazlığın, daimi işçi statüsünde görev yapan davacının özlük haklarına ilişkin olması ve davacının Eskişehir İli'nde görev yapıyor olması nedeniyle 2577 sayılı Kanun'un 33/3. maddesi uyarınca kamu görevlisi olan davacının görevli bulunduğu yer idare mahkemesi olan Eskişehir İdare Mahkemesinin yetkili olduğu yolunda verilen 12/01/2023 günlü, E:2022/2568, K:2023/98 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek, gereği düşünüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33/1 maddesinde, "Kamu görevlilerinin atanması ve nakilleri ile ilgili davalarda yetkili mahkeme, kamu görevlilerinin yeni veya eski görev yeri idare mahkemesidir." hükmü yer almaktadır.
+Dosyanın incelenmesinden, Kazım Taşkent Eskişehir Şeker Fabrikasında 4857 sayılı Kanun'a tabi olarak ziraat mühendisi kadrosunda daimi işçi statüsünde görev yapan davacının, Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın Geçici 24. maddesi uyarınca Tarım ve Orman Bakanlığı Yozgat İl Müdürlüğü Kadışehri İlçe Müdürlüğünde ziraat mühendisi olarak göreve başlatılması istemiyle yaptığı başvurunun reddine ilişkin işlem, kamu görevlilerinin atanması ile ilgili ve 2577 sayılı Kanun'un 33/1. maddesi kapsamında olup; uyuşmazlığı çözmeye, davacının kadrosunun bulunduğu yer idare mahkemesi olan Eskişehir İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Eskişehir 1. İdare Mahkemesine gönderilmesine, kararın Ankara 17. İdare Mahkemesine ve taraflara bildirilmesine, 16/02/2023 tarihinde oybirliğiyle karar verildi.
