@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2021/10868 E. , 2023/569 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/223 E., 2018/221 K.
+SUÇ : İnfaz kurumuna veya tutukevine yasak eşya sokma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesi'nin, 24.01.2018 tarih ve 2018/223 Esas, 2018/221 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 293 üncü maddesinin ikinci fıkrasında yer ... ''Hüküm, temyiz eden Cumhuriyet savcısına veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin bölge adliye mahkemesince öğrenilmesinden itibaren gerekçe, yedi ... içinde tebliğ edilir.'' ve 294 üncü maddesinin birinci fıkrasında yer ... "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır." yine aynı Kanun'un 295 ... maddesinde yer ... "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi ... içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir.'' şeklindeki düzenlemeler de gözetilerek yapılan değerlendirmede, sanığın, yüzüne karşı verilen hükme yönelik 5271 sayılı Kanun'un 291 ... maddesinde belirtilen 15 günlük yasal süre içerisinde temyiz dilekçesi sunduğu ancak temyiz dilekçesinde gerekçe belirtmediği ancak gerekçeli kararın da tebliğ edilmediği anlaşılmakla, Yargıtay Ceza Genel Kurulu'nun 17.03.2021 tarih ve 2019/9. MD-554 Esas ve 2021/117 Karar sayılı kararında belirtildiği üzere, hak kaybının önlenmesi bakımından sanığa, tebligatın yapıldığı tarihten itibaren 5271 sayılı Kanun'un 295 ... maddesinin birinci fıkrası uyarınca 7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin ihtaratlı tebligatın yapılarak buna ilişkin evrakın dosyaya konulması ve sanığın süresi içerisinde gerekçeli olarak hükmü Esas No : 2021/10868
+
+temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, gerekçeli temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmesi için, dosyanın incelenmeksizin Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle, 16.02.2023 tarihinde karar verildi.
