@@ -1,0 +1,56 @@
+T.C. KONYA BAM ... HUKUK DAİRESİ Esas-Karar No: ... - ...
+T.C.
+KONYA
+BÖLGE ADLİYE MAHKEMESİ
+... HUKUK DAİRESİ
+
+DOSYA NO : ...
+KARAR NO : ...
+KARAR TARİHİ : 16/02/2023
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ...
+ÜYE : ...
+ÜYE : ...
+KATİP : ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : KONYA ... ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 15/12/2022
+NUMARASI : ... Esas ... Karar
+
+DAVACI : ... - ...
+
+VEKİLİ : Av. ...
+
+DAVALI : 1 - ...
+
+VEKİLLERİ : Av. ...
+
+Av. ...
+
+DAVALI : 2 - ...
+
+DAVALI : 3 - ...
+VEKİLİ : Av. ...
+
+DAVANIN KONUSU : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+İSTİNAF KARAR TARİHİ : 16/02/2023
+İSTİNAF KARAR YAZIM TARİHİ : 16/02/2023
+Yukarıda bilgileri yazılı mahkemece verilen karara ilişkin istinaf talebi üzerine mahkemece dosya istinaf incelemesi yapılmak üzere dairemize gönderildiğinden yapılan ön incelemeyle heyete tevdi olunan dosyanın gereği görüşülüp aşağıdaki karar verilmiştir.
+GEREĞİ DÜŞÜNÜLDÜ:
+Adres kayıt sisteminde bulunan adresin bilinen en son adres olarak kabul edilebilmesi için bilinen en son adreste tebligat yapılmamış olması veya bu adresin tebliğe elverişli olmaması halinde mümkündür. Bilinen en son adresin tebliğe elverişli olmadığı anlaşılmadan veya bu adreste tebligat yapılamadığı görülmeden tebligatın yapılması, yapılan tebligatı usulsüz kılar.
+Dosyadaki kayıtlardan davalı ...'a çıkarılan gerekçeli karar ve davacı vekilinin istinaf başvuru dilekçesi tebligatın önceki mernis adresi olan ... Mah. ... - ... adresine tebliğe çıkarıldığı, dosya içerisine alınan mernis adres kayıtlarına göre davalının adresini yargılama esnasında " ... Evleri No ... ... - Erzincan" adresine aldırdığı gözetildiğinde Teb. Kanunu 21'e göre davalının mernis adresinin değişmiş olduğu halde eski mernis adresine tebliğin yapıldığı ve tebligatın bu nedenle usulsüz olduğu anlaşılmaktadır.
+Bu bakımdan gerekçeli kararın tebliği amacıyla davalının yukarıda belirtilen son adresine tebligat zarfında adresin mernîs adresi olduğu belirtilmeksizin davalının mernis adresine tebliği için gönderilmesi, tebligatın yapılamaması halinde Tebligat Kanununun 10/2. maddesi uyarınca sistemdeki adresin bilinen son adres olduğu kabul edilerek buna göre (Tebligat Kanunu m. 21/2) tebligatın çıkarılması, bu şekilde belirtilen mahkeme kararının tebliğinin sağlanılması ve davalı tarafça bu karara yönelik istinaf talebinde bulunulması durumunda yasal sürelerin beklenmesinden sonra dosyanın dairemize gönderilmesi gerekmektedir.
+HÜKÜM : Yukarıda açıklanan gerekçelerle;
+1-Davalı ...'a çıkarılan gerekçeli karar tebligatının yukarıda açıklanan Tebligat Kanunu hükümlerine uygun olarak davalıya tebliği, buna dair yasal sürelerin beklenmesi ile dosyanın Dairemize gönderilmesi için dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE,
+2-İstinaf başvurusunun belirtilen eksiklikler giderilip dosya geldikten sonra diğer istinaf nedenlerinin incelenmesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda, oybirliğiyle HMK m.353/3 uyarınca KESİN olmak üzere karar verildi.
+16/02/2023
+
+... ... ... ...
+Başkan Üye Üye Katip
+... ... ... ...
+E imza E imza E imza E imza
