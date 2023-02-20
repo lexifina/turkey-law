@@ -1,0 +1,79 @@
+5. Hukuk Dairesi 2022/10901 E. , 2023/1479 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+KARAR : Esastan Ret
+İLK DERECE MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı taraf vekilleri tarafından temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda,
+
+İlk kararı istinaf etmeyen tarafın, aleyhine durum oluşmadıkça temyiz etme hakkı bulunmamakta olup davacı idare vekili ilk karara karşı istinaf talebinde bulunmadığından, temyiz talebinin reddine karar vermek gerekmiştir.
+
+Davalılar yönünden gerekli şartları taşıdığı anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde; Sakarya ili, ... ilçesi, ... Mahallesi 1858 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescilini talep etmiştir.
+
+II. CEVAP
+Davalılar vekili cevap dilekçesi sunmamıştır.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne, kamulaştırma bedelinin tespiti ile bu bedelin bloke ettirilerek davalı tarafa derhal ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile davacı idare adına tesciline karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalılar vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalılar vekili istinaf dilekçesinde özetle; dava konusu taşınmaz için belirlenen değerin taşınmazların rayiç değerini yansıtmadığını, objektif değer artışı oranının olması gerekenden daha düşük belirlendiğini, objektif değer artış oranının %80'den daha fazla tespit edilmesi gerektiğini, taşınmazın özellikleri dikkate alındığında kapitalizasyon faizi oranının en kötü ihtimalle %3 olarak belirlenmesi gerekirken %4,5 oranında belirlenmesinin hukuka aykırı olduğunu, bilirkişi raporuna karşı yaptıkları itirazların hiçbirinin dikkate alınmadığını, ayrıca kamulaştırma kanunu uyarıca keşif esnasında o yer muhtarının da heyet içerisinde bulunması zorunluluğu olmasına rağmen keşif esnasında hiçbir mahalle muhtarının keşfe katılmadığını belirterek, istinaf taleplerinin kabulü ile istinaf incelemesinin duruşmalı yapılmasına, yerel mahkeme kararının kaldırılmasına, dava konusu taşınmaza hakkaniyete uygun bir bedel belirlenmesine, yargılama giderleri ile vekâlet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile arazi niteliğindeki taşınmaza net gelir metoduna göre değer biçilmesinin ve belirlenen bedelin bloke ettirilerek davalıya ödenmesine karar verilmesinin doğru olduğunu, bu hususta davalılar vekilinin istinaf sebebi olarak ileri sürdüğü hususların yerinde görülmediğini, böylece mahkeme kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalılar vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalılar vekili temyiz dilekçesinde; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar ederek aynı kamulaştırma kapsamında istinaf yolu dahi açık olmayan taşınmazlara %80 objektif değer artış oranı uygulandığı ve Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 20.04.2022 tarihli ve 2021/1495 Esas, 2022/809 Karar sayılı dosyasında %150 objektif değer artış oranı uygulanmasını işaret ederek İlk Derece Mahkemesi kararının kaldırıldığı güncel kararı da mevcuttur. İzah olunan ve resen nazara alınacak hususlarla kararı bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, dava konusu taşınmazın kamulaştırma bedelinin tespitine ilişkindir.
+
+2. İlgili Hukuk
+1.6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+
+2.2942 sayılı Kanun'un 10 uncu maddesinin sekizinci fıkrası ile 11 inci maddesi.
+
+3. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arazi niteliğindeki Sakarya ili, ... ilçesi, ... Mahallesi 1858 parsel sayılı taşınmaza 2942 sayılı Kanun’un 11 inci maddesinin birinci fıkrasının (f) bendi uyarınca olduğu gibi kullanılması halinde getireceği net gelir esas alınarak değer biçilmesi yerindedir.
+
+3. Dava konusu taşınmazın kuru tarım arazisi olduğu hükme esas alınan bilirkişi raporunda açıklanmıştır.
+
+4. Taşınmazın bulunduğu yer İlçe Tarım ve Orman Müdürlüğü verilerinde belirtilen masraflarla ekonomik tarım yapılamayacağından üretim masraflarının brüt gelirin 1/3'ü oranında alındığı belirtilmiş olup verilerin ekonomik tarıma uygunluğu denetlenmiştir.
+
+5. Dava konusu taşınmazın hükme esas alınan bilirkişi kurulu raporunda belirtilen özelliklerine ve dosya kapsamına göre uygulanan kapitalizasyon faiz oranı ve taşınmazın gerçek değerine ulaşması için uygulanan objektif değer artış oranı uygundur.
+
+6. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+A. Davacı İdare Vekilinin Temyizi Yönünden;
+Davacı idare vekilinin temyiz dilekçesinin REDDİNE,
+
+B. Davalılar Vekilinin Temyizi Yönünden;
+Davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine,
+
+Davalılardan peşin alınan temyiz harcının Hazineye irat kaydedilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+20.02.2023 tarihinde oy birliğiyle karar verildi.
