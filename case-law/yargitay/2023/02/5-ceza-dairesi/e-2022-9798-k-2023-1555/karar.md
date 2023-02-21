@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2022/9798 E. , 2023/1555 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bolu 1. Ağır Ceza Mahkemesiyle Yalova 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğmadığı tespit edilmekle gereği düşünüldü:
+Bolu 1. Ağır Ceza Mahkemesiyle Yalova 1. Ağır Ceza Mahkemesi arasında oluşan birleştirme ihtilafının Dairemizin 26.11.2021 tarihli ve 2021/1988 Esas, 2021/5890 Karar sayılı ilamı ile her iki davanın BİRLEŞTİRİLMESİNE karar verilerek Yalova 1. Ağır Ceza Mahkemesinin kararının kaldırılması suretiyle çözüldüğü, Yalova 1. Ağır Ceza Mahkemesince kararımız hilafına dosyaların ayrı görülmesi gerektiği gerekçesi ile dosyanın Bolu 1. Ağır Ceza Mahkemesine iade edildiği, Bolu 1. Ağır Ceza Mahkemesince Dairemizin ilamına dayanılarak birleştirme kararı verildiği ve Yalova 1. Ağır Ceza Mahkemesince muvafakat verilmediği halde birleştirme kararı verilmekle uyuşmazlık doğduğu gerekçesi ile dairemize gönderilmek üzere dava dosyasının tekrar Bolu 1. Ağır Ceza Mahkemesine iade edildiği ve dosyanın yeniden dairemize gönderildiği, ancak halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından birleştirme uyuşmazlığı hakkında karar verilmesine yer olmadığı anlaşılmakla;
+
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+21.02.2023 tarihinde oy birliğiyle karar verildi.
