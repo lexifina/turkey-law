@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2023/708 E. , 2023/1462 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Çanakkale 1. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+... 3. Ağır Ceza Mahkemesiyle Denizli 1. Ağır Ceza Mahkemesi arasında oluşan yetki ihtilafının Dairemizin 12.05.2022 tarihli ve 2021/14726 Esas, 2022/4905 Karar sayılı ilamı ile ... 3. Ağır Ceza Mahkemesinin yetkisizlik kararının kaldırılması suretiyle çözüldüğü, ... 3. Ağır Ceza Mahkemesince kanun değişikliği gerekçesiyle yetkisizlik kararı verilerek dosyanın Çanakkale 1. Ağır Ceza Mahkemesine gönderildiği, Çanakkale 1. Ağır Ceza Mahkemesince karşı yetkisizlik kararı verilerek dosyanın yeniden Dairemize gönderildiği, ancak halen geçerliliğini sürdüren 10.06.1942 tarihli ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23.05.2000 tarihli ve 111-117; 27.12.2011 tarihli ve 2010/1-158 Esas 2011/296 Karar sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından ... 3. Ağır Ceza Mahkemesinin 14.06.2022 tarihli, 2022/278 Esas, 2022/166 Karar sayılı yetkisizlik kararının hukuken geçersiz ve yok hükmünde olduğu gözetilerek, yetki uyuşmazlığı hakkında karar verilmesine yer olmadığı anlaşılmıştır.
+Dava dosyasının Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+21.02.2023 tarihinde oy birliğiyle karar verildi.
