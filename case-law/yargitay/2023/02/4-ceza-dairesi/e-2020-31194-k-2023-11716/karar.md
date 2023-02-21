@@ -1,0 +1,7 @@
+4. Ceza Dairesi 2020/31194 E. , 2023/11716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, kasten yaralama
+
+Yerel Mahkeme kararının temyizi üzerine yapılan ön inceleme neticesinde; katılan sanık ...'nın yokluğunda verilen kararın katılan sanığın duruşmada bildirdiği en son adres ile aynı olan Merkezî Nüfus İdare Sistemi (MERNİS) adresine öncelikle Tebligat Kanunu’nun 21 inci maddesinin birinci fıkrasına göre tebliği, bunun mümkün olmaması durumunda ise aynı maddenin ikinci fıkrası uyarınca tebliğ edilmesi gerekirken, doğrudan anılan Kanun'un 21 inci maddesinin ikinci fıkrası gereğince yapılan tebligatın usulsüz olduğu ve katılan sanık ... tarafından sanık ... hakkında kasten yaralama suçundan verilen ceza verilmesine yer olmadığı kararının da temyiz edildiği ancak bu hüküm hakkında tebliğname'de görüş bulunmadığı anlaşıldığından, temyiz iradesinin belirlenmesi bakımından gerekçeli kararın usûlüne uygun şekilde katılan sanık ...'ya tebliği ile tebliğ-tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında, ayrıca sanık ... hakkında kasten yaralama suçundan verilen ceza verilmesine yer olmadığı kararına yönelik ek Tebliğname düzenlenmesinden sonra dava dosyasının, Dairemize gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 21.02.2023 tarihinde karar verildi.
