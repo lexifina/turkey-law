@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2022/15553 E. , 2023/711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu malına zarar verme, kasten yaralama
+
+... Asliye Ceza Mahkemesinin, 02.11.2015 tarihli ve 2015/77 Esas, 2015/449 Karar sayılı kararının, sanıklar ve katılan sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Dairemizin 21.06.2022 tarihli ve 2021/90 Esas, 2022/12949 Karar sayılı kararı ile "Katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan Adalet Bakanlığı’nın CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, suçtan zarar gören kuruma kovuşturma evresinde CMK'nın 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, ... gerekçeli kararın usulüne uygun olarak tebliğ edilmesi," gerekçesiyle dosyanın mahalline iade edildiği ancak mahkemece gerekçeli kararın katılan ... L Tipi Kapalı Ceza İnfaz Kurumuna tebliğ edildiğinin anlaşılması karşısında; suçtan zarar gören Adalet Bakanlığına gerekçeli kararın usûlüne uygun şekilde tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.02.2023 tarihinde, oy birliğiyle karar verildi.
