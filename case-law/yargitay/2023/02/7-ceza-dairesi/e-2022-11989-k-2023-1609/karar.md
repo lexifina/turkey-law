@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2022/11989 E. , 2023/1609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Hükümlülük, kaçak eşyaların müsaderesi, nakil aracının müsadere talebinin reddi
+
+Yerel mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) Katılan Kurum vekili ve sanık ... müdafiinin sanık hakkında verilen mahkûmiyet hükmü ile katılan kurum vekilinin nakil aracının iadesi kararını temyizleri üzerine yapılan incelemede;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak;
+Katılan kurum lehine hükmedilen vekalet ücretinin "sanıklardan eşit olarak" alınması yerine "sanıklardan tahsiline" karar verilmesi,
+Kanuna aykırı olup, sanık ... müdafii ve katılan Kurum vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, bu aykırılıklar yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, Hükümde vekalet ücreti verilmesine ilişkin fıkrada "sanıklardan" ifadesinden sonra gelmek üzere "eşit olarak" ifadesinin eklenmesi suretiyle, başkaca yönleri Kanun'a uygun bulunan HÜKMÜN DÜZELTİLEREK ONANMASINA,
+2) Sanık ... ve katılan Kurum vekilinin sanık ... hakkında verilen mahkûmiyet hükmünü temyizleri üzerine yapılan incelemede ise;
+1- Dairemizin 25.12.2019 tarih ve 2019/6766 Esas ve 2019/39478 Karar sayılı ilamından sonra yürürlüğe giren "10.12.2022 tarihli Resmî Gazete’de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Kanun'nun 8 inci maddesi ile 5607 sayılı Kanun'un 3 üncü maddesinin yirmiikinci fıkrasının “23 üncü” fıkra olarak değiştirildiği gözetilerek, Bozma ilamından sonra 15.04.2020
+tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61 inci maddesi ile 5607 sayılı Kanun'un 3 üncü maddesinin yirmiikinci fıkrasına eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içerdiği, yine aynı kanunun 62 nci maddesi ile değiştirilen 5607 sayılı Kanun'un 5 inci maddesinin ikinci fıkrası uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmıştır. 5237 sayılı Türk Ceza Kanunu'nun 7 nci maddesi ve 7242 sayılı Kanun'un 63 üncü maddesi ile 5607 sayılı Kanun'a eklenen geçici 12 nci maddenin ikinci fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının mahkemesince saptanması için, sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı, bu cihetle kovuşturma aşamasında sanığa yapılan 23.11.2020 tarihli ödeme ihtaratında indirim oranının 1/2 olarak bildirilmesi gerekirken yazılı şekilde 1/3 olarak bildirilerek sanığın yanıltılması ve hakkında ödemediğinden bahisle etkin pişmanlık hükümlerinin uygulanmaması,
+2-Katılan Kurum lehine hükmedilen vekalet ücretinin sanıklardan eşit olarak alınması yerine sanıklardan tahsiline karar verilmesi,
+Yasaya aykırı, sanık ... müdafii ve katılan Kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 21.02.2023 tarihinde oy birliğiyle karar verildi.
