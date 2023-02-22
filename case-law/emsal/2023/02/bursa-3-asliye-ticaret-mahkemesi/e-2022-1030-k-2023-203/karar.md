@@ -1,0 +1,50 @@
+T.C. BURSA 3. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2022/1030 Esas - 2023/203
+T.C.
+BURSA
+3. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO : 2022/1030
+KARAR NO : 2023/203
+
+BAŞKAN : .....
+ÜYE : ......
+ÜYE : ......
+KATİP : ........
+DAVACI : ... - TC Kimlik no-....
+VEKİLİ : Av. .......... UETS
+
+DAVALI : .......................... BAŞKANLIĞI TİCARET SİCİLİ MÜDÜRLÜĞÜ - [......] UETS
+VEKİLİ : Av. .......UETS
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 11/10/2022
+KARAR TARİHİ : 22/02/2023
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 02/03/2023
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesi ile, müvekkilinin terkin edilen ve ihyasını talep ettiği ... Mobilya Dekarasyon Tekstil Ambalaj Sanayi Ve Ticaret Ltd. Şti. ünvanlı şirkette pay sahibi ve aynı zamanda şirket yetkilisi olduğunu, ... Mobilya Dekarasyon Tekstil Ambalaj Sanayi Ve Ticaret Ltd. Şti. ünvanlı şirketin, ticaret sicil numarası ile Ticaret Sicil Müdürlüğüne 24.11.2009 tarihinde tescil edildiğini, söz konusu şirketin, 6102 sayılı Türk Ticaret Kanununun 7. madde hükmü uyarınca Ticaret Sicil Müdürlüğü tarafından kendilerine yapılan ihtar ve 06.02.2014 tarihli ve 8502 sayılı Türkiye Ticaret Sicil Gazetesinde yayımlanan ilana rağmen süresi içerisinde bildirimde bulunulmayanların Ticaret Sicilden terkin edildikleri tescil ve ilan edildiğini, şirketin tüzel kişiliğinin ticaret sicilinden silinme(terkin) ile sona ereceğini, tüzel kişiliğin sona ermesi için de, tasfiye işlemlerinin eksiksiz tamamlanması gerektiğini, şayet, tasfiye işlemleri gerektiği gibi tamamlanmamış ve tasfiyesi gereken hususlar eksik bırakılmışsa, tüzel kişilik ticaret sicilinden silinse bile, şirketin tüzel kişiliğinin sona erdiğinin kabulünün olanaksız olduğunu, yapılan tasfiye işlemlerinin sadece evrak üzerinden gerçekleştirilmiş olup şirketin gerçek anlamda tasfiyesine gidilmediğini, müvekkilinin pay sahibi olduğu şirket adına kayıtlı 33061 tescil sıra numaralı ve 19.07.2007 tescil tarihli ... Plakalı araç bulunmakta olduğunu, şirket adına kayıtlı olan aracın şirketin üstüne kayıtlı olduğu müvekkili tarafından yeni öğrenilmiş olup şirketin gerçek anlamda tasfiyesi söz konusu olmadığının ortada olduğunu, bu hususun şirketin tasfiyeye tabi tutulmadan terkinine karar verildiğini sübut hale getirmekte olduğunu, şirket her ne kadar ticaret Sicil Gazetesinde terkin edildikleri ilan edilmiş olsa da şirket üzerine kayıtlı tanışmazın olduğu ve bu taşınmazın varlığının müvekkili tarafından yeni tespit edildiğinin ortada olduğundan işbu davayı açma zaruriyeti hasıl olduğunu belirterek re’sen terkin olunan ... Mobilya Dekarasyon Tekstil Ambalaj Sanayi Ve Ticaret Ltd. Şti.’nin İhyası ile tekrar Ticaret Siciline tesciline, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP : Davalı Bursa Ticaret Sicil Müdürlüğü vekili davaya cevap dilekçesi ile, 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesinin 15. fıkrasında "Ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir." hükmünün haiz olduğunu, davacı tarafça ihyası istenen şirketin, 07/05/2014 tarihinde ticaret sicilinden re'sen silindiğini, dolayısıyla madde uyarınca beş senelik dava zamanaşımı 07/05/2019 tarihinde dolduğunu, bu doğrultuda zamanaşımı nedeni ile davacı yanın ihya talebi usul ve hukuka uygun olmadığını, Ticaret Sicil Müdürlüğünce yapılan incelemede 61357 sicil numarasında kayıtlı bulunan şirketin adresinde bulunamadığından re'sen silindiğini ve şirket ana sözleşmesinde "Tescil ve ilan edilmiş adresinden ayrılmış olmasına rağmen, yeni adresini süresi içinde tescil ettirmemiş şirket için bu durum fesih sebebi sayılır" şeklinde bir düzenlemenin bulunduğu tespit edildiğini, bu doğrultuda 6102 sayılı kanunun geçici 7. maddesi ile Ticaret Sicil Müdürlükleri'ne verilen görev gereği ihyası talep edilen şirket ile ilgili işlemlere başlanabilmesi için ayrı ayrı ... Mobilya Dekorasyon Tekstil Ambalaj İmalat Sanayi ve Ticaret Ltd.Şti'ne ve şirket yetkilisi ...'a ''şirketin ortakları, yöneticileri veya denetçileri ya da müdürleri tarafından 60 gün içinde, tasfiye memurunun bildirilmesi gerekmekte olup, tasfiye memurunun süresi içinde bildirilmemesi halinde şirketin unvanının ticaret sicilinden silineceği, şirkete ait malvarlığının kaydın silindiği tarihten itibaren on yıl sonra hazineye intikal edeceği ve bunun kesin olduğu hususlarını'' içerir 03/02/2014 tarihli ihtarname gönderildiğini, ayrıca mevzuat uyarınca aynı içerikli ilan Türkiye Ticaret Sicili Gazetesinde yayınlandığını, ancak, kanuna uygun biçimde gönderilen ihtarname ve Ticaret Sicil Gazetesinde yapılan ilan akabinde, yasal süreleri içinde müvekkil kuruma herhangi bir bildirim yapılmadığını, bu itibarla şirketin sicilden 07/05/2014 tarihinde re'sen terkin edildiğine ilişkin ilan 12 Mayıs 2014 tarih ve 8567 sayılı Türkiye Ticaret Sicili Gazetesi'nin 366 ve 367.sayfalarında yayınlandığını belirterek öncelikle davacı yanın taleplerinin zamanaşımına uğraması nedeni ile davanın reddine, reddi halinde lehlerine vekalet ücretine takdir edilmesine ve yargılama giderlerinin davacı yana bırakılmasına, mahkeme aksi kanaatte ise müvekkili Bursa Ticaret Sicil Müdürlüğü'nün mevzuat hükümlerini uygulayarak üzerine düşen görevi eksiksiz ve doğru bir biçimde yerine getirdiğinden bahisle davacı yanın talebini mahkememizin takdirine, davanın kabulüne karar verilmesi halinde yasal hasım konumunda olan müvekkil aleyhine yargılama gideri ve vekalet ücreti tahakkuk ettirilmeden karar verilmesini talep etmiştir.
+HUKUKİ NİTELENDİRME, DELİLLER VE GEREKÇE;
+Dava, dava dışı şirketin ihyasına karar verilip verilmeyeceğine ilişkindir.
+Konu ile ilgili hukuki düzenlemelere bakıldığında; Limited Şirketlerin tasfiyesini düzenleyen TTK.nun 643. maddesi “Tasfiye usulü ile tasfiyede şirket organlarının yetkileri hakkında anonim şirketlere ilişkin hükümler uygulanır.”TTK.nun 643 ve 644. maddesi atıfları ile Limited Şirketlere de uygulanan Anonim Şirketler hakkında ek tasfiyeyi düzenleyen 547. maddesi ile, ”Tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa son tasfiye memurları, yönetim kurulu üyeleri, pay sahipleri veya alacaklılar şirket merkezinin bulunduğu yerdeki Asliye Ticaret Mahkemesinden bu ek işlemler sonuçlandırılıncaya kadar şirketin yeniden tescilini isteyebilir. Mahkeme istemin yerinde olduğuna kanaat getirirse şirketin ek tasfiye için yeniden tesciline karar verir ve bu işlemlerini yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir.” düzenlemesini getirmiştir.
+Mahkememizce Bursa Trafik Tescil Şube Müdürlüğüne müzekkere yazılarak ... plaka sayılı araca ilişkin trafik tescil kayıtlarının gönderilmesi istenmiş verilen cevabi yazıda ... plaka sayılı aracın Peugeot marka, 2007 model, 107 Trendy 1,4 HDRİ 5 K tipli, Y10 FD421888151 motor nolu, VF3PN8HTC88719581 şasi nolu otomobil olarak ... MOBİLYA DEKORASYON TEKSTİL AMBALAJ İMALAT SANAYİ VE TİCARET LTD.Tİ adına kayıtlı olduğunun bildirildiği anlaşılmıştır.
+Mahkememizce BTSO'ya müzekkere yazılarak ... MOBİLYA DEKORASYON TEKSTİL AMBALAJ İMALAT SANAYİ VE TİCARET LTD.ŞTİ'nin ticaret sicil kayıtları istenmiş dosya arasına alınmış, 22/09/1998 tarihinde 46454 sicil no ile tescilli ... MOBİLYA DEKORASYON TEKSTİL AMBALAJ İMALAT SANAYİ VE TİCARET LTD.ŞTİ'nin 6102 Sayalı Türk Ticaret Kanununun geçici 7.maddesi gereğince 07/05/2014 tarihinde re'sen terkin edildiği, en son tescilli adresinin Küçük Sanayi Sitesi 78.Blok N:41 Bursa olduğu, ortaklık yapısının ... 190 pay 9.500,00.-TL, Kevser ... 10 pay 500,00.-TL olduğu, yetkili müdürünün ... olduğu, yetki süresinin 16/09/2016 olduğunun bildirildiği anlaşılmıştır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde BTSO Ticaret Sicil Müdürlüğünün 46454 sicil numarasında kayıtlı iken terkin edilen ... MOBİLYA DEKORASYON TEKSTİL AMBALAJ İMALAT SANAYİ VE TİCARET LTD.ŞTİ'ne karşı açmış olduğu, şirket adına kayıtlı aracın satış-devir ve tescil işlemleri nedeniyle iş bu ihya davasını açmakta hukuki yararın bulunduğu anlaşılmakla, davanın kabulüne, Bursa Ticaret Sicil Müdürlüğünün 46454 Sicil numarasında kayıtlı iken resen terkin edilen dava dışı ... Mobilya Dekorasyon Tekstil Ambalaj İmalat San. Ve Tic. Ltd Şti'nin tüzel kişiliğinin şirkete ait ... plaka sayılı aracın tasfiyesi işlemleri ile sınırlı olmak üzere İHYASI ile ticaret siciline bu şekilde TESCİL VE İLANINA karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM:Ayrıntısı ve yasal gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile, Bursa Ticaret Sicil Müdürlüğünün 46454 Sicil numarasında kayıtlı bulunan dava dışı ... Mobilya Dekorasyon Tekstil Ambalaj İmalat San. Ve Tic. LTD ŞTİ'nin tüzel kişiliğinin şirkete ait ... plaka sayılı aracın tasfiyesi işlemleri ile sınırlı olmak üzere İHYASI ile ticaret siciline bu şekilde TESCİL VE İLANINA,
+Tasfiye memuru olarak şirketin son yetkilisi davacı ............ TC kimlik numaralı ...'ın TASFİYE MEMURU OLARAK ATANMASINA,
+ÜCRET TAKTİRİNE YER OLMADIĞINA,
+2-Harçlar Yasası gereğince alınması gereken 179,90.-TL harçtan peşin yatırılan 80,70.-TL harcın mahsubu ile bakiye 99,20.-TL harcın davacıdan tahsili ile hazineye İRAT KAYDINA,
+3-Yasal hasım olan Bursa Ticaret Sicil Müdürlüğüne yargılama gideri ve vekalet ücreti yükletilmesine YER OLMADIĞINA,
+4-Davacı tarafça yapılan yargılama giderlerinin kendi üzerinde BIRAKILMASINA,
+5-Taraflarca yatırılan gider avansının artan kısmının karar kesinleştiğinde ve talep halinde yatıtran tarafa İADESİNE,
+Dair, davacı vekili ile davalı vekilinin yüzünde, kararın tebliğinden itibaren 2 haftalık süre içinde İstinaf Yargı yolu açık olmak üzere oy birliği ile verilen karar açıkça okunup usulen anlatıldı.22/02/2023
+
+Başkan
+e-imza
+Üye
+e-imza
+Üye
+e-imza
+Katip
+e-imza
