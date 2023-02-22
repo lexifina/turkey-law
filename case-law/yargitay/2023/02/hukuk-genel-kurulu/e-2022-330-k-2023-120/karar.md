@@ -1,0 +1,18 @@
+Hukuk Genel Kurulu 2022/330 E. , 2023/120 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki "ihalenin feshi" isteminden dolayı yapılan inceleme sonunda, ... İcra (Hukuk) Mahkemesince verilen şikâyetin reddine ilişkin karara karşı borçlu vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Hukuk Mahkemesi 4. Hukuk Dairesince verilen istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, şikâyetin kabulü ile ihalenin feshine ilişkin kararın alacaklı vekili tarafından temyiz edilmesi üzerine Yargıtay 12. Hukuk Dairesince yapılan inceleme sonunda bozulmuş, ... Bölge Adliye Hukuk Mahkemesi 4. Hukuk Dairesince Özel Daire bozma kararına karşı direnilmiştir.
+Hukuk Genel Kurulunca yapılan ön inceleme sonunda gereği düşünüldü:
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’a paralel olarak, 2004 sayılı İcra ve İflas Kanunu’nun (İİK) temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümleri yeniden düzenleyen 02.03.2005 tarihli ve 5311 sayılı Kanun ile İİK’ya eklenen Geçici 7 nci maddeye göre, bu değişiklikler 5311 sayılı Kanun hükümleri Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+02.03.2005 tarihli ve 5311 sayılı Kanun’un 25 inci maddesi ile değişik İİK’nın 364 üncü maddesinin 2 nci fıkrasına göre, temyiz yoluna başvurma ve incelemesi 6100 sayılı Hukuk Muhakemeleri Kanunu’na (HMK) göre yapılır.
+Somut olayda, dosya temyiz incelemesi için Hukuk Genel Kurulunda bulunduğu sırada borçlu vekili tarafından sunulan 12.01.2023 tarihli dilekçe ile davadan feragat ettiklerini bildirmiş, yapılan incelemede vekâletnamesinde davadan feragat yetkisinin bulunduğu anlaşılmıştır.
+Feragat, 6100 sayılı HMK’nın 307 nci maddesinde, davacının talep sonucundan kısmen veya tamamen vazgeçmesi olarak tanımlanmış; aynı Kanun’un 311 inci maddesinde ise feragatin, kesin hükmün sonuçlarını doğuracağı açıklanmıştır.
+Hükmün kesinleşmesinden önceki herhangi bir aşamada davadan feragat edilebilir. Temyiz edilen ve fakat henüz Yargıtay Hukuk Genel Kurulunca görüşülmeyen bir direnme kararı, usul hukuku çerçevesinde kesinleşmiş olmadığından, bu aşamada davadan feragat mümkündür.
+Feragatin, mahkemece nihai karar verilmesi üzerine dosyanın temyiz incelemesine gönderilmesinden sonra yapılmış olması hâlinde ne gibi işlem yapılacağı konusuna ilişkin 28.07.2020 tarihli ve 31199 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren 7251 sayılı Hukuk Muhakemeleri Kanunu İle Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun’un (7251 sayılı Kanun) 29 uncu maddesiyle değişik HMK’nın 310 uncu maddesinin 3 üncü fıkrası; “…Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” şeklinde düzenlenmiştir.
+Bu durumda HMK’nın 310 uncu maddesinin 3 üncü fıkrası gereğince mahkeme tarafından feragat hususunun değerlendirilmesi suretiyle ek bir karar verilmesi gerekmektedir.
+O hâlde dosya, feragat hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderilmelidir.
+KARAR
+Açıklanan sebeplerle;
+Borçlu vekili tarafından sunulan feragat dilekçesi uyarınca 6100 sayılı HMK’nın 310 uncu maddesinin 3 üncü fıkrasına göre gerekli değerlendirme yapıldıktan sonra ek karar verilmek üzere dosyanın ... Bölge Adliye Hukuk Mahkemesi 4. Hukuk Dairesine GERİ ÇEVRİLMESİNE,
+22.02.2023 tarihinde oy birliğiyle kesin olarak karar verildi.
