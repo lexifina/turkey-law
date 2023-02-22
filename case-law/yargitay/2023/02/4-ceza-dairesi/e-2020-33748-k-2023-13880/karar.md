@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2020/33748 E. , 2023/13880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Yukarıda tarih ve sayısı belirtilen incelemeye konu ... Asliye Ceza Mahkemesi kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+Temyiz yoluna konu gerekçeli kararın; katılan sanıklar ... ve ...'nın yokluklarında verildiği, bildirdikleri en son adresi ile aynı olan MERNİS adresine öncelikle Tebligat Kanunu’nun 21 inci maddesinin birinci fıkrası uyarınca tebliğ edilmesi gerekirken, doğrudan aynı Kanun'un 21 inci maddesinin ikinci fıkrası uyarınca yapılan tebligatın usulsüz olduğu ayrıca katılan sanık ...'ın UYAP'tan alınan güncel nüfus kaydına göre hükümden sonra 01.11.2016 tarihinde öldüğü, 5271 sayılı Ceza Muhakemesi Kanunu'nun 242 nci maddesi uyarınca katılanın ölmesi nedeniyle katılma kararı hükümsüz kalmış olduğundan, mirasçıların katılanın yasal haklarını takip etmek üzere davaya katılma hakları olduğu dikkate alınarak, yasal mirasçıları belirlenip, katılanın haklarını takip etmek üzere davaya katılma haklarının bulunduğu hususunu içeren açıklamalı tebligat ile gerekçeli kararın yasal mirasçılara tebliğ edilmesi, söz konusu eksikliklerin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılan sanık ... ve katılan sanık ...'ın yasal mirasçılarına tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi halde gerekçeli kararın usûlüne uygun şekilde katılana tebliği ile tebliğ - tebellüğ evrakının ve hükümleri temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 22.02.2023 tarihinde karar verildi.
