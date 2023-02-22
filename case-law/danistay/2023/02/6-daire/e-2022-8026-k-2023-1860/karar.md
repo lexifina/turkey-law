@@ -1,0 +1,28 @@
+Danıştay 6. Daire Başkanlığı 2022/8026 E. , 2023/1860 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2022/8026
+Karar No : 2023/1860
+
+TEMYİZ EDEN (DAVALI) : .. Valiliği
+VEKİLİ : Av. …
+
+MÜDAHİL (DAVALI YANINDA) : … Bankası A.Ş.
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN ÖZETİ : Davacının da bağımsız bölümünün bulunduğu İstanbul İli, Beşiktaş İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda bulunan bina hakkında 6306 sayılı Kanun gereğince riskli yapı kararı verilerek, davacının arsa payının Çevre ve Şehircilik Bakanlığı Altyapı ve Kentsel Dönüşüm Hizmetleri Genel Müdürlüğü İstanbul Altyapı ve Kentsel Dönüşüm Müdürlüğü satış komisyonu tarafından anılan Kanun gereğince 1.279.000,00 TL bedelle 22/06/2021 tarihinde yapılan satışına ilişkin işleminin iptali istemiyle açılan davada; dava konusu işlemin iptaline dair … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı karara karşı istinaf yoluna başvurulması üzerine, istinaf talebinin reddine ilişkin … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMANIN ÖZETİ : Davacı tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ … 'IN DÜŞÜNCESİ: Bölge İdare Mahkemesi İdari Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince; Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, işin gereği görüşüldü:
+
+Bölge İdare Mahkemesi İdari Dava Daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+… Bölge İdare Mahkemesi … İdare Dava Dairesince verilen … tarih ve E:… , K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 22/02/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
