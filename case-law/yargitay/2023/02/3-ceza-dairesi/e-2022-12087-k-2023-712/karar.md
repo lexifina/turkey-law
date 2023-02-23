@@ -1,0 +1,32 @@
+3. Ceza Dairesi 2022/12087 E. , 2023/712 K.
+
+"İçtihat Metni"İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/865 E., 2020/336 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Onama
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Ankara 17. Ağır Ceza Mahkemesinin, 13/12/2017 tarihli 2017/55 Esas ve 2017/106 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun 5 inci maddesinin birinci fıkrası, 5237 sayılı Türk Ceza Kanunu’nun 62 nci maddesi, 53 üncü maddesi, 58. maddesinin dokuzuncu fıkrası ve 63 üncü maddesi uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2.Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesinin, 12.06.2020 tarihli 2018/865 Esas, 2020/336 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusu üzerine, gerekçeli karar başlığında suç tarihinin “01.11.2016"” olarak yazılması gerekirken “15.07.2016” olarak yazılması mahallinde düzeltilebilecek yazım hatası kabul edilerek usul ve kanuna uygun bulunan hükmün, 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3.Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 12.02.2022 tarih ve onama görüşünü içerir Tebliğname ile Daireye tevdii olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi, bylock verilerinin hukuki delil olmadığı, ... isimli sendikanın örgütle irtibatını bilmediği, sanığın atılı eylemi kabul etmemekle birlikte kovuşturma dosyasının tensip duruşmasında kendisine sorulan GSM hatlarının birisini kendisini birisini ise kardeşinin kullandığını beyan ettiği ve bu beyan üzerine sanığın kardeşi hakkında mahkeme tarafından gereğinin taktir ve ifası için suç duyurusunda bulunulduğunu ve bu itibarla en aksini kabul halinde dahi müdafi olduğumuz sanık hakkında TCK'nın 221/4 üncü maddesinin uygulanması gerekirken bu hususun göz ardı edilmesi usul ve yasaya aykırı suçun maddi ve manevi unsurlarının gerçekleşmediğine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+"Ankara İl Emniyet Müdürlüğü Kom Daire Başkanlığına yazılan müzekkere cevaplarından, sanık ...'ın adına kayıtlı bulunan "0505 (...) (..) (..)" GSM numaralı cep telefonu ile "..." numaralı ID üzerinden ByLock iletişim sistemini kullandığı anlaşılmıştır. ByLock iletişim sistemi, FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olan ve gizliliği sağlamak için haberleşme amacıyla kullanan sanığın FETÖ/PDY silahlı terör örgütü üyesi olduğu anlaşılmıştır.
+Sanık ...'ın yukarıda da belirtildiği üzere FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ByLock iletişim sistemi kullanıcısı olması ve ayrıca FETÖ/PDY silahlı terör örgütü ile iltibaklı ve iltisaklı olan ve 672 sayılı KHK ile kapatılan "... Eğitimciler sendikasına" üye olduğunun anlaşılması karşısında sanığın örgüt hiyerarşisi içerisinde bulunup örgüt üyesi olduğu anlaşılmakla, silahlı terör örgütüne üye olma suçundan eylemine uyan 5237 sayılı kanunun 314/2 nci maddesi uyarınca cezalandırılması yoluna gidilmiş, ceza tayin edilirken alt sınırdan uzaklaşmayı gerektiren bir durum bulunmaması nedeniyle alt sınırdan ceza verilmiştir."
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından, bir isabetsizlik bulunmadığı belirlenmiştir.
+
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, sanık savunmaları bir bütün olarak değerlendirildiğinde, örgüt içi haberleşmesini ByLock adlı uygulama üzerinden gerçekleştiren ve örgüt ile iltisaklı ... isimli sendikaya üye olan sanığın, süreklilik, çeşitlilik ve yoğunluk gerektiren eylemler yürüterek örgütle organik bağ kurmak suretiyle örgüt üyesi olduğuna dair kabulde bir isabetsizlik bulunmamaktadır.
+2. Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, temyiz dilekçesinde ileri sürülen savunmaların özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla; sanık müdafiinin temyiz nedenlerinin reddiyle hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesinin, 12.06.2020 tarihli ve 2018/865 Esas, 2020/336 sayılı Kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Ankara 17. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.02.2023 tarihinde karar verildi.
