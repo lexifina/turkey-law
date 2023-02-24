@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/13334 E. , 2023/1146 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+... 2. İcra Hukuk Mahkemesinin 13.09.2022 tarih ve 2022/157 Esas 2022/227 Karar sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 03.11.2022 tarih ve 2022/1708 Esas 2022/1738 Karar sayılı istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 20.02.2023 havale tarihli dilekçesi ile davadan feragat ettiği, davalı vekilinin de aynı tarihli dilekçesi ile temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nın 20.09.1995 tarih ve 1995/12-661 Esas -1995/763 Karar sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ :Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 24.02.2023 gününde oybirliğiyle karar verildi.
