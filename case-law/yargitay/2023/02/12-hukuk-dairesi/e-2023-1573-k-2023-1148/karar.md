@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/1573 E. , 2023/1148 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalılardan ... ve Şekerbank A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+... İcra Hukuk Mahkemesinin 30.06.2021 tarih ve 2020/164 Esas 2021/117 Karar sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 19.12.2022 tarih ve 2022/1936 Esas 2022/2912 Karar sayılı istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalılardan ... ve Şekerbank A.Ş. tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 20.02.2023 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 24.02.2023 gününde oybirliğiyle karar verildi.
