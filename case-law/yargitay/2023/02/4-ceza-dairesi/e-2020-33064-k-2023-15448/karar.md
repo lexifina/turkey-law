@@ -1,0 +1,29 @@
+4. Ceza Dairesi 2020/33064 E. , 2023/15448 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+... Asliye Ceza Mahkemesi'nin kararı ile sanık hakkında,
+1. Görevi yaptırmamak için direnme suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 265 inci maddesinin birinci fıkrası, 43 üncü maddesi, 62 nci maddesi ve 53 üncü maddesi uyarınca 6 ay 7 gün hapis cezası ve hak yoksunluklarına,
+2. Hakaret suçundan 5237 sayılı Kanun'un 125 inci maddesinin birinci ve üçüncü fıkrasının (a) bendi, 43 üncü maddesi, 62 nci maddesi ve 53 üncü maddesi uyarınca 1yıl 15 gün hapis cezası ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteğinin atılı suçu işlemediği, biber gazı sıkılması üzerine kendisini kaybettiği ve resen tespit edilecek nedenlere ilişkindir.
+III. OLAY VE OLGULAR
+Sanığın olay tarihinde kaçak sigara sattığının görevli polis memurları tarafından görülmesi üzerine hakkında işlem yapmak için kimliği istenildiğinde görevli memurlara hitaben "Kimsiniz ulan size kimlik falan vermiyorum, bu bölgenin sahibi benim." diye bağırarak akabinde tekme ve yumruklarla saldırdığı, sinkaflı sözlerle küfrederek "Sizi buradan sürdüreceğim, ben bir kaç kişiyi bıçakladım sizi de vuracağım, deli raporum var." diye tehdit etmek sureti ile görevli memurlara direndiği ve hakaret ettiği kabul edilerek cezalandırılmasına karar verilmiştir.
+IV. GEREKÇE
+A. Görevi Yaptırmamak İçin Direnme Suçu Yönünden
+Sanığa yükletilen görevi yaptırmamak için direnme eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı anlaşıldığından yerinde görülmeyen temyiz itirazlarının reddine karar verilmiştir.
+B. Hakaret Suçu Yönünden
+5271 sayılı Kanun' un 170 inci maddesi uyarınca, iddianamede yüklenen suç ve uygulanması gereken kanun maddeleri mevcut delillerle ilişkilendirilerek yüklenen suçu oluşturan olaylar gösterilmeli, aynı Kanun'un 225 inci maddesine göre de, hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilmelidir. Ayrıntıları Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 21.02.2012 gün 4/570-51 sayılı kararında açıklandığı üzere, soruşturma evresinde elde ettiği kanıtlardan ulaştığı sonuca göre iddianameyi hazırlamakla görevli iddia makamı, 5271 sayılı Kanun'un 225 inci maddesinin birinci fıkrası uyarınca kovuşturma aşamasının sınırlarını belirlemektedir. Bu bakımdan iddianamede yüklenen suçun unsurlarını oluşturan fiil/fiillerin nelerden ibaret olduğunun hiçbir duraksamaya yer bırakmayacak biçimde açıklanması zorunludur. Böylelikle sanık, iddianameden üzerine atılı suçun ne olduğunu hiçbir kuşkuya yer vermeyecek şekilde anlamalı, buna göre savunmasını yapabilmeli ve kanıtlarını sunabilmelidir. İddianame, sanığa isnat edilen ve suç sayılan maddi fiilleri açıkça göstermeli, hukuki nitelendirmesi yapılan fiilin kanunda karşılığı olan suç ve cezası hakkında bilgi içermelidir. İsnat edilen suçun dayanağı olan maddi olaylar hakkında savunmasını yapabilecek şekilde sanığın bilgilendirilmemesi, Avrupa İnsan Hakları Sözleşmesi'nin adil yargılanma hakkına ilişkin 6 ıncı maddesinin üçüncü fıkrasının (a) bendinin ihlaline de yol açacaktır. Bu sebeple, bir olayın açıklanması sırasında başka bir olaydan söz edilmesi o olay hakkında dava açıldığını göstermeyecek, dava konusu yapılacak eylemin iddianamede bağımsız olarak anlatılması ve sevk maddesinin belirtilmesi gerekecektir. Bu açıklamalar ışığında, iddianame içeriğinde sanık hakkında polis memurlarına yönelik 5237 sayılı Kanun'un 125/3-a. maddesinde düzenlenen kamu görevlisine hakaret suçundan sevk maddesi gösterilmesine rağmen sadece hakaret suçunu oluşturmayan '"Kimsiniz ulan, size kimlik falan vermiyorum." sözlerinin yer aldığı, başkaca herhangi bir şekilde hakarete dair bir ibarenin ve açıklamanın olmadığı, bu suretle 5271 sayılı Kanun'un 170 inci maddesine uygun olarak açılmış bir davanın bulunmadığı gözetilmeden hüküm kurularak, 5271 sayılı Kanun'un 225 inci maddesine aykırı davranılması hukuka aykırı değerlendirilmiştir.
+V. KARAR
+1.Görevi Yaptırmamak İçin Direnme Suçu Yönünden
+Gerekçe bölümünde (A) kısmında açıklanan nedenlerle Yerel Mahkemenin kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+2. Hakaret Suçu Yönünden
+Gerekçe bölümünün (B) kısmında açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün 1412 sayılı Kanun'un 321 inci maddesi gereği Tebliğnameye aykırı olarak oy birliği ile BOZULMASINA,
+Dava dosyasının, Mahkemesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+27.02.2023 tarihinde karar verildi.
