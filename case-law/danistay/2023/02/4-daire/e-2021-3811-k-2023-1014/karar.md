@@ -1,0 +1,60 @@
+Danıştay 4. Daire Başkanlığı 2021/3811 E. , 2023/1014 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2021/3811
+Karar No : 2023/1014
+
+TEMYİZ EDEN TARAFLAR : 1- … Prodüksiyon Yapım Tanıtım ve Organizasyon Hizmetleri Sanayi Ticaret Limited Şirketi
+VEKİLİ : Av. …
+2- … Vergi Dairesi Başkanlığı
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının taraflarca aleyhlerine olan hüküm fıkralarının bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı şirket adına, sahte fatura kullandığından bahisle düzenlenen vergi inceleme raporuna istinaden tekerrür hükümleri uygulanmak suretiyle re'sen tarh edilen 2017/1 ila 6 dönemleri vergi ziyaı cezalı katma değer vergilerinin kaldırılması istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; uyuşmazlık konusu dönemde davacının faturalarını kayıtlarına aldığı Bakırköy Vergi Dairesi mükellefi …Medya Ajans Film Yapım ve Organizasyon Hizmetleri Sanayi Ticaret Limited Şirketi hakkında düzenlenen vergi tekniği raporundaki tespitlerden, düzenlediği faturaların gerçek bir mal teslimi veya hizmet ifasına dayanmadığı anlaşıldığından tarhiyatta hukuka aykırılık bulunmadığı ve 2016 yılında kesinleşen vergi ziyaı cezasının tekerrüre esas alınabileceği sonucuna varılmıştır. Belirtilen gerekçelerle davanınreddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; davacı adına 2017/1 ila 6 dönemleri için sahte fatura kullandığından bahisle yapılan cezalı tarhiyat dava konusu edilmişken, Vergi Mahkemesince davacının faturalarını kayıt ve beyanlarına aktardığı alt firma hakkında 2017 yılına ilişkin düzenlenmemiş, bu yıla ilişkin tespitler içermeyen ve şirket hakkındaki 2016 yılında düzenlediği faturaların sahte fatura olarak değerlendirilmesi gerektiği yönünden düzenlenmiş rapor esas alınarak gerekçe ve hüküm kurulduğu görüldüğünden, kararın kaldırılarak, Bakırköy Vergi Dairesi mükellefi …Medya Ajans Film Yapım ve Organizasyon Hizmetleri Sanayi Ticaret Limited Şirketi hakkında, 2017 yılında düzenlediği faturaların sahte faturalar olduğu yönündeki tespitleri içerir rapor incelenmek suretiyle, düzenlediği faturaların gerçek bir mal teslimi veya hizmet ifasına dayanmadığından yapılan tarhiyatta hukuka aykırılık bulunmadığı, davacı adına üç kat olarak kesilen vergi ziyaı cezalarının tekerrürden kaynaklı olarak arttırılan kısmı yönünden ise, tekerrüre dayanak alınan vergi ziyaı cezalarından birinin, davacı hakkında devam eden yargılama nedeniyle henüz kesinleşmediği, diğerinin ise 2016 yılında davacıya tebliğ edildiği anlaşıldığından, dava konusu vergi ziyaı cezalarına tekerrür uygulanarak cezaların artırılmasında hukuka aykırılık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine karar verilmiştir.
+
+TEMYİZ EDEN DAVACININ İDDİALARI : Davacı vekili tarafından, mal alışlarının gerçek olduğu, ödemelerin büyük kısmının banka havalesi ve çek ile yapıldığı, inceleme raporunun somut delillere dayanmayıp varsayıma dayalı olarak düzenlendiği belirtilerek, temyiz isteminin kabulü ile Vergi Dava Dairesi kararının bozulması istenilmektedir.
+
+TEMYİZ EDEN DAVALININ İDDİALARI : Davalı idare tarafından, yapılan işlemlerin yasal ve yerinde olduğu belirtilerek temyiz isteminin kabulü ile kararının bozulması istenilmektedir.
+
+DAVACININ SAVUNMASI : Cevap verilmemiştir.
+DAVALININ SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+Davacının temyiz dilekçesinde ileri sürülen iddialar, temyize konu kararın üç kat vergi ziyaı cezalı katma değer vergileri yönünden davanın reddine dair kısmının bozulmasını gerektirir nitelikte görülmemiştir.
+Dava konusu üç kat vergi ziyaı cezalarının tekerrür nedeniyle artırılan kısmına yönelik temyiz istemine gelince;
+2709 sayılı Türkiye Cumhuriyeti Anayasası'nın ''Vergi Ödevi'' başlıklı 73. maddesinde; ''Herkes, kamu giderlerini karşılamak üzere, mali gücüne göre, vergi ödemekle yükümlüdür. Vergi yükünün adaletli ve dengeli dağılımı, maliye politikasının sosyal amacıdır. Vergi, resim, harç ve benzeri mali yükümlülükler kanunla konulur, değiştirilir veya kaldırılır. Vergi, resim, harç ve benzeri mali yükümlülüklerin muaflık, istisnalar ve indirimleriyle oranlarına ilişkin hükümlerinde kanunun belirttiği yukarı ve aşağı sınırlar içinde değişiklik yapmak yetkisi Bakanlar Kuruluna verilebilir.'' hükmüne yer verilmiştir. Yine 141. maddesinin 4. fıkrasında, ''Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir'' düzenlemesine yer verilmiştir.
+213 sayılı Vergi Usul Kanunu'nun 26/10/2021 tarih ve 31640 sayılı Resmi Gazete'de yayımlanan 7338 sayılı Kanun'un yayımı tarihinde yürürlüğe giren 38. maddesiyle değişen 339. maddesinde; “Vergi ziyaına sebebiyet vermekten veya usulsüzlükten dolayı ceza kesilen ve cezası kesinleşenlere, vergi ziyaı cezasında cezanın kesinleştiği tarihi izleyen günden itibaren beşinci yılın isabet ettiği takvim yılının sonuna kadar, usulsüzlükte cezanın kesinleştiği tarihi izleyen günden itibaren ikinci yılın isabet ettiği takvim yılının sonuna kadar tekrar ceza kesilmesi durumunda, vergi ziyaı cezası yüzde elli, usulsüzlük cezası yüzde yirmibeş oranında artırılmak suretiyle uygulanır. Şu kadar ki, artırım tutarı kesinleşen cezadan (kesinleşen birden fazla ceza olması durumunda bunlardan tutar itibarıyla en yükseğinden) fazla olamaz. Birinci fıkrada yer alan beş ve iki yıllık sürelerin hesabında, artırıma esas alınan cezaların kesinleşme tarihi dikkate alınır.” hükmü yer almaktadır.
+5237 sayılı Türk Ceza Kanunu'nun 7. maddesinin 2. fıkrasında; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur'' hükmüne yer verilmiştir.
+5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un "Lehe olan hükümlerin uygulanmasında usul" başlıklı 9. maddesinin 3. fıkrasında ise; ''lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir.'' düzenlemesi yer almıştır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin (1) numaralı fıkrasının (b) bendinde ise, temyiz incelemesi sonucunda Danıştay'ın kararda yeniden yargılama yapılmasına ihtiyaç duyulmayan maddi hatalar ile düzeltilmesi mümkün eksiklik veya yanlışlıklar varsa kararı düzelterek onayacağı hükmüne yer verilmiştir.
+Dosyanın incelenmesinden; 2017 yılına ilişkin uyuşmazlıkta, davacı adına 2016/5 dönemine ilişkin olarak kesilen ve 2016 yılında kesinleşen 866,70 TL tutarındaki vergi ziyaı cezası esas alınarak, dava konusu vergi asıllarının bir katı tutarındaki vergi ziyaı cezalarının tekerrür hükümleri uygulanarak %50 oranında artırıldığı anlaşılmaktadır. Söz konusu olayda vergi ziyaı cezasına tekerrür hükümleri uygulanması yerinde olmakla birlikte, 213 sayılı Kanun'un 339. maddesinin 7338 sayılı Kanun'un 38. maddesiyle değişen hâlinin, düzenlemenin önceki hâline göre davacının lehine olduğu ve davacı lehine ortaya çıkan bu yeni hukuki durum karşısında, bir ceza kanunu müessesesi olan "lehe olan kanun hükmünün uygulanması" ilkesinin vergi hukukunun niteliğine uygun düştüğü ölçüde uygulanabileceği hususu göz önüne alındığında, uyuşmazlıkta vergi ziyaı cezalarına tekerrür hükümleri uygulanması nedeniyle artırılan kısımların tekerrüre esas alınan vergi ziyaı cezası tutarını aşmaması gerektiği sonucuna varılmıştır.
+Bu husus yeniden yargılama yapılmasına ihtiyaç duyulmayan düzeltilmesi mümkün eksiklik kapsamında görüldüğünden, Bölge İdare Mahkemesi kararının bahse konu vergi ziyaı cezalarının tekerrür uygulanarak artırılmasına ilişkin kısmının 2577 sayılı Kanunun 49/1-(b) maddesi uyarınca düzeltilmesi gerektiği sonucuna varılmıştır.
+Davalı idarenin temyiz istemine gelince;
+İstinaf başvurusunun idari yargılama hukukunda yeni bir kanun yolu olarak getirildiği 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un gerekçesinde; tahdidi olarak sayılan konular dışındaki davaların Bölge İdare Mahkemelerinde istinaf incelemesi neticesinde kesinleşeceği belirtilmiş, 2577 sayılı İdari Yargılama Usulü Kanununun 46. maddesinde; Danıştay dava daireleri ile idare ve vergi mahkemelerinin nihai kararlarına karşı tebliğ tarihini izleyen otuz gün içinde Danıştayda temyiz yoluna başvurulabileceği hükme bağlanmıştır.
+Taraflarca sözü edilen kanun yoluna başvurulabilmesinin ön koşulu, bu hususta korunmaya değer bir hukuki yararının bulunması, başka bir deyişle, kanun yolu başvuru konusu edilen kararın bozulması veya değiştirilmesinde menfatinin olmasıdır.
+Dosyanın incelenmesinden, … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile davanın reddine karar verildiği görülmüştür.
+Bu itibarla; davalı idarenin lehine olan karara karşı temyiz yoluna başvurmasında hukuki menfaati bulunmadığı anlaşıldığından temyiz isteminin incelenmesine olanak bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine, davalı idarenin temyiz isteminin incelenmeksizin reddine,
+2. Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının,vergi ziyaı cezalarının tekerrür hükümleri uygulanarak artırılan kısmına ilişkin hüküm fıkrasının 2577 sayılı Kanunun 49/1-(b) maddesi uyarınca DÜZELTİLEREK ONANMASINA,
+3. Anılan Vergi Dava Dairesi kararının, üç kat vergi ziyaı cezalı katma değer vergilerine ilişkin kısmının ONANMASINA,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de Vergi Dava Dairesine gönderilmesini teminen dosyanın Vergi Mahkemesine gönderilmesine, 27/02/2023 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+213 sayılı Vergi Usul Kanunu'nun 339. maddesinin birinci fıkrasının 26/10/2021 tarih ve 31640 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7338 sayılı Vergi Usul Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 38. maddesiyle değişik halinde, vergi ziyaına sebebiyet vermekten veya usulsüzlükten dolayı ceza kesilen ve cezası kesinleşenlere vergi ziyaı cezasında cezanın kesinleştiği tarihi izleyen günden itibaren beşinci yılın isabet ettiği takvim yılının sonuna kadar, usulsüzlükte cezanın kesinleştiği tarihi izleyen günden itibaren ikinci yılın isabet ettiği takvim yılının sonuna kadar tekrar ceza kesilmesi durumunda, vergi ziyaı cezasının yüzde elli, usulsüzlük cezasının yüzde yirmibeş oranında artırılmak suretiyle uygulanacağı, artırım tutarının kesinleşen cezadan (kesinleşen birden fazla ceza olması durumunda bunlardan tutar itibarıyla en yükseğinden) fazla olamayacağı hükme bağlanmıştır.
+Buna göre, kararın vergi ziyaı cezasının tekerrür nedeniyle artırılan kısmına ilişkin hüküm fıkrasının "lehe olan kanun hükümlerinin geçmişe yürüyeceği" yolundaki ceza hukukunun temel ilkesi çerçevesinde, 213 sayılı Kanun'un 339. maddesinin 7338 sayılı Kanun'la değişik halindeki, artırım tutarının kesinleşen (tekerrüre esas alınan) cezadan fazla olamayacağı yolundaki düzenlemenin göz önünde bulundurulmak suretiyle yeniden karar verilmesi gerekmektedir.
+Açıklanan nedenle, hüküm fıkrasında değişikliğe yol açan bu durum, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin (1) numaralı fıkrasının (b) bendi uyarınca kararın düzeltilerek onanmasını gerektiren, "yeniden yargılama yapılmasına ihtiyaç duyulmayan maddi hata ile düzeltilmesi mümkün eksiklik veya yanlışlık" kapsamında maddi hata olarak değerlendirilebilecek bir husus olmadığından kararın bozulması gerektiği görüşüyle kararın buna ilişkin kısmına katılmıyorum.
