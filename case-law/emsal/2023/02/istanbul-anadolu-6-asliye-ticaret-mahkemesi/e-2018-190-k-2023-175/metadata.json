@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/190",
+  "karar_no": "2023/175",
+  "decision_date": "2023-02-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=881720800",
+  "source_id": "881720800",
+  "source_sha256": "6773d5a716bce9da99af27e42b13bc9a793aaccf9b7eed55a005e30c2a756e7f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:881720800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
