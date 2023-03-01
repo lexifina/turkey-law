@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2021/8293 E. , 2023/952 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+
+. Asliye Ceza Mahkemesinin, 11.02.2016 tarihli ve 2016/22 Esas, 2016/106 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Şikâyetçi .'ın 14.02.2013 tarihli celsede katılma talebinde bulunduğu, 04.10.2013 tarihli celsede ise 5271 sayılı Kanun'un 237.maddesi uyarınca katılan olarak dava ve duruşmalara kabulüne karar verildiği, katılanın yokluğunda verilen kararın, UYAP’ta ve fiziki dosyada yapılan araştırmalar neticesinde tebliğ edildiğine ilişkin hiçbir evraka rastlanmadığı anlaşılmakla, gerekçeli kararın tebliğ edildiğine ilişkin evrakın varsa dosyaya eklenmesi, aksi taktirde gerekçeli kararın ve temyiz dilekçesinin usulüne uygun olarak (öncelikle katılanın son bilinen adresine tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliği ile, tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.03.2023 tarihinde oy birliğiyle karar verildi.
