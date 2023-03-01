@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2023/108 E. , 2023/949 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+
+... Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 17.03.2021 tarihli ve 2019/39 Esas, 2021/638 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 10.10.2019 tarihli ve 2019/9. MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanık müdafiinin hüküm tarihi olan 17.03.2021'de süre tutum talepli dilekçe sunduğu ancak gerekçeli kararın bu aşamada kendisine tebliğ edilmediği, gerekçeli kararın 25.11.2022'de tebliğinden sonra sanık müdafiinin 5271 sayılı Ceza Muhakemesi Kanunu'nun 291/1. maddesinde belirlenen kanunî süre içerisinde 25.11.2022 tarihinde temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu; ancak aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca ... 22. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.03.2023 tarihinde oy birliğiyle karar verildi.
