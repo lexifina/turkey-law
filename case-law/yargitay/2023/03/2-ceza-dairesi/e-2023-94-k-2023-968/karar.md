@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2023/94 E. , 2023/968 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+
+... 3. Asliye Ceza Mahkemesinin, 25.10.2022 tarihli ve 2021/500 Esas, 2022/452 sayılı kararının katılan vekili tarafından temyizi üzerine yapılan ön incelemede;
+Suç tarihi itibariyle sanığın eylemine uyan 5237 sayılı Türk Ceza Kanunu'nun 152/1-a maddesinde düzenlenen kamu malına zarar verme suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun'un 66/1-e maddesi uyarınca hesaplanan 8 yıllık asli zamanaşımının, süreyi kesen son işlem olan, sanığın savunmasının alındığı 07.06.2013 tarihinden 25.10.2022 tarihli karar tarihine kadar gerçekleştiği anlaşılmakla, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi gerekirken yargılamaya devam olunarak yazılı şekilde sanığın beraatine karar verilmesi yasaya aykırı bulunduğundan hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321/1. maddesi gereği BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesinin birinci fıkrasının (1) numaralı bendi uyarınca sanık hakkındaki kamu davasının 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. fıkrası uyarınca gerçekleşen zamanaşımı nedeniyle, DÜŞMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.03.2023 tarihinde oy birliği ile karar verildi.
