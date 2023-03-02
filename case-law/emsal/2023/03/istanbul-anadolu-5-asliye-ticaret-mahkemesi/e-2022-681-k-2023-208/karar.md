@@ -1,0 +1,39 @@
+T.C. İstanbul Anadolu 5. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2022/681 Esas
+KARAR NO: 2023/208
+DAVA : İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 08/09/2022
+KARAR TARİHİ: 02/03/2023
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ
+DAVA:Davacı vekili dava dilekçesinde özetle;Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin, ------- çerçevesinde, ------- tarihi yarımadadaki----- ve işletmesi ile görevli olduğunu, işletme hakkı ve görevi müvekkil şirkette bulunan tünelden yapılan geçişlerin 6001 Sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un 30/5 maddesi kapsamında ücretlendirildiğini ve aynı düzenleme kapsamında ücret ödemeksizin yapılan geçişlerde; geçiş ücretinin dört katı tutarında cezanın uygulandığını, bununla birlikte geçiş tarihini izleyen 15 günlük sürede geçiş ücretini ödeyenlere 6001 sayılı Kanun’un 30/7 maddesi uyarınca ceza uygulanmadığını,
+borçlu Şirketin, adına kayıtlı --------- plakalı araç ile vekil edenin işletiminde olan ----ücret ödemeksizin ihlalli geçiş gerçekleştirdiğini, davalının maliki bulunduğu araçların ücret
+ödemeksizin yaptığı geçişini gösteren ihlalli geçiş listesinin ekte sunulduğunu, söz konusu ihlalli geçişler nedeni ile doğan müvekkil şirket alacağının ------- dosyasında icra takibine konu edildiğini, davalı tarafça, --------sayılı dosyasına yasal
+süresi içinde borca itiraz edildiğini, davalı tarafça süresinde yapılan itiraz nedeni ile icra takibinin durduğunu, davalının icra takibine yaptığı itirazın haksız ve kötü niyetli olduğunu, davalı mülkiyetinde bulunan araçların yaptığı ihlalli geçişlerin ücret ve buna yasa gereği tahakkuk eden cezadan sorumlu olmadığı iddiasının kabul edilebilir nitelikte bulunmadığını, yasanın düzenlemesinde de açıkça ifade edildiği üzere, geçiş ücret,
+ceza ve ferilerinin araç sahiplerinin sorumluluğunda olduğunu, toplanacak deliller doğrultusunda, müvekkil şirketin fazlaya ilişkin ve başkaca tüm yasal talep ve dava hakları saklı kalmak kaydıyla, davanın kabulü ile; davalı tarafın -------sayılı dosyasına yapmış olduğu itirazın iptaline ve takibin devamına karar verilmesini, yargılama giderleri ile vekalet ücretinin davalı üzerinde bırakılmasını talep ve dava etmiştir.
+
+SAVUNMA :Davalıya usulüne uygun dava dilekçesinin tebliğine rağmen davaya cevap sunmadığı görülmüştür.
+
+DELİLLERİN DEĞERLERLENDİRİLMESİ VE GEREKÇE
+Dava, davacı tarafından işletilen tünelden davalıya ait aracın ihlalli geçişler yapması sebebiyle ödenmeyen geçiş ücretleri ile ceza bedellerinin tahsili istemiyle başlatılan icra takibine vaki itirazın İİK 67. maddesi gereği iptali talebine ilişkindir.
+Davacı, davalı şirkete ait araç ile -------- ihlali geçiş yapıldığını, davalı hakkında geçiş ücreti ve ceza tutarlarının tahsili amacıyla icra takibi yapıldığını, davalının haksız bir şekilde icra takibine itiraz ettiğini, davalının haksız itirazının iptali ile davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı, usulüne uygun davetiyeye rağmen cevap dilekçesi sunmadığı anlaşılmakla, HMK 128. maddesi gereğince, davacının, dava dilekçesinde ileri sürdüğü vakıaların tamamını inkâr etmiş sayılmaktadır.
+Davanın açıldığı tarihte yürürlükte bulunan usul hükümleri doğrultusunda basit yargılama usulüne tabi olarak oluşturulan tensibe istinaden yargılamaya başlanmış yöntemine uygun ön inceleme duruşması açılarak öncelikle dava şartları ve ilk itirazlar incelenmiş, hukuki ihtilaf noktaları belirlenmek suretiyle tahkikat aşamasında deliller toplanmış, ----dosyası celp edilerek dosya içerisine alınıp incelenmiş,---- Müdürlüğüne, --------- müzekkereler yazılmış ve gerekli bilgi ve belgeler celp edilmiş ve dava sonuçlandırılmıştır.
+Dava ve süresi geçtikten sonra sunulan cevap dilekçesi ile ----üzerinden yapılan kontrollerde davalı tarafından 11/02/2022 tarihinde takibe konu asıl alacak kadar ----- dava tarihinden önce ödeme yapıldığı görülmüştür.
+İtirazın iptali davalarında alacak borç durumu takip tarihi itibariyle hesaplanır. Borçlunun takipten önce yaptığı ödemenin varlığı anlaşılırsa ödenen miktar yönünden davanın esastan, takip ile dava tarihi arasındaki ödemenin varlığı anlaşılırsa bu miktar yönünden itirazın iptali davasının hukuki yarar yokluğundan reddi gerekir. -------
+Somut olayda, davalı tarafından takip tarihinden sonra dava tarihinden önce asıl alacak tutarını ödemiş ise de, haklı olan icra takibine ilişkin icra vekalet ücreti, takip sonrası işlemiş faiz,harç ve masrafların tamamından da sorumludur. Tahsil harcı ise zaten devlete ödenecek bir tutar olduğundan iş bu davaya konu edilmesi mümkün değildir.------ Öte yandan icra vekalet ücreti, takip sonrası işlemiş faiz, başvuru ve vekalet harcı ile sair takip masraflarına ilişkin hesap icra müdürlüğünce yapılacağından, mahkememizce bu kalemlere ilişkin hesap yapılmamıştır. Anılan gerekçelerle davanın kabulüne, davalının ------esas sayılı takip dosyasına yapmış olduğu itirazın iptali ile davalı tarafından takip tarihinden sonra dava tarihinden önce kısmi ödeme yapılması dikkate alınarak tahsilat tarihi itibariyle bakiye kalan icra vekalet ücreti, takip sonrası işlemiş faiz, başvuru ve vekalet harcı ile sair takip masrafları yönünden takibin devamına karar verilmiştir. --------İtirazın iptali davalarında davacı yararına icra inkar tazminatına hükmedilebilmesi için borçlunun itirazında haksız olması ve alacağın likit olması şarttır.------- Davalı tarafından dava konusu asıl alacağın dava tarihinden önce icra dosyasına ödenmesi sebebiyle davacının icra inkar tazminat talebinin reddine karar verilmiştir. Ayrıca dava konusu asıl alacağın dava tarihinden önce ödenmesi sebebiyle bakiye kalan icra vekalet ücreti, takip sonrası işlemiş faiz, başvuru ve vekalet harcı ile sair takip masrafların icra dairesi tarafından ödeme anında tespit edileceği nazara alınarak davacı lehine vekalet ücreti taktirine yer olmadığına kanaat getirilmiş, aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜNE,
+-Davalının ------ esas sayılı takip dosyasına yapmış olduğu İTİRAZIN İPTALİ ile, davalı tarafından takip tarihinden sonra dava tarihinden önce kısmi ödeme yapılması dikkate alınarak tahsilat tarihi itibariyle bakiye kalan icra vekalet ücreti, takip sonrası işlemiş faiz, başvuru ve vekalet harcı ile sair takip masrafları yönünden TAKİBİN DEVAMINA,
+2-Dava tarihinden önce asıl alacağın ödenmesi sebebiyle davacının icra inkar tazminat talebinin REDDİNE,
+3-Karar harcı 179,90-TL'den davacı tarafça yatırılan 80,70-TL peşin ile icra dosyasına yatırılan 2,99-TL harç olmak üzere toplam 83,69-TL harçtan mahsubu ile bakiye 96,21-TL harcın davalıdan tahsili ile hazine adına irat kaydına,
+4-Davacı tarafça yatırılan 80,70-TL peşin ile icra dosyasına yatırılan 2,99-TL harç olmak üzere toplam 83,69-TL harcın davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından yapılan 80,70-TL başvuru harcı, 11,50-TL vekalet harcı, 72,50-TL tebligat ve müzekkere gideri olmak üzere toplam 164,70-TL yargılama giderinin davalıdan tahsili ile davacıya ödenmesine,
+6-TTK 5/A maddesi ve 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A fıkrası ve Arabuluculuk Kanunu Yönetmeliği tarife hükümleri uyarınca 1.560,00-TL arabuluculuk ücreti davalıdan alınarak hazineye irat kaydına,
+7-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+8-Davacı lehine vekalet ücreti taktirine yer oılmadığına,
+9-Taraflarca dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde Hukuk Muhakemeleri Kanununun 333.maddesi uyarınca ilgili tarafa iadesine,
+Dair, taraf vekillerinin yüzlerine karşı miktar itibariyle KESİN olmak üzere verilen karar açıkça okunup, usulen anlatıldı.02/03/2023
