@@ -1,0 +1,27 @@
+3. Ceza Dairesi 2023/1439 E. , 2023/900 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+
+İlk Derece Mahkemesince silahlı terör örgütüne üye olma suçundan verilen beraat hükmüne yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun’un) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.... 16. Ağır Ceza Mahkemesinin 13.06.2019 tarih ve 2018/445 Esas, 2019/388 sayılı oy birliği verilen Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraatine karar verilmiştir.
+2.... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 08.07.2021 tarih, 2019/1566 Esas, 2021/1206 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik o yer cumhuriyet savcısının istinaf başvurusunun, 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrası uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 23/11/2022 tarihli ve bozma görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+
+II. TEMYİZ SEBEPLERİ
+Bölge adliye mahkemesi Cumhuriyet Savcısının Temyiz Sebepleri;
+Sanığın tespit edilen devamlılık, süreklilik, çeşitlilik ve yoğunluk gösteren eylemlerinin silahlı terör örgütüne üyelik suçunu oluşturacağına ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+"Somut olayda; tanık beyanları, YARSAV üyeliği ve bir kısım şüpheli şahıslarla görüşme kaydı dışında aleyhe herhangi bir delil bulunmaması, tanık beyanlarının sanığın örgütsel faaliyetlerde bulunduğuna, örgüt içerisinde hareket ettiğine dair somut isnatlara dayanmaması ve tanıkların mahkeme huzurunda alınan beyanlarında sanık aleyhine herhangi bir beyanda bulunmamaları, sanığın haklarında FETÖ kapsamında soruşturma yürütülen bir kısım kişilerle görüşme kaydının bulunması ancak bu kişilerin genellikle yargı mensubu olması, bu görüşme kayıtlarının sanığın meslektaşları olmaları hasebiyle hayatın olağan akışına uygun olma ihtimalinin değerlendirilmesi ve sanık hakkında yapılan araştırmalarda ByLock kaydı bulunmaması, örgütle irtibatlı Bank ... da örgüt liderinin talimatı ile mevduat artıranlar arasında isminin olmaması, örgütün ... yöneticileri ile irtibatının tespit edilememesi, örgütle iltisaklı şirketlerle SGK kaydı olmaması, sanıktan elde edilen dijital materyallerde FETÖ örgütüyle irtibatlı herhangi bir bulguya saptanamamış olması ile dosya bir bütün olarak değerlendirildiğinde, mevcut deliller ışığında sanığın mahkumiyetini gerektirir her türlü şüpheden uzak yeterli, kesin ve açık delil elde edilememesi karşısında şüphe aşamasında kalan silahlı terör örgütüne üye olma suçu yönünden CMK'nun 223/2-e maddesi uyarınca sanığın atılı suçtan BERAATİNE; " karar verildiği anlaşılmıştır.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik bulunmadığı belirlenmiştir.
+IV. GEREKÇE
+Dosyada; tanık beyanları, YARSAV üyeliği ve HTS kayıtları dışında aleyhe herhangi bir delil bulunmaması, tanık beyanlarının sanığın örgütsel faaliyetlerde bulunduğuna, örgüt içerisinde hareket ettiğine dair somut isnatlara dayanmaması ve tanıkların mahkeme huzurunda alınan beyanlarında sanık aleyhine herhangi bir beyanda bulunmamaları, sanık hakkında yapılan araştırmalarda ByLock kaydı bulunmaması, Bank Asyaya örgüt liderinin talimatı ile mevduat artıranlar arasında isminin olmaması, örgütün ... yöneticileri ile irtibatının tespit edilememesi, dijital materyallerde FETÖ örgütüyle irtibatlı herhangi bir bulguya saptanamamış olması ile dosya bir bütün olarak değerlendirildiğinde;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, bölge adliye mahkemesi cumhuriyet savcısının yerinde görülmeyen temyiz istemlerinin reddiyle; İlk Derece Mahkemesince sanık hakkında verilen beraat kararına ilişkin olarak Bölge Adliye Mahkemesi tarafından verilen esastan ret kararında bir isabetsizlik bulunmadığı belirlenmekle, hükümde hukuka aykırılık bulunmamıştır.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 08.07.2021 tarih, 2019/1566 Esas, 2021/1206 sayılı Kararında Bölge adliye mahkemesi Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 16. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.03.2023 tarihinde karar verildi.
