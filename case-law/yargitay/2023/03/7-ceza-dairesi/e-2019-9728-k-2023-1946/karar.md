@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2019/9728 E. , 2023/1946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, kaçak eşyanın müsaderesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan vekilinin nakil aracının iadesi kararına yönelik temyiz talebinin incelenmesinde;
+... plakalı nakil aracının 3-4 numaralı koltuklarının altında bulunan gizli tertibat masrafı sanıklardan alınmak suretiyle sökülerek sahibine iadesi yerine yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca, hükmün nakil aracının iadesine ilişkin bendinin hükümden çıkartılarak yerine gelmek üzere hükme "5237 sayılı TCK'nun 54/3. maddesi gereğince suçta kullanılan ... plakalı nakil aracının zula tabir edilen bölmesi masrafı sanıklardan alınmak suretiyle sökülerek sahibine iadesine," ifadesinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanıklar hakkındaki mahkûmiyet hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+1)Sanıklar hakkında 5607 sayılı Kanunun 3/18. madde ve fıkrası uyarınca cezalandırılması istemi ile dava açıldığı halde, 5271 sayılı CMK'nun 226. maddesi uyarınca ek savunma hakkı tanınmadan, 6545 sayılı Kanun ile değişik 5607 sayılı Kanunun 3/18. maddesi yollaması ile 3/1 ve 3/10. maddeleri uyarınca mahkûmiyetine karar verilmesi,
+2)10.12.2022 tarihli Resmî Gazete’de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Yasanın 8. maddesi ile 5607 sayılı Yasa'nın 3. maddesinin 22. fıkrasının “23 üncü” fıkrası olarak değiştirildiği gözetilerek, hükümden sonra15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasa'nın 62.maddesi ile değiştirilen 5607 sayılı Yasa'nın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve anılan madde uyarınca suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarındaki miktarın hüküm verilinceye kadar Devlet Hazinesine ödenmesi halinde verilecek cezada 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasa'nın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası kapsamında ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+
+3)24.11.2015 tarihli 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanıkların ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 02/03/2023 tarihinde I nolu karar yönünden oy çokluğu, II nolu karar yönünden oy birliği ile karar verildi.
+
+(K.K.D)
+
+KISMİ KARŞI DÜŞÜNCE
+
+Sanıklar hakkında, 5607 sayılı Yasaya aykırılık suçundan kurulan hükmün, sanıklar ile katılan ... İdaresi vekili tarafından temyizi üzerine, sayın çoğunluğun sanıkların da temyiz talebi olduğu halde nakil aracının iadesine ilişkin temyiz incelemesinin sadece katılan ... İdaresinin temyizine hasredilmesi yerinde değildir. Şöyle ki;
+
+Yargıtay Ceza Genel Kurulunun 26.11.2019 tarih ve 2016/10-543 E, 2019/668 K nolu ilamında da belirtildiği üzere, suçta kullanılan ancak müsadere edilmeksizin aracın iadesine dair hükmün, cezayı aleyhe değiştirmeme ilkesi kapsamında değerlendirilemeyeceği dikkate alındığında, işlenen suça bağlı ve suçtan ayrılmayan, sanıklar hakkında verilen mahkumiyet hükmünün sonucu doğrultusunda değerlendirilmesi gereken bir hüküm olduğu, bu nedenle de mahkumiyet hükmünün sanıklar tarafından temyiz edildiği durumlarda da temyiz incelemesine konu edilebileceği, kaldı ki 7. Ceza Dairesinin 15.09.2022 tarih ve 2021/1265 E, 2022/12357 K ile 21.09.2022 tarih ve 2021/894 E, 2022/12287 K sayılı ilamları ve bir çok ilamında da sadece sanık temyiz ettiği halde sanığın temyizine göre araç müsaderesiyle ilgili karar verildiği de gözetildiğinde, sanıklar hakkındaki mahkumiyet hükmünün temyizi kapsamında aracın iadesine ilişkin hükmün sanıkların temyizine göre de incelenmesi yerine, sadece katılan ... İdaresi vekilinin temyizine hasren nakil aracının iadesine ilişkin hükmün temyiz incelemesine konu edilmesi yönündeki çoğunluk görüşüne katılmıyorum. 02.03.2023
