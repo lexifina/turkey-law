@@ -1,0 +1,46 @@
+T.C. KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KAYSERİ TÜRK MİLLETİ ADINA
+2. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO :...
+KARAR NO : ...
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : ...
+VEKİLİ : Av. ...
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : 06/03/2023
+KARAR SONUCU : FERAGAT NEDENİYLE RED
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında gerçekleşene ticari alışverişler sonucunda davalının kendisine fatura edilerek teslim edilen ürün bedellerinin 10.428,18-TL'lik kısmını ödemediğini, buna karşı müvekkilince yapılan şifahi girişimlerin sonuçsuz kaldığını ve bunun üzerine davalı aleyhine Kayseri ... Dairesi'nin ... Esas sayılı dosyası kapsamında icra takibi başlatıldığını, davalı tarafından takibe haksız olarak itiraz edildiğini bildirerek itirazın iptali ile takibin devamına ve müvekkili lehine alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
+CEVAP: Davayı tarafa dava dilekçesi usulüne uygun olarak tebliğ edilmiş olup, davalı tarafından davaya karşı cevap verilmediğinden HMK hükümleri gereğince davanın reddini istedikleri kabul edilmiştir.
+DELİLLER VE GEREKÇE:
+Dava, taraflar arasındaki ticari ilişki kapsamında düzenlenen faturadan kaynaklı alacağın tahsili amacıyla davalı aleyhine başlatılan ve itiraz üzerine durdurulmasına karar verilen icra takip dosyasındaki itirazın iptali istemine ilişkindir.
+Kayseri ... Dairesi'nin ... Esas sayılı icra dosyasının bir suretinin celbi ile yapılan tetkikinde; alacaklısının ... ve Et Ürünleri Sanayi ve Ticaret Anonim Şirketi, borçlusunun ... Tüketim Malları Pazarlama Dağıtım Lojistik İnşaat Süt Sanayi Taahhüt İthalat İhracat Sanayii Ve Ticaret Limited Şirketi olup, ... tarihinde 10.428,18-TL üzerinden ilamsız icra takibi başlatıldığı, ödeme emrinin borçluya ... icra takibinin durdurulmasına karar verildiği anlaşılmıştır.
+Davacı vekilinin ... tarihli feragat dilekçesi verdiği, dilekçesinde müvekkillerinden aldıkları talimat üzerine davadan feragat ettiklerini ve davanın feragat nedeniyle reddine karar verilmesini talep ettiği anlaşılmıştır.
+Davalı vekilinin ise ... tarihli beyan dilekçesi verdiği, dilekçesinde davadan feragat edilmesi durumunda karşı taraftan yargılama gideri ve vekalet ücreti talepleri olmadığını beyan ettiği anlaşılmıştır.
+HMK'nun 307. maddesine göre feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir. Feragat davayı sonuçlandıran taraf işlemlerindendir. Feragat halinde mahkemece davanın reddine karar verilir.
+HMK'nun 312. maddesine göre feragat eden yargılama giderlerinden sorumludur.
+Davacı vekilinin ... tarihli dilekçesindeki davadan feragat beyanı dikkate alınarak mahkememizce feragat nedeniyle davanın reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm ihdas edilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenler ile;
+1-HMK'nın 307-312. maddeleri uyarınca davanın FERAGAT NEDENİYLE REDDİNE,
+2-Davadan feragat etme tarihi dikkate alınarak Harçlar Kanunun 22. Maddesi uyarınca alınması gereken 179,90-TL maktu karar ve ilam harcının 2/3'üne isabet eden 119,93-TL'nin dava açılırken davacı tarafından yatırılan 125,95 TL peşin harçtan mahsubu ile artan 6,02-TL harcın karar kesinleştiğinde ve talebi halinde davacıya iadesine,
+3-Davacı tarafça yapılan yargılama harç ve giderlerinin kendi üzerinde bırakılmasına,
+4-Davalı tarafça yapılan yargılama harç ve giderlerinin kendi üzerinde bırakılmasına,
+5-Davalı taraf kendisini vekil ile temsil ettirmesine rağmen ... tarihli dilekçesindeki beyanı dikkate alınarak davalı taraf lehine vekalet ücreti takdirine yer olmadığına,
+6-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-11-13. maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 1.320,00-TL arabuluculuk ücretinin (yargılama gideri) davacıdan alınarak Hazineye gelir kaydına,
+7-HMK'nun 333/1. maddesi gereğince varsa artan gider avansından kullanılmayan kısmın karar kesinleştikten sonra yatıran ilgili tarafa iadesine,
+Dair tarafların yokluğunda gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf kanun yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup anlatıldı. ...
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
