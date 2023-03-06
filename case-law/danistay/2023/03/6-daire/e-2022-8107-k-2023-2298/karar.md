@@ -1,0 +1,25 @@
+Danıştay 6. Daire Başkanlığı 2022/8107 E. , 2023/2298 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2022/8107
+Karar No : 2023/2298
+
+DAVACI : …
+VEKİLİ : Av. …
+
+DAVALI : … Bakanlığı
+
+DAVANIN ÖZETİ : 23.05.2022 tarihinde onaylanan Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin iptali ve yürütülmesinin durdurulması istenilmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakimi … raporu ile dosyadaki belgeler 2577 sayılı İdari Yargılama Usulü Kanununun 14. maddesi uyarınca incelendiktin sonra işin gereği görüşüldü:
+Dava, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 23.05.2022 tarihinde onaylanan Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istemiyle açılmıştır.
+3194 sayılı İmar Kanununun "Planların hazırlanması ve yürürlüğe konulması" başlıklı 8. maddesinin 1. fıkrasının (b) bendinde: "İmar Planları; Nazım İmar Planı ve Uygulama İmar Planından meydana gelir. Mevcut ise bölge planı ve çevre düzeni plan kararlarına uygunluğu sağlanarak, belediye sınırları içinde kalan yerlerin nazım ve uygulama imar planları ilgili belediyelerce yapılır veya yaptırılır. Planlar, plan değişiklikleri ve plan revizyonları; kayıt altına alınmak ve arşivlenmek üzere Bakanlıkça oluşturulan elektronik ortama yüklenmek ve aynı sistem üzerinden Plan İşlem Numarası almak zorundadır. Planlar, belediye meclisince onaylanarak yürürlüğe girer. Bu planlar onay tarihinden itibaren belediye başkanlığınca tespit edilen ilan yerlerinde ve ilgili idarelerin internet sayfalarında bir ay süreyle eş zamanlı olarak ilan edilir.Bir aylık ilan süresi içinde planlara itiraz edilebilir. Belediye başkanlığınca belediye meclisine gönderilen itirazlar ve planları belediye meclisi onbeş gün içinde inceleyerek kesin karara bağlar" hükmü yer almaktadır.
+Öte yandan, 2577 sayılı İdari Yargılama Usulü Kanununun "Dava açma süresi" başlıklı 7. maddesinde; dava açma süresinin, özel kanunlarında ayrı süre gösterilmeyen hallerde Danıştayda ve idare mahkemelerinde altmış gün olduğu, ilanı gereken düzenleyici işlemlerde dava süresinin, ilan tarihini izleyen günden itibaren başlayacağı, ancak bu işlemlerin uygulanması üzerine ilgililerin, düzenleyici işlem veya uygulanan işlem yahut her ikisi aleyhine birden dava açabilecekleri, yine aynı Kanunun işlem tarihinde yürürlükte olan "Üst makamlara başvurma" başlıklı 11. maddesinde, ilgililer tarafından idari dava açılmadan önce, idari işlemin kaldırılması, geri alınması, değiştirilmesi veya yeni bir işlem yapılmasının üst makamdan, üst makam yoksa işlemi yapmış olan makamdan, idari dava açma süresi içinde istenebileceği, bu başvurunun işlemeye başlamış olan idari dava açma süresini durduracağı, otuz gün içinde bir cevap verilmezse isteğin reddedilmiş sayılacağı hususu kurala bağlanmıştır.
+Anılan maddelerin birlikte değerlendirilmesinden, imar planlarına karşı, 2577 sayılı Kanunun 11. maddesi kapsamında yapılacak başvurular için, 3194 sayılı Kanunun 8/b maddesi ile özel bir itiraz süresi getirildiği anlaşılmaktadır. Bu durum karşısında, imar planlarına karşı, bir aylık askı süresi içinde 2577 sayılı Kanunun 11. maddesi kapsamında başvuruda bulunulması ve bu başvuruya idari dava açma süresinin başlangıç tarihi olan son ilan tarihinden itibaren işlem tarihi itibariyle 30 gün içinde cevap verilmeyerek isteğin reddedilmiş sayılması halinde, bu tarihi takip eden 60 günlük dava açma süresi içinde veya son ilan tarihini izleyen 30 gün içinde cevap verilmek suretiyle isteğin reddedilmesi halinde bu cevap tarihinden itibaren 60 günlük dava açma süresi içinde idari dava açılabileceği sonucuna varılmaktadır.
+Dosyanın incelenmesinden, davacıya ait Balıkesir ili, Bandırma ilçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazların da bulunduğu alanda Çevre, Şehircilik ve İklim Değişikliği tarafından 23.05.2022 tarihinde onaylanan Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin 07.06.2022- 07.07.2022 tarihleri arasında askıya çıktığı, davacı tarafından çevre düzeni planına askıda itiraz edildiği ve 31.10.2022 tarihinde Danıştay Genel Yazı İşleri Müdürlüğü kayıtlarına giren dilekçe ile bakılan davanın açıldığı anlaşılmaktadır.
+Bu bakımdan davacının çevre düzeni planına askı süresi içerisinde yaptığı itirazın son ilan tarihi olan 07.07.2022 tarihinden itibaren otuz gün içerisinde cevap verilmeyerek reddi söz konusu olduğundan bu tarihi izleyen altmış gün içerisinden (son gün 05.10.2022) dava açılması gerekirken bu süre geçirildikten sonra 31.10.2022 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenme olanağı bulunmamaktadır.
+Açıklanan nedenlerle, davanın süre aşımı yönünden reddine, peşin alınan yargılama giderlerinin davacı üzerinde bırakılmasına, artan posta gideri avansının kararın kesinleşmesinden sonra davacıya iadesine, bu kararın tebliğ tarihini izleyen 30 (otuz) gün içerisinde Danıştay İdari Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 06/03/2023 tarihinde oybirliğiyle karar verildi.
