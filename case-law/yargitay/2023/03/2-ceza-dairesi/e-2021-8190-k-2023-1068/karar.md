@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/8190 E. , 2023/1068 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlâli, kasten yaralama
+HÜKÜM :Mahkûmiyet, beraat
+
+Babaeski Asliye Ceza Mahkemesinin, 04.05.2016 tarihli ve 2015/238 Esas, 2016/427 Karar sayılı kararının, şikâyetçi sanık ... vasisi tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Karar tarihinde cezaevinde bulunup duruşmada hazır edilmeyen şikâyetçi sanık ...'in yokluğunda verilen 04.05.2016 tarihli kararın şikâyetçi sanığa 23.05.2016 tarihinde cezaevinde tebliğ edildiği, ancak gerekçeli kararda 5271 sayılı Ceza Muhakemesi Kanunu'nun 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmemesi ve usule uygun şekilde şikâyetçi sanığa herhangi bir tebligatın da yapılmadığının anlaşılması karşısında, gerekçeli kararın şikâyetçi sanığa usulüne uygun şekilde (Şikâyetçi sanığın cezaevinde olması halinde cezaevinde 5271 sayılı Kanun'un 35/3. ve 263. maddelerine uygun olarak bizzat tebliği, aksi halde sanığın son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi eklendikten ve tebliğnamede sanık ... hakkında şikâyetçi sanık ...'e yönelik kasten yaralama suçundan kurulan beraat hükmü ile ilgili görüş bulunmadığı anlaşıldığından, anılan hususlarda ek tebliğname de düzenlendikten sonra incelenmek üzere, dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.03.2023 tarihinde oy birliğiyle karar verildi.
