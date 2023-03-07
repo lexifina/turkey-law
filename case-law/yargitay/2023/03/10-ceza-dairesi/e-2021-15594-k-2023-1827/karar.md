@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2021/15594 E. , 2023/1827 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Adana Bölge Adliye Mahkemesi 16. Ceza Dairesinin, 06.05.2021 tarihli ve 2021/494 Esas, 2021/649 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü.
+
+Anayasanın 40 ıncı maddesinin ikinci fıkrası, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 34 üncü maddesinin ikinci fıkrası ve 232 nci maddesinin altıncı fıkrası gereğince, kararlar ve hükümlere karşı başvurulabilecek yasa yolları, süreleri, sürelerin ne zaman başlayacağı, başvuru mercii, şekli ve sonuçlarının, kuşkuya yer vermeyecek şekilde ilgililere açıkça bildirilmesinin gerekmesi, 5271
+sayılı Kanun'un 294 üncü maddesinin birinci fıkrasında "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır." şeklinde, aynı Kanun'un 295 inci maddesinin birinci fıkrasında ise "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir." biçiminde düzenlemeler bulunması, sanığın 01.06.2021 tarihli temyiz dilekçesinin hükmün hukuki yönüne ilişkin bir sebep içermemesi, kararın son bölümünde veya gerekçeli karar tebligat mazbatasında, temyiz başvurusunda hükmün neden dolayı bozulmasının istendiğine dair temyiz sebebi gösterilmesinin zorunlu olduğuna, gösterilmemesi halinde ise temyiz isteminin reddedileceğine dair bildirimi içeren ihtaratın yer almadığının anlaşılması karşısında; Yargıtay Ceza Genel Kurulunun 17.03.2021 tarih ve 2019/9. MD-554 Esas ve 2021/117 sayılı kararında belirtildiği üzere, hak kaybımın önlenmesi bakımından sanığa yukarıda açıklanan ilkeler doğrultusunda yapılacak meşruhatlı tebligatla, tebliğden itibaren yedi günlük süre içerisinde, yasal düzenlemeye uygun şekilde temyiz nedenleri bildirir ek dilekçe verebilecği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususunda ihtar yapılmasının gerektiği anlaşılmakla;
+
+Yukarıda belirtilen şekilde sanığa tebligatın yapıldığı tarihten itibaren 5271 sayılı Kanun'un 295 inci maddesinin birinci fıkrası uyarınca 7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin ihtaratlı tebligatın yapılarak buna ilişkin evrakın dosyaya konulması ve sanığın süresi içerisinde gerekçeli olarak hükmü temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek tebliğname ile birlikte, gerekçeli temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize iade edilmek üzere, esası incelenmeyen dosyanın Adana Bölge Adliye Mahkemesi 16. Ceza Dairesine gönderilmesi için, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+07.03.2023 tarihinde karar verildi.
