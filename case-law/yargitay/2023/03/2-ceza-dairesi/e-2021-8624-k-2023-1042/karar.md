@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2021/8624 E. , 2023/1042 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+
+... 2. Asliye Ceza Mahkemesinin, 19.04.2016 tarihli ve 2015/815 Esas, 2016/247 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Katılan sıfatını alabilecek şekilde zarar gören ve davaya katılma hakkı bulunan ... Bakanlığı’nın, 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, suçtan zarar gören kuruma kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı Kanun'un 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle suçtan zarar gören kurumun sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında; yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen suçtan zarar gören kuruma gerekçeli kararın usulüne uygun olarak tebliğ edilmesi sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz etmemesi halinde ise sanığın temyizine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, oy birliğiyle, 07.03.2023 tarihinde karar verildi.
