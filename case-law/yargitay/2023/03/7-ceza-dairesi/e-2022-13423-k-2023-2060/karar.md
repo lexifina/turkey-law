@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2022/13423 E. , 2023/2060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, eşya müsaderesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık adına kargo kolisi ile sabun kolileri arasına gizlenmiş halde kaçak sigara geleceği ihbarı üzerine kolluk görevlileri tarafından ilgili kargo şubesi önünde yapılan kontrolde bir araca hakkında beraat kararı verilip kesinleşen İbrahim ... isimli şahsın kolileri yüklediğinin görülmesi üzerine şahsa kolilerde ne olduğu sorulduğunda abisi olan sanık ...'e ait kolilerde sigara olduğunu beyan etmesi üzerine rızaen teslim ettiği kolilerde yapılan incelemede 1680 paket kaçak sigarala ele geçirilmesi şeklinde gerçekleşen olayda; sanığın savunmasında suça konu sigarları içmek için aldığını beyan etmesi, suça konu sigarların ele geçirildiği kargo aracında ve kolierde arama yapılmasına dayanak teşkil eden mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, Anayasa'nın 38/2., 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı cihetle, sanığın atılı suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.03.2023 tarihinde oy birliğiyle karar verildi.
