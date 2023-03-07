@@ -1,0 +1,26 @@
+4. Ceza Dairesi 2021/924 E. , 2023/15785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilerek gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkeme kararı ile sanığın 06.11.2013 tarihinde işlediği kasıtlı suçtan mahkum olup kesinleşmesi nedeniyle, açıklanması geri bırakılan hüküm aynen açıklanarak sanık hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, anılan maddenin 62 nci maddesinin birinci fıkrası uyarınca, 6.080,00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteğinin; hakkında verilen hükmün açıklanmasının geri bırakılması kararının açıklanmasına esas ihbara konu suçu tarafların kendisini tahrik etmeleri nedeniyle işlediğini bu nedenle hakkında verilen mahkûmiyet hükmünün kaldırılarak beraatine karar verilmesini ve resen görülecek nedenlerle hükmün bozulması talebine yönelik olduğu anlaşılmıştır.
+III. OLAY VE OLGULAR
+Sanığın katılanın odasına görüşmek için gittiğinde aralarında çıkan tartışmada katılana yönelik "Barlardan, pavyonlardan çıkmıyorsun, alkolsüz gezmiyorsun, 17'lik kızlarla neler yaptığını herkes biliyor." şeklindeki sözlerle hakaret ettiği iddiasıyla hakkında açılan davada sanığın atılı suçu işlediği Yerel Mahkemece kabul olunmuştur.
+IV. GEREKÇE
+A. Sanığın Temyiz Nedenleri Yönünden
+Mağdurun aşamalardaki iddialarının tanıklar ... ile ...'nin aşamalardaki beyanları ile doğrulanması karşısında sanığın mahkûmiyetine dair ve sanık hakkında daha önceden hükmün açıklanmasının geri bırakılmasına karar verildiği ve sanığın denetim süresi içerisinde yeniden suç işlediği anlaşıldığından, Mahkemece, 5271 sayılı Kanun'un 231 inci maddesinin 11 inci fıkrası gereğince sanık hakkındaki hüküm açıklandığından, hakkında 5237 sayılı Kanun'un 50, 51 ve 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrasının uygulanmasına yer olmadığına dair Mahkemesinin inanç ve takdirinde hukuka aykırılık bulunmadığı anlaşılmıştır.
+B. Sair Temyiz Sebepleri Yönünden
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre yapılan incelemede, sanığın bozma sebebi dışındaki temyiz istemleri ile vesair nedenler yerinde görülmemiştir.
+Ancak,
+1. Sanığın aşamalarda, mağdurun kendisi hakkında "O... eşini sürdürdüm..." şeklinde konuştuğunu duyması üzerine görüşmek için mağdurun yanına gittiği şeklindeki savunmalarının tanık ...'nin soruşturma aşamasında sanığın bu sözleri söyleyerek sonrasında mağdura hakaret ettiği şeklinde ve mağdur tarafından da yargılama aşamasında sanığın odasına gelerek hakkımda dedikodu yapıyormuşsun dediği şeklinde kısmen doğrulanması karşısında, olayın çıkış nedeni ve gelişmesi değerlendirilerek sonucuna göre 5237 sayılı Kanun'un 129 uncu maddesinde düzenlenen haksız tahrik hükmünün uygulanıp uygulanmayacağının tartışılmaması,
+2. 28.06.2014 tarih ve 6545 sayılı Kanun'un 81 inci maddesi ile değişik 5275 sayılı Kanun'un 106 ncı maddesinin üçüncü fıkrası uyarınca, adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verilebilecek olması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde para cezasının ödenmemesi halinde kalan cezanın hapse çevrilmesine karar verilmesi,
+3. 17.10.2019 gün ve 7188 sayılı Kanun'un 24 üncü maddesiyle değişik 5271 sayılı Kanun'un 251 inci maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun'a 7188 sayılı Kanun'la eklenen geçici 5 inci maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38 inci maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 sayılı Kanun'un 251 inci maddesinin birinci fıkrası kapsamına giren suç yönünden; Anayasa'nın 38 inci maddesi ile 5237 sayılı Kanun'un 7 ve 5271 sayılı Kanun'un 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Nedenleriyle bozmayı gerektirmiştir.
+V. KARAR
+Gerekçe bölümünün (B) bendinde açıklanan nedenlerle, Yerel Mahkemenin kararına yönelik sanığın temyiz istemleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+07.03.2023 tarihinde karar verildi.
