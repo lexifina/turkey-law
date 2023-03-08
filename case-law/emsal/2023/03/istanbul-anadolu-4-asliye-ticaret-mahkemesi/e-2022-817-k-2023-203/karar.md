@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/817 Esas
+KARAR NO : 2023/203
+
+TALEP : Öz Sermaye Tespiti
+TALEP TARİHİ : 13/10/2022
+KARAR TARİHİ : 08/03/2023
+Mahkememizde görülmekte olan Öz Sermaye Tespiti talebiyle yapılan yargılama sonucunda;
+GEREĞİ GÖRÜŞÜLDÜ, DÜŞÜNÜLDÜ:
+1-Talep: Talep eden vekili, talep dilekçesinde özetle, müvekkili şirketin yazılım geliştirme ve danışmanlık şirketi olarak faaliyet gösterdiğini, -----numaralı yazısına konu----- isimli projeyi başarıyla tamamladığını, ilgili yazılım programının tescilli sahibi bulunduğunu, yazılım Programının Mahkememizce bilirkişi marifetiyle değerinin tespit edilerek şirkete ayni sermaye olarak konulması için şirket merkezinde tüm şirket hissedarlarınca karar alındığını, karar gereğince müvekkili şirket adına tescilli -----numaralı ------yazısına konu -------isimli yazılım programının değerinin mahkemece bilirkişi marifetiyle tespit edilmesini talep etmiştir.
+TALEBİN TESPİTİ, DELİLLER, DELİLLERİN TARTIŞILMASI VE DEĞERLENDİRİLMESİ, HUKUKİ NEDENLER VE SONUÇ:
+Talep, TTK'nin 343. maddesi gereğince davacı şirkete ayni sermaye olarak konulmak istenen fikri mülkiyet hakkı değerinin biçilmesi istemine ilişkindir.Buna göre, Mahkememizce incelenecek konuların "İsteme konu davacının maliki olduğu yazılım programının------Asliye Ticaret Mahkemelerinin yetkili olduğu ilçelerde kurulacak veya kurulmuş olan şirketlere ayni sermaye olarak konulmasının mümkün olup olmadığı, mümkünse değerinin ne kadar olduğu, bu konuda düzenlenen bilirkişi raporunun TTK'nin 342-343. Maddelerine uygun şekilde düzenlenip düzenlenmediği" noktalarında toplandığı tespit olunmuştur. TTK'nin 342. Maddesi gereğince, üzerlerinde sınırlı ayni bir hak, haciz ve tedbir bulunmayan, nakden değerlendirilen, devrolunabilen, fikri mülkiyet hakları ile sanal ortamlar da dahil mal varlığı unsurları ayni sermaye olarak konulabilir.Kurulacak şirketin anonim şirket olması halinde ise sermayenin taahhüt yoluyla arttırımı halinde ayni sermaye konulmasına ilişkin TTK 342 ve 343 maddeleri uygulanır (TTK m.459/3).TTK'nin 342. maddesine göre ise, ancak üzerinde sınırlı ayni bir hak, haciz ve tedbir bulunmayan, nakden değerlendirilebilen ve devrolunabilen mal varlığı unsurları ayni sermaye olarak konulabilir.Belirtilen kanun maddeleri kapsamında, ayni sermaye olarak konulacak olan yazılım programının değerinin tespiti için bilirkişi Bilgisayar Mühendisi -------- tarafından düzenlenen ve 07.03.2023 tarihinde teslim edilen bilirkişi raporuna göre,-------- programının değerinin 19.200.000,00 TL olduğunun tespit ve takdir edildiği anlaşılmıştır.
+Dosya kapsamında yazılım programı üzerinde sınırlı ayni bir hak, haciz ve tedbir bulunmadığı anlaşılmıştır.Bu açıklamalar ışığında bilirkişi tarafından düzenlenen 07/03/2023 tarihli raporun TTK'nin 343. Maddesindeki kriterlere uygun olduğu anlaşılmakla,------ programının toplam değerinin 19.200.000,00 TL olarak belirlenen 07/03/2023 tarihli bilirkişi raporunun, merkezi ------- Asliye Ticaret Mahkemelerinin yetkili olduğu ilçelerde kurulacak veya kurulmuş olan şirketlere ayni sermaye olarak konulmak üzere onaylanmasına karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+
+K A R A R : Yukarıda açıklanan nedenlerle,
+1-Talebin KABULÜ ile, "------- isimli yazılım programının toplam değerini 19.200.000,00 TL olarak belirleyen 07/03/2023 tarihli bilirkişi raporunun merkezi -------- Asliye Ticaret Mahkemelerinin yetkili olduğu ilçelerde kurulacak veya kurulmuş olan şirketlere ayni sermaye olarak konulmak üzere ONAYLANMASINA,
+2-Harçlar Kanununa göre alınması gerekli 179,90 TL harcın davacı tarafından peşin yatırılan 80,70 TL harçtan mahsubu ile bakiye 99,20 TL harcın davacıdan alınarak Hazineye gelir kaydına,
+3-Davacı tarafından sarf edilen yargılama giderlerinin üzerinde bırakılmasına,
+4-Dosyada mevcut gider avansının karar kesinleştiğinde davacıya iadesine,Dair, dosya üzerinden yapılan inceleme sonucunda TTK'nin 343. Maddesinin son cümlesi uyarınca kesin olarak oy birliğiyle karar verildi.
