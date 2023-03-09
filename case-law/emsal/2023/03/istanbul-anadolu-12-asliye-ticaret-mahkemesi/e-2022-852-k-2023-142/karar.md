@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/852 Esas
+KARAR NO : 2023/142
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 09/11/2022
+KARAR TARİHİ : 09/03/2023
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; davalının müvekkili şirketin----- numaralı abonesi olduğunu, davalının ----- sözleşme hesap numaralı, ------ numaralı tesisattaki elektrik enerjisi kullanımı neticesinde tahakkuk eden faturalara konu borcu müvekkiline ödemediğini, ödenmeyen fatura bedellerinin tahsili amacıyla------ Esas sayılı dosyası üzerinden ilamsız icra takibi başlatıldığını, borçlu davalının itirazı üzerine takibin durduğunu bildirdiğinden bahisle icra dosyasına yapılan itirazın iptali ile takibin aynen devamına karar verilmesini talep ve dava etmiştir.
+İNCELEME ve GEREKÇE:
+Dava hukuki itibariyle; İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasıdır.
+6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar asliye ticaret mahkemelerince görülerek karara bağlanır. Diğer taraftan aynı düzenleme gereğince, asliye ticaret mahkemeleri ile diğer hukuk mahkemeleri arasındaki ilişki, 6762 sayılı Türk Ticaret Kanunu’ndan ve 6102 sayılı Türk Ticaret Kanunu’nun 6335 sayılı Kanun'la yapılan değişiklikten önceki halinden farklı olarak iş bölümü ilişkisi değil, görev ilişkisidir. Göreve ilişkin düzenlemeler, 6100 sayılı Hukuk Muhakemesi Kanunu'nun 1. maddesi uyarınca kamu düzenine ilişkin olduğundan ilk derece mahkemeleri, bölge adliye mahkemeleri ve temyiz incelemesi aşamasında Yargıtay’ca re'sen incelenir.Somut olayda uyuşmazlığın, itirazın iptali davası olduğu ve davalının tacir sıfatı bulunmadığı, uyuşmazlığın mutlak ticari dava olmadığı, davalının tacir olmaması nedeniyle nispi ticari dava niteliği taşımadığı, taraflar arasında sözleşme bulunması nedeniyle tüketici ilişkisi bulunduğu, uyuşmazlığın Tüketici Mahkemesinde görülüp sonuçlandırılması gerektiğinden görevsizlik kararı verilmesi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin GÖREVSİZLİĞİNE, bu nedenle 6100 sayılı HMK'nın 115/2. Maddesi uyarınca dava şartı noksanlığından davanın usulden REDDİNE,
+2-Taraflardan birinin, karar süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmesi halinde dosyanın görevli ------- Tüketici Mahkemesi'ne gönderilmesine,
+3-Yasal süre içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesi talep edilmediği takdirde, Mahkememize davanın açılmamış sayılmasına karar verileceğinin iş bu kararın tebliği ile İHTARINA,
+4-Dava dosyasının talep üzerine gönderilmesi halinde yargılama giderlerine görevli mahkemece hükmedilmesine,
+5- Sair hususların gerekçeli kararda hüküm altına alınmasına,Dair, davacı vekilinin yüzüne ve davalı asilin yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile----- Bölge Adliye Mahkemesi'ne istinaf yolunun açık olduğu, istinaf dilekçesinde istinaf edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde kararın istinaf edilmemesi halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle açık duruşmada verilen karar açıkça okunup usulen anlatıldı.
