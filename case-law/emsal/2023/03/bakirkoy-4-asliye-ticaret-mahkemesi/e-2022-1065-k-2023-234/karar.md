@@ -1,0 +1,41 @@
+T.C. BAKIRKÖY 4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/1065 Esas
+KARAR NO : 2023/234
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 05/12/2022
+KARAR TARİHİ : 08/03/2023
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 10/03/23
+
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA; Davacı vekili dava dilekçesinde özetle; İhyası talep edilen ... Sanayi Ticaret Limited Şirketi'ne karşı müvekkili ... tarafından Bakırköy ... İş Mahkemesi'nin ... Esas sayılı dosyası ile hizmet tespiti davası açıldığını, mezkur şirkete tebligat yapılamadığından Bakırköy ... İş Mahkemesi'nin ... Esas sayılı dosyasında taraflarına süre verilerek davalı şirketin ihyası için dava açmalarının istendiğini, açıklanan tüm bu sebeplerle...'nde kayıtlı ... Ticaret Limited Şirketi unvanlı şirketin tüzel kişiliğinin ihyasına karar verilmesini istemiştir.
+CEVAP:Davalı... vekili cevap dilekçesinde özetle; Mahkemece, davanın kabulüne kanaat getirilmesi hâlinde; Yargıtay içtihatları gereğince, sermaye artırım yükümlülüğünü yerine getirmediği için ticaret sicilinden re'sen terkin edilen şirketin, tekrar ticari faaliyetlerine devam edebilecek şekilde ihyasına (ek tasfiyesine) karar verilmesi mümkün olmadığından; taleple bağlı kalınarak Bakırköy ... İş Mahkemesi'nin ... Esas sayılı dosyası ile sınırlı olarak dava konusu şirketin ek tasfiyesine karar verilebileceğini ve tasfiye memuru atanması gerektiğini; Ticaret Sicili Müdürlüğü'nün, TTK. m.32 ve Ticaret Sicili Yönetmeliği m.34 hükmü çerçevesinde işlem yaptığını, müvekkili Ticaret Sicili Müdürlüğünün resen terkin işlemini, “6102 sayılı Kanunun Geçici 7’nci maddesi”, “Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ’in 5’inci maddesi”, “6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 20/1 maddesi” ve “Anonim ve Limited Şirketlerin Sermayelerini Yeni Asgari Tutarlara Yükseltmelerine ve kuruluşu ve Esas Sözleşme Değişikliği İzne Tabi Anonim Şirketlerin Belirlenmesine İlişkin Tebliğ’in 7. maddesi” kapsamında olduğunu, tesis edilen işlemde hukuka aykırılık bulunmadığını, 6102 sayılı Türk Ticaret Kanunu Geçici 7'nci Maddenin 15'nci fıkrasının, "Ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuk menfaatleri bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir." hükmüne haiz olduğunu, müvekkili ... , mahkeme hükmü olmaksızın bir şirketi tekrar sicile tescil yükümlülüğü bulunmadığını, söz konusu şirketin ihyası istendiğini, “Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ”in 16’ncı maddesinin 2’nci fıkrasında yer alan “Bu Tebliğ hükümlerine göre, ticaret sicilinden kaydı silinen şirket veya kooperatiflerin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir.” hükmü gereğince, bu işlemin madde hükmünde de belirtildiği üzere ancak bu hususta mahkemeye başvurulmak suretiyle gerçekleştirileceğini, müvekkilinin davanın açılmasına sebep olmadığını bu nedenle “yargılama giderleri” ve “vekalet ücreti”nden sorumlu tutulamayacağını, Yargıtay içtihatları gereğince sermaye artırımı yükümlülüğünü yerine getirmediği için ticaret sicilinden resen terkin edilen şirketin, tekrar ticari faaliyetlerine devam edebilecek şekilde ihyasına (ek tasfiyesine) karar verilmesi mümkün olmadığından; taleple bağlı kalınarak sınırlı olarak dava konusu şirketin ihyasına (ek tasfiyesine) karar verilebileceğini ve tasfiye memuru atanması gerektiğini, açıklanan tüm bu nedenlerle; müvekkili Müdürlük aleyhine yargılama giderleri ve vekâlet ücretine hükmedilmemesine karar verilmesini istemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, ... İmalat Sanayi Ticaret Ltd. Şti'nin ihyasına ilişkindir.
+... 'nün 03/01/2023 tarihli yazı cevabı dosya arasına alınmıştır.
+Bakırköy ....İş Mahkemesinin ... Esas sayılı dosyasının evrak suretleri dosya arasına alınmıştır.
+... İmalat Sanayi Ticaret Ltd. Şti'nin yetkilisi ... 'nun 16/09/2020 tarihinde vefat ettiği anlaşılmış, ... 'ya ait nüfus kayıt örneği dosya arasına alınmıştır.
+İhyası istenen ... Sanayi Ticaret Ltd. Şti'nin İstanbul Ticaret Sicil Memurluğunun ... sicil numarasında kayıtlı olduğu, şirketin 07/07/2014 tarihinde TTK geçici 7.maddesi kapsamında resen terkin edildiği anlaşılmıştır.
+6102 sy TTK'nın geçici 7.maddesinin 15.fıkrası son cümlesi uyarınca, şirket alacaklıları ve hukuki menfaat bulunanalar haklı sebeplerle dayalı olarak silinme tarihinden itibaren 5 yıl içerisinde mahkemeye başvurarak şirketin ihyasını isteyebilirler. Eldeki dava ihyası istenen şirketin sicilden resen terkin edildiği 07/07/2014 tarihinden itibaren 5 yıllık hak düşürücü süre dolduktan sonra dava 05/12/2022 tarihinde açılmıştır. Şu halde davanın açıldığı tarihte anılan madde uyarınca dava açma süresi dolmuş ise de, davalı ... TTK'nın geçici 7.maddesi kapsamında kalmayan bir şirket hakkında bu maddeyi işlettiği ve usulüne uygun olarak şirkete ve yetkililerine tebliğ yapıldığını ispat edemediğinden yasada öngörülen 5 yıllık hak düşürücü sürenin somut olayda uygulanması mümkün görülmemiştir.
+Davalı ... münfesih olma sebebinin ortadan kaldırılması için ihtarname hazırlandığı ve ihtarnamenin ticaret sicil gazetesinde yayınlandığı ancak ihtarın şirkete ve yetkililere tebliğ edildiğine ilişkin belgelerin istenmesine rağmen ticaret sicil müdürlüğü tarafından dosyaya sunulmadığı, yasal zorunluluk olmasına rağmen şirket ve şirket yetkilisine tebligat yapılmadan ilan ile yetinilerek terkin işleminin yapıldığı, buna göre davalı ... işleminin usulsüz olduğu, ihyası talep edilen şirket aleyhine açılan davanın sonuçlandırılması için şirketin ihyasının zorunlu olmasına göre davacının hukuki yararının bulunduğu gözetilerek, davanın kabulüne karar vermek gerekmiştir.
+Şirket yetkilisi ... 'nun 16/09/2020 tarihinde vefat etmesi nedeni ile şirketin ortağ ... 'ın tasfiye memuru olarak atanmasına karar vermek gerekmiş, davalı ticaret sicil müdürlüğü 6102 sy TTK'nın geçici 7.maddesinde öngörülen usul ve şartlar gerçekleşmeden ihyası istenen şirketi ticaret sicilden resen terkin ettiği, bu durumda davalı ... nün usulsüz terkin işlemi ile işbu davanın açılmasına sebebiyet verdiği gözetilerek, davalı ... aleyhine yargılama gideri ve vekalet ücretine hükmedilmesine karar verilmesi gerektiği sonucuna varılarak, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Gerekçesi gerekçeli kararda açıklanacağı üzere;
+1-Davanın KABULÜ ile;
+İstanbul Ticaret sicilinin ... numarasında kayıtlı iken resen terkin edilen ... Sanayi Ticaret Limited Şirketi'nin tüzel kişiliğinin, Bakırköy .... İş Mahkemesinin ... Esas sayılı dosyasında ve verilecek kararın infazı ile sınırlı olmak kaydı ve şartıyla İHYASINA, şirketin önceki ortağı ... 'ın tasfiye memuru olarak atanmasına,
+2-Karar tarihinde yürürlükte bulunan harçlar tarifesi uyarınca alınması gereken 179,90-TL maktu karar ve ilam harcından, peşin alınan 80,70-TL harcın mahsubu ile bakiye 99,20-TL harcın, davalı ... den tahsili ile hazineye irat kaydına,
+3-Davacı tarafından yapılan 80,70-TL başvuru harcı, 80,70-TL peşin harç ile 76,00-TL yargılama gideri olmak üzere toplam 237,40-TL'nin davalı ... tahsili ile davacıya verilmesine,
+4-Davacı yargılama sırasında kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan AAÜT uyarınca takdir edilen 9.200,00 TL maktu vekalet ücretinin davalı ... den tahsili ile davacıya verilmesine,
+5-Kullanılmayan gider avansının 6100 Sayılı HMK 333. maddesi uyarınca kararın kesinleşmesinden sonra yatırana iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda gerekçeli kararın tebliğinden itibaren iki hafta içinde mahkememize verilecek veya başka bir mahkeme aracılığıyla gönderilecek dilekçe ile İstanbul Bölge Adliye Mahkemesi İlgili Hukuk Dairesi nezdinde istinaf kanun yolu açık olmak üzere oybirliği ile verilen açıkça okunup usulen anlatıldı. 08/03/2023
+
+Başkan ...
+e-imzalıdır.
+Üye ...
+e-imzalıdır.
+Üye ...
+e-imzalıdır.
+Katip ...
+e-imzalıdır.
