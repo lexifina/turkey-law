@@ -1,0 +1,44 @@
+Danıştay 3. Daire Başkanlığı 2022/4122 E. , 2023/736 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2022/4122
+Karar No : 2023/736
+
+TEMYİZ EDEN (DAVALI): … Vergi Dairesi Müdürlüğü
+VEKİLİ: Av. …
+
+KARŞI TARAF (DAVACI): …
+VEKİLİ: Av. …
+
+İSTEMİN KONUSU: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararına yöneltilen istinaf başvurusuna ilişkin … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı adına, 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca 19/10/2015 tarihinde ticaret sicilinden kaydı re'sen silinen … Makina Petrol Petrol Ürünleri Gıda İnşaat Taahhüt İthalat İhracat Sanayi Ticaret Limited Şirketi hakkında düzenlenen vergi inceleme raporuna dayanılarak kanuni temsilci sıfatıyla 2012 yılının Eylül dönemi için re'sen salınan üç kat vergi ziyaı cezalı katma değer vergisinin kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Uyuşmazlık konusu döneme ilişkin cezalı verginin 31/12/2017 tarihine kadar tebliğ edilmesi gerekirken 18/03/2021 tarihinde tebliğ edildiği dikkate alındığında, zamanaşımına uğradığı sonucuna ulaşıldığı gerekçesiyle dava konusu tarhiyat kaldırılmıştır.
+Bölge İdare Mahkemesi kararının özeti: Tarhiyatın doğrudan kanuni temsilciler adına yapılabilmesinin, asıl mükellefin tasfiye edilmesi ve tüzel kişiliğinin ticaret sicilinden silinmiş olması koşuluna bağlandığı, tasfiye ve iflas hallerinde ticaret şirketlerinin mükellefiyetlerinin sona erdirilmesinde sürecin, Türk Ticaret Kanunu ve Kurumlar Vergisi Kanunundaki işlemler yerine getirilerek tasfiye edilme veya iflasın kapanmasının tescil ve ilan edilmesinden sonra tüzel kişiliğin ticaret sicili kayıtlarından terkin edilmesiyle gerçekleşeceği ancak davacının kanuni temsilcisi olduğu … Makina Petrol Petrol Ürünleri Gıda İnşaat Taahhüt İthalat İhracat Sanayi Ticaret Limited Şirketi'nin 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca yapılan ihtar ve Türkiye Ticaret Sicil Gazetesi'nde yayınlanan ilana rağmen süresi içerisinde bildirimde bulunulmadığından 19/10/2015 tarihinde ticaret sicilinden re'sen silindiği yani 5520 sayılı Kurumlar Vergisi Kanunu'nun 17. maddesinin 9. fıkrasında yer verilen tasfiye süreci takip edilerek tasfiyesinin sonlandırılmadığı, bu durumda, tasfiyeye girmeksizin 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca re'sen kaydı silinen şirket kanuni temsilcisi hakkında 5520 sayılı Kanun'un 17. maddesinin 9. fıkrasında öngörülen tasfiye koşulu gerçekleşmediği dikkate alındığında yapılan tarhiyatta hukuka uygunluk görülmediği gerekçesiyle istinaf başvurusu reddedilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davacının kanuni temsilcisi olduğu şirket adına daha önce tarhiyat yapıldığı ancak şirketin tüzel kişiliği sona erdiğinden bu kez davacı adına yapılan tarhiyatta hukuka aykırılık bulunmadığı ileri sürülerek kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Temyize konu kararın hukuka uygun olduğu belirtilerek istemin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Temyiz istemine konu Vergi Dava Dairesi kararının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de ilgili Vergi Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 09/03/2023 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X)-KARŞI OY :
+5520 sayılı Kurumlar Vergisi Kanunu'nun "Tasfiye" başlıklı 17. maddesinde tasfiyeye giren şirketler için tasfiye dönemleri, tasfiye beyannamelerinin verilmesi, tasfiye kararının tespiti ve tasfiye memurlarının sorumluluğu ile ilgili düzenlemelere yer verilmiş, maddeye 5904 sayılı Kanun'un 6. maddesiyle eklenen ve 03/07/2009 tarihinde yürürlüğe giren 9. fıkrayla, tasfiye edilerek tüzel kişiliği ticaret sicilinden silinmiş olan mükelleflerin tasfiye öncesi ve tasfiye dönemlerine ilişkin olarak salınacak her türlü vergi tarhiyatı ve kesilecek cezaların, müteselsilen sorumlu olmak üzere; tasfiye öncesi dönemler için kanuni temsilcilerden, tasfiye dönemi için ise tasfiye memurlarından herhangi biri adına yapılacağı kurala bağlanmıştır.
+6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesinde, maddede belirtilen hâlleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri ve ticaret sicilinden kayıtlarının silinmesinin, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılacağı hükme bağlanmış olup maddede geçen şirket ve kooperatifler için kendine özgü bir tasfiye ve ticaret sicilinden silinerek tüzelkişiliğin sona erme süreci öngörülmüştür.
+Kanun koyucunun 6102 sayılı Kanun'un geçici 7. maddesi uyarınca ticaret sicilinden silinen şirketlerin hesap ve işlemlerinin incelenmesi sonucu sicilden silinmeden önceki dönemler için salınacak vergileri 5520 sayılı Kurumlar Vergisi Kanunu'nun 17. maddesinin 9. fıkrası kapsamının dışında bırakmayı amaçladığı düşünülemeyeceğinden, ticaret sicilinden silinme şartının gerçekleştiği olayda kanuni temsilci olan davacı adına silinme öncesi dönem için tarhiyat yapılabileceğinden, uyuşmazlığın esası incelenerek karar verilmesi gerektiği oyuyla Karara katılmıyorum.
