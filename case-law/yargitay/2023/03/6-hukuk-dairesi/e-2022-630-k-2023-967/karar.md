@@ -1,0 +1,67 @@
+6. Hukuk Dairesi 2022/630 E. , 2023/967 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+HÜKÜM/KARAR : Asıl Dava Kısmen Kabul, Birleşen Dava Ret
+
+Taraflar arasında İlk Derece Mahkemesinde görülen temyiz incelemesinden geçen tazminat davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+
+İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kısmen kabulüne, birleşen davanın reddine karar verilmiştir.
+
+İlk Derece Mahkemesi kararı asıl ve birleşen davada davacı tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+1-Asıl davada davacı vekili dava dilekçesinde özetle; davacı müvekkili ile davalı arasında 28/11/2011 tarihli kat karşılığı inşaat sözleşmesi düzenlendiği, davalı tarafın daha sonra sözleşmedeki daire dağılımını kendi lehine olacak şekilde değiştirdiğini, kendisine iyi cephelerde daire düşürme girişiminde bulunduğunu, bunun için Ankara 8. Asliye Hukuk Mahkemesinde açtığı davanın reddedildiğini, daha sonra davalının 28/11/2011 tarihli sözleşmeden dönme konusunda ihtarname gönderdiğini, müvekkilinin noter kanalıyla verdiği cevapta sözleşmeyi fesih beyanını tazminat hakları saklı kalmak kaydıyla kabul ettiğini, bu nedenle davacının uğradığı kira kaybı zararı için 24.500,00 TL, davalı ödemediği için davacının ödemek zorunda kaldığı Emlak Vergisi bedeli 752,03 TL, arsayı aynı şartlarla başka bir müteahhite verip sözleşme gereği davacıya düşen 5 daireyi teslim alıncaya kadar davacının mahrum kalacağı sürenin kira geliri için 77.500,00 TL ve sözleşmenin 7. maddesi gereği davacıya ödenmesi gereken 10.000,00 TL alacak bedelinden, fazlaya ilişkin haklar saklı kalmak kaydıyla 10.000,00 TL'sinin temerrüt tarihinden işleyecek avansı faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+2-Yargıtay (kapatılan) 15. Hukuk Dairesinin 28.06.2018 tarihli bozma ilamından sonra açılan birleşen davada, davacı vekili, dava dilekçesinde müvekkilinin davalı tarafa Ankara 24. Asliye Hukuk Mahkemesinin 2014/326 Esas sayılı dava dosyası ile dava açtığını ve mahkemeye sunulan bilirkişi raporuna göre davayı ıslah ettiklerini, mahkeme kararını Yargıtay'ın, lehine bozduğunu ve mahkemenin 2019/406 Esas sayılı dosya numarası ile dosyayı tekrar incelemeye aldığını ve gelen yeni raporun neticesinde daha önceki taleplerinin artırılması gerektiğinden ek dava açtıklarını, bilirkişi raporunda müvekkilinin mahrum kaldığı kira bedelini 11.258,33 TL ve müvekkilinin kesilen ağaçlarının bedelinin de 5.656,00 TL olarak tespit edildiğini, işbu sebeple de dava dilekçelerindeki talepleriyle ilgili 1,00 TL olan taleplerinden kalan 16.913,33 TL alacağı işbu dava ile talep ettiğini, işbu davanın bilirkişi raporu neticesinde açtıkları ek dava olduğundan usul ekonomisi açısından Ankara 24. Asliye Hukuk Mahkemesinin 2019/406 Esas sayılı dosyası ile birleştirilmesini talep etmiştir.
+II. CEVAP
+1-Davalı vekili cevap dilekçesinde özetle; sözleşmenin bozulmasında davacı tarafın kusurlu olduğunu, davalı ile akdettiği sözleşmeden daha fazlası için teklif alan davacının sözleşmeyi kendisi açısından zarar görmeden feshetmek ve sonradan teklif verenlerle daha iyi şartlarda sözleşme yapabilmek için büyük gayretler içine girdiğini, sözleşme ile beklenilen yararın kalmadığına kanaat getirildiğinden sözleşmeden dönüldüğünün davacıya bildirildiğini, davacının da bu hususu kabul ettiğini, davacının taleplerinin haksız olduğunu, kendilerinin de takas ve mahsup talebinde bulunduklarını belirterek davanın reddini ve eksik harcın ikmal edilmesini savunmuştur.
+2-Davalı vekili birleşen davada verdiği cevap dilekçesinde davalının taleplerinin dava tarihi itibariyle zamanaşımına uğramış olup davanın öncelikle zamanaşımı nedeniyle reddi gerektiğini savunmuştur.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 21.06.2016 tarih ve 2014/236 Esas, 2016/294 Karar sayılı kararı ile davanın kısmen kabulüne, 9.998,00 TL cezai şart bedelinin 13.03.2014 temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınıp davacıya ödenmesine, 2.621,71 TL Emlak Vergisi alacağının davalıdan alınıp davacıya verilmesine karar verilmiştir.
+
+IV. BİRİNCİ BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+A. Birinci Bozma Kararı
+1-İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içerisinde taraf vekilleri temyiz isteminde bulunmuştur.
+2-Yargıtay (kapatılan) 15. Hukuk Dairesinin 2018/984 Esas, 2018/2764 Karar sayılı ilamı ile davacının temyiz itirazlarıyla ilgili olarak "davada, diğer talepler yanında sözleşme ile birlikte arsa üzerindeki yıkılan konutun ve kesilen ağaçların değeri ile binanın yıkımı nedeniyle elde edilemeyen kira geliri bedeli de istenilmiştir. Gerçekten Yargıtay Hukuk Genel Kurulunun 27.02.1985 gün ve 1983/15-74 Esas, 1985/254 Karar sayılı ilâmında da belirtildiği üzere arsadaki evin yıkılmasında uğranılan zarar, evin enkaz bedeli değil kaybedilen şeyin objektif değeri ile bu yıkım nedeniyle elde edilemeyen kira gelirinin toplamıdır. Bu nedenle davacı arsa sahibi, yüklenicinin fesihte kusurlu olması nedeniyle yıkılan bina sebebiyle yıkım tarihinden fesih tarihine kadar elde edemediği kira geliri ve kaybedilen şeyin objektif değerini talep edebilir. Ne var ki; davacının bu yöndeki isteminin tamamı reddedilmesine rağmen davacı yıkılan evin objektif değeri ile ilgili talep yönünden verilen ret kararını temyize getirmemiştir. 6100 sayılı HMK’nın 371. maddesine göre temyiz incelemesinin kamu düzenine ilişkin hususlar ve re’sen incelebilecek hususlar dışında temyiz sebepleriyle bağlı olarak yapılması gerekir. Bu durumda hükme esas alınan bilirkişi raporunu düzenleyen bilirkişi kuruluna sözleşme konusu taşınmazda varlığı ispat edilip kesilen ağaçlar nedeniyle davacının talep edebileceği ağaçların objektif değeri ve o arsadaki binanın yıkımı nedeniyle davacının yıkım tarihinden fesih tarihine kadar elde etmekten mahrum kaldığı kira geliri hesaplattırılıp, hesaplanacak miktarın hüküm altına alınması gerekirken (temyiz sebebiyle sınırlı olarak) bu kalemler yönünden talebin reddi doğru olmamıştır" gerekçesiyle, davalı yüklenicinin temyiz itirazlarıyla ilgili olarak ise "Sözleşmeye göre (m.5) sözleşmeden sonraki döneme ait emlak vergilerini ödeme yükümlülüğü davalı yükleniciye aittir. Ancak sözleşme taraf iradelerinin birleşmesiyle feshedilmiştir. Sözleşmenin fesihle sonlanması halinde de sözleşmede aksine hüküm bulunmadığından taraflar aldıklarını diğer tarafa vermek zorundadırlar. Davalı yüklenici sözleşmenin imzalanmasından sonra emlak vergisini ödemiş olsaydı dahi bunu fesihten sonra arsa sahibinden geri istemesi mümkün olduğundan, yüklenicinin ödemediği emlak vergisinin feshe rağmen kendisinden talep edilmesi imkanı yoktur. Bu alacakla ilgili isteminde reddine karar verilmesi gerekirken kabulü usul ve yasaya aykırı olmuştur. Yine hükme esas alınan 26.04.2016 tarihli ek bilirkişi raporunda davalı yüklenicinin sözleşmeye dayalı olarak davacı yararına bir kısım faydalı iş ve imalatlar yaptığı ve bunların bedelinin de 5.822,85 TL olduğu hesaplanmıştır. Sözleşmenin 7. maddesinde müteahhidin işin herhangi bir safhasında inşaatı yapmaktan vazgeçmesi halinde fesih tarihine kadar yapmış olduğu masraf ve imalâtlarla ilgili olarak mal sahibinden hiçbir talepte bulunmayacağı kararlaştırılmıştır. Mahkemece davalı yüklenicinin akdin feshi tarihine kadar yapmış olduğu davacı yararına faydalı iş ve imalâtların bedelinin arsa sahibinin alacağından takas ve mahsup edilmesine ilişkin isteği bu madde hükmüne dayanılarak reddedilmiştir. Oysa sözleşmenin bu hükmü yüklenicinin ekonomik yönden mahvına neden olacak nitelikte ve ahlak ve adaba aykırı olduğundan Hukuk Genel Kurulunun 20.03.1974 gün ve 1053-222 sayılı kararı ile Dairemizin yerleşik uygulamalarında da belirtildiği gibi sözleşmenin düzenlendiği tarihte yürürlükte bulunan 818 sayılı Borçlar Kanunu’nun 20. maddesi uyarınca batıldır (geçersizdir). Bu durumda ek bilirkişi raporunda hesaplanan alacağın davacı arsa sahibinin istemekte haklı olacağı alacak miktarından mahsup edilerek sonucuna uygun bir karar verilmesi gerekirken hatalı hukuki yorumla yazılı şekilde karar verilmesi doğru görülmemiştir" gerekçesiyle kararın bozulmasına karar verilmiştir.
+B. İlk Derece Mahkemesince Bozmaya Uyularak Verilen Karar
+İlk Derece Mahkemesinin 02.07.2020 tarih ve 2019/406 Esas, 2020/178 Karar sayılı kararı ile asıl dava yönünden davanın kısmen kabulüne, 9.998,00 TL cezai şart bedelinin 13.03.2014 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınıp davacıya verilmesine, 1,00 TL kira kaybı alacağının 13.03.2014 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline, davacının emlak vergisiyle ilgili talebinin reddine, birleşen davanın zamanaşımı yönünden reddine karar verilmiştir.
+
+V. İKİNCİ BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+
+A. İkinci Bozma Kararı
+1-İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararına karşı davalı vekili temyiz isteminde bulunmuştur.
+2-Yargıtay kapatılan 15. Hukuk Dairesinin 08.04.2021 tarih ve 2020/2339 karar, 2021/1541 karar sayılı kararı ile mahkemece bozmaya uyulduğuna göre usuli kazanılmış hak ilkesi uyarınca bozma doğrultusunda araştırma ve inceleme yapılıp karar verilmesi gerektiğine değinilmiş ve "...bozma ilamında 'ek bilirkişi raporunda hesaplanan 5.822,85 TL alacağın davacı arsa sahibinin istemekte haklı olacağı alacak miktarından mahsup edilerek sonucuna uygun bir karar verilmesi' gerektiğinin belirtilmesine rağmen mahkemece davacı arsa sahibinin cezai şart alacağı olarak belirlenen 9.998,00 TL’nin bozma kapsamı dışında kalıp kesinleştiği gerekçesiyle bu miktardan ek bilirkişi raporunda hesaplanan 5.822,85 TL mahsup edilmeksizin karar verilmesi doğru olmamış, kararın bozulması uygun bulunmuştur" gerekçesiyle kararın bozulmasına karar verilmiştir.
+
+B. İlk Derece Mahkemesince Bozmaya Uyularak Verilen Karar
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile bozma ilamı ve dosyadaki diğer deliller ve önceki karardaki gerekçelerin gözetildiği belirtilerek asıl dava yönünden davanın kısmen kabulüne, 4.175,15 TL cezai şart bedelinin 13.03.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine, 1.00 TL kira kaybı alacağının 13.03.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine, birleşen davanın zaman aşımı yönünden reddine karar verilmiştir.
+
+VI. TEMYİZ
+A.Temyiz Yoluna Başvuranlar
+İlk derece mahkemesinin yukarıda tarih ve sayısı belirtilen kararına karşı süresi içerisinde davacı vekili tarafından temyiz yoluna başvurulmuştur.
+
+B. Temyiz Gerekçeleri
+Davacı vekili temyiz dilekçesinde, asıl dava yönünden davalının yaptığı masrafların davacının alacaklarından düşülmesinin doğru olmadığını çünkü sözleşmenin feshinde davalının kusurlu olduğunu, ek dava yönünden ise mahkemenin verdiği zamanaşımı nedeniyle ret kararının esas dava ile zamanaşımı kesildiğinden ve zaman aşımı süresi 10 yıl olduğundan yerinde olmadığını belirterek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanmış olup, asıl davada kira alacağı, arsa sahibi tarafından ödenen arsanın emlak vergilerinin bedeli, cezai şart ve arsa üzerindeki binanın sözleşme ile birlikte yıkılmasından ve ağaçların kesilmesinden dolayı binanın ve ağaçların bedelinin tahsili, bozma ilamından sonra açılıp asıl dava ile birleşen davada ise kira bedeli ve kesilen ağaçların bedeli talep edilmiştir.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3/2, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (HUMK) geçici 2 ve HUMK'nın 26.09.2004 tarih 5236 sayılı Kanunla değişmeden önceki haline göre 428,438 ve 439. maddesi
+
+3. Değerlendirme
+1. Mahkemelerin nihai kararlarının bozulması 6100 sayılı Kanun'un geçici 3 üncü maddesinin 2 nci fıkrası atfıyla uygulanmasına devam olunan mülga 1086 sayılı Kanun'un 427 nci maddesi ile 439 uncu maddesinin 2 nci fıkrasında yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+2. Mahkemece uyulan bozma ilamı doğrultusunda karar verildiği, davacı tarafça ileri sürülen temyiz nedenlerinin daha önceki bozma kapsamı dışında kaldığı ve kesinleştiği anlaşılmakla mahkemece verilen kararda isabetsizlik görülmemiştir.
+3.Temyizen incelenen İlk Derece Mahkemesi karanının bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uymakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkan bulunmadığı anlaşılmakla; temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VII. KARAR
+Açıklanan sebeplerle;
+
+Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+
+Aşağıda yazılı onama harcının temyiz eden asıl ve birleşen davada davacıdan alınmasına,
+
+Dosyanın mahkemesine gönderilmesine,
+
+Kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere,
+
+09.03.2023 tarihinde oy birliğiyle karar verildi.
