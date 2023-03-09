@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "İdare Dava Daireleri Kurulu",
+  "chamber_as_listed": "İdare Dava Daireleri Kurulu",
+  "esas_no": "2023/441",
+  "karar_no": "2023/450",
+  "decision_date": "2023-03-09",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=996849300",
+  "source_id": "996849300",
+  "source_sha256": "78b9cb97d36d02f05f0a513f588d3d18358fa51aae2fa86160a258ee48e11bf8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:996849300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
