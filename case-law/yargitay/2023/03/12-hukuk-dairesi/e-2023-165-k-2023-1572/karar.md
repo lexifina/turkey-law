@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2023/165 E. , 2023/1572 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı ile katılma yoluyla davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Davacının temyiz talebinin incelenmesinde;
+02.03.2005 tarih ve 5311 sayılı Kanunun 26. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 365/1. maddesinde; “İstinaf yoluna başvurma, yasal süre geçtikten sonra yapılır veya istinaf yoluna başvurulmasına olanak bulunmayan bir karara veya vazgeçme nedeniyle itiraz veya şikâyetin reddine yahut süresi geçmiş bir şikâyete ilişkin olursa, Hukuk Usulü Muhakemeleri Kanununun ilgili hükümleri gereğince istem icra mahkemesince reddedilir” hükmü yer almaktadır. Aynı maddenin 3. fıkrasında ise; “Bölge adliye mahkemesi, birinci fıkra kapsamına girdiği hâlde reddine karar verilmemiş başvuruyu geri çevirmeyip doğrudan kesin karara bağlar” düzenlemesine yer verilmiştir.
+Somut olayda, temyizen incelenmesi istenen karar, ilk derece mahkemesi kararının miktar itibariyle istinaf yoluna başvurulmasına olanak bulunmayan (harç ve vekalet ücreti) kısmına ilişkin olup, anılan kararın temyiz kabiliyeti bulunmamaktadır.
+Buna göre, Dairemizce incelenmesi istenen Bölge Adliye Mahkemesi kararı, İİK’nun 365/1-son maddesinde belirtildiği üzere KESİN nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nun 364. maddesi ve 6100 sayılı HMK'nın 366.maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352.maddesi uyarınca temyiz başvuru talebinin (REDDİNE),
+2-Davalının katılma yolu ile temyiz istemine gelince;
+2004 sayılı İcra ve İflas Kanunu'nun "Temyez yoluna başvurma ve incelenmesi" başlıkla 364. maddesinin 2. fıkrasında, "Yukarıda belirtilen kararlara karşı temyiz yoluna başvurma ve incelenmesi Hukuk Usulü Muhakemeleri Kanunu hükümlerine göre yapılır." hükmüne yer verilmiştir.
+6100 sayılı HMK'nun 366/1. maddesinde; bu Kanunun istinaf yolu ile ilgili 343 ila 349 ve 352 nci maddeleri hükümleri, temyizde de kıyas yoluyla uygulanır." hükmü, yine katılma yoluyla başvurma "başlığı altında düzenlenen 348/2. maddesinde; istinaf yoluna başvuran, bu talebinden feragat eder veya talebi Bölge Adliye Mahkemesi tarafından esasa girilmeden reddedilirse katılma yolu ile başvuranın talebi de reddedilir" hükmü yer almaktadır.
+Buna göre; katılma yolu ile temyiz, asıl temyiz talebine sıkı sıkıya bağlı olup ona tabidir. Bu nedenle asıl tarafın temyiz talebi esasa girilmeden reddedilirse, katılma yolu ile temyiz talebi reddedilir.
+
+Bu durumda davacı borçlunun temyiz talebi esasa girilmeden reddedildiğinden, katılma yoluyla temyiz talebinde bulunan davalı alacaklının temyiz talebinin de 5311 sayılı Kanun ile değişik İİK'nın 364/2 maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366 ve 348/2 maddeleri uyarınca REDDİNE, 10.03.2023 tarihinde oy birliğiyle karar verildi.
