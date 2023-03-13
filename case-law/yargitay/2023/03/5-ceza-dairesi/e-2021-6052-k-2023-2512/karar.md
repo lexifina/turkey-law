@@ -1,0 +1,31 @@
+5. Ceza Dairesi 2021/6052 E. , 2023/2512 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇLAR : Görevi kötüye kullanma
+HÜKÜMLER : Mahkumiyet
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un (6723 sayılı Kanun) 33 üncü maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’un (5320 sayılı Kanun) 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesince temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrasınca temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereğince temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Haymana Cumhuriyet Başsavcılığının, 17.07.2014 tarihli ve 2014/400 Soruşturma, 2014/137 Esas, 2014/95 numaralı İddianamesiyle sanıklar hakkında görevi kötüye kullanma suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 257 nci maddesinin birinci fıkrası uyarınca cezalandırılmaları ve 53 üncü maddesi uyarınca hak yoksunluklarına karar verilmesi talebiyle kamu davası açılmıştır.
+Haymana Asliye Ceza Mahkemesinin, 24.03.2015 tarihli ve 2014/168 Esas, 2015/114 sayılı Kararı ile sanıklar hakkında görevi kötüye kullanma suçundan 5237 sayılı Kanun'un 257 nci maddesinin birinci fıkrası, 62 nci, 52 nci maddeleri uyarınca 3.750'şer TL adli para cezası ile cezalandırılmalarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Kamu zararının oluşmadığına, hukuka aykırı karar verildiğine ilişkindir.
+III. OLAY VE OLGULAR
+Olay tarihinde Haymana Mal Müdürlüğü Milli Emlak Servisi V.H.K.İ personeli olan sanıkların, ... köy tüzel kişiliğinin fuzuli şagil olarak kullandığı mülkiyeti Maliye Hazinesine ait taşınmazlara ilişkin ecrimisil bedellerinin belirlenmesine esas olmak üzere düzenledikleri taşınmaz tespit tutanaklarını, taşınmazın mahalline gitmeden, köy odasında masa başında köy muhtarına sorarak hazırladıkları iddiasıyla açılan kamu davasında; tanık beyanlarına göre iddiaların sübut bulduğu, sanıkların savunmalarının suçtan kurtulmaya yönelik olduğu, ecrimisil bedellerinin eksik tespit edilmesi nedeniyle kamu zararı ile görevi kötüye kullanma suçunun maddi ve manevi unsurlarının oluştuğu kabul edilerek sanıkların görevi kötüye kullanma suçundan ayrı ayrı cezalandırılmalarına karar verilmiştir.
+IV. GEREKÇE
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Yargıtay Ceza Genel Kurulunun 03.06.2008 tarihli ve 2008/149 Esas, 2008/163 sayılı Kararında da belirtildiği gibi hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin 5271 sayılı Kanun'un 231 inci maddesinin beşinci ve altıncı fıkralarındaki şartlar gözetilmek suretiyle seçenek yaptırımlara çevirme ve erteleme gibi diğer kişiselleştirme nedenlerinden önce hakim tarafından değerlendirilmesinin zorunlu bulunduğu nazara alınarak; 5271 sayılı Kanun'un 231 inci maddesinin altıncı fıkrası uyarınca hükmün açıklanmasının geri bırakılması için suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmekte ise de; Yargıtay Ceza Genel Kurulunun 03.02.2009 tarihli, 2008/11-250 Esas, 2009/13 sayılı Kararında yer alan ''kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği'' şeklindeki kabul karşısında, atılı görevi kötüye kullanma suçu açısından oluşan maddi zararın neden ibaret olduğunun somut olarak belirlenmesinden, oluşabilecek zararı karşılayacaklarını beyan eden sanıklara bu zararı giderme imkanı tanınmasından ve suçtan kaynaklı zararın giderilip giderilmediğinin araştırılmasından sonra sanıkların kişilik özellikleri ile duruşmadaki tutum ve davranışları da irdelenerek yeniden suç işleyip işlemeyecekleri hususunda ulaşılacak kanaate göre haklarında hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 5271 sayılı Kanun'un 231 inci maddesinin 6 ncı fıkrasındaki objektif ve subjektif koşullar değerlendirilmeksizin "Sanıkların katılanın zararını gidermemeleri nedeniyle" şeklindeki yasal ve yeterli olmayan gerekçeyle sanıklar hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmolunması,
+Sanıklar hakkında tayin edilen kısa süreli hapis cezalarının adli para cezasına çevrilmesi sırasında uygulama maddesi olan 5237 sayılı Kanun'un 50 nci maddesinin 1 inci fıkrasının (a) bendi ile adli para cezasına esas alınan tam gün sayısının hüküm fıkrasında gösterilmemesi suretiyle aynı Kanun'un 52 nci maddesinin üçüncü fıkrasına ve 5271 sayılı Kanun'un 232 nci maddesinin altıncı fıkrasına muhalefet edilmesi,
+28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81 inci maddesi ile değişik 5275 sayılı Kanun'un 106 ncı maddesinin 3 üncü fıkrası hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezalarının hapse çevrileceğinin sanıklara ihtarına karar verilmesi,
+Suçu 5237 sayılı Kanun'un 53 üncü maddesinin birinci fıkrasının (a) bendindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanıklar hakkında aynı Kanun'un 53 üncü maddesinin beşinci fıkrası uyarınca hak yoksunluğuna karar verilmesi gerektiğinin gözetilmemesi,
+Hukuka aykırı görülmüştür.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Haymana Asliye Ceza Mahkemesinin, 24.03.2015 tarihli ve 2014/168 Esas, 2015/114 sayılı Kararına yönelik sanıkların temyiz istekleri yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi ve 326 ncı maddesinin son fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+13.03.2023 tarihinde karar verildi.
