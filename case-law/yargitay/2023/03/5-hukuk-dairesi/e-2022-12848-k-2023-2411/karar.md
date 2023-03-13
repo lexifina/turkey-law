@@ -1,0 +1,61 @@
+5. Hukuk Dairesi 2022/12848 E. , 2023/2411 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+KARAR : Kabul
+
+Taraflar arasında 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın davacı idare adına tescili davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece Mahkeme kararının bozulmasına karar verilmiştir.
+
+Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
+
+Mahkeme kararı taraf vekilleri tarafından temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde; Adana ili, ... ilçesi, ... Mahallesi, 1768 parsel sayılı taşınmazın kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın davacı idare adına tescilini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesi sunmamıştır.
+
+III. MAHKEME KARARI
+Mahkemenin 23.06.2016 tarihli ve 2015/331 Esas, 2016/280 Karar sayılı kararı ile davanın kabulüne ve kamulaştırma konusu irtifak hakkı karşılığının tespiti ile bu bedelin davalı tarafa ödenmesine, irtifak hakkının davacı idare adına tesciline karar verilmiştir.
+
+IV. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+A. Bozma Kararı
+1. Mahkemenin 23.06.2016 tarihli ve 2015/331 Esas, 2016/280 Karar sayılı kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+2. Dairece yapılan temyiz incelemesi sonucu; kararın bozulmasına karar verilmiş ancak bozma kararında tarafların temyizi kabul edilerek bozma yapıldığı halde maddi hata sonucu davacı idare vekilinin temyizi incelenerek bozulmasına karar verildiği davacı tarafın karar düzeltme talebi ile anlaşılarak maddi hata düzeltilerek bozulmuştur. Hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın ise bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi oldukları ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulup, alınacak cevaplara göre bilirkişi kurulu raporu denetlenmeden ve dava konusu taşınmazın emsal taşınmaza göre ayrı ayrı üstün ve eksik yönleri ve oranlarını açıklayıp karşılaştırmadan değer biçen rapor inandırıcı görülmemiştir. Dava konusu taşınmazın dava tarihi itibariyle değerinin belirlenerek idareye geçtiği dikkate alınarak bu tarihten sonrası için ecrimisile hükmedilemeyeceği dikkate alındığında davacı idarenin dava tarihinden sonra ecrimisil ödendiği iddiası araştırılarak sonucuna göre karar verilmesi gerekirken, eksik inceleme ile hüküm kurulması, dava konusu taşınmazın tapu kaydında toplulaştırma şerhi bulunduğundan taşınmazın toplulaştırma projesi kapsamında kalıp kalmadığı, kalıyor ise, toplulaştırma işlemlerinin tamamlanıp tamamlanmadığı Tarım Reformu Genel Müdürlüğünden sorulup, buna ilişkin belgeler getirtildikten, toplulaştırma işlemleri sonucu yeni tapu oluşmuş ise buna ilişkin tapu kayıtlarının ve ölçekli krokilerinin ilgili Tapu ve Kadastro Müdürlüklerinden istenildikten sonra sonucuna göre karar verilmesi gerektiğinin düşünülmemesi, nedenleriyle kararın bozulmasına karar verilmiştir.
+
+B. Mahkemece Bozmaya Uyularak Verilen Karar
+Mahkemenin 19.07.2022 tarihli ve 2020/7 Esas, 2022/210 Karar sayılı kararı ile davanın kabulüne karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+1. Davacı idare vekili temyiz dilekçesinde; dava konusu taşınmazın fiili kullanımı dikkate alınarak arazi olarak değerlendirilmesi gerektiğini, hükme esas alınan bilirkişi raporunda emsal karşılaştırmasının usul ve yasaya uygun olmadığını ve taşınmaz bedelinin yüksek belirlendiğini ileri sürerek kararın bozulmasını talep etmiştir.
+
+2. Davalı vekili temyiz dilekçesinde; dava konusu taşınmazın bedelinin düşük belirlendiğini ve resen gözetilecek sebeplerle kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, dava konusu taşınmazda kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) geçici 3 üncü maddesinin atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 26.09.2004 tarihli ve 5236 sayılı Kanun'la yapılan değişiklikten önceki 427 ilâ 439 uncu maddeleri.
+
+2. 2942 sayılı Kanun'un 10 uncu maddesinin sekizinci fıkrası ile 11 inci maddesi.
+
+3. Değerlendirme
+1. Temyiz olunan nihai kararların bozulması 6100 sayılı Kanun'un geçici 3 üncü maddesi gereği yürürlükte bulunan 1086 sayılı Kanun’un 26.09.2004 tarihli ve 5236 sayılı Kanun'la yapılan değişiklikten önceki 428 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki Adana ili, ... ilçesi, ... Mahallesi 1063 parsel sayılı taşınmazın ifrazıyla oluşan 1768 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve taşınmazın niteliği, tamamının yüzölçümü, geometrik durumu ve boru hattının güzergahı dikkate alınarak değer düşüklüğü oranları belirtilmek suretiyle irtifak hakkı karşılıklarının tespit edilerek davalı tarafa ödenmesine ve bu hakkın davacı idare adına tesciline karar verilmesinde isabetsizlik görülmemiştir.
+
+3. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup, temyiz dilekçelerinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA,
+
+Davalı Hazine harçtan muaf olduğundan harç alınmamasına, davacıdan peşin alınan temyiz harcının Hazineye irat kaydedilmesine.
+
+13.03.2023 tarihinde oy birliğiyle karar verildi.
