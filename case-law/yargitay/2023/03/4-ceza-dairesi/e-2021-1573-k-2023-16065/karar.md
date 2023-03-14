@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2021/1573 E. , 2023/16065 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkemenin kararı ile sanık hakkında katılana yönelik 5237 sayılı Türk Ceza Kanunu'nun 125 inci maddesinin birinci fıkrasında düzenlenen hakaret suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+II. TEMYİZ SEBEPLERİ
+O yer Cumhuriyet savcısının temyiz istemi, soruşturma aşamasında tanık olarak beyanı alınan ... çağrılıp dinlenilmeden ve soruşturma beyanına neden itibar edilmediği açıklanıp tartışılmadan eksik inceleme ve yetersiz gerekçeyle verilen kararın usul ve yasaya aykırı olup bozulması gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Şikâyetçi ve kızının evcil hayvan satan sanıktan köpek satın aldığı, iki gün sonra köpeğin ölmesi üzerine sanıkla şikâyetçinin tartıştıkları, sanığın şikâyetçiye "Terbiyesiz." diyerek hakaret ettiği, soruşturma aşamasında tanık olarak beyanı alınan şikâyetçinin kızı ...'nın usulüne uygun şekilde davet edilmesine rağmen duruşmaya gelmediği anlaşılmış, şikâyetçinin beyanından başka delil bulunmadığı gerekçesiyle Mahkemece beraat kararı verilmiştir.
+IV. GEREKÇE
+Sanık hakkında hakaret suçundan kurulan hükümde, hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir.
+Olay günü sanığın kendisine yapılan davranışlar nedeniyle söylediği kabul edilen "Terbiyesiz." şeklindeki kaba hitap tarzı niteliğindeki sözlerinin, şikâyetçinin onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunun yasal unsurlarının somut olayda oluşmadığı, şikâyetçi ve tanığın dinlenilmesinin hukuki sonuca etkili olmayacağı anlaşılmış, kurulan hükümde Yargıtay tarafından düzeltilmesi mümkün görülen 5271 sayılı Kanun'un 223 üncü maddesinin (a) bendi uyarınca beraat kararı verilmesi gerektiği gözetilmeden, sanığın suçu işlediğinin sabit olmadığı gerekçesiyle aynı Kanun'un 223 üncü maddesinin (e) bendi uyarınca beraat kararı verilmesi dışında bir hukuka aykırılık görülmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik O yer Cumhuriyet savcısının temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321 inci maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesi gereği hüküm fıkrasının ilk paragrafında yer alan "...CMK 223/2-e..." ibaresinin çıkartılarak yerine "5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (a) bendi" ibaresinin eklenmesi suretiyle hükmün, Tebliğname'ye uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.03.2023 tarihinde karar verildi.
