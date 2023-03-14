@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2023/1466 E. , 2023/1212 K.
+
+"İçtihat Metni"MAHKEMESİ Asliye Ceza Mahkemesi
+
+. 2. Asliye Ceza Mahkemesinin, 26.05.2016 tarihli ve 2014/41 Esas, 2016/245 Karar sayılı kararının, sanık ..., sanık ... ve sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Dairemizin 15.11.2022 tarihli ve 2021/5124 Esas, 2022/18981 Karar sayılı kararı ile temyiz dışı sanıklar ... ve ...'a gerekçeli kararın usûle uygun olarak tebliği ile Yargıtay Cumhuriyet Başsavcılığının 06.03.2021 tarihli ve 2016/304824 sayılı tebliğnamesinde sanık ... hakkında kurulan hükümlere dair görüş bulunmadığı anlaşıldığından anılan görüş eksikliğin giderilmesi sebepleriyle dosyanın iade edildiği, temyiz dışı sanıklara mahallince tebligat yapılması üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığının 2-2023/4377 sayılı yazılarıyla tebliğnamesiz olarak Dairemize gönderildiği ve sanık ... hakkında kurulan hükümler yönünden görüş eksikliğinin giderilmediği anlaşılmakla; sanık ... ve müdafiinin temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.03.2023 tarihinde, oy birliğiyle karar verildi.
