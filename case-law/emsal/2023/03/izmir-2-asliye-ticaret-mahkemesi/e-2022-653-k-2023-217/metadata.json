@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/653",
+  "karar_no": "2023/217",
+  "decision_date": "2023-03-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=999011900",
+  "source_id": "999011900",
+  "source_sha256": "553000ed4f54950a3b49acbed42dbcda7498e2ba2a5cc1d45d365bc990bc9e71",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:999011900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
