@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2020/19071 E. , 2023/2170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Sanık hakkında, İstanbul Anadolu Cumhuriyet Başsavcılığınca kullanmak için uyuşturucu madde bulundurmak suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 6545 sayılı Kanun ile değişik 191 inci maddesinin ikinci fıkrası uyarınca kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+2. Sanığın tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uymadığının bildirilmesi üzerine İstanbul Anadolu Cumhuriyet Başsavcılığının 06.11.2015 tarihli iddianamesi ile 5237 sayılı Kanun'un 191 inci maddesinin dördüncü fıkrasının (a) bendi delaletiyle 191 inci maddesinin birinci fıkrası, 53 üncü maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+3. İstanbul Anadolu 45. Asliye Ceza Mahkemesinin 01.03.2016 tarihli ve 2015/643 Esas, 2016/172 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurmak suçundan lehine olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi, 53 üncü maddesinin birinci fıkrası, 58 inci maddesinin altıncı fıkrası, 5271 sayılı Kanun'un 324 üncü maddesinin dördüncü fıkrası uyarınca 10 ay hapis cezası ile hak yoksunluğuna hükmedilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebebi, beraat kararı verilmesi gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Olay tarihinde kontrol amaçlı sanığın kullanmakta olduğu aracın durdurulduğu, sanığın oturduğu şoför koltuğunun alt kısmında bulunan paspasın yanında gözle görülür şekilde suça konu net ağırlığı 0,7 gram gelen uyuşturucu maddelerden UR-144, XLR-11, PB-22, AKB-48 etken maddelerinin ele geçirildiği, sanık hakkında dava açılmasının ertelenmesine ve sanığın bir yıl süre ile denetimli serbestlik tedbirine tabi tutulmasına karar verildiği, sanığın 27.04.2015 tarihli bireysel görüşmesine katılmadığından uyarı müzekkeresinin 02.06.2015 tarihinde tebliğ edildiği, buna rağmen 03-17-31.08.2015 tarihli oturumlara da katılmadığı, sanığın ileri sürdüğü mazeretlerin gerçekçi ve yeterli olmadığı gerekçesiyle mahkûmiyetine karar verildiği anlaşılmıştır.
+
+IV. GEREKÇE
+
+A) Sanığın bulunduğu araçta uyuşturucu madde ele geçirilmiş olması karşısında, olay tarihinde sanığa yönelik olarak 2559 sayılı PVSK'nın 9. maddesi gereğince alınmış “önleme araması kararı” veya 5271 sayılı Kanun'un 116, 117 ve 119 uncu maddelerine uygun şekilde alınmış "adli arama kararı" ya da "yazılı arama emri" bulunup bulunmadığının araştırılarak varsa aslı veya onaylı bir örneğinin getirilmesinden sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+
+B) Kabule göre de; sanık hakkında, 6545 sayılı Kanun'un 68 inci maddesi ile değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci ve üçüncü fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen denetimli serbestlik tedbiri kararının içeriğinde, sanığın bu karara itiraz hakkı bulunduğuna ilişkin, itiraz süresi ve merciinin de gösterilmemesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığı için karar sanık tarafından öğrenilmiş olsa bile, 04.11.2014 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı dikkate alınarak, sanığa kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden tebliğ edilmesi gerektiğinden, bu kapsamda inceleme konusu olayda sanığın yükümlülüklerine uymaması eylemini, kamu davasının açılmasının ertelenmesi kararı kesinleşmeden gerçekleştirdiği anlaşılmakla, sanık hakkında kovuşturma şartlarının oluşmaması nedeniyle, 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması nedenleriyle hukuka aykırılık görülmüştür.
+
+V. KARAR
+Başkaca yönleri incelenmeyen İstanbul Anadolu 45. Asliye Ceza Mahkemesinin 01.03.2016 tarihli ve 2015/643 Esas, 2016/172 Karar sayılı kararının, gerekçe bölümünde açıklanan nedenle, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.03.2023 tarihinde karar verildi.
