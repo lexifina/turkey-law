@@ -1,0 +1,22 @@
+4. Hukuk Dairesi 2022/16861 E. , 2023/3813 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+SAYISI : 2022/1441 E., 2022/1783 K.
+HÜKÜM/KARAR : Davanın kısmen kabulüne / Yeniden Hüküm kurulmasına
+
+Taraflar arasındaki tasarrufun iptali davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kısmen kabulüne kısmen reddine karar verilmiştir.
+
+Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince; "davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne" karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı ... ... Sağlık Hizmetleri Ltd. Şti vekili tarafından temyiz edilmiş ve Dairemizin 16.03.2022 tarihli ve 2021/21557 Esas, 2022/5072 Karar sayılı kararı ile bozulmuştur.
+
+Dairemiz bozma kararına Ankara Bölge Adliye Mahkemesi 16. Hukuk Dairesince direnilmesi üzerine karar davalı ... Sağlık Hizmetleri Ltd. Şti vekili tarafından temyiz edilmekle 6100 sayılı Hukuk Mahkemeleri Kanunu’nun 373 üncü maddesinin beşinci fıkrası gereğince Dairemizce yapılan incelemede;
+
+16.03.2022 tarihli ve 2021/21557 Esas, 2022/5072 Karar sayılı bozma kararının, (Mahkemece dahili davalı Yeni ... Sağlık Hizmetleri Ltd. Şti yönünden davanın reddine, diğer davalılar yönünden ise, davalı borçlu ... Fizik Tedavi Sağ. Hizm. Ve Malz. San Ltd. Şti ile davalı ... Sağlık Hizmetleri Fizik Tedavi ve Malz. San Tic. Ltd. Şti arasında ticari işletme devrinin bulunduğu gerekçesi ile davanın kabulüne karar verildiği, davacı vekili tarafından söz konusu kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesince yapılan incelemede "dahili davalıya yapılan tasarrufun dava açıldıktan sonra yapıldığı, davalı borçlu ile davalı ... Sağlık Hizmetleri Ltd. Şti arasında yapılan tasarrufun iptali gerektiğine yönelik karara karşı istinaf talebi olmadığı, davalı ... Sağlık Hizmetleri Ltd. Şti. ile dahili davalı Yeni ... Sağlık Hizmetleri Ltd. Şti. arasında yapılan tasarrufa yönelik değerlendirmede, bu davalılar arasında yapılan satışta, gerçek bedelle devir bedeli arasındaki fahiş fark tek başına tasarrufun iptali nedeni olmaz ise de bu davalıların aynı semtte ve aynı sektörde faaliyet gösteren şirketler olduğu, Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğünce verilen 06.12.2016 tarihli cevabi yazı ve eklerinde, dahili davalıya devrolunan ruhsatın Özel ... Fizik Tedavi ve Rehabilitasyon Merkezi'ne ait olduğunun açıkça yazılı olduğu, basiretli bir tacir gibi hareket etmesi beklenen dahili davalı Şirketin devraldığı ruhsatın davalı borçlu Şirkete ait olduğunu bilmesi gerektiği, eldeki dava tarihinden sonra yapılan bu tasarrufun da iptali gerektiği gerekçesi ile davacı vekilinin istinaf başvurusunun kabulüne karar verilmişse de verilen karar dosya kapsamına uygun bulunmadığı,
+
+Sağlık Bakanlığı tarafından davalı borçlu Özel ... Fizik Tedavi Sağ. Hizm. ve Malz. San Ltd. Şti’ne verilen 14.05.2008 tarih, 482 sayılı “Fizik Tedavi ve Rehabilitasyon Dal Merkezi Ruhsatı” ve beraberindeki işletme, 09.10.2009 tarihinde davalı ... Sağlık Hizmetleri Fizik Tedavi ve Mazl. San Tic. Ltd. Şti’ne devredildiği, 01.07.2010 tarih Yenimahalle 4. Noterliği'nin 13781 yevmiye nolu devir sözleşmesi ile de sadece “fizik tedavi merkezi ruhsatı” tüm hakları ile birlikte dahili davalı Yeni ... Sağlık Hizmetleri Ltd. Şti.'ne devredildiği, dahili davalı Yeni ... Sağlık Hizmetleri Ltd. Şti.'nin Yenimahalle, diğer davalıların ise Etimesgut ilçesinde hizmet verdiği, davalı borçlu Özel ... Fizik Tedavi Sağ. Hizm. ve Malz. San Ltd. Şti ile dahili davalının sahipleri/yöneticileri arasında da herhangi bir organik bağ olduğunun davacı tarafından ispat edilemediği gibi, dahili davalıya sadece “dal merkezi ruhsatının” devredilmiş olduğu, dal merkezi ruhsatının ticari işletme devri niteliğinde veya ticari işletmenin önemli bir kısmının devri niteliğinde de bulunmamasına, dava konusu ruhsatın aynı sektördeki işletme tarafından alınmasının da hayatın olağan akışına uygun olmasına göre dahili davalı Yeni ... Sağlık Hizmetleri Ltd. Şti. Yönünden davanın reddine karar verilmesi gerekirken yazılı olduğu şekilde istinaf talebinin kabulüne karar verilmesinin doğru görülmediği...) usul ve kanuna uygun olduğu anlaşıldığından dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kurulu'na gönderilmesine karar verilmesi gerekmiştir.
+
+KARAR
+Açıklanan sebeple;
+Dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE,
+15.03.2023 tarihinde oy birliğiyle karar verildi.
