@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2023/1033 E. , 2023/16101 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakaret
+
+Yukarıda tarih ve sayısı belirtilen ... Bölge Adliye Mahkemesi kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 294 üncü maddesinin birinci fıkrasında "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır." şeklinde, aynı Kanun'un 295 inci maddesinin birinci fıkrasında ise "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir." biçiminde düzenlemeler bulunması karşısında, sanığın süresinde sunmuş olduğu temyiz dilekçesinin, hükmün hukuki yönüne ilişkin bir sebep içermemesi ve Bölge Adliye Mahkemesinde kurulan hükümde, temyiz başvurusunda hükmün neden dolayı bozulmasının istendiğine dair temyiz sebebi gösterilmesinin zorunlu olduğuna, gösterilmemesi halinde ise temyiz isteminin reddedileceğine dair bildirimin yer almaması üzerine Dairemizin 26.10.2022 tarihli ve 2020/17956 Esas, 2022/20849 Karar sayılı kararı ile sanığa meşruhatlı tebligat çıkarılması için dosyanın incelenmeksizin Bölge Adliye Mahkemesine geri gönderilmesine karar verildiği, bu karara istinaden sanığa 03.01.2023 tarihinde meşruhatlı tebligatın usulüne uygun çıkarıldığı ve sanık tarafından temyiz nedenlerini içeren ek dilekçenin sunulmadığı anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun'un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğnameye aykırı olarak, oy birliğiyle REDDİNE,
+
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca ... Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.03.2023 tarihinde karar verildi.
