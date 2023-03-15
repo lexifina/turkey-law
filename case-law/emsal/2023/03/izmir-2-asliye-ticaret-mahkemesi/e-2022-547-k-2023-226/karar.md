@@ -1,0 +1,41 @@
+T.C.
+İZMİR
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/547 Esas
+KARAR NO : 2023/226
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 28/06/2022
+KARAR TARİHİ : 15/03/2023
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili, dava dilekçesi ve duruşmalarda özetle; davacı müvekkil şirketin, dava konusu olan keşidecisi ....... Otel Ekipmanları Turizm Gıda Paz. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Liman Alsancak (İzmir) Şubesi ... IBAN numaralı hesaptan keşide edilen 0019811 çek seri numaralı, İzmir - 25.11.2022 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek, keşidecisi Üstün ... Ekipmanları Turizm Gıda Paz. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Liman Alsancak (İzmir) Şubesi ... IBAN numaralı hesaptan keşide edilen ... çek seri numaralı, İzmir - 10.12.2022 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek, keşidecisi Üstün ... Ekipmanları Turizm Gıda Paz. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Liman Alsancak (İzmir) Şubesi ... IBAN numaralı hesaptan keşide edilen ... çek seri numaralı, İzmir - 10.01.2023 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek, keşidecisi Teksinn İthalat İhracat Pazarlama A.Ş., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan T.C. Ziraat Bankası A.Ş. 17 Eylül Bandırma (Balıkesir) Şubesi ... IBAN numaralı hesaptan keşide edilen 0013419 çek seri numaralı, Bandırma - 28.02.2022 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek ve keşidecisi ...Yapı Market İnşaat Turizm Tekstil İthalat İhracat San. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Yüzüncü Yıl (Antalya) Şubesi ... IBAN numaralı hesaptan keşide edilen ... çek seri numaralı, Antalya - 28.02.2023 keşide yer ve tarihli 50.000,00.-TL bedelli 1 adet çekin lehtarı olduğunu, anılan çeklerin müvekkil şirketçe cirolandıktan sonra kargoda iken kaybolduğunu ya da belki de çalındığını, bu nedenle bankaya ibrazlarının imkansız hale geldiğini, anılan çeklerin akıbetlerinin belli olmadığını ve çeklerin zayi olduğunu, bununla birlikte, özellikle son dönemlerde bir kısım kötü niyetli kişi ya da kişilerce ve hatta bazı örgütsel faaliyetler çerçevesinde muhtelif yasa dışı yollarla ele geçirilen çekler üzerinde sahte kaşe ve sahte imza ile sahte ciro silsilesi oluşturularak yasal hamilmiş gibi hareket edildiğini ya da çek üzerindeki bilgiler kullanılarak çeklerin sahtelendiğini, sahte kopyalarının oluşturulduğunu ya da sair muhtelif sahtecilik eylem veya işlemlerinin gerçekleştirildiğini ve bu tür çeklerin piyasaya sürüldüğünü, ticari iş ya da işlemlerde kullanıldığını ya da bankalar veya faktoring şirketleri aracılığı ile çek bedellerinin tahsil edildiğini, edilmeye çalışıldığını ve bu suretle TCK anlamında suç teşkil eden eylemlerde bulunulduğu gibi, çek keşidecisi veya gerçek cirantalar aleyhine ihtiyati haciz kararı alınmak, icra takibi başlatılmak, icrai işlemler ve haciz tehdidi baskısı altında haksız ve yersiz tahsilatlar yapılarak anılan şirketlerin büyük maddi zararlara uğratıldığı ve bu tür eylemlerin maalesef her geçen gün daha da arttığının bilinen bir gerçek olduğunu, açıklanan nedenlerle; müvekkil şirketin her türlü yasal hakları ve fazlaya ilişkin her türlü hakları saklı kalmak kaydı ile; öncelikle bu çeklerin bankadan tahsilini önlemek için TTK.’nun 651. maddesi ve ilgili diğer mevzuat uyarınca ihtiyati tedbir kararı verilmek suretiyle; işbu dilekçede bilgileri verilen 5 adet çek hakkında ödeme yasağı konulmasına, söz konusu çeklerin bankaya ibrazı halinde bankaca hiçbir işlem yapılmayarak çek asıllarının alıkonulmasına ve durumun mahkemeye bildirilmesi hususunda ilgili bankaya müzekkere yazılmasına, ayrıca anılan çeklerin ihtiyati hacze veya icra takibine konu edilmemesi yönünde de ihtiyati tedbir kararı verilmesine, 5 adet çekin zayi sebebiyle iptaline karar verilmesine talep ve dava ettiği görülmüştür.
+DELİLLER :Davacı iddiasını ispata yönelik olarak; çek fotokopileri, ilgili banka kayıtları, kargo kayıtları, müvekkil şirketin ve keşideci ya da diğer ilgililerin ticari defter ve kayıtlarının lehe olanları, gerektiğinde bilirkişi incelemesi, tanık, yemin ve re’sen toplanmasına karar verilecek deliller ve ikamesi mümkün sair delillere dayandığı görülmüştür.
+Muhattap banka şubelerine yazılan müzekkereye verilen cevaplarda, dava konusu çeklerin ibraz edilmediğinin bildirildiği görülmüştür.
+Mahkememizce dava konusu çeklerin elinde bulunduranların son ilan tarihinden itibaren üç aylık süre içerisinde mahkememize müracaat etmeleri hususunda Ticaret Sicil Gazetesinde birer hafta arayla yapılan ilanlara ilişkin sicil gazeteleri, Ticaret Sicil Gazetesi Müdürlüğünce mahkememize gönderilmiştir.
+DEĞERLENDİRME :Dava; zayi nedeni ile çek iptaline ilişkin olduğu, yapılan yargılama, toplanan kanıtlar ve tüm dosya kapsamından anlaşılacağı üzere, dava konusu çeklerin ibraz sürelerinin ve Mahkememizce Ticaret Sicil Gazetesinde yapılan ilk ilan tarihinden itibaren 3 aylık sürenin dolmasına rağmen, dava konusu çekin hamili bulunduğu iddiasıyla mahkememize herhangi bir müracaat olmadığı, işbu nedenle dava konusu, davacının hamili bulunduğu çeklerin zayi olduğu kanaatine varılmakla Türk Ticaret Kanununun 818/1-s maddesi delaletiyle aynı yasanın 757 ile 763 ve 764. Maddeleri uyarınca dava konusu çeklerin iptaline karar verilerek, aşağıda yazılı hüküm kurulmuştur.
+HÜKÜM: Gerekçesi HMK 294/4 mad. gereğince bir ay içinde açıklandığı üzere;
+Davanın KABULÜ ile; dava konusu;
+Keşidecisi Üstün ... Ekipmanları Turizm Gıda Paz. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Liman Alsancak (İzmir) Şubesi ... IBAN numaralı hesaptan keşide edilen 0019811 çek seri numaralı, İzmir - 25.11.2022 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek,
+Keşidecisi Üstün ... Ekipmanları Turizm Gıda Paz. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Liman Alsancak (İzmir) Şubesi ... IBAN numaralı hesaptan keşide edilen ... çek seri numaralı, İzmir - 10.12.2022 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek,
+Keşidecisi Üstün ... Ekipmanları Turizm Gıda Paz. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Liman Alsancak (İzmir) Şubesi ... IBAN numaralı hesaptan keşide edilen ... çek seri numaralı, İzmir - 10.01.2023 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek
+Keşidecisi Teksinn İthalat İhracat Pazarlama A.Ş., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan T.C. Ziraat Bankası A.Ş. 17 Eylül Bandırma (Balıkesir) Şubesi ... IBAN numaralı hesaptan keşide edilen 0013419 çek seri numaralı, Bandırma - 28.02.2022 keşide yer ve tarihli 250.000,00.-TL bedelli 1 adet çek
+Keşidecisi ...Yapı Market İnşaat Turizm Tekstil İthalat İhracat San. Ve Tic. Ltd. Şti., lehdarı ise ... Itriyat Züccaciye İnşaat Gıda San. ve Tic. Ltd. Şti. olan Türkiye Vakıflar Bankası T.A.O. Yüzüncü Yıl (Antalya) Şubesi ... IBAN numaralı hesaptan keşide edilen ... çek seri numaralı, Antalya - 28.02.2023 keşide yer ve tarihli 50.000,00.-TL bedelli 1 adet çek olan çeklerin ZAYİ OLMASI NEDENİYLE İPTALİNE,
+Hasımsız açılan davanın mahiyeti gereği, davacı tarafça peşin yatırılan 80,70-TL harcın mahsubu ile bakiye 99,20-TL karar ve ilam harcının davacıdan alınarak hazineye gelir kaydına,
+Hasımsız açılan davanın mahiyeti gereği, davacı tarafça yapılan yargılama giderinin davacı üzerinde bırakılmasına,
+Davacı tarafça peşin yatırılan gider avansından arta kalan kısmın karar kesinleştiğinde davacıya iadesine,
+Dair davacı vekilinin yüzüne karşı, kararın tebliğinden itibaren 2 hafta içinde İstinaf yolu açık olmak üzere oy birliği ile verilen karar açıkca okunup usulen anlatıldı.15/03/2023
+
+Başkan ..
+e-imza
+
+Üye...
+e-imza
+
+Üye ...
+e-imza
+
+Katip ...
+e-imza
