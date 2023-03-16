@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2023/3249 E. , 2023/2604 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/3249
+Karar No : 2023/2604
+
+Temyiz Eden (Davacı) : …
+
+Karşı Taraf (Davalı) : …Bakanlığı / ANKARA
+Vekili : Av. …
+İstemin Özeti : Davalı idare bünyesinde Polis Memuru olarak görev yapmakta iken, 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin …tarih ve …sayılı işlemin iptali ile bu işlem nedeniyle yoksun kaldığı özlük haklarının iadesine, maaş haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin …Bölge İdare Mahkemesi …. İdare Dava Dairesinin …tarih ve E:…, K:…sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Hukukun üstünlüğü ilkesine ve Anayasa'nın 129. maddesine açıkça aykırı olarak, savunma hakkı tanınmadan, adil bir disiplin süreci işletilmeden, adil yargılanma hakkı ve mahkemeye erişim hakkı tanınmadan kamu görevinden çıkarıldığı, KHK ile isminin açıkça zikredilerek terör örgütü üyesi olduğu tüm dünyaya duyurulduğu, şeref ve itibarına saldırıda bulunulduğu, sahip olduğu tüm diploma, sertifika ve ruhsatlar işlevsiz kılındığı için eğitim hakkının ihlal edildiği, mülkiyet hakkının ihlal edildiği, 30 gün içerisinde TBMM tarafından onaylanması gereken OHAL kanun hükmünde kararnamesinin belirtilen şekil şartına riayet edilmemesi nedeniyle yok hükmünde olduğu, OHAL KHK'sı adı altında yapılan genel düzenleyici işlemi nitelendirmenin mahkemenin görevi olduğu, Bakanlar Kurulu'nun Anayasa ve yasaların kendisine vermediği bir yetkiyi kullanmak suretiyle işlem tesis ettiği, KHK ile kesin ve yürütülebilir bireysel işlem tesis edildiği, kamu görevinden çıkarılma işleminde Anayasa ve kanunlarda belirtilen usul ve esaslara uyulmadığı, dava konusu işlemin idari işlemin unsurları yönünden hukuka aykırı olduğu iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi İdare Mahkemesince kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde verilen ve Bölge Adliye Mahkemesi ile Yargıtay incelemesinden geçmek suretiyle 29/03/2021 tarihinde kesinleşen …Ağır Ceza Mahkemesinin …tarih ve E:…, K:…sayılı kararında yer alan;
+''...Ankara Cumhuriyet Başsavcılığı tarafından gönderilen Bylock Tespit ve Değerlendirme Tutanağı içeriğine göre sanığın adına kayıtlı ve kendi kullanımında olduğunu kabul ettiği 507 ... .. 43 numaralı GSM hatları üzerinde ID numarasının …, kullanıcı adının “alimiralay”, giriş sayısının log olarak 75 olduğu, söz konusu tutanakta … numaralı ID’ye ait Bylock mesaj tespit tutanağında yer alan bir çok kullanıcının Emniyet Genel Müdürlüğünde görev yapan komiser yardımcısı olduğu, bunların dışında … ID numaralı Bylock kullanıcısı olan R.G. … ID numaralı Bylock kullanıcısı olan E.Y. isimli Bylock kullanıcıların olduğu anlaşılmaktadır. Bunun yanında sanık …’nin kullanımında olduğu belirttiği 507 ... .. 43 numaralı GSM hattı üzerinden de münhasıran bylock kullanımına tahsis edilen …, …ve …IP adreslerine erişim sağlandığına dair CGNAT kayıtları da dosya içerisine aldırılmıştır...'' tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, davacının FETÖ/PDY ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+… Bölge İdare Mahkemesi … İdare Dava Dairesinin yukarıda belirtilen kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 16/03/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
