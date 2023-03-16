@@ -1,0 +1,32 @@
+10. Ceza Dairesi 2022/14722 E. , 2023/2340 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin, re'sen de temyize tabi olan hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Ankara 1. Çocuk Ağır Ceza Mahkemesinin 30.12.2015 tarihli ve 2015/240 Esas, 2015/446 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, dördüncü fıkrasının (a) ve (b) bentleri, 31 inci maddesinin üçüncü fıkrası, 62 nci maddesi ve 52 nci maddesinin ikinci fıkrası uyarınca 9 yıl 2 ay hapis ve 500,00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+B. Ankara 1. Çocuk Ağır Ceza Mahkemesinin 30.12.2015 tarihli ve 2015/240 Esas, 2015/446 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine Yargıtay Dairemizin 16.09.2020 tarihli ve 2020/6350 Esas, 2020/3685 Karar sayılı kararı ile;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, ancak;
+1- Gerekçeli kararda temel cezanın belirlenmesi sırasında 5237 sayılı Kanun'un 188 inci maddesinin dördüncü fıkrasının (a) ve (b) bentlerinin birlikte ihlal edilmesi nedeniyle cezanın teşdiden tayin edildiği anlaşılmakla; suçun işlendiği yerin Yenidoğan Merkez Camiine 192 metre mesafe içerisinde olduğunun belirtildiği 26.05.2015 tarihli basit kroki tutanağında yapılan kuş uçuşu ölçüme göre hüküm kurulması karşısında; mahallinde keşif yapılarak suçun işlendiği yerin, kroki tutanağında yer alan Yenidoğan Merkez Camiine olan mesafesinin tespitinden sonra 5237 sayılı Kanun'un 188 inci maddesinin dördüncü fıkrasının (b) bendinin uygulanıp uygulanmayacağı ve buna bağlı olarak temel cezanın artırım yapılarak belirlenip belirlenemeyeceği tartışılmadan eksik araştırma ve yetersiz rapora dayanılarak yazılı şekilde karar verilmesi,
+2- Adli emanetin 2015/7271 sırasında kayıtlı olan 830,00 TL paranın, uyuşturucu madde ticaretinden elde edildiğine ilişkin kuşku sınırlarını aşan, kesin ve yeterli delil bulunmadığı gözetilmeden, sanığa iadesi yerine, yazılı şekilde 5237 sayılı Kanun'un 55 inci maddesinin birinci fıkrası uyarınca müsaderesine karar verilmesi,
+3- Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan uyuşturucu maddenin 5237 sayılı Kanun'un 54 üncü maddesinin dördüncü fıkrası gereğince müsaderesi yerine aynı Kanun'un birinci fıkrası gereğince müsaderesine karar verilmesi nedenleriyle bozulmasına karar verilmiştir.
+
+C. Ankara 1. Çocuk Ağır Ceza Mahkemesinin 06.10.2021 tarihli ve 2020/322 Esas, 2021/248 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Kanun’un 188 inci maddesinin üçüncü fıkrası, dördüncü fıkrasının (a) bendi, 31 inci maddesinin üçüncü fıkrası, 62 nci maddesi ve 52 nci maddesinin ikinci fıkrası uyarınca 8 yıl 4 ay hapis ve 60,00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafiinin temyiz sebepleri özetle;
+1. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine,
+2. Eksik inceleme yapıldığına,
+3. İndirim oranlarının düşük hadden uygulandığına,
+İlişkindir.
+III. OLAY VE OLGULAR
+Rutin çalışmalar sırasında daha önceden uyuşturucu madde satışı yapıldığı bilinen bölgede sanığın elindeki poşetten, yakalanamadığı için kimliği tespit edilemeyen şahsa bir şey verdiğinin görülmesi üzerine müdahale edildiği, yakalanan sanığın kaba üst aramasında bel kısmında şeffaf poşet içinde 69 adet zımbalı şeffaf poşette net 3,745 gram kokain ile 830,00 TL para ele geçirildiği olayda; sanığın eyleminin ele geçirilen uyuşturucu madde miktarı ve niteliği, uyuşturucu maddelerin paketler halinde olması, tutanak tanıklarının beyanlarıyla sabit olduğu, sanığın beyanlarının suçtan kurtulmaya yönelik olduğu gerekçeleri ile uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verildiği, dairemizin bozma ilamına istinaden tanzim edilen bilirkişi raporunda suç yerinin cami ve okula 312 metre mesafede olduğu tespit edildiğinden 5237 sayılı Kanun’ın 188 inci maddesinin dördüncü fıkrasının (b) bendinin uygulanmamasına karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru
+biçimde belirlendiği ve araştırılacak başkaca bir husus kalmadığı anlaşıldığından, sanık ve müdafiinin temyiz sebepleri yerinde görülmemiş, hükümde hukuka aykırılık tespit edilmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Ankara 1. Çocuk Ağır Ceza Mahkemesinin 06.10.2021 tarihli ve 2020/322 Esas, 2021/248 Karar sayılı kararında sanık ve müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık ve müdafiinin temyiz sebeplerinin reddiyle, hükmün Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+16.03.2023 tarihinde karar verildi.
