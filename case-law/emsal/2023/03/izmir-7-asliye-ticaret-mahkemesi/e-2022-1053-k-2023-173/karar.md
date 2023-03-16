@@ -1,0 +1,43 @@
+T.C.
+İZMİR
+7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/1053
+KARAR NO : 2023/173
+
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 29/12/2022
+KARAR TARİHİ : 16/03/2023
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA :
+Davacı vekili dava dilekçesinde özetle; Müvekkilinin sahibi ve yetkilisi olduğu ... MAKİNE SANAYİ VE TİCARET LİMİTED ŞİRKETİ'ne mali müşavir...'ı İzmir .... Noterliği 15.06.2022 tarihli ve ...yevmiye numaralı vekaletnamesi ve .... Genel Kurul Kararı ile münferiden temsile yetkili ticari temsilci olarak atadığını, işbu atamaya ilişkin olarak 29.07.2022 tarihli .... sayılı Ticaret Sicil Gazetesi'ne ilan verilerek tescil edildiğini, ancak ...'ın, müvekkili ile arasındaki işbu vekalet ilişkisini kötüye kullanmak suretiyle 28.12.2022 tarihinde müvekkilin Vakıfbank ......... iban nolu hesabından, kendi adına kayıtlı Aktif Yatırım Bankası .......... iban nolu hesaba müvekkilin bilgisi ve izni olmaksızın 363.100-Euro para geçişi gerçekleştirerek kendi uhdesine aldığını ve müvekkilinin yetkilisi olduğu şirketin ticari defterlerini de uhdesine alarak kayıplara karıştığını, müvekkilihih tüm çabalarına rağmen mali müşaviri olarak çalışan...'a ulaşamadığını ve beraberinde götürdüğü ticari defterleri de bulamadığını, ...'ın ticari temsil yetkisini kötüye kullanarak çalmış olduğu meblağ ile ticari defterler için taraflarınca İzmir Cumhuriyet Başsavcılığına başvurulduğunu, aynı zamanda müvekkilinin İzmir ....Noterliği 28.12.2022 tarihli ve ... yevmiye numaralı Azilnamesi ile...'ı vekillikten azlettiğini, müvekkilinin sahibi ve yetkilisi olduğu şirkete ait ticari defterlerin...'ın hırsızlığı ile çalındığını ve zayi olduğunu, bu nedenlerle müvekkil şirkete ait ticari defterlerin zayi olduğuna dair taraflarına zayi belgesi verilmesini talep ve dava etmiştir.
+DELİLLER :
+1-İzmir Cumhuriyet Başsavcılığının ... Soruşturma sayılı soruşturma dosyası,
+2-İzmir ... Noterliğinin 15/06/2022 tarihli ... yevmiye numaralı vekaletname örneği,
+3-İzmir ... Noterliğinin 28/12/2022 tarih ve ... yevmiye numaralı azilname örneği,
+4-İstanbul Ticaret Sicil Müdürlüğü nezdinde ... Makina Sanayi ve Ticaret Limited Şirketi ait ticaret sicil kayıtları,
+5-Vergi Dairesi kayıtları,
+6-Sair deliller.
+DAVA KONUSU :
+Açılan dava, davacı ... Makine Sanayi Ve Ticaret Limited Şirketinin ticari defter ve belgelerinin İzmir ... Noterliğinin 15/06/2022 tarihli ve ... yevmiye numaralı vekaletnamesi ile şirketin ... sayılı Genel Kurul Kararı ile şirketi münferiden temsilen yetkili ticari temsilci olarak atanan, İzmir .... Noterliğinin 28/12/2022 tarih ve ... yevmiye numaralı azilnamesi ile azledilen... tarafından çalınması suretiyle zayi olduklarının tespiti ile davacı ... Makine Sanayi Ve Ticaret Limited Şirketinin ticari defter ve belgelerinin zayi olmaları sebebiyle zayi belgesi verilmesi taleplerine ilişkindir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+6102 sayılı Türk Ticaret Kanunu'nun 82/7. maddesinde; ''Bir tacirin saklamakla yükümlü olduğu defterler ve belgeler; yangın, su baskını veya yer sarsıntısı gibi bir afet veya hırsızlık sebebiyle ve kanuni saklama süresi içinde ziyaa uğrarsa tacir ziyaı öğrendiği tarihten itibaren 15 gün içinde ticari işletmesinin bulunduğu yer yetkili mahkemesinde kendisine bir belge verilmesini isteyebilir. Bu dava hasımsız açılır. Mahkeme gerekli gördüğü delillerin toplanmasını da emredebilir." düzenlemesi bulunmaktadır.
+İlgili kurumlara müzekkere yazılarak davacı şirkete ait ticaret sicil kayıtları ve vergi kayıtlarının mahkememize gönderilmesi istenilmiş gönderilen kayıt ve belgeler dosya arasına alınmıştır.
+İzmir Cumhuriyet Başsavcılığının ... Soruşturma numaralı soruşturma dosyası incelendiğinde, müştekinin Ervın Ismaylov, şüphelinin... olduğu anlaşılmıştır.
+Tüm dosya kapsamı, tarafların iddiaları, İzmir Cumhuriyet Başsavcılığının ... soruşturma sayılı dosyası, İzmir ... Noterliğinin 15/06/2022 tarihli ... yevmiye numaralı vekaletname örneği, İzmir ... Noterliğinin 28/12/2022 tarih ve ... yevmiye numaralı azilname örneği, İstanbul Ticaret Sicil Müdürlüğü nezdinde ... Makine Sanayi ve Ticaret Limited Şirketine ait ticaret sicil kayıtları, Vergi Dairesi kayıtları ve sair deliller birlikte değerlendirildiğinde, açılan davanın davacı ... Makine Sanayi Ve Ticaret Limited Şirketinin ticari defter ve belgelerinin İzmir ... Noterliğinin 15/06/2022 tarihli ve ... yevmiye numaralı vekaletnamesi ile şirketin ... sayılı Genel Kurul Kararı ile şirketi münferiden temsilen yetkili ticari temsilci olarak atanan, İzmir ... Noterliğinin 28/12/2022 tarih ve ... yevmiye numaralı azilnamesi ile azledilen... tarafından çalınması suretiyle zayi olduklarının tespiti ile davacı ... Makine Sanayi Ve Ticaret Limited Şirketinin ticari defter ve belgelerinin zayi olmaları sebebiyle zayi belgesi verilmesi talebine ilişkin olduğu, 6102 sayılı Türk Ticaret Kanunu'nun 82/7. maddesi kapsamında yangın, su baskını veya yer sarsıntısı gibi bir afet veya hırsızlık sebebiyle ve kanuni saklama süresi içinde ziyaa uğradığı takdirde tacirin ziyaı öğrendiği tarihten itibaren 15 gün içinde açacağı dava ile ticari defter ve belgelerinin zayi olduğuna ilişkin belge verilmesini talep edebileceği, davacı vekili tarafından 16/03/2023 tarihli duruşmada davacı şirkete ait defterlerin davacı şirket yetkilisi... tarafından uhdesinde tutulduğunun, iade edilmediğinin, ...'ın vekaletnamesinin azil yoluyla sona erdirildiğini, ... aleyhinde davacı şirket tarafından açılmış birçok dava bulunduğunun, İstanbul Anadolu ... Asliye Ticaret Mahkemesinin ... Esas sayılı dosyasında...'ın davacı şirketi kendisine ait olan .... Muhasebecilik ve Mali Müşavirlik Şirketi üzerine devretmesine ilişkin olarak alınan genel kurul kararının iptali ve şirket pay devrinin iptali davası, İzmir... Asliye Ticaret Mahkemesinin ... Esas sayılı dosyasında...'ın davacı şirket uhdesinden kendi uhdesine geçirdiği 362.000,00-EUR bedelin tahsiline ilişkin alacak davası, İzmir ... Asliye Ticaret Mahkemesinin .... ve ...... Esas sayılı dosyaları ile ticari temsilcinin azline ilişkin davalar ile İzmir .... Asliye Ticaret Mahkemesinin .... Esas sayılı dosyasında davacı şirketin bağlı bulunduğu ... Dış Ticaret Limited Şirketinin ticari defter ve belgelerine ilişkin olarak açılmış zayi belgesi davasının görüldüğü davanın bulunduğunun beyan edildiği, davacı vekilinin de beyan ettiği üzere şirkete ait ticari defter ve belgelerin görünürde şirketin devredildiği .... Muhasebecilik ve Mali Müşavirlik Şirketinin sahibi elinde olduğu, beyanlardan anlaşılacağı üzere davacı şirkete ait ticari defter ve belgelerin hırsızlık sebebiyle zayi olduklarından bahsedilemeyeceği, davacı şirkete ait ticari defter ve belgelerin davacı şirket ile ticari defter ve belgeleri uhdesinde tuttuğu belirtilen dava dışı... arasında görülmekte olduğu beyan edilen genel kurul kararının iptali ve şirket pay devrinin iptali davası, alacak davası veya ticari temsilcinin azline ilişkin uyuşmazlıkların esasına yönelik davalarda gerçekleştirilecek yargılama sırasında celp edilebileceği, haklılık durumuna göre ticari defter ve belgeleri elinde bulunduran gerçek veya tüzel kişinin ticari defter ve belgeleri ibraza zorlanabileceği, açıklanan gerekçeler dahilinde davacı şirkete ait ticari ticari defter ve belgelerin henüz ve hali hazırda zayi olmadıkları anlaşılmakla, açılan davanın reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Açılan davanın REDDİNE,
+2-Yargılama giderlerinin davacı taraf üzerinde bırakılmasına,
+3-492 sayılı Harçlar Kanunu gereğince karar tarihi itibariyle alınması gereken 179,90-TL karar ve ilam harcından, davanın açılışı sırasında peşin olarak yatırılan 80,70-TL harcın mahsubu ile bakiye 99,20-TL harcın davacıdan tahsili ile hazineye irat kaydına,
+4-6100 sayılı Hukuk Muhakemeleri Kanunu'nun 333. maddesi gereğince kullanılmayan gider avansının talep halinde ve karar kesinleştiğinde davacı tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 345. maddesi gereğince gerekçeli kararın tebliğinden itibaren iki haftalık kesin süre içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer ya da başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İzmir Bölge Adliye Mahkemesine istinaf yasa yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.16/03/2023
+
+Katip .......
+e-imzalı
+
+Hakim .......
+e-imzalı
+
+Bu belge 5070 sayılı kanun kapsamında DYS üzerinde hazırlanmış ve e-imza ile imzalanmıştır.
