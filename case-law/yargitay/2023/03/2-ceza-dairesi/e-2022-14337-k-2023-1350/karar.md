@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2022/14337 E. , 2023/1350 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+
+Diyarbakır 1. Çocuk Mahkemesinin, 19.09.2017 tarihli ve 2015/608 Esas, 2017/382 Karar sayılı kararının, hükümlü tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Hakkında eski hale getirme ve temyiz talebinde bulunulan 19.09.2017 tarihli hükmün, Bölge Adliye Mahkemelerinin faaliyete geçmesinden önce Yargıtay denetiminden geçmediği ve 5235 sayılı Kanun’un 25. ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete’de yayımlanan karar gereğince tüm yurtta 20.07.2016 tarihinde göreve başladığı dikkate alındığında, anılan hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 272. maddesi uyarınca olağan kanun yollarından istinafa tabi olduğu, istinaf isteminin görevli ve yetkili Bölge Adliye Mahkemesi tarafından incelenmesinin gerektiği ve de 5271 sayılı Kanun'un 42/1. maddesinde, “Süresi içinde usul işlemi yapılsaydı, esasa hangi mahkeme hükmedecek idiyse, eski hale getirme dilekçesi hakkında da o mahkeme karar verir.” şeklindeki düzenleme karşısında, hükümlü tarafından hükmün istinafı aşamasında ileri sürülen eski hale getirme istemi hakkında Bölge Adliye Mahkemesi ilgili ceza dairesince karar verilmesi gerektiği anlaşıldığından, hükümlü hakkında istinaf ve eski hale getirme istemleri ile ilgili karar verilmek üzere görevli ve yetkili Bölge Adliye Mahkemesine gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.03.2023 tarihinde oy birliğiyle karar verildi.
