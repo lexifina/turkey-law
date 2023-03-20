@@ -1,0 +1,39 @@
+T.C. ANKARA 11. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA YARGILAMA YAPMAYA VE HÜKÜM VERMEYE YETKİLİ
+T.C.
+ANKARA
+11. ASLİYE TİCARET MAHKEMESİ
+KARAR
+ESAS NO : 2023/190
+KARAR NO : 2023/212
+
+BAŞKAN : ...
+ÜYE : ...
+ÜYE : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALILAR : 1- ...
+2- ...
+
+DAVA : İtirazın İptali
+DAVA TARİHİ : 17/03/2023
+KARAR TARİHİ : 20/03/2023
+
+Mahkememize tevzi edilen dava dilekçesi mahkememiz esasının yukarıda belirtilen sırasına kaydı yapıldı.
+GEREĞİ DÜŞÜNÜLDÜ:
+Davalıların .... Müdürlüğünün 2021/4192 icra takip dosyasında davacı banka tarafından kullandırılan kredilerden kaynaklana alacağı tahsili için başlatılan icra takibine itirazın iptali istemine ilişkin olduğu, ... Kurulunun 25/11/2021 gün ve 1232 sayılı kararı ile ... davalarına bakmakla, on dört veya daha fazla .... Mahkemesi bulunan yerlerde ...numaralı mahkemelerin ihtisas mahkemeleri olarak belirlendiğinden dosyanın anılan mahkemelerden birisine tevzi edilmek üzere tevzi bürosuna gönderilmesine karar vermek gerekmiştir.
+KARAR
+1-Dosyanın HSK tarafından ihtisas mahkemeleri olarak belirlenen ... Mahkemelerinden birisine tevzi edilmek üzere tevzi bürosuna GÖNDERİLMESİNE,
+2-Dosyanın Mahkememiz esasının bu şekilde kapıtılmasına,
+Dosya üzerinde yapılan inceleme sonunda oybirliğiyle karar verildi.20/03/2023
+
+Başkan ...
+e-imza
+Üye ...
+e-imza
+Üye ...
+e-imza
+Katip ...
+e-imza
