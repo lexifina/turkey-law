@@ -1,0 +1,14 @@
+{
+  "court": "Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2023/558",
+  "karar_no": "2023/718",
+  "decision_date": "2023-03-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=911869000",
+  "source_id": "911869000",
+  "source_sha256": "ca0f35abdd176296dff2a27e4b6e4b1efaf5c77b4471bd3c905e74b165f69877",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:911869000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
