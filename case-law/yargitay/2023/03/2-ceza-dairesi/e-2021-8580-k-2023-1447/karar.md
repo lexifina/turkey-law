@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/8580 E. , 2023/1447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+
+Trabzon 5. Asliye Ceza Mahkemesinin, 23.05.2016 tarihli ve 2016/481 Esas, 2016/779 Karar sayılı kararının, sanık ... müdafii ve sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Sanık ...'ın 26.05.2016 tarihli temyiz ve süre tutum dilekçesinde, gerekçeli hükmün kendisine tebliğini istediği, mahallince cezaevinde bulunan sanık ...'ya gerekçeli kararın tebliği için müzekkere yazıldığı, tebligat tarihinde cezaevinde bulunması nedeniyle, sanık ...'ya gerekçeli karar tebliğ edilirken, tebliğ edilen karar içeriğinin okunup, anlatılma suretiyle tebliğ edilmesinde yasal zorunluluk bulunması karşısında; cezaevi idaresince sanık ... hakkında düzenlenen 16.06.2016 tarihli tebligat belgesi içeriğine göre tebliğ işleminin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/3. maddesinde öngörülen usûle uygun olmayıp geçersiz olduğu anlaşıldığından, gerekçeli kararın sanık ...'a usûlüne uygun şekilde (sanığın cezaevinde olması halinde cezaevinde okunup anlatılarak bizzat tebliği, aksi halde sanığın kovuşturma aşamasında alınan ifadesinde bildirdiği son bilinen adresine MERNİS şerhi yazılmaksızın kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine MERNİS şerhli olarak tebliğ yapılmak suretiyle) tebliğ edilmesi ile tebliğ - tebellüğ evrakının ve verilmesi halinde gerekçeli temyiz dilekçesinin dava dosyasına eklenmesinden sonra dava dosyasının geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.03.2023 tarihinde oy birliğiyle karar verildi.
