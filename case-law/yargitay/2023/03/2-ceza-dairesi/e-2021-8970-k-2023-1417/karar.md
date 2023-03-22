@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/8970 E. , 2023/1417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu malına zarar verme, görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkûmiyet, beraat
+
+Mardin 2. Asliye Ceza Mahkemesinin 04.12.2015 tarihli ve 2015/591 Esas, 2015/1130 Karar sayılı kararının, sanık ... hakkında hakaret ve kamu malına zarar verme suçlarından kurulan beraat hükümleri yönünden ... vekilince; sanık ... hakkında kamu malına zarar verme, görevi yaptırmamak için direnme ve hakaret suçlarından kurulan mahkûmiyet hükümleri yönünden ise sanık ... ve vasisi tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+KARAR
+Kamu davasının niteliğine ve hükümlerin mahiyetine göre kamu malına zarar verme suçundan katılan sıfatını alabilecek şekilde zarar gören ve davaya katılma hakkı bulunan İçişleri Bakanlığının, 5271 sayılı Kanun'un 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, katılan sıfatını alabilecek şekilde suçtan doğrudan zarar gören kuruma kovuşturma evresinde aynı Kanun'un 234/1-b-1 maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle İçişleri Bakanlığının sanıklar hakkında açılan davalardan haberdar edilmediği ve davalara katılabilmesi için olanak tanınmadığı, ayrıca yokluğunda verilen kararın İçişleri Bakanlığına tebliğ edilmediği anlaşılmakla, yasa yollarına başvurma hakkı bulunan ve yokluğunda hükümler verilen suçtan zarar gören kuruma hükümlerin tebliğinin gerekmesi nedeniyle, gerekçeli kararın İçişleri Bakanlığına usûlüne uygun olarak tebliğ edilmesi, tebligat belgesi ve hükümleri temyiz etmesi halinde temyiz dilekçesi eklenerek ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.03.2023 tarihinde oy birliğiyle karar verildi.
