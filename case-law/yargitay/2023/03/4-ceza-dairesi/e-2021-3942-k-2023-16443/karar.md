@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2021/3942 E. , 2023/16443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemes
+SUÇ : Görevi yaptırmamak için direnme
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemece sanık hakkında görevi yaptırmamak için direnme suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 265 inci maddesinin birinci fıkrası ile 62 nci maddesi uyarınca 5 ay hapis cezası ile cezalandırılmasına ilişkin 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde kasıtlı suç işlemesi sebebiyle aynen açıklanmasına ve 5237 sayılı Kanun'un 53 üncü maddesi uyarınca hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, kararın usul ve yasaya aykırı olduğuna vesaire ilişkindir.
+
+III. OLAY VE OLGULAR
+Olay günü aileleri ile birlikte inceleme dışı sanık ...'nin evinde oturdukları sırada sanık ... ile ... arasında tartışma yaşandığı, tartışmanın büyümesi üzerine komşuları tarafından polise haber verildiği, olay yerine gelen polis memurlarının olay yerinde bulunan bir bayanın şikayetçi olduğunu beyan etmesi üzerine bahse konu bayanı ekip otosuna alarak ... ve sanığı karakola davet ettikleri ve ekip otosuna almadan önce üst araması yapmak istedikleri, bunun üzerine sanık ve ...'nin üst araması yaptırmamak için direndikleri, ayrıca sanığın ekip otosundaki bayanın polis merkezi amirliğine götürülmemesi konusunda da polis memurlarına itirazda bulunduğu, ...'nin üst aramasının yapılarak ekip otosuna alındığı, bu esnada sanığın katılan polis memuru ...'nin elinden tutup bileğini çevirdiği, ardından ekip otosuna alınmış olan ...'nin de araçtan çıkarak katılan polis memuru ...'ye yumruk attığı, bilahare sanık ve ...'nin orantılı güç kullanılarak ekip otosuna alındıkları ve polis merkezi amirliğine getirildikleri ve bu haliyle sanığın üzerine atılı görevi yaptırmamak için direnme suçunu işlediği Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+A. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 265 inci maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası gereği 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+B. 5237 sayılı Kanun'un 231 nci maddesinin sekizinci fıkrasının son cümlesi uyarınca denetim süresi içinde dava zamanaşımının duracağı, bu kapsamda önceden verilen hükmün açıklanmasının geri bırakılması kararı ile yeniden suç işlediği tarih arasındaki durma süresi de eklendiğinde, temyiz incelemesi tarihine kadar 12 yıllık olağanüstü zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.03.2023 tarihinde karar verildi.
