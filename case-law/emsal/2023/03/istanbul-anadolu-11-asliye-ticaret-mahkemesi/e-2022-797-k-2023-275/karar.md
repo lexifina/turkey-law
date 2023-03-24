@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 11. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/797
+KARAR NO : 2023/275
+
+DAVA : İTİRAZIN İPTALİ
+DAVA TARİHİ : 02/04/2022
+KARAR TARİHİ : 24/03/2023
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle: "Davalı adına kayıtlı araçlar ile çeşitli tarihlerde----- ücret ödemeksizin geçişler gerçekleştirilmiştir. İşletme hakkı ve görevi müvekkil şirkette bulunan tünelden yapılan geçişler 6001 Sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un 30/5 maddesi kapsamında ücretlendirilmekte ve aynı düzenleme kapsamında ücret ödemeksizin yapılan geçişlerde; geçiş ücretinin dört katı tutarında ceza uygulanmaktadır. Bununla birlikte geçiş tarihini izleyen 15 günlük sürede geçiş ücretini ödeyenlere 6001 sayılı Kanun’un 30/7 maddesi uyarınca ceza uygulanmamaktadır. Davalının maliki bulunduğu------ plakalı aracın ücret ödemeksizin yaptığı geçişini gösteren ihlalli geçiş listesi ekte sunulmuştur. Söz konusu ihlalli geçişler nedeni ile doğan müvekkil şirket alacağı ---- İcra Müdürlüğü’nün ------ Esas sayılı dosyasından icra takibine konu edilmiştir. Davalı tarafça, ----- İcra Müdürlüğü’nün ----- Esas sayılı dosyasına yasal süresi içinde, soyut ve gerekçesiz şekilde borca itiraz edilmiştir. avalı tarafça süresinden yapılan itiraz nedeni ile icra takibi durmuştur." denilmekle; davanın kabulü ile; Davalı tarafın ------Esas sayılı dosyasına yapmış olduğu itirazın iptaline ve takibin devamına, Davalının, asıl alacağın %20’sinden aşağı olmamak üzere belirlenecek icra inkâr tazminatının davalıdan tahsili ile davacı şirkete ödenmesine, yargılama giderleri ve vekâlet ücretinin davalıdan tahsili ile davacı şirkete ödenmesine karar verilmesini talep etmiştir.Tarafların uhdesinde olan tüm delilleri ibraz ettikleri, getirtilmesi gereken delilleri ilgili yerlerden getirtilerek dosya içine alınmıştır.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Ticari davalar TTK. 4. maddesinde; mutlak ve nispi ticari dava olarak düzenlenmiştir. Uyuşmazlığın Türk Ticaret Kanunu'nda düzenlenen bir hususa ilişkin olması veya davanın ticaret mahkemesinde görüleceğine dair açık bir yasal düzenlemenin bulunması halinde mutlak ticari dava, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan uyuşmazlıklarda ise; nispi ticari dava sözkoınusu olup, ticaret mahkemesi görev alanı içinde kalacaktır. TTK.'nın 5. maddesine göre; Asliye Ticaret Mahkemeleri, tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işleri ile özel kanunlardan doğan özel hükümler uyarınca ticaret mahkemesinde görülecek diğer dava ve işlere bakmakla görevlidir. Davanın; İİK.67 maddesine dayalı olarak------ihlalli geçiş ve ceza ücretinin tahsili amacıyla başlatılan ----- Esas sayılı dosyasına yapılan itirazların iptali talebine ilişkin olduğu anlaşılmıştır.Davalının tacir araştırmasına ilişkin ilgili müzekkerelerden;davalının ticaret sicil kaydının bulunmadığı, basit usule göre defter tuttuğunun bildirilmiştir. Gelen cevabi yazılardan davalının tacir olmadığı anlaşılmaktadır.Sonuç itibariyle; yukarıda açıklanan sebeplerle davanın Ticaret Kanununda belirtilen işlerden olmadığından mutlak ticari dava olmadığı, gelen cevabi yazılardan davalının tacir olmadığı, her iki tarafı tacir olmadığından davanın nispi ticari dava niteliğinde de bulunmadığı, davanın Ticaret Mahkemesinin bakacağı davalardan olmadığı, Mahkememizin görevsizliği, Asliye Hukuk Mahkemelerinin görevli olduğu tespit edilmiştir.
+Hukuk Muhakemeleri Kanunu madde 114/1-c uyarınca görev bir dava şartıdır. Yine aynı kanunun 115. maddesine göre, dava şartlarının mevcut olup olmadığının davanın her aşamasında Mahkemece re’sen araştırılması, bulunamadığı takdirde davanın usulden reddine karar verilmesi gerektiğinden Mahkememizin görevsiz olması nedeniyle aşağıdaki hüküm kurulmuştur.
+Mahkememizin görevsiz olması nedeniyle aşağıdaki hüküm kurulmuştur.
+
+HÜKÜM: Yukarıda Açıklanan Nedenlerle;
+1-Davaya bakmaya Mahkememiz görevli olmadığından dava şartı yokluğu sebebiyle davanın USÛLDEN REDDİNE,
+2-Davaya bakmaya-------Asliye Hukuk Mahkemesi’nin GÖREVLİ OLDUĞUNUN TESPİTİNE,
+3-Hukuk Muhakemeleri Kanunu’nun 20/1 maddesi uyarınca,kararın kesinleştiği tarihten itibaren 2 hafta içinde taraflardan birinin Mahkememize başvurması halinde dosyanın görevli -----Asliye Hukuk Mahkemesine gönderilmesine, dosyanın görevli Mahkemeye gönderilmesi için başvurulmaması halinde davanın açılmamış sayılmasına karar verileceğine,
+4-Yargılama giderinin görevli Mahkemece değerlendirilmesine,
+Dair, davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde ----- Bölge Adliye Mahkemesi’ne İstinaf Kanun yolu açık olmak üzere verilen karar açıkça okunup, usûlen anlatıldı.
