@@ -1,0 +1,14 @@
+{
+  "court": "Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2021/273",
+  "karar_no": "2023/396",
+  "decision_date": "2023-03-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=877174300",
+  "source_id": "877174300",
+  "source_sha256": "8f5f8797f9427eabcb4aa7a73982fe5dbd2ac95b0e4c07f55862808685d757e3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:877174300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
