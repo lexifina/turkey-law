@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2021/14060 E. , 2023/2683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan, İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından incelenmeksizin iadesine karar verildiği, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 inci ve geçici 2 nci maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığı, sanık ... hakkında uyuşturucu madde ticareti yapma suçu nedeniyle verilen mahkeme kararının 10.03.2017 tarihinde açıklandığı ve 5271 sayılı
+Kanun'un 272 nci maddesi uyarınca istinaf kanun yoluna tabi olduğu, her ne kadar sanık daha önce aynı suçtan ... adıyla Beyoğlu Çocuk Mahkemesinin 2008/113 Esas 2009/140 Karar sayılı dosyasında yargılanıp atılı suçtan mahkûm edilmiş ve verilen hüküm Yargıtay 9. Ceza Dairesi'nin 25.03.2015 tarih ve 2015/1821 Esas 2015/4294 Karar sayılı kararıyla düzeltilerek onanmış ise de, söz konusu dosyada yargılanan sanığın başka isimle yargılandığının anlaşılması üzerine İstanbul 2. Çocuk Mahkemesi'nin 2015/223 Esas sayılı dosyası ile sanık ... hakkında Cumhuriyet Savcılığı'na yapılan ihbar üzerine yeniden soruşturma başlatılarak iddianame düzenlenmiş ve sanığın İstanbul 15. Ağır Ceza Mahkemesi'nce yargılanarak atılı suçlamadan mahkûmiyetine karar verilmiş olduğu anlaşıldığından, sanık hakkında verilen mahkûmiyet hükmüne karşı kanun yolu başvurularının istinaf olarak kabulüyle, esası incelenmeyen dosyanın görevli Bölge Adliye Mahkemesine gönderilmesine, dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca, Tebliğnameye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.03.2023 tarihinde karar verildi.
