@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2023/1348 E. , 2023/1550 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+
+Başka suçtan Ordu E T Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan sanığa, kararın cezaevi aracılığıyla 22.01.2013 tarihinde tebliğ edildiği, kararın yasa yolu bildiriminde sanığa 5271 sayılı Ceza Muhakemesi Kanunu'nun 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği belirtilmediği gibi Yargıtay nezdinde temyiz yerine Ağır Ceza Mahkemesi nezdinde itiraz yasa yoluna başvurulabileceği yazılmak suretiyle yanıltmaya neden olunduğu ve cezaevinde yapılan gerekçeli karar tebliği işleminin de CMK'nın 35/3. maddesine uygun şekilde okunup anlatılmaması nedeniyle geçersiz olduğu anlaşılmış ise de; sanığın 27.04.2020 tarihli dilekçesi ile herhangi bir temyiz isteminde bulunmadan hakkında uzlaşma hükümlerinin uygulanmasını talep ettiği, dolayısıyla yokluğunda verilen karardan en geç bu tarihte haberdar olan sanığın, kararı 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 310. maddesinde öngörülen yasal bir haftalık süreden sonra 11.05.2022 tarihinde temyiz ettiğinin anlaşılması karşısında, sanığın süresinde olmayan temyiz isteminin aynı Kanun'un 317. maddesi gereğince REDDİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.03.2023 tarihinde oy birliğiyle karar verildi.
