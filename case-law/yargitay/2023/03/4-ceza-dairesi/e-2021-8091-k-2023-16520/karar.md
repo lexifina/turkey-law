@@ -1,0 +1,25 @@
+4. Ceza Dairesi 2021/8091 E. , 2023/16520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Haberleşmenin engellenmesi
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkeme kararı ile sanık hakkında, haberleşmenin engellenmesi suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 124 üncü maddesinin birinci fıkrası, 62 nci ve 50 inci maddeleri uyarınca 3.000,00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+A. O yer Cumhuriyet savcısının temyiz isteğinin, dosya kapsamına ve iddianame içeriğine göre sanığın katılanın kullanmış olduğu, telefon hattını onun rızası dışında 03.12.2013 ve 07.12.2013 tarihlerinde iletişime kapattırdığı, mahkemece verilen kararda ise telefon hattının 03.12.2013, 05.12.2013 ve 07.12.2013 tarihlerinde üç kez kapatıldığının belirtildiği, bu şekilde sanığın katılana yönelik aynı suçu farklı tarihlerde birden çok kez işlediği, bu nedenle sanık hakkında 5237 sayılı Kanun'un 43 üncü maddesinin birinci fıkrasının uygulanmamasının usul ve yasaya aykırı olup hükmün bozulması talebine yönelik olduğu belirlenmiştir.
+B. Sanığın temyiz isteğinin; kararın usul ve yasaya aykırı olup hükmün bozulması talebine yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Sanığın, katılana ait olan ve onun tarafından kullanılan hattı 03.12.2013, 05.12.2013 ve 07.12.2013 tarihlerinde kullanıma kapattırmak suretiyle haberleşmenin engellenmesi suçunu işlediği, eylemin sanık savunması, katılan beyanı ve dosya kapsamında toplanan diğer tüm deliller karşısında sabit olduğu Yerel Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+Sanık savunması, katılan beyanı ve ... A.Ş'nin yazı cevabı karşısında, sanığın üzerine atılı suçu işlediğine dair Mahkemenin inanç ve takdirinde hukuka aykırılık bulunmadığı anlaşılmış olup sanığın ve O yer Cumhuriyet savcısının bozma sebebi dışındaki temyiz istemleri ile vesair nedenler yerinde görülmemiştir.
+Ancak,
+1. Sanığın, bir suç işleme kararının icrası kapsamında değişik zamanlarda katılana yönelik haberleşmenin engellenmesi şeklindeki eyleminde, 5237 sayılı Kanun'un 43 üncü maddesinin birinci fıkrası uyarınca zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+2. 6545 sayılı Kanun'un 72 nci maddesiyle, 5271 sayılı Kanun'un 231 inci maddesinin sekizinci fıkrasında yapılan değişikliğin suç tarihi itibariyle yürürlükte olmaması nedeniyle, aynı Kanun'un 231 inci maddesinin uygulanmasına engel mahkumiyeti bulunmayan sanığın, kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden, daha önce hakkında hükmün açıklanmasının geri bırakılması kararı bulunması şeklindeki gerekçeyle, anılan Kanun maddesinin uygulanmamasına karar verilmesi,
+3. Seçimlik ceza öngören haberleşmenin engellenmesi suçunda hapis cezasına hükmolunduktan sonra bu cezanın 5237 sayılı Kanun'un 50 nci maddesinin ikinci fıkrasına aykırı olarak adli para cezasına çevrilemeyeceğinin gözetilmemesi,
+4. 17.10.2019 gün ve 7188 sayılı Kanun'un 24 üncü maddesiyle değişik 5271 sayılı Kanun'un 251 inci maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanuna 7188 sayılı Kanun'la eklenen geçici 5 inci maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38 inci maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 sayılı Kanun'un 251 inci maddesinin birinci fıkrası kapsamına giren suç yönünden; Anayasa'nın 38 inci maddesi ile 5237 sayılı Kanunun 7 ve 5271 sayılı Kanun'un 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluk bulunduğu belirlendiğinden karar bu yönleriyle hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkeme kararına yönelik sanık ve O yer Cumhuriyet savcısının temyiz istemleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+28.03.2023 tarihinde karar verildi.
