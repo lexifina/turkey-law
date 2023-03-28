@@ -1,0 +1,37 @@
+3. Ceza Dairesi 2021/16614 E. , 2023/1660 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1735 E. 2018/2435 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Onama
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanık müdafinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.İzmir 13. Ağır Ceza Mahkemesinin 15.02.2018 tarih ve 2017/239 Esas, 2018/99 Karar ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314/2 ve 53 üncü maddesi uyarınca 7 yıl 1 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 07.12.2018 tarih ve 2018/1735 Esas, 2018/2435 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun hükmün 6 yıl 13 ay olarak düzeltilerek 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 18.10.2021 tarih ve onama görüşünü içerir Tebliğname ile Daireye tevdii olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle,
+1-ByLock verilerinin çelişkili olduğuna dolayısıyla bilirkişi incelemesi yapılması gerektiğine,
+2-ByLock tespit ve değerlendirme tutanağına, örgütsel nitelikte yahut herhangi bir yazışma içeriğinin bulunmadığına,
+3-Sanığın suç işleme kastının bulunamadığına,
+4-Sanık hakkında etkin pişmanlıkta bulunana tanık beyanlarının hükme esas alınmasının yasaya aykırı olduğuna ve sair hususlara ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Sanığın FETÖ/PDY silahlı terör örgütü lideri ...'in çağrısından sonra başka bankadan katılım hesabı getirisine oranla daha yüksek faiz ile kredi çekip ertesi ... bu kredinin 26.973,70 TL'sini Bank ...'ya yatırarak örgüt menfaatini kendi kişisel menfaatinin üzerinde tutmak suretiyle terör örgütüne finansal destek sağlamaya çalışması, bu terör örgütünün her üyesine yüklenmeyen ByLock isimli programın sanığın telefonuna yüklenmiş ve sanık tarafından kullanılmış olması, sanığın çocuğunu FETÖ/PDY terör örgütüyle irtibatlı olan ve KHK ile kapatılan Ödemiş Özel Birgivi Koleji'ne göndermiş olması, yine bu örgütle irtibatlı olan Aktif Eğitim Sen, Ufuk Eğitimciler Derneği ve Gençlik Hizmetleri Spor Derneği üyesi olması, tanık beyanlarına göre terör örgütünün öğretmenler mütevelli heyeti üyesi olması ve bu kapsamda yapılan toplantılara 2015 - 2016 yıllarına kadar düzenli olarak katılması hususları dikkate alındığında sanığın üzerine atılı FETÖ/PDY silahlı terör örgütüne üye olma suçunun sabit olduğu mahkememizce kabul edilmiş, sanığın tamamen inkara yönelik olan savunmasına yukarıda açıklandığı üzere delillerin mahiyeti ve ispat gücü anlamında mahkememizde bir tereddüt yaşanmadığından itibar edilmemiştir. Sanığın, örgüt içi haberleşme programı olmasına rağmen her örgüt üyesinin telefonuna kurulmayan ByLock programını kurmuş ve kullanmış olması, örgütün ancak sadakatinden emin olduğu üyelere ByLock isimli programı kurduğunun tespit edilmesi, sanığın başka bankadan yüksek faizle kredi çekerek daha düşük getiriyle Bank Asyaya yatırması dikkate alındığında örgüt menfaatlerini kişisel menfaatinin üzerinde tutuyor olması, yine devlet içerisinde yapılanarak güç kazanmayı ve nihayetinde devleti ele geçirmeyi hedefleyen örgüt üyelerinin bir kısmı kamu görevinde olmasına karşılık bir kısmının kamu görevi almaması karşısında kamu görevinde bulunan örgüt üyesinin operasyonel anlamda herhangi bir etkinlik yapabilecek görevde bulunmayan başkaca örgüt üyesiyle aynı seviye ve şartlarda değerlendirilmesinin adalete ve hakkaniyete aykırı olacağı kanaatine varılarak öğretmen olarak görev yapan sanık hakkında ceza tayin edilirken alt sınırdan uzaklaşılması gerektiği sonucuna varılmıştır. Sanığın, FETÖ/PDY terör örgütü ile iltisaklı olan Aktif Eğitim Sen üyesi olduğunu ikrar ederek yargılamaya katkıda bulunması, sanığa verilecek cezanın geleceği üzerindeki olası etkileri ve sabıkasız geçmişi lehine takdiri hafifletici sebep kabul edilerek sanığın cezasından TCK'nın 62. Maddesinde düzenlenen takdiri indirimin sanık hakkında uygulanması gerektiği vicdani kanaatine varılmış ve yukarıdaki açıklamaların ışığı altında aşağıdaki gibi hüküm kurulmuştur.
+
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Dosyada mevcut diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, ByLock tespit ve değerlendirme tutanağı beklenilmeden karar verilmesi sonuca etkili görülmemiştir.
+İltisaklı dernek ve sendika üyesi olan (0543) (...) (..) (..) no'lu telefon numarası ile örgütsel haberleşme ağı olan ByLock kullanıcısı olduğunun tespit edildiği, örgütün operasyonel eylemlerine başladıktan sonraki dönemde mütevelli grubunda sohbet toplantılarına katıldığına yönelik tanık beyanları bir bütün olarak değerlendirildiğinde; yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; karar gerekçelerine göre sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler ve sair hususlar yerinde görülmediğinden, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 07.12.2018 ... ve 2018/1735 Esas, 2018/2435 sayılı Kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İzmir 13. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+28.03.2023 tarihinde karar verildi.
