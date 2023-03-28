@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/10204 E. , 2023/1534 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. GEREKÇE
+Sanığın, şikâyetçiye ait çalınan aracını satın almak şeklindeki eylemine uyan 5237 sayılı Türk Ceza Kanunu'nun 165/1 maddesinde düzenlenen suç için öngörülen cezanın üst sınırına göre, aynı Kanun’un 66/1-e, 67/4. maddelerine göre hesaplanan 8 yıllık zamanaşımı süresinin, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 06.09.2012 tarihi itibariyle durduğu ve sanığın denetim süresi içerisinde işlediği kasıtlı suçtan dolayı verilen hükmün kesinleşmiş olması karşısında, denetim süresi içerisindeki suçun işlendiği 17.11.2014 günü yeniden işlemeye başladığı nazara alındığında, 30.11.2006 tarihli ilk mahkûmiyet hükmünden 24.06.2021 olan karar tarihine kadar geçtiği nazara alınarak açılan kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde hüküm kurulması hukuka aykırı görülmüştür.
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle İstanbul Anadolu 15. Asliye Ceza Mahkemesinin, 24.06.2021 tarihli ve 2021/108 Esas, 2021/344 Karar sayılı kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321/1 maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1-1 maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223/8 maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, DÜŞMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.03.2023 tarihinde, oy birliğiyle karar verildi.
