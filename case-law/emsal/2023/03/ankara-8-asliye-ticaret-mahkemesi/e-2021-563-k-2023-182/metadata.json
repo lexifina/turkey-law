@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/563",
+  "karar_no": "2023/182",
+  "decision_date": "2023-03-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=877394400",
+  "source_id": "877394400",
+  "source_sha256": "b7bb3295bb6a7513c97c367445e716df4a6e05a3db0616ab2aa86cfe45199166",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:877394400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
