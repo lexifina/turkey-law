@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/488",
+  "karar_no": "2023/245",
+  "decision_date": "2023-03-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=905589900",
+  "source_id": "905589900",
+  "source_sha256": "962c402c469638ce26906e280a57d0b09b2811ff75fa06e92cac2e24c009518e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:905589900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
