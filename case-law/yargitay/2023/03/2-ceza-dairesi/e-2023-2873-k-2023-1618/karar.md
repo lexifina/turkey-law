@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/2873 E. , 2023/1618 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İlk derece mahkemesinin kararının kaldırılması suretiyle mahkûmiyet
+
+Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 02.10.2019 tarihli ve 2018/972 Esas, 2019/2107 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 02.10.2019 tarihli ve 2019/9.MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanık müdafiinin 02.10.2019 tarihinde yüzüne karşı açıklanan karara karşı, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 291. maddesinin birinci fıkrasında belirlenen kanunî süre içerisinde 08.10.2019 tarihli, temyiz sebebi içermeyen dilekçe ile süre tutum talebinde bulunduğu ve gerekçeli temyiz sebeplerini bildirmek üzere gerekçeli kararın tarafına tebliğini istediği, gerekçeli kararın, 31.12.2019 tarihinde usûlüne uygun şekilde tebliğ edildiği ancak aynı Kanun’un 295. maddesinin birinci fıkrasında öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298. maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304. maddesinin birinci fıkrası uyarınca Bandırma 3. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.03.2023 tarihinde karar verildi.
