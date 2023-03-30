@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/2627 E. , 2023/1623 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Uyarlama talebinin reddi
+
+Antalya 2.Asliye Ceza Mahkemesinin, 12.10.2021 tarihli ve 1988/1238 Esas, 1989/157 Karar sayılı kararının, hükümlü tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü.
+Antalya 2. Asliye Ceza Mahkemesinin 02.03.1989 tarihli ve 1988/1238 Esas ve 1989/157 Karar sayılı kararıyla hükümlü hakkında, hırsızlık suçundan dolayı 765 sayılı Türk Ceza Kanunu'nun 493/1, 522, 523, 59. maddeleri gereğince 2 ay 5 gün hapis cezası verildiği, hükmün temyiz edilmeksizin kesinleştiği, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu hükümleri çerçevesinde Mahkemece dosya üzerinden yapılan uyarlama yargılaması sonucunda 11.11.2005 tarihli ek karar ile uyarlama talebinin reddine karar verildiği, ek kararın sanığa ûsulüne uygun olarak tebliğ edilerek kesinleştiği, Mahkemece bu kez uyarlama hususunun dosya üzerinden yapılmaması gerektiği ve 11.11.2005 tarihli ek kararın hukuken yok hükmünde olduğu belirtilerek re'sen duruşma açılıp 12.10.2021 tarihli ek karar ile uyarlama talebinin reddine karar verildiği ve bu kararın temyiz edildiği anlaşılmakla; Antalya 2. Asliye Ceza Mahkemesinin 11.11.2005 tarihli ek kararı ile uyarlama talebinin reddine karar verildiği, ek kararın sanığa usûlüne uygun olarak tebliğ edilmesine rağmen verilen karara karşı temyiz yoluna başvurulmamış olması sebebiyle bu karar sonrası yeniden verilen 12.10.2021 tarihli ek kararın yok hükmünde olduğu kabul edilerek dava dosyasının, Tebliğname’ye uygun olarak, İNCELENMEKSİZİN İADESİNE, 30.03.2023 tarihinde oy birliğiyle karar verildi.
