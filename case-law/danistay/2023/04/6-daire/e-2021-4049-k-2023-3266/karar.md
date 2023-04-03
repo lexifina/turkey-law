@@ -1,0 +1,34 @@
+Danıştay 6. Daire Başkanlığı 2021/4049 E. , 2023/3266 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2021/4049
+Karar No : 2023/3266
+
+TEMYİZ EDENLER : I- (DAVACI) …
+VEKİLİ : Av. …
+
+II- (DAVALI) … Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. …
+
+DİĞER DAVALI : … Belediye Başkanlığı
+VEKİLİ: Av. …
+
+KARŞI TARAF : I- (DAVALI) … Büyükşehir Belediye Başkanlığı
+II- (DAVACI) …
+
+İSTEMİN ÖZETİ : Kocaeli ili, Gebze ilçesi, … Köyü, … ada, … parsel sayılı taşınmazı kapsayan alanda Gebze Belediye Encümeni'nin … tarih ve … sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Encümeni'nin … tarih ve … sayılı kararı ile onaylanan parselasyon işlemine karşı yapılan itirazın reddine ilişkin Gebze Belediye Encümeni'nin … tarih ve … sayılı kararı ile bu kararın dayanağı 15.02.2018 tarihinde onaylanan 1/5000 ölçekli nazım imar planı ile 12.07.2018 tarihinde onaylanan 1/1000 ölçekli uygulama imar planının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının parselasyona yönelik kısmına karşı yapılan istinaf başvurusunun kabulü ile anılan mahkeme kararının bu kısmının kaldırılarak, dava konusu parselasyon işleminin iptaline, 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planına ilişkin kısmına yönelik yapılan istinaf başvurusunun ise reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, davacı ve davalı Kocaeli Büyükşehir Belediye Başkanlığı tarafından aleyhe olan kısımlarının usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMALARIN ÖZETİ :
+... Büyükşehir Belediye Başkanlığı tarafından; Savunma verilmemiştir.
+... Belediye Başkanlığı tarafından; Kararın temyiz edilen redde ilişkin kısmında bozma nedenlerinden hiçbirisi bulunmadığından, usul ve kanuna uygun olan bu kısmının onanması gerektiği savunulmaktadır.
+
+Davacı tarafından; Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ …'NİN DÜŞÜNCESİ : Temyiz istemlerinin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi İdari Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Bölge İdare Mahkemesi İdari Dava Dairelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+… Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine 03/04/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
