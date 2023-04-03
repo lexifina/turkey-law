@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/10459 E. , 2023/1666 K.
+
+"İçtihat Metni"Yargıtay 2. Ceza Dairesinin 05.12.2022 tarihli ve 2022/11732 Esas - 2022/20277 Karar sayılı ilâmı ile hükümlü ... hakkında mala zarar verme suçundan ... 19. Asliye Ceza Mahkemesince verilip kesinleşen 24.12.2020 tarihli kararın, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesinin 3. fıkrası gereği KANUN YARARINA BOZULMASINA, aynı maddenin 4. fıkrasının (d) bendinin verdiği yetkiyle, hükümlü ...'ın unsurları oluşmayan mala zarar verme suçundan BERAATİNE, mala zarar verme suçundan tayin olunan cezanın çektirilmemesine karar verildiği anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığının, 15.02.2023 tarihli ve KD - 2022/110852 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 15.02.2023 tarihli ve KD - 2022/110852 sayılı isteminin;
+"Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 27/07/2022 tarihli yazılı istemlerine dayanılarak Yargıtay Cumhuriyet Başsavcılığımız tarafından düzenlenen 11/10/2022 tarihli 2022/110852 sayılı tebliğname ile, ... 19. Asliye Ceza Mahkemesinin 24/12/2020 gün ve 2020/333 esas, 2020/624 sayılı kararı hakkında kanun yararına bozma yoluna başvurulduğu,
+Yargıtay 2. Ceza Dairesinin 05/12/2022 tarihli 2022/11732 esas, 2022/20277 karar sayılı ilâmının son paragrafında, bozulmasına karar verilen mahkeme esas numarasının 2020/333 yerine 2020/322 olarak yanlış yazıldığı anlaşılmakla, belirtilen hususta gereğinin takdiri ve yerine getirilmesi," şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. KARAR
+1.Yargıtay Cumhuriyet Başsavcılığının maddî hatanın düzeltilmesi isteminin KABULÜNE,
+2.Dairemizin 05.12.2022 tarihli ve 2022/11732 Esas, 2022/20277 Karar sayılı ilâmında bozulmasına karar verilen mahkeme esas numarasının 2020/333 yerine 2020/322 olarak yanlış yazılması nedeniyle, 5560 sayılı Kanun'un 29. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi uyarınca; ilâmın son paragrafında bozulmasına karar verilen mahkeme esas numarası olarak belirtilen “2020/322” ibaresi ilâmdan çıkarılarak yerine “2020/333" ibaresinin yazılması suretiyle ilâmın bu şekilde DÜZELTİLMESİNE, hükmün diğer yönlerinin aynen korunmasına, 03.04.2023 tarihinde oy birliğiyle karar verildi.
