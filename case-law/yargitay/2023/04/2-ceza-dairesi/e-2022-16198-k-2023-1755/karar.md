@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/16198 E. , 2023/1755 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/581 E., 2022/242 K.
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, CMUK'un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması hâlinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi hâlinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 21.06.2010 tarihi itibarıyla duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 18.10.2010 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanığın, gündüz vakti mağdurların ikamet ettiği dairenin giriş kapısını zorlayıp içeri girmek suretiyle hırsızlığa teşebbüs etmesi şeklindeki eyleminin, suç tarihi itibarıyla TCK’nın 142/1-b. maddesinde tanımlanan hırsızlık suçunu oluşturduğu, bu suç için öngörülen cezanın üst sınırına göre TCK'nın 66/1-e, 66/2 ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık zamanaşımının, 19.04.2010 olan suç tarihinden inceleme tarihine kadar geçmiş bulunduğu anlaşılmıştır.
+Açıklanan nedenle Akyazı 1. Asliye Ceza Mahkemesinin, 15.03.2022 tarihli ve 2021/581 Esas, 2022/242 Karar sayılı kararına yönelik sanık müdafiinin temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının CMK'nın 223/8. maddesi uyarınca gerçekleşen zamanaşımı nedeniyle DÜŞMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2023 tarihinde oy birliğiyle karar verildi.
