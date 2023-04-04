@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2023/2185 E. , 2023/16811 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Hakaret suçundan sanık ... hakkında basit yargılama usulü uygulanmak suretiyle yapılan yargılama sonunda sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 125 inci maddesinin birinci ve ikinci fıkrası, 29 uncu maddesi ve 62 nci maddesinin birinci fıkrası ile 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 251 inci maddesinin üçüncü fıkrası uyarınca 1 ay 11 gün hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 29.12.2021 tarihli ve 2021/589 Esas, 2021/1062 Karar sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 14.03.2023 gün ve 2023/17862 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+“5237 sayılı Kanun'un 129/1 inci maddesinde yer alan, “Hakaret suçunun haksız bir fiile tepki olarak işlenmesi hâlinde, verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir. Bu suçun, kasten yaralama suçuna tepki olarak işlenmesi halinde, kişiye ceza verilmez. Hakaret suçunun karşılıklı olarak işlenmesi halinde, olayın mahiyetine göre, taraflardan her ikisi veya biri hakkında verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir” şeklindeki hüküm ile hakaret suçu ile ilgili özel tahrik düzenlemesinin yapıldığı, somut olayda Mahkemece sanığın hakaret fiilini, şikâyetçinin haksız eyleminden dolayı tahrik altında işlediğinin kabul edilmesine rağmen, yapılan haksız tahrik uygulamasında, hakaret suçuna ilişkin özel hüküm olan ve daha lehe düzenlemeler içeren anılan Kanun'un 129 uncu maddesi yerine, aynı Kanun'un genel tahrike dair 29 uncu maddesinin uygulanmasında isabet görülmemiştir.
+”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+Hakaret suçlarında özel tahrik hükümleri içeren 5237 sayılı Kanun'un 129 uncu maddesinin birinci fıkrası: “Hakaret suçunun haksız bir fiile tepki olarak işlenmesi hâlinde, verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir.” hükmünü içermektedir.
+Genel bir tahrik hükmü olan aynı Kanun'un 29 uncu maddesi ise: “Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine on sekiz yıldan yirmi dört yıla ve müebbet hapis cezası yerine on iki yıldan on sekiz yıla kadar hapis cezası verilir. Diğer hâllerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.” şeklinde düzenlenmiştir.
+İnceleme konusu somut olayda, Mahkemece hakaret suçundan mahkûm edilen sanığın, eylemini haksız tahrik altında işlediğinin kabulüyle, 5237 sayılı Kanun'un 29 uncu maddesinin birinci fıkrası uyarınca cezasından 1/4 oranında indirim yapıldığı ve sanığın neticeten 1 ay 11 gün hapis cezasıyla cezalandırıldığının anlaşılması karşısında; haksız tahrik uygulamasında, hakaret suçuna ilişkin özel hüküm olan ve daha lehe düzenlemeler içeren 5237 sayılı Kanun'un 129 uncu maddesi yerine, aynı Kanun'un genel tahrike dair 29 uncu maddesinin uygulanması hukuka aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. ... Asliye Ceza Mahkemesinin, 29.12.2021 tarihli ve 2021/589 Esas, 2021/1062 Karar sayılı kararının 5271 sayılı Kanun'un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3. 5271 sayılı Kanun'un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca bozma nedeninin daha hafif bir cezayı gerektirdiği belirlendiğinden Mahkemesince yapılan uygulama da gözetilerek,
+"Sanık hakkında hakaret suçundan 5237 sayılı Kanun'un 125 inci maddesinin ikinci fıkrası delaletiyle birinci fıkrası ve aynı Kanun'un 58 inci maddesinin üçüncü fıkrası gereğince hükmolunan 3 ay hapis cezasından; 5237 sayılı Kanun'un 129 uncu maddesinin birinci fıkrası uyarınca 1/3 oranında indirim yapılarak 2 ay hapis cezası ile cezalandırılmasına, bu cezadan aynı Kanun'un 62 nci maddesi gereğince 1/6 oranında indirim yapılarak belirlenen 1 ay 20 gün hapis cezasından 5271 sayılı Kanun'un 251 inci maddesi gereğince 1/4 oranında indirim yapılması ile neticeten 1 ay 7 gün hapis cezası ile CEZALANDIRILMASINA, hukuka aykırılığın bu şekilde giderilmesine, infazın belirlenen miktar üzerinden yapılmasına, kararın diğer kısımlarının aynen bırakılmasına,"
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+04.04.2023 tarihinde karar verildi.
