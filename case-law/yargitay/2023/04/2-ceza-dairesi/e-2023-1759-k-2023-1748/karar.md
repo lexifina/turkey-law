@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/1759 E. , 2023/1748 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+
+... Bölge Adliye Mahkemesi 5. Ceza Dairesinin 06.09.2022 tarihli ve 2022/2677 Esas, 2022/2964 Karar sayılı kararının, sanıklar müdafileri ve sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+1. Sanıklar ... ve ... müdafileri tarafından, sanıklar hakkında 13 eylemle ilgili hırsızlık ve iş yeri dokunulmazlığının ihlâli suçları ile 14 eylemle ilgili mala zarar verme suçundan kurulan hükümlerin temyiz edildiği; ancak Yargıtay Cumhuriyet Başsavcılığının 11.01.2023 tarihli tebliğnamesi ile sanıklar hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan 12 hükme yönelik görüş bildirildiği anlaşılmakla, bahsi geçen eksikliğin giderilmesine yönelik ek tebliğname düzenlenmesi,
+2. Sanıklar ... ve ... hakkında verilen mahkûmiyet hükümlerinin temyiz edilmesi üzerine, temyiz incelemesi için dosyanın Dairemize gönderildiği, Yargıtay Cumhuriyet Başsavcılığının 11.01.2023 tarihli tebliğnamesi ile sanıklar müdafilerinin sanıklar hakkında kurulan hükümlere yönelik temyiz istemleri ile ilgili görüş bildirildiği; ancak sanık ...'nin de 19.12.2022 ve 26.01.2023 tarihli dilekçeleri ile temyiz talebinde bulunduğunun anlaşılması karşısında; sanık ...'nin hakkındaki mahkûmiyet hükümlerine yönelik temyiz istemi ile ilgili ek tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2023 tarihinde oy birliğiyle karar verildi.
