@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2020/6071 E. , 2023/4280 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zincirleme olarak icbar suretiyle irtikap (iki kez)
+HÜKÜM : Değişen suç vasfına göre; zincirleme biçimde ikna suretiyle irtikap suçundan mahkumiyet (iki kez)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre irtikap suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazine ve İçişleri Bakanlığının kanun yoluna başvurma haklarının bulunması ve hükümlerin vekilleri tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05/07/2022 tarihinden önce temyiz edilmesi ile usul hükümlerinin derhal uygulanacağı hususu karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca Hazinenin, 7417 sayılı Yasa'nın 40. maddesiyle değişik 18/2. madde ve fıkra hükmü uyarınca da İçişleri Bakanlığının başvuru tarihinde müdahil sıfatını kazandığı ancak Hazine ve ... vekillerinin dilekçelerinin yalnızca katılma istemine yönelik olduğu ve temyiz iradesi içermediği nazara alınarak incelemenin sanık müdafiinin temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dairemizce de benimsenen Ceza Genel Kurulunun 26/04/2016 tarihli, 2014/118 Esas ve 2016/208 sayılı Kararında da benzer şekilde belirtildiği üzere, irtikap suçu ile korunan hukuki yarar ve bu bağlamda suçun topluma karşı işlenen suçlar bölümünde düzenlenmiş olması karşısında, bu suçun mağdurunun toplumu oluşturan bireylerin tamamı, diğer bir ifadeyle kamu olduğu, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin suçun mağduru değil, zarar göreni olacağı nazara alınarak, sanık hakkında tek suçtan hüküm kurulup zincirleme suç nedeniyle TCK'nın 43. maddesi uygulanmak suretiyle artırım yapılarak ceza belirlenmesi yerine, sanığın ikna suretiyle irtikap suçundan iki kez cezalandırılması,
+Anayasa Mahkemesinin 08/10/2015 tarihli ve E. 2014/140, K. 2015/85 sayılı Kararının Resmi Gazete'nin 24/11/2015 tarihli ve 29542 sayılı nüshasında yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Suçun 5237 sayılı Yasa'nın 53/1-a madde-fıkra-bendindeki hak ve yetkilerin kötüye kullanılması suretiyle işlendiği kabul edilmesine rağmen sanık hakkında aynı Yasa'nın 53/5. maddesinin uygulanmaması,
+Sanığın adli sicil kaydında yer alan Çanakkale (Kapatılan) 2. Sulh Ceza Mahkemesinin 2010/91 Esas, 2011/332 sayılı hükmün açıklanmasının geri bırakılmasına ilişkin Kararın CMK'nın 231/11. maddesi gereğince ele alınması için ilgili mahkemeye ihbarda bulunulması gerektiğinin düşünülmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321 ve 326/son maddeleri uyarınca BOZULMASINA 04/04/2023 tarihinde oy birliğiyle karar verildi.
