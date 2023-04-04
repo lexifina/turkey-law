@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/697",
+  "karar_no": "2023/327",
+  "decision_date": "2023-04-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=887275900",
+  "source_id": "887275900",
+  "source_sha256": "411b4b266792100d301b6c84b8387f2db6c1ecb2e1b9f2eaff513cb5bf58d1f3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:887275900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
