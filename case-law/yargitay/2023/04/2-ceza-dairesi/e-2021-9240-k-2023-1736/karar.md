@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/9240 E. , 2023/1736 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, kamu malına zarar verme
+
+... Asliye Ceza Mahkemesinin, 24.03.2016 tarihli ve 2015/359 Esas, 2016/198 Karar sayılı kararının, sanıklar tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Kamu malına zarar verme, iş yeri dokunulmazlığının ihlâli ve hırsızlık suçlarından katılan sıfatını alabilecek şekilde zarar gören ve davaya katılma hakkı bulunan Milli Savunma Bakanlığı’nın 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, Milli Savunma Bakanlığı’na kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı Kanun'un 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle sanıklar hakkında açılan davadan usûlüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen suçtan zarar gören kuruma hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın suçtan zarar gören kuruma usulüne uygun olarak tebliğ edilmesi, tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2023 tarihinde, oy birliğiyle karar verildi.
