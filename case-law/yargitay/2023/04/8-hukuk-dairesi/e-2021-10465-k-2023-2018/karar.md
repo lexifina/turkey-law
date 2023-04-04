@@ -1,0 +1,59 @@
+8. Hukuk Dairesi 2021/10465 E. , 2023/2018 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+KARAR : İstinaf başvurusunun esastan reddine
+İLK DERECE MAHKEMESİ : Akçakoca Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki Tapu İptali ve Tescil davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+
+İlk Derece Mahkemesi kararının davacı Hazine vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı Hazine vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı Hazine vekili dava dilekçesinde özetle; tapuda fındık bahçesi vasfıyla davalılar adına kayıtlı bulunan ... ili ... ilçesi ... Köyü 180 ada 1 parsel sayılı 39,59 m2 yüzölçümündeki taşınmazın kesinleşmiş orman sınırları dışında kalmasına rağmen evveliyatı itibariyle orman sayılan yerlerden olduğunu belirterek, davalı adına olan tapu kaydının iptali ile taşınmazın orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davanın reddini savunmuştur.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, davanın reddine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda tarih ve numarası belirtilen kararına karşı davacı Hazine vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davacı Hazine vekili istinaf dilekçesinde; davanın reddine dair kararın hatalı olduğunu açıklayarak, İlk Derece Mahkemesi kararının kaldırılması suretiyle davanın kabulüne karar verilmesini istemiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, İlk Derece Mahkemesi kararının gerekçesinde belirtilen hususların isabetli olduğu gerekçesiyle, istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda tarih ve numarası belirtilen kararı, davacı Hazine vekili tarafından temyiz edilmiştir.
+
+B. Temyiz Sebepleri
+Davacı Hazine vekili temyiz dilekçesinde; istinaf dilekçesinde ileri sürülen gerekçelerle ve ilaveten resen belirlenecek nedenlerle Bölge Adliye Mahkemesi kararının bozulmasını istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+1. Dava, orman iddiasına dayalı tapu iptali ve tescil davasıdır.
+
+2. Taraflar arasındaki uyuşmazlık, dava konusu taşınmazın orman sayılan yerlerden olup olmadığı noktasında toplanmaktadır.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369/1, 370 ve 371 inci maddeleri, 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 1 inci ve devamı maddeleri,
+
+3. Değerlendirme
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kurallarına, 6100 sayılı Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun'un 371 inci maddesinde yer alan sebeplerden biri de bulunmadığına göre, İlk Derece Mahkemesi ile Bölge Adliye Mahkemesi kararlarındaki gerekçeler dikkate alındığında temyizen incelenen karar usul ve kanuna uygun olup davacı Hazine vekilinin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA,
+
+Harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+04.04.2023 tarihinde oy birliğiyle karar verildi.
