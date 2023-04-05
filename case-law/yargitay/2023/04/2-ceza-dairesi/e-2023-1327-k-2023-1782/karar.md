@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2023/1327 E. , 2023/1782 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+
+... Asliye Ceza Mahkemesinin, 25.11.2015 tarihli ve 2013/68 Esas, 2015/616 Karar sayılı kararının, sanıklar müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanıklar müdafii olarak Av. ... tarafından 29.01.2016 tarihli temyiz dilekçesi ile karar temyiz edilmiş ise de, anılan müdafiin dosya arasında vekâletnamesine rastlanmadığı gibi sanıklar ile birlikte duruşmalara da katılmadığı, Dairemizin 19.10.2022 tarihli ve 2021/2225 Esas, 2022/17091 Karar sayılı noksan ikmali kararı üzerine Mahkemece düzenlenen 28.11.2022 tarihli tutanakta, anılan müdafiin dosyada vekâletnamesinin bulunmadığı ve UYAP'tan yapılan sorgulamada avukatın meslekten ayrıldığının tespit edildiğinin belirtildiği, sanık ...'a 29.11.2022 tarihinde gerekçeli kararın usulüne uygun olarak tebliğ edildiği, sanık ...'in temyiz dilekçesi vermediği, elektronik ortamda UYAP-MERNİS’ten alınan nüfus kayıt örneğine göre diğer sanık ...'un hükümden sonra 25.09.2020 tarihinde öldüğü belirlendiğinden, yukarıda belirtilen gerekçe ile temyize hak ve yetkisi bulunmayan sanıklar müdafii olarak temyiz dilekçesi sunan Av....'nun temyiz isteminin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 317. maddesi gereğince REDDİNE, esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.04.2023 tarihinde oy birliğiyle karar verildi.
