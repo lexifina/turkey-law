@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/1052 Esas
+KARAR NO : 2023/321
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 22/12/2022
+KARAR TARİHİ : 05/04/2023
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; dava dışı ----- 6103 sayılı Kanunun 20.maddesi gereği sermayesini artırmadığından sicil kaydının 6102 sayılı Türk Ticaret Kanunu'nun Geçici 7.maddesine göre 07/07/2014 tarihinde resen terkin edildiğini, müvekkilinin dava dışı ------hak ve hisselerinin tamamını devrettiğini, ancak münfesih firma ortaklarının yapılan deviri ilgili ticaret sicil müdürlüğüne bildirmediklerini, bu bildirimin yapılmaması sebebiyle müvekkilinin halen dava dışı ------hissedarı olarak gözüktüğünü,----- ile müvekkili arasında -----Asliye Ticaret Mahkemesi ------sayılı dosyasında görülen Ticari Şirket (Ortaklıktan çıkma veya çıkarılmaya ilişkin) davasında şirketin ihyası için dava açılmasına yönelik kendilerine kesin süre verildiğini beyan ederek ------- ihyasına karar verilmesini, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; Ticaret Sicili Müdürlüğü, 6102 Sayılı TTK m. 32 ve Ticaret Sicili Yönetmeliği m. 34 hükmü çerçevesinde işlem yaptığını ve re'sen terkin işleminin 6102 sayılı Kanunun geçici 7. Maddesi uyarınca yapıldığını, tesis edilen işlemde hukuka aykırı bir durumun bulunmadığını, müvekkil Ticaret Sicili Müdürlüğüne -----ticaret sicil numarası ile kayıtlı bulunan------ dosyasında yapılan incelemede, şirketin 6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 20/1 maddesi ve Anonim ve Limited Şirketlerin Sermayelerini Yeni Asgari Tutarlara Yükseltmelerine ve kuruluşu ve Esas Sözleşme Değişikliği İzne Tabi Anonim Şirketlerin Belirlenmesine İlişkin Tebliğ’in 7. maddesi kapsamında; “(Anonim ve) Limited şirketlerin sermayelerini asgari tutara yükseltmeleri için son tarih olan 14.02.2014 tarihine kadar sermayesini artırmayarak infisah etmiş olduğu” nun tespit edilmesinin ardından, 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7’nci maddesi ile “Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ”in 5’inci maddesi gereğince resen terkin kapsamına alındığını, tebligat ve ilan prosedürlerinin yerine getirilmesinin ardından 07.07.2014 tarihinde sicil kaydının resen terkin edildiğini, müvekkilinin davanın açılmasına sebep olmadığını ve kanuni görev yapan müvekkili hakkında yargılama giderleri ile vekalet ücretinden sorumlu tutulamayacağını, bu nedenle müvekkili hakkında yargılama giderleri ve vekâlet ücretine hükmedilmemesine karar verilmesini beyan ve talep etmiştir.Dava; Davacının ihyası istenen şirkete karşı açtığı hisse devrinin tespiti davası görülmekte iken terkin olduğu anlaşılan şirkete karşı ihya davasıdır.
+----- Ticaret Sicil Müdürlüğü'nün yazısına göre; şirketin 6103 sayılı kanunun 20.maddesine göre sermayesini artırmadığından şirketin sicil kaydının 6102 sayılı TTK.nun geçici 7.maddesine göre 07/07/2014 tarihinde resen terkin edildiği ve bu terkin işleminin tescil edildiği anlaşılmıştır.
+Mahkememizin-----Esas sayılı dosyasının incelenmesinde; davacı------tarafından içlerinde ihyası istenen ------ bulunduğu davalılar aleyhine açılan şirket hisselerinin devredildiğinin tespiti ile tescil ve ilan edilmesi talebine ilişkin "Ticari Şirket (Ortaklıktan Çıkma Veya Çıkarılmaya İlişkin)" davası olduğu, dosyanın halen derdest olduğu anlaşılmıştır.Dosya kapsamına göre; davacının ihya talebi yerinde görülerek davanın kabulüne dair aşağıdaki şekilde karar verilmiştir.
+
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın kabulü ile ----- sicil sırasında kayıtlı------Asliye Ticaret Mahkemesi'nin ------ Esas sayılı dosyası yönünden geçerli olmak üzere ihyasına,
+2-İhya kararı kesinleştiğinde -----ilanına, ilan masraflarının davacı tarafça karşılanmasına,
+3-Harçlar Kanunu uyarınca alınması gereken 179,70 TL karar harcından, peşin alınan 80,70 TL harcın mahsubu ile bakiye 99,20 TL'nin davacıdan alınarak hazineye irad kaydına,
+4-Davacı tarafından yapılan tüm yargılama giderlerinin kendi üzerinde bırakılmasına,
+5-Yasal hasım olması nedeniyle davalı ------aleyhine yargılama gideri taktirine yer olmadığına,
+6-Davacı vekili lehine ücreti vekalet takdirine yer olmadığına,
+7-Bakiye gider avansının karar kesinleştiğinde yatıran tarafa iadesine,Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, kararın tebliğinden itibaren 2 hafta içerisinde İstinaf yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup, usulen anlatıldı.
