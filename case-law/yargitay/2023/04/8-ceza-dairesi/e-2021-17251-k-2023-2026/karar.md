@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/17251 E. , 2023/2026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Beraat
+
+İstanbul Bölge Adliye Mahkemesi 20. Ceza Dairesi, 23.06.2021 tarihli ve 2018/2885 Esas, 2018/1526 Karar sayılı kararının, katılan ... Hizmetler Bakanlığı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 293 üncü maddesinin ikinci fıkrasında yer alan "Hüküm, temyiz eden Cumhuriyet Savcısı'na veya ilgililere gerekçesiyle birlikte açıklanmamışsa, hükmün temyiz edildiğinin Bölge Adliye Mahkemesi'nce öğrenilmesinden itibaren gerekçe, yedi gün içinde tebliğ edilir." ve 5271 sayılı Kanun'un 295 inci maddesinde "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan Bölge Adliye Mahkemesine bu nedenleri içeren bir ek dilekçe verilir." şeklindeki düzenlemeler dikkate alınarak yapılan değerlendirmede, yokluğunda verilen hükme ilişkin gerekçeli kararın, katılan ... Hizmetler Bakanlığı'na tebliğ edildiği ancak temyiz başvurusunda temyiz nedenlerini göstermediği anlaşılan katılan ... Hizmetler Bakanlığı vekiline, yedi gün içerisinde temyiz nedenlerini gösteren ek dilekçe sunması aksi halde temyiz talebinin reddedileceğine ilişkin ihtar içeren tebligat gönderilmesi ve katılan ... Hizmetler Bakanlığı vekilinin sunması halinde ek temyiz dilekçesi de eklenerek incelenmek üzere dosyanın iadesinin sağlanması için İstanbul Bölge Adliye Mahkemesi 20. Ceza Dairesi'ne gönderilmek üzere dava dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle, 05.04.2023 tarihinde karar verildi.
