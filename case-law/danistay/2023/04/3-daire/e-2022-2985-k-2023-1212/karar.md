@@ -1,0 +1,40 @@
+Danıştay 3. Daire Başkanlığı 2022/2985 E. , 2023/1212 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2022/2985
+Karar No : 2023/1212
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı/…
+(… Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+
+İSTEMİN KONUSU : … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararına yöneltilen istinaf başvurularına ilişkin … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının aleyhe olan hüküm fıkrasının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, komisyon karşılığı sahte fatura ve müstahsil makbuzu düzenlediği yolundaki tespitleri içeren vergi tekniği raporunu esas alan vergi inceleme raporu uyarınca 2016 yılının Temmuz, Eylül ila Aralık dönemleri için re'sen salınan katma değer vergisi ile tekerrür hükümleri gereğince artırılarak kesilen üç kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Dava konusu tarhiyatın matrahı yönünden bağlı olduğu gelir vergisi yönünden Mahkemelerinin … tarih ve E:…, K:… sayılı kararıyla dava reddedildiğinden üç kat vergi ziyaı cezalı katma değer vergisinde hukuka aykırılık bulunmadığı, 2015 yılına ait olup 2016 yılı içerisinde kesinleşen vergi ziyaı cezasının tekerrüre esas alınamayacağı gerekçesiyle üç kat vergi ziyaı cezalı katma değer vergisi yönünden dava reddedilmiş, vergi ziyaı cezasının tekerrüre isabet eden kısmı ise kaldırılmıştır.
+
+Bölge İdare Mahkemesi kararının özeti: Dava konusu tarhiyatın matrahı yönünden bağlı olduğu gelir vergisi tarhiyatına karşı açılan davayı sonuçlandıran Şanlıurfa Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararına yöneltilen istinaf istemlerinin … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararıyla reddedildiği gerekçesiyle istinaf başvuruları reddedilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Tekerrüre esas alınan ceza 2015 yılında kesinleştiğinden vergi ziyaı cezasının artırılarak kesilmesinde hukuka aykırılık bulunmadığı ileri sürülerek kararın aleyhe olan hüküm fıkrasının bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan hüküm fıkrasının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge İdare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen hüküm fıkrası usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri sözü edilen hüküm fıkrasının bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Vergi Dava Dairesi kararının temyize konu hüküm fıkrasının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de ilgili Vergi Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 05/04/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
