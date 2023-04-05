@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2023/3325 E. , 2023/3773 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+SAYISI : 2022/3454 E., 2022/3622 K.
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : ... 1. İş Mahkemesi
+SAYISI : 2018/608 E., 2022/394 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davacı ... vekiline elktronik tebliğine dair belgenin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda yer almadığı belirlenmiştir.
+
+Karar tebliğ edilmemiş ise tebliğ edilerek
+a) Temyiz süresinin beklenmesi,
+b) Kararın süresinde temyiz edilmesi hâlinde ise 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 366 ncı maddesi atfıyla aynı Kanun’un 344 üncü maddesinde belirtilen usuli işlemlerin yapılması ve temyiz dilekçesinin karşı tarafa tebliğ edilmesi suretiyle belirtilen usuli işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+
+05.04.2023 tarihinde oy birliğiyle karar verildi.
