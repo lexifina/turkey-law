@@ -1,0 +1,42 @@
+Danıştay 2. Daire Başkanlığı 2021/10354 E. , 2023/1805 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2021/10354
+Karar No : 2023/1805
+
+TEMYİZ EDEN (DAVALI): … Genel Müdürlüğü
+VEKİLİ : Hukuk Müşaviri …
+
+KARŞI TARAF (DAVACI): … adına vasi …
+
+İSTEMİN KONUSU: ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, dilekçede yazılı nedenlerle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca temyizen incelenerek bozulması isteminden ibarettir.
+
+YARGILAMA SÜRECİ:
+Dava Konusu İstem : Dava; Ankara İl Emniyet Müdürlüğünde polis memuru olarak görev yapan davacı tarafından, hakkında yürütülen disiplin soruşturması sonucunda … adlı kişiye karşı "dolandırıcılık" suçunu işlediğinden bahisle, Emniyet Teşkilatı Disiplin Tüzüğü'nün 8/6. maddesi uyarınca meslekten çıkarma cezasıyla cezalandırılmasına ilişkin Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulunun … günlü, … sayılı kararının iptali istemiyle açılmıştır.
+... İdare Mahkemesinin … günlü, E:…, K:… sayılı kararıyla davanın reddine karar verilmiş olup anılan ret kararı, Danıştay Beşinci Dairesinin 14/06/2017 günlü, E:2016/23710, K:2017/17354 sayılı kararıyla bozulmuştur.
+... İdare Mahkemesinin … günlü, E:…, K:… sayılı ısrar - dava ret kararı ise, Danıştay İdari Dava Daireleri Kurulunun 02/05/2019 günlü, E:2018/944, K:2019/2096 sayılı kararı ile bozulmuştur.
+İlk Derece Mahkemesi Kararının Özeti : ... İdare Mahkemesince bozma kararına uyulmak suretiyle verilen temyize konu karar ile; davacının disiplin cezası ile cezalandırılmasına temel olan ve Emniyet Teşkilatı Disiplin Tüzüğü'nün 8. maddesinin 6. bendinde yer alan "dolandırıcılık" fiilinin, mevcut hukuki durum itibarıyla 7068 sayılı Kanun ile herhangi bir cezai yaptırıma bağlanmayarak disiplin suçu olmaktan çıkarıldığından bahisle davacı hakkında tesis edilen dava konusu disiplin cezasında hukuka uyarlık görülmediği gerekçesiyle işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davalı idare tarafından; davacıya isnat edilen ve Emniyet Teşkilatı Disiplin Tüzüğü'nün 8/6. maddesinde meslekten çıkarma cezasını gerektiren “dolandırıcılık” fiilinin karşılığının 7068 sayılı Kanun'un 9. maddesinin yollaması ile 657 sayılı Kanun'da daha ağır bir ceza olan Devlet memurluğundan çıkarma cezasına karşılık geldiği; dava konusu işlemin usule ve hukuka uygun olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN CEVABI: Temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HAKİMİ: …
+DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İkinci Dairesince, Danıştay Beşinci Dairesi tarafından, Danıştay Başkanlık Kurulunun 18/12/2020 günlü, K:2020/62 sayılı kararının "Ortak Hükümler" kısmının 6. fıkrası uyarınca, ayrıca bir gönderme kararı verilmeksizin Dairemize iletilen dosyada, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. DAVALI İDARENİN TEMYİZ İSTEMİNİN REDDİNE,
+2. ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan davalı idare üzerinde bırakılmasına,
+4. Dosyanın Mahkemesine gönderilmesine,
+5. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren (15) onbeş gün içinde Danıştayda karar düzeltme yolu açık olmak üzere, 05/04/2023 tarihinde oybirliğiyle karar verildi.
