@@ -1,0 +1,45 @@
+T.C. BURSA 3. ASLİYE TİCARET MAHKEMESİ
+T.C.
+BURSA
+3. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO : 2023/145
+KARAR NO : 2023/380
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ...
+VEKİLİ : Av. ... - [16513-15470-..] UETS
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 22/08/2022
+KARAR TARİHİ : 05/04/2023
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 10/04/2023
+Mahkememize ait 2022/858 esas sayılı dosyasından tefrik edilen eldeki bu Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Mahkememize ait 2022/858 esas sayılı dava dosyasında davacı vekili dava dilekçesinde; müvekkilinin hamili bulunduğu çeklerin pantolonun cebinde iken eşi tarafından sehven çamaşır makinesinde yıkandığını ve bunun neticesinde de bütün çeklerin parçalanarak kullanılamaz hale geldiğini, Vakıfbank İnegöl Şubesine ait 30.09.2022 keşide tarihli, 700.000,00TL meblağlı, 62114 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 1.000.000,00TL meblağlı, 62126 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 800.000,00TL meblağlı, 62125 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 28.02.2023 keşide tarihli, 600.000,00TL meblağlı, 62128 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.03.2023 keşide tarihli, 600.000,00TL meblağlı, 62129 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 2.000.000,00TL meblağlı, 62127 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.12.2022 keşide tarihli, 700.000,00TL meblağlı, 62118 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 30.11.2022 keşide tarihli, 1.350.000,00TL meblağlı, 62116 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.10.2022 keşide tarihli, 1.285.000,00TL meblağlı, 62115 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 30.09.2022 keşide tarihli, 650.000,00TL meblağlı, 4586 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... Yatak Mobilya Sanayi ve Ticaret Limited Şirketi olan çek, Akbank İnegöl Şubesine ait 25.09.2022 keşide tarihli, 400.000,00TL meblağlı, Z9125842 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... Orm.Ür.Mob.Nal.İnş.Mak.San ve Tic.Ltd.Şti. olan çek, Akbank İnegöl Şubesine ait 30.09.2022 keşide tarihli, 400.000,00TL meblağlı, Z9125843 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... Orm.Ür.Mob.Nal.İnş.Mak.San ve Tic.Ltd.Şti. olan çek, Denizbank İnegöl Pazar Yolu Şubesine ait 30.08.2022 keşide tarihli, 95.000,00TL meblağlı, E1-4804475 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... Orman Ürünleri İnşaat Sanayi ve Ticaret Limited Şirketi olan çek, Denizbank İnegöl Şubesine ait 20.12.2022 keşide tarihli, 70.000,00TL meblağlı, E1-6798950 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... Orman Ürünleri İnşaat Sanayi ve Ticaret Limited Şirketi olan çek, AlBaraka İnegöl/Bursa Şubesine ait 15.10.2022 keşide tarihli, 2.500.000,00TL meblağlı, 2699351 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi Durmuş Coşkun olan çek, TEB İnegöl Şubesine ait 05.01.2023 keşide tarihli, 150.000,00TL meblağlı, 7015303 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çek, TEB İnegöl Şubesine ait 05.12.2022 keşide tarihli, 130.000,00TL meblağlı, 7015301 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çek, TEB İnegöl Şubesine ait 16.12.2022 keşide tarihli, 100.000,00TL meblağlı, 7015302 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çek, TEB İnegöl Şubesine ait 18.11.2022 keşide tarihli, 100.000,00TL meblağlı, 7015300 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çek, Türkiye İş Bankası Yıldırım/Bursa Şubesine ait 20.12.2022 keşide tarihli, 305.000,00TL meblağlı, 2020761 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, TEB İnegöl Şubesine ait 31.12.2022 keşide tarihli, 170.000,00TL meblağlı, 7015309 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çek, TEB İnegöl Şubesine ait 30.01.2023 keşide tarihli, 150.000,00TL meblağlı, 7015304 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çeklerin zayi olması sebebiyle iptaline karar verilmesini talep etmiştir.
+Mahkememizce 2022/858 esas sayılı dosyasının yapılan yargılaması sırasında dava konusu edilen 22 adet çekten 6 adet çekin ibraz süreleri henüz gelmemiş olduğundan, ibraz tarihlerinin beklenmesi gerekeceğinden bu çekler ile ilgili davanın tefrikine karar verilmiş ve bu çekler yönünden eldeki 2023/145 esasına kaydı yapılarak yargılamaya bu çekler yönünden bu esas üzerinden devamına karar verilmiştir.
+Mahkememizin 2022/845 Esas sayılı dosyası 18/01/2023 tarihli duruşma zaptı ile;
+"Vakıfbank İnegöl Şubesine ait 31/01/2023 keşide tarihli 62126 Çek numaralı 1.000.000,00 TL bedelli, Vakıfbank İnegöl Şubesine ait 31/01/2023 keşide tarihli 62125 Çek numaralı 800.000,00 TL bedelli, Vakıfbank İnegöl Şubesine ait 28/02/2023 keşide tarihli, 62128 Çek numaralı 600.000,00 TL bedelli, Vakıfbank İnegöl Şubesine ait 31/03/2023 keşide tarihli 62129 Çek numaralı 600.000,00 TL bedelli,Vakıfbank İnegöl Şubesine ait 31/01/2023 keşide tarihli 62127 Çek numaralı 2.000.000,00 TL bedelli, TEB İnegöl Şubesine ait 30/01/2023 keşide tarihli 7015304 Çek numaralı 150.000,00 TL bedelli çeklerin ibraz süreleri henüz gelmemiş olduğundan ibraz tarihlerinin beklenmesi gerekeceğinden bu çekler ile ilgili davanın tefrikine.." karar verilmiş olup, zayi edildiği iddia olunan çekler ile ilgili olarak ilanların 2022/845 esas sayılı dosyadan yapıldığı, gazete parçasının dosya içerisine döndüğü anlaşılmıştır.
+Yasal ilanların yapıldığı, gazete parçalarının dosya içerisine döndüğü görüldü.
+Muhatap Bankaya yazılan yazıya cevap verildiği görüldü.
+Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 1.000.000,00TL meblağlı, 62126 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 800.000,00TL meblağlı, 62125 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 28.02.2023 keşide tarihli, 600.000,00TL meblağlı, 62128 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.03.2023 keşide tarihli, 600.000,00TL meblağlı, 62129 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 2.000.000,00TL meblağlı, 62127 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek ile TEB İnegöl Şubesine ait 30.01.2023 keşide tarihli, 150.000,00TL meblağlı, 7015304 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çekler yönünden davanın kabulüne karar vermek gerektiği sonuç ve kanaatine varılmış ve aşağıdaki şekilde hüküm tesis olunmuştur.
+HÜKÜM:Ayrıntısı ve yasal gerekçesi yukarıda açıklandığı üzere;
+1-Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 1.000.000,00TL meblağlı, 62126 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 800.000,00TL meblağlı, 62125 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 28.02.2023 keşide tarihli, 600.000,00TL meblağlı, 62128 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.03.2023 keşide tarihli, 600.000,00TL meblağlı, 62129 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek, Vakıfbank İnegöl Şubesine ait 31.01.2023 keşide tarihli, 2.000.000,00TL meblağlı, 62127 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi ... olan çek ile TEB İnegöl Şubesine ait 30.01.2023 keşide tarihli, 150.000,00TL meblağlı, 7015304 çek numaralı, [IBAN] İBAN numaralı ve keşidecisi İndivani İthalat İhracat Sanayi ve Ticaret Limited Şirketi olan çeklerin zayii edilip bulunamadığı anlaşıldığından TTK'nun 818/1-S maddesi delaletiyle TTK'nun 763 maddesi ile 764.maddesine göre ZAYİ NEDENİYLE İPTALİNE,
+2-Harçlar Yasası gereğince alınması gereken 179,90.-TL harcın davacı taraftan tahsili ile hazineye İRAT KAYDINA,
+3-Yapılan giderlerin davacı üzerinde BIRAKILMASINA,
+4-Davacı tarafça yatırılan gider avansından arta kalanının karar kesinleştiğinde ve talep halinde davacı tarafa İADESİNE,
+Dair, davacı vekilinin yüzünde kararın tebliğinden itibaren 2 haftalık süre içinde İstinaf Yargı yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.05/04/2023
+
+Başkan ...
+e-imza
+Üye ...
+e-imza
+Üye ...
+e-imza
+Katip ...
+e-imza
