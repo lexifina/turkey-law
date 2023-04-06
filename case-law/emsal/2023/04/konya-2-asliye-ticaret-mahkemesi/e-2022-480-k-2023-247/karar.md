@@ -1,0 +1,56 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KONYA TÜRK MİLLETİ ADINA
+. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+HAKİM :
+KATİP :
+DAVACI :
+VEKİLİ :
+DAVALI :
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ :
+KARAR TARİHİ :
+KARAR YAZMA TARİHİ:
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİANIN ÖZETİ : Davacı vekili dava dilekçesinde özetle; Davalı borçlunun takip dayanağı ... (... İrsaliye) ... nolu faturalar karşılığında inşaat malzemeleri ve hazır çimento aldığını, ancak bedellerini ödememesi üzerine Ilgın İcra Müdürlüğünün ... Esas sayılı dosyası ile takip başlatıldığını, davalı borçlunun takibe süresinde itiraz ettiğini, icra dairesince takibin durdurulmasına karar verildiğini, davalının itirazının haksız ve kötüniyetli olduğunu, bu nedenle davalının itirazının iptali ile takibin aynen devamına, davalının itirazında haksız olması sebebiyle alacağın %20'sinden az olmamak üzere icra inkar tazminatına mahkum edilmesini, yargılama giderleri ile vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+SAVUNMANIN ÖZETİ:
+Davalı tarafa usulüne uygun olarak davetiye tebliğ edilmiş, davalının cevap dilekçesi sunmadığı anlaşılmıştır.
+ÇEKİŞMELİ HUSUSLAR, TOPLANAN DELİLLER, DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; İtirazın iptali davası olup, İ.İ.K.'nun 67. maddesi gereğince yasal bir yıllık süre içinde açıldığı anlaşılmıştır.
+Taraflar arasındaki uyuşmazlığın davalının Ilgın İcra Müdürlüğü'nün ... Esas sayılı dosyasına yapmış olduğu itirazın iptalinin gerekip gerekmediği ve davacının takipteki kadar davalıdan alacaklı olup olmadığı hususunda olduğu anlaşılmıştır.
+Mahkememizce tarafların bildirdikleri deliller toplanmış, Ilgın İcra Müdürlüğü'nün ... Esas sayılı dosyası UYAP üzerinden celbedilmiş, ticari defter ve kayıtlar, takibe konu faturalar ve tüm belgeler dosya arasına alınmıştır.
+Taraflara ticari defterlerini sunmaları ya da bulundukları yeri bildirmeleri için süre verilmiş olup, davacı tarafından defterler sunulmuş ise de; davalı tarafından defter ibraz edilmemiştir.
+Yapılan yargılama neticesi davacının ticari defterleri incelenerek alınan 14/03/2023 tarihli SMMM bilirkişi raporunda özetle; Dava konusunun, taraflar arasındaki ticari ilişki çerçevesinde davalı adına tanzim edilen iki fatura kaynaklı 15.064,00-TL alacağının tahsili amacıyla yürüttüğü takibe yapılan itirazın iptali talebinden ibaret olduğu, davacının 2021 ve 2022 yılı ticari defterlerinin lehine delil niteliğinin bulunduğu, davacı şirket kayıtlarında, davalı yan tarafından düzenlenmiş bir iade faturası olmadığı; davacının incelenen ticari defterlerine göre; taraflar arasındaki ticari ilişkinin 21.06.2021 tarihinde başladığı, takibe konu faturalar dışında da ticari ilişkilerinin mevcut olduğu, davalının ticari ilişkinin başlangıcından bu yana icra takibinin dışındaki faturalara ilişkin ödemeleri yaptığı, icra takip tarihi (02.03.2022 tarihi) itibariyle ve icra takibine konu 8.250,00 TL’lık faturanın 4.314,00 TL’lık kısmı ve 10.750,00 TL bedelli faturanın tamamı olmak üzere toplam (10.750+4.314,00)=15.064,00-TL alacaklı olarak göründüğü rapor edilmiştir.
+Bilirkişi raporu davalı tarafa 20/03/2023 tarihinde tebliğ edilmiş, ancak davalı taraf rapora karşı herhangi bir beyan ve itirazda bulunmamıştır. H.M.K'nın 281.maddesi hükmüne göre, yargılama sırasında yanlardan birinin bilirkişi raporuna itiraz etmemesi, itiraz eden taraf lehine usuli kazanılmış hak oluşturur.( Emsal Konya BAM . HD.... E., ... K. sayılı 09/04/2019 tarihli ilamı ) Böyle bir durumda önceki rapor itirazda bulunmayan yönünden kesinleşeceğinden itiraz eden taraf lehine oluşan usuli kazanılmış hak gereği son alınan rapor aleyhine olursa ilk rapor nazara alınır. Başka bir ifade ile de itiraz etmeyen bakımından ilk rapor kesinleştiğinden dolayı rapora itiraz etmeyenin aleyhine sonuç doğuracaktır. Bu bağlamda davalı yan rapora itiraz etmemekle davacı lehine rapordaki hususlar usuli kazanılmış hak oluşturacaktır.
+Hukuk Muhakemeleri Kanununun ticari defterlerin ibrazı ve delil olması başlıklı 222. Maddesi; MADDE 222 - (1) "Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebilir.
+(2) Ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır.
+(3) İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. (Ek cümle:22/7/2020-7251/23 md.) Diğer tarafın ikinci fıkrada yazılan şartlara uygun olarak tutulan ticari defterlerinin, ilgili hususta hiçbir kayıt içermemesi hâlinde ticari defterler, sahibi lehine delil olarak kullanılamaz. Bu şartlara uygun olarak tutulan defterlerdeki sahibi lehine ve aleyhine olan kayıtlar birbirinden ayrılamaz.
+(4) Açılış veya kapanış onayları bulunmayan ve içerdiği kayıtlar birbirini doğrulamayan ticari defter kayıtları, sahibi aleyhine delil olur.
+(5) Taraflardan biri tacir olmasa dahi, tacir olan diğer tarafın ticari defterlerindeki kayıtları kabul edeceğini belirtir; ancak, karşı taraf defterlerini ibrazdan kaçınırsa, ibrazı talep eden taraf iddiasını ispat etmiş sayılır. " hükmünü amirdir.
+Yine belirtmek gerekir ki; HUMK'daki ve HMK'daki yazılı belge ile (ki belge kişinin kendi aleyhine olarak kendisi tarafından düzenlenir) ispat ilkesinin yegâne istisnasının tacirlerin basireti ilkesinin sonucu olan ticari defterler olduğu asla nazardan kaçırılmamalıdır.
+Tacir basiretlidir, defterlerinde sadece ve sadece gerçekler yazılıdır. Defter delilini delil yapan tacirle ilgili basiret ilkesidir. Basiret ilkesi olmasaydı, defter delili diye bir delil olmazdı. Tacir basiretlidir, tacir basireti gereği her işi gibi defterlerini de yasalara göre tutar, silahların denkliği ilkesi önemli bir ilkedir, ticari defterler hasmın defterlerine hasretme durumu hariç, her iki tacirinde ticari işletmesi ile ilgili davalarda delil olabilir.
+Yine HMK'nın 222 ve devamı maddelerine göre defterlerin sahibi lehine delil olabilmesi için uyuşmazlığın ticari işten kaynaklanması, uyuşmazlığın tacirler arasında çıkmış olması, ticari defterlerdeki kayıtların birbirini doğrulaması, ticari defterlerin kanuna uygun olarak tutulmuş olması gerekir. Davaya bu açıklamalar ışığında da bakıldığında yukarıda izahı yapılan hususlar muvacehesinde davacı tarafın Ticari defterlerinin 6102 sayılı TTK. İlgili hükümleri yönünden usulüne uygun tutulmuş olduğu bu haliyle defterlerinin leh ve aleyhe delil kabiliyetini haiz bulunduğu anlaşılmış, davalı yan ise defterlerini ibraz etmemiştir.
+Davacı vekili ayrıca dilekçesinde %20'den aşağı olmamak üzere inkar tazminatı talebinde bulunmuştur.
+İcra ve İflas Kanunu'nun 67. maddesinde; Madde 67 – (Değişik: 18/2/1965-538/37 md.)
+(Değişik birinci fıkra: 17/7/2003-4949/15 md.) "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
+(Değişik: 9/11/1988-3494/1 md.) Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir." Hükmünü amirdir.
+İİK.'nun 67. maddesinin 2. fıkrası hükmünce, icra inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının İcra Hakimliğıne başvurmadan, alacağını mahkemede dava ederek, haklı çıkması yasal koşullardandır. Borçlunun kötü niyetli itiraz etmiş bulunması şart değildir. İcra inkar tazminatı, aleyhinde yapılan icra kovuşturmasına itiraz eden ve işin çabuk bitirilmesine engel olan borçluya karşı konulmuş bir yaptırımdır.
+Bunlardan ayrı olarak alacağın likit ve belli olması gerekir. Daha geniş bir açıklama ile borçlu tarafından alacağın gerçek miktarı belli sabit veya belirlenmek için bütün unsurlar bilinmekte veya bilinmesi gerekmekte ve böylece borçlu tarafından tahkik ve tayin edilmesi mümkün nitelikte olması yeterlidir.
+Borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise alacağın likit ve muayyen olduğunun kabulü zorunludur. Öte yandan alacağın muhakkak bir belgeye bağlı olması da şart değildir.
+Açıklanan yasal kuralların ışığında takip konusu alacak değerlendirildiğinde davacı lehine icra inkar tazminatına hükmedilmesi gerekeceği kanaatine varılmıştır.
+Mahkememizce yapılan yargılama ve değerlendirmede, davacı vekilince davalı aleyhine açılan işbu davada davalının Ilgın İcra Müdürlüğünün ... E. sayılı takip dosyasına yaptığı itirazın iptali, takibin devamı ve % 20 icra inkar tazminatı talep edilmiş olup, dosyadaki bilgi ve belgeler, alınan rapor ve dosya kül halinde değerlendirildiğinde, davacı tarafın defterlerinin usulüne uygun olarak tutulduğu ve delil kabiliyetini haiz bulunduğu, öte yandan davalı yanın defterlerini ibraz etmediği, davacının takip tarihi itibarı ile davalıdan15.064,00-TL tutarında asıl alacağının bulunduğu ve davacının bu miktar için harç yatırdığı görülmekle aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+Davacının davasının KABULÜ İLE;
+1-)Davalının Ilgın İcra Müdürlüğü'nün ... Esas sayılı dosyasına yapmış olduğu itirazın 15.064,00-TL üzerinden iptali ile takibin devamına, 15.064,00-TL'ye takip tarihinden itibaren yıllık %9 ve değişen oranlarda yasal faiz işletilmesine,
+2-)Hüküm olunan miktarının %20'si olan 3.012,80-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-)Alınması gereken 1.029,02-TL harçtan, peşin olarak mahkememize yatırılan 180,00-TL harç ile icra dosyasına yatırılan 77,26-TL olmak üzere toplam 257,26-TL harcın mahsubu ile bakiye 771,76 -TL harcın davalıdan tahsili ile hazineye gelir kaydına,
+4-)Hazine tarafından karşılanan 1.560,00-TL arabuluculuk giderinin davalıdan alınarak hazineye gelir kaydına,
+5-)Davacı tarafından yapılan 80,70-TL başvuru harcı, 180,00-TL peşin harç, 77,26-TL icra dosyasına yatırılan harç, 1.200,00-TL bilirkişi ücreti, 8,50-TL vekalet harcı ve 60,70-TL yazışma ve tebligat gideri olmak üzere toplam 1.607,16-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+6-)Davacı kendisini vekille temsil ettirdiğinden dolayı karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 9.200,00-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-)Dosyada artan gider avansının davacıya iadesine,
+Dair; davacı vekilinin yüzüne karşı, davalının yokluğunda miktar itibari ile kesin olmak üzere yapılan yargılama sonunda karar verildi. 06/04/2023
+
+Katip Hakim
