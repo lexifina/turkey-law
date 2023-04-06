@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/1571 E. , 2023/1829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I.GEREKÇE
+Sanığın, inşaattan elektik kablosu ve demir çalması şeklindeki eyleminin, 5237 sayılı Türk Ceza Kanunu'nun 142/1-e.maddesinde tanımlanan hırsızlık suçunu oluşturduğu, bu suç için öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e, 67/4. maddelerinde belirtilen 12 yıllık dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 22.07.2008 tarihi itibariyle durduğu ve sanığın denetim süresi içerisinde işlediği kasıtlı suçtan dolayı verilen hükmün kesinleşmiş olması karşısında, denetim süresi içerisindeki suçun işlendiği 07.12.2010 günü yeniden işlemeye başladığı nazara alındığında, suçun işlendiği 19.05.2008 gününden inceleme tarihine kadar geçtiği anlaşılmıştır
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle ... 16. Asliye Ceza Mahkemesinin, 08.06.2021 tarihli ve 2019/461 Esas, 2021/339 Karar sayılı kararına yönelik sanığın temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1. maddesinin verdiği yetkiye dayanılarak sanık hakkında açılan kamu davasının 5271 sayılı Kanun’un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle DÜŞMESİNE, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.04.2023 tarihinde oy birliğiyle karar verildi.
