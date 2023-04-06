@@ -1,0 +1,14 @@
+{
+  "court": "Konya 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Konya 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/310",
+  "karar_no": "2023/198",
+  "decision_date": "2023-04-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=888642600",
+  "source_id": "888642600",
+  "source_sha256": "8cdeee9331809402fabf3b652075a3e07c32dfea4a84f2d429d5a4b126515b96",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:888642600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
