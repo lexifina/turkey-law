@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/2853 E. , 2023/1857 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+
+... Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 02.10.2019 tarihli ve 2018/2259 Esas, 2019/1782 Karar sayılı kararının, hükümlü tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Hükümlü ... ve temyiz dışı sanık ... hakkında hırsızlık suçundan yapılan yargılama neticesinde ilk derece mahkemesince mahkûmiyetlerine karar verildiği, ilk derece mahkemesi kararı hakkında ...'nun istinaf talebinde bulunmadığı, temyiz dışı sanık ...'nun ise istinaf talebinde bulunduğu, yapılan inceleme neticesinde ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin 02.10.2019 tarihli ve 2018/2259 Esas, 2019/1782 Karar sayılı kararı ile ilk derece mahkemesi kararı kaldırılarak daha az bir cezayı gerektiren mahkûmiyet hükmü kurulduğu, aynı suçu işleyen ve karar hakkında istinaf talebinde bulunmayan hükümlü ...'ya da sirayet ettirilmesine karar verildiği anlaşılmakla, önceki karar hakkında istinaf talebinde bulunmayan veya istinaf talebi reddedilen hükümlünün sonraki hükmü temyiz edemeyeceğine ilişkin ilke ve kabuller karşısında; sirayet müessesesinin yasal sonucu gereği hükümlünün bu hükmü temyiz etme yetkisi bulunmadığından, hükümlünün temyiz isteminin, 5271 sayılı Kanun’un 298. maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304. maddesinin birinci fıkrası uyarınca ... Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.04.2023 tarihinde karar verildi.
