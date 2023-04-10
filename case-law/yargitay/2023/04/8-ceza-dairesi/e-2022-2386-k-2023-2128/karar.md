@@ -1,0 +1,34 @@
+8. Ceza Dairesi 2022/2386 E. , 2023/2128 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Adana Cumhuriyet Başsavcılığının 17.04.2014 tarihli iddianamesi ile sanığın hükümlü veya tutuklunun kaçması suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 292 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası ve 58 inci maddesi uyarınca cezalandırılması talebi ile dava açılmıştır.
+2. Adana 11. Asliye Ceza Mahkemesinin, 25.12.2014 tarihli kararı ile sanık hakkında hükümlü veya tutuklunun kaçması suçundan, 5237 sayılı Kanun'un 292 nci maddesinin birinci fıkrası, 53 üncü maddesi
+
+ve 58 inci maddesinin altıncı ve yedinci fıkraları uyarınca 10 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+3. Adana 11. Asliye Ceza Mahkemesinin, 25.12.2014 tarihli kararının sanık tarafından temyizi üzerine Yargıtay 8. Ceza Dairesinin 03.07.2018 tarihli ve 2018/3304 Esas, 2018/8078 Karar sayılı kararı ile "...İlçe Emniyet Müdürlüğünün, 21.05.2014 tarihli yazısında yakalama kararına istinaden aranan sanığın yakalandığı tutanak altına alınmış ancak sanığın kendiliğinden teslim olduğu yönündeki savunması, nerede ve nasıl yakalandığına ilişkin dosyada herhangi bir tutanak veya belgenin de bulunmaması karşısında; kendiliğinden teslim olup olmadığı hususunun tespiti için yakalamasının yapıldığı tutanakların onaylı örneğinin celp ve tetkik edilerek sonucuna göre hakkında TCK.nun 293. maddesinde düzenlenmiş olan etkin pişmanlık hükmünün uygulanma olanağının bulunup bulunmadığı tartışılmadan eksik araştırma ile yazılı şekilde hüküm kurulması..." nedeniyle bozulmasına karar verilmiştir.
+4. Adana 11. Asliye Ceza Mahkemesinin, 14.03.2019 tarihli kararı ile sanık hakkında hükümlü veya tutuklunun kaçması suçundan, 5237 sayılı Kanun'un 292 nci maddesinin birinci fıkrası, 53 üncü maddesi ve 58 inci maddesinin altıncı ve yedinci fıkraları uyarınca 10 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+5. Adana 11. Asliye Ceza Mahkemesinin, 14.03.2019 tarihli kararının sanık tarafından temyizi üzerine Yargıtay 8. Ceza Dairesinin 05.04.2021 tarihli ve 2019/28093 Esas, 2021/6961 Karar sayılı kararı ile. ''....Anayasa Mahkemesinin 14.01.2021 gün ve 2020/81 Esas, 2021/4 sayılı Kararı ile 5271 sayılı Ceza Muhakemesi Kanununa 17.10.2019 tarih ve 7188 sayılı Kanunun 31. maddesiyle eklenen geçici 5. maddesinin '...01.01.2020 tarihi itibariyle hükme bağlanmış ve kesinleşmiş dosyalarda basit yargılama usulü uygulanmaz...' bölümündeki hükme bağlanmış ibaresinin Anayasanın 38. maddesine aykırı olduğuna ve iptal kararı gözetilerek basit yargılama usulü yönünden mahkemesince yeniden değerlendirme yapılması zorunluluğu....'' nedeniyle bozulmasına karar verilmiştir.
+6.Yargıtay bozma ilamına uyularak yapılan yargılamada; Adana 11. Asliye Ceza Mahkemesinin, 04.10.2021 tarihli kararı ile sanık hakkında basit yargılama usûlünün uygulanmasına karar verilmekle hükümlü veya tutuklunun kaçması suçundan, 5237 sayılı Kanun'un 292 nci maddesinin birinci fıkrası, 5271 sayılı Kanun'un 251 inci maddesinin üçüncü fıkrası, 5237 sayılı Kanun'un 53 üncü maddesi ve 58 inci maddesinin altıncı ve yedinci fıkrası uyarınca 7 ay 15 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+7. Adana 11. Asliye Ceza Mahkemesinin, 04.10.2021 tarihli kararına sanık tarafından itiraz edilmesi üzerine Mahkemece 10.02.2022 tarihli kararıyla sanık hakkında hükümlü veya tutuklunun kaçması suçundan, 5237 sayılı Kanun'un 292 nci maddesinin birinci fıkrası, 53 üncü maddesi ve 58 inci maddesinin altıncı ve yedinci fıkrası uyarınca 10 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi somut bir nedene dayanmamaktadır.
+
+III. OLAY VE OLGULAR
+1. Dava konusu olay, Adana Açık Ceza İnfaz Kurumunda hükümlü olarak bulunan sanığın 02.04.2014 günü saat 13.00 sayımında kurumda bulunmadığının belirlenmesi nedeniyle firar ettiği iddiasına ilişkindir.
+
+2. 02.04.2014 tarihli tutanakta, sanığın saat 13.00 sayımında olmadığının tespit edildiği ve cezaevi çevresinde yapılan aramalara ve tüm anonslara rağmen bulunamadığının belirtildiği tespit edilmiştir.
+3. Dava dosyası içerisinde yer alan yakalama ve üst arama tutanağına göre, sanığın firarda iken işlediği iddia olunan hırsızlık suçu nedeniyle 21.05.2014 günü saat 09.00 sıralarında yakalandığının belirtildiği tespit edilmiştir.
+
+IV. GEREKÇE
+Sanığın bulunduğu açık ceza infaz kurumunda yapılan sayımda bulunmadığına dair tutanak, sanığın firar ettiğini ikrar ettiğine dair ikrarı ve tüm dava dosyasındaki deliller birlikte değerlendirilerek; sanığın mahkumiyetine dair kararda bir isabetsizlik bulunmadığı, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın sebebe dayanmayan temyiz talebi reddedilmiş ve Mahkeme kararında hukuka aykırılık bulunmamıştır.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Adana 11. Asliye Ceza Mahkemesinin, 10.02.2022 tarihli kararında sanık tarafından ileri sürülen ve somut bir nedene dayanmayan temyiz itirazı ile dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz itirazının reddiyle hükmün, Tebliğnameye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2023 tarihinde karar verildi.
