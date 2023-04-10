@@ -1,0 +1,52 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2022/3839 E. , 2023/737 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2022/3839
+Karar No : 2023/737
+
+TEMYİZ EDEN (DAVACI): …
+
+KARŞI TARAF (DAVALI): … Kurulu
+VEKİLİ: Av. …
+
+İSTEMİN KONUSU: Danıştay Beşinci Dairesinin 27/12/2021 tarih ve E:2017/2248, K:2021/4744 sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacının, 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 3/1. maddesi uyarınca FETÖ ile iltisak ve irtibatının olduğu gerekçesiyle meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin Hâkimler ve Savcılar Kurulu Genel Kurulunun … tarih ve … sayılı kararına karşı yapılan yeniden inceleme talebinin reddine ilişkin aynı Kurulun … tarih ve … sayılı kararının iptali ve bu karar nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine, özlük haklarının iadesine karar verilmesi istenilmiştir.
+Daire kararının özeti: Danıştay Beşinci Dairesinin 27/12/2021 tarih ve E:2017/2248, K:2021/4744 sayılı kararıyla;
+Davalı idarenin usule ilişkin iddialarının yerinde görülmediği,
+"Maddi Olay ve Hukuki Süreç" ile "İlgili Mevzuat"a yer verilmiş; "Yargılamada İzlenen Usul ve Süreç", "FETÖ'ye İlişkin Tespit ve Değerlendirmeler", "Demokratik Anayasal Düzene Sadakat Yükümlülüğü", "Dava Konusu Edilen Kararın Hukuki Niteliği" başlıkları altında genel; "Kişiselleştirme ve Delillerin Değerlendirilmesi" başlığı altında hem genel hem de davacıya özel değerlendirmelerde bulunularak,
+Davacı Yönünden Yapılan Değerlendirmede;
+Davacının, ceza yargılaması sonucunda ... Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile silahlı terör örgütüne üyelik suçundan 10 yıl hapis cezası ile cezalandırılmasına karar verildiği, bu karara karşı yapılan istinaf başvurusunun … Bölge Adliye Mahkemesi ... Ceza Dairesinin … tarih ve E:…, K:… sayılı kararıyla esastan reddedildiği, Yargıtay ... Ceza Dairesinin … tarih ve E:…, K:… sayılı kararı ile de söz konusu karar onanarak mahkumiyet kararının kesinleştiğinin görüldüğü,
+ByLock delili yönünden, davacı hakkında düzenlenen "ByLock Tespit ve Değerlendirme Tutanağı"ndan, davacının "…" ID numarasıyla ve bir kullanıcı adı ve şifre almak suretiyle bu ağa dâhil olduğunun anlaşıldığı,
+Bylock kullanıcılarına yönelik olarak yürütülen FETÖ/PDY silahlı terör örgütü soruşturmaları kapsamında yapılan araştırmalarda, davacının adının geçtiği ByLock Tespit ve Değerlendirme Tutanakları, diğer tespitlerle birlikte değerlendirildiğinde davacının beyanlarına itibar edilmeyerek, anılan örgütle iltisak ve irtibatına yönelik unsur olduğu sonucuna varıldığı,
+Davacı hakkındaki tanık beyanları yönünden, davacının örgütün içinde yer aldığına ve diğer hususlara yönelik ifadeler ile davacının bu ifadelere karşı beyanlarının değerlendirilmesi sonucunda, davacının beyanlarına itibar edilmeyerek FETÖ ile süregelen bir ilişki içerisinde olduğu sonucuna varıldığı,
+Davacının örgütün yargıda etkin olduğu dönemde Adalet Akademisinde yıllık kurulu üyeliği yapmasının, FETÖ ile iltisak ve irtibatına yönelik destekleyici bir unsur olarak değerlendirildiği,
+Davacının FETÖ/PDY terör örgütünün HSK'da etkin olduğu dönemde İzmir Özel Yetkili Cumhuriyet Savcısı olarak görevlendirilmesinin, diğer tespitler ile birlikte değerlendirildiğinde anılan örgütle iltisak ve irtibatına yönelik destekleyici bir unsur olduğu sonucuna varıldığı belirtilerek,
+Dava dosyasında bulunan bilgi ve belgeler ile kararda yer verilen açıklamalar bir bütün olarak değerlendirildiğinde; davacının, FETÖ ile iltisak ve irtibatının olduğu ve bu nedenle demokratik anayasal düzene sadakat yükümlülüğünü ihlal ettiği, dava konusu kararla özel hayatına saygı hakkına yapılan müdahalenin AİHS ve Anayasa anlamında durumun gerektirdiği ölçüde bir tedbir niteliğinde olduğu anlaşıldığından dava konusu kararda hukuka aykırılık görülmediği,
+Dava konusu kararda hukuka aykırılık görülmediğinden davacının bu kararlar nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesi, özlük haklarının iadesine karar verilmesine yönelik isteminin de reddi gerektiği gerekçesiyle, davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davacı tarafından, Anayasa ve 2802 sayılı Kanun’da belirlenen usul ve güvenceler dikkate alınmadan, hakkında soruşturma açılıp savunması dahi alınmadan ve hakkında herhangi bir kişiselleştirme yapılmadan tesis edilen dava konusu işlemin açıkça hukuka aykırı olduğu, dava konusu karara dayanak olan 667 sayılı KHK’nın Anayasa’da öngörülen süre içinde TBMM tarafından onaylanmadığı, bu nedenle dava konusu kararın geçerli bir hukuki dayanağının bulunmadığı, davalı idarece delil olarak sunulan bilgi ve belgelerin dava konusu işlem tesis edildikten sonra elde edildiği, karar verdikten ve kesinleştirdikten sonra delillerin toplanması, usulü işlemlerin ikmalinin hukuka aykırı olduğu, meslek hayatı boyunca demokratik anayasal düzene sadakat yükümlülüğünü ihlal edecek hiçbir eyleminin olmadığı, dosyada böyle bir somut eylemden bahsedilmediği, Bylock kullandığı iddiasının doğru olmadığı, Bylock Tespit Tutanağının meslekten çıkarma kararından yaklaşık 9 ay sonra tanzim edildiği, subjektif değerlendirme ve yorumlar içeren, kim tarafından düzenlendiği belirsiz ve imzasız bahse konu tutanağın hükme esas alınamayacağı, MİT tarafından herhangi bir yargı kararı bulunmaksızın sadece istihbarat faaliyetleri kapsamında elde edilen bu verilerin delil olamayacağı, tamamen soyut, gerçek dışı, iftira ve dedikodu mahiyetindeki tank beyanlarının aleyhine delil olarak kabul edilemeyeceği, FETÖ’nün yargıda etkin olduğu dönemden önceki yıllık kurulu üyeliği ve unvanlı görevde çalışma hususlarının, iltisak ve irtibatına destekleyici unsur olarak kabul edilmesinin hukuka aykırı olduğu, adil ve makul sürede yargılanma haklarının ihlal edildiği, temyize konu kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Davalı idare tarafından, Danıştay Beşinci Dairesince verilen kararın usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ …'NİN DÜŞÜNCESİ: Temyiz isteminin reddi ile Daire kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, davacının Anayasa'ya aykırılık iddiası ciddi görülmeyerek gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Danıştay dava dairelerinin nihai kararlarının temyizen incelenerek bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan;
+"a) Görev ve yetki dışında bir işe bakılmış olması,
+b) Hukuka aykırı karar verilmesi,
+c) Usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması" sebeplerinden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, temyiz dilekçesinde ileri sürülen iddialar kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davacının temyiz isteminin reddine,
+2.Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Beşinci Dairesinin temyize konu 27/12/2021 tarih ve E:2017/2248, K:2021/4744 sayılı kararının ONANMASINA,
+3. Adli yardım kararından dolayı ertelenmiş olan temyiz aşamasına ilişkin yargılama giderinin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin 1. fıkrası uyarınca davacıdan tahsili için Dairesince müzekkere yazılmasına,
+4. Kesin olarak, 10/04/2023 tarihinde oybirliği ile karar verildi.
