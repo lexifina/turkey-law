@@ -1,0 +1,21 @@
+3. Hukuk Dairesi 2023/2163 E. , 2023/1051 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+SAYISI : 2022/1696 E., 2023/107 K.
+DAVALILAR : 1)..., 2)... vekili Gani Engin Ulusoy
+İLK DERECE MAHKEMESİ : İzmir 4. Asliye Hukuk Mahkemesi
+SAYISI : 2016/277 E., 2018/333 K.
+
+2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, satış noktası sözleşmesinin feshi ile ödenen katkı payının iadesi ve cezai şart alacağı istemine ilişkin olduğu anlaşılmıştır.
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 25.01.2023 tarihli ve 1 sayılı kararı uyarınca dosyayı inceleme görevi Yargıtay 11. Hukuk Dairesine ait olduğundan, 2797 sayılı Kanun’un 60 ıncı maddesinin üçüncü fıkrası uyarınca gerekli inceleme yapılmak üzere dosyanın ilgili daireye gönderilmesine karar vermek gerekir.
+
+KARAR
+Açıklanan sebeple;
+
+Dosyanın YARGITAY 11. HUKUK DAİRESİNE GÖNDERİLMESİNE,
+
+10.04.2023 tarihinde oy birliğiyle karar verildi.
