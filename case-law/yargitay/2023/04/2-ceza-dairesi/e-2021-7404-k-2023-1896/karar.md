@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2021/7404 E. , 2023/1896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+... Asliye Ceza Mahkemesinin, 18.05.2016 tarihli ve 2016/67 Esas, 2016/270 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan şikâyetçi ...'nun 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, şikâyetçiye kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı CMK'nın 234/1-b-1.maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle şikâyetçinin açılan davadan usûlüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığı, ayrıca şikâyetçinin yokluğunda verilen kararı içeren davetiyenin tebliği için MERNİS adresine doğrudan “MERNİS adresi” ibaresi ile çıkarılan ve Tebligat Kanunu’nun 21/2. maddesi gereğince yapılan tebligat işleminin usûle aykırı olduğu; diğer taraftan şikâyetçinin 27.02.2021 tarihinde öldüğünün anlaşılması karşısında; yasal mirasçıların ölenin haklarını takip etmek üzere davaya katılma haklarının bulunduğu hususunu içeren açıklamalı davetiye ile gerekçeli kararın tebliğ edilmesi, tebligat ilmühaberi ile birlikte temyiz dilekçesi vermeleri halinde dilekçenin dosyaya eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 10.04.2023 tarihinde oy birliğiyle karar verildi.
