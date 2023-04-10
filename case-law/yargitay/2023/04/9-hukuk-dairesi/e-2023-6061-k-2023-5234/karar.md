@@ -1,0 +1,74 @@
+9. Hukuk Dairesi 2023/6061 E. , 2023/5234 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve esas hakkında yeniden hüküm kurulmak suretiyle davanın kısmen kabulüne karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı taraf vekilleri tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin davalı Bakanlığa bağlı hastanede çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir ... fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken ... ... sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir ... fazlası olarak belirlendiğini, ancak davalı tarafından eksik ödeme yapıldığını, ikramiye ve ilave tediyelerinin de eksik ödendiğini ileri sürerek ödenmeyen ücret, ilave tediye ve ikramiye fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; kadroya geçiş sonrası Yüksek Hakem Kurulu kararı ile uygulamaya konulan toplu ... sözleşmesi hükümleri dikkate alınarak ücretin belirlendiğini, ücrette indirimin veya hukuka aykırı bir uygulamanın söz konusu olmadığını savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davacı ile davalı İdare arasında imzalanan belirsiz süreli ... sözleşmesinin 7 nci maddesinde, davacının aylık ücretinin asgari ücretin belirli bir ... fazlası olacağına dair düzenleme olduğu ve sözü edilen kuralın her asgari ücret artış dönemi yönünden işvereni bağlayacağı belirtilerek belirsiz süreli ... sözleşmesinin ve toplu ... sözleşmesinin ilgili hükümleri uyarınca yapılan hesaplama doğrultusunda davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı vekili istinaf başvuru dilekçesinde; Bakanlık uygulamasının yerinde olduğunu, ücretin düşürülmesi söz konusu olmadığından davacının dava dilekçesinde talep ettiği alacaklara hak kazanamayacağını belirterek İlk Derece Mahkemesi kararının ortadan kaldırılması ve davanın reddine karar verilmesi istemi ile istinaf yoluna başvurmuştur.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; taraflar arasında imzalanmış belirsiz süreli ... sözleşmesinin ve uygulanan toplu ... sözleşmesinin ilgili hükümleri dikkate alındığında İlk Derece Mahkemesi tarafından davacının fark ücreti alacaklarının hüküm altına alınması isabetli bulunmuş; ancak 24.05.2021 tarihinde arabuluculuğa başvurulduğu, 02.....2021 tarihinde arabuluculuk sürecinin sonuçlandığı, 08.11.2021 tarihinde dava açıldığı, arabuluculuk süreci içerisinde 08.09.2021 imza tarihli 01.01.2021 - 31.12.2022 yürürlük süreli toplu ... sözleşmesinin mevcut bulunmadığı dolayısıyla 2021 yılı açısından sözü edilen toplu ... sözleşmesindeki ücret tabanı ve ücret zamları dikkate alınarak hesaplama yapılmasının doğru olmadığı, 2021 yılı açısından hesaplanan miktarın dışlanması ve bu miktar açısından davanın usulden reddine karar verilmesi gerektiği gerekçesiyle davalı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve esas hakkında yeniden hüküm kurulmak suretiyle davanın kısmen kabulüne karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+1. Davacı vekili temyiz dilekçesinde; işyerinde uygulanan çerçeve toplu ... sözleşmesinin yürürlükte olduğu dönem itibarıyla müvekkiline 10 günlük ikramiye, çerçeve sözleşmenin sonlanmasını müteakip ise işyerinde uygulanan 01.01.2019-31.12.2020 yürürlük tarihli toplu ... sözleşmesi itibarıyla 60 günlük ücretleri tutarında ikramiye ödenmesi gerektiği, ilave tediye alacağı yönünden 2021 yılından sonraki hesaplamalarda tamamen dışlama yapılmasının hatalı olduğunu, 01 Ocak 2021 tarihinden arabuluculuk son oturum tutanağının düzenlendiği tarihe kadar ... ... sözleşmesindeki yüzdelik oranın uygulanması suretiyle alacakların hesaplanması gerektiğini ileri sürerek Bölge Adliye Mahkemesi kararının bozularak ortadan kaldırılması ve davanın tam kabulüne karar verilmesi istemi ile temyiz yoluna başvurmuştur.
+
+2. Davalı vekili temyiz dilekçesinde; istinaf dilekçesinde ileri sürülen gerekçeler ve resen dikkate alınacak nedenlerle Bölge Adliye Mahkemesi kararının bozularak ortadan kaldırılması ve davanın reddine karar verilmesi istemi ile temyiz yoluna başvurmuştur.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçirilen davacı işçinin, kadroya geçişte düzenlenen belirsiz süreli ... sözleşmesi hükümlerine göre ücretinin tespiti ile fark ücret, ilave tediye ve ikramiye alacaklarının bulunup bulunmadığı ile hüküm altına alınan alacaklara işletilen faiz türü konularındadır.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ve 371 ... maddesi, 4857 sayılı ... Kanunu'nun 22 nci ve 34 üncü maddeleri, 6356 sayılı Sendikalar ve Toplu ... Sözleşmesi Kanunu'nun 39 uncu ve 53 üncü maddeleri, 6772 sayılı Devlet ve Ona Bağlı Müesseselerde Çalışan İşçilere İlave Tediye Yapılması ve 6452 Sayılı Kanunla 6212 Sayılı Kanunun İkinci Maddesinin Kaldırılması Hakkında Kanun'un 1 vd. maddeleri, 696 sayılı KHK ile 375 sayılı Kanun Hükmünde Kararname'ye (375 sayılı KHK) eklenen geçici 23 üncü madde.
+
+3. Değerlendirme
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre taraf vekillerinin aşağıdaki paragrafların kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+
+2. 375 sayılı KHK'nın geçici 23 üncü maddesinin ve bu KHK gereğince 31.10.2020 tarihine kadar uygulanması öngörülen toplu ... sözleşmesinin amacı; gerek alt işverenin taraf olduğu ve 31.10.2020 tarihinden önce sona erecek olan toplu ... sözleşmesinden yararlanmakta olan, gerekse alt işverenin taraf olduğu herhangi bir toplu ... sözleşmesinden yararlanmayan işçileri belli bir süre için toplu ... sözleşmesi etkisinden mahrum bırakmamaktır. Bu nedenle 02.04.2018 tarihinde 375 sayılı Kanun Hükmünde Kararnamenin Geçici 23. Maddesi Uyarınca İdarelerce Sürekli İşçi Kadrolarına Geçirilen İşçilerin Ücret ile Diğer Mali ve Sosyal Haklarının Belirlenmesinde Esas Alınacak Toplu ... Sözleşmesi Hükümlerinden yararlanmaya başlayan yahut alt işveren nezdindeki toplu ... sözleşmesinin bitimini müteâkip kanun gereği kendiliğinden yararlanmaya başlayan işçilerin, aynı dönem içinde bir başka toplu ... sözleşmesinden yararlanmayı talep etmeleri, 375 sayılı KHK gereği mümkün değildir. Bir toplu ... sözleşmesinin geriye etkili olarak yürürlüğe konulabilmesi kural olarak mümkün olsa da sonraki toplu ... sözleşmesi hükümlerinin geriye etkili olabileceği en ... süre önceki toplu ... sözleşmesinin bitim tarihidir. Sürekli işçi kadrosuna geçirilen işçiler yönünden yapılacak değerlendirmede de bu ilkeden ayrılmayı gerektiren bir durum bulunmamaktadır. Buna göre sürekli işçi kadrosuna geçirilen işçilerin kadroya geçirildikleri işyerinde yürürlükte bulunan bir toplu ... sözleşmesinden yararlanabilmeleri için en ... tarih her hâlükârda 01.11.2020 tarihi olmalıdır.
+
+3. Ancak sürekli işçi kadrolarına geçirilen işçilerin 375 sayılı KHK gereğince üyelik şartı aranmaksızın yararlandıkları toplu ... sözleşmesinin süresi 31.10.2020 tarihinde sona erdiğinden, bu tarihten sonra 6356 sayılı Kanun kapsamında işveren ile yetkili sendika arasındaki toplu ... sözleşmesinden yararlanmak için bu Kanun'da öngörülen şartların da gerçekleşmesi gerekmektedir. 6356 sayılı Kanun'un 39 uncu maddesinde toplu ... sözleşmesinden iki şekilde yararlanılabileceği ifade edilmektedir. Bunlardan ilki taraf işçi sendikasının üye olmak ikincisi ise dayanışma aidatı ödemek suretiyle yararlanmadır. Sendikaya üye olanlar bakımından yararlanma zamanının belirlenmesinde ölçü, sözleşmenin imzalanması tarihinde taraf sendikaya üye olunup olunmamasıdır. Buna göre toplu ... sözleşmesinin imza tarihinde sendikaya üye olanlar yürürlük tarihinden, imza tarihinden sonra üye olanlar ise üyeliklerinin taraf işçi sendikasınca işverene bildirildiği tarihten itibaren toplu ... sözleşmesinden yararlanır. Sürekli işçi kadrosuna geçirilen işçilerin işyerinde uygulanmaya başlanan toplu ... sözleşmesinden yararlanıp yararlanamayacakları belirlenirken 31.10.2020 tarihinden önceki ve sonraki dönem bakımından yukarıda açıklanan ilke ve esaslara göre ayrı ayrı değerlendirme yapılması gerektiği göz önünde bulundurulmalıdır.
+
+4. Somut olayda, davacının kadroya geçişte düzenlenen belirsiz süreli ... sözleşmesi hükümlerine göre ücretinin tespiti hususunda taraflar arasında uyuşmazlık bulunmaktadır. Davacının davalıya bağlı işyerinde, hizmet alım sözleşmesi kapsamında alt işveren işçisi olarak çalışmakta iken 02.04.2018 tarihi itibarıyla 375 sayılı KHK'nın geçici 23 üncü maddesi kapsamında kamu bünyesinde sürekli işçi kadrosuna geçirildiğinin dosya kapsamından anlaşılmasına göre Mahkemece hükme esas alınan bilirkişi raporunda, davacının 01.01.2019-31.12.2020 tarihleri arasındaki ücretinin kadroya geçiş aşamasında işverenle imzalanan belirsiz süreli ... sözleşmesinde belirlenen ... ve Yüksek Hakem Kurulu kararı dikkate alınarak belirlenmesinde hata bulunmamaktadır.
+
+5. Yukarıdaki açıklamalar dikkate alındığında, sürekli işçi kadrosuna geçirilen davacının üyesi olduğu ... Sağlık-... Sendikası ile ... Ağır Sanayii ve Hizmet Sektörü Kamu İşverenleri Sendikası arasında 10.08.2020 tarihinde imzalanan ve 01.01.2019-31.12.2020 yürürlük tarihli toplu ... sözleşmesinden yararlanması en ... 01.11.2020 tarihi itibarıyla mümkündür. Öncelikle davacının işyerinde uygulanmaya başlanan toplu ... sözleşmesinden yararlanıp yararlanamayacağı belirlenirken 31.10.2020 tarihinden sonraki dönem bakımından yukarıda açıklanan ilke ve esaslara göre değerlendirme yapılması gerektiği hususu göz önünde bulundurulmalıdır.
+
+6. Somut uyuşmazlıkta 08.09.2021 imza tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu ... sözleşmesi, arabuluculuk başvuru tarihi itibarıyla henüz imzalanmamış olduğundan bu toplu ... sözleşmesinin uygulanmasının talep edilmesi fiilen mümkün değildir. Kaldı ki dava dilekçesinde de belirtilen toplu ... sözleşmesinin ücret ve ikramiyeye ilişkin düzenlemelerinden yararlandırılmaya yönelik bir talep bulunmamaktadır. Dolayısıyla işbu davada 08.09.2021 imza tarihli toplu ... sözleşmesi hükümlerinin uygulanamayacağına ilişkin Bölge Adliye Mahkemesi kabulünde bir isabetsizlik bulunmamaktadır. Ancak davacının 01.01.2021 tarihinden sonraki dönem yönünden fark alacakları hesaplanırken 08.09.2021 imza tarihli toplu ... sözleşmesi hükümleri uygulanmaksızın, ... ... sözleşmesinde belirtilen asgari ücretin belirli bir ... fazlası dikkate alınarak ücretin tespiti ile arabuluculuk tarihi itibarıyla uygulanması mümkün olmayan toplu ... sözleşmesinden kaynaklı olup davalı tarafça yapılan ödemeler dikkate alınmadan davacıya ödenen tutarların mahsubu ile hüküm kurulması gerekir. Bu husus gözetilmeden karar verilmesi hatalı olup bozmayı gerektirmiştir.
+
+7. Diğer yandan toplu ... sözleşmesinin sona ermesinden sonra, kapsamına giren işyerlerinde çalışan işçiler için toplu ... sözleşmesinin ... sözleşmesini ilgilendiren hükümlerinin, yenisi yürürlüğe girene kadar devam edeceğine ilişkin yukarıda yer verilen 6356 sayılı Kanun'un 36 ncı maddesindeki kural, toplu ... sözleşmesinin art etkisi olarak ifade edilir. Toplu ... sözleşmesinin art etkisi nedeniyle ... sözleşmesi hükmü olarak sadece akçalı alacaklardan (giyim yardımı, gıda yardımı, yemek yardımı, ikramiye, ilave tediye vs. gibi) yararlanılması mümkündür.
+
+8. Buna göre her ne kadar ücret zammı art etki kapsamında değil ise de davacının ikramiye fark alacağı bakımından öncesinde yararlanmakta olduğu 01.01.2019-31.12.2020 yürürlük süreli toplu ... sözleşmesinin art etkisinin gözetilmemesi hatalı olmuştur. Buna göre (2) numaralı paragrafta belirtilen ilkelere göre davacının, 01.01.2019-31.12.2020 yürürlük tarihli toplu ... sözleşmesinden yararlanma tarihi de tespit edilip göz önünde bulundurularak, 01.01.2021 tarihinden arabuluculuk son tutanak tarihine kadar olan çalışma dönemi bakımından hak kazandığı ikramiye alacağının bu toplu ... sözleşmesi hükümlerine göre belirlenerek hüküm altına alınması gerekirken yanılgılı değerlendirme ile yazılı şekilde hüküm kurulması hatalı olmuştur. İlk Derece Mahkemesince 01.11.2020- 31.12.2020 tarihleri arasındaki dönem yönünden, Yüksek Hakem Kurulu kararı ile uygulanan çerçeve toplu ... sözleşmesi uyarınca yapılan hesaplamaya göre (2020 yılı ikinci dönem için toplam 5 ...) hüküm kurulmuş ve bu husus davacı tarafından istinaf sebebi yapılmamıştır. Belirtilen sebeple, bu dönem hesabı bozma konusu yapılmamıştır.
+
+9. 696 sayılı KHK ile 375 sayılı KHK'ya eklenen geçici 23 üncü madde, kamuda sürek
+li işçi kadrosuna geçirilen işçilerin ücretlerinin tespitinde uygulanacak kuralları belirlemekle birlikte burada söz konusu olan Yüksek Hakem Kurulu kararıyla karara bağlanan toplu ... sözleşmesi, davacının 6356 sayılı Kanun hükümlerine göre yararlandığı bir toplu ... sözleşmesi değildir. Bu itibarla ikramiye farkı alacaklarına bankalarca mevduata uygulanan en yüksek faize hükmedilmesi gerekir. Somut uyuşmazlıkta ise fark ikramiye alacağında davacının talebi en yüksek işletme kredisi faizi olduğundan taleple bağlılık ilkesi gereği fark ikramiye alacağına en yüksek işletme kredisi faizini geçmemek üzere bankalarca mevduata uygulanan en yüksek faize hükmedilmesi gerekir. Belirtilen sebeple fark ikramiye alacağına en yüksek işletme kredisi faizi uygulanması da hatalı olmuştur.
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA,
+
+Peşin alınan temyiz harcının istek hâlinde davacı tarafa iadesine,
+
+Dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+10.04.2023 tarihinde oy birliğiyle karar verildi.
