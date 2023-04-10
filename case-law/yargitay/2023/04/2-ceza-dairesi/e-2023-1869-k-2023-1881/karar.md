@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/1869 E. , 2023/1881 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafinin temyiz isteminin, sanığa etkin pişmanlık bakımından zararı giderebilmesi için yeterli sürenin ve bilirkişi raporuna itiraz etme imkânının tanınmadığı, ayrıca alt sınırdan uzaklaşılarak ceza tayin edildiği, bu sebeplerle hükmün bozulması gerektiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+UYAP ortamından alınan nüfus kayıt örneğine göre sanığın 11.05.2022 tarihinde öldüğü anlaşılmakla, 5237 sayılı Türk Ceza Kanunu'nun 64/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri uyarınca bu durum araştırılarak ölüm nedeniyle hakkında düşme kararı verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün 5271 sayılı Kanun'un 302/2. maddesi gereğince BOZULMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/2-b maddesi uyarınca takdiren ... 25. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2023 tarihinde oy birliğiyle karar verildi.
