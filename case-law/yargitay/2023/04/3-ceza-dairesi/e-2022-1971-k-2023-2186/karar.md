@@ -1,0 +1,30 @@
+3. Ceza Dairesi 2022/1971 E. , 2023/2186 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+I. HUKUKÎ SÜREÇ
+1. .... Ağır Ceza Mahkemesinin, 11.10.2018 tarihli ve 2018/304 Esas, 2018/402 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun (3713 sayılı Kanun) 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanunun 62 inci maddesinin birinci fıkrası, 58 inci maddesinin dokuzuncu fıkrası ve 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 18.10.2019 tarihli ve 2019/2 Esas, 2019/1621 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanığın istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 17.01.2022 tarihli ve bozma görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi özetle; suçun unsurlarının oluşmadığına, eksik araştırma sonucu hüküm kurulduğuna, kanunilik ilkesinin ihlal edildiğine, delillerin hukuka uygun yöntemlerle elde edilmediğine, müsnet suç açısından mahkumiyete yeter derecede kesin, inandırıcı ve şüpheden uzak delillerin mevcut olmadığına, verilen mahkumiyet kararının usul ve yasaya aykırı olduğuna ve sair sebeplere ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince "Yukarıda da izah edildiği üzere, sanığın gerek ByLock kullanıcısı olması, gerek örgütle irtibatlı iş yerinde çalışmak suretiyle örgüte adam kazandırmaya yönelik faaliyette bulunması, gerekse örgüt talimatına uyarak Bank ... isimli finans kuruluşuna çağrı döneminde hesap açtırarak para yatırması hususları birlikte değerlendirildiğinde sanığın yönetim kadrosunda olmamakla birlikte örgüt içerisindeki hiyerarşik yapıya dahil olduğu, hiyerarşik yapıya bağlılığında geçmişten, yani bu yapının kamuoyunda terör örgütü olarak bilinmediği dönemden bu yana süreklilik bulunduğu ve bu kapsamda tespit edilen eylemlerinin de çeşitlilik gösterdiği, bu nedenle tespit edilen eylemlerinin silahlı terör örgütü üyeliği suçunu oluşturduğu ve sanığın silahlı terör örgütü (FETÖ/PDY) üyeliği suçundan cezalandırılması gerektiği anlaşılmıştır. Yukarıda değinilen gerekçeler ışığında, dosyadaki tüm bilgi ve belgeler göz önünde tutularak, suçun işleniş biçimi dikkate alınarak alt sınırdan uzaklaşmayı gerektirir bir sebep bulunmadığından sanığın alt sınırdan cezalandırılmasına, işlemiş olduğu suçun Terörle Mücadele Kanunu'nun 3 üncü ve 4 üncü maddesinde sayılan suçlardan olması nedeniyle, aynı Kanun'un 5 inci maddesi gereği cezasının yarı oranında artırılmasına, sanığın geleceği üzerindeki olası etkileri lehine değerlendirilerek TCK'nın 62 nci maddesi uyarınca cezasında indirim yapılmasına, sanığın örgüt mensubu olduğu anlaşılmakla TCK'nın 58/9 maddesi uyarıca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin sanık hakkında uygulanmasına" karar verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Bölge Adliye Mahkemesince, incelenen dosya kapsamına ve gerekçeye göre İlk Derece Mahkemesince kabul edilen olay ve olgular ile hukuki vasıflandırma ve cezanın kişiselleştirilmesi yönünden hükümde herhangi bir isabetsizlik görülmediğinden sanığın istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Ayrıntıları (kapatılan) 16. Ceza Dairesinin 14.11.2017 tarih ve 2017/1824 Esas 2017/5384 sayılı Kararında açıklandığı üzere; silahlı terör örgütü üyeliği suçundan yargılanan sanığın, yargılama aşamasında kendisinin seçtiği bir müdafi bulunmadığı gibi 5271 sayılı Kanun'un 156 ncı maddesi gereğince re’sen de müdafii görevlendirilmeyerek savunma hazırlama imkanları itibariyle çelişmeli yargılamanın gereği olan “silahların eşitliği” ilkesinin ve Anayasa'nın 36, Avrupa İnsan Hakları Sözleşmesinin 6 ncı maddeleri ile teminat altına alınan adil yargılama hakkının ihlali sonucunu doğuracak biçimde, adaletin selameti açısından gerekli olan müdafiinin hukuki yardımından yararlandırılmadan yargılama yapılıp sorgusu tespit edilmek ve hüküm kurulmak suretiyle 5271 sayılı Kanun'un 150/3, 188/1 ve 289/1-a-e maddelerine muhalefet edilmesi kanuna aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemi yerinde görüldüğünden sair yönleri incelenmeyen Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 18.10.2019 tarihli ve 2019/2 Esas, 2019/1621 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Isparta 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+10.04.2023 tarihinde karar verildi.
