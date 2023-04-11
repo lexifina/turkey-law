@@ -1,0 +1,32 @@
+T.C.
+İZMİR
+7. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2023/262 Esas
+KARAR NO : 2023/258
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 04/04/2023
+KARAR TARİHİ : 11/04/2023
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; İzmir ... İcra Müdürlüğünün ... E. Sayılı dosyasından başlatılan takibe davalı kurum tarafından, işlemi yapan personelin görevden ayrıldığı iddiası ile itiraz edildiğini, işlemi kurum adına gerçekleştiren personelin14.10.2020 tarihinde görevinden ayrılmış olduğunu, takibe konu fatura ve işlem tarihleri de o tarihten önceki tarihlere; Aralık 2019, Şubat 2020 ve Mart 2020 tarihlerine ait olduğunu, o tarihe kadar adı geçen kişi, işlemlerde yetkili olduğunu, icra takibine konu faturalardan 31.12.2019 tarihli 36.792,40 TL lik ... seri nolu irsaliyeli fatura 2019 yılına ait olması sebebi ile elektronik formda olmayıp, daha önceki alımlarda olduğu gibi ...'na imza karşılığı teslim edildiğini, 17.02.2020 tarihli 7.926,60 TL lik ... numaralı fatura elektronik olarak düzenlenmiş bir sureti de yine teslim edilmiştir. 24.03.2020 tarihli 61.800,14 TL lik ... numaralı fatura elektronik olarak düzenlenmiş, bir sureti de yine teslim edildiğini, davalının İzmir ... İcra Müdürlüğünün ... E. Sayılı dosyasına yapmış olduğu itirazının iptalini, takibin devamına, alacağın %20 sinden aşağı olmamak üzere icra inkar tazminatına hükmolunmasını, yargılama gideri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+DELİLLER VE GEREKÇE :
+Dava, İzmir ... İcra Müdürlüğünün ... Takip sayılı dosyasında yapılan itirazın iptali ile icra inkar tazminatı koşullarının oluşup oluşmadığı hususlarında toplanmaktadır.
+6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde, bu kanundan doğan hukuk davalarının ticari dava sayıldığı, aynı Kanun'un 5. maddesinde de ticari davalara ticaret mahkemesinde bakılacağı hususları yer almaktadır.
+6102 sayılı Türk Ticaret Kanunu'nun 3. maddesi hükmüne göre bu Kanun'da düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir. Bir işin ticari veya adi olması, farklı kuralların uygulanmasını gerektirir. Bir işin ticari olup olmadığını kanunda öngörülen kurallar uyarınca saptamak gerekir. Eğer iş ticari ise özel ticari kuralların uygulanması zorunlu olur. Ticari işletmeyi ilgilendiren bütün işler, yani, haklı veya haksız fiil yahut işletmeyi ilgilendiren her iş ayrık durumlar dışında, ticari iş sayılır. Bu işler, eğer bir ticari işletmeyi ilgilendirmiyorsa, ticari iş sayılmazlar. (ERİŞ Gönen, Gerekçeli- Açıklamalı-İçtihatlı 6335 Sayılı Kanunla Güncellenmiş Yeni TTK Hükümlerine Göre Ticari İşletme ve Şirketler Ticaret Sicili Yönetmeliği ve İlgili Tebliğler, Seçkin Yayınevi, 1. Baskı, Mart 2013, 1. Cilt, Sh, 323).
+Görev hususu, kamu düzenine ilişkin olup re'sen dikkate alınması gerekmektedir. Öte yandan, HMK'da mahkemenin görevli olması, dava şartları arasında sayılmıştır.
+6100 sayılı HMK'nın 2. maddesinde "Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça Asliye Hukuk Mahkemesidir. Bu Kanunda ve diğer kanunlarda aksine düzenleme bulunmadıkça, Asliye Hukuk Mahkemesi diğer dava ve işler bakımından da görevlidir." düzenlemesine yer verilmiştir.
+6102 sayılı Türk Ticaret Kanunu'nun 4/1. maddesinde "Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı" düzenlemesi; TTK'nın 16/2. maddesinde "Kendi kuruluş kanunları gereğince özel hukuk hükümleri dairesinde idare edilmek ve ticari şekilde işletilmek üzere devlet, vilayet, belediye gibi kamu tüzel kişileri tarafından kurulan teşekkül ve müesseselerin dahi tacir sayılacakları" düzenlemesi benimsenmiştir. Görev kuralları kamu düzenine ilişkin olup, mahkemece kendiliğinden (re’sen) dikkate alınmalıdır.
+Uyuşmazlığın TTK.'nun 4.maddesinde sayılan dava türleri arasında yer almadığı, davanın ticaret mahkemelerinde bakılacağına ilişkin açık bir yasa hükmünün de bulunmadığı, somut olayda davalı taraf tacir olmayıp, kamu yararı gözeten kurum olduğu, bir ticari işletmesi olmadığı, kamu iktisadi teşekkülü arzetmediği, sadece davacı tarafın tacir olduğu, uyuşmazlık ticari bir iş sayılsa dahi ticari bir dava niteliğine gelmeyeceği, nisbilik de bulunmadığı, bu itibarla davanın; ticari bir dava olmaması nedeniyle davaya bakma görevi mahkememize ait olmayıp, genel hükümlere göre çözülmesi gereken ve genel mahkeme olan Asliye Hukuk Mahkemesine ait olduğu, HMK nun 114(1)/c maddesinin yollaması ile HMK nun 115(2) maddesi uyarınca davanın dava şartı yokluğu nedeni ile usulden reddine, mahkememizin görevsizliğine karar verilerek aşağıdaki şekilde hüküm kurmak gerekmiştir. ( Yargıtay Yüksek 13. Hukuk Dairesinin 12/05/2014 tarih, 2014/8115 Esas ve 2014/15041 Karar sayılı ilamı, İzmir Bölge Adliye Mahkemesi 21. Hukuk Dairesi 2020/2139 esas 2022/216 karar)
+HÜKÜM: Yukarıda açıklanan nedenlerle:
+1-HMK nun 114(1)/c maddesinin yollaması ile HMK nun 115(2) maddesi uyarınca davanın dava şartı yokluğu nedeni ile görevli mahkemenin İzmir Asliye Hukuk Mahkemesi olması ve Mahkememizin GÖREVSİZLİĞİ nedeniyle usulden REDDİNE,
+2- HMK'nun 20 (1) maddesi uyarınca karar kesinleştiğinde ve yasal süre içinde istem halinde dosyanın görevli İZMİR ASLİYE HUKUK MAHKEMESİ'ne GÖNDERİLMESİNE,
+3-HMK'nun 331(2) maddesi uyarınca yargılama giderlerinin görevli mahkeme tarafından değerlendirilmesine,
+4-HMK'nun 20(1) maddesi uyarınca kararın kesinleşmesinden sonra yasal süre içinde gönderme başvurusunun yapılmaması halinde davanın açılmamış sayılmasına karar verilmek üzere dosyanın ele alınmasına,
+5-Harç ve vekalet ücretinin görevli mahkemece nazara alınmasına,
+Dosya üzerinde yapılan inceleme sonunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 345. maddesi gereğince gerekçeli kararın tebliğinden itibaren iki haftalık kesin süre içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer ya da başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İzmir Bölge Adliye Mahkemesine istinaf yasa yolu açık olmak üzere karar verildi. 11/04/2023
+
+Katip ...
+e-imzalı
+
+Hakim ...
+e-imzalı
