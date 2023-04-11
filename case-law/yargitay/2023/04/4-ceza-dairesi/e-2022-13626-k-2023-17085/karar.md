@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2022/13626 E. , 2023/17085 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakaret
+
+İlk Derece Mahkemesi'nce verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince sanık hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, 43 üncü maddesinin ikinci fıkrası, 62 nci maddesinin birinci fıkrası, ve 53 üncü maddesi uyarınca 1 yıl 15 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına hükmedilerek verilen hükmün, açıklanmasının geri bırakılmasına karar verilmiştir. Sanığın tayin edilen denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle kararı veren mahkemeye yapılan ihbar üzerine, Mahkemece 25.09.2020 tarihli hükümle, 5237 sayılı Kanun'un 67 nci maddesinin dördüncü fıkrası ve 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca kamu davasının zamanaşımı nedeniyle düşmesine karar verilmiştir. İlk Derece Mahkemesi'nce kurulan hükme yönelik katılanlar vekilinin istinaf başvurusunun 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılanlar vekilinin temyiz isteği, dava zamanaşımının henüz dolmamış olduğundan istinaf başvurusunun esastan reddine şeklinde verilen kararının usul ve yasaya aykırı olduğuna yöneliktir.
+IV. GEREKÇE
+1. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası gereği 8 yıllık olağan, 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+2. 5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası uyarınca, suç tarihi dikkate alınarak, hükmün açıklanmasının geri bırakılmasına ilişkin durma süresi de gözetildiğinde, suç tarihinden itibaren suçun tabi bulunduğu 12 yıllık olağanüstü dava zamanaşımı süresinin İlk Derece Mahkemesinin karar tarihinde gerçekleştiği belirlenmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin yukarıda belirtilen kararında katılanlar vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca ... Asliye Ceza Mahkemesi'ne, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+11.04.2023 tarihinde karar verildi.
