@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2022/15897 E. , 2023/1935 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+... Asliye Ceza Mahkemesinin, 02.05.2013 tarihli ve 2012/1036 Esas, 2013/535 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Karar tarihinde ... E Tipi Kapalı Ceza İnfaz Kurumu'nda hükümlü olarak bulunup duruşmada hazır edilen sanık, yüzüne karşı verilen 02.05.2013 tarihli hükmün yasa yolu bildiriminde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmemesi suretiyle yanılmış ise de, sanığın ilk olarak 14.11.2016 tarihli dilekçesi ile mahsup talep ettiğinin anlaşılması karşısında, en geç 14.11.2016 tarihi itibarıyla öğrendiği karara karşı, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 310/1. maddesinde belirlenen bir haftalık kanunî süre geçtikten sonra 17.08.2022 tarihinde temyiz isteğinde bulunduğu, hükmün, 1412 sayılı Kanun’un 305/1. maddesi gereği re’sen temyize de tabi olmadığı anlaşılmakla, sanığın temyiz isteğinin ve yerinde görülmeyen eski hâle getirme isteğinin, aynı Kanun’un 317. maddesi gereği, Tebliğname’ye uygun olarak REDDİNE, esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.04.2023 tarihinde oybirliğiyle karar verildi.
