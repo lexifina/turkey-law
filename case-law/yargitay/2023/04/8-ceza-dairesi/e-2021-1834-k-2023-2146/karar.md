@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/1834 E. , 2023/2146 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İftira
+HÜKÜM : Mâhkumiyet
+
+Akhisar 1. Asliye Ceza Mahkemesi'nin 26.05.2016 tarihli ve 2014/455 Esas, 2016/752 Karar sayılı kararının, sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+7201 sayılı Tebligat Kanunu'nun 10 uncu maddesinin ikinci fıkrasının, "Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi oldugu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak Tebligat Kanunu'nun 21 inci maddesinin birinci fıkrasına göre normal tebligat çıkarılıp çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21 inci maddesinin ikinci fıkrası uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek bu adrese tebliğ yapılması gerektiği, dosya kapsamına göre katılan ...'nun yokluğunda verilen kararın katılan ...'ya öncelikle duruşmada bildirdiği en son adresi yerine doğrudan MERNİS adresine 7201 sayılı Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrasına göre tebliğe çıkarıldığı, bu nedenle tebligatın usulsüz olduğu anlaşılmakla; gerekçeli kararın Tebligat Kanunu'nun ilgili maddeleri uyarınca usulüne uygun şekilde katılan ...'ya tebliği sağlanarak tebellüğ belgeleri ve temyiz edilmesi
+
+halinde dilekçesinin de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz edilmemesi halinde ise sanık ...'un temyizine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi kaydıyla incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle, 11.04.2023 tarihinde karar verildi.
