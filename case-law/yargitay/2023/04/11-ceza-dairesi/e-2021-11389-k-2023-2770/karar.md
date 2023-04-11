@@ -1,0 +1,25 @@
+11. Ceza Dairesi 2021/11389 E. , 2023/2770 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. ... 1. Asliye Ceza Mahkemesinin,14.01.2015 tarihli ve 2014/166 Esas, 2015/22 Karar sayılı kararı ile sanık hakkında özel belgede sahtecilik suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 207 nci maddesinin birinci fıkrası, 62 nci maddesi, 50 nci maddesinin birinci fıkrasının (a) bendi ve 52 nci maddesinin ikinci fıkrası uyarınca 9.000 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+2. ... 1. Asliye Ceza Mahkemesinin,14.01.2015 tarihli ve 2014/166 Esas, 2015/22 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine Yargıtay 11. Ceza Dairesinin 16.09.2020 tarihli ve 2018/2437 Esas, 2020/4521 Karar sayılı kararı ile " 5237 sayılı Kanun'un 207 nci maddesinde yer alan ve "Bir özel belgeyi sahte olarak düzenleyen veya gerçek bir özel belgeyi başkalarını aldatacak şekilde değiştiren ve kullanan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır" şeklinde düzenlenen özel belgede sahtecilik suçunda, gerçeğe aykırı belge düzenleme olarak tanımlanan içerik (fikri) sahteciliğine yer verilmemiş, yalnızca, "belgeyi sahte düzenleme" hareketine yer verilmiştir. İçerik sahteciliğinde belgeyi düzenleyen olarak görülen kişi gerçek olduğu halde, belgenin içeriği gerçeğe aykırıdır. Maddede sadece taklit suretiyle sahte belge düzenleme veya gerçek bir belgede ekleme veya çıkarma suretiyle sahtecilik, başka bir deyişle maddi sahtecilik eylemlerine yer verilmiştir. Maddenin gerekçesinde belgenin sahte olarak düzenleme hareketi açıklanırken; "özel belge esasında mevcut olmadığı halde, mevcutmuş gibi sahte üretilmektedir" ifadesiyle de eylemin maddi sahteciliği kapsadığı belirtilmiştir. Buna göre salt yalan beyanı içeren özel belge, açıklanan ve unsurları gösterilen özel belgede sahtecilik suçunun maddi konusunu oluşturmamaktadır. Somut olaya gelince, sanık tarafından toplantı yapılmadığı halde yapılmış gibi içeriği sahte olarak tanzim edildiği belirtilen suç konusu belgenin altındaki imzaların adı geçen kişilere ait olmadığına dair bir iddianın bulunmaması karşısında, sanığın eyleminin içerik sahteciliği olarak kabul edilmesi gerektiği, içerik sahteciliğinde, 5237 sayılı Kanun'un 207 nci maddesinde düzenlenen özel belgede sahtecilik suçunun unsurlarının oluşmadığı gözetilerek sanığın atılı suçtan beraati yerine mahkumiyetine karar verilmesi," nedeniyle bozulmasına karar verilmiştir.
+3. Bozma sonrası ... 1. Asliye Ceza Mahkemesinin, 20.01.2021 tarihli ve 2020/1291 Esas, 2021/128 Karar sayılı kararı ile sanık hakkında özel belgede sahtecilik suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca beraat kararı verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz isteği; evrakın noter ihtarnamesiyle gönderilmiş olması nedeniyle özel olma vasfından çıkarak resmiyet kazandığına, ağır ceza mahkemesinin görevli olduğuna, beraat kararının usul ve yasaya aykırı olduğuna ilişkindir.
+III. GEREKÇE
+1. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 207 nci maddesinin birinci fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+2. 5237 sayılı Kanun’un 67 nci maddesinin ikinci fıkrasının (d) bendi uyarınca zamanaşımı süresini kesen son işlemin bozma öncesi verilen 14.01.2015 tarihli mahkumiyet kararı olduğu ve bu tarihten temyiz inceleme tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... 1. Asliye Ceza Mahkemesinin, 20.01.2021 tarihli ve 2020/1291 Esas, 2021/128 Karar sayılı kararına yönelik katılan vekilinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+11.04.2023 tarihinde karar verildi.
