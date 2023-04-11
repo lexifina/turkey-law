@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "7. Daire",
+  "chamber_as_listed": "7. Daire",
+  "esas_no": "2022/2114",
+  "karar_no": "2023/2040",
+  "decision_date": "2023-04-11",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=998954200",
+  "source_id": "998954200",
+  "source_sha256": "fb82e44922851ceba7cc923a8ef4f5034487d4d3cae7a2d5febf05b8ef02d7cc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:998954200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
