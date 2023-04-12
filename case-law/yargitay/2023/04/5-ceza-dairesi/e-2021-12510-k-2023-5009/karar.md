@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/12510 E. , 2023/5009 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/323 Esas, 2021/13 Karar
+SUÇ : Tefecilik
+KARAR : Hüküm kurulmasına yer olmadığına
+
+Adana 13. Asliye Ceza Mahkemesinin, 14.01.2021 tarihli ve 2019/323 Esas, 2021/13 sayılı Kararının katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında tefecilik suçundan açılan dava sonucunda Adana 13. Asliye Ceza Mahkemesi tarafından verilen 18.06.2013 tarihli ve 2012/140 Esas, 2013/421 sayılı Kararın, Dairemizin 07.05.2019 tarihli ve 2015/10140 Esas, 2019/5040 sayılı Kararı ile bozulduğu, bozma gerekçesinin sanık hakkında 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu'na (5464 sayılı Kanun) aykırılık suçundan Adana 10. Asliye Ceza Mahkemesince yürütülen yargılamaya konu eylemin sübutu halinde tefecilik suçuyla ilgili hükümlerin uygulanma olasılığı açısından, anılan dosyanın akıbetinin araştırılıp her iki davanın mümkünse birleştirilmesi, aksi halde bahse konu dosyanın onaylı bir suretinin dosya arasına alınması sonucunda sanığın hukuki durumunun değerlendirilmesi sebebine dayandığı, Adana 10. Asliye Ceza Mahkemesince 5464 sayılı Kanun'a aykırılık suçundan yürütülmekte iken Adana 36. Asliye Ceza Mahkemesinin 2021/300 Esas sırasına aktırılarak yürütülen dava dosyasının, o tarih itibarıyla derdest olduğu, bu nedenle her iki dava dosyasının birleştirilerek sonucuna göre hüküm kurulması gerekirken, bozma ilamına uyulmasına karar verilmesine karşın, anılan davalar birleştirilmeden yargılamaya devam edilerek sanık hakkında verilen hüküm kurulmasına yer olmadığına dair kararın 5271 sayılı Ceza Muhakemesi Kanunu'nun 223 üncü maddesinin birinci fıkrasında belirtilen hüküm türleri arasında yer almaması sebebiyle temyiz kabiliyetinin bulunmadığının anlaşılması karşısında, dava dosyasının, Tebliğname'ye uygun olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.04.2023 tarihinde karar verildi.
