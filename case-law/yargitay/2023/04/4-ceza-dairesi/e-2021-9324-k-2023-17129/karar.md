@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2021/9324 E. , 2023/17129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemece sanık hakkında görevi yaptırmamak için direnme suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 265 nci maddesinin birinci ve üçüncü fıkraları, 62 nci maddesinin birinci fıkrası, 53 üncü maddesi uyarınca 6 ay 20 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına, hakaret suçundan 5237 sayılı Kanun'un 125 inci maddenin üçüncü fıkrasının (a) bendi, 43 üncü, 62 nci ve 53 üncü maddeleri uyarınca 1 yıl 15 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve hükümlerin açıklanmasının geri bırakılmasına karar verilmiştir. Sanığın denetim süresi içerisinde kasten yeni bir suç işlemesi üzerine Mahkemece hükümlerin aynen açıklanmasına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz isteğinin, sanık hakkında erteleme hükümlerinin uygulanmadığı, sanığın suçu işlediğine ilişkin maddi gerçeğin yeterince aydınlatılmadığı, bu nedenlerle ve resen tespit edilecek sebeplerle kararın bozulması gerektiğine yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Olay tarihinde sanıklardan temyiz dışı sanık ...'nin beraberindeki diğer temyiz dışı sanık ...'ye katılan polis memurlarının yanından geçtikleri sırada "dikkat et polis" ifadesini kullandığı, ...'nin "Sinkaf ederim polisi, tatildeyiz, bir b...k yiyemezler." sözlerini sarf etmesi sonrasında katılanlar tarafından kimliklerini ibraz etmeleri istenildiği, ..., ... ve sanık ...'ın "Kimlik falan vermiyoruz." şeklinde sözlerle direndikleri, polis merkezine intikal edildiğinde ...'nin katılanlara hitaben "Benim dayım yarbay, amcam da validir, sizin hepinizi yarın sürdüreceğim, a... koyacağım görürsünüz siz." diğer sanıklar ... ve ...'ın da benzer ifadelerle "Sizin hepinizi yarın sinkaf edeceğiz, sürdüreceğiz, haritada doğudan yer beğenin." gibi hakaret ve tehdit içerikli sözler sarf ettikleri Yerel Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+1. Sanığın yargılama konusu eylemleri için, 5237 sayılı Kanun'un 265 inci maddesinin birinci ve üçüncü fıkraları ve aynı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi ve dördüncü fıkrası uyarınca belirlenecek cezaların türleri ve üst hadlerine göre 5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası gereği 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+2. 5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası uyarınca, suç tarihi dikkate alınarak, suçun tabi bulunduğu 12 yıllık olağanüstü dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılması kararı nedeniyle duran süre de dikkate alındığında, inceleme tarihi itibarıyla gerçekleştiği belirlenmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükümlerin,1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davalarının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğnameye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.04.2022 tarihinde karar verildi.
