@@ -1,0 +1,60 @@
+Danıştay 6. Daire Başkanlığı 2022/3793 E. , 2023/3736 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2022/3793
+Karar No : 2023/3736
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : 1- … Belediye Başkanlığı-…
+VEKİLİ : Av. …
+2- … Büyükşehir Belediye Başkanlığı-…
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Ankara ili, Çankaya ilçesi, … Mahallesi, … ada, … sayılı parselin özel sosyal-kültürel tesis alanı belirlenmesine ilişkin … tarih ve … sayılı büyükşehir belediye meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliği ile … tarih ve … sayılı ilçe belediye meclisi kararıyla uygun bulunan ve … tarih ve … sayılı büyükşehir belediye meclisi kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dosyada yer alan bilgi ve belgelerle yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, plan değişikliğine ilişkin açıklama raporunun hazırlanmadığı, plan değişikliklerinin bilimsel, nesnel ve teknik gerekçelere dayanmadığı, dava konusu işlemin hukuka aykırı olduğu gerekçesiyle iptaline karar verilmiştir.
+Bölge İdare Mahkemesi İdari Dava Dairesi kararının özeti: İdari Dava Dairesince verilen kararda; "İdari ve Sosyal Tesis Alanı" kullanımının "Özel Sosyo-Kültürel Tesis Alanı" kullanımına çevrilmesinde hukuken bir engel bulunmadığı, sosyal-kültürel hizmetin özel sektör tarafından da yürütülebilmesinin mümkün olduğu, sosyal tesis kullanımının özel sosyal tesis alanı kullanımına çevrilmesinin sosyal donatı alanı miktarını değiştiren bir duruma da yol açmaması karşısında, sadece imar planında öngörülen kullanım kararının önüne "özel" ibaresi eklenmesinden ibaret dava konusu imar planı değişikliğinde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle, 2577 sayılı İdari Yargılama Usulü Kanununun 45. maddesinin 4. fıkrası uyarınca istinaf başvurusunun kabulüne, dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının kaldırılarak davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Plan değişikliğinin teknik yönden aykırı olduğuna ilişkin tespitler içeren bilirkişi raporunun yok sayıldığı, plan değişikliğine ilişkin bilimsel, teknik yönden araştırma yapılmadığı, özel sosyal-kültürel tesis alanının yasal dayanağının olmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI :
+,,, Belediye Başkanlığı tarafından, temyiz isteminin reddi gerektiği savunulmuştur.
+,,, Büyükşehir Belediye Başkanlığı tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ …'İN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi İdari Dava Dairesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Dava konusu taşınmazı kapsayan bölgede onaylı ilk plan olan 29/08/1986 tarihli mevzi imar planında "belediye idari ve sosyal tesis alanı" kullanımında kalan ve bu doğrultuda alanda yapılan parselasyon sonucunda, düzenlemeye giren taşınmazlardan hisseleri oranında pay verilmek suretiyle kamu ortaklık payı (KOP) parseli olarak oluşturulan toplam 3904 m2 büyüklüğündeki dava konusu taşınmazda muhtelif paylarla çok sayıda özel şahıs hissedar durumda bulunmaktadır.
+Taşınmazın hissedarları tarafından, hisselerinin kamulaştırılması istemiyle davalı idarelere yapılan başvurular ve açılan kamulaştırmasız el atma davaları nedeniyle taşınmazın yapılaşma koşullarının korunarak işlevinin "özel sosyal kültürel tesis alanına" çevrilmesine ilişkin dava konusu 1/5000 ölçekli nazım imar planı değişikliği Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanmış, aynı doğrultuda 1/1000 ölçekli uygulama imar planı değişikliği Çankaya Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilerek, Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanmıştır.
+Bunun üzerine bakılmakta olan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+3194 sayılı İmar Kanununun 5. maddesinin dava konusu işlemin tesis edildiği tarihte yürürlükte olan halinde, nazım imar planı; varsa bölge veya çevre düzeni planlarına uygun olarak halihazır haritalar üzerine, yine varsa kadastral durumu işlenmiş olarak çizilen ve arazi parçalarının; genel kullanış biçimlerini, başlıca bölge tiplerini, bölgelerin gelecekteki nüfus yoğunluklarını, gerektiğinde yapı yoğunluğunu, çeşitli yerleşme alanlarının gelişme yön ve büyüklükleri ile ilkelerini, ulaşım sistemlerini ve problemlerinin çözümü gibi hususları göstermek ve uygulama imar planlarının hazırlanmasına esas olmak üzere düzenlenen, detaylı bir raporla açıklanan ve raporuyla beraber bütün olan plan olarak, uygulama imar planı ise; tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk ve düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olacak uygulama etaplarını ve diğer bilgileri ayrıntıları ile gösteren plan olarak tanımlanmıştır.
+Aynı Kanun'un 6.maddesinin dava konusu işlemin tesis edildiği tarihte yürürlükte olan halinde, planlar kapsadıkları alan ve amaçları açısından bölge planları ve imar planları olarak iki ana kategoriye ayrılmış, imar planları da uygulamaya esas olan uygulama imar planları ve bu planın hazırlanmasındaki temel hedefleri, ilkeleri ve arazi kullanım kararlarını belirleyen nazım imar planları olarak sınıflandırılmıştır. Anılan Yasanın 8. maddesinde ise alt ölçekli planların üst ölçekli planlarda belirlenen planlama ana ilkelerine, stratejilerine ve kararlarına uyumlu olması zorunluluğu getirilmiştir.
+İşlem tarihinde yürürlükte olan mülga Plan Yapımına Ait Esaslara Dair Yönetmeliğin 27. maddesinde, "İmar planlarında bulunan sosyal ve teknik alt yapı alanlarının kaldırılması, küçültülmesi veya yerinin değiştirilmesine dair plan değişiklikleri zorunluluk olmadıkça yapılmaz. Zorunlu hallerde böyle bir değişiklik yapılabilmesi için: 1-İmar planındaki durumu değişecek olan sosyal ve teknik altyapı alanındaki tesisi gerçekleştirecek ilgili yatırımcı Bakanlık ve kuruluşların görüşü alınacaktır. 2-İmar planındaki bir sosyal ve teknik alt yapı alanının kaldırılabilmesi ancak bu tesisin hizmet götürdüğü bölge içinde eşdeğer yeni bir alanın ayrılması suretiyle yapılabilir. (...)" düzenlemesine yer verilmiştir.
+09/04/2011 tarih ve 27900 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Plan Yapımına Ait Esaslara Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelikle EK-1'de yer alan "Kentsel, Sosyal ve Teknik Altyapı" tablosunda değişiklikler yapılmış ve "(2) Özel Kreş + Anaokulu, Özel İlköğretim, Özel Ortaöğretim, Özel Sağlık Tesisi, Özel Kültürel Tesis, Özel Sosyal Tesis Alanları, (EK-1a), (EK-1b) ve (EK-1c)’de belirtilen alan büyüklüklerinin altına düşülmemek ve imar planı kararıyla ayrılmak, oranları ilgili Bakanlık veya kamu kuruluşunca belirlenmek kaydıyla, bu tabloda belirtilen kişi başına asgari standart değerinin içinde yer alır" düzenlemesi getirilmiştir.
+İşlem tarihinden sonra 14/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Mekansal Planlar Yapım Yönetmeliğinin "Mekânsal kullanım tanımları ve esasları" başlıklı 5. maddesinin 1. fıkrasının (f) bendinde kültürel tesis alanı, toplumun kültürel faaliyetlerine yönelik hizmet vermek üzere kütüphane, halk eğitim merkezi, sergi salonu, sanat galerisi, müze, konser, konferans, kongre salonları, sinema, tiyatro ve opera gibi fonksiyonların yer aldığı kamu veya özel mülkiyetteki alanlar şeklinde, aynı fıkranın (j) bendinde sosyal tesis alanı, sosyal yaşamın niteliğini ve düzeyini artırmak amacı ile toplumun faydalanacağı kreş, kurs, yurt, çocuk yuvası, yetiştirme yurdu, yaşlı ve engelli bakımevi, rehabilitasyon merkezi, toplum merkezi, şefkat evleri gibi fonksiyonlarda hizmet vermek üzere ayrılan kamu veya özel mülkiyetteki alanlar şeklinde tanımlanmıştır.
+Aynı Yönetmeliğin "Farklı Nüfus Gruplarında Asgari Sosyal ve Teknik Altyapı Alanlarına İlişkin Asgari Alan Büyüklükleri Tablosu" başlıklı Ek-2 Tablosunun açıklamalar kısmının 8. maddesinde, "İmar planlarında ayrılmış bulunan ve kamu niteliği taşıyan kreş+anaokulu, ilköğretim, ortaöğretim, sağlık tesisi, kültürel tesis, sosyal tesis alanları imar planı değişikliği yapılmak suretiyle bu kullanımların başına "ÖZEL" ibaresi getirilmek, kamu ve özel altyapı oranları ilgili yatırımcı Bakanlık veya kamu kuruluşunca belirlenmek kaydıyla, bu tabloda belirtilen kişi başına asgari standart değerinin içinde yer alır." düzenlemesine yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Uyuşmazlık konusu taşınmazın 1986 yılı onaylı imar planlarından bu yana sosyal ve kültürel tesis alanı kullanımına ayrıldığı, bu doğrultuda alanda yapılan parselasyon sonucunda kamu ortaklık payı hisselendirmeleri ile oluşturulan taşınmazdaki özel şahıs hisselerinin uzun yıllardır kamulaştırılmadığından ve bu şekilde mülkiyet hakkının kısıtlandığından bahisle davalı idarelere karşı kamulaştırmasız el atma davaları açılması üzerine, hissedarları tarafından taşınmazda yatırım yapılmasını teminen dava konusu imar planı değişikliklerinin onaylandığı ve sosyal kültürel tesis alanı işlevinin başına "özel" ibaresi getirildiği görülmektedir.
+Yasal tanımları gereğince sosyal ve kültürel tesis alanlarının, münhasıran kamu mülkiyetinde yer alan alanlara değil, özel şahıs mülkiyetindeki alanlara da getirilebilecek bir işlev türü olduğunda kuşku bulunmamakla birlikte, somut uyuşmazlıkta taşınmazın, parselasyon işlemi sonucunda kamu ortaklık payı hisselendirmeleri ile oluşturulduğu dikkate alındığında, uyuşmazlığın kamu ortaklık payı oranı ile oluşturulan parsellerin oluşturulma amacının da dikkate alınarak çözülmesi gerekmektedir.
+Dava konusu taşınmazın, parselasyon sonucunda düzenlemeye giren parsellerden büyüklükleri oranında hisselendirme yapılarak ve planda öngörülen kamu tesis alanında sonradan kamulaştırılmak üzere eşit ve dengeli şekilde paylı katılımın sağlanması suretiyle oluşturulduğu, bu alanların oluşturulma şekli ve amacı itibarıyla kamunun eline geçmesi gerektiği açık olduğundan, kamu tarafından karşılanmak üzere tasarlanan söz konusu hizmet alanının başına "özel" ibaresi getirilerek özel şahıslarca yatırımı gerçekleştirilecek bir alana dönüştürülmesine ilişkin dava konusu imar planı değişikliğinde isabet bulunmadığı sonucuna varılmıştır.
+Bununla birlikte, imar planları ile amaçlanan sağlıklı çevre oluşturma, bölge halkının sosyal ve kültürel gereksinimlerini karşılama ve yaşam kalitesini artırma hedefine ulaşılabilmesi için plan kararlarının uygulanabilir olması gerektiği açıktır. Bu açıdan bakıldığında, ruhsat, izin gibi işlemlerin tüm hissedarların muvafakatine bağlı olması karşısında, çok sayıda hissedarı bulunan taşınmazda, hissedarların tamamının birleşerek özel sosyal-kültürel tesis alanı kullanımı gerçekleştirmesi çok güç olduğundan, planın uygulanabilirliğini azaltan, söz konusu kamusal kullanımın atıl işlev haline gelerek plan kurgusunun ve donatı dengesinin bozulmasına sebebiyet verilebileceği anlaşılan dava konusu imar planı değişikliklerinde bu yönüyle de isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanunun 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne,
+2. Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararın kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine, 12/04/2023 tarihinde, kesin olarak, oybirliğiyle karar verildi.
