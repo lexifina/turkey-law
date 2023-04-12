@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/8039 E. , 2023/4971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/148 Esas, 2016/58 Karar
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : İhmali davranışla görevi kötüye kullanma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Hakkında mahkumiyet hükmü kurulan sanığın yargılama konusu eyleminin 5237 sayılı TCK'nın 257/2. maddesi kapsamında yer alan görevi kötüye kullanma suçuna ilişkin olduğu, 17.10.2019 tarihli ve 7188 sayılı Kanun’un 24. maddesiyle yeniden düzenlenen 5271 sayılı CMK’nın 251/1. maddesi ile basit yargılama usulünün getirildiği ancak Anayasa Mahkemesinin 16.03.2021 tarihli ve 31425 sayılı Resmi Gazete’de yayımlanan 14.01.2021 tarihli, 2020/81 Esas ve 2021/4 sayılı Kararı ile yargılama aşamasında olup henüz “kesinleşmiş hükümle sonuçlanmamış” dosyalar açısından Anayasa'nın 38. maddesine aykırı olduğu gerekçesiyle 5271 sayılı Kanun'a 17.10.2019 tarihli ve 7188 sayılı Yasa'nın 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "...hükme bağlanmış..." ibaresinin "basit yargılama usulü" bakımından iptal edildiği ve bu kararın sonuçları itibarıyla maddi ceza hukukuna ilişkin olduğu, öte yandan 2004 sayılı İcra ve İflas Kanunu'nun 357. maddesinde "İcra dairesince kanuna göre yapılan tebliğ ve emirleri derhal yapmağa ve neticesini geciktirmeksizin icra dairesine bildirmeğe alakadarlar mecburdur. Makbul sebep haricinde tebliğ ve emirleri yapmıyanlar hakkında ait olduğu dairece tahkikatı evveliyeye hacet kalmaksızın Cumhuriyet Savcılığınca doğrudan doğruya takibat yapılır" şeklindeki düzenleme karşısında sanığın eyleminin soruşturma ve kovuşturma iznine tabi olmadığı anlaşılmakla, TCK'nın 7/2 ve CMK’nın 251. maddeleri gereğince “Basit Yargılama Usulü" yönünden yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321. maddesi uyarınca BOZULMASINA12.04.2023 tarihinde oy birliğiyle karar verildi.
