@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2023/4026 E. , 2023/5072 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bolu 1. Asliye Ceza Mahkemesiyle İstanbul 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Bolu 1. Asliye Ceza Mahkemesinin 12.12.2022 tarih ve 2022/821 Esas 2022/892 Karar sayılı dosyasında sanık ... hakkında İstanbul 1. Asliye Ceza Mahkemesinin 2019/39 Esas sayılı dosyası ile, sanık ... hakkında ise yine aynı mahkemenin 2020/786 Esas sayılı dosyası ile birleştirme kararı verildiği, aynı dosyada iki ayrı dava dosyası ile birleştirme kararı verilmesinin mümkün olmadığı, bu nedenle Bolu 1. Asliye Ceza Mahkemesince usulüne uygun verilmiş bir birleştirme kararı bulunmadığı, bu itibarla henüz birleştirme uyuşmazlığı oluşmadığı anlaşılmakla,
+İncelenmeyen dava dosyasının gereği için mahkemesine iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,13.04.2023 tarihinde karar verildi.
