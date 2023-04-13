@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2021/3154 E. , 2023/1259 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+
+... 2. Asliye Ceza Mahkemesinin, 24.05.2016 tarihli ve 2015/376 E., 2016/437 K. sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 10 uncu maddesinin ikinci fıkrası uyarınca önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise mernis adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, aynı Kanun'un 21 nci maddesinin birinci fıkrasına göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, 21 nci maddesinin ikinci fıkrası uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, mercii tarafından, tebligata, 7201 sayılı Kanun'un 23 üncü maddesinin birinci ve sekizinci fıkraları ve 7201 sayılı Kanun'un Uygulanmasına Dair Yönetmeliğin 16 ıncı maddesinin ikinci fıkrası hükümlerine göre, "Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması" gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, katılan ...'in yokluğunda açıklanan 24.05.2016 tarihli kararın tebliği için katılanın duruşmada bildirdiği en son adres olarak ".Caddesi .Mahallesi no:.... ..." esas alınarak bila tebliğ iade edilen tebligat bulunmadığı halde, doğrudan mernis adresine "Adres kapalıdır. Muhatabın adreste tanınmadığı..." şerhi düşülerek 7201 sayılı Kanun'un 21 nci maddesi uyarınca tebliğ edilmesinin usûle aykırı olmasından dolayı,
+gerekçeli kararın usûlüne uygun şekilde katılan ...'e tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+oy birliğiyle, 13.04.2023 tarihinde karar verildi.
