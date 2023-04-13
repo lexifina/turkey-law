@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+36. HUKUK DAİRESİ
+DOSYA NO: 2023/1158
+KARAR NO: 2023/1102
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 20.01.2023 Tarihli Ara Karar.
+NUMARASI: 2023/57 Esas
+DAVANIN KONUSU: İpotek (Tescil İstemli)
+KARAR TARİHİ: 13/04/2023
+İstinaf incelemesi için dairemize gönderilen dosyadaki tüm belgeler ve dairemiz üyesi tarafından hazırlanan raporlar incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde, müvekkile ait "İstanbul İli, Bakırköy İlçesi ... Mahallesi, ..., ... Pafta ... Ada, ... parsel sayılı taşınmaz"ın 43.531,18 m2' lik kısmı üzerinde davalı lehine tesis edilen 01.05.2005 başlangıç tarihli ve 01.05.2035 bitiş tarihli olmak üzere toplamda 30 yıl süreli bağımsız ve daimi üst hakkının tedbiren üçüncü kişilere devir ve temlikinin önlenmesine, davalının söz konusu üst hakkı üzerinde herhangi bir rehin tesis etmesinin, ipotek kurmasının tedbiren engellenmesine karar verilmesini talep etmiştir.Mahkemenin 20.01.2023 tarihli ara kararı ile tedbir talebinin reddine karar verildiği anlaşılmaktadır.Davacı vekili istinaf talebinde, mahkemece verilen tedbir talebinin reddi kararının yerinde olmadığını belirterek kararın kaldırılmasını talep etmiştir.Dava;" ihtiyati tedbir " istemine ilişkindir. HMK 389/1 maddesi gereğince mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. Davaya konu uyuşmazlığı esastan çözer nitelikte ihtiyati tedbir kararı verilemez. İncelenen dosyada, davacının talebinin üst hakkı sözleşmesine davalının irtifak bedellerini gereği gibi ödemediği gerekçesi ile davalı lehine tesis edilen 30 yıl süreli bağımsız ve daimi üst hakkının tedbiren üçüncü kişilere devir ve temlikinin önlenmesi ve üst hakkı üzerinde herhangi bir rehin tesis etmesinin ipotek kurmasının tedbiren önlenmesi isteği olduğu, tarafların haklılık durumunun ancak yapılacak yargılamada toplanacak delillerle anlaşılacağı, mahkemece mevcut delil durumuna göre şu aşamada verilen tedbir talebinin reddi kararı yerinde olduğundan davacının istinaf başvurusu yerinde değildir. İlk derece mahkemesinin 20.01.2023 tarihli ara kararında esası etkileyen bir usul hatası bulunmadığı, vakıa tespitlerinin tam ve doğru olarak yapıldığı, maddi hukuk normlarının doğru olarak uygulandığı, delillerin değerlendirilmesinde de hatalı bir sonuca varılmadığı anlaşıldığından davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince reddine karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İlk derece mahkemesinin 20.01.2023 tarihli ara kararı usul ve yasaya uygun bulunduğundan, HMK'nın 353/1-b-1 maddesi gereğince davacının istinaf başvurusunun ESASTAN REDDİNE, 2-Yürürlükteki Yargı Harçları Tarifesi gereğince alınması gereken 179,90 TL istinaf maktu karar harcının peşin olarak alındığı anlaşılmakla başkaca harç alınmasına yer olmadığına, 3-Davacının istinaf başvurusu için yaptığı giderlerin üzerinde bırakılmasına, harcanmayan istinaf gider avansının iadesine, 4-Karar tebliği, harç takibi ve avans iadesi işlemlerinin ilk derece mahkemesince yerine getirilmesine, Dosya üzerinden yapılan inceleme sonunda, HMK'nun 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.13/04/2023
