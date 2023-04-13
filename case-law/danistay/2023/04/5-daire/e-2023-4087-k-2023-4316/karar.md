@@ -1,0 +1,28 @@
+Danıştay 5. Daire Başkanlığı 2023/4087 E. , 2023/4316 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/4087
+Karar No : 2023/4316
+
+Temyiz İsteminde Bulunan (Davacı): …
+
+Karşı Taraf (Davalı) : …
+Vekili : Av. …
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptali ile bu işlem nedeniyle yoksun kaldığını öne sürdüğü tüm maddi haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Savunma hakkı tanınmadan tesis edilen kamu görevinden çıkarma işleminin hukuka aykırı olduğu, MGK'ca FETÖ/PDY'nin terör örgütü olarak ilan edildiği 26/05/2016 tarihinden önceki eylem ya da işlemlerden dolayı terör örgütü üyeliği ile suçlanamayacağı, "mensubiyet", "iltisak" ve "irtibat" kavramları ile ne kastedildiğinin belli olmadığı, bu kavramların soyut ve muğlak kavramlar olduğu, OHAL döneminde uygulanan kamu görevinden çıkarma cezasının ceza hukuku anlamında bir ceza olduğu, yürütme ve yasama organlarının kişileri yargılama, suçlu ilan edip cezalandırma yetkisinin olmadığı, aksi uygulamanın fonksiyon gaspına yol açacağı, suç ve cezaların geçmişe yürümezliği ilkesinin, suç ve cezaların kanuniliği ilkesinin, masumiyet karinesinin, özel hayata ve aile hayatına saygı hakkının, gerekçeli karar hakkının, eğitim hakkının, mülkiyet hakkının, adil yargılanma hakkının ihlal edildiği, bir kişinin aynı suçlamaya dayalı olarak iki kez yargılanıp iki ayrı cezaya mahkum edilemeyeceği, ByLock programını kullanmadığı, ByLock verileri hukuka uygun olarak elde edilmediğinden hiçbir yargılamada delil olarak kullanılamayacağı, ByLock programına ilişkin hard disk ve flaş bellek'in kendisine verilmesi ve savunma hakkı tanınması gerektiği, çelişmeli yargılama, silahların eşitliği ve bağımsızlık ilkelerinin ihlal edildiği, ByLock'a ilişkin ana deliller (hard disk ve flaş bellek) üzerinde bilirkişi incelemesi yapılması gerektiği, telefona indirilen bir program nedeniyle hiç kimsenin terör örgütü üyesi olamayacağı, ByLock programının suç olabilmesi için yazılan mesajların örgütsel faaliyet kapsamında ve suç teşkil eden içerikte olması gerektiği, yasal olarak faaliyet gösteren (banka, sendika, dernek, vakıf, okul, şirket gibi) tüzel kişilerle geçmişte kurulan hukuk ilişkilerinin OHAL ilanı sonrasında terör örgütleriyle iltisak nedeni olarak kabul edilemeyeceği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdari Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verildikten sonra işin gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde verilen … Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararında yer alan;
+"...Sanık … 'ın by lock tespit ve değerlendirme tutanağının bulunduğu, tespit edilen cep numarasının sanık adına kayıtlı … olduğu, tespit edilen wifi kaydının sanık adına kayıtlı ...@ttnet olduğu, 6 sayfalık içerik olduğu, ID numarasının … olduğu, kullanıcı adının saraa olduğu, şifresinin olduğu, listesinde 6 kişi kayıtlı olduğu, yazışma içerikleri tespit edilmediği, sanığın örgütsel iletişim programı olan by lock programını kullandığı her türlü şüpheden uzak by lock tespit ve değerlendirme tutanağı ile de tespit edilmiştir..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, örgütün gizli haberleşme programı olan ByLock programını kullandığı tespit edilen davacının, FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 13/04/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
