@@ -1,0 +1,23 @@
+4. Hukuk Dairesi 2022/14262 E. , 2023/5429 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/773 E., 2022/773 K.
+... ...
+SAYISI : 2022/İHK-44070
+
+HÜKÜM/KARAR : Başvurunun kabulüne /İtirazların reddi
+... ...
+SAYISI : 2022/158710
+
+Davacı vekili Av.... 01.03.2023 tarihli dilekçesi ile karşı taraf ile sulh olunduğuna dair sözleşme yapıldığını bildirmiştir.
+
+7251 sayılı Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 314 üncü maddesine eklenen üçüncü fıkrasına göre sulhun, dosyanın temyiz incelemesine gönderilmesinden sonra yapılması hâlinde, Yargıtay temyiz incelemesi yapmaksızın dosyayı sulh hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.
+
+Buna göre davacı vekilinin davada sulh yetkisi bulunup bulunmadığı da denetlenmek üzere, temyiz incelemesi aşamasında ortaya çıkan sulh hususunda İtiraz Hakem Heyetince ek karar verilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+
+Dosyanın İitraz Hakem Heyetine gönderilmek üzere mahkemesine GÖNDERİLMESİNE,
+13.04.2023 tarihinde oy birliğiyle karar verildi.
