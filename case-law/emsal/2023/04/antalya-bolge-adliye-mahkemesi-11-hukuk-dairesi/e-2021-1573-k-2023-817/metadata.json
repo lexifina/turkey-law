@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "esas_no": "2021/1573",
+  "karar_no": "2023/817",
+  "decision_date": "2023-04-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=887172400",
+  "source_id": "887172400",
+  "source_sha256": "70279e1c7575f6df699fcfedcf75ae04c6bf76bad95c4c36a7cf7bc00d2080ae",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:887172400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
