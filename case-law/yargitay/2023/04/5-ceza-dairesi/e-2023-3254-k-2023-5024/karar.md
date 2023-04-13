@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/3254 E. , 2023/5024 K.
+
+"İçtihat Metni"Suç üstlenme, kasten yaralama, iftira, 6136 sayılı Yasaya muhalefet ve basit yaralama suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Malazgirt Asliye Ceza Mahkemesiyle Patnos Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Patnos Ağır Ceza Mahkemesinin itiraz üzerine verdiği 25.01.2023 gün ve 2022/778 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek uyuşmazlık doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Malazgirt Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Patnos Ağır Ceza Mahkemesinin 25.01.2023 gün ve 2022/778 Değişik İş sayılı zımni GÖREVSİZLİK kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.04.2023 tarihinde karar verildi.
