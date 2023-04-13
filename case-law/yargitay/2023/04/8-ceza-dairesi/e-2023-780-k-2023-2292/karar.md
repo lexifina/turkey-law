@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2023/780 E. , 2023/2292 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İnfaz kurumuna veya tutukevine yasak eşya sokmak
+HÜKÜM : Mahkumiyet
+
+Yozgat Kapatılan Sulh Ceza Mahkemesinin 28.03.2013 tarihli kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Hüküm sanığın yüzüne karşı 28.03.2013 tarihinde tefhim edildiği kanun yoluna başvuru şeklinin başka suçtan ceza evinde olan sanığa usulüne uygun bildirilmediği tespit edilmiş ise de; hükmün süresinde temyiz edilmemesi üzerine mahkemece kesinleştirme yapıldığı, 03.09.2021 tarihli dilekçe ile basit yargılama usulünden yararlanmak istediğine dair mahkemeye dilekçe sunduğu, 08.09.2021 tarihli ek karar ile mahkemece sanığın talebinin reddedildiği, bu karara sanığın 13.09.2021 tarihli dilekçe ile ek karara itiraz ettiği ve 24.09.2021 tarihinde itiraz merciince ek karara yapılan itirazın reddine karar verildiği ve sanığın hükümden haberdar olduktan uzun bir süre sonra 18.01.2023 tarihinde temyiz talebinde bulunduğu anlaşılmakla Yargıtay Cumhuriyet Başsavcılığının tebliğnamedeki görüşüne iştirak edilmemiştir.
+Yüzüne karşı verilen hükmü karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra temyiz isteğinde bulunulduğu, hükmün, 1412 sayılı Kanun’un 305 inci maddesinin birinci fıkrası gereği re’sen temyize de tabi olmadığı anlaşılmakla, sanığın temyiz isteğinin, 1412 sayılı Kanun’un 317 nci maddesi gereği, Tebliğnameye aykırı olarak, oy birliğiyle REDDİNE, Dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.04.2023 tarihinde karar verildi.
