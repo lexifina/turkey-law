@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+ESAS NO: 2022/3200
+KARAR NO: 2023/1178
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 03/10/2022
+NUMARASI: 2019/196 E - 2022/829 K
+DAVANIN KONUSU: İtirazın İptali
+KARAR TARİHİ: 14/04/2023
+Yukarıda tarafları ve konusu yazılı bulunan dava ile ilgili olarak, ilk derece mahkemesince verilen kararın istinaf edilmesi sebebiyle , dava dosyası üzerinde yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili tarafından sunulan dava dilekçesinde özetle; müvekilleri ile davalının ortak olarak inşaat sözleşmesi yaptığını, davalı ile inşaat bitiminde arsa sahiplerinin dairelerinin tesliminden sonra kalan daireleri ortak olarak paylaşmak üzere anlaştıklarını, davalının anlaşmaya uymayarak müvekillerinin payını vermediğini, buna istinaden açılan icra takibinede haksız olarak itiraz ettiğini belirterek itirazın iptalini talep etmiştir. Davalı vekili tarafından sunulan cevap dilekçesinde özetle; davacının sözleşme gereği ödeme yapması gereken bedelin tamamını ödemediğini, buna rağmen müvekillerinin davacıya 4 daireyi devrettiğini, taraflar arasına alacak verecek hesaplamasının yapılması gerektiğini belirterek davanın reddini talep etmiştir. İlk derece mahkemesince davanın kabulüne karar verilmiştir.Sözkonusu kararı davacı vekili istinaf etmiş olup, dilekçesinde özetle; müvekkilin basiretli bir tacirde beklenilmeyecek bir davranış olduğu, daha sonra davalı söz konusu çekleri müvekkil firmanın çalışanını aldatarak aldığı, alınan bilirkişi raporu da tespit edilen hususların doğruluğunu kanıtlar nitelikte olduğu, bu doğrultuda davanın kabulüne karar verilmesi istenmiştir.Karardan sonra davacı vekilinin 14/04/2023 tarihinde UYAP üzerinden gönderdiği dilekçesiyle; davadan feragat ettiklerini bildirmiş olduğu, vekaletnamesinde feragat yetkisinin olduğu anlaşılmıştır.Davalı vekilinin 14/04/2023 tarihinde UYAP üzerinden gönderdiği dilekçesiyle; davanın reddine karar verilmesini talep ettiği ve karşılıklı olarak vekalet ücreti ve masraf talep etmemiştir.Bu nedenle davalının istinaf talebinin kabulüyle karar kaldırılarak HMK 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar tarihinden sonraki feragat beyanı nedeniyle davanın feragat nedeniyle reddine karar verilmesi gerekmiştir.
+K A R A R: Yukarıda açıklanan nedenlerle; Davacının feragat dilekçesinin kabulü ile karar HMK 353/1-b-2 maddesi uyarınca kaldırılarak yeniden esas hakkında; 1-Feragat nedeniyle davanın reddine, 2-Harçlar Yasası uyarınca alınması gereken 179,90 TL karar harcının peşin yatırılan 1.992,79 TL harçtan mahsubu ile bakiye 1.812,89 TL'nin davacıya iadesine, 3-Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, 4-Davalının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, 5-Taraflarca yatırılan gider avansından arta kalan kısımların kararın kesinleşmesi halinde yatıran taraflara ilk derece mahkemesince iadesine, İstinaf incelemesiyle ilgili olarak; Peşin alınan istinaf karar harcının, istinaf eden davalıya isteği halinde ilk derece mahkemesince iadesine, Davalının istinaf aşamasında yapmış olduğu 70,00 TL istinaf masrafının davacıdan alınarak davalıya verilmesine, İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesinleştiğinde olmakla istinaf edene ilk derece mahkemesince iadesine, Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.14/04/2023
