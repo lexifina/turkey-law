@@ -1,0 +1,31 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2023/119
+KARAR NO : 2023/288
+DAVA : Sigorta (Hayat Sigortası Kaynaklı)
+DAVA TARİHİ : 09/02/2023
+KARAR TARİHİ : 18/04/2023
+Davacı tarafından davalı aleyhine açılan Sigorta (Hayat Sigortası Kaynaklı) davasının mahkememizde yapılan açık yargılaması sonunda, tüm dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; Müteveffa ...'ın ... bankası ... Şubesinden 08.02.2021 tarihinde kullandığı ihtiyaç kredisi olarak bilinen kredi karşılığında kendisine hayat sigortası yapıldığı ve bunun karşılığında sigorta ücreti kesildiği, ...'ın 23.04.2021 tarihinde vefat etmesinin üzerine müteveffa kullanmış olduğu krediye ilişkin sözleşmeden doğan edimleri yerine getirmediği, bu doğrultuda tarafımızca murisin mirasçılarına hesap kat ihtarnamesi gönderildiği, ...'ın mirasçıları bakiye kredi borcunun ödenmesi için başvuru yaptıklarında sigorta şirketi murisin poliçenin düzenlenmesi sırasında ölümüne neden olan hastalığını gizlemiş olduğu gerekçesiyle ödeme yapmadığı, murisin kredi çekerken yapılmış olan hayat sigortası sırasında ölümüne neden olan hastalığının bilinmemesi nedeniyle bu durumun sigortacıya ayrıca bildirilmemiş olmasının gerçeğe aykırı beyanda bulunma şeklinde anlaşılmasına imkân olmadığını beyan ederek davanın kabulüne karar verilmesini talep etmiştir.
+CEVAP :
+Davalı vekili cevap dilekçesinde özetle; dava konusu uyuşmazlıkta görevli mahkeme tüketici mahkemeleri olup, davanın öncelikle görevsizlik nedeni ile usulden reddine karar verilmesi gerektiği, dava konusu uyuşmazlık, kredi kullanan sigortalı murisin tüketici işlemi olan banka kredisi ile birlikte imzalanan hayat sigortası sözleşmesinden kaynaklandığından, uyuşmazlığın Tüketici Mahkemesi’ nde görülüp sonuçlandırılması gerektiği, sigortalı muris ...'ın ... Bankasından kullanmış olduğu tüketici kredisi sonrasında 35157163 numaralı poliçe ile sigorta kapsamına alındığı, sigortalının sigorta öncesinden gelen ''koah'' sigorta teminatı kapsamı dışında olup, sigortalı sigorta öncesinden gelen söz konusu hastalığını müvekkil şirkete bildirmeyerek beyan yükümlülüğünü bilerek ve kasten ihlal ettiğini beyan ederek davanın reddine karar verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE :
+Dava, çekilen kredi sırasında yapılan hayat sigortası gereği bakiye kredi borcunun ödenmesi istemine ilişkindir.
+28/05/2014 tarihinde yürürlüğe giren 6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 3/1-k maddesinde tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, 3/1-1 maddesinde ise tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlem olarak tanımlanmış olup, aynı yasanın 73/1 maddesinde tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda Tüketici Mahkemeleri görevli kılınmıştır.
+6502 Sayılı Kanun'un 83/2 maddesinde ise taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği düzenlenmiştir.
+Yukarıda yapılan açıklamalar ve tüm dosya kapsamı bir arada değerlendirildiğinde; Davacı banka tarafından Müteveffa ...'a 08.02.2021 tarihinde ihtiyaç kredisi kullandırıldığı ve kredi karşılığında hayat sigortası yapıldığı, müteveffa mirasçılarının davalı sigorta şirketine kredinin ödenmesi için başvuru yaptıklarını, sigorta şirketi murisin poliçenin düzenlenmesi sırasında ölümüne neden olan hastalığını gizlediği gerekçesiyle ödeme yapmadığı, davacı bankanın davalı sigorta şirketine kredi sözleşmesinden doğan sigorta ile teminat altına alınmış borcun ödenmesi için talepte bulunduğu ve işbu davayı ikamet ettiği, davanın açıldığı tarihte yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un 3/1. maddesindeki tanımlara göre tüketici işleminin; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi, tüketicinin ise ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, sağlayıcı, kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla tüketiciye hizmet sunan ya da hizmet sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi ifade ettiği, aynı Yasa'nın 73/1.maddesine göre tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu, görev konusunun kamu düzenine ilişkin olup, mahkemece yargılamanın her aşamasında re’sen dikkate alınması gerektiği, dava konusu uyuşmazlığa bakma görevinin tüketici mahkemesine ait olduğu ve İzmir ilinde ayrı bir tüketici mahkemesi bulunduğundan mahkememizin görevsizliğine dair aşağıdaki şekilde karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle:
+1-Davanın DAVA ŞARTI YOKLUĞUNDAN USULDEN REDDİNE,
+2-Mahkememizin GÖREVSİZLİĞİNE,
+-Görevli mahkemenin İZMİR TÜKETİCİ MAHKEMELERİ OLDUĞUNUN TESPİTİNE,
+3-6100 sayılı yasanın 20.maddesi gereğince karar kesinleştikten sonra 2 haftalık kesin süre içerisinde taraflarca talep edilmesi halinde dosyanın görevli mahkemeye gönderilmesine, aksi takdirde ek bir karar ile davanın açılmamış sayılmasına dair karar oluşturulmasına,
+4-Yargılama giderlerinin görevli mahkemece hüküm altına alınmasına,
+Dair, 6100 sayılı yasanın 343. ve 345. maddeleri uyarınca gerekçeli kararın tebliği tarihinden itibaren iki haftalık kesin süre içerisinde mahkememize yahut mahkememize gönderilmek üzere başka yer mahkemesine verilecek bir dilekçe ile istinaf yasa yolu açık olmak üzere davacı vekilinin yüzüne karşı, davalı vekilinin yokluğunda verilen karar açıkça okunup usulen anlatıldı.18/04/2023
+
+Katip...
+e-imzalı
+Hakim...
+e-imzalı
