@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2023/4246 E. , 2023/5429 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 8. Asliye Ceza Mahkemesiyle ... 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İzmir 8. Asliye Ceza Mahkemesince İstanbul Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak dosyanın anılan Hakimliğe gönderilmesi yerine ... 22. Asliye Ceza Mahkemesine gönderildiği anlaşılmış olup, İstanbul Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına oybirliğiyle, TEVDİİNE, 24.04.2023 tarihinde karar verildi.
