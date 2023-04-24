@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2023/4359 E. , 2023/5437 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Osmaniye 3. Ağır Ceza Mahkemesiyle Osmaniye 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+İnceleme konusu olayda olumsuz görev uyuşmazlığı meydana getiren, Osmaniye 6. Asliye Ceza Mahkemesince verilen kararın, 5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanunun (5235 sayılı Kanun) 25 ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20.07.2016 tarihinden sonraya ait olmasına ve anılan Yasanın 37/2. maddesi gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında yargı çevresi içerisinde bulunan adli yargı ilk derece ceza mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmenin de bulunmasına göre,
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan Osmaniye 3. Ağır Ceza Mahkemesiyle Osmaniye 6. Asliye Ceza Mahkemesi arasında meydana gelen görev uyuşmazlığının çözüm yeri CMK'nın 4. maddesi uyarınca ortak yüksek görevli Adana Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin oy birliğiyle GÖREVSİZLİĞİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.04.2023 tarihinde karar verildi.
