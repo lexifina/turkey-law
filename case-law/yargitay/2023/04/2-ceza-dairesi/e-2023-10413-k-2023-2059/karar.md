@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/10413 E. , 2023/2059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+... Asliye Ceza Mahkemesinin, 03.10.2013 tarihli ve 2013/49 Esas, 2013/569 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Yokluğunda verilen kararın sanığa 11.12.2013 tarihinde usûlüne uygun tebliğ edildiği, bunun üzerine sanığın 05.02.2016 tarihli dilekçesi ile eski hâle getirme ve temyiz isteminde bulunduğu, ancak Mahkemenin bu talebe ilişkin herhangi bir karar vermediği, sanığın 05.03.2021 ve 17.11.2022 tarihlerinde tekrar eski hâle getirme ve temyiz istemlerinde bulunduğu, Mahkemenin 17.03.2021 ve 22.11.2022 tarihli ek kararlarıyla eski hâle getirme ve temyiz istemlerinin reddine karar verdiği anlaşılmakla, eski hâle getirme isteği hakkında karar verme yetkisi, 5271 sayılı Ceza Muhakemesi Kanunu'nun 42/1. maddesi uyarınca Yargıtayın ilgili dairesine ait olduğundan Mahkemenin 17.03.2021 ve 22.11.2022 tarihli ek kararlarının hukuki değerden yoksun olması sebebiyle anılan ek kararlar kaldırılarak yapılan incelemede;
+Yokluğunda verilen ve 11.12.2013 tarihinde usulüne uygun tebliğ edilen hükmü 1412 sayılı Ceza Muhakemesi Usûlü Kanunu'nun 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 05.02.2016 tarihinde temyiz eden sanığın süresinde olmayan eski hâle getirme ve temyiz isteminin 1412 sayılı Kanun'un 317. maddesi gereği Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE, esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.04.2023 tarihinde karar verildi.
