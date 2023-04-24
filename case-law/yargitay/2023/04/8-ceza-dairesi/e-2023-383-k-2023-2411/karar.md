@@ -1,0 +1,18 @@
+8. Ceza Dairesi 2023/383 E. , 2023/2411 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Beraat kararının kaldırılarak mahkumiyet
+
+Ankara Bölge Adliye Mahkemesi 17. Ceza Dairesinin, 18.04.2018 tarihli ve 2017/2605 Esas, 2018/678 Karar sayılı kararının, sanıklar müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanıklar müdafiinin yüzüne karşı verilen hükme ilişkin kararın tefhiminden sonra 26.04.2018 tarihli dilekçe ile kararı temyiz ettiğini bildirdiği, gerekçeli kararın sanıklar müdafiine tebliğ edildiği, ancak tefhim olunan hükümde 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 295 inci maddesinin birinci fıkrası uyarınca temyiz nedenlerini bildirir ek dilekçenin tebliğinden itibaren yedi gün içerisinde verilmesi gerektiğine değinilmediği gibi bu hususun meşruhatlı tebligat ile de bildirilmediğinden, sanıklar müdafiine temyiz nedenlerini içeren dilekçesini hükmün tebliğden itibaren 7 gün içerisinde vermesi gerektiğine ilişkin ihtar içeren tebligat gönderilmesi gerektiği belirtilerek Ankara Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına tevdiine karar verilmesi üzerine temyiz istemine konu kararın, sanık müdafiinin elektronik posta adresine 27.12.2022 tarihinde ulaşmakla, 01.01.2023 tarihinde tebliğ edilmiş sayıldığı belirlenmiştir. 19.01.2012 tarihinde yürürlüğe giren 6099 sayılı Kanun’un 2 nci maddesi ve 01.01.2019 tarihinde yürürlüğe giren 7101 sayılı Kanun’un 48 inci maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun (7201 sayılı Kanun), “Elektronik tebligat” başlıklı 7/a maddesinin ilgili bölümü;
+“Aşağıda belirtilen gerçek ve tüzel kişilere tebligatın elektronik yolla yapılması zorunludur.
+...
+9. Baro levhasına yazılı avukatlar.
+...
+
+Elektronik yolla tebligat, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılır.” Şeklinde düzenlenmiştir.
+5271 sayılı Kanun'un “Sürelerin hesaplanması” başlıklı 39 uncu maddesinin birinci fıkrası; “Gün ile belirlenen süreler, tebligatın yapıldığının ertesi günü işlemeye başlar.” şeklinde, aynı maddenin dördüncü fıkrası; “Son gün bir tatile rastlarsa süre, tatilin ertesi günü biter.” biçiminde düzenlenmiştir. Gün ile belirlenen sürelerin, tebliğin yapıldığı tarihin ertesi gününden itibaren işlemeye başlayacağı ve son günün tatile isabet etmesi durumunda sürenin tatil gününü takip eden ilk iş günü sona ereceği hüküm altına alınmıştır.
+Sanık müdafiinin elektronik tebligat adresine gönderilen, Ankara Bölge Adliye Mahkemesi 17. Ceza Dairesinin, 18.04.2018 tarihli ve 2017/2605 Esas, 2018/678 Karar sayılı kararı, 27.12.2022 tarihinde elektronik posta adresine ulaşmıştır. Bu itibarla 7201 sayılı Kanun’un 7/a maddesinin dördüncü fıkrası gereği bu tarihten beş gün sonra ilgili evrak tebliğ edilmiş sayılacaktır.
+Bu açıklamalar doğrultusunda 01.01.2023 tarihinde usulüne uygun şekilde tebliğ edilen karara karşı sanıklar müdafiinin 5271 sayılı Kanun’un 295 inci maddesinin birinci fıkrasında öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanıklar müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğnameye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Ankara 31. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.04.2023 tarihinde karar verildi.
