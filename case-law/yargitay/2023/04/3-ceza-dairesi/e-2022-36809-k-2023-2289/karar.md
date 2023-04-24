@@ -1,0 +1,34 @@
+3. Ceza Dairesi 2022/36809 E. , 2023/2289 K.
+
+"İçtihat Metni" BOZMA ÜZERİNE
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+Sanık hakkında bozma üzerine kurulan hükmün; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği süre yönünden reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Balıkesir 3. Ağır Ceza Mahkemesinin, 11.01.2018 tarihli ve 2017/386 - 2018/27 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 62 nci maddesinin birinci fıkrası, 58 inci maddesinin dokuzuncu fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun 5 inci maddesinin birici fıkrası ve Türk Ceza Kanunu’nun 53 üncü maddesinin birinci fıkrası uyarınca 7 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 22.02.2018 tarihli ve 2018/301 - 2018/310 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Bursa Bölge Adliyesi Mahkemesi 2. Ceza Dairesi kararının, sanık tarafından temyizi üzerine Yargıtay 16. Ceza Dairesinin 22.02.2021 tarihli ve 2019/10177 Esas, 2021/1520 sayılı Kararı ile silahlı terör örgütü üyeliği suçundan yargılanan, kovuşturma aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK'nın 156. maddesi uyarınca da re'sen müdafii görevlendirilmeyen sanığa, Anayasanın 36 ve Avrupa İnsan Hakları Sözleşmesinin 6. maddelerinde teminat altına alınan adil yargılanma ilkesinin zorunlu sonucu olarak CMK'nın 150. maddesinin 2 ve 3. fıkraları uyarınca müdafii görevlendirilmesi gerektiği gözetilmeden, savunma hakkının kısıtlanmasını netice verecek biçimde müdafii hazır bulundurulmaksızın mahkumiyet hükmü kurulmak suretiyle CMK 150/3, 188/1, 197/1 ve 289/1-a-e maddelerine muhalefet edilmesi nedeniyle bozulmasına ve dava dosyasının 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+4. Bozma üzerine Balıkesir 3.Ağır Ceza Mahkemesince sanığın cezalandırılmasına ve 5271 sayılı Kanun'un 307 nci maddesinin üçüncü fıkrası uyarınca doğrudan temyiz merciine gönderilmesine karar verilmiştir.
+5. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 02.10.2022 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi, sanığın üzerine atılı suçu işlediğine dair somut inandırıcı yeterli kesin delil olmadığı, sanığın terör örgütü üyeliğinin sabit olmadığı, Bank ... hesap hareketlerinin rutin olduğu, adil yargılanma hakkının ihlal edildiğine ilişkindir.
+III. OLAY VE OLGULAR
+A. Bozma Sonrası İlk Derece Mahkemesinin Kabulü
+Sanık ... (Kef)'nın Balıkesir Dernekler İl Müdürlüğü tarafından gönderilen dernek kayıtlarına göre; FETÖ/PDY silahlı terör örgütüyle iltisaklı olan Lale Derneğine üye olduğu, bozma öncesi dinlenen tanık ... ve bozma sonrası beyanları alınan tanıklar ... ve ...'ın soruşturma aşamasında müdafii huzurunda alınan beyanlarına göre; sanığın sohbet ablalığı/hocalığı yaptığı, dernek içinde etkin olduğu, yine dinlenen tanıklar ..., ..., ... ve ...'ün soruşturma aşamasında müdafii huzurunda alınan beyanlarına göre sanığın, 2015 yılına kadar sohbet adı altında düzenlenen örgütsel toplantılarına katılım sağladığı, Bank ... hesap hareketlerinin incelenmesinde ise sanığın, FETÖ/PDY Terör Örgütüne aidiyeti bulunan Bank Asyada 2014 yılında mevduat hesabı açtırarak bu hesaba para yatırdığı, sanığın bu şekilde 06.01.2014 - 29.05.2015 tarihleri arasında ... Katılım Bankasının mali olarak durumunun raporlarla teyit edildiği üzere kötü olduğu bir dönemde bu bankada hesap açtığı ve mevduat girişi yaptığı, örgüt liderinin talimatı doğrultusunda hareket ettiği ve örgütü maddeten desteklenmesine katkı sağladığı anlaşılmakla, sanığın örgütün organik yapısı içine dahil olduğu ve FETÖ/PDY silahlı terör örgütüne bilerek ve isteyerek üye olduğu, bu suretle üzerine atılı suçu işlediği anlaşılarak cezalandırılmasına karar verilerek dava dosyası, 5271 sayılı Kanun'un 307 nci maddesinin üçüncü fıkrası uyarınca doğrudan temyiz merciine gönderilmiştir.
+
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Tüm dosya kapsamı incelendiğinde, FETÖ/PDY silahlı terör örgütü içinde sohbet hocalığı yaptığı belirlenen, örgütsel toplantılara katılan İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin kararlarında da bir isabetsizlik bulunmadığı anlaşılan sanık hakkında;
+Yukarıda açıklanan nedenlerle; yargılama sürecindeki usuli işlemlerin Kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmemiş ve sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Balıkesir 3. Ağır Ceza Mahkemesinin, 01.07.2022 tarihli ve 2021/228 Esas, 2022/343 sayılı Kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda aykırılık görülmediğinden aynı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin dördüncü fıkrası uyarınca Balıkesir 3. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.04.2023 tarihinde karar verildi.
+
+... ... ... ... ...
