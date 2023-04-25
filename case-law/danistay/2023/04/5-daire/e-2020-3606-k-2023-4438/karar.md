@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2020/3606 E. , 2023/4438 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2020/3606
+Karar No : 2023/4438
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+Karşı Taraf (Davalı) : ... Başkanlığı
+Vekili : Av. ...
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun açıklamalı olarak reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Soruşturma yapılmadan, savunma hakkı tanınmadan, geçerli bir sebebe ve somut delile dayanmadan tesis edilen kamu görevine son verilmesine ilişkin işlemin hukuka, Anayasa'ya ve İnsan Hakları Avrupa Sözleşmesi'ne aykırı olduğu, adil bir disiplin süreci yürütülmeksizin karar verildiği, adil yargılanma ve mahkemeye erişim haklarının, hukuki belirlilik ile suç ve cezaların kanuniliği ve geçmişe yürümezliği ilkelerinin, masumiyet karinesinin ihlal edildiği, ByLock'un münhasıran FETÖ/PDY'nin bir kısım mensupları tarafından kullanılan bir ağ olduğu iddiasının temelsiz olduğu, bu uygulamanın herkese açık telefon uygulama marketlerinden indirilebildiği, MİT tarafından istihbari çalışmalar çerçevesinde ele geçirilen ByLock'a ilişkin verilerin yasa dışı delil olduğu ve hiçbir yargılamada kullanılamayacağı, 657 sayılı Kanun'da öngörülen usul ve esaslara uyulmaksızın meslekten çıkarıldığı, FETÖ/PDY terör örgütü ile iltisaklı ya da irtibatlı olduğuna ilişkin somut bir delilin bulunmadığı, kişiselleştirme yapılmadığı, kanun hükmünde kararnameler ile yalnızca olağanüstü halin gerekli kıldığı konularda düzenleme yapılabileceği ve bu düzenlemelerin yalnızca o dönem için geçerli olabileceği, aksi düzenlemenin ölçülülük ilkesine aykırı olduğu, gerekçesiz bir şekilde olağanüstü hal ilan edilmesinin Anayasa'ya aykırı olduğu iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında yer alan; "...Sanığın(davacının) FETÖ/PDY silahlı terör örgütü üyelerinin kendi aralarında iletişim amaçlı kullandıkları ByLock programını adına kayıtlı ...numaralı GSM hattı ile, ... imei numaralı cihaz ile 11.08.2014 tarihinden itibaren 02.12.2014 tarihine kadar, 28321 sinyal oluşturacak şekilde kullandığının BTK dan gelen CGNAT kayıtları sabit olduğu, FETÖ/PDY Silahlı Terör örgütü üyelerinin iletişim amacıyla kullandıkları ByLock isimli şifreli mesajlaşma ve iletişim programını, kullandığını beyan ve kabul ettiği üzerine kayıtlı olan ... numaralı telefon hattı üzerinden ... imei numaralı cihaz ile 11.08.2014 tarihinden itibaren 02.12.2014 tarihine kadar, 28321 sinyal olacak şekilde " ... ID" no, "..." kullanıcı adı ile kullandığı, diğer ByLock kullanıcıları tarafından gruba "... " olarak dahil edildiği, bylockta ekli kişilerin EPDK çalışanı olduğu, sanığın(davacının) eşinin Sayıştay ... olup bylock iddiası ile tutuklandığı, bylock kullanan kişinin sanık(davacı) olduğunun tespiti üzerine sanığın(davacının) eşi hakkında KYOK karar verildiği, Sanığın(davacının) hüküm sonrası 10/09/2020 tarihli BAM'a gönderdiği dilekçesinde etkin pişmanlık talebinde bulunduğu, örgütsel faaliyet ve kişilere ilişkin yararlı bilgiler verdiği, Bylock programının kullandığını kabul ettiği, ... kod adını kullandığını söylediği, ByLock ta ekli kişiler hakkında bilgi verdiği, soruşturmacı birime sevk ile yaptırılan 14.10.2020 tarihli teşhis işlemi tutanağına göre 11 kişi hakkında bilgi verdiği, 9 kişiyi teşhis ettiği görülmüştür. ..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, örgütün gizli haberleşme programı olan ByLock programını kullandığı tespit edilen davacının, FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 25/04/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
