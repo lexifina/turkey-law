@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/2721 E. , 2023/2106 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1277E., 2020/95 K.
+SUÇ : Hırsızlık
+HÜKÜM : Hükmün kaldırılması suretiyle mahkumiyet kararının verilmesi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi
+
+İlk derece mahkemesince sanık hakkında hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/2-h, 143 ve 62. maddeleri uyarınca 6 yıl 3 ay hapis cezasının verildiği, sanık müdafiinin istinaf talebi üzerine İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılarak, sanık hakkında hırsızlık suçlarından aynı Kanun’un 142/2-h ve 62. maddeleri uyarınca 4 yıl 2 ay hapis cezaları ile cezalandırılmasına karar verildiği anlaşılmakla, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 15.01.2020 tarihli ve 2019/1277 Esas, 2020/95 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 294. maddesindeki ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'', aynı Kanun’un 295/1. maddesindeki “Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir” şeklindeki düzenlemeler gözetilerek, sanık müdafiinin 28.01.2020 tarihinde temyiz nedenlerini içermeyen dilekçe ile temyiz isteminde bulunduğu; aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanık müdafiinin temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca İzmir 23. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2023 tarihinde oy birliğiyle karar verildi.
