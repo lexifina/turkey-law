@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2020/4915 E. , 2023/5539 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Basit zimmet, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜMLER : A) Bursa 4. Ağır Ceza Mahkemesinin 19.04.2017 tarihli ve 2015/196 Esas, 2017/105 sayılı Kararı ile; atılı suçlardan beraat,
+B) İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesinin 30.03.2018 tarihli ve 2018/305 Esas, 2018/723 sayılı Kararı ile; istinaf başvurusunun düzeltilerek esastan reddi.
+
+İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 30.03.2018 tarihli ve 2018/305 Esas, 2018/723 sayılı Kararının katılanlar vekilleri tarafından temyizi üzerine yapılan ön incelemede:
+Sanık hakkında zimmet suçundan da kamu davası açıldığı, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 234 üncü maddesinin birinci fıkrasının (b) bendi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için S.S. Oyamkent Yapı Kooperatifinin dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan 5271 sayılı Kanun'un 260 ıncı maddesinin birinci fıkrasına göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen kooperatifin duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün ilgili kooperatife bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilerek tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 26.04.2023 tarihinde karar verildi.
