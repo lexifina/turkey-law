@@ -1,0 +1,47 @@
+T.C. KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ TÜRK MİLLETİ ADINA
+2. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO :
+KARAR NO :
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVALI : ... - (T.C....) ...
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ :
+KARAR TARİHİ :
+KARAR YAZIM TARİHİ :
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Davalı hakkında .... İcra Dairesi’nin ... sayılı dosyasında icra takibi başlatıldığını, davalının takibe kısmen itiraz etmesi nedeni ile takibin durduğunu, davalının itiraz sebepleri ve gösterdiği deliller ile bağlı olması nedeni ile sonradan sebep bildirmesine ve delile dayanmasına muvaffakatleri olmadığını, takip dayanağı faturadan görüleceği üzere davalının toplamda 32.610 TL borcu olduğu halde 20.000 TL’sini kabul etmiş kalan 12.610 TL’ye ise itiraz etmiş olduğunu, davalının borcuda ödemediğini, davalının davacıdan süt ve besi yemi almış olduğunu, davalının kendisine ait ticari işletmesi olduğunu, davalının inek yetiştiriciliği ve süt ticareti yaptığını, davalının hiçbir neden ve hukuki dayanak göstermeden takibe itiraz ettiğini, arabuluculuğa başvurulmasına rağmen sonuç alınamadığını belirterek itirazın iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalının cevap dilekçesi sunmadığı ve böylece HMK madde 128 gereği bütün vakaları inkar etmiş sayılacağı anlaşılmıştır.
+YARGILAMA VE GEREKÇE:
+Dava, İ.İ.K. mad. 67 gereğince açılan itirazın iptali davasıdır.
+.... İcra Dairesi'nin .... sayılı takip dosyasının incelenmesinde, alacaklının ..., borçlunun ... olduğu, takibin toplam 32.610,00 TL fatura, 201,02 TL ... işlemiş faiz olmak üzere toplam 32.811,02 TL alacak nedeniyle ilamsız takip başlatıldığı, borçluya ödeme emrinin.... tarihinde tebliğ edildiği, borçlunun itirazı üzerine İcra Müdürlüğü tarafından takibin durdurulmasına karar verildiği anlaşılmıştır.
+Ticari davalar, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalar olup, TTK'nın 4/1. maddesinde sayılmışlardır. Ayrıca, Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalar olup, iki tarafın ticari işletmesini ilgilendirmesi ve iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. 6102 sayılı TTK, 6762 sayılı TTK'dan farklı olarak mutlak ticari davalar (kanundan dolayı ticari dava sayılanlar) haricindeki ticari davaları "ticari iş" kriterine göre değil de "ticari işletme" kriterine göre belirlemiştir.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez. (Yargıtay Hukuk Genel Kurulu 2014/1026 E, -2015/1765 K)
+TTK 11. maddesinde ticari işletme, esnaf işletmesi için öngörülen sınırı aşan düzeyde gelir sağlamayı hedef tutan faaliyetlerin devamlı ve bağımsız şekilde yürütüldüğü işletme şeklinde tanımlanmıştır. TTK’nın 15. maddesinde esnaf, ister gezici olsun ister bir dükkânda veya bir sokağın belirli yerlerinde sabit bulunsun, ekonomik faaliyeti sermayesinden fazla bedenî çalışmasına dayanan ve geliri 11. maddenin ikinci fıkrası uyarınca çıkarılacak kararnamede gösterilen sınırı aşmayan ve sanat veya ticaretle uğraşan kişi esnaftır." şeklinde tanımlanmıştır.
+Mülga 6762 sayılı yasanın 1463. maddesine göre, Bakanlar Kurulu’nca 18.06.2007 tarihinde kararlaştırılıp, 21.07.2007 tarih ve 26589 sayılı Resmi Gazete’de yayımlanan, 2007/12362 sayılı Bakanlar Kurulu Kararında esnaf - tacir ayırımının nasıl yapılacağı belirlenmiş, 6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 10. maddesinde ticari işletmeler hakkında 6102 sayılı TTK'nın 11/2 madde ve fıkrasında öngörülen Bakanlar Kurulu kararı çıkarılıncaya kadar yürürlükte bulunan düzenlemelerin uygulanacağı belirtilmiş olduğundan Bakanlar Kurulu kararının uygulanmasına devam edilerek esnaf ve tacir ayrımının anılan kararda belirtilen kıstasların değerlendirilmesi suretiyle yapılması gerekmektedir. Bir kimsenin vergi mükellefi olması, TTK yönünden de tacir kabul edilmesini gerektirmez. Ticaret siciline ya da Oda'ya kayıtlı olmamak da tacir olmamanın kesin bir kanıtı olmadığı gibi, vergi mükellefi olup olmamak da tacir ve esnaf ayrımında kesin bir ölçüt olarak kabul edilemez. (Yargıtay 11.Hukuk Dairesi 2017/3898 -5384 E-K)
+İtirazın iptali davaları TTK 4.maddesinde düzenlenmiş mutlak ticari davalardan değildir.
+.... Vergi Dairesi'nin... tarihli müzekkere cevabında, ...'ın bilanço usulüne tabi (1. Tüccar ) olduğu, ....ın ise herhangi bir mükeleffiyet kaydının bulunmadığının bildirildiği anlaşılmıştır.
+... Bölge Adliye Mahkemesi 1. Hukuk Dairesi’nin .... sayılı kararında “…Somut olayda; dosyadaki bilgi ve belgelerden .... Vergi Dairesi'nin ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dava dosyası içine gelen müzekkere cevabında, temlik alan davacı...ün ... tarihinde faaliyetini terk ettiği, işletme hesabı esasına göre defter tuttuğu ve 2. sınıf tüccar olduğunun bildirildiği görülmüştür. Şu halde, dava tarihi itibariyle temlik alan Kamil Türk'ün ticareti terk ettiği ve tacir sıfatının bulunmadığı anlaşılmakla davanın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülerek sonuçlandırılması gerekmektedir.” denildiği görülmüş olup, davanın faturadan kaynaklı takibe ilişkin itirazın iptali davası olması ile mutlak ticari dava olmadığı ve dava dosyamız açısından ....Vergi Dairesi’nin yazı cevabına göre davalının herhangi bir mükellefiyet kaydı olmadığının belirtildiği ve bu hali ile davalının tacir olmadığı anlaşılmakla, dava konusu yönünden ...i Asliye Hukuk Mahkemesi’nin görevli olduğu görülmüş ve görevsizlik kararı verilmesi gerekmiştir.
+6335 Sayılı Yasanın 2. Maddesi ile 6102 Sayılı TTK'nun 5. Maddesinin 3 ve 4 nolu fıkraları değiştirilerek Ticaret Mahkemeleri ile Asliye Hukuk Mahkemeleri arasındaki iş bölümü ilişkisi görev ilişkisine dönüştürülmüştür. Görev hususu HMK'nun 114/1-c maddesi uyarına dava şartlarından olup yargılamanın her aşamasında re'sen dikkate alınır.
+Mahkememizce açıklanan nedenlerle görevsizlik kararı verilmesi gerekmiş, HMK'nun 20. Maddesi uyarınca kararın kesinleştiği tarihten itibaren iki hafta içerisinde mahkememize başvurulması halinde dava dosyasının görevli Asliye Hukuk mahkemelerine gönderilmesine hükmedilmiş, HMK'nun 331/2 maddesi uyarınca görevsizlik kararından sonra Asliye Hukuk mahkemelerinde davaya devam edilmesi halinde yargılama giderlerine Asliye Hukuk Mahkemelerince hükmedileceğinden bu aşamada yargılama harç ve giderlerine hükmedilmemiştir.
+HÜKÜM: Yukarıda açıklanan nedenler ile;
+1-HMK 114/c maddesi uyarınca görev hususu dava şartı olduğundan, davanın dava şartı yokluğu nedeniyle USÛLDEN REDDİNE, Mahkememizin GÖREVSİZLİĞİNE, karar kesinleştiğinde 2 haftalık süre içerisinde talep halinde dosyanın HMK'nun 20. maddesi uyarınca görevli .... Asliye Hukuk Mahkemesi'ne gönderilmesi için Tevzi Bürosuna tevdiine,
+2-Görevsizlik kararından sonra davaya görevli Asliye Hukuk Mahkemesinde devam edilmesi halinde yargılama giderlerine Asliye Hukuk Mahkemesince hükmedileceğinden bu konuda HMK 331/2. maddesi uyarınca şu aşamada bir karar verilmesine yer olmadığına,
+3-Görevsizlik kararından sonra dosyanın ...Asliye Hukuk Mahkemesine gönderilmemesi halinde mahkememizce verilecek ek karar ile yargılama harç ve giderleri konusunun karara bağlanmasına,
+Dair, davacı vekilinin yüzüne karşı, davalının yokluğunda gerekçeli kararın tebliğ tarihinden itibaren iki haftalık süre içerisinde Kayseri Bölge Adliye Mahkemesi'nde İstinaf yasa yolu açık olmak üzere karar verildi....
+
+Katip ...
+(e imzalıdır)
+
+Hakim ...
+(e imzalıdır)
