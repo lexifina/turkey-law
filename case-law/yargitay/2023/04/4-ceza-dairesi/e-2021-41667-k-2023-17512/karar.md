@@ -1,0 +1,7 @@
+4. Ceza Dairesi 2021/41667 E. , 2023/17512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama, 6136 sayılı Kanun'a muhalefet
+
+Temyiz incelemesine konu eylemler için Mahkeme kararındaki kanunî nitelendirmeye ve uygulanan Kanun maddelerine göre; itirazı kabil kararlar nazara alınmadan, Mahkemece sanıklar ... ve ... hakkında 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 106 ncı maddesinin ikinci fıkrasının (a) bendi uyarınca tehdit ve sanık ... hakkında aynı Kanun'un 86 ncı maddesinin birinci fıkrası, 86 ncı maddesinin üçüncü fıkrasının (e) bendi, 87 nci maddesinin birinci fıkrasının (c) bendi ve 86 ıncı maddesinin ikinci fıkrasıyla üçüncü fıkrasının (e) bendi uyarınca kasten yaralama suçlarından kurulan hükümlere yönelik temyiz başvurusunun incelenmesine ilişkin görev ve yetkinin en ağır yaptırımı içeren suçun 5237 sayılı Kanun'un 106 ncı maddesinin ikinci fıkrasının (a) bendinde düzenlenen tehdit suçu olması nedeniyle 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 27.01.2023 tarihli ve 32086 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 25.01.2023 tarihli ve 2023/1 sayılı kararı uyarınca Yargıtay 6. Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE,
+Oy birliğiyle, 26.04.2023 tarihinde karar verildi.
