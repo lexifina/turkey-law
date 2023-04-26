@@ -1,0 +1,21 @@
+5. Ceza Dairesi 2021/6966 E. , 2023/5549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/1100 Esas, 2016/127 Karar
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : İcrai davranışla görevi kötüye kullanma suçundan mahkûmiyet
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesince temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrasınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereğince temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Antalya Cumhuriyet Başsavcılığının, 03.08.2015 tarihli ve 2015/5080 Soruşturma, 2015/17000 Esas, 2015/14765 numaralı İddianamesiyle sanık hakkında ihmali davranışla görevi kötüye kullanma suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 257 nci maddesinin ikinci fıkrası uyarınca cezalandırılması talebiyle kamu davası açılmıştır.
+2. Antalya 5. Asliye Ceza Mahkemesinin, 05.02.2016 tarihli ve 2015/1100 Esas, 2016/127 sayılı Kararı ile sanık hakkında icrai davranışla görevi kötüye kullanma suçundan, 5237 sayılı Kanun'un 257 nci maddesinin birinci fıkrası, 62, 50 ve 52 nci maddeleri uyarınca 5 ay hapis cezası karşılığı 3.000,00 Türk Lirası adli para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık 05.02.2016 havale tarihli dilekçesi ile; kararı usul ve yasaya aykırı olduğundan temyiz etmek istediğini beyan etmiştir.
+III. OLAY VE OLGULAR
+Posta dağıtım görevlisi olan sanığın, Serik 2. İcra Müdürlüğünün 2012/1668 takip sayılı dosyasında Fatma adlı şahsa çıkartılan ve dağıtım için kendisine teslim edilen tebligat parçasını usulsüz olarak tebliğ ederek ihmali davranışla görevi kötüye kullanma suçunu işlediği iddiasıyla açılan kamu davasında eyleminin icrai davranışla görevi kötüye kullanma suçunu oluşturduğu kabul edilerek bu suçtan cezalandırılmasına karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+Hakkında mahkumiyet hükmü kurulan sanığın yargılama konusu eyleminin mahkemenin kabulüne göre 5237 sayılı Kanun'un 257 nci maddesinin birinci fıkrası kapsamında yer alan suça ilişkin olduğu, posta dağıtıcısı olan ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun kapsamına girmeyen sanık hakkındaki soruşturma ve kovuşturmanın izne tabi olmadığı, 17.10.2019 tarihli ve 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un (7188 sayılı Kanun) 24 üncü maddesiyle yeniden düzenlenen 5271 sayılı Kanun'un 251 inci maddesinin birinci fıkrası ile basit yargılama usulünün getirildiği ancak Anayasa Mahkemesinin 16.03.2021 tarihli ve 31425 sayılı Resmi Gazete'de yayımlanan 14.01.2021 tarihli, 2020/81 Esas ve 2021/4 sayılı Kararı ile yargılama aşamasında olup henüz "kesinleşmiş hükümle sonuçlanmamış" dosyalar açısından Anayasa'nın 38 inci maddesine aykırı olduğu gerekçesiyle 5271 sayılı Kanun'a 17.10.2019 tarihli ve 7188 sayılı Kanun'un 31 inci maddesiyle eklenen geçici 5 inci maddenin (d) bendinde yer alan "...hükme bağlanmış..." ibaresinin "basit yargılama usulü" bakımından iptal edildiği ve bu kararın sonuçları itibarıyla maddi ceza hukukuna ilişkin olduğu anlaşılmakla, 5237 sayılı Kanun'un 7 nci maddesinin ikinci fıkrası ve 5271 sayılı Kanun'un 251 inci maddesi gereğince "Basit Yargılama Usulü" yönünden yeniden değerlendirme yapılmasında zorunluluk bulunmaktadır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Antalya 5. Asliye Ceza Mahkemesinin, 05.02.2016 tarihli ve 2015/1100 Esas, 2016/127 sayılı Kararına yönelik sanığın temyiz isteği ve dosya kapsamında resen tespit edilen hususlar nazara alındığında, sair yönleri incelenmeyen hükmün, 1412 sayılı Kanun'un 321 inci maddesi ve 326 ncı maddesinin son fıkrası gereği, Tebliğnameye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.04.2023 tarihinde karar verildi.
