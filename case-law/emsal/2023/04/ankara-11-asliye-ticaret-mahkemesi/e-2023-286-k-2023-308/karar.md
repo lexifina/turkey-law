@@ -1,0 +1,39 @@
+T.C. ANKARA 11. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA YARGILAMA YAPMAYA VE HÜKÜM VERMEYE YETKİLİ
+T.C.
+ANKARA
+11. ASLİYE TİCARET MAHKEMESİ
+KARAR
+ESAS NO : 2023/286
+KARAR NO : 2023/308
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ...
+VEKİLİ : Av. ... - ....
+DAVALI : ...
+....
+
+DAVA : Delil Tespiti
+DAVA TARİHİ : 18/04/2023
+KARAR TARİHİ : 26/04/2023
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 26/04/2023
+
+Yukarıda tarafları yazılı tespit dosyasının ... Mahkemesine tevzii edilmesi üzerine, 18/04/2023 gün ve 2023/276-274 sayılı kararla işin geçici hukuki koruma niteliğinde olması nedeniyle, Delil tespiti olarak Değişik İşlerden tevzii edilmek üzere, tevzii bürosuna gönderildiği, ancak dosyanın esas numarası verilerek Mahkememize gönderildiği anlaşılmakla dosya incelendi;
+GEREĞİ DÜŞÜNÜLDÜ :
+... Mahkemesinin kararına rağmen, Mahkememize esas numarası verilerek gönderilen dosyanın GEÇİCİ HUKUKİ KORUMA niteliği gereği değişik işlerden ilgili Mahkemesine tevzii edilmek üzere, dosyanın Tevzii bürosuna iadesine,
+Mahkememiz esasının bu şekilde kapatılmasına,
+Dosya üzerinde yapılan inceleme sonunda oybirliğiyle karar verildi. 26/04/2023
+
+Başkan ...
+e-imza
+Üye ...
+e-imza
+Üye ...
+e-imza
+Katip ...
+e-imza
