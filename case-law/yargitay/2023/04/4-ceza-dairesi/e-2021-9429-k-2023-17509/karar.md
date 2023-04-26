@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2021/9429 E. , 2023/17509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.... (Kapatılan) ... Sulh Ceza Mahkemesinin, 20.10.2009 tarihli ve 2009/128 Esas, 2009/860 Karar sayılı kararı ile sanık hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 125 inci maddesinin birinci ve ikinci fıkraları, 62 inci maddesi uyarınca 2 ay 15 gün hapis cezası ile cezalandırılmasına hükmedilerek 5271 sayılı Kanun’un 231 inci maddesinin beşinci fıkrası gereği hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın 15.12.2009 tarihinde kesinleştiği anlaşılmıştır.
+2.... Asliye Ceza Mahkemesinin, 23.12.2015 tarihli ve 2015/490 Esas, 2015/716 Karar sayılı kararı ile sanığın, tabi tutulduğu denetim süresi içinde yeni bir kasıtlı suç işlediğinin ihbarı üzerine 5271 sayılı Kanun’un 231 inci maddesinin on birinci fıkrası uyarınca hükmün yukarıda belirtildiği şekilde aynen açıklanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+O yer Cumhuriyet savcısının temyiz isteğinin; sanığın katılana yönelik aynı suç işleme kararıyla aynı dönemde telefon açıp hakaret ettiği iddiasıyla dava açıldığı ve ...(Kapatılan) ... Sulh Ceza Mahkemesinin 2008/1106 Esas 2009/558 Karar sayılı dosyasında yargılanıp hüküm giydiği, bahse konu dosya uyarınca sanık hakkında zincirleme suç hükümlerin uygulanıp uygulanmayacağının değerlendirilmesi gerektiğine yönelik olduğu belirlenmiştir.
+Sanık müdafiinin temyiz isteğinin; sanığın son sözü sorulmadan karar verildiğine, sanık hakkında hükmolunan cezanın erteleme kapsamında değerlendirilmediğine, sanık hakkında aynı katılana yönelik 2 ayrı dava açıldığına ve ayrı ayrı ceza verildiğine, Mahkemece zincirleme suç hükümlerinin gözetilmediğine, kararın usul ve yasaya aykırı olduğuna, hakkında 10 ay hapis cezasına hükmedildiğine ve kararın lehine bozulmasına karar verilmesini talep ettiğine, resen gözetilecek nedenlerle hükmün bozulması gerektiğine
+yönelik olduğu belirlenmiştir.
+III. GEREKÇE
+1.Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 125 inci maddesinin birinci ve ikinci fıkraları uyarınca belirlenecek cezanın türü ve üst sınırına göre aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası gereği 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+2.5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası uyarınca, suç tarihi dikkate alınarak, hükmün açıklanmasının geri bırakılmasına ilişkin durma süresi de gözetildiğinde, suç tarihinden itibaren suçun tabi bulunduğu 12 yıllık olağanüstü dava zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik O yer Cumhuriyet savcısı ve sanık müdafiinin temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği BOZULMASINA, bu husus yeninden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+26.04.2023 tarihinde karar verildi.
