@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2023/389 E. , 2023/2608 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Suç üstlenme
+HÜKÜM : Mahkumiyet
+
+İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 16.03.2020 tarihli, 2019/1529 Esas, 2020/525 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında, İstanbul Anadolu 21. Asliye Ceza Mahkemesinin, 16.05.2019 tarihli kararı ile yalan tanıklık suçundan, 5237 sayılı Türk Ceza Kanunu'nun 272 nci maddesinin üçüncü fıkrası, 62 nci maddesi, 53 üncü maddesinin birinci fıkrası ve 58 inci maddeleri uyarınca kurulan " 1 yıl 8 ay" hapis cezası ile mahkumiyete ilişkin hükmün, Bölge Adliye Mahkemesince kaldırılarak, suç üstlenme suçundan, 5237 sayılı Kanun'un 270 inci maddesinin birinci fıkrası, 62 inci maddesi, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları ve 58 inci maddeleri uyarınca "5 ay" hapis cezası ile mahkumiyete hükmedilmesi ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının (b) bendinde yer verilen; "İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları" temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun'un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, 5271 sayılı Kanun'un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname'ye uygun olarak, oy birliğiyle REDDİNE, Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca İstanbul Anadolu 21. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.04.2023 tarihinde oybirliğiyle karar verildi.
