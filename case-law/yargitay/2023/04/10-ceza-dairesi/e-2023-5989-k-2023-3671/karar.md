@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2023/5989 E. , 2023/3671 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 ... maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 ... maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. Samsun 2. Ağır Ceza Mahkemesinin 15.01.2015 tarihli 2014/206 esas ve 2015/11 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı ... Ceza Kanunu’nun (5237 sayılı
+Kanun) 188 ... maddesinin üçüncü fıkrası, 43 üncü maddesinin birinci fıkrası , 62 nci maddesi, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 58 ... maddesi uyarınca 5 yıl 2 ay 15 gün hapis ve 1.260,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluğuna ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+B. Samsun 2. Ağır Ceza Mahkemesi kararının, sanık müdafii tarafından temyiz edilmesi üzerine Dairemizin 03.03.2022 tarihli ve 2019/2466 Esas, 2022/2469 Karar sayılı kararı ile;
+"Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın uyuşturucu madde sattığına ilişkin edinilen bilgiler üzerine, alıcı görevlilerin 06/10/2013 ve 03/12/2013 tarihlerinde sanıktan esrar satın aldıkları, alıcı görevlilerin değişik tarihlerdeki satın alma fiillerinin suçu ve failini belirleyerek suç delillerini elde etmeye yönelik çalışmalar kapsamında değerlendirilmesi gerektiği, dolayısıyla alıcı görevlilere yapılan uyuşturucu madde satışlarında zincirleme suç hükümlerinin uyulanamayacağı, sanığın hareketlerinin bütünüyle 5237 sayılı TCK'nın 188/3. maddesinde açıklanan “satmak için uyuşturucu madde bulundurma" ve "uyuşturucu maddeyi satışa arz etme” seçimlik hareketlerini oluşturduğu gözetilmeden, değişik zamanlarda aynı suçun birden fazla işlendiği düşüncesiyle sanık hakkında zincirleme suçla ilgili TCK'nın 43. maddesinin uygulanması,
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı hükmü ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun’un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması," nedenleriyle bozulmasına karar verilmiştir.
+C. Samsun 2. Ağır Ceza Mahkemesinin 24.11.2022 tarihli 2022/167 Esas ve 2022/378 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Kanun'un 188 ... maddesinin üçüncü fıkrası, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 58 ... maddesi uyarınca 4 yıl 2 ay hapis ve 500,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluğuna ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+A. Sanık müdafiinin temyiz sebepleri özetle;
+Kararın hukuka aykırı olduğuna, indirimlerin ve lehe hükümlerin yeterince uygulanmadığına ilişkindir.
+III. OLAY VE OLGULAR
+Gizli soruşturmacı raporları, görüntü kayıtlarına ilişkin rapor ve kriminal raporlara göre sanığın gizli soruşturmacılara uyuşturucu madde sattığı kabul edilerek mahkûmiyetine karar verilmiştir.
+IV. GEREKÇE
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık müdafiinin temyiz sebepleri yerinde görülmemiş, hükümde hukuka aykırılık tespit edilmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Samsun 2. Ağır Ceza Mahkemesinin 24.11.2022 tarihli 2022/167 Esas ve 2022/378 Karar sayılı kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık müdafiinin temyiz sebeplerinin reddiyle, hükmün Tebliğname’ye uygunı olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+26.04.2023 tarihinde karar verildi.
