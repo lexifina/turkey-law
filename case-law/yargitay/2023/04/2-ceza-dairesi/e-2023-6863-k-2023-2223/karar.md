@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2023/6863 E. , 2023/2223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+
+... 1. Asliye Ceza Mahkemesinin, 28.06.2022 tarihli ve 2022/229 Esas, 2022/457 Karar sayılı kararının suçtan zarar gören kurum vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Kurum vekilinin 13.05.2008 havale tarihli dilekçe ile sanıktan şikâyetçi olduğunu belirterek katılma talebinde bulunduğu, mahkeme tarafından aynı tarihli duruşmada katılan vekili olarak duruşmalara katılmasına karar verildiği, 10.07.2008 tarihli duruşmada ise, sanığın zararı karşılaması nedeniyle sanıktan şikâyetinin bulunmadığını beyan ettiği, mahkeme tarafından suçtan zarar gören kurum vekilinin katılan sıfatının devam ettirildiği, 28.06.2022 tarihli duruşmada ise, kurum vekilinin sanığın cezalandırılmasını talep ederek verilen hükmü temyiz ettiği anlaşılmış ise de; kurum vekilinin 10.07.2008 tarihli duruşmada sanıktan şikâyetçi olmadığını beyan etmesi sebebiyle katılan sıfatı sona erdiğinden hükmü temyiz etme hakkının bulunmadığı anlaşılmakla; suçtan zarar gören kurum vekilinin temyiz isteminin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 317. maddesi gereğince isteme aykırı olarak REDDİNE, esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.04.2023 tarihinde oy birliğiyle karar verildi.
