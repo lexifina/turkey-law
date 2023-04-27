@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "12. Hukuk Dairesi",
+  "chamber_as_listed": "12. Hukuk Dairesi",
+  "esas_no": "2022/10260",
+  "karar_no": "2023/2880",
+  "decision_date": "2023-04-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=926601900",
+  "source_id": "926601900",
+  "source_sha256": "c28ad6a46a19c7bcbd7b19b3153dad648c8346b11a1c9b0ef85c3be210c4c06a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:926601900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
