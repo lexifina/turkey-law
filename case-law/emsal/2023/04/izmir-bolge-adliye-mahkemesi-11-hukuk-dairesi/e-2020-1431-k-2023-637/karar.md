@@ -1,0 +1,40 @@
+T.C.
+İZMİR
+BÖLGE ADLİYE MAHKEMESİ
+11. HUKUK DAİRESİ
+
+DOSYA NO : 2020/1431
+KARAR NO : 2023/637
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : İZMİR 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 27.02.2020
+NUMARASI : 2018/135 E. - 2020/175 K.
+DAVANIN KONUSU : Tazminat
+KARAR TARİHİ : 27.04.2023
+KARAR YAZIM TARİHİ : 27.04.2023
+
+İzmir 5.Asliye Ticaret Mahkemesinin 27.02.2020 tarih 2018/135 E. - 2020/175 K. sayılı kararın Dairemizce incelenmesi davacı vekili ve davalılar ... ile ... Şti. vekili tarafından istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, üye ... tarafından düzenlenen rapor dinlenip ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendi.
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA : Davacı vekili, davacıya ait yabancı plakalı araç ile davalıların sahibi, sürücüsü ve ZMM sigortacısı olduğu aracın karıştığı kazada davacının aracının zarar gördüğünü, aracın yurt dışındaki tamir masrafının 13.172,01-Euro, ekspertiz üceretinin 150-Euro olarak tespit edildiğini, davalıların oluşan zararı karşılamak ile yükümlü olduğunu, belirterek; 3095 sayılı yasanın 4/a maddesine göre yürütülecek değişken faiziyle birlikte ve fiili ödeme tarihindeki Merkez Bankası Efektif Satış Kuru karşılığı Türk Lirası olarak davalılardan müştereken ve müteselsilen tahsiline karar verilmesini dava ve talep etmiştir.
+CEVAP : Davalı işletenler vekili, yetkili mahkemenin Bursa Mahkemeleri olduğunu, kusur tesptini kabul etmediklerini, hasarın fahiş olduğunu, sigorta şirketinin zararı karşılaması gerektiğini, belirterek; davanın reddine karar verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı araç sürücüsünün % 75 oranında asli, davalı araç sürücüsünün ise % 25 oranında tali kusurlu olduğu belirtilerek; davanın kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
+Karara karşı davacı ve davalılar ... ile .... Şti tarafından istinaf yoluna başvurulmuştur.
+İSTİNAF NEDENLERİ : Davacı vekili, kusur tespitini kabul etmediklerini, raporlar arasındaki çelişkinin giderilmediğini, bilirkişinin duruşma sırasında dinlenilmesi gerektiğini, belirterek; kararın kaldırılmasını talep etmiştir.
+Davalı işletenler vekili, kusur tespitinin yerinde olmadığını, davalı sürücüye kusur atfedilemeyeceğini, kusur hususunda bildirilen tanıkların dinlenmediği, keşif yapılması gerektiğini, tazminat miktarının fahiş olduğunu, tek yanlı düzenlenen ekspertiz raporunun hükme esas alınamayacağını, Almanya'da onarım yapılmasının kötü niyetli olduğunu, belirterek; kararın kaldırılmasını talep etmiştir.
+GEREKÇE :Dava, işletenin hukuki sorumluluğu ve ZMMS poliçesi kapsamında trafik kazası nedeni ile davacının maddi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
+1. Dairemizce HMK'nın 355. maddesi uyarınca istinaf nedenleriyle ve resen kamu düzenine ilişkin sebeplerle sınırlı olarak istinaf incelemesi yapılmıştır.
+2. 2918 sayılı Karayolları Trafik Kanunu'nun 91/1. 85/1. ve 85/son maddeleri ile Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına göre trafik kazası nedeni ile davacının aracında oluşan maddi zarardan davalı sigorta şirketi, işleten sıfatına haiz sigortalı araç maliki ile sürücüsünün, sürücünün kusuru oranında sorumlu oldukları amirdir.(Yargıtay HGK'nun 15.6.2011 tarih ve 2011/17-142 E. - 2011/411 K., 17. HD' nın 20/05/2013 tairh ve 2012/8984 E. - 2013/7276 K. )
+3. Davalıların sorumluluğunun belirlenebilmesi için olayın oluşumunda tarafların mevcut kusur durumun tespiti önem arzeder. Dosyaya kazandırılan 10.01.2020 (27.01.2020 havale) tarihli açıklamalı, ayrıntılı, denetime elverişli bilirkişi raporu ile olaya ilişkin belirlenen maddi olgular çerçevesinde, oluş şekline uygun düşecek biçimde, taraflara kusur atfını gerektiren sebeplerin somut olarak açıklanması suretiyle, raporlar arasındaki çelişkiyi giderecek şekilde kusur değerlendirilmesi yapılarak, davacı araç sürücüsünün % 75 oranında asli, davalı araç sürücüsünün ise % 25 oranında tali kusurlu olduğunun tespitinde usul ve yasaya aykırı bir yön bulunmamaktadır.
+4. Davacının Almanya'da ikamet edip, geçici olarak Türkiye'ye getirdiği aracının trafik kazası sonucunda hasara uğradığı, davacının aracının onarımını Türkiye'de yapması konusunda zorlanamayacağı, aracını Türkiye'de veya ikamet ettiği ülkede tamir ettirmek konusunda seçimlik hakka sahip olduğu, araç sahibinin bu seçimlik hakkını ikamet ettiği ülkede tamir ettirme yönünde kullanması durumunda, yurt dışı tamirine dair gerçek hasar bedelinin tespit edilerek bu bedelin Türk Lirası karşılığının tazminine karar verilmesi gerekir. (Yargıtay HGK'nun 24.06.2015 tarih ve 2014/17-28 E. - 2015/1745 K.) 6098 sayılı TBK'nın 99. maddesi hükmüne göre, yabancı para borcunun vadesinde ödenmemesi halinde alacaklı, bu borcun vade veya fiili ödeme günündeki rayice göre Türk parası olarak ödenmesini isteyebilir. Yabancı para cinsinden yapılan harcamalar, yabancı para alacağı olarak dava edilebilir ve ödeme günündeki kura göre işlem görür. Davacı alacağı, yabancı para cinsinden meydana gelmiş olup fiili ödeme tarihindeki döviz kuru üzerinden TL karşılığının tahsiline karar verilmesi gerekir. ( Yargıtay 17. HD'nin 17.05.2018 tarih ve 2015/8003 E. - 2018/5155 K.) Yabancı para borcuna hangi faizin uygulanacağı 3095 sayılı Kanun'un "Yabancı para borcunda faiz" kenar başlıklı 4/a maddesinde düzenlenmiş olup ilgili düzenlemede; “Sözleşmede daha yüksek akdi veya gecikme faizi kararlaştırılmadığı hallerde, yabancı para borcunun faizinde Devlet Bankalarının o yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı uygulanır.” kuralına yer verilmiştir.
+5. Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; ilk derece mahkemesince hükme esas alınan bilirkişi raporunun hüküm kurmaya ve denetime elverişli olmasına, kusur ve hasarın anılan ilke ve esaslar ile örtüşecek şekilde olayın oluş şeklline ve dosya kapsamına uygun olarak belirlenmesine, aksi ispat edilinceye kadar geçerli resmi belge olan taraflarca düzenlenmiş kaza tespit tutanağı içeriği karşısında kusura yönelik tanık dinletme ve keşif talebinin sonuca etkili görülmemesine, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, tarafların istinaf itirazları yerinde değildir.
+Bu durumda, istinaf kanun yoluna başvuranın dilekçesinde yer verdiği itirazların açıklanan gerekçe ışığında yerinde olmamasına, kararda kamu düzenine ilişkin bir aykırılık bulunmamasına, kararının usul ve esas yönünden hukuka uygun olmasına göre, duruşma açılmasına gerek görülmeyerek Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi gereğince istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle;
+1-Davacı ve davalılar ... ile ... Şti.'nin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN AYRI AYRI REDDİNE,
+2-Davacı yönünden istinaf karar harcı olan 179,90-TL'den peşin alınan 54,40-TL'nin mahsubu ile bakiye 125,50-TL harcın davacıdan alınarak hazineye gelir kaydına,
+3-Davalılar ... ile ... Şti.yönünden istinaf karar harcı olan 1.046,00-TL'den peşin alınan 261,50-TL'nin mahsubu ile bakiye 784,50-TL harcın davalılar ... ile ... Şti.nden alınarak hazineye gelir kaydına,
+4-İstinaf yoluna başvuranlar tarafından yapılan istinaf yargılama giderlerinin kendi üzerlerinde bırakılmasına,
+Dosya üzerinden yapılan inceleme neticesinde, HMK'nın 362/1-a maddesi uyarınca miktar itibariyle kesin olmak üzere 27.04.2023 tarihinde oy birliğiyle karar verildi.
