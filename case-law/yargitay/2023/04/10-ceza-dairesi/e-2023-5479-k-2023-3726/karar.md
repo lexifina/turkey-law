@@ -1,0 +1,43 @@
+10. Ceza Dairesi 2023/5479 E. , 2023/3726 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2021/157 E., 2022/110 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜMLER : Mahkûmiyet
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. ... 1. Ağır Ceza Mahkemesinin 09.05.2014 tarihli ve 2014/78 Esas, 2014/124 Karar sayılı kararı ile sanıkların uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası ve 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi uyarınca 4 yıl 2 ay hapis ve 1.000,00 TL adli para cezası ile cezalandırılmalarına ve hak yoksunluklarına karar verilmiştir.
+B. ... 1. Ağır Ceza Mahkemesi kararının, Cumhuriyet savcısı ve sanıklar müdafii taraflarından temyiz edilmesi üzerine Dairemizin 30.03.2021 tarihli ve 2017/6064 Esas, 2021/4162 Karar sayılı kararı ile; "1. Gizli soruşturmacı görevlendirilmesine ilişkin kararın verildiği tarihte yürürlükte bulunan CMK 'nın 139 uncu maddesine göre gizli soruşturmacı görevlendirilebilmesi için işlenen suçun kanunda sayılan ve gizli soruşturmacı kullanılabilecek suçlardan olması, suçun işlendiği konusunda somut delillere dayanan kuvvetli şüphe sebeplerinin bulunması, başka yolla delil elde etme imkanının bulunmaması, suçun örgüt faaliyeti çerçevesinde işlenmiş bir suç olması ve yetkili ve görevli mahkemece bir karar verilmesi gerekir.
+Dava konusu suç uyuşturucu madde ticareti yapma suçu olduğu halde, örgüt faaliyeti çerçevesinde işlenen suç olmadığı, zira 5271 sayılı Kanun'un 139 uncu maddesinin dördüncü fıkrasına göre örgüt faaliyeti çerçevesinde işlenmeyen suçlarda gizli soruşturmacı görevlendirilemeyeceği; yine 5271 sayılı Kanun'un "Teknik Araçlarla İzleme" başlıklı 140 ıncı maddesindeki düzenlemeye göre, sanıkların teknik araçlarla izlenmesine ilişkin bir karar bulunmadığı, gizli soruşturmacı görevlendirilmesine ilişkin karara dayanılarak ve 5271 sayılı Kanun'un 140 ıncı maddesi uyarınca ayrıca bir karar alınmadan teknik araçlarla izleme ve görüntüleme ve ses alma işlemi yapıldığı dosya kapsamından anlaşılmıştır.
+Mahkemece suçun sübutu gizli soruşturmacı faaliyetleri ile teknik araçlarla izleme sonucu elde edilen kayıtlara ve sanıkların ikrarlarına dayandırılmıştır. 5271 sayılı Kanun'un 217 nci maddesine göre sanıklara atılı suç hukuka uygun şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik araçlarla izleme sonucu elde edilen delile dayanılarak sübuta gidilmesi mümkün değildir.Yapılan soruşturma işlemleri kovuşturma kapsamı ve tüm dosya içeriğine göre sonuç olarak;
+a. Sanıklar hakkında 5271 sayılı Kanun'un 140 ıncı maddesi uyarınca teknik araçlarla izlemeye ilişkin verilmiş bir kararın bulunup bulunmadığı, bulunuyor ise hukuki denetime olanak sağlayacak şekilde aslı veya onaylı örneği getirtilerek bu dosya içine konulması; yoksa bu yöntemle elde edilen bilgilerin delil olarak değerlendirilemeyeceği hususu gözetilmeden ve sanıkların beyanları da dikkate alınarak
+haklarında 5237 sayılı Kanu'n'un 192 inci maddesinin üçüncü fıkrasında öngörülen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı tartışılmadan eksik araştırma ile hükümler kurulması,
+
+b. Suçun sübutunun tespiti için sanıklardan uyuşturucu madde alma - temin etme eylemini gerçekleştiren gizli soruşturmacılar kolluk görevlisi ise "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabileceklerinden, öncelikle gizli soruşturmacıların adli kolluk görevlisi olup olmadığının sorulması, adli kolluk görevlisi ise 5271 sayılı Kanun'un 139 uncu maddesinin üçüncü fıkrası da gözetilerek tanık olarak dinlenilip sonucuna göre karar verilmesi gerektiğinin gözetilmemesi,
+
+2. Gerekçeli kararda, suç tarihinin "23.09.2013 (Sanık ... için) ve 16.06.2013 (Sanık ... için)" yerine "23.09.2013, 08.10.2013 (Çimen için) ve 16.06.2013, 23.09.2013, 09.10.2013 (Murat için)" olarak yazılması,
+
+3. Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı kararı ile 5237 sayılı Kanun'un 53 üncü maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması," nedenleriyle bozulmasına karar verilmiştir.
+
+C. ... 1. Ağır Ceza Mahkemesinin 15.03.2022 tarihli ve 2021/157 Esas, 2022/110 Karar sayılı kararı ile sanıkların uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Kanun'un 188 inci maddesinin üçüncü fıkrası, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası ve 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi uyarınca 4 yıl 2 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmalarına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanıklar müdafiinin temyiz sebepleri özetle;
+1. Eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturacağına,
+2. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine,
+3. Sanık hakkında etkin pişmanlık hükümlerinin uygulanması gerektiğine,
+4. Delillerin hukuka aykırı şekilde toplandığına ilişkindir.
+
+III. OLAY VE OLGULAR
+Gizli soruşturmacı kararına istinaden yapılan çalışmalarda;
+16.06.2013 tarihinde sanık ...’ın gizli soruşturmacılara "hayırdır birader kime baktın, bir şey mi lazım, ... ben de bir şeyler var istersen hallederiz" demesi ve görevlilerin kabul etmesi üzerine görevlilere net 0,1 gram sentetik kannabinoid içeren uyuşturucu madde sattığı olayda; sanığın eyleminin gizli soruşturmacı görevlendirme kararı, güven alım tutanağı, tutanak tanığının beyanı ve sanığın ikrarıyla sabit olduğu anlaşılmıştır.
+23.09.2013 tarihinde hakkında ayrı soruşturma yürütülen ...’ın gizli soruşturmacılara “hayırdır arkadaşlar hoşgeldiniz, bir şey mi lazım?, ...şu an benim üzerimde yok ama isterseniz gelin sizi Murat’a götüreyim” demesi üzerine birlikte sanıkların ikametine gidildiği, Adem’in sanık ...’e 25,00 TL para verdiği ve karşılığında 2 adet MDMA ihtiva eden tableti aldığı, ardından sanık ...’ın Adem’e net 0,3 gram sentetik kannabinoid içeren uyuşturucu maddeyi verip, sanık ...’in karşılığında 20,00 TL parayı aldığı, Adem’in aldığı uyuşturucu maddeleri gizli soruşturmacılara teslim ettiği olayda; sanıkların eyleminin gizli soruşturmacı görevlendirme kararı, güven alım tutanağı, tutanak tanığının beyanı ve sanıkların ikrarıyla sabit olduğu gerekçeleri ile uyuşturucu madde ticareti yapma suçundan mahkûmiyetlerine karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, Mahkemenin, sanıklar hakkında etkin pişmanlık hükümlerinin uygulanmamasına ve delillerin hukuka uygun olarak toplandığına ilişkin takdirinde bir isabetsizlik bulunmadığı anlaşıldığından, sanıklar müdafiinin temyiz sebepleri yerinde görülmemiş, hükümlerde hukuka aykırılık tespit edilmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... 1. Ağır Ceza Mahkemesinin 15.03.2022 tarihli ve 2021/157 Esas, 2022/110 Karar sayılı kararında sanıklar müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanıklar
+müdafiinin temyiz sebeplerinin reddiyle, hükümlerin, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.04.2023 tarihinde karar verildi.
