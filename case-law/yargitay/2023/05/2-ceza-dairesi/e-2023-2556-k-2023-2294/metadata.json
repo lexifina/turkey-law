@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "2. Ceza Dairesi",
+  "chamber_as_listed": "2. Ceza Dairesi",
+  "esas_no": "2023/2556",
+  "karar_no": "2023/2294",
+  "decision_date": "2023-05-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=937510800",
+  "source_id": "937510800",
+  "source_sha256": "cbd275361057a94ae522be12bc6f278182c48eef65f80dae8e3b33f38fc705fc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:937510800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
