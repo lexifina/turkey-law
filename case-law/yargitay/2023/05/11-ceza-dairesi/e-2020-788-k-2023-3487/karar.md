@@ -1,0 +1,31 @@
+11. Ceza Dairesi 2020/788 E. , 2023/3487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Diyarbakır 7. Asliye Ceza Mahkemesinin, 14.05.2015 tarihli ve 2015/82 Esas, 2015/386 Karar sayılı kararı ile sanık hakkında resmi belgede sahtecilik suçundan, 5237 sayılı Türk Ceza Kanunu’nun 204 üncü maddesinin birinci fıkrası, 62 nci, 53 üncü ve 58 inci maddeleri uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın ikinci kez mükerrirlere özgü infaz rejimine göre infazı ile infazdan sonra denetimli serbestlik tedbiri uygulanmasına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafinin temyiz isteği, lehine verilen cezanın asgari hadden verilmesi ile lehe hükümlerin uygulanması gerektiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+1. Olay tarihinde sanık kendi fotoğrafının bulunduğu, suçtan zarar görenin kimlik bilgilerinin yer aldığı sahte nüfus cüzdanını havaalanında uçağa binmek için görevliye sunduğu ,görevlinin kimliğin sahte olduğunu anlaması üzerine başlatılan soruşturma kapsamında sanık hakkında üzerine atılı resmi belgede sahtecilik suçundan kamu davası açılmıştır.
+2. Diyarbakır Kriminal Polis Laboratuvarı 16.12.2014 tarihli raporuna göre, suça konu nüfus cüzdanının tamamen sahte olduğu, sahte mühür izleri ve imza görüntüleri tatbik edildiği, aldatıcılık kabiliyetini haiz olduğu tespiti yapılmıştır.
+3. Sanık suçunu ikrar etmiş, araması olduğu için para karşılığı nüfus cüzdanını yaptırdığını belirtmiştir.
+4. Mahkemece, nüfus cüzdanı aslının duruşmaya getirtildiği, nüfus cüzdanı üzerindeki fotoğrafın huzurda bulunan sanığa ait olduğu, nüfus cüzdanı belgesinin ön ve arka tarafında soğuk damga izinin görüldüğü, belirtilmiştir.
+5. Mahkemece, tüm dosya kapsamına göre sübut bulan suçtan sanığın mahkumiyetine dair temyiz incelemesine konu olan hüküm kurulmuştur.
+
+IV. GEREKÇE
+1. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık ve müdafiinin yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+
+2. 5237 sayılı Kanun'un 53 üncü maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Diyarbakır 7. Asliye Ceza Mahkemesinin, 14.05.2015 tarihli ve 2015/82 Esas, 2015/386 Karar sayılı kararında sanık ve müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık ve müdafiinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+02.05.2023 tarihinde karar verildi.
