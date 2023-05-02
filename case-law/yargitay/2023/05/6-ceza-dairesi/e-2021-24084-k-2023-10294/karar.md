@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2021/24084 E. , 2023/10294 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+... Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 28.01.2019 tarihli ve 2018/2809 Esas, 2019/163 Karar sayılı kararının, katılan tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 10 uncu maddesinin ikinci fıkrasında yer alan "Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." düzenlemesi ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında; önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, 7201 sayılı Kanun'a göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21 inci maddesinin ikinci fıkrası uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata 7201 sayılı Kanun'un 23 üncü maddesinin birinci ve sekizinci fıkraları ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16 ncı maddesinin ikinci fıkrası hükümlerine göre "Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, 7201 Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması"na dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, katılanın yokluğunda verilen kararın, katılanın adresine doğrudan “mernis adresi” ibaresi ile tebliğe gönderilerek 7201 sayılı Kanun'un 21 inci maddesinin ikinci fıkrasına göre 14.02.2019 tarihinde tebliğ edildiği, bu haliyle tebliğin usulsüz olduğu, usûlüne aykırı şekilde tebliğ edilen karara karşı katılanın, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 291 inci maddesinin birinci fıkrasında belirlenen kanunî süre içerisinde öğrenme üzerine 11.02.2019 tarihli temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu anlaşılmakla; katılana usulüne uygun olacak şekilde kararın tebliğ edilerek 5271 sayılı Kanun’un 295 inci maddesinin birinci fıkrasında öngörülen 7 günlük kanunî süre içerisinde katılanın temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunması halinde temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 02.05.2023 tarihinde karar verildi.
