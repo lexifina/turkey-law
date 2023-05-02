@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2021/9908 E. , 2023/5716 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Tefecilik, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Kanun'a muhalefet, tehdit
+HÜKÜMLER : Beraat, mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+... 2. Ağır Ceza Mahkemesinin, 06.05.2015 tarihli ve 2013/396 Esas, 2015/70 sayılı Kararının katılan sanık ... müdafii ile sanıklar ..., ... ve ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Katılanlardan ...'nün yokluğunda verilen hükmün aynı zamanda MERNİS adresi olarak bilinen en son adresine öncelikle 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 10 uncu maddesinin birinci fıkrasına göre tebliğ edilmesi gerekirken, kararın aynı Kanun'un 21 inci maddesinin ikinci fıkrasına göre usulsüz tebliğ edildiği nazara alındığında, gerekçeli kararın adı geçene 7201 sayılı Kanun hükümlerine uygun olarak tebliğ edilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin dosyaya eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ve ayrıca sanıklardan ... hakkında tefecilik, tehdit ve 6136 sayılı Kanun'a muhalefet, ... hakkında tehdit ve 6136 sayılı Kanun'a muhalefet ile ... hakkında tehdit suçlarından kurulan mahkumiyet hükümlerinin katılan sanık ... müdafii tarafından temyiz edilmesine rağmen bu hususlarda tebliğnamede görüş bulunmadığı anlaşıldığından, anılan görüş eksiklikleri de giderilerek ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, Oy birliğiyle, 02.05.2023 tarihinde karar verildi.
