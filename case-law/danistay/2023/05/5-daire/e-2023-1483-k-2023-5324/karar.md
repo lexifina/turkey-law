@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2023/1483 E. , 2023/5324 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/1483
+Karar No : 2023/5324
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+Karşı Taraf (Davalı) : ... Başkanlığı
+
+İstemin Özeti : 675 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali ile yoksun kalındığı iddia olunan parasal haklarının kamu görevinden çıkarılma tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Savunma hakkı tanınmadan ve soruşturma yürütülmeden tesis edilen dava konusu işlemin hukuka aykırı olduğu, örgütle iltisak ve irtibatını gösteren somut hiçbir delilin bulunmadığı, mahkemelerce irtibat ve iltisak kavramlarına son derece geniş, muğlak ve başlı başına temel hakları ihlal eden anlamlar yüklendiği, bu durumun kanunların öngörülebilir olması gerektiği ilkesine aykırılık teşkil ettiği, FETÖ/PDY yapılanmasının terör örgütü ilan edilme süreci ve terör örgütü üyeliği suçlaması açısından sorumluluğun başlangıç tarihinin net olmadığı, kesinleşmiş bir mahkûmiyet kararı olmaksızın kamu görevinden çıkarılmasıyla masumiyet karinesinin ihlal edildiği, OHAL döneminde alınan kararların geçici nitelikte olması gerektiği ve kalıcı nitelikte karar alınamayacağı, ByLock programını kullanmadığı, ByLock verileri hukuka uygun olarak elde edilmediği ve hiçbir yargılamada delil olarak kullanılamayacağı, temyize konu kararın hukuka aykırı olduğu belirtilerek Bölge İdare Mahkemesi kararının bozulması gerektiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı, davacının temyiz iddialarının 2577 sayılı Kanun'un 49. maddesinde sayılan sebeplerden hiçbirisine uymadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi İdare / Bölge İdare Mahkmesince kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Bununla birlikte, dava dosyasında yer alan davacı hakkındaki tespitler ile davacı hakkında yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında yer alan;
+"Dosya arasında bulunan evrak içeriğine göre sanık adına kayıtlı ... numaralı gsm hattı üzerinden Bylock tespiti yapıldığı, tespit edilen cihazlara ait imei numarasının "..." ile "..." olduğu, tespit edilen ilk tarih bilgisinin 11/08/2014 olduğu, söz konusu gsm hattı üzerinden sanığın "..." id numaralı Bylock kullanıcısı olduğu yönünde tespit yapıldığı, bahse konu İD'ye ait kullanıcı profili bilgilerine göre, kullanıcı adının "...", şifrenin "...", son online tarihinin 14/01/2015 olduğu, belirtilen id numarasının eklediği ve eklendiği kişiler, İD'ye bağlı kişiler ile maillere ait listelerin bulunduğu, "..." id numaralı Bylock kullanıcısı tarafından sanığa ait Bylock hesabına "..." isminin verildiği, "..." id numaralı Bylock kullanıcısı tarafından da sanığa ait Bylock hesabına "..." isminin verildiği, ekli listelerde Yargıtay Başkanlığı'nda zabıt katibi olarak çalışan kişilerin bulunduğu ..." tespitleri dikkate alındığında davacının örgütün gizli haberleşme programı olan ByLock programını kullandığı ve FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 02/05/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
