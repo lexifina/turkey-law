@@ -1,0 +1,13 @@
+Danıştay 10. Daire Başkanlığı 2023/2205 E. , 2023/2349 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2023/2205
+Karar No : 2023/2349
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+Davacılar … ve … vekili Av. … tarafından, müvekkillerinin çocuğu …'ün askerlik vazifesini yerine getirmekte iken 21/08/1994 tarihinde vefat ettiğinden bahisle şehit statüsünde kabul edilmesi istemiyle yapılan başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptali istemiyle … Bakanlığı'na karşı açılan davada, Ankara 11. İdare Mahkemesince verilen, uyuşmazlığın görüm ve çözümünde Erzurum İdare Mahkemesinin yetkili olduğuna ilişkin 27/10/2022 tarih ve E:2022/1300, K:2022/2463 sayılı karar ile Erzurum 2. İdare Mahkemesinin uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna ilişkin 19/12/2022 tarih ve E:2022/2248, K:2022/2193 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı Kanun'un 43. maddesi uyarınca incelenerek gereği görüşüldü:
+30/06/2021 tarih ve 31527 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7329 sayılı Kanun'un 16. maddesi ile 2577 sayılı İdari Yargılama Usulü Kanunu'na eklenen "Askerî hizmete ilişkin idari işlem ve eylemlerden doğan uyuşmazlıklara dair hükümler" başlıklı 20/C maddesinin 1. fıkrasında, "Bu madde; Millî Savunma Bakanlığı kadrolarında çalışan kamu görevlileri ile 25/6/2019 tarihli ve 7179 sayılı Askeralma Kanunu kapsamında askerlik hizmetini yerine getiren yedek subaylar ve yedek astsubaylar ile erbaş ve erleri ilgilendiren ve askerî hizmete ilişkin idari işlem ve eylemlerden doğan uyuşmazlıklar hakkında uygulanır." hükmüne yer verilmiş; 13/07/2022 tarih ve 31892 sayılı Resmi Gazete'de yayımlanan 7415 sayılı Kanun'un 8. maddesi ile de anılan fıkraya, "Bu uyuşmazlıkların çözümünde ilgilinin görev yaptığı yerin idari yargı yetkisi yönünden bağlı olduğu bölge idare mahkemesinin bulunduğu yerdeki idare mahkemesi yetkilidir." hükmü eklenmiştir.
+Dava dosyasının incelenmesinden; davacıların oğlu …'ün Ardahan ilinde askerlik görevini ifa etmekte iken vefat ettiğinden bahisle şehit statüsünde kabul edilmesi istemiyle yapılan başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptali talebini içeren iş bu iptal davasının görüm ve çözümününde, anılan Kanun'un 20/C maddesi uyarınca ilgilinin görev yaptığı yerin idari yargı yetkisi yönünden bağlı olduğu bölge idare mahkemesinin bulunduğu yerdeki idare mahkemesi olan Erzurum İdare Mahkemesinin yetkili olduğu anlaşılmaktadır.
+Açıklanan nedenlerle, davanın görüm ve çözümünde Erzurum İdare Mahkemesinin yetkili olduğuna, dosyanın Erzurum 2. İdare Mahkemesine gönderilmesine, kararın Ankara 11. İdare Mahkemesine ve taraflara bildirilmesine, 02/05/2023 tarihinde oy birliğiyle kesin olarak karar verildi.
