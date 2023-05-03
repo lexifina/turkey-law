@@ -1,0 +1,26 @@
+4. Ceza Dairesi 2023/668 E. , 2023/17846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanununun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. Bozma Öncesine İlişkin Hukuki Süreç
+1. ... (Kapatılan) 2. Sulh Ceza Mahkemesinin, 22.11.2010 tarihli ve 2009/779 Esas, 2010/1179 Karar sayılı kararı ile sanık hakkında tehdit suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 106 ncı maddesinin birinci fıkrası ile 62 nci maddesi uyarınca 5 ay hapis cezası ile cezalandırılmasına ve verilen cezanın aynı Kanun'un 51 inci maddesi uyarınca 1 yıl denetim süresi ile ertelenmesine,
+
+2. ... (Kapatılan) 2. Sulh Ceza Mahkemesinin, 22.11.2010 tarihli ve 2009/779 Esas, 2010/1179 Karar sayılı kararı ile sanık hakkında hakaret suçundan 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi ile 62 nci maddesi uyarınca 10 ay hapis cezası ile cezalandırılmasına ve verilen cezanın aynı Kanun'un 51 inci maddesi uyarınca 1 yıl denetim süresi ile ertelenmesine karar verilmiştir.
+B. Yerel Mahkemenin yukarıda belirtilen kararının sanık tarafından temyizi üzerine Yargıtay (Kapatılan) 18. Ceza Dairesinin 28.04.2015 tarihli ve 2015/480 Esas, 2015/649 Karar sayılı kararı ile sanığın adli sicil kaydı engel teşkil etmediğinden hükmün açıklanmasının geri bırakılması müessesesinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi nedeniyle hükümlerin bozulmasına karar verilmiştir.
+C. Bozma Sonrasına İlişkin Hukuki Süreç
+1. Yerel Mahkemece sanık hakkında tehdit suçundan 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrası ile 62 ve 53 üncü maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına ilişkin 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde kasıtlı suç işlemesi sebebiyle aynen açıklanmasına,
+2. Yerel Mahkemece sanık hakkında hakaret suçundan 5237 sayılı Kanun'un 125 maddesinin üçüncü fıkrasının (a) bendi ve dördüncü fıkrası ile 62 ve 53 üncü maddeleri uyarınca 11 ay 20 gün hapis cezası ile cezalandırılmasına ancak 1412 sayılı Kanun'un 326 ncı maddesinin son fıkrasına göre cezanın 10 ay hapis cezası üzerinden infazına ve hak yoksunluklarına ilişkin 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde kasıtlı suç işlemesi sebebiyle aynen açıklanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, çocuğunun rahatsızlığından ötürü telaşa kapılarak mağdurdan müdahale etmesini istediği, mağdurun bekletmesi üzerine hakaret etmiş olabileceği ancak tehdit etmediği, mağdurdan özür dilediği ve verilen cezanın yeniden değerlendirilmesini talep ettiğine vesaire ilişkindir
+III. OLAY VE OLGULAR
+Suç tarihinde mağdurun acil serviste poliklinik hizmeti vermekle görevlendirildiği, sanığın bebeğini tedavi ettirmek için sıra beklediği esnada sıradaki hasta ile ilgilenen mağdura "Sen baksana lan bebeğe! Bir şey olursa öldürürüm seni... Ulan şerefsiz!" şeklindeki sözlerle hakaret ve tehdit ettiği Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+1. Sanığın yargılama konusu eylemleri için, 5237 sayılı Kanun'un 106 ve 125 inci maddeleri uyarınca belirlenecek cezaların türü ve üst haddine göre aynı kanunun 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+2. 5237 sayılı Kanun'un 67 nci maddesinin ikinci fıkrasının (d) bendi uyarınca zamanaşımı süresini kesen son işlemin 22.11.2010 tarihli mahkûmiyet kararı olduğu, 5237 sayılı Kanun'un 231 nci maddesinin sekizinci fıkrasının son cümlesi uyarınca denetim süresi içinde dava zamanaşımının duracağı, bu kapsamda önceden verilen hükmün açıklanmasının geri bırakılması kararı ile yeniden suç işlediği tarih arasındaki durma süresi de eklendiğinde, 22.11.2010 tarihinden 18.10.2022 olan hüküm tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davalarının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.05.2023 tarihinde karar verildi.
