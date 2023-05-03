@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/4672 E. , 2023/5893 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 21. Asliye Ceza Mahkemesiyle Kastamonu 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+Kastamonu 3. Asliye Ceza Mahkemesinin 09.02.2023 tarih ve 2022/670 Esas, 2023/59 Karar sayılı ilamı ile verilen yetkisizlik kararına karşı müşteki ... tarafından 22.02.2023 tarihli dilekçe ile itiraz edildiği ancak itirazın karara bağlanmadığı anlaşılmakla; CMK'nin 18/3. maddesi uyarınca Kastamonu 3. Asliye Ceza Mahkemesince verilen yetkisizlik kararının itirazı kabil kararlardan olduğu, yapılan itirazın mercince değerlendirilmesi gerektiği, bu cihetle yetkisizlik kararının henüz kesinleşmediği ve bu suretle ortada çözümü gereken yetki ihtilafının henüz doğmadığı anlaşılmakla;
+Dava dosyasının merciince değerlendirilip karar verilmek üzere incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE, 03.05.2023 tarihinde karar verildi.
