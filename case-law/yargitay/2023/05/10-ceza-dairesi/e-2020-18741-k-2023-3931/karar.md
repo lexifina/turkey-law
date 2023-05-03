@@ -1,0 +1,35 @@
+10. Ceza Dairesi 2020/18741 E. , 2023/3931 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEMYİZ EDENLER : Sanıklar
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin, hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Sanıklar hakkında, Keçiborlu Cumhuriyet Başsavcılığınca bina içinde muhafaza altına alınmış olan eşya hakkında hırsızlık, kullanmak için uyuşturucu madde bulundurmak suçlarından dolayı başlatılan
+soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 142 inci maddesinin birinci fıkrasının (b) bendi, 191 inci maddesinin birinci fıkrası ve 53 üncü maddesi uyarınca cezalandırılmaları istemiyle kamu davası açılmıştır.
+2. Keçiborlu Asliye Ceza Mahkemesinin, 22.03.2016 tarihli ve 2013/107 Esas, 2016/87 Karar sayılı kararı ile sanıklar hakkında kullanmak için uyuşturucu madde bulundurmak suçundan, sanık ... yönünden lehine olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi ve 53 üncü maddesi uyarınca 10 ay hapis cezası ile hak yoksunluğuna, sanık ... yönünden lehine olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi, 50 nci maddesi ve 52 nci maddesi uyarınca 6.000,00 TL adli para cezasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+A. Sanık ..., 18.04.2016 tarihli dilekçesi ile cezayı temyiz etmek istediğini beyan etmiştir.
+B. Sanık ..., 11.04.2016 tarihli temyiz dilekçesi ile hükmün açıklanmasının geri bırakılmasını, denetimli serbestlik kararı verilmesini veya cezasının paraya çevrilmesini talep ettiğini beyan etmiştir.
+III. OLAY VE OLGULAR
+Katılan sanık ...'nin savcılığa başvurusu üzerine soruşturmaya başlandığı sanıkların alınan idrar örneklerinde uyuşturucu madde bulunduğu, dosyada mevcut 16.05.2013 tarihli ... Kriminal Polis Laboratuvarının ekspertiz raporundan sigara jelatinindeki maddelerin esrar maddesi olduğunun tespit edildiği anlaşılmıştır. Dosyada mevcut 28.05.2013 tarihli ... Kriminal Polis Laboratuvarı uzmanlık raporundan sanıklara ait örneklerden uyuşturucu madde bulunduğunun tespit edildiği gerekçesiyle mahkûmiyetlerine karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+A. Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde;
+Sanığın, Ulusal Yargı Ağı Bilişim Sisteminden temin olunan güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 07.04.2021 tarihinde öldüğünün anlaşılması karşısında, bu durumun Mahkemece araştırılarak 5237 sayılı Kanun’un 64 üncü maddesinin birinci fıkrası uyarınca sanık hakkında açılan kamu davasının düşürülüp düşürülmeyeceğinin karar yerinde değerlendirilmesinde zorunluluk bulunduğu anlaşılmıştır.
+
+B. Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde;
+Sanık hakkında kurulan hüküm,
+Hükümden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68 inci maddesi ile değiştirilen 5237 sayılı Kanun’un 191 inci maddesi ve aynı Kanun'un 85 inci maddesi ile eklenen 5320 sayılı Kanun'un geçici 7 nci maddesi sanık lehine hükümler içermekte olup, öncelikle; 6545 sayılı Kanun'un 68 inci maddesi ile değiştirilen 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrası ve aynı Kanun'un 85 inci maddesi ile eklenen 5320 sayılı Kanun'un geçici 7 nci maddesinin, olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti açısından; sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı bu suç tarihinden önce açılmış başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediğinin ve önceki dava sonucunun araştırılması, gerektiğinde Denetimli Serbestlik Müdürlüğünden suç tarihinde sanığın infazda olan başka bir tedavi ve denetimli serbestlik tedbiri kararlarının bulunup bulunmadığı sorulup belirlendikten sonra;
+a) Sanık bu suçu, daha önce işlediği aynı nitelikteki başka bir suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ve önceki suçtan mahkûmiyet kararı verilmiş ise, 6545 sayılı Kanun'un 68 inci maddesi ile değiştirilen 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, 5271 sayılı Kanun’nun 223 üncü maddesinin sekizinci fıkrası uyarınca “davanın düşmesine”,
+b) Sanık hakkında, bu suç tarihinden önce, aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse veya daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ve önceki suçtan mahkûmiyet dışında bir hüküm verilmiş ise, daha önceki tarihlerde işlediği aynı suçtan dolayı verilmiş olan tedavi ve/veya denetimli serbestlik tedbiri kararları ve önceki hükümlülükleri dikkate alınmaksızın, bu suç nedeniyle doğrudan tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, 6545 sayılı Kanun'un 68 inci maddesi ile değişik 5237 sayılı Kanun'un 191 inci maddesi ve aynı Kanun'un 85 inci maddesi ile eklenen 5320 sayılı Kanun'un geçici 7 nci maddesinin ikinci fıkrası çerçevesinde suç tarihi
+
+itibarıyla 5560 sayılı Kanun ile değişik 5237 sayılı Kanun'un 191 inci maddesine göre ceza takdir edilip “hükmün açıklanmasının geri bırakılmasına”, karar verilmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Nedeniyle hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Keçiborlu Asliye Ceza Mahkemesinin, 22.03.2016 tarihli ve 2013/107 Esas, 2016/87 Karar sayılı kararına yönelik sanıkların temyiz istemleri yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.05.2023 tarihinde karar verildi.
