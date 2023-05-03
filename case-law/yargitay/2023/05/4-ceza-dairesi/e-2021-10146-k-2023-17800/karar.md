@@ -1,0 +1,26 @@
+4. Ceza Dairesi 2021/10146 E. , 2023/17800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkemenin kararı ile sanık hakkında hakeret suçundan, 5271 sayılı Kanun’un 223 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca beraat kararı verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılanın temyiz isteğinin; temyiz sebeplerine yer vermediği 03.12.2015 havale tarihli süre tutum dilekçesiyle kararın bozulmasına yönelik olduğu, gerekçeli kararın usulüne uygun tebliğine rağmen ek temyiz dilekçesi sunmadığı tespit edilmiştir.
+III. OLAY VE OLGULAR
+Sanığın, eski kayınvalidesi olan katılana hitaben eski eşi olan ...'ye ... isimli mesajlaşma uygulaması üzerinden "Sapık anana söyle oğlumun ne memisini ne de göbeğini felan yalamasin, çok cani yalamak istiyorsa da gitsin anladın sen zamanında kuruduktu uslanmamışmı hala iğrenc, bakıcaksan adam akıllı bak çocuğum psikoloji bozarak ya da üzerinde birşeyler yaparak değil." şeklinde hakaret içeren mesajlar gönderdiği iddia olunmuştur.
+1. Sanık ikrar içeren savunmada bulunmuştur.
+2. Katılanın aşamalardaki anlatımları benzer niteliktedir.
+3. ... içeriği dosyaya ibraz edilmiştir.
+4. Yerel Mahkemece, "Sanığın katılana hitaben eski eşine mesaj atmasının gıyapta hakaret suçunu oluşturduğu ve ihtilat şartının gerçekleşmediği." kabul edilerek mezkur suçtan beraat hükmü kurulmuştur.
+IV. GEREKÇE
+Hakaret suçu mağdurun huzurunda işlenebileceği gibi gıyabında da gerçekleştirilebilir. Hakaret suçunun huzurda işlenmesinin en tipik örneği, fiilin mağdurun yüzüne karşı işlenmesidir. Fail, bu durumda hareketi doğrudan öğrenir. Suçun huzurda işlenmiş olması mutlaka fail ile mağdurun fiilin işlendiği sırada yüz yüze olmasını gerektirmez. Şayet fail, fiili işlediği sırada mağduru hedef alan hakaretinin mağdur tarafından da doğrudan algılanabileceğini biliyor ve istiyorsa, bu durumda da suç huzurda işlenmiş sayılacaktır.
+Hakaret suçunun huzurda işlenmemesine rağmen, Kanun tarafından huzurda işlenmiş gibi cezalandırılan hali ise, ileti yoluyla yapılan hakarettir. 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin ikinci fıkrasında “Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.” demek suretiyle, tahkir edici nitelikteki fiilin, ileti yoluyla mağduru hedef alması durumunda failin huzurda hakaret etmiş gibi cezalandırılacağı belirtilmiştir. Buna göre, hakaret içeren bir mektup, telefon konuşması veya yazılı bir mesaj huzurda söylenmiş gibi cezalandırılacaktır.
+İleti yoluyla hakaretin, huzurda hakaret gibi cezalandırılabilmesi için sanığın iletilme kastı ile hareket etmesi gerekir. İleti yoluyla hakarette, failin kullandığı vasıtalar ile mağduru hedef aldığını bilmesi ve mağdur tarafından bu fiilin öğrenileceğini istemesi gerekir. Şayet ileti mağdurdan başka birisine gönderilmiş ancak tesadüfen mağdur tarafından öğrenilmiş ise, huzurda hakaret suçu oluşmayacaktır. Zira, fail mağdurun hakareti öğrenmesi kastıyla hareket etmemiştir.
+Hakaret suçu, mağdurun olmadığı veya doğrudan vakıf olamayacağı bir şekilde işlendiğinde gıyapta hakaret suçu oluşmaktadır.Ancak gıyapta hakaret suçunun cezalandırılması için, failin mağdur dışında toplu veya dağınık en az üç kişiyle ihtilat ederek bu suçu işlemesi gerekmektedir. Suçun faili ihtilatı bilerek ve isteyerek gerçekleştirmelidir. İhtilat kişilerle birebir görüşerek gerçekleşebileceği gibi, üç veya daha fazla kişiye mektup göndermek, telefon etmek, SMS veya e-mail göndermek suretiyle de gerçekleştirilebilir. Ancak ihtilat unsurunun gerçekleşmesi için, failin sözleri en az üç kişinin duyabileceği bir ortamda ve şekilde söylemesi yeterli olmayıp, muhatapların bizzat anlamaları ve vakıf olmaları lazımdır.
+Somut olayda, sanığın, ... isimli mesajlaşma uygulaması üzerinden eski eşine gönderdiği iddia konusu mesajlar yönünden doğrudan katılanı muhatap alması ve iletme kastıyla hareket etmesi nedeniyle 5237 sayılı Kanun'un 125 inci maddesinin ikinci fıkrası kapsamında değerlendirilmesi gerektiği gözetilmeyerek yerinde olmayan gerekçeyle beraat hükmü kurulması, hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle, Yerel Mahkemenin kararına yönelik katılanın temyiz isteği yerinde görüldüğünden hükmün 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.05.2023 tarihinde karar verildi.
