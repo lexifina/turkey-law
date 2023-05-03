@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/9878 E. , 2023/2387 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/122 Esas, 2022/741 Karar
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+... 3. Asliye Ceza Mahkemesinin 08.12.2022 tarihli ve 2022/122 Esas 2022/741 Karar sayılı kararının katılan İçişleri Bakanlığı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca vekil ile takip edilen işlerde tebligatların vekile yapılması gerektiği gözetilerek, ... 3. Asliye Ceza Mahkemesinin 08.12.2022 tarihli kararının sanığın ve müdafiinin yokluğunda açıklanarak, katılan vekiline tefhim edildiği, akabinde sanık müdafiine tebliğ edildiği; ancak sanık müdafii tarafından temyiz edilmediği, sadece katılan vekili tarafından temyiz edildiği anlaşılmış ise de; Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı kararında "...sanığın ve müdafisinin yokluğunda verilen hükmün müdafiden başka, kamu davasının tarafı, süjesi, cezanın sorumlusu kısacası ilgilisi olan sanığa da ayrıca tebliğ edilmesi gerekmektedir. Burada yapılan tebliğin, kararın içeriği hakkında bilgi sahibi olmayı ve müdafinin kusurlu davranışı ile kanun yolu başvuru süresini geçirmiş olması halinde eski hâle getirme imkânının bulunup bulunmadığının incelenerek koşullarının bulunması hâlinde eski hâle getirme talebinde bulunma imkânı amacı taşıdığından kanun yollarına başvurma süresinin müdafiye yapılan tebligat ile başladığı kabul edilmelidir." şeklinde yer alan kabul dikkate alındığında, sanığın yokluğunda verilen kararın usulüne uygun şekilde sanığa (Ceza infaz kurumunda olması halinde cezaevinde karar içeriği kendisine okunup/anlatılmak ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği belirtilmek suretiyle tebliği, aksi halde son ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) “tebliğden itibaren 7 gün içinde temyiz edilmediği takdirde hükmün kesinleşeceği ihtarı ile birlikte tebliği, tebliğ belgesi ve sanık tarafından sunulması halinde temyiz dilekçesi de eklenerek ve bu hususta ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının, mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.05.2023 tarihinde oy birliğiyle karar verildi.
