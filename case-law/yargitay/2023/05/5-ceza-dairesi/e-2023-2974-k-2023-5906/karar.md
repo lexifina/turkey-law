@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2023/2974 E. , 2023/5906 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle İstanbul Anadolu 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Ağır Ceza Mahkemesine nitelikli dolandırıcılık suçundan açılan davada, eylemin nitelikli hırsızlık suçu kapsamında kaldığından görevsizlik ve yetkisizlik kararı ile İstanbul Anadolu 21. Asliye Ceza Mahkemesine gönderilmesine karar verildiği, İstanbul Anadolu 21. Asliye Ceza Mahkemesince ... 1. Ağır Ceza Mahkemesinin görevli olduğu belirtilerek verilen görevsizlik kararı üzerine uyuşmazlığın çözümü için dosyanın dairemize gönderildiği, ... 1. Ağır Ceza Mahkemesince eylemin nitelikli hırsızlık olarak vasıflandırılarak görevsizlik kararı verilmesi halinde ... Nöbetçi Asliye Ceza Mahkemesine gönderilmesi, ... 1. Ağır Ceza Mahkemesi ile ... Nöbetçi Asliye Ceza Mahkemesi arasında olumsuz görev uyuşmazlığı oluşması halinde dosyanın ortak yüksek görevli Konya Bölge Adliye Mahkemesi'ne gönderilerek çözümünün sağlanması gerekirken 12.10.2022 tarihli kararla hem görevsizlik hem yetkisizlik şeklinde terditli karar verildiği ve ... 1. Ağır Ceza Mahkemesince verilmiş usulüne uygun bir yetkisizlik kararı bulunmadığı anlaşılmakla,
+İncelenmeyen dosyasının gereği için mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE.
+
+03.05.2023 tarihinde karar verildi.
