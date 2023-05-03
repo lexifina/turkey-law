@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2023/591 E. , 2023/5893 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonucunda ... İtiraz Hakem Heyetince, Yargıtay 4. Hukuk Dairesi'nin 2021/15535 Esas, 2022/7485 Karar sayılı bozma ilamına uyularak yapılan yargılamada itirazın reddine dair verilen 21.09.2022 tarih ve KIT 2022-1636 sayılı kararın davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Hükmüne uyulan Dairemizin 19.04.2022 tarih ve 2021/15535 Esas, 2022/7485 Karar sayılı bozma ilamında; ''...Dava, trafik kazası sonucu oluşan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Karayolları Trafik Kanunu'nun (KTK) 111. maddesi uyarınca, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten itibaren 2 yıl içinde iptal edilebilirler. Yasa’nın bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve ayrıca istenmesine gerek olmayıp, dava sırasında bu husus ileri sürülebileceği gibi, yapıldığı tarihten itibaren 2 yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklaması da yeterlidir. Yasada belirtilen 2 yıllık süre hak düşürücü süre olup, hakem heyetince re’sen dikkate alınması gerekir.
+Davaya konu olay, 21.01.2013 günü meydana gelmiş, davacının başvurusu üzerine davalı ... şirketince hesaplanan tazminat miktarı davacı tarafa ödenmiş ve davacıdan 04.09.2014 tarihli ibraname alınmıştır. Davacının sigorta şirketine tekrar başvuru tarihi 22.08.2019, sigorta tahkim komisyonuna başvuru tarihi ise 01.11.2019 günü olup, KTK madde 111/2 gereği ibradan sonraki 2 yıllık hak düşürücü süre içinde davanın açılmamış olmasına göre ibraname geçerli hale gelmiş olup davanın hak düşürücü süre nedeniyle reddi gerekirken eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya uygun düşmemiş, bu durum ... kararının bozulmasını gerektirmiştir...'' gerekçesi ile hükmün bozulmasına karar verilmiştir. İtiraz Hakem Heyetince, bozmaya uyulduktan sonra yapılan yargılama sonucunda; davacı tarafın itirazının reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, İtiraz Hakem Heyetince uyulan bozma kararı gereğince hüküm verilmiş olmasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle ... kararının ONANMASINA ve aşağıda dökümü yazılı 99,20 TL kalan onama harcının temyiz eden davacıdan alınmasına 03.05.2023 gününde oybirliğiyle karar verildi.
