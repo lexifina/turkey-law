@@ -1,0 +1,29 @@
+10. Ceza Dairesi 2023/5275 E. , 2023/3886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin/ reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. ... Cumhuriyet Başsavcılığının, 27.12.2012 tarihli ve 2012/25621 Esas, 2012/71331-16 Soruşturma sayılı iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci ve ikinci fıkraları uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+B. ... 4. Sulh Ceza Mahkemesinin, 16.04.2013 tarihli ve 2013/28 Esas 2013/440 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan 5237 sayılı Kanun’un 191 inci maddesinin beşinci fıkrası uyarınca tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilmiştir.
+C. ... 4. Sulh Ceza Mahkemesinin, 10.04.2014 tarihli ve 2013/1487 Esas, 2014/614 Karar sayılı kararı ile sanığın kullanmak için uyuşturucu madde bulundurma suçundan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 62 nci maddesi, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 52 nci maddesi uyarınca 6.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluğuna karar verilmiştir.
+D. ... 4. Sulh Ceza Mahkemesi kararının, sanık tarafından temyizi üzerine Yargıtay 20. Ceza Dairesinin 09.01.2017 tarihli ve 2015/3859 Esas, 2017/109 Karar sayılı kararı ile;
+''Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a. Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191 inci maddesi ve aynı Kanun'un 85 inci maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2 nci fıkrası uyarınca, 191. madde hükümleri çerçevesinde " hükmün açıklanmasının geri bırakılmasına",
+b. Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin
+
+kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”, Karar verilmesinde zorunluluk bulunması, '' nedenleriyle bozulmasına karar verilmiştir.
+E. ... 22. Asliye Ceza Mahkemesinin 24.11.2022 tarihli 2022/208 Esas ve 2022/890 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 62 nci maddesi, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi uyarınca 10 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. GEREKÇE
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+1. Yargıtay'ın denetim işlevini yerine getirebilmesi için temyiz incelemesine konu hükmün gerekçe bölümünde, Türkiye Cumhuriyeti Anayasası'nın 141 inci maddesinin üçüncü fıkrası, 5271 sayılı Kanun'un 34 üncü ve 230 uncu maddeleri uyarınca mahkemelerin her türlü kararlarının gerekçeli olması, hükmün gerekçesinde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen delillerin belirtilmesi ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu sabit görülen fiilinin belirtilmesi ve bunun nitelendirmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan yalnızca hükmün açıklanmasının geri bırakılması kararına uymamasına dair hususlar anlatılmak suretiyle hüküm kurulması,
+2. Aleyhine temyiz başvurusu bulunmayan ... 4. Sulh Ceza Mahkemesinin, 10.04.2014 tarihli ve 2013/1487 Esas, 2014/614 Karar sayılı kararı ile hükmedilen sonuç 6.000,00 TL adli para cezasının sanık lehine kazanılmış hak olduğunun gözetilmemesi,
+Hukuka aykırı görülmüştür.
+III. KARAR
+Başkaca yönleri incelenmeyen ... 22. Asliye Ceza Mahkemesinin 24.11.2022 tarihli 2022/208 Esas ve 2022/890 Karar sayılı kararının, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.05.2023 tarihinde karar verildi.
