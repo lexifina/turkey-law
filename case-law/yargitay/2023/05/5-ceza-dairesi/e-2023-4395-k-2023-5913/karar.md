@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/4395 E. , 2023/5913 K.
+
+"İçtihat Metni"İdari yaptırım kararına itiraz üzerine yapılan inceleme sırasında; Çankırı 1. Asliye Hukuk Mahkemesiyle Çankırı Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle, gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulunun 20.06.1960 gün ve 1960/14 sayılı Kararıyla; "Hukuk ve ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde hukuk dairesinin, cezaya ilişkin olduğu takdirde de ceza dairesinin mercii tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusu olayda herhangi bir suç soruşturması bulunmaksızın idari yaptırımın iptali talebinde bulunulmasına göre; Çankırı 1. Asliye Hukuk Mahkemesiyle Çankırı Sulh Ceza Hakimliği arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 sayılı HMK'nin 21, 22 ve 23. maddeleri gereğince Yüksek 5. Hukuk Dairesine ait olduğundan Dairemizin oy birliğiyle GÖREVSİZLİĞİNE,
+Dava dosyasının ilgili Daireye gönderilmesine,03.05.2023 tarihinde karar verildi.
