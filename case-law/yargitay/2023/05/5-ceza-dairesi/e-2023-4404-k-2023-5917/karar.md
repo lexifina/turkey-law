@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/4404 E. , 2023/5917 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 17. Ağır Ceza Mahkemesiyle Yalova 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 17. Ağır Ceza Mahkemesinin 2022/423 Esas sayılı davası ile Yalova 2. Ağır Ceza Mahkemesinin 2022/296 Esas sayılı dava dosyasının BİRLEŞTİRİLMESİNE, Yalova 2. Ağır Ceza Mahkemesinin 21.12.2022 gün ve 2022/296 Esas ve 2022/343 Karar sayılı BİRLEŞTİRME KARARININ oy birliğiyle KALDIRILMASINA, davanın Yalova 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,03.05.2023 tarihinde karar verildi.
