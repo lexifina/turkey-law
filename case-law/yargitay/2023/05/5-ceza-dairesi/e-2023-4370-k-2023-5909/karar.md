@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/4370 E. , 2023/5909 K.
+
+"İçtihat Metni" Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 15. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine ve her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 15. Ağır Ceza Mahkemesinin 2023/50 Esas sayılı davası ile ... 2. Ağır Ceza Mahkemesinin 2022/270 Esas sayılı dava dosyasının BİRLEŞTİRİLMESİNE, davanın ... 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.05.2023 tarihinde karar verildi.
