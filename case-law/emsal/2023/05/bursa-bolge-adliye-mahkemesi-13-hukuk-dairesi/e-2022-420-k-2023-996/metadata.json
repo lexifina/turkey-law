@@ -1,0 +1,14 @@
+{
+  "court": "Bursa Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "chamber_as_listed": "Bursa Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "esas_no": "2022/420",
+  "karar_no": "2023/996",
+  "decision_date": "2023-05-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1197551800",
+  "source_id": "1197551800",
+  "source_sha256": "6c726d19ca6a8e03fccfb5acaa21cf96eb90696ffb20f4c8558bc14c48265e0b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1197551800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
