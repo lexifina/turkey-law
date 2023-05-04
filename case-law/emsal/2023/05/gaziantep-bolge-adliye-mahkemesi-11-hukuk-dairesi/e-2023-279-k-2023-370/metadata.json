@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "chamber_as_listed": "Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "esas_no": "2023/279",
+  "karar_no": "2023/370",
+  "decision_date": "2023-05-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=894500500",
+  "source_id": "894500500",
+  "source_sha256": "78dab6d42487494193bf54a1aef2cf4196017ea676a5430e410d72e0914c689a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:894500500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
