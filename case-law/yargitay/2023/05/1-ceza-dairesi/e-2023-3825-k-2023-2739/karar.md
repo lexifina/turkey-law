@@ -1,0 +1,51 @@
+1. Ceza Dairesi 2023/3825 E. , 2023/2739 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KARAR : Şikayetin kabulüne
+
+Silahlı terör örgütüne üye olma suçundan Amasya E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak
+bulunan ...'in, yazdığı mektubun ailesine verilmesi talebinin reddine dair anılan Ceza İnfaz Kurumu İdare ve Gözlem Kurulu Başkanlığının 06.01.2021 tarihli ve 2021/157 sayılı kararına karşı yapılan şikayetin, mektupta yer alan işaretlerin örgütsel haberleşme için kullanılabileceği ve şifreli içerik barındırabileceği, bu nedenle sakıncalı olduğundan bahisle reddine ilişkin Amasya İnfaz Hakimliğinin 04.02.2021 tarihli ve 2021/44 Esas, 2021/308 Karar sayılı kararına karşı yapılan itirazın, mektupta yer
+
+alan şekillerin hat sanatına ilişkin olduğu ve çözümlenmiş bir şifreli içerik tespit edilemediği gerekçesiyle kabulüne ve anılan Hakimlik kararının kaldırılmasına dair mercii Amasya 1. Ağır Ceza Mahkemesinin, 23.03.2021 tarihli ve 2021/150 değişik iş sayılı kararı ile ilgili olarak;
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin birinci fıkrası uyarınca, 13.03.2023 tarihli ve 94660652-105-05-15050-2021-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 06.04.2023 tarihli ve 2023/32668 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü;
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 06.04.2023 tarihli ve 2023/32668 sayılı kanun yararına bozma isteminin;
+“Dosya kapsamına göre, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 68 inci maddesinin üçüncü fıkrasında yer alan, "Kurumun asayiş ve güvenliğini tehlikeye düşüren, görevlileri hedef gösteren, terör ve çıkar amaçlı suç örgütü veya diğer suç örgütleri mensuplarının haberleşmelerine neden olan, kişi veya kuruluşları paniğe yöneltecek yalan ve yanlış bilgileri, tehdit ve hakareti içeren mektup, faks ve telgraflar hükümlüye verilmez. Hükümlü tarafından yazılmış ise gönderilmez." şeklindeki düzenleme ile Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Tüzüğün 123 üncü maddesindeki "(1) Mektup okuma komisyonunca, mahalline gönderilmesi veya hükümlüye verilmesi sakıncalı görülen mektuplar, en geç yirmidört saat içinde disiplin kuruluna verilir. Mektubun disiplin kurulu tarafından kısmen veya tamamen sakıncalı görülmesi hâlinde, mektup aslı çizilmeden veya yok edilmeden şikâyet ve itiraz süresinin sonuna kadar muhafaza edilir. Mektubun kısmen sakıncalı görülmesi hâlinde, aslı idarede tutularak fotokopisinde sakıncalı görülen kısımlar okunmayacak şekilde çizilerek disiplin kurulu kararı ile birlikte ilgilisine tebliğ edilir. Mektubun tamamının sakıncalı görülmesi hâlinde, sadece disiplin kurulu kararı tebliğ edilir. Tebliğ tarihinden itibaren infaz hâkimliğine başvuru için gereken süre beklenir. Bu süre içinde infaz hâkimliğine başvurulmamış ise, disiplin kurulu kararı yerine getirilir. İnfaz hâkimliğine başvurulmuş ise, infaz hâkimliği kararının tebliğinden itibaren itiraz süresi beklenir. İnfaz hâkimliği kararına itiraz edilmemiş ise bu karara göre, itiraz edilmiş ise mahkemenin kararına göre işlem yapılır.
+(2) Hükümlüye yapılacak tebligatta, tebliğ tarihinden itibaren onbeş gün içinde infaz hâkimliğine şikâyet hakkının kullanılmaması veya infaz hâkimliği kararına karşı tebliğ tarihinden itibaren bir hafta içinde ağır ceza mahkemesine itiraz edilmemesi hâlinde, disiplin kurulu kararının kesinleşerek mektubun sakıncalı görülen kısımlarının okunmayacak şekilde çizilerek verileceği veya tamamı sakıncalı görülen mektubun verilmeyeceği bildirilir.
+(3) Kısmen veya tamamen sakıncalı görülen mektuplar, iç hukuk veya uluslararası hukuk yollarına başvuru yapılması durumunda kullanılmak üzere idarece saklanır." düzenleme karşısında, somut olayda hükümlü tarafından Talha Hennep'e gönderilen mektup içeriğinde hat yazısı şekinde anlaşılamayan harf
+
+ve şekillerin bulunduğu, bu hali ile örgütsel emir, iletişim, talimat içeren şifreler içerebileceği hususunda makul şüphe oluşturabileceği gözetilmeden, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin, (1), (2) ve (3) üncü fıkraları;
+(1) Hâkim veya mahkeme tarafından verilen ve istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümde hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirir.
+(2) Yargıtay Cumhuriyet Başsavcısı, bu nedenleri aynen yazarak karar veya hükmün bozulması istemini içeren yazısını Yargıtayın ilgili ceza dairesine verir.
+(3) Yargıtayın ceza dairesi ileri sürülen nedenleri yerinde görürse, karar veya hükmü kanun yararına bozar.
+
+2. 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un Hükümlünün mektup, faks ve telgrafları alma ve gönderme hakkı başlıklı 68 inci maddesi,
+(1) Hükümlü, bu maddede belirlenen kısıtlamalar dışında, kendisine gönderilen mektup, faks ve telgrafları alma ve ücretleri kendisince karşılanmak koşuluyla, gönderme hakkına sahiptir. (Ek cümle:17.6.2021-7328/7 md.) Hükümlü, usul ve esasları Adalet Bakanlığınca belirlenmek suretiyle, gerekli teknik altyapının bulunduğu kurumlarda elektronik yöntemlerle de mektup alıp gönderebilir.
+
+(2) Hükümlü tarafından gönderilen ve kendisine gelen mektup, faks ve telgraflar; mektup okuma komisyonu bulunan kurumlarda bu komisyon, olmayanlarda kurumun en üst amirince denetlenir.
+
+(3) Kurumun asayiş ve güvenliğini tehlikeye düşüren, görevlileri hedef gösteren, terör ve çıkar amaçlı suç örgütü veya diğer suç örgütleri mensuplarının haberleşmelerine neden olan, kişi veya kuruluşları paniğe yöneltecek yalan ve yanlış bilgileri, tehdit ve hakareti içeren mektup, faks ve telgraflar hükümlüye verilmez. Hükümlü tarafından yazılmış ise gönderilmez.
+
+(4) Hükümlü tarafından resmî makamlara veya savunması için avukatına gönderilen mektup, faks ve telgraflar denetime tâbi değildir. (Ek cümle:17.6.2021-7328/7 md.) Bu iletiler, alıcısı dışındaki kişilerin erişimini engelleyici tüm tedbirler alınarak hükümlünün talebine göre posta yoluyla veya elektronik ortamda alıcısına ulaştırılabilir.
+
+(5) (Ek:17.6.2021-7328/7 md.) Kamu düzeninin korunması ile kişi, toplum ve kurum güvenliğinin sağlanması veya suç işlenmesinin önlenmesi amacıyla terör suçları, örgüt kurmak, yönetmek veya örgüte üye olmak suçları ile örgüt faaliyeti kapsamında işlenen suçlardan mahkûm olan veya tehlikeli hâlde bulunan ya da dışarı ile iletişiminin kurum güvenliği açısından tehlikeli olabileceği değerlendirilen hükümlülere gelen veya bu hükümlüler tarafından gönderilen mektup, faks ve telgraflar dijital olarak kaydedilebilir veya fiziki olarak saklanabilir. Bunlar, amacı dışında kullanılamaz, kanunda açıkça belirtilen hâller dışında hiçbir kişi veya kurumla paylaşılamaz, herhangi bir soruşturma veya kovuşturmaya konu edilmemiş ise en geç bir yıl sonunda silinir veya imha edilir. Silme veya imha işlemi Cumhuriyet savcısı tarafından denetlenir. Bu fıkra hükmü dördüncü fıkra bakımından uygulanmaz.
+
+3. Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmeliğin Hükümlünün mektup, faks ve telgrafları alma ve gönderme hakkı başlıklı 76 ncı maddesi;
+(1) Hükümlü, kendisine gönderilen mektup, faks ve telgrafları alma ve ücretleri kendisince karşılanmak koşuluyla, gönderme hakkına sahiptir.(Ek cümle:RG-12.11.2021-31657-CK-4773/29 md.) Hükümlü, usul ve esasları Bakanlıkça belirlenmek suretiyle, gerekli teknik altyapının bulunduğu kurumlarda elektronik yöntemlerle de mektup alıp gönderebilir. (2) Hükümlü tarafından gönderilen ve kendisine gelen mektup, faks ve telgraflar; mektup okuma komisyonu bulunan kurumlarda bu komisyon, olmayanlarda kurumun en üst amirince denetlenir. (3) Kurumun asayiş ve güvenliğini tehlikeye düşüren, görevlileri hedef gösteren, terör ve çıkar amaçlı suç örgütü veya diğer suç örgütleri mensuplarının örgütsel amaçlı olarak haberleşmelerine neden olan, kişi veya kuruluşları paniğe yöneltecek yalan ve yanlış bilgileri, tehdit ve hakareti içeren mektup, faks ve telgraflar hükümlüye verilmez. Hükümlü tarafından yazılmış ise gönderilmez. (4) Hükümlü tarafından resmi makamlara veya savunması için avukatına gönderilen mektup, faks ve telgraflar denetime tâbi değildir. (Ek cümle:RG-12.11.2021-31657-CK-4773/29 md.)Bu iletiler, alıcısı dışındaki kişilerin erişimini engelleyici tüm tedbirler alınarak hükümlünün talebine göre posta yoluyla veya elektronik ortamda alıcısına ulaştırılabilir.Ancak hükümlünün savunması için avukatına gönderilen mektup, faks veya telgraflar 72 nci maddenin üçüncü fıkrasında belirtilen hâllerin gerçekleşmesi hâlinde, bu gönderiler hakkında da 72 nci maddenin üç ilâ dokuzuncu fıkralarında belirtilen esas ve usuller uygulanır.(5) (Ek:RG-12.11.2021-31657-CK-4773/29 md.) Hükümlülere gelen veya hükümlüler tarafından gönderilen mektup, faks ve telgrafların kayıt ve silinmesine ilişkin olarak 5275 sayılı Kanun'un 68 inci maddesinin beşinci fıkrası hükmü uygulanır.
+Şeklinde düzenlenmiştir.
+
+4. Silahlı terör örgütüne üye olma suçundan hükümlü olan ...’in 04.01.2021 tarihinde yazmış olduğu mektubun ekindeki resimde yer alan isim ve arapça harflerin yanında bulunan işaretlerin örgütsel haberleşme için kullanılan şifreler olabileceğinden, örgütsel haberleşmeye engel olmak amacıyla sakıncılı kabul edilerek ailesine verilmediği anlaşılmakla, kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden kanun yararına bozma talebinin kabulüne karar vermek gerekmiştir.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. Amasya 1. Ağır Ceza Mahkemesince verilen 23.03.2021 tarihli ve 2021/150 değişik iş sayılı kararın 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+05.05.2023 tarihinde karar verildi.
