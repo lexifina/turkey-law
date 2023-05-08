@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2023/4542 E. , 2023/6066 K.
+
+"İçtihat Metni"Görevi kötüye kullanmak suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bor 1. Asliye Ceza Mahkemesiyle Kırklareli 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, Kırklareli 5. Asliye Ceza Mahkemesi tarafından usulüne uygun şekilde verilmiş bir birleştirme veya birleştirmeye muvafakat etmeme kararı bulunmadığı, bu itibarla ortada çözümü gereken birleştirme uyuşmazlığının henüz doğmadığı, ayrıca Kırklareli 5. Asliye Ceza Mahkemesinin 13.12.2022 tarih 2021/6 Esas, 2022/597 Karar sayılı kararı ile Uşak 3. Ağır Ceza Mahkemesinin 2022/222 Esas sayılı dosyası ile birleştirme kararı verdiği, anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.05.2023 tarihinde oy birliğiyle karar verildi.
