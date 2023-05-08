@@ -1,0 +1,69 @@
+11. Hukuk Dairesi 2021/8584 E. , 2023/2756 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+SAYISI : 2021/193 Esas, 2021/1712 Karar
+HÜKÜM : Esastan ret
+İLK DERECE MAHKEMESİ : Bursa 2. Asliye Ticaret Mahkemesi
+SAYISI : 2020/77 E., 2020/481 K.
+
+Taraflar arasındaki itirazın iptali davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; taraflar arasındaki kömür satımına ilişkin sözleşmeye istinaden davacının fatura alacağının davalı tarafından ödenmemesi sebebiyle başlatılan icra takibine davalı tarafından itiraz edildiğini ileri sürerek itirazın iptali ile %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde, sözleşmenin ifa yerinin İnegöl olduğunu, Bursa mahkemelerinin bu dava bakımından yetkisiz olduğunu, tarafların uzun yıllar kömür ticareti yaptığını, davacının kömür bedellerinin ödenmediği yönündeki iddialarının gerçeğe aykırı olduğunu, müvekkili tarafından davacı şirketin pazarlama ve tahsilat işleriyle ilgilenen sigortalı çalışanı ...'ya uzun süredir elden çek ve nakit olarak ödemeler yapıldığını, ödemelerin ...'nın imzası alınan defter kayıtları ve beyanları ile sabit olduğunu, ...'nın aldığı ödemelerden çekleri ticari defterlerine ödeme olarak geçtiğini, ancak nakit verilen ödemeleri saymadığını, ödemelerin bu şekilde yapılacağı yönünde bir güven oluştuğunu, taraflar arasında oluşan teamüller dolayısıyla müvekkilinin sürekli ... ile ilişki kurulduğunu, ödemelerin ... tarafından alınıp şirkete yapıldığını, şirket tarafından da ...'nın tahsilat yapmaya yetkilendirildiğini, müvekkilin borçlu olmadığını, kömürlerin ise teslim edilmediğini, ...'nın davaya dahil edilmesini, taraflar arasında yapılan şifahi sözleşmede kömürlerin bedellerinin dolar üzerinden ödendiğini savunarak davanın reddine karar verilmesini istemiştir.
+
+Bursa 2. Asliye Ticaret Mahkemesi'nin 17.03.2017 tarih, 2015/1263 E. ve 2017/374 K. sayılı ilamıyla taraflar arasındaki alacak borç ilişkisinin açıklığa kavuşturulması yönünden taraflara ait ticari defterler ve bağlı kayıtları üzerinde konusunda uzman bir mali müşavir bilirkişi tarafından inceleme yapıldığı, dava konusu alacağın kaynağının ödenmediği iddia edilen faturalar olduğu, davalı tarafın ise iddia edilen borcu ödediğini beyan ettiği, davacı taraf çalışanı ...'nın duruşmada, davacı şirketin sigortalı çalışanı olduğunu, davalıdan nakit ödemeler aldığını, çek olarak aldığı ödemelerin de olduğunu, gösterilen defter fotokopilerindeki imzaların da kendisine ait olduğunu beyan ettiği, davacı tarafından davalı adına düzenlenen ve kayıtlarında mevcut olan toplamı 541,292,55 TL olan faturaların tamamının davalının ticari defterlerinde de kayıtlı olduğu, icra takibi dosyası içerisinde bulunan davacıya ait muavin defterine göre 366.224,75 TL borç miktarı gözüktüğü, davacı tarafa son üç yıllık dönemdeki banka hesap no'ları ve ilgili banka şubelerinden hesapların hareketlerini gösterir ekstreleri sunması için süre verilmesine rağmen sunmadığı, bilirkişi raporunda tarih yönünden benzerlikler gösteren ve yanında imzaların bulunduğu tutar toplamının 371.314,00 TL olduğu, davacı şirket çalışanı ... tarafından elden nakit ödemeler aldığını çek ile de ödeme yapıldığını, defter fotokopilerinde imzaların kendisine ait olduğunu beyan etmekle bu şekilde muavin defterinde belirtilen borç miktarından fazla bir ödeme yapıldığı, davalının davacıya borcunun bulunmadığı gerekçesiyle davanın reddine ve davalının kötüniyet tazminat talebinin reddine karar verilmiş kararın taraf vekillerince istinaf edilmesi üzerine Bölge Adliye Mahkemesince 13.02.2020 tarih, 2017/3915 E. ve 2020/366 K. sayılı ilamıyla somut uyuşmazlıkta, davacı cari borcun ödenmediği iddiasıyla takip başlattığı, davalı müvekkilinin alacağı olan kömürlerin henüz teslim edilmediğini, müvekkilinin iddia edilen borcu ödediğini savunduğu, dosyada mevcut bilirkişi raporuna göre; davacı tarafça düzenlenen tüm faturalar davalı defterinde kayıtlı olmakla bu husus teslime karine teşkil edeceği, davalı taraf, ödeme savunmasında bulunduğundan ödemeye ilişkin iddiasını ispatla yükümlü olduğu, bilirkişi raporuna göre, davacı tarafın usulüne uygun defter kayıtlarına göre davacı davalıdan 95.086,75 TL alacaklı olup davalının ödemeye ilişkin iddiası yönünden kendi defterinde kayıtlı olan tutar davacının ticari defterlerinde kayıtlı olmadığı, davalının ödemelerin davacı şirket çalışanı ...'ya yapıldığını bu hususta taraflar arasında teamül oluştuğunu savunduğu, duruşmada ihbar olunan sıfatı ile dinlenen ... ise nakden ödeme aldığını beyan ettiği, davalının bu husustaki savunmaya dayanak olarak ... tarafından hazırlanmış yazılı belgeleri sunmuş ise de; ilgili belgeler davacı tarafın kayıtlarında yer almayıp ödeme iddiası yönünden ispata elverişli olmadığı, tacir olan davalının, taraflar arasında teamül olduğunu savunmuş ise de; ticari defter kayıtlarında yer alan ödemelere ilişkin dayanak belgeleri, ödeme makbuzlarını ibraz ile yükümlü olduğu, davalının ödeme iddiası yönünden tediye belgesi de sunmadığı dikkate alındığında delil listesinde açıkça yemine dayanmış olmakla yemin delilinin hatırlatılması sureti ile karar verilmesi gerekliyken davanın reddine karar verilmesinin hatalı olduğu gerekçesiyle davacı vekilinin istinaf isteminin kabulüne, davalı vekilinin istinaf sebeplerinin değerlendirilmesine yer olmadığına karar verilmiş, İlk Derece Mahkemesi kararının kaldırılarak dosyanın gönderilmesine karar verilmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla davalı tarafa yemin delilinin hatırlatıldığı, yemin delilini kullanmayacaklarını beyan etmekle birlikte bozma ilamı öncesi alınan ve denetime elverişli olan bilirkişi raporlarında davacı alacağı olarak belirlenen 95.086,75 TL üzerinden (takip tarihine kadar temerrüt faizi talep edemeyeceği dikkate alınarak) davanın kabulüne, icra takip dosyasına yapılan itirazının kısmen iptali ile takibin 95.086,75 TL asıl alacak üzerinden ve bu asıl alacağın takip tarihinden tahsil tarihine kadar işleyecek ticari (reeskont avans) faizi ile (icra gideri, vekalet ücreti de dahil olmak üzere) birlikte devamına, fazlaya ilişkin talebin reddine, alacak likit olduğundan,asıl alacağın % 20'si olan 19.017,35 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine gerekçesiyle davanın reddine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı vekili istinaf dilekçesinde özetle; Mahkemece ihbar olunan ...'nın beyanlarının dikkate alınmadığı, keza duruşmadaki beyanında ödemeleri kendisinin aldığını belirttiğini, ...'nın ticari temsilci gibi hareket edip etmediği hususunun incelenmediğini, ...'nın davacının tüm tahsilatlarını takip ettiğini, davacının ticari defterlerinde bulunan bazı çeklerde davalı cirosundan sonra ...'nın cirosunun bulunduğunu, çeklerin bu kişi tarafından bankaya ibraz edilmesinin ticari temsilci sıfatıyla hareket ettiğini gösterdiğini, yine ... tarafından bankadan tahsil edilen çeklerin de davacı defterlerine işlendiğini , ...'nın sadece bu dosyada değil Bursa 2.Asliye Ticaret Mahkemesinin 2015/1609 E. sayılı dosyasında da aynı şekilde ticari temsilci sıfatıyla hareket ettiğini beyan ettiğini, sadece davalıdan değil davacının tüm müşterilerinden ödemeleri tahsil eden kişi olduğunu, davacının da davalının ...'ya yaptığı ödemeleri ticari defterlerine kaydetmesinin bu durumu bildiğinin ve kabul ettiğini gösterdiğini, davalı tarafından ...'ya yapılan ödemelerin aynı gün içinde şirket banka hesabına geçişlerinin yapıldığını, bu hususta İlk Derece Mahkemesince araştırma yapılmadığını, davacının banka hesaplarının incelenmesi halinde bu ödemelerin ortaya çıkacağını, mahkemece 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 547 ve 551 inci madde hükümleri üzerinde durulup, davalı tarafından ...'ya yapılan ödemelerin davacı şirket adına yapılıp yapılmadığı ve davacı şirketin hesabına girip girmediğinin, ayrıca davacı şirketin dava dışı başka şirketlerle girdiği benzer ticari ilişkilerde dava dışı şirketler tarafından da ... adına yapılan herhangi bir ödemenin davacı şirketçe kabul edilip, hesaba dahil edilip edilmediği hususunun ticari defter ve tüm kayıtları üzerinden inceleme yapılarak karar verilmesi gerekirken, eksik incelemeye dayanarak yemine dayalı şekilde hüküm kurulmasının usul ve yasaya aykırı olduğunu, mahkemece taraflarına yemin deliline ilişkin beyanda bulunmak için süre verilmesinin ve yemin teklifinde bulunmadıkları için davanın kabulüne karar verilmesinin hatalı olduğunu, yemin teklifini ispat yükü kendisine düşen tarafın yapması gerektiğini, davacının dolar kurunda meydana gelen dalgalanmalar sebebiyle yeterince kâr etmediğini düşündüğünden haksız davayı açtığını belirterek İlk Derece Mahkemesi kararının kaldırılarak davanın reddine karar verilmesini istemiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla davalı vekilinin istinaf talebinin ödeme iddiasına dayalı olduğu, davalının davacı çalışanı (aynı zamanda davada ihbar olunan) ...'ya yapılan ödemelerin davacı adına yapıldığını, bu kişinin ticari temsilci durumunda olduğunu, bu nedenle borçlu bulunmadığını iddia ettiği, ancak, Mahkemece bu savunmanın kabulüyle davanın reddine dair verilen ilk karar üzerine Dairece konu etraflıca tartışıldıktan sonra, davalının tediye belgesi ibraz edememiş olması nedeniyle ödeme iddiasının ispatlanamadığı, davalının yemin deliline açıkça dayanmış olması karşısında davalıya bu hakkının hatırlatılması yönünde karar verildiği, bu kabul uyarınca, İlk Derece Mahkemesi tarafından gerekli usul işlemlerinin yapıldığı, davalının yemin hakkını kullanmadığı, buna göre alınan ve denetime elverişli olduğu anlaşılan bilirkişi raporları uyarınca davanın kabulüne karar verildiği, bu kararın yerinde olduğu gerekçesiyle davalı vekilinin istinaf talebinin esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürdüğü sebeplerle Bölge Adliye Mahkemesi kararının bozulmasına karar verilmesini istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, davalının takip konusu faturalara istinaden ödeme iddiasını ispat edip etmediği noktasında toplanmaktadır.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, 2004 sayılı İcra İflas Kanunu'nun 67 nci maddesi.
+
+3. Değerlendirme
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki paragrafın kapsamı dışındaki temyiz itirazları yerinde görülmemiştir
+
+2.Dava, faturaya dayalı alacağın tahsiline yönelik icra takibine itirazın iptali istemine ilişkindir. Taraflar arasında takibe konu malların teslimi konusunda herhangi bir uyuşmazlık bulunmamaktadır, uyuşmazlık ödeme hususundadır. Davalı takibe konu malların bedelini davacı çalışanı ...'ya, dosyaya sunulan bu kişi tarafından imzalanan adi yazılı belgelerle ödediğini, ayrıca bir kısım ödemelerin davacıya çek ile yapıldığını ileri sürmüştür. Mahkemece davalı çalışanı ... ihbar edilen olarak dinlenmiş, ödemelerin kendisine nakit veya çek olarak yapıldığını, nakit ödemeleri bankaya götürüp davacı şirket hesabına yatırdığını beyan etmiştir. Ayrıca davalı vekili, daha önceki faturaya konu malların bedelinin de ...'ya yapıldığını, bu kişiye yapılan ödemelerin kabul edilerek borçtan mahsup edildiğini belirtmiştir. Mahkemece alınan bilirkişi raporları ve yapılan araştırma da yeterli değildir. Mahkemece yapılacak iş taraf defterleri üzerinde inceleme yapılarak uyuşmazlık konusu dönemden önce de davacı tarafından davalı çalışanı ...'ya ödeme yapılıp yapılmadığı, bu ödemelerin borçtan mahsup edilip edilmediği araştırılarak mahsup edilmişse davaya konu malların bedeline ilişkin davacı çalışanına yapılan ödemelerin ve ayrıca davalının çek ile yaptığı ödemelerle ilgili bankaya yapılan ödeme kayıtlarının istenerek varsa bu ödemelerin de davalı borcundan mahsup edilerek sonucuna göre karar vermek gerekir. Mahkemece yetersiz bilirkişi incelemesi ile yazılı şekilde karar verilmesi doğru görülmediği gibi yemin delilinin ispatı hususunda son başvurulacak bir delil olması sebebiyle icapsız yapılan yemine dayalı olarak karar verilmesi de doğru görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+1.Davalı vekilinin bozma kapsamı dışındaki temyiz itirazlarının REDDİNE,
+
+2. Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+3. İlk Derece Mahkemesi kararının BOZULMASINA,
+
+Peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine,
+
+Dosyanın kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+08.05.2023 tarihinde oy birliğiyle karar verildi.
