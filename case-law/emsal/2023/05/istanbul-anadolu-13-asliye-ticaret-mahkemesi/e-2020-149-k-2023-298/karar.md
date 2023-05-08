@@ -1,0 +1,25 @@
+T.C. İstanbul Anadolu 13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/149 Esas
+KARAR NO : 2023/298
+
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 17/01/2020
+KARAR TARİHİ : 08/05/2023
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+
+DAVA:
+Davacı vekili dava dilekçesinde özetle; Müvekkili şirket inşaat sektöründe faaliyet gösteren inşaat kalıp ve iskele imalat ve kiralama işleriyle iştigal eden köklü bir firma olduğunu, müvekkili şirkete ait muhasebe kayıtlarının tutulduğu ---- marka-----seri numaralı hard diskte bulunan verilere 14.12.2019 tarihinde siber korsan saldırı düzenlenmesi nedeniyle 2019 yılı Mayıs, Haziran, Temmuz ve Ağustos ayı dönemlerine ait Yevmiye E Defte---Defteri Kebir E Defter -----dosya kayıtları zarar gördüğünü, işbu hususun ardından derhal lisanslı kuruluşlardan ------müvekkil şirketçe başvuru yapıldığını ve siber saldırı gerçekleşen hard diskte bulunan bu dosyalarla ilgili çalışma yapılması talep edildiğini, talep sonucu yapılan çalışmada dosyaların kalıcı olarak silindiği tespitinin yapıldığını, dosyaların kurtarılması için yetkili şirket tarafından tüm veri kurtarma metotları denendiğini ancak dosyaların kurtarılamayacağı görüldüğü bildirildiğini, 19.10.2019 tarih ve 30923 sayılı Elektronik Defter Genel Tebliği (sıra No: -----)'nde Değişiklik Yapılmasına Dair Tebliğ'in 7.1. Maddesinde "E-DEFTER tutanların VUK Hükümleri içerisinde yer alan "Mücbir Sebep" halleri nedeniyle e- defter ve beratlarına ait kayıtların bozulması, silinmesi, zarar görmesi, veya işlem görememesi ve e-defter ve berat dosyalarının ikincil örneklerinin temin edilemediği hallerde söz konusu durumların öğrenilmesinden itibaren tevsik edici bilgi ve belgeleri ile birlikte 15 gün içerisinde ticari işletmesinin bulunduğu yetkili mahkemesine başvurarak kendisine zayi belgesi verilmesini isteyeceği" belirtildiğini, müvekkili şirkete ait 2019 yılı Mayıs, Haziran, Temmuz ve Ağustos aylarına ait Yevmiye E Defter---- - Defteri Kebir E Defter ---- E-Berat dosya ve kayıtları zarar gördüğünden ve dosyalarında onarım ve bakımında yapılması mümkün bulunmadığı sertifikalı şirket tarafından tespit edildiğinden işbu zarar gören defter ve kayıtlarımız için zayi verilmesine karar verilmesini talep ve dava etmiştir.
+
+CEVAP /TALEP : Talep, HMK'nin 382(2)-e maddesi gereği çekişmesizdir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; TTK'nın 82/7.maddesi uyarınca saklanılması zorunlu olan belge ve defterlere ilişkin zayi belgesi verilmesi talebine ilişkindir. 6102 sayılı TTK'nın 82/7.madde ve fıkrasında "Bir tacirin saklamakla yükümlü olduğu defterler ve belgeler; yangın, su baskını veya yer sarsıntısı gibi bir afet veya hırsızlık sebebiyle ve kanuni saklama süresi içinde zıyaa uğrarsa tacir zıyaı öğrendiği tarihten itibaren onbeş gün içinde ticari işletmesinin bulunduğu yer yetkili mahkemesinden kendisine bir belge verilmesini isteyebilir. Bu dava hasımsız açılır. Mahkeme gerekli gördüğü delillerin toplanmasını da emredebilir. " düzenlemesine yer verilmiştir. Yasal düzenleme dikkate alındığında hangi sebeplerle zayi belgesinin talep edilebileceğinin madde metninde sayıldığı, söz konusu sebeplerin tahdidi olmadığı ancak ziyanın tacirin gerekli dikkat ve özeni göstermemesinden kaynaklı olmaması, tacirin kendisine kusur izafe edilemeyecek olan ve irade dışında meydana gelen olayların gerçekleşmesi, tacirin belgelerini muhafazada gerekli dikkat ve özeni göstermesi gerekmektedir.Tüm dosya kapsamı bir arada değerlendirildiğinde; dava konusu defter ve belgelerin saklama süresi içinde zarar gördüğü, siber saldırı olayının 14.12.2019 tarihinde meydana geldiği, veri kurtarma şirketinin 02.01.2020 kayıt tarihli Ön Teknik Analizinin Neticesinde kurtarma çabalarının sarf edilerek sonuç alınamayacağının öğrenilmesi ile birlikte davanın 17.01.2020 tarihinde süresinde ve hasımsız olarak usulüne uygun olarak açıldığı; buna göre davacı tarafın tüm önlemleri almış olmasına rağmen hacker saldırısına maruz kalmış olduğu anlaşılmakla toplanan tüm deliller göz önüne alınarak 6102 sayılı TTK'nın 82/7.maddesi uyarınca davanın kabulüne karar verilerek aşağıda belirtilen şekilde hüküm kurulmuştur.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile davacı şirkete ait 2019 yılı Mayıs, Haziran, Temmuz ve Ağustos aylarına ait YEVMİYE E DEFTER ------ DEFTERİ KEBİR E DEFTER----- E BERAT dosya ve kayıtları zayi olduğunun tespiti ile davacıya zayi belgesi verilmesine,
+2-Alınması gerekli 179,90 TL harçtan peşin yatırılan 54,40 TL harcın düşümü ile geri kalan 125,5 TL harcın davacı taraftan tahsili ile hazineye İRAD KAYDINA ,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde BIRAKILMASINA,
+4-Davacı tarafça dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde talep halinde yatırana İADESİNE, Dair, davacı vekilinin yüzüne karşı gerekçeli kararın tebliğinden itibaren 2 hafta içinde Mahkememize verilecek dilekçe ile -----Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
