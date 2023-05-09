@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/669 Esas
+KARAR NO : 2023/389
+
+DAVA : Alacak (Vade Farkından Kaynaklanan)
+DAVA TARİHİ : 08/09/2022
+KARAR TARİHİ : 09/05/2023
+
+Mahkememizde görülmekte olan Alacak (Vade Farkından Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkillerinin desteği olan ---- 02.06.2015 tarihinde ---- gelirken 32. Km'de bulunan kavşakta ----- plakalı çekiciye bağlı ----- plakalı yarı römorka arkadan çarpması sonucunda ağır yaralandığını ve kaldırıldığı hastanede vefat ettiğini, kazanın oluşumunda davalı ----- asli kusurlu olduğunu müvekkillerinin ----Asliye Ticaret Mahkemesinde tazminat davası açtıklarını yapılan yargılama neticesinde müvekkillerine lehine tazminata hükmedildiğini davalı yanın işbu tazminatı ödediğini ancak temerrüt tarihinin 01.07.2015 tarihi olduğunu ancak davalının temerrüt tarihinden sonra ödeme yaptığını bu durumun munzam zarara sebebiyet verdiğini beyan ederek şimdilik 10.000,00-TL'nin temerrüt tarihinden (14.08.2022) başlayacak 3095 sayılı kanun m.2/2 uyarınca işleyecek avans faizi ile davalıdan alınarak davacılara ödenmesine karar verilmesini talep ve dava etmiştir.
+
+Davalı vekili cevap dilekçesinde özetle; destekten yoksun kalma kaynaklı tazminat talebi dolayısıyla, davacılara ödeme gerçekleştirildiğini müvekkilinin sorumluluğunun kalmadığını beyan ederek davanın reddini talep etmiştir.Davacı dava dilekçesinde temerrüt faizi ile karşılanmayan munzam zarar talebinde bulunmuştur.Munzam zarar borçlu temerrüde düşmeden borcunu ödemiş olsaydı alacaklının mal varlığının kazanacağı durum ile temerrüt sonucunda ortaya çıkan durum arasındaki farktır. Başka deyişle; temerrüt faizini aşan ve kusur sorumluluğu kurallarına bağlı zarar şekilde tanımlanabilir. Türk Borçlar Kanunun 122. maddesi kapsamında munzam zararın talep edilebilirliği bir şartı da alacaklının mevcut olan zararını açık ve somut bir şekilde ispat etmesi gerekir. Faizi aşan zararın ödenebilmesi için uğranılan zararın varlığı ile miktarının ispatlanması gerekir. Bu açıklamalar ışığında davacının zararını somutlaştırarak zarar iddiasını ispat edecek delilleri ortaya koyması gerekir. Ancak dava dilekçesi ve yargılama aşamasındaki beyanlar uyarınca, sadece ekonomik koşullardaki olumsuzluklar nedeni ile paranın satın alma gücünde meydana gelen azalmanın munzam zararın ispatı için yeterli değildir. Kaldı ki ekonomik olumsuzluklar karine olarak kabul edilip davacıyı somut zarar ispat yükümlülüğünden de kurtarmamaktadır. (Yargıtay Hukuk Genel Kurulunun 29/03/2022 tarih --- Esas------ karar sayılı ilamı da bu yöndedir.) TBK’nın 122. maddesinde karşılanması öngörülen faizi aşan aşkın (munzam) zararın, genel ekonomik olumsuzlukların (ülkede cari enflasyon oranı, yüksek ve değişken döviz kurları, mevduat faizleri, paranın satın alma gücünde meydana gelen azalma) dışında davacının durumuna özgü somut vakıalarla ispatlanması gerekir. Burada kanıtlanacak olgular; ekonomik şartlar sonucu ortaya çıkan olumsuzluklar gibi genel ve soyut hususlardan ziyade geç ödeme nedeniyle davacının kendisinin, şahsen ve somut olarak uğradığı zarardır.---- BAM -----.HD ------)Bu açıklamalar ışığında, davacı tarafın munzam zararını ispat edecek her hangi bir delil ibraz etmediği bu itibarla Türk Borçlar Kanununun 122. maddesinde karşılanması öngörülen faizi aşan zararın, somut ve davacının durumuna özgü, somut vakıalarla ispatlanması gerektiği ancak davacı tarafça somut vakıalara dayanılarak bir zararın gerçekleştiği ileri sürülüp kanıtlanmadığı, bu nedenle davacı tarafından kendi duruma özgü şekilde somut olarak ispat edilememiş olması nedeniyle davanın reddine karar verilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın REDDİNE,
+2-Alınması gereken 179,90 TL maktu karar ve ilam harcının, peşin alınan 170,78 TL harçtan mahsubu ile bakiye 9,12 TL'nin davacıdan tahsili ile hazineyi irat kaydına,
+3-Davalı davada kendisini vekil ile temsil ettirdiğinden karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre hesaplanan 9.200,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+4-Davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+5-Davalı tarafından yapılan bir yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+6-Davacı tarafından yatırılan gider avansından artan kısmın HMK. 333.maddesi gereğince karar kesinleştikten sonra yatırana iadesine,
+7-Dava şartı arabuluculuk kapsamında arabulucu ---- (Sicil no:-----) Hazine tarafından ödenen 1.320,00 TL arabuluculuk ücretinin davacıdan 6831 sayılı Kanun'a göre yargılama gideri olarak tahsili için Hazine'ye müzekkere yazılmasına, Gerekçeli mahkeme kararının taraflara tebliğinden itibaren (2) hafta içerisinde istinaf yolu açık olduğuna dair davacı vekilinin yüzüne karşı, davalı vekilinin yokluğunda verilen karar açıkça okunup usulen anlatıldı.
