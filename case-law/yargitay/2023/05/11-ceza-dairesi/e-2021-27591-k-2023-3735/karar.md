@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/27591 E. , 2023/3735 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜMLER : Mahkûmiyet
+
+İzmir 4. Ağır Ceza Mahkemesinin, 24.01.2011 tarihli ve 2010/90 Esas, 2011/21 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Muhatabın 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 10 uncu maddesine göre bilinen en son adreste tebligat yapılamaması halinde, adres kayıt sisteminde yer alan adres araştırılarak buraya tebligat yapılması, bulunmaması halinde kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan Kanun'un 35 inci maddesine göre tebligat yapılması, daha önce kendisine tebligat yapılan adresin olmaması halinde ise, adres araştırması ile yeni adres tespitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği nazara alındığında, 7201 sayılı Kanun'un 35 inci maddesinin ikinci fıkrasına göre tebliğin usulüne uygun olarak yapılabilmesi için, muhatabın adres kayıt sisteminde yerleşim yeri adresinin tespit edilememesi ve daha önce bildirilen adrese kanunun gösterdiği usullere uygun bir tebligat yapılması gerektiği anlaşılmakla; yokluğunda hüküm kurulan sanığın, 31.05.2010 tarihli sorgusunda bildirdiği, ... Mahallesi, 157. Sokak No:3/4 Buca/İzmir adresine çıkartılan tebligatın iadesi üzerine, tebligat tarihi itibarıyla MERNİS adresi bulunmayan ve daha önce 26.03.2010 tarihinde usulüne uygun şekilde duruşma günü tebliğ edilmiş olunan aynı adrese, 7201 sayılı Kanun'un 35 inci maddesine göre usulüne uygun şekilde 12.04.2011 tarihinde tebliğ edilen karara karşı, karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra 24.07.2019 tarihinde temyiz isteğinde bulunulduğu, hükümlerin, 1412 sayılı Kanun’un 305 inci maddesinin birinci fıkrası gereği re’sen temyize de tabi olmadığı anlaşılmakla, sanık müdafiinin temyiz isteğinin, 1412 sayılı Kanun’un 317 nci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle REDDİNE,
+
+Esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+09.05.2023 tarihinde karar verildi.
