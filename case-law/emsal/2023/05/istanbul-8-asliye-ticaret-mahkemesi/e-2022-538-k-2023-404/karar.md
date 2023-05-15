@@ -1,0 +1,45 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2022/538 Esas
+KARAR NO :2023/404 Karar
+
+DAVA:İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ:15/08/2022
+KARAR TARİHİ:15/05/202
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA :
+Davacı vekili dava dilekçesinde özetle; müvekkili şirket tarafından işletilen otoyoldan, davalının maliki olduğu ... plakalı araçlarıyla ücret ödenmeksizin ihlalli geçişler gerçekleştirdiğini, ihlalli geçişler nedeniyle, doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı para cezasının tahsili amacıyla ....İcra Müdürlüğünün ... esas sayılı dosyası ile icra takibi başlatıldığını, davalı yanca takibe haksız ve yersiz itiraz edildiğini belirterek; itirazın iptali ile takibin devamına, alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmolunmasına, yargılama giderleri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep etmiştir.
+SAVUNMA :
+Davalı yana tebligat yasası hükümlerine uygun şekilde dava dilekçesi ve duruşma günü bildirildiği halde, cevap dilekçesi sunulmamış ve bu nedenle de davacının iddialarını reddetmiş kabul edilmiş ancak davalı- borçlu vekili tarafından .... İcra Müdürlüğünün ... Esas sayılı dosyasına sunulan itiraz dilekçesinde özetle; ödeme emrine, borca, takibe, faiz oranına , faize işlemiş faize ve takibin tüm ferilerine itiraz ederek, takibin durdurulmasına karar verilmesi talep edilmiştir.
+DELİLLER, DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+Dosyada delil olarak; dava dilekçesi ve ekleri, beyan dilekçesi, cevabi yazı içerikleri, .... İcra Müdürlüğünün ... esas sayılı dosyası UYAP mündericatı , bilirkişi raporu ve tüm dosya kapsamı bulunmaktadır.
+Mahkememizde açılan dava öncelikle, görev, yetki, taraf sıfatı ve diğer dava şartları açısından incelenmiş ve mahkememizin görevli ve yetkili olduğu ve ayrıca diğer dava şartlarının da bulunduğu anlaşılmış olduğundan davanın esasına geçilmiştir.
+Dosyamız mündericatında yer alan, .... İcra Müdürlüğünün ... esas sayılı dosyasının incelenmesinde, davacı/alacaklının, davalı/borçlu hakkında, 2.445,00-TL asıl alacağın tahsili için ilamsız icra takibi yaptığı ve davalı/borçlunun süresi içerisinde, borca, faize ve ferilerine itiraz ederek takibi durduğu görülmüştür.
+Dava, davacı şirket tarafından işletilen otoyoldan davalıya ait araçlarlar ile gerçekleştirilen ihlalli geçişler nedeniyle ödenmeyen alacağın tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali ile takibin devamı ve icra inkar tazminatı istemlerine ilişkindir.
+Somut olayda hukuki ihtilafın davacı yanın davalıdan icra takip dosyası kapsamında alacak talep edip edemeyeceği , edebilecekse miktarının ne olduğu noktasında toplandığı anlaşılmıştır.
+Bu bağlamda, dava konusu somut olaya ilişkin olarak, taraflarca sunulan deliller ile başka yerden getirtilmesi gereken tüm deliller toplanmış, gelen yazı cevapları dosyamız içerisine katılmış, ön inceleme duruşması yapılarak tarafların iddia ve savunmaları, uyuşmazlık konusu, tarafların üzerinde anlaştıkları ve anlaşamadıkları hususlar, dava şartlarının bulunup bulunmadığı, ilk itiraz olup olmadığı, tarafların sulh olup olamayacakları ortaya konulmuş ve yargılama ön inceleme duruşmasında tarafların da onay verdikleri uyuşmazlık nitelendirmesi ile sonuçlandırılmış ve ayrıca taraf iddia ve savunmalarının değerlendirilmesi amacıyla dosya bilirkişiye tevdi edilerek raporlar alınmıştır.
+Bilirkişi SMM ... tarafından tanzim edilerek dosyaya sunulan 22/03/2023 tarihli bilirkişi raporunun incelenmesinde özetle; "İhlalli geçiş ücretleri ile 6001 Sayılı Kanunun Md.30/5 gereği 4 kat uygulanan ceza tutarları toplamının 2.445,00 TL olduğu, araçların ihlalli geçiş ücretlerinin , Dosya içerisinde davalıya ödendiğine dair herhangi bir bilgi ve belgenin bulunmadığı, .... İcra Dairesi ... Esas sayılı dosyasında davacı tarafından davalı aleyhine 27.06.2021 tarihli talep ile icra takibi başlatıldığı, buna göre davacı şirketin takip tarihi itibariyle davalı şirketten aşağıda hesaplandığı üzere toplam 2.445,00 TL alacak ile İcra talebinde bulunduğu, Asıl alacak tutarı (Geçiş Ücreti ) — : 489,00-TL,Ceza Tutarı £ 1956,00-TL,Toplam Alacak 2.445,00-TL, Davacı şirket tarafından dosyaya sunulan ihlalli geçiş yapan araçlara ait Detaylı Geçiş Dökümünde davalı şirkete ait listelenen muhtelif plakalı 18 adet ihlalli geçiş kaydının, dosyaya sunulan ihlalli geçişlere ait 18 adet kamera görüntüsü ile eşleşerek Davacı şirketin Davalı şirketten takip tarihi itibari ile 2.445,00 TL (489,00 TL geçiş ücreti * 1.956,00 TL 4 kat ceza ücreti) alacağı olduğu..." şeklinde görüş ve kanaat bildirilmiştir.
+Bilirkişi raporunun denetlenmesinde, raporların hukuki yönleri ayrık olmak üzere, yapılan tespitler bakımından ayrıntılı, gerekçeli ve birbirini tamamlayıcı nitelikte olduğu anlaşıldığından, hükme esas alınmasına karar verilmiştir.
+Tüm bu açıklamalar ışığında, toplanan deliller, alınan bilirkişi raporu ve dosya kapsamı birlikte değerlendirildiğinde;
+Mahkememizce görülüp karara bağlanan davanın, işletme hakkı davacı şirkette bulunan köprü ve otoyollardan ücreti ödenmeden yapılan geçişlere ilişkin geçiş ücreti ve gecikme cezalarının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkin olduğu, uyuşmazlığın ise; davalı adına kayıtlı ... plakalı araçların ihlalli geçiş yapıp yapmadığı ve davalı yanın davacıya dava ve icra takibine konu tutarda borcu bulunup bulunmadığı noktalarında toplandığı, bu bağlamda tüm delillerin toplandığı, gelen yazı cevaplarının dosyamız arasına alındığı, iddia, savunma ve toplanan tüm deliller ile davalı yana ait araçların ihlalli geçişinin olup olmadığı ve bu kapsamda davacı- alacaklının davalı- borçludan, takip tarihi itibariyle takip tutarı kadar alacaklı olup olmadığı ve varsa miktarının tespiti bakımından davacı yanın talep ettiği şekilde bir zararının doğup doğmadığı, doğduysa miktarının ne olduğunun tespiti bakımından bilirkişi incelemesi yaptırılarak rapor alındığı, alınan rapor sonucu, geçiş tarihlerinde davalı adına kayıtlı bulunan plakalı araç ile ihlalli geçişler yapıldığı, ihlalli geçiş ücretlerinin ödendiğine dair herhangi bir kaydın da yer almadığının ayrıca tespit edildiği, bu haliyle yapılan değerlendirmede de davalı yanca geçiş ücretleri ödenmeksizin ihlali geçişler yapıldığı sonuç ve vicdani kanaatine ulaşıldığından; davacının davalıdan, 489,00 TL asıl alacak, 1.956,00 TL ceza tutarı olmak üzere toplam: 2.445,00 TL alacak talep edebileceği ve bu miktarlar üzerinden dava açmakta haklı ve hukuki yararının da bulunduğu anlaşıldığından, davanın kabulüne ve davalı borçlunun .... İcra Müdürlüğü'nün ... Esas sayılı dosyasına yönelik itirazının iptali ile takibin takip talebindeki şartlarla aynen devamına ve ayrıca hüküm altına alınan alacağın likit ve bu yöne ilişkin itirazın da haksız olması karşısında icra inkar tazminatı istem koşullarının oluştuğu sonucuna ve vicdani kanaatine varılarak, hükmolunan alacağın (2.445,00 TL) % 20 si oranında hesaplanan 489,00 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+Davanın KABULÜ ile;
+1-Davalı borçlunun, .... İcra Müdürlüğünün ... esas sayılı takip dosyasına vaki itirazının İPTALİ ile; takibin takip talebindeki şartlarla aynen DEVAMINA,
+-Hükmolunan (2.445,00-TL) alacağın %20'si oranında hesaplanan 489,00-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+2-Alınması gereken 179,70 TL karar ve ilam harcının peşin alınan 80,70 TL nispi harçtan mahsubu ile eksik kalan 99,00 TL harcın davalıdan alınarak Hazineye GELİR KAYDINA,
+-Davacı tarafından ilk dava açılırken yatırılan 80,70- TL harç parasının davalıdan alınarak , davacıya VERİLMESİNE,
+3-Davacı tarafından yapılan yargılama giderlerinden başvuru harcı 80,70 TL, posta gideri ve bilirkişi ücreti gideri 1.114,00 TL olmak üzere toplam: 1.194,70 TL yargılama giderinin davalıdan alınarak, davacıya VERİLMESİNE,
+4-Davacı yan davada kendisini vekille temsil ettirmiş olmakla; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/2 maddesine göre hesaplanan 2.445,00 TL ücreti vekaletin davalıdan alınarak, davacıya VERİLMESİNE,
+5-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 1.560,00-TL arabuluculuk giderinin, davalıdan alınarak HAZİNEYE GELİR KAYDINA,
+6-6100 sayılı kanunun HMK 333. maddesi gereğince; varsa taraflarca yatırılan gider avansı ile varsa delil avasının arta kalan kısmının karar kesinleştiğinde ilgilisine İADESİNE,
+7-HMK Yönetmeliğinin 58/1. maddesi gereğince taraflardan birinin talebi üzerine kararın ve hükmün taraflara tebliğe ÇIKARTILMASINA,
+Dair; davacı vekilinin yüzüne karşı, davalı yanın yokluğunda, dava değeri kesinlik sınırının altında kaldığından HMK'nun 341/2 maddesi uyarınca KESİN olmak üzere karar verildi.15.05.2023
+
+Katip ...
+e-imzalıdır
+
+Hakim ....
+e-imzalıdır
