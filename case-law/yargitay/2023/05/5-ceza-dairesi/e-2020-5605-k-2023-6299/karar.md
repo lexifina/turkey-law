@@ -1,0 +1,20 @@
+5. Ceza Dairesi 2020/5605 E. , 2023/6299 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/4 Esas, 2016/31 Karar
+SUÇ : Denetim görevini ihmal ederek zimmete neden olma
+HÜKÜM : Açıklanması geri bırakılan hükmün açıklanması suretiyle atılı suçtan mahkumiyet
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesince temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrasınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereğince temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Ovacık Cumhuriyet Başsavcılığının, 23.06.2011 tarihli ve 2011/19 Esas, 2011/96 Soruşturma, 2011/11 numaralı İddianamesiyle sanık hakkında denetim görevini ihmal ederek zimmete neden olma suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 251 inci maddesinin ikinci fıkrası uyarınca cezalandırılması, aynı Kanun'un 53 üncü maddesi gereğince hak yoksunluklarına karar verilmesi talebiyle kamu davası açılmıştır.
+2. Ovacık Asliye Ceza Mahkemesinin, 29.05.2012 tarihli ve 2011/12 Esas, 2012/23 sayılı Kararı ile sanığın 5237 sayılı Kanun'un 251 inci maddesinin ikinci fıkrası ve 62 nci maddesi gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına ve 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiş, bu kararın 22.06.2012 tarihinde kesinleşmesini müteakip denetim süresi içinde kasten yeni bir suç işlediğine ilişkin Ovacık Asliye Ceza Mahkemesinin 16.02.2016 tarihli ve 2013/6 Esas sayılı ihbar yazısı üzerine sanık hakkındaki dava dosyasının yeniden ele alındığı anlaşılmıştır.
+3. Ovacık Asliye Ceza Mahkemesinin, 24.03.2016 tarihli ve 2016/4 Esas, 2016/31 sayılı Kararı ile sanık hakkında denetim görevini ihmal ederek zimmete neden olma suçundan açıklanması geri bırakılan hükmün açıklanmasına ve sanığın 5237 sayılı Kanun'un 251 inci maddesinin ikinci fıkrası ve 62 nci maddesi gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 53 üncü maddesinin birinci fıkrası gereğince hak yoksunlukları uygulanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyizi, hakkında verilen hükmün hukuka aykırı olduğuna ilişkindir.
+III. GEREKÇE
+1. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun’un 251 inci maddesinin ikinci fıkrası uyarınca belirlenecek cezanın üst haddine göre aynı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası gereği 8 yıllık olağan, 12 yıllık olağanüstü dava zamanaşımı sürelerinin öngörüldüğü anlaşılmıştır.
+2. Sanığın görev süresinin sonu olan ve son suç tarihi olarak kabulü gereken 01.02.2008 tarihinden temyiz incelemesi tarihine kadar, soruşturma izni ve hükmün açıklanmasının geri bırakılması ile ilgili durma süreleri eklendiğinde dahi 12 yıllık olağanüstü dava zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle Ovacık Asliye Ceza Mahkemesinin, 24.03.2016 tarihli ve 2016/4 Esas, 2016/31 sayılı Kararına yönelik sanığın temyiz isteği yerinde görüldüğünden, hükmün 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,15.05.2023 tarihinde karar verildi.
