@@ -1,0 +1,14 @@
+{
+  "court": "Adana 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Adana 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/61",
+  "karar_no": "2023/203",
+  "decision_date": "2023-05-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1193763900",
+  "source_id": "1193763900",
+  "source_sha256": "ea263a551f747c0d3b061f520718fd1cd8c8851e102f662c624b65a4fffaf4ca",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1193763900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
