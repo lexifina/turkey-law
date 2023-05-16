@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/11568 E. , 2023/2706 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/661 E., 2022/891 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 20.10.2011 tarihi itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 18.11.2014 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanığın gündüz vakti sayılan saat 16.00 sıralarında Çiğli Kipa Alışveriş Merkezine giderek önce sigara standından bir karton sigarayı alıp, daha sonra ... Mağazasının içinden bir hırkayı alıp, dışarı çıkacağı sırada alarmın çalması sonucunda yakalanması şeklinde gerçekleşen olayda, sanığın eylemlerinin 5237 sayılı Türk Ceza Kanunu’nun suç tarihinde yürürlükte bulunan 142/1-b ve 142/1-b, 35. maddelerinde belirtilen hırsızlık suçlarını oluşturduğu, bu suçlar için öngörülen cezaların üst sınırına göre aynı Kanun'un 66/1-e maddesi uyarınca hesaplanan 8 yıllık dava zamanaşımının, 11.10.2007 olan birinci mahkûmiyet tarihi ile 28.11.2022 olan ikinci mahkûmiyet tarihi arasında gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun’un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı Kanun’un 223/8. maddesi gereğince Tebliğname'ye aykırı olarak DÜŞÜRÜLMESİNE, 16.05.2023 tarihinde oy birliğiyle karar verildi.
