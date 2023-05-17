@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 20. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 20. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/646",
+  "karar_no": "2023/406",
+  "decision_date": "2023-05-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=894292700",
+  "source_id": "894292700",
+  "source_sha256": "a95f1bf5b2328aee3d29e0f3bf859bde66dd36a56fe90fb9fc56bcfba1231ecc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:894292700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
