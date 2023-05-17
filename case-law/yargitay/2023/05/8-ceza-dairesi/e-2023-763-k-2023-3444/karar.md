@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2023/763 E. , 2023/3444 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : İftira
+HÜKÜMLER : İstinaf başvurusunun esastan reddi kararı
+
+İstanbul Bölge Adliye Mahkemesi 1.Ceza Dairesinin 15.5.2019 tarihli kararın sanık ... ve sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+1. Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 10.10.2019 tarihli ve 2019/9.MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanık ... müdafinin yüzüne karşı verilen kararı 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 291 inci maddesinin birinci fıkrasında belirlenen kanunî süre içerisinde 27.05.2019 tarihli, temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu; temyiz sebebi bildirilmesine ilişkin şerhli gerekçeli karar tebliğ yapıldığı, sanık müdafinin 26.08.2019 tarihinde vekillikten istifa ettiğini bildirmesi üzerine sanığa gerekçeli kararın tebliği edildiği ancak aynı Kanun’un 295 inci maddesinin birinci fıkrasında öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+
+2. Sanık ... hakkında 5271 sayılı Kanunun 231 inci maddesinin beşinci fıkrası uyarınca iftira suçundan verilen hükmün açıklanmasının geri bırakılması kararının; 5271 sayılı Kanun’un 231 inci maddesinin onikinci fıkrası gereği itiraz yoluna tabi olduğu, temyizinin mümkün olmadığı anlaşılmakla sanığın temyiz isteminin 5320 sayılı Ceza Muhakemesi Kanunu'nun (5320 sayılı Kanun) 8 inci maddesinin birinci fıkrası uyarınca uygulanması gereken 1412 sayılı Kanun'un 317 nci maddesi gereğince REDDİNE, merciide yanılma nedeniyle 5320 sayılı Kanunun 264 üncü maddesi gözetilerek istemin itiraz olarak kabulü ile gereğinin yerine getirilmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Çerkezköy 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.05.2023 tarihinde karar verildi.
