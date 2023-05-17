@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/40404 E. , 2023/3110 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Hükmolunan hürriyeti cezanın süresi yönünden yasal şartları oluşmadığından sanık ... müdafiinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca reddine,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I) Sanıklar ..., ..., ... ve ... hakkında verilen mahkumiyet hükümleri ile sanıklar ..., ..., ..., ..., ... hakkında kurulan beraat hükümleri yönünden;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, sanıklar ..., ..., ... ve ... ile ilgili olarak eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı, sanıklar ..., ..., ..., ... ve ... ile ilgili olarak ise yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığına ilişkin mahkemenin takdir ve değerlendirmesinin ilgili ve yeterli gerekçeyle ortaya konmuş olmasına göre; sanık ... ve sanıklar ..., ..., ..., ... müdafileri ile Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davalarının esastan reddiyle beraat ve mahkumiyet hükümlerinin ONANMASINA,
+II- Sanıklar ..., ... ve ... hakkında kurulan beraat hükümleri yönünden;
+Sanıkların silahlı terör örgütünün hiyerarşik yapısına organik bağla katılıp katılmadıklarına ilişkin maddi gerçeğin şüpheye yer bırakmayacak biçimde ortaya çıkarılması açısından,
+UYAP entegrasyon ekranında sanık ... hakkında FETÖ/PDY terör örgütüne üye olma suçundan yürütülen Ankara Cumhuriyet Başsavcılığının 2022/14052 sayılı ihbar dosyası ile sanık ... hakkında aynı suçtan yürütülen İstanbul Cumhuriyet Başsavcılığının 2023/11499 soruşturma sayılı dosyalarının onaylı bir suretinin istenerek incelenmesi, UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanıklar hakkında herhangi bir beyan yahut bilgi olup olmadığı araştırılıp bulunması halinde temin edilmesi, mahkemece dinlenmiş olmasına rağmen hükme esas alınmayan sanık ... hakkında beyanda bulunan ...’in beyanlarının sanığa okunarak diyeceklerinin sorulması, temyiz aşamasında geldiği anlaşılan sanıklar ... ve ... hakkında beyanları bulunan Abdulrahim Keskin ve Abdullah Soymaz’ın teşhis ve ifade tutanaklarının CMK’nın 217. maddesi uyarınca duruşmada okunup tartışılması,bu kişilerin ve tespit edilmesi halinde diğer tanıkların usulüne uygun olarak tanık sıfatıyla dinlenmelerinden sonra sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, Bölge Adliye Mahkemesi Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükümlerin CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304. maddesinin ikinci fıkrasının a bendi uyarınca dosyanın İstanbul 33. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.05.2023 tarihinde oybirliğiyle karar verildi.
+
+... ... ... ... ...
