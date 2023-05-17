@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2023/372 E. , 2023/3422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, görevi yaptırmamak için direnme, infaz kurumuna veya tutukevine yasak eşya sokmak
+HÜKÜMLER : Mahkûmiyet
+
+Sanık hakkında Perşembe Asliye Ceza Mahkemesinin 14.10.2010 Tarihli kararı ile mala zarar verme, görevi yaptırmamak için direnme, infaz kurumuna veya tutukevine yasak eşya sokmak suçlarından mahkûmiyet kararı verildiği, söz konusu kararın temyiz edilmeden 28.01.2011 tarihinde kesinleştiği, Perşembe Cumhuriyet Başsavcılığı tarafından mahkemesine 12.12.2014 tarihinde tekerrüre ilişkin bölümünün infazının durdurulma talebinde bulunulduğu, mahkemece 09.01.2015 tarihli ek karar ile mükerrirlere özgü infaz rejiminin uygulanmamasına karar verilmesi sonrası Adalet Bakanlığı tarafından kanun yararına bozma talebinde bulunulduğu, Yargıtay 16. Ceza Dairesinin 05.10.2015 tarihli kararı ile Perşembe Asliye Ceza Mahkemesinin kararını kanun yararına bozduğu ve sanık hakkında kurulan hükümden 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 58 inci maddesinin uygulanmasına ilişkin bölümün çıkarılmasına karar vermiştir. Kanun yararına bozma sonrası sanığın temyiz talebine ilişkin 30.09.2022 tarihli ek karar ile talebin reddine karar verilmiş itiraz üzerine 21.11.2022 tarihli ek karar ile sanığın talebinin temyiz mahiyetinde olduğu kabul edilerek dosya dairemize gönderilmiş ise de; sanık hakkında verilen kararın usulüne uygun kesinleşmesi ve yasa yollarının tüketilmesi nedeniyle,
+tekrar incelemeye konu olmayacağı, temyiz isteminin reddi ve itirazın kabulü kararları hukuki değerden yoksun olması nedeniyle dosyanın incelenmeksizin mahalline İADESİNE Oybirliğiyle, 17.05.2023 tarihinde karar verildi.
