@@ -1,0 +1,44 @@
+10. Ceza Dairesi 2023/5723 E. , 2023/4446 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2021/7 E., 2023/10 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Mahkûmiyet
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin, hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Bingöl 1. Ağır Ceza Mahkemesinin, 24.04.2014 tarihli ve 2014/89 Esas, 2014/161 Karar sayılı kararı ile sanıkların uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası ve 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi uyarınca 4 yıl 2 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmalarına ve hak yoksunluklarına karar verilmiştir.
+B. Bingöl 1. Ağır Ceza Mahkemesi kararının, sanıklar müdafileri tarafından temyiz edilmesi üzerine Dairemizin 09.12.2020 tarihli ve 2017/729 Esas, 2020/8832 Karar sayılı kararı ile;
+"Gizli soruşturmacı görevlendirilmesine ilişkin kararın verildiği tarihte yürürlükte bulunan CMK'nın 139. maddesine göre gizli soruşturmacı görevlendirilebilmesi için işlenen suçun kanunda sayılan ve gizli soruşturmacı kullanılabilecek suçlardan olması, suçun işlendiği konusunda somut delillere dayanan kuvvetli şüphe sebeplerinin bulunması, başka yolla delil elde etme imkanının bulunmaması, suçun örgüt faaliyeti çerçevesinde işlenmiş bir suç olması ve yetkili ve görevli mahkemece bir karar verilmesi gerekir.
+Dava konusu suç uyuşturucu madde ticareti yapma suçu olduğu halde, örgüt faaliyeti çerçevesinde işlenen suç olmadığı; zira CMK'nın 139. maddesinin 4. fıkrasına göre örgüt faaliyeti çerçevesinde işlenmeyen suçlarda gizli soruşturmacı görevlendirilemeyeceği; yine CMK'nın "Teknik Araçlarla İzleme" başlıklı 140. maddesindeki düzenlemeye göre, sanıklar hakkında teknik araçlarla izlenmesine ilişkin bir karar bulunmadığı, gizli soruşturmacı görevlendirilmesine ilişkin karara dayanılarak ve CMK'nın 140. maddesi uyarınca ayrıca bir karar alınmadan teknik araçlarla izleme ve görüntüleme ve ses alma işlemi yapıldığı dosya kapsamından anlaşılmıştır.
+Mahkemece suçun sübutu gizli soruşturmacı faaliyetleri ile teknik araçlarla izleme sonucu elde edilen kayıtlara dayandırılmıştır. CMK'nın 217. maddesine göre sanığa atılı suç hukuka uygun şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik araçlarla izleme sonucu elde edilen delile dayanılarak sübuta gidilmesi mümkün değildir.
+1-Dosya içerisinde CMK’nın 140. maddesi uyarınca teknik araçlarla izlemeye ilişkin bir karar bulunmadığı anlaşılmakla; sanıklar hakkında 5271 sayılı CMK’nın 140. maddesi uyarınca teknik araçlarla izlemeye ilişkin verilmiş bir kararın bulunup bulunmadığı, bulunuyor ise hukuki denetime olanak sağlayacak şekilde aslı veya onaylı örneği getirtilerek bu dosya içine konulması; yoksa bu yöntemle elde edilen bilgilerin delil olarak değerlendirilemeyeceğinin gözetilmemesi,
+
+2-Suçun sübutunun tespiti için sanıklardan uyuşturucu madde alma - temin etme eylemini gerçekleştiren gizli soruşturmacılar kolluk görevlisi ise "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabileceklerinden, öncelikle gizli soruşturmacıların adli kolluk görevlisi olup olmadığının sorulması, adli kolluk görevlisi ise CMK'nın 139/3. maddesi hükmü de gözetilerek tanık olarak dinlenilip sonucuna göre karar verilmesi gerektiğinin gözetilmemesi,
+3-Gizli soruşturmacıların adli kolluk görevlisi olmadığının ve teknik araçlarla izlemeye ilişkin bir kararın bulunmadığının tespiti halinde “suçu ve faili belirleme, suçla ilgili delilleri toplama” konusunda faaliyette bulunamayacaklarından bu yöntemle elde edilen bilgilerin delil olarak değerlendirilemeyeceği hususu gözetilerek sanık ...'in beyanları da dikkate alınarak sanık ... hakkında TCK'nın 192/3. maddesinde öngörülen etkin pişmanlık hükmünün uygulanıp uygulanmayacağı tartışılmadan hüküm kurulması,
+4-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+5-... Kriminal Polis Laboratuvarı Müdürlüğü'nce suça konu uyuşturucu maddelerden alınan tanık numunelerin de müsadere edilmesi gerektiğinin gözetilmemesi," nedenleriyle bozulmasına karar verilmiştir.
+C. Bingöl 1. Ağır Ceza Mahkemesinin, 05.01.2023 tarihli ve 2021/7 Esas, 2023/10 Karar sayılı kararı ile sanıkların uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Kanun'un 188 inci maddesinin üçüncü fıkrası, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası ve 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi uyarınca 4 yıl 2 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmalarına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+A. Sanık ... müdafiinin temyiz sebepleri özetle;
+1. Gizli soruşturmacı görevlendirilmesine ilişkin kararın hukuka aykırı olduğuna,
+2. Delillerin hukuka aykırı şekilde toplandığına,
+
+3. Adil yargılanma ilkesinin ihlal edildiğine ilişkindir.
+B. Sanık ... müdafiinin temyiz sebepleri özetle;
+1. Kararın usul ve yasaya aykırı olduğuna,
+2. Gizli soruşturmacı görevlendirilmesine ilişkin kararın hukuka aykırı olduğuna,
+3. Delillerin hukuka aykırı şekilde toplandığına,
+4. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Yargıtay 10. Ceza Dairesinin bozma ilamında belirttiği gerekçelere istinaden, olay günü soruşturma faaliyetini yürüten...ve...od numaralı görevlilerin adli kolluk görevlisi olup olmadıklarının tespiti ayrıca tanık olarak beyanlarının alınması maksadıyla yazılan yazıya verilen cevapta...od numaralı adli kolluk görevlisinin ihraç edildiğinin belirtildiği anlaşıldığından dinlenmesinden vazgeçilmesine karar verilmiştir....kod numaralı personelin adli kolluk görevlisi olduğunun anlaşılması karşısında usulünce tanık sıfatıyla beyanlarının tespit edildiği, buna göre tanığın altında imzasının bulunduğu 11.10.2013 tarihli raporu, çözüm tutanağı içeriğini, kamera görüntülerini, olayı doğruladığı anlaşılmış olup; bahse konu kamera görüntüleri, tutanaklar, gizli soruşturmacı raporları, sanık ...'in ikrar içerir savunması ile tüm dosya kapsamı bir bütün olarak incelendiğinde; sanıkların 11.10.2013 tarihinde fikir ve eylem birliği içerisinde net 1.75 gram gelecek miktarda esrarı 15,00 TL karşılığında adli kolluk görevlilerine sattıkları sabit görülerek sanıkların inkar içerir savunmalarının suçtan kurtulmaya yönelik olduğu kanaatine varılarak itibar edilmemiş ve sanıkların mahkûmiyetlerine karar verilmiştir.
+IV. GEREKÇE
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, adli kolluk görevlisi oldukları anlaşılan gizli soruşturmacıların "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabilecekleri değerlendirilmekle
+
+delillerin hukuka uygun şekilde toplandığı anlaşıldığından, sanıklar müdafilerinin temyiz sebepleri yerinde görülmemiş, hükümlerde hukuka aykırılık tespit edilmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Bingöl 1. Ağır Ceza Mahkemesinin, 05.01.2023 tarihli ve 2021/7 Esas, 2023/10 Karar sayılı kararında sanıklar müdafileri tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden, sanıklar müdafilerinin temyiz sebeplerinin reddiyle, hükümlerin, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+17.05.2023 tarihinde karar verildi.
