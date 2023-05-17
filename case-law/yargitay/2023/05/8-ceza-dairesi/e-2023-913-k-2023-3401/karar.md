@@ -1,0 +1,20 @@
+8. Ceza Dairesi 2023/913 E. , 2023/3401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan usûl hükümlerine göre temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu ve reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Antalya 16. Asliye Ceza Mahkemesinin 09.02.2023 tarihli kararı ile sanık hakkında 6136 sayılı Kanunun 13 üncü maddesinin birinci fıkrası uyarınca 10 ay hapis 500 TL adli para cezası ile mahkumiyetine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi bir nedene dayanmamaktadır.
+
+IV. GEREKÇE
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile; 5271 sayılı Ceza Mahakemesi Kanunu'na 17.10.2019 tarih ve 7188 sayılı Kanun'un 31 inci maddesiyle eklenen geçici 5 inci maddenin (d) bendinde yer alan "...kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "...seri muhakeme usulü..." yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusunda suçun seri muhakeme usûlüne tabii olması karşısında sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250 nci maddesinde düzenlenen seri muhakeme usûlünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığı'na tevdii edilmesinde zorunluluk bulunması gerekmektedir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemi yerinde görüldüğünden sair yönleri incelenmeyen Antalya 16.Asliye Ceza Mahkemesinin, 09.02.2023 tarihli kararının 1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği, Tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.05.2023 tarihinde karar verildi.
