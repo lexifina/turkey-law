@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2023/888",
+  "karar_no": "2023/915",
+  "decision_date": "2023-05-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=895341900",
+  "source_id": "895341900",
+  "source_sha256": "3e3e10f5c48c34263fa7efde91627bc4da8d5f80fecfc6ac3d3e25c09075c2b2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:895341900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
