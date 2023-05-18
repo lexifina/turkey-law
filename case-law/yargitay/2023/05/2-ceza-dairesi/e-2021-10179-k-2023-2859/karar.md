@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2021/10179 E. , 2023/2859 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/1025 E., 2015/165 K.
+SUÇLAR : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkûmiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama, düzeltilerek onama
+
+A. Sanıklar ... Ve ... Hakkında Hırsızlık Suçundan Kurulan Hükümler Yönünden
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanıkların eylemlerine uyan 5237 sayılı Türk Ceza Kanunu'nun 141/1, 143/1. maddelerinde tanımlanan hırsızlık suçu için öngörülen cezanın üst sınırına göre, 5237 sayılı Kanun’un 66/1-e ve 66/4. maddelerinde belirtilen 8 yıllık dava zamanaşımının, 25.02.2015 olan mahkûmiyet tarihinden inceleme tarihine kadar geçmiş bulunması nedeniyle, ... 25. Asliye Ceza Mahkemesinin 25.02.2015 tarihli ve 2014/1025 Esas, 2015/165 Karar sayılı kararına yönelik sanıkların temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321/1. maddesi gereği Tebliğname’ye aykırı olarak, BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi uyarınca sanıklar hakkındaki kamu davalarının 5271 sayılı Kanun’un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle DÜŞMESİNE,
+B. Sanık ... Hakkında Suç Eşyasının Satın Alınması Veya Kabul Edilmesi Suçunda Kurulan Beraate İlişkin Hüküm Yönünden
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun’un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanık müdafii tarafından beraat eden sanık hakkında verilen hükmün yalnızca vekalet ücreti yönünden temyiz edildiği belirlenerek yapılan incelemede;
+Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 14/5. maddesinde yer verilen; “Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir.” şeklindeki düzenleme karşısında, kendisini vekille temsil ettiren sanık lehine vekâlet ücreti ödenmesine karar verilmesi gerektiğinin gözetilmemesi, hukuka aykırı bulunduğundan, ... 25. Asliye Ceza Mahkemesinin 25.02.2015 tarihli ve 2014/1025 Esas, 2015/165 Karar sayılı kararının 1412 sayılı Kanun'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, "Hüküm tarihine göre yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 1.500,00 TL maktu vekalet ücretinin Hazineden alınarak sanık ...'e verilmesine” karar verilmek suretiyle hükmün Tebliğname'ye uygun olarak DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2023 tarihinde oy birliğiyle karar verildi.
