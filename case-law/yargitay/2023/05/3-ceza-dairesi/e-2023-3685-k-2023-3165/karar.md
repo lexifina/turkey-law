@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2023/3685 E. , 2023/3165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+İlk Derece Mahkemesince verilen kararın 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olmadığı, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddine karar verilmesi gerektiği yapılan ön inceleme neticesinde tespit edilmekle,
+İlk Derece Mahkemesi kısa kararının Cumhuriyet savcısının yüzüne karşı verildiği, Cumhuriyet savcısı tarafından yasal süresi içerisinde gerekçesiz süre tutum dilekçesi verildiği, gerekçeli kararın 16.08.2022 tarihinde UYAP üzerinden görüldü ekranına düşmesine karşın o yer Cumhuriyet savcısının gerekçeli temyiz dilekçesini CMK’nın 295/1 inci maddesinde öngörülen yasal süresinden sonra 29.09.2022 tarihinde Temyiz dilekçesini CMK' nın 295 inci maddesi 1 inci fıkrasında öngörülen yasal süresinden sonra 29.09.2022 tarihinde verdiği anlaşılmakla; gerekçe içermeyen ve yasal süresinde verilmeyen o yer Cumhuriyet savcısının temyiz isteminin CMK'nın 298 inci maddesi uyarınca tebliğnameye uygun olarak oy birliği ile REDDİNE ;
+28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8 inci maddesiyle değişik 5271 sayılı Kanun'un 304/2-a maddesi uyarınca dosyanın ... 8. Asliye Ceza Mahkemesi' ne, gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+18.05.2023 tarihinde oy birliğiyle karar verildi.
