@@ -1,0 +1,25 @@
+3. Ceza Dairesi 2022/2145 E. , 2023/3176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği hükmü temyize hak ve yetkisinin bulunduğu, 291 nci maddesinin birinci fıkrası gereği temyiz isteğinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.... 10. Ağır Ceza Mahkemesinin 29.01.2019 tarihli ve 2018/346 Esas, 2019/49 sayılı Kararı ile
+Sanık hakkında silahlı terör örgütüne yardım etme suçundan 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+2.... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 23.01.2020 tarihli ve 2019/474 Esas, 2020/38 sayılı Kararı ile
+Sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 30.12.2021 tarihli, hükmün onanması görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Bölge Adliye Mahkemesi Cumhuriyet Savcısının temyiz istemi; sanığın ... ...'da bulunan hesabının hareketlerine bakıldığında sanığın üzerine atılı suçu işlediğine ve sanık hakkında verilen kararın bozulmasına ilişkindir.
+III. OLAY VE OLGULAR
+A. İlk Derece Mahkemesinin Kabulü
+... 10. Ağır Ceza Mahkemesinin 29.01.2019 tarihli ve 2018/346 Esas, 2019/49 sayılı Kararı ile sanığın ... ... hesap hareketlerinin değerlendirilmesi için ihbarda bulunulması üzerine sanık hakkında soruşturmaya başlandığı, dosyada sanığın örgütle irtibatlı olduğuna dair bir delilin yer almadığı, sanığın örgütle iltisakını gösterir herhangi bir delilin elde edilemediği, sanığın savunmasının aksine örgüt liderinin talimatı ile hareket ettiğine dolayısıyla örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım etme suçunu işlediğine dair mahkumiyetine yetecek düzeyde her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği belirtilerek sanık hakkında beraat kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 23.01.2020 tarihli ve 2019/474 Esas, 2020/38 sayılı Kararı ile Cumhuriyet savcısının istinaf gerekçelerinin yerine görülmediği belirtilerek istinaf başvurusunun esastan reddine karar verilmiştir.
+IV. GEREKÇE
+Oluş, iddia, Mahkeme kabulü, Cumhuriyet savcısının temyizi ve tüm dosya kapsamına göre;
+BDDK'nın 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanun'unun 107 nci maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... ...AŞ'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanık adına kayıtlı banka hesap hareketleri ve sanığın savunmaları birlikte değerlendirildiğinde, sanık tarafından FETÖ/PDY silahlı terör örgütü ile iltisaklı ... ...AŞ'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği, sanığın atılı suçu işlediği hususunda her türlü şüpheden uzak kesin delil bulunmaması karşısında atılı suçun sabit olmadığı gözetilerek; Bölge Adliye Mahkemesinin değerlendirmesinde ve karar gerekçesinde isabetsizlik görülmediğinden verilen beraat hükmünde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 23.01.2020 tarihli ve 2019/474 Esas, 2020/38 sayılı Kararında Cumhuriyet Savcısı tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinini birinci fıkrası uyarınca ... 10. Ağır Ceza Mahkemesine, Yargıtay İlamının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+18.05.2023 tarihinde karar verildi.
