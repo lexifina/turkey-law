@@ -1,0 +1,26 @@
+2. Ceza Dairesi 2023/11733 E. , 2023/2888 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/811 E. 2022/1383 K.
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Sanık hakkında ... Cumhuriyet Başsavcılığının, 13.11.2014 tarih ve 2014/2629 Esas sayılı iddianamesiyle, icra dairesi tarafından yediemin olarak sanığa teslim edilen bir kısım eşyanın satış için gidildiğinde yerinde olmadığı iddiası ile 5237 sayılı Türk Ceza Kanunu'nun 289/1.ve 53. maddeleri uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+2. ... 2. Asliye Ceza Mahkemesinin, 16.02.2016 tarihli ve 2014/485 Esas, 2016/61 Karar sayılı kararı ile sanığın muhafaza görevini kötüye kullanma suçundan 5237 sayılı Kanun’un 289/1, 62, 52, 51. maddeleri uyarınca 2 ay 10 gün erteli hapis ve doğrudan 500.00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+3. Yukarıda anılan kararın sanık müdafi tarafından temyiz edilmesi üzerine Yargıtay 2. Ceza Dairesinin, 07.04.2022 tarih ve 2020/33059 Esas, 2022/6898 Karar sayılı kararıyla; ''Basit yargılama usulünün uygulanıp uygulanmayacağının tartışılması gerekliliği ve sanık hakkında alt sınırdan hapis cezası belirlenmesine rağmen farklı gerekçe gösterilmeden alt sınırdan uzaklaşılarak adli para cezası tayin edilmesi" nedenleriyle bozma kararı verilmiştir.
+4. Bozma üzerine ... 2. Asliye Ceza Mahkemesinin, 01.12.2022 tarihli ve 2022/811 Esas, 2022/1383 Karar sayılı kararı ile sanık hakkında muhafaza görevini kötüye kullanma suçundan 5237 sayılı Kanun’un 289/1, 62, 52, 51. maddeleri ve 1412 sayılı Kanun'un 326/son maddesi uyarınca sonuç olarak 2 ay 10 gün erteli hapis ve doğrudan 80.00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi, sanığın mahcuzu hazır bulundurma zorunluluğunun olmadığına, suçun unsurlarının oluşmadığına, sanık savunmalarına kararda yer verilmediğine ilişkindir
+III. OLAY VE OLGULAR
+1-Haczedilerek sanığa teslim edilen bir kısım eşyanın, satış için gidildiğinde sanık tarafından hazır edilmediği, akıbetininde bilinmediği ayrıca oluşan zararın giderilmediği hususlarının tüm dosya kapsamı ile sabit olduğu Yerel Mahkemece kabul edilmiştir.
+2. Haciz tutanakları, katılan beyanı ve sanık savunması dosyada bulunmaktadır.
+3. Mahkemece, Hukukî Süreç başlığı altında (3) numaralı paragraflarda bilgilerine yer verilen Yargıtay bozma ilâmlarına uyulduğu ve gereğinin yerine getirildiği belirlenmiştir.
+IV. GEREKÇE
+Dosya içerisindeki bilirkişi raporu, haciz tutanağı, ilgili icra dosyaları ve tüm dosya kapsamına göre atılı suçun unsurlarının oluştuğuna dair mahkeme kabulünde bir isabetsizlik bulunmadığı anlaşılmış; yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, sanık müdafiinin yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.Ancak;
+Bozma öncesi yapılan yargılamada, sanığın muhafaza görevini kötüye kullanma suçundan neticeten 2 ay 10 gün hapis cezası ile cezalandırıldığı ve anılan hüküm aleyhine bir temyiz istemi bulunmadığı, sanık hakkında tayin olunan 2 ay 15 gün hapis cezasının 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak gereği sonuç olarak 2 ay 10 gün hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, 2 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmesi hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle ... 2. Asliye Ceza Mahkemesinin, 01.12.2022 tarihli ve 2022/811 Esas, 2022/1383 Karar sayılı kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321. maddesi gereği, BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından "neticeten 2 ay 10 gün hapis ve 80.00 TL adli para cezası ile cezalandırılmasına" ibaresi çıkarılarak yerine ".... sanığın cezasının 2 ay 10 gün hapis ve 80.00 TL adli para cezası üzerinden infazına" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2023 tarihinde oy birliğiyle karar verildi.
