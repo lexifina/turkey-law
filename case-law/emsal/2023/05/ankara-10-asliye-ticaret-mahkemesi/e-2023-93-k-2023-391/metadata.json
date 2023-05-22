@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/93",
+  "karar_no": "2023/391",
+  "decision_date": "2023-05-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=901266500",
+  "source_id": "901266500",
+  "source_sha256": "421c0e09ef03f4c83bcac06ff84bc12a3d9a52962d4643d1cc937edca284917c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:901266500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
