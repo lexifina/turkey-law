@@ -1,0 +1,26 @@
+10. Ceza Dairesi 2022/10233 E. , 2023/4569 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+İNCELEME KONUSU KARAR: Mahkûmiyet
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet
+Başsavcılığı
+
+... 3. Asliye Ceza Mahkemesinin 04.11.2015 tarihli ve 2015/385 Esas, 2015/916 Karar sayılı kararı ile, hükümlü hakkında kullanmak için uyuşturucu madde bulundurma suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası ve 62 nci maddesi uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, cezasının aynı Kanun'un 51 inci maddesi uyarınca ertelenmesine karar verilmiş, hükmün temyiz edilmeksizin 26.11.2015 tarihinde kesinleştirildiği anlaşılmıştır.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 28.04.2022 tarihli ve 2022/1125 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 08.06.2022 tarihli ve KYB-2022/70327 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 08.06.2022 tarihli ve KYB-2022/70327 sayılı kanun yararına bozma isteminin;
+"Kamu davasının açılmasının ertelenmesine dair ... Cumhuriyet Başsavcılığınca verilen 20.10.2014 tarihli kararının sonuç kısmında 5271 sayılı Ceza Muhakemesi Kanun'un 171 inci maddesinin ikinci fıkrası uyarınca karar verildiğinin yazıldığı, ancak söz konusu kararda başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, mercii, başvuru şekli ve kanun yollarına başvurulmadığı takdirde kararın kesinleşeceğinin tereddüde yer vermeyecek şekilde açıkça gösterilmediği gibi, karara karşı başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, mercii, başvuru şekli ve kanun yollarına başvurulmadığı takdirde kararın kesinleşeceğinin açıkça gösterildiği meşruhatlı davetiyenin de sanığa tebliğ edilmediği anlaşılmakla, anılan kararın usulüne uygun tebliğ edilmemekle kesinleşmediği, bu halde sanık hakkında denetim süresinin başlamadığı ve denetim süresi içinde yeniden aynı nitelikte suç işlendiğinden bahisle de kamu davası açılamayacağı, açılan kamu davasının yargılaması sonunda kovuşturma şartı gerçekleşmeyeceği gözetilerek durma kararı verilmesi gerektiği gözetilmeksizin, yazılı şekilde karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+A. 5271 sayılı Kanun’un 309 uncu maddesi uyarınca kanun yararına bozma yoluna, istinaf veya temyiz incelemesinden geçmeden kesinleşen hüküm ve kararlar aleyhine gidilebilir.
+B. 7201 sayılı Tebligat Kanunu’nun 10 uncu maddesinde yer alan, ''(1) Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir. (2) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." şeklindeki düzenleme ile aynı Kanun'un 10 uncu maddesinin ikinci fıkrasında; "Bilinen en son adresin tebligata elverişli
+olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." düzenlemesi ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsendiği dikkate alındığında; tebligatın öncelikle bilinen en son adrese, MERNİS adresi olduğu belirtilmeksizin, 7201 sayılı Kanun'un 21 inci maddesinin birinci fıkrasına göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21 inci maddesinin ikinci fıkrası uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata 7201 sayılı Tebligat Kanunu'nun 23 üncü maddelerinin birinci ve sekizinci fıkraları ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16 ncı maddesinin ikinci fıkrası hükümlerine göre, "Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrasına göre bu adrese yapılması" gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği, somut olayda, kanun yararına bozma incelemesine konu kararın şüphelinin bilinen adresine tebliğe çıkarıldığı, ancak tebligatın 7201 sayılı Kanun'un 21 inci maddesinin ikinci fıkrasına göre yapıldığı, tebligatın usulsüz olması nedeniyle inceleme konusu hükmün kesinleşmediği anlaşılmıştır. Bu nedenle,Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma istemi doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görülmediğinden 5271 sayılı Kanun’un 309 uncu maddesindeki koşulları taşımayan KANUN YARARINA BOZMA İSTEMİNİN oy birliğiyle REDDİNE,
+Dava dosyasının, Mahkemesine sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+22.05.2023 tarihinde karar verildi.
