@@ -1,0 +1,24 @@
+4. Ceza Dairesi 2021/11136 E. , 2023/18674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteminin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemece sanık hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesini birinci ve ikinci fıkraları, 129 uncu maddesinin birinci fıkrası uyarınca 1 ay hapis cezası ile cezalandırılmasına, 5237 sayılı Kanun'un 53 üncü maddesi gereği hak yoksunluklarının uygulanmasına ve aynı Kanun'un 58 inci maddesi gereği cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteminin; savunmasının aksine hatalı olarak hakkında mahkûmiyet kararı verildiği, masum olduğu ve verilen cezayı hak etmediği bu nedenlerle hükmün bozulmasına yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Sanığın şikyetçiye telefon ile mesaj göndermek suretiyle hakaret ettiğinden bahisle cezalandırılması talebi ile açılan kamu davasında; Yerel Mahkemece sanığın ikrarı, şikâyetçi beyanı mesaj tespit tutanağı ile sanığın atılı suçu işlediğinin sabit olduğu kabul edilerek mahkûmiyetine karar verilmiştir.
+IV. GEREKÇE
+Mesaj tespit tutanağı, sanığın ikrarı ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; sanığın atılı suçu işlediğine dair Mahkemenin inanç ve takdirinde hukuka aykırılık bulunmadığı anlaşılmakla bozma sebepleri dışındaki temyiz istemleri ile vesair nedenler yerinde görülmemiştir.
+Ancak;
+1.Sanığın gönderdiği mesaj içeriklerinde Mahkemece kabul edilen hakaret sözlerinin nelerden ibaret olduğu ve bu sözlerin hakaret suçunu oluşturup oluşturmayacağı açıklanıp tartışılmadan ve iddianamede sanık hakkında 5237 sayılı Kanun'un 43 üncü maddesinin uygulanması talep edilmesine rağmen bu hususta bir değerlendirme yapılmadan 5271 sayılı Kanun'un 34 üncü maddesinin birinci fıkrası ve 230 uncu maddesine aykırı olarak yetersiz gerekçeyle hüküm kurulması,
+2. Sanık hakkında tekerrür nedeniyle 5237 sayılı Kanun'un 58 inci maddesinin üçüncü fıkrası gereği zorunlu olarak hapis cezası seçilmiş ise de sanığın lehe hükümlerin uygulanması talebinin, 5237 sayılı Kanun'un 50 nci maddesindeki hapis cezasının adli para cezası dışındaki seçenek yaptırımlara çevrilmesini de kapsadığı ve mükerrir olan sanık hakkında diğer koşulların oluşması halinde, seçenek yaptırımlara karar verilebileceği gözetilmeden ve aynı Kanun'un 62 inci maddesinin ikinci fıkrasında öngörülen, failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususları değerlendirilmeden “sanık ... Kapatılan 3. Sulh Ceza Mahkemesinin 2007/658 Esas, 2009/372 Karar sayılı 10.02.2009 tarihli Yargıtay 4. Ceza dairesince onanarak 28.05.2013 tarihinde kesinleşen ve 27.11.2014 tarihinde infaz edilen 7 ay 15 gün hapis cezasına hükümlü ve mükerrir olduğunda” biçimindeki yasal olmayan gerekçeyle anılan maddelerin uygulanmasına yer olmadığına karar verilmesi,
+3. 7188 sayılı Kanun'un 24 üncü maddesiyle değişik, 5271 sayılı Kanun'un 251 inci maddesinde "Basit Yargılama Usulü" düzenlenmiş olup bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun'a 7188 sayılı Kanun'la eklenen geçici 5 inci maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38 inci maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 sayılı Kanun'un 251 inci maddesinin birinci fıkrası kapsamına giren suç yönünden; Anayasa'nın 38 inci maddesi ile 5237 sayılı Kanun'un 7 inci ve 5271 sayılı Kanun'un 251 inci maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunduğu belirlendiğinden karar bu yönleriyle hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+22.05.2023 tarihinde karar verildi.
