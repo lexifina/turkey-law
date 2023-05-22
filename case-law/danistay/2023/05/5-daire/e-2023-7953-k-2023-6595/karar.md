@@ -1,0 +1,13 @@
+Danıştay 5. Daire Başkanlığı 2023/7953 E. , 2023/6595 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/7953
+Karar No : 2023/6595
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+Davacı … vekili Av. … tarafından, müvekkilinin idare memuru olarak görev yapmakta iken 692 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere Dair Kanun Hükmünde Kararname ile kamu görevine son verilmesinden sonra bu işleme karşı yapılan itirazın reddine ilişkin Olağanüstü Hal İşlemleri İnceleme Komisyonu'nun … tarih ve … sayılı işleminin iptali ile bu işlem nedeniyle yoksun kaldığı tüm özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle Adalet Bakanlığına karşı açılan davada, Ankara 10. İdare Mahkemesinin 01/12/2022 tarih ve E:2022/2586, K:2022/2229 ve Bursa 2. İdare Mahkemesinin 31/03/2023 tarih ve E:2023/484, K:2023/375 sayılı kararları sonucunda anılan Mahkemeler arasında çıkan yetki uyuşmazlığı 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+01/02/2018 tarih ve 7075 sayılı, Olağanüstü Hal İşlemleri İnceleme Komisyonu Kurulması Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesine Dair Kanun'un 1. maddesinde, başka bir idari işlem tesis edilmeksizin doğrudan kanun hükmünde kararname hükümleri ile tesis edilen işlemlere ilişkin başvuruları değerlendirmek ve karara bağlamak üzere Olağanüstü Hal İşlemleri İnceleme Komisyonu kurulduğu belirtilmiş, anılan Kanun'un "Yargı denetimi" başlıklı 11. maddesinin 1. fıkrasında da; "Komisyon kararlarına karşı Hâkimler ve Savcılar Kurulunca belirlenecek Ankara idare mahkemelerinde ilgilinin en son görev yaptığı kurum veya kuruluş aleyhine iptal davası açılabilir." hükmüne yer verilmiştir.
+Uyuşmazlığın, 692 sayılı Kanun Hükmünde Kararname uyarınca kamu görevinden çıkarılan davacının, Olağanüstü Hal İşlemleri İnceleme Komisyonununa yaptığı başvurunun reddine ilişkin işlemden kaynaklanması nedeniyle; davanın görüm ve çözümünün, Hakimler ve Savcılar Kurulu tarafından özel olarak görevli ve yetkili kılınan Ankara İdare Mahkemelerinin yetkisinde olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle, 7075 sayılı, Olağanüstü Hal İşlemleri İnceleme Komisyonu Kurulması Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesine Dair Kanun'un 11/1. maddesi uyarınca dava dosyasının, davayı çözümlemeye görevli ve yetkili olan özel yetkili Ankara İdare Mahkemelerine tevzii yapılmak üzere Ankara İdare Mahkemesine gönderilmesine, kararın Bursa 2. İdare Mahkemesine ve taraflara bildirilmesine, 22/05/2023 tarihinde oybirliğiyle karar verildi.
