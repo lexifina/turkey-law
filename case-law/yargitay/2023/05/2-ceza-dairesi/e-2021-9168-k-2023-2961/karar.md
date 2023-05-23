@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/9168 E. , 2023/2961 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/62 E., 2016/687 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+... 3. Asliye Ceza Mahkemesinin, 16.06.2016 tarihli ve 2016/62 Esas, 2016/687 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres esas alınarak, 7201 sayılı Kanun'un 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi hâlinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, 7201 sayılı Kanun'un 23/1-8 ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkânsızlığı durumunda, tebligatın, 7201 sayılı Tebligat Kanunu’nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, katılan ...'nün yokluğunda verilen hükmün, katılanın doğrudan adres kayıt sisteminde kayıtlı olan adresine MERNİS şerhi yazılarak 7201 sayılı Kanun'un 21/2. maddesine göre yapılan tebliğ işleminin geçersiz olduğu ve UYAP'tan alınan nüfus kayıt örneğine göre katılanın karardan sonra 02.04.2019 tarihinde öldüğü anlaşıldığından; 5271 Ceza Muhakemesi Kanunu'nun 243. maddesi uyarınca katılanın ölmesi nedeniyle katılma hükümsüz kalmış olup, mirasçıların katılanın yasal haklarını takip etmek üzere davaya katılma hakları bulunduğundan, katılanın yasal mirasçıları belirlenerek, katılanın haklarını takip etmek üzere davaya katılma haklarının bulunduğu hususunu içeren açıklamalı davetiye ile gerekçeli kararın yasal mirasçılara tebliğ edilmesi ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmeleri durumunda temyiz dilekçelerinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.05.2023 tarihinde, oy birliğiyle karar verildi.
