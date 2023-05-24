@@ -1,0 +1,29 @@
+Danıştay 5. Daire Başkanlığı 2020/4964 E. , 2023/6888 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2020/4964
+Karar No : 2023/6888
+
+Temyiz İsteminde Bulunan (Davacı): …
+Vekili : Av. …
+
+Karşı Taraf (Davalı) : … Üniversitesi Rektörlüğü / …
+Vekili : Av. …
+
+İstemin Özeti : 692 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun açıklamalı olarak reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Anayasal koşulları bulunmaksızın OHAL KHK’si hükümlerinin uygulanmasının hukuka aykırı olduğu, kamu görevine son verilmesine dayanak KHK’nin Anayasa’da öngörülen şekil şartlarına uygun olmadığı, hakkında genel mevzuat hükümleri yerine OHAL KHK’si hükümleri uygulanarak ve savunma hakkı tanınmadan tesis edilen kamu görevinden çıkarılmasına ilişkin işlemin hukuka aykırı olduğu, terör örgütleriyle ve darbe girişimiyle herhangi bir ilgisinin bulunmadığı, hakkında kesinleşmiş bir mahkumiyet kararının bulunmadığı, masumiyet karinesinin, suç ve cezaların kanuniliği ilkesinin ve Anayasa ile Avrupa İnsan Hakları Sözleşmesi hükümlerinin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi : İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Öte yandan, dava dosyasında yer alan belgeler ve UYAP kayıtlarının incelenmesinden; davacı hakkında silahlı terör örgütüne üye olma suçundan yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile davacının silahlı terör örgütüne üye olma suçundan hapis cezası ile cezalandırılmasına karar verildiği, anılan kararının istinaf incelemesi sonucunda … Bölge Adliye Mahkemesi ... Ceza Dairesinin … tarih ve E:…, K:… sayılı kararında yer alan "Bankasya'da hesabının bulunduğu anlaşılan sanığın, hesap açılış tarihinden itibaren hesap hareketlerini gösterir belgelerin temin edilip, gerekirse bilirkişi incelemesi yaptırılarak hesabın açılış ve kapanış tarihi, örgüt liderinin talimatı doğrultusunda yeni hesap/katılım hesabı açma işlemi yapılıp yapılmadığı, vadesinden önce kapatılan katılım hesabının bulunup bulunmadığı, banka yönetiminin TMSF'ye devir işlemi sonrası hesabın kapatılıp kapatılmadığı veya hesap bakiyesinde önemli bir azalmanın olup olmadığı hususları da değerlendirilerek neticesine göre sanığın yasal durumunun tayin ve taktirinin gerektiğinin gözetilmediği, Hükümden sonra gelen tanık Y.A.'ın beyanlarının CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiisine okunup diyeceklerinin sorulmasının gerektiği, Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin '09/01/2017' yerine '15/07/2016' şeklinde yazıldığı" gerekçeleriyle bozulduğu, bozma sonrası yargılamanın .. Ağır Ceza Mahkemesinin E:...sayılı dosyası üzerinden devam ettiği görülmüş olup, yargılama süreci devam eden ceza davasının davacı aleyhine bir durum olarak değerlendirilmesi masumiyet karinesi gereğince mümkün olmamakla birlikte, ceza mahkemesi kararından bağımsız olarak, ceza yargılaması sırasında elde edilen delillerin, ilgililerin FETÖ/PDY silahlı terör örgütü ile iltisak veya irtibat düzeyinde bir ilişkisinin olup olmadığının belirlenmesi noktasında ayrıca değerlendirilmesi gerektiği açıktır.
+Bu itibarla; davacı hakkında yürütülen yargılamada … Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararında yer alan; ''...sanığın dijital materyalleri üzerinde yapılan bilirkişi incelemesinde ... marka cep telefonunda "var/wireless/library/databases" klasörü altında yer alan "datausage.sqlite" veri tabanı dosya ve uygulama kullanım bilgilerini veren günlük girişlerde bylock isimli örgütsel sohbet uygulamasının paket dosyasına rastlanmış...'' olması; "...Tanik M.F.E. alınan beyanında sanığın fetullahçı yapıyla bağının olduğunu ... [tanık] M.B. tarafından verilen beyanda sanığın örgüt içerisinde sohbetçi olarak faaliyet yürüttüğü..." yolundaki beyan ve tespitler bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, davacının FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 24/05/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
