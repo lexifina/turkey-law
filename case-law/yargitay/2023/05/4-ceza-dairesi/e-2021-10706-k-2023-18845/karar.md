@@ -1,0 +1,22 @@
+4. Ceza Dairesi 2021/10706 E. , 2023/18845 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/512 E., 2015/924 K.
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8 inci maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1- Yerel Mahkemenin 08.09.2011 tarihli kararı ile sanık hakkında görevi yaptırmamak için direnme suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 265 inci maddesinin birinci fıkrası ile 62 nci maddesi uyarınca 5 ay hapis cezası ile cezalandırılmasına, aynı Kanun'un 53 üncü maddesi uyarınca hak yoksunluklarına, hakaret suçundan ise 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi ile 62 nci maddesi uyarınca 6.080,00 TL adli para cezası ile cezalandırılmasına ve hükümlerin açıklanmasının geri bırakılmasına karar verilmiştir.
+2- Kararın 15.09.2011 tarihinde kesinleşmesinden sonra sanığın 15.05.2014 tarihinde kasıtlı suç işlediğinin ihbarı üzerine Mahkeme tarafından yukarıda tarih ve sayısı belirtilen incelemeye konu kararla, açıklanması geri bırakılan hükümler aynen açıklanmıştır.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi, sanığın polisler tarafından darp edilerek hakarete maruz kalan kişi olduğuna, atılı suçları işlemediğine ve sanık hakkındaki cezaların ertelenmesi ya da seçenek yaptırımlara çevrilmesi gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Sanığın, alınan arama kararı uyarınca gelen araçları çevirerek işlem yapan polis memurlarına sinkaflı sözlerle hakaret ettiği, şikayetçi polis memuru ... Y'i darp ettiği ve şikayetçi polis memurlarını tehdit ederek direndiği iddiasıyla açılan davada Mahkeme, iddia, savunma, şikayetçi ve tanıkların beyanları, olay tutanağı, doktor raporları, bilirkişi raporları ile tüm dosya kapsamına göre sanığın hakaret ve görevi yaptırmamak için direnme suçlarından cezalandırılmasına karar vermiştir.
+IV. GEREKÇE
+Hükmün açıklanmasının geri bırakılması kararı verilen sanık hakkında, denetim süresi içinde yeniden suç işlemesi sebebiyle 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca ihbarda bulunulmuş ve karar açıklanmış ise de, ihbarda bulunulan suçların tehdit ve hakaret suçları olması, hakaret suçunun karar tarihi itibariyle uzlaşma kapsamında olmayan 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının birinci cümlesinde düzenlenen tehdit suçu ile birlikte işlenmesi, 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 34 üncü maddesi ile değişik 5271 sayılı Kanun'un 253 üncü maddesinin birinci fıkrasına eklenen (b) bendi uyarınca, 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının birinci cümlesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alınmış olması nedeniyle önceden yapılan uzlaştırma işleminin geçersiz olacağı anlaşılmakla, ihbara konu hakaret ve tehdit suçlarından verilen ilamlar yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı bir suçtan mahkum olup olmadığı tespit edilip, sonucuna göre, açıklanması geri bırakılan hükümlerin açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunduğu belirlendiğinden karar bu yönüyle hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanık ... müdafiinin temyiz isteği yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.05.2023 tarihinde karar verildi.
