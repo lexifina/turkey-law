@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO: 2023/682 Esas
+KARAR NO: 2023/626
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 8. Asliye Ticaret Mahkemesi
+TARİHİ: 05/01/2023
+NUMARASI: 2020/74 Esas, 2023/7 Karar
+DAVA: ALACAK (Hizmet SözleşmesindenKaynaklanan)
+KARAR TARİHİ: 25/05/2023
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili, taraflar arasında düzenlenen sözleşme kapsamında düzenledikleri 16.536,83 TL bedelli habersiz denetim faturası ile 1.072,22 TL bedelli deneti yol ve konaklama masrafı faturasının davalı tarafça ödenmediğini belirterek 17.609,05 TL alacağın fatura tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.Davalı vekili davanın reddini istemiştir.İlk derece mahkemesi, davanın kabulü ile 17.609,05 TL'nin 02/08/2018 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar vermiş, davalı vekili hükmü istinaf etmiştir. 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 41. maddesi ile HMK'nun 341. maddesinin 2. fıkrası değiştirilmek suretiyle 3.000,00 TL'yi geçmeyen mal varlığı davalarına ilişkin kararlar kesin hale getirilmiş ve aynı yasanın 44. maddesi ile HMK'ya eklenen ek madde 1 ile de kesinlik sınırı olan 3.000,00 TL'nin her yıl yeniden değerleme oranında artışa tabi olduğu kabul edilmiştir. Yeniden değerleme sonucunda 2023 yılı için kesinlik sınırı 17.830,00 TL olmuştur.HMK'nun 352. maddesinde; "Bölge adliye mahkemesi hukuk dairesince dosya üzerinde yapılacak ön inceleme sonunda; incelemenin başka bir dairece yapılması gerektiği, kararın kesin olduğu, başvurunun süresi içinde yapılmadığı, başvuru şartlarının yerine getirilmediği, başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle karar verilir. Eksiklik bulunmadığı anlaşılan dosya incelemeye alınır." hükmü gereğince ön inceleme sonucu karar verilecek dosyalara ait şartlar belirtilmiştir. İstinaf kanun yoluna başvuru olanağı bulunmayan kesin nitelikteki kararlara ilişkin olarak HMK'nun 346/1 maddesi uyarınca mahkemesince bir karar verilebileceği gibi Bölge Adliye Mahkemeleri tarafından da istinaf isteminin reddine karar verilebileceği de belirtilmiştir. Bu yasal düzenlemelere göre dava değeri 17.609,05 TL olan davada, hükmedilen miktarın HMK'nun 341. maddesinde belirtilen kesinlik sınırının altında kaldığı, bu kararın istinafı kabil bir karar olmadığı anlaşılmakla karara yönelik istinaf başvurusunun HMK'nun 341. ve 352. maddeleri uyarınca usulden reddine dair aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf kanun yoluna başvuru talebinin, 6100 sayılı Hukuk Muhakemeleri Kanunun 341/2 ve 352/1-b bentleri gereğince miktar yönünden USULDEN REDDİNE, 2-Hüküm tarihinde yürürlükte bulunan 492 sayılı Harçlar Kanununa bağlı tarife gereğince alınması gereken 179,90 TL harçtan davalı tarafından peşin olarak yatırılan 902,15 TL harçtan mahsubu ile bakiye 722,25 TL harcın hüküm kesinleştiğinde ve talep halinde davalıya İADESİNE, 3-Davalı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına, 4-İstinaf incelemesi sırasında duruşma açılmadığından istinaf vekalet ücreti taktirine yer olmadığına, Dosya üzerinden yapılan ön inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 352 ve 362/1a Maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.25/05/2023
