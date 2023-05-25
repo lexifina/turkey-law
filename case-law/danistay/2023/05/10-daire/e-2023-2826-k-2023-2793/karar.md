@@ -1,0 +1,14 @@
+Danıştay 10. Daire Başkanlığı 2023/2826 E. , 2023/2793 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2023/2826
+Karar No : 2023/2793
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+... vekili Av. ... tarafından, müvekkilinin Van Defterdarlığı Muhasebe Müdürlüğünde ...olarak görev yapmakta iken Van Valiliği İl Milli Eğitim Müdürlüğü Maarif Müfettişliği dosyalarında 2019 yılından bu yana yapmış olduğu bilirkişilik görevlendirmelerinden kaynaklı bilirkişi ücretlerinin ödenmesi istemiyle Van Valiliği İl Milli Eğitim Müdürlüğüne yapılan 09/11/2022 tarihli başvurunun zımnen reddine ilişkin işlemin iptali ile hak ettiğini ileri sürdüğü bilirkişilik ücretlerine karşılık fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL'nin enflasyon farkı yansıtılarak yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle ... Valiliğine karşı açılan davada; Van 1. İdare Mahkemesince verilen, uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna ilişkin 06/04/2023 tarih ve E:2023/527, K:2023/633 sayılı karar ile Ankara 25. İdare Mahkemesinin uyuşmazlığın görüm ve çözümünde Van İdare Mahkemesinin yetkili olduğuna ilişkin 09/05/2023 tarih ve E:2023/724, K:2023/662 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı Kanun'un 43. maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinin 1. fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla bu Kanun'da veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması hâlinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari mercinin bulunduğu yerdeki idare mahkemesinin olduğu; 33. maddesinin 3. fıkrasında ise kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin ilgilinin görevli bulunduğu yer idare mahkemesinin yetkili olduğu kural altına alınmıştır.
+Dava dosyasının incelenmesinden; davanın Van Valiliği İl Milli Eğitim Müdürlüğüne yapılan 09/11/2022 tarihli başvurunun zımnen reddi üzerine, bu işlemin iptali ve yoksun kaldığını ileri sürdüğü bilirkişilik ücretine karşılık 100,00 TL'nin enflasyon farkı yansıtılarak yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açıldığı dikkate alındığında, davanın görüm ve çözümünde dava konusu işlemi tesis eden Van Valiliğinin bulunduğu yerdeki idare mahkemesinin yetkili olduğu sonucuna varılmaktadır.
+Açıklanan nedenlerle, davanın görüm ve çözümünde Van İdare Mahkemesinin yetkili olduğuna, dosyanın Van 1. İdare Mahkemesine gönderilmesine, kararın Ankara 25. İdare Mahkemesine ve taraflara bildirilmesine, 25/05/2023 tarihinde oy birliğiyle kesin olarak karar verildi.
