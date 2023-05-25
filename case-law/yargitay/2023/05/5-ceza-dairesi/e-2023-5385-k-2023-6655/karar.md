@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/5385 E. , 2023/6655 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... Kürkçü hakkında yapılan yargılama sırasında; İstanbul 23. Ağır Ceza Mahkemesiyle Hakkari 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 23. Ağır Ceza Mahkemesinin 2022/269 Esas sayılı davası ile Hakkari 2. Ağır Ceza Mahkemesinin 2023/54 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA,
+Hakkari 2. Ağır Ceza Mahkemesinin 20.03.2023 tarih 2023/54 Esas 2023/84 Karar sayılı BİRLEŞTİRME KARARININ oy birliğiyle KALDIRILMASINA,Davaların ayrı ayrı yürütülmesine, 25.05.2023 tarihinde karar verildi.
