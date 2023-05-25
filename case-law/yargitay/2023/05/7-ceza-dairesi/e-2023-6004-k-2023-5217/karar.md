@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2023/6004 E. , 2023/5217 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/55 E., 2022/67 K.
+ŞİKÂYETÇİ : Gümrük İdaresi
+..., ...
+SUÇ : 5015 sayılı Petrol Piyasası Kanunu'na muhalefet
+SUÇ TARİHLERİ : 24.02.2009, 31.08.2009
+HÜKÜM : Zamanaşımı nedeniyle düşme
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Mucur Asliye Ceza Mahkemesinin, 10.02.2022 tarihli ve 2021/55 Esas, 2022/67 Karar sayılı kararının, şikâyetçi Gümrük İdaresi vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+Sanıklara atılı eylemin, suç tarihi ve ele geçen eşyanın niteliği itibarıyla 5015 sayılı Petrol Piyasası Kanunu'na (5015 sayılı Kanun) muhalefet suçunu oluşturduğu cihetle, şikâyetçi Gümrük İdaresinin 5271 sayılı Ceza Muhakemesi Kanunu’nun 237 nci maddesinin birinci fıkrası uyarınca kamu davasında katılan sıfatının bulunmadığı anlaşılmakla, şikâyetçi Gümrük İdaresi vekilinin temyiz isteğinin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 317 nci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+
+Esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+25.05.2023 tarihinde karar verildi.
