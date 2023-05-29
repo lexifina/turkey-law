@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/12409 E. , 2023/6727 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2340 E., 2020/437 K.
+SUÇLAR : Görevi kötüye kullanma, hizmet nedeniyle güveni kötüye kullanma (her iki sanık hakkında)
+HÜKÜMLER : 1) İstanbul 18. Ağır Ceza Mahkemesinin 03.09.2019 tarihli ve 2016/309 Esas, 2019/350 sayılı Kararı ile sanıklara atılı eylemlerin bir bütün olarak görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkumiyet,
+2) İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesinin 04.03.2020 tarihli ve 2019/2340 Esas, 2020/437 sayılı Kararı ile sanıklardan Seçkin Deniz hakkındaki mahkumiyet kararının hüküm fıkrasından çıkartılarak beraatine, Hüseyin Ercüment hakkındaki hapis cezasının adli para cezasına çevrilmesi suretiyle istinaf başvurularının düzeltilerek esastan reddine,
+3) İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesinin 22.07.2020 tarihli ve 2019/2340 Esas, 2020/437 sayılı ek Kararı ile temyiz istemlerinin reddi.
+
+Temyiz incelemesine konu eylemler için dava açan belge olan son soruşturmanın açılmasına dair karardaki kanunî nitelendirmeye, sevk maddelerine, yaptırımı ağır olan suçun sanıklara atılı hizmet nedeniyle güveni kötüye kullanma olmasına, yine sanık ... hakkındaki hükmün Bölge Adliye Mahkemesince değiştirilmiş olmakla temyiz incelemesine tabi olmasına ve katılanlar vekilince bu suçun da temyiz edilmesine göre; Bölge Adliye Mahkemesince kurulan "istinaf başvurularının düzeltilerek esastan reddine dair" hükme ve "temyiz istemlerinin reddine ilişkin" ek Karara yönelik temyiz başvurularının incelenmesine ilişkin görev ve yetkinin, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 09.07.2021 tarihli ve 31536 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 02.07.2021 tarihli ve 2021/211 sayılı kararı uyarınca Yargıtay 11. Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, Oy birliğiyle, 29.05.2023 tarihinde karar verildi.
