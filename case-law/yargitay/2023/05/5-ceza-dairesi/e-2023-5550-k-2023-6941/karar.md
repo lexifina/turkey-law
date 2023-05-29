@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/5550 E. , 2023/6941 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 5. Ağır Ceza Mahkemesiyle Ankara 30. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerilerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 2022/536 Esas sayılı davası ile Ankara 30. Ağır Ceza Mahkemesinin 2020/280 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 02.02.2023 tarih ve 2022/536 Esas, 2023/65 Karar sayılı BİRLEŞTİRME KARARININ oy birliğiyle KALDIRILMASINA, davaların ayrı ayrı YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.05.2023 tarihinde karar verildi.
