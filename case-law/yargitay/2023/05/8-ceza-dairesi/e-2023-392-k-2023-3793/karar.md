@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2023/392 E. , 2023/3793 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Suç Üstlenme
+HÜKÜM : Mahkumiyet
+
+İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 29.06.2020 tarihli ve 2019/1888 Esas, 2020/798 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında, İstanbul Anadolu 50. Asliye Ceza Mahkemesinin, 17.07.2019 tarihli ve 2018/592 Esas, 2019/619 Karar sayılı kararı ile suçluyu kayırma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 283 üncü maddesinin birinci fıkrası maddesi uyarınca kurulan “5 ay” hapis cezası ile mahkûmiyete ilişkin hükmün, Bölge Adliye Mahkemesince kaldırılarak eylemin suç üstlenme suçu olduğunun kabülü ile, 5237 sayılı Kanun'un 270 inci maddesinin birinci fıkrası uyarınca “5 ay” hapis cezası ile mahkûmiyete hükmedilmesi ve bu maddede öngörülen cezanın üst sınırı, mahkûmiyet kararına konu cezanın türü ve miktarı ile bu karara yönelik temyizin niteliği karşısında;
+
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının (b) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı,
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının (d) bendinin ilgili bölümünde yer verilen; “… ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye farklı gerekçe ile oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İstanbul Anadolu 50. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.05.2023 tarihinde karar verildi.
