@@ -1,0 +1,68 @@
+9. Hukuk Dairesi 2023/8264 E. , 2023/7905 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; davacının, davalı ... Bakanlığına bağlı işyerinde hizmet alım sözleşmesi kapsamında çalışmaktayken 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) hükümlerine göre 02.04.2018 tarihinde sürekli işçi kadrosuna geçirildiğini, davalı Bakanlık ile davacı arasında sürekli işçi kadrosuna geçirilirken imzalanan belirsiz süreli ... sözleşmesinde asgari ücretin belirli bir ... fazlasının davacının ücreti olarak öngörüldüğünü, sözleşme hükmüne göre ücretin her yıl asgari ücretin belirli bir ... fazlası olarak belirlenmesi gerekmesine karşın sözleşmeye aykırı olarak davacının ücretinin asgari ücret seviyesine çekilmek ve bu ücrete %4 oranında ücret zammı uygulanmak suretiyle eksik ödeme yapıldığını ileri sürerek davacının eksik ödemeden kaynaklı fark ücret, ikramiye ve ilave tediye alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, kadroya geçiş sonrası Yüksek Hakem Kurulu tarafından karara bağlanan toplu ... sözleşmesi dikkate alınarak ücretin belirlendiğini, hukuka aykırı bir uygulamanın söz konusu olmadığını savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; davacı ile davalı İdare arasında imzalanan belirsiz süreli ... sözleşmesinin 7 nci maddesinde, davacının ücretinin asgari ücretin belirli bir ... fazlası olacağına dair düzenleme olduğundan hareketle belirsiz süreli ... sözleşmesinin ve toplu ... sözleşmesinin ilgili hükümleri uyarınca yapılan hesaplama ve davacı vekilinin ıslah dilekçesi dikkate alınarak davanın kabulüne karar verilmiştir
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı vekili; İlk Derece Mahkemesi kararının usul ve kanuna aykırı olduğunu, davacının ücretinin yasal düzenlemelere uygun şekilde belirlendiğini, toplu ... sözleşmesinde öngörülen zamların uygulandığını ve davacının diğer ücret eklerinden faydalandığını, davacı işçinin fark ücret ya da sair bir alacağının bulunmadığını ve davanın reddi gerektiğini belirterek İlk Derece Mahkemesi kararının ortadan kaldırılması ve davanın reddine karar verilmesi istemi ile istinaf yoluna başvurmuştur.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; taraflar arasında imzalanmış belirsiz süreli ... sözleşmesinin ve uygulanan toplu ... sözleşmesinin ilgili hükümleri dikkate alındığında, İlk Derece Mahkemesi kararının usul ve esas bakımından hukuka uygun olduğu gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili; istinaf dilekçesinde ileri sürülen gerekçeleri tekrar ederek Bölge Adliye Mahkemesi kararının bozularak ortadan kaldırılması ve davanın reddine karar verilmesi istemi ile temyiz yoluna başvurmuştur.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçirilen davacı işçinin, kadroya geçişte düzenlenen belirsiz süreli ... sözleşmesi hükümlerine göre ücretinin tespiti ile buna bağlı olarak hüküm altına alınan fark alacakların hesap yöntemi hususlarındadır.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 370 ve 371 ... maddeleri.
+
+2. 4857 sayılı ... Kanunu'nun 22 ve 34 üncü maddeleri, 696 sayılı KHK ile 375 sayılı Kanun Hükmünde Kararname'ye eklenen geçici 23 üncü madde, 6772 sayılı Devlet ve Ona Bağlı Müesseselerde Çalışan İşçilere İlave Tediye Yapılması ve 6452 Sayılı Kanunla 6212 Sayılı Kanunun 2 nci Maddesinin Kaldırılması Hakkında Kanun'un 1 vd. maddeleri, 6356 sayılı Sendikalar ve Toplu ... Sözleşmesi Kanunu'nun 39 uncu maddesi ile 53 üncü maddesinin ikinci fıkrası, 7036 sayılı ... Mahkemeleri Kanunu'nun 3 üncü maddesi.
+
+3. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 ... maddesinde yer ... sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Dairemiz uygulamasına göre kadroya geçiş sırasında düzenlenen ... sözleşmesinde ücretin sadece asgari ücretin belli bir oranda fazlası yahut geçiş öncesindeki hizmet alım sözleşmesinde öngörülen ücret veya bu ücretin katları olarak belirlenmesi hâlinde, bu ücretin işçinin kadroya geçiş aşamasındaki ilk (...) ücreti olduğu, taraflar arasında sonraki dönemler yönünden işvereni ücret artışı yapmakla yükümlü kılan bir düzenleme olmadığı kabul edilmektedir. Diğer taraftan ... sözleşmesinde ücretin her ay için asgari ücretin belli bir oranda fazlası şeklinde ödeneceğine yönelik hükümler ileriye etkili hükümler olarak değerlendirilmeli, bu hükümlerin sonraki dönemlere ilişkin ücret artışları yönünden işvereni bağlayacağı kabul edilmelidir.
+
+3. Uygulamada da ... sözleşmesinde her ay için asgari ücretin belli bir oranda fazlası şeklinde ücret ödeneceğinin kararlaştırıldığı hâllerde, önce uyuşmazlık konusu dönemdeki asgari ücret oranı dikkate alınarak işçinin alması gereken ücreti belirlenmekte, daha sonra bu ücrete uygulanması gereken zam oranları ilave edilerek sonuca gidilmektedir.
+
+4. 08.09.2021 imza tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu ... sözleşmesinin 33 üncü maddesine göre 01.01.2021 tarihindeki işçi ücretinin en düşük taban ücret olan 136,67 TL'den az olması durumunda, ücretin önce 136,67 TL olan taban ücrete yükseltilerek bundan sonra 01.01.2021-30.....2021 tarihleri arasındaki dönem için öngörülen %12 oranında ücret zammının uygulanması gerekir. Ücretin, ... ... sözleşmesinde kararlaştırılan asgari ücret oranı ile bağlantısının kesilmesi, 2021 yılında ... ... sözleşmesindeki asgari ücret oranının uygulanması ile bulunan tutarın 136,67 TL olan taban ücretin altında kalması hâlinde mümkündür. Aksi hâlde toplu ... sözleşmesinin 33 üncü maddesindeki taban ücrete ilişkin bu düzenlemenin, işçi ücretinin ... ... sözleşmesinde kararlaştırılan asgari ücret oranı ile olan bağlantısını kestiğinden söz edilemeyeceği açıktır.
+
+5. Somut uyuşmazlıkta 01.01.2021 tarihi itibarıyla davacının ... ... sözleşmesi uygulanarak bulunan ücretinin, bir diğer ifadeyle 2021 yılı asgari ücret oranı dikkate alınarak belirlenen ücretinin, toplu ... sözleşmesinde kararlaştırılan taban ücret olan 136,67 TL'den az olduğu, buna göre davacının ücretinin taban ücret olan 136,67 TL olan taban ücrete yükseltilerek bundan sonra 01.01.2021-30.....2021 tarihleri arasındaki dönem için öngörülen %12 oranında ücret zammının ve 01.07.2021-31.12.2021 dönem için öngörülen %5 oranında ücret zammının uygulanması suretiyle ücretin tespit edilmesinde hata yoktur. Ne var ki yukarıda (4) numaralı paragrafta açıklandığı üzere davacının ücretinin 2021 yılında ... ... sözleşmesindeki asgari ücret oranının uygulanması ile bulunan tutarın 136,67 TL olan taban ücretin altında kalması nedeniyle ücretin 136,67 TL olan taban ücrete yükseltilerek ... ... sözleşmesinde kararlaştırılan asgari ücret oranı ile bağlantısının kesildiği gözetilmeksizin 2022 yılı itibarıyla işçiye ödenmesi gereken ücret tespit edilirken 2022 yılı asgari ücretinin belirli bir ... fazlası ücret belirlenerek bundan sonra 2022 yılı için toplu ... sözleşmesinde öngörülen ücret zamlarının uygulanması hatalıdır. Ancak hükme esas alınan bilirkişi raporunda hatalı şekilde tespit edilen ücret esas alınarak yapılan hesaplama incelendiğinde; 01.01.2022 tarihi ve devamı için ücret, ilave tediye ve ikramiye alacaklarına ilişkin bir farkın çıkmadığı anlaşılmaktadır. Dolayısıyla 01.01.2022 tarihi ve sonrası için hüküm altına alınmış bir alacak miktarı bulunmadığından; yukarıda belirtilen hatalı tespit ve hesaplama şekli sonuç itibarıyla bozma sebebi yapılmamıştır.
+
+6. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere ve özellikle yukarıda belirtilen açıklamalara göre usul ve kanuna uygun olup davalı vekili tarafından temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Davalı ... harçtan muaf olduğundan harç alınmasına yer olmadığına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+29.05.2023 tarihinde oy birliğiyle karar verildi.
