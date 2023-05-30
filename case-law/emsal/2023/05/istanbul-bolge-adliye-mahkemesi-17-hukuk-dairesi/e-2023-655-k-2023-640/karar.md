@@ -1,0 +1,20 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO: 2023/655 Esas
+KARAR NO: 2023/640
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 15/03/2023
+NUMARASI: 2023/241 Esas, 2023/256 Karar
+DAVANIN KONUSU: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ: 30/05/2023
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353. maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekilli dava dilekçesi ile; Müvekkilinin Serbest muhasebeci mali müşavir olduğunu, 13/02/2019 tarihi itibariyle davalı şirketin muhasebe ve mali müşavirlik hizmetlerini yürüttüğünü, davalı şirketin hizmet bedelini düzenli ödemediğini, bu nedenle 2021 Eylül ile 2022 Haziran aylarına ait muhasebe hizmet bedeli alacağına ilişkin Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlattığını, davalının takibe itiraz etmesi üzerine takibin durduğunu, müvekkilinin sözleşme kapsamında edimini ifa ettiğini, davalının ise borcunu ödemediğini belirterek itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
+İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; davanın nitelik olarak mutlak ticari davalardan olmadığı, davacının mali müşavir olduğu, mali müşavirlerin tacir olmadıkları, uyuşmazlığın hizmet ilişkisinden kaynaklandığı, davanın nitelik olarak nispi ticari dava türüne de girmediği, uyuşmazlığın Asliye Hukuk Mahkemeleri görev alanına girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+İSTİNAF SEBEPLERİ: Karar, davalı vekili tarafından yasal süresi içerisinde istinaf edilmiştir.Davalı vekili istinaf dilekçesinde; her iki tarafın ticari işletmesinden kaynaklı davalara bakma görevinin ticaret mahkemesine ait olduğunu, dosyada her iki tarafında tacir olduğunu, bu sebeple mahkeme kararının usul ve yasaya aykırı olduğunu iddia ederek ilk derece mahkemesi kararının kaldırılmasını talep ve istinaf etmiştir.
+DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME:Dava, icra takibine vaki itirazın İİK'nun 67.maddesi gereğince iptali ile takibin devamına ve icra inkar tazminatı istemine ilişkindir. Davacı tarafından Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında 11.800,01 TL üzerinden davalı aleyhine icra takibi başlatılmış, davalının itirazı üzerine takibin durmasına karar verilmiştir. Davacı, dava değerini 11.800,00 TL göstererek bu miktar üzerinden harcın ikmali ile itirazın iptalini talep etmiş, yapılan yargılama sonunda mahkemenin görevsiz olması sebebiyle davanın usulden reddine karar verilmiştir.Bu karara karşı davalı taraf istinaf kanun yoluna başvurmuştur. HMK'nın 341/2 maddesi gereğince miktar veya değeri 3.000,00 TL'yi geçmeyen mal varlığı davalarına ilişkin kararlar kesindir. Bu miktar, yeniden değerleme oranı ile hüküm tarihi olan 2023 yılı itibariyle 17.830,00 TL'ye ulaşmıştır. HMK'nın 346. Maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi bu konuda olumlu yada olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1. Maddesi gereğince istinaf mahkemesince de karar verilmesi mümkündür.Bu yasal düzenlemeler karşısında, kanun yoluna başvuru konusu edilen kararın, karar tarihi itibariyle istinaf kanun yoluna başvuran davalı yönünden kesin nitelikte olması nedeniyle davalının istinaf başvurusunun usulden reddine dair aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf kanun yoluna başvuru talebinin, 6100 sayılı Hukuk Muhakemeleri Kanunun 341/2 ve 352/1-b bentleri gereğince miktar yönünden USULDEN REDDİNE,2- İstinaf harçları peşin yatırıldığından yeniden harç alınmasına yer olmadığına,3-Davalı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,Dosya üzerinden yapılan ön inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 352 ve 362/1a Maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.30/05/2023
