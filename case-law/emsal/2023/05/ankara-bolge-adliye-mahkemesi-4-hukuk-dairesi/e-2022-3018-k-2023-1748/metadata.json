@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2022/3018",
+  "karar_no": "2023/1748",
+  "decision_date": "2023-05-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=898878900",
+  "source_id": "898878900",
+  "source_sha256": "d67baa440fe75fa98a3ff976b266f9615d0ae455f12e8223c6de46d4b3f55a0b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:898878900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
