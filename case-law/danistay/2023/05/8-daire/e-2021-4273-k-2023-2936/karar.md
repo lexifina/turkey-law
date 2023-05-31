@@ -1,0 +1,40 @@
+Danıştay 8. Daire Başkanlığı 2021/4273 E. , 2023/2936 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2021/4273
+Karar No : 2023/2936
+
+TEMYİZ EDEN (DAVALI) : … Genel Müdürlüğü
+VEKİLİ : Av…
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av…
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Polis Amirleri Eğitim Merkezi Müdürlüğüne geçici kaydı yapılan davacı tarafından, Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinin (ETSŞY) Ek-3-12-A maddesinde öngörülen sağlık şartlarını taşımadığından bahisle Eğitim Merkezinden ilişiğinin kesilmesine ilişkin 23/02/2020 tarihli işlemin iptaline karar verilmesi istenilmektedir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacının Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde öngörülen sağlık şartlarını taşıyıp taşımadığının tespiti ve uyuşmazlığın çözümü teknik bilgiyi gerektirdiğinden, Ankara Şehir Hastanesine sevk edilerek sözkonusu Yönetmelik hükümleri dikkate alınarak yapılacak muayene ve tetkikler sonucu PAEM öğrencisi olup olamayacağının tespitine ilişkin verilecek raporun gönderilmesinin istenildiği, adı geçen hastane tarafından düzenlenen … tarih ve … sayılı sağlık kurulu raporunda, "Deri ve Zührevi Hastalıkları" hanesinde "hastada daha önce aloepsi areata varmış ancak mevcutta lezyon yok hastalığı geçmiş, PAEM olur", "Karar" hanesinde, "ETSŞY EK-3-12-A'ya uyar. PAEM öğrencisi olur." şeklinde karar verildiğinin görüldüğü, bu durumda, hakem hastane olarak belirlenen Ankara Şehir Hastanesince düzenlenen sağlık kurulu raporuna göre, sağlık şartları yönünden Polis Amirleri Eğitim Merkezi öğrencisi olmasını engelleyen herhangi bir durumu bulunmadığı anlaşılan davacının, Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinin Ek-3-12-A maddesi uyarınca Polis Amirleri Eğitim Merkezi'nden ilişiğinin kesilmesi yolunda tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu, ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davalı İdare tarafından, davacı hakkında aldırılan sağlık kurulu raporunda "aloepsi areata" tanısına yer verilerek davacının okul öğrencisi olamayacağı yönünde belirleme yapılması üzerine ilişiğinin kesildiği, dava konusu işlemin mevzuata uygun olarak tesis edildiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle,
+1. Temyiz isteminin reddine,
+2. … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, posta gideri avansından artan tutarın Mahkeme tarafından iadesine,
+4. 2577 sayılı Kanunun 50. maddesi uyarınca onama kararının taraflara tebliğini ve bir örneğinin de belirtilen Bölge İdare Mahkemesine gönderilmesini teminen dosyanın İdare Mahkemesine gönderilmesine,
+5. Kesin olarak, 31/05/2023 tarihinde oybirliği ile karar verildi.
