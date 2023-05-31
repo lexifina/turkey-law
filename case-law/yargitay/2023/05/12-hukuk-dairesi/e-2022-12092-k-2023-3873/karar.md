@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2022/12092 E. , 2023/3873 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+7251 sayılı Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik yapılması Hakkında Kanunun 29. maddesinde; “ 6100 Sayılı Kanununu 310 uncu maddesine aşağıdaki fıkralar eklenmiştir.
+(2) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir.
+(3) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesine yer verilmiştir.
+Ankara 7. İcra Hukuk Mahkemesinin 02.06.2022 tarihli 2021/673 Esas ve 2022/355 Karar sayılı kararına karşı borçlu vekili tarafından istinaf kanun yoluna başvurulduktan sonra vekaletnamesinde davadan feragat yetkisi bulunan borçlu vekilinin Uyaptan gönderdiği 21.07.2022 havale tarihli dilekçesi ile davadan ve istinaf kanun yolu başvurusundan feragat ettiği anlaşılmıştır.
+HGK'nın 20.09.1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere öncelikle davadan feragat hakkında HMK'nın 310/2 maddesi uyarınca İlk Derece Mahkemesince ek karar verilmesi gerektiğinden Bölge Adliye Mahkemesi kararının kaldırılması ve dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Yukarıda yazılı nedenlerle Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesinin 13.09.2022 tarih ve 2022/1711 Esas, 2022/1486 Karar nolu kararının kaldırılmasına, borçlunun davadan feragati hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/2. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 31.05.2023 tarihinde oy birliğiyle karar verildi.
