@@ -1,0 +1,42 @@
+10. Ceza Dairesi 2023/5942 E. , 2023/4977 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/620 E., 2022/662 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Batman Cumhuriyet Başsavcılığının 06.10.2010 tarihli iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası, 58 inci maddesi ve 54 üncü maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+2. Batman 1. Sulh Ceza Mahkemesinin, 16.11.2011 tarihli ve 2010/1343 Esas, 2011/768 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurmak suçundan, karar tarihinde yürürlükte bulunan 5560 sayılı Kanun ile değişik 5237 sayılı Kanun’un 191 inci maddesinin ikinci fıkrası gereği tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilmiştir. Kararın 13.11.2009 tarihinde itiraz edilmeksizin kesinleşmesi üzerine, tedavi ve denetimli serbestlik tedbirinin infazı için dosya Denetimli Serbestlik Müdürlüğüne gönderilmiştir.
+
+3. Batman 1. Sulh Ceza Mahkemesinin, 22.05.2012 tarihli ve 2010/1343 Esas, 2011/768 Karar sayılı Ek kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, lehine olan 5560 sayılı Kanun ile değişik 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 inci maddesi ve 53 üncü maddesi uyarınca hükmedilen 10 ay hapis cezası ile hak yoksunluğuna karar verilmiştir.
+4. Batman 1. Sulh Ceza Mahkemesinin, 22.05.2012 tarihli ve 2010/1343 Esas, 2011/768 Karar sayılı Ek kararının sanık tarafından temyizi üzerine Yargıtay 9. Ceza Dairesinin 23.12.2016 tarihli ve 2015/14810 Esas, 2016/1649 Karar sayılı kararı ile; "Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlememiş ise, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+
+b) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunması," nedeniyle bozulmasına karar verilmiştir.
+5. Batman 4. Asliye Ceza Mahkemesinin, 21.11.2017 tarihli ve 2016/238 Esas, 2017/498 Karar sayılı kararı ile bozmaya uyularak, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 6545 sayılı Kanun'un 85 inci maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin 2. fıkrası çerçevesinde suç tarihi itibarıyla lehine olan 5560 sayılı Kanun ile değişik 5237 sayılı Kanun’un 191 inci birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi ve 53 üncü maddesi uyarınca takdir edilen 10 ay hapis cezası ile hak yoksunluğuna dair hükmün açıklanmasının geri bırakılması uygulanmasına karar verilmiştir. Karar 10.04.2018 tarihinde itiraz edilmeksizin kesinleşmiştir.
+6. Sanığın denetim süresi içinde 07.08.2018 tarihinde işlediği "başkalarına ait kimlik veya kimlik bilgilerini kullanma ve resmi belgede sahtecilik" suçundan ... 32. Asliye Ceza Mahkemesince 16.06.2021 tarihli ve 2020/409 Esas, 2021/641 Karar sayılı mahkûmiyet kararının 19.07.2021 tarihinde kesinleştiğinin ihbar olunması üzerine dosya yeniden ele alınarak yapılan yargılama sonucunda, Batman 4. Asliye Ceza Mahkemesinin, 25.10.2012 tarihli ve 2021/620 Esas, 2022/662 Karar sayılı kararı ile 5271 sayılı Kanun'un 231 inci maddesinin onbirinci fıkrası uyarınca hüküm açıklanarak, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan lehine olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi uyarınca 10 ay hapis cezasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri, olayın gerçekleştiği tarihte uyuşturucu madde kullandığına ancak artık kullanmadığına, pişman olduğuna ilişkindir.
+III. OLAY VE OLGULAR
+Mahkemece, sanığın üst aramasında ele geçirilen uyuşturucu maddeyi kullanmak için bulundurduğu, duruşmadaki beyanında içmek amacıyla satın aldığını ve kullandığını ifade ettiği, sanığın üzerine atılı
+
+suçu işlediği anlaşılmakla, bozma kararına uyularak hükmün açıklanmasının geri bırakılmasına karar verildiği, 07.08.2018 tarihinde yeniden suç işlediğinin anlaşıldığı bu sebeple sanık hakkında daha önceden verilen açıklanmasının geri bırakılması kararının açıklanmasına sanığın mahkûmiyetine karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+Batman 4. Asliye Ceza Mahkemesinin, 21.11.2017 tarihli ve 2016/238 Esas, 2017/498 Karar sayılı kararı ile bozmaya uyularak sanık hakkında hükmedilen hükmün açıklanmasının geri bırakılması kararının, 6545 sayılı Kanun'un 68 inci maddesi ile değiştirilen 5237 sayılı Kanun’un 191 inci maddesi ve aynı Kanun'un 85 inci maddesi ile 5320 sayılı Kanun'a eklenen geçici 7 nci maddenin ikinci fıkrası uyarınca, 191 inci madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına" dair kararın yapılan incelemede;
+Sanık hakkında 6545 sayılı Kanun'un 68. maddesi ile değişik 5237 sayılı Kanun'un 191 inci maddesi ve aynı Kanun'un 85 inci maddesi ile eklenen 5320 sayılı Kanun'un geçici 7 nci maddesinin ikinci fıkrası uyarınca, 5237 sayılı Kanun'un 191 inci maddesi hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına” karar verildiği için, bu durumda, uyuşturucu madde kullanma suçları için özel bir düzenleme olması nedeniyle, aynı Kanun'un dördüncü fıkrasında belirtildiği üzere;
+Sanığın erteleme süresi zarfında;
+a) Kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi,
+b) Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması,
+c) Uyuşturucu veya uyarıcı madde kullanması,
+Hâllerinde hakkındaki hükmün açıklanabileceği gözetilmeden, denetim süresi içerisinde işlediği "başkalarına ait kimlik veya kimlik bilgilerini kullanma ve resmi belgede sahtecilik" suçundan verilen mahkûmiyet hükmünün kesinleştiği gerekçesiyle, şartları oluşmadan hükmün açıklanmasında hukuka aykırılık görülmüştür.
+
+V. KARAR
+Başkaca yönleri incelenmeyen Batman 4. Asliye Ceza Mahkemesinin, 25.10.2012 tarihli ve 2021/620 Esas, 2022/662 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+31.05.2023 tarihinde karar verildi.
