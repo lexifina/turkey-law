@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2023/1428",
+  "karar_no": "2023/1264",
+  "decision_date": "2023-06-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=898320500",
+  "source_id": "898320500",
+  "source_sha256": "4c42d0da575671a52bb58eb68e7ca77f56478dae8c81db03d42895d4ef958966",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:898320500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
