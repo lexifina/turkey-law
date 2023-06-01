@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Gaziantep 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/365",
+  "karar_no": "2023/229",
+  "decision_date": "2023-06-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=975404700",
+  "source_id": "975404700",
+  "source_sha256": "791f2dc6415f86da01504dd4c972cd3594f317724d7884fd7f2fa5f6b13df5d4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:975404700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
