@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2022/11011 E. , 2023/7018 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : Hazine, ...
+SUÇLAR : Nitelikli zimmet, resmi belgede sahtecilik
+HÜKÜMLER : Eylemlerin müteselsilen ihtilasen zimmet suçunu oluşturduğu kabulüyle mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıkların oluşa uygun olarak sübutu kabul edilen eylemlerinin suç tarihleri itibarıyla isabetli şekilde lehe olarak değerlendirilen 765 sayılı Türk Ceza Kanunu’nun (765 sayılı Kanun) 202 nci maddesinin ikinci fıkrasında düzenlenen nitelikli zimmet suçunu oluşturduğu, bu suçun anılan maddede öngörülen cezasının üst sınırı itibarıyla 765 sayılı Kanun’un 102 nci ve 104 üncü maddelerinin ikinci fıkralarında belirtilen 15 yıllık olağan, 22 yıl 6 aylık olağanüstü dava zamanaşımı sürelerine tabi olduğu, sanıklardan ... yönünden 03.12.1999, ... yönünden 14.05.1999 ve Şakir yönünden 15.06.1998 olan son suç tarihleri ile hüküm tarihi arasında olağanüstü dava zamanaşımı süresinin gerçekleştiği ve sanıklar haklarındaki kamu davalarının ayrı ayrı düşmesine karar verilmesi gerektiği gözetilmeden yargılamaya devamla yazılı şekilde hükümler kurulması, kanuna aykırı, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5237 sayılı Türk Ceza Kanunu’nun 7 nci maddesinin ikinci fıkrası ile 5320 sayılı Kanun'un 8 inci maddesinin birinci fıkrası da gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 321 inci maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı Kanun’un 322 nci maddesinin birinci fıkrası ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223 üncü maddesinin sekizinci fıkrası gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 01.06.2023 tarihinde oy birliğiyle karar verildi.
