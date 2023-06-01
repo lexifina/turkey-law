@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2020/21846 E. , 2023/5043 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/321 E., 2016/626 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Çanakkale Cumhuriyet Başsavcılığının, 28.12.2011 tarihli iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası ile 31 inci maddesinin üçüncü fıkrası uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+B. Çanakkale (Kapatılan) 2. Sulh Ceza Mahkemesinin, 26.09.2012 tarihli ve 2012/41 Esas, 2012/725 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, karar tarihinde yürürlükte bulunan 5560 sayılı Kanun ile değişik 5237 sayılı Kanun’un 191 inci maddesinin ikinci fıkrası gereği tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilmiştir. Kararın 17.10.2012 tarihinde itiraz edilmeksizin kesinleşmesi üzerine, tedavi ve denetimli serbestlik tedbirinin infazı için dosya Denetimli Serbestlik Müdürlüğüne gönderilmiştir.
+C. Sanığın tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uymadığının bildirilmesi üzerine dosya yeniden ele alınarak yapılan yargılama sonucunda, Çanakkale (Kapatılan) 2. Sulh Ceza Mahkemesinin, 04.12.2013 tarihli ve 2013/596 Esas, 2013/901 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan karar tarihinde yürürlükte olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, aynı Kanun'un 62 inci maddesi uyarınca hükmedilen 10 ay hapis cezasının, 5271 sayılı Kanun'un 231 inci maddesinin beşinci ve sekizinci fıkraları uyarınca açıklanmasının geri bırakılmasına ve sanığın beş yıl süre ile denetim süresine tabi tutulmasına karar verilmiştir. Hükmün açıklanmasının geri bırakılması kararı, 06.01.2014 tarihinde itiraz edilmeksizin kesinleşmiştir.
+D. Sanığın denetim süresi içinde 13.09.2015 tarihinde işlediği basit yaralama suçundan Çanakkale 3. Asliye Ceza Mahkemesince verilen 08.03.2016 tarihli ve 2015/545 Esas, 2016/122 Karar sayılı mahkûmiyet kararının 08.03.2016 tarihinde kesinleştiğinin ihbar olunması üzerine dosya yeniden ele alınarak yapılan yargılama sonucunda, Çanakkale 5. Asliye Ceza Mahkemesinin, 15.06.2016 tarihli ve 2016/321 Esas, 2016/626 Karar sayılı kararı ile 5271 sayılı Kanun'un 231 inci maddesinin onbirinci fıkrası uyarınca hüküm açıklanarak, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan lehine olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, aynı Kanun'un 62 inci, 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılması ile hak yoksunluğuna hükmedilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık, kararı temyiz ettiğini belirtmiştir.
+III. GEREKÇE
+1. UYAP sistemi üzerinden alınan nüfus kayıt örneğine göre 16.01.1995 doğumlu olan ve suç tarihinde 15-18 yaş aralığında bulunan sanığın yargılama konusu eylemi için, 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66 ıncı maddesinin birinci fıkrasının (e) bendi ve ikinci fıkrası ile 67 inci maddesinin dördüncü fıkrası gereği, 5 yıl 4 ay olağan zamanaşımı süresinin ve 7 yıl 12 ay olağanüstü zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+2. Karar tarihi olan 15.06.2016 tarihinden temyiz incelemesinin yapıldığı tarihe kadar, 5 yıl 4 aylık olağan zamanaşımı süresinin ve suç tarihinden itibaren temyiz incelemesinin yapıldığı tarihe kadar, tedavi ve denetimli serbestlik tedbirinin kesinleştiği 17.10.2012 tarihi ile tedbirin gereklerine uymama nedeniyle Mahkemenin tensip tarihi olan 16.07.2013 tarihleri arasındaki süre ile hükmün açıklanmasının geri bırakılması kararının kesinleştiği 06.01.2014 tarihi ile hükmün açıklanmasının geri bırakılması kararının ihlali niteliğindeki eylemin gerçekleştiği tarih olan 13.09.2015 tarihi arasında duran süre eklendiğinde de, 7 yıl 12 aylık olağanüstü zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle Çanakkale 5. Asliye Ceza Mahkemesinin, 15.06.2016 tarihli ve 2016/321 Esas, 2016/626 Karar sayılı kararına yönelik sanığın temyiz talebi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereğince BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davalarının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.06.2023 tarihinde karar verildi.
