@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/5568 E. , 2023/7094 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olma ve 4733 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 1. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü,
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara 1. Asliye Ceza Mahkemesinin 2022/870 Esas sayılı davası ile ... 2. Asliye Ceza Mahkemesinin 2013/214 Esas sayılı davasının oy birliğiyle BİRLEŞTİRİLMESİNE, davanın ... 2. Asliye Ceza Mahkemesi dosyası üzerinden YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.06.2023 tarihinde karar verildi.
