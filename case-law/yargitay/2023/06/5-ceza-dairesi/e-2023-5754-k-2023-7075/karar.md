@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2023/5754 E. , 2023/7075 K.
+
+"İçtihat Metni"Şantaj, kişisel verileri hukuka aykırı olarak ele geçirme veya yayma suçlarından sanık ... hakkında yapılan yargılama sırasında; Tokat 1. Asliye Ceza Mahkemesiyle Ankara 61. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanık hakkında Ankara 61. Asliye Ceza Mahkemesince yapılan yargılamaya konu eylem yönünden 13.04.2021 tarihli iddianame düzenlendikten ve hukuki kesinti gerçekleştikten sonra, Tokat 1. Asliye Ceza Mahkemesince yapılan yargılamaya konu eylemin işlendiğinin iddia olunmasına, varsa ortak delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, Ankara 61. Asliye Ceza Mahkemesinin 2021/1040 Esas sayılı davası ile Tokat 1. Asliye Ceza Mahkemesinin 2021/385 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA,
+Ankara 61. Asliye Ceza Mahkemesinin 24.01.2023 tarih ve 2021/1040 Esas, 2023/66 Karar sayılı, Tokat 1. Asliye Ceza Mahkemesinin 21.02.2023 tarih ve 2021/385 Esas, 2023/135 Karar sayılı BİRLEŞTİRME KARARLARININ oy birliğiyle KALDIRILMASINA,
+Davaların ayrı ayrı YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.06.2023 tarihinde karar verildi.
