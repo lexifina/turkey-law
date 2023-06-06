@@ -1,0 +1,42 @@
+Danıştay 7. Daire Başkanlığı 2022/1827 E. , 2023/2786 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2022/1827
+Karar No : 2023/2786
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Vergi Dairesi Başkanlığı
+(… Vergi Dairesi Müdürlüğü) - …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, …Kimya İnşaat Gıda Tekstil Sanayi ve Ticaret Limited Şirketinin de aralarında bulunduğu 12 firma hakkında düzenlenen vergi tekniği raporuyla, sahte belge düzenlemek suretiyle organizasyon kapsamında kaçak akaryakıt satılması fiiline iştirak ettiğinin tespit edildiğinden bahisle 2011 yılının Eylül ve Ekim dönemlerine ilişkin olarak tarh edilen özel tüketim vergisi üzerinden kesilen vergi ziyaı cezasının iptali istemiyle dava açılmıştır.
+İlk Derece Mahkemesi kararının özeti: Bozma kararına uymak suretiyle, … Kimya İnşaat Gıda Tekstil Sanayi ve Ticaret Limited Şirketinin de hesap ve işlemlerinin incelendiği vergi tekniği raporunda yer alan tespitlerden, … Kimya firmasının da aralarında bulunduğu firmalar tarafından yürütülen sahte belge düzenlemek suretiyle organizasyon kapsamında kaçak akaryakıt satılması fiiline iştirak ettiği sonucuna ulaşıldığından, davacı adına kesilen vergi ziyaı cezasında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Şirket yetkilisi olmayıp ücretli çalışan oldukları, dava konusu fiille alakaları olmamasına rağmen hatalı değerlendirme ile dava konusu işlemin tesis edildiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : İstemin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür. Anılan Kanun'un 50. maddesinin 4. fıkrasında, "Danıştayın bozma kararına uyulduğu takdirde, bu kararın temyiz incelemesi, bozma kararına uygunlukla sınırlı olarak yapılır." hükmü bulunmaktadır.
+Bu durumda, mahkeme kararlarının Danıştay tarafından bozulması halinde, mahkemelerce bozmaya ilişkin kararlar üzerine yeniden verilen kararlara karşı yapılan temyiz başvuruları, bozma kararındaki esaslara uyulup uyulmadığı yönünden incelenebilecektir.
+Temyiz istemine konu yapılan kararın Dairemizin 13/09/2021 tarih ve E:2017/91 K:2021/2975 sayılı kararındaki esaslar doğrultusunda verildiği anlaşıldığından, temyiz konusu karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3. Hüküm altına alınan tutar üzerinden binde 9,10 oranında ve … TL'den az olmamak üzere hesaplanacak nispi karar harcından, Mahkemece karara bağlanan harcın mahsubundan sonra, kalan harç tutarının temyiz eden davacıdan alınmasına,
+4. Dosyanın anılan Mahkemeye gönderilmesine,
+5. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere, 06/06/2023 tarihinde oybirliğiyle karar verildi.
