@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesi",
+  "esas_no": "2022/301",
+  "karar_no": "2023/547",
+  "decision_date": "2023-06-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=908702600",
+  "source_id": "908702600",
+  "source_sha256": "a8b06dd8e10e2cdd21c3630db0a8ed12f46c7cbe541eccb52a2079bbc5a098c0",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:908702600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
