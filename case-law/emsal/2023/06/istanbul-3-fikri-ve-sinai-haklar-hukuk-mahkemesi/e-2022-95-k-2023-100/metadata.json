@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/95",
+  "karar_no": "2023/100",
+  "decision_date": "2023-06-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=900764400",
+  "source_id": "900764400",
+  "source_sha256": "076a3af0ebc83ec94bee853a33695afcb51cadf241e15682321f4a2426f637c7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:900764400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
