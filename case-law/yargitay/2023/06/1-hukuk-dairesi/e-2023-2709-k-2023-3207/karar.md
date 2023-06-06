@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2023/2709 E. , 2023/3207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+2797 sayılı Yargıtay Kanunu'nun 40. ve Yargıtay İç Yönetmeliği'nin 18. maddeleri uyarınca yapılan ön incelemede; Dairemizin önceki günlü geri çevirme kararı ile dosya arasında bulunan teknik bilirkişinin 03.07.2015 havale tarihli bilirkişi raporunun onaylı örneği yazılacak müzekkereye eklenmek suretiyle, raporda (A) ve (D) harfleri ile gösterilen taşınmaz bölümlerini, çevresindeki parsellerle birarada gösterir paftanın Kadastro Müdürlüğünden getirtilerek dosya içerisine alınması, (A) ve (D) harfleri ile gösterilen taşınmaz bölümleri içerisinde de imar parselleri oluştuğunun anlaşılması halinde, bu bölümlerin sınırlarının kroki üzerinde işaretletilmesinin ve bu bölümler üzerinde oluşan imar parsellerinin oluşumuna esas belgeler ile taşınmazların tesisinden itibaren tedavüllü tapu kayıtlarının getirtilerek dosya arasına alınması istenilmiş, Mahkemece bu hususta Kadastro Müdürlüğüne müzekkere yazılmış, Kadastro Müdürlüğü’nün 13.03.2023 tarihli yazı cevabında, müzekkere ekinde bulunan krokideki koordinatların okunamamış olması sebebiyle istenilen çakıştırma işleminin yapılamadığı, koordinat bilgilerinin okunaklı şekilde gönderilmesi halinde müzekkere gereğinin yerine getirileceği belirtilmiş ancak Mahkemece geri çevirme gereği yerine getirilmeksizin dosyanın Dairemize gönderildiği anlaşılmıştır.
+
+Bu itibarla; Mahkemece, dosya arasında bulunan teknik bilirkişinin 03.07.2015 havale tarihli bilirkişi raporunun onaylı örneği yazılacak müzekkereye eklenmek suretiyle, raporda (A) ve (D) harfleri ile gösterilen taşınmaz bölümlerini, çevresindeki parsellerle birarada gösterir paftanın Kadastro Müdürlüğünden getirtilerek dosya içerisine alınması; (A) ve (D) harfleri ile gösterilen taşınmaz bölümleri içerisinde de imar parselleri oluştuğunun anlaşılması halinde, bu bölümlerin sınırlarının kroki üzerinde işaretletilmesinin istenilmesi; bu bölümler üzerinde imar parsellerinin oluştuğunun anlaşılması halinde imar parsellerinin oluşumuna esas belgeler ile taşınmazların tesisinden itibaren tedavüllü tapu kayıtlarının getirtilerek dosya arasına alınması, geri çevirme kararında belirtilen eksikliklerin ikmal edildiğinin bizzat yetkili hakim tarafından bir kez daha geri çevirmeye mahal vermeyecek şekilde titizlikle denetlenmesi, bundan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren ... 4. Asliye Hukuk Mahkemesine GERİ ÇEVRİLMESİNE,
+
+06.06.2023 tarihinde oy birliğiyle karar verildi.
