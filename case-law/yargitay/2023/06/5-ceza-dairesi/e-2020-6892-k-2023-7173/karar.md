@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2020/6892 E. , 2023/7173 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Rüşvet verme (sanık ... hakkında), rüşvet alma (diğer sanıklar hakkında)
+HÜKÜMLER : Beraat
+
+İstanbul Anadolu 6. Ağır Ceza Mahkemesinin, 30.09.2020 tarihli ve 2020/247 Esas, 2020/292 sayılı Kararının katılan vekili ile O yer Cumhuriyet savcısı tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Sanık ... dışında kalan ve polis memuru olan diğer sanıklar haklarında rüşvet alma suçundan kamu davası açıldığı, 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu'nun (3628 sayılı Kanun) 17 ve 18 inci maddelerine göre ilgili kamu kurum veya kuruluşlarının bu suçun zarar göreni oldukları, bu itibarla 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 234 üncü maddesinin birinci fıkrasının (b) bendi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için İçişleri Bakanlığının dava ve duruşmalardan haberdar edilmesi gerektiği, diğer taraftan aynı Kanun'un 260 ıncı maddesinin birinci fıkrasına göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada İçişleri Bakanlığının duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında;
+Evvela davanın ve hükmün adı geçen bakanlığa bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilerek tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden,
+Hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden,
+Ayrıca İstanbul 1. Sulh Ceza Mahkemesince verilen 13.10.2010 tarihli ve 2010/2887 Değişik iş sayılı iletişimin tespiti, dinlenmesi ve kayda alınmasına ilişkin Kararın aslının veya onaylı suretinin temin edilerek denetime olanak verecek biçimde dosya arasına alınmasından sonra iade edilmek üzere esası incelenmeyen dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 06.06.2023 tarihinde karar verildi.
