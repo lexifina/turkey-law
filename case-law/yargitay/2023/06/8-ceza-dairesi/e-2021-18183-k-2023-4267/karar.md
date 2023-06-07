@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2021/18183 E. , 2023/4267 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : İnfaz kurumuna veya tutukevine yasak eşya sokma
+HÜKÜM : İlk derece mahkemesi hükmünün kaldırılmasına ve sanıkların 1 yıl 8 ay hapis cezası ile cezalandırılmalarına
+
+Adana Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 10.02.2021 tarihli ve 2020/2831 E., 2021/143 Karar sayılı kararının, sanıklar tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Adana Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 10.02.2021 tarihli ve 2020/2831 E., 2021/143 Karar sayılı kararında yalnızca 5237 sayılı CMK'nin 291. maddesinde belirtilen 15 günlük süreye ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun 17/03/2021 tarih ve 2019/9.MD-554 Esas ve 2021/117 Karar sayılı kararında da belirtildiği üzere, tarafların, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 294 üncü maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunmaları gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, Adana Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından sanık ...'a "Gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295 inci maddesinde belirtilen 7 günlük yasal sürede "gerekçeli temyiz dilekçesinin" sunulması, aksi takirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde sanığın hükmü gerekçeli olarak temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.06.2023 tarihinde karar verildi.
