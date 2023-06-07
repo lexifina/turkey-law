@@ -1,0 +1,41 @@
+T.C.
+İSTANBUL
+20. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/136 Esas
+KARAR NO : 2023/461
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 02/03/2023
+KARAR TARİHİ : 07/06/2023
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP: Davacı vekili tarafından sunulan dava dilekçesinde özetle; Müvekkili ... Anonim Şirketi'nin işletmeciliğinde olduğu otoyollardan, davalı olduğu ... ...'ye ait ... plakalı araç ile 04.01.2021 - 05.01.2021 tarihleri arasında ücret ödemeksizin ihlalli otoyol geçişi yapılmış olduğunu, aracın ihlalli geçişinden dolayı müvekkilinin alacaklı olduğunu, geçiş ücretlerinin süresi içinde ödenmemiş olması üzerine borçlu aleyhine ... İcra Müdürlüğü'nün 2021/... Esas sayılı dosyasında davalıya icra takibini başlattıklarını, davalının icra takibine itiraz ettiğini, itirazın durdurulduğunu, dolayısıyla alacaklarının tahsili için dava açtıklarını, dava şartı olan zorunlu arabuluculuğa başvurulmuş olduğunu, anlaşamama ile sonuçlandığını, isteklerinde yasa değişikliklerine dikkat edildiğini, bu gerekçe ile davalı aleyhine başlatılan icra takibinde müvekkili şirketin talep ettiği asıl alacağın içinde yer alan gecikme cezaları 7144 sayılı kanunun 18'inci maddesi ile 6001 Sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanunun 30. maddesinin 5. fıkrasında yapılan değişiklik nedeniyle 10 katından 4 katına indirilmiş olduğunu, işlemiş faiz miktarının davalının temerrüde düştüğü tarihten takip tarihine kadar ticari işlerde uygulanan avans faiz oranı, 4489 sayılı yasa ile değişik 3095 sayılı yasa'nın 2'nci maddesi hükmüne göre değişken bir özellik kazanmış olduğundan davalının temerrüde düştüğü tarihten itibaren Merkez Bankası'nın kısa vadeli kredilere uyguladığı Avans Faiz Oranlarındaki değişiklikler dikkate alınarak belirlenmiş olduğunu, davanın kabulüne, ... İcra Müdürlüğü'nün 2021/... Esas sayılı dosyasına yapılan itirazın iptaline ve takibin devamına, davalı borçlu tarafından icra takibine haksız bir şekilde itiraz edildiğinden icra takibine konu alacağın %20'sinden aşağı olmamak üzere belirlenecek icra inkâr tazminatının davalıdan tahsil edilmesini, yargılama giderleri ve vekâlet ücretinin davalı üzerinde bırakılmasına, peşin olarak ödenen yargılama giderleri ve harçlarla tespit edilecek avukatlık vekâlet ücretinin davalı borçludan tahsil edilerek müvekkiline verilmesini talep ve dava etmiştir.
+CEVAP : Davalı asil tarafından sunulan cevap dilekçesinde özetle; Davacının dilekçesinin ekinde sunmuş olduğu 04.01.2021 - 05.01.2021 tarihleri arasında şahsına ait olan ... plakalı aracın çalınmış olduğunu, ... üzerinde jandarma birimlerince durdurulmuş olduğunu, aracı çalıp kullanan ... adlı şahısa ehliyetsiz araç kullanmaktan para cezası işlemi uygulandığını ve aracın jandarma birimlerince bağlandığını, aracın çalındığını fark ettiğinde 05.01.2021 saat 12.00 sularında olayla alacaklı olarak gerekli şikayetin ... Polis Karakolu'na yapıldığını ve şikayetçi olduğunu, 29.03.2022 saat 12:00'de telekonferans yöntemiyle yapılan arabuluculuk görüşmesinde davacı vekiline durumun iletildiğini, bu dava ile bağlantılı olarak oto hırsızlığı davacısının şikayetçi olduğu ... ile şahsı arasında ... Asliye Ceza Mahkemesinin 2021/... Soruşturma numarası ile devam ettiğini, davacının iddia ettiği tarih ve saatlerde ... plakalı aracının kontrolü dışında bulunduğunu, davacının iddia ettiği ve Mahkemeye sunduğu tüm iddiaların asılsız olduğunu, haksız davanın reddine karar verilmesini, yargılama giderlerinin karşı taraf üzerine bırakılmasını, TMK, HMK, TTK vs. yasal mevzuatın gereğinin yapılmasını arz etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Mahkememizce yapılan yargılama, taraf beyanları, toplanan deliller ve tüm dosya kapsamına göre; Dava; davalının köprü ve otoyol geçiş tutarı ve 6001 sayılı Kanun gereğince tahakkuk ettirilen ceza tutarının tahsili amacı ile ... İcra Müdürlüğünün 2021/... Esas sayılı dosyası ile başlatılan icra takibine karşı itirazın iptali davasıdır.
+Mahkemelerin görevi kamu düzenine ilişkin olup yargılamanın her aşamasında mahkemece resen göz önüne alınır.
+Ticaret Mahkemesinin görev alanını düzenleyen 6102 Sayılı TTK'nın 4 ve 5 maddeleri şu şekildedir:
+"MADDE 4- (1) Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın;
+a) Bu Kanunda,
+b) Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde,
+c) 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde,
+d) Fikrî mülkiyet hukukuna dair mevzuatta,
+e) Borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde,
+f) Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde,
+öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılır. Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır.
+MADDE 5- (1) Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir."
+6100 Sayılı HMK'nın 2.maddesinde ise Asliye Hukuk Mahkemesi'nin görev alanı düzenlenmiş olup, bu madde;
+" Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.'' hükmünü haizdir.
+Somut olayda; davacı tarafça, davalı aleyhine köprü ve otoyol geçiş tutarı ve 6001 sayılı Kanun gereğince tahakkuk ettirilen ceza tutarının tahsili amacı ile icra takibi başlatıldığı, davalının takibe itirazı neticesinde takibin durduğu iddiası ile itirazın iptali davası açıldığı, davacı tacir olsa da İstanbul ... Vergi Dairesi Müdürlüğü'nün müzekkere cevabında davalının tacir olmadığının bildirildiği ve ihlalli geçiş yapıldığı, iddia edilen aracın ... 'nin müzekkere cevabıdan da anlaşılacağı üzere ticari araç vasfında olmadığı kullanım amacının "hususi" olarak tespit edildiği sabit olup, dava ihlalli geçişten kaynaklı alacak davası olup davanın mutlak ticari dava niteliği de bulunmadığından her ne kadar davacı taraf tacir olsa da nispi ticari davanın varlığı için aynı niteliğin davanın diğer tarafı için de bulunması gerekmekte olup davalı taraf tacir olmadığından HMK 2. madde ve TTK 5. maddesi gereğince davaya bakma görevi Mahkememize ait olmayıp davacı tarafça açılan davanın İstanbul Asliye Hukuk Mahkemesinde görülmesi gerektiğinden bu hususun HMK.nun 114/c maddesi gereğince dava şartı olduğu, yargılamanın her aşamasında dikkate alınması gerektiği anlaşıldığından mahkememizin görevsizliğine, karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+KARAR : Gerekçesi yukarıda açıklandığı üzere;
+1-Davacı tarafça açılan DAVANIN, HMK 114/1-c maddesi gereğince mahkememizin görevsiz olması nedeniyle dava şartı yokluğundan HMK 115/2 maddesi gereğince USULDEN REDDİ ile, Mahkememizin GÖREVSİZLİĞİNE,
+2-HMK 20/1 maddesi gereğince, kararın kesinleşmesinden itibaren iki hafta içinde talep halinde dosyanın görevli ve yetkili İSTANBUL ASLİYE HUKUK MAHKEMESİNE tevzi edilmek üzere İstanbul Adliyesi Hukuk Mahkemeleri Tevzi Bürosuna GÖNDERİLMESİNE, aksi halde davanın açılmamış sayılmasına karar verilmesine,
+3-Harç, yargılama giderleri, vekalet ücreti ve gider avansı hususunun görevli mahkemece değerlendirilmesine,
+Dair; davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda dava değeri itibariyle KESİN olmak üzere verilen karar açıkça okunup usulen anlatıldı. 07/06/2023
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
