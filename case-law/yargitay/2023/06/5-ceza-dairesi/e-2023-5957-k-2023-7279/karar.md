@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2023/5957 E. , 2023/7279 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Rize 3. Asliye Ceza Mahkemesi tarafından verilen yetkisizlik kararının sanık müdafii tarafından temyiz edilmesi üzerine, dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Rize 3. Asliye Ceza Mahkemesi tarafından Samsun Nöbetçi Asliye Ceza Mahkemesine verilen yetkisizlik kararında, kanun yolu olarak temyiz edilebileceği belirtilmiş ise de, 5271 sayılı Ceza Muhakemeleri Kanunu'nun 18 inci maddesinin üçüncü fıkrası uyarınca kararın itiraz yasa yoluna tabi olduğu ve CMK'nın 264 üncü maddesi uyarınca mercii de yanılmanın başvuranın haklarını ortadan kaldırmayacağı gibi yetkisizlik kararı verilen Samsun Nöbetçi Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararıda bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla,
+İncelenmeyen dava dosyasının gereği için mahkemesine iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,08.06.2023 tarihinde karar verildi.
