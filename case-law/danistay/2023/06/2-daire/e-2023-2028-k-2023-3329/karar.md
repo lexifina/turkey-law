@@ -1,0 +1,46 @@
+Danıştay 2. Daire Başkanlığı 2023/2028 E. , 2023/3329 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/2028
+Karar No : 2023/3329
+
+KARŞILIKLI TEMYİZ İSTEMİNDE BULUNANLAR:
+1- (DAVALI) : … Valiliği
+VEKİLİ : Av. …
+
+2- (DAVACI) : … T. A. Ş.
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, taraflarca aleyhlerine olan kısımlarının dilekçelerde yazılı nedenlerle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca temyizen incelenerek bozulması istemlerinden ibarettir.
+
+YARGILAMA SÜRECİ :
+Dava Konusu İstem : Dava; Diyarbakır ili, Yenişehir ilçesi, … Mahallesi, … Pafta, … sayılı parselde bulunan Hazineye ait taşınmazın 8,42 m²'lik kısmının baz istasyonu yapılmak suretiyle davacı şirketçe fuzulen işgal edildiğinden bahisle 13/11/2007-12/11/2012 tarihleri arası dönem için 69.923,03 TL ecrimisil istenilmesine ilişkin … günlü, … sayılı ecrimisil ihbarnamesinin iptali istemiyle açılmıştır.
+İlk Derece Mahkemesi Kararının Özeti : Danıştay Onuncu Dairesinin 04/02/2020 günlü, E:2016/7078, K:2020/201 sayılı bozma kararına uyulmak suretiyle yeniden yapılan inceleme sonucunda verilen ... İdare Mahkemesinin temyize konu kararıyla; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu doğrultusunda, dava konusu ecrimisil ihbarnamesinin 36.197,79-TL’lik kısmının iptaline, 33.425,24-TL’lik kısmı yönünden ise davanın reddine hükmedilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI :
+Davalı idare tarafından; ecrimisil bedelinin mevzuata uygun olarak takdir edildiği ileri sürülerek, İdare Mahkemesi kararının aleyhine olan kısmının bozulması istenilmektedir.
+Davacı tarafından; ecrimisil miktarının fahiş olduğu ileri sürülerek, İdare Mahkemesi kararının aleyhine ilişkin kısmının bozulması istenilmektedir.
+
+TARAFLARIN CEVAPLARI :
+Davacı tarafından, cevap verilmemiştir.
+Davalı idare tarafından, cevap verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : Temyiz istemlerinin reddi ile usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İkinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçelerde ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. TARAFLARIN TEMYİZ İSTEMLERİNİN REDDİNE,
+2. ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan taraflar üzerinde bırakılmasına,
+4. Dosyanın Mahkemesine gönderilmesine,
+5. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren (15) onbeş gün içinde Danıştay'da karar düzeltme yolu açık olmak üzere, 08/06/2023 tarihinde oybirliğiyle karar verildi.
