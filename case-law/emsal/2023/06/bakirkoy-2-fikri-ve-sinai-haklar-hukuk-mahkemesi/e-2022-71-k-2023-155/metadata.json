@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Bakırköy 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/71",
+  "karar_no": "2023/155",
+  "decision_date": "2023-06-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=911856900",
+  "source_id": "911856900",
+  "source_sha256": "7b94dd6076feef7abd92d5bbc6b10797b72926c4f38d08557f5e8beb8dfb0421",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:911856900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
