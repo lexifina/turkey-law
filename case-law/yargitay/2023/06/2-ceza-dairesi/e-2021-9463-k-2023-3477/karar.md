@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2021/9463 E. , 2023/3477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/353 E., 2016/689 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet, hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : Ret, iade, bozma
+
+A. Sanık Hakkında Konut Dokunulmazlığının İhlâli Suçundan Kurulan Hüküm Yönünden
+Gaziosmanpaşa 5. Asliye Ceza Mahkemesinin, 12.07.2016 tarihli ve 2016/353 Esas, 2016/689 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılması kararının; Yargıtay Ceza Genel Kurulunun, 03.02.2009 tarihli ve 2008/11-250 Esas, 2009/13 Karar sayılı kararı ile aynı Kanun’un 231/12. maddesi gereği itiraz yoluna tabi olduğu, temyizinin mümkün olmadığı ve aynı Kanun’un 264/1. maddesinde yer verilen; “Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz.” şeklindeki düzenleme dikkate alınarak kanun yolu incelemesinin itiraz merciince yapılması gerektiği anlaşılmakla, dava dosyasının, Tebliğname’ye uygun olarak İNCELENMEKSİZİN İADESİNE,
+B. Sanık Hakkında Mala Zarar Verme Suçundan Kurulan Hüküm Yönünden
+Gaziosmanpaşa 5. Asliye Ceza Mahkemesinin, 12.07.2016 tarihli ve 2016/353 Esas, 2016/689 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında, Gaziosmanpaşa 5. Asliye Ceza Mahkemesinin, 12.07.2016 tarihli ve 2016/353 Esas, 2016/689 Karar sayılı kararı ile mala zarar verme suçundan, 5237 sayılı Türk Ceza Kanunu'nun 151/1, 62 ve 52/2. maddeleri uyarınca kurulan “2.000,00 Türk lirası” adli para cezası ile mahkûmiyet hükmüne konu cezanın tür ve miktarı itibarıyla 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarihli ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte olduğu anlaşılmakla, sanığın temyiz isteğinin karar tarihi itibarıyla 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi gereği Tebliğname'ye uygun olarak REDDİNE,
+C. Sanık Hakkında Hırsızlık Suçundan Kurulan Hüküm Yönünden
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Kanun’un 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5237 sayılı Kanun'un 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun'un 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli, 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun'un 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.06.2023 tarihinde oy birliğiyle karar verildi.
