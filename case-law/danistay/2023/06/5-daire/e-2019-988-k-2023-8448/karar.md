@@ -1,0 +1,31 @@
+Danıştay 5. Daire Başkanlığı 2019/988 E. , 2023/8448 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2019/988
+Karar No : 2023/8448
+
+Temyiz İsteminde Bulunan (Davacı): …
+Vekilleri : 1. Av. …
+2. Av. …
+
+Karşı Taraf (Davalı) : … Başkanlığı / …
+Vekili : Hukuk Müşaviri …
+
+İstemin Özeti : Başmüşavir olarak görev yapan davacının, 667 Sayılı Kanun Hükmünde Kararname'nin 4. maddesinin 1. fıkrasının (g) bendi uyarınca kamu görevine son verilmesine ilişkin Milli İstihbarat Teşkilatı Başkanlığı (Müsteşarlığı)'nın … tarih ve … sayılı işleminin iptali ile özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY ile iltisak veya irtibat bakımından herhangi bir somut eylem isnadında bulunulmadan ve delil gösterilmeden kamu görevine son verildiği, savunma hakkı tanınmadan tesis edilen kamu görevinden çıkarılmasına ilişkin işlemin hukuka aykırı olduğu, meslek hayatı boyunca pek çok başarılı ve büyük projeye imza attığı, Devletten ve yetkili makamlardan gizli hiçbir ilişki ve irtibat içine girmediği, bu bağlamda terör örgütleriyle ve darbe girişimiyle herhangi bir ilgisinin bulunmadığı, davalı idarece öne sürülen soyut iddiaların İdare Mahkemesince araştırılmaksızın maddi gerçek olarak kabulünün hukuka aykırı olduğu, masumiyet karinesinin, suç ve cezaların kanuniliği ilkesinin ve Anayasa ile Avrupa İnsan Hakları Sözleşmesi hükümlerinin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi: İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Diğer yandan, UYAP kayıtlarının incelenmesinden; davacı hakkında "silahlı terör örgütüne üye olma" suçunu işlediği iddiasıyla yürütülen ceza yargılamasında … Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile "silahlı terör örgütüne üye olma" suçundan 12 yıl hapis cezası ile cezalandırılmasına karar verildiği, anılan karara karşı yapılan istinaf başvurusunun … Bölge Adliye Mahkemesi ... Ceza Dairesinin … tarih ve E:…, K:… sayılı kararı ile esastan reddedildiği, yapılan temyiz başvurusunun ise Yargıtay (Kapatılan) ... Ceza Dairesinin … tarih ve E:…, K:… sayılı kararıyla reddedilerek, davacı hakkında verilen mahkumiyet hükmünün onandığı ve 10/12/2020 tarihi itibarıyla kesinleştiği görülmüştür.
+Davacı hakkında yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararında yer alan; "...Sanığın FETÖ/PDY Silahlı Terör Örgütünün kuruluş amaçlarını, faaliyet ve eylemlerini benimsediğini gösterir şekilde polis kolejinden itibaren FETÖ/PDY silahlı terör örgütünün 'ALTIN NESİL' olarak adlandırılan örgütün en önemli çekirdek kadrolarının içerisinde yer aldığı, sanığın teknik takip ve dinleme konularında ABD ülkesinde FBI dan eğitim alan kadro içerisinde bulunduğu ve bu suretle Emniyet İstihbarat, TİB ve MİT'te buna ilişkin teknik birimlerin başına özel olarak getirildiği, sanığın görevi ve konumu dikkate alındığında TİB'in kuruluşu ve yapılanmasında üst düzey görev üstlenerek FETÖ/PDY silahlı terör örgütünün TİB'i ele geçirmesinde önemli pay sahibi olduğu ve sonucunda FETÖ/PDY silahlı terör örgütünün Yargı Organları, Türk Silahlı Kuvvetleri ve Emniyet teşkilatı içerisinde Polis Akademisi, Polis kolejleri ve Polis Meslek Okullarından başlayarak Emniyet İstihbarat, KOM şube, MİT gibi stratejik konumdaki kurumlara kadar örgütlenmesini büyük ölçüde tamamlayıp, ele geçirdikten sonra Türk Silahlı Kuvvetlerine ve vatansever milli güçlere karşı önceden planlı bir şekilde 'Ergenekon, Balyoz, Askeri Casusluk, 17-25 Aralık operasyonları, Mit Tırları operasyonu, TSK Kozmik Odasına girilmesi, devlet kurumlarının ve üst düzey yöneticilerinin evlerinin, makam odalarının, kriptolu telefonlarının dinlenmesi' ve diğer kumpas dava ve operasyonların gerçekleştirildiği, sanığın kurulmasında büyük pay sahibi olduğu MOBESE sistemi ile yasadışı dinleme, takip ve sahte kaset kumpaslarıyla devlet kurumlarında, siyasi parti, dernek, vakıf, özel şirket ve kuruluşlarda örgütün kadrolaşmasının sağlandığı, sanığın kripto (gizli) şekilde hareket ederek gerçekleştirdiği örgütsel faaliyetleri FETÖ/PDY silahlı terör örgütüne organik bağ içerisinde hiyerarşik yapısına dahil olarak gerçekleştirdiği..." tespitlerine yer verilmiştir.
+Tüm bu anlatımlar ışığında, bakılmakta olan dava dosyasında yer alan tespitler ile Ceza Mahkemesi kararında yer alan davacı hakkındaki yukarıdaki tespitler birlikte değerlendirildiğinde, davacının FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 12/06/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
