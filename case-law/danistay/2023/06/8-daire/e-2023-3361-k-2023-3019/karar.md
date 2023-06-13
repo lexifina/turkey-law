@@ -1,0 +1,15 @@
+Danıştay 8. Daire Başkanlığı 2023/3361 E. , 2023/3019 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2023/3361
+Karar No : 2023/3019
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+
+Davacı … vekili Av. … tarafından, P.Asb.Kd.Çvş. olarak 8'inci Komd. Tug. 3'üncü Komd.Tb. Kh. Des. Bl. Bl. Kh.'da görev yapan davacının, Kara Kuvvetleri Komutanlığınca astsubay statüsünden subay statüsüne geçiş sürecinde yapılan mülakat sınav sonucu ve asıl kontenjana alınmaması işleminin iptali istemiyle … Bakanlığı'na karşı açılan dava sonucunda; bakılmakta olan davanın, Milli Savunma Bakanlığı kadrosunda astsubay olarak görev yapan davacının subay statüsüne geçiş işlemlerinin olumsuz sonuçlandırılmasına dair tesis edilen işleme ilişkin olduğu anlaşıldığından, uyuşmazlığın görüm ve çözümünde 2577 sayılı Kanun'un 20/C maddesi uyarınca davacının görev yaptığı yer olan Hatay İli'nin idari yargı yetkisi yönünden bağlı olduğu bölge idare mahkemesinin bulunduğu Adana İdare Mahkemesi'nin yetkili olduğuna ilişkin Ankara 13. İdare Mahkemesinin 13/09/2022 tarih ve E:2022/1574, K:2022/1738 sayılı yetki ret kararı ile astsubaylıktan subaylığa geçme işlemi görevde yükselme olarak değerlendirilmeyeceğinden ve bu süreçteki iş ve işlemlerin Milli Savunma Bakanlığı tarafından yapıldığı dikkate alındığında, 2577 sayılı Kanun'da veya diğer kanunlarda düzenlenen özel yetki hallerine girmediği anlaşılan davanın görüm ve çözümünde yetkili mahkemenin, 2577 sayılı Kanun'un 32.maddesi gereğince dava konusu işlemi tesis eden Milli Savunma Bakanlığının bulunduğu yerdeki Ankara İdare Mahkemesi olduğuna ilişkin Adana 3. İdare Mahkemesinin 11/05/2023 tarih ve E:2022/1474, K:2023/590 sayılı yetki ret kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Kanunun 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinin 1. fıkrasında, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Uyuşmazlık konusu olayda; astsubaylıktan subaylığa geçme işlemi ve bu süreçteki değerlendirmelerin Milli Savunma Bakanlığı tarafından tesis edildiği ve uyuşmazlığın görevde yükselme olarak değerlendirilmeyecek işlemden kaynaklandığı, 2577 sayılı Kanunda veya diğer kanunlarda düzenlenen özel yetki hallerine girmediği anlaşılan davanın görüm ve çözümünde, yukarıda anılan kanun hükmü uyarınca işlemi tesis eden Milli Savunma Bakanlığının bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu sonucuna ulaşılmıştır.
+
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Ankara 13. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Adana 3. İdare Mahkemesine ve taraflara bildirilmesine, 13/06/2023 tarihinde oy birliğiyle karar verildi.
