@@ -1,0 +1,59 @@
+5. Hukuk Dairesi 2023/88 E. , 2023/6253 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasında yapılan yargılama sonunda Mahkemece davanın kabulüne karar verilmiştir.
+
+Karar, taraf vekillerince temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle; ... ili, ... ilçesi, ... Mahallesi 375 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescilini talep etmiştir.
+
+II. CEVAP
+Davalı cevap dilekçesi sunmamıştır.
+
+III. MAHKEME KARARI
+Mahkemece yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne ve kamulaştırma bedelinin tespiti ile dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile davacı idare adına tesciline ilişkin karar verilmiştir.
+IV. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+1. Davacı idare vekili temyiz dilekçesinde özetle; verim miktarı yüksek alınarak hatalı kapitalizasyon faiz oranı ve objektif değer artışı uygulaması ile bedelin yüksek tespit edildiğini ileri sürerek kararın bozulmasını istemiştir.
+
+2. Davalı vekili temyiz dilekçesinde özetle; ... seracılığın yapıldığı tek ovanın ... olduğunu, dava konusu taşınmazın değerli bir konumda bulunduğunu, objektif değer artış oranının en az % 200, kapitalizasyon faizinin % 4 oranında olarak alınması gerektiğini, kamulaştırma nedeniyle taşınmazın arta kalan kısmında tarımsal faaliyet zahmetli bir hâl alacağından bu kısımda değer kaybı olduğunu, davacı lehine vekâlet ücreti verilmemesi gerektiğini ileri sürerek kararın bozulmasını istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, dava konusu taşınmazın kamulaştırma bedelinin tespitine ilişkindir.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) geçici 3 üncü maddesinin atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun (1086 sayılı Kanun) 26.09.2004 tarihli ve 5236 sayılı Kanun'la yapılan değişiklikten önceki 427 ilâ 439 uncu maddeleri.
+
+2. 2942 sayılı Kanun'un 10 uncu maddesinin sekizinci fıkrası ile 11 inci ve 12 nci maddeleri.
+
+3. Değerlendirme
+1. Mahkemelerin nihaî kararlarının bozulması 6100 sayılı Kanun’un geçici 3 üncü maddesinin atfıyla 1086 sayılı Kanun’un 26.09.2004 tarihli ve 5236 sayılı Kanun'la yapılan değişiklikten önceki 428 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Zeytin bahçesi niteliğindeki taşınmaza net geliri esas alınarak bilimsel yolla değer biçilmesinde yöntem olarak bir isabetsizlik görülmemiştir.
+
+3. Buna karşın; taşınmazın sulu tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 4 uygulanması gerekir.
+
+4. Taşınmazın değeri belirlenirken üretim giderlerine onarım, bakım, amortisman, faiz ve sigorta gibi diğer sabit masraflar dahil edilmemelidir.
+
+5. Dava konusu taşınmazın mahalle adı tapu kaydında ... Mahallesi olarak yazılı olduğu hâlde, hüküm fıkrasında infazda tereddüt uyandıracak şekilde İğdir köyü olarak yazılması uygun değildir.
+
+6. Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 tarihli ve 30791 sayılı Resmî Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekâlet ücretine hükmedilmemesi gerekir.
+
+7. Tapu Kadastro Genel Müdürlüğü Parsel Sorgulama Uygulamasından edinilen bilgiye göre dava konusu taşınmazın ifraz görerek parsel numarasının değiştiği anlaşıldığından güncel tapu kayıtları getirtilerek yeni parsel numarası üzerinden hüküm kurulmalıdır.
+
+V. KARAR
+Açıklanan sebeplerle;
+Taraf vekillerinin temyiz itirazları yerinde olduğundan mahkeme kararının BOZULMASINA,
+
+Taraflardan peşin alınan temyiz harcının istek hâlinde iadesine,
+
+13.06.2023 tarihinde oy birliğiyle karar verildi.
