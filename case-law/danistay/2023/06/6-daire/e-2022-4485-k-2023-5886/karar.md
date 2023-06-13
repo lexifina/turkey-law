@@ -1,0 +1,49 @@
+Danıştay 6. Daire Başkanlığı 2022/4485 E. , 2023/5886 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2022/4485
+Karar No : 2023/5886
+
+TEMYİZ EDEN (DAVACI) : … Bakanlığı
+VEKİLİ : Av…
+KARŞI TARAF (DAVALI) : … Belediye Başkanlığı- …
+VEKİLİ : Av…
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:… K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: … ili, … İlçesi, …, … ada, … parsel sayılı taşınmazı kapsayan alanda Patnos Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/5000 ölçekli revizyon nazım imar planı ile 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava dosyasındaki bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden; hazineye ait … ili, … İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın dava konusu revizyon nazım ve uygulama imar planı ile sosyal tesis alanından park alanına dönüştürülmesinin taşınmazın bulunduğu bölgenin kullanım kararına, üst ölçekli plan kararlarına, plan kademelenmesine, imar mevzuatına, planlama esaslarına ve şehircilik ilkelerine uygun olduğu sonucuna varılmıştır.
+Belirtilen gerekçelerle, dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi İdari Dava Dairesi kararının özeti: İstinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve istinaf dilekçesinde ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanununun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, hazine menfaatleri gereği taşınmazın tamamının eğitim alanı olarak belirlenmesi gerektiği, kararın usul ve hukuka aykırı olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ …'UN DÜŞÜNCESİ: Temyiz isteminin kabulü ile Bölge İdare Mahkemesi İdari Dava Dairesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY : … Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/5000 ölçekli revizyon nazım imar planı ile 1/1000 ölçekli revizyon uygulama imar planı ile mülkiyeti hazineye ait …. ili, … İlçesi, … Mahallesi, … ada, … parsel sayılı ve sosyal tesis alanı olan taşınmazın fonksiyonu park alanı olarak değiştirilmiş; davacı tarafından, hazine menfaatleri göz önüne alınarak taşınmazın eğitim alanı olarak belirlenmesi gerektiği ileri sürülerek söz konusu revizyon imar planlarının iptali istemiyle bakılmakta olan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+3194 sayılı İmar Kanununun işlem tarihinde yürürlükte olan haliyle, 5. maddesinde nazım imar planı, varsa bölge ve çevre düzeni planlarına uygun olarak hali hazır haritalar üzerine, yine varsa kadastral durumu işlenmiş olarak çizilen ve arazi parçalarının; genel kullanış biçimlerini, başlıca bölge tiplerini, bölgelerin gelecekteki nüfus yoğunluğunu, gerektiğinde yapı yoğunluğunu, çeşitli yerleşme alanlarının gelişme yön ve büyüklükleri ile ilkelerini, ulaşım sistemlerini ve problemlerinin çözümü gibi hususları gösteren ve uygulama imar planının hazırlanmasına esas olmak üzere düzenlenen detaylı bir raporla açıklanan ve raporu ile beraber bir bütün olan plan olarak; uygulama imar planı ise, tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk ve düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olacak uygulama etaplarını ve diğer bilgileri ayrıntıları ile gösteren plan olarak tanımlanmıştır.
+14.06.2014 tarih ve 29030 sayılı Resmî Gazetede yayımlanarak yürürlüğe giren ve işlem tarihinde yürürlükte bulunan Mekânsal Planlar Yapım Yönetmeliğinin "Genel planlama esasları" başlıklı 7. maddesinin 1. fıkrası, "Bu Yönetmeliğe göre hazırlanacak her tür ve ölçekteki mekânsal planlar aşağıda yer alan planlama ilke ve esaslarına, planların hazırlanması ile ilgili standartlara, gösterim tekniklerine ve tanımlara uygun olarak yapılır...."; i) Planlama süreci; araştırmaların yapılması, sorunların ortaya konulması, veri ve bilgi toplama ile ilgili analiz aşaması; bilgilerin bir araya getirilmesi, birleştirilmesi ve sonuçların değerlendirilmesi ile ilgili sentez aşaması ve plan kararlarının oluşturulması aşamalarından oluşur."; j) "Planların hazırlanmasında plan türüne göre katılım sağlanmak üzere anket, kamuoyu yoklaması ve araştırması, toplantı, çalıştay, internet ortamında duyuru ve bilgilendirme gibi yöntemler kullanılarak kurum ve kuruluşlar ile ilgili tarafların görüşlerinin alınması esastır."; k) "Planların iptal edilmesi halinde, daha önce alınan kurum ve kuruluş görüşleri ile birlikte yapılan analiz ve sentez çalışmaları yeni plan hazırlanmasında bu Yönetmelik kapsamında yeniden değerlendirilir." hükmünü; aynı Yönetmeliğin "Araştırma ve analiz" başlıklı 8. maddesi, "(1) Mekânsal planların, plan değişiklilerinin, revizyon ve ilavelerin hazırlanması sürecinde, kamu kurum ve kuruluşları veya plan müelliflerince planın türüne ve kademesine göre bu Yönetmelikte genel başlıklar halinde belirtilen konularda ilgili kurum ve kuruluşlardan veri, görüş ve öneriler elde edilerek gerekli analiz, etüt, araştırma ve çalışmalar yapılır."; (3) Kurum ve kuruluşların plan yapım aşamasında plan alanına yönelik ihtiyaç duydukları eğitim, sağlık, sosyal ve kültürel tesis, emniyet ve güvenlik vb. hizmet alanları ile bu alanlara ilişkin standartları bildirmeleri esastır. Bu amaçla nazım imar planı yapım aşamasında kurumların görüşü alınır."; aynı Yönetmeliğin "Nazım imar planı" başlıklı 23. maddesi, "Nazım imar planlarının hazırlanması sürecinde, planlama alanı sınırları kapsamında aşağıda genel başlıklar halinde belirtilen konularda ilgili kurum ve kuruluşlardan veriler elde edilir; bu veriler kapsamında analiz, etüt ve araştırmalar yapılır."; 'İmar planı değişiklikleri' başlıklı 26. maddesi, (1) İmar planı değişikliği; plan ana kararlarını, sürekliliğini, bütünlüğünü, sosyal ve teknik altyapı dengesini bozmayacak nitelikte, kamu yararı amaçlı, teknik ve nesnel gerekçelere dayanılarak yapılır. (2) İmar planlarında sosyal ve teknik altyapı hizmetlerinin iyileştirilmesi esastır. Yürürlükteki imar planlarında öngörülen sosyal ve teknik altyapı standartlarını düşüren plan değişikliği yapılamaz. (3) İmar planlarında bulunan sosyal ve teknik altyapı alanlarının kaldırılması, küçültülmesi veya yerinin değiştirilmesine dair plan değişiklikleri zorunluluk olmadıkça yapılmaz. Zorunlu hallerde böyle bir değişiklik yapılabilmesi için: a) İmar planındaki durumu değişecek olan sosyal ve teknik altyapı alanındaki tesisi gerçekleştirecek ilgili yatırımcı Bakanlık veya kuruluşların görüşü alınır. b) İmar planında yer alan yol hariç sosyal ve teknik altyapı alanlarının ve kamuya ait sosyal ve kültürel tesis alanlarının kaldırılabilmesi veya küçültülmesi ancak bu tesislerin hitap ettiği hizmet etki alanı içinde eşdeğer yeni bir alanın ayrılması suretiyle yapılabilir. Eşdeğer alanın ayrılmasında yüzölçümü ve konum özellikleri korunur. Bu alanların yerinin değiştirilmesinde, mevcut plandaki hizmet etki alanına göre aynı uygulama etabı veya bölge içinde kalması, yaya erişim mesafelerinin dikkate alınması ve yeni tespit edilen alanın tesisin yapılmasına müsait olması zorunludur..."; "Planlama alanı" başlıklı 28. maddesi, "Planlama alanı sınırı; kıyı ve coğrafi, ekonomik, sosyal, tarihsel ve ulaşım bakımından etkileşimde olduğu doğal çevre, kullanım ve faaliyetler esas alınarak ve gerektiğinde ilgili kurum ve kuruluşların görüşleri alınarak Bakanlıkça belirlenir.
+" hükmünü içermektedir.
+
+HUKUKİ DEĞERLENDİRME:
+Uyuşmazlık konusu olayda, dava konusu revizyon nazım ve uygulama imar planı değişikliği ile mülkiyeti hazineye ait … ili, … İlçesi, … Mahallesi, … ada, … parsel sayılı ve sosyal tesis alanı olan taşınmazın fonksiyonunun park alanı olarak değiştirildiği görülmektedir.
+Uyuşmazlığa konu taşınmazın dava konusu revizyon nazım ve uygulama imar planının yapıldığı tarihte Milli Eğitim Bakanlığına tahsisli olduğu, planlama öncesinde ilgili kurum olan Milli Eğitim Bakanlığının görüşünün alındığı ancak bu görüşün genel nitelikte olduğu, taşınmazdaki fonksiyon değişikliğine dair somut bir değerlendirme (ihtiyaç olup olmadığı, planlama bölgesinin çevresindeki alanın durumu, bölgenin hedef nüfusu için gerekli olan okul ihtiyacının başka bir yerde karşılanıp karşılanamayacağı gibi) içermediği anlaşılmaktadır.
+Öte yandan, dava konusu hazineye ait taşınmazın park alanı olarak planlanmasında mı yoksa eğitim alanı olarak planlanmasında mı üstün kamu yararı olduğu hususunda inceleme yapılarak, gerekirse yeniden keşif ve bilirkişi incelemesi yaptırılarak ya da bilirkişilerden ek rapor alındıktan sonra dava hakkında yeniden bir karar verilmesi gerektiği sonucuna ulaşılmıştır.
+Bu itibarla, eksik inceleme ve değerlendirme sonucu verilen temyize konu Bölge İdare Mahkemesi kararında isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanunun 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine, 13/06/2023 tarihinde, kesin olarak, oybirliğiyle karar verildi.
