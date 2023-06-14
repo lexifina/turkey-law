@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2022/1220",
+  "karar_no": "2023/1163",
+  "decision_date": "2023-06-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=912052700",
+  "source_id": "912052700",
+  "source_sha256": "4f33cf437ecdb8e2599c7638896c04c97d36abfa3351f9b4a5c7b718813d1437",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:912052700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
