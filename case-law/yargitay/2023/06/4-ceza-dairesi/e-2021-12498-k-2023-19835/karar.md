@@ -1,0 +1,28 @@
+4. Ceza Dairesi 2021/12498 E. , 2023/19835 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/418 E., 2016/102 K.
+SUÇ : Hakaret
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkemenin kararı ile sanık hakkında hakaret suçundan, 5271 sayılı Kanun’un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılanın vekilinin temyiz isteği; sanığın kolluktaki ikrarı karşısında mahkûmiyet hükmü kurulmasına, vesaire ilişkindir.
+III. OLAY VE OLGULAR
+Sanığın, katılana "Eşşek, itoğluit" diyerek ve sinkaflı sözler söyleyerek hakaret ettiği iddia olunmuştur.
+1. Sanığın suçlamayı inkar ettiği belirlenmiştir.
+2. Katılan benzer anlatımlarda bulunmuştur.
+3. Dinlenen tanıkların olaya dair bilgilerinin olmadığı tespit edilmiştir.
+4. Yerel Mahkemece, "Sanık savunmasının aksine iddiayı doğrulayan mahkûmiyete yeterli kesin inandırıcı delil mevcut olmadığı." kabul edilerek mezkur suçtan beraat hükmü kurulmuştur.
+IV. GEREKÇE
+Amacı, somut olayda maddi gerçeğe ulaşarak adaleti sağlamak, suçu işlediği sabit olan faili cezalandırmak, kamu düzeninin bozulmasını önlemek ve bozulan kamu düzenini yeniden tesis etmek olan ceza muhakemesinin en önemli ve evrensel nitelikteki ilkelerinden biri de, öğreti ve uygulamada; "suçsuzluk" ya da "masumiyet karinesi" olarak adlandırılan kuralın bir uzantısı olan ve Latincede; "in dubio pro reo" olarak ifade edilen "şüpheden sanık yararlanır" ilkesidir. Bu ilkenin özü, ceza davasında sanığın mahkûmiyetine karar verilebilmesi bakımından göz önünde bulundurulması gereken herhangi bir soruna ilişkin şüphenin, mutlaka sanık yararına değerlendirilmesidir. Oldukça geniş bir uygulama alanı bulunan bu kural, dava konusu suçun işlenip işlenmediği, işlenmişse sanık tarafından işlenip işlenmediği veya gerçekleştirilme biçimi konusunda bir şüphe belirmesi hâlinde de geçerlidir. Sanığın bir suçtan cezalandırılmasına karar verilebilmesinin temel şartı, suçun hiçbir şüpheye mahal bırakmayacak kesinlikte ispat edilebilmesidir. Gerçekleşme şekli şüpheli veya tam olarak aydınlatılamamış olaylar ve iddialar sanığın aleyhine yorumlanarak mahkûmiyet hükmü kurulamaz. Ceza mahkûmiyeti; toplanan delillerin bir kısmına dayanılıp, diğer kısmı göz ardı edilerek ulaşılan kanaate ya da herhangi bir ihtimale değil, kesin ve açık bir ispata dayanmalı, bu ispat, hiçbir şüphe ya da başka türlü oluşa imkân vermemelidir. Yüksek de olsa bir ihtimale dayanılarak sanığı cezalandırmak, ceza muhakemesinin en önemli amacı olan gerçeğe ulaşmadan hüküm vermek anlamına gelecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; sanığın suçlamayı inkar etmesi, katılanın beyanı dışında iddiayı doğrulayan tanık anlatımının dosya arasında bulunmaması karşısında, atılı suçu işlediği şüphe boyutunda kalan sanık hakkında mezkur suçtan şüpheden sanık yararlanır ilkesi gereğince beraat hükmü kurulmasında hukuka aykırılık görülmemiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararında katılan vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.06.2023 tarihinde karar verildi.
