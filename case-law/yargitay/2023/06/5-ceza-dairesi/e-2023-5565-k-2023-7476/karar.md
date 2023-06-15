@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/5565 E. , 2023/7476 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Akhisar Ağır Ceza Mahkemesiyle Eskişehir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Akhisar Ağır Ceza Mahkemesinin 2023/154 Esas sayılı davası ile Eskişehir 1. Ağır Ceza Mahkemesinin 2023/112 Esas sayılı davasının oy birliğiyle BİRLEŞTİRİLMESİNE, davanın Eskişehir 1. Ağır Ceza Mahkemesi dosyası üzerinden YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2023 tarihinde karar verildi.
