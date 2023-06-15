@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/5575 E. , 2023/7477 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... Acer ve diğer sanıklar hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle Şanlıurfa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayların anlatılış biçimine ve iddianame tarihlerine göre hukuki kesinti oluşmasına göre, davaların birlikte yürütülmesinde yarar görülmediğinden, ... Asliye Ceza Mahkemesinin 2020/389 Esas sayılı davası ile Şanlıurfa 1. Asliye Ceza Mahkemesinin 2013/454 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... Asliye Ceza Mahkemesinin 18.11.2022 tarih ve 2020/389 Esas, 2022/1306 Karar sayılı BİRLEŞTİRME KARARININ oy birliğiyle KALDIRILMASINA, davaların ayrı ayrı YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2023 tarihinde karar verildi.
