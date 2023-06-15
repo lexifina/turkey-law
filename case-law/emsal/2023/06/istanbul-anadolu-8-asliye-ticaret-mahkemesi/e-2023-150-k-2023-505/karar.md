@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 8. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/150 Esas
+KARAR NO: 2023/505
+DAVA: Zayi Belgesi Verilmesi
+DAVA TARİHİ: 28/02/2023
+KARAR TARİHİ:15/06/2023
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle: müvekkili şirketin yetkilisi---- tarihinde ------- seyahat etmiş olduğunu, havalimanında bulunduğu sırada müvekkili şirkete ait karar defterinin de içinde bulunduğu çanta müvekkilinin tüm dikkat ve özenine rağmen çalındığını, anılan nedenle müvekkili şirkete ait karar defteri ve ortaklar pay defterinin zayi olduğunu, müvekkilinin tüm çabasına rağmen işbu davanın açıldığı tarihe kadar da çantası bulunamadığını, davalarının kabulü ile, müvekkili şirkete ait kuruluşunda edinilen karar defteri ve pay defterinin zayi olduğuna dair belgenin verilmesini talep ve dava etmiştir.
+
+İNCELEME ve GEREKÇE:Dava, davacıya ait pay defteri ve karar defterinin çalındığından bahisle zayi belgesi istemine ilişkindir.
+TTK'nın 82/1. maddesi gereğince, "Tacir, ticari defterlerini, envanterleri, finansal tablo, bilanço ve faaliyet raporlarını, aldığı mektupları (bir ticari işe ait yazışmaları), gönderdiği mektup suretlerini, kayıtlara esas olan belgeleri, sınıflandırılmış şekilde saklamakla yükümlüdür."Saklama süresi on yıl olup sürenin başlangıcı da kanunda belirtilmiştir ------ Defter ve belgelerin saklanması yükümü, gerçek kişi tacirlerde ticaretin terk edilmesinden sonra sürdüğü gibi, tacirin ölümü halinde mirasçılar bakımından da devam eder. Mirasın resmi tasfiyesi veya tüzel kişiliğin sona ermesi durumlarında, defter ve belgeler Sulh Hukuk Mahkemesince saklanır-----------
+Saklanması gereken defter ve belgeler, saklama süresi içinde, yangın, deprem, su baskını gibi bir afet veya hırsızlıktan dolayı zayi olursa, tacirin (ölmüşse mirasçılarının), durumu öğrendikten itibaren on beş gün içerisinde işletmenin olduğu yerdeki mahkemeye başvurarak zayi belgesi alması gerekir. Kanun’da “isteyebilirler” denmiş ise de bu bir zorunluluk niteliğindedir. Zayi belgesi için açılan dava, çekişmesiz yargı işidir (TTK m.82/7).Somut olayda; dava konusu belgelerin davacı şirket yetkilisinin havalimanında çantasını kaybettiği veya çalındığı iddiasıyla huzurdaki davanın ikame edildiği görülmüştür.-------- Karar sayılı ilamında "...Somut olayda, talep eden şirket temsilcisinin polis karakoluna verdiği şikayet beyanında karar ve pay defterinin kaybolduğunu, yaptığı araştırma sonunda bulanamadığını, kaybolmuş veya çalınmış olabileceğini belirtiği, --------- söz konusu şikayet (kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf eylemi) hakkında somut delil bulunmadığından kamu adına kovuşturma yapılmasına yer olmadığına karar verildiği, talep dilekçesi ile de karar ve pay defterinin çalındığı bahisle zayi belgesi verilmesini istediği görülmüştür. Talep eden, tutmak ve saklamakla yükümlü olduğu defter ve belgeleri özenle korumak zorundadır. ------------ Tacir olması nedeniyle davacının basiretli davranma yükümlülüğü de bulunmaktadır.Hal böyle olunca mahkemece, davacının zayi belgesi verilmesi talep edilen şirket karar ve pay defterinin konulduğu yerde bulamaması nedeniyle korunması için gerekli dikkat ve özeni göstermediği, TTK'nın 82/(7). maddesindeki koşulların oluşmadığı gözetilerek davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir...." şeklinde tespit ve değerlendirmelerde bulunulduğu;Tüm dosya kapsamı bir arada değerlendirildiğinde; davacı tarafından bildirilen delillerden hırsızlığın gerçekleştiği hususunda somut bir delilin bulunmadığı dikkate alınarak, şirkete ait tutulması zorunlu olan bilgi, belge ve defterlerin muhafazasında davacı tarafın gerekli dikkat ve özeni göstermediği, kanun da tarif edildiği şekilde tacirin iradesi dışında bir zayii halinin mevcut olduğu iddiasının ispat edilmediği ---------- bu haliyle, TTK'nın 82/(7) maddesindeki koşulların oluşmadığı sonuç ve kanaatine varılarak davanın reddine dair aşağıdaki şekilde hüküm tesis olunmuştur.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın REDDİNE,
+2-Harç alınmış olmakla, yeniden alınmasına yer olmadığına,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde davacı tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı, kararın taraflara tebliğinden 2 haftalık süre içinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 15/06/2023
