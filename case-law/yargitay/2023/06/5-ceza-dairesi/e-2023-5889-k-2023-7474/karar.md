@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2023/5889 E. , 2023/7474 K.
+
+"İçtihat Metni"5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Çankırı 1. Asliye Ceza Mahkemesiyle Ulukışla Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Ulukışla Asliye Ceza Mahkemesinin 31.03.2023 tarih ve 2023/86 Esas, 2023/195 Karar sayılı yetkisizlik kararının mahiyet itibari ile birleştirme kararına muvafakat verilmemesi niteliğinde olduğu, anılan Ulukışla Asliye Ceza Mahkemesi dosyasının uyarlama yargılaması mahiyetinde olduğu anlaşılmakla, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayların anlatılış biçimine göre, her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, Ulukışla Asliye Ceza Mahkemesinin 2023/86 Esas sayılı davası ile Çankırı 1. Asliye Ceza Mahkemesinin 2020/826 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA,
+Çankırı 1. Asliye Ceza Mahkemesinin 11.01.2022 tarih ve 2020/826 Esas, 2022/54 Karar sayılı BİRLEŞTİRME KARARININ oy birliğiyle KALDIRILMASINA,
+Davaların ayrı ayrı YÜRÜTÜLMESİNE,
+İncelenmeyen dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,15.06.2023 tarihinde karar verildi.
