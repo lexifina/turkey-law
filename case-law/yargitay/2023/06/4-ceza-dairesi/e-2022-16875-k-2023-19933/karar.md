@@ -1,0 +1,32 @@
+4. Ceza Dairesi 2022/16875 E. , 2023/19933 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/3261 E., 2022/2560 K.
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, düşme
+
+İlk Derece Mahkemesince sanık hakkında görevi yaptırmamak için direnme suçundan hükmolunan cezanın tür ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı dikkate alındığında, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının (a) bendi uyarınca hükmün temyizinin mümkün olmadığı belirlenmiştir.
+İlk Derece Mahkemesince hakaret suçundan verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. İlk Derece Mahkemesinin 14.04.2011 tarihli ve 2006/270 Esas, 2011/49 Karar sayılı kararıyla sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, dördüncü fıkrası, 43 üncü maddesi, 265 inci maddesinin ilk fıkrası, 62 nci maddesi uyarınca sırasıyla 1 yıl 3 ay 16 gün ve 5 ay hapis cezalarına dair kurulan hükümlerin açıklanmasının geri bırakılmasına karar verilmiş ve bu kararın 10.06.2011 tarihinde kesinleşmesinden sonra denetim süresi içerisinde 20.08.2015 tarihinde sanığın suç işlediğinin ihbar edilmesi üzerine daha önce açıklanması geri bırakılmasına karar verilen hükümler açıklanmış, buna göre İlk Derece Mahkemesinin 12.01.2018 tarihli ve 2017/335 Esas, 2018/4 Karar sayılı kararıyla anılan Kanun maddeleri gereğince mahkumiyet hükümleri kurulmuştur.
+2. İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince bozma kararı verilmiştir.
+3. Bozma üzerine yapılan yargılama sonucunda, İlk Derece Mahkemesinin 18.03.2022 tarihli ve 2021/313 Esas, 2022/105 Karar sayılı kararıyla sanık hakkında aynı Kanun maddeleri uyarınca mahkumiyet hükümleri kurulmuştur.
+4. İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine hükmedilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi, amacının köyde yaşanan tartışmayı engellemek olduğuna, suçsuz olmasına rağmen hakkında tutanak tutulduğuna, bu nedenle kararın usul ve yasaya aykırı olup bozulması gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Jandarma görevlisi olan mağdur ve katılanların bir kavga ihbarı üzerine olay yerine gittikleri, olaya müdahale ettikleri sırada hakkında verilen hüküm daha önce kesinleşen F.G.'nin katılan İ.A.'ya "Sen kim oluyorsun lan bize ne karışıyorsun senin bir yetkin mi var s.. git." diyerek küfür ettiği ve onu ittiği, F.G.'nin arabaya binmesi üzerine sanığın "F.G.'yi götüremezsiniz bırakın lan siz kimsiniz nereye götürüyorsunuz onu, onu bırakmam s...gidin." diyerek küfür ettiği, bu sırada adı geçen katılanın koluna vurarak yaraladığı, F.G.'nin de "Komutan seninle görüşürüz." şeklinde tehditte bulunduğu, bu şekilde sanığın yüklenen suçları işlediği İlk Derece Mahkemesince kabul edilmiş, Bölge Adliye Mahkemesince de karar hukuka uygun bulunarak sanığın istinaf başvurusunun esastan reddine hükmedilmiştir.
+IV. GEREKÇE
+A. Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+İlk Derece Mahkemesince hükmolunan cezanın tür ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı nazara alınarak 5271 sayılı Kanun’un 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, 5271 sayılı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, aynı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca reddine karar verilmesi gerektiği belirlenmiştir.
+B. Hakaret Suçundan Kurulan Hüküm Yönünden
+1. Sanığın yargılama konusu eylemi için 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi ve dördüncü fıkrası uyarınca belirlenecek cezasının türü ve üst haddine göre, aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası gereği 12 yıllık olağanüstü dava zamanaşımı öngörüldüğü anlaşılmıştır.
+2. Suçun işlendiği 25.07.2006 tarihine göre, hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarihten, deneme süresi içerisinde işlenen suç tarihine kadar geçen durma süresi de dikkate alındığında, temyiz inceleme tarihine kadar 12 yıllık olağanüstü dava zamanaşımının gerçekleşmiş olduğu belirlenmiştir.
+V. KARAR
+A. Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (A) bendinde açıklanan nedenle sanığın temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+B. Hakaret Suçuna İlişkin Hüküm Yönünden
+Gerekçe bölümünün (B) bendinde açıklanan nedenlerle sanığın temyiz istemi yerinde görüldüğünden, Bölge Adliye Mahkemesi kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303 üncü maddesinin birinci fıkrasının (a) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının, 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca Göle Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,15.06.2023 tarihinde karar verildi.
