@@ -1,0 +1,49 @@
+Danıştay 4. Daire Başkanlığı 2021/397 E. , 2023/4096 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2021/397
+Karar No : 2023/4096
+
+TEMYİZ EDEN (DAVACI) : ... Vergi Dairesi Başkanlığı
+(.. Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Kurumu Genel Müdürlüğü
+VEKİLİ : Av. ... - Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, dönem beyanlarının ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararı gereği düzeltilmesi gerektiğine ilişkin davalı idarece tesis edilen ... tarih ve ... sayılı işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesince verilen . tarih ve E:..., K:... sayılı kararda; 2577 sayılı Kanunun 28. maddesi uyarınca yargı kararını uygulayarak işlem tesis etmek zorunda olan idarece ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararına dayanılarak tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; dava konusu işlemin dayanağı olarak gösterilen ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının Danıştay Dördüncü Dairesinin 19/06/2018 tarih ve E:2014/911, K:2018/6145 sayılı kararı ile bozulması nedeniyle anılan ilk derece Mahkemesince verilecek karar üzerine oluşacak duruma göre yeniden bir karar verilmesi gerektiğinden istinafa konu Vergi Mahkemesi kararının kaldırılması gerektiği sonucuna varılmıştır. Belirtilen gerekçelerle istinaf başvurusunun kabulü ile Vergi Mahkemesi kararının kaldırılarak yeniden bir karar verilmek üzere dosyanın Mahkemesine iadesine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Kararın hukuka aykırı olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Temyiz isteminin reddi gerektiği savunulmuştur.
+
+TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Vergi Dava Dairesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra temyize konu Vergi Dava Dairesi kararında sehven "Danıştay Dördüncü Dairesinin 19/06/2018 tarih ve E:2014/911, K:2018/6145 sayılı kararı" şeklinde yazıldığı anlaşılan kısım "Danıştay Dördüncü Dairesinin 19/11/2019 tarih ve E:2019/492, K:2019/7529 sayılı kararı" şeklinde düzeltilerek gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinde, idare ve vergi mahkemelerinin kararlarına karşı, başka kanunlarda farklı bir kanun yolu öngörülmüş olsa dahi, mahkemenin bulunduğu yargı çevresindeki bölge idare mahkemesine, kararın tebliğinden itibaren otuz gün içinde istinaf yoluna başvurulabileceği, aynı maddenin 3. fıkrasında, bölge idare mahkemesinin, yaptığı inceleme sonunda ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine karar vereceği, karardaki maddi yanlışlıkların düzeltilmesi mümkün ise gerekli düzeltmeyi yaparak aynı kararı vereceği, 4. fıkrasında, bölge idare mahkemesinin ilk derece mahkemesi kararını hukuka uygun bulmadığı takdirde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vereceği ve bu halde bölge idare mahkemesinin işin esası hakkında yeniden bir karar vereceği, 5. fıkrasında ise, bölge idare mahkemesinin, ilk inceleme üzerine verilen kararlara karşı yapılan istinaf başvurusunu haklı bulduğu, davaya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakılmış olması hallerinde, istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vererek dosyayı ilgili mahkemeye göndereceği ve bölge idare mahkemesinin bu fıkra uyarınca verilen kararlarının kesin olduğu düzenlemelerine yer verilmiştir.
+2577 sayılı Kanun'un 45. maddesini değiştiren 28/06/2014 tarih ve 29044 sayılı Resmî Gazete'de yayınlanan 6545 sayılı Türk Ceza Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 19. maddesinin gerekçesinde, "...Bölge idare mahkemesi, yaptığı inceleme sonunda ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine karar verecektir. Karardaki maddi yanlışlıkların düzeltilmesi mümkün ise gerekli düzeltmeyi yapacak ve yine istinaf başvurusunun reddine karar verecektir. Bölge idare mahkemesi, ilk derece mahkemesi kararını hukuka uygun bulmadığı takdirde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar verecektir. Bu hâlde bölge idare mahkemesi işin esasına girecek ve esas hakkında yeniden bir karar verecektir. İşin esasına girilerek yapılacak inceleme sırasında ihtiyaç duyulması hâlinde kararı veren mahkeme veya başka bir yer idare ya da vergi mahkemesi istinabe olunabilecektir. Bu durumda, istinabe olunan mahkeme gerekli işlemleri öncelikle ve ivedilikle yerine getirir. Yukarıda belirtildiği gibi istinaf incelemesinde kural, ilk derece mahkemesince verilen kararda tespit edilen maddi veya hukuki eksikliklerin istinaf mercii tarafından tamamlanarak nihai kararın da istinaf mercii tarafından verilmesidir. Ancak bu kuralın bir istisnası söz konusudur. Şayet ilk derece mahkemesinin 2577 sayılı Kanun'un 14. ve 15. maddeleri uyarınca ilk inceleme üzerine vermiş olduğu bir karara karşı istinaf başvurusu yapılmış ve istinaf mercii bu başvuruyu haklı görmüş ise, istinaf mercii bu kararı bozacak ve dosyayı kararı veren mahkemeye geri gönderecektir. Bunun gibi, ilk derece mahkemesindeki davaya görevsiz ya da yetkisiz mahkeme tarafından yahut reddedilmiş ya da yasaklanmış hakim tarafından bakılmış olması hâlinde de, istinaf mercii kararı bozmak suretiyle dosyayı geri gönderecektir. Bölge idare mahkemesinin bu kararları kesindir..." açıklamalarına yer verilmiştir.
+Söz konusu düzenlemeler dikkate alındığında, istinaf merciinin ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine, aksi hâlde ise kararın kaldırılmasına karar vermesi, istinaf mercii tarafından ilk derece mahkemesi kararının kaldırılmasına karar verildiği durumlarda ise kural olarak, mahkeme kararında tespit edilen maddî veya hukukî eksiklikler tamamlanarak nihaî karar verilmesi gerekmektedir. İstisnaî olarak da, ilk inceleme üzerine verilen kararlara karşı yapılan istinaf başvurusunu haklı bulduğu, davaya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakıldığı hallerde ise dosyayı ilgili mahkemeye göndereceği açıktır.
+Dosyanın incelenmesinden; dönem beyanlarının ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararı gereği düzeltilmesi gerektiğine ilişkin davalı idarece tesis edilen ... tarih ve ... sayılı işlemin iptali istemiyle açılan davada ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, yargı kararını uygulayarak işlem tesis etmek zorunda olan idarece mahkeme kararına dayanılarak tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddi üzerine davacı tarafından istinaf yoluna başvurulduğu, ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararı ile dava konusu işlemin dayanağı olarak gösterilen ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının Danıştay Dördüncü Dairesinin 19/11/2019 tarih ve E:2019/492, K:2019/7529 sayılı kararı ile bozulması nedeniyle anılan ilk derece Mahkemesince verilecek karar üzerine oluşacak duruma göre yeniden bir karar verilmek üzere dava dosyasının mahkemesine iadesine karar verildiği anlaşılmaktadır.
+Yukarıda yer verilen açıklamalar bir arada değerlendirildiğinde, bölge idare mahkemelerinin, sadece ilk derece mahkemelerinin ilk inceleme üzerine verdikleri kararlara karşı yapılan istinaf başvurusunu haklı bulması veya davaya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakılmış olması hallerinde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vererek dosyayı ilgili mahkemeye gönderebileceği, bunun dışındaki hallerde ilk derece mahkemesi kararını hukuka uygun bulmadığı takdirde istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vererek ve karardaki maddi veya hukuki eksiklikleri de gidererek işin esası hakkında yeniden bir karar vermesi gerektiği anlaşılmaktadır.
+Uyuşmazlık konusu olayda da ilk derece Mahkemesi tarafından verilen karar ilk inceleme üzerine verilmiş bir karar olmadığından veya görevsiz veya yetkisiz mahkeme yahut reddedilmiş veya yasaklanmış hâkim tarafından bakılmış bir dava bulunmadığından bölge idare mahkemesince işin esasına ilişkin bir karar verilmesi gerekirken yeniden bir karar verilmek üzere dosyanın Mahkemesine iadesi yönünde verilen Vergi Dava Dairesi kararında hukuka uygunluk bulunmamaktadır.
+Bu nedenle, Vergi Dava Dairesince, Danıştay Dördüncü Dairesinin 19/11/2019 tarih ve E:2019/492, K:2019/7529 sayılı bozma kararı ve davalı idarenin kararın düzeltilmesi isteminin reddi üzerine ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile ilk kararında ısrar edilerek davanın reddine karar verildiği ve bu karara karşı davacı tarafından temyiz yoluna başvurulmadığı da dikkate alınarak yeniden bir karar verilmesi gerekmektedir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın Vergi Dava Dairesine gönderilmesine, 15/06/2023 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+Temyiz dilekçesinde öne sürülen hususlar, temyize konu Vergi Dava Dairesi kararının bozulmasını sağlayacak nitelikte bulunmadığından temyiz isteminin reddi gerektiği görüşüyle Dairemiz kararına katılmıyorum.
