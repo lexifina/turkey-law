@@ -1,0 +1,22 @@
+2. Ceza Dairesi 2021/9692 E. , 2023/3669 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/67 E., 2016/402 K.
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Salihli Cumhuriyet Başsavcılığının, 27.02.2015 tarihli ve 2015/348 Esas sayılı iddianamesiyle sanık hakkında, sayaç olmaksızın uçları direk bağlayarak kaçak elektrik kullanması şeklindeki eylemi nedeniyle karşılıksız yararlanma suçundan 5237 sayılı Türk Ceza Kanunu'nun 163/3 ve 53. maddeleri gereğince cezalandırılmasına karar verilmesi istemiyle kamu davası açılmıştır.
+2. Salihli 2. Asliye Ceza Mahkemesinin, 17.05.2016 tarihli ve 2015/67 Esas, 2016/402 Karar sayılı kararı ile sanığın karşılıksız yararlanma suçundan 5237 sayılı Kanun’un 163/3, 62 ve 51. maddeleri uyarınca 10 ay erteli hapis cezası ile cezalandırılmasına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi, kararı temyiz ettiğine ilişkin talebinden ibarettir.
+III. OLAY VE OLGULAR
+1-Elektrik aboneliği bulunan sanığın, konutunda sayaç olmaksızın uçları direk bağlanarak sayaçsız ölçü dışı elektrik enerjisi kullandığının ve kurum zararını gidermediğinin tüm dosya kapsamı ile sabit olduğu Yerel Mahkemece kabul edilmiştir.
+2. Kaçak elektrik kullanım tespit tutanağı, sanığın suçlamayı ikrar ettiği savunması ve katılan beyanı dosyada bulunmaktadır.
+IV. GEREKÇE
+05/07/2012 tarihinden sonra işlenen suçlar bakımından, 6352 sayılı Kanun'un 84. maddesi ile 5237 sayılı Kanun'un 168. maddesine eklenen 5. fıkra uyarınca, zararın soruşturma tamamlanmadan önce tazmin edilmesi halinde kamu davası açılamayacağı, başka bir anlatımla zararın giderilmemesinin dava şartı olduğu dikkate alındığında, soruşturma aşamasında şüpheliye, belirlenen vergili ve cezasız zarar miktarını kamu davası açılmadan önce tamamen tazmin etmesi halinde hakkında dava açılmayacağı da hatırlatılarak usulünce bildirimde bulunulup, makul bir süre tanınması ve soruşturma aşamasında zararın tamamen tazmini halinde kovuşturmaya yer olmadığına dair karar verilmesi, tamamen tazmin edilmemesi halinde ise dava açılması gerekmektedir. Ancak anılan şekilde soruşturma aşamasında kurum zararı bilirkişiye tespit ettirilmeden ve tespit ettirilse dahi usulünce bildirimde bulunulmadan sanık hakkında dava açılması halinde sanık kovuşturma aşamasında zararı tamamen giderirse, zarar soruşturma aşamasında giderilmiş gibi, 5271 sayılı Kanun'un 223/8. maddesi gereğince kamu davasının düşürülmesine karar verilmesi, ayrıca sanığın 5237 sayılı Kanun'un 168. maddesinin 5. fıkrası hükmünden kaç kez yararlandığının denetimi açısından verilecek kararın 6352 sayılı Kanun'un 103. maddesi ile 5352 sayılı Adli Sicil Kanunu'nun 6. maddesine eklenen 2. fıkra uyarınca adli sicilde bunlara mahsus sisteme kaydının sağlanması gerekir. Somut olayda; soruşturma aşamasında kurum zararı bilirkişiye tespit ettirilmeden sanığa yalnızca katılan kurumun tespit ettiği kaçak elektrik kullanım bedelini ödeyip ödemeyeceği hususunda bildirimde bulunulduğunun anlaşılması karşısında, katılan kurumun vergili ve cezasız zararı bilirkişiye hesaplattırılarak, bilirkişi tarafından hesaplanan zararın makul süre içerisinde giderilmesi halinde 5271 sayılı Kanun'un 223/8. maddesi uyarınca kovuşturma koşulu gerçekleşmediğinden hakkında düşme kararı verileceğine dair sanığa ihtaratta bulunulup sonucuna göre sanığın hukukî durumunun belirlenmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Salihli 2. Asliye Ceza Mahkemesinin, 17.05.2016 tarihli ve 2015/67 Esas, 2016/402 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321. maddesi uyarınca, Tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2023 tarihinde oy birliğiyle karar verildi.
