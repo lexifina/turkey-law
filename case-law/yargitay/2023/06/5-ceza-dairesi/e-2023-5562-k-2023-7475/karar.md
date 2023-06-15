@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/5562 E. , 2023/7475 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Yalova 5. Asliye Ceza Mahkemesiyle Kocaeli 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Yalova 5. Asliye Ceza Mahkemesinin 2022/155 Esas sayılı davası ile Kocaeli 3. Ağır Ceza Mahkemesinin 2019/570 Esas sayılı davasının oy birliğiyle BİRLEŞTİRİLMESİNE, davanın Kocaeli 3. Ağır Ceza Mahkemesi dosyası üzerinden YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2023 tarihinde karar verildi.
