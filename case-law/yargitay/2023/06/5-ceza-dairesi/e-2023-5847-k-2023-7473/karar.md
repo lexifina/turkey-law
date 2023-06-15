@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2023/5847 E. , 2023/7473 K.
+
+"İçtihat Metni"7258 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 21. Asliye Ceza Mahkemesiyle Samsun 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+Sanıklar ... ve ... yönünden Samsun 2. Asliye Ceza Mahkemesince birleştirmeye muvafakat verilmesi nedeniyle sanıklar ... ve ... yönünden birleştirme uyuşmazlığı doğmadığı, diğer sanık yönünden birleştirme uyuşmazlığının doğduğu anlaşılmıştır.
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayların anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıklar ... ve ... yönünden şahsi, hukuki ve fiili irtibat bulunduğu ve bu sanıklar yönünden birleştirme uyuşmazlığı olmadığı, İstanbul Anadolu 21. Asliye Ceza Mahkemesinin 2023/223 Esas sayılı dava dosyasındaki sanık ... yönünden irtibat bulunmadığı, her iki dosyada sanıklar hakkındaki mevcut delillerin onaylı örneklerinin getirtilmesi imkanının bulunması hususlarına nazaran, davaların birlikte yürütülmesinde yarar görülmediğinden İstanbul Anadolu 21. Asliye Ceza Mahkemesinin 2023/223 Esas sayılı davası ile Samsun 2. Asliye Ceza Mahkemesinin 2020/271 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA,
+İstanbul Anadolu 21. Asliye Ceza Mahkemesinin 03.04.2023 tarih ve 2023/223 Esas, 2023/475 Karar sayılı BİRLEŞTİRME KARARININ sanık ... yönünden oy birliğiyle KALDIRILMASINA,
+Davaların ayrı ayrı YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2023 tarihinde karar verildi.
