@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/6334 E. , 2023/7701 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Osmaniye 1. Ağır Ceza Mahkemesiyle Gaziantep 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Osmaniye 1. Ağır Ceza Mahkemesinin 2023/58 Esas sayılı davası ile Gaziantep 4. Ağır Ceza Mahkemesinin 2022/469 Esas sayılı davasının oy birliğiyle BİRLEŞTİRİLMESİNE, davanın Gaziantep 4. Ağır Ceza Mahkemesi dosyası üzerinden YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.06.2023 tarihinde karar verildi.
