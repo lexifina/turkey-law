@@ -1,0 +1,43 @@
+11. Ceza Dairesi 2020/3828 E. , 2023/5271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜMLER : Mahkûmiyet
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 ... maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 ... maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Büyükçekmece 13. Asliye Ceza Mahkemesinin 09.07.2015 Tarihli ve 2015/164 Esas, 2015/472 Karar Sayılı Kararı ile Sanık Hakkında
+1. Resmi belgede sahtecilik suçundan, 5237 sayılı ... Ceza Kanunu’nun (5237 sayılı Kanun) 204 üncü maddesinin birinci fıkrası, 62 ve 53 üncü maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+2. Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan, 5237 sayılı Kanun’un 268 ... maddesi delâletiyle 267 nci maddesinin birinci fıkrası, 62 ve 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+Karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği; hükümleri temyiz ettiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+1. Mahkemece; İstanbul Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğünce yürütülen bir operasyonda yakalanan sanığın, kolluk görevlilerine şikayetçi adına düzenlenmiş sahte nüfus cüzdanı ibraz ettiği, yapılan üst aramasında yine şikayetçi adına düzenlenmiş sahte ... belgesi ele geçirildiği ve bu şekilde atılı suçları işlediğinden cezalandırılmasına karar verilmiştir.
+2. Sanığın üzerine atılı suçlamaları ikrar ettiği belirlenmiştir.
+3. Kolluk güçlerince tanzim olunan tutanaklar, suça konu nüfus cüzdanı ve ... belgesinin asılları, İstanbul Kriminal Polis Laboratuvarının uzmanlık raporu, şikayetçinin beyanı, sanığın nüfus ve adlî sicil kayıtları dava dosyasında mevcuttur.
+
+IV. GEREKÇE
+A. Resmi Belgede Sahtecilik Suçundan Kurulan Hüküm Yönünden
+1. Mahkemenin gerekçesine olay ve olgular kısmının (1) numaralı paragrafında yer verildiği üzere mahkûmiyet hükmünün kabulünde bir isabetsizlik görülmediğinden hükümde hukuka aykırılık bulunmamış, 5237 sayılı Kanun'un 53 üncü maddesinin uygulamasında, hükümden sonra 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+2. Suça konu sahte belgelerin çeşidi/sayısı dikkate alındığında temel cezanın belirlenmesi sırasında 5237 sayılı Kanun'un 61 ... maddesi uyarınca alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi ve tekerrüre esas adli sicil kaydı bulunan sanık hakkında aynı Kanun'un 58 ... maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+3. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfının doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen temyiz sebepleri reddedilmiştir, ancak;
+Adli emanetin 2015/656 sırasında kayıtlı suça konu nüfus cüzdanı ve ... belgelerinin dosyada delil olarak saklanmasına karar verilmesi gerektiğinin gözetilmemesi hukuka aykırı bulunmuş ise de, anılan husus Yargıtay tarafından düzeltilmiştir.
+B. Başkasına Ait Kimlik Veya Kimlik Bilgilerinin Kullanılması Suçundan Kurulan Hüküm Yönünden
+5237 sayılı Kanun'un 268 ... maddesinde tanımlanan başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşması için; failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla başkasına ait kimlik bilgilerini kullanması, aynı Kanun'un 267 nci maddesinin birinci fıkrasında tanımlanan iftira suçunun oluşması için ise, yetkili makamlara ihbar veya şikayette bulunmak suretiyle işlemediğini bildiği halde hakkında soruşturma ve kovuşturma başlatılmasını ya da idari yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat etmesi gerekir. 5326 sayılı Kabahatler Kanunu'nun (5326 sayılı Kanun) "Kimliği bildirmeme" başlığını taşıyan 40 ıncı maddesinin birinci fıkrası ise "Görevle bağlantılı olarak sorulması halinde kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınan veya gerçeğe aykırı beyanda bulunan kişiye, bu görevli tarafından elli ... Lirası idari para cezası verilir." hükmünü haiz olup, bu kabahat fiili ile 5237 sayılı Kanun'un 206 ncı maddesinde düzenlenen suç arasındaki fark, beyanın resmi belge düzenlenmesi sırasında yapılıp yapılmadığıdır. Kamu görevlisinin, görevi nedeniyle resmi belge düzenlendiği sırada yalan beyanda bulunulması hâlinde 5237 sayılı Kanun'un 206 ncı maddesi uygulanacaktır.
+Resmi belge düzenlenmesi sırasında olmayıp da kamu görevinin gereği gibi yerine getirilebilmesi için, kamu görevlisinin göreviyle bağlantılı olarak sorması durumunda, kimliği hakkında gerçeğe aykırı beyanda bulunulması hâlinde 5326 sayılı Kanun'un 40 ıncı maddesinin birinci fıkrası uyarınca idari para cezası verilmesi gerekli olacaktır.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; kolluk güçlerince yürütülen bir soruşturma nedeniyle yakalanan sanığın görevlilere şikayetçi adına düzenlenmiş sahte nüfus cüzdanı ibraz ettiği, yapılan üst aramasında yine şikayetçi adına düzenlenmiş sahte ... belgesi ele geçirildiği, ancak sahte nüfus cüzdanını ibraz ettikten sonra sanığın bu belgenin sahte olduğunu beyan edip gerçek isim ve kimlik bilgilerini söylediği, nitekim yakalama tutanağı içeriğine göre, tutanağın sanığın gerçek kimlik bilgilerine göre düzenlendiği ve soruşturma işlemlerinin de bu bilgilere göre yapıldığı, sanığın şikayetçinin adını kullanarak yalnızca oto kiralama sözleşmesi düzenlediği anlaşıldığından, eyleminin 5326 sayılı Kanun'un 40 ıncı maddesinin birinci fıkrasına uyduğu ve 5237 sayılı Kanun'un 268 ... maddesinde düzenlenen suçun yasal unsurları itibarıyla oluşmadığı gözetilmeden mahkûmiyet hükmü kurulması hukuka aykırı bulunmuştur.
+
+V. KARAR
+A. Resmi Belgede Sahtecilik Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (A) kısmında açıklanan nedenle Büyükçekmece 13. Asliye Ceza Mahkemesinin, 09.07.2015 tarihli ve 2015/164 Esas, 2015/472 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 ... maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesi gereği hüküm fıkrasının ilgili yerine "Adli emanetin 2015/656 sırasında kayıtlı suça konu nüfus cüzdanı ve ... belgelerinin dosyada delil olarak saklanmasına" ibaresinin yazılması suretiyle hükmün, Tebliğname’ye aykırı olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+
+B. Başkasına Ait Kimlik Veya Kimlik Bilgilerinin Kullanılması Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (B) kısmında açıklanan nedenlerle Büyükçekmece 13. Asliye Ceza Mahkemesinin, 09.07.2015 tarihli ve 2015/164 Esas, 2015/472 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 ... maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, ancak sanığın eylemine uyan 5326 sayılı Kanun'un 40 ıncı maddesinin birinci fıkrasında öngörülen idari para cezasının miktarına göre, aynı Kanun'un 20 nci maddesinin ikinci fıkrasının (c) bendinde yazılı zamanaşımı süresinin, eylemin gerçekleştiği 26.02.2015 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından, yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı Kanun'un 322 ve 5326 sayılı Kanun'un 24 üncü maddelerinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, 5326 sayılı Kanun'un 20 nci maddesinin birinci fıkrası uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+19.06.2023 tarihinde karar verildi.
