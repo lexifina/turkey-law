@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/6635 E. , 2023/7586 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan inceleme sırasında; Kayseri 2. Sulh Ceza Hakimliğiyle Beytüşşebap Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Beytüşşebap Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 2. Sulh Ceza Hakimliğinin 29.09.2022 tarih ve 2022/8316 Değişik İş sayılı YETKİSİZLİK kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.06.2023 tarihinde karar verildi.
