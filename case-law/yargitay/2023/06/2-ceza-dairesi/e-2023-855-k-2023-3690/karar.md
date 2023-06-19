@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2023/855 E. , 2023/3690 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR SAYISI : 2018/1852 E., 2018/2349 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+KARAR : Temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : İade, temyiz isteminin esastan reddi ile ek kararın onanması
+
+A. Mala Zarar Verme Suçundan Kurulan Hükümler Yönünden
+İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 13.07.2021 tarihli ve 2018/1852 Esas, 2018/2349 Karar sayılı kararının, sanık ve müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında mala zarar verme suçundan verilen ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 272/3-a maddesine göre istinaf yoluna başvurulamayacak olan kesin nitelikteki 2.000,00 TL adli para cezası ile ilgili olarak, İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesi tarafından sanık müdafiinin istinaf başvurusunun, 5271 sayılı Kanun'un 279/1-b maddesi uyarınca reddine karar verildiği, bahse konu kararın aynı Kanun’un 279/1-son maddesi uyarınca itiraz yoluna tabi olduğu ve aynı Kanun’un 264/1. maddesinde yer verilen; “Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz.” şeklindeki düzenleme de dikkate alınarak kanun yolu incelemesinin itiraz merciince yapılması gerektiği anlaşıldığından, dava dosyasının itirazın merciince incelenmesi için incelenmeksizin mahalline İADESİNE,
+B. Hırsızlık ve İş Yeri Dokunulmazlığının İhlâli Suçlarından Kurulan Hükümler Yönünden
+Bölge Adliye Mahkemesi tarafından verilen 13.07.2021 tarihli ve 2018/1852 Esas, 2018/2349 Karar sayılı ek kararın; 5271 sayılı Kanun’un 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1 maddesi gereği temyiz edenlerin ek kararı temyize hak ve yetkilerinin bulunduğu, 291/1 maddesi gereği temyiz isteklerinin süresinde olduğu, 298/1 maddesi uyarınca temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanık hakkında hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarından hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 13.07.2021 tarihli ve 2018/1852 Esas, 2018/2349 Karar sayılı ek kararında hukuka aykırılık görülmediğinden sanık ve müdafiinin temyiz istemlerinin, 5271 sayılı Kanun’un 296/2. maddesi gereği Tebliğname'ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Gebze 5. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.06.2023 tarihinde oy birliğiyle karar verildi.
