@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/27",
+  "karar_no": "2023/489",
+  "decision_date": "2023-06-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=909604800",
+  "source_id": "909604800",
+  "source_sha256": "9aecb9c0d975e7b88e1c8f9debc28bf878d3d733b0ac679592fa7df05d821130",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:909604800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
