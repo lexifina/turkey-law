@@ -1,0 +1,21 @@
+Danıştay 12. Daire Başkanlığı 2023/3332 E. , 2023/3564 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/3332
+Karar No : 2023/3564
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+… vekili Av. … tarafından, … İl Müdürlüğüne karşı açılan davada; İzmir 6. İdare Mahkemesinin 16/03/2023 tarih ve E:2023/425, K:2023/469 sayılı kararı ile Ankara 17. İdare Mahkemesinin 12/04/2023 tarih ve E:2023/565, K:2023/887 sayılı kararı üzerine çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin birinci fıkrasının (b) bendi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin üçüncü fıkrasında; kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin, ilgilinin görevli bulunduğu yer idare mahkemesi olduğu hükme bağlanmıştır.
+Dosyanın incelenmesinden; İzmir Sosyal Güvenlik İl Müdürlüğünde veri hazırlama kontrol işletmeni olarak görev yapmakta iken, 672 sayılı KHK ile kamu görevinden çıkarılmasına ilişkin işleme yönelik yaptığı itirazın reddine ilişkin … tarih ve … sayılı OHAL İşlemleri İnceleme Komisyonu kararına karşı açılan davada, Ankara 21. İdare Mahkemesinin 26/11/2019 tarih ve E:2018/1220, K:2019/2829 sayılı iptal kararı üzerine görevine iade edilerek aynı yere atanan davacı tarafından, açıkta kaldığı sürelere ait maaş ödemelerine ve mali haklarına ilişkin yasal faizin ödenmesi talebiyle yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle davanın açıldığı anlaşılmaktadır.
+Bu durumda; söz konusu uyuşmazlığın, kamu görevlilerinin özlük ve parasal hakları kapsamında kaldığı dikkate alındığında davanın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca davanın açıldığı tarihte davacının görevli bulunduğu yer idare mahkemesi olan İzmir İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; davanın görüm ve çözümünde İzmir İdare Mahkemesinin yetkili olduğuna, dava dosyasının İzmir 6. İdare Mahkemesine gönderilmesine, kararın Ankara 17. İdare Mahkemesine ve taraflara bildirilmesine, 19/06/2023 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İptal ve tam yargı davaları” başlıklı 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin 1. fıkrasının (a) bendinde ise; idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Dosyanın incelenmesinden; İzmir Sosyal Güvenlik İl Müdürlüğünde veri hazırlama kontrol işletmeni olarak görev yapmakta iken, 672 sayılı KHK ile kamu görevinden çıkarılmasına ilişkin işleme yönelik yaptığı itirazın reddine ilişkin … tarih ve … sayılı OHAL İşlemleri İnceleme Komisyonu kararına karşı açılan davada, Ankara 21. İdare Mahkemesinin 26/11/2019 tarih ve E:2018/1220, K:2019/2829 sayılı iptal kararı üzerine görevine iade edilerek aynı yere atanan davacı tarafından, açıkta kaldığı sürelere ait maaş ödemelerine ve mali haklarına ilişkin yasal faizin ödenmesi talebiyle yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle davanın açıldığı anlaşılmaktadır.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı sonucuna varılan işbu tam yargı davasına ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin 1. fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Ankara İdare Mahkemesi olduğu görüşüyle karara katılmıyoruz.
