@@ -1,0 +1,30 @@
+Danıştay 6. Daire Başkanlığı 2021/3981 E. , 2023/6316 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2021/3981
+Karar No : 2023/6316
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. ...
+
+İSTEMİN ÖZETİ : Mülkiyeti davacıya ait İstanbul İli, Sultanbeyli İlçesi, ... Mevkii, ... -... pafta, ... parsel sayılı taşınmazın da içerisinde bulunduğu dere yapı yaklaşma alanında kalan parsellere ilişkin, 26/09/2017 onay tarihli 1/5000 ölçekli nazım imar planına karşı 11/01/2018 tarihli dilekçe ile yapılan itirazın reddine dair ... tarih ve ... sayılı belediye meclisi kararının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... , K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMANIN ÖZETİ: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ :Dava süresi, kamu düzeni ile ilgili olup, hak düşürücü nitelik taşır. Nitekim, 2577 sayılı İdari Yargılama Usulü Kanunu'nda, davanın süresinde açılıp açılmadığı hususu ilk inceleme konuları arasında sayılmış; davanın süresinde açılmadığının tespiti halinde esasa girilmeden süre aşımı yönünden davanın reddine karar verileceği öngörülmüştür (Madde14/3-e ve 15/1-b). Ayrıca, davanın süresinde açılıp açılmadığı hususunun yargılamanın her aşamasında dikkate alınması gerektiği de vurgulanmıştır (Madde14/6).
+İmar planlarına karşı 2577 sayılı Kanunun 11. maddesi kapsamında başvuru için, özel bir Kanun olan 3194 sayılı Kanunun 8/b maddesi ile özel bir itiraz süresi getirildiği anlaşılmaktadır. Bu durum karşısında, imar planlarına karşı, bir aylık askı süresi içinde 2577 sayılı Kanun'un 11. maddesi kapsamında başvuruda bulunulması, bu başvuruya idari dava açma süresinin başlangıç tarihi olan son ilan tarihini izleyen günden itibaren işlem tarihi itibariyle altmış gün içinde cevap verilmeyerek isteğin reddedilmiş sayılması halinde, bu tarihi takip eden altmış günlük dava açma süresi içinde veya son ilan tarihini izleyen günden itibaren altmış gün içinde cevap verilmek suretiyle isteğin reddedilmesi halinde bu cevap tarihini izleyen günden itibaren altmış günlük dava açma süresi içinde veya itiraz süresi içerisinde başvuruda bulunulmaması durumunda imar planı kesinleşeceğinden, kesinleşme tarihinden itibaren altmış gün içerisinde yahut düzenleyici işlem niteliğindeki imar planının, parselasyon, imar durumu, yapı ruhsatı gibi birel işlemler ile tatbik edilmesi halinde imar planına karşı, uygulama işleminin tebliğ edildiği tarihten itibaren 60 gün içerisinde uygulama işlemi ile birlikte ya da tek başına dava açılması gerektiği açıktır.
+Dosyanın incelenmesinden, 25.12.2017-23.01.2018 tarihleri arasında ilan edilen dava konusu imar planına davacı tarafından askı süresi içinde itiraz edildiği, itirazın reddine dair işlemin tebliği üzerine, 14.05.2018 tarihinde bakılan davanın açıldığı anlaşılmaktadır.
+Uyuşmazlık konusu olayda, imar planına askı süresi içinde itiraz edildiğine göre, dava açma süresinin İdari Yargılama Usulü Kanununun 11. maddesi kapsamında belirlenmesi gerekmektedir. Bu bakımdan, davacının nazım imar planına askı süresi içerisinde yaptığı itirazın son ilan tarihi olan 23.01.2018 tarihinden itibaren altmış gün içerisinde cevap verilmeyerek reddi söz konusu olduğundan, bu tarihi izleyen altmış gün içerisinde dava açılması gerekirken bu süre geçirildikten sonra 14.05.2019 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenme olanağı bulunmamaktadır.
+Öte yandan, davacının itirazının reddedildiği ... tarih ve ... sayılı belediye meclisi kararının davacıya tebliğinin 2577 sayılı Yasanın 11. maddesi uyarınca işlemeye başlayan dava açma süresini ihya etmeyeceği açıktır. Zira İdari Yargılama Usulü Kanununun 10. maddesinin ikinci fıkrasında, yetkili idari makamlarca dava açma süresi geçtikten sonra verilen cevap üzerine tebliğ tarihini izleyen günden itibaren altmış gün içinde dava açılabileceği belirtildiği halde 11. maddede, davanın açılmaması veya davanın süreden reddi hallerinde, sonradan yetkili makamlarca cevap verilmesi durumunda, işlemin tebliğinden itibaren altmış gün içinde davanın açılabileceğine dair bir hüküm bulunmamaktadır. Dolayısıyla yetkili makamlarca ne zaman cevap verileceği belli olmayan bir durumda, dava süresinin yorum yoluyla süresi belirsiz bir zamana kadar uzatılması mümkün değildir.
+Nitekim Danıştay İdari Dava Daireleri Kurulunun 27/02/2017 tarihli, E:2015/4618, K:2017/842 sayılı kararı da bu yöndedir.
+Bu itibarla, davanın süre aşımı nedeniyle reddine karar verilmesi gerekirken davanın reddi yolunda verilen mahkeme kararına karşı yapılan istinaf başvurusunun reddine dair temyize konu Bölge İdare Mahkemesi kararında sonucu itibariyle isabetsizlik bulunmadığı sonucuna varıldığından, temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi İdari Dava Dairesi kararının yukarıda belirtilen gerekçeyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Bölge İdare Mahkemesi İdari Dava Dairelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine 20/06/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
