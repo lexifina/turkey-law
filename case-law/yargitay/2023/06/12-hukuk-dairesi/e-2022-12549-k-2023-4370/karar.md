@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/12549 E. , 2023/4370 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı/alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İstanbul ... 15. İcra Hukuk Mahkemesinin 24.06.2021 tarih ve 2021/268 Esas 2021/451 Karar sayılı kararına karşı davalı alacaklı tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 12.10.2022 tarih ve 2021/3254 Esas 2022/2836 Karar sayılı istinaf başvurusunun esastan reddi hakkında verilen kararına karşı davalı alacaklı tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 16.06.2023 havale tarihli dilekçesi ile davadan, davalı vekilinin 19.06.2023 havale tarihli dilekçesi ile temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nın 20.09.1995 tarih ve 1995/12-661 E. 1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ :Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 20.06.2023 gününde oybirliğiyle karar verildi.
