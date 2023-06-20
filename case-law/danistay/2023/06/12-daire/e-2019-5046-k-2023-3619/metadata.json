@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "12. Daire",
+  "chamber_as_listed": "12. Daire",
+  "esas_no": "2019/5046",
+  "karar_no": "2023/3619",
+  "decision_date": "2023-06-20",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1039161600",
+  "source_id": "1039161600",
+  "source_sha256": "0bd80368be4a32733cbe490c576ea71551a11114348e08c72ffc8eaff96b3f7a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1039161600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
