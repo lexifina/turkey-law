@@ -1,0 +1,53 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2022/3076 E. , 2023/1505 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2022/3076
+Karar No : 2023/1505
+
+TEMYİZ EDEN (DAVALI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : Danıştay Beşinci Dairesinin 07/02/2022 tarih ve E:2017/4239, K:2022/232 sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 3/1. maddesi uyarınca FETÖ ile iltisak ve irtibatının olduğu gerekçesiyle meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin Hâkimler ve Savcılar Kurulu Genel Kurulunun … tarih ve … sayılı kararı ile bu karara karşı yapılan yeniden inceleme talebinin reddine ilişkin yine aynı Kurulun … tarih ve … sayılı kararının iptaline, bu kararlar nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+Daire kararının özeti: Danıştay Beşinci Dairesinin 07/02/2022 tarih ve E:2017/4239, K:2022/232 sayılı kararıyla;
+Davalı idarenin usule ilişkin itirazları yerinde görülmeyerek işin esasına geçilmiş; "Maddi Olay ve Hukuki Süreç" ile "İlgili Mevzuat"a yer verilmiş; "Yargılamada İzlenen Usul ve Süreç", "FETÖ'ye İlişkin Tespit ve Değerlendirmeler", "Demokratik Anayasal Düzene Sadakat Yükümlülüğü", "Dava Konusu Edilen Kararların Hukuki Niteliği" başlıkları altında genel; "Kişiselleştirme ve Delillerin Değerlendirilmesi" başlığı altında hem genel hem de davacıya özel değerlendirmelerde bulunularak,
+Davacı Yönünden Yapılan Değerlendirmede;
+Davacı hakkında "Anayasal düzeni ortadan kaldırmaya teşebbüs etme ve FETÖ/PDY terör örgütüne üye olma" suçlarını işlediği iddiasıyla açılan ceza soruşturması neticesinde Bursa Cumhuriyet Başsavcılığı Terör Suçları Soruşturma Bürosunun … tarih ve Soruşturma No:…, Karar No:… sayılı kararıyla kovuşturmaya yer olmadığına karar verildiği, UYAP ortamında yapılan inceleme sonucu davacı hakkında verilen kovuşturmaya yer olmadığı kararının 08/10/2018 tarihinde kesinleştiğinin görüldüğü,
+Davacının kendi beyanları yönünden, davalı idarece; davacının üniversite döneminde örgüte müzahir dershaneye gittiğine yönelik beyanının FETÖ/PDY terör örgütü ile irtibatı ve iltisakının göstergesi olduğu ileri sürülmüş ise de, 2006-2007 yıllarında üniversiteye hazırlık döneminde örgüte müzahir dershaneye başarı puanının yüksek olmasından dolayı gittiğini, bu dershaneyi seçmesinde kimsenin yönlendirmesi olmadığını beyan eden davacının bu beyanlarının, bir başka ifadeyle örgüte müzahir dershaneye giderken eğitim saikiyle hareket ettiğinin aksini ve örgütsel saikle hareket ettiğini ortaya koyabilecek somut herhangi bir tespit, tanık beyanı ya da başkaca bilgi ve belgenin dava dosyasında bulunmadığı gibi davalı idarece de dosyaya sunulmadığı görüldüğünden, davacının örgüte müzahir dershaneye gittiğine yönelik 19/07/2016 tarihli ifadesinde yer alan beyanlarının, FETÖ/PDY terör örgütü ile irtibatlı ve iltisakını ortaya koyan bir delil olarak değerlendirilmediği;
+Davacıyla ilgili soruşturma bilgisi yönünden, Dairelerince yapılan ara kararına davalı idare tarafından verilen cevapta, davacı hakkında Hâkimler ve Savcılar Kurulu İkinci Dairesinin … esas sayılı (Hâkimler ve Savcılar Kurulu … Dairesinin … sayılı) disiplin dosyasının dışında FETÖ/PDY örgütü ile bağlantılı olarak yürütülen veya sonuçlandırılan başka idari soruşturma bulunmadığının belirtildiği, ancak bu disiplin soruşturması kapsamında davacının FETÖ/PDY terör örgütü ile iltisakı ve irtibatına ilişkin varsa elde edilen bilgi ve belgelerin neler olduğu ortaya konulmadığından, söz konusu soruşturmanın davacının FETÖ/PDY terör örgütü ile iltisakı ve irtibatı bulunup bulunmadığının değerlendirilmesinde dikkate alınmadığı,
+Davacıya ilişkin şikayet bilgisi yönünden, E.D. isimli şahıs tarafından verilen, davacının örgütle iltisakı ve/veya irtibatı olduğuna ilişkin somut verilere dayalı iddiada bulunulmayan ve Hâkimler ve Savcılar Kurulu tarafından da hakkında işlem yapıldığına ilişkin bilgi bulunmayan şikâyet dilekçesinin, davacının FETÖ/PDY terör örgütü ile irtibatını ve/veya iltisakını ortaya koyan bir delil olarak değerlendirilmesinin mümkün olmadığı,
+Davacıya ilişkin sosyal çevre bilgileri yönünden, davacı hakkında somut bir tespiti içermeyen sosyal çevre bilgilerinin, davacının FETÖ/PDY terör örgütü ile irtibat ve iltisakını ortaya koyan bir delil olarak değerlendirilmesinin mümkün olmadığı sonucuna varıldığı,
+Diğer hususlar yönünden, davacı hakkında anayasal düzeni ortadan kaldırmaya teşebbüs etme ve silahlı terör örgütüne üye olmak suçlarından yürütülen soruşturma sonucunda verilen kovuşturmaya yer olmadığı kararında, davacının FETÖ ile iltisak ve irtibatını gösteren herhangi bir delil bulunmadığı anlaşıldığından, anılan karardaki hususların davacının FETÖ/PDY terör örgütü ile irtibat ve iltisakını ortaya koyan deliller olarak değerlendirilmesinin mümkün olmadığı belirtilerek,
+Dava dosyasında bulunan bilgi ve belgeler ile kararda yer verilen açıklamalar bir bütün olarak değerlendirildiğinde; davalı idarece, davacının terör örgütlerine veya Milli Güvenlik Kurulunca Devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara iltisakı veya bunlarla irtibatı olduğuna ilişkin yeterli delil sunulmadığı, ayrıca ilgili kamu kurumları ve özel kuruluşlarca Dairelerinin 02/06/2021 tarihli ara kararına verilen cevaplarda da davacının iltisakını veya irtibatını ortaya koyan herhangi bir bilgi ve belgenin bulunmadığı anlaşıldığından dava konusu kararlarda hukuka uyarlık bulunmadığı,
+Dava konusu kararlarda hukuka uyarlık görülmediğinden davacının bu kararlar nedeniyle yoksun kaldığı parasal haklarının meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin işlemin tesis edildiği tarihten itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesi ve özlük haklarının iadesi gerektiği,
+Öte yandan, davalı idarece, davacının FETÖ ile iltisak ve irtibatını ortaya koyacak nitelikte delillerin tespit edilmesi hâlinde yeniden işlem tesis edilebileceği gerekçesiyle,
+Dava konusu işlemlerin iptaline, bu işlemler nedeniyle yoksun kaldığı parasal haklarının davacının meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin işlemin tesis edildiği tarihten itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, usule ilişkin itirazlarının neden yerinde görülmediğinin gerekçesinin kararda yer almadığı, dava konusu işlemin bir disiplin işlemi olmadığı, bu nedenle hukuki denetimin disiplin işlemi kapsamında yapılamayacağı, meslekten çıkarılan bazı hâkim ve savcılar tarafından açılan davalarda Dairenin verdiği bir kısım ret kararlarında yer alan değerlendirmeler ile bu dosyadaki iptal kararının gerekçesinde çelişkilerin bulunduğu; Dairenin, FETÖ/PDY silahlı terör örgütü ile iltisaklı dershanede eğitim görmesi hususunu sadece davacının beyanını esas alarak, bu beyanın ve eğitim saikiyle hareket edildiğinin aksini gösteren bir tespit olmadığı gerekçesiyle delil olarak kabul etmediği, ancak benzer bazı dosyalarda bu yolda bir saptama yapmayarak, bu durumu davacılar aleyhine delil kabul ederken bu dosyada delil kabul etmemesinin çelişki oluşturduğu, diğer yandan “saik”in kelime manasının “güdü” olduğu, Kurulun kişinin iç dünyasında yıllar öncesindeki bir güdülenmenin aksini ispat etmesinin ve bu bağlamda bir tespiti dosyaya sunmasının mümkün olmadığı gibi Dairenin de bunu öngöremeyeceği; davacıyla ilgili şikâyet bilgisinin, müşteki tarafından sunulan dilekçe ile ilgili olarak HSK tarafından işlem yapıldığına ilişkin bilgi belge gönderilmemesi nedeniyle Daire tarafından dikkate alınmadığı, Kurul tarafından ihbar ve şikâyet dilekçelerinin 2802 Hâkimler ve Savcılar Kanunu'nun 97. maddesi kapsamında disiplin hukuku bağlamında ele alınarak değerlendirildiğinden salt şikayet dilekçesi üzerine Kurul tarafından verilen karar sonucuna göre hareket etmenin hatalı değerlendirmeye yol açacağı, dilekçede davacı hakkındaki isnatların ve söz konusu dilekçenin iltisak ve irtibat noktasında ne şekilde değerlendirildiğinin kararda tartışılmadığı; parasal hak ve faiz talebinin yasal dayanaktan yoksun olduğundan reddi gerektiği, 685 sayılı KHK kapsamında açılan tam yargı davalarına karşı yargı yolunun kapalı olduğu, 685 sayılı KHK’nın yürürlüğe girdiği tarih öncesi için hiçbir şekilde parasal/özlük hak, maddi/manevi tazminat ve faize hükmedilemeyeceği, dava konusu işlemde herhangi bir hukuka aykırılık bulunmadığından, parasal hak ve faiz talebinin de reddi gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından, Danıştay Beşinci Dairesince verilen kararda herhangi bir hukuka aykırılık bulunmadığı, temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ …'ÜN DÜŞÜNCESİ : Temyiz isteminin reddi ile Daire kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Kurulumuzun 06/02/2023 tarihli ara kararına davalı idarece verilen cevabın dosyaya sunulması üzerine, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra dosya tekemmül ettiğinden davalı idarenin yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Danıştay dava dairelerinin nihai kararlarının temyizen incelenerek bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan;
+"a) Görev ve yetki dışında bir işe bakılmış olması,
+b) Hukuka aykırı karar verilmesi,
+c) Usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması" sebeplerinden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, temyiz dilekçesinde ileri sürülen iddialar kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. Yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptaline, bu işlemler nedeniyle yoksun kaldığı parasal haklarının davacının meslekte kalmasının uygun olmadığına ve meslekten çıkarılmasına ilişkin işlemin tesis edildiği tarihten itibaren işletilecek yasal faiziyle birlikte ödenmesine ilişkin Danıştay Beşinci Dairesinin temyize konu 07/02/2022 tarih ve E:2017/4239, K:2022/232 sayılı kararının ONANMASINA,
+3. Kesin olarak, 21/06/2023 tarihinde oybirliği ile karar verildi.
