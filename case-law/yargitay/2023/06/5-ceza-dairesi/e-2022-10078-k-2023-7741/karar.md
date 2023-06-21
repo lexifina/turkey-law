@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2022/10078 E. , 2023/7741 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1144 Esas, 2022/403 Karar ...
+SUÇTAN ZARAR GÖREN : Hazine
+SUÇLAR : Nitelikli dolandırıcılık, nitelikli zimmet, kamu görevlisinin resmi belgede sahteciliği, icrai davranışla görevi kötüye kullanma, hakaret, tehdit
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+
+Sanığa isnat olunan nitelikli zimmet suçundan verilen ceza verilmesine yer olmadığına dair kararlara ilişkin sadece Hazine vekili tarafından, 7417 sayılı Devlet Memurları Kanunu ile Bazı Kanunlarda ve 375 Sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanun'un (7417 sayılı Kanun) yürürlük tarihi olan 05.07.2022 tarihinden sonra katılma ve temyiz isteminde bulunulduğu, 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu'nun (3628 sayılı Kanun) 18 inci maddesinin ikinci fıkrasında 7417 sayılı Kanun'un 40 ıncı maddesiyle yapılan değişiklik ve usul hükümlerinin derhal uygulanacağı hususu karşısında, Hazinenin temyize hak ve yetkisinin bulunmadığı, tebliğnamenin düzenlendiği tarih itibarıyla yürürlükte olan Yargıtay Büyük Genel Kurulunun, 28.01.2022 tarihli ve 31733 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 26.01.2022 tarihli ve 2022/1 sayılı kararının Ceza Daireleri iş bölümüne ilişkin ortak hükümlerinin 7 nci maddesinin ikinci fıkrasında "Temyiz kanun yoluna tabi olmaması nedeniyle ilk bakışta reddedilecek temyiz talepleri ile yalnızca sanık lehine vekâlet ücreti hükmedilmesi istemine yönelik temyiz talepleri görevli dairenin belirlenmesinde göz önünde bulundurulmaz" şeklinde yer alan düzenleme uyarınca zimmet suçundan verilen söz konusu kararların temyiz incelemesinin kapsamı dışında olduğunun anlaşılması karşısında, yaptırımı en ağır suç olan nitelikli dolandırıcılık suçu yönünden temyiz incelemesi yapma görevi Yargıtay 11. Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE,
+Dava dosyasının ilgili Daireye GÖNDERİLMESİNE, Oy birliğiyle, 21.06.2023 tarihinde karar verildi.
