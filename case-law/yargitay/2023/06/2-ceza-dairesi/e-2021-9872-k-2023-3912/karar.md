@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/9872 E. , 2023/3912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/459 E.,2016/140 K.
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. GEREKÇE
+Anayasa'nın 141, 5271 sayılı Kanun'un 34, 230, 232 ve 289.maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtay'ın bu işlevini yerine getirebilmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanığın eyleminin ne olduğunun açık olarak gerekçeye yansıtılması gerekirken, yukarıda anlatılan ilkelere uyulmadan gerekçesiz hüküm kurulması nedeniyle hükmün esasa ilişkin yönleri incelenmeksizin bozulmasına karar verilmesi gerektiği anlaşılmıştır.
+II. KARAR
+Başkaca yönleri incelenmeyen İstanbul 40. Asliye Ceza Mahkemesinin, 10.03.2016 tarihli ve 2015/459 Esas, 2016/140 Karar sayılı kararına yönelik sanığın temyiz isteği, açıklanan nedenle yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321/1.maddesi gereği BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.06.2023 tarihinde oy birliğiyle karar verildi.
