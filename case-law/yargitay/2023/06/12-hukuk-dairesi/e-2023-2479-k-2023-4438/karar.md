@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2023/2479 E. , 2023/4438 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı/borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlular hakkında genel haciz yoluyla icra ilamsız takibine başlandığı, örnek 7 numaralı ödeme emrinin tebliği üzerine borçluların yasal süresi içerisinde icra dairesine verdiği dilekçe ile İcra Müdürlüğünün yetkisine ve borca itirazda bulunduğu, alacaklının borçluların itirazının kaldırılması amacıyla icra mahkemesine başvurduğu, mahkemece, davanın kabulü ile itirazın kaldırılmasına, takibin devamı ile asıl alacak miktarı üzerinden borçlular aleyhine tazminata hükmedildiği görülmektedir.
+7201 sayılı Tebligat Kanunu'nun 11 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 18. maddeleri gereğince vekil ile takip edilen işlerde, tebligatın vekile yapılması zorunludur.
+Somut olayda, borçlular tarafından ödeme emrinin 16.05.2014 tarihinde tebliği üzerine vekilleri aracılığı ile 20.05.2014 tarihinde itirazda bulunulduğu, borçlulara ait vekaletnamenin aynı tarihte icra dosyasına sunulduğu, mahkemece dava dilekçesinin borçlu asiller adına tebliğe çıkarıldığı, bu durumda yapılan tebligatın, Tebligat Kanunu hükümleri uyarınca yok hükmünde olduğu, dolayısıyla davanın usulünce taraf teşkili sağlanmadan görüldüğü anlaşılmaktadır.
+O halde, mahkemece, öncelikle taraf teşkili sağlandıktan sonra, iddia ve delillerin toplanması ile yapılacak yargılama sonucunda oluşacak sonuca göre karar verilmesi gerekirken, bu husus gözetilmeksizin yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ:
+Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nın 366. ve HUMK’nın 428. maddeleri uyarınca BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.06.2023 tarihinde oy birliğiyle karar verildi.
