@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/12689 E. , 2023/5340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Başkasına Ait Banka Veya Kredi Kartının İzinsiz Kullanılması Suretiyle Yarar Sağlama, Başkalarına Ait Banka Hesaplarıyla İlişkilendirilerek Sahte Banka Veya Kredi Kartı Üretme, Satma Vb., Sahte Banka Veya Kredi Kartı Kullanmak Suretiyle Yarar Sağlama, Sistemi, Engelleme, Bozma, Verileri Yok Etme Veya Değiştirme, Özel Belgede Sahtecilik, Kişisel Verileri Hukuka Aykırı Olarak Verme Veya Ele Geçirme
+HÜKÜMLER : Beraat, Mahkumiyet
+
+Antalya 2. Asliye Ceza Mahkemesi'nin 06.10.2015 tarihli kararının sanık ... ve müdafi ile Katılan ...Ş. vekili tarafından temyizleri üzerine yapılan ön inceleme neticesinde;
+Sanık ... hakkında Akbank A.Ş'ye yönelik sahte kredi kartı üretme suçundan kurulan beraat hükmü yönünden yapılan değerlendirmede; sahte banka veya kredi kartı üretme suçunun mağduru muhatap banka olup iddianamede belirtilen kredi kartının Akbank A.Ş’ye ait olması karşısında, suçtan zarar görme ihtimali bulunan ve duruşmadan da haberdar edilmeyen adı geçen bankanın yokluğunda verilen hükmün tebliğ edildiğine ilişkin herhangi bir belgeye rastlanmadığından, varsa dosyasına konulması, aksi halde gerekçeli kararın ve Dairemizin tevdi ilamının 5271 sayılı Ceza Muhakemesi Kanunu'nun 34 üncü maddesinin ikinci fıkrasında belirtilen başvurabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak anılan bankaya tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip yeni temyiz sebepleri hakkında ek tebliğname düzenlendikten sonra dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.06.2023 tarihinde karar verildi.
