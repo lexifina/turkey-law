@@ -1,0 +1,49 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+HAKİM : ...
+KATİP : ...
+DAVACILAR : 1- ...
+2- ...
+VEKİLİ : Av. ...
+DAVALI : ...
+VEKİLİ : Av. ...
+DAVA : Tazminat
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 21/07/2023
+Mahkememizde görülmekte olan Tazminat davasının yapılan açık yargılaması sonunda,-
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Müvekkillerinin ... tarihinde sürücü ... idaresindeki ... plakalı araçta yolcu olarak bulunduğu esnada ...'in ...idaresindeki ... plakalı araca çarpması neticesinde yaralamalı ve maddi hasarlı trafik kazası geçirdiklerini, tutulan kaza tespit tutanağına göre hangi tarafın kırmızı ışıkta geçtiğinin belirlenemediğini, ...'in sevk ve idaresinde olan aracın sebep olduğu trafik kazasında araç içerisinde yolcu olarak bulunan müvekkillerinin herhangi müterafik kusuru söz konusu olmadığından herhangi bir sorumluluklarının da bulunmadığını, ceza yargılamasında ...'in asli ve tam kusurlu bulunduğunu, müvekkillerinin davaya konu trafik kazası nedeniyle ağır bir şekilde yaralandıklarını, vücutlarının çeşitli yerlerinde kırıklar ve yaralanmalar meydana geldiğini, müvekkillerinin içinde bulundukları aracın zorunlu mali mesuliyet sigortasının mevcut olmaması sebebiyle davalı Güvence hesabının sorumlu olduğunu, davaya konu trafik kazasından bugüne dek müvekkillerinin gerek iş göremezlik halleri, gerekse yapmış oldukları yüksek miktarlardaki tedavi ve bakıcı giderleri sebebiyle hayatlarını idame ettirmekte büyük zorluklar yaşadıklarını, ...'in artık yürüyemediğini, tekerlekli sandalyeye bağlı yaşadığını, zaruri ihtiyaçlarını gidermekte zorluklar yaşadığını, ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla; ... için tedavi ve bakıcı masrafları için 250,00 TL iş göremezlik hali için 250,00 TL, ...'in tedavi ve bakıcı masrafları için 250,00 TL iş göremezlik hali için 250,00 TL olmak üzere şimdilik 1.000,00 TL'nin kaza tarihi olan ... tarihinden itibaren işleyecek her türlü artışı karşılayacak şekilde avans faizi ile birlikte davalıdan tahsiline, yargılama gideri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmiştir.
+CEVAP: Davalı vekili cevap dilekçesinde özetle; Davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Asliye Hukuk Mahkemeleri olduğunu, dava konusu talebin zaman aşımına uğradığını, dava öncesi yazılı başvuru şartının yerine getirilmediğini, davacılar tarafından alınmış ödemelere ve açılmış tüm dava bilgilerinin bildirilmesi gerektiğini, kazaya sebebiyet verdiği bildirilen olay tarihini kapsayan mecburi mali mesuliyet sigorta poliçesi bulunup bulunmadığının araştırılması gerektiğini, dava dilekçesinde belirtilen kazadaki kusur durumunun ve kusurlu hareket ile meydana geldiği iddia edilen zarar arasındaki illiyet bağının tespit edilmesi gerektiğini, davacının kusuru veya müterafik kusuru hususlarında tespit yapılması gerektiğini, yeni yasa kapsamında müvekkili kurumun sorumluluğunun sona ermesi nedeniyle davanın reddi gerektiğini, tedavi vs. diğer giderlerin belge asılları ile ispat edilmesi gerektiğini, tedavi giderlerinin tespitinde Sağlık Bakanlığı fiyat tarifesinin esas alınması gerektiğini, bunu aşan taleplerin her halükarda reddedilmesi gerektiğini, geçici iş göremezlik zararlarının teminat kapsamı dışında olduğunu, davacıya bu kaza sonucu SGK tarafından ödeme yapılıp yapılmadığının tespit edilmesi gerektiğini, ceza dosyasının celbi gerektiğini savunarak davanın reddine, yargılama giderleri ve vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
+DELİLLER: Mahkememizce taraf teşkili sağlanmış davanın taraflarına delillerini ibraz etme olanağı tanınmış uyuşmazlığın çözümü için gereken bütün deliller toplanmıştır.
+GEREKÇE: Dava, trafik kazası nedeniyle 6098 sayılı TBK'nun 54. maddesi gereğince maddi tazminat istemine ilişkindir.
+Dava, davacı vekili tarafından ilk olarak ... tarihinde açılmış, dava mahkememizin ...esas sırasına kaydedilmiş yapılan yargılama neticesinde ...esas ... karar sayılı ... tarihli ilam ile davacı ...'in davasının kabulü ile, 700,00 TL tedavi gideri zararı, 894,86 TL, bakıcı gideri zararı ve 3.076,43 TL geçici iş göremezlik zararından oluşan toplam 4.671,29 TL maddi tazminatın teminat limiti ile sınırlı sorumlu olması koşuluyla dava tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ...'e verilmesine, davacı ...'in davasının kabulü ile, 500,00 TL tedavi gideri zararı, 894,86 TL, bakıcı gideri zararı ve 78.263,70 TL kalıcı iş göremezlik zararından oluşan toplam 79.658,56 TL maddi tazminatın teminat limiti ile sınırlı sorumlu olması koşuluyla dava tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ...'e verilmesine dair karar verilmiş, karar taraflara usulüne uygun olarak tebliğ edilmiş, davalı vekilince karar istinaf edilmiş Kayseri BAM ... HD'nin ... esas ... karar sayılı ... tarihli ilam ile Davalı Güvence Hesabı'nın istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince esastan reddine dair karar verilmiş karar davalı vekilince temyiz edilmiş Yargıtay ... H.D.'nin ... esas ... karar sayılı ... tarihli ilamı ile davalı vekinin davacı ...'e yönelik temyiz dilekçesinin reddine, davalı vekilinin davacı ...'e yönelik sair temyiz itirazlarının reddine, davalı vekilinin davacı ...'e yönelik temyiz itirazının kabulü ile bölge adliye mahkemesi kararının HMK 373/1. maddesi gereğince kaldırılmasına dair karar verilmiş dosya mahkememize gönderilmiş ve yukarıda yazılı bulunan esas sırasına kaydedilerek yargılamaya devam edilmiştir. Mahkememiz Yargıtay bozma ilamına uyarak davacı ... yönünden tazminattan indirim yapılmıştır.
+HÜKÜM: Yukarıda Açıklanan Nedenlerle:
+1)Davacı ...'in davasının kabulü ile, 700,00 TL tedavi gideri zararı, 894,86 TL, bakıcı gideri zararı ve 3.076,43 TL geçici iş göremezlik zararından oluşan toplam 4.671,29 TL maddi tazminatın teminat limiti ile sınırlı sorumlu olması koşuluyla dava tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ...'e verilmesine,
+2)Davacı ...'in davasının kısmen kabulü ile, 500,00 TL tedavi gideri zararı, 894,86 TL, bakıcı gideri zararı ve 78.263,70 TL kalıcı iş göremezlik zararından oluşan toplam 79.658,56 TL maddi tazminattan takdiren %20 oranında müterafik kusur indirim yapılarak neticeten 63.726,85 TL teminat limiti ile sınırlı sorumlu olması koşuluyla dava tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ...'e verilmesine,
+3) Fazlaya ilişkin istemin reddine,
+4-492 sayılı Harçlar Kanunu'na ekli (1) sayılı tarife gereğince; alınması gereken 4.672,27 TL harçtan davacı tarafından peşin yatırılan 27,70 TL peşin harç ve 290,00 TL tamamlama harcı olmak üzere toplam 317,00 TL harcın mahsubu ile bakiye 4.355,27 TL harcın davalıdan alınarak HAZİNE'YE GELİR KAYDINA,
+5-Davacılar tarafından peşin yatırılan 27,70 TL başvurma harcı, 27,70 TL peşin harç ve 290,00 TL tamamlama harcı olmak üzere toplam 345,40 TL harcın davalıdan alınarak davacılara verilmesine,
+6-Davacılar tarafından yapılan bilirkişi, posta, müzekkere, tebligat, elektronik tebligat ve Kep reddiyat gideri olmak üzere toplam 4,110,60 TL yargılama giderinin davanın kabul/ret oranına göre hesap edilen 3.333,69 TL'sinin davalıdan alınarak davacılara verilmesine, artan kısmın davacılar üzerinde bırakılmasına,
+7-Davalı tarafından yapılan; posta, müzekkere, tebligat, istinaf kanun yoluna başvurma harcı, temyiz kanun yoluna başvurma harcı ve tehiri icra karar harcı olmak üzere toplam 886,90 TL yargılama giderinin davanın kabul/ret oranına göre hesap edilen 177,38 TL'sinin davacı ...'den alınarak davalı tarafa verilmesine, artan kısmın davalı taraf üzerinde bırakılmasına,
+8-AAÜT'ye göre hesap edilen 3.400,00 TL vekalet ücretinin davalıdan alınarak davacı ...'e verilmesine,
+9-AAÜT'ye göre hesap edilen 10.196,29 TL vekalet ücretinin davalıdan alınarak davacı ...'e verilmesine,
+10-AAÜT'ye göre hesap edilen 9.200,00 TL vekalet ücretinin davacı ...'den alınarak davalı tarafa verilmesine,
+11-6100 sayılı HMK 120 ve 333. maddeleri gereğince taraflarca yatırılan gider avansının kalan kısmının kararın kesinleşmesi halinde tarafça numarası bildirilen veya bildirilecek hesaba, hesap numarası bildirilmediği takdirde adreslerine ödemeli olarak re'sen gönderilmesine,
+12-Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına,
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda ve davalı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren HMK'nın 341/1. maddesi uyarınca 2 haftalık yasal süre içinde Yargıtay nezdinde temyiz kanun yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı....
+
+Katip ...
+¸e-imzalı
+
+Hakim ...
+¸e-imzalı
+
+*5070 sayılı Kanun hükümlerine uygun olarak elektronik imza ile imzalanmıştır.*
