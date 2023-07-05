@@ -1,0 +1,27 @@
+3. Ceza Dairesi 2022/37480 E. , 2023/4802 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+I. HUKUKÎ SÜREÇ
+Yargıtay (Kapatılan) 16. Ceza Dairesinin, 18.05.2021 tarihli ve 2019/8820 Esas, 2021/3090 Karar sayılı bozma kararı üzerine;
+1.... 3. Ağır Ceza Mahkemesinin, 07.06.2022 tarihli ve 2021/209 Esas, 2022/179 sayılı Kararı ile sanık ... hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası 3713 sayılı Terörle Mücadele Kanunu’nun 5 inci maddesinin birinci fıkrası, 5237 sayılı Türk Ceza Kanunu’nun 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları, 58 inci maddesinin dokuzuncu fıkrası ve 63 üncü maddesinin birinci fıkrası uyarınca mahkûmiyet; sanık ... hakkında silahlı terör örgütüne üye olma suçundan 5271 sayılı Kanun’un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+2. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 30.09.2022 tarihli onama ve bozma görüşünü içerir Tebliğname ile Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+A. Sanık ... müdafiinin temyiz istemi özetle ;
+1-Tanıkların müvekkilini suçlayıcı beyanlarının bulunmadığına, tanık ... müvekkilini duruşmada teşhis edemediğine,
+2- Bylock tespit edilen hatlarını müvekkili tarafından kullanıldığı hususunun bilirkişi raporu ile tespit edilmediğine, şüpheden sanık yaralanır ilkesinin ihlal edildiğine,
+3- Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara ilişkindir.
+
+B. Bölge Adliye Mahkemesi Cumhuriyet Savcısının temyiz istemi özetle ; sanık ...’ın FETÖ/PDY terör örgütü mensuplarının kendi aralarında kullandıkları gizli yazışma programı olan ByLock programını kullandığını, ... baz bilgileri ile HTS baz bilgilerinin aynı olduğunun 12.03.2022 tarihli bilirkişi raporundan anlaşıldığını, sanığın FETÖ/PDY silahlı terör örgütü ile hiyerarşik ve organik bağ içerisinde bulunduğundan örgüt üyesi olarak sorumlu tutulması gerektiği ve bu suretle atılı suçu işlediği kanısına varıldığı, eylemine uyan TCK 314/2, TMK 5/1 inci maddeleri gereğince cezalandırılmasına karar verilmesi gerekirken sanık hakkında beraat kararı verilmesi usul ve yasaya aykırı olduğu gerekçesi ile kararının temyizen incelenerek kararın sanık ... aleyhine bozulması ve sair hususlara ilişkindir.
+
+III. OLAY VE OLGULAR
+İlk Derece Mahkemesince sanık ...' ın eyleminin, silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet; yüklenen suçun sanık ... tarafından işlendiğinin sabit olmadığının kabulü ile sanık hakkında beraat kararı verilmiştir.
+IV. GEREKÇE
+Diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, sanık ...'ın ByLock kullanıcısı olduğuna ilişkin ayrıntılı ByLock tespit ve değerlendirme tutanağının gelmesi beklenilmeden karar verilmesi sonuca etkili bulunmamıştır.
+Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, İlk Derece Mahkemesinin kararında bir isabetsizlik bulunmadığı anlaşılan sanıklar hakkında; Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen esasa müessir iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, sanık ... ile ilgili olarak eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı; sanık ... ile ilgili olarak ise yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına ilişkin mahkemenin takdir ve değerlendirmesinin ilgili ve yeterli gerekçeyle ortaya konmuş olduğu görülmekle; sanık ... müdafii ve o yer Cumhuriyet savcısının yukarıda ilgili bölümde ileri sürdükleri temyiz sebepleri ve sair hususlar yerinde görülmemekle, beraat ve mahkumiyet hükümlerinde hukuka aykırılık bulunmamıştır.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle ... 3. Ağır Ceza Mahkemesinin, 07.06.2022 tarihli ve 2021/209 Esas, 2022/179 sayılı Kararında sanık ... müdafii ve o yer Cumhuriyet savcısınca öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye kısmen uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+05.07.2023 tarihinde karar verildi.
