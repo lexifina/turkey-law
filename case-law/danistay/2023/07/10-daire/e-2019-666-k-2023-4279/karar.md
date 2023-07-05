@@ -1,0 +1,48 @@
+Danıştay 10. Daire Başkanlığı 2019/666 E. , 2023/4279 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2019/666
+Karar No : 2023/4279
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Bakanlığı / …
+VEKİLİ : Av. …
+
+İSTEMİN_KONUSU : … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+DAVANIN KONUSU : Davacı tarafından; Deniz Kuvvetleri Komutanlığı bünyesinde seyir astsubayı iken emekliye ayrıldıktan sonra "Kaptan yeterlilik belgesi" verilmesi talebiyle Çanakkale Liman Başkanlığına yaptığı başvurunun reddine ilişkin işlem ile bu işlemin dayanağı olan Yönetmelik maddesinin mahkeme kararı ile iptal edilmesi üzerine işlem sebebiyle uzak yol kaptanı mesleğini icra edemediğinden bahisle mahrum kaldığı iddia edilen kazanç kaybı için 240.300,00 TL maddi tazminat ile 5.000,00 TL manevi tazminatın 04/08/2010 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+
+YARGILAMA SÜRECİ :
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi … İdare Dava Dairesince; davacının istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından; Mahkemece bilirkişi raporu alınmadan karar verildiği, iptal edilen Yönetmelik hükmü ve sonrasındaki hukuki süreç nedeniyle kişiliğinin zarar gördüğü ileri sürülmektedir.
+
+KARŞI_TARAFIN_SAVUNMASI : Davalı idare tarafından, temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : Bölge İdare Mahkemesi kararının düzeltilerek onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Temyize konu Bölge İdare Mahkemesi kararının, İdare Mahkemesince davanın reddi yolunda verilen karara karşı davacı tarafından yapılan istinaf başvurusunun reddine ilişkin kısmının incelenmesi:
+Bölge İdare Mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen kararın, İdare Mahkemesince davanın reddi yolunda verilen karara karşı davacı tarafından yapılan istinaf başvurusunun reddine ilişkin kısmı usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bu kısmının bozulmasını gerektirecek nitelikte görülmemiştir.
+Temyize konu Bölge İdare Mahkemesi kararının, İdare Mahkemesi kararının reddedilen maddi tazminat nedeniyle davalı idare lehine nispi vekalet ücretine hükmedilmesine ilişkin kısmına yönelik davacı istinaf isteminin reddine dair kısmının incelenmesi:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "İstinaf" başlıklı 45. maddesinin 3. fıkrasında, "Bölge idare mahkemesi, yaptığı inceleme sonunda ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine karar verir. Karardaki maddi yanlışlıkların düzeltilmesi mümkün ise gerekli düzeltmeyi yaparak aynı kararı verir." hükmü; "Temyiz" başlıklı 46. maddesinde, "Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin aşağıda sayılan davalar hakkında verdikleri kararlar, başka kanunlarda aksine hüküm bulunsa dahi Danıştayda, kararın tebliğinden itibaren otuz gün içinde temyiz edilebilir..." ve "Temyiz incelemesi üzerine verilecek kararlar" başlıklı 49. maddesinin 1. fıkrasında, "Temyiz incelemesi sonunda Danıştay; ... b) Kararda yeniden yargılama yapılmasına ihtiyaç duyulmayan maddi hatalar ile düzeltilmesi mümkün eksiklik veya yanlışlıklar varsa kararı düzelterek onar." hükümleri yer almaktadır.
+30/12/2017 tarih ve 30286 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren ve İdare Mahkemesi kararı tarihi itibarıyla uyuşmazlığa uygulanan Avukatlık Asgari Ücret Tarifesi'nin "Tarifelerin üçüncü kısmına göre ücret" başlıklı 13. maddesinde, "Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7'nci maddenin ikinci fıkrası, 9'uncu maddenin birinci fıkrasının son cümlesi ile 10'uncu maddenin üçüncü ile 12'nci maddenin birinci fıkrası, 16'ncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla) Tarifenin üçüncü kısmına göre belirlenir."; "Manevi tazminat davalarında ücret" başlıklı 10. maddesinde ise, " (1) Manevi tazminat davalarında avukatlık ücreti, hüküm altına alınan miktar üzerinden Tarifenin üçüncü kısmına göre belirlenir. (2) Davanın kısmen reddi durumunda, karşı taraf vekili yararına Tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez. (3) Bu davaların tamamının reddi durumunda avukatlık ücreti, Tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur. (4) Manevi tazminat davasının, maddi tazminat veya parayla değerlendirilmesi mümkün diğer taleplerle birlikte açılması durumunda; manevi tazminat açısından avukatlık ücreti ayrı bir kalem olarak hükmedilir." düzenlemeleri yer almaktadır.
+Dava; 240.300,00 TL maddi ve 5.000,00 TL manevi tazminatın ödenmesine karar verilmesi istemiyle açılmıştır. İdare Mahkemesince, davanın reddine ve reddedilen maddi tazminat yönünden Avukatlık Asgari Ücret Tarifesine göre nispi olarak hesaplanan 20.350,00 TL vekalet ücretinin davacı tarafından davalı idareye verilmesine karar verildiği görülmektedir.
+Maddi tazminat talebiyle açılan davalarda, kabul edilen tazminat miktarının önemli kısmının vekalet ücreti olarak davalı idareye ödenmesi, açılan tazminat davasını davacı açısından anlamsız hale getirmekte, bazı olaylarda ise, davacının dava açılmadan önceki durumundan daha kötü bir duruma girmesine neden olmakta, bu durum gerek Anayasa Mahkemesinin bireysel başvuru kararlarında gerekse Avrupa İnsan Hakları Mahkemesi kararlarında mahkemeye erişim hakkının ihlali olarak değerlendirilmektedir. Tümden ret ya da kısmen kabul, kısmen ret ile sonuçlanan maddi tazminat davalarında, taraflar lehine hükmedilecek vekalet ücretinin, kişilerin hak arama özgürlüğü kapsamındaki mahkemeye erişim hakkını ihlal etmeden ne şekilde hesaplanacağı konusunda Tarifenin 10. maddesinin 2. ve 3. fıkralarına paralel bir düzenlemeye yer verilmemiş olması nedeniyle, reddedilen maddi tazminata ilişkin vekalet ücretinin Tarifenin üçüncü kısmına göre belirleneceğine dair Tarife hükmünün ihmal edilmesi, hakkaniyete daha uygun olacaktır.
+Yukarıda yer alan açıklamalar uyarınca, İdare Mahkemesince, maddi tazminat isteminin tamamen reddine karar verilmiş olması nedeniyle yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre duruşmasız işler için belirlenen 1.090,00 TL vekalet ücretine hükmedilmesi gerekmesine rağmen davalı idare lehine nispi vekâlet ücretine hükmedilmesinde hukuki isabet bulunmadığından bu hususun Bölge İdare Mahkemesince düzeltilmemiş olmasında da hukuki isabet görülmemiştir.
+Bu durumda; temyizen incelenen Bölge İdare Mahkemesi kararında, 2577 sayılı Kanun'un 45. maddesinin 3. fıkrası uyarınca; … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının hüküm fıkrasında yer alan "kararın verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca reddedilen maddi tazminat miktarı dikkate alınarak nispi olarak belirlenen 20.350,00 TL vekalet ücreti ile reddedilen manevi tazminat miktarı dikkate alınarak maktu olarak belirlenen 1.090,00 TL vekalet ücretinin davacı tarafından davalı idareye verilmesine," ibaresinin, "kararın verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca reddedilen maddi tazminat için maktu olarak belirlenen 1.090,00 TL vekalet ücreti ile reddedilen manevi tazminat miktarı dikkate alınarak maktu olarak belirlenen 1.090,00 TL vekalet ücretinin davacı tarafından davalı idareye verilmesine," şeklinde düzeltilmesi gerektiğinden, … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının hüküm fıkrasında yer alan "...istinaf başvurusunun reddine ..." ibaresinin, 2577 sayılı Kanun'un 49. maddesinin 1. fıkrasının (b) bendi uyarınca; "...istinaf başvurusunun reddine, kararın verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca reddedilen maddi tazminat miktarı dikkate alınarak nispi olarak belirlenen 20.350,00 TL vekalet ücreti ile reddedilen manevi tazminat miktarı dikkate alınarak maktu olarak belirlenen 1.090,00 TL vekalet ücretinin davacı tarafından davalı idareye verilmesine ibaresinin, kararın verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca reddedilen maddi tazminat için maktu olarak belirlenen 1.090,00 TL vekalet ücreti ile reddedilen manevi tazminat miktarı dikkate alınarak maktu olarak belirlenen 1.090,00 TL vekalet ücretinin davacı tarafından davalı idareye verilmesine," şeklinde düzeltilmesine ... " şeklinde düzeltilmesi gerekmektedir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin esas yönünden REDDİNE, vekalet ücreti yönünden KABULÜNE,
+2. … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda belirtilen şekilde DÜZELTİLEREK ONANMASINA,
+3. Temyiz yargılama giderlerinin istemde bulunan üzerinde bırakılmasına, artan posta ücretinin iadesine,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de …Bölge İdare Mahkemesi … İdare Dava Dairesine gönderilmesini teminen dosyanın … İdare Mahkemesine gönderilmesine, 05/07/2023 tarihinde oy birliğiyle kesin olarak karar verildi.
