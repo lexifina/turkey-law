@@ -1,0 +1,27 @@
+4. Hukuk Dairesi 2023/1033 E. , 2023/8687 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/1028 E., 2022/1028 K.
+HÜKÜM/KARAR : Davalı İtirazının Kısmen Kabulü
+
+2797 ... Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede;
+I. ... kararının, 5684 ... Sigortacılık Kanunu'nun 30/16 ıncı maddesi uyarınca Sigorta Tahkim Komisyonunca taraf vekillerine tebliğine dair belgenin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda yer almadığı belirlenmiştir.
+
+Bu itibarla kararın;
+1. Taraflara tebliğ edilip edilmediği araştırılarak,
+a) Tebliğ edilmiş ise tebliğ belgesinin eklenmesi,
+b) Tebliğ belgesi yok ise dayanak kayıtlar getirtilerek tebliğ tarihinin saptanması,
+
+2. Karar tebliğ edilmemiş ise komisyon müdürü tarafından tebliğ edilerek
+a) Temyiz süresinin beklenmesi,
+b) Kararın süresinde temyiz edilmesi hâlinde ise saklama kararı veren Mahkemesi 6100 ... Hukuk Muhakemeleri Kanunu’nun 366 ncı maddesi atfıyla aynı Kanun’un 344 üncü maddesinde belirtilen usuli işlemlerin yapılması ve temyiz dilekçesinin karşı tarafa tebliğ edilmesi,
+
+II. Bozma ilamı sonrasında hükme esas alınan maluliyet raporu ve raporun taraflara tebliğine ilişkin belgenin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
+
+Bu itibarla sözü geçen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın mahkemeye GERİ ÇEVRİLMESİNE,
+
+06.07.2023 tarihinde oy birliğiyle karar verildi.
