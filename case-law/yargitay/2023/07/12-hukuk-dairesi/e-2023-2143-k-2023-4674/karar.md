@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2023/2143 E. , 2023/4674 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+DAVA TÜRÜ : Şikayet (icra memur muamelesi)
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen karar dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemize gönderilen İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi’nin 2022/3722 E. - 2022/3536 K. sayılı dosyası incelendiğinde; temlik eden takip alacaklısı banka tarafından başlatılan genel haciz yoluyla ilamsız icra takibinde, temlik alan şikayetçi alacaklının icra memur işlemini şikayet ile alacaklı taraftan tahsil harcı, peşin harç alınması ve dosyanın infazen kapatılmasına ilişkin işlemlerin kaldırılmasına ve dosyanın kaydının yeniden açılmasına karar verilmesi istemi ile icra mahkemesine başvurduğu, İlk Derece Mahkemesince; şikayetin reddedildiği, alacaklının istinaf istemi üzerine Bölge Adliye Mahkemesince istinaf isteminin esastan reddine kesin olmak üzere karar verildiği, şikayetçi alacaklı vekili tarafından süresinde temyiz kanun yoluna başvurulması üzerine ek kararla temyiz talebinin kararın kesin olması sebebiyle reddine karar verildiği anlaşılmaktadır.
+Ek kararın şikayetçi alacaklı tarafa usulüne uygun tebliğ edilmesine rağmen şikayetçinin bu karara karşı herhangi bir temyiz başvurusu bulunmadığı anlaşıldığından, Dairemizce yapılacak bir işlem olmadığından dosyanın mahal mahkemesine İADESİNE, 06.07.2023 tarihinde oy birliğiyle karar verildi.
