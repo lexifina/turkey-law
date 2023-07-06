@@ -1,0 +1,45 @@
+4. Ceza Dairesi 2023/5542 E. , 2023/20654 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2860 E., 2019/3129 K.
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği, temyiz sebeplerine göre, sanık hakkında hakaret ve görevi yaptırmamak için direnme suçları yönünden istinaf başvurusunun esastan reddine kesin olarak karar verildiği, bu kararın sanığa ve müdafiine usule uygun olarak tebliğ edilmediği anlaşılmakla, sanık ve müdafiinin temyiz isteğinin süreside olduğu, ayrıca 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 296/1 inci maddesi uyarınca temyiz isteminin reddi kararının ancak Bölge Adliye Mahkemesince verilebileceğinden, Ortaca 2. Asliye Ceza Mahkemesinin temyiz isteğinin reddine ilişkin ek kararın hukuki değerden yoksun olduğu belirlenerek dosya görüşüldü:
+İlk Derece Mahkemesince sanık hakkında görevi yaptırmamak için direnme suçundan hükmolunan cezanın tür ve miktarları ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı dikkate alındığında, 5271 sayılı Kanun’un 286 ncı maddesinin ikinci fıkrasının (a) bendi uyarınca hükmün temyizinin mümkün olmadığı belirlenmiştir.
+İlk Derece Mahkemesince sanık hakkında, hakaret suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. İlk Derece Mahkemesince Sanık Hakkında
+1. Sanık hakkında görevi yaptırmamak için direnme suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 265 ncı maddesinin birinci fıkrası,43 üncü maddesinin ikinci fıkrasının yollamasıyla aynı maddenin birinci fıkrası, 62 nci maddesinin birinci fıkrası, 53 üncü maddesi uyarınca 1yıl 6 ay 22 gün hapis cezası ile cezalandırılmalarına, hak yoksunluklarına karar verilmiştir.
+2. Sanık hakkında hakaret suçundan, 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi, dördüncü fıkrası, 43 üncü maddesinin ikinci fıkrasının yollamasıyla aynı maddenin birinci fıkrası, 62 nci maddesinin birinci fıkrası, 53 üncü maddesi uyarınca 1 yıl 2 ay 17 gün hapis cezası ile cezalandırılmalarına, hak yoksunluklarına uygulanmasına, karar verilmiştir.
+B.Bölge Adliye Mahkemesince Sanık Hakkında
+Görevi yaptırmamak için direnme ve hakaret suçlarından İlk Derece Mahkemesince kurulan hükümlere yönelik sanığın istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddi, 5271 sayılı Kanun'un 286 ıncı maddesinin ikinci fıkrasının (a) bendi uyarınca kesin olarak karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafiinin temyiz isteminin özetle; sanığın atılı suçları işlediğine dair dosya kapsamında somut inandırıcı delil bulunmadığı, CD çözümleme tutanağında ses kayıt özelliği olmadığı belirtildiğinden hakaret suçu yönünden hükme esas alınamayacağı, soyut beyanlara dayanılarak hüküm kurulmasının hukuka aykırı olduğu, suçları kabul etmemekle birlikte seçenek yaptırımlara çevirme, erteleme ya da hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasının hukuka aykırı olduğu, sanığın ayağındaki yanıklar nedeni ile cezaevi koşullarında yaşamasının mümkün olmadığı bu nedenlerle ve resen tespit edilecek sebeplerle hükümlerin bozulmasına yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Sanığın, karıştığı kavga nedeniyle olay yerine gelen polis memuru katılanlara "Si...m devletini de polisini de." şeklinde hakarette bulunduğu ve elinin kanaması nedeniyle götürüldüğü hastanede katılanları yaralayıp katılanlara hitaben "Sinkaf edeceğim sizi, siz benim kim olduğumu bilmiyorsunuz, nerede o s...in polisleri, verin lan yaka numaralarınızı, siz beni tanımıyorsunuz, hepinizi buradan sürdüreceğim, hepinizi tek tek dışarıda yakalayacağım." şeklinde hakaret ve tehditte bulunduğu iddiasıyla görevi yaptırmamak için direnme ve hakaret suçlarından cezalandırılması talebi ile açılan kamu davasında Yerel Mahkemece; katılanların beyanı, CD ve CD çözüm tutanağı, genel adli muayene raporları, adli sicil kaydı ile tüm dosya kapsamı incelendiğinde, her ne kadar kamera kayıtlarında ses kayıt özelliği yer almamakta ise de katılanların aşamalardaki tutarlı ve birbiri ile örtüşen anlatımları ve görüntü kayıtlarının olayın akışına uygun olması nedeni ile sanığın savunmasına itibar edilmeyerek atılı suçlardan mahkûmiyetine karar verilmiştir.
+
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesinin kararında; sanık hakkında görevi yaptırmamak için direnme ve hakaret suçlarından yapılan ve mahkûmiyetle sonuçlanan yargılamada, usule ve esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığı, delillerde veya usuli işlemlerde herhangi bir eksikliğin olmadığı, ispat bakımından değerlendirmenin yerinde olduğu Bölge Adliye Mahkemesince kabul edilmiştir.
+IV. GEREKÇE
+Yukarıda açıklanan nedenlerle temyiz başvurusu süresinde kabul edildiğinden Tebliğname'deki süreden ret düşüncesine iştirak edilmemiştir.
+A. Sanık Hakkında Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+İlk Derece Mahkemesince hükmolunan cezanın tür ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararları nazara alınarak 5271 sayılı Kanun’un 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları” nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, 5271 sayılı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, aynı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca reddine karar verilmesi gerektiği belirlenmiştir.
+B.Sanık Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+1. Sanık ve Müdafiinin Belirttiği Temyiz Sebepleri Yönünden
+Sanık hakkında kurulan hükme ilişkin olarak, Olay ve Olgular başlıklı bölümde belirtilen hususlar karşısında suçun sübuta erdiğinin kabulü ile sanığın mahkumiyeti yönünde Mahkemesinin inanç ve takdirinde hukuka aykırılık bulunmadığı, sanık hakkında 5237 sayılı Kanun'un 50 nci maddesi uyarınca seçenek yaptırımlara çevirme, aynı Kanun'un 51 inci maddesi uyarınca erteleme ve 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına yer olmadığına dair Mahkemenin kanaatinin ve gerekçesinin yerinde olduğu,
+b.5271 Sayılı Kanun'un 289 uncu Maddesinde Sayılan Kesin Hukuka Aykırılık Halleri De Gözetilerek Maddi Hukuka İlişkin Sair Yönlerden Yapılan İncelemede
+Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı;
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı belirlenerek yapılan incelemede sanık ve müdafiinin temyiz sebepleri yerinde görülmemiştir.
+V. KARAR
+A. Sanık Hakkında Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (A) bendinde açıklanan nedenle sanık ve müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye farklı gerekçeyle uygun olarak, oy birliğiyle REDDİNE,
+
+B. Sanık Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünde (B) bendinde açıklanan nedenle Bölge Adliye Mahkemesi kararında sanık ve müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sair nedenler yönünden yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanunun 304 üncü maddesinin birinci fıkrası uyarınca Ortaca 2.Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,06.07.2023 tarihinde karar verildi.
