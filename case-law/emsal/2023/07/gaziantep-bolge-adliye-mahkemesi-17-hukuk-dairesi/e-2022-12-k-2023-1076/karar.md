@@ -1,0 +1,59 @@
+T.C. GAZİANTEP BAM 17. HUKUK DAİRESİ Esas-Karar No: 2022/12 - 2023/1076
+T.C.
+GAZİANTEP
+BÖLGE ADLİYE MAHKEMESİ
+17. Hukuk Dairesi
+
+DOSYA NO : 2022/12
+KARAR NO : 2023/1076
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+BAŞKAN : ..........
+ÜYE : .........
+ÜYE : ...........
+KATİP : ......
+
+İNCELENEN KARARIN:
+MAHKEMESİ : GAZİANTEP 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 07/10/2021
+NUMARASI : 2018/1356 E., 2021/752 K.
+DAVACILAR : 1-............
+VEKİLLERİ : Av. ...................
+2-.............
+VEKİLİ : Av. ..............
+DAVALI : 1 -...............
+DAVALI : 2 -..............
+VEKİLLERİ : Av. ...................
+Av. ..................
+DAVALI : 3 -................
+VEKİLİ : Av.....................
+DAVALI : 4 -....................
+MÜTEVEFFA : .................
+İHBAR OLUNAN : ...............
+VEKİLİ : Av. ..............
+DAVANIN KONUSU : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+İSTİNAF KARARININ
+TARİHİ : 07/07/2023
+YAZIM TARİHİ : 07/07/2023
+
+Davacılar vekili tarafından verilen 07/06/2023 tarihli dilekçe ile ihtiyati haczin kaldırılması talep edilmiş olmakla, dosya incelendi;
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacılar vekili tarafından verilen dilekçe ile dairemizde istinaf incelemesinde olan Gaziantep 2. Asliye Ticaret Mahkemesi'nin 2018/1356 E. sayılı dosyasında konulan ihtiyati haczin kaldırılması talep edilmiştir.
+İhtiyati haczin (tedbirin) kaldırılması, ihtiyati haciz koyduran davacı tarafça istendiğinden talebin kabulüne karar vermek gerekmiştir. Bu itibarla;
+
+KARAR:
+1-Davacılar vekilinin talebinin KABULÜ ile, Siverek 2.Asliye Hukuk Mahkemesi'nin 2017/1102E. sayılı dosyasında ................... plakalı araçlar üzerine konulan ihtiyati tedbirin kaldırılmasına.
+2-İşlemin UYAP üzerinden yapılmasına ve kararın talep edene tebliğine dair,
+Dosya üzerinde yapılan inceleme sonunda oy birliği ile karar verildi.07/07/2023
+
+Başkan
+
+Üye
+
+Üye
+
+Katip
+
+F.B.G.
