@@ -1,0 +1,13 @@
+Danıştay 6. Daire Başkanlığı 2023/4540 E. , 2023/6570 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2023/4540
+Karar No : 2023/6570
+İSTEMİN İNCELENMEKSİZİN REDDİ KARARI
+Davacı … tarafından, Mersin ili, … Mahallesi, … Ada, … parsel sayılı taşınmaza imar durumu belgesi verilmesi istemiyle yapılan başvurunun reddine ilişkin Akdeniz Belediye Başkanlığının … tarihli, … sayılı işleminin iptali ile taşınmazın batı kısmındaki imar yolu üzerinde bulunan yapılar kamulaştırılmadığından yapı ruhsatı alınamaması ve tasarrufta bulunulamaması nedeniyle uğranıldığı ileri sürülen zarara karşılık ıslah hakkı saklı kalmak kaydıyla 100.000,00 TL maddi ve 50.000,00 TL manevi tazminatın yasal faizi ile birlikte tazminine karar verilmesi istemiyle … Belediye Başkanlığına karşı açılan davanın reddine dair ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karara karşı yapılan istinaf başvurusunun reddi yolunda … Bölge İdare Mahkemesi ... İdari Dava Dairesince kesin olarak verilen … tarih ve E:…, K:… sayılı kararın davacı tarafından temyiz edilmesi üzerine, Danıştay Altıncı Dairesinin 27/10/2022 tarih, E:2022/6681, K:2022/9064 sayılı kararı ile temyiz isteminin incelenmeksizin reddine kesin olarak karar verildiği, davacı tarafından yine 10/05/2023 tarihli dilekçe ile Danıştay Altıncı Dairesinin 27/10/2022 tarih, E:2022/6681, K:2022/9064 sayılı kararının yeniden incelenerek bozulmasının istenildiği anlaşılmaktadır.
+2577 sayılı İdari Yargılama Usulü Kanununun 46. maddesinde, Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin tahdidi olarak sayılan davalar hakkında verdikleri kararların, başka kanunlarda aksine hüküm bulunsa dahi kararın tebliğinden itibaren otuz gün içinde temyiz edilebileceği hüküm altına alınmıştır.
+Aynı Kanunun 48. maddesinin 6. fıkrasında, temyizin kanuni süre geçtikten sonra yapılması veya kesin bir karar hakkında olması halinde, kararı veren merci tarafından temyiz isteminin reddine karar verileceği; 7. fıkrasında ise, temyizin kanuni süre içinde yapılmadığı veya kesin bir karar hakkında olduğunun anlaşıldığı hallerde dosyanın gönderildiği Danıştayın ilgili dairesi ve kurulunca temyiz isteminin reddine kesin olarak karar verileceği hüküm altına alınmıştır.
+Uyuşmazlıkta, Danıştay Altıncı Dairesinin 21/10/2021 tarih ve E:2021/9001, K:2021/11722 sayılı kararının yeniden incelenerek bozulması istenmiş ise de, yukarıda yer verilen kanun hükümleri uyarınca bu istemin incelenmesine olanak bulunmamaktadır.
+Açıklanan nedenlerle; istemin incelenmeksizin reddine, dosyanın ... İdare Mahkemesine gönderilmesine, 11/07/2023 tarihinde, kesin olarak, oybirliğiyle karar verildi.
