@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/441",
+  "karar_no": "2023/682",
+  "decision_date": "2023-07-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=917101600",
+  "source_id": "917101600",
+  "source_sha256": "9a2c0a4f20ee1a577696671dae9abc9c4e6d7b5582079ad5e36bda3323b8468b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:917101600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
