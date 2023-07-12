@@ -1,0 +1,14 @@
+{
+  "court": "Adana 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Adana 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/1059",
+  "karar_no": "2023/418",
+  "decision_date": "2023-07-12",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1189367700",
+  "source_id": "1189367700",
+  "source_sha256": "c118143de5f690af186a77bc24bbc7cf8bf7f70b2f80d0c7ad5fb14a0f88f90e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1189367700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
