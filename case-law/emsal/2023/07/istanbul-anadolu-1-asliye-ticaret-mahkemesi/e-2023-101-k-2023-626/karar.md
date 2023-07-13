@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2023/101 Esas
+KARAR NO:2023/626
+DAVA:Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ: 06/02/2023
+KARAR TARİHİ:13/07/2023
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin hamili bulunduğu, keşidecisi --------- bedelli bir adet çekin yaprağının kaybolmak suretiyle zayi olduğunu, çekin üçüncü şahısların ellerine geçmesi halinde müvekkilinin mağdur olacağını çekin iptaline karar verilmesini talep ve dava etmiştir.
+
+GEREKÇE; Dava, TTK.nun 818/s,757-765. madde hükümlerine göre zayi nedeniyle çek iptali isteğine ilişkindir.TTK.757-765.maddelerinde yer alan yasal düzenlemeye, yerleşik uygulamaya ve ilmi açıklamalara göre zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca hamile aittir. Kıymetli evrakta hakkın çeke bağlı olması nedeniyle, çekin zayi olması halinde hak sahibine iptal kararı alarak, hakkını çeksiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.(TTK.652.m.)
+Talep TTK.760-762.maddeleri uyarınca ilan edilmiş çek mahkememize ibraz edilmemiştir. Bankayla yapılan yazışmaya göre dava konusu çekin muhatap bankaya da ibraz edilmediği anlaşılmıştır. Tüm dosya kapsamına göre, dava konusu bir adet çekin davacı yedinde iken zayi olduğu sonucuna varıldığından davanın kabulüne dair aşağıdaki karar verilmiştir.
+
+HÜKÜM: Yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile; --------- bedelli ÇEKİN ZAYİ NEDENİYLE İPTALİNE
+2-Alınması gereken 269,80 TL harcın, davacı tarafından yatırılan 179,90 TL harçtan mahsubu ile bakiye 89,90 TL'nin davacıdan alınarak hazineye irat kaydına,
+3-Davacı tarafça yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Yatırılan ancak sarf olunmayan gider avansının karar kesinleştiğinde iadesine,
+Dair davacı vekilinin yüzüne karşı gerekçeli kararın tebliğ tarihinden itibaren iki haftalık süre içerisinde--------- Adliye Mahkemesi'nde İstinaf yasa yolu açık açık olmak üzere verilen karar açıkça okunup anlatıldı.13/07/2023
