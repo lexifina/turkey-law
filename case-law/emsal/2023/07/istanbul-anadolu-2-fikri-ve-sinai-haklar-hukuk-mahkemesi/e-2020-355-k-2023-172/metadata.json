@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "esas_no": "2020/355",
+  "karar_no": "2023/172",
+  "decision_date": "2023-07-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=929055500",
+  "source_id": "929055500",
+  "source_sha256": "6c8a36904fa9fa6c4d5ae0b5f319b5748e98b1efac2728375728cf862799ddd9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:929055500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
