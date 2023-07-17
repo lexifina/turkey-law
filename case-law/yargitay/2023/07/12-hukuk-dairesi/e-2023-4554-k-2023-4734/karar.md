@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/4554 E. , 2023/4734 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şanlıurfa 1. İcra Hukuk Mahkemesinin 15.03.2022 tarih ve 2022/42 E. 2022/457 K. sayılı kararına karşı davalı tarafından istinaf yoluna başvurulduğu, Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 18.01.2023 tarih ve 2022/1881 E. 2023/41 K. sayılı istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı tarafından temyiz yoluna başvurulduktan sonra, davacılar vekili 07.07.2023 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacılar vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 17.07.2023 gününde oybirliğiyle karar verildi.
