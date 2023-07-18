@@ -1,0 +1,47 @@
+T.C.
+DİYARBAKIR
+BÖLGE ADLİYE MAHKEMESİ
+4. HUKUK DAİRESİ
+
+DOSYA NO : 2023/2413
+KARAR NO : 2023/1006
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ :DİYARBAKIR ASLİYE TİCARET MAHKEMESİ
+DAVANIN KONUSU :Menfi Tespit (Abone Sözleşmesi)
+KARAR TARİHİ :18/07/2023
+
+Taraflar arasındaki derdest davanın ilk derece mahkemesince yapılan yargılamasında verilen ihtiyati tedbir kararına yönelik davalı .... vekilince yapılan itirazın reddine dair yukarıda tarih numarası gösterilen İlk derece mahkemesi ara kararına karşı davalı .... vekilince istinaf kanun yoluna başvurulmakla; dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+A) DAVACI VEKİLİNİN İSTEMİ: Davacı vekili dava dilekçesinde; davalı tarafından yapılan kaçak tespiti nedeni ile müvekkilinin ..... tesisat numaralı aboneliğine, davalı tarafça kaçak elektrik kullanıldığı iddiasıyla ..... fatura numaralı hakkında ..... TL kaçak tahakkuk gerçekleştirildiğini, kaçak tüketimde bulunmadığını, tahakkuk ettirilen kaçak kullanım faturası nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik ..... TL üzerinden borçlu olmadığının tespitini, müvekkilinin mağduriyetinin önlenmesi amacıyla dava sonuçlanıncaya kadar elektriğinin kesilmemesi yönünde ihtiyati tedbir kararı verilmesini talep etmiştir.
+B) İLK DERECE MAHKEMESİNİN İHTİYATİ TEDBİR KARARI:
+İlk derece mahkemesi ..... tarihli ara kararı ile birlikte;Aboneye ait elektriğin kesilmemesine yönelik olarak;1-Davacı vekilinin İhtiyati Tedbir talebinin KABULÜNE, fatura bedeli olan ...... TL 'nin %20'si oranında ( ........ TL) nakdi/gayrinakti teminat yatırılması ve ...... tesisat numaralı aboneliğe ait güncel elektrik faturalarının ödenmesi ve bu durumun davalının denetiminde gerçekleşmesi şartıyla ..... tesisat numaralı aboneliğe dava süresince ELEKTRİĞİN SAĞLANMASINA VE ELEKTRİĞİNİN KESİLMEMESİ YÖNÜNDE İHTİYATİ TEDBİR KARARI VERİLMESİNE, tedbirin güncel elektrik faturalarının ödenmesi şartıyla devamına, karar verildiği anlaşılmıştır.
+C) DAVALI VEKİLİNİN İHTİYATİ TEDBİR ARA KARARINA İTİRAZI:
+Davalı vekili tedbir kararına itirazına ilişkin dilekçesinde; yaklaşık ispat koşulunun gerçekleşmediğini, davacı yanca mahkemenizin ...... değişik iş sayılı dosyası üzerinden tedbir kararı istendiğini ve verilen tedbir kararının itiraz üzerine kaldırıldığını, buna rağmen. davacının esas dosya üzerinden tekrar tedbir kararı istemek sureti ile hakkın kötüye kullanımına yol açtığını, ekte sunulan mahkeme ilamı gözetilerek tedbir kararının kaldırılmasını talep etmiştir.
+
+D) İHTİYATİ TEDBİRE İTİRAZIN REDDİNE DAİR İLK DERECE MAHKEMESİ ARA KARARI:
+İlk derece mahkemesi,..... tarihli ara kararıyla davalı vekilinin ihtiyati tedbir kararına itirazının reddine karar vermiştir.
+İlk derece mahkemesi ....... tarihli ara kararıyla; " Somut olayda, davacıya sağlanan elektriğin kesilmesi durumunda iş yerinin çalışamaz hale geleceği ve elektriğin temel ihtiyaçlardan olduğu da nazara alındığında telafisi zor ve ciddi zararların doğabileceği, tahakkuk ettirilen dava konusu borcun mevzuata ve olaya uygun tahakkuk ettirilip ettirilmediğinin, borcun kaynağının ve miktarının yargılamayı gerektirdiği, elektrik hizmetinden yoksunluğun davacı açısından telafisi güç zararlara sebebiyet vereceği, olayın özelliklerine ve mevcut dosya kapsamına göre HMK 389/1 ve 390/3 maddelerindeki şartların oluştuğu, davacı tarafça bu aşamada yaklaşık ispat şartının yerine getirildiği, öte yandan mahkememizin .... Değişik İş. Sayılı dosyasında teminatın süresinde yatırılmaması nedeniyle ihtiyati tedbir kararının kaldırılmasının esas hakkında açılan elde ki davada davacının tekrar ihtiyati tedbir kararı talep edemeyeceği anlamı taşımayacağı anlaşıldığından, davalı vekilinin ihtiyati tedbir kararının kaldırılmasına yönelik itirazının reddine" karar vermiştir.
+E) İSTİNAF NEDENLERİ:
+Davalı .... vekili istinaf dilekçesinde, davacının elektrik borcunu ödemediğini, ayrıca kaçak elektrik kullandığı için elektriğin kesileceğini, böylelikle dosya kapsamında yapılan tahakkukların haksız olduğuna ilişkin mevcut delil durumu itibarıyla davacı tarafın yaklaşık ispat yükümlülüğünü yerine getiremediğini, HMK'nın 389/1. maddesindeki şartlarının somut olayda oluşmadığını, bu hali ile Sayın Mahkemenizce verilen ihtiyati tedbir kararının da itirazen incelenerek kaldırılmasını talep etmiştir.
+F) DELİLLERİN DEĞERLENDİRİLMESİ, HUKUKİ SEBEPLER VE GEREKÇE:
+İnceleme 6100 sayılı Hukuk Muhakemeleri Kanunun 355. maddesi uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+Davalının istinafı, İlk derece mahkemesince verilen ihtiyati tedbir kararının kaldırılması istemine ilişkindir.
+Geçici Hukuki Koruma tedbirlerinden olan “ihtiyati tedbir” 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 389-399. maddelerinde düzenlenmiştir. HMK’nun 389. maddesinde ihtiyati tedbirin şartları, 391. maddesinde ihtiyati tedbir kararının kapsam ve içeriği, 393. maddesinde ihtiyati tedbir kararının uygulanması, 394. maddesinde ihtiyati tedbir kararına itiraz ve uygulanacak usûle yer verilmiştir. HMK’nun 391/3. maddesi uyarınca ihtiyati tedbir talebinin reddi kararına karşı ve HMK'nun 394/5. Maddesi uyarınca ihtiyati tedbir kararına itiraz hakkında verilen karar karşı kanun yoluna başvurma olanağı getirilmiştir.
+HMK'nun "İhtiyati Tedbirin Şartları" kenar başlıklı 389. maddesinde “(1) Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.
+(2) Birinci fıkra hükmü niteliğine uygun düştüğü ölçüde çekişmesiz yargı işlerinde de uygulanır.” hükmü yer almaktadır. Söz konusu maddede ihtiyati tedbirin şartları düzenlenmiş olup, meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağı ya da tamamen imkânsız hâle geleceği veya gecikmesinde sakınca bulunması yahut ciddi bir zararın ortaya çıkacağı endişesi bulunan hâller, ihtiyati tedbir sebebi ve şartı olarak kabul edilmiştir. Mahkemece, ihtiyati tedbir yargılamasının gerektirdiği inceleme ve ispat kuralları dikkate alınarak, yapılan incelemeden sonra, bu sakınca veya zararı ortadan kaldıracak tedbire karar verilmesi mümkün olacaktır. İhtiyati tedbirde asıl olan ihtiyati tedbire esas hakkın bulunması ve bir ihtiyati tedbir sebebinin ortaya çıkmasıdır.
+HMK'nun ihtiyati tedbirle ilgili 390. maddesinin gerekçesinde geçici hukuki korumalarda ispat hususu üzerinde durulmuş, "yaklaşık ispat" kavramından bahsedilerek kabul edilmiştir. Yaklaşık ispat durumunda hâkim, o iddianın ağırlıklı ihtimal olarak doğru olduğunu kabul etmekle birlikte, zayıf bir ihtimal de olsa, aksinin mümkün olduğunu gözardı etmez. Yaklaşık ispatta tam ispat aranmamakla beraber basit bir iddia da yeterli kabul edilemez. Karşı tarafı riskle karşı karşıya bırakacak veya onun ticari hayatını ya da yaşantısını zora sokacak nitelikte verilecek tedbir kararının amacına uygun düşeceğinin kabulüne olanak bulunmamaktadır. Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.
+HMK'nun 392. maddesine göre; ihtiyati tedbir talep eden, haksız çıktığı takdirde karşı tarafın ve üçüncü kişilerin bu yüzden uğrayacakları muhtemel zararlara karşılık teminat göstermek zorundadır.
+Tüm bu açıklamalar ışığında, mahkemece verilen ihtiyati tedbir ara kararının usul ve yasaya uygun olduğu, doyaya kazandırılan belge ve bilgiler ile birlikte değerlendirildiğinde; HMK'nun 389.maddesinde düzenlendiği üzere, hakkın elde edilmesinin önemli ölçüde zorlaşacağı yada tamamen imkânsız hâle geleceği veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâlinin gerçekleştiği, dava konusu faturanın usul ve yasaya uygunluğunun yargılamayı gerektirdiği, teminat tutarının yeterli olduğu anlaşıldığından ihtiyati tedbire itirazın reddine karar verilmesinin yerinde olduğu sonucuna varılmış, davalı şirket vekilin istinaf itirazları yerinde görülmemiştir.
+Bu itibarla, davalı vekilinin istinaf başvurusunun HMK'nun 353/1-b.1 maddesi gereğince esastan reddine dair aşağıdaki şekilde hüküm kurulmuştur..
+H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;
+1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE,
+2-Alınması gereken istinaf karar ve ilam harcı peşin alındığından bu hususta yeniden karar verilmesine yer olmadığına,
+3-İstinaf kanun yoluna başvuran tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-İstinaf incelemesi sırasında duruşma açılmadığından vekalet ücreti takdirine yer olmadığına,
+5-İstinaf yargılama giderinin dava sonunda verilecek nihai karada dikkate alınmasına,
+6-Temyizi kabil olmayan işbu kararın tebliğ, kesinleştirme, harç tahsil ve artan istinaf avansının iade işlemlerinin HMK'nın 359/4. Maddesi uyarınca ilk derece mahkemesince yerine getirilmesine,
+Dair, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-f maddesi gereğince KESİN olmak üzere dosya üzerinde yapılan inceleme sonunda 18/07/2023 tarihinde oy birliği ile karar verildi.
