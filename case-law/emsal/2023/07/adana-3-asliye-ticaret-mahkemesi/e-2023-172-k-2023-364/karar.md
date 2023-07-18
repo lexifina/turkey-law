@@ -1,0 +1,51 @@
+T.C. ADANA 3. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2023/172 Esas - 2023/364
+
+T.C.
+ADANA
+3. ASLİYE TİCARET MAHKEMESİ
+
+T Ü R K M İ L L E T İ A D I N A
+G E R E K Ç E L İ K A R A R
+
+ESAS NO : 2023/172 Esas
+KARAR NO : 2023/364
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ... ANONİM ŞİRKETİ - ...
+VEKİLİ : ... - ...
+DAVALI : ... - ...
+
+VEKİLLERİ : ... - ...
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 19/04/2023
+KARAR TARİHİ : 18/07/2023
+KARARIN
+YAZILDIĞI TARİH : ...
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; şirket görevlilerince ... nolu tesisatta yapılan incelemelerde, tesisatın enerjisinin usulsüz kullanım/sözleşme olmaksızın kullanıldığı gerekçesi şirketimizce kesilen elektriğin yükümlülükler yerine getirilmeden ve görevli tedarik şirketi ile akdedilmiş aktif bir perakende satış sözleşmesi (abonelik) olmaksızın davalı tarafından açılarak kaçak elektrik kullanımı teşkil edecek şekilde kullanıldığı görülmüş, bu nedenle takibe konu 20.05.2022 tarih ve ... sayılı kaçak elektrik kullanımı tespit tutanağı ile takibe konu 13.10.2022 tarih ve ... sayılı kaçak elektrik kullanımı tespit tutanağı düzenlenmiştir. Davalının Adana 1.Genel İcra Müd. 2022/... E. ve Adana 1.Genel İcra Müd. 2022/... E. Sayılı dosyalarına yaptığı haksız ve kötü niyetli itirazının iptali ile takibin devamına, İtirazın açıkça haksız ve kötü niyetli olması nedeniyle lehimize takip çıkışının %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini" arz ve talep etmiştir.
+DEĞERLENDİRME VE GEREKÇE :
+
+Dava, usulsüz elektrik kullanımı iddiasıyla başlatılan Adana 1. Genel İcra Müdürlüğü'nün 2022/... E. sayılı dosyası takip dosyasına davalı tarafından yapılan itirazın iptali talebine ilişkin olup, davacı vekili tarafından itirazın iptali ile takibin devamı ve davalının %20 den az olmamak üzere icra inkar tazminatına mahkum edilmesi talep edilmiştir.
+Adana Ticaret Sicil Müdürlüğü cevabına göre herhangi bir kaydı bulunmamaktadır. Adana Esnaf ve Sanatkarlar Odası Başkanlığı cevap yazısında esnaf kaydı bulunduğu tespit edilmiştir. Adana Ticaret Odası cevap yazısına göre, davalının oda kaydının bulunmamaktadır.
+Adana Beşocak Vergi Dairesi Başkanlığı cevap yazısı "..." vergi numarasında kayıtlı mükellefimiz ...'un, dairemizde son mükellefiyet kaydının İkamet Amaçlı Binaların İnşaatı (Müstakil Konutlar, Birden Çok Ailenin Oturduğu Binalar, Gökdelenler Vb.Nin İnşaatı) (Ahşap Binaların İnşaatı Hariç) faaliyetinden dolayı Gerçek Usulde Vergilendirmeye tabii olduğu ve dairemize internet ortamında vermiş olduğu (terk tarihi itibari ile en son) 2019 dönemi Yıllık Gelir Vergisi Beyannamesinden Bilanço Hesabı Usulüne göre defter tuttuğu tespit edilmiş olup, 2018, 2019 YGV beyanı ve mükellefiyet gösteren sicil sorgulama ekran görüntüsü yazımız ekinde gönderilmiştir.
+" şeklindedir.
+6102 sayılı Türk Ticaret Kanunu (TTK)’nın 3. maddesi hükmüne göre bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir. Bir işin ticari veya adi olması, farklı kuralların uygulanmasını gerektirir. Bir işin ticari olup olmadığını kanunda öngörülen kurallar uyarınca saptamak gerekir. Eğer iş ticari ise özel ticari kuralların uygulanması zorunlu olur. Ticari işletmeyi ilgilendiren bütün işler, yani, haklı veya haksız fiil yahut işletmeyi ilgilendiren her iş ayrık durumlar dışında, ticari iş sayılır. Bu işler, eğer bir ticari işletmeyi ilgilendirmiyorsa, ticari iş sayılmazlar. (ERİŞ Gönen, Gerekçeli- Açıklamalı- İçtihatlı 6335 sayılı Kanunla Güncellenmiş Yeni TTK Hükümlerine Göre Ticari İşletme ve Şirketler Ticaret Sicili Yönetmeliği ve İlgili Tebliğler, Seçkin Yayınevi, 1. Baskı, Mart 2013, 1. Cilt, Sh, 323).
+Ticari davalar ise aynı Kanunun 4/1 maddesinde tanımlanmıştır. Bu maddeye göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile ticari nitelikteki çekişmesiz yargı işleri ve tarafların tacir olup olmadıklarına bakılmaksızın Türk Medenî Kanunu'nun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde, 6098 sayılı Türk Borçlar Kanunu'nun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde; fikrî mülkiyet hukukuna dair mevzuatta; borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde ve bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. Bu maddeye göre bir davanın ticari dava sayılabilmesi için tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın maddede altı bent halinde sayılan davalardan olması gerekir. Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ticari işletmeyle ilgisi yoksa ticari davanın varlığından söz edilemez.icari davalar, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması içinkural olarak ya mutlak ticari davalar arasında yer alması, ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+6335 sayılı Türk Ticaret Kanunu ile Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunda Değişiklik Yapılmasına Dair Kanunun 2. maddesi ile değişik TTK’nın 5/1. maddesinde, aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın, asliye ticaret mahkemesinin tüm ticarî davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli olduğu belirtilmiştir.
+Davacı tacir olup bu hususta uyuşmazlık bulunmamaktadır. Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Mahkememizce tarafından yapılan araştırmada davalının tacir kaydına rastlanmadığı ve esnaf kaydının olduğu görülmüş, vergi kaydı celp edilmiş, davacının 2019 yılında işi terk ettiğinin vergi dairesince bildirildiği, ticaret sicil kayıtlarından ise davacının tacir olmadığı belirlenmiştir. Bu nedenle uyuşmazlıkta görevli mahkemenin Asliye Hukuk Mahkemeleri olduğundan, aşağıdaki şekilde karar verilmiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Dava dilekçesinin görev yönünden reddine, Adana Asliye Hukuk Mahkemelerinin görevli olduğuna, karar kesinleştikten sonra İKİ HAFTA içerisinde taraflarca talep edilir ise, dosyanın görevli mahkemeye gönderilmesine,
+2-Dosyanın süresi içerisinde görevli mahkemeye gönderilmesi istenmez ise, alınması gereken harç konusunda, HMK 20/1-son cümle gereğince; açılmamış sayılması kararı ile birlikte karar verilmesine, yargılama giderleri konusunda ise HMK 331/2 maddesi gereğince talep halinde dosya üzerinden karar alınmasına,
+3-Dosyanın süresi içerisinde görevli mahkemeye gönderilmesi istenir ise, HMK 331/2 maddesi gereğince, harç ve yargılama giderlerine görevli mahkemede karar verilmesine,
+Dair, taraf vekillerinin yüzüne karşı, kararın taraflara tebliğinden itibaren 2 hafta içerisinde mahkememize veya mahkememize gönderilmek üzere başka bir yer Asliye Ticaret Mahkemesine verilecek dilekçe ile Adana Bölge Adliye Mahkemesinde İSTİNAF yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 18/07/2023
+
+Katip ...
+
+Hakim ...
