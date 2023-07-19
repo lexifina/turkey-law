@@ -1,0 +1,30 @@
+T.C. ANKARA 7. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2023/27 Esas - 2023/593
+TÜRK MİLLETİ ADINA YARGILAMA YAPMAYA VE HÜKÜM VERMEYE YETKİLİ
+T.C.
+ANKARA
+7. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2023/27 Esas
+KARAR NO : 2023/593
+
+DAVA : Ticaret Sicil Memurunun Kararına İtiraz
+DAVA TARİHİ : 10/01/2023
+KARAR TARİHİ : 19/07/2023
+G.KARAR Y. TARİHİ : 19/07/2023
+Mahkememizde görülmekte olan ... Kararına İtiraz davasının yapılan açık yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Tarafların 13.04.2023 tarihli duruşmada davayı takip etmediklerinden dosyanın işlemden kaldırıldığı, HMK'150. maddesi gereğince yasal üç aylık sürede yenilenmediği anlaşıldığından davanın açılmamış sayılmasına karar vermek gerekmiştir.
+H Ü K Ü M: Yukarıda açıklanan nedenlerle:
+1- Dava yasal süresi içinde yenilenmediğinden HMK.nun 150. maddesi gereğince davanın AÇILMAMIŞ SAYILMASINA,
+2-492 sayılı Harçlar Kanunu gereğince alınması gereken 269,85 -TL harçtan peşin alınan 179,90 TL harcın mahsubu ile bakiye 89,95-TL harcın davacıdan tahsili ile hazineye gelir kaydına,
+3- Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Arta kalan gider avansının karar kesinleştikten sonra yatırana iadesine,
+Dair dosya üzerinden yapılan inceleme sonucunda HMK 341, 345. maddesi gereğince kararın tebliği tarihinden itibaren 2 haftalık süre içerisinde kararı veren ... Mahkemesine ya da buraya gönderilmek üzere İstinaf edenin bulunduğu yer İlk Derece Mahkemesine verilecek dilekçe ile ... Bölge Adliye Mahkemesi istinaf yasa yolu açık olmak üzere 19.07.2023 tarihinde oy birliği ile karar verildi. 19.07.2023
+Başkan ...
+E-İmzalı
+Üye ...
+E-İmzalı
+Üye ...
+E-İmzalı
+Katip ..
+E-İmzalı
