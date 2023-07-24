@@ -1,0 +1,29 @@
+T.C.
+İZMİR
+7. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2023/553 Esas
+KARAR NO : 2023/575
+DAVA : Tazminat (Trafik Sigorta Sözleşmesi Kaynaklı Rücuen)
+DAVA TARİHİ : 20/07/2023
+KARAR TARİHİ : 24/07/2023
+Mahkememizde görülmekte olan Tazminat (Trafik Sigorta Sözleşmesi Kaynaklı Rücuen) davasının yapılan açık yargılaması sonunda,
+DAVA :
+Davacı vekili dava dilekçesinde özetle; Davacıya ait ve... plakalı araç 16/03/2022 tarihinde davalı sigorta şirketi tarafından trafik sigortası ile sigortalanan ... plakalı araç tarafından çarpılmasıyla maddi hasarlı trafik kazası meydana geldiğini, kazadan sonra taraflarca kaza tespit tutanağı tutulmuş olup sigortalı araç ve sürücüsü söz konusu kazada %100 kusurlu olduğunu, davacıya ait araçta kazaya bağlı olarak maddi hasar ve hasara bağlı olarak değer kaybı oluştuğunu, kazanın meydana gelmesinde davacının herhangi bir kusuru bulunmadığından davacının aracında meydana değer kaybının kazaya kusuru ile sebebiyet veren karşı aracın ZMMS trafik sigorta poliçesi kapsamında giderilmesi gerektiğini, araçta oluşan değer kaybının bağımsız sigorta eksperi ...'na ait uzman görüşü ile 10.000,00 TL olabileceği tespit edildiğini, meydana gelen değer kaybının tazmini amacıyla davalı ... Sigorta A.Ş'e 07/06/2023 tarihinde başvurulmuş ise de başvurularına olumlu - olumsuz yanıt verilmediği gibi değer kaybına ilişkin herhangi bir ödeme de yapılmadığını, davacıya ait araçta meydana gelen bakiye hasar bedelinin tahsili için taraflarınca İzmir ... Asliye Ticaret Mahkemesi'nin ... E. Sayılı dosyası ikame edildiğini, anılan dosya halen derdest olduğunu, iş bu davada ise aynı tarihli kazada davacıya ait araçta oluşan hasar sebebiyle gündeme gelen değer kaybı bedeli talep edildiğini belirterek öncelikle birleştirme taleplerinin kabulü ile, İzmir ... Asliye Ticaret Mahkemesi'nin ... E. Sayılı dosyası ile iş bu dosyanın birleştirilmesine, davanın kabülü ile, fazlaya ilişkin haklarının saklı kalması kaydıyla ve alacakları belirli hale geldiğinde talepleri arttırılmak üzere belirsiz alacak davası olarak; şimdilik 100,00 TL değer kaybı tazminatının ... plakalı aracın ZMMS poliçesi kapsamında, sigorta şirketinin süresinde ödeme yapmayarak temerrüte düştüğü 23/06/2023 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile taraflarına verilmesine, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Davaların birleştirilmesi, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166. maddesinde; ''Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar.
+Davalar, ayrı yargı çevrelerinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış ise bağlantı sebebiyle birleştirme ikinci davanın açıldığı mahkemeden talep edilebilir. Birinci davanın açıldığı mahkeme, talebin kabulü ile davaların birleştirilmesine ilişkin kararın kesinleşmesinden itibaren, bununla bağlıdır.
+Birleştirme kararı, derhâl ilk davanın açıldığı mahkemeye bildirilir.
+Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda, bağlantı var sayılır.
+İstinaf incelemesi ayrı dairelerde yapılması gereken davaların da bu madde hükmüne göre birleştirilmesine karar verilebilir. Bu hâlde istinaf incelemesi, birleştirilen davalarda uyuşmazlığı doğuran asıl hukuki ilişkiye ait kararı inceleyen bölge adliye mahkemesi dairesinde yapılır.'' şeklinde düzenlenmiştir.
+Yine 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 168.maddesinde ise; birleştirme kararına karşı ancak esas hakkındaki hükümle birlikte istinaf ve temyiz yasa yollarına başvurulabileceği belirtilmiştir.
+Toplanan delillerin değerlendirilmesi sonucunda; mahkememiz dosyası ile İzmir ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyasının konusunun aynı olduğu, her iki dava dosyasındaki dava dilekçesinde davaya konu edilen maddi vakıalar ile iddiaların aynı iddia ve maddi vakıalardan kaynaklandığı, aynı nedenlerden doğduğu, her iki dosyada toplanacak delillerin büyük oranda benzer ve aynı olduğu ve delillerin birlikte değerlendirilmesi ile aynı nitelikteki bilirkişi ile aynı nitelikte incelemeler sonucu oluşturulacak raporla hükme varılacağı, böylece birbiri ile çelişmeyen hükümlere ulaşılabileceği, biri hakkında verilecek hükmün diğerini de etkileyecek nitelikte olduğu, dolayısıyla her iki dosya arasında hukuki ve fiili irtibat bulunduğu, buna göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166/4. maddesinde belirtilen şekilde davaların birlikte görülmesinde gerek usul ekonomisi gerekse yargılamanın hızı ve bütünlüğü açısından yarar ve zorunluluk bulunduğu anlaşılmakla, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166. maddesi uyarınca Mahkememizin ... Esas sayılı dosyasının İzmir ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası ile birleştirilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M:
+Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin ... Esas sayılı dosyasının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166. maddesi uyarınca aralarında fiili ve hukuki bağlantı bulunan İzmir ... Asliye Ticaret Mahkemesinin ... Esas sayılı dosyası ile BİRLEŞTİRİLMESİNE,
+2-Mahkememizin 2023/553 sayılı Esasının birleştirme nedeniyle kapatılmasına,
+3-Yargılama harç ve giderlerinin birleştirilen dosyada hükümle birlikte değerlendirilmesine,
+Dair, tarafların yokluğunda, 6100 sayılı Hukuk Muhakemeleri Kanununun 168. maddesi uyarınca nihai kararla birlikte istinaf yolu açık olmak üzere bu aşamada kesin olmak üzere karar verildi.24/07/2023
+Katip...
+e-imzalı
+Hakim...
+e-imzalı
