@@ -1,0 +1,29 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/570
+KARAR NO : 2023/647
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 03/08/2022
+KARAR TARİHİ : 25/07/2023
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkil şirket çalışanlarınca ----- adresinde 17.11.2016 tarihinde kaçak elektrik tüketim tespiti ile ----- numaralı tutanak düzenlendiği, 08.05.2014 tarih ve----- Sayılı -----yayımlanan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği (EPTHY) 26/1. Madde metninde görüldüğü üzere tüketimin kaçak elektrik tüketimi olduğu, kaçak elektrik tüketimi aksi ispatlanana kadar geçerli belgelerden olduğu, davalı borçlunun icra takibine bulunduğu itirazda asıl alacağa işletilen faize itirazları da haksız olduğu, EPTHY Madde 15/4 uyarınca ödenmeyen borçlara 6183 sayılı Kanun kapsamında değişen oranlarla günlük gecikme zammı uygulandığı, yapılan itirazın hiçbir hukuki dayanağı olmadığı, yapılan tüm işlemler usul ve yasaya uygun olduğu, davalı kaçak elektrik bedelini ödemediği gibi yapılan takibe de haksız itiraz ettiği, bu kapsamda alenen kötü niyetli olan itirazla ilgili %20'den az olmamak üzere tazminat talep etme hakkı doğduğu, arabuluculuk başvurusu yapıldığı 26.10.2021 tarihli tutanakla anlaşma sağlanamadığı ifade edilerek, -----. İcra Müdürlüğü ----- sayılı dosyası sayılı dosyası ile yapılan takibe yönelik borçlunun haksız ve yersiz itirazının iptali ile asıl alacağa uygulanacak 6183 sayılı yasa gereği değişecek oranlar üzerinden gecikme zammı, davalının % 20' den az olmamak üzere icra inkar tazminata mahkum edilmesi, yargılama gideri ve vekalet ücretinin davalıya tahmiline karar verilmesi talep edilmiştir.Dava dilekçesi davalıya usulüne uygun tebliğ edilmiş, cevap dilekçesi sunmadığı görülmüştür.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; Hukuki niteliği itibariyle ----İcra Müdürlüğünün----- sayılı icra takibine davalının yapmış olduğu itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.Mahkememizce tarafların iddia ve savunmaları değerlendirilmek üzere dosya elektrik mühendisi bilirkişiye tevdii edilerek, rapor alınmıştır. 18/04/2023 tarihli bilirkişi raporunda özetle: 03.09.2018 takip tarihi itibariyle davacının 4.974,69 TL asıl alacak, 1.170,05 TL işlemiş faiz ve 210,61 TL KDV olmak üzere toplam 6355,35 TL alacağı bulunduğu, tespitinde bulunmuştur.Mahkememizce tarafların itirazları değerlendirilmek üzere ek rapor alınmıştır. 03/07/2023 tarihli ek bilirkişi raporunda: 30.06.2016 tarihinde son endeks kaydı ile sözleşmesi fesih edilen davalının, sayaçtan kesme işlemi 23.08.2016 tarihinde yapıldığı ancak işlem sırasında endeks kaydı alınmadığı, kaçak tüketim için hizmetin kesilmesi gerektiği, dolayısıyla 30.06.2016 -23.08.2016 arası için normal tüketim, 23.08.2016 - 17.11.2016 arası için kaçak tüketim tahakkuku yapılabileceği, davalı nezdinde döneme ilişkin abonelik, ödeme kaydı vs.. herhangi bir belge sunulmamış olup, her halükarda normal ve kaçak tüketimden sorumlu olduğu, 03.09.2018 takip tarihi itibariyle davacının 6.426,16 TL asıl alacak, 1.511,43 TL işlemiş faiz ve 272,06 TL KDV olmak üzere toplam 8.209,65 TL alacağı bulunduğu, şeklinde raporunu mahkememize sunmuştur.
+Toplanan deliller ve tüm dosya kapsamından; Benimsenen bilirkişi raporu doğrultusunda davalı tüketiminin 23.08.2016 davacı tarafın kesme işlemine kadarki kısmı normal tüketim, 23.08.2016 - 17.11.2016 arası ise kaçak tüketim olduğundan iki ayrı hesaplama yapılarak, davacı tarafından hesaplanan kaçak elektrik tüketim tutarı iki kısımda değerlendirilerek normal tüketim ve kaçak tüketim bedeli olarak hesap edilen 1.918,95 TL + 4.507,21 TL - 6.426,16 TL, 1.511,43 TL işlemiş faiz ve 272,06 TL KDV olmak üzere toplam 8.209,65 TL alacağı olduğuna kanaat edilmiş, alacak belirlenebilir olmadığından icra inkar tazminatının reddedilerek, davanın kısmen kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın KISMEN KABULÜ ile; ---İcra Müdürlüğü’nün----. sayılı icra dosyasında davalı tarafça yapılan itirazın kısmen iptali ile takibin 6.426,16- TL asıl alacak, 1.511,43-TL işlemiş faiz ve 272,06-TL KDV olmak üzere toplam 8.209,65-TL üzerinden devamına,
+2-Alacak likit olmadığından icra inkar tazminatının reddine,
+3- Alınması gerekli 560,80 TL, harçtan davacı tarafından peşin olarak yatırılan 113,39 TL peşin harcın mahsubu ile bakiye 447,41 TL'nin davalıdan tahsili ile hazineye irad kaydına,
+4- a) Davacı tarafından dava açılırken yatırılan 80,70 TL. başvurma harcı, 113,39 TL peşin harcın toplamı olan 194,09 TL'nin davalıdan alınarak davacıya verilmesine,
+b) Davacı tarafından sarfedilen toplam 2.202,50 TL yargılama giderinin davanın kabul oranı(% 87,49) dikkate alınarak 287,15-TL'sinin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+5-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığınai
+6- Kullanılmayan gider avansının karar kesinleştikten sonra talep halinde yatırana iadesine,
+7- Avukatlık asgari ücret tarifesine göre davacı taraf için takdir olunan 8.209,65 TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+8- Avukatlık asgari ücret tarifesine göre davalı taraf için takdir olunan 1.174,29 TL nispi vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+9- 6325 sayılı Kanun'un 18-A/13. bendi uyarınca Adalet Bakanlığı tarafından karşılanan 1,560,00-TL zorunlu arabuluculuk ücretinin kabul ret oranına(% 87,49) göre hesaplanan 1.364,84-TL'sinin davalıdan, 195,16 TL'sinin davacıdan alınarak Hazineye gelir olarak kaydedilmesine, Dair; karar davacı vekilinin yüzüne, davalının yokluğunda miktar itibariyle KESİN olmak üzere verilen karar açıkça okunup, usulen anlatıldı.
