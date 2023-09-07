@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/3502 E. , 2023/4784 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+....İcra Hukuk Mahkemesi'nin 18/10/2022 tarih ve 2022/378 E 2022/531 K. sayılı kararına karşı davalı tarafından istinaf yoluna başvurulduğu, Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 16/02/2023 tarih ve 2022/3643 E. 2023/504 K. sayılı istinaf başvurusunun kısmen kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı taraflarca temyiz yoluna başvurulduktan sonra, aynı davacı vekilinin 04/08/2023 tarihli dilekçesi ile, temlik alan davalı Deniz AKBABA vekilinin 01/08/2023 tarihli dilekçesi ile, vekaletnamelerdeki yetkilerine dayanarak temyizden feragat ettikleri anlaşılmakla, temyiz istemlerinin ayrı ayrı reddine karar vermek gerekmiştir.
+SONUÇ : Davacı ve davalı (temlik alan) vekillerinin temyiz istemlerinin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366 ve 349/2. maddeleri uyarınca ayrı ayrı (REDDİNE), 07/09/2023 gününde oybirliğiyle karar verildi.
