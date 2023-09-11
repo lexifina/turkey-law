@@ -1,0 +1,33 @@
+11. Ceza Dairesi 2023/3354 E. , 2023/5959 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2019/308 E., 2020/167 K.
+SUÇ : Kişinin, kendisini kamu görevlisi veya banka, sigorta, kredi kurumlarının çalışanı olarak tanıtması veya bu kurumlarla ilişkili olduğunu söylemesi suretiyle dolandırıcılık
+KARAR : Mahkûmiyet
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Bakırköy 22. Ağır Ceza Mahkemesinin, 13.10.2020 tarihli ve 2019/308 Esas, 2020/167 Karar sayılı kararı ile sanık ... hakkında kişinin, kendisini kamu görevlisi veya banka, sigorta, kredi kurumlarının çalışanı olarak tanıtması veya bu kurumlarla ilişkili olduğunu söylemesi suretiyle dolandırıcılık suçundan, 5237 sayılı ... Ceza Kanunu’nun (5237 sayılı Kanun) 158 ... maddesinin birinci fıkrasının (l) bendi, 52 nci ve 58 ... maddeleri uyarınca 4 yıl hapis ve 780,00 TL adli para cezası ile cezalandırılmasına, hapis cezasının ikinci defa mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin hükmün, Bölge Adliye Mahkemesince sanığın istinaf başvurusunun süre yönünden reddine karar verilmesi suretiyle usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin birinci fıkrası uyarınca, 09.05.2023 tarihli ve 2022/30164 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 16.06.2023 tarihli ve KYB-2023/57346 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 16.06.2023 tarihli ve KYB-2023/57346 sayılı kanun yararına bozma isteminin;
+"5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinde yer alan, " ... (3) İkinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlü koşullu salıverilmez. (Ek cümle:14/4/2020-7242/49 md.) Hükümlü hakkında ikinci defa tekerrür hükümlerinin uygulanacağı hükümde belirtilir. (4) İnfaz hâkimi, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler." şeklindeki düzenleme nazara alındığında,
+
+Dosya kapsamına göre; ikinci defa tekerrür hükümlerinin uygulanması durumunda ancak infaz hâkiminin, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirleyeceğinin anlaşılması karşısında, somut olayda mahkemesince sanık hakkında cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine hükmedilmesi ile birlikte cezasının infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde, isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. Tekerrür hükümlerinin uygulanma koşulları 5237 sayılı Kanun'un 58 ... maddesinde düzenlenmiş olup anılan maddenin inceleme konusu ile ilgili altıncı, yedinci ve sekizinci fıkralarında; "(6) Tekerrür halinde hükmolunan ceza, mükerrirlere özgü infaz rejimine göre çektirilir. Ayrıca, mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanır. (7) Mahkûmiyet kararında, hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağı belirtilir. (8) Mükerrirlerin mahkûm olduğu cezanın infazı ile denetimli serbestlik tedbirinin uygulanması, kanunda gösterilen şekilde yapılır." hükümleri yer almaktadır.
+
+2. 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108 ... maddesinin ilgili fıkralarının; "(3) İkinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlü koşullu salıverilmez. (Ek cümle:14/4/2020-7242/49 md.) Hükümlü hakkında ikinci defa tekerrür hükümlerinin uygulanacağı hükümde belirtilir. (4) İnfaz hâkimi, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler. (5) Tekerrür dolayısıyla belirlenen denetim süresinde, koşullu salıverilmeye ilişkin hükümler uygulanır. (6) İnfaz hâkimi, mükerrir hakkında denetim süresinin uzatılmasına karar verebilir. Denetim süresi en fazla beş yıla kadar uzatılabilir. (7) (Ek: 18/6/2014-6545/82 md.) Cezanın infazı tamamlandıktan sonra devam eden denetim süresi içinde, bu madde hükümlerine göre kendilerine yüklenen yükümlülüklere ve yasaklara aykırı hareket eden mükerrirler, infaz hâkimi kararı ile disiplin hapsine tabi tutulur. Disiplin hapsinin süresi on beş günden az ve üç ... fazla olamaz." şeklinde düzenlendiği belirlenmiştir.
+3. 5237 sayılı Kanun'un 58 ... maddesinde yer alan hükümlerin yalnızca birinci kez mükerrir olan sanıklar hakkında uygulanacağına dair bir ibareye yer verilmediği gibi, 5275 sayılı Kanun‘un 108 ... maddesinin üçüncü fıkrasında "İkinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlü koşullu salıverilmez." denilmekle birlikte, ikinci kez tekerrür için 5237 sayılı Kanun'un 58 ... maddesinden farklı bir düzenleme ya da istisnadan da bahsedilmediği anlaşılmıştır.
+4. Bu kapsamda inceleme konusu dava dosyası değerlendirildiğinde; ikinci kez mükerrir olan sanık hakkında denetimli serbestlik tedbirinin süresinin infaz aşamasında tayin ve tespitinin yapılması gerektiği, bu hususta denetim süresi belirleme yetkisinin de infaz hakiminde olduğu, Mahkemece infazı kısıtlayan şekilde denetimli serbestlik süresinin belirlenemeyeceği, ancak verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ibaresinin hüküm fıkrasında yer alması gerektiği nazara alındığında, hükümde yer alan; "...Sanığın tekerrüre esas sabıkasının bulunduğu anlaşıldığından, (Antalya 7.Asliye Ceza Mahkemesinin 2013/263 Esas, 2015/528 karar sayılı ilamı ile verilen 6 Ay hapis) sanığa verilen hapis cezasının TCK 58/6. maddesi uyarınca MÜKERRİRLERE ÖZGÜ İNFAZ REJİMİNE GÖRE ÇEKTİRİLMESİNE, TCK 58/7. maddesi uyarınca mükerrir sanık hakkında CEZANIN İNFAZINDAN SONRA DENETİMLİ SERBESTLİK TEDBİRİ UYGULANMASINA, sanık hakkında 2. kez tekerrür hükümlerinin uygulanmış olması nedeniyle 5275. sayılı yasanın 108/3. maddesinin infaz aşamasında göz önünde bulundurulmasına..." şeklindeki ifadenin Kanun'a aykırılık teşkil etmediği anlaşılmakla; kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
+
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma istemi doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görülmediğinden KANUN YARARINA BOZMA İSTEMİNİN oy birliğiyle REDDİNE,
+
+Dosyanın, mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+11.09.2023 tarihinde karar verildi.
