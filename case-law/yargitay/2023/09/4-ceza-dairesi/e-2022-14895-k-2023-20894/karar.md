@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2022/14895 E. , 2023/20894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/108 E., 2022/302 K.
+SUÇ : Çevrenin kasten kirletilmesi
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi
+
+Yerel Mahkemenin bozma üzerine verilen yukarıda tarih ve numarası belirtilen kararının şikâyetçi vekili tarafından temyizi üzerine, Anayasanın 40/2, 5271 sayılı Ceza Muhakemesi Kanunu'nun 34/2, 231/2 ve 232/6 ncı maddeleri uyarınca, hüküm ve kararlarda, başvurulacak kanun yolu, başvuru yapılacak mercii, başvuru şekli, süresi ve bu sürenin ne zaman başlayacağının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerekmekte olup; hükümden önce 05.08.2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanun'un 21 inci maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 291 inci maddesinin birinci fıkrasında yapılan değişiklik ile yedi gün olarak öngörülen temyiz süresinin on beş gün olarak düzenlendiği, ancak bölge adliye mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8 inci maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 ila 326 ncı maddelerinin uygulanması gerektiği ve 1412 sayılı Kanun'un 310 uncu maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden, hükümde temyiz süresinin 15 gün olarak yazılması suretiyle; şikâyetçi Kurum vekilinin temyiz isteminin süresinde olduğu kabul edilerek yapılan ön inceleme neticesinde;
+Usulüne uygun olarak duruşmadan haberdar edilmesine karşın, yöntemince kamu davasına katılmadığı, bu itibarla 5271 sayılı Kanun’un 237 nci maddesinin birinci fıkrası uyarınca kamu davasında katılan sıfatı bulunmayan şikâyetçi Kurumun, aynı Kanun’un 260 ıncı maddesinin birinci fıkrası gereği sanık hakkındaki hükmü temyize hak ve yetkisinin bulunmadığı ve hükmün karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Kanun'un 305 inci maddesinin birinci fıkrası gereği resen temyize de tabi olmadığı anlaşıldığından, şikâyetçi Kurum vekilinin temyiz isteminin 1412 sayılı Kanun’un 317 nci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.09.2023 tarihinde karar verildi.
