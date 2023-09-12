@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2021/4156 E. , 2023/7082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Müsadere talebinin reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+... 1. Asliye Ceza Mahkemesinin, 03.03.2016 tarihli ve 2015/656 Esas, 2016/201 Karar sayılı kararının, Gümrük İdaresi tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+Suç tarihi ve ele geçen eşyanın niteliği itibarıyla 5752 sayılı Kanun ile değişik 4733 sayılı Tütün, Tütün Mamulleri ve Alkol Piyasasının Düzenlenmesine Dair Kanun (4733 sayılı Kanun) kapsamında kaldığı, bu suçtan zarar görenin de Tarım ve Orman Bakanlığı olduğu cihetle, temyiz incelemesine konu gerekçeli kararın, davayı takip ile hükmü temyize hak ve yetkisi bulunan Tarım ve Orman Bakanlığına tebliğ edildiğine dair dava dosyasında herhangi bir tebligat mazbatasına rastlanılmadığı, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen suçtan zarar görene tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde suçtan zarar görene tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesi dava dosyasına eklenerek ve bu durumda ileri sürülen yeni temyiz
+
+istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 12.09.2023 tarihinde karar verildi.
