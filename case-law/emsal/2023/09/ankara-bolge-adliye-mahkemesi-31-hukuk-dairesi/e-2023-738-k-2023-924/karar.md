@@ -1,0 +1,64 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ BAM 31. HUKUK DAİRESİ
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+31.HUKUK DAİRESİ
+(İnceleme Aşamasında / Duruşmasız)
+(Başvurunun Esastan Reddi / HMK m. 353/1-b.1)
+DOSYA NO : 2023/738 Esas
+KARAR NO : 2023/924
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ... (...)
+ÜYE : ... (...)
+ÜYE : ... (...)
+KATİP : ... (...)
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA 12. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 04/04/2023
+NUMARASI : 2023/43 Esas-2023/198 Karar
+
+DAVACI : ...
+VEKİLİ
+DAVALI : ...
+VEKİLİ :
+
+DAVANIN KONUSU : Alacak (Eser Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ : 12/09/2023
+KARAR YAZIM TARİHİ : 15/09/2023
+
+Davacı vekili tarafından davalı aleyhine açılan Alacak (Eser Sözleşmesinden Kaynaklanan) davasında mahkemece davanın kısmen kabulüne kısmen reddine dair verilen karara karşı süresi içinde taraf vekilleri tarafından istinaf kanun yoluna başvurulması üzerine yapılan incelemede;
+TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ:
+Davacı vekili; Antalya 33.000 seyirci kapasiteli stadyum inşaat işinin yüklenicisi ile müvekili şirket arasında 24.03.2014 tarihinde Mekanik Tesisat İşleri Alt Yüklenici Sözleşmesi akdedildiği, sözleşmenin imzalandığı tarihte ... unvanlı şirketin işin İfasına başlandıktan sonra nevi değişikliğine gidilerek, ... unvanıyla anonim şirkete dönüştüğü, davacı şirketinin sözleşmedeki tüm yükümlülüklerini yerine getirdiği, davacının alacağını eksik ödemek, Euro değerli malzemelerde imalat değeri düşük kur üzerinden hesaplamak ve davacıdan aldığı teminat senedini iade etmemek suretiyle, davalının sözleşmenin gereğini yerine getirmediği, müvekkilini 350.369,30 TL. alacağını ödemediğini, 05.08.2015- 22.12.2015 tarihleri arasında yapılan işlere ait 15. hakedişte bitirmiş olmasına rağmen müvekkili şirketin hakediş alacaklarının eksik ödediğini , Ankara 66.noterliğinden 22.01.2016 tarih ve 1773 yevmiyeli ihtarname çekilerek, davalının kesin hakedîşe davet edildiği, sözleşmenin 14.maddesi gereğince yapılan % 5 teminat kesintisi iadesi ve 427.589,00 TL'nin ödenmesinin ihbar edildiği, davalının bu ihtara Ankara 33.Noterliği'nin 3.20.2016 tarih ve 2228 yevmiye numaralı ihtarnamesi ile cevap vererek sözleşmenin 14.maddesinin "Alt yüklenici işin toplam bedelinin % 6'sı kadar kesin ve en az işin bitiş süreli banka teminat mektubunu veya senedini işverene teslim edecektir. Banka teminat senedi teslim edilmemesi durumunda hak edişlerinden % 5 sözleşme gereği tutulacak teminat haricinde ayrıca % 6 teminat kesintisi yapılacaktır." yükümlülüğünü yerine getirilmediği için 350.369,30 TL tutarında miktarın teminat olarak tutulduğunu, bunun dışında kalan alacak kalemlerinin 02.02.2016 tarihinde hesaba gönderilmiş olduğu bildirimini yaparak, 350.369,30,-TL hariç bakiye tüm borçların ödenmiş olduğunu, hakedişlerde yapılan % 5 teminat kesintilerinin de iade edildiğini, davacının sözleşmenin 14.maddesine göre 5.400.000 x % 6 = 324.000,-TL miktarlı teminat mektubu vermek suretiyle yükümlülüğünü yerine getirdiği, ilk etapta davacı tarafından verilmek istenen teminat senedini davalı şirket yetkililerinin almak istemediği, 1 ve 2 numaralı hakedişlerden % 5+ % 6 = % 11 teminat kesintisi yapıldığı, 1. Hakedişte 12.564,35 TL, 2. Hakedişte 10.978,83 TL olmak üzere toplam 23.543,18 TL % 6 teminat kesintisi yapıldığı, 26.06.2014 tarih ve 14/0011 sayılı dilekçe ile davalıya itiraz edildiği, davacının itirazı yerinde görülerek davacıdan sözleşme bedelinin % 6'sı tutarında teminat senedi alınmak suretiyle % 6 oranındaki toplam bedelin 3. hakedişte iade edildiğini, 15. hakedişte, sözleşmenin 14.maddesi gerekçe gösterilerek 350.369,30 TL nin eksik ödenmesi, teminat olarak tutulduğu iddiasının sözleşmeye ve yasaya aykırı olduğu gibi, kötü niyetli bir tutum olduğu, sözleşmenin 14.maddesi gereğince nakdi teminat istenmesinin maddeye aykırı olduğu, kabul anlamına gelmemek kaydıyla davalı şirketin nakdi teminat tutmaya hakkı olduğunun kabulü halinde dahi, sözleşmenin ifa edilmiş ve kesin hak edişlerin yapılmış ve işin teslim edilmiş olduğu nazara alındığında, davalının teminat olarak tuttuğu gerekçesiyle ödemediği davacı alacağını ödemesinin yasal gereklilik olduğu, davalının bilahare çektiği ihtarlarda kesin kabul eksikliklerinden bahsedilmiş ise de , durumun doğru olmadığı konu edilen imalatların kendi yükümlülüklerinde olan işler olduğu , imalat yükümlülüklerinin davacı şirkete ait olmadığının ihtar edildiğini, davalı şirketin davacıya başka bir ihtarname göndererek keyfi bir tutumla nam ve hesabına imalat yapıldığı iddiasıyla fatura tanzim edildiğini, davacının sorumlu olduğu işlerden olmadığından kabul edilmediği ve iade edildiği, sözleşmenin 5.maddesiyle en düşük Euro kurunun 3.025 TL olarak sabitlenmiş olmasına rağmen davalının sözleşmeye aykırı olarak Euro bazlı malzemeleri sözleşmeye aykırı olarak düşük Euro kurundan hesaplandığını, davacı şirketinin zarara uğratıldığını, Euro kurunun l.hakedişte 2,9183 TL, 2.hakedişte 2,8776 TL, 3.hakedişte 2,9071 TL, 4. hakedişte 2,8579 TL, 6.hak edişte 2,9047 TL, 7. hakedişte 2,8015 TL, 9.hakedişte 2,8023 TL, 10. Hakedişte 2,7960 TL, 11. hakedişte 2,8622 TL, 12. hakedişte 2,8290 TL alınmak suretiyle hesaplama yapıldığı, Euro kurunun 3,025 TL altında hesaplanmasının sözleşmeye aykırı olduğunu, davacı şirketinin tüm malzemeleri Euro değeri üzerinden aldığını, kurun değerinin düşük alınmasının müvekkilin mağdur ettiğini , Euro bazlı malzemelerde düşük kur değeri hesaplanması nedeniyle davacı şirketinin zararının 400.000,-TL civarında olduğu bildirmiş , bu nedenle 350.369, 30 TL ödenmeyen bakiye alacağın ve şimdilik kur farkı nedeniyle doğan alacak yönünden ise şimdilik 10.000,-TL.nin tahsiline, kesin hakediş yapılmış olmasına rağmen iade edilmeyen teminat senedini iadesine mümkün olmaması halinde senetin iptaline karar verilmesini dava ve talep etmiş, 19.04.2019 harç tarihli ıslah dilekçesiyle; kur farkı alacağı nedeniyle talebini 135.441,90 TL ye yükseltmiştir.
+Davalı vekili; davalının, davacının asıl işvereni konumunda olduğunu, davacı taraf ile davalı şirket arasında yapılan 24.03.2014 tarihli alt yüklenici sözleşmesinin 14. maddesinde " Alt yüklenici işin toplam bedelinin % 6 sı kadar kesin ve en az işin bitiş süreli banka teminat mektubu veya senedini sözleşme imzalanması aşamasında işverene teslim edecektir. Banka teminat mektubu teslim edilmemesi durumunda hak edişlerden % 5 sözleşme gereği tutulacak teminat haricinde ayrıca % 6 teminat kesintisi toplam % 11 teminat kesintisi yapılacaktır." hükmü uyarınca davalı şirket kendisine verilmeyen banka teminat mektubu nedeniyle, sözleşme kapsamında işin % 6'sını oluşturan 350.369,30 TL yi teminat olarak uhdesinde tuttuğunu ve bundan hukuka aykırı bir durumun bulunmadığını , davacının 324.000,00-TL senet verdiğini iddia ettiği, oysa davalı şirketinin teminat kesintilerini davacı tarafça kendisine verilmeyen banka teminat mektubu olmaması sebebiyle yaptığını, kesin hakediş yapılmadığı için teminat iadesinin müvekkili şirketi tarafından yapılamadığını , davacı yanın iddia ettiği gibi müvekkiline verilmiş bir teminat senedi veya banka teminat mektubu bulunmadığını , davalı şirketin teminat olarak tuttuğu 350.369,30 TL'nin İdarenin kesin hakedişi yapılmadan ödenemeyeceği hususunun imzalanan sözleşmenin gereği olduğunu , davacı yan tarafından sözleşmenin 5.maddesine atıfta bulunarak Euro bazında sabitlendiği iddia edilen kur farkına ilişkin alacak talebi yönünden, davacı yanın hak edişlerde hesaplamaya ve ödenen miktara ilişkin itirazda bulunmadığını, basiretli bir tacirin yapması gerekenleri yapmadığını , davacı tarafın hak ediş veya faturalara hiçbir itirazi kayıt koymadığını ve kabul ettiğini , kimsenin kendi kusuruna dayanarak hak iddia edemeyeceği hukuki ilkesi uyarınca davacı yanın iddia ettiği vakanın kabulünün mümkün olmadığını, davalıya verilen herhangi bir senedin olmaması nedeniyle senet iadesinin ve iptalinin de mümkün olmadığı belirtilerek, davanın reddine karar verilmesi talep ve cevap etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
+Mahkemece; taraflar arasındaki sözleşme kapsamında, davacının işi yapıp davalıya teslim ettiği , davacının hak edişlerinde 350.369,30 TL teminat kesintisi yapıldığı, işin tarafları arasında kesin kabul vs yapılmamış ise de, davalının işi asıl işveren ... ye teslimi nedeniyle geçici ve kesin kabüllerin yapıldığı, geçici kabul eksikliklerinde davacının yaptığı mekanik tesisat işine ilişkin ayıp ve eksiklerin bulunduğu ve bunların davacı tarafından yerine getirildiği, davalının bunların üçüncü kişiye davacı namı hesabına yaptırdığı yönünde bir iddiası ve de ispatı olmadığı, kesin kabulde davacı işine ait ayıp ve eksiklerin bulunmadığı, yine teminat kesintisinin iadesi için gerekli SGK ilişiksizlik belgesinin mevcut olduğu , bu kapsamda davacıya yapılan bu kesintinin iadesinin gerektiği, ancak davacının eksik kur nedeniyle temin edilen malzeme bedelinin eksik hesapladığından bahisle sözleşme gereğince kur farkı alacağı talebinde bulunmuş ise de , bu talebi yönünde eksik kur üzerinde hesaplanan hak edişleri ihtirazi kayıt koymadan imza ettiğinden artık bu nedenle alacak talep edemeyeceği anlaşılmakla bu isteminin yerinde olmadığı, yine sözleşme kapsamında öngörülen teminat senedinin davacı tarafından davalıya verildiği yönündeki iddiası karşısında, davalı tarafın teminat senedinin verilmediği yönündeki itirazı karşısında teminat senedinin alınıp alınmadığı hususunda uyuşmazlık bulunduğu ve davacının iddia ettiği teminat senedini davalıya teslim ettiğini ispat edemediğinden bu yöndeki talebinin reddi gerektiği belirtilerek davanın kısmen kabulüne karar verilmiştir.
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
+Davacı vekili istinaf başvuru dilekçesinde özetle; davalı tarafından 1.ve 2.hakedişlerde nakdi teminat kesintisi yapılmış olmasına rağmen 3.hakedişten itibaren bu kesintinin yapılmamasının teminat senedinin verildiğini gösterdiğini, sözleşmenin 5.maddesinde kurun en az olarak sabitlendiğini, hakedişe ihtirazi kayıt konulmadığı gerekçesiyle kur farkı alacağı taleplerinin reddine karar verilmesinin emsal Yargıtay kararlarına aykırı olduğunu, sözleşme gereği EURO kurunun 3.025,00 TL altında hesaplanamayacağını, hakedişte sözleşmeye aykırı olarak kur hesabı yapıldığını belirterek yerel mahkeme kararının kaldırılmasını ve tüm taleplerinin kabulünü istemiştir.
+Davalı vekili istinaf başvuru dilekçesinde özetle; bilirkişi raporlarına itirazlarının değerlendirilmediğini, çelişkinin giderilmediğini, mekanik tesisat işlerinde eksik ve ayıplı işler bedelinin 14.000,00 TL olarak bulunduğunu, davacının edimini gereği gibi ifa etmediğini, davacıya gönderdikleri ihtarlarda eksik ve ayıplı işleri nam ve hesabına yaptıracaklarının ihtar edildiğini, bu nedenle taraflar arasındaki alacak-borç hususunun açıklığa kavuşmadığını, dosyadaki tüm bilgi ve belgelerin dikkate alınarak hesap yapılması gerektiğini belirterek yerel mahkeme kararının kaldırılmasını ve davanın tümden reddine karar verilmesini talep etmiştir.
+GEREKÇE :
+Dava, Eser Sözleşmesinden kaynaklanan alacağın tahsili istemine ilişkindir.
+İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK)'nun 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+İlk derece Mahkemesinin 2022/20 Esas, 2022/630 Karar sayılı kararının Dairemizin 27/12/2022 tarih, 2022/1268 Esas, 2022/1256 Karar sayılı ilamı ile kaldırılması üzerine Mahkemece Dairemiz kararı doğrultusunda inceleme ve değerlendirme yapılarak yeniden karar verilmiştir.
+Mahkemece, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirilerek yasal düzenlemelere uygun ve isabetli gerekçeyle karar verilmiş olduğu, taraf vekilleri tarafından ileri sürülen istinaf sebepleri dikkate alındığında mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, taraf vekillerinin istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
+HÜKÜM :Yukarıda açıklanan nedenlerle;
+1-Taraf vekillerinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE,
+2-Davacı yönünden alınması gereken 269,85 TL harçtan peşin alınan 179,90 TL harcın mahsubu ile bakiye 89,95 TL harcın davacıdan tahsili ile hazineye irat kaydına,
+3-Davalı yönünden alınması gereken 23.933,73 TL harçtan peşin alınan 5.983,44 TL harcın mahsubu ile bakiye 17.950,29 TL harcın davalıdan tahsili ile hazineye irat kaydına,
+4-İstinaf başvurusu nedeniyle taraflarca yapılan yargılama giderlerinin ve istinaf kanun yoluna başvurma harcının kendi üzerlerinde bırakılmasına, artan avansların karar kesinleştiğinde yatıran taraflara iadesine,
+Dosya üzerinde yapılan inceleme sonucunda 6100 Sayılı HMK'nın 361. maddesi gereğince kararın taraflara tebliği tarihinden itibaren 2 hafta içinde Yargıtay'da TEMYİZ yolu açık olmak üzere 12/09/2023 tarihinde oybirliği ile karar verildi.
+
+Başkan ...
+✍e-imzalıdır
+
+Üye ...
+✍e-imzalıdır
+
+Üye ...
+✍e-imzalıdır
+
+Katip ...
+✍e-imzalıdır
