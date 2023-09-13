@@ -1,0 +1,31 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/123 Esas
+KARAR NO : 2023/867
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 09/02/2023
+KARAR TARİHİ : 13/09/2023
+KARARIN YAZILDIĞI TARİH : 09/10/2023
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız) davasının dosya üzerinden yapılan incelemesi sonunda;
+GEREĞİ DÜŞÜNÜLDÜ;
+DAVA; Davacı tarafından açılan iş bu davanın dava dilekçesinde özetle; ...bank .... Şubesine ait, keşidecisi ... Hizmetleri Limited Şirketi olan, ... çek seri numaralı, 22/02/2023 keşide tarihli, 15.000,00 TL tutarlı çekin zayii olduğunu, çekin 3. Kişilerin eline geçmesi durumunda davacının mağdur olacağından bahisle zayii edildiği bildirilen çekler üzerine ödeme yasağı konularak çeklerin iptaline karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava, 6102 sayılı TTK.nın 757 vd. maddeleri uyarınca açılmış zayi nedeniyle çek iptali davasıdır.
+
+Dava konusu çek ile ilgili usulüne uygun ilanlar yapılmış, üç aylık yasal süre içerisinde başvuru olmamıştır.
+İlgili bankaya/bankalara müzekkere yazılmış, keşide tarihi beklenilmiş, çekin bankaya ibraz edilmediği anlaşılmıştır.
+Tüm dosya kapsamından; davacı zayi nedeniyle çekin iptaline karar verilmesini talep etmiş, mahkememizce gerekli ilanlar yapılmış, üç aylık yasal süre içerisinde herhangi bir başvuru olmaması ve bankaya da ibraz edilmemesi karşısında davanın kabulüne, dava konusu çekin zayi nedeniyle iptaline karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Gerekçesi Yukarıda Açıklandığı Üzere:
+DAVANIN KABULÜ ile;
+1- ...bank ... Şubesine ait, keşidecisi ... Hizmetleri Limited Şirketi olan, ... çek seri numaralı, 22/02/2023 keşide tarihli, 15.000,00 TL tutarlı çekin ZAYİ NEDENİYLE İPTALİNE,
+2-Alınması gereken 269,85-TL harçtan peşin alınan 179,90-TL harcın mahsubu ile bakiye 89,95-TL eksik harcın davacıdan alınarak hazineye irad KAYDINA,
+3-Davacı tarafından yapılan masrafların davacı üzerinde BIRAKILMASINA,
+4-6100 Sayılı HMK'nun 333. Maddesi gereğince hükmün kesinleşmesinden sonra talep halinde , davacı tarafından yatırılmış olan gider avansının kullanılmayan kısmının davacıya İADESİNE, bu kararın tebliğ giderinin iade edilecek avanstan KARŞILANMASINA,
+Dair, dosya üzerinde yapılan inceleme sonucunda gerekçeli kararın tebliği tarihinden itibaren 2 hafta içerisinde İstanbul Bölge İstinaf yolu açık olmak üzere karar verildi. 13/09/2023
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
