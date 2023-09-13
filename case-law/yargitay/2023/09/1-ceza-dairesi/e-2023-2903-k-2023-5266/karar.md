@@ -1,0 +1,33 @@
+1. Ceza Dairesi 2023/2903 E. , 2023/5266 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/421 E., 2022/2674 K.
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ :Temyiz başvurusunun esastan reddi ile hükmün düzelterek onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme taleplerinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... 64. Asliye Ceza Mahkemesinin, 09.12.2021 tarihli ve 2021/709 Esas, 2021/252 Karar sayılı Esas No : 2023/2903
+kararı ile sanık hakkında kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86 ncı maddesinin birinci fıkrası, 87 nci maddesinin birinci fıkrasının (d) bendi, 87 nci maddesinin üçüncü fıkrası, 29 uncu maddesinin birinci fıkrası, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci fıkrası uyarınca 1 yıl 15 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 02.12.2022 tarihli ve 2022/421 Esas, 2022/2674 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun kabulüne karar verilerek 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 280 ... maddesinin birinci fıkrasının (g) bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280 ... maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanık hakkında kasten yaralama suçundan, 86 ncı maddesinin birinci fıkrası, 87 nci maddesinin birinci fıkrasının (d) bendi ve son fıkrası, 29 uncu maddesinin birinci fıkrası, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci fıkrası uyarınca 1 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına ancak 5271 sayılı Kanun'un 283 üncü maddesi gereğince 1 yıl 15 gün hapis cezasıyla cezaladırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi; kararın gerekçesiz olduğuna, eksik inceleme ile hüküm kurulduğuna, meşru savunma hükümlerinin uygulanması gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+1. Olay günü sanık ile katılanın bir süre sohbet ettikten sonra tartıştıkları, tartışmanın kavgaya dönüştüğü, kavga sırasında sanığın katılanı darp ederek yaraladığı anlaşılmıştır.
+2. Sanık suçlamaları ikrar etmiştir.
+3. Katılan ve tanık beyanlarının dava dosyasında bulunduğu anlaşılmıştır.
+4. Katılan hakkında düzenlenen adli muayene raporunda yaralanmasının yaşamını tehlike soktuğu, basit tıbbi müdahale ile giderilebilecek nitelikte olmadığı, vücuttaki kemik kırıklarının hayat fonksiyonlarına etkisinin orta (2) derecede etkileyecek nitelikte olduğu bildirilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Olayda katılanın hayati tehlike geçirecek, vücudunda kemik kırığı oluşacak şekilde yaralandığının anlaşılmasına karşın temel cezanın az belirlenmesi, sanık hakkında 5237 sayılı Kanun'un 87 nci maddesinin birinci fıkrasının (d) bendinin uygulanması karşısında olayda uygulama yeri bulunmayan 5237 sayılı Kanun'un 87 nci maddesinin üçüncü fıkrası ile cezanın artırılması, 5237 sayılı Kanun'un 87 nci maddesinin birinci fıkrasının (d) bendinden sonra 5237 sayılı Kanun'un 87 nci maddesinin son cümlesinin uygulanmaması nedenleriyle ilk derece mahkemesi kararı isabetsiz olduğundan kaldırılmasına karar verilmiştir.
+IV. GEREKÇE
+1. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen Esas No : 2023/2903
+iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eksik inceleme bulunmadığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, sanığın katılana yönelik öldürme kastı ile hareket ettiği sabit olduğundan eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, katılandan sanığa yönelen haksız bir saldırı bulunmadığından sanık hakkında meşru savunma ve meşru savunmada sınırın aşılması koşulları şartlarının oluşmadığı anlaşıldığından, sanık müdafiinin yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+2. Sanık hakkında tayin olunan hapis cezasının kazanılmış hak nedeniyle, 5271 sayılı Kanun'un 283 üncü maddesi uyarınca “1 yıl 15 gün hapis cezası üzerinden infaz edilmesine” karar verilmesi gerekirken “1 yıl 15 gün hapis cezası ile cezalandırılmasına” karar verilmesi hukuka aykırı bulunmuşsa da bu aykırılığın Yargıtay tarafından giderilmesi mümkün görülmüştür.
+V. KARAR
+Gerekçe bölümünde 2. bendinde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 02.12.2022 tarihli ve 2022/421 Esas ve 2022/2674 Karar sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden 5271 sayılı Kanun’un 303 üncü maddesi gereği hüküm fıkrasının; "İstinaf yoluna yalnız sanık lehine başvurulduğundan yeniden verilen önceki hükümle belirlenmiş cezadan fazla olamayacağından CMK'nın 283 maddesi gereğince sanığın kazanılmış hakkı gözetilerek 1 YIL 15 GÜN HAPİS CEZASI İLE CEZALANDIRILMASINA,” ibaresinin "İstinaf yoluna yalnız sanık lehine başvurulduğundan yeniden verilen önceki hükümle belirlenmiş cezadan fazla olamayacağından CMK'nın 283 maddesi gereğince kazanılmış hakkı gözetilerek sanığın cezasının 1 YIL 15 GÜN HAPİS CEZASI ÜZERİNDEN İNFAZ EDİLMESİNE "şeklinde düzeltilmesi suretiyle, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 64. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+13.09.2023 tarihinde karar verildi.
