@@ -1,0 +1,14 @@
+{
+  "court": "Bursa Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Bursa Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2023/473",
+  "karar_no": "2023/1155",
+  "decision_date": "2023-09-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1153336800",
+  "source_id": "1153336800",
+  "source_sha256": "b8f5cb38e0ec044c9c4bc084022d762bfb14f9363b8a50afacb407dd4dff0971",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1153336800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
