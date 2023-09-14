@@ -1,0 +1,31 @@
+1. Ceza Dairesi 2022/10381 E. , 2023/5332 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/193 E., 2020/2241 K.
+SUÇ : Kasten yaralama
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... 11. Asliye Ceza Mahkemesinin 21.11.2019 Tarihli ve 2018/422 Esas, 2019/664 Karar sayılı kararı ile sanık hakkında kasten yaralam suçundan, 5237 sayılı Türk Ceza Kanunu’nun 86 ncı maddesinin birinci fıkrası, aynı maddenin üçüncü fıkrasının (a ve e) bentleri, 62 nci maddesinin birinci fıkrası uyarınca 1 yıl 3 ay hapis cezası ile cezalandırılmasına ve 5237 sayılı Kanun'un 51 nci maddesi uyarınca cezasının ertelenmesine karar verilmiştir.
+2. ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21.10.2020 Tarihli ve 2020/193 Esas, 2020/2241 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik katılan kurum vekilinin ile katılan vekilinin aleyhe ve sanık müdafiinin istinaf başvurusunun kabulüne karar verilerek 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (g) bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280 ... maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanık hakkında kasten yaralam suçundan, 5237 sayılı Türk Ceza Kanunu’nun 86 ncı maddesinin birinci fıkrası, aynı maddenin üçüncü fıkrasının (a ve e) bentleri, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci fıkrası uyarınca 1 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılan kurum vekilinin temyiz sebepleri temel cezanın üst sınırdan ceza tayin edilmesi gerektiğine, takdiri indirim hükümlerinin uygulanmaması gerektiğine, vekalet ücretine hükmedilmesi gerektiğine, sanık müdafiinin temyiz sebepleri sanığın mahkumiyetine yeterli somut delil bulunmadığına, suçta bıçak kullanılmadığına, lehe hükümlerin gerekçesiz şekilde uygulanmadığına ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+1. Sanık ile katılanın olay tarihinde resmi nikahlı eş oldukları, ailevi sebeplerden çıkan tartışmada sanığın katılanı bıçakla yaraladığı kabul edilmiştir.
+2. Sanık savunmaları, katılan ve tanık anlatımları, adli raporlar, tutanaklar, bozma öncesi ve sonrası yargılama sürecine ait evraklar dosya arasında bulunmaktadır.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır. Ancak olayda iki nitelikli halin birleşmiş olması nedeniyle, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi nedeniyle ilk derece Mahkemesince kurulan hüküm kaldırılarak yazılı şekilde sanığın mahkumiyetine karar verilmiştir
+IV. GEREKÇE
+A.Katılan kurum vekilinin, temel cezanın üst sınırdan ceza tayin edilmesi gerektiğine, takdiri indirim hükümlerinin uygulanmaması gerektiğine, sanık müdafiinin, sanığın mahkumiyetine yeterli somut delil bulunmadığına, suçta bıçak kullanılmadığına, lehe hükümlerin gerekçesiz şekilde uygulanmadığına ilişkin temyiz sebepleri yönünden;
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından silahtan sayılan bıçak kullanılarak gerçekleştirildiğinin katılanın beyanları ile uyumlu adli muayene raporuyla saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların ve temel ceza miktarının doğru biçimde belirlendiği, Mahkemece lehe hükümlerin değerlendirildiği, yasal ve yeterli sebeplerle
+uygulanmamasına karar verildiği, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmasına karar verildiği anlaşılmakla anılan temyiz sebeplerinin incelenmesinde hukuka aykırılık bulunmamıştır.
+B. Vekalet Ücreti
+Katılan Kurumun kendisini vekille temsil ettirdiği ve sanığın yargılama konusu suçtan mahkûmiyetine karar verilmesine rağmen katılan Kurum lehine vekâlet ücretine hükmolunmadığı anlaşılmakla, bu husus hukuka aykırı görülmüş ise de bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+V. KARAR
+Gerekçe bölümünde (B) paragrafında açıklanan nedenle katılan Kurum vekilinin temyiz istemi yerinde görüldüğünden ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21.10.2020 Tarihli ve 2020/193 Esas, 2020/2241 Karar sayılı kararının, 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303 üncü maddesinin birinci fıkrası gereği hüküm fıkrasının mahsus bölümüne; "Karar tarihi itibariyle yürürlükte olan Avukatlık Asgarî Ücret Tarifesi gereğince ilk derece mahkemesince hükmedilmesi gereken 2725 TL ve dairemizce takdir edilmesi gereken 1700 TL vekalet ücreti olmak üzere toplam 4425 TL maktu vekâlet ücretinin sanıktan alınarak kendisini vekille temsil ettiren katılan Kuruma ödenmesine" ibaresinin eklenmesi suretiyle, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 11. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.09.2023 tarihinde karar verildi.
