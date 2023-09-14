@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/4779 E. , 2023/5020 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVALILAR : ..., ...
+
+Yukarıda tarih ve numarası yazılı İlk Derece Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun İlk Derece Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca ONANMASINA, alınması gereken 269,85 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz eden davalı Aloğlu Gayrimenkul Otomotiv Geri Dönüşüm Kuyumculuk Dayanıklı Tüketim Malları Tekstil İnşaat Gıda Tarım Hayvancılık Nakliyat Tahmil Tahliye Temizlik Turizm İthalat İhracat Sanayi Ve Ticaret Limited Şirketinden tahsiline, davalı T.C. ... A.Ş.'den harç alınmasına yer olmadığına, 14.09.2023 tarihinde oybirliğiyle karar verildi.
