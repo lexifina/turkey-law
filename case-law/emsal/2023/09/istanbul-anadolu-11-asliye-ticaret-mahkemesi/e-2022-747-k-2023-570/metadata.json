@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/747",
+  "karar_no": "2023/570",
+  "decision_date": "2023-09-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=965701100",
+  "source_id": "965701100",
+  "source_sha256": "96825f7e58eec6bba63323ba6fdee14eba39a8073302fac9e417a6ce69b83cf7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:965701100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
