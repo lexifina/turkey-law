@@ -1,0 +1,43 @@
+T.C. ... 14. ASLİYE TİCARET MAHKEMESİ
+T.C.
+...
+14. ASLİYE TİCARET
+MAHKEMESİ "TÜRK MİLLETİ ADINA"
+KARAR
+ESAS NO : 2023/612 Esas
+KARAR NO : 2023/474
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ... ...
+VEKİLİ : Av. ...
+DAVALILAR : 1- ... - ... ...
+2- ... - ... ...
+DAVA : Tazminat (Şirket Yöneticilerinin Sorumluluğundan Kaynaklanan)
+DAVA TARİHİ : 18/09/2023
+KARAR TARİHİ : 18/09/2023
+KARAR YAZIM TARİHİ : 18/09/2023
+Mahkememizde görülmekte olan Tazminat (Şirket Yöneticilerinin Sorumluluğundan Kaynaklanan) dava dosyası üzerinde yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; dava dışı... Oyun Teknolojileri Ticaret A.Ş'nin, yazılım ve oyun teknolojileri alanında faaliyete bulunmak amacıyla müvekkili ..., müvekkilinin eşi olan dava dışı ... ve davalılar tarafından kurulduğunu, şirketin ticari faaliyetine başlamasından bir süre sonra davalıların şirket çalışanlarıyla gizli toplantı yapması, davalıların temsil yetkilerini kötüye kullanması, müvekkil ve eşinin şirket yönetimi dışına itilmesi, müvekkili ve eşinin projelere erişiminin engellenmesi, müvekkili ve eşinin şirket işlerini takip etmesinin engellenmesi, davalıların ticaret kanunundan kaynaklanan yükümlülüklerini yerine getirmemesi nedeniyle görüş ayrılıkları başladığını, yaşanan olumsuzluklar neticesinde şirket hisselerinin devri konusunda karşılıklı tekliflerde bulunulduğunu, müvekkili ve eşinin, hisselerini satmaya ve davalıların hisselerini satın almaya hazır olmasına rağmen, davalıların sürekli fiyat değiştirmesi nedeniyle anlaşma sağlanamadığını, bu süreçte, şirketin 6 çalışanından 5 tanesinin, ihbar sürelerine uyulmadan ve haklı sebep bildirilmeden 23.01.2023 tarihinde toplu olarak işten çıkarıldığını, hissedarlar, şirketin tasfiyesi konusunda mutabık kaldıktan sonra şirkete ait bilgisayarlar ve ekipmanları kendi aralarında paylaştıklarını, davalıların sürekli olarak farklı taleplerde bulunması nedeniyle hissedarlar arasında anlaşma sağlanamadığını, müvekkili ve eşinin, yaşadıkları süreç neticesinde, ... 3. Asliye Ticaret Mahkemesinin 2023/111 Esas sayılı dosyasında ticari şirketin feshi ve ortaklıktan çıkma davası açtıklarını, dava dışı ... 'nın, şirket hisselerini, ... 76. Noterliğinin 10.03.2023 tarih ve 2583 yevmiye nolu pay devri sözleşmesiyle müvekkil ...'ya devrettiğini, ancak davalıların, pay devrini dahi pay defterine işlemediklerini, davalıların, dava dışı şirket hesabından usulsüz ve kişisel harcamalar yaptıklarını, şirketi zarara uğrattıklarını, haksız rekabet hükümlerine aykırı hareket ettiklerini, davalılar tarafından, müvekkili hakkında ... 10. Asliye Ticaret Mahkemesinin 2023/379 Esas sayılı dosyasında, şirket yöneticilerinin sorumluluğundan kaynaklanan tazminat davası açıldığını, davalar arasında hukuki bağlantı bulunduğunu belirterek öncelikle davaların birleştirilmesini, mahkeme aksi kanaatte olursa şirket yöneticilerinin sorumluluğundan kaynaklanan (kişisel harcama, şirketi zarara uğratma ve haksız rekabet) şimdilik 100,00 TL tazminat alacağının davalılardan tahsilini talep ve dava etmiştir.
+Dava; şirket yöneticisinin sorumluluğundan kaynaklanan tazminat istemine ilişkindir.
+... 10. Asliye Ticaret Mahkemesinin 2023/379 Esas sayılı dosyasının UYAP üzerinden incelenmesinde; tarafların ve uyuşmazlık konusunun aynı olduğu, biri hakkında verilecek kararın diğerini etkileyecek nitelikte bulunduğu görülmüştür.
+HMK.nın 166. maddesi uyarınca, aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar diğer mahkemeyi de bağlar. Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda davalar arasında bağlantı var sayılır.
+Mahkememizde açılan iş bu dava ile ... 10. Asliye Ticaret Mahkemesinin 2023/379 Esas sırasında görülen davanın taraflarının ve uyuşmazlığın aynı konudan kaynaklandığı, biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunduğu, yargılamanın birlikte görülmesinde usul ekonomisi yönünden yarar olduğu anlaşıldığından mahkememizin iş bu 2023/612 Esas sayılı davasının daha önce açılan ... 10. Asliye Ticaret Mahkemesinin 2023/379 Esas sayılı davası ile birleştirilmesine karar vermek gerekmiştir.
+HÜKÜM:
+... 10. Asliye Ticaret Mahkemesinin 2023/379 Esas sırasına kayıtlı dava ile mahkememizdeki iş bu davadaki tarafların ve uyuşmazlığın aynı olduğu, biri hakkında verilecek kararın diğerini etkileyecek nitelikte bulunduğu anlaşıldığından mahkememizde açılan iş bu davanın daha önce açılan ... 10. Asliye Ticaret Mahkemesinin 2023/379 Esas sayılı davası ile BİRLEŞTİRİLMESİNE,
+Esasın bu şekilde kapatılmasına,
+Bundan sonraki işlemlerin ... 10. Asliye Ticaret Mahkemesinin 2023/379 Esas sayılı davası üzerinden yürütülmesine,
+Yargılama gideri ve vekalet ücretinin birleştirilen davada değerlendirilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda birlikte gerekçeli kararın esas hüküm ile birlikte tebliğinden itibaren İKİ HAFTA içerisinde ... BÖLGE ADLİYE MAHKEMESİ'ne İSTİNAF BAŞVURU YOLU açık olmak üzere oy birliği ile verilen karar açıkça okunup anlatıldı. 18/09/2023
+Başkan ...
+✍e-imzalı
+Üye ...
+✍e-imzalı
+Üye ...
+✍e-imzalı
+Katip ...
+✍e-imzalı
