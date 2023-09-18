@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Hukuk Dairesi",
+  "chamber_as_listed": "11. Hukuk Dairesi",
+  "esas_no": "2023/4806",
+  "karar_no": "2023/5054",
+  "decision_date": "2023-09-18",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=946887800",
+  "source_id": "946887800",
+  "source_sha256": "8b53cf32d13f91ae0d394c548a47c76e64d1c822718f4df9f82e3e9a57ac4f0f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:946887800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
