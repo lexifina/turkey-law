@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/14920 E. , 2023/4561 K.
+
+"İçtihat Metni"
+
+...
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/136 E., 2023/38 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Durağan Asliye Ceza Mahkemesinin, 16.01.2023 tarihli ve 2021/136 Esas, 2023/38 Karar sayılı kararının, o yer Cumhuriyet savcısı tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+7201 sayılı Tebligat Kanunu'nun 10/2. fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (Bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, 7201 sayılı Kanun'un. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, aynı Kanun'un 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, 7201 sayılı Kanun'un 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği dikkate alındığında; sanığın yokluğunda verilen kararın duruşmada bildirdiği ve bilinen son adresi olan “ ” adresinden farklı olan MERNİS adresine MERNİS adresi olduğu belirtilmeksizin tebliğe çıkarıldığı, bu tebligatın iade gelmesi üzerine de MERNİS adresine 7201 sayılı Kanun'un 21/2. maddesi uyarınca tebliğat yapıldığı, bu şekilde yapılan tebliğ işleminin geçersiz olduğu anlaşılmakla; gerekçeli karar ile temyiz talebinin öncelikle sanığın kovuşturma aşamasında bildirdiği en son adresine başvurabileceği kanun yolları ve başvuru süresini bildirir biçimde usulüne uygun olarak tebliğinin yapılması, bu adresine tebliğ yapılamaması halinde sanığın güncel MERNİS adresine usulüne uygun olarak tebliğ edilmesi, tebliğ - tebellüğ evrakının ve hükümleri temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.09.2023 tarihinde oy birliğiyle karar verildi.
