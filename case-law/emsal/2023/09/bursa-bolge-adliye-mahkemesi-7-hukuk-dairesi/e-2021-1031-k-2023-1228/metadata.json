@@ -1,0 +1,14 @@
+{
+  "court": "Bursa Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Bursa Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2021/1031",
+  "karar_no": "2023/1228",
+  "decision_date": "2023-09-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1153247100",
+  "source_id": "1153247100",
+  "source_sha256": "15f2395b64e6503e205c7d1b41f4372cb6f86744134c14aba2b54005db5c08f9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1153247100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
