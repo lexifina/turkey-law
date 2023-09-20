@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2022/9900 E. , 2023/6295 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/29 E., 2021/1408 K.
+SUÇLAR : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Ankara Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 02.06.2021 tarihli ve 2020/29 Esas, 2021/1408 Karar ... kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+Anayasa'nın 40 ncı maddesinin ikinci fıkrası, 5271 ... Kanun'un 34 üncü maddesinin ikinci fıkrası, 231 nci maddesinin ikinci fıkrası, 232 nci maddesinin altıncı fıkrası ve 291 nci maddesinin birinci ve ikinci maddeleri uyarınca karar ve hükümlerde, başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, mercii, başvuru şekli ve kanun yollarına başvurulmadığı takdirde hükmün kesinleşeceğinin tereddüde yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğunun belirtilmesi ve 5271 ... Kanun'un 294 üncü maddesinin birinci fıkrasında, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' aynı Kanun'un "Temyiz gerekçesi" başlığını taşıyan 295 inci maddesinin birinci fıkrasında ise; "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir.'' şeklindeki düzenlemeler karşısında; sanık ...'un yokluğunda verilen ve 17.06.2021 tarihinde tebliğ olunan hükümde, 5271 ... Kanun'un 295 inci maddesinin birinci fıkrası uyarınca temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi gerektiği açıklamasına yer verilmediği gibi bu hususun meşruhatlı tebligat ile de bildirilmediği gözetilerek, sanığa yukarıda açıklanan ilkeler doğrultusunda usulüne uygun şekilde ''5271 ... Kanun'un 295 inci maddesinin birinci fıkrası uyarınca temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi halinde temyiz talebinin incelenebileceği, aksi halde sebep yokluğundan temyiz talebinin reddedileceği'' hususlarını içeren meşruhatlı tebligat ile gerekçeli kararın tebliğ edilmesi, temyiz nedenlerini bildirir ek dilekçe verilmesi halinde ise bu hususta; sanık ... ...'ın 12.09.2023 tarihli temyiz dilekçesi hakkında da Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan Tebliğname'de görüş bildirilmediği anlaşılmakla, sanık ... ...'ın temyiz isteğine ilişkin de ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 20.09.2023 tarihinde karar verildi.
