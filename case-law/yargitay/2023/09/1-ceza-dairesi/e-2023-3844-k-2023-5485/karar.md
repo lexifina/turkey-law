@@ -1,0 +1,34 @@
+1. Ceza Dairesi 2023/3844 E. , 2023/5485 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/274 E., 2023/66 K.
+SUÇ : Kasten öldürme
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+Sanık hakkında bozma üzerine kurulan hükmün; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası ve 307 nci maddesinin dördüncü fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Kütahya 1. Ağır Ceza Mahkemesinin, 23.02.2021 tarihli ve 2020/148 Esas, 2021/65 Karar sayılı kararı ile sanık hakkında kasten öldürme suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 81 ... maddesinin birinci fıkrası, 29 uncu maddesi, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci fıkrası uyarınca 15 yıl hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+2. ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 29.04.2021 tarihli ve 2021/1012 Esas, 2021/1252 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik katılanlar vekili ile sanık müdafiinin istinaf başvurularının 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine,
+3. ... Bölge Adliyesi Mahkemesi 1. Ceza Dairesi kararının, katılanlar vekili ve sanık müdafii tarafından temyizi üzerine Yargıtay 1. Ceza Dairesinin 26.01.2022 tarihli ve 2021/11123 Esas, 2022/596 Karar sayılı kararı ile "haksız tahrikin oranı" nedeniyle bozulmasına ve dava dosyasının 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca İlk Derece Mahkemesine gönderilmesine,
+4. Kütahya 1. Ağır Ceza Mahkemesinin, 26.04.2022 tarihli ve 2022/74 Esas, 2022/136 Karar sayılı kararı ile sanık hakkında kasten öldürme suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 81 ... maddesinin birinci fıkrası, 29 uncu maddesi, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci fıkrası uyarınca 11 yıl 8 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+5. Hükmün katılanlar vekili ve sanık müdafii tarafından temyizi üzerine Yargıtay 1. Ceza Dairesinin 10.10.2022 tarihli ve 2022/7645 Esas, 2022/7800 Karar sayılı kararı ile "Yargıtay bozma ilamına uyulmasına rağmen haksız tahrikin hatalı uygulanması" nedeniyle bozulmasına ve dava dosyasının 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca İlk Derece Mahkemesine gönderilmesine,
+6. Kütahya 1. Ağır Ceza Mahkemesinin, 09.03.2023 tarihli ve 2022/274 Esas, 2023/66 Karar sayılı kararı ile sanık hakkında kasten öldürme suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 81 ... maddesinin birinci fıkrası, 29 uncu maddesi, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci fıkrası uyarınca 13 yıl 4 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+Karar verilerek dava dosyası, 5271 sayılı Kanun'un 307 nci maddesinin üçüncü fıkrası uyarınca doğrudan temyiz merciine gönderilmiştir.
+II. TEMYİZ SEBEPLERİ
+1. Katılanlar vekilinin temyiz istemi; haksız tahrik ve takdirî indirim hükümleri uygulanarak sanığa eksik ceza verildiğine,
+2. Sanık müdafiinin temyiz istemi; sanık hakkında meşrû savunma yada sınırın aşılması hükümlerinin uygulanması gerektiğine, haksız tahrikin oranına, sanığın öldürme kastı gütmediğine,
+İlişkindir.
+III. OLAY VE OLGULAR
+1.Üniversite öğrencisi olan sanığın öğrenci arkadaşının evine ders çalışmaya gittiği, bulundukları evin sokağından gece vakti dışardan gürültü gelmesi üzerine, sokaktan geçen maktul ve arkadaşlarına sessiz olun şeklinde bağırdıkları, maktul ve arkadaşlarının da "aşağı gelin" diyerek küfürle karşılık verdikleri, bu şekilde başlayan tartışmada sanığın arkadaşı ile aşağı indiği, arbede sırasında sanığın maktulu 1 kez bıçakladığı, maktulün kesici delici alet yaralanmasına bağlı gelişen iç organ, büyük damar yaralanması ve dış kanama sonucu öldüğü anlaşılmıştır.
+2.Adli rapor, katılan ve tanık anlatımları, sanık savunmaları, bozma öncesi ve sonrası yargılama sürecine ait evraklar dosya arasında bulunmaktadır.
+3.Hukukî süreç başlığı altında (3 ve 5) numarada gösterilen bozma ilâmlarının gereklerinin yerine getirildiği anlaşılmıştır.
+IV. GEREKÇE
+Sanık müdafiinin sübuta, haksız tahrikin oranına, meşru savunma ve sınırın aşılmasına, suç vasfına, katılanlar vekilinin; haksız tahrik ve takdiri indirim hükümleri uygulanmadan ceza verilmesi gerektiğine yönelen temyiz sebepleri yönünden;
+İleri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, dosya içeriğinden varlığı anlaşılan, maktulden sanığa yönelen ve haksız tahrik oluşturan eylemlerin niteliği ve ulaştığı boyut dikkate alındığında belirlenen indirim oranının isabetli olduğu, maktulden sanığa yönelen başka türlü savuşturma imkanı bulunmayan haksız ve orantısız bir saldırının varlığına dair delil bulunmadığından meşru savunma ve sınırın aşılması hükümlerinin uygulama olanağının bulunmadığı, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmasına karar verildiği anlaşıldığından anılan temyiz sebeplerinin incelenmesinde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Kütahya 1.Ağır Ceza Mahkemesinin, 09.03.2023 tarihli ve 2022/274 Esas, 2023/66 Karar sayılı kararında katılanlar vekili ve sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda aykırılık görülmediğinden aynı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Hükmolunan ceza miktarı ve tutuklulukta geçirilen süre dikkate alınarak sanık müdafiinin tahliye talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin dördüncü fıkrası uyarınca Kütahya 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.09.2023 tarihinde karar verildi.
