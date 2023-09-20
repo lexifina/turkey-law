@@ -1,0 +1,30 @@
+1. Ceza Dairesi 2022/10859 E. , 2023/5493 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/660 E., 2021/2572 K.
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın duruşmalı inceleme taleplerinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Kastamonu 5. Asliye Ceza Mahkemesinin, 24.02.2021 tarihli ve 2020/103 Esas, 2021/45 Karar sayılı kararı ile sanık hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86 ncı maddesinin birinci fıkrası, üçüncü fıkrasının (e) bendi, 87 nci maddesinin birinci fıkrasının (d) ve son bendi, 87 nci maddesinin üçüncü fıkrası, 29 uncu maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası ve 58 ... maddesinin altıncı fıkrası uyarınca 5 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+2. ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 19.11.2021 tarihli ve 2021/660 Esas, 2021/2572 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanığın ve Cumhuriyet savcısının (aleyhe) istinaf başvurularının kabulüne karar verilerek 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (g) bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280 ... maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanık hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Kanun'un 86 ncı maddesinin birinci fıkrası, üçüncü fıkrasının (e) bendi, 87 nci maddesinin birinci fıkrasının (d) bendi, 29 uncu maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası ve 58 ... maddesinin altıncı fıkrası uyarınca 5 yıl 7 ay 15 gün yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri, suçu işlemediğine, iştirakin derecesine, eksik incelemeye ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+1. Olay günü katılan ve arkadaşı tanık Alperen'in olay yerinde arabada bir şeyler içtikleri, sanıkların katılanın olduğu yere araba ile geldikleri ve araba ile geçebilmek için katılandan aracını çekmesini istediği, katılanın bunu kabul etmemesi üzerine taraflar arasında çıkan tartışma sırasında, sanığın inceleme dışı sanıkla birlikte katılana sopayla vurmak suretiyle onu yaşamını tehlikeye sokacak nitelikte ve hayat fonksiyonlarını ağır (4) derecede etkileyecek nitelikte kemik kırığına neden olacak şekilde yaraladığı kabul olunmuştur.
+2. Sanık atılı suçlamayı kısmi olarak ikrar etmiştir. Katılan sanık tarafından sopayla vurularak yaralandığını beyan etmiştir. Tanıklar A.A., H.Ş.'nin beyanları dava dosyasında mevcuttur.
+3. Katılanın yaralanmasına ilişkin Kastamonu Adlî Tıp Şube Müdürlüğünün adlî muayene raporunda, kafa kubbe kemiklerinde (temporal ve paryetal) kırıklara ve kafa içi yaralanma bulgularına (epidural hematom, SAK) yol açtığından kişinin yaşamını tehlikeye sokan bir durum olduğu, kişide tanımlanan temporal ve paryetal kırıklarının; hayat fonksiyonlarını Ağır (4) derecede etkileyecek nitelikte olduğu bildirilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Bölge Adliye Mahkemesince yapılan istinaf incelemesinde, olayın gelişim süreci aynı kabul edilmiş ise de;
+Suçun işleniş biçimi, kastın yoğunluğu, aynı olayda iki neticesi sebebiyle ağırlaşmış yaralama halinin ihlal edilmesi, meydana gelen zarar ve tehlikenin ağırlığı gözetilerek temel cezalarda sonuca etkili olacak şekilde alt sınırdan uzaklaşılmış ve 5237 sayılı Kanun'un 37 nci maddesinin birinci fıkrası, 86 ncı maddesinin birinci fıkrası, üçüncü fıkrasının (e) bendi, 87 nci maddesinin birinci fıkrasının (d) bendi uyarınca mahkûmiyetine karar verilmesi gerektiğinden İlk Derece Mahkemesince kurulan hükmün kaldırılmasına karar verildiği belirlenmiştir.
+IV. GEREKÇE
+İleri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından fikir ve eylem birliği içinde gerçekleştirildiğinin saptandığı anlaşıldığından anılan temyiz sebeplerinin incelenmesinde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 19.11.2021 tarihli ve 2021/660 Esas, 2021/2572 Karar sayılı kararında sanık tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Kastamonu 5. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.09.2023 tarihinde karar verildi.
