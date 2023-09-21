@@ -1,0 +1,64 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2023/1113 E. , 2023/1703 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2023/1113
+Karar No : 2023/1703
+
+TEMYİZ EDEN (DAVALI) : … Bakanlığı
+VEKİLİ : Huk. Müş. …
+
+KARŞI TARAF (DAVACI) : … Belediye Başkanlığı
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : Danıştay Altıncı Dairesinin 07/12/2022 tarih ve E:2021/2376, K:2022/10709 sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Çevre ve Şehircilik Bakanlığınca 03/12/2020 tarihinde onaylanan Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin iptali istenilmiştir.
+Daire kararının özeti: Danıştay Altıncı Dairesinin 07/12/2022 tarih ve E:2021/2376, K:2022/10709 sayılı kararıyla;
+1/50.000 ve 1/100.000 ölçekli çevre düzeni planlarının niteliklerine ilişkin değerlendirmelere yer verildikten sonra,
+Çevre ve Orman Bakanlığınca 09/03/2011 tarihinde onaylanan Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planının 8.30.1 sayılı plan hükmü hakkında verilen yargı kararlarında, bölgesel ya da bazı durumlarda ülke düzeyinde etkileri olan enerji üretim alanlarının üst ölçekli çevre düzeni planı kapsamında değerlendirilmesi ve planda bu hususlara yönelik alt ölçekli planları yönlendirecek temel ilke ve politikaları içeren hükümlerin bulundurulması gerektiği belirtilerek, bu türden enerji üretim alanlarının planlanması işinin doğrudan alt ölçekli planlara bırakılmasına yönelik düzenleme getiren 8.30.1 sayılı plan hükmünde şehircilik ilkeleri, planlama esasları ve hukuka uyarlık bulunmadığının ifade edildiği,
+Anılan yargı kararlarının, her tür ve ölçekte enerji tesisinin mutlaka çevre düzeni planında gösterilmesi gerektiği anlamını taşımadığı, bu kararlarda, Mekansal Planlar Yapım Yönetmeliği'nde düzenlendiği şekliyle, ülke ve bölge düzeyinde karar gerektiren büyük projeler kapsamında değerlendirilmesi gereken enerji tesislerinin çevre düzeni planı ölçeğinde değerlendirilmesi gerektiğine işaret edildiği,
+Bu kapsamda, çevre düzeni planlarında, ülke ve bölge düzeyinde karar gerektiren büyük projeler kapsamında değerlendirilmesi icap eden enerji yatırımlarına ilişkin, kurulacak enerji tesisinin çevresel etkileri, niteliği, diğer sektörler ve yerleşme alanları ile ilişkileri konusunda bilimsel yaklaşımlara dayanan kriterler geliştirilmesi ve enerji üretim ve iletim alanlarıyla ilgili mevzuat düzenlemelerinin bütün olarak göz önünde bulundurulması gerektiği,
+Dava konusu çevre düzeni planı değişikliği kapsamında yeniden düzenlenen, Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının "8.22. Enerji Üretim Alanları ve Enerji İletim Tesisleri" başlıklı plan hükmünde de, bu amaçla bazı değişiklikler yapıldığı, 8.22. Enerji Üretim Alanları ve Enerji İletim Tesisleri" başlıklı plan hükmünün alt maddeleriyle birlikte bir bütün halinde incelenmesinden; söz konusu plan hükmünde, yenilenebilir enerji kaynaklarından olan rüzgar (RES), güneş (GES) ve jeotermal (JES) enerji üretim alanları, hidrolik kaynaklara dayalı enerji üretim alanları (HES), 5346 sayılı Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun'da tanımlanan diğer yenilenebilir enerji kaynaklarına ilişkin üretim alanları ve enerji iletim tesisleri yönünden ayrı ayrı düzenlemelerin yapıldığı görüldüğünden, Dairelerince her bir düzenlemenin ayrı ayrı incelendiği,
+Dava konusu plan hükmüyle, RES, GES ve JES ile diğer yenilenebilir enerji kaynaklarına ilişkin üretim alanları ve enerji iletim tesislerinin, açıkça belirtilmese de çevre düzeni planında değişikliğe gerek kalmaksızın, ilgili kurum ve kuruluş görüşleri doğrultusunda hazırlanan nazım ve uygulama imar planlarında düzenlenmesine imkan tanındığı,
+Mekansal Planlar Yapım Yönetmeliği'nde, ülke ve bölge düzeyinde karar gerektiren büyük projelerin çevre düzeni planlarında değerlendirilmesinin esas olduğu, bu yönüyle RES, GES ve JES ile diğer yenilenebilir enerji kaynaklarına ilişkin üretim alanları ve enerji iletim tesislerine ilişkin projelerin de ülke ve bölge düzeyinde karar gerektiren türden olabileceği,
+Ancak dava konusu plan hükmünde, anılan enerji yatırımlarının ülke veya bölge düzeyinde karar gerektirecek büyük projelerden olup olmadığını ortaya koyabilecek nitelikte mer'i mevzuat düzenlemeleriyle de uyumlu bilimsel bir kriter geliştirilmediği anlaşıldığından, dava konusu plan hükmünde bu yönüyle imar mevzuatına uyarlık bulunmadığı,
+Diğer yandan, plan hükmünde RES, GES ve JES'lere ilişkin olarak, bazı yer seçim kriterlerinin düzenlendiği görülmekle birlikte, çoğunluğu zaten mer'i mevzuatta uyulması gereken kurallardan oluştuğu anlaşılan yer seçim kriterlerinin, çevre düzeni planı özelinde, yerleşme ve sektörler arasında ilişkilerin kurulması ile koruma-kullanma dengesinin sağlanmasına hizmet edecek türden olmadığı,
+Mevzuat düzenlemelerinden farklı olarak, sadece, RES, GES ve JES'lerle ilgili, çevre düzeni planında; muhtelif korunan alanlarda yapılacak uygulamalarda, imar planlarının hazırlanması aşamasında, üniversitelerin ilgili bölümlerince faaliyetin çevreye olası etkilerinin ve alınacak önlemlerin açıklandığı "ekosistem değerlendirme raporu" adı altında bilimsel bir rapor hazırlanmasının zorunlu kılındığı, ancak anılan bu raporun içeriği ve hangi uzmanlar tarafından hazırlanması gerektiğine ilişkin yeterli açıklıkta bir düzenleme yapılmadığının anlaşıldığı,
+Her ne kadar, 04/04/2014 tarih ve 28962 sayılı Resmi Gazete'de yayımlanan Sulak Alanların Korunması Yönetmeliği'nde "ekosistem değerlendirme raporu"nun bir tanımı yer almakta ise de, sulak alanların, dava konusu plan hükmünde düzenlenen hassas alanlardan yalnızca biri olduğu göz önünde bulundurulduğunda, diğer bahsi geçen hassas alanlar için de hazırlanması zorunlu kılınan "ekosistem değerlendirme raporu"nun, bu haliyle belirsizlik arz ettiği,
+Dolayısıyla, dava konusu plan hükmünde, RES, GES ve JES'lere ilişkin olarak düzenlenen yer seçim kriterleri açısından da imar mevzuatına uyarlık bulunmadığı,
+Öte yandan, dava konusu plan hükmüyle, HES'lere ilişkin olarak, Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planının 8.30.1 sayılı plan hükmünün iptali yolundaki Danıştay Altıncı Dairesinin E:2020/1449, K:2020/5369 sayılı kararının verildiği tarih olan 15/06/2020 tarihi esas alınmak suretiyle bir ayrım yapıldığı, buna göre, bu tarihten önce ilgili mevzuata uygun olarak imar planları onaylanmış HES projelerine ilişkin imar planlarına geçerlik tanınarak, teknik değişiklik ihtiyacı olması durumunda bu planlarda ilgili idaresince değişiklik yapılabileceğinin düzenlendiği,
+Mekansal Planlar Yapım Yönetmeliği'nde, ülke ve bölge düzeyinde karar gerektiren büyük projelerin, çevre düzeni planlarında değerlendirilmesinin esas olduğu düzenlendiği halde, anılan düzenleme ile, 15/06/2020 tarihi öncesi onaylanmış imar planlarına, bu planla gerçekleştirilecek HES projelerinin niteliği belirlenmeksizin ve Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planının 8.30.1 sayılı plan hükmünün yargı kararıyla iptaline karar verilmesine rağmen geçerlik tanındığı,
+Anılan yargı kararına binaen, HES projeleri açısından da, gerçekleştirilmek istenilen yatırımın ülke ve bölge düzeyinde karar gerektirip gerektirmediğini ortaya koyacak, bilimsel yaklaşımlara dayanan ve ilgili mevzuat düzenlemelerine de uygun kriterler geliştirilmesi gerekirken, herhangi bir kriter belirlenmeksizin, 15/06/2020 tarihi öncesi onaylanmış imar planlarına ve bu planlara konu her türlü HES projelerine doğrudan geçerlik tanınmasında imar mevzuatına, şehircilik ilkeleri ile planlama esaslarına ve yargı kararlarına uyarlık bulunmadığı,
+15/06/2020 tarihinden itibaren gerçekleştirilmesi planlanan HES projeleriyle ilgili ise; Çevresel Etki Değerlendirmesi (ÇED) Gereklidir ve ÇED Gerekli Değildir kararı alınan projeler ayrımına gidildiği, ÇED Olumlu kararı verilen projelerin çevre düzeni planı değişikliğine konu edilmesi gerektiğine, ÇED Yönetmeliği'ne tabi olmayan ya da ÇED Gerekli Değildir kararı verilen projelerin ise alt ölçekli imar planlar ile gerçekleştirilmesine yönelik düzenlemeler yapıldığı,
+24/11/2014 tarih ve 29186 sayılı Resmi Gazete'de yayımlanan Çevresel Etki Değerlendirmesi Yönetmeliği kapsamında; çevresel etki değerlendirmesi, sadece HES projeleri için değil, diğer yenilenebilir enerji tesisleri ve hatta belli bir uzunluktaki enerji iletim hatları için de bir zorunluluk olarak öngörüldüğü halde, dava konusu çevre düzeni planı değişikliğiyle, bu ayrımın, yalnızca 15/06/2020 tarihinden itibaren gerçekleştirilmesi planlanan HES projeleri açısından yapıldığı, ÇED gerektiren diğer yenilenebilir enerji tesisleri ve enerji iletim hatları açısında böyle bir kritere yer verilmediği anlaşılmakta olup; bu haliyle dava konusu plan hükmünün çelişki arz ettiği sonucuna ulaşılarak, dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, Danıştay Altıncı Dairesinin 15/06/2020 tarih ve E:2020/1449, K:2020/5369 sayılı kararı uyarınca dava konusu işlemin onaylandığı, öte yandan Danıştay İdari Dava Daireleri Kurulunun 23/12/2021 tarih ve E:2021/746 sayılı kararına dayalı olarak, ÇED Yönetmeliği Ek-1 listesinde yer alan kriterler gözetilerek, uyuşmazlığa konu plan notu 12/04/2022 tarihinde yeniden düzenlendiğinden, dava konusu işlemin yürürlükte olmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından, savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile Daire kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Danıştay dava dairelerinin nihai kararlarının temyizen incelenerek bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan;
+"a) Görev ve yetki dışında bir işe bakılmış olması,
+b) Hukuka aykırı karar verilmesi,
+c)Usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması" sebeplerinden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, temyiz dilekçesinde ileri sürülen iddialar kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davalı idarenin temyiz isteminin reddine,
+2.Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 07/12/2022 tarih ve E:2021/2376, K:2022/10709 sayılı kararının ONANMASINA,
+3. Kesin olarak, 21/09/2023 tarihinde oyçokluğu ile karar verildi.
+
+KARŞI OY
+X- 26/03/2020 tarih ve 31080 mükerrer sayılı Resmi Gazete'de yayımlanan 7226 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesi ile değiştirilen 5346 sayılı Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun'un "Kaynak alanlarının belirlenmesi, korunması ve kullanılması" başlıklı 4. maddesinin birinci fıkrasında:
+"Bakanlık, yenilenebilir enerji kaynaklarının etkin ve verimli kullanılması, bu alanların ve bağlantı kapasitelerinin yatırımcılara tahsisiyle yatırımların hızlı bir şekilde gerçekleştirilmesi amacıyla kamu ve Hazine taşınmazları ile özel mülkiyete konu taşınmazlarda ilgili kurum ve kuruluşların görüşü alınarak yer seçimi yapmak suretiyle yenilenebilir enerji kaynak alanları oluşturur. Bu husus tapu kütüğüne şerh edilir. Şerh tarihinden itibaren üç yıl içinde 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanununun 10 uncu maddesine göre kamulaştırma bedelinin tespitiyle Hazine adına tescili isteğinde bulunulduğuna dair mahkemeden alınacak belge tapu idaresine ibraz edilmediği takdirde, bu şerh tapu idaresince resen sicilden silinir. Yenilenebilir enerji kaynak alanlarının kullanımını ve verimliliğini etkileyici imar planları düzenlenemez. Belirlenen yenilenebilir enerji kaynak alanları imar planlarına resen işlenmek üzere Bakanlık tarafından ilgili mercilere bildirilir."
+hükümlerine yer verilmiştir. Dairece, 7226 sayılı Kanunla 5346 sayılı Kanun'da gerçekleştirilen değişiklik çerçevesinde getirilen "Yenilenebilir enerji kaynak alanlarının kullanımını ve verimliliğini etkileyici imar planları düzenlenemez." ve "Belirlenen yenilenebilir enerji kaynak alanları imar planlarına resen işlenmek üzere Bakanlık tarafından ilgili mercilere bildirilir." hükümlerinin, dava konusu edilen plan değişikliğine etkisine yönelik herhangi bir değerlendirme yapılmaksızın karar verildiği anlaşılmaktadır.
+Açıklanan nedenlerle, davalı idarenin temyiz isteminin kabulü ile Daire kararının, yukarıda belirtilen husus çerçevesinde bir değerlendirme yapıldıktan sonra yeniden bir karar verilmek üzere bozulması gerektiği oyuyla, karara katılmıyorum.
