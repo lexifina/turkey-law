@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/889",
+  "karar_no": "2023/739",
+  "decision_date": "2023-09-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=940730600",
+  "source_id": "940730600",
+  "source_sha256": "d938809622d680a24a074ad3b043e19694f09acfc1247ab582aa5cfb2c6e7a5a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:940730600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
