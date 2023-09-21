@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2023/7972 E. , 2023/8536 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2021/117 E., 2023/440 K.
+KARAR : Kısmen Kabul
+
+2797 sayılı Yargıtay Kanunu'nun 40 ncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davalılardan ...’ne gerekçeli karara dair tebliğin, mevzuat hükümlerine aykırı olarak, incelenen Ticaret Sicil kayıtlarına göre adı geçen şirketin yetkili temsilcisi veya evrak almaya ehil çalışanı olmayan bir kişiye tebliğ edildiği belirlenmiştir. Bu itibarla gerekçeli kararın, adı geçen davalı şirketin Ticaret Sicil kaydındaki adresine Tebligat Kanunu’nda belirtilen usule uygun tebliğinin sağlanarak temyiz süresinin beklenmesi, sözü edilen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE,
+
+21.09.2023 tarihinde oy birliğiyle karar verildi.
