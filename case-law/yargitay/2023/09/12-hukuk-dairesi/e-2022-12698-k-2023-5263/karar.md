@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2022/12698 E. , 2023/5263 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Temyiz incelemesinin duruşmalı yapılmasına işin ivediliği ve niteliği nedeniyle 5311 Sayılı Kanunla değişik İİK'nin 366. maddesi hükmü uygun bulunmadığından bu yöndeki isteğin reddine oy birliği ile karar verildikten sonra işin esası incelendi:
+Muteriz borçlu şirketin icra mahkemesine başvurusunda, borca ve imzaya itiraz ederek, hakkında başlatılan kambiyo takibinin iptalini talep ettiği, İlk Derece Mahkemesince imzaya itirazın kabulüne, alacaklı aleyhine kötü niyet tazminatı ile para cezasına hükmedilmesi talebinin ise reddine karar verilmesi üzerine borçlunun istinaf talebinde bulunduğu, Bölge Adliye Mahkemesince istinaf talebinin kabulü ile İlk Derece Mahkemesi kararı kaldırılarak yeniden hüküm kurulmak suretiyle; itirazın konusuz kalması nedeniyle karar verilmesine yer olmadığına ve alacaklı aleyhine asıl alacağın % 20’si oranında tazminat ile % 10’u oranında para cezasına hükmedilmesine karar verildiği, iş bu kararın alacaklı tarafından temyiz edilmesinden sonra muteriz borçlu şirketin 18.9.2023 tarihli dilekçe ile davadan feragat ettiği görülmüştür.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 310/3. maddesi; “(3) (Ek:22/7/2020-7251/29 md.) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” hükmünü şamildir.
+Buna göre; davadan feragatin, dosyanın temyiz incelemesine gönderilmesinden sonra yapılması halinde Yargıtayca; temyiz incelemesi yapılmaksızın dosyanın feragat hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderilmesi gerekir.
+Hal böyle olunca; davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ:
+Muteriz borçlunun davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 21.09.2023 gününde oy birliğiyle karar verildi.
