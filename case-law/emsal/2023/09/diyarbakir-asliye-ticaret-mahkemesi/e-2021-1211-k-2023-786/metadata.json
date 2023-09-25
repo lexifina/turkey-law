@@ -1,0 +1,14 @@
+{
+  "court": "Diyarbakır Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Diyarbakır Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/1211",
+  "karar_no": "2023/786",
+  "decision_date": "2023-09-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=949057600",
+  "source_id": "949057600",
+  "source_sha256": "816e0e951672c055915e75ab8abff927f5f5433879641aa0c522c5e513e0c1fa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:949057600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
