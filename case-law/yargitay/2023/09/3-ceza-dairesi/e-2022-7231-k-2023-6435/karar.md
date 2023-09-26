@@ -1,0 +1,43 @@
+3. Ceza Dairesi 2022/7231 E. , 2023/6435 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... 2. Ağır Ceza Mahkemesinin, 02.05.2019 tarihli ve 2018/478 Esas, 2019/211 sayılı kararı ile, sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Kanun'un 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun'un 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci, ikinci, üçüncü fıkraları, 58 inci maddesinin dokuzuncu fıkrası ve 63 üncü maddesi uyarınca mahkumiyet kararı verilmiştir.
+2. İlk Derece Mahkemesi kararının sanık müdafii tarafından istinafı üzerine, ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 13.12.2019 tarihli ve 2019/926 Esas, 2019/1223 sayılı kararı ile, İlk Derece Mahkemesi kararının kaldırılmasına ve 5271 sayılı Kanun’un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+3. Bölge Adliye Mahkemesi kararının Bölge Adliye Mahkemesi Cumhuriyet savcısı tarafından temyizi üzerine, dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 06.01.2022 tarihli ve bozma görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz sebepleri özetle;
+1. Sanığın örgüte müzahir derneğe üye olduğuna, örgüt talimatına uyarak Bank ... hesabına para yatırdığına, tanık beyanlarına göre örgütsel toplantılara katıldığına, esnaf mütevellisi olduğuna, sanığın eylemlerinin atılı suçu oluşturduğundan mahkumiyetine karar verilmesi gerktiğine,
+2. Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara
+İlişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkumiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Bölge Adliye Mahkemesince İlk Derece Mahkemesi kararının kaldırılarak atılı suçun sanık tarafından işlendiğinin sabit olmadığının kabulü ile sanık hakkında beraat kararı verilmiştir.
+IV. GEREKÇE
+İlk Derece Mahkemesince silahlı terör örgütüne üye olma suçundan mahkumiyetine karar verilen sanık hakkında Bölge Adliye Mahkemesince duruşma açılmaksızın yapılan istinaf incelemesi neticesinde CMK'nin 280/1-a ve 303/1-a maddeleri uyarınca İlk Derece Mahkemesinin mahkumiyet hükmünün kaldırılarak sanığın CMK'nın 223/2-e maddesi uyarınca beraatine karar verildiği anlaşılmaktadır.
+Olayla ilgili yasal düzenlemeler şöyledir:
+Bölge Adliye Mahkemesinde inceleme ve kovuşturma:
+Madde 280 - (1) Bölge Adliye Mahkemesi, dosyayı ve dosyayla birlikte sunulmuş olan delilleri inceledikten sonra;
+a) İlk Derece Mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığın, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303'üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine,
+g) Diğer hâllerde, gerekli tedbirleri aldıktan sonra davanın yeniden görülmesine ve durușma hazırlığı işlemlerine başlanmasına,
+Karar verir
+(2) (Ek: 18/6/2014-6545/77 md.) Durușma sonunda Bölge Adliye Mahkemesi istinaf başvurusunu esastan reddeder veya İlk Derece Mahkemesi hükmünü kaldırarak yeniden hüküm kurar.
+Yargıtayca davanın esasına hükmedilecek hâller, hukuka aykırıılığın düzeltilmesi
+Madde 303 - (1) Hükme esas olarak saptanan olaylara uygulanmasında hukuka aykırılıktan dolayı hüküm bozulmuş ise, aşağıdaki hâllerde Yargıtay davanın esasına hükmedebileceği gibi hükümdeki hukuka aykırılığı da düzeltebilir:
+a) Olayın daha ziyade aydınlanması gerekmeden beraate veya davanın düşmesine ya da alt ve üst sının olmayan sabit bir cezaya hükmolunması gerekirse
+Hukuka aykırılığın düzeltilerek istinaf başvurusunun reddine karar verilmesi, özü itibariyle uyuşmazlık hakkında maddi ve hukuki yönleri tekrar ele alınarak yeni bir karar verilmesi anlamına geldiğinden bir tür "ıslah`tır, (Yenisey Istinaf ve tekrar Kabulü sh.189,Centel/Zafer Ceza Muhakemesi Hukuku sh.359) Esas itibariyle istinaf kanun yolunda aslolan bozma yerine ıslahtır. Bu șekilde ıslah olunan karar, bir bütün olarak yeni bir karar olmayıp ilk derece mahkemesi kararında tespit olunan maddi ve/veya hukuki meseleye ilişkin hataların düzeltilmesi sonucunda ortaya çikan ve ilk derece mahkemesi karar üzerine bina edilen kismi bir hükümdür.(Birtek ... Ceza Muhakemesinde İstinaf sh.235)
+Hukuka aykınılığın düzeltilerek istinaf başvurusunun esastan reddi karar, kural olarak İlk Derece Mahkemesi kararı üzerine bina edilen, incelenen kararda kısmi değişiklik yapılarak veya yeni bir hüküm fikrası eklenerek verilen bir karardır.
+Ancak İlk Derece Mahkemesinin hükmü mahkumiyet iken, İstinaf mahkemesi duruşma açılmasına ihtiyaç duymaksızın CMK 303/1-a maddesi gereğince beraat karan verip hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine karanı vermiş ise bu kararın hüküm niteliğinde olduğunun kabulü gerekir.
+Bu itibarla CMK 280/1-a,b,c maddesi kapsamında duruşma açılmaksızın verilen istinaf başvurusunun düzeltilerek esastan reddine ilişkin kararın, maddi vakıanın belerlenmesi bakımından yeni delil ikamesini veya mevcut delillerin yeniden takdir edilmesini gerektirmeyen hallerle sınırlı olduğunun kabulü gerekmektedir. Doktrinde de, CMK 280/1-a (CMK 303/1-a) hükmü olduğunun kabulu uyarinca "olayın daha ziyade aydınlanması gerekmeden beraate veya davanın düşmesine yada alt ve üst sınırı olmayan sabit bir cezaya hükmolunması gerekçesiyle hukuka aykırılığın düzeltilerek istinaf bașvurusunun esastan reddine karar verilmesinin yerinde olmadığı, bu türden durumlarda duruşma açılması ve bir öğrenme yargılaması yapılması gerekeceği görüşü savunulmaktadır.(Kaymaz Seydi Ceza Muhakemesinde istinaf sh.132, .../... Ceza Yargılamasında İstinaf ve Temyiz sh.165)
+Yargıtayın CMK m. 193/2 (ve CMK m. 223/9) hükmünün uygulanmasında derhal beraat kararı verilmesi) bakımından dahi "delil takdiri gereken hallerde" savunma alınmaksızın ve sanık sorguya çekilmeksizin beraat kararı verilemeyeceğini kabul ettiği nazara alındığında CMK m 280/1-a hükmü kapsamında duruşma açılmaksızın ve delil takdiri yapılmaksızın sadece dosya üzerinden inceleme yapılarak sanığın savunması alınmaksızın mahkumiyet kararı verilebileceğini kabul etmenin ceza muhakemesinin temel ilkelerine aykırı olacağı izahtan varestedir. (Birtek ... Ceza Muhakemesinde İstinaf sh.235)
+Şu hale göre istinaf mahkemesi, İlk Derece Mahkemesince verilen mahkumiyet hükmünü maddi vakıanın sübutu yönünden isabetli bulmakla birlikte, sübutu kabul edilen maddi vakıaya bağlanan hukuki neticenin hatalı olduğunu düşünmekte ise incelenen hükmün bütünü kaldırılmaksızın sadece hukuki meselenin çözümüne ilişkin mahkumiyet yerine beraat kararı verebilecektir. Yerleşik Yargıtay uygulaması da böyledir.
+Bu nedenlerle ilk Derece Mahkemesince verilen mahkumiyet kararının istinaf edilmesi üzerine, delillerin hatalı değerlendirildiği mülahazasına istinaden 5271 sayılı CMK'nın 223/2-e maddesi gereğince yüklenen suçun sanık tarafından işlendiğinin kanıtlanamaması gerekçesiyle duruşma açılmaksızın sanığın beraatine karar verilemeyeceğinin gözetilmemesi, hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz istemi yerinde görüldüğünden sair yönleri incelenmeyen ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 13.12.2019 tarihli ve 2019/926 Esas, 2019/1223 sayılı kararının 5271 sayılı Kanun'un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin 2-b maddesi uyarınca ... Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+26.09.2023 tarihinde karar verildi.
