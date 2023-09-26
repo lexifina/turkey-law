@@ -1,0 +1,41 @@
+T.C. BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/21 Esas
+KARAR NO : 2023/760
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 06/01/2023
+KARAR TARİHİ : 26/09/2023
+KARAR YAZIM TARİHİ : 29/09/2023
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle;davacı müvekkilin “ davalının (... ) ... Cad. ... Sok. No:... ... İstanbul adresindeki iş yeri ile (....) ... Mah. ... Sok. No:... ... İstanbul adresindeki iş yerlerinde, iş güvenliği ve iş yeri hekimliği hizmeti verdiğini, bahse konu hizmetin verilebilmesi için tıp doktorları ve hemşire çalıştırdığını, maaşlarını ödediğini, davalının ise hizmetlerden yararlandığı, davacı müvekkil tarafından fatura düzenlendiği, davalı tarafından faturaların kabul edildiği ancak herhangi bir ödeme yapmadığı, bu durum neticesinde Bakırköy .... İcra Müdürlüğü'nün ... E. dosyası ile icra takibi yapıldığını ancak davalının haksız ve kötü niyetli olarak borcun tamamına itiraz ettiğini açıklanan tüm bu nedenlerle davalının itirazının şimdilik 90.000,00 TL'lik kısmının iptali ile %20'den az olmamak üzere icra inkar tazminatına hükmedilmesi arz ve talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle;davacı tarafın dava dilekçesinde, itirazın iptali konulu ikame ettiği davada Bakırköy .... İcra Müdürlüğü’nün ... E. sayılı dosyası üzerinden 217.783,96 TL asıl alacak, 92.023,44 TL işlemiş faiz olmak üzere toplam 309.807,40 TL tutarındaki alacağın 90.000 TL'lik kısmı yönünden itirazın kaldırılmasını talep ettiğini, ancak talebinde işbu 90.000 TL'nin ne kadarının asıl alacak ve ne kadarının işlemiş faiz olduğunu belirtmediğini, bu durumda davacının sonuç ve talebinin açık olmadığının kabul edilmesi gerektiğini; davalı müvekkil şirketin davacı tarafın ifa etmiş olduğu hizmet karşılığı olan fatura bedellerini eksiksiz olarak ödediğini, öte yandan kabul anlamına gelmemek üzere talep edilen faiz miktarı ve oranının fahiş olduğunu, ortada muaccel bir borç olmadığı gibi müvekkil şirketin temerrüde düşürülmediğini, ortada muacceliyet ve temerrüt olgusunun bulunmaması sebebiyle alacaklının hiçbir şekilde faiz talep etme hakkının doğmadığını bu nedenlerle, takipte işletilen faize ve oranına açıkça itiraz edilerek haksız ve mesnetsiz açılan davanın reddi ve asıl alacağın %20’sinden aşağı olmamak üzere davalı tarafın kötüniyet tazminatına mahkum edilmesini arz ve talep etmiştir.
+DELİLLER VE GEREKÇE:
+Dava, İİK'nun 67. Maddesine göre alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
+Taraflar arasındaki uyuşmazlığın icra takibine konu faturalar karşılığında davacı şirketin cari hesap alacağının bulunup bulunmadığına ilişkin olduğu tespit edilmiştir.
+Bakırköy ... İcra Müdürlüğünün ... esas sayılı dosyasının incelenmesinde, davacı tarafından davalı aleyhine toplam 309.807,40 TL toplam alacağın tahsili amacıyla ilamsız takip başlatıldığı, süresinde borç ve ferilerine itiraz edilmesi sonucu takibin durduğu itiraz ve davanın süresinde olduğu anlaşılmıştır.
+Mahkememizce yapılan yargılamada ticari defter ve belgeler üzerinde inceleme yapmak üzere bilirkişiden rapor alınmıştır.
+Alınan bilirkişi raporuyla taraf ticari defter ve belgeleri üzerinde yapılan inceleme sonucunda taraflar arasındaki ticari ilişki kapsamında davacının cari hesap alacağının bulunduğu, davacı defterlerine göre alacak miktarının 100.331,64 TL, davalı defterlerine göre ise alacak miktarının 100.964,44 TL olduğu belirtilmiştir.
+Ticari defterlerin delil olmasına ilişkin düzenleme HMK 222. maddede yer almaktadır. Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebilir (HMK 222/1). Ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır (HMK 222/2). Bu şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya ilgili hususta hiç bir kayıt içermemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerektiği ise üçüncü fıkrada düzenlenmiştir. Açılış veya kapanış onayları bulunmayan ve içerdiği kayıtlar birbirini doğrulamayan ticari defter kayıtları, sahibi aleyhine delil olur (HMK 222/4).
+Davalı şirketin BA/BS formlarında da faturaların kaydedildiği, buna göre içeriği kabul edildiği gibi resmi kuruma bildirilen beyannamenin delil niteliğini de haiz olduğu sabittir. BA/BS formları resmi makama bildirilen belge olup delil niteliğini haizdir. Kaldı ki davacı ticari defter ve belgeleriyle de alacak ispatlanmıştır. Takibe veya davaya konu faturaların davalı ticari defterlerinde kayıtlı olması halinde veya davalının bağlı olduğu Vergi Dairesi BA formları ile bildirilmiş olması halinde fatura içeriği malların davalıya teslim edildiğinin kabulü gerekir. (Y.19. HD. 2015/12329 Esas-2016/6138 Karar ve 2014/11846 Esas ve 15110 Karar sayılı ilamları da bu yöndedir.)
+Davacı vekili tarafından ıslah dilekçesi sunularak talep 100.964,44 TL'ye yükseltilmişse de arada az bir fark bulunması da dikkate alınarak davalı defterleri esas alınmıştır. Toplama hatası bulunduğu belirtilmişse de rapor içeriğinde toplama hatası bulunmadığı değerlendirilmiştir.
+Toplanan deliller ve tüm dosya kapsamına göre; asıl alacağın 100.331,64 TL olduğu, gerek icra aşamasında gerekse yargılama aşamasında söz konusu borcun ödenmediği anlaşılmakla davacı tarafından davalı aleyhine açılan itirazın iptali davasının kabulü ile likit olan alacağa yapılan itirazdan dolayı davacı lehine %20 icra inkar tazminatına hükmedilmiştir ve aşağıdaki hüküm kurulmuştur.
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KISMEN KABULÜ ile; davalının Bakırköy ...İcra Müdürlüğü'nün ... Esas sayılı dosyasına yapılan itirazının 100.331,64-TL asıl alacak üzerinden İPTALİNE, asıl alacağa takip tarihinden itibaren değişen oranlarda avans faizi uygulanarak ve takip talebindeki diğer koşullar ile devamına, fazlaya ilişkin istemin reddine,
+2-Hükmedilen alacağın %20'i olan 20.066,32TL icra inkar tazminatının davalıdan alınarak davacıya ödenmesine,
+3-Harçlar Kanunu'na göre belirlenen 6.853,65TL ilam harcından peşin alınan 179,90TL harcın ve 191,25 TL ıslah harcının mahsubu ile bakiye 6.482,50TL'nin davalıdan alınarak hazineye gelir kaydedilmesine,
+4-Davacı tarafından sarf edilen 179,90TL Başvuru Harcı, 179,90TL Peşin Harç, 191,25TL ıslah harcı olmak üzere toplam 551,05TL'nin davalıdan alınarak davacıya verilmesine,
+5-6102 sayılı Türk Ticaret Kanununa göre alınan 3.120,00TL arabulucu ücretinin kabul red oranına göre hesaplanan 3.100,44TL'nin davalıdan alınarak hazineye gelir kaydedilmesine,
+6-6102 sayılı Türk Ticaret Kanununa göre alınan 3.120,00TL arabulucu ücretinin kabul red oranına göre hesaplanan 19,55TL'nin davacıdan alınarak hazineye gelir kaydedilmesine,
+7-Davacı tarafından sarf edilen 2.000,00TL bilirkişi ücreti, 88,00TL posta masrafı olmak üzere toplam 2.088,00TL den kabul red oranına göre hesaplanan 2.074,91TL'nin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerine bırakılmasına,
+8-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 17.900,00TL vekalet ücretinin davalıdan alınarak kendisini vekille temsil ettiren davacıya verilmesine,
+9-Davalı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 632,80TL vekalet ücretinin davacıdan alınarak kendisini vekille temsil ettiren davalıya verilmesine,
+10-HMK’nın 333. maddesi gereğince hükmün kesinleşmesinden sonra artan avansın taraflara iadesine,
+Dair davacı vekili ile davalı vekilinin yüzüne karşı gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.26/09/2023
+
+Katip ....
+¸e-imzalıdır
+
+Hakim ....
+¸e-imzalıdır
