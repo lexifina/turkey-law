@@ -1,0 +1,18 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2022/668 Esas
+KARAR NO: 2023/714
+DAVA: Zayi Belgesi Verilmesi
+DAVA TARİHİ: 08/09/2022
+KARAR TARİHİ: 26/09/2023
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; 24.08.2022 tarihinde müvekkili şirket yetkilileri tarafından evrak aramak için arşive girildiğinde arşivde yağmur suyu baskınının yaşandığı; bu sebeple bazı evrakların yağmur suyu ile ıslandığı ve bazı evrakların zarar görerek okunmaz hale geldiğinin tespit edildiğini, aynı gün müvekkili tarafından itfaiyeye dilekçe yazıldığını, ---------- yetkilileri tarafından baskının gerçekleştiği adrese gelinerek tespit yapıldığını, tespit doğrultusunda --------tarihli İtfaiye Olay Tespit Raporu hazırlanmış ve bu raporda "...muhtelif miktarda evrakın ıslanmak suretiyle zarar gördüğü..." belirtildiğini beyan ederek TTK. m. 82/7 gereği, müvekkili şirketin su baskını sonucu zayi olan; müvekkili şirkete ait --------- yılları arasındaki bazı aylara ilişkin ------- aşamada henüz tespiti mümkün olmayan ancak zayi olduğu anlaşılan tüm belgelere ilişkin "zayi belgesi verilmesini" talep etmiştir.------------- müzekkere yazılarak davaya konu su baskınına ilişkin tutanak istenilmiş olup gelen yazı cevabı dosyamız arasına alınmıştır.Dosya mali müşavir bilirkişiye tevdi edilerek rapor tanzim edilmiştir.Dava; yangın nedeniyle zayi olan ticari defter ve kayıtlar hakkında zayi belgesi verilmesi istemine ilişkindir.6102 sayılı TTK' nın 82/7 maddesinde, bir tacirin saklamakla yükümlü olduğu defter ve belgelerin kanunda belirtilen nedenlerle zıyaa uğraması halinde, defter sahibi tacirin zıyaı öğrendiği tarihten itibaren 30 gün içerisinde yetkili mahkemeden kendisine bir zayi belgesi verilmesini talep etmesi öngörülmüş olup, davacının en geç 24.08.2022 tarihinde olayı öğrendiğine kanaat getirilerek maddede düzenlenen 30 günlük hak düşürücü süre içerisinde davanın açıldığı anlaşıldı.TTK'nın 64. maddesine göre; her tacir, ticari defterleri tutmak yükümlülüğü altındadır. Ticari defter tutma yükümlülüğü, ticari defter ve kayıtların özenle muhafaza edilmesi yükümlülüğünü de ihtiva eder. Somut olayda su baskını nedeniyle davacının fatura ve kasa evraklarının zayi olduğu tespit edilmiştir.Tüm dosya kapsamındaki delil durumuna göre; davacı şirketlerin TTK' nın 82/7 maddesine uygun olarak dava konusu kayıtların su baskını nedeniyle zayi olduğu, zayi belgesi verilmesinin hak düşürücü süre içerisinde görevli ve yetkili mahkemeden talep edildiği anlaşıldığından açıklanan gerekçeler ile aşağıdaki şekilde karar vermek gerekmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere
+1-Davanın kabulüne; ------ yılı ----- aylarına ait satış faturalarının,----- aylarına ait alış faturalarının, -----------ayına ait alış faturalarının, ------aylarına ait alış faturalarının,----- aylarına ait kasa evraklarının, --------- aylarına ait alış faturalarının su baskını nedeniyle zayi olduğunun TESPİTİNE, 6102 sayılı TTK. madde 82/7 gereği davacı şirkete ZAYİ BELGESİ VERİLMESİNE,
+2-Hüküm altına alınan miktar üzerinden hesaplanan 269,80TL karar ve ilam harcından 80,70 TL peşin harcının mahsubu ile bakiye 189,10 TL karar harcının davacıdan tahsili ile hazineye irat kaydına,
+3-Davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+4-Davacı tarafından yatırılan gider avansından artan kısmın HMK. 333.maddesi gereğince talep halinde karar kesinleştikten sonra yatırana iadesine,
+Gerekçeli mahkeme kararının taraflara tebliğinden itibaren (2) hafta içerisinde istinaf yolu açık olduğuna dair davacı vekilinin yüzüne karşı verilen karar açıkça okunup usulen anlatıldı. 26/09/2023
