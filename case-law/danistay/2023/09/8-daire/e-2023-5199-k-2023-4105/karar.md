@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2023/5199 E. , 2023/4105 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2023/5199
+Karar No : 2023/4105
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+Davacı … vekili Av. … tarafından, Dicle Üniversitesi Veteriner Fakültesinde öğretim üyesi olarak görev yapmakta iken 689 sayılı Kanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılması akabinde Olağanüstü Hal İşlemleri İnceleme Komisyonu kararıyla göreve iade edilen ve Fırat Üniversitesi Veteriner Fakültesine öğretim üyesi olarak atanan davacının atamasının tekrardan Dicle Üniversitesine yapılması istemiyle yaptığı başvurunun reddine ilişkin … tarih ve … sayılı Dicle Üniversitesi Rektörlüğü işleminin iptali istemiyle Yükseköğretim Kurumu Başkanlığı ve Dicle Üniversitesi Rektörlüğü'ne karşı açılan dava sonucunda; Elazığ 1. İdare Mahkemesinin 14/06/2023 gün ve E:2023/458, K:2023/635 sayılı yetki yönünden ret kararı ile Ankara 23. İdare Mahkemesinin 02/08/2023 gün ve E:2023/1103, K:2023/1370 sayılı yetki yönünden ret kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Kanunun 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33/1. maddesinde; "Kamu görevlilerinin atanması ve nakilleri ile ilgili davalarda yetkili mahkeme kamu görevlilerinin yeni veya eski görev yeri idare mahkemesidir." hükmü yer almaktadır.
+Dosyanın incelenmesinden; Dicle Üniversitesi Veteriner Fakültesinde öğretim üyesi olarak görev yapmakta iken 689 sayılı KHK ile kamu görevinden çıkarılması akabinde Olağanüstü Hal İşlemleri İnceleme Komisyonu kararıyla göreve iade edilen ve Fırat Üniversitesi Veteriner Fakültesine öğretim üyesi olarak atanan davacı tarafından, atamasına dayanak olan 685 sayılı Kanun Hükmünde Kararname'nin 694 sayılı Kanun Hükmünde Kararname ile değişik 10. maddesinin Anayasa Mahkemesi'nin 12/01/2023 tarihinde yayımlanan 30/06/2022 tarihli ve 2018/137 E., 2022/86 sayılı kararıyla iptal edilmesi üzerine atamasının tekrardan Dicle Üniversitesi'ne yapılması istemiyle yaptığı başvurunun reddine ilişkin 23/03/2023 tarih ve E-38948411-640-468470 sayılı Dicle Üniversitesi Rektörlüğü işleminin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+Bu durumda, uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 33/1. maddesi gereğince kamu görevlisi olan davacının davanın açıldığı tarih itibariyle Elazığ Fırat Üniversitesinde görevli olduğu anlaşıldığından Elazığ İdare Mahkemesi'nin yetkili olduğu sonucuna varılmaktadır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Elazığ İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Elazığ 1. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Ankara 23. İdare Mahkemesi'ne ve taraflara bildirilmesine, 26/09/2023 tarihinde oy birliğiyle karar verildi.
