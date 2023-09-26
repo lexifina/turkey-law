@@ -1,0 +1,25 @@
+10. Ceza Dairesi 2020/21341 E. , 2023/8093 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/545 E., 2015/926 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Sanık hakkında, Sakarya Cumhuriyet Başsavcılığınca kullanmak için uyuşturucu madde bulundurmak suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 6545 sayılı Kanun ile değişik 191 inci maddesinin ikinci fıkrası uyarınca kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+2. Sanığın tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uymadığının bildirilmesi üzerine Sakarya Cumhuriyet Başsavcılığının 29.07.2015 tarihli iddianamesi ile 5237 sayılı Kanun'un 191 inci maddesinin birinci, ikinci, üçüncü fıkraları ve dördüncü fıkrasının (a) bendi, 53 üncü maddesinin birinci fıkrası uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+3. Sakarya 5. Asliye Ceza Mahkemesinin 04.12.2015 tarihli ve 2015/545 Esas, 2015/926 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurmak suçundan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 62 nci maddesi, 51 inci maddesi uyarınca 1 yıl 8 ay hapis cezasının ertelenmesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği özetle; gereğini arz ettiğine ilişkindir.
+III. OLAY VE OLGULAR (İLK DERECE MAHKEMESİNİN KABULÜNE GÖRE)
+Sakarya Asayiş Şube Müdürlüğü görevlilerinin 05.12.2014 günü ... Caddesi DSİ ışıklarında .. ... plaka sayılı aracın durumundan şüphelenilerek durdurduğu ve araçtaki şahsın yapılan kimlik kontrolünde sanık ... olduğunun anlaşıldığı ve araçta yapılan kontrolde daralı ağırlığı 0.49 gram gelen uyuşturucu esrar şüphelisi maddenin ele geçirildiği, EGM İstanbul Kriminal Polis Laboratuvarının 06.01.2015 tarihli raporunda maddenin esrar yapımında kullanılan hint keneviri bitki parçaları olduğunun tespit edildiği, hakkında soruşturma başlatıldığı, bu soruşturmada kamu davasının açılmasının ertelenmesi kararı verildiği, bu kararda 1 yıl denetimli serbestlik tedbiri uygulanmasına karar verildiği, kararın sanığa usulünce tebliğ edildiği ancak sanığın Denetimli Serbestlik Müdürlüğündeki 22.05.2015 tarihli randevusuna gitmediği ve uyarıldığı, daha sonra sanığın yine 14.07.2015 tarihindeki randevusuna da gitmeyerek yükümlülüklere aykırı davrandığı gerekçesiyle mahkûmiyetine karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+Sanık hakkında, 6545 sayılı Kanun'un 68 inci maddesi ile değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci ve üçüncü fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbiri kararının içeriğinde, sanığın bu karara itiraz hakkı bulunduğuna ilişkin, itiraz süresi ve merciinin de gösterilmemesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığı için karar sanık tarafından öğrenilmiş olsa bile, 10.02.2015 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı dikkate alınarak, sanığa kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden tebliğ edilmesi gerektiğinden, bu kapsamda inceleme konusu olayda sanığın yükümlülüklerine uymaması eylemini, kamu davasının açılmasının ertelenmesi kararı kesinleşmeden gerçekleştirdiği anlaşılmakla, sanık hakkında kovuşturma şartlarının oluşmaması nedeniyle, 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması, nedeniyle hukuka aykırılık görülmüştür.
+V. KARAR
+Başkaca yönleri incelenmeyen Sakarya 5. Asliye Ceza Mahkemesinin 04.12.2015 tarihli ve 2015/545 Esas, 2015/926 Karar sayılı kararının, gerekçe bölümünde açıklanan nedenle, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+26.09.2023 tarihinde karar verildi.
