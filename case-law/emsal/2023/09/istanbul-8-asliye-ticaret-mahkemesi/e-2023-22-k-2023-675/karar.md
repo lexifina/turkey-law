@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2023/22 Esas
+KARAR NO :2023/675
+
+DAVA:İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ:10/01/2022
+KARAR TARİHİ:27/09/2023
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; dava dışı sigortalısı ... ... ait "..." isimli teknenin bağlı bulunduğu... ... ... adlı işletmede, ... adlı şahsın kusurlu davranışı nedeni ile ... adlı teknesinde çıkan yangın sonucu alevlerin sıçramasıyla yanarak zayi olduğunu, yangının çıkış şekli ve kendisi ile emanet sözleşmesi imzalanan işletmenin yangına müdahaledeki yetersizliğinin, yangının büyümesine neden olduğunu, müvekkilinin sigortalısının zararını tazmin ettiğini, Yangının çıktığı marinanın İsminin ... ... olduğunu, ticaret sicil kayıtlarında ... ... Ticaret unvanlı gerçek kişi tacir ... olduğunu, Tekne Bağlama Sözleşmesi yapan 4 nolu davalının da gerekli gözetim ve özen yükümlülüğünü yerine getirmediğini, 3 nolu davalıların ise müteveffa ...'ın mirasçıları olduğundan sorumlulukları bulunduğunu, ödenen sigorta tazminatının tahsili için ... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibi yaptıklarını, davalıların itirazı üzerine takibin durduğunu beyanla, ... İcra Müdürlüğünün ... Esas sayılı dosyasına yapılan itirazın iptaline, %20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etimiştir.
+SAVUNMA: Davalı ... vekili cevap dilekçesinde özetle; Deniz İhtisas Mahkemesinin görevsiz olduğunu, görevli mahkemelerin Asliye Ticaret Mahkemeleri olduğunu, 25/01/2020 günü meydana gelen olayın "... ..." olarak kendini tanıtan örgüt tarafından üslenildiğini, bu hususta İstanbul ve İstanbul Anadolu CBS lere suç duyurusunda bulunduklarını, olayın faillerinin kesin olarak tespit edilmeden müvekkillerine dava yöneltilemeyeceğini, ... İtfaiye Müdürlüğü tarafından düzenlenmiş olan raporda yangının çıkış sebebinin tespit edilemediğini, yangının çıkmasında müvekillerinin murisinin herhangi bir haksız fiilinin bulunmadığını, müvekillerinin murisine ait "..." isimli teknenin sigortasının bulunup bulunmadığının tespiti ile var ise sigorta şiketine davanın ihbarının gerektiğini beyanla müvekkilleri aleyhine açılan davanın reddine karar verilmesini talep etmiştir
+Davalı ...'ya usulüne uygun olarak dava dilekçesi ve tensip zaptının tebliğ edildiği, davalının davaya yanıt vermediği anlaşılmıştır.
+DELİLLER, DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, davacı sigortacısına ait teknenin yanarak hasar görmesi nedeniyle, sigortalıya ödenen hasar tazminatının davalılardan tahsili talepli başlatılan, icra takibine yönelik itirazın iptaline ilişkindir.
+Dava konusuna ilişkin olarak .... İcra Müdürlüğünün ... Esas sayılı takip dosyası getirtilerek incelendiğinde; davacının, davalılar aleyhine poliçeye istinaden ödenen zararın rücusu amacıyla takip tarihine kadar işlemiş faizler de dahil olarak toplam 142.666,00 TL alacağın tahsili için ilamsız takip başlattığı, davalının yasal süresinde ödeme emrine itiraz ettiği, davanın da yasal 1 yıllık süre içerisinde açıldığı anlaşılmıştır.
+28.11.2013 tarihli Resmî Gazetede yayınlanan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun, yasanın 87. maddesi gereğince yayım tarihinden itibaren altı ay sonra 28.05.2014 tarihinde yürürlüğe girmiştir. Dava tarihinde yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 3. maddesine göre, tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi ise, mal veya hizmet piyasalarında kamu tüzel kişileride dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına veya hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmelerde dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. 6502 sayılı yasanın 83/2. fıkrasında “Taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemez.” düzenlemesine yer verilmiştir. İlgili yasa maddesi ile görev konusunun tartışılmasının önüne geçilmiştir.
+Uyuşmazlık konusu yangının meydana geldiği yat, davacı şirket tarafından yat sigorta poliçesi ile sigortalandığı ve cinsinin özel motor yat olarak belirtildiği, kapasitesinin iki kişi olduğu, sözleşmenin diğer hükümler bölümünde teknenin kaptanı yönetiminde özel amaçlı olarak kullanımın şart olduğunun belirtildiği, bu hükümlere rağmen sigortalının mesleki veya ticari amaçlarla hareket ettiği iddia ve ispat edilemediği ile buna ilişkin olarak dosyaya yansımış herhangi bir delil bulunmadığı, davacı şirket sigortalısının "tüketici", işlemin de "tüketici işlemi" olduğu anlaşııldığından uyuşmazlığın 6502 Sayılı Kanun kapsamında kaldığı ve anılan Kanunun 73. ve 83. maddelerinin birlikte değerlendirilmesi sonucu tüketiciye yönelik uygulamalardan kaynaklı uyuşmazlığa ilişkin görevli mahkemenin Tüketici Mahkemesi olduğu sonucuna varılmış; mahkemenin görevine ilişkin dava şartının, davanın her aşamasında dikkate alınması zorunlu olup, uyuşmazlığın çözümünde görevli mahkemenin Tüketici Mahkemesi olması nedeniyle HMK 114/1-c ve 115/2. maddesi uyarınca Mahkememizin görevsizliğine, davanın görev yönünden usulden reddine ilişkin aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkemenin görevine ilişkin dava şartı noksanlığı bulunduğundan Mahkememizin GÖREVSİZLİĞİNE, davanın HMK 114/1-c ve 115/2. maddeleri uyarınca görev yönünden USULDEN REDDİNE,
+2-Kararın kesinleşmesine müteakip talep halinde dosyanın görevli olan İSTANBUL TÜKETİCİ MAHKEMESİNE GÖNDERİLMESİNE,
+3-HMK’nın 331 md.'si uyarınca, harç, yargılama gideri ve gider avansının görevli mahkemece DEĞERLENDİRİLMESİNE,
+4-Davaya başka bir mahkemede devam edilmediği takdirde talep üzerine harç yargılama gideri ve gider avansı konusunda mahkememizce karar OLUŞTURULMASINA,
+5-HMK 20. maddesi gereğince; karar tebliğinden itibaren iki haftalık süre içerisinde görevli mahkemeye gönderilmesi talebinde bulunulmaması halinde davanın açılmamış sayılmasına karar verileceğinin İHTARATINA,
+Dair; davacı vekili Av. Seda Himmetoğlu ve davalı Vesime Büyüktaş vekili Av. Serkan Ben'in yüzüne karşı, HMK'nun 341/1 ve 345. maddeleri gereğince gerekçeli kararın tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere karar verildi.27/09/2023
+
+Katip ...
+e-imzalıdır .
+
+Hakim ...
+e-imzalıdır .
