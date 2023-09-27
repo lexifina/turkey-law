@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2023/13154 E. , 2023/12204 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/13154
+Karar No : 2023/12204
+
+Temyiz İsteminde Bulunan (Davacı): …
+
+Karşı Taraf (Davalı): … Üniversitesi Rektörlüğü/…
+Vekili : Av. …
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyl,e kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptali ile işlem nedeniyle yoksun kalındığı iddia olunan parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Savunma hakkı tanınmadan tesis edilen kamu görevinden çıkarılmasına ilişkin işlemin hukuka aykırı olduğu, hakkında kesinleşmiş bir mahkumiyet kararının bulunmadığı, masumiyet karinesinin ve suç ve cezaların kanuniliği ilkesinin ihlal edildiği iddia edilmektedir.
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebinin daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü;
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Her ne kadar İdare Mahkemesi kararının gerekçesinde davacının terör örgütü üyeliğinden hapis cezası ile cezalandırıldığı belirtilerek hüküm kurulmuş ise de, davacının anılan suçtan mahkumiyet kararı kesinleşmemiş olduğundan, yargılama süreci devam eden ceza davasının davacı aleyhine bir durum olarak değerlendirilmesi masumiyet karinesi gereğince mümkün olmamakla birlikte; ceza mahkemesi kararından bağımsız olarak, ceza yargılaması sırasında elde edilen delillerin, ilgililerin FETÖ/PDY silahlı terör örgütü ile iltisak veya irtibat düzeyinde bir ilişkisinin olup olmadığının belirlenmesi noktasında ayrıca değerlendirilmesi gerektiği açıktır. Bu itibarla, davacı hakkında yürütülen ceza yargılamasında, ...Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararında; "sanık savunmasında, "Ş. A'nın ne olduğunu bile bilmediğim bir programı benim telefonuma yükleyip bu virüsü bana bulaştırması nedeniyle mağdur oldum, sadece 5 kez girdiğim bu programdan dolayı terör örgütü üyeliği ile suçlanacağım asla aklıma gelmezdi" şeklinde beyanda bulunduğu, yine anılan kararda, "sanık …'ın Manisa İli Celal Bayar Üniversitesine bağlı Hasan Ferdi Turgutlu Teknoloji Fakültesinde öğretim görevlisi olarak görev yaptığı ve kamu görevinden ihraç edildiği, sanığın kendi adına kayıtlı … GSM no'lu … imei numaralı hattı üzerinden ilk tespit tarihi 30/08/2014 tarihi olacak şekilde ve yine sanığın kullanımında bulunan … adsl aboneliğinde PDY/FETÖ örgütünün kullandığı gizli haberleşme programı Bylock kullandığının tespit edildiği, dosyada mevcut Bylock Tespit ve Değerlendirme Tutanağına göre; sanığın … ID numarası ile … no'lu ADSL kullanıcısı olduğu, kullanıcı adının "…" olduğu, … no'lu ID'yi 5 Bylock kullanıcısının eklediği, kendisinin de 5 Bylock kullanıcısını eklediği, sanığı kaydeden kişilerin sanığı "…" ve "…" şeklinde kaydetmiş olmaları.." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, örgütün gizli haberleşme programı olan ByLock programını kullandığı" beyan ederek etkin pişmanlıktan faydalanan davacının, iltisak ve irtibat düzeyindeki ilişkisinin kendi samimi ikrarı ile ortaya konulduğu anlaşılmaktadır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım daha önce talebinin kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderlerinin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin 1. fıkrası uyarınca davacıdan tahsili için Mahkemesince ilgili merciine müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 27/09/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
