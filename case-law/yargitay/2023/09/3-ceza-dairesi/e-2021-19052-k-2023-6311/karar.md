@@ -1,0 +1,31 @@
+3. Ceza Dairesi 2021/19052 E. , 2023/6311 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İlk Derece Mahkemesi'nce sanık hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286 ncı maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5 inci maddenin 1/f bendinde belirtilen süre içinde temyiz edildiği, 5271 sayılı Kanun'un 286 ncı maddesinin birinci fıkrası uyarınca hükmün temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durum bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. ... 3. Ağır Ceza Mahkemesinin, 01.10.2018 tarihli ve 2017/52 Esas, 2018/290 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 314 üncü maddesi ikinci fıkrası ve 3713 sayılı Terörle Mücadele Kanunu'nun 5 inci maddesinin birinci fıkrası ile 5237 sayılı Kanun'un 220 nci maddesi yedinci fıkrası, 62 nci maddesi birinci fıkrası, 53 üncü maddesi, 58 inci maddesinin dokuzuncu fıkrası, 63 üncü maddesi uyarınca 4 yıl 2 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 23.05.2019 tarihli ve 2018/820 Esas, 2019/654 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan mahkumiyet hükmüne ilişkin istinaf başvurusunun esastan reddine karar verilmiştir.
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 10.11.2021 tarihli ve bozma görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri özetle;
+1. Sanığın müdafiisiz olarak yargılandığına,
+2. Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara,
+İlişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne bilerek ve isteyerek yardım etme suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Ayrıntıları (kapatılan) 16. Ceza Dairesinin 14.11.2017 tarih ve 2017/1824 Esas 2017/5384 sayılı Kararında açıklandığı üzere; silahlı terör örgütü üyeliği suçundan yargılanan sanığın, yargılama aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi 5271 sayılı Kanun'un 156 ncı maddesi gereğince re’sen de müdafii görevlendirilmeyerek savunma hazırlama imkanları itibariyle çelişmeli yargılamanın gereği olan “silahların eşitliği” ilkesinin ve Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6 ncı maddeleri ile teminat altına alınan adil yargılama hakkının ihlali sonucunu doğuracak biçimde, adaletin selameti açısından gerekli olan müdafiinin hukuki yardımından yararlandırılmadan yargılama yapılıp sorgusu tespit edilmek ve hüküm kurulmak suretiyle 5271 sayılı Kanun'un 150/3, 188/1 ve 289/1-a-e maddelerine muhalefet edilmesi,
+Hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde görüldüğünden ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 23.05.2019 tarihli ve 2018/820 Esas ve 2019/654 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca ... 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.09.2023 tarihinde karar verildi.
