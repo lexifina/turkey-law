@@ -1,0 +1,62 @@
+Danıştay 12. Daire Başkanlığı 2022/384 E. , 2023/4499 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/384
+Karar No : 2023/4499
+
+TEMYİZ İSTEYEN TARAFLAR :
+1- DAVACI :…
+VEKİLİ : Av. …
+
+2- DAVALI : … Genel Komutanlığı
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının taraflarca aleyhe olan kısımlarının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Kastamonu 5. Jandarma Eğitim Alay Komutanlığında uzman erbaş olarak görev yapan davacı tarafından, arşiv araştırması ve güvenlik soruşturmasının olumsuz sonuçlandığından bahisle sözleşmesinin feshine ilişkin 02/08/2019 tarihli işlemin iptali ile işlem nedeniyle yoksun kalınan parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla; Mahkemelerinin 28/08/2019 tarihli ara kararına gönderilen bilgi ve belgelerden; davacının, "hizbullah ilim terör örgütüne müzahir olduğu, bahse konu terör örgütünün sohbet, eylem ve etkinliklerine katıldığı, Diyarbakır ilinde Hizbullah ilim terör örgütüne müzahir ittihad (... Derneği) merkez binasında -sözde- medrese eğitimi gördüğü"nün tespit edildiğinin bildirildiği anlaşıldığı, bu durumda; uzman erbaşlığa kabul edilmenin koşullarından birisinin de, Uzman Erbaş Yönetmeliği'nin "Personelde aranacak nitelikler" başlıklı 6. maddesinin birinci fıkrasının (g) bendinde aranan güvenlik soruşturmasının uygun olması gerektiği koşulu olduğu, davacıyla ilgili elde edilen bilgilerin mahiyeti dikkate alındığında, davacı tarafından icra edilecek olan görevin Jandarma Genel Komutanlığı bünyesinde milli güvenliğin tesisi amacına yönelik askerlikle ilgili bir görev olduğu, yapılacak görevin hassasiyeti, vasfı ve niteliği de göz önünde bulundurulduğunda, anılan Yönetmeliğin 6. maddesinin birinci fıkrasının (g) bendinde aranan "Güvenlik soruşturması uygun olmak" koşulunu taşımayan davacının, güvenlik soruşturmasının olumsuz sonuçlandığından bahisle uzman erbaşlık sözleşmesinin feshedilmesine ilişkin işlemde hukuka aykırılık bulunmadığı; öte yandan, sözleşme feshi işleminin hukuka uygun olduğu tespit edildiğinden, bu işlemden kaynaklı parasal haklara ilişkin talebin de reddi gerektiği açık olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi … İdari Dava Dairesince; dava konusu işlemin dayanağını oluşturan yasa kuralı Anayasa Mahkemesi'nin 28/04/2020 tarih ve 31112 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 19/02/2020 tarih ve E:2018/163, K:2020/13 sayılı kararı ile iptal edildiğinden, Anayasa Mahkemesi kararının geriye yürümesi ve söz konusu karardan önce yürürlükte olan Anayasa'ya aykırı kurala göre tesis edilen işlemlere karşı açılan ve halen görülmekte olan davaların Anayasa Mahkemesi kararından ne şekilde etkileneceği hususunun öncelikle açıklığa kavuşturulması gerektiği, Anayasada düzenlenmiş olan Yasa kuralları ile Anayasa Mahkemesi kararlarında belirtilen hukuksal durumun doğal sonucu olarak, bir Kanun ya da Kanun Hükmünde Kararnamenin uygulanması nedeniyle dava açmak durumunda kalan ve Anayasa'nın 153. maddesi uyarınca itiraz yoluyla Anayasa Mahkemesi'ne başvurma hakkına sahip olan kişilerin de, kendi hak ve menfaatlerini ihlal eden kuralın iptal davası veya itiraz yoluyla daha önce yapılan başvuru sonucunda Anayasa Mahkemesi'nce iptal edilmiş hükmünün hukuki sonuçlarından yararlanmaları gerektiğinin açık olduğu, Anayasa Mahkemesi'nce verilen iptal kararı, ilgililer hakkında güvenlik soruşturması ve arşiv araştırması yapılamayacağı yönünde olmayıp, aksine, kararda; kamu görevinde çalıştırılacak kişiler hakkında, Anayasa'nın 129. maddesi uyarınca kamu hizmetinin etkin ve verimli bir şekilde yürütülmesini teminen güvenlik soruşturması yapılması yönünde düzenlemeler getirilmesinin Kanun Koyucu'nun takdir yetkisinde olduğu hususu açıkça belirtildiği, ancak, Anayasa'nın 138. maddesinin son fıkrası ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 28. maddesinin birinci fıkrası uyarınca; davacı hakkında verilecek, maddi ve hukuki koşullara göre uygulanabilir nitelikte olan iptal kararının “aynen” ve “gecikmeksizin” uygulanması amacıyla davalı idarece işlem tesis edileceği de açık olduğu,, öte yandan; Anayasa Mahkemesi'nin anılan iptal kararı üzerine 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu çıkarıldığı ve bu Kanun 17/04/2021 tarihli, 31457 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği, bu yeni yasal düzenlemede hakkında güvenlik soruşturması ve arşiv araştırması yapılacaklar, güvenlik soruşturması ve arşiv araştırmasını yapacak birimler, kişisel verilen korunmasına ilişkin temel ilkeler ile güvenlik soruşturması ile ilgili çeşitli hükümlere yer verildiği, anılan Kanun'un 14. maddesinde, mevzuatta 4045 sayılı Kanun'a yapılan atıfların bu Kanun'a yapılmış sayılacağı hükme bağlandığı, bu Kanun'un yürürlüğe girmesiyle birlikte kamu görevlilerin statüsüne bakılmaksızın haklarında güvenlik soruşturması ve arşiv araştırmasının, bu Kanun hükümlerine göre yapılması gerekeceği açık olduğu, bu itibarla, 7315 sayılı Kanun hükümleri uyarınca Değerlendirme Komisyonlarının Kurulması ve Kanun'un 12. maddesinde belirtilen Yönetmeliğin çıkarılmasıyla birlikte davacının durumunun anılan Kanun'un hükümleri çerçevesinde yeniden değerlendirilerek, bu değerlendirme sonucunda davacı hakkında davalı idare tarafından yeni bir işlem tesis edilmesi gerektiği, yargı kararının yerine getirilmesi kapsamında ve 7315 sayılı Kanun çerçevesinde yapılacak bu değerlendirmenin sonucunda davacı açısından olumsuz bir sonucun ortaya çıkması durumunda bunun yargısal denetiminin olanaklı olması nedeniyle, davacının durumunun yeniden değerlendirilecek olması davacıyı hukuki yönden güvencesiz bırakmadığı gibi Anayasa Mahkemesi'nin iptal kararının aktarılan gerekçesi karşısında bu durum bir hak ihlali de doğurmadığı; uyuşmazlıkta, davacı hakkında verilecek iptal kararının uygulanması aşamasında ya da göreve başlatıldıktan sonra, davalı idarece davacının durumu yeniden değerlendirileceğinden, davacının işlem nedeniyle yoksun kaldığı tüm parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemi hakkında bu aşamada karar verilmesine olanak bulunmadığı, gerekçesiyle davacının istinaf başvurusunun kabulüne, İdare Mahkemesi kararının kaldırılmasına, dava konusu işlemin iptaline, işlem nedeniyle yoksun kaldığı tüm parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesi istemi hakkında karar verilmesine yer olmadığına karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI :
+Davacı tarafından; Davacının parasal haklarının dava tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesi gerektiği ileri sürülmektedir.
+Davalı idare tarafından; Dava konusu işlemin mevzuat hükümlerine uygun olduğu ileri sürülmektedir.
+
+TARAFLARIN SAVUNMALARI :
+
+Davacı tarafından, Savunma verilmemiştir.
+Davalı idare tarafından, Temyiz isteminin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+Davalı idarenin temyiz istemi yönünden;
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen kararın dava konusu işlemin iptaline ilişkin kısmı usul ve hukuka uygun olup, davalı idarenin temyiz dilekçesinde ileri sürülen temyiz nedenleri kararın bu kısmının bozulmasını gerektirecek nitelikte görülmemiştir.
+Davacının temyiz istemi yönünden;
+
+MADDİ OLAY :
+Kastamonu 5. Jandarma Er Eğitim Alayı Komutanlığında uzman erbaş olarak görev yapan davacının, hakkında yapılan güvenlik soruşturması ve arşiv araştırmasının, olumsuz sonuçlandığından bahisle sözleşmesinin feshedilmesine ilişkin 02/08/2019 tarihli işlemin iptali ile işlem nedeniyle yoksun kaldığı parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle temyizen incelenen dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+Anayasanın 125. maddesinde, idarenin her türlü eylem ve işlemlerine karşı yargı yolunun açık olduğu belirtildikten sonra, son fıkrasında, idarenin kendi eylem ve işlemlerinden doğan zararı ödemekle yükümlü olduğu kurala bağlanmıştır.
+2577 sayılı İdari Yargılama Usulü Kanunu’nun “İptal ve Tam Yargı Davaları” başlıklı 12. maddesinde; “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştay'a ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler. Bu halde de ilgililerin 11'inci madde uyarınca idareye başvurma hakları saklıdır.” hükmü öngörülmüştür.
+
+HUKUKİ DEĞERLENDİRME:
+İdare kural olarak yürüttüğü kamu hizmetiyle nedensellik bağı kurulabilen zararları tazminle yükümlü olup; idari eylem ve işlemlerden doğan zararlar idare hukuku kuralları çerçevesinde, hizmet kusuru veya kusursuz sorumluluk ilkeleri gereği tazmin edilmektedir. İdarenin yürütmekle görevli olduğu bir hizmetin kuruluşunda, düzenlenişinde veya işleyişindeki nesnel nitelikli bozukluk, aksaklık veya eksiklik şeklinde tanımlanabilen hizmet kusuru; hizmetin kötü işlemesi, geç işlemesi veya hiç işlememesi hallerinde gerçekleşmekte ve idarenin tazmin yükümlülüğünün doğmasına yol açmaktadır.
+2577 sayılı Kanunun yukarıda aktarılan 12. maddesinde, idari işlem nedeniyle haklarının ihlal edildiği iddiasında bulunan ilgililere seçimlik hak tanımış ve bu kişilerin önce iptal davasını açarak sonra tam yargı davası (veya her iki davayı birlikte) açabilecekleri gibi iptal davası açmadan doğrudan tam yargı davası da açabilecekleri belirtilmiştir.
+Uyuşmazlıkta; davacının dava konusu işlemle birlikte işlem nedeniyle yoksun kaldığı parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle temyizen incelenmekte olan davanın açıldığı, Bölge İdare Mahkemesi kararıyla, dava konusu işlemin iptaline, işlem nedeniyle yoksun kaldığı parasal haklarının ödenmesi istemi yönünden ise karar verilmesine yer olmadığına karar verildiği anlaşılmaktadır.
+Bu durumda, yukarıda yer verilen mevzuat hükümleri ve dava konusu uyuşmazlık birlikte incelendiğinde, dava konusu işlemin hukuka aykırı bulunarak iptaline karar verilmesi nedeniyle davacının işlem nedeniyle yoksun kaldığı parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine ilişkin isteminin kabulüne karar verilmesi gerektiği sonucuna varıldığından, davacının işlem nedeniyle yoksun kaldığı parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine ilişkin istemi hakkında kabul hükmü kurulması gerekirken, anılan istem hakkında karar verilmesine yer olmadığı yönünde verilen Bölge İdare Mahkemesi kararının bu kısmında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1.Davalı idarenin temyiz isteminin reddi ile davanın reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun kabulü, İdare Mahkemesi kararının kaldırılması, dava konusu işlemin iptali ile davacının yoksun kaldığı parasal hakların yasal faiziyle birlikte ödenmesi talebi hakkında karar verilmesine yer olmadığına ilişkin temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının, dava konusu işlemin iptaline yönelik kısmının ONANMASINA,
+2. Davacının temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının davacının yoksun kaldığı parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesi istemi hakkında karar verilmesine yer olmadığına ilişkin kısmının BOZULMASINA,
+3. Dosyanın bozulan kısım hakkında yeniden bir karar verilmek üzere … Bölge İdare Mahkemesi … Dava Dairesine gönderilmesine, 27/09/2023 tarihinde, kesin olarak oybirliğiyle karar verildi.
