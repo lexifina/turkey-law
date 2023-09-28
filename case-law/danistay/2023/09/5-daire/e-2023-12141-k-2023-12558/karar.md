@@ -1,0 +1,16 @@
+Danıştay 5. Daire Başkanlığı 2023/12141 E. , 2023/12558 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/12141
+Karar No : 2023/12558
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+İstanbul Ümraniye Tapu Müdürlüğünde tekniker olarak görev yapmakta iken 701 sayılı KHK ile kamu görevinden çıkarılan davacı ... vekili Av. ... tarafından, müvekkilinin, 7075 sayılı Kanunun Geçici 4. maddesi uyarınca, bilirkişilik yapma, özel kurslara katılım hakkı ve mesleği ile ilgili diğer kazanılmış haklarının elinden alınması ile SGK kayıtlarına hakkında düşülen şerh olarak uygulanan ilave tedbirlerin kaldırılması istemiyle yapmış olduğu başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali istemiyle açılan davada verilen Ankara 11. İdare ve İstanbul 11. İdare Mahkemelerinin davanın yetki yönünden reddine dair kararları sonucunda, anılan iki Mahkeme arasında çıkan yetki uyuşmazlığı 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+7075 sayılı Olağanüstü Hal İşlemleri İnceleme Komisyonu Kurulması Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesine Dair Kanun'un "İlave tedbirler için başvuru yolu" başlıklı Geçici 4. maddesinde; "(1) Bu Kanunun 2 nci maddesinde belirtilen işlemlere bağlı olarak olağanüstü hal kapsamında kabul edilen kanunlarda yer alan ilave tedbirlere karşı hakkında tedbir uygulanan kişi, kanuni temsilcisi ya da mirasçıları tarafından tedbiri uygulayan veya tedbirle ilgili olan kamu kurum ve kuruluşlarına bu maddenin yürürlüğe girdiği tarihten itibaren üç ay içinde başvurulur. Kamu kurum ve kuruluşları, başvuru üzerine yapacağı inceleme sonucuna göre en geç altı ay içinde başvurunun reddine veya tedbirin kaldırılmasına karar verir. 15/7/1950 tarihli ve 5682 sayılı Pasaport Kanununun ek 7 nci maddesi hükmü saklıdır. (2) Başvuruların incelenmesi ve sonuçlandırılması için kamu kurum ve kuruluşları bünyesinde komisyon kurulabilir ... (7) Kamu kurum ve kuruluşlarının kararlarına karşı Hâkimler ve Savcılar Kurulunca belirlenecek Ankara idare mahkemelerinde iptal davası açılabilir." hükmü getirilmiştir.
+Uyuşmazlığın, 701 sayılı Kanun Hükmünde Kararname uyarınca kamu görevinden çıkarılan davacının, 7075 sayılı Kanun'un Geçici 4. maddesi uyarınca hakkında uygulanan ilave tedbirlerin kaldırılması istemiyle yapmış olduğu başvurudan kaynaklandığı, bu nedenle yukarıda yer verilen özel yasal düzenleme gereği davanın görüm ve çözümünün, Hakimler ve Savcılar Kurulu tarafından özel olarak görevli ve yetkili kılınan Ankara İdare Mahkemelerinin yetkisinde olduğu sonucuna varılmıştır.
+Bu durumda, 7075 sayılı Olağanüstü Hal İşlemleri İnceleme Komisyonu Kurulması Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesine Dair Kanun'un Geçici 4. maddesi kapsamında tesis edilen ilave tedbirlere itiraz edilmesinden kaynaklandığı anlaşılan uyuşmazlığın görüm ve çözümünde Hakimler ve Savcılar Kurulunca belirlenen Ankara İdare Mahkemelerinin yetkili olduğu sonucuna ulaşılmıştır.
+
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen özel yetkili Ankara İdare Mahkemelerine tevzii yapılmak üzere Ankara İdare Mahkemesine gönderilmesine, kararın Ankara 11. İdare ve İstanbul 11. Mahkemeleri ile taraflara bildirilmesine, 28/09/2023 tarihinde oybirliğiyle karar verildi.
