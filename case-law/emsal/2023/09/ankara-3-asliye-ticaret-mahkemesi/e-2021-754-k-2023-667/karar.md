@@ -1,0 +1,49 @@
+T.C. ANKARA 3. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2021/754 Esas - 2023/667
+T.C.
+ANKARA
+3. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : 2021/754
+KARAR NO : 2023/667
+
+BAŞKAN : ....
+ÜYE : ...
+ÜYE : ...
+KATİP :...
+
+DAVACI : ...
+VEKİLLERİ : Av. ...
+Av. ...
+Av. ...
+DAVALI : 1- ...
+VEKİLİ : Av. ...
+DAVALI : 2- ...
+
+DAVA : Ticari Şirket (Adi Ortaklığın feshi ve tasfiyesi)
+DAVA TARİHİ : 06/12/2021
+KARAR TARİHİ : 28/09/2023
+K. YAZIM TARİHİ : 29/09/2023
+
+Mahkememizde görülmekte olan Ticari Şirket davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesi ile; ... Esas sayılı takip dosyasında, iş ortaklığındaki borçlunun kar payındaki alacaklarının alınabilmesi için tasfiye davası açılması gerektiğini, iş bu davanın açılabilmesi için taraflarınca her iki iş ortaklığı için ayrı ayrı yetki verilmesi talep edildiğini, davalı ortaklık ortağı ... İnş. San. Ve Tic. Ltd. Şti'nin (eski unvanı ... İnş. San ve Tic. Ltd. Şti), müvekkili şirkete karşı faturalara dayalı alacağını, ödemediğini, işbu alacak takibi 2019 senesinden beri devam ettiğini, ... İnş. San. Ve Tic. Ltd. Şti'nin (eski unvanı ... İnş. San ve Tic. Ltd. Şti)'nin tasfiye payına yönelik işlem yapılması gerektiğini, iş ortaklığındaki borçlunun kar payındaki alacaklarının alınabilmesi için adi ortaklığın feshi ile tasfiyesine karar verilmesi talep etmiştir.
+Davacı vekili 22/09/2023 tarihinde UYAP üzerinden göndermiş olduğu elektronik imzalı dilekçesi ile; Davadan feragat ettiklerini, yargılama gideri ve vekalet ücreti taleplerinin olmadığı anlaşılmıştır.
+Davacı vekilinin dosyada mevcut usulüne uygun düzenlenmiş vekaletnamesinde feragat yetkisinin olduğu görülmüştür.
+Tüm dosya kapsamı, davacının vaki feragati birlikte değerlendirildiğinde; H.M.K.'nun 307. maddesi uyarınca davadan feragat; davacının, talep sonucundan kısmen ve tamamen vazgeçmesi olup aynı yasanın 311. maddesi gereği kesin hüküm gibi hukuki sonuç doğurur. Bu nedenlerle, H.M.K. 307 ve devamı maddeleri gereğince davanın feragat nedeniyle reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M: Yukarıda açıklanan gerekçelerle,
+Feragat nedeniyle DAVANIN REDDİNE,
+Alınması gereken 279,85 TL harçtan peşin alınan 59,30 TL harcın mahsubu ile eksik alınan 220,55 TL harcın davacıdan alınarak hazineye gelir kaydına,
+Davacı tarafından yatırılan gider avansının sarf edilmeyen kısmının karar kesinleştiğinde hesap numarası bildirmiş ise iadenin elektronik ortamda hesaba aktarılmasına, hesap numarası bildirilmemiş ise masrafın avanstan karşılanmak üzere .... merkez ve işyerleri vasıtasıyla adreste ödemeli olarak gönderilmesine,
+Davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+Davalı ... İnşaat Sanayi ve Ticaret Ltd. Şti kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 17.900,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+Dair; Tarafların yokluğunda, gerekçeli kararın tebliğ tarihinden itibaren iki hafta içinde ... Bölge Adliye Mahkemesi'ne başvurmak suretiyle istinaf yolu yolu açık olmak üzere dosya üzerinde yapılan inceleme sonunda karar verildi. 28/09/2023
+
+Başkan ...
+¸[e-imza]
+Üye ...
+¸[e-imza]
+Üye ...
+¸[e-imza]
+Katip ...
+¸[e-imza]
