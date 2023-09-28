@@ -1,0 +1,29 @@
+1. Ceza Dairesi 2022/10658 E. , 2023/5772 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1538 E., 2020/2116 K.
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince sanık hakkında verilen "1 yıl 15 gün hapis cezası"na ilişkin mahkumiyet hükmünün Bölge Adliye Mahkemesi tarafından kaldırılarak sanığın "3 yıl 9 ay hapis cezası" ile cezalandırılmasına karar verilmesi suretiyle sanığın cezasının artırıldığı anlaşılmakla verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Aksaray 3. Asliye Ceza Mahkemesinin 14.01.2020 Tarihli ve 2018/326 Esas, 2020/43 Karar sayılı kararı ile sanık hakkında kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun 86 ncı
+maddesinin birinci fıkrası, aynı maddenin üçüncü fıkrasının (e) bendi, 87 nci maddesinin birinci fıkrasının (d) ve son bentleri, 29 uncu maddesinin birinci fıkrası, 62 nci maddesinin birinci fıkrası uyarınca 1 yıl 15 gün hapis cezası ile cezalandırılmasına, aynı Kanun'un 51 ... maddesinin birinci fıkrası uyarınca cezanın ertelenmesine, aynı maddenin üçüncü fıkrası uyarınca 1 yıl denetim süresi öngörülmesine ve 53 üncü maddenin birinci fıkrası uyarınca hak yoksunluklarına karar verilmiştir.
+2. Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 23.12.2020 Tarihli ve 2020/1538 Esas, 2020/2116 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik katılan vekilinin aleyhe istinaf başvurusunun kabulüne karar verilerek 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (g) bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280 ... maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanık hakkında kasten yaralama suçundan, 5237 sayılı Kanun'un 86 ncı maddesinin birinci fıkrası, aynı maddenin üçüncü fıkrasının (e) bendi, 87 nci maddesinin birinci fıkrasının (d) ve son bentleri, 29 uncu maddesinin birinci fıkrası, 62 nci maddesinin birinci fıkrası uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz sebepleri cezanın üst hadden belirlenmesi, haksız tahrik ve takdiri indirim hükümlerinin uygulanmaması gerektiğine, sanık müdafiinin temyiz sebepleri sanığın üzerine atılı suçu işlemediğine, mahkumiyetine yeterli delil bulunmadığına, beraatine karar verilmesi gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+1. Olay sanığın ortağı olan inceleme dışı sanık ...'ın katılanın kardeşi olan inceleme dışı şikayetçi Ünal ile tartıştığı akabinde çıkan kavgayı sanık ...'ın telefon ile arayarak sanığa bildirdiği, telefon görüşmesinden sonra sanığın da olay yerine gelerek kavgaya dahil olduğu, inceleme dışı sanık ... ve sanığın katılan ...'i silahtan sayılan ve ele geçirilemeyen tornavidayla iştiraken yaraladıkları kabul edilmiştir.
+2. Sanığın, katılanın ve diğer tarafların beyanları tespit edilerek dosya kapsamına alınmıştır. Katılanın yaralanmasına ilişkin düzenlenen adli muayene raporu dosya kapsamında mevcuttur.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmış ancak sanığın katılana karşı eyleminde haksız tahrikin boyutu dikkate alındığında asgari hadden uygulanması gerektiğinden ilk derece mahkemesince kurulan hükmün kaldırılarak, yazılı şekilde mahkumiyetine karar verilmiştir.
+IV. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık
+tarafından gerçekleştirildiğinin katılanın beyanları ile uyumlu adli muayene raporuyla saptandığı, mevcut delillerle mahkumiyet hükmü kurulmasında isabetsizlik bulunmadığı, katılandan sanığa yönelen ve haksız tahrik oluşturan eylemlerin niteliği ve ulaştığı boyut dikkate alınarak sanık hakkında belirlenen haksız tahrik indirim oranının isabetli olduğu, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmasına karar verildiği anlaşılmakla anılan temyiz sebeplerinin incelenmesinde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 23.12.2020 Tarihli ve 2020/1538 Esas, 2020/2116 Karar sayılı kararında katılan vekili ve sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Aksaray 3. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+28.09.2023 tarihinde karar verildi.
