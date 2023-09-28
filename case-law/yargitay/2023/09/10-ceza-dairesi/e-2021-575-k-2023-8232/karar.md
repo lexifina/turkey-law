@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2021/575 E. , 2023/8232 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/302 E., 2016/519 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. İzmir Cumhuriyet Başsavcılığının, 14.06.2012 tarihli ve 2012/21162 esas sayılı iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci ve ikinci fıkraları uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+B. İzmir 3. Sulh Ceza Mahkemesinin, 16.10.2012 tarihli ve 2012/803 Esas, 2012/1106 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı Kanun’un 191 inci maddesinin ikinci fıkrası gereğince tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilmiş, kararın itiraz edilmeksizin kesinleşmesi üzerine tedavi ve denetimli serbestlik tedbirinin infazı için dosya denetimli serbestlik müdürlüğüne gönderilmiştir.
+C. İzmir 3. Sulh Ceza Mahkemesinin, 29.05.2014 tarihli ve 2014/473 Esas, 2014/597 Karar sayılı kararı ile, İzmir 3. Sulh Ceza Mahkemesinin, 16.10.2012 tarihli ve 2012/803 Esas, 2012/1106 Karar sayılı kararının denetimli serbestlik tedbiri uygulanmasına ilişkin kısmının infazının devamına karar verilmiş, kararın itiraz edilmeksizin kesinleşmesi üzerine denetimli serbestlik tedbirinin infazı için dosya denetimli serbestlik müdürlüğüne gönderilmiştir.
+D. İzmir 24. Asliye Ceza Mahkemesinin, 05.03.2015 tarihli ve 2015/16 Esas, 2015/173 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 62 nci maddesi, 50 nci maddesinin birinci fıkrasının (a) bendi ve 52 nci maddesinin ikinci fıkrası uyarınca 6.000,00 TL adli para cezasına ilişkin hükmün açıklanması, 6545 sayılı Türk Ceza Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un (6545 sayılı Kanun) 85 inci maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük Ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 7 nci maddenin ikinci fıkrası dikkate alınarak 5271 sayılı Kanun 231 inci maddesi gereğince geri bırakılmış, 5 yıl süre ile denetim süresine tabi tutulmasına karar verilmiş ve karar 13.03.2015 tarihinde kesinleştirilmiştir.
+E. Sanığın, hükmün açıklanmasının geri bırakılması kararına ilişkin 5 yıllık denetim süresi içinde 18.09.2015 tarihinde işlediği kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçu nedeniyle sanık hakkında İzmir 40. Asliye Ceza Mahkemesince 23.02.2016 tarihli ve 2015/790 esas, 2016/103 karar sayılı ilamıyla mahkûmiyet kararı verilerek hükmün açıklanması yönünden değerlendirilme yapılmak üzere ihbarda bulunulması üzerine ihbar üzerine İzmir 24. Asliye Ceza Mahkemesinin, 09.06.2016 tarihli ve 2016/302 Esas, 2016/519 Karar sayılı kararı ile hükmün açıklanmasına ve sanığın suç tarihinde yürürlükte bulunan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 62 nci
+maddesi, 50 nci maddesinin birinci fıkrasının (a) bendi ve 52 nci maddesinin ikinci fıkrası uyarınca 6.000,00 TL adli para cezasına karar verilmiştir.
+
+II. GEREKÇE
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+Yargıtayın denetim işlevini yerine getirebilmesi için temyiz incelemesine konu hükmün gerekçe bölümünde, Türkiye Cumhuriyeti Anayasası'nın 141 inci maddesinin üçüncü fıkrası, 5271 sayılı Kanun'un 34 üncü ve 230 uncu maddeleri uyarınca mahkemelerin her türlü kararlarının gerekçeli olması, hükmün gerekçesinde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen delillerin belirtilmesi ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu sabit görülen fiilinin belirtilmesi ve bunun nitelendirmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan yalnızca sanığın denetimli serbestlik tedbirine ve hükmün açıklanmasının geri bırakılması kararına uymamasına dair hususlar anlatılmak suretiyle gerekçesiz olarak hüküm kurulması, 1412 sayılı Kanun’un 308 inci maddesinin yedinci fıkrası kapsamında Kanuna muhalefet hâli olarak saptanmıştır.
+III. KARAR
+Gerekçe bölümünde açıklanan nedenle İzmir 24. Asliye Ceza Mahkemesinin, 09.06.2016 tarihli ve 2016/302 Esas, 2016/519 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden diğer yönlerden incelenmeksizin hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliği ile BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+28.09.2023 tarihinde karar verildi.
