@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/3829 E. , 2023/5504 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+... 1. İcra Hukuk Mahkemesinin 18.10.2022 tarih ve 2022/419 E. 2022/533 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 08.03.2023 tarih ve 2023/26 E. 2023/583 K. sayılı istinaf başvurusunun kısmen kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 21.09.2023 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir
+SONUÇ : Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 28.09.2023 tarihinde oy birliğiyle karar verildi.
