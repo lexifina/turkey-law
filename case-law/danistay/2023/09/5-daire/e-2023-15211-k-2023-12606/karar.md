@@ -1,0 +1,29 @@
+Danıştay 5. Daire Başkanlığı 2023/15211 E. , 2023/12606 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/15211
+Karar No : 2023/12606
+
+Temyiz İsteminde Bulunan (Davacı): ...'e vesayeten ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali ve bu işlem nedeniyle yoksun kaldığı özlük haklarının iadesi ile parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: ByLock kullanmadığı ve bu tespitin hatalı olduğu, Yargıtay yerleşik içtihatlarına göre ByLocktan mahkum edilmek için sadece indirmenin yeterli olamayacağı, USER ID tespiti yapılamayan durumlarda sadece Cgnat kayıtlarının delil alınamayacağı, yasal olarak faaliyet gösteren Banka Asya'ya küçük miktarlar yatırıldığı ve ev almak için kullanıldığı, yasal olarak faaliyet gösteren sendikaya üye olmasının ve kurum ödemelerinin suç olarak gösterilemeyeceği, özel hayata saygı hakkının ihlal edildiği, herhangi bir mahkeme kararı ya da herhangi bir suç şüphesi gösterilmeden ve yargılama yapılmadan terör örgütü üyesi ilan edilerek diğer bireylere göre açık bir ayrımcılığa tabi tutularak ayrımcılık yasağının ihlal edildiği, kamu görevinden çıkarılması neticesinde mesleki yeterliliğini gösteren belgelerin geçersiz kılınması nedeniyle eğitim hakkının ihlal edildiği, bir daha kamu görevine alınmamak üzere meslekten çıkarılması nedeniyle maaş, emeklilik ve sosyal güvencelerden yoksun kalması nedeniyle mülkiyet hakkının ihlal edildiği, davaya konu KHK'nın usul ve esastan hukuka aykırı olması nedeniyle mahkemenin KHK'yı iptal etmesi gerekirken davayı reddetmesinin hukuka aykırı olduğu, 657 sayılı Devlet Memurları Kanunu'n esasları uyarınca memurluktan çıkarılma usul ve esaslarına uyulmaksızın kamu görevinden çıkarıldığı, hakkında bir mahkumiyet kararı olmadan, peşinen suçlu sayılarak kamu görevinden çıkarılmasıyla masumiyet karinesinin ihlal edildiği, bir daha geri dönmemek üzere terörist damgasıyla kamu görevinden çıkarılması neticesinde özel sektörde dahi iş bulamaz hale geldiği, adeta sivil ölüme terk edildiği, OHAL Komisyonu işleminin unsurları yönünden hukuka aykırı olduğu iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı ve davacının temyiz iddialarının 2577 sayılı Kanun'un 49. maddesinde sayılan sebeplerden hiçbirisine uymadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirine uymamaktadır.
+Dava dosyasında yer alan davacı hakkındaki tespitler ile davacı hakkında yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesi ... tarih ve E:..., K:...sayılı kararında yer alan;
+"...bylock kullanıcı adının "...", şifresinin "...", adının "...", mesaj durumunun "... " , id numarasının "..." olduğu, son online tarihinin 10/09/2015 olarak belirtildiği, arama kayıtları, mesaj ve mailler ile "..." numaralı id'yi ekleyenlerin verdikleri isimler, "..." numaralı id'nin eklediklerine verdiği isimler, id'ye bağlı kişi listesi, id'ye bağlı mail listesi, id'ye bağlı istatistikler gibi bilgilere yer verildiği görülmüş, "..." numaralı id'yi ekleyenlerin verdikleri isimler bölümü incelendiğinde, "..." numaralı id'yi, "veysel.gntp" ismi ile ekleyen bylock kullanıcısının mevcut olduğu ve tespit ve değerlendirme tutanağı incelendiğinde, çok sayıda arama ve aranma kaydının da mevcut olduğu gözlemlenmiş ve kullanıcı profil bilgileri incelendiğinde, sanığın, örgüt içerisinde kod adı kullandığı ve örgüt mensuplarının kendi aralarında kullandıkları diğer şifreli haberleşme programı olan "eagle" programını da kullandığı... " tespitleri dikkate alındığında, davacının örgütün gizli haberleşme programı olan ByLock programını kullandığı tespit edilen davacının FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 28/09/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
