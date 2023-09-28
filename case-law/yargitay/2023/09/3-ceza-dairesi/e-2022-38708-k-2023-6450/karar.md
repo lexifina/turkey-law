@@ -1,0 +1,37 @@
+3. Ceza Dairesi 2022/38708 E. , 2023/6450 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... 13. Ağır Ceza Mahkemesinin 10.02.2020 tarih ve 2017/983 Esas, 2020/41 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu’nun 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları, 58 inci maddesinin dokuzuncu fıkrası ve 63 üncü maddesi uyarınca mahkûmiyet kararı verilmiştir.
+2. ... Bölge Adliye Mahkemesi 18. Ceza Dairesinin 02.07.2021 tarih ve 2020/750 Esas, 2021/1342 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 19.10.2022 tarihli ve bozma görüşünü içerir Tebliğname ile Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafiinin temyiz sebepleri özetle;
+*Soruşturma aşamasında görev alan hakim ve savcının istinaf aşamasında da görev almış olmasının hukuka aykırı olduğu,
+*Eksik inceleme ile karar verildiği,
+*Yetersiz gerekçelerle mahkumiyet kararı verildiği,
+* Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara, ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin, silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1.5235 sayılı Kanu'nun 33 üncü maddesi gereğince Adli Yargı İlk Derece Mahkemelerince verilen ve kesin olmayan hüküm ve kararlara karşı yapılacak başvuruları inceleyip karara bağlamakla görevli olan Bölge Adliye Mahkemelerinin, Adli Yargı İlk Derece Mahkemelerine ve Sulh Ceza Hakimliklerine nazaran yüksek görevli mahkeme olduğunda tereddüt bulunmamasına, 5320 sayılı Kanun'un 11 inci maddesinin 5271 sayılı Kanun'un 23/2 nci maddesinin uygulanma alanı ile ilgili olmasına, bir karar veya hükme katılan hakimin, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamayacağına ilişkin aynı Kanunun 23/1 maddesi sarahatine ve Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 04.02.2014 tarih 1-538, 29 sayılı kararlarına nazaran; sanık hakkında soruşturma aşamasında ... 4. Sulh Ceza Hakimliği' nin 10.10.2017 tarih ve 2017/702 sorgu sayılı kararı ile sanık hakkında tutuklama kararı veren 37253 sicil numaralı hakim ...' ın mahkemenin Kanuna uygun şekilde teşekkül ettirilmemesi sonucunu doğuracak biçimde ... Bölge Adliye Mahkemesi 18. Ceza Dairesinde yapılan istinaf incelemesine üye hakim sıfatıyla katılmak suretiyle, 5271 sayılı 5271 sayılı Kanun'un 23/1 inci maddesine muhalefet edilmesi,
+2.Ayrıntıları Yargıtay (Kapatılan) 16. Ceza Dairesinin 06.11.2019 tarih ve 2019/1582 Esas, 2019/6838 sayılı Kararında açıklandığı üzere; bir asker şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olduğunun kabul edildiği dikkate alınarak; sanığın görev yaptıkları yerlere yazı yazılmak suretiyle, görev yaptıkları yer itibariyle haklarında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının saptanması ve varsa buna ilişkin bilgi ve belgelerin getirtildikten sonra bu hususta da bilirkişi raporu düzenlenmesi, yine sanıklar ile birlikte ardışık arandıkları tespit edilen şahısların saptanması halinde bu şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilmesi ve beyanda bulunan şahısların mahkeme huzurunda beyanlarının alınması ve sonucuna göre sanığın hukuki durumlarının takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+3. UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak sanıklar hakkında herhangi bir beyan bulunup bulunmadığı tespit edilip var ise bu beyanlarla birlikte CMK’nın 217. maddesi uyarınca sanıklar ve müdafilerine okunarak ve gerektiğinde bu şahısların duruşmada usulüne uygun olarak tanık sıfatıyla dinlenmesinden sonra tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanıkların hukuki durumlarının takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde karar verilmesi,
+4. Sanık ve müdafiinin 14.08.2018 tarihli celsede; 15 Temmuz 2016 darbe teşebbüsü günü ... 12 Ulaştırma Üs Hareket Komutanlığından Erhan Baltacıoğlu isimli albayın sanıktan personel istemesi ve sanığın da vermemesi ile ilgili bilgilerin Hava Kuvvetleri Komutanlığından istenmesi ve ilgili şahsın tanık olarak dinlenmesinden sonra dosyanın bir bütün halinde değerlendirilmesi gerektiğinin gözetilmemesi,
+5. Etkin pişmanlık kapsamında beyanda bulunan ...'nin beyanlarının temyiz aşamasında dosyaya geldiği anlaşıldığından tanığın duruşmaya celp edilerek dinlenip sanığın eylem ve faaliyetlerinin sorulması ve diğer tanık anlatımları ile karşılaştırılması suretiyle etraflıca beyanlarının alınmasından sonra dosyanın bir bütün halinde değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle sanık ve müdafiinin temyiz istemi yerinde görüldüğünden ... Bölge Adliye Mahkemesi 18. Ceza Dairesinin 02.07.2021 tarih ve 2020/750 Esas, 2021/1342 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca ... 13. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+28.09.2023 tarihinde karar verildi.
