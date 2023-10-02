@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2023/10627 E. , 2023/9029 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 30. Hukuk Dairesi
+SAYISI : 2022/2517 E., 2022/1736 K.
+KARAR : Esastan red
+İLK DERECE MAHKEMESİ : ... 16. İş Mahkemesi
+SAYISI : 2021/180 E., 2022/309 K.
+
+Taraflar arasındaki kurum işleminin iptali davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava dosyasına ilişkin bilgi ve belge dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
+Bu kapsamda, Yeniden geri çevirmeye mahal bırakmaksızın; İş Müfettişleri tarafından düzenlenen 31.05.2017 tarihli rapora karşı ... 2. İş Mahkemesinin 2017/576 Esas sayısında açılıp 9. HD onama kararı ile kesinleştiği anlaşılan dosyanın celp edip eklenerek gönderilmesine,
+Bu itibarla sözü geçen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi gerekir.
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemlerinin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+02.10.2023 tarihinde oy birliğiyle karar verildi.
