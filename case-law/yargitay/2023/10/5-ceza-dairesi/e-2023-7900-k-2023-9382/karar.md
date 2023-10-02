@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2023/7900 E. , 2023/9382 K.
+
+"İçtihat Metni"
+Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 37. Asliye Ceza Mahkemesiyle Ankara 56. Asliye Ceza Mahkemesi ve ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 5. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Ankara 56. Asliye Ceza Mahkemesi kararındaki gerekçeye göre İstanbul Anadolu Nöbetçi Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak dosyanın hüküm kısmındaki yazım hatası nedeniyle sehven Antalya 37. Asliye Ceza Mahkemesine gönderildiği, Antalya 37. Asliye Ceza Mahkemesince de bu durum belirtilerek, esasen İstanbul Anadolu Nöbetçi Asliye Ceza Mahkemesine gönderme kararı verilmesi yerine Ankara 56. Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın Dairemize gönderildiği, Antalya 37. Asliye Ceza Mahkemesinin gerekçesine göre kararın gönderme niteliğinde olduğunun kabulü gerektiği, İstanbul Anadolu Nöbetçi Asliye Ceza Mahkemesince verilmiş bir karşı yetkisizlik kararı olmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,
+02.10.2023 tarihinde karar verildi.
