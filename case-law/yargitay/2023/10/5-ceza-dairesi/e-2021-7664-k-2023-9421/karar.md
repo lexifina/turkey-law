@@ -1,0 +1,29 @@
+5. Ceza Dairesi 2021/7664 E. , 2023/9421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/445 Esas, 2016/141 Karar
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Temyiz incelemesi yapılan bu dava ile Dairemizin 2021/9345 Esasına kayıtlı dava arasında suç ve sanık yönünden fiili ve hukuki bağlantı bulunduğu görülerek her iki davanın birlikte yapılan incelemesinde;
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Kanun'un 305 inci maddesince temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 260 ıncı maddesinin birinci fıkrasınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereğince temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+... Cumhuriyet Başsavcılığının, 03.12.2013 tarihli ve 2013/5828 Soruşturma, 2013/5479 Esas, 2013/2598 numaralı İddianamesiyle sanık hakkında görevi kötüye kullanma suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 257 nci maddesinin ikinci fıkrası uyarınca cezalandırılması talebiyle kamu davası açılmıştır.
+... 7. Asliye Ceza Mahkemesinin, 05.04.2016 tarihli ve 2014/445 Esas, 2016/141 sayılı Kararı ile sanık hakkında görevi kötüye kullanma suçundan, 5237 sayılı Kanun'un 257 nci maddesinin ikinci fıkrası, 62 nci maddesi, 50 nci maddesinin birinci fıkrasının (a) bendi ve 52 nci maddesi uyarınca 75 tam gün karşılığı 1.500,00 TL adlî para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi, sanık hakkında kurulan mahkumiyet kararının usul ve yasaya aykırı olduğuna ilişkindir.
+III. OLAY VE OLGULAR
+Mahmutlar Belediyesinde sözleşmeli personel olarak çalışmakta iken meclis kararı ile iş akdi sona erdirilen katılanın, bu konuda idare mahkemesine dava açtığı ve sonucunda yürütmenin durdurulması ile işlemin iptaline dair kararlar verildiği, katılan tarafından bu kararların yerine getirilmesi için belediyeye çeşitli tarihlerde başvuruda bulunulmasına rağmen suç tarihlerinde belediye başkanı olarak görev yapan sanığın, anılan mahkeme kararlarıyla ilgili herhangi bir işlem yapmayarak görevini kötüye kullandığı iddia olunan somut olayda, Mahkemece; sanığın üzerine atılı eylemin sübuta erdiği kabul edilerek görevi kötüye kullanma suçundan cezalandırılması yoluna gidilmiştir.
+
+IV. GEREKÇE
+Ulusal Yargı Ağı Bilişim Sistemi'nde yapılan sorgulamada; sanık hakkında benzer nitelikteki eylemlerinden dolayı aynı suçtan kamu davaları açıldığının anlaşılması karşısında, tüm mevcut davaların araştırılarak, derdest ise birleştirilmesini, karara çıkmış ve kesinleşmiş ise onaylı örneklerinin getirtilerek incelenmesini müteakip, suç ve iddianame tarihlerine göre eylemler arasında hukuki kesinti oluşup oluşmadığı ile zincirleme suç hükümlerinin uygulanıp uygulanmayacağının saptanması, zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde, sanığa isnat edilen eylemlerden hangilerinin teselsül kapsamında kabul edildiğinin gerekçeleriyle birlikte açıklanıp karar yerinde gösterilmesi ile 5237 sayılı Kanun'un 3 üncü ve 61 inci maddeleri de nazara alınarak sanığa aynı Kanun'un 257 nci maddesi gereğince verilecek cezadan 43 üncü maddesinin birinci fıkrası uyarınca artırım yapıldıktan sonra varsa kesinleşen dava dosyalarından verilen cezanın mahsubu ile oluşursa aradaki fark kadar cezaya hükmedilmesi, hukuki kesintinin gerçekleşmesi durumunda ise ayrı cezalar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Kabule göre de;
+Temel ceza belirlenirken alt hadden ayrılmayı gerektirir nedenler bulunduğu belirtilmesine karşın alt hadden uzaklaşmadan hüküm kurulmak suretiyle çelişki yaratılması,
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 2010/4-71 Esas, 2010/76 sayılı Kararında da belirtildiği üzere; suç tarihi itibarıyla adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararının yasal engel teşkil etmeyeceği nazara alındığında, hakkında takdiri indirim ve paraya çevirme hükümleri uygulanan sanığın, duruşma tutanaklarına yansımış olumsuz bir halinin bulunmadığı da gözetilerek, kişilik özellikleri ile duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 5271 sayılı Kanun'un 231 inci maddesinin altıncı fıkrasındaki objektif ve subjektif koşullar değerlendirilmeksizin “5271 sayılı Kanun'un 231 inci maddesinin altıncı fıkrasının (c) bendinde belirtilen şartlar gerçekleşmediğinden...” şeklindeki yasal ve yeterli olmayan gerekçeyle 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrasının uygulanmasına yer olmadığına karar verilmesi,
+Yüklenen suçu 5237 sayılı Kanun'un 53 üncü maddesinin birinci fıkrasının (a) bendindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanun'un 53 üncü maddesinin beşinci fıkrası gereğince, ayrıca, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Hukuka aykırı görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... 7. Asliye Ceza Mahkemesinin, 05.04.2016 tarihli ve 2014/445 Esas, 2016/141 sayılı Kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321 inci maddesi ve 326 ncı maddesinin son fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.10.2023 tarihinde karar verildi.
