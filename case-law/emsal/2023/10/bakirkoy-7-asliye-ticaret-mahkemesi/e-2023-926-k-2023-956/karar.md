@@ -1,0 +1,34 @@
+T.C. BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/926 Esas
+KARAR NO : 2023/956
+
+DAVA : 3. Şahıs Tarafından Açılan Menfi Tespit
+DAVA TARİHİ : 28/09/2023
+KARAR TARİHİ : 03/10/2023
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 03/10/2023
+Mahkememizde görülmekte olan davanın yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dilekçesinde özetle; davalı tarafından Bursa .... İcra Müdürlüğünün ... esas sayılı dosyasında dava dışı borçlu olarak ... 'e icra takibi başlatıldığını, davacı müvekkile karşı başlatılan herhangi bir icra takibi bulunmadığını, davalı tarafın söz konusu takip dosyasıyla müvekkile haciz ihbarnamesi gönderdiğini, dava dışı 3. Kişi olan söz konusu takip dosyası borçlusu ile davacı arasında herhangi alacağa ilişkin hukuki ilişki bulunmadığını, dava dışı kişiye ait olan mal varlığının da müvekkilin uhdesinde bulunmadığını belirterek, Bursa .... İcra Müdürlüğünün ... esas sayılı takip dosyasında davacının borçlu olmadığının tespitine, yargılama gideri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+Dava İİK 89/3. maddeye dayalı menfi tespit davası olup, üçüncü kişi tarafından takip alacaklısına karşı açılmış bir dava söz konusudur.
+6102 sayılı Türk Ticaret Kanunu'nun (TTK) 6335 sayılı Kanun ile değişik 4. maddesinde ticari davalar tanımlanmıştır. Buna göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile maddenin devamı fıkralarında belirtilen davalar ticari dava olarak nitelendirilmiştir. Yine aynı Kanunu'un 5/3. maddesinde “Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır” hükmüne yer verilmiştir.
+Anılan yasal düzenlemeler karşısında, Asliye Ticaret Mahkemelerinin özel mahkeme niteliğinde bulunduğu, bu niteliği gereği görev alanının 6102 sayılı Türk Ticaret Kanunu hükümlerine göre belirleneceği ve genel mahkemeler ile arasındaki ilişkinin önceki kanunun aksine görev ilişkisi olduğu açıktır. Asliye Ticaret Mahkemelerinin çekişmeli yargıdaki görev alanının TTK’nda ve diğer özel kanunlarda ticari dava olduğu belirtilen davalarla sınırlı olduğu kuşkusuzdur.
+Öte yandan, 6102 sayılı Türk Ticaret Kanunu'nun 6335 sayılı Kanun ile değişik 4. maddesinde ticari davaların; mutlak ticari davalar ve nispi ticari davalar olarak iki gruba ayrıldığı anlaşılmaktadır. Mutlak ticari davalar, tarafların sıfatına veya bir ticari işletme ile ilgili olup olmamasına bakılmaksızın kanun gereği ticari sayılan davalar olup TTK’nun 4/1. maddesinin b, c, d, e, f fıkralarında ve özel kanunlarda düzenlenmiştir. Nispi ticari davalar ise, tarafların tacir sıfatını haiz olduğu ve her iki tarafın da ticari işletmesiyle ilgili uyuşmazlıklardan doğan davalardır. Bir başka ifade ile, bu davalar ya bir ticari işletmeyi ilgilendirmeli ya da iki taraf için de ticari sayılan hususlardan doğmaları halinde ticari dava olarak nitelendirilebilirler.
+İİK'nın 89/3. maddesinin, üçüncü cümlesi, "..İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü şahsa onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması, aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağı bildirilir. Bu bildirimi alan üçüncü şahıs, icra takibinin yapıldığı veya yerleşim yerinin bulunduğu yer mahkemesinde süresi içinde menfi tespit davası açtığına dair belgeyi bildirimin yapıldığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde, hakkında yürütülen cebri icra işlemleri menfi tespit davası sonunda verilen kararın kesinleşmesine kadar durur..." hükmünü içermektedir. Bu hükümde belirtilen mahkemenin hangi mahkeme olduğu konusunda bir açıklık bulunmamakla birlikte İİK'nın 235/1. maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için Ticaret Mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından bu mahkemenin Asliye Hukuk Mahkemesi olduğunun kabulü gerekir.
+Yargıtay 19. Hukuk Dairesi'nin 2016/3568 esas, 2016/6425 karar sayılı ilamında da açıklandığı üzere "İİK 89. maddesindeki haciz ihbarnamesi üzerine açılan menfi tespit davalarında görevli mahkeme genel mahkemelerdir." İİK 89. maddesindeki özel düzenleme ile İİK 72. maddesindeki menfi tespit davasına ilişkin genel düzenleme gözetildiğinde genel düzenleme hükmünün İİK 89. maddesini işlevsiz bırakacak biçimde uygulanamayacağı da açıktır.
+Yukarıda değinilen hususlar çerçevesinde somut olaya bakıldığında; Davacı ile davalı arasında bir akdi ilişkisi sözkonusu değildir. Her ne kadar takip çeke dayalı ise de, eldeki uyuşmazlığın kambiyo hukukundan kaynaklanmadığı sabittir. Bu durumda uyuşmazlığın çözümünün genel mahkemelerin görevi kapsamında kaldığı sonucuna ulaşılmakla, usul ekonomisi gereği ve emsal YHGK ... esas, ... karar sayılı ilamı doğrultusunda tensiben Mahkememizin görevsizliğine, dosyanın görevli Bakırköy Asiye Hukuk Mahkemesine gönderilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur. (İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi 2020/18 Esas - 2020/71 Karar, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi 2023/1110 Esas - 2023/1087 Karar, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi 2023/1051 Esas - 2023/1125 Karar, yine Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi 2023/1770 Esas - 2023/1530 Karar)
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Davacının açtığı davada,mahkememizin görevli olmadığı anlaşılmakla; açılan davanın, HMK'nun 115/2.maddesi uyarınca aynı kanunun 114/1-(c) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden REDDİNE,mahkememizin GÖREVSİZLİĞİNE,
+2-Görevli Mahkemenin Bakırköy Asliye Hukuk Mahkemesi OLDUĞUNA,
+3-HMK 20. Maddesi gereğince süresi içerisinde kanun yoluna başvurulmayarak kesinleşmesi halinde iki hafta içinde mahkememize müracaat ile dosyanın görevli mahkemeye GÖNDERİLMESİNE, başvurulmaması halinde davanın açılmamış sayılmasına,
+4-Mahkememizce verilen görevsizlik kararının kesinleşmesinden sonra dava yetkili ve görevli mahkemede devam edilmemesi ve talep halinde yargılama giderlerinin değerlendirilerek HMK'nun 331/2. maddesi gereğince bir karar verileceğinin İHTARATINA,
+5-Harç ve masrafların görevli mahkemede nazara ALINMASINA,
+6-Tedbir talebinin görevli mahkemece değerlendirilmesine,
+Dair, 6100 sayılı HMK'nun 342 ve 345. maddeleri gereğince karşı tarafın sayısı kadar örnek eklenmek suretiyle tebliğden itibaren 2 haftalık süre içerisinde mahkememize verilecek dilekçe ile ilgili İstinaf Dairesi nezdinde istinaf yolu açık olmak üzere verilen karar davacı ve davalı vekilinin yüzünde açıkça okunup, usulen anlatıldı. 03/10/2023
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
