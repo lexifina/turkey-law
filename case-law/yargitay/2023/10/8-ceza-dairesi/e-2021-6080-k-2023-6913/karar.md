@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2021/6080 E. , 2023/6913 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/12 (E) ve 2016/244 (K)
+SUÇ : Sahte banka veya kredi kartı üretmek ve kullanmak
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Şile Asliye Ceza Mahkemesi'nin 07.04.2016 tarihli kararının, sanık tarafından temyiz üzerine yapılan ön inceleme neticesinde;
+Sahte banka veya kredi kartı üretmek ve kullanmak suçlarının mağduru muhatap banka olup iddianamede belirtilen banka kartlarının HSBC'ye ait olması karşısında, suçtan zarar görme ihtimali bulunan ve duruşmadan da haberdar edilmeyen adı geçen bankanın yokluğunda verilen hükmün tebliğ edildiğine ilişkin herhangi bir belgeye rastlanmadığından, varsa dosyasına konulması, aksi halde gerekçeli kararın ve Dairemizin tevdii ilamının 5271 sayılı Ceza Muhakemesi Kanunu'nun 34 üncü maddesinin ikinci fıkrasında belirtilen başvurabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak anılan bankaya tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip yeni temyiz sebepleri hakkında ek tebliğname düzenlendikten sonra dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.10.2023 tarihinde karar verildi.
