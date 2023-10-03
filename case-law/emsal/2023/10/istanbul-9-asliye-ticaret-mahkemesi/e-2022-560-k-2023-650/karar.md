@@ -1,0 +1,45 @@
+T.C.
+İSTANBUL
+9. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2022/560 Esas
+KARAR NO:2023/650
+
+DAVA:6361 Sayılı Finansal Kiralama, Faktöring Ve Finansman Şirketleri Kanunundan Kaynaklanan (Finansal Kiralamaya Konu Malın İadesi)
+DAVA TARİHİ:17/08/2022
+KARAR TARİHİ:03/10/2023
+
+Taraflar arasında görülen davanın mahkememizde yapılan açık yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkili Banka tarafından tanınan kredi limiti çerçevesinde imzalanan Finansal Kiralama Sözleşmelerine (FKS) dayanarak, FKS ve eki belgelerde yazılı mallar 1 Adet "..." MARKA, "... ..." MODEL, "2022" MODEL YILI, "..." SERİ NOLU, "..." MAL/HİZMET KODLU OTOMATİK KUMAŞ SERME MAKİNASI
+3 Adet "..." MARKA, "... ... II 629-10" MODEL, "2022" MODEL YILI, "...-...-..." SERİ NOLU,"..." MAL/HİZMET KODLU 10" DİK KESİM MOTORU/MAKİNASI ve 6 Adet "..." MARKA, "..." MODEL, "2021" MODEL YILI, "..." , "..." , "..." , "..." , "..." , "..."SERİ NOLU, "...-A" MAL/HİZMET KODLU SANAYİ TİPİ DİKİŞ MAKİNALARI davalıya kiralandığını, davalı, gerek FKS gereğince ödenmesi gereken kira bedellerini gerekse de diğer sözleşmeler/ilişkiler gereğince ödenmesi gereken borçlarını ödemede temerrüde düştüğünü, kira bedellerinin süresinde ödenmemesi üzerine; 6361 Sayılı Finansal Kiralama, Faktoring Ve Finansman Şirketleri Kanunu uyarınca , ödenmeyen kira bedellerinin yine Finansal Kiralama, Faktoring Ve Finansman Şirketleri Kanunu gereğince yasal süresi içinde ödenmesi ve finansal kiralama konusu taşınırların Finansal Kiralama, Faktoring Ve Finansman Şirketleri Kanunu’nun 33. maddesi gereği müvekkili banka’ya teslimi için davalı’ya ihtarname keşide edildiğini, temerrüde düşülen borçlar bugüne kadar ödenmediği gibi Finansal Kiralama, Faktoring Ve Finansman Şirketleri Kanunu ve FKS gereği mülkiyeti müvekkili bankaya ait olduğu finansal kiralama konusu mallar da müvekkili bankaya teslim edilmediğini, kira bedellerinin ihtarnameye rağmen süresinde ödenmemesi nedeni ile FKS sona erdiğini, Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu başta olmak üzere ilgili kanun ve sözleşmelerin diğer hükümlerine aykırılıklar nedeni ile de FKS sona erdiğini, davalı yedinde bulunan ve mülkiyeti müvekkili bankaya ait olduğu tartışmasız olan FKS konusu malların iade edilmesi için ihtiyatî tedbir isteminde bulunulduğunu ve teminatsız olarak malların tedbiren müvekkili bankaya teslimine karar verildiğini, verilen tedbir kararı gereği T.C. .... İcra Müdürlüğü 2022/... Esas sayılı dosyadan yazılan talimat gereği ... İcra Müdürlüğü 2022/... Talimat sayılı dosyadan 15/08/2022 tarihinde davalının ticaret sicile kayıtlı "... Merkez Mahallesi, Prof. Dr. ... Caddesi, No:11/21, .../.." adresine gidildiğini ancak finansal kiralama konusu mallara rastlanılmadığını, davalının kira bedellerini yasa ve sözleşme gereği ve üstelik keşide edilen ihtarnameye rağmen zamanında ve halen dahi ödemediğini, yasa ve sözleşme hükümlerine aykırı diğer eylem ve işlemleri nedeni ile sona eren sözleşmelerin feshinin tespiti ve finansal kiralama konusu malların iadesine karar verilmesini, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesi talebi ile dava ettikleri anlaşıldı.
+Davalı tarafın cevap dilekçesi sunmadığı görüldü.
+DELİL VE GEREKÇE
+Davacı tarafından sunulan finansal kiralama sözleşmesi, ihtarname, fatura, malın teslimine ilişkin belgeler celp edilip incelenmiş ve tüm deliller toplanmıştır.
+Dava, 6361 sayılı Finansal Kiralama, Faktoring, Finansman ve Tasarruf Finansman Şirketleri Kanunu'nun 31-33 maddesi hükümlerine dayalı olarak açılmış olup, finansal kiralama konusu malların davalı kiracıdan alınarak, davacı kiralayana verilmesi istemine ilişkin olup, davacı tarafından finansal kiralama konusu olan makinelerin aynen iadesi talep edilmiştir.
+Taraflar arasında, 15/03/2022 tarih ve ... sayılı Finansal Kiralama Sözleşmesi ve 14/04/2022 tarih ve ... sayılı Finansal Kiralama Ek/Tadil Sözleşmesi, 15/03/2022 tarih ve ... sayılı Finansal Kiralama Sözleşmesi ve 14/04/2022 tarih ve ...-...-... sayılı Finansal Kiralama Ek/Tadil Sözleşmesi, 15/03/2022 tarih ve ...-...-... sayılı Finansal Kiralama Sözleşmesi ve 14/04/2022 tarih ve ... sayılı Finansal Kiralama Ek/Tadil Sözleşmesi, akdedildiği, sözleşmelerde yazılı malların kiralayan davacı tarafından, kiracı davalıya teslim edildiği anlaşılmıştır.
+Finansal Kiralama konusu mal, 6361 sayılı yasanın 23. Maddesi gereğince, kiralayan şirketin mülkiyetindedir. Kiracı, sözleşme süresinde finansal kiralama konusu malın zilyedi olup; malı sözleşmede öngörülen şart ve hükümlere göre özenle kullanmak zorundadır.
+Davacı tarafından, ... 32. Noterliği’nin 02/06/2022 tarih ve ... yevmiye numaralı ihtarnamesi ile davalıya, finansal kiralama sözleşmelerinden kaynaklanan kiraların ödenmesi ve mal ve ekipmanların tesliminin ihtar edildiği, .... Asliye Ticaret Mahkemesinin 11.08.2022 tarihli, 2022/... D.iş - 2022/... K. sayılı kararı ile sözleşmeye ve davaya konu taşınır mal ve ekipmanlarının tedbiren davalıdan alınarak davacıya teslimine karar verildiği anlaşılmıştır.
+Mahkememizce toplanan tüm deliller birlikte değerlendirildiğinde; 15/03/2022 tarih ve ... sayılı Finansal Kiralama Sözleşmesi ve 14/04/2022 tarih ve ... sayılı Finansal Kiralama Ek/Tadil Sözleşmesi, 15/03/2022 tarih ve ... sayılı Finansal Kiralama Sözleşmesi ve 14/04/2022 tarih ve ...-...-... sayılı Finansal Kiralama Ek/Tadil Sözleşmesi, 15/03/2022 tarih ve ...-...-... sayılı Finansal Kiralama Sözleşmesi ve 14/04/2022 tarih ve ... sayılı Finansal Kiralama Ek/Tadil Sözleşmesi, akdedildiği, sözleşmeye konu mal ve ekipmanların davalıya teslim edildiği, davalı tarafın ödeme planına göre kira borçlarını vadelerinde ödemediği ve temerrüde düştüğü, ... 32. Noterliği’nin 02/06/2022 tarih ve ... yevmiye numaralı ihtarnamesi ile borçların 60 gün içinde ödenmesi ve ödenmediği takdirde sözleşmelerin feshedileceğinin davalıya ihtar edildiği, kira borcunun tamamının ödenmediği, sözleşmenin fesih şartlarının gerçekleştiği ve bu mal ve ekipmanların davacıya yediemin olarak teslimi için, .... Asliye Ticaret Mahkemesinin 11.08.2022 tarihli, 2022/... D.iş - 2022/... K. sayılı kararı ile, ihtiyati tedbir kararı verildiği, dava konusu mal ve ekipmanların aynen iadesi koşullarının oluştuğu anlaşıldığından, 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunun 31. ve 32. maddeleri gereğince finansal kiralama konusu mal ve ekipmanların davalıdan alınarak davacıya aynen iadesine, dava konusu mal ve ekipmanlarla ile ilgili .... Asliye Ticaret Mahkemesinin 11.08.2022 tarihli, 2022/... D.iş - 2022/... K. sayılı kararı ile verilen ihtiyati tedbir kararının, karar kesinleşinceye kadar devamına karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M :Yukarıda açıklanan nedenlerle;
+1-Davacının davasının kabulü ile,
+A)15/03/2022 Tarih Ve ... Sayılı Finansal Kiralama Sözleşmesi Ve 14/04/2022 Tarih Ve ... Sayılı Finansal Kiralama Ek/Tadil Sözleşmesine Konu;
+1 Adet "..." MARKA, "... ..." MODEL, "2022" MODEL YILI, "..." SERİ NOLU, "..." MAL/HİZMET KODLU OTOMATİK KUMAŞ SERME MAKİNASININ
+B)15/03/2022 Tarih Ve ... Sayılı Finansal Kiralama Sözleşmesi Ve 14/04/2022 Tarih Ve ... Sayılı Finansal Kiralama Ek/Tadil Sözleşmesine Konu;
+3 Adet "..." MARKA, "..." MODEL, "2022" MODEL YILI, "..." SERİ NOLU, "..." MAL/HİZMET KODLU 10" DİK KESİM MOTORU/MAKİNALARININ
+C)15/03/2022 Tarih Ve ...-...-... Sayılı Finansal Kiralama Sözleşmesi Ve 14/04/2022 Tarih Ve ... Sayılı Finansal Kiralama Ek/Tadil Sözleşmesine Konu;
+6 Adet "..." MARKA, ".../.../.../.../..." MODEL, "2021" MODEL YILI, "..." , "..." , "..." , "..." , "..." , "..."SERİ NOLU, "...-A" MAL/HİZMET KODLU SANAYİ TİPİ DİKİŞ MAKİNALARININ
+davalıdan alınarak davacıya aynen iadesine,
+2-Dava konusu makinalarla ile ilgili ....Asliye Ticaret Mahkemesinin 11/08/2022 tarih, 2022/... D. İş., 2022/... K. sayılı kararı ile verilen ihtiyati tedbirin kararının, karar kesinleşinceye kadar devamına,
+3-Alınması gereken 49.150,59 TL karar ve ilam harcından, 170,78 TL peşin harç+179,90 TL tamamlama harcı+11.937,48 TL ek tamamlama harcının mahsubu ile bakiye 36.862,43 TL harcın davalıdan alınarak hazineye irad kaydına,
+4-Davacı tarafından başlangıçta yatırılan 80,70 TL başvurma harcı+170,78 TL peşin harç+179,90 tamamlama harcı+11.937,48 TL ek tamamlama harcı toplamı olan 12.368,86 TL'nin davalıdan alınarak davacıya verilmesine,
+5-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 106.733,19-TL. vekalet ücretinin davalı taraftan alınarak davacı tarafa verilmesine,
+6-Davacı tarafından yapılan 251,00 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+7-Taraflarca yatırılan ve kullanılmayan gider avansının karar kesinleştiğinde ilgilisine iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda gerekçeli kararın tebliğ tarihinden itibaren iki hafta içerisinde mahkememize verilecek veya başka mahkeme aracılığı ile mahkememize gönderilecek bir dilekçe ile İstinaf kanun yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.03/10/2023
+
+Katip ...
+e-imzalıdır
+
+Hakim ....
+e-imzalıdır
