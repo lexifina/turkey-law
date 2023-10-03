@@ -1,0 +1,41 @@
+Danıştay 8. Daire Başkanlığı 2019/2507 E. , 2023/4323 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2019/2507
+Karar No : 2023/4323
+
+TEMYİZ EDEN (DAVALI) : … Valiliği
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACILAR) : 1- …
+2- …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı ... adına kayıtlı ... plaka sayılı aracın, 2918 sayılı Karayolları Trafik Kanunu'nun Ek 2/3 maddesi uyarınca 60 gün süreyle trafikten men edilmesine ilişkin … tarih ve … sayılı işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; 2918 sayılı Kanun'un Ek 2.maddesine 31/05/2012 tarihli değişiklikle eklenen üçüncü fıkranın düzenlenme amacının, korsan taşımacılığın engellenmesi olduğu, olayda ise, işlem tarihi itibariyle tespit edilen toplu ulaşım için belediyeden alınmış izin belgesinin bulunmadığı ancak ... plaka sayılı aracın ruhsatına işlendiği üzere "ticari minübüs" kullanım amaçlı olduğu ve 21.07.2015-21.07.2016 tarihleri arasında geçerli minibüs çalışma ruhsatnamesi bulunduğu görüldüğünden, anılan Kanunun Ek 2. maddesinin üçüncü fıkrası kapsamında ilgili belediyeden izin ve ruhsat almaksızın ticari bir taşımacılık yapıldığından bahsedilemeyeceği, diğer yandan; İstanbul Büyükşehir Belediyesi sınırları içerisinde çalışan ticari minübüse ilişkin uygulanacak müeyyide, İstanbul Büyükşehir Belediyesi (M) ve (TM) Seri Plakalı ve Hatlı Ticari Minibüs Yönergesinde belirlenmiş olup, davacı hakkında anılan Yönergede belirlenen yaptırımların uygulanmasının da mümkün olduğu, bu durumda; minibüs çalışma ruhsatnamesiyle toplu taşıma faaliyeti gösteren ... plaka sayılı aracın 2918 sayılı Kanun'un Ek 2.maddesinin üçüncü fıkrası kapsamında bulunmadığından, aksi yorumla tesis edilen dava konusu trafikten men işleminde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu, ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, dava konusu işlemde hukuka aykırılık bulunmadığı, kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacılar tarafından, savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'NIN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle,
+1. Temyiz isteminin reddine,
+2. … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, posta gideri avansından artan tutarın Mahkeme tarafından iadesine,
+4. 2577 sayılı Kanunun 50. maddesi uyarınca onama kararının taraflara tebliğini ve bir örneğinin de belirtilen Bölge İdare Mahkemesine gönderilmesini teminen dosyanın İdare Mahkemesine gönderilmesine,
+5. Kesin olarak, 03/10/2023 tarihinde oybirliği ile karar verildi.
