@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2023/689 Esas
+KARAR NO:2023/848
+DAVA:Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ: 28/08/2023
+KARAR TARİHİ: 04/10/2023
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; müvekkiline ait ------ plakalı aracın -------- plakalı aracın sebep olduğu 10.04.2023 tarihli kaza nedeniyle hasarlandığını, kazada karşı tarafın %100 kusurlu olduğunu, --------plakalı müvekkiline ait araçta mezkur kaza nedeniyle hasar bedeli, değer kaybı ve hak mahrumiyeti meydana geldiğini, hasarlı parçaların bilirkişi incelemesi ile tespit edilip %100 kusurlu hareketiyle araçta hasar meydana getiren davalıdan tanzim edilmesi gerektiğini, müvekkiline ait aracın tamirde kaldığı süre zarfında kullanamaması nedeni ile uğramış olduğu zararın bilirkişi marifeti ile hesaplanarak davalı yandan tahsil edilmesi gerektiğini beyanla müvekkiline ait araçta meydana gelen kusuru oranına göre şimdilik 100,00-TL Hasar Bedeli, 100,00-TL Reel Değer Kaybı, 100,00- TL Hak Mahrumiyeti Bedelinin kaza tarihinden itibaren işleyecek mevduata uygulanan en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+
+DELİLLERİN İNCELENMESİ VE GEREKÇE;
+Dava; trafik kazasına bağlı araç hasar ve değer kaybı bedeli ile aracın kullanılamamasından kaynaklanan zararların tahsili istemine ilişkindir.
+6100 sayılı HMK’nın 2. maddesinin 1.fıkrası gereğince malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça Asliye Hukuk Mahkemesidir. Yine 2.maddenin 2.fıkrası uyarınca HMK’da ve diğer kanunlarda aksine düzenleme bulunmadıkça, Asliye Hukuk Mahkemesi diğer dava ve işler bakımından da görevlidir. Göreve ilişkin bu genel düzenlemeler yanında bazı kanunlarda belirli kişiler arasında çıkan uyuşmazlıklara veya belli bir çeşit uyuşmazlıklara bakmak üzere kurulmuş özel olarak görevli mahkemeler de belirlenmiştir. Bu anlamda uyuşmazlıkla ilgili olması bakımından 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde ticari davalar ve ticari nitelikteki çekişmesiz işlerin Ticaret Mahkemesi'nin görev alanına girdiği düzenlenmiştir.
+Ticari davalar TTK’nın 4/1.maddesinde tanımlanmıştır. Ticari davalar, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır.Bir davanın Asliye Ticaret Mahkemesi'nin görev alanında bulunduğunun kabul edilebilmesi için, davanın ya mutlak ticari dava olması, ya nispi ticari dava olması, yada bir tarafın ticari işletmesi ile ilgili olup kanun gereği ticari dava olarak kabul edilen bir dava olması zorunludur. TTK'nın 19.maddesi kapsamında ticari iş karinesinin uygulandığı durumlarda dava kendiliğinden ticari dava haline dönüşmeyecektir. Asıl olan bir davanın genel mahkemelerde görülmesidir. Yani bir özel mahkemede bakılacağına dair özel bir kanun hükmü bulunmayan her dava genel mahkemelerde görülür. Özel mahkemeler istisnai niteliktedir.Somut olayda; yargılama konusu uyuşmazlığın, doğrudan Türk Ticaret Kanunu kapsamında düzenlenen bir husustan doğmadığı, hal böyle olunca da davanın, TTK'nın 4.maddesi kapsamında mutlak ticari dava olmadığı, davacı tacir olmakla birlikte aracın hususi araç olduğu, bu durumda TTK'nın 4/1.maddesi kapsamında nispi ticari davadan da söz edilemeyeceği, anlaşılmakla uyuşmazlığın Asliye Hukuk Mahkemelerinde görülmesi gerektiği sonuç ve kanaatine varılarak göreve yönelik dava şartı yokluğundan davanın usulden reddine karar verilmesi gerekmiş ve ---------Asliye Hukuk Mahkemesince verilen görevsizlik kararı dikkate alınarak aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:
+1-6100 sayılı HMK.nun 114 maddesi, 1. fıkrası (c) bendi, 115 /1-2 maddeleri gereğince göreve ilişkin dava şartı yokluğu nedeni ile DAVANIN USULDEN REDDİNE,
+2-Mahkememizin GÖREVSİZLİĞİNE,
+3-Görevli mahkemenin----------Asliye Hukuk Mahkemesi olduğunun TESPİTİNE,
+4-6100 sayılı HMK 21/c maddesi gereğince; Görevsizlik kararının istinaf edilmeksizin kesinleşmesi halinde, Mahkememizle---------Asliye Hukuk Mahkemesi arasında olumsuz görev uyuşmazlığı doğacağından, o takdirde re'sen merci tayini için dosyanın ilgili----------gönderilmesine,
+5-Harç ve yargılama giderleri ile vekalet ücretinin görevli mahkeme tarafından değerlendirilmesine,
+Dair, davacı vekilinin yüzüne karşı gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içinde ----- Adliye Mahkemesi nezdinde İstinaf kanun yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.04/10/2023
