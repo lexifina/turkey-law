@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2023/5786 E. , 2023/4468 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/5786
+Karar No : 2023/4468
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+Davacı … vekili Av. … tarafından; … Polis Meslek Yüksek Okulunda öğrenim gören müvekkilinin, 03/04/2023 günlü Emniyet Genel Müdürü onayı ile tesis edilen eğitim kurumundan çıkarma cezasıyla cezalandırılmasına ilişkin işlemin iptali istemiyle Emniyet Genel Müdürlüğüne karşı açılan davada; Ankara 10. İdare Mahkemesince; dava konusu eğitim kurumundan çıkarma işleminin Samsun 19 Mayıs Polis Meslek Yüksekokulu Müdürlüğü Öğrenci Disiplin Kurulu tarafından tesis edilmesi nedeniyle davanın görüm ve çözümünde yetkili mahkemenin 2577 sayıl Kanun'un 32. maddesinin 1. fıkrası uyarınca, işlemi tesis eden yer mahkemesi yani Samsun 19 Mayıs Polis Meslek Yüksekokulu'nun bulunduğu yer olan Samsun İdare Mahkemelerinin yetkili olduğu yolunda verilen 22/06/2023 günlü, E:2023/1165, K:2023/1368 sayılı kararı ile Samsun 2. İdare Mahkemesince; dava konusu eğitimden çıkarma işleminin Genel Müdürün onayı ile kesinleşmesi nedeniyle, davanın görüm ve çözümünde yetkili mahkemenin 2577 sayıl Kanun'un 32. maddesinin 1. fıkrası uyarınca, işlemi tesis eden yer mahkemesi yani Emniyet Genel Müdürlüğünün bulunduğu yer olan Ankara İdare Mahkemelerinin yetkili olduğu yolunda verilen 14/07/2023 günlü, E:2023/804, K:2023/834 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinde; "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmüne yer verilmiştir.
+Dava dosyasının incelenmesinden, … Polis Meslek Yüksek Okulunda öğrenim gören davacının, 03/04/2023 günlü eğitim kurumundan çıkarma cezasıyla cezalandırılmasına ilişkin işlemin iptali istemiyle bakılmakta olan davanın açıldığı, eğitim kurumunda çıkarma işleminin ise Polis Akademisi Öğrenci Disiplin Yönetmeliği'nin 16. maddesinin 5. fıkrasında uyarınca " Başkanın önerisi, Genel Müdürün onayı ile kesinleştiği" anlaşılmaktadır.
+Bu durumda, yukarıda anılan kanun hükmü uyarınca uyuşmazlığın görüm ve çözümünde, eğitim kurumundan çıkarma işlemini tesis eden Emniyet Genel Müdürlüğünün bulunduğu Ankara ilinin idari yargı yetkisi yönünden bağlı olduğu Ankara İdare Mahkemelerinin yetkili olduğu sonucuna varılmaktadır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 10. İdare Mahkemesine gönderilmesine, kararın Samsun 2. İdare Mahkemesine ve taraflara bildirilmesine, 04/10/2023 tarihinde oybirliğiyle karar verildi.
