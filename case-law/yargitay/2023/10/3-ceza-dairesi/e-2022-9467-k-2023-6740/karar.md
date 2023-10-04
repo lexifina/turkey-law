@@ -1,0 +1,46 @@
+3. Ceza Dairesi 2022/9467 E. , 2023/6740 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/444 E., 2020/748 K.
+SUÇ : Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık müdafiinin silahlı terör örgütü üyeliğine ilişkin, katılan ... Bakanlığının dolandırıcılık ve
+resmi belgede sahtecilik suçlarına ilişkin istinaf başvurularının esastan reddi, katılan ...
+Bakanlığı'nın silahlı terör örgütü üyeliğine ilişkin istinaf talebinin reddi.
+TEBLİĞNAME GÖRÜŞÜ : İade-Ret-Onama
+
+İlk Derece Mahkemesince silahlı terör örgütüne üye olma, resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından kurulan hükümlerin katılan kurum ile sanık müdafii tarafından temyiz edilmesiyle yapılan ön inceleme neticesinde;
+a) Sanık hakkında silahlı terör örgütüne üye suçundan, İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından katılan kurum vekilinin istinaf başvurusunun 5271 ... Ceza Muhakemesi Kanunu’nun 279 uncu maddesinin birinci fıkrasının (b) bendi uyarınca “başvuranın buna ... bulunmadığının anlaşılması” nedeniyle reddine karar verildiği, bahse konu kararın; 5271 ... Kanun’un 279 uncu maddesinin birinci fıkrasının son cümlesi uyarınca itiraz yoluna tabi olduğu ve itiraz merciince de bu hususta bir karar verildiği anlaşılmakla, hükmün temyiz incelemesine konu olmadığı belirlenmiştir.
+b) Resmi belgede sahtecilik suçu yönünden, katılan ...’nın suçtan zarar gören sıfatının, 5271 ... Kanun’un 237 nci maddesinin birinci fıkrası uyarıca mezkûr suçlardan açılan kamu davalarına katılma hakkının ve aynı Kanun’un 260 ıncı maddesinin birinci fıkrası gereği bu suçlardan kurulan hükümleri temyize hak ve yetkisinin bulunmadığı dikkate alındığında, 5271 ... Kanun’un 298 inci maddesinin birinci fıkrası uyarınca hükmü temyize hak ve yetkisinin olmadığı belirlenmiştir.
+c) Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan İlk Derece Mahkemesince verilen beraat kararına yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliği karşısında;
+5271 ... Kanun’un 286 ncı maddesinin ikinci fıkrasının (g) bendinde yer verilen; “On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak (…) istinaf başvurusunun esastan reddine dair kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, hükmün temyizinin mümkün olmadığı belirlenmiştir.
+
+d) İlk Derece Mahkemesince silahlı terör örgütüne üye olma suçundan verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 ... Kanun'un 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği sanık müdafiinin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmiştir.
+I. HUKUKÎ SÜREÇ
+1. Ankara 2. Ağır Ceza Mahkemesinin, 27.12.2018 tarihli ve 2018/331 Esas, 2018/1690 ... Kararı ile sanığın silahlı terör örgütüne üye olmak suçundan, 5237 ... ... Ceza Kanunu’nun (5237 ... Kanun) 314 üncü maddesinin ikinci fıkrası, 3713 ... Terörle Mücadele Kanunu'nun (3713 ... Kanun) 5 inci maddesinin birinci fıkrası ve 5237 ... Kanun'un 62 nci, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları, 58 inci maddesinin dokuzuncu fıkraları ile 63 üncü maddesi uyarınca mahkumiyetine karar verilmiştir.
+2. Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesinin, 22.09.2020 tarihli ve 2019/444 Esas, 2020/748 ... Kararı ile sanık hakkında İlk Derece Mahkemesince silahlı terör örgütüne üye olma, resmi belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından kurulan hükümlere yönelik sanık müdafiinin silahlı terör örgütü üyeliğine ilişkin, katılan ...'nın dolandırıcılık ve resmi belgede sahtecilik suçlarına ilişkin istinaf başvurularının esastan reddine, katılan ...'nın silahlı terör örgütü üyeliğine ilişkin istinaf talebinin reddine karar verilmiştir.
+3. Yargıtay Cumhuriyet Başsavcılığı tarafından, katılan vekilinin silahlı terör örgütüne üye olma suçundan yaptığı temyiz başvurusu yönünden iade, resmi belgede sahtecilik suçundan yaptığı temyiz başvurusu yönünden ret, katılan vekilinin dolandırıcılık suçundan ve sanık müdafiinin silahlı terör örgütüne üye olma suçlarından yaptıkları temyiz başvuruları yönünden onama görüşünü içeren Tebliğname eklenerek dava dosyası Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle;
+1. Sanığın cezalandırılmasına ... delil bulunmadığına,
+2. Sanığın üzerine atılı suçun maddi ve manevi unsurlarının oluşmadığına,
+3. Kararın yeterli gerekçeyi içermediğine,
+4. Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+BDDK'nın 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 ... Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanığın örgütle bağlantısını gösteren bir delil olarak kabul edilmesi mümkün görülmekle,
+Sanık hakkında maddi gerçeğin ve suç kastının kuşkuya yer bırakmayacak biçimde ortaya konulması ve savunmanın denetlenmesini teminen, hesap açma tarihinden itibaren Bank ... hesap dökümlerinin tamamına ilişkin olarak uzman bilirkişi marifeti ile inceleme yaptırılıp örgüt liderinin talimatı doğrultusunda bankacılık işlemi yapılıp yapılmadığı hususunda denetime elverişli ve dosya kapsamına uygun rapor alınması, UYAP'ta bulunan örgütlü suçlar bilgi havuzunda sanık hakkında başkaca bir beyan yahut delil bulunup bulunmadığı araştırılarak bulunması halinde ifade tutanakları ile istinaf aşamasında geldiği anlaşılan ... İnce beyanının 5271 ... Kanun'un 217 nci maddesi uyarınca duruşmada okunup tartışılması, tespit halinde beyan sahiplerinin ... İnce birlikte tanık sıfatıyla, doğrudan aleni duruşmada sanığın huzurunda veya 5271 ... Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181 inci maddesinin birinci fıkrasında öngörülen usule riayet edilmek suretiyle istinabe yoluyla dinlenmelerinden sonra tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve yetersiz gerekçe ile yazılı şekilde mahkumiyet hükmü kurulması hukuka aykırı bulunmuştur.
+V. KARAR
+A. ... Vekilinin Silahlı Terör Örgütüne Üye Olmak Suçu Yönünden Kurulan Hükme Yönelik Temyiz İstemi Yönünden;
+Ön inceleme bölümünde açıklanan nedenle, temyiz incelemesine yer olmadığına, dava dosyasının, Tebliğnameye uygun olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+B. ... Vekilinin Resmi Belgede Sahtecilik ve Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık Suçlarından Verilen Hükümlere Yönelik Temyiz İstemleri Yönünden;
+Ön inceleme bölümünde açıklanan nedenlerle ... vekilinin temyiz istemlerinin 5271 ... Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye kısmî uygun olarak, oy birliğiyle REDDİNE,
+C. Sanık Müdafiinin Silahlı Terör Örgütüne Üye Olma Suçundan Kurulan Hükme Yönelik Temyiz İstemi Yönünden;
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesinin, 22.09.2020 tarihli ve 2019/444 Esas, 2020/748 ... Kararının, 5271 ... Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 ... Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Ankara 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+04.10.2023 tarihinde karar verildi.
