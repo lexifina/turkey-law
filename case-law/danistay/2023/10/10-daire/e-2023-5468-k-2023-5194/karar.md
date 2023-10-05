@@ -1,0 +1,36 @@
+Danıştay 10. Daire Başkanlığı 2023/5468 E. , 2023/5194 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2023/5468
+Karar No : 2023/5194
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Valiliği
+VEKİLİ : Av. ...
+
+İSTEMİN_ÖZETİ : ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+SAVUNMANIN_ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin incelenmeksizin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, gereği görüşüldü:
+Dava; Hakkâri ili, Çukurca ilçesi, ... köyünde ikamet etmekteyken yaşanan terör olayları nedeniyle köyünü boşaltmak durumunda kalan ve köyün boşaltılması sebebiyle 5233 sayılı Kanun uyarınca yaptığı başvuru sonucu, sulhname imzalanmak suretiyle 2006 yılına kadar oluşan zararları karşılanan davacı tarafından, halen köyüne geri dönemediğinden bahisle 2006 yılı ve sonrasında oluşan zararlarının (2006, 2007,2008, 2009, 2010, 2011, 2012, 2013 ve 2014 yıllarına ilişkin) 5233 sayılı Kanun kapsamında karşılanması istemiyle yaptığı başvurunun reddine ilişkin Hakkari Valiliği 3 No'lu Zarar Tespit Komisyonu Başkanlığının ... tarih ve ... sayılı işleminin iptali istemiyle açılmıştır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 46. maddesinde, Danıştay dava daireleri ile idare ve vergi mahkemelerinin nihai kararlarına karşı, tebliğ tarihini izleyen otuz gün içinde Danıştayda temyiz yoluna başvurulabileceği; 49. maddesi, 5. fıkrasında ise, kararların kısmen onanması ve kısmen bozulması hallerinde kesinleşen kısmın Danıştay kararında belirtileceği kurala bağlanmıştır.
+Yargılama hukuku kurallarına göre, kanun yoluna başvuranın, aleyhine kanun yoluna başvurduğu kararın bozulmasını talep etmesinde korunması gereken hukuki menfaatinin bulunması zorunludur.
+Dava dosyasının incelenmesinden, davacı tarafından 2006, 2007,2008, 2009, 2010, 2011, 2012, 2013 ve 2014 yıllarına ilişkin zararlarının 5233 sayılı Kanun kapsamında karşılanması istemiyle yaptığı başvurunun reddi işleminin iptali istemiyle bakılan davanın açıldığı, ... İdare Mahkemesince davanın reddi yolunda verilen ... tarih ve E:... , K:... sayılı kararın Danıştay (Kapatılan) Onbeşinci Dairesi'nin 24/01/2018 tarih ve E:2016/3682, K:2018/730 sayılı kararıyla, davacının talebi doğrultusunda (2007-2014 yıllarına ilişkin) zararının tespiti ve tazmini gerekirken, talebin reddine ilişkin işlemde ve davanın reddi yolunda verilen kararda hukuki isabet bulunmadığı gerekçesiyle bozulmasına karar verildiği, bu karara karşı yapılan karar düzeltme başvurusu sonucunda Dairemizin 21/09/2022 tarih ve E:2019/3893, K:2022/4024 sayılı kararıyla davacının karar düzeltme isteminin kabulüyle temyize konu Danıştay (Kapatılan) Onbeşinci Dairesi kararı kaldırılarak, davanın reddine ilişkin Mahkeme kararının, dava konusu işlemin, davacının devam eden zararları yönünden idareye başvuru yaptığı 30/06/2014 tarihinden geriye doğru bir yıllık süreyi aşan (30/06/2013 tarihinden önceki) dönemlere ilişkin isteminin reddine yönelik kısmı bakımından onanmasına, dava konusu işlemin, davacının idareye başvuru yaptığı 30/06/2014 tarihinden geriye doğru bir yıllık süreye ilişkin isteminin reddine yönelik kısmı bakımından bozulmasına kesin olarak karar verildiği, anılan karar sonrasında Mahkemece, 30/06/2013 tarihinden önceki döneme ilişkin, başka bir ifadeyle Dairemiz kararıyla kesinleşen kısma yönelik bir hüküm kurulmayıp sadece bozulan kısım yönünden (30/06/2014 tarihinden geriye doğru bir yıllık süreye ilişkin kısım) dava dosyası incelenerek bu kısma yönelik olarak temyiz istemine konu edilen dava konusu işlemin iptali yolunda karar verildiği görülmektedir.
+Bu haliyle, Dairemizin karar düzeltme aşamasındaki kararıyla, Mahkeme kararının davacının 30/06/2013 tarihinden önceki döneme ilişkin isteminin reddine yönelik kısmı hukuka uygun bulunarak onandığı ve sonuç olarak anılan döneme ilişkin istemin reddine yönelik kısmın kesinleştiği, ancak davacı tarafından dosyaya sunulan temyiz dilekçesi incelendiğinde, davanın kısmen reddinin hukuka uygun olmadığının, tamamı yönünden kabulü yolunda karar verilmesi gerektiğinin ileri sürüldüğü, dolayısıyla iddiaların kesinleşen kısma yönelik olduğu anlaşılmaktadır.
+Bu durumda, davacının 30/06/2013 tarihinden önceki dönemlere ilişkin isteminin reddi yolunda verilen Mahkeme kararının Dairemizin karar düzeltme aşamasında bu kısma yönelik verdiği onama kararıyla kesinleştiği, 30/06/2013-30/06/2014 tarihleri arasındaki 1 yıllık süre yönünden kararın bozulduğu, nitekim İdare Mahkemesince de bozulan bu kısım hakkında hüküm kurularak bu kısma yönelik dava konusu işlemin iptaline karar verildiği dikkate alındığında; davacı tarafından kesinleşen kısma yönelik (30/06/2013 tarihinden önceki dönem) hukuka aykırılık iddialarında bulunulduğu anlaşıldığından temyiz isteminin esasının incelenmesine olanak bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davacının TEMYİZ İSTEMİNİN İNCELENMEKSİZİN REDDİNE,
+2. Temyiz yargılama giderlerinin istemde bulunan üzerinde bırakılmasına,
+3. Dosyanın ... İdare Mahkemesine gönderilmesine,
+4. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesi, 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 (on beş) gün içinde karar düzeltme yolu açık olmak üzere, 05/10/2023 tarihinde oy birliğiyle karar verildi.
