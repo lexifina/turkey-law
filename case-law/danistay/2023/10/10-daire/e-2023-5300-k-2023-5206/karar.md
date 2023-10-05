@@ -1,0 +1,36 @@
+Danıştay 10. Daire Başkanlığı 2023/5300 E. , 2023/5206 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2023/5300
+Karar No : 2023/5206
+
+KARARIN DÜZELTİLMESİNİ
+İSTEYEN (DAVALI) : ... Valiliği
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACILAR) : 1- ...
+2- ...
+3- ...
+4- ...
+5- ...
+6- ...
+7- ...
+8- ...
+VEKİLİ : Av. ...
+
+İSTEMİN_ÖZETİ : Danıştay Onuncu Dairesince verilen 05/04/2023 tarih ve E:2022/3783, K:2023/1751 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 54. maddesi uyarınca düzeltilmesine karar verilmesi istenilmektedir.
+
+SAVUNMANIN_ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : ...
+DÜŞÜNCESİ : Karar düzeltme isteminin süre aşımı yönünden reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra gereği görüşüldü:
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 8. maddesinde, bu Kanun'da belirtilen sürelerin, tebliğ, yayın veya ilan tarihini izleyen günden itibaren işlemeye başlayacağı, tatil günlerinin sürelere dahil olduğu, şu kadar ki, sürenin son günü tatil gününe rastlarsa, sürenin tatil gününü izleyen çalışma gününün bitimine kadar uzayacağı belirtilmiş; Geçici 8. maddesi uyarınca uyuşmazlığa uygulanması gereken 54. maddesi, 1. fıkrasında ise, Danıştay dava daireleri ile İdare veya Vergi Dava Daireleri Kurullarının temyiz üzerine verdikleri kararlar ile bölge idare mahkemelerinin itiraz üzerine verdikleri kararlar hakkında, bir defaya mahsus olmak üzere kararın tebliğ tarihini izleyen on beş gün içinde taraflarca kararın düzeltilmesinin istenebileceği hükmü yer almıştır.
+Dosyanın incelenmesinden; Danıştay Onuncu Dairesince verilen 05/04/2023 tarih ve E:2022/3783, K:2023/1751 sayılı kararın, davalı idareye 18/06/2023 tarihinde mevzuata uygun olarak tebliğ edildiği, karar düzeltme başvuru dilekçesinin ise bu tarihten itibaren on beş günlük karar düzeltme süresi geçirildikten sonra 04/07/2023 tarihinde kayda girdiği anlaşılmaktadır.
+Bu durumda; 18/06/2023 tarihinde tebliğ edilen karara karşı, tebliğ tarihini izleyen on beş gün içinde ve en geç 03/07/2023 tarihinde karar düzeltme başvurusunda bulunulması gerekirken, 04/07/2023 tarihinde yapılan karar düzeltme başvurusunun süre aşımı nedeniyle esasının incelenmesine hukuken olanak bulunmamaktadır.
+Bu nedenle davalı idarenin kararın düzeltilmesi isteminin süre aşımı nedeniyle reddine, karar düzeltme yargılama giderlerinin istemde bulunan üzerinde bırakılmasına, artan posta ücretinin iadesine, 05/10/2023 tarihinde oy birliğiyle kesin olarak karar verildi.
