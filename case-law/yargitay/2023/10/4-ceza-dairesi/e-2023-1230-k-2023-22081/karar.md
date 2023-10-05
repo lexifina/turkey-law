@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2023/1230 E. , 2023/22081 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/957 E., 2022/895 K.
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Bölge Adliye Mahkemesi kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Hakaret suçundan kurulan mahkumiyet hükmüne yönelik olarak sanığın istinaf talebinin süresinden sonra gerçekleştirildiği gerekçesiyle İlk Derece Mahkemesince başvurunun reddine dair ek karar verildiği, sanığın söz konusu karara karşı istinaf isteminde bulunması üzerine ek kararın usul ve yasaya uygun olduğu gerekçesiyle Bölge Adliye Mahkemesince verilen kararın 5271 sayılı Ceza Muhakemesi Usulü Kanunu'nun (5271 sayılı Kanun) 276 ncı maddesinin ikinci fıkrasına göre kesin nitelikte olup bu tarihte olağan kanun yollarının tüketildiği anlaşılmakla, dava dosyasının, Tebliğname'ye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca Kayseri 10. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+05.10.2023 tarihinde karar verildi.
