@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+ESAS NO: 2023/2918
+KARAR NO: 2023/2878
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 12. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 06/06/2023
+NUMARASI: 2021/801 E - 2023/473 K
+DAVANIN KONUSU: İtirazın İptali
+KARAR TARİHİ: 06/10/2023
+Yukarıda tarafları ve konusu yazılı bulunan dava ile ilgili olarak, ilk derece mahkemesince verilen kararın istinaf edilmesi sebebiyle , dava dosyası üzerinde yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili, dava dilekçesinde özetle; davalı borçlular ....A.Ş, Aydın ... ve ... ... abone numarası ile müvekkili şirket abonesi olduklarını, davalıların işyerine sağlanan enerji bedeline karşılık olan 14.06.2012 ve 27.09.2013 son ödeme tarihli faturalarının bedellerini ödemediklerini, bu nedenle fatura bedellerinin tahsili amacıyla İstanbul .... İcra Müdürlüğü'nün ... esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, borçluların 11.12.2017 tarihli dilekçe ile icra takibine kötü niyetli olarak itiraz ettiklerini, açıklanan nedenlerle; İstanbul .... İcra Müdürlüğü'nün ... esas sayılı dosyası ile yapılan takibe yönelik davalı borçlunun haksız ve yersiz itirazının iptali ile asıl alacağa uygulanacak %16,80 yıllık, 6183 sayılı yasa gereği değişecek oranlar üzerinden gecikme zammı, iş bu gecikme faizi tutarına işleyecek %18 KDV ile birlikte takibin devamına, davalının %20'den az olmamak üğzere tazminata mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davalıya tahmiline karar verilmesini talep ve dava etmiştir.İlk derece mahkemesince; "1-Davanın KISMEN KABULÜ ile İstanbul .... İcra Müdürlüğü'nün ... Esas sayılı dosyasına yapılan itirazın kısmen iptali ile takibin 4.910,84 TL asıl alacak, 1.842,78 TL işlemiş faiz ve 331,70 TL işlemiş faizin KDV’si olmak üzere toplam 7.085,32 TL üzerinden davalı ... Anonim Şirketi bakımından devamına,2-Davalılar ... ve ... bakımından davanın REDDİNE," kararı verilmiştir.Söz konusu kararı davacı vekili istinaf etmiştir. Dava dosyası istinaf incelemesi için Dairemize gönderilmiş ise de, 12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunununda Bazı Değişiklikler Yapılmasına Dair 6763 sayılı yasa ile, HMK 341. madde 2. fıkrasında "Miktar veya değeri üçbin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Ancak manevi tazminat davalarında verilen kararlara karşı miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir" şeklinde yapılan yasa değişikliği 02/12/2016 tarihinde yürürlüğe girmiştir. Karar tarihi itibarıyla, kesinlik sınırı ise 17.830,00-TL'dir.Somut uyuşmazlıkta, davacı tarafından istinaf edilen davanın değeri 3.422,56-TL olup, hükmedilen miktar 7.085,32-TL olup karar tarihinde taraflar yönünden miktar itibarıyla karar kesindir. Bu itibarla, istinaf konusu kararın HMK 341. ve 346. maddelerine göre kesin olması sebebiyle, davacı istinaf dilekçesinin HMK 341, 346 ve 352/1-b maddeleri uyarınca reddine karar verilmesi gerekmiştir.
+K A R A R: Yukarıda açıklanan nedenlerle; Davacının istinaf dilekçesinin, HMK 341, 346 ve 352/1-b maddeleri uyarınca karar kesinlik sınırı altında kaldığından reddine,Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine, İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine,Dair, dosya üzerinden yapılan inceleme sonunda HMK 362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 06/10/2023
