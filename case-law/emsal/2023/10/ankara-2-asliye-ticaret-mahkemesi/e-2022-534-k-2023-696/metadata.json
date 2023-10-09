@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/534",
+  "karar_no": "2023/696",
+  "decision_date": "2023-10-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=972909100",
+  "source_id": "972909100",
+  "source_sha256": "8cc2da617abbc5da894d96b08bf0e62a94f72169e00960181d031913c6b48047",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:972909100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
