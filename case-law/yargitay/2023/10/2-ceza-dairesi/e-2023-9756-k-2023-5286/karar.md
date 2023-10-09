@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/9756 E. , 2023/5286 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/223 E., 2020/121 K.
+
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Ret, temyiz isteminin reddi
+
+İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesinin, 30.09.2020 tarihli ve 2020/223 Esas, 2020/121 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+I.Konut Dokunulmazlığın İhlâli Suçundan Kurulan Hüküm Yönünden
+Sanık hakkında, Gaziosmanpaşa 17. Asliye Ceza Mahkemesinin, 17.09.2019 tarihli ve 2018/376 Esas, 2019/378 Karar sayılı kararı ile konut dokunulmazlığının ihlâli suçundan, 5237 sayılı Türk Ceza Kanunu’nun 116/1. maddesi uyarınca kurulan 1 yıl hapis cezası ile mahkûmiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-a. maddesinde yer verilen;“İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, 5271 sayılı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname'ye uygun olarak REDDİNE,
+II. Hırsızlık Suçundan Kurulan Hüküm Yönünden
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 10.10.2019 tarihli ve 2019/9.MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanığın yokluğunda verilen ve 13.01.2021 tarihinde usûlüne uygun şekilde tebliğ edilen karara karşı, 5271 sayılı Kanun'un 291. maddesinde belirlenen kanunî süre içerisinde 21.01.2021 tarihli, temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu; ancak aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanığın temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname'ye uygun olarak, REDDİNE, dava dosyasının, aynı Kanun'un 304. maddesi uyarınca Gaziosmanpaşa 17. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.10.2023 tarihinde oy birliğiyle karar verildi.
