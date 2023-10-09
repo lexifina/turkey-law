@@ -1,0 +1,20 @@
+12. Hukuk Dairesi 2023/6205 E. , 2023/5781 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Temyiz incelemesinin duruşmalı yapılmasına işin ivediliği ve niteliği nedeniyle 5311 Sayılı Kanunla değişik İİK'nin 366. maddesi hükmü uygun bulunmadığından bu yöndeki isteğin oybirliği ile reddine karar verildikten sonra işin esası incelendi:
+1-Temyiz başvurusunun yapılmamış sayılmasına ilişkin ek kararın incelenmesinde;
+Yargıtay Hukuk Genel Kurulu’nun 2010/19-286 Esas - 2010/330 Karar sayılı kararında bir muhtıranın geçerli olması için gereken özellikler belirtilmiştir. Buna göre;
+Temyiz harç ve giderlerinin eksik ödendiğinin anlaşılması halinde muhtıra gönderilerek kararı veren Hâkim veya Mahkeme Başkanı tarafından yedi günlük kesin süre içinde harç ve giderin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432. maddenin son fıkrası hükmü kıyasen uygulanır.
+Hâkim veya Mahkeme Başkanı tarafından “temyiz harç ve giderlerinin tamamlanması için bir haftalık kesin süre” verilmesi ve ayrıca yazılı olarak “aksi halde temyizden vazgeçmiş sayılacağı hususunun bildirilmesi gerekmektedir.
+Bu nedenle muhtırada Hâkim veya Mahkeme Başkanı’nın sicili ve imzası bulunmalıdır. Muhtıra Hâkim veya Mahkeme Başkanı tarafından imzalanmadan verilmişse, dolayısıyla da Hâkim tarafından usulünce düzenlenmiş muhtıra yoksa geçerli bir bildirimin yapıldığından söz etmeye de olanak yoktur.
+Mahkeme Yazı İşleri Müdürü’nün veya Kalem personelinin temyiz harcı veya giderinin tamamlanması için temyiz edene süre vermesi veya tebligat zarfı üzerine ihtar/uyarı şeklinde yazılan ve Hâkim imzası taşımayan muhtıra usule aykırıdır, Mahkeme Yazı İşleri Müdürünün veya Kalem personelinin vermiş olduğu süre ya da tebligat zarfı üzerine ihtar/uyarı şeklinde yazılan ve Hâkim imzası taşımayan muhtıra üzerine temyiz harcını veya giderini ödememiş olan taraf, temyiz talebinden vazgeçmiş sayılamaz.
+Yargıtay’ın kararlılık kazanmış uygulamasına göre, muhtırada yapılması gereken işlemin ne olduğu açıkça ve ilgili tarafın yanılmasına neden olmayacak biçimde gösterilmeli; bu açıdan ikmal edilecek harç ya da giderin miktarı ve yatırılma merci ve ESAS NO : 2023/6205
+
+süresi, bunun yapılmamasının sonuçları net biçimde açıklanmalıdır. Örneğin, “dosyaya yatırılması” şeklindeki ifade tarafın yanılmasına neden olabileceğinden, bu ifadeyi taşıyan muhtıra geçersiz olacaktır (HGK 2014/9-1743 E. 2017/372 K.)
+Somut olayda, mahkemece şikayetçi borçlu vekiline gönderilen ve 21.05.2023 tarihinde tebliğ edilen muhtırada eksik harcın yatırılma merci açıklanmadığından muhtıra geçersizdir.
+Anılan sebeple, borçlu vekili tarafından 21.06.2023 tarihinde temyiz harçlarının yatırıldığı anlaşılmakla, muhtıra tebliğine rağmen temyiz harçlarının süresinde yatırılmamış olması sebebi ile borçlunun temyiz başvurusunun yapılmamış sayılmasına dair Bölge Adliye Mahkemesinin ek kararının oy birliğiyle KALDIRILMASINA karar verilerek, asıl kararın temyiz incelemesine geçildi:
+2-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 269,85 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 09.10.2023 tarihinde oy birliğiyle karar verildi.
+
+...
