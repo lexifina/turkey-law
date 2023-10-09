@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2023/2314",
+  "karar_no": "2023/1417",
+  "decision_date": "2023-10-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=940635800",
+  "source_id": "940635800",
+  "source_sha256": "1d8ed62355271a8ffe7d6776144f9a87ae23c6a2ba3a63db9b8d1cd1c3fa9207",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:940635800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
