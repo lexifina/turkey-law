@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/659",
+  "karar_no": "2023/516",
+  "decision_date": "2023-10-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=959452900",
+  "source_id": "959452900",
+  "source_sha256": "8f9c60cd6e4f78553c35668ee6d8e9e894ea373bc23527f14369609f052d6606",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:959452900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
