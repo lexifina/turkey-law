@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2022/13826 E. , 2023/5912 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı/alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İpoteğin paraya çevrilmesi yoluyla ilamlı takipte, borçlunun icra mahkemesine yaptığı başvuruda; alacaklıya ödeme yaptığını, herhangi bir borcu bulunmadığını ileri sürerek icranın geri bırakılmasını talep ettiği, İlk Derece Mahkemesince; şikayetin reddine karar verildiği, borçlunun istinaf başvurusu üzerine, Bölge Adliye Mahkemesince; İlk Derece Mahkemesi kararının kaldırılmasına, şikayetin kabulü ile icra takibinin iptaline karar verildiği, kararın alacaklı tarafından temyiz edildiği anlaşılmıştır.
+Somut olayda; borçluya muacceliyet ihtarının tebliğ edilmediğine ilişkin Bölge Adliye Mahkemesinin gerekçesi isabetli olmakla birlikte icra emrinin iptali ile yetinilmesi gerekirken anılan karar ile Ürgüp İcra Müdürlüğünün 2022/272 Esas sayılı dosyasındaki takibin iptaline karar verilmesi bozmayı gerektirir ise de; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Bölge Adliye Mahkemesi kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 08.11.2022 tarih ve 2022/1525 E. 2022/1699 K. sayılı kararının hüküm bölümünün ikinci fıkrasının 2. bendinde yer alan “...Takibin İPTALİNE” sözcüklerinin karar metninden çıkarılmasına, yerine "... takipte İCRA EMRİNİN İPTALİNE..." sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca ONANMASINA, karar düzeltilerek onandığından harç alınmasına yer olmadığına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 10.10.2023 tarihinde oy birliğiyle karar verildi.
+
+...
