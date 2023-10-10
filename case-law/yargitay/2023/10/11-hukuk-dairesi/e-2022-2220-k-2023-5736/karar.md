@@ -1,0 +1,59 @@
+11. Hukuk Dairesi 2022/2220 E. , 2023/5736 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Taraflar arasındaki haksız rekabetin tespiti, önlenmesi, sonuçlarının ortadan kaldırılması davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince, davalı vekilinin başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, esas hakkında yeniden hüküm tesis edilmek suretiyle davanın reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin İngiltere merkezli medikal ürünlerin imalatını yapan bir firma olduğunu, müvekkilinin dava konusu olan medikal cihazlarda kullanılan filtrasyon ürününü, marka, tasarım ve patent haklarını kapsayacak ulusal ve uluslararası şekilde tescil ettirdiğini, müvekkiline ait medikal ürünün davalı tarafından markasız ya da markalı olarak izni ve bilgisi olmadan üretildiği, satıldığı, ihraç edildiği ve diğer yollarla ticari hayata sürüldüğünün tespit edildiğini, davalıların belirtilen eylemlerinin marka, patent ve endüstriyel tasarıma tecavüz teşkil ve haksız rekabet teşkil ettiğini ileri sürerek markaya, endüstriyel tasarıma ve patente tecavüzün tespitine, giderilmesine, son verilmesine ve hükmün ilanına karar verilmesini talep etmiş, replik dilekçesinde; huzurdaki davanın esas itibarıyla bir haksız rekabet davası olduğunu, davalı eylemlerinin 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 55 inci maddesinin birinci fıkrasının (a) bendinin dördüncü alt bendinde belirtilen haksız rekabet fillini teşkil ettiğini ileri sürerek talepleri doğrultusunda davanın kabulüne karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davacı yanın Ülkemizde herhangi bir sınai hak tescili bulunmadığını, bu nedenle ülkesellik prensibi gereğince yurt dışında tescilli olan sınai haklarına dayalı olarak Ülkemizde talepte bulunamayacağını, müvekkiline ait ürünlerin davacı ürünlerinin kopyası olmadığı gibi müvekkilinin kendisi adına tescilli 2008/31329 sayılı "Medbar" ibareli marka tahtında üretim yaptığını, davacıya ait patentin patent verilebilirlik şartlarını taşımadığını savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacı yanın davalının ürettiğini bildirdiği ve dış ambalajında davalı yanın ünvan ve markasının yer aldığı ürünü ve kendi ürününü dosyaya ibraz ettiği, davalı yanın ise bu ürünün kendilerine ait olmadığını beyan ettiği, kendilerinin ürettiği üründen numune sunmaları istendiğinde numune olmadığını beyan ettiği, davalının bazı dilekçelerinde ürünü inkar ettiği bazı dilekçelerinde kısa bir süre üretip sonrasında vazgeçtiklerini beyan ettiği ve bu çelişkili durumun yargılama boyunca devam ettiği, bilirkişi incelemesine sunulan ve davalıya ait olduğu iddia olunan ürüne ait ambalajın oldukça net olup, davaya konu ürün gaita testi amaçlı bir ürün olmakla, piyasada aynı amaçlı olarak üretilen ürünlerin benzer veya farklı şekillerde üretildiği, genel anlamda bir tüp ve tüp içindeki aparattan oluşan bu ürün bazında farklı renk ve boyutta ürünler olduğunun anlaşıldığı ancak davalı yanca üretilen ürünün her anlamda davacının ürünü ile birebir benzer olduğu, bu üretim şeklinin tıbbi ürünün zorunlu unsurları olarak nitelendirilemeyeceği, tasarımının haksız rekabete yol açacak kadar ayniyet taşıdığı gerekçesiyle davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı vekili istinaf dilekçesinde özetle; davacı tarafın talebinin "marka, endüstriyel tasarım ve patent haklarına tecavüz fiillerinin tespiti, giderilmesi" olduğunun gözden kaçırıldığını, talep sonucu kısmında "haksız rekabet" ile ilgili herhangi bir talebin olmadığını, dava dilekçesinin ıslah da edilmediğini, davacı yanın haksız rekabete ilişkin bir talebi olmadığı halde yazılı şekilde karar verilmesinin taleple bağlılık ilkesine aykırı olduğunu, müvekkili şirketin söz konusu ürünü kendi markası olan "Medbar" ibaresi altında, dürüstçe ve hiç kimsenin malı, iş ürünü, faaliyeti veya işi ile iltibas yaratmadan, kısa bir süre deneme amaçlı olarak ürettiğini, ürün görselleri incelendiğinde, söz konusu ürünlerin ucunun kalem gibi sivri silindir şeklinde tüplerden oluştuğunu, ürünlerin büyük ölçüde benzerlik taşıdığının görüldüğünü, hatta internet tarayıcısına "parasite concentrator" yazılarak arama yapıldığında çok benzer tasarımlara sahip yüzlerce ürün görülebildiğini, bunun sebebinin tıbbi ürünlerin insan anatomisine ve teknik gereklere uyum sağlaması için belli şekillerde üretilmesi olduğunu, ortada haksız rekabet fiili ve iltbas tehlikesinin de olmadığını, kullanıcıların ise, medikal ürünleri sıklıkla kullanan, tıbbi tanı ve tedavi uygulamalarında uzmanlığı bulunan hekim, hemşire, hasta bakıcı gibi hastane, sağlık merkezi ve laboratuvar çalışanları olduğunun açık olduğunu belirterek İlk Derece Mahkemesi kararının kaldırılmasını istemiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davalının taleple bağlılık ilkesine aykırı davranıldığına ilişkin istinaf itirazının yerinde olmadığı ancak tescilsiz tasarımların haksız rekabet hükümleri çerçevesinde korunabilmesinin ancak ve ancak mutlak manada yenilik ve ayırt edicilik niteliğinin bulunması, onu üreten işletmeyle bütünlük arz ederek aynen bir marka gibi işletmesel kökene işaret edecek derecede yüksek bir ayırt edicilik düzeyine ulaşması ve onunla özdeşleşmesi, öte yandan taklidini üretenlerce, işletmesel kökenleri itibariyle tasarıma konu malların işletmesel kökenlerinin karıştırılmasına yol açacak tedbirlerin alınmaması, diğer bir anlatımla hedef tüketici kitlesinin bakış açısına göre, orijinal ve taklit malların aynı veya aralarında idari, ekonomik ya da işletmesel bağ bulunan işletmelerce üretilmiş olabileceği hususunda karıştırılma ihtimaline yol açılması halinde söz konusu olabileceği, bunun dışında, orijinal tescilli tasarımlar için bile her beş yılda bir yenilenmek koşuluyla yirmi beş yıllık koruma sağlandığı ve sürenin sonunda tasarım hakkının topluma intikal edeceği kabul edildiği halde, haksız rekabet hükümlerinden ve emeğin korunması ilkesinden hareketle sırf orijinal olmasından dolayı tescilsiz tasarımlara daha fazla hak bahşedildiğinin de iddia edilemeyeceği, somut uyuşmazlıkta olduğu gibi, ilk defa yurt dışında kamuya sunulmuş, belli bir süre sonra Türkiye'de ticarete konu edilmiş ve tescile dayalı koruma tercihinde de bulunulmamış tasarımlar yönünden, tasarıma konu malların bir başkasınca üretilmiş ve piyasaya sunulmuş olması halinde, sadece tasarımın orijinal, davacı ile özdeşleşmiş ve büyük emek ve çabalarla tanıtılmış olması, bu davranışın haksız rekabet olarak nitelendirilmesine yeterli olmayıp, ayrıca onu üreten işletmeler arasında, ortalama tüketici kitlesi nezdinde karıştırılma ihtimaline de yol açılması gerektiği, (Yargıtay 11. Hukuk Dairesinin 22.04.2021 tarih 2021/89 E., 2021/3954 K. sayılı kararı) bilirkişi heyeti tarafından düzenlenen raporda; piyasada aynı amaçlı olarak üretilen ürünlerin benzer veya farklı şekillerde üretildiği, genel anlamda bir tüp ve tüp içindeki aparattan oluşan bu ürün bazında farklı renk ve boyutta ürünler olduğu, davalı tarafından üretilen ürünle davacı ürünü arasında her anlamda çok yakın derecede bir benzerlik olduğu belirtilmekte ise de davaya konu ürünün şeklinin özellikle davacı şirket ile özdeşleştiğine ve bu şekilde tanındığına dair bir neden görülmediği, özellikle davalı tarafından taklit edildiği ileri sürülen ürünün hastanelerde parazit testi yapılması amaçlı olup tıbbi ürün olması nedeniyle steril ambalaj içerisinde satışa sunulduğu, steril ambalaj dışında da davalının işletmesi olan Medbar-Parakon Tube ibaresinin belirgin bir şekilde yazılı olduğu, ambalajın içindeki ürünün renk ve ebatlar açısından çok benzer olmasının (örneğin tüp içindeki gözenek sayılarının) davalının eyleminin haksız rekabet teşkil ettiğine yeterli görülmediği, dünyada farklı firmalarca üretilen bir ürün olması nedeniyle davaya konu ürün formunun sağlık sektöründe kullanılan harcı alem bir form haline geldiği, bu nedenle davaya konu ürün formu ile ilgili davacının hak sahibi olmadığı, davalının ürün ambalajında işletmesine ilişkin ayırt edici unsurlara da yer verdiği, ürünün tüketicilere değil sağlık kuruluşlarına hitap ettiği gözönüne alındığında "ortalama tüketici nezdinde karıştırılma ihtimali" olmadığı, bahse konu ürünlerin davalı tarafından üretilmesinin haksız rekabet teşkil ettiğinin kabulünün mümkün görülmediği gerekçesiyle başvurunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, esas hakkında yeniden hüküm tesis edilmek suretiyle davanın reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; davaya konu ürünün yurt dışında müvekkili adına patent olarak tescil edildiğini, davalı yanın ürünüyle müvekkiline ait patent arasında ayniyet derecesinde benzerlik bulunduğunu, bilirkişi raporunda da belirtildiği üzere bu benzerliğin ürünün tıbbi bir ürün olmasından kaynaklanan teknik bir zorunluluk olmadığını, piyasada aynı amaca hizmet eden farklı şekillerde bir çok ürün bulunduğunu, davalının yargılama sürecindeki beyanlarının çelişki arz ettiğini zira davalı vekilinin bazı dilekçelerinde ürünü inkar ettiği, bazı dilekçelerinde ise kısa bir süre üretip sonrasında vazgeçtiklerini beyan ettiği, oysa müvekkilinin hem kendi ürününü hem de davalı tarafından üretilen ürünleri dosyaya sunduğunu, yapılan bilirkişi incelemesiyle, ürünlerin ayniyet derecesinde benzer olduğu tespit edilmesine rağmen davanın reddine karar verilmesinin doğru olmadığını belirterek kararın bozulmasını istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, davalıya ait ürünlerin, davacı adına yurt dışında tasarım ve patent olarak tescilli olmasına rağmen Ülkemizde tescil edilmeyen ürünlerle benzer olmadığı, buradan varılacak sonuca göre ise haksız rekabet teşkil edip etmediği noktalarında toplanmaktadır.
+
+2. İlgili Hukuk
+6100 sayılı Kanun'un 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, 6102 sayılı Kanun'un 55 inci maddesi.
+
+3. Değerlendirme
+1.Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun’un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2.Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeple;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+10.10.2023 tarihinde oy birliğiyle karar verildi.
