@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/9695 E. , 2023/9761 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/705 Esas, 2015/144 Karar
+SUÇLAR : 1163 sayılı Kooperatifler Kanunu'na (1163 sayılı Kanun) muhalefet, ihmali davranışla görevi kötüye kullanma, icrai davranışla görevi kötüye kullanma
+HÜKÜMLER : Mahkumiyet, beraat, davanın reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi, bozma
+
+Gebze 2. Asliye Ceza Mahkemesinin, 24.02.2015 tarihli ve 2013/705 Esas, 2015/144 sayılı Kararının katılan vekili ile sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+1163 sayılı Kooperatifler Kanunu'nun Ek 2 nci maddesinin ikinci fıkrası gereğince ilgili bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunma hakkına sahip olduğu, bu itibarla 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 234 üncü maddesinin birinci fıkrasının (b) bendi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Sınırlı Sorumlu ... Evleri Konut Yapı Kooperatifinin dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanun'un 260 ıncı maddesinin birinci fıkrasına göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen bakanlığın ve kooperatifin duruşmadan haberdar edildiklerine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün ilgili bakanlığa ve adı geçen kooperatife bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesi, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesi sonrasında iade edilmek üzere esası incelenmeyen dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 11.10.2023 tarihinde karar verildi.
