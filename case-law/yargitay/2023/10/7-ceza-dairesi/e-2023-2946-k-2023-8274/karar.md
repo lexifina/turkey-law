@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2023/2946 E. , 2023/8274 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/1360 E., 2021/1122 K.
+ŞİKÂYETÇİ : Gümrük İdaresi
+SUÇTAN ZARAR GÖREN : Tarım ve Orman Bakanlığı
+
+Sanık hakkında kanun iadesi üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği sanık ve kamu davasından haberdar edilmemiş ise de katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Tarım ve Orman Bakanlığı'nın hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. GEREKÇE
+Sanık hakkında her ne kadar 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na (5607 sayılı Kanun) muhalefet suçundan dolayı kamu davası açılmış ise de, suç tarihi ve ele geçen eşyanın niteliği nazara
+
+alındığında sanığın eyleminin 4733 sayılı Tütün, Tütün Mamulleri ve Alkol Piyasasının Düzenlenmesine Dair Kanun'a (4733 sayılı Kanun) muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tarım ve Orman Bakanlığı (kapatılan Tütün ve Alkol Piyasası Düzenleme Kurumu) olduğu belirlenmekle, Mahkemece sanık hakkında 28.04.2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın suçtan zarar gören Tarım ve Orman Bakanlığı'na tebliğ edilmeden 05.05.2011 tarihinde kesinleştirildiği, sanığın denetim süresi içerisinde 21.10.2011 tarihinde işlediği yeni bir suç nedeniyle hükmün açıklanmasına karar verildiği, hükmün sanık tarafından temyizi üzerine Yargıtay Cumhuriyet Başsavcılığında bulunan dava dosyasının 7242 sayılı Ceza ve Güvenlik Tebdirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un (7242 sayılı Kanun) 63 üncü maddesi uyarınca mahkemesine iade edildiği ve yeniden yapılan yargılama neticesinde incelemeye esas işbu hükmün kurulduğu, hükmün açıklanmasının geri bırakılmasına ilişkin 28.04.2011 tarihli hükme yönelik suçtan zarar gören Tarım ve Orman Bakanlığının itiraz hakkının bulunduğu, ancak söz konusu karar anılan kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresinin de başlamadığı, kesinleşmemiş karara dayanarak sanık hakkında açıklanması geri bırakılan hükmün açıklanmasına karar verilerek yazılı şekilde hüküm tesisi kanuna aykırı ise de, sanığın yargılama konusu eylemi için, 4733 sayılı Kanun'un 8 inci maddesinin dördüncü fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü ve anılan Kanun'un 67 nci maddesinin ikinci fıkrasının (a) bendi uyarınca sanığın 28.04.2011 tarihli zamanaşımı süresini kesen son işlem olan savunmasından itibaren, hüküm tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle Bursa 1. Asliye Ceza Mahkemesinin, 28.09.2021 tarihli ve 2020/1360 Esas, 2021/1122 Karar sayılı kararına yönelik sanık ve suçtan zarar gören Tarım ve Orman Bakanlığı vekilinin temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE, ele geçen kaçak eşyanın 5607 sayılı Kanun'un 13 üncü maddesinin birinci fıkrası delaletiyle 5237 sayılı Kanun'un 54 üncü maddesinin dördüncü fıkrası uyarınca MÜSADERESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+12.10.2023 tarihinde karar verildi.
