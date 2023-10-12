@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+13. HUKUK DAİRESİ
+DOSYA NO: 2023/1552 Esas
+KARAR NO: 2023/1504 Karar
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 14. ASLİYE TİCARET MAHKEMESİ
+NUMARASI: 2021/421 Esas - 2023/354 Karar
+TARİHİ: 04/05/2023
+DAVA TÜRÜ: Genel Kurul Kararının İptali İstemli
+KARAR TARİHİ: 12/10/2023
+İstanbul 14. Asliye Ticaret Mahkemesi'nin 04/05/2023 tarih ve 2021/421 Esas - 2023/354 Karar sayılı kararına karşı, davacı vekili tarafından istinaf kanun yoluna başvurulduğu ve dosyanın istinaf incelemesi için dairemize gönderilmiş olduğu anlaşılmakla dosya incelendi. GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili tarafından 28/09/2023 tarihinde dairemize gönderilen e imzalı dilekçe ile, dava konusu iddia ve taleplerden, kayıtsız ve şartsız olarak feragat edildiği beyan edilerek, feragat beyanımız doğrultusunda karar verilmesi talep edilmiştir. Dosyanın incelenmesinde davadan feragat beyanı sunan davacı vekili Av....'nın, dosyaya mübrez Beyoğlu ... Noterliği'nin 27/12/2019 tarih ... yevmiye nolu vekaletnamesinde "davadan ve kanun yollarından feragat etmeye" yetkili olduğu görülmüştür. HMK'nın 307. maddesi ile feragat düzenlenmiş olup feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir. Feragat davayı sona erdiren taraf işlemlerinden olup hüküm ifade etmesi karşı tarafın ve mahkemenin muvafakatine de bağlı değildir. Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir. Bu nedenle istinaf aşamasında davadan feragat edilmesi mümkündür. Davacının karar verildikten sonra, istinaf incelemesi aşamasında davadan feragat etmiş olması nedeniyle, ilk derece mahkemesi kararının HMK'nın 310/2 maddesi uyarınca kaldırılmasına ve feragat nedeniyle davanın reddine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İstinaf incelemesine konu;İstanbul 14. Asliye Ticaret Mahkemesi'nin 04/05/2023 tarih ve 2021/421 Esas - 2023/354 Karar sayılı kararının davadan feragat nedeniyle HMK'nın 310/2 maddesi uyarınca KALDIRILMASINA, Dairemizce yeniden hüküm kurulmak suretiyle;Davanın FERAGAT NEDENİYLE REDDİNE, İLK DERECE YÖNÜNDEN: 3-Dairemiz karar tarihi itibariyle alınması gereken 269,85 TL harçtan davacı tarafından dava açılırken peşin olarak yatırılan 59,30.TL harcın mahsubu ile bakiye 210,55-TL'nin davacıdan tahsili ile hazineye gelir kaydına,4-Davacı tarafından sarf edilen yargılama giderlerinin davacı üzerinde bırakılmasına, 5-Davalı tarafından sarf edilen yargılama gideri bulunmadığından bu hususta bir karar verilmesine yer olmadığına, 6-Davalı kendisini davada vekil ile temsil ettirdiğinden dairemiz karar tarihinde yürürlükte bulunan 2023/ 2024 yılı AAÜT uyarınca takdir olunan 17.900,00-TL maktu vekalet ücretinin davacıdan tahsili ile davalıya verilmesine, 7-Kullanılmayan gider avansı varsa karar kesinleştiğinde ve talep halinde avansı yatıran tarafa iadesine,
+İSTİNAF YÖNÜNDEN: 8-İstinaf eden tarafından yatırılan istinaf kanun yoluna başvurma harcının hazineye gelir kaydına, 9-İstinaf eden tarafından yatırılan istinaf karar harcının karar kesinleştiğinde ve talep halinde yatıran taraflara iadesine, 10-İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, 11-Artan gider avansı varsa, karar kesinleştiğinde ve talep halinde avansı yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda HMK'nın 361/1. maddesi gereğince kararın taraflara tebliğ tarihinden itibaren iki hafta içerisinde Yargıtay'da temyiz yolu açık olmak üzere 12/10/2023 tarihinde oy birliği ile karar verildi.
