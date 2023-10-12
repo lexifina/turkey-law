@@ -1,0 +1,54 @@
+T.C.
+İZMİR
+6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2022/1035 Esas
+KARAR NO : 2023/803
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 28/12/2022
+KARAR TARİHİ : 12/10/2023
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle: TTK 547. madde gereği işbu davada ihyası istenilen ... Teknik Makina Dış Ticaret Limited Şirketi unvanlı şirketin ticaret sicilinden terkin edilmeden önceki merkez adresi ... olduğunu, işbu şirketin ticaret sicilinden 02.08.2022 tarihli 2021/01 sayılı genel kurul kararı doğrultusunda silindiğini, bu hususun Ticaret Sicil Gazetesinin 13.09.2021 tarihli ve ... sayılı nüshasında yer alan ilan ile sabit olduğunu, müvekkili şirket yetkilisinin; ... Teknik Makina Dış Ticaret Limited Şirketi hakkında vergi incelemesinin başlaması sebebiyle incelemeye gerekçe olarak gösterilen idari işlemlere karşı yargı yoluna başvurulması ve vergi incelemesi sırasında şirketin haklarının korunması adına temsilinin asaleten ya da vekaleten sağlanması, yine vergi incelemesi sonunda cezai işlemlerin tesis edilmesi durumunda yargısal yollara başvurulması adına temsilinin asaleten ya da vekaleten sağlanması için işbu başvuruyu yapmak zorunda kaldığını, ihya talepli işbu dava şirketin kamusal denetim sürecinde ve sonrasında haklarının korunması adına temsilinin sağlanması için ikame edildiğini, ihyası istenilen şirketin ticaret sicilinde terkin edilmesi nedeniyle bu davada husumeti, sadece ticaret sicil müdürlüğüne yönelttiklerini, şirketin tasfiye/ek tasfiyesi için karar vererek şirketle ile ilgili işlemlerin yapılabilmesi için tasfiye memuru olarak müvekkilini atayarak tescil ve ilan edilmesini Mahkemeden talep etmek gerektiğini, vergi incelemesi sonrası oluşacak kamu borcunun tasfiyenin yeni hukukî ve mali durumuma göre yapılmasını gerekli ve zorunlu kıldığını, bu nedenlerle İzmir Ticaret Sicili Müdürlüğünün sicilinde kayıtlı ... Teknik Makina Dış Ticaret Limited Şirketi'nin tüzel kişiliğinin ihyasına karar verilmesini talep etmiştir.
+Davalı ... Müdürlüğü cevap dilekçesinde özetle: ... Teknik Makina Dış Ticaret Limited Şirketi'nin 19/06/2015
+tarihinde kuruluş ile Müdürlüğ/ tescil edildiği 21/12/2020 tarihli genel kurulu kararı ile
+tasfiyeye girdiğini, tasfiye memuru olarak ...'in seçildiğini, 02/08/2021 tarihli Genel
+Kurul kararı ile tasfiye işlemlerinin tamamlanması nedeni ile unvan ve işletme kaydının ticaret
+sicil memurluğunca silinmesine karar verildiğini ve 10/09/2021 tarihinde şirketin kapanışının sicile
+tescili yapılarak unvan ve işletme kaydının sicilden silindiğinin tespit edildiğini, şirketin tasfiyesinin kanuna uygun olarak gerçekleştirilmesi ve sona erdirilmesinden tasfiye memuru sorumlu bulunduğundan, sicil müdürlüğünün bu konuda herhangi bir tetkik
+mükellefiyeti bulunmadığını, dolayısıyla usulüne uygun tamamlanmamış bir tasfiyeden tasfiye memurunun sorumlu olduğunu, Müdürlüğün, davanın türü itibariyle yasal hasım konumunda olup, davanın açılmasına sebebiyet vermediğini, davanın TTK'nun 32. maddesine dayalı bir dava olmadığından, Müdürlük aleyhine harç, yargılama giderleri ve vekâlet ücretine
+hükmedilmemesi gerektiğini, bu nedenlerle Müdürlüğün davanın türü itibariyle yasal hasım konumunda olduğundan ve davanın açılmasına sebebiyet vermediğinden
+Müdürlük aleyhine yargılama gideri ve vekâlet ücretine hükmedilmemesine karar
+verilmesini talep etmiştir.
+İzmir Ticaret Sicil Müdürlüğünden ihyası istenilen şirketin sicil dosya örneği celp edilmiş incelemede;
+... Teknik Makina Dış Ticaret Limited Şirketi'nin 10/09/2021 tarihinde terkin olduğu belirlenmiştir.
+İzmir Vergi Dairesi Başkanlığı
+Karşıyaka Vergi Dairesi Müdürlüğü
+'nün 06/01/2023 tarihli cevabi yazısında ... Teknik Makina Dış Ticaret Ltd Şti'nin bilgisayar kayıtları tetkikinde; ödevli adına devam eden herhangi bir vergi incelemesinin bulunmadığının görüldüğü, sonuçlanan incelemeye istinaden vergi müfettişi tarafından düzenlenen 14/11/2022 tarihli vergi tekniği raporu, vergi suçu raporu ve vergi inceleme raporlarının gönderildiğinin bildirildiği, ayrıca ödevlinin 17/05/2019 tarihinde Ege Vergi Dairesinden Karşıyaka Vergi Dairesine nakil olarak geldiğinin bildirildiği;
+İzmir Vergi Dairesi Başkanlığı Ege Vergi Dairesi Müdürlüğü'nün 28/04/2023 tarihli cevabi yazısında ... Makina Dış Ticaret Ltd. Şti.'nin 20/11/2015 tarihinde Konak Vergi Dairesi Müdürlüğünden nakil geldiği, 17/05/2019 tarihinde Karşıyaka Vergi Dairesi Müdürlüğüne nakil gittiği bildirilerek ödevli kurum hakkında vergi müfettişi tarafından düzenlenen vergi tekniği raporu, vergi suçu raporlarının gönderildiğinin bildirildiği;
+İzmir Vergi Dairesi Başkanlığı Ege Vergi Dairesi Müdürlüğünün11/01/2023 tarihli cevabi yazısında ... Teknik Makina Dış Ticaret Ltd. Şti. adına 2016-2017-2018-2019 dönemleri için vergi incelemesinin tamamlandığı ve İzmir Vergi Kaçakçılığı Denetim Daire Başkanlığının 16/11/2022 tarih ... sayılı üst yazısı ile daireye intikal eden vergi müfettişi tarafından tanzim edilen 14/11/2022 tarih ve ... sayılı vergi tekniği raporu ve ... sayılı vergi inceleme raporları ve ... sayılı vergi suçu raporunun yazı ekinde gönderildiğinin bildirildiği;
+İzmir Vergi Dairesi Karşıyaka Vergi Dairesi Müdürlüğünün 02/05/2023 tarihli cevabi yazısında ödevli adına vergi müfettişi tarafından hazırlanan 14/11/2022 tarihli vergi tekniği raporu, vergi inceleme raporlarına göre şirket yetkilisi ... adına vergi ceza ihbarnamelerinin düzenlendiğinin bildirildiği anlaşılmıştır.
+Mahkememizce İzmir, Ege ve Karşıyaka Vergi Dairelerine ihyası talep edilen ... Teknik Makina Dış Tic. Ltd. Şti. adına vergi ceza ihbarnameleri düzenlenip düzenlenmediği hususunda yazı yazılmış, Ege Vergi Dairesi Müdürlüğünden gelen 19/09/2023 tarihli cevabi yazıda; adı geçen şirketin 20/11/2015 tarihinde Konak Vergi Dairesi Müdürlüğünden nakil geldiği, 17/05/2019 tarihinde Karşıyaka Vergi Dairesi Müdürlüğüne nakil gittiği, 30/12/2021 tarihinde tasfiyeye girdiği, 10/09/2021 tarihinde tasfiyesinin bittiği, 14/11/2022 tarihinde düzenlenen vergi inceleme raporlarına göre ceza dönemlerinde sorumlu olan ... adına vergi, ceza ve ihbarnamelerinin düzenlendiğinin bildirildiği;
+Karşıyaka Vergi Dairesi Müdürlüğünden gelen 26/09/2023 tarihli gelen cevabi yazıda; 3130610450 vergi kimlik numaralı ... Teknik Makina Dış Ticaret Limited Şirketi'nin tarh dosyası ve bilgisayar kayıtları tetkikinde; 17/05/2019 tarihinde "genel ve özel amaçlı diğer makine, cihaz ve aletlerin toptan ticareti (metal döküm için kalıplar, demir veya çelikten tanklar, variller, fıçılar, kutular ile tıpalar, şişe kapakları, vb. dahil)" faaliyetinden dolayı Ege Vergi Dairesinden nakil olarak geldiği; 10/09/2021 tarihinde Tasfiye Halinde terk olarak mükellefiyet kaydının kapatıldığı; şirket adına vergi müfettişi tarafından 14/11/2022 tarih ve ... sayılı Vergi Tekniği Raporu düzenlendiği; şirketin mükellefiyet
+kaydının kapalı olması ve ticaret sicil kaydının da terk olması nedeniyle söz konusu ...'ye istinaden
+düzenlenen vergi ceza ihbarnamelerinin şirket yetkilisi ... adına tanzim edildiği bildirilerek, şirket ve şirket yetkilisi adına düzenlenen vergi ceza ihbarnamelerinin yazı ekinde gönderildiğinin belirtildiği; yazı ekindeki 23/03/2021 tarihli 336,64 TL tutarlı, 23/03/2021 tarihli 233,62 TL ceza tutarlı, 17,77 TL tutarlı, 16/09/2021 onay tarihli 62,91 TL, 07/12/2021 onay tarihli 2.300,00 TL tutarlı, 17/12/2021 tarihli 51,02 TL tutarlı ihbarname fişlerinin ... Teknik Makina Dış Ticaret Ltd. Şti. adına düzenlendiği anlaşılmıştır.
+Dosyada toplanan deliller ve tüm dosya kapsamının değerlendirilmesinde; ... Teknik Makina Dış Ticaret Ltd. Şti.'nin 02/08/2022 tarihli 2021/01 sayılı genel kurul kararı doğrultusunda ticaret sicilden terkin edildiği, adı geçen şirket hakkında vergi incelemesinin başlaması sebebiyle adı geçen şirketin idari işlemlere karşı yargı yoluna başvurulması, vergi incelemesi sonunda şirketin haklarının korunması adına temsilinin sağlanması, vergi incelemesi sonunda cezai işlemlerin tesis edilmesi durumunda yargısal yollara başvurulması yönünde İzmir Ticaret Sicil Müdürlüğünde kayıtlı ... Teknik Makina Dış Tic. Ltd. Şti.'nin ihyasına karar verilmesi talepli olarak işbu davanın açıldığı, ihyası talep edilen şirketin İzmir Ticaret Sicil Müdürlüğü Merkez ... sicil nosunda kayıtlı olduğu ve 10/09/2021 tarihinde tasfiye sonu ticaret sicilden terkin olduğu, tasfiye memurunun davacı ... olduğu, adı geçen şirket hakkında vergi müfettişi tarafından 14/11/2022 tarihinde vergi tekniği raporu, vergi inceleme raporu ve vergi suçu raporları düzenlendiği, Karşıyaka Vergi Dairesi Müdürlüğünün 26/09/2023 tarihli cevabi yazısıyla ihyası talep edilen şirket ve şirket yetkilisi adına vergi ceza ihbarnamelerinin düzenlendiğinin bildirildiği, yazı ekinde gönderilen 23/03/2021 tarihli 336,64 TL tutarlı ihbarname fişi 23/03/2021 tarihli 233,62 TL ceza tutarlı ihbarname fişi, 17,77 TL tutarlı ihbarname fişi, 16/09/2021 onay tarihli 62,91 TL, 07/12/2021 onay tarihli 2.300,00 TL tutarlı, 17/12/2021 tarihli 51,02 TL tutarlı ihbarname fişlerinden cezaların ihyası talep edilen şirket yönünden düzenlendiği nazara alındığında Karşıyaka Vergi Dairesi Müdürlüğünce düzenlenen vergi cezasına ilişkin işlemlerle sınırlı olmak üzere davacının işbu davayı açmakta hukuki yararının bulunduğu sonucuna ulaşılarak davanın kısmen kabulüne, Ege Vergi Dairesinden gelen yazı cevabına göre düzenlenen vergi cezalarının ihyası talep edilen şirket yetkilisi hakkında düzenlendiği, şirket hakkında düzenlenmediğinden fazlaya ilişkin talebin reddine ilişkin aşağıdaki karar verilmiştir.
+KARAR:
+Yukarıda açıklanan nedenlerle;
+1-Davanın Kısmen Kabulü ile İzmir Ticaret Sicil Müdürlüğü'nün Merkez ... sicil nosunda kayıtlı iken tasfiye sonu terkin olan ... Teknik Makina Dış Ticaret Limited Şirketi 'nin adı geçen şirket adına Karşıyaka Vergi Dairesi Müdürlüğü'nce düzenlenen vergi cezasına ilişkin işlemlerle sınırlı olmak üzere İHYASINA,
+2-Tasfiye memuru olarak ...'in (...) atanmasına,
+Tasfiye memuru için ücret takdirine yer olmadığına,
+Keyfiyetin ticaret sicilince tesciline ve ilanına,
+Karar kesinleştikten sonra bir suretin İzmir Ticaret Sicil Müdürlüğüne gönderilmesine,
+Fazlaya ilişkin talebin Reddine,
+3-Alınması gerekli 269,85 TL harçtan peşin yatırılan 80,70 TL'nin mahsubu ile bakiye 189,15 TL'nin davacı taraftan tahsili ile Hazineye gelir kaydına,
+4-Davanın mahiyetine göre dava davacı tarafça yapılan yargılama giderlerinin davacı taraf üzerinde bırakılmasına,
+5-Davacı tarafça gider avansının bakiyesinin karar kesinleştiğinde davacı tarafa iadesine,
+Dair davacı vekilinin yüzüne karşı davalı tarafın yokluğunda verilen karar tebliğden itibaren iki haftalık süre içinde İzmir Bölge Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere oy birliğiyle verilen karar açıkça okunup usulen anlatıldı. 12/10/2023
+Başkan ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Katip ...
+e-imzalıdır
