@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+13. HUKUK DAİRESİ
+DOSYA NO: 2023/1626 Esas
+KARAR NO: 2023/1525 Karar
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 7. ASLİYE TİCARET MAHKEMESİ
+NUMARASI: 2022/21 Esas - 2023/302 Karar
+TARİHİ: 02/05/2023
+DAVA: İtirazın İptali
+KARAR TARİHİ: 12/10/2023
+Taraflar arasında görülen davanın yerel mahkemece yapılan yargılaması sonucunda verilen hükme karşı davacı vekili tarafından istinaf yoluna başvurulmuş olup, dosya üzerinde yapılan ön inceleme sonucunda;
+DELİLLERİN DEĞERLENDİRİLMESİ: Dava, davacı alacağının tahsili için başlatılan icra takibine yönelik itirazın iptali istemine ilişkindir.Dava dosyası incelendiğinde, dava dilekçesinde ve tevzi formunda alacak tutarı olarak belirtilen miktarın 126.614,58 TL olduğu anlaşılmıştır. İlk derece mahkemesince yapılan yargılama sonucunda 02/05/2023 Tarih ve 2022/21 Esas - 2023/302 Karar sayılı kararı ile; 1-Davacının davasının KISMEN KABULÜNE, Davalının İstanbul ... İcra Müdürlüğünün ... esas sayılı takip dosyasına vaki itirazlarının kısmen iptaline, takibin 100.000,00TL asıl alacak, 12.972,63TL işlemiş faiz, 648,63TL BSMV olmak üzere toplam 113.621,26TL üzerinden devamına, fazlaya ilişkin talebin reddine, asıl alacağı takip tarihinden itibaren %44.40 temerrüt faizi uygulanarak bu faizin %5 oranında gider vergisinin davalıdan tahsiline,Asıl alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir. İlk derece mahkemesi kararına karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur. 29906 Sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2 madde hükmü uyarınca miktar ve değeri 3.000,00 TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2023 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 17.830,00 TL olmuştur.Somut davada dava değeri 126.614,58 TL olup, kabul edilen miktar toplam 113.621,26-TL'dir. Davacı vekili tarafından reddedilen miktar istinaf konusu edilmekle, istinafa konu edilen miktar 12.993,32 TL olup 17.830,00 TL den düşüktür, buna göre ilk derece mahkemesi kararı kesin niteliktedir. Miktar olarak kesin nitelikteki karar ile ilgili olarak yerel mahkemece karara karşı kanun yolunun açık olduğunun belirtilmesinin de sonuca bir etkisi bulunmamaktadır. Bu nedenle, davacının istinaf başvurusunun 6100 sayılı HMK'nın 341. ve 352/1 maddeleri gereğince usulden reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 341, 352 maddeleri gereğince USULDEN REDDİNE, 2-Harçlar Kanunu gereğince istinaf eden davacı tarafından yatırılan istinaf kanun yoluna başvurma harcının hazineye gelir kaydına, 3-Karar tarihi itibariyle Harçlar Kanunu gereğince alınması gereken 269,85.TL istinaf karar harcı istinaf eden davacı tarafından peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, yatırılan harcın hazineye gelir kaydına, 4-İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, 5-Artan gider avansı varsa talep halinde iadesine, 6-Kararın ilk derece mahkemesince taraflara tebliğe gönderilmesine, Dosya üzerinde yapılan inceleme sonucunda 12/10/2023 tarihinde HMK'nın 341. 352. maddeleri gereğince kesin olarak oy birliği ile karar verildi.
