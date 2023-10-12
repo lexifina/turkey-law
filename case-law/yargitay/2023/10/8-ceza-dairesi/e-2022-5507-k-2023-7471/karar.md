@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2022/5507 E. , 2023/7471 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/5319 E., 2021/160 K.
+SUÇ : Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+Antalya Bölge Adliye Mahkemesi 10. Ceza Dairesinin, 27.01.2021 tarihli kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında, Antalya 18. Asliye Ceza Mahkemesinin, 20.06.2019 tarihli kararı ile Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçundan 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a (6136 sayılı Kanun) 13 üncü maddesinin birinci fıkrası uyarınca kurulan "10 ay hapis ve 500 TL adli para cezası" ile mahkûmiyete ilişkin hükmün, Bölge Adliye Mahkemesi tarafından tekerrüre esas adli sicil kaydı bulunan sanık hakkında tekerrür hükümlerinin uygulanması şeklinde düzeltilerek istinaf başvurusunun esastan reddine karar verilmesi ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrası (b) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı gibi, "Gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295 inci maddesinde belirtilen 7 günlük yasal sürede "gerekçeli temyiz dilekçesinin" sunulması, aksi takirde temyiz isteminin reddolunacağı" ihtarını içeren tebligatın 03.10.2022 tarihinde yapılmasına rağmen, aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılan sanığın temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğnameye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Antalya 18. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.10.2023 tarihinde karar verildi.
