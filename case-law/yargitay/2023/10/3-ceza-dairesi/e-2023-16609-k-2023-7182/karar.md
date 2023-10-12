@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2023/16609 E. , 2023/7182 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/269 E., 2023/25 K.
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Dosya incelenerek gereği düşünüldü:
+İlk Derece Mahkemesi tarafından verilen hükme karşı temyiz kanun yoluna başvurulması üzerine yapılan incelemede:
+Temyiz incelemesine konu eylemler için iddianamedeki ve mahkeme hükmündeki nitelenen suçlara göre; Yargıtay Büyük Genel Kurulunun 25.01.2023 tarih ve 1 sayılı iş bölümüne ilişkin kararının, "Yargıtay Ceza Daireleri İşbölümü" başlıklı ortak hükümler kısmının (3) numaralı bendindeki "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hâllerde ise temyiz incelemesi, işi daire dışına en son gönderen dairece yapılır" şeklindeki açık düzenleme karşısında, dosyanın Yargıtay 6. Ceza Dairesinin 10.10.2022 tarih, 2022/6830 Esas ve 2022/13360 Karar sayılı ilamı ile sanık hakkında bozma kararı verdiği, göz önüne alındığında, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 ... maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun 27.01.2023 tarihli ve 32086 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 25.01.2023 tarihli ve 2023/1 sayılı Kararı uyarınca görev ve yetkinin Yargıtay 6. Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin oy birliğiyle GÖREVSİZLİĞİNE
+Daha önce görevsizlik kararı veren Yargıtay 6. Ceza Dairesi ile Dairemiz arasında çıkan görev uyuşmazlığının giderilmesi için esası incelenmeyen dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE,
+12.10.2023 tarihinde karar verildi.
