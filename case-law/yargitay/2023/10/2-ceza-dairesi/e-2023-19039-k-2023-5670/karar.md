@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/19039 E. , 2023/5670 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/215 E., 2023/23 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Bozüyük 1. Asliye Ceza Mahkemesinin, 13.01.2023 tarihli ve 2020/215 Esas, 2023/23 Karar sayılı kararın, sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+7201 sayılı Tebligat Kanunu'nun 10/2. fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile ... kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (Bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği, UYAP kayıtlarına göre kararı temyiz etmeyen sanık ...'nin tebliğ tarihlerinde ... Açık Ceza İnfaz Kurumu'nda göründüğü, dosya kapsamında yer ... yazı içeriğinde sanığın 15.04.2020 tarihinde izne ayrıldığının belirtildiği, sanığın tebliğ tarihlerinde cezaevinde bulunup bulunmadığı, izinli olup olmadığı araştırılmadan tebliğ yapılmakla ve kararı temyiz etmeyen sanık ...'nin yokluğunda verilen hükmün doğrudan MERNİS adresine tebliğe çıkarıldığı anlaşılmakla, Tebligat Kanunu’nun 21/2. maddesi gereğince yapılan tebligat işleminin usule aykırı olmasından dolayı, gerekçeli kararın usulüne uygun olarak (ceza evinde ise ceza evine, ceza evinde değil ise öncelikle bildirdiği en son adresine tebliğ yapılması, bu adreste tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliği ile, tebliğ-tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen ... temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.10.2023 tarihinde oy birliğiyle karar verildi.
