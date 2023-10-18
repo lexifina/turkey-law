@@ -1,0 +1,16 @@
+Danıştay 2. Daire Başkanlığı 2023/3061 E. , 2023/4783 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/3061
+Karar No : 2023/4783
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davacı … vekili Av. … tarafından; müvekkilinin Mardin ili, Artuklu ilçesi, Yaylı İlkokulunda müdür yardımcısı olarak görev yapmakta iken 2022 yılı Eğitim Müfettiş Yardımcısı sınavlarında başarılı olmasına rağmen yedek listeye alınarak atamasının yapılmamasına ilişkin işlemin iptali ve yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle Milli Eğitim Bakanlığına karşı açılan davada; Ankara 24. İdare Mahkemesince; davacının eğitim müfettiş yardımcısı olarak atamasının yapılmamasından kaynaklanan ve 2577 sayılı Kanunun 33/3. maddesi kapsamında olan uyuşmazlığın çözümünde davacının hali hazırda görev yaptığı yer olan Mardin ilinin idari yargı yetkisi yönünden bağlı olduğu Mardin İdare Mahkemesinin yetkili olduğu yolunda verilen 30/01/2023 günlü, E:2022/928, K:2023/159 sayılı kararı ile Mardin 3. İdare Mahkemesince; uyuşmazlıkta, davacının atanmak istediği kadronun üst düzey yönetici atamalarına ilişkin kariyer sınavı kapsamında bir görev olduğu, bu nedenle 2577 sayılı Kanun'un 33. maddesi kapsamında değerlendirilmesi olanaklı olmayan davanın görüm ve çözümünde, 2577 sayılı Kanun'un 32. maddesinin 1. fıkrasında düzenlenen genel yetki kuralı uyarınca dava konusu edilen işlemi tesis eden Milli Eğitim Bakanlığının idari yargı çevresi yönünden bağlı bulunduğu Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 31/05/2023 günlü, E:2023/215, K:2023/585 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü;
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinde; "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmüne yer verilmiştir.
+Ayrıca, 2577 sayılı Kanun'un 33. maddesinde, kamu görevlileri ile ilgili davalarda yetki kuralı açıklanmış ve anılan maddenin 3. fıkrasında, kamu görevlilerinin ilerlemeleri ve yükselmeleri ile ilgili davalarda ilgilinin görevli olduğu yer ilkesi esas alınmıştır.
+Özel yarışma sınavına tabi tutulmak suretiyle girilen ve belirli bir yetişme programı sonrasında yeterlik sınavına tabi tutulan kariyer mesleklere yönelik olarak; sınav ilanından yeterlik sınavı sonrası atanma aşamasına kadar geçen sürece ilişkin olarak tesis edilen işlemler, ilerleme ve yükselme kapsamında olmayıp, mesleğin gerektirdiği niteliklerin kazanılıp kazanılmadığının ölçülmesi aşamasına ilişkin bulunduğundan, davanın, 2577 sayılı Kanun'un 33. maddesi kapsamında değerlendirilmesi olanaklı değildir.
+Bu durumda, davanın görüm ve çözümünde, 2577 sayılı Kanun'un 32. maddesi uyarınca işlemi tesis eden Milli Eğitim Bakanlığının bulunduğu yerdeki Ankara İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 24. İdare Mahkemesine gönderilmesine, kararın Mardin 3. İdare Mahkemesine ve taraflara bildirilmesine, 18/10/2023 tarihinde oybirliğiyle karar verildi.
