@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/186",
+  "karar_no": "2023/901",
+  "decision_date": "2023-10-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=955144000",
+  "source_id": "955144000",
+  "source_sha256": "7f6e048ca6eac620759a42d55356484771fe50888181295ec6201898337fb6fd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:955144000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
