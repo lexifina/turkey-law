@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 9. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 9. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/360",
+  "karar_no": "2023/696",
+  "decision_date": "2023-10-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=957916700",
+  "source_id": "957916700",
+  "source_sha256": "56430caf8213b9d2cded5c10092af7d46ed38020b390267557865cf187e563e2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:957916700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
