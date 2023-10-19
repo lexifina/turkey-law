@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Gaziantep 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/225",
+  "karar_no": "2023/501",
+  "decision_date": "2023-10-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=981456600",
+  "source_id": "981456600",
+  "source_sha256": "8512cb0b3d47b4610a895adfc9b847c71f60770c44032cfed3d380b9e794b14b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:981456600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
