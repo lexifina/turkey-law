@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO: 2023/1228 Esas
+KARAR NO: 2023/1085
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 3. Asliye Ticaret Mahkemesi
+TARİHİ: 17/01/2023
+NUMARASI: 2022/438 Esas, 2023/29 Karar
+DAVA: SIRA CETVELİNE İTİRAZ (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235))
+KARAR TARİHİ: 10/19/2023
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesi ile, davacı kurum sigortalısı ...'in 29/06/2007 tarihinde maruz kaldığı iş kazası ile ilgili olarak, işveren ... vergi numaralı davalı borçlu ... Yapı A.Ş. ve ... ortak girişimi adına davacı kurumca yapılan 893,66 TL ile 576,80 TL işlemiş faiz olmak üzere toplam 1.470,46 TL alacağın tahsili için Ankara ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında icra takibi başlatıldığı, davalının itirazı üzerine takibin durduğu, ve yasal süresi içerisinde iş bu itirazın iptali davasının açıldığı görülmüştür. Mahkemece yargılama sırasında davacı alacağının ödenmiş olması sebebiyle, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiştir. Verilen karar, davacı vekili tarafından yasal süresi içerisinde istinaf edilmiştir.İtirazın iptali davası ilamsız icra takibine itiraz üzerine duran takibin devamını sağlamaya yönelik açılan bir davadır. Bu nedenle hangi takibe yönelik açılmış ise o takipte belirtilen alacakla ilgili yargılama yapılarak hüküm kurulması gerekir. Diğer bir ifade ile itirazın iptali davası takibe bağlı bir davadır. Takipte belirtilen miktardan fazlasına karar verilemez. Davacı tarafından, 1.470,46 TL alacağının tahsili amacıyla davalı aleyhine icra takibi başlatılmış, davalının itirazı üzerine icra takibinin durmasına karar verilmiştir. Yargılama neticesinde konusu kalan dava hakkında karar verilmesine yer olmadığına şeklinde karar verilmiştir. İş bu karar davacı vekili tarafından istinaf edilmiştir. Kararın verildiği tarih olan 2023 tarihi itibariyle kesinlik sınırı nazara alındığından ilk derece mahkemesi kararı, kararı istinaf eden davacı yönünden kesin niteliktedir. HMK'nın 341/2 maddesi gereğince miktar veya değeri 3.000,00 TL'yi geçmeyen mal varlığı davalarına ilişkin kararlar kesindir. Bu miktar, yeniden değerleme oranı ile hüküm tarihi olan 2023 yılı itibariyle 17.830,00 TL'ye ulaşmıştır. HMK'nın 346. Maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi bu konuda olumlu yada olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1. Maddesi gereğince istinaf mahkemesince de karar verilmesi mümkündür. Bu yasal düzenlemeler karşısında, kanun yoluna başvuru konusu edilen kararın, karar tarihi itibariyle kesin nitelikte olması nedeniyle istinafı kabil bir karar bulunmadığından davacı vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf kanun yoluna başvuru talebinin, 6100 sayılı Hukuk Muhakemeleri Kanunun 341. ve 352. bentleri gereğince miktar yönünden usulden REDDİNE,2-Davacı kurum harçtan muaf olduğundan harç alınmasına YER OLMADIĞINA,3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerilerinde BIRAKILMASINA, Dosya üzerinden yapılan ön inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 341. ve 352. maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.19/10/2023
