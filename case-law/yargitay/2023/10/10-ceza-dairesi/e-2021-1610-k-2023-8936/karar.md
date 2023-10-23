@@ -1,0 +1,36 @@
+10. Ceza Dairesi 2021/1610 E. , 2023/8936 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Sanığın 17.09.2014 tarihli eylemi nedeni ile kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin ikinci fıkrası uyarınca Ereğli (Konya) Cumhuriyet Başsavcılığınca 19.02.2015 tarihli kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+2. Sanığın tedavi ve denetimli serbestlik tedbiri yükümlülüklerine uymaması ile Ereğli (Konya) Cumhuriyet Başsavcılığının, 13.07.2015 tarihli iddianamesi ile sanığın 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 53 üncü maddesi ve 58 inci maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+3. Ereğli (Konya) 3. Asliye Ceza Mahkemesinin, 22.12.2015 tarihli ve 2015/836 Esas, 2015/1045 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan, 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 53 üncü maddesi ve 58 inci maddesi uyarınca 2 yıl hapis cezası ile cezalandırılmasına, hak yoksunluğuna ve mükerrerliğe karar verilmiştir.
+4. Yargıtay Cumhuriyet Başsavcılığının onama görüşünü içeren Tebliğname ile dosya dairemize tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği özetle; temyiz ettiğine ilişkindir.
+III. OLAY VE OLGULAR (İlk Derece Mahkemesinin Kabulüne Göre)
+Sanık ... ve Hasan Demirçi isimli şahsın suç tarihinde yaya olarak yürüdükleri sırada, durumlarından şüphelenilerek kolluk ekipleri tarafından durduruldukları ve üzerlerinin arandığı, yapılan arama neticesinde ...'in üzerinden uyuşturucu maddenin ele geçirildiği, Hasan Demirçi'nin üzerinde herhangi bir suç unsuruna rastlanılmadığı, sanık ...'ın alınan beyanında 4 yıldır uyuşturucu madde kullandığını beyan ettiği, alınan idrar örnekleri üzerinde yapılan incelemede sanığın uyuşturucu madde kullandığının tespit edildiği görülmekle ilk kez kullanmak için uyuşturucu madde bulundurduğu için Ereğli (Konya) Cumhuriyet Başsavcılığının 19.02.2015 tarihli kamu davası
+
+açılmasının ertelenmesi kararı verildiği sanık hakkında denetimli serbestlik ve tedavi uygulanmasına karar verildiği, verilen denetim kararına uymadığı, atılı suçu bu şekilde işlediği anlaşıldığından açılan kamu davasında mahkûmiyetine karar verilmiştir.
+IV. GEREKÇE
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+1. UYAP kayıtlarında sanık hakkında daha önce işlediği 05.03.2014 tarihli eylem nedeni ile 09.12.2014 tarihinde kamu davasının açılmasının ertelenmesi kararı verildiği sanığın tedavi ve denetimli serbestlik tedbiri yükümlülüklerine uymaması ile 23.07.2015 tarihinde iddianame düzenlendiği, Ereğli (Konya) 2. Asliye Ceza Mahkemesi'nin 2015/442 Esas, 2016/320 Karar sayılı dosyası ile kamu davasının açılarak yargılamanın yapıldığı anlaşılmakla;
+Dairemiz yerleşik içtihatlarına göre, kamu davasının açılmasının ertelenmesi kararının kesinleşmesi tarihine kadar aynı sanık tarafından kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan işlenen tüm eylemler tek suç olarak kabul edilmekte ve 5237 sayılı Kanun'un 61 inci maddesi kapsamında temel cezanın belirlenmesinde alt sınırdan uzaklaşma gerekçesi olarak kabul edilmektedir. Kamu davasının açılmasının ertelenmesi kararının kesinleşmesinden sonra işlenen kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçu ise, 5237 sayılı Kanun'un 191 inci maddesinin dördüncü fıkrası kapsamında ihlal sebebi olarak sayılarak aynı maddenin beşinci fıkrası uyarınca ayrı bir soruşturma ve kovuşturma konusu yapılamayacağı, bu ihlalden sonra işlenen kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçlarının soruşturma ve kovuşturma konusu olabileceği, ancak iddianame düzenlenmeden aynı suçtan işlenen eylemlerin ise 5237 sayılı Kanun'un 43 üncü maddesi kapsamında zincirleme suça esas alınması gerektiği kabul edilmektedir. İddianame düzenlendikten sonra aynı suçtan işlenen suçlar ise ayrı suçtur ve 5237 sayılı Kanun'un 191 inci maddesinin altıncı fıkrası kapsamında doğrudan dava konusu edilebilir.
+UYAP üzerinden yapılan araştırma kayıtları da denetime olanak verecek şekilde dosya arasına alınıp, gerektiğinde Cumhuriyet Başsavcılığından da başkaca kayıt bulunup bulunmadığı da sorularak, dosya ve soruşturma kayıtlarının akıbeti araştırılıp, aslı veya onaylı örneklerinin getirtilip incelenen dosya arasına konulması ve tüm deliller değerlendirilerek, kesinleşen Mahkeme kararları yönünden gerektiğinde kanun yararına bozma yoluna gidilip gidilmeyeceği tartışıldıktan sonra, her bir eylem yönünden ayrı ayrı sübut da tartışılarak, 5237 sayılı Kanun'un 191 inci maddesinin altıncı fıkrası kapsamında doğrudan dava açma koşulunun bulunup bulunmadığı da değerlendirilmek suretiyle, mükerrer dava olup olmadığının, suçların “bir suç işleme kararının icrası kapsamında” işlenip işlenmediğinin, sanık hakkında 5237 sayılı Kanun'un
+
+43 üncü maddesinde düzenlenen zincirleme suç hükümlerinin uygulanıp uygulanamayacağının belirlenmesi; zincirleme suç oluşturduğunun kabul edilmesi halinde, ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle eylem sayısı dikkate alınarak 5237 sayılı Kanun'un 43 üncü maddesi gereğince artırılması ve böylece bulunacak sonuç cezanın, kesinleşen hükümdeki sonuç cezadan “fazla olması halinde” aradaki fark kadar “ek cezaya hükmolunması”, aksi halde “ek ceza verilmesine yer olmadığına" karar verilmesi gerektiği gözetilmeyerek, eksik araştırma ile sanık hakkında mahkûmiyet hükmü kurulması,
+2. Sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada 5237 sayılı Kanun'un 191 inci maddesinin ikinci fıkrası uyarınca verilen 19.02.2015 tarihli kamu davasının açılmasının ertelenmesi kararının sanığa usulüne uygun tebliğ edildiğine dair belgenin dosya içerisinde denetime açık bir şekilde bulundurulması gerektiğinin gözetilmemesi hukuka aykırı görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Ereğli (Konya) 3. Asliye Ceza Mahkemesinin, 22.12.2015 tarihli ve 2015/836 Esas, 2015/1045 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.10.2023 tarihinde karar verildi.
