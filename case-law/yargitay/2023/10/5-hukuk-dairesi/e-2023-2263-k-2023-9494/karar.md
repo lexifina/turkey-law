@@ -1,0 +1,70 @@
+5. Hukuk Dairesi 2023/2263 E. , 2023/9494 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+SAYISI : 2022/2152 Esas, 2022/3552 Karar
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : Konya 7. Asliye Hukuk Mahkemesi
+SAYISI : 2021/341 Esas, 2022/150 Karar
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasında yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın taraf vekillerince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvuruların esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekilince temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle; Konya ili, ... ilçesi, ... Mahallesi 13937 ada 4 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescilini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde özetle; davacı idarece tespit edilen ve teklif edilen kamulaştırma bedelinin rayiç değerin çok altında olduğunu, taşınmazın il merkezine ve yerleşim yerlerine yakın olup gerçek değerinin çok yüksek olduğunu, açıklanan nedenlerle davanın reddine, aksi halde gerçek değerin tespit edilerek tahsiline karar verilmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne, kamulaştırma bedelinin tespitine, bedelin davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile davacı idare adına tesciline karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+1.Davacı idare vekili istinaf başvuru dilekçesinde özetle; Mahkemece idare tarafından belirlenen bedelin çok üstünde bir bedel belirlendiğini, ayrıca davacı idare lehine vekâlet ücretine hükmedilmediğini ileri sürerek İlk Derece Mahkemesi kararının kaldırılmasını talep etmiştir.
+
+2.Davalı vekili istinaf başvuru dilekçesinde özetle; gayrimenkul hakkında alınan kamulaştırma kararı ile müvekilin mülkiyet hakkının gasp edildiğini, ayrıca taşınmazın yeri ve konumu itibarıyla hesaplanan bedelin fahiş miktarda düşük hesaplandığını, bölgede taşınmazların metrekare bedellerinin en az 3000 TL olduğunu ileri sürerek İlk Derece Mahkemesi kararının kaldırılmasını talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile arsa niteliğindeki taşınmazın zeminine emsal karşılaştırması yapılarak, yapıya ise yapı birim fiyatları esas alınarak değer biçilmesinde bir isabetsizlik görülmediğinden istinaf başvurularının esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde özetle; istinaf dilekçesini tekrar ederek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, dava konusu taşınmazın kamulaştırma bedelinin tespitine ilişkindir.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+
+2. 2942 sayılı Kanun'un 10 uncu maddesinin sekizinci fıkrası ile 11 inci maddesi.
+
+3. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki Konya ili, ... ilçesi, ... Mahallesi 13937 ada 4 parsel sayılı taşınmazın zeminine 2942 sayılı Kanun’un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesi yöntem itibarıyla doğru olduğu gibi üzerindeki yapılara aynı Kanun’un 11 inci maddesinin birinci fıkrasının (h) bendi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesinde bir isabetsizlik görülmemiştir.
+
+3. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre, davalı vekilinin aşağıdaki paragrafın kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+
+4. Aynı kamulaştırma kapsamında kamulaştırılan, dava konusu taşınmaza bitişik konumdaki 13937 ada 1 parsel sayılı taşınmazın zeminine, aynı değerlendirme tarihi tarihi itibarıyla Konya 7. Asliye Hukuk Mahkemesinin 2021/339 Esas, 2022/148 Karar sayılı kararı ile 4.717,92 TL/m² birim bedeli üzerinden değer biçilmiş olup, işbu karar Dairemizin 12.09.2023 tarihli ve 2023/1638 Esas, 2023/7077 Karar sayılı ilamı onanmıştır. Bu nedenle belirtilen dosya, dosya arasına alınarak, ayrılma nedenleri hususunda bilirkişi kurulundan ek rapor alınarak sonucuna göre karar verilmesi gerektiğinden, bu husus bozmayı gerektirir.
+
+VI. KARAR
+Açıklanan sebeplerle,
+1. Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+2. İlk Derece Mahkemesi kararının BOZULMASINA,
+
+Davalıdan peşin alınan temyiz harcının istenildiğinde iadesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+23.10.2023 tarihinde oy birliğiyle karar verildi.
