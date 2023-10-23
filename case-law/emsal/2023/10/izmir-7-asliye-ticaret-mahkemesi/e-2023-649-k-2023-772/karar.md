@@ -1,0 +1,31 @@
+T.C.
+İZMİR
+7. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2023/649 Esas
+KARAR NO : 2023/772
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 28/08/2023
+KARAR TARİHİ : 23/10/2023
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+Davacı vekili dava dilekçesinde özetle; 30/08/2022 tarihinde sürücü ... sevk ve idaresindeki ... plakalı araç ile ... Caddesi üzerinde seyir halinde iken, yolun sağından soluna doğru karşıdan karşıya geçmeye çalışan ...'a aracının sağ ön kısımlarıyla çarpması sonucu yaralanmalı trafik kazası meydana geldiğini, meydana gelen trafik kazasında yaya konumunda bulunan davacı ağır bir şekilde yaralandığını, ikame ettiğimiz dava belirsiz alacak davası olup, davanın gerçek değeri belirli olduğunda eksik harç tarafımızca ikmal edileceğini, kaza sonucunda davacı Torbalı Devlet Hastanesi ile Dokuz Eylül Üniversitesi Tıp Fakültesi Hastanesi'nde tedavi gördüğünü, davanın safahatında rapor alındığında davacı davacının maluliyet oranı (kalıcı iş göremezlik) sübuta ereceğini, söz konusu trafik kazasının soruşturması Torbalı Cumhuriyet Başsavcılığı tarafından ... numaralı soruşturma dosyası üzerinden yürütüldüğünü, soruşturma aşamasında temin edilen kusur raporuna göre davalı sigorta şirketinin sigortalısı olan ... plakalı araç sürücüsü asli kusurlu bulunduğunu, kusur durumu yargılama safahatında alınacak bilirkişi raporu ile netlik kazanacağını, ... plakalı aracın ZMMS poliçesi ... numaralı poliçe ile davalı ... Sigorta A.Ş. tarafından tanzim edildiğini belirterek fazlaya ilişkin hak ve alacaklarımız saklı kalmak kaydı ile davacı için şimdilik 100 TL kalıcı iş göremezlik tazminatı olmak üzere toplam 100 TL tazminatın başvuru tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinden tahsili ile davacıya ödenmesine, dava masrafları ve vekalet ücretlerinin davalı üzerinde bırakılmasına karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; Davalı sigorta şirketi nezdinde ... plakalı araç için düzenlenen 16.10.2021-16.10.2022 vade tarihli 99926137 no’lu Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk sigorta poliçesi bulunduğunu, kaza tarihi itibari(30.08.2022) ile ölüm ve sakatlanma teminat limiti 500.000,00 TL olduğunu, geçici iş göremezlik tazminatı, bakıcı gideri ve tedavi gideri sosyal güvenlik kurumu sorumluluğunda olduğunu, bu nedenle geçici iş göremezlik tazminatı, bakıcı gideri ve tedavi giderleri bakımından davacı şirketin sorumluluğu bulunmadığını, kabul anlamına gelmemek kaydıyla, davalı sigorta şirketin sorumluluğu sigortalı araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğunu, davalı şirket sigortalısının kusuru oranında gerçek hasarı ödemekle yükümlü olduğunu, dava konusu trafik kazasının meydana gelmesinde davalı şirkete sigortalı araç sürücüsünün kusuru bulunmadığını, hiçbir şekilde kabul anlamına gelmemek kaydıyla, davalı şirkete sigortalı araç sürücüsünün kusurlu olduğunun kabulü halinde bile davalı şirketin sorumluluğu sigortalı araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava, trafik kazasından kaynaklanan sürekli maluliyet nedeniyle maddi tazminat istemlerine ilişkindir.
+Feragat, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307. maddesinde; ''Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir.'' şeklinde düzenlenmiştir.
+Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir. Feragat, kesin hüküm gibi hukuki sonuç doğurur. İrade bozukluğu hâllerinde, feragat ve kabulün iptali istenebilir.
+Feragat beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir. Feragat, talep sonucunun sadece bir kısmına ilişkin ise yargılama giderlerine mahkûmiyet, ona göre belirlenir.
+Feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. Kısmen feragat veya kabulde, feragat edilen veya kabul edilen kısmın, dilekçede yahut tutanakta açıkça gösterilmesi gerekir. Feragat ve kabul, kayıtsız ve şartsız olmalıdır.
+492 sayılı Harçlar Kanunu'nun 22. maddesinde, davadan feragat veya davayı kabul veya sulh, muhakemenin ilk celsesinde vuku bulursa, karar ve ilam harcının üçte biri, daha sonra olursa üçte ikisi alınır, hükmü yer almaktadır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde, vekaletnamesinde davadan ve kanun yollarından feragat etmeye ilişkin özel yetkisi bulunan davacı vekilinin 12/10/2023 tarihli dilekçesi ile davadan feragat ettiklerini beyan ettiği anlaşılmakla, açılan davanın feragat nedeniyle reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:
+Yukarıda açıklanan gerektirici nedenlerle:
+1-Feragat nedeniyle davanın reddine,
+2-Harçlar kanununun 22.maddesi uyarınca alınması gereken 269,85-TL maktu ilam harcının 1/3 ü olan 89,95-TL harcın, davanın açılışı sırasında yatırılan 179,90-TL peşin harçtan mahsubu ile bakiye 89,95-TL harcın talep halinde davacı tarafa iadesine,
+3-Davacı tarafından yapılan yargılama giderinin üzerinde bırakılmasına,
+4-Davacı tarafından peşin yatırılan gider avansından artan gider avansının HMK'nun 333. maddesi uyarınca karar kesinleştiğinde davacıya iadesine,
+5-7155 sayılı yasanın 19/12/2018 tarihinde yürürlüğe giren 23.maddesiyle eklenen 6325 sayılı yasanın 18/A maddesi gereğince taraflar arasında yapılan arabuluculuk faaliyeti sonunda, ileride haksız çıkacak taraftan alınmak üzere Hazine tarafından karşılanan 3.200,00-TL arabulucu ücretinin yargılama gideri olarak davacıdan alınarak, Hazineye gelir kaydına,
+Dair, tarafların yokluklarında, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 345. maddesi gereğince gerekçeli kararın tebliğinden itibaren iki haftalık kesin süre içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer ya da başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İzmir Bölge Adliye Mahkemesine istinaf yasa yolu açık olmak üzere karar verildi.24/10/2023
+Katip...
+e-imza
+Hakim ....
+e-imza
