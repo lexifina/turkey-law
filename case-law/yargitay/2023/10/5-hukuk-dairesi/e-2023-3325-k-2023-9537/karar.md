@@ -1,0 +1,67 @@
+5. Hukuk Dairesi 2023/3325 E. , 2023/9537 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+SAYISI : 2021/1825 Esas, 2022/2139 Karar
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 15. Asliye Hukuk Mahkemesi
+SAYISI : 2020/280 Esas, 2021/476 Karar
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı idare vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesinin kararı davalı idare vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde özetle; dava konusu İstanbul ili, ... ilçesi, ... Mahallesi, 119 parsel sayılı taşınmazda müvekkilinin malik olduğunu, taşınmaza davalı idarece yol yapılmak suretiyle fiilen el atıldığından bahisle kamulaştırmasız el atmaya dayalı taşınmaz bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı ... Büyükşehir Belediye Başkanlığı vekili cevap dilekçesinde özetle; 6487 sayılı Kanun'un 21 inci maddesi ile 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 6 ncı maddesinde getirtilen değişiklik hükümleri dikkate alınarak, anılan yasal düzenlemede öngörülen, dava açmadan önce izlenmesi gereken prosedüre uyulmaması sebebiyle öncelikle dava şart yokluğundan davanın reddine karar verilmesi gerektiğini, el atma tarihinin ve el atan idarenin tespit edilmesi gerektiğini, husumeti kabul etmediklerini, taşınmazın kadastral parsel olup imar parseli olarak değerlendirilebilmesi için 3194 sayılı İmar Kanunu'nun 18 inci maddesine göre %40 'ının hesaplanıp düşülmesinden sonra kalan kısmına varsa ne kadar el atıldığının hesabının yapılması gerektiğini, talebin fahiş olduğunu ileri sürmüştür.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı idare vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı idare vekili istinaf dilekçesinde özetle; uzlaşmanın dava şartı olduğunu, emsal seçimi ve değerlendirmesinin hatalı yapıldığını ve bedelin fahiş belirlendiğini ileri sürmüştür.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile arsa niteliğindeki taşınmaza mahallinde yapılan keşif sonucu emsal karşılaştırması yapılarak değer biçen, usul ve kanuna uygun olarak düzenlenen bilirkişi raporuna göre el atma bedelinin davalı idareden tahsiline karar verilmesi doğru olduğu gibi el atan idarenin davalı idare olduğu, el atma tarihinin 1983 yılı sonrası olduğu tespit edildiğinden uzlaşmanın dava şartı olmadığı böylece mahkeme kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşıldığından, davalı idare vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı ... Büyükşehir Belediye Başkanlığı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı idare vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar etmiştir
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, kamulaştırmasız el atılan taşınmazın değerinin biçilmesi ve bedelinin idareden tahsili istemine ilişkindir.
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanun’un (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+
+2. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun, 16.05.1956 tarihli ve 1956/1 Esas, 1956/6 Karar sayılı kararının ilgili bölümü şöyledir: “... Usûlü dairesinde istimlâk muamelesine tevessül edilmeksizin gayrimenkulü yola kalbedilen şahsın, esas itibarıyla, gayrimenkulünü yola kalbeden amme hükmi şahsiyeti aleyhine meni müdahale davası açmağa hakkı olduğuna, ancak dilerse bu fiili duruma razı olarak, mülkiyet hakkının amme hükmi şahsiyetine devrine karşılık gayrimenkulünün bedelinin tahsilini de dava edebileceğine ve isteyebileceği bedelin de mülkiyet hakkının devrine razı olduğu tarih olan dava tarihindeki bedel olduğuna 16.05.1956 tarihinde ilk toplantıda ittifakla karar verildi.”
+
+3. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun, 16.05.1956 tarihli ve 1954/1 Esas, 1956/7 Karar sayılı kararı ile “... Usûlü dairesinde istimlâk muamelesine tevessül edilmeksizin gayrimenkulü yola kalbedilen şahsın, gayrimenkulünün bedelinin tahsiline ilişkin olarak, gayrimenkulünü yola kalbeden hükmü şahsiyeti aleyhine açacağı bedel davasında müruruzamanın mevzuubahis olamayacağına ve bu itibarla da, hadisede Borçlar Kanunu'nun 66. maddesinin tatbik kabiliyeti bulunmadığına ...” karar verilmiştir.
+
+4. 2942 sayılı Kanun'un 11 inci maddesi.
+
+3. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun’un 371 inci maddesi ile 369 uncu maddesinin birinci fıkrasında yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki dava konusu taşınmaza 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+
+3. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Aşağıda yazılı kalan temyiz harcının davalı idareden alınmasına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+24.10.2023 tarihinde oy birliğiyle karar verildi.
