@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2021/14536 E. , 2023/23076 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/549 E., 2015/360 K.
+SUÇ : Hakaret
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkemenin kararı ile sanık hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci ve 43 üncü maddelerinin birinci fıkraları ile 52 nci maddesi uyarınca 3.920,00 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Kanun'un 231 inci maddesi gereği hükmün açıklanmasının geri bırakılmasına, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle de hükmün aynen açıklanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafinin temyiz istemi, haksız tahrik hükümlerinin uygulanması gerektiğine, kararın bu nedenle bozulması gerektiğine vesaire ilişkindir.
+III. OLAY VE OLGULAR
+Sanık ile katılan arasında miras meselesinden dolayı anlaşmazlık bulunduğu, sanığın kullanmakta olduğu telefondan, katılanın kullanmakta olduğu telefona, 01.09.2012 tarih saat 16.50 de ''Lan şerefsiz kanı bozuk O. Ç sana kim veriyor bu hakkı böyle yaptığın sürece b*kun içine biraz daha batıyorsun sonun da b*k yiyeceksin s. Beni şikâyet ediyorsun benim her şeyim düzgün ... yalan mı şerefsiz ... Yüzsüz şerefsiz'' , aynı gün saat 16.50 de ''Onursuz şerefsiz'', 05.06.2012 tarihinde saat 15.24 de ''Şerefsiz tel niye cevap vermiyor rahat dur benden kurtulacağını mı zannediyorsun'' şeklinde birden fazla defa mesaj göndermek suretiyle hakarette bulunduğu iddiası ile açılan davada, Mahkemece sanığın eylemi sabit görülerek cezalandırılmasına karar verilmiştir.
+IV. GEREKÇE
+1. Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, denetim süresi içerisinde kasıtlı bir suç işlenmesi nedeniyle açıklanmasına karar verilecek yeni hükmün, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle, Anayasanın 141 inci ve 5271 sayılı Kanun'un 34, 223 ve 230 uncu maddelerine aykırı davranılması,
+2. Sanığın 5 yıllık denetim süresi içerisinde işlediği ve hükmün açıklanmasına neden olan hakaret suçunun, suç tarihinde uzlaşma kapsamında olmayan 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının ilk cümlesi uyarınca hükmolunan tehdit suçu ile birlikte işlenmiş olması nedeniyle ihbara konu dosya kapsamındaki suç tarihinde uzlaştırma kapsamında olmadığı, ancak 6763 sayılı Kanun'la değişik, 5271 sayılı Kanun'un 253 üncü maddesi ve maddeye eklenen fıkraya göre tehdit suçunun uzlaştırma kapsamına alınmış olduğundan, aynı mağdura karşı birlikte işlenen hakaret suçunun da uzlaştırmaya tabi hale geldiği anlaşılmakla, hükmün açıklanmasına esas alınan ilam yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkûm olup olmadığı da tespit edilip, sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının yeniden değerlendirilmesi zorunluluğu,
+Nedeniyle kararda bu yönden hukuka aykırılık görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik sanık müdafinin temyiz isteği yerinde görüldüğünden sair yönleri incelenmeksizin hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.10.2023 tarihinde karar verildi.
