@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/471
+KARAR NO: 2023/700
+DAVA: Ticari Şirket (Genel Kurul Kararının İptali İstemli)
+DAVA TARİHİ: 06/07/2023
+KARAR TARİHİ: 24/10/2023
+
+Mahkememizde görülmekte olan Ticari Şirket (Genel Kurul Kararının İptali İstemli) davasının yapılan incelemesi sonunda;
+
+GEREĞİ DÜŞÜNÜLDÜ:DAVA: Davacı vekili dava dilekçesinde özetle; davalı şirketin 23.06.2023 tarihinde yapılmış olan genel kurul toplantısında oy çokluğu ile alınan 3 nolu kar payı dağıtılmaması gündem maddesi ile 5 numaralı sermaye arttırımı ile esas sözleşmenin tadiline ilişkin gündem maddelerinin iptalini talep ve dava etmiştir.
+
+CEVAP: Davalı vekili cevap dilekçesinde özetle; genel kurulun tüm pay sahiplerinin katılımı ile toplandığını, çağrı ilanında tadil tasarısının da ilan edildiğini, 22.5.2023 tarihinde Bakanlık temsilcisi ve tüm pay sahiplerinin katılımı ile yapılan Genel Kurul'da gündem maddeleri görüşülüp oylandıktan sonra söz alan davacı -------- Yönetim Kurulu faaliyet raporunun görüşülmesi başlıklı (2) no.lu gündem maddesi ile ilgili olarak TTK'nun 420. Maddesi uyarınca erteleme talep ettiğini, erteleme talebi doğrultusunda Yönetim Kurulu'nun faaliyet raporu, Finansal Tablolar ve Yönetim Kurulu üyesinin ibrası başlıklı toplantı gündeminin (2), (3), (4) nolu gündem maddelerinin görüşülmesinin TTK 420/1 maddesi uyarınca 1 ay sonraya bırakıldığını, bakanlık temsilcisi ve tüm pay sahiplerinin katılımı ile 23.6.2023 tarihinde ertelenmiş bulunan Genel Kurulun yapıldığını, dolayısıyla ikinci genel kurulun birinci genel kurulun devamı niteliğinde olduğunu, 22.5.2023 tarihli genel kurul için---------- Esas ve 23.6.2023 tarihli genel kurul için ----------- Esas sayılı dava dosyalarına konu edildiğini belirterek davaların birleştirilmesini talep etmiştir.
+
+İNCELEME VE GEREKÇE:Dava, davalı şirketin 23.06.2023 tarihli genel kurul toplantısında alınan 3 ve 5 nolu gündem maddelerinin iptali istemine ilişkindir. Davalı tarafın birleştirme talep ettiği Mahkememizin ---------- Esas sayılı dosyasının yapılan incelenmesinde; dava taraflarının aynı olduğu, uyuşmazlığın davalı şirketin 22.05.2022 tarihinde yapılan genel kurulun 5 numaralı sermaye arttırımına ilişkin gündem maddesinin iptali ile 6 numaralı ek madde eklenmesine ilişkin kararın kararın yokluğunun tespitine ilişkin olduğu anlaşılmıştır.
+HMK 166.maddesi uyarınca; aynı yargı çevresi içinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması halinde davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte olması halinde davalar arasında bağlantı var sayılır.Tüm dosya kapsamı incelenip birlikte değerlendirildiğinde; her iki dava taraflarının aynı olduğu, davalı tarafça iş bu dava dosyasında uyuşmazlığa konu edilen 23.06.2023 tarihli genel kurul toplantısının yine mahkememizin -------- Esas sayılı dava dosyasında uyuşmazlığa konu edilen 22.05.2022 tarihinde yapılan genel kurul toplantısının devamı niteliğinde olduğunun beyan edildiği, dolayısıyla esas yönünden davalar arasında bağlantı bulunduğu, davaların biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunduğu, bu yönüyle davalar arasında fiili ve hukuki irtibat bulunduğu, her iki dava hakkında da uygulanacak usuli işlemlerin benzer mahiyette olduğu nazara alındığında davaların birleştirilerek görülmesinin usul ekonomisine uygun olacağı ve yargılamanın daha iyi bir şekilde yürütülebileceği sonuç ve vicdani kanaatine varılarak Mahkememizin iş bu esasında görülmekte olan davanın, daha önce açıldığı anlaşılan yine mahkememizin --------- Esas sayılı dosyası ile birleştirilmesine dair aşağıdaki şekilde karar vermek gerekmiştir.
+
+HÜKÜM: Gerekçesi açıklandığı üzere;
+1-Mahkememizin iş bu dava dosyasının taraflar ve esas yönünden bağlantı bulunduğu anlaşılan yine Mahkememizin --------- Esas sayılı dava dosyası ile BİRLEŞTİRİLMESİNE,
+2-Yargılamanın Mahkememizin --------- Esas sayılı dava dosyası üzerinden yürütülmesine,
+3-Esas kaydının bu şekilde kapatılmasına,
+Dair, dosya üzerinde yapılan inceleme sonucu esas ile birlikte istinaf yasa yolu açık olmak üzere oybirliği ile karar verildi. 24/10/2023
