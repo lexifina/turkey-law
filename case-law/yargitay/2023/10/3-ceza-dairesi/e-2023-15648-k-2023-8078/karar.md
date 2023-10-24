@@ -1,0 +1,71 @@
+3. Ceza Dairesi 2023/15648 E. , 2023/8078 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. ... 20. Ağır Ceza Mahkemesinin, 17.02.2022 tarihli ve 2021/288 Esas, 2022/65 sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu’nun 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci ve ikinci fıkraları, 58 inci maddesinin dokuzuncu fıkrası uyarınca mahkûmiyet kararı verilmiştir.
+
+2. ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 16.11.2022 tarihli ve 2022/576 Esas, 2022/1761 sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 19.06.2023 tarihli ve hükmün bozulması görüşünü içerir Tebliğname ile Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+
+Sanık müdafiinin temyiz sebepleri özetle;
+
+1.Usul ve kanuna aykırı karar verildiğine,
+
+2.Suçun maddi ve manevi unsurlarının oluşmadığına,
+
+3.Teşdiden ceza verilmesinin kanuna aykırı olduğuna,
+
+4.Etkin pişmanlık hükümlerinin uygulanması gerektine,
+
+5.Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara,
+
+İlişkindir.
+
+III. OLAY VE OLGULAR
+
+Temyizin kapsamına göre;
+
+A. İlk Derece Mahkemesinin Kabulü
+
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+
+B. Bölge Adliye Mahkemesinin Kabulü
+
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+
+IV. GEREKÇE
+
+Sanık müdafiinin yerinde görülmeyen sair temyiz taleplerinin reddine, ancak;
+
+Ayrıntıları Dairemizin 26.10.2017 tarih ve 2017/1809 Esas, 2017/5155 sayılı kararında ve Dairemizce de benimsenen, istikrar kazanmış yargısal kararlarda açıklandığı üzere;
+
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır. Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir.
+
+Silahlı örgüte üyelik suçunun oluşabilmesi için örgütle organik bağ kurulması ve kural olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylem ve faaliyetlerin bulunması aranmaktadır. Ancak niteliği, işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığı, örgütün amacı ve menfaatlerine katkısı itibariyle süreklilik, çeşitlilik ve yoğunluk özelliği olmasa da ancak örgüt üyeleri tarafından işlenebilen suçların faillerinin de örgüt üyesi olduğunun kabulü gerekir. Örgüte sadece sempati duymak ya da örgütün amaçlarını, değerlerini, ideolojisini benimsemek, buna ilişkin yayınları okumak, bulundurmak, örgüt liderine saygı duymak gibi eylemler örgüt üyeliği için yeterli değildir.(Evik, Cürüm İşlemek İçin Örgütlenme, s. 383 vd).
+
+Örgüt üyesinin, örgüte bilerek ve isteyerek katılması, katıldığı örgütün niteliğini ve amaçlarını bilmesi, onun bir parçası olmayı istemesi, katılma iradesinin devamlılık arz etmesi gerekir. Örgüte üye olan kimse, bir örgüte girerken örgütün kanunun suç saydığı fiilleri işlemek amacıyla kurulan bir örgüt olduğunu bilerek üye olmak kastı ve iradesiyle hareket etmelidir. Suç işlemek amacıyla kurulmuş örgüte üye olmak suçu için de saikin "suç işlemek amacı" olması aranır(... Özel Kısım s. 263-266, Alacakaptan Cürüm İşlemek İçin Örgüt s. 28, ... Genel Hükümler s. 280).
+
+Kuruluş, amaç, örgüt yapılanması ve faaliyet yöntemleri Dairemizin 2015/3 Esas sayılı kararında anlatılan ve nihai amacı, Devletin Anayasal nizamını cebir ve şiddet kullanarak değiştirmek olduğu anlaşılan FETÖ/PDY terör örgütünün başlangıçta bir ahlak ve eğitim hareketi olarak ortaya çıkması ve toplumun her katmanının büyük bir kesimince de böyle algılanması, amaca ulaşmak için her yolu mübah gören fakat sözde meşruiyetini sivil alanda dinden, kamusal alanda ise hukuktan aldığı izlenimi vermek için yeterli güce ulaşıncaya kadar alenen kriminalize olmamaya özen göstermesi gerçeği nazara alındığında;
+
+ByLock kullanıcısı olmayan, kod adı kullanmayan ve Bank ... kullanımı rutin olan sanığın örgütle organik ilişki içine girip süreklilik, çeşitlilik ve yoğunluk gösteren örgütsel eylem ve faaliyetlerde bulunduğuna ilişkin her türlü şüpheden uzak, kesin ve yeterli delil bulunmadığı, dosyaya yansıyan mevcut deliller göz önünde bulundurulduğunda sanığın eylemlerinin örgüte sempati düzeyinde olduğu gözetilmeden atılı silahlı terör örgütü üyeliği suçundan beraati yerine yerinde ve yeterli olmayan gerekçe ile yazılı şekilde mahkumiyetine karar verilmesi,
+
+Kabul ve uygulamaya göre de;
+Anayasa'nın 138 inci maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun’un 61 inci maddesinin birinci fıkrasında düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanun'un 3 üncü maddesinin birinci fıkrası uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun bir ceza tayini gerekirken temel cezanın belirlenmesinde suçun unsurlarının teşdit sebebi olarak nazara alınamayacağı da gözetilmeden, 5237 sayılı Kanun’un 61 inci maddesinin üçüncü fıkrasına aykırı olarak alt sınırdan uzaklaşılmak suretiyle hüküm kurulması,
+
+Hukuka aykırı bulunmuştur.
+V. KARAR
+
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 16.11.2022 tarihli ve 2022/576 Esas, 2022/1761 sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 20. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+24.10.2023 tarihinde karar verildi.
