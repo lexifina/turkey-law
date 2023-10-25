@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2020/6737 E. , 2023/14704 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2020/6737
+Karar No : 2023/14704
+
+Temyiz İsteminde Bulunan (Davacı) : ...
+
+Karşı Taraf (Davalı): ...a Bakanlığı / ANKARA
+Vekili: Av....
+
+İstemin Özeti: Davacı tarafından, 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 4. maddesinin, 1. fıkrasının, (a) bendi uyarınca kamu görevinden çıkarılmasına ilişkin Milli Savunma Bakanlığının ...tarih ve ... sayılı işleminin iptali ile yoksun kaldığı parasal haklarının yasal faiziyle ödenmesi ve özlük haklarının iadesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ...tarih ve E:... K:...sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: OHAL döneminde uygulanan kamu görevinden çıkarma cezasının ceza hukuku anlamında bir ceza olduğu, bu nedenle ceza hukukuna ilişkin tüm ilkelerin, insan hakları ve adil yargılanma hakkının tüm gereklerinin somut olaya uygulanması gerektiği, terör örgütünün varlığının ancak yargı kararıyla tespit edilebileceği, söz konusu yapının terör örgütü olarak ilan edildiği tarihten önceki eylemlerinden dolayı terör örgütü üyeliği ile suçlanamayacağı, "iltisak" ve "irtibat" kavramlarının belirsiz ve soyut kavramlar olduğu, bir kişinin aynı eylem nedeniyle iki kez yargılanamayacağı, olağanüstü hal döneminde yalnızca olağanüstü halin gerekli kıldığı konularda ve olağanüstü hal süresiyle sınırlı geçici tedbirler alınabileceği, örgütle iltisak ve irtibatını gösteren somut hiçbir delil bulunmadığı, savunma hakkı tanınmadan ve soruşturma yapılmadan tesis edilen dava konusu işlem ile uluslararası hukuktan kaynaklanan pek çok yükümlülüğün ihlaline sebebiyet verildiği, hukuk devleti, hukuki güvenlik, suç ve cezaların kanuniliği, kanunların geçmişe yürümezliği, kanun önünde eşitlik, ölçülülük, orantılılık ilkeleri ile masumiyet karinesi, adil yargılanma, özel hayata saygı ve gerekçeli karar hakkının, Anayasa ve Avrupa İnsan Hakları Sözleşmesi hükümlerinin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi:...
+Düşüncesi: Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirine uymamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde verilen ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında yer alan; "...dosyaya gelen ankesörlü telefonlardan ardışık arama kayıtlarına göre örgüt mahrem imamlarıyla ankesörlü telefonlar üzerinden irtibat kuran bir kişi olması, dosya içerisine getirtilen personel sicil dosyası ve buna bağlı olarak alınan bilirkişi raporuna göre FETÖ/PDY silahlı terör örgütü ile irtibatlı olduğunun anlaşılmış olması, örgüt mahrem imamlarından M.S.Ş., E.G. ve K.K. irtibatlı olduğunun anlaşılmış olması, atılı suç sebebiyle eşi ile birlikte Yunanistan'a kaçarlarken Edirne sınırında yakalanmış olmaları, eşinin aynı suçtan ve KPSS yolsuzluğundan Ankara'da yargılanan bir kişi olması, sanığın yakalandığı sırada cep telefonunu fabrika ayarlarına çevirerek içindeki muhtemel delilleri yok etmiş olması, FETÖ/PDY'nin akademi sınavlarına ve personel temin sistemine hakim olduğu dönemde 2013 yılında kurmaylık sınavını kazanarak 2015 yılında kurmay olarak mezun olması..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, davacının FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 25/10/2023 tarihinde, oybirliğiyle kesin olarak karar verildi.
