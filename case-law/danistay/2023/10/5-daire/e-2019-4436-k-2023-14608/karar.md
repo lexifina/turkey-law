@@ -1,0 +1,31 @@
+Danıştay 5. Daire Başkanlığı 2019/4436 E. , 2023/14608 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2019/4436
+Karar No : 2023/14608
+
+Temyiz İsteminde Bulunanlar (1-Davacı) :...
+
+(2-Davalı) : ... Bakanlığı / ANKARA
+Vekili : Hukuk Müşaviri ...
+
+İstemin Özeti : 670 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun açıklamalı, İdare Mahkemesi kararının vekalet ücretine ilişkin kısmının düzeltilerek reddine ilişkin ... Bölge İdare Mahkemesi...İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, karşılıklı olarak temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: OHAL döneminde uygulanan kamu görevinden çıkarma cezasının ceza hukuku anlamında bir ceza olduğu, bu nedenle ceza hukukuna ilişkin tüm ilkelerin, insan hakları ve adil yargılanma hakkının tüm gereklerinin somut olaya uygulanması gerektiği, terör örgütünün varlığının ancak yargı kararıyla tespit edilebileceği, söz konusu yapının terör örgütü olarak ilan edildiği tarihten önceki yasal olan faaliyetlerinden dolayı terör örgütü üyeliği ile suçlanamayacağı, "iltisak" ve "irtibat" kavramlarının belirsiz ve soyut kavramlar olduğu, bir kişinin aynı eylem nedeniyle iki kez yargılanamayacağı, ByLock kullanıcısı olmadığı, hukuka uygun olarak elde edilmeyen ByLock verilerinin hiçbir yargılamada delil olarak kullanılamayacağı, ByLock'a ilişkin Tespit ve Değerlendirme Tutanağı ile görüşme ve mesaj içeriklerinin bulunamadığı, ByLock'un münhasıran FETÖ/PDY'nin bir kısım mensupları tarafından kullanılan bir ağ olduğu iddiasının temelsiz olduğu, çelişmeli yargılama ve silahların eşitliği ilkelerine riayet edilmediği, haberleşme özgürlüğünün ihlal edildiği, olağanüstü hal döneminde yalnızca olağanüstü halin gerekli kıldığı konularda ve olağanüstü hal süresiyle sınırlı geçici tedbirler alınabileceği, örgütle iltisak ve irtibatını gösteren somut hiçbir delil bulunmadığı, savunma hakkı tanınmadan ve soruşturma yapılmadan kamu görevinden çıkarıldığı, uluslararası hukuktan kaynaklanan pek çok yükümlülüğün ihlaline sebebiyet verildiği, hukuk devleti, hukuki güvenlik, suç ve cezaların kanuniliği, kanunların geçmişe yürümezliği, kanun önünde eşitlik, ölçülülük, orantılılık ilkeleri ile masumiyet karinesi, adil yargılanma, savunma, özel hayata saygı ve gerekçeli karar hakkının, Anayasa ve Avrupa İnsan Hakları Sözleşmesi hükümleri ile disiplin hukuku ve ceza hukuku ilkelerinin ihlal edildiği iddia edilmektedir.
+
+Temyiz İsteminde Bulunan Davalı İdarenin İddialarının Özeti: Hukuk Muhakemeleri Kanunu'nun 335. maddesi uyarınca adli yardımdan yararlanan davacılara tanınan yargılama giderlerine ilişkin geçici muafiyetin davanın açılmasına ve hakkın aranmasına ilişkin olduğu, davacının haksız bulunduğu ve davanın reddine karar verildiği durumlarda vekalet ücretinin tahsili için hükmün kesinleşmesinin beklenmesinin hukuka aykırı olduğu, istinaf kararının idare lehine hükmedilen vekalet ücretinin tahsilini, kararın kesinleşmesi şartına bağlayan kısmı yönünden bozulması gerektiği ileri sürülmektedir.
+
+Davalı İdarenin Savunmasının Özeti : Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Davacının Savunmasının Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi: ...
+Düşüncesi: Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek ve Anayasa'ya aykırılık iddiası ciddi bulunmayarak gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkün olup, davacı ve davalı idare tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde verilen ve Bölge Adliye Mahkemesi ile Yargıtay incelemesinden geçmek suretiyle 10/06/2019 tarihinde kesinleşen ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında yer alan; "...sanık ... bakımından sanığın gizli kriptolu haberleşme uygulaması olan Bylock programını kullandığının 22/11/2016 tarihli tutanaktan da anlaşıldığı üzere tespit edildiği, tespit ve değerlendirme tutanağına göre sanığın ... ID, akifceylan kullanıcı adı ve ... şifresi ile ByLock kullandığının tespit edildiği..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, davacının örgütün gizli haberleşme programı olan ByLock programını kullandığı ve FETÖ/PDY ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 25/10/2023 tarihinde, oybirliğiyle kesin olarak karar verildi.
