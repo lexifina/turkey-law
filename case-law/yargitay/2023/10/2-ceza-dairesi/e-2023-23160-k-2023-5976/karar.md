@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/23160 E. , 2023/5976 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/364 E., 2022/166 K.
+KATILANLAR : ..., ..., ..., ..., ..., ...
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Bozma kararı üzerine yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfının doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir. Ancak;
+1-Sanığa ait adli sicil kaydında yer ... ve tekerrüre esas alınan Mustafakemalpaşa Asliye Ceza Mahkemesinin 2007/421 Esas, 2008/619 Karar sayılı ilâmına konu suçun 5237 sayılı Türk Ceza Kanunu'nun 141/1. maddesindeki hırsızlık suçuna ilişkin olduğu, 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan 5237 sayılı Kanun'un 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alındığı ve bu suç yönünden Mustafakemalpaşa 2. Asliye Ceza Mahkemesinin 17.10.2017 tarihli ve 2007/6 Esas sayılı ek kararı ile davanın uzlaşma nedeniyle düşürülmesine karar verildiği, sanığın suç tarihi itibari ile de adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkûmiyet kaydının bulunmadığının anlaşılması karşısında; sanık hakkında 5237 sayılı Kanun'un 58. maddesinde yer ... tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+2- Kabule göre de; 5237 sayılı Kanun'un 58/7. maddesi uyarınca sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken, infazı kısıtlar biçimde sanık hakkında 1 yıl süre ile denetimli serbestlik tedbirinin uygulanmasına karar verilmesi hukuka aykırı bulunmuş olup,
+Açıklanan nedenle ... (Balıkesir) Asliye Ceza Mahkemesinin, 18.03.2022 tarihli ve 2021/364 Esas, 2022/166 Karar sayılı kararına yönelik sanığın temyiz istemi yerinde görüldüğünden sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükümlerin, 1412 sayılı Kanun’un 321. maddesi uyarınca Tebliğname’ye aykırı olarak, BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi gereğince hüküm fıkrasından 5237 sayılı Kanun'un 58. maddesinin uygulandığı kısmın çıkarılması suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.10.2023 tarihinde oy birliğiyle karar verildi.
