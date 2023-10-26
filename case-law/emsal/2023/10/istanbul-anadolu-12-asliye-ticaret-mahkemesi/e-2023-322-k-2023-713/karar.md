@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/322 Esas
+KARAR NO: 2023/713
+DAVA: Alacak (Eser Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 10/05/2023
+KARAR TARİHİ: 26/10/2023
+
+Mahkememizde görülmekte olan Alacak (Eser Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+DAVA:Davacı vekili dava dilekçesinde özetle; taraflar arasında imzaladığı bildirilen 24/11/2022 tarihli sözleşme gereği ---------, --------- Caddesi, No:--------- --------- Apt, Daire: -------- ----------- adresindeki işlerinde yapılan mobilya işi ile ilgili olarak ayıplı iş bedeli ve zarar ziyan miktarının tam ve kesin olarak saptandığı anda artırılmak üzere 10.000,00 TL nin ve sözleşmenin süresinde ifa edilmemesi nedeni ile 1.000,00 TL cezai şartın ticari reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.Davalı taraf, eldeki davaya herhangi bir cevap vermemiş, HMK 128 madde hükmü uyarınca davacının dava dilekçesinde ileri sürdüğü vakıaların tamamını inkar etmiş sayılmıştır.
+
+İNCELEME ve GEREKÇE:Dava hukuki niteliği itibariyle alacak davasıdır. Tüm dosya kapsamının degerlendirilmesinde özetle; 7155 Sayılı Kanunun 20. Maddesi ile 6102 Sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ile "Bu Kanunun 4. Maddesince ve diger kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya basvurulmus olması dava sartıdır." düzenlemesi getirilmistir. 6325 Sayılı Hukuk Uyusmazlıkların Arabuluculuk Kanunu'nun 18/A maddesinin 2. Fıkrasında "Davacı arabuluculuk faaliyeti sonunda anlasmaya varılamadıgına iliskin tutanagın aslını veya arabulucu tarafından onaylanmıs bir örnegini dava dilekçesine eklemek zorundadır. Bu zorunluluga uyulmaması halinde mahkemece davacıya, son tutanagın bir haftalık kesin süre içinde mahkemeye sunulması gerektigi, aksi takdirde davanın usulden reddedilecegi ihtarını içeren davetiye gönderilir. Ihtarın geregi yerine getirilmez ise dava dilekçesi karsı tarafa teblige çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya basvurusmadan dava açıldıgının anlasılması halinde herhangi bir islem yapılmaksızın davanın, dava sartı yoklugu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.Yasa maddelerinden de anlaşılacağı üzere, konusu bir miktar para olan alacak ve tazminat taleplerine ilişkin ticari davalar açılmadan önce, arabulucuya başvurulmuş olması dava şartı olarak getirilmiştir. Yukarıda anlatılan dava şartının dava açılmazdan önce yerine getirilmediği, HMK'nın 114/2 maddesinde diğer kanunlarda yer alan dava şartlarına ilişkin hükümlerin saklı olduğuna hükmedilmesi nedeniyle yukarıda anlatılan dava şartının iş bu dosyada yerine getirilip getirilmediğinin incelenmesi gerektiği, aynı yasanın 115/2 maddesinde dava şartı noksanlığının giderilmesinin mümkün bulunması halinde, dava şartının tamamlanması için kesin süre verileceğine ilişkin hüküm getirilmiş ise de dosya içeriğinden dava açılmadan önce arabulucuya başvurulmadığı anlaşıldığından, dava şartı noksanlığının giderilmesinin mümkün olmadığı anlaşıldığından davanın usulden reddine karar vermek gerekmiştir.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın dava şartı yokluğundan USULDEN REDDİNE,
+2-492 sayılı Harçlar Kanunu md. 22 uyarınca maktu harcın 1/3'ünün alınması gerektiğinden peşin olarak alınması gereken 269,85 TL harçtan 89,95 TL harcın peşin olarak yatırılan 187,86 TL harçtan karşılanarak arta kalan 97,91 TL harcın talep halinde ve karar kesinleştiğinde davacı tarafa iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+5-Davalı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT' nin 7/2 maddesi uyarınca 11.000,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+6-Kararın kesinleşmesi ve talep halinde kullanılmayan gider avansının ilgili tarafa iadesine,
+Dair davacı vekilinin ve davalı vekilinin yüzüne karşı kararın tebliğinden itibaren 2 haftalık süre içinde ----------- Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı.26/10/2023
