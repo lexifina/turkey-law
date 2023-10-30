@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2021/1601 E. , 2023/9232 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. Sanığın 18.07.2014 tarihli eylemi ile hakkında, kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun)
+191 inci maddesinin ikinci fıkrası uyarınca İzmir Cumhuriyet Başsavcılığınca 05.09.2014 tarihli kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verilmiştir. Kamu davasının açılmasının ertelenmesi kararı 17.09.2014 tarihinde tebliği ile 03.10.2014 tarihinde kesinleşmiştir.
+B. Sanığın tedavi ve denetimli serbestlik tedbiri yükümlülüklerine uymaması ile İzmir Cumhuriyet Başsavcılığının, 07.12.2015 tarihli iddianamesi ile sanığın 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası ve 53 üncü maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+C. İzmir 27. Asliye Ceza Mahkemesinin, 08.02.2016 tarihli ve 2015/1014 Esas, 2016/66 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan, 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 62 nci maddesi, 53 üncü maddesi ve 51 inci maddesi uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna ve hapis cezasının ertelenmesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz talebi özetle; Kararın usul ve yasaya aykırı olduğuna ilişkindir.
+III. OLAY VE OLGULAR (İlk Derece Mahkemesinin Kabulüne Göre)
+Olay tarihi olan 18.07.2014 günü saat: 11:40 sıralarında güvenlik güçlerinin devriye görevlerini ifa ettikleri sırada Yenişehir Hamam sokağı No:16 önünde kimlik kontrolü için durdurulan ve adının Abdul Menaf olduğu öğrenilen sanığa üzerinde suç unsuru bir şey olup olmadığı sorulduğunda pantolonunun kemer kısmına sıkıştırmış olduğu jelatin kağıdına sarılı uyuşturucu madde olduğu tahmin edilen şüpheli maddeyi teslim ettiği ve muhafaza altına alındığı şüpheli maddenin yapılan analizinde söz konusu maddenin THC ihtiva eden bitki kırıntısı olduğunun belirlendiği, İzmir Cumhuriyet Başsavcılığının 05.09.2014 tarihli ve 2014/70138 Soruşturma, 2014/648 Karar sayılı kararı ile 5 yıl süre ile kamu davasının açılmasının ertelenmesine ve sanığın 1 yıl süreyle denetimli serbestlik tedbirine tabi tutulmasına karar verildiği ancak sanığın tedavi ve denetimli serbestlik tedbiri yükümlülüklerine uymaması ile açılan kamu davasında mahkûmiyetine karar verilmiştir.
+IV. GEREKÇE
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+Sanık hakkında, 18.07.2014 tarihli eyleme ilişkin, 6545 sayılı Kanun'un 68 inci maddesi ile değişik 5237
+sayılı Kanun'un 191 inci maddesinin ikinci ve üçüncü fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbiri kararının içeriğinde, sanığın bu karara itiraz hakkı bulunduğuna ilişkin, itiraz süresinin ve mercinin gösterilmemesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığı için karar sanık tarafından öğrenilmiş olsa bile, 05.09.2014 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı dikkate alınarak, sanığa kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hâkimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın yeniden tebliğ edilmesi gerektiğinden, bu kapsamda inceleme konusu olayda sanığın, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbirinin infazı sırasında alınan tahlil sonuçlarına göre yeniden uyuşturucu madde kullandığının anlaşılması şeklinde gerçekleştirdiği eylemlerini, kamu davasının açılmasının ertelenmesi kararı kesinleşmeden gerçekleştirdiği anlaşılmakla, sanık hakkında kovuşturma şartlarının oluşmaması nedeniyle, 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine, yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması, hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İzmir 27. Asliye Ceza Mahkemesinin, 08.02.2016 tarihli ve 2015/1014 Esas, 2016/66 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, diğer yönleri incelenmeksizin 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.10.2023 tarihinde karar verildi.
