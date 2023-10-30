@@ -1,0 +1,24 @@
+4. Ceza Dairesi 2023/12900 E. , 2023/23326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/148 E., 2021/808 K.
+SUÇ : Hakaret
+KARARLAR :Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Hakaret suçundan sanık ... hakkında basit yargılama usulü uygulanmak suretiyle yapılan yargılama sonunda, sanığın 5237 sayılı Türk Ceza Kanunu'nun 125 inci maddesinin birinci ve dördüncü, 43 üncü, 62 nci, 52 nci ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 251 inci maddesinin üçüncü fıkrası (3 kez) gereğince 1 yıl 1 ay 3 gün hapis (3 kez) cezası ile cezalandırılmasına dair Konya 5. Asliye Ceza Mahkemesinin 29.11.2021 tarihli ve 2021/148 Esas, 2021/808 Karar sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 21.06.2023 gün ve 2023/58274 sayılı Tebliğname'si ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+“Dosya kapsamına göre, sanığın elinde şikâyetçilere yönelik sarf ettiği "üniformayı nasıl giydiklerine şaşıyorum, polisler hırsızlar" şeklindeki sözleri nedeniyle Mahkemece sanığın eylemi bir suç işleme kararının icrası kapsamında aynı anda birden fazla mağdura karşı işlediğinin kabul edilmesine rağmen, 5237 sayılı Kanun’un 43 üncü maddesinde öngörülen zincirleme suç hükümlerinin uygulanarak cezanın artırılması yerine her bir mağdur için ayrı ayrı hüküm kurulmasında isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+5237 sayılı Kanun'un “Zincirleme Suç” başlıklı 43 üncü maddesinin birinci fıkrasında; “Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda, bir cezaya hükmedilir. Ancak bu ceza, dörtte birinden dörtte üçüne kadar artırılır. Bir suçun temel şekli ile daha ağır veya daha az cezayı gerektiren nitelikli şekilleri, aynı suç sayılır. Mağduru belli bir kişi olmayan suçlarda da bu fıkra hükmü uygulanır” şeklinde zincirleme suç tanımlanmış, ikinci fıkrasında ise; “Aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda da, birinci fıkra hükmü uygulanır.” denilmek suretiyle zincirleme suçtan farklı bir müessese olan, aynı nev’iden fikri içtima kuralı düzenlenmiştir.
+5237 sayılı Kanun'un sistematiğinde, kural olarak yasadaki suç tanımına uygun her bir netice ayrı bir suç oluşturmasına karşın, bu kuralın istisnalarına, 5237 sayılı Kanun'un “Suçların içtimaı” bölümünde, 42, 43 ve 44 üncü maddelerine yer verilmiştir. Aynı nev’iden fikri içtima halinde, fiil yani hareket hukuksal anlamda tektir ve bu fiille aynı suç birden fazla kişiye karşı işlenmektedir. Bu durumda hareket tek olduğu için, fail hakkında tek bir ceza verilecek, ancak bu ceza mağdur sayısı fazla olduğu için, 5237 sayılı Kanun'un 43 üncü maddesinin birinci fıkrasına göre artırılacaktır. (Ceza Genel Kurulunun 05.06.2012 tarih ve 15/491-219 sayılı ilamı da bu doğrultudadır.)
+Yukarıdaki açıklamalar ışığında somut olayda, sanığın hakaret eylemlerini aynı anda birden fazla şikayetçiye karşı gerçekleştirdiğinin anlaşılması karşısında, sanık hakkında belirlenecek temel cezanın 5237 sayılı Kanun'un 43 üncü maddesinin ikinci fıkrası gereğince artırılması gerektiği gözetilmeden, mağdur sayısınca ayrı ayrı üç kez cezalandırılmasına karar verilmesi hukuka aykırıdır.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Konya 5. Asliye Ceza Mahkemesi’nin 29.11.2021 tarihli 2021/148 Esas, 2021/808 Karar sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3. Karardaki hukuka aykırılık 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendine göre, hükmün Yargıtay tarafından düzeltilmesini gerektirmekle; hüküm fıkralarında yer alan ceza tayinine ilişkin bölümler hükümden çıkarılarak, yerine "Sanık hakkında şikâyetçilere yönelik eylemlerinden ötürü, 5237 sayılı Kanun'un 125 nci maddesinin üçüncü fıkrasının (a) bendi uyarınca 1 yıl hapis cezası ile cezalandırılmasına,125 inci maddesinin dördüncü fıkrası gereğince 1/6 oranında artırım yapılarak 1 yıl 2 ay hapis cezası ile cezalandırılmasına, sanığın eylemini tek bir fiille birden fazla kişiye karşı gerçekleştirdiği anlaşıldığından aynı Kanun'un 43 üncü maddesinin ikinci fıkrası uyarınca 1/4 oranında artırım yapılarak 1 yıl 5 ay 15 gün hapis cezası ile cezalandırılmasına, sanık hakkında basit yargılama usulü uygulandığından 5271 sayılı Kanun'un 251 inci maddesinin üçüncü fıkrası uyarınca 1/4 oranında indirilerek 1 yıl 1 ay 3 gün hapis cezası ile cezalandırılmasına," ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+4. Kararda yer alan diğer hususların olduğu gibi bırakılmasına,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.10.2023 tarihinde karar verildi.
