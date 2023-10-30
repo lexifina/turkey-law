@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+14. HUKUK DAİRESİ
+DOSYA NO: 2020/1566
+KARAR NO: 2023/1751
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 27/02/2020
+NUMARASI: 2019/49 E. - 2020/204 K.
+DAVANIN KONUSU: Ticari Şirket (Genel Kurul Kararının İptali İstemli)
+Taraflar arasındaki genel kurul kararının iptali davasının ilk derece mahkemesince yapılan yargılaması sonucunda davanın reddine dair verilen hükmüne karşı, davacılar vekilince yasal süresinde istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyasında, davacılar vekili tarafından davadan feragat edildiğine dair dilekçe verilmesi üzerine, dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: Her ne kadar ilk derece mahkemesince esas hakkında verilen hükme karşı davacılar vekilince istinaf başvurusu yapılmış ise de davacılar vekili 27.10.2023 tarihli dilekçesiyle davadan feragat ettiğini beyan etmiştir.Davacılar vekilinin vekaletnamesinde davadan feragat yetkisinin bulunduğu, dilekçenin elektronik imzayla imzalandığı belirlenmiştir. Davalı vekili de aynı tarihli ve elektronik imzalı dilekçesiyle, davacılardan yargılama gideri avukatlık ücreti talep etmediklerini beyan etmiştir.HMK'nın 307. maddesi uyarınca feragat, davacının, talep konusundan kısmen veya tamemen vazgeçmesidir. Aynı Kanun'un 310. maddesi uyarınca, feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. Bu nedenle, istinaf aşamasında da davadan feragat mümkündür. Bu gerekçelerle, ilk derece mahkemesinin istinaf incelemesine konu kararının kaldırılmasına ve davanın feragat nedeniyle reddine dair aşağıdaki hüküm verilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçelerle;İstinaf incelemesine konu Bakırköy 6. Asliye Ticaret Mahkemesinin 27.02.2020 tarihli, 2019/49 Esas - 2020/204 Karar sayılı kararının kaldırılmasına, davacılar vekilinin davadan feragat dilekçesi doğrultusunda Dairemizce yeniden hüküm verilmesine, bu doğrultuda;1-Davanın feragat nedeniyle reddine,2-Alınması gerekli 269,85 TL harçtan, dava açılırken peşin yatırılmış olan 44,40 TL'nin mahsubu ile bakiye 225,45 TL harcın davacılardan tahsiline, Hazineye gelir kaydına, 3-Davacılar tarafından yapılan yargılama giderlerinin kendilerinin üzerinde bırakılmasına, 4-Davalı vekili yargılama gideri ve avukatlık ücreti talep etmediklerini beyan ettiğinden, davalı yararına avukatlık ücreti ve yargıama gideri tayinine yer olmadığına,5-Taraflarca yatırılan gider avansınlarından artan kısımlarının, karar kesinleştikten sonra, yatıran taraflara iadesine, 6-İstinaf aşamasındaki harç ve yargılama giderleri yönünden; a)Davacılar tarafından yatırılan 148,60 TL istinaf kanun yoluna başvuru harcının Hazineye gelir kaydına, b)Davacılar tarafından yatırılan 54,40 TL peşin istinaf karar harcının, karar kesinleştiğinde ve talep hâlinde, ilk derece mahkemesince davacılara iadesine,c)Davacılar tarafından yapılan kanun yolu giderlerinin kendilerinin üzerinde bırakılmasına,7-Gerekçeli kararın Dairemiz Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine dair;HMK'nın 310 ve 311. maddeleri uyarınca, dosya üzerinde yapılan inceleme sonucunda, 31.10.2023 tarihinde, oybirliğiyle ve temyizi kabil olmak üzere karar verildi.
