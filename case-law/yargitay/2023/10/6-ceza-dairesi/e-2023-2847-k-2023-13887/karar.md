@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2023/2847 E. , 2023/13887 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/679 E., 2015/964 K.
+SUÇLAR : Silahla tehdit, mala zarar verme, kasten yaralama
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Red, onama, bozma
+
+Sanığın üzerine atılı eylemin ilk aşaması olarak gösterilen ve katılan ...'un soruşturma aşamasında alınan 09.03.2014 tarihli beyanında " olay günü ... bana hitaben "bira ve sigaraya ihtiyacım var, bunları bana veresiye vereceksin dedi, ben de kendisine 'veresiye veremem, senin daha önceden de hesabın var, önce bu hesabını kapat sonra tekrar alışverişimize devam ederiz' dedim. Benim bu şekilde cevap vermem üzerine ... ayağa kalkarak üzerime yürüdü ve elleriyle boğazıma hamle yaptı, boyun kısmımın sol tarafına tırnaklarını geçirerek sıktı, bunu üzerine ... ...'i itekleyerek benden uzaklaştırdım ve dükkanın dışarısına çıkardım. Bu sırada ...'in yanında bulunan ... üzerime hamle yaptı, ancak kendisi bana vuramadı, o sırada işyerine gelen oğlum ... ve dükkanımda bulunan soy ismini bilmediğim ... isimli müşterim araya girerek bizi araladılar. Daha sonra dükkan dışarısına çıktık, yan ensaf komşuları da gelmişti, bunun üzerine ... 'senin ananı bacını sinkaf ederim, seninşe görüşürüz, seni burada oturtturmam, sana burada ekmek yedirmem, arabanı yakarım' şeklinde tehditlerde bulunarak, yanında ... isimli şahısla birlikte birlikte ... Plakalı araçla dükkanımın önünden ayrıldılar..." şeklinde anlattığı eylemin akabinde olay yerinden uzaklaşan sanıkların, ilk önce 80 .. ... plakalı araç ile takip ettikleri katılan ...'in arkadaşı olan diğer katılan ...'nin aracına ele geçirilemeyen tüfekle ateş ettikleri, bu suretle silahlı tehdit suçunu işledikleri, ardından katılan ...'in dükkanına aynı araçla yaklaşarak rastgele ateş ettikleri ve katılanın dükkanına zarar vererek mala zarar verme ve silahlı tehdit suçunu işledikleri, bu sırada rastgele ateş etmiş olmaları sebebiyle mağdurlardan ...'un basit tıbbi müdahale ile düzelir şekilde yaralandığı iddiasıyla açılan kamu davasında sanıkların iddia olunan eylemlerinin nitelikli yağmaya teşebbüs, silahla tehdit ve mala zarar verme suçlarını oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+
+Bozmayı gerektirmiş, katılan vekili ile sanıkların temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 31.10.2023 tarihinde oy birliğiyle karar verildi.
