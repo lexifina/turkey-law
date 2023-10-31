@@ -1,0 +1,31 @@
+8. Ceza Dairesi 2021/17300 E. , 2023/8220 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Hakimliği
+SAYISI : 2021/591 D.iş
+SUÇLAR :İşkence Yapma, Kasten Yaralama
+KARAR :Kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddi
+KANUN YARARINA BOZMA YOLUNA BAŞVURAN: Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ: İlgili kararın kanun yararına bozulması
+
+Alanya Cumhuriyet Başsavcılığının işkence yapmak ve basit yaralama suçundan 07.01.2021 tarihli kovuşturmaya yer olmadığına dair kararına karşı mağdur vekili tarafından yapılan itirazın Alanya 2. Sulh Ceza Hakimiliğinin 30.03.2021 tarihli kararıyla süre yönünden reddine karar verilerek kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı Kanun’un 309 uncu maddesinin birinci fıkrası uyarınca 29.06.2021 tarih ve 2021/11412 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 10.09.2021 tarih ve KYB-2021/89953 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 10.09.2021 tarih ve KYB-2021/89953 sayılı kanun yararına bozma isteminin;
+"19/01/2011 tarihinde yürürlüğe giren 6099 sayılı Kanun'un 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun 7/a maddesinde; "Tebligata elverişli bir elektronik adres vererek bu adrese tebligat yapılmasını isteyen kişiye, elektronik yolla tebligat yapılabilir. Elektronik yolla tebligat, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılır. Bu maddenin uygulanmasına ilişkin usûl ve esaslar yönetmelikle belirlenir.” hükümleri dikkate alındığında, elektronik yolla müşteki vekiline 11/01/2021 tarihinde yapılan tebliğin 5 gün sonra 16/01/2021 tarihinde tebliğ yapılmış sayılması gerektiği, 5271 sayılı Ceza Muhakemesi Kanunu’nun 173/1. maddesinde yer alan “Suçtan zarar gören, kovuşturmaya yer olmadığına dair kararın kendisine tebliğ edildiği tarihten itibaren onbeş gün içinde, bu kararı veren Cumhuriyet savcısının yargı çevresinde görev yaptığı ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine itiraz edebilir.” ve aynı Kanun'un 39. maddesinde " (1) Gün ile belirlenen süreler, tebligatın yapıldığının ertesi günü işlemeye başlar. (2) Süre, hafta olarak belirlenmiş ise, tebligatın yapıldığı günün, son haftada isim itibarıyla karşılığı olan günün mesai saati bitiminde sona erer. (3) Süre, ay olarak belirlenmiş ise tebligatın yapıldığı günün, son ayda sayı itibarıyla karşılığı olan günün mesai saati bitiminde sona erer. Son bulduğu ayda sayı itibarıyla karşılığı olan gün yoksa; süre, ayın son günü mesai saati bitiminde sona erer. (4) Son gün bir tatile rastlarsa süre, tatilin ertesi günü biter." şeklindeki düzenlemeler uyarınca, 15 günlük yasal itiraz süresinin 31/01/2021 pazar günü sona erdiği, son günün tatil günü olması nedeniyle 01/02/2021 tarihinin son gün olarak kabul edilmesi gerektiği, müşteki vekilinin 01/02/2021 tarihli ve 18:06 saatli UYAP üzerinden kaydedilen itiraz isteminin yasal süresinde olduğu kabul edilerek, itirazın esastan incelenmesi yerine yazılı şekilde usulden reddine karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. 7201 sayılı Tebligat Kanunu'nun Elektronik Tebligat başlıklı 7/a maddesi;
+"Aşağıda belirtilen gerçek ve tüzel kişilere tebligatın elektronik yolla yapılması zorunludur. ...9. Baro levhasına yazılı avukatlar... Birinci fıkra kapsamı dışında kalan gerçek ve tüzel kişilere, talepleri hâlinde elektronik tebligat adresi verilir. Bu durumda bu kişilere tebligatın elektronik yolla yapılması zorunludur. Birinci ve ikinci fıkra hükümlerine göre elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde bu Kanunda belirtilen diğer usullerle tebligat yapılır. Elektronik yolla tebligat, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılır."
+2. 5271 sayılı Ceza Muhakemesi Kanunu'nun Cumhuriyet Savcısının Kararına İtiraz başlıklı 173 üncü maddesinin birinci fıkrası "Suçtan zarar gören, kovuşturmaya yer olmadığına dair kararın kendisine tebliğ edildiği tarihten itibaren onbeş gün içinde, bu kararı veren Cumhuriyet savcısının yargı çevresinde görev yaptığı ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine itiraz edebilir."
+
+3. 5271 sayılı Ceza Muhakemesi Kanunu'nun elektronik işlemler başlıklı 39. maddesi;
+" (1) Gün ile belirlenen süreler, tebligatın yapıldığının ertesi günü işlemeye başlar. (2) Süre, hafta olarak belirlenmiş ise, tebligatın yapıldığı günün, son haftada isim itibarıyla karşılığı olan günün mesai saati bitiminde sona erer. (3) Süre, ay olarak belirlenmiş ise tebligatın yapıldığı günün, son ayda sayı itibarıyla karşılığı olan günün mesai saati bitiminde sona erer. Son bulduğu ayda sayı itibarıyla karşılığı olan gün yoksa; süre, ayın son günü mesai saati bitiminde sona erer. (4) Son gün bir tatile rastlarsa süre, tatilin ertesi günü biter...."
+Şeklinde düzenlenmiştir.
+4. Bu kapsamda inceleme konusu dava dosyası değerlendirildiğinde; Alanya Cumhuriyet Başsavcılığı tarafından verilen 07.01.2021 tarihli kovuşturmaya yer olmadığına dair kararın, mağdur vekiline elektronik yolla 11.01.2021 tarihinde yapılan tebliğin 5 gün sonra 16.01.2021 tarihinde tebliğ yapılmış sayılması gerektiği karara karşı 15 günlük yasal itiraz süresinin 31.01.2021 pazar günü sona erdiği, son günün tatil günü olması nedeniyle 01.02.2021 tarihinin son gün olarak kabul edilmesi gerektiği, mağdur vekilinin 01.02.2021 tarihli UYAP üzerinden kaydedilen itiraz isteminin yasal süresinde olduğu anlaşılmıştır. Alanya 2 Sulh Ceza Hakimliğince, mağdur vekili tarafından itirazın süre yönünden reddine karar verilmesi, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Alanya 2. Sulh Ceza Hakimliğinin 30.03.2021 tarihli kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (b) bendi uyarınca müteakip işlemlerin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2023 tarihinde karar verildi.
