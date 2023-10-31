@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2022/13843 E. , 2023/6909 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+...
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi/3. kişi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kambiyo senetlerine mahsus haciz yolu ile takipte şikayetçi üçüncü kişinin, icra mahkemesine başvurusunda; birinci haciz ihbarnamesinin usule aykırı tebliğ edildiğini, tebliğden üçüncü haciz ihbarnamesinin tebliğ tarihi olan 16.06.2022 tarihinde haberdar olduğunu iddia ederek birinci haciz ihbarnamesinin tebliğ tarihinin 16.06.2022 olarak düzeltilmesine karar verilmesini talep ettiği, ilk derece mahkemesince, şikayetin kabulüne karar verildiği, karara karşı alacaklı tarafından istinaf başvurusunda bulunulması üzerine, bölge adliye mahkemesince başvurunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, şikayetçinin en geç ikinci haciz ihbarnamesinin tebliğ edildiği 01.06.2022 tarihinde şikayete konu birinci haciz ihbarnamesi tebligatından haberdar olduğu, ikinci haciz ihbarnamesi tebliği usulsüzlüğünün de açıkça ileri sürülmediği gerekçesi ile şikayetin süre aşımı nedeniyle reddine karar verildiği görülmektedir.
+Tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK'nın 16. maddesi olup, bu yöndeki şikayetin, aynı maddenin 1. fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren 7 gün içerisinde icra mahkemesine yapılması zorunludur.
+7201 sayılı Tebligat Kanunu'nun 32. maddesine göre; “Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur” denilmektedir.
+Somut olayda; ... 2. İcra Hukuk Mahkemesinin 13.06.2023 tarihli 2022/318 E. 2023/316 K. sayılı kesinleşmiş kararı ile ikinci haciz ihbarnamesinin usulsüz tebliğine ilişkin şikayet kabul edilerek ıttıla tarihinin düzeltilmiş olması nedeniyle şikayet süresinin ikinci haciz ihbarnamesinin tebliğ tarihinden itibaren başlatılması uygun olmayıp şikayetin süre aşımından reddi yerine esasının incelenmesi için Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 08.11.2022 tarih ve 2022/1672 E. 2022/1837 K sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nun 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nun 373/2. maddeleri uyarınca (BOZULMASINA), peşin alınan temyiz harcının istek halinde ilgiliye iadesine,
+dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine 31.10.2023 gününde oy birliği ile karar verildi.
+
+...
