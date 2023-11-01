@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2021/11059 E. , 2023/6438 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/202 E., 2016/418 K.
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+A) 02.02.2015 tarihli tutanak ile sanığın, sayaç harici su tesisatı çekerek damda ... çeşme ile su kullanmak suretiyle tüketim miktarının belirlenmesini engelleyecek şekilde ikâmetinde su tükettiğinin tespitiyle, karşılıksız yararlanma suçunu işlediği iddiasıyla açılan kamu davasında, 6352 sayılı Yasa'nın yürürlüğe girdiği 05.07.2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı Türk Ceza Kanunu'nun 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet Başsavcılığınca katılan kurumun vergili ve cezasız ... zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilip usulüne uygun süre verilmek suretiyle “bilirkişinin hesapladığı kurumun vergili ve cezasız ... zararını soruşturma tamamlanmadan önce tamamen tazmin etmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun ... zararı soruşturma tamamlanmadan önce tamamen tazmin edilmesi halinde bu bir dava şartı olduğundan 5237 sayılı Kanun'un 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanık tarafından kovuşturma aşamasında katılan kurumun zararının tamamen karşılanması halinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerekeceği nazara alınarak, somut olayda da bu açıklamalar ışığında soruşturma aşamasında kurum zararının bilirkişiye hesaplattırılmadığı; kovuşturma aşamasında ise kurum zararının vergili cezasız olarak bilirkişiye hesaplattırılmasına rağmen sanığa ödeme ihtarı yapılmadığı anlaşılmakla, belirtilen şekilde işlem yapılıp sonucuna göre sanığın hukuki durumunun tayini gerekirken, yazılı şekilde hüküm kurulması,
+Kabule göre de;
+B) 18.06.2014 tarihinde kabul edilip 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “ Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen ... miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir ... olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeden, sanık hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezasının hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle istem gibi BOZULMASINA, 01.11.2023 tarihinde oy birliğiyle karar verildi.
