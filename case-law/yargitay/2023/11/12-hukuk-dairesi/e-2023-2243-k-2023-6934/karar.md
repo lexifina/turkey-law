@@ -1,0 +1,18 @@
+12. Hukuk Dairesi 2023/2243 E. , 2023/6934 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+...
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/3. kişi ile davalılar/borçlular tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dava, üçüncü kişinin İİK'nın 96. vd. maddelerine dayalı istihkak iddiasına ilişkindir. Mahkemece,haciz mahallinde borçlu adına belge bulunduğu, 3.kişi şirket yetkilisi ... ile borçlu şirket yetkilisi ...’in kardeş oldukları, borçlu ile 3.kişi şirketin faaliyet konularının aynı olduğu, davacı 3. kişi ile borçlu arasında alacaklıdan mal kaçırmak amacıyla muvazaalı işlemler yapıldığı gerekçesi ile davanın reddine karar verilmiş, karara karşı davacı vekili ve davalı borçlu vekili istinaf yoluna başvurmuştur.
+Bölge Adliye Mahkemesince, mevcut delillere göre yaptığı değerlendirmeye, ortaya koyduğu gerekçeye göre, mahkemenin vardığı sonuçta istinaf sebepleri yönünden usul ve yasaya aykırı bir yön bulunmadığı,istinaf nedenlerinin yerinde olmadığı gerekçesi ile taraf vekillerinin başvurularının esastan reddine karar verilmiş, karar davacı vekili ile davalı borçlu tarafından temyiz edilmiştir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı borçlunun tüm, davacı vekilinin aşağıdaki paragrafın kapsamı dışındaki temyiz itirazları yerinde görülmemiştir .
+2.Davanın esasına yönelik karar verildiğine göre, karar tarihi itibarı ile yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hacizli malların değeri ile asıl alacak miktarından hangisi az ise onun üzerinden hesaplanacak nispi vekâlet ücretine hükmedilmesi gerekir.
+Somut olayda, takibe konu asıl alacak miktarı, takip talebinde ve ihtiyati haciz kararında 57.500 TL olarak belirtilmiş ve İcra Müdürlüğü’nün 29.08.2018 tarihli ‘’ 28.08.2018 tarihinde gönderilen borç bedeli sehven 157.500,00 TL olarak gönderilmişse de dosyamız İhtiyati Haciz bedeli 57.500,00 TL'dir.’’ şeklindeki yazısı ile asıl alacak miktarının 57.500 TL olduğu teyit edilmiştir. Bu durumda, asıl alacak miktarı hacizli malların değerinden az olduğundan avukatlık ücretinin takibe konu asıl alacak miktarı üzerinden hesap edilmesi gerekirken davalı taraf yararına daha fazla miktarda vekalet ücretine hükmedilmesi doğru görülmemiştir.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin ikinci fıkrası hükmü uyarınca İlk Derece Mahkemesi kararının düzeltilerek onanması gerekir.
+SONUÇ:
+Açıklanan sebeplerle;
+1.Davalı borçlular vekilinin tüm, davacı 3. kişi vekilinin diğer temyiz itirazlarının reddine,
+2.Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA, davacı tarafın temyiz itirazının kabulü ile İlk Derece Mahkemesi kararının hüküm fıkrasının (5) numaralı bendinde yer alan “...16.613,50 TL nispi vekalet ücretinin...” ibaresinin çıkartılarak yerine “...8.275,00 TL nisbi vekalet ücretinin” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA, istek hâlinde peşin alınan temyiz harcının ilgiliye iadesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 01.11.2023 tarihinde oy birliğiyle karar verildi.
+
+...
