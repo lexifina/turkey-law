@@ -1,0 +1,23 @@
+2. Ceza Dairesi 2023/25247 E. , 2023/6318 K.
+
+"İçtihat Metni"K A N U N Y A R A R I N A
+B O Z M A
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/671 E., 2021/300 K.
+HÜKÜMLÜ : ...
+SUÇ : Karşılıksız yararlanma
+İNCELEME KONUSU
+KARAR
+KANUN YARARINA BOZMA : Mahkûmiyet
+
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 28.09.2023 tarihli ve KYB-2023/94957 sayılı kanun yararına bozma isteminin;
+"Benzer bir olay sebebiyle Yargıtay 17. Ceza Dairesinin 09/04/2018 tarihli ve 2018/616 esas, 2018/4761 sayılı kararında, "Kurum zararının soruşturma aşamasında ödenmesi halinde TCK'nın 168/5. fıkrası gereğince kovuşturmaya yer olmadığına karar verilmesi gerekli olduğu, bu konuda soruşturma aşamasında yapılması gerekip yapılmayan usul işlemlerin kovuşturma aşamasında tamamlanması sebebiyle bilirkişi tarafından normal tarifeye göre hesaplanan vergili ve cezasız kurum zararının, varsa daha önce yapılan ödemeler kurumdan sorulup mahsup edildikten sonra kalan miktar belirlenip, verilecek makul sürede ödenmesi halinde etkin pişmanlıktan faydalanabileceği, TCK'nın 168/5 ve CMK'nın 223/8. fıkraları uyarınca kovuşturma şartı gerçekleşmediği için suç tarihine göre düşme kararı verileceği ödenmediği takdirde yargılamaya devamla dosyadaki delillere göre hüküm kurulacağı tebliğ ve ihtar edilip yüze karşı ise talep etmesi halinde, tebligat yapılıyor ise makul bir süre verilerek sonucuna göre hüküm kurulması gerektiği halde, eksik kovuşturma ile mahkumiyet hükmü kurulması,.." şeklinde belirtildiği üzere, sanığın 5237 sayılı Kanun'un 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi hâlinde zararı gidermesi için kendisine süre verilerek sonucuna göre sanığın hukukî durumunun değerlendirilmesi gerektiği, somut olayda, sanığa soruşturma aşamasında ödeme ihtarı yapılmadığının anlaşılması karşısında Mahkemesince katılan kurumun vergili ve cezasız ... zararları bilirkişiye hesaplattırılıp, oluşan zararın nasıl ve nereye ödeme yapacağı hususunda bildirim yapılarak sonucuna göre bir karar verilmesi gerektiğinin gözetilmemesinde isabet görülmemiştir.” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+6352 sayılı Yasa'nın yürürlüğe girdiği 05.07.2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı Türk Ceza Kanunu'nun 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet Başsavcılığınca katılan kurumun vergili ve cezasız ... zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilip usûlüne uygun süre verilmek suretiyle “Bilirkişinin hesapladığı kurumun vergili ve cezasız ... zararını soruşturma tamamlanmadan önce tamamen tazmin etmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun ... zararı soruşturma tamamlanmadan önce tamamen tazmin edilmesi hâlinde bu bir dava şartı olduğundan 5237 sayılı Kanun'un 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanık tarafından kovuşturma aşamasında katılan kurumun zararının tamamen karşılanması hâlinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerekeceği nazara alınarak, somut olayda yapılması gerekenin, hükümlü tarafından yapılmış bir ödeme varsa bunun miktarı katılan kurumdan sorulup ödediği toplam miktarın bilirkişiye hesaplattırılan vergili ve cezasız ... zararını karşılaması durumunda hükümlü hakkında 5271 sayılı Kanun'un 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerektiği, ödeme yapılmaması veya yapılan ödemenin zararı karşılamaması durumunda ise yargılamaya devamla dosyadaki delillere göre hüküm kurulacağı ihtarı ile makûl süre verilerek sonucuna göre hükümlünün hukuki durumunun tayin ve takdirinde zorunluluk bulunmasına rağmen yazılı şekilde karar verilmesi, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, Manisa 2. Asliye Ceza Mahkemesinin, 31.03.2021 tarihli ve 2020/671 Esas, 2021/300 Karar sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği KANUN YARARINA BOZULMASINA, aynı Kanun’un 309/4. maddesinin (b) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.11.2023 tarihinde oy birliğiyle karar verildi.
