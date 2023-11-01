@@ -1,0 +1,26 @@
+3. Ceza Dairesi 2022/19252 E. , 2023/8339 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1116 E., 2022/91 K.
+SUÇ : Silahlı terör örgütüne üye olma kararın niteliği dikkate alınarak yazılmamıştır
+HÜKÜM : Beraat.
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanıklar hakkında bozma üzerine kurulan hükmün; 5271 ... Ceza Muhakemesi Kanunu’nun (5271 ... Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yargıtay (Kapatılan) 16. Ceza Dairesinin, 17.06.2021 tarihli ve 2020/4238 Esas, 2021/4080 Karar ... bozma kararı üzerine, Bölge Adliye Mahkemesince davanın yeniden görülmesine karar verilerek duruşmalı yapılan yargılama sonucunda;
+1. İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 13.01.2022 tarihli ve 2021/1116 Esas, 2022/91 ... Kararı ile sanık hakkında silahlı terör örgütüne üye olmak suçundan beraat kararı verilmiştir.
+2. Yargıtay Cumhuriyet Başsavcılığı tarafından, bozma görüşünü içeren Tebliğname eklenerek dava dosyası Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Bölge adliye mahkemesi Cumhuriyet savcısının temyiz sebepleri özetle;
+Sanığın FETÖ/PDY silahlı terör örgütüne üye olma suçundan mahkumiyeti gerekirken beraatine karar verilmesinin hukuka aykırı olduğuna ve sair sebeplere ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+Bölge Adliye Mahkemesince duruşma açılarak yapılan inceleme sonucunda, sanığın üzerine atılı suçu işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği, dolayısıyla suçu işlediğinin sabit olmaması nedeniyle, 5271 ... Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi gereğince beraatine karar verilmiştir.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin usulünce tartışıldığı, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı anlaşılmakla, mahkemenin kovuşturma sonuçlarına uygun olarak sanığın silahlı terör örgütüne üye olduğunun ya da bilerek ve isteyerek yardım ettiğinin ispat edilemediğine dair ilgili ve yeterli gerekçelere dayanan kanaat ve takdirinde bir isabetsizlik bulunmadığından Bölge Adliye Mahkemesi Cumhuriyet Savcısının temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmemekle, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 13.01.2022 tarihli ve 2021/1116 Esas, 2022/91 ... Kararında Bölge adliye mahkemesi Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve 5271 ... Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 ... Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 ... Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Kocaeli 2. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.11.2023 tarihinde karar verildi.
