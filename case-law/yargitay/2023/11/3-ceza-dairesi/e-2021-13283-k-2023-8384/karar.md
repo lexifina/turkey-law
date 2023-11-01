@@ -1,0 +1,37 @@
+3. Ceza Dairesi 2021/13283 E. , 2023/8384 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1374 E., 2018/761 K.
+SUÇ : Terör örgütü propagandası yapmak
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 ... Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Bitlis 2. Ağır Ceza Mahkemesinin, 02.04.2018 tarihli ve 2017/200 Esas, 2018/333 ... Kararı ile sanık hakkında terör örgütü propagandası yapmak suçundan, 3713 ... Terörle Mücadele Kanunu'nun 7 nci maddesinin ikinci fıkrası, 7 nci maddesinin ikinci fıkrasının ikinci cümlesi,5237 ... Kanun’un 43 üncü maddesinin birinci fıkrası, 62. maddesi, 53 üncü maddesi uyarınca mahkûmiyet kararı verilmiştir.
+
+2.Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 14.12.2018 tarihli ve 2018/1374 Esas, 2018/761 ... Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 ... Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 17.09.2021 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle;
+1.Usul ve kanuna aykırı karar verildiğine,
+2.İfade hürriyetine aykırı karar verildiğine,
+3.Lehe olan hükümlerin uygulanması gerektiğine,
+4.Kabule esas alınan delillerin hukuka aykırı olduğuna,
+5.Eksik araştırma, inceleme ve yetersiz gerekçe ile hüküm kurulduğuna,
+6. Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara,
+ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin kabulü
+İlk Derece Mahkemesince sanığın eyleminin terör örgütü propagandası yapmak suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin kararlarında bir isabetsizlik bulunmadığı anlaşılan sanık hakkında;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak eksiksiz yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin yukarıda ilgili bölümde ileri sürdüğü temyiz sebepleri ve sair hususlar yerinde görülmemekle, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 14.12.2018 tarihli ve 2018/1374 Esas, 2018/761 ... Kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 ... Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 ... Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 ... Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Bitlis 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.11.2023 tarihinde karar verildi.
