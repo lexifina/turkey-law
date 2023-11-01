@@ -1,0 +1,79 @@
+9. Hukuk Dairesi 2023/10305 E. , 2023/16445 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+SAYISI : 2023/534 E., 2023/832 K.
+DAVA TARİHİ : 27.12.2017
+KARAR : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Davalı vekili
+İLK DERECE MAHKEMESİ : ... ... Mahkemesi
+SAYISI : 2022/645 E., 2023/56 K.
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı vekilince istinaf edilmesi üzerine Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararı ortadan kaldırılarak davanın yeniden görülmesi için dosyanın İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+
+Bölge Adliye Mahkemesinin kaldırma kararı üzerine yargılama yapan İlk Derece Mahkemesince, davanın kısmen kabulüne karar verilmiştir.
+
+Kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvuruların esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekilince temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin ... İşletmeleri (...) Genel Müdürlüğüne bağlı linyit kömür üretiminde faaliyet gösteren ... Teknik Elektrik Madencilik Sanayi ve Ticaret ... Şirketinin (... Teknik Şirketi) çalışanı olduğunu, en başından beri davalının asıl işçisi olmasına rağmen muvazaalı olarak alt işveren işçisi gibi gösterilerek haklarının kısıtlandığını, toplu ... sözleşmesi hükümlerinden yararlanması gerektiğini, davacının işyerinde imzalanan toplu ... sözleşmesinin tarafı olan Maden-... Sendikasına üye olduğunu ileri sürerek ilave tediye alacağı ile birlikte yoksun kalınan fark ücret alacağından kaynaklı bir kısım işçilik alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+1. Davalı vekili cevap dilekçesinde; zamanaşımı def'i ve husumet itirazında bulunduklarını, müvekkilinin işi anahtar teslim ... olarak verdiğini, ihale makamı olan Kurumun herhangi bir sorumluluğunun bulunmadığını, çalışanların emir ve talimatları ihaleyi alan firmadan aldıklarını, davacının Kurum işçisi olmadığını ve Kurumun tarafı olduğu toplu ... sözleşmesinden yararlanmak istediğine dair bir talebi bulunmadığını, Kurumda aldatma kastının bulunmadığını savunarak davanın reddini istemiştir.
+
+2. İhbar olunan ... Teknik Şirketi vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, müvekkilinin İdare tarafından açılan ihaleleri kazanarak kömür üretim işi yaptığını, davalı ile müvekkili Şirket arasındaki ilişkinin ihale usulü ile hizmet alımı işi olduğunu ve muvazaanın söz konusu olmadığını, davacının müvekkili Şirket çalışanı olduğunu, davacının Sendika ile müvekkili arasında imzalanmış olan toplu ... sözleşmesi hükümlerinden yararlandığını ve herhangi bir hak kaybının söz konusu olmadığını savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davacının Maden-... Sendikasına üye olduğu, asıl işveren alt işveren ilişkisinin muvazaalı olduğunun sabit olduğu, davalı Kuruma yazılan müzekkere cevabında davacının sendika üyeliğinin davalı Kuruma bildirilmediğinin, dayanışma aidatı ödeyerek yararlanma talebinin de bulunmadığı, buna göre davacının sendika üyeliğinin davalı Kuruma bildirilmediğinin anlaşıldığı gerekçesiyle davacının toplu ... sözleşmesinden doğan alacak taleplerinin reddine; ancak davacı 6772 sayılı Devlet ve Ona Bağlı Müesseselerde Çalışan İşçilere İlave Tediye Yapılması ve 6452 Sayılı Kanunla 6212 Sayılı Kanunun 2 nci Maddesinin Kaldırılması Hakkında Kanun (6772 sayılı Kanun) gereği ilave tediye alacağına hak kazandığından dava konusu ilave tediye alacağının hüküm altına alınmasına karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri istinaf başvurusunda bulunmuşlardır.
+
+B. İstinaf Sebepleri
+1. Davacı vekili istinaf başvuru dilekçesinde; Mahkemece asıl işveren alt işveren ilişkisinin muvazaalı olduğunun kabul edildiğini, ancak buna rağmen müvekkilinin sendika üyeliğinin asıl işverene bildirilmediği gerekçesiyle müvekkilinin sendikal alacaklarından yararlandırılmadığını, müvekkilinin yasaya uygun bir şekilde sendika üyesi olduğunu, bu hususun mahkemenin de kabulünde olduğunu, hiçbir kanunda ve pozitif hukukun hiçbir yerinde sendika üyeliğinin asıl işverene bildirilmesi şartı aranmadığını, yasal dayanağı olmayan bu şartın gerçekleşmediği gerekçesiyle sendikal alacak taleplerin reddine karar verilmesi kaldırma sebebi olduğunu, davalıya karşı pek çok bu şekilde açılmış dava olduğunu, davalı müvekkilinin sendikalı olduğu ve sendikal haklardan yararlanmasına dair talebi olduğu bilindiğini, kaldı ki davalının eline geçen maaş bordrolarında da müvekkilinin sendika üyelikleri ve dayanışma aidatları görüldüğünü, asıl işveren müvekkilinin sendika üyeliğini bildiğini, ilave tediye alacağının da ücret bordrolarında gözüken meblağdan değil sendikal alacaklarının göz önünde bulundurulduğu meblağ üzerinden hesaplanması gerektiğini ileri sürerek İlk Derece Mahkemesi kararının kaldırılmasını talep etmiştir.
+
+2. Davalı vekili istinaf başvuru dilekçesinde; Kurumun ihale makamı olduğunu, muvazaa iddiasının yerinde olmadığını, Kurum personeli olmayan davacıya ilave tediye ödenmemesi gerektiğini, aksi takdirde ilave tediyenin asgari ücret üzerinden çalışılan süreye göre belirlenmesi gerektiğini, brüt ücret üzerinden karar verilmesinin hatalı olduğunu, faiz başlangıç ve türlerinin hatalı olduğunu, alacakların net olarak belirlenmesi gerektiğini, ıslah dilekçesindeki miktar ile bilirkişi raporundaki miktarların hatalı olduğunu, yargılama gideri, arabuluculuk ücreti ve vekâlet ücretinin de hatalı olduğunu ileri sürerek İlk Derece Mahkemesi kararının kaldırılması ve davanın reddine karar verilmesi istemi ile istinaf yoluna başvurmuştur.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; emsal dava dosyalarında alınan bilirkişi raporlarına göre davalı Kurumun hizmetin yürütülmesine ilişkin teknolojik imkânları, araç, gereç ve ekipmanları itibarıyla ihbar olunan Şirketten daha üstün durumda olduğu, asıl işin alt işverene verilebilmesinin en önemli şartının verilen işin, işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerden olması şeklinde belirlenebileceği, ancak davalı ve ihbar olunan Şirket arasında kanuna uygun bir asıl işveren alt işveren ilişkisi kurulmadığından davacının başlangıçtan itibaren ... Genel Müdürlüğü işçisi olarak kabulünün doğru olduğu, buna göre İlk Derece Mahkemesinin ilave tediye alacağının kabulüne dair kararının isabetli bulunduğu, davacının toplu ... sözleşmesinden yararlandırılmasına yönelik talebi yönünden ise Yargıtay 9. Hukuk Dairesinin 23.....2021 tarihli ve 2021/6396 Esas, 2021/10706 Karar sayılı ilâmının da Dairenin kararını teyit edecek nitelikte olduğu, dosya kapsamına göre davacının sendika üyeliğinin Kuruma bildirilmediğinin anlaşıldığı, bu nedenle toplu ... sözleşmesinden yararlanmasının mümkün olmadığı, zamanaşımına uğrayan alacak bulunmadığı, davacı tarafça net talep edilmediği için alacağın brüt olarak hükme esas alınmasının doğru olduğunu, hükme esas alınan raporun denetime elverişli olup herhangi bir hesap hatası içermediği ve ayrıca hükmedilen alacaklarda faizin niteliği, faiz başlangıç tarihlerinde ve hükmün fer'î sonuçları olan harç, yargılama gideri ile vekâlet ücreti hususunda hatalı bir uygulamaya rastlanmadığı gerekçeleriyle tarafların istinaf başvurularının esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar ederek Bölge Adliye Mahkemesi kararının bozularak ortadan kaldırılması ve davanın reddine karar verilmesi istemi ile temyiz yoluna başvurmuştur.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, asıl işveren alt işveren ilişkisinin muvazaalı olup olmadığı, talep konusu alacakların hesabına esas alınacak ücret ile hesaplama yöntemi, dava türü, zamanaşımı, faiz, yargılama gideri ve vekâlet ücreti noktalarındadır.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+
+2. 6100 sayılı Kanun'un 107, 109 ve 326 ncı maddeleri, 6098 sayılı ... Borçlar Kanunu'nun 19 uncu maddesi, 4857 sayılı ... Kanunu'nun 2 nci maddesi ile 6772 sayılı Kanun'un 1 vd. maddeleri,
+
+3. Yargıtay 9. Hukuk Dairesinin 15.09.2021 tarihli ve 2021/7688 Esas, 2021/11983 Karar sayılı; 23.02.2022 tarihli ve 2022/1773 Esas, 2022/2225 Karar sayılı ilâmları.
+
+4. Yargıtay (Kapatılan) 22. Hukuk Dairesinin 10.11.2016 tarihli ve 2016/26170 Esas, 2016/25527 Karar sayılı ilâmı.
+
+5. 03.09.2022 tarihli 31942 sayılı Resmî Gazete'de yayımlanan Avukatlık Asgari Ücret Tarifesi'nin ilgili hükümleri.
+
+3. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davalı vekilince temyiz dilekçelerinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeple;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Aşağıda yazılı temyiz giderinin temyiz eden davalıya yükletilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+01.11.2023 tarihinde oy birliğiyle karar verildi.
