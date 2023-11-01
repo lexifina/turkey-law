@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2023/848 E. , 2023/8350 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/566 E., 2020/2001 K.
+SUÇLAR : Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma, silahlı tehdit
+HÜKÜMLER : İstinaf başvurusunun esastan reddi kararı ve mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Red- Düzelterek Onama - Temyiz isteminin reddi
+
+Sanıklar hakkında, Mardin 1. Ağır Ceza Mahkemesinin, 28.11.2017 tarihli kararı ile silahla tehdit suçundan suçundan kurulan “ 2 yıl 6 ay” hapis cezası ile mahkûmiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve sanık ... hakkında 6136 sayılı yasaya muhalefet suçundan verilen beraat kararının Bölge Adliye Mahkemesince kaldırılıp mahkumiyetine ilişkin kararlara yönelik temyizlerin niteliği karşısında;
+1. Sanıklar hakkında kurulan silahla tehdit suçu yönünden; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanıklar müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+
+2. Sanık ... hakkında 6136 sayılı Yasaya muhalefet suçundan kurulan mahkumiyet hükmüne yönelik temyize gelince:
+Anayasa Mahkemesi'nin, 02.08.2022 gün ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 gün ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile; 5271 sayılı Ceza Muhakemesi Kanunu'na 17/10/2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan " ... kovuşturma evresine geçilmiş, hükme bağlanmış... " ibaresinin "... seri muhakeme usulü..." yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu suçun seri muhakeme usulüne tabi olması karşısında sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 250 nci maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığına tevdi edilmesinde zorunluluk bulunması gerekmektedir.
+Yukarıda açıklanan nedenle Sanık müdafinin temyiz istemi yerinde görüldüğünden Gaziantep Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 19.11.2020 tarihli kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Mardin 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.11.2023 tarihinde karar verildi.
