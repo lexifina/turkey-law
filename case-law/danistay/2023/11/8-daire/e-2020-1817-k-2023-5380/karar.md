@@ -1,0 +1,42 @@
+Danıştay 8. Daire Başkanlığı 2020/1817 E. , 2023/5380 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2020/1817
+Karar No : 2023/5380
+
+TEMYİZ EDEN (DAVACI) : … Tic. ve Turizm A.Ş.
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Genel Müdürlüğü
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi … … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Konya ili, Seydişehir ilçesi, … Mahallesi, … -… Karayolu 24. km üzerinde bulunan dinlenme tesislerinin kapasitesinin yeniden değerlendirilerek 2016 yılı arazi izin bedeli borcu çıkarılmasına dair Konya Orman Bölge Müdürlüğü'nün … tarih ve E:… sayılı işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararda; 11.10.2012 tarih 102 sayılı Bakanlık oluruyla, “bedellerin 53 yataklı 2 yıldızlı otel, 100 kişilik lokanta ve akaryakıt istasyonu üzerinden ödenmesinin" öngörüldüğü ve hesaplamaların, bu değerler nazara alınarak yapıldığı, müteakip yılların arazi izin bedellerinin ise; bir önceki yılın bedeline, yeniden değerleme oranı eklenerek hesaplandığı, 2015 arazi izin bedelinin 26.853,61 TL, 2016 yılı arazi izin bedelinin %5,58 artışla=28.352,04 TL olduğu anlaşıldığından, davalı idare tarafından tesis edilen 28.352,04 TL 2016 yılı arazi izin bedeli ödenmesine dair dava konusu işlemde hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Davacı şirket tarafından 2016 yılı arazi izin bedelinin hatalı hesaplandığı iddia edilmişse de, Mahkemelerinin … gün ve E:… sayılı ara kararı ile dava dosyası üzerinde bilirkişi incelemesi yaptırılmasına karar verildiği, anılan ara kararı ile bilirkişi olarak resen seçilen Mali Müşavir tarafından yapılan inceleme sonucunda düzenlenen ve 18.10.2019 tarihinde Mahkeme kaydına giren bilirkişi raporunda davacının ödemesi gereken arazi izin bedelinin ilgili yıl için 100 kişi için yapılan ödeme düşüldükten sonra dava konusu işlemde de belirtildiği üzere 28.352,04.-TL olarak tespit edilmesi karşısında davacı şirketin bu yöndeki iddiasına itibar edilmediği açıklamasıyla istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, kuver hesabı yapılmasının doğru olmadığı, kuverin otel, turistik mekan ve benzeri işletmelerde yansıtılan bir bedel olmasına rağmen kendi tesisinin bu kapsamda bir işletme olmadığı, yol üzeri tesis mahiyetinde olduğu, ilk izin aldığı tarihten itibaren ilave tadilat yapılmadığı ve kapasite değişikliğine gidilmediğinden ek arazi izin bedeli hesaplanmasının hukuka aykırı olduğu, gecikme zammı konusunda ise daha önce bildirim yapılmadığından haksız şekilde geçmişe yönelik yürütülen gecikme cezasının ödenecek miktara eklenmesinin hukuka aykırı olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, Kültür ve Turizm Bakanlığı' nın 24.02.2014 tarihli yazılarında lokanta için kuver hesabı yapılacağının bildirildiği, bu belirlemeleri yapmanın Kültür ve Turizm Bakanlığı'nın yetkisinde bulunduğu, davacının kendisinin yaptırdığı tespit neticesinde lokanta kapasitesinin 155 kişi olarak belirlendiği ve 55 kişilik kapasite artışının bulunduğu, kapasite artışında arazi izin bedelinin yeniden hesap edileceği ve yönetmeliğe göre gecikme zammı uygulanması için bildirim yapılması gerekmediği belirtilerek istemin reddi gerektiği savunulmuştur.
+belirtilerek istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ … 'NUN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle,
+1. Temyiz isteminin reddine,
+2. … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, posta gideri avansından artan tutarın Mahkeme tarafından iadesine,
+4. 2577 sayılı Kanunun 50. maddesi uyarınca onama kararının taraflara tebliğini ve bir örneğinin de belirtilen Bölge İdare Mahkemesine gönderilmesini teminen dosyanın İdare Mahkemesine gönderilmesine,
+5. Kesin olarak, 02/11/2023 tarihinde oybirliği ile karar verildi.
