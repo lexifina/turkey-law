@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/11073 E. , 2023/6809 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/410 E., 2016/483 K.
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+6352 sayılı Yasa'nın yürürlüğe girdiği 05.07.2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı Türk Ceza Kanunu'nun 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet Başsavcılığınca katılan kurumun cezasız ve vergili ... zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilip usûlüne uygun süre verilmek suretiyle “bilirkişinin hesapladığı kurumun cezasız ve vergili ... zararını soruşturma tamamlanmadan önce tamamen tazmin etmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun ... zararın soruşturma tamamlanmadan önce tamamen tazmin edilmesi halinde bu bir dava şartı olduğundan aynı Kanun'un 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanık tarafından kovuşturma aşamasında katılan kurumun zararının tamamen karşılanması halinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerekeceği, bu açıklamalar ışığında somut olay değerlendirildiğinde; sanığın idareye kayıtlı bulunmayan alt kapağı mühürsüz ve tüketim miktarının hesaplanmasını engelleyebilecek şekilde sayaçtan geçirmek suretiyle ... elektrik kullandığı, katılan kurumun vergili cezasız zararı tespit edilip ödemesi için ihtar da bulunulmadığı, sanığın iddianame tarihi olan 31.07.2015 tarihinden sonra 04.04.2016, 09.05.2016, 13.06.2016 tarihlerinde katılan kurumun talep ettiği tüm zararı karşıladığı anlaşılmakla, Cumhuriyet savcılığının kovuşturma şartını yerine getirmeyip yapması gereken ihtaratı yapmaması sebebiyle hakkında kamu davası açılan ancak iyi niyetini gösterip kovuşturma aşamasında tüm zararı karşılayan sanığın da soruşturma aşaması için tanınan yasal imkandan yararlandırılarak, 5237 sayılı Kanun'un 168/5. maddesine istinaden 5271 sayılı Kanun'un 223/8. maddesi gereğince davanın düşürülmesine karar verilmesi gerekirken yazılı şekilde ceza verilmesine yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görüldüğünden, hükmün bu sebepten dolayı 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın 1412 sayılı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 5237 sayılı Kanun'un 168/5. ve 5271 sayılı Kanun'un 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, karardan bir suretinin Adlî Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğüne mahkemesi tarafından gönderilmesine, 07.11.2023 tarihinde oy birliğiyle karar verildi.
