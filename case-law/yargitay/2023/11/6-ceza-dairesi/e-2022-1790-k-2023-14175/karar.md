@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2022/1790 E. , 2023/14175 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1254 E., 2020/1204 K.
+SUÇ : Nitelikli yağma
+HÜKÜM : Esastan ret
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+O yer Cumhuriyet savcısı, birden fazla kişi tarafından birlikte yağma suçunun gece vakti işlendiğini, bu nedenle sanıkların eylemlerine uyan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 149/1-(c) ve (h) maddeleri gereğince cezalandırılmalarına karar verilmesi gerektiği gerekçesi ile sanıkların aleyhine istinaf yoluna başvurmuş ve ... Bölge Adliye Mahkemesi 8. Ceza Dairesi 5237 sayılı Yasa'nın 149/1-(c) ve (h) fıkralarının aynı maddeye ait olduğu, öngörülen ceza miktarının aynı olduğu, uygulamada birden fazla nitelikli halin birleşmesi durumunda temel cezanın artırılarak hükmedilmesi gerektiği kabul görmüş ise de; yerel mahkemece bu husus dikkate alınmayarak temel ceza asgari had üzerinden takdir edildiğinden Cumhuriyet savcısının aleyhe istinaf talebi kabul edilmemiş, sanıkların eylemlerinin 5237 sayılı Kanun'un 149/1-(a)-(c)-(d)-(h) maddesinde düzenlenen birden fazla kişi tarafından birlikte, silahla, gece ve konutta nitelikli yağma suçunu oluşturduğu sadece eleştiri olarak değerlendirildiği görülmüştür. ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin 23.09.2020 tarihli kararı sadece sanıklar tarafından temyiz edilerek Dairemize gönderildiği anlaşıldığından Bölge Adliye Mahkemesinin bu kararı aleyhe bozması gerekirken sadece eleştiri konusu yaparak esastan ret etmesi kazanılmış hak oluşturduğundan Dairemizce aleyhe bozma yapılamamıştır.
+
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir oldukları, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Mahkemece, yargılama aşamasında eylemin bütün yönleriyle değerlendirildiği, kararın gerekçe bölümünde de ayrıntılı olarak yer verildiği gibi, ayrıca belgeler ve gerekçe içeriğine göre yapılan incelemede; yargılama sürecindeki usule veya esasa ilişkin işlemlerin hukuka uygun olarak yapıldığı, delil ve işlemlerde herhangi bir eksik husus bırakılmadığı, vicdanî kanının, dosyadaki deliller ve bilgilerle uyumlu olarak kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, fiile uyan suç tipi ile yaptırımların, cezayı azaltıcı ve artırıcı sebeplerin, kanuni bağlamda hak ve nesafetle belirlenip, doğru biçimde uygulanması nedeniyle mahkemenin kararında sanıklar müdafiilerince öne sürülen temyiz sebepleri ile resen incelenmesi gereken konular yönünden 5271 sayılı Kanun'un 288 inci ve 289 uncu maddeleri kapsamında yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+08.11.2023 tarihinde karar verildi.
