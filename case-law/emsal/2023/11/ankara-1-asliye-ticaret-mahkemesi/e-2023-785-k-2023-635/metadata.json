@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/785",
+  "karar_no": "2023/635",
+  "decision_date": "2023-11-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=955448800",
+  "source_id": "955448800",
+  "source_sha256": "f1c9b05c200d44126d1b7e027782b09e5c6b8aaa4192a0733765333f42341c00",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:955448800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
