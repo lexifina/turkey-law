@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesi",
+  "esas_no": "2023/1481",
+  "karar_no": "2023/1361",
+  "decision_date": "2023-11-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=959641800",
+  "source_id": "959641800",
+  "source_sha256": "01dbf0c1132e2c3a296e39386ec10484885170dfee83f7c9d59f0d8bbca4bf50",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:959641800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
