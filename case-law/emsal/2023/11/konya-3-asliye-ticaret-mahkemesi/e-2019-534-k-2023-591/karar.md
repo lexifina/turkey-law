@@ -1,0 +1,41 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ
+T.C.
+KONYA
+. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ... ...
+VEKİLİ :
+DAVALILAR : 1- ... - ... ...
+2- ... - ... ...
+DAVA : Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan)
+DAVA TARİHİ :
+KARAR TARİHİ :
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+KARARIN MAHİYETİ : RED
+
+Mahkememizde görülmekte olan Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davalı tarafından Ereğli İcra Müdürlüğünün ... Esas sayılı dosyası ile davalıya karşı kambiyo senetlerine mahsus haciz yolu ile örnek no 10 icra emri gönderildiğini, davacının davalılara hiçbir borcu bulunmadığını, davacılardan
+... tic. ltd. şti. bonoyu ciro etmek suretiyle alacağını devir ettiğini, diğer alacaklı ... takibi başlattığına göre alacaklı olarak sadece takipte gösterilmesi gerekirken aksi yönde şirket sahibi ali ile şirketteki alacaklı olarak göstermek suretiyle takip yapılması hatalı olduğunu, takibin bu sebeple öncelikle iptalini talep ettiğini, davalıların haksız ve kötü niyetli takip yapmış olması nedeni ile takip bedeli olan 30.000 TL’nin %20’sinden aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesine, takip bedeli olan 30.000 tl’nin % 10’undan aşağı olmamak üzere para cezasına mahkum edilmesine, mahkemenizce takdir edilecek teminat mukabilinde yahut teminatsız olarak icra takibinin durdurulmasına bu talebimiz kabul edilmez ise icra veznesine yatacak paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir kararı verilmesine, yargılama giderleri ile vekâlet ücretinin davalılar taraf üzerinde bırakılmasına karar verilmesini arz ve talep etmişlerdir.
+Dosyanın; Ereğli(Konya) . Asliye Hukuk Mahkemesinin 27/09/2023 Tarih ... Esas - ... Karar sayılı ilamı ile görevsizlik kararı verilmiş olup Mahkememizin ... Esas sırasına kaydı yapıldığı görülmüştür.
+Dava; Menfi Tespit davasıdır.
+Tüm dosya kapsamı hep birlikte değerlendirildiğinde; davaya konu takip bedeli olan 30.000 TL’nin %20’sinden aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesine, takip bedeli olan 30.000 tl’nin % 10’undan aşağı olmamak üzere para cezasına mahkum edilmesine, mahkemenizce takdir edilecek teminat mukabilinde yahut teminatsız olarak icra takibinin durdurulmasına bu talebimiz kabul edilmez ise icra veznesine yatacak paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir kararı verilmesine, yargılama giderleri ile vekâlet ücretinin davalılar taraf üzerinde bırakılmasına karar verilmesini talep ettiği,
+6102 sayılı Türk Ticaret kanunun'na eklenen 5/A maddesi uyarınca 1.1.2019 tarihi itibarıyla Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuğa başvurulmuş olması dava şartı olarak kabul edilmiştir. Ayrıca Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması halinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. (HUAK m. 18/A/2, c. 1-3). Davacının arabulucuya başvurma zorunluluğunu yerine getirdiği bu halde, anlaşmazlığa ilişkin son tutanağı dava dilekçesine eklememesi şeklindeki noksanlıklar bu sayede tamamlanabilecektir.Arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın ve dosya üzerinden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir. (HUAK m. 18A/2, c. 4; HUAK Yönetmeliği m. 22/3). Burada dava şartı arabuluculuk sürecinin, 6100 sayılı Hukuk Muhakemeleri Kanununun 115 inci maddesinin ikinci fıkrası çerçevesinde, gider avansı yatırılmasında veya gerekli hallerde teminat gösterilmesinde olduğu gibi tamamlanabilen bir dava şartı eksikliği olarak düzenlenmediği görülmektedir. Bir başka ifadeyle, dava şartı noksanlığının giderilmesi ve arabulucuya başvurulması için mahkemece davacıya süre verilmeyecektir. (Ticari Uyuşmazlıklarda Dava Şartı Arabuluculuk Hukuk İşleri Genel Müdürlüğü Arabuluculuk Daire Başkanlığı Yayını Birinci Baskı, Yazarlar; ... Ankara Bölge Adliye Mahkemesi . Hukuk Dairesi Başkanı, ... Hacettepe Üniversitesi Hukuk Fakültesi Öğretim Görevlisi) yine 7155 sayılı Kanun'un 23.maddesi ile eklenen 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-1.ve 2. Maddesinde;"(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." şeklinde, 6100 sayılı HMK'nun 114/2.maddesinde;" (2) Diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır." şeklinde, HMK'nun 115/1.ve 2. maddesinde;" (1) Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. (2) Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder." şeklinde düzenlemeler yapıldığı
+05/04/2023 Tarihli 32154 Sayılı Kanun'un Geçici 1. Maddesi; "(1) Bu maddeyi ihdas eden Kanunla, 6102 sayılı Kanunun 5/A maddesinin birinci fıkrası ile 7036 sayılı Kanunun 3 üncü maddesinin birinci fıkrasına eklenen menfi tespit ve istirdat davaları hakkındaki hüküm, 1/9/2023 tarihinde ve sonrasında açılacak davalar hakkında uygulanır." dikkate alındığında,
+İşbu davanın açılış tarihinin 26/09/2023 olduğu, yukarıda anılan kanun maddesi gereği dava açılmadan önce arabuluculuk yoluna başvurmanın dava şartı olduğu, davacı tarafça dava açarken arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemediği gibi işbu davanın arabuluculuk kurumuna başvurulmadan açıldığı anlaşıldığından 05/04/2023 Tarihli 32154 Sayılı Kanun'un geçici 1. Maddesi ışığında davanın HMK'nun 115. Ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-2. maddesi gereğince dava şartı yokluğu nedeniyle usulden ayrı ayrı reddine karar verilmiş olup vicdani kanaat ile aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi gerekçeli kararda açıklanacağı üzere;
+1- Davanın dava şartı yokluğu nedeniyle AYRI AYRI USULDEN REDDİNE,
+2-Harçlar kanunu gereğince alınması gereken 269,85-TL karar ve ilam harcının peşin alınan 512,33-TL harçtan mahsubu ile bakiye 242,48-TL harcın istek halinde davacıya İADESİNE,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerine BIRAKILMASINA,
+4-Davacı tarafından dava başında yatırılan gider avansının kullanılmayan kısmının karar kesinleştiğinde davacıya İADESİNE,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğinden itibaren 6100 s. HMK'nın 345. maddesi gereğince ( 2 ) hafta içerisinde, Konya Bölge Adliye Mahkemesi Hukuk Dairesi Başkanlığı'na sunulmak üzere Mahkememize ya da başka yer Asliye Ticaret Mahkemesi'ne verilecek dilekçe ile istinaf yolu açık olmak üzere dosya üzerinden yapılan inceleme sonucunda karar verildi. 06/12/2023
+
+Katip ... Hakim ...
