@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2023/6576 E. , 2023/5368 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/6576
+Karar No : 2023/5368
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davacı vekili tarafından; Emniyet Genel Müdürlüğü emrinde polis memuru olarak görev yapmakta iken, 679 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılması üzerine Olağanüstü Hal Komisyonuna yaptığı başvuru kabul edilip görevine iade edilen müvekkilinin, 7075 sayılı Kanun'un 10/A maddesi uyarınca Uşak Valiliği bünyesinde Veri Hazırlama Kontrol İşletmeni olarak atanmasına ilişkin işlemin Ankara Bölge İdare Mahkemesi 1. İdari Dava Dairesinin 28/02/2023 günlü, E:2021/5350, K:2023/973 sayılı kararı ile dava konusu işlemin iptal edildiğinden bahisle, bu işlem nedeniyle yoksun kaldığı parasal haklarına ilişkin olmak üzere şimdilik 1.000,00-TL. maddi, 10.000,00-TL manevi tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle na karşı açılan davada; Ankara 7. İdare Mahkemesi Hakimince, uyuşmazlığın davacının parasal ve özlük haklarına ilişkin olduğundan, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin üçüncü fıkrası uyarınca, davanın görüm ve çözümünde davacının görev yaptığı yerdeki Uşak İdare Mahkemesinin yetkili olduğu yolunda verilen 14/06/2023 günlü, E:2023/1031, K:2023/1236 sayılı karar ile Uşak İdare Mahkemesi Hakimince, işbu davanın görüm ve çözümünde, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 36 maddesinin 1. fıkrasının (a) bendi uyarınca, dava konusu edilen atama işlemini karara bağlayan yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 03/08/2023 günlü, E:2023/427, K:2023/411 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığında, Danıştay Onikinci Dairesinin 20/09/2023 günlü, E:2023/4478, K:2023/4249 sayılı gönderme kararı ile Dairemize iletilen dosya, 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü;
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Tam Yargı Davalarında Yetki" başlıklı 36. maddesinin (a) bendinde belirtilen "Zararı doğuran idari uyuşmazlığı çözümlemeye yetkili" yer mahkemesinin, idari sözleşmelerden doğanlar dışında kalan tam yargı davalarını çözmeye de yetkili olduğu kurala bağlanmıştır.
+Somut olayda uyuşmazlığı çözmeye yetkili yargı yeri belirlenirken, 2577 sayılı Kanun'un kamu görevlilerine ilişkin uyuşmazlıklarda yetki kurallarını düzenleyen 33. maddesinin 3. fıkrasının değil, 36. maddesinin (a) bendinde yer verilen hükmün dikkate alınması gerektiği, bu durumda zararı doğuran atama işlemini karara bağlayan Ankara İdare Mahkemesinin; bu uyuşmazlıktan kaynaklanan zararların tazminine ilişkin tam yargı davasını da çözmeye yetkili olduğu sonuç ve kanaatine varılmıştır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 7. İdare Mahkemesine gönderilmesine, kararın Uşak İdare Mahkemesine ve taraflara bildirilmesine, 09/11/2023 tarihinde oybirliğiyle karar verildi.
