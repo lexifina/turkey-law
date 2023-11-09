@@ -1,0 +1,65 @@
+7. Hukuk Dairesi 2022/4433 E. , 2023/5450 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+SAYISI : 2019/843 E., 2022/203 K.
+
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : Eskişehir 1. Asliye Hukuk Mahkemesi
+SAYISI : 2017/406 E., 2019/11 K.
+
+Taraflar arasındaki mirasın hükmen reddi davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+
+Kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacılar vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacılar vekili dava dilekçesinde; 31.10.2016 tarihinde ölen ...'ın terekesinin borca batık olduğunu ileri sürerek mirasın hükmen reddinin tespitine karar verilmesini talep etmiştir.
+
+II. CEVAP
+Bir kısım davalılar davanın reddini savunmuştur.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacıların, murisin ortağı ve müdürü olduğu şirketteki hisselerini 3. kişiye sattıkları, bu satışın terekeyi benimseme niteliğinde olduğu gerekçesiyle talebin reddine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacılar vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davacılar vekili istinaf dilekçesinde; murisin terekesinin borca batık olduğunun tespit edildiğini, şirket hisselerinin davacıların bilgisi dışında davacılara geçtiğini, davacıların şirket ile ilgili hiç bir tasarruf işleminde bulunmadıklarını, şirket hisselerini devralanın davacıların annesi olduğunu, anılan devir işleminin terekenin benimsenmesi sayılamayacağını ileri sürerek kararın kaldırılmasını istemiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davacıların 4721 sayılı Türk Medeni Kanunu'nun 610/2 nci maddesine göre terekeyi sahiplenme anlamına gelen davranışta bulundukları ve davacıların ret hakkının düştüğü belirlenmek suretiyle davanın reddine karar verilmiş olmasında bir isabetsizlik bulunmadığı gerekçesiyle davacılar vekilinin istinaf talebinin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b.1 ... maddesi uyarınca esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacılar vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davacılar vekili istinaf başvuru dilekçesinde ileri sürdüğü nedenler ile Bölge Adliye Mahkemesi kararının bozulmasını istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, mirasın hükmen reddi istemine ilişkindir.
+
+2. İlgili Hukuk
+4721 sayılı Türk Medeni Kanunu'nun 605 ... maddesinin 2 ... fıkrası, 610 uncu maddesinin 2 nci fıkrası.
+
+3. Değerlendirme
+1. Bölge Adliye Mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 ... maddesinde yer ... sebeplerden birinin varlığı hâlinde mümkündür.
+
+2.Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davacılar vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Aşağıda yazılı temyiz giderinin temyiz edenlere yükletilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+09.11.2023 tarihinde oy birliğiyle karar verildi.
