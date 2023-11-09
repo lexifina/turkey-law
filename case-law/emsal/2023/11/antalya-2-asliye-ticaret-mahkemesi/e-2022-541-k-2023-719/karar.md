@@ -1,0 +1,38 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/541
+KARAR NO : 2023/719
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 22/08/2022
+KARAR TARİHİ : 09/11/2023
+
+Mahkememizde görülmekte bulunan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davacı tarafından hizmetlerin yerine getirildiğini, müvekkilinin sözleşme uyarınca ifayı gerçekleştirdiğini, müvekkili tarafından tanzim edilen faturalar karşı tarafa tebliğ edildiğini, müvekkili üzerine düşen ifa yükümlülüğünü layıkı ile yerine getirilmesine rağmen hak edilen ödeme davalı tarafından yapılmadığını, müvekkili tarafından ilamsız icra takibi başlatıldığını, ancak davalı müvekkilinin başlattığı takibe haksız olarak itiraz ettiğini ve bu itiraz takibin durmasına sebebiyet verdiğini, davalının yapmış olduğu itirazın haksız süreci uzatmaya yönelik ve kötü niyetli olduğunu itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
+Davalıya usulüne uygun tebligat yapılmış olup, davalı davaya cevap vermemiş, duruşmaya katılmamıştır.
+DELİLLER VE GEREKÇE :
+Davacı vekili tarafından fatura ve icra dairesi dosyası dosyaya delil olarak sunulmuş, davalıya ait BA-BS formlarının istenildiği, tarafların defter ve kayıtları üzerinden bilirkişi incelemesi yapılmasına karar verildiği anlaşılmış, bilirkişi incelemesi yapılarak tüm deliller toplanmıştır.
+Tarafların defter ve kayıtları üzerinden bilirkişi incelemesi yapılmasına karar verildiği anlaşılmış, davacı tarafın defterlerini sunduğu, davalı şirketin defterlerinin incelenmesi için Adana Asliye Ticaret Mahkemesine talimat yazıldığı ancak davalı tarafın meşruhatlı tebligata rağmen defterlerini sunmadığı, bilirkişi incelemesi davacı defterleri üzerinde yapılarak rapor sunulmuştur. Davacının defterlerinin incelenmesi üzerine sunulan ... tarihli bilirkişi raporunda: davacı defterlerinin usulüne uygun tutulduğu, davacı şirketin ticari defterlerine göre, takip ve dava konusu alacağın dayanağı olan faturaların davalı adına borç olarak kayıt edildiği ve bu fatura bedelinin tahsil edildiği ile ilgili bir kaydın olmadığı, davalı şirket vekilinin ödeme emrine itiraz dilekçesinde , alacağın dayanağı olan faturalar ve içeriğine bir itirazının olmadığı,davalı şirketin BA formunda dava ve takip faturaların kayıtlı olduğu, davalı şirket tarafından bağlı olduğu vergi dairesine beyan edildiği, dava ve takip konusu alacağın dayanağı olan faturalarda belirtilen bedellerin ... ve ... ölçüm hizmet bedeli olduğu, dava konusu alacağın dayanağı olan faturalara istinaden takip tarihi itibariyle davacının bakiye ... TL tutarında davalı taraftan alacağının olduğunu bildirmiştir.
+Antalya ... İcra Dairesi'nin ... esas sayılı icra takip dosyasının incelenmesinde; Alacaklı ... Şirketi, tarafından borçlu ... Şirketi, aleyhine ... TL tutarında ilamsız icra yolu ile takip başlatıldığı, borçlunun takibe itirazı üzerine icra takibinin durdurulmasına karar verildiği, iş bu davanın yasal süresi içerisinde açıldığı anlaşılmıştır.
+HMK'nın 7251 S.K./23. Md ile değişik 222. Maddesine göre;
+(1) Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebilir.
+(2) Ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır.
+(3) İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. Diğer tarafın ikinci fıkrada yazılan şartlara uygun olarak tutulan ticari defterlerinin, ilgili hususta hiçbir kayıt içermemesi hâlinde ticari defterler, sahibi lehine delil olarak kullanılamaz. (Ek cümle: 22.07.2020 - 7251 S.K./23. md) Bu şartlara uygun olarak tutulan defterlerdeki sahibi lehine ve aleyhine olan kayıtlar birbirinden ayrılamaz.
+Dava, hizmet ilişkisinden kaynaklı fatura alacağına dayalı başlatılan ilamsız takipte davalının itirazın iptaline ilişkindir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde;davacı tarafça davalıya hizmet verilmesi karşılığında düzenlenen faturalardan kaynaklı alacağının takip konusu yapıldığı, davalı taraf, davacıya herhangi bir borcu olmadığı belirmişse de, davacının incelenen ve usulüne uygun tuttuğu anlaşılan defterlerinde taraflar arasında ticari bir ilişkinin mevcut olduğu ve bu ticari ilişki gereğince davalı adına borç kaydedilen dava konusu alacağın dayanağı olan faturalara istinaden davacının bakiye ... TL tutarında davalı şirketten alacaklı olduğunun görüldüğü, faturanın davalı şirket tarafından davacı şirketten alınan mal faturası olarak bağlı olduğu vergi dairesine beyan edildiği, davalının usulüne uygun yapılan meşruhatlı davetiyeye rağmen defterlerini sunmayarak davacının usulüne uygun tuttuğu defterlerdeki kayıtları kabul etmiş sayıldığı, böylelikle faturalardaki hizmetin yerine getirildiğinin kabulü gerektiği, bu itibarla verilen hizmete karşılık davalının faturalardan kaynaklı olarak bakiye asıl alacak ... TL üzerinden davacıya borçlu olduğu anlaşılmakla, davanın bu tutar üzerinden kısmen kabulüne, likit (belirlenebilir) olduğu anlaşılan faturalara dayalı asıl alacak üzerinden davalının haksız itirazı nedeniyle takdiren % 20 oranında icra inkar tazminatına mahkum edilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KISMEN KABULÜ ile;
+Davalının Antalya ... İcra Müdürlüğünün ... E. Sayılı dosyasına yaptığı itirazın kısmen iptaline, takibin ... TL asıl alacak yönünden ve asıl alacağın takip tarihinden itibaren faiz uygulanmak suretiyle devamına,
+Fazlaya ilişkin talebin reddine,
+Asıl alacak ... TL'nin %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+2-Alınması gerekli ... TL harçtan peşin alınan ... TL harcın mahsubu ile bakiye ... TL harcın davalıdan tahsili ile hazineye irat kaydına,
+3-Davacı tarafından yapılan ... TL ilk dava gideri, ... TL bilirkişi ücreti, ... TL tebligat gideri olmak üzere toplam ... TL yargılama giderinin davanın kabul ve red oranı üzerinden hesaplanan ... TL ile peşin alınan ... TL harç toplamı olan ... TL harcın davalıdan alınarak davacıya verilmesine, yargılama giderlerinin kalan kısmının davacı üzerinde bırakılmasına,
+4-Arabuluculuğa ilişkin dava şartı nedeniyle Adalet Bakanlığı Bütçesinden ödenen ...TL yargılama giderinin 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/a-13 maddesi gereğince davalıdan alınarak hazineye irat kaydedilmesine,
+5-Davacı tarafından yatırılan gider avansı bakiyesinin karar kesinleştiğinde talep halinde davacıya iadesine,
+6-Davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan ... TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7- Davalı tarafa, davada reddedilen miktar dikkate alınarak vekalet ücreti takdirine yer olmadığına,
+Dair; davacı vekilinin yüzüne karşı, diğer tarafların yokluğunda HMK'nun 345 maddesi uyarınca gerekçeli kararın tebliğinden itibaren iki haftalık süre içinde Antalya Bölge Adliye Mahkemesi ilgili hukuk dairesinde istinaf kanun yolu açık olmak üzere ile verilen karar açıkça okunup, usulen anlatıldı. 09/11/2023
+
+Katip ... Hakim ... e-imzalıdır e-imzalıdır
