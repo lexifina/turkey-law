@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "esas_no": "2023/1673",
+  "karar_no": "2023/1233",
+  "decision_date": "2023-11-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1045050900",
+  "source_id": "1045050900",
+  "source_sha256": "841bfa948e51c924b96a1b3b342be1443ace6911714a42ae326398d85b7317ec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1045050900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
