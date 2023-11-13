@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2023/8936 E. , 2023/10966 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 22. Asliye Ceza Mahkemesiyle ... 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İzmir 22. Asliye Ceza Mahkemesiyle İstanbul 27. Asliye Ceza Mahkemesi arasında oluşan yetki ihtilafının Dairemizin 29.09.2022 tarih ve 2022/6545 Esas, 2022/11323 Karar sayılı ilamı ile İzmir 22. Asliye Ceza Mahkemesinin yetkisizlik kararının kaldırılması suretiyle çözüldüğü, İzmir 22. Asliye Ceza Mahkemesince yetkisizlik kararı verilerek dosyanın yeniden Dairemize gönderildiği, ancak halen geçerliliğini sürdüren 10.06.1942 tarih ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23.05.2000 tarih ve 111-117; 27.12.2011 tarih ve 2010/1-158 Esas, 2011/296 Karar sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından İzmir 22. Asliye Ceza Mahkemesinin 21.11.2022 tarih ve 2022/980 Esas, 2022/799 Karar sayılı ve ... 10. Asliye Ceza Mahkemesinin 03.05.2023 tarih ve 2022/492 Esas, 2023/343 Karar sayılı yetkisizlik kararlarının hukuken geçersiz ve yok hükmünde olduğu gözetilerek, yetki uyuşmazlığı hakkında karar verilmesine yer olmadığına,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,
+13.11.2023 tarihinde karar verildi.
