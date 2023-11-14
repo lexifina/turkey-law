@@ -1,0 +1,30 @@
+12. Ceza Dairesi 2023/4883 E. , 2023/5002 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Karşıyaka 8. Asliye Ceza Mahkemesinin, 23.06.2022 tarihli ve 2022/231 Esas, 2022/617 Karar sayılı kararı ile sanık hakkında taksirle yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 89 uncu maddesinin dördüncü fıkrası, 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci, ikinci, üçüncü fıkraları uyarınca 6 ay 20 gün hapis cezası ile cezalandırılmasına ilişkin hüküm ile aynı karar ile sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, aynı Kanun'un 179 uncu maddesinin üçüncü fıkrası yollamasıyla ikinci fıkrası, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına ilişkin hüküm istinaf edilmeksizin ayrı ayrı 08.09.2022 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 09.05.2023 tarihli ve 94660652-105-35-33782-2022-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 06.06.2023 tarihli ve KYB-2023/55561 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 06.06.2023 tarihli ve KYB-2023/55561 sayılı kanun yararına bozma isteminin;
+“Yargıtay 12. Ceza Dairesinin 01/03/2016 tarihli ve 2015/4097 esas, 2016/3289 karar sayılı ilâmında “…..Türk Ceza Kanunu'nun "Trafik güvenliğini tehlikeye sokma" başlıklı 179/3. maddesinde alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde ... sevk ve idare edemeyecek olan kişinin ... kullanma hâlinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu olduğu, somut olayda ise bir kişinin yaralanmış olması sebebiyle zarar suçunun oluştuğu, Dairemizin yerleşik uygulamasına göre; tehlikeli eylemin zarara yol açması halinde Kanunda öngörülen cezaların ağırlığının değil, zarar suçu- tehlike suçu ölçütünün esas alınması suretiyle, taksirle yaralama suçundan cezalandırılmasının mümkün olduğu ahvalde, taksirle yaralama suçundan cezalandırılması, ancak kovuşturma şartı olan şikâyetin gerçekleşmemesi ya da şikâyetten vazgeçme nedeni ile taksirle yaralama suçundan cezalandırmanın mümkün olmadığı ahvalde ise, sanığın Türk Ceza Kanunu’nun 179. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçundan cezalandırılmasının gerektiği…” şeklinde belirtildiği üzere, sanığın 1.61 promil alkollü iken ... kullandığı sırada birden fazla kişinin yaralanmasına sebep olduğu somut olaya ilişkin yapılan yargılama sonucunda, taksirle yaralama suçundan 5237 sayılı Kanun’un 89/4, 22/3 ve 62/1. maddeleri uyarınca 6 ay 20 gün hapis cezası ile cezalandırılmasına karar verildiğinin anlaşılması karşısında, aynı eylem nedeniyle ayrıca trafik güvenliğini tehlikeye sokma suçundan mahkûmiyet kararı verilemeyeceğinin gözetilmemesinde isabet görülmemiştir.”
+
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1.Dosya kapsamına göre, sanık hakkında 18.09.2017 tarihinde alkollü ... kullandığı sırada önünde seyreden sürücü ...'nın kullandığı araca arkadan çarpmasıyla dört kişinin yaralanmasına sebebiyet verdiği olayla ilgili Karşıyaka Cumhuriyet Başsavcılığınca aynı iddianame ile trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarından kamu davası açıldığı, yapılan yargılama sonucunda da her iki suçtan sanığın cezalandırılmasına karar verildiği anlaşılmıştır.
+
+2.5237 sayılı Kanun'un "Trafik güvenliğini tehlikeye sokma" başlıklı 179 uncu maddesinin üçüncü fıkrasında alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde ... sevk ve idare edemeyecek olan kişinin ... kullanma hâlinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu olduğu, somut olayda ise dört kişinin yaralanmış olması sebebiyle zarar suçunun oluştuğu, Dairemizin yerleşik uygulamasına göre; tehlikeli eylemin zarara yol açması ve her iki suçun birlikte işlenmesi halinde sanığın hangi suç nedeniyle cezalandırılacağı belirlenirken, suçlar için Kanunda öngörülen cezaların ağırlığının değil, zarar suçu-tehlike suçu ölçütünün esas alınması suretiyle, sanığın taksirle yaralama suçundan cezalandırılmasının mümkün olduğu ahvalde sadece taksirle yaralama suçundan cezalandırılması, ancak kovuşturma şartı olan şikayetin gerçekleşmemesi, şikayetten vazgeçilmesi veya uzlaşma nedeni ile taksirle yaralama suçundan cezalandırmanın mümkün olmadığı ahvalde ise, sanığın yalnızca 5237 sayılı Kanun'un 179 uncu maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçundan cezalandırılması gerektiği gözetildiğinde somut olayda sanığın taksirle yaralama suçundan cezalandırıldığının anlaşılması karşısında trafik güvenliğini tehlikeye sokma suçundan ''hüküm verilmesine yer olmadığına'' kararı verilmesi gerekirken bu suçtan da mahkumiyetine karar verilmesi, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmekle, 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. Karşıyaka 8. Asliye Ceza Mahkemesinin, 23.06.2022 tarihli ve 2022/231 Esas, 2022/617 Karar sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+3.5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca bozma nedeninin hükümlü hakkında cezanın kaldırılmasını gerektirdiğinden; Sanık hakkındaki hükmün ikinci fıkrasının tamamen kaldırılarak yerine ''2-Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına, Aşağıda dökümü gösterilen 131,00 TL yargılama giderinin sanıktan tahsil ile hazineye gelir kaydına” şeklinde düzeltilmesine; müteakip işlemlerin mahallinde buna göre yapılmasına,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+14.11.2023 tarihinde karar verildi.
