@@ -1,0 +1,15 @@
+Danıştay 5. Daire Başkanlığı 2023/20370 E. , 2023/16028 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/20370
+Karar No : 2023/16028
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davalı idare bünyesinde görev yapmakta iken, 375 sayılı KHK'nın Geçici 35. maddesi uyarınca kamu görevinden çıkarılan davacı ... vekili Av. ... tarafından, söz konusu işlemin Erzurum Bölge İdare Mahkemesi 1. İdare Dava Dairesinin 14/04/2023 tarih ve E:2022/1536, K:2023/924 sayılı kararıyla iptaline karar verilmesi üzerine, maaşının yasal faiziyle birlikte ödenmesi, özlük haklarının iadesi talebiyle davalı idareye yaptığı başvurunun zımnen reddi işleminin iptali ile kamu görevinden çıkarılmasından göreve iadesine kadar geçen süreye ilişkin maaşının yasal faiziyle birlikte ödenmesine, özlük haklarının iadesine karar verilmesi istemiyle Diyanet İşleri Başkanlığına karşı açılan davada, Erzurum 3. ve Samsun 3. İdare Mahkemelerinin davanın yetki yönünden reddine dair kararları sonucunda, anılan iki Mahkeme arasında çıkan yetki uyuşmazlığı 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 36. maddesinde; "İdari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkeme, sırasıyla; a) Zararı doğuran uyuşmazlığı çözümlemeye yetkili, b) Zarar, bayındırlık ve ulaştırma gibi bir hizmetten veya idarenin herhangi bir eyleminden doğmuş ise, hizmetin görüldüğü veya eylemin yapıldığı yer, c) Diğer hallerde davacının ikametgahının bulunduğu yer idare mahkemesidir." kuralı yer almıştır.
+Dosyanın incelenmesinden, davacının, 375 sayılı Kanun Hükmünde Kararname'nin Geçici 35. maddesi uyarınca kamu görevinden çıkarıldığı, söz konusu işlemin Erzurum 3. İdare Mahkemesi kararını istinaf yoluyla inceleyen Erzurum Bölge İdare Mahkemesi 1. İdare Dava Dairesinin 14/04/2023 tarih ve E:2022/1536, K:2023/924 sayılı kararıyla iptal edilmesi üzerine, maaş ve özlük haklarının yasal faiziyle birlikte ödenmesi talebiyle davalı idareye yaptığı başvurunun zımnen reddine ilişkin işlemin iptali ile kamu görevinden çıkarılmasından göreve iadesine kadar geçen süreye ilişkin maaş ve özlük haklarının yasal faiziyle birlikte ödenmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+Bu durumda, uyuşmazlığın, davacının kamu görevine son verilmesi işleminin yargı kararıyla iptal edilmesi üzerine, kamu görevinden çıkarılmasından göreve iadesine kadar geçen sürede ödenmeyen maaşlarının yasal faizi ile birlikte ödenmesi ve özlük haklarının iadesi isteminden kaynaklandığı görüldüğünden, işbu tam yargı davasının görüm ve çözümünün, 2577 sayılı Kanun'un yukarıda yer verilen 36. maddesi uyarınca, zararı doğuran idari işlemden kaynaklanan uyuşmazlığı çözümlemeye yetkili olan Erzurum 3. İdare Mahkemesinin yetkisinde olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Erzurum 3. İdare Mahkemesine gönderilmesine, kararın Samsun 3. İdare Mahkemesine ve taraflara bildirilmesine, 15/11/2023 tarihinde oybirliğiyle karar verildi.
