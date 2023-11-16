@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/289",
+  "karar_no": "2023/169",
+  "decision_date": "2023-11-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=956475900",
+  "source_id": "956475900",
+  "source_sha256": "2ec6e4950ac701065aa8aa7acaea263ce7d5946c1ed872ceff3cd1e7e8b8c66b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:956475900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
