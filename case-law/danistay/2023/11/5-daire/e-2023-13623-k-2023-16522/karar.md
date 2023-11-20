@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2023/13623 E. , 2023/16522 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/13623
+Karar No : 2023/16522
+
+Temyiz İsteminde Bulunan (Davacı):...
+
+Karşı Taraf (Davalı) :... Bakanlığı
+Vekili : Av. ...
+
+İstemin Özeti : 701 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarihli ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Adil bir yargılanma süreci işletilmeden, memuriyetten çıkarılmaya ilişkin usul ve esaslara uyulmadan, somut delil olmadan ve savunma hakkı tanınmadan kamu görevinden çıkarıldığı, Kanun Hükmünde Kararnamenin Anayasanın 121. ve TBMM İç Tüzüğü'nün 128. maddelerine göre 30 gün içerisinde TBMM Genel Kurulunda görüşülmediği, OHAL döneminde olağanüstü halin gerekli kıldığı konularda kanun hükmünde kararname çıkarılabileceği, mahkemenin önüne gelen uyuşmazlıkta uyuşmazlığın dayandığı metnin hukuksal nitelendirmesini yapması gerektiği, Bakanlar Kurulu’nca Anayasa'nın ve yasaların kendisine vermediği bir yetkinin kullanıldığı, OHAL Kanun Hükmünde Kararnamesi ile bireysel kesin ve yürütülebilir bir işlem tesis edildiği, Kanun Hükmünde Kararnamenin Anayasa'nın 15. maddesine aykırı olduğu, Anayasa'ya aykırılık iddiasının mahkemece değerlendirilmediği, kamu görevinden çıkarılması neticesinde mesleki yeterliliğini gösteren belgelerin geçersiz kılınması nedeniyle eğitim hakkının ihlal edildiği, bir daha kamu görevine alınmamak üzere çıkarılması nedeniyle maaş, emeklilik ve sosyal güvencelerden yoksun kalmasıyla mülkiyet hakkının ihlal edildiği, dava konusu işlemin unsurları yönünden hukuka aykırı olduğu, dava konusu işlem ile adil yargılanma hakkının ve mahkemeye erişim hakkının ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "Adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek ve davacının Anayasaya aykırılık iddiası ciddi bulunmayarak gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin davacıdan tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 20/11/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
