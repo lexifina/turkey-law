@@ -1,0 +1,14 @@
+Danıştay 10. Daire Başkanlığı 2023/5901 E. , 2023/7198 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2023/5901
+Karar No : 2023/7198
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davacı ... vekili Av. ... tarafından, müvekkilinin 29/05/2023 tarihinde bedelli askerlik yapmak için davalı idareye başvuruda bulunduğunda bakaya sayılmak suretiyle 48.572,61 TL ek bedel tahsil edildiğinden bahisle söz konusu bedelin faiziyle birlikte iadesine karar verilmesi istemiyle yaptığı başvurunun reddine ilişkin Milli Savunma Bakanlığı Askeralma Genel Müdürlüğünün ... tarih ve ... sayılı işleminin iptali ile ödediği ek bedelin iadesine karar verilmesi istemiyle Milli Savunma Bakanlığına karşı açılan davada; Ankara 25. İdare Mahkemesince verilen, uyuşmazlığın görüm ve çözümünde İstanbul İdare Mahkemesinin yetkili olduğuna ilişkin 12/09/2023 tarih ve E:2023/1492, K:2023/1183 sayılı karar ile İstanbul 9. İdare Mahkemesince verilen, uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna ilişkin 28/09/2023 tarih ve E:2023/2056, K:2023/1946 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı Kanun'un 43. maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinin 1. fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla bu Kanun'da veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması hâlinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari mercinin bulunduğu yerdeki idare mahkemesi olduğu kurala bağlanmıştır.
+Dava dosyasının incelenmesinden; davacı tarafından, 29/05/2023 tarihinde tecilini bozdurmak suretiyle bedelli askerliğini yapmak için davalı idareye başvuruda bulunduğu, davalı idarece bakaya sayılmak suretiyle 48.572,61 TL ek bedel tahsil edilmesi üzerine ödenen bedelin faiziyle birlikte iadesine karar verilmesi istemiyle yaptığı başvurunun reddine ilişkin Milli Savunma Bakanlığı Askeralma Genel Müdürlüğünün ... tarih ve ... sayılı işleminin iptali ile ödenen ek bedelin iadesine karar verilmesi istemiyle iş bu davanın açıldığı anlaşılmakta olup, dava konusu uyuşmazlığın davacı tarafından ifâ edilen askeri bir hizmete ilişkin olmadığı, bir başka ifadeyle uyuşmazlığın 7179 sayılı Askeralma Kanun'u kapsamında askerlik hizmetinin yerine getirildiği esnada doğan bir uyuşmazlık olmadığı göz önüne alındığında bakılmakta olan davanın görüm ve çözümünde dava konusu idari işlemi yapan idari mercinin bulunduğu yerdeki idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle, davanın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna, dosyanın Ankara 25. İdare Mahkemesine gönderilmesine, kararın İstanbul 9. İdare Mahkemesine ve taraflara bildirilmesine, 21/11/2023 tarihinde oy birliğiyle kesin olarak karar verildi.
