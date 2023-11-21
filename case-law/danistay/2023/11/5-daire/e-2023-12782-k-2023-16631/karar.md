@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2023/12782 E. , 2023/16631 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/12782
+Karar No : 2023/16631
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Karşı Taraf (Davalı) :...Bakanlığı / ANKARA
+Vekili : Hukuk Müşaviri ...
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin 07/03/2019 tarih ve ...sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: 657 sayılı Devlet Memurları Kanunu uyarınca hakkında idari soruşturma yapılmadan, savunma hakkı tanınmadan ve somut bir tespit gösterilmeden kamu görevine son verildiği, yargı kararı olmadan terör örgütüne üyeliğinin saptanamayacağı, masumiyet karinesi ve özel hayata saygı hakkının ihlal edildiği, ceza hukukunda da bir yargılama mevcut olduğundan aynı suçtan dolayı iki kez yargılama yapılamayacağı, idari yargı mahkemelerince suçlu ilan edilemeyeceği, yasal olarak faaliyet gösteren sendikaya üyeliğinin suç teşkil etmeyeceği ve örgütlenme özgürlüğü hakkının ihlal edildiği, çelişmeli yargılama ilkesinin ihlal edildiği, Bank Asya isimli bankadaki hesabını emir ve talimat doğrultusunda açmadığı, Bank Asya'ya para yatırmak gibi işlendiği zaman suç olmayan bir faaliyetin suç olarak nitelendirilmesinin AİHS ve Anayasa'nın ihlali anlamına geldiği, Bank Asya hesabını 2002 yılında faizsiz bankacılık olması sebebiyle açtığı ve çocuklarının okul ücretini ödediği, talimat doğrultusunda para yatırmadığı, Milli Eğitim Bakanlığının destek verdiği okullara eğitim amaçlı çocuklarını göndermenin suç olmaması gerektiği, 672 sayılı KHK ile bireysel bir işlem tesis edilmediği, OHAL döneminde alınan tedbirlerin geçici olması ve nihai nitelikte olmaması gerektiği, OHAL KHK'larının 30 günlük süre içerisinde onaylanmadığı, Anayasa'ya sadakat yükümlülüğünü ihlal etmediği, 26 Mayıs 2016 tarihinden önceki eylemlerin suç oluşturmayacağı, suç ve cezaların geçmişe yürümezliği ilkesinin ihlal edildiği, kamu görevinden çıkarılması neticesinde mesleki yeterliliğini gösteren belgelerin geçersiz kılınması nedeniyle eğitim hakkının ihlal edildiği, bir daha kamu görevine alınmamak üzere meslekten çıkarılması nedeniyle terörist damgasıyla özel sektörde dahi iş bulamaz hale geldiği, adeta sivil ölüme terk edildiği, maaş, emeklilik ve sosyal güvencelerden yoksun kalması nedeniyle mülkiyet hakkının ihlal edildiği, gerekçeli karar hakkının ihlal edildiği, Anayasa ve AİHS'e göre bir çok temel hak ve özgürlüklerin ihlal edildiği, ...Ağır Ceza Mahkemesi'nin 2018/480 esas sayılı dosyasının bekletici mesele yapılması gerektiği iddia edilmektedir. Ayrıca davacı tarafından, dava konusu işlemin dayanağı olan 672 sayılı KHK'nın 2.maddesinin 1.,2., ve 3. fıkrasında yer alan düzenlemenin Anayasa'ya aykırı olduğu belirtilerek iptali için Anayasa Mahkemesine başvurulması istenilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Bölge İdare Mahkemesi kararında usul ve esas bakımından hukuka aykırılık bulunmadığı ve davacının temyiz iddialarının 2577 sayılı Kanun'un 49. maddesinde sayılan sebeplerden hiçbirisine uymadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Temyiz isteminin reddi ile usul ve yasaya uygun İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, davacının Anayasa'ya aykırılık iddiası ciddi görülmeyerek, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca daha önce adli yardım talebi kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 21/11/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
