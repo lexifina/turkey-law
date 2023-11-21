@@ -1,0 +1,61 @@
+10. Ceza Dairesi 2021/2116 E. , 2023/9914 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/1209 E., 2015/1622 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+
+A. Sanık hakkında, 25.12.1014 tarihli eylemi nedeniyle kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 6545 sayılı Kanun ile değişik 191 inci maddesinin ikinci fıkrası uyarınca Ankara Cumhuriyet Başsavcılığınca 03.04.2015 tarihli kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+
+B. Sanığın, kendisine yüklenen tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uygun davranmadığının bildirilmesi üzerine, Ankara Cumhuriyet Başsavcılığının, 27.07.2015 tarihli iddianamesi ile sanığın 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası ile dördüncü fıkrası, 53 üncü ve 58 inci maddeleri uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+
+C. Ankara 18. Asliye Ceza Mahkemesinin 30.12.2015 tarihli ve 2015/1209 Esas, 2015/1622 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurmak suçundan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 62 nci ve 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+
+Sanık kararı temyiz ettiğini belirtmiştir.
+
+III. OLAY VE OLGULAR (İlk Derece Mahkemesinin kabulüne göre)
+
+25.12.2014 tarihinde sanıkta Ankara Polis Kriminal Polis Laboratuvarı Müdürlüğünün ekspertiz raporunda eroin maddesi olduğu belirtilen uyuşturucu maddenin ele geçirildiği, sanığın emniyet ifadesinde uyuşturucu bağımlısı olduğunu beyan etmesi üzerine Ankara Cumhuriyet Başsavcılığının 03.04.2015 tarih ve 2015/32335-1484 sayılı kararı ile kamu davasının açılmasının ertelenmesine sanık hakkında 1 yıl süre ile denetimli serbestlik tedbirinin uygulanmasına, tedaviye tabi tutulmasına karar verildiği, denetimli serbestlik müdürlüğü tarafından kararın sanığa tebliğ edilerek tedavi programına başlandığı ancak sanığın Denetimli Serbestlik Müdürlüğünün 15.06.2015 tarihli yazısı ile denetim planına uymadığının tespit edilmesi üzerine sanık hakkında kamu davası açıldığı, bu şekilde denetim planına uymayan sanığın üzerine atılı suçu işlediği, gerekçesiyle sanık hakkında atılı suçtan mahkûmiyetine karar verilmiştir.
+
+IV. GEREKÇE
+
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+
+Suç tarihinden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68 inci maddesi ile değiştirilen 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasının olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti açısından; sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı, bu suç tarihinden önce açılmış başka bir dava veya soruşturma olup olmadığının, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında veya 6545 sayılı Kanun yürürlüğe girdikten sonra verilmiş olan bir kamu davasının açılmasının ertelenmesi kararı uyarınca tabi tutulduğu tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediğinin ve önceki dava sonucunun araştırılması, gerektiğinde Denetimli Serbestlik Müdürlüğünden suç tarihinde sanığın infazda olan başka bir tedavi ve/veya denetimli serbestlik tedbiri kararının bulunup bulunmadığı sorulup belirlendikten sonra;
+
+a) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında veya 6545 sayılı Kanun ile değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci fıkrası uyarınca verilmiş bir "kamu davasının açılmasının ertelenmesi'' kararının denetim süresi içinde işlemiş ve önceki suçtan mahkûmiyet kararı verilmiş ise; 6545 sayılı Kanun'un 68 inci maddesi ile değiştirilen 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıca madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz." hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca "davanın düşmesine" ve tedavi ve/veya denetimli serbestlik tedbiri kararı veren ilgili mahkemeye ya da kamu davasının açılmasının ertelenmesi kararı veren ilgili Cumhuriyet Başsavcılığına ihbarda bulunulmasına karar verilmesi,
+
+b) Sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında veya 6545 sayılı Kanun'la değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci fıkrası uyarınca verilmiş bir "kamu davasının açılmasının ertelenmesi" kararının denetim süresi içinde işlemiş değilse veya daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında veya 6545 sayılı Kanun'la değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci fıkrası uyarınca verilmiş bir "kamu davasının açılmasının ertelenmesi"
+kararının denetim süresi içinde işlemiş ve önceki suçtan mahkûmiyet dışında bir hüküm verilmiş ise; bu suç nedeniyle 6545 sayılı Kanun'la değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci fıkrası uyarınca kamu davasının açılmasının ertelenmesi kararı ile birlikte, tedavi ve denetimli serbestlik tedbiri uygulanmış olan sanık hakkında 6545 sayılı Kanun'la değişik 5237 sayılı Kanun'un 191 inci maddesinin dördüncü fıkrasının (a), (b) ve (c) bentlerinde gösterilen dava açma şartlarının gerçekleştiğinin sabit görülmesi halinde yargılamaya devam olunarak, suç tarihi itibarıyla 6545 sayılı Kanun ile değişik 5237 sayılı Kanun'un 191 inci maddesi hükümleri çerçevesinde bir karar verilmesi gerekirken,
+
+Sanık hakkında incelemeye konu 25.12.2014 tarihli eylem nedeniyle, 03.04.2015 tarihli kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik kararının, sanığa 29.04.2015 tarihinde tebliğ edildiği, Denetimli Serbestlik Müdürlüğü tarafından düzenlenen ihtarlı çağrı kağıdının tebliği üzerine yükümlünün başvurmaması nedeniyle ikinci bir uyarı yapılmaksızın denetimli serbestlik dosyasının kapatıldığı, denetimli serbestlik tedbirinin infazına başlamak üzere çıkarılan ilk uyarılı başvuru davetiyesinin tebliği üzerine, müracaatta bulunmayan sanığın, 5237 sayılı Kanun'un 191 inci maddesinin dördüncü fıkrasının (a) bendi uyarınca kendisine yüklenen yükümlülüklere veya tedavinin gereklerine uygun davranmamakta "ısrar" ettiğinin kabul edilebilmesi için; "önceki tebligat gereğince başvuruda bulunmadığı, bu tebligat üzerine öngörülen süre içinde de başvurmaması halinde yükümlülüklere ve tedavinin gereklerine uymamakta ısrar etmiş sayılacağı" uyarısı ile yeniden tebligat yapılması gerekirken kovuşturma şartı olan ısrar koşulu sağlanmadan kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uygun davranmadığından bahisle kamu davası açıldığı,
+
+Kovuşturma şartı olan ısrar koşulunun sağlanmadığı dikkate alınarak, kovuşturma şartının gerçekleşmesini beklemek üzere 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrasının ikinci cümlesi uyarınca kamu davasının durmasına ve erteleme kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbirinin infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi gerekmekte ise de;
+
+Öncelikle, 5237 sayılı Kanun'un 191 inci maddesinin dördüncü fıkrasının (b) ve (c) bendlerinde yer verilen koşulların oluşup oluşmadığının değerlendirilmesi, dolayısıyla 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasında yer alan “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.” hükmü kapsamında ihlal nedeni sayılacak eylem bulunup bulunmadığı hususunun tespiti için, sanık hakkında incelemeye konu 25.12.2014 tarihli suç tarihinden sonra, ancak
+kamu davasının açılmasının ertelenmesi kararının kesinleştiği tarihten itibaren erteleme süresi olan 5 yıl içinde işlenen kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan verilen herhangi bir kamu davasının açılmasının ertelenmesi kararı ya da 5237 sayılı Kanun'un 191 inci maddesinin altıncı fıkrası gereği doğrudan açılan kamu davaların bulunup bulunmadığının araştırılması gerekmekle birlikte;
+
+Ulusal Yargı Ağı Bilişim Sisteminde (UYAP) ve adli sicil kaydında yapılan incelemede, sanığın 23.01.2015 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma eylemi nedeniyle 12.05.2015 tarihli kamu davasının açılmasının ertelenmesi kararı verildiği, yine 17.02.2015 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma eylemi nedeniyle 04.05.2015 tarihli kamu davasının açılmasının ertelenmesi kararı verildiği, ayrıca incelemeye konu suç tarihi olan 25.12.2015 tarihinden önce ve sonra kullanmak için uyuşturucu madde bulundurma suçundan birden fazla kaydın bulunduğu anlaşılmakla,
+
+Dairemizin, 13.09.2023 tarihli ve 2021/303 Esas, 2023/7673 Karar sayılı kararında da açıklandığı üzere, Dairemizin yerleşik uygulamalarına göre, kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan yürütülen soruşturmalarda, 5237 sayılı Kanun'un 191 inci maddesinin altıncı fıkrasında yer alan "Dördüncü fıkraya göre kamu davasının açılmasından sonra, birinci fıkrada tanımlanan suçun tekrar işlendiği iddiasıyla açılan soruşturmalarda ikinci fıkra uyarınca kamu davasının açılmasının ertelenmesi kararı verilemez" hükmü gereği, kamu davasının açılmasının ertelenmesi kararının sadece bir kez verilebileceği şeklindeki amir hükme aykırı olarak, kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçu nedeniyle farklı tarihlerde işlediği eylemlerden dolayı birden fazla kamu davasının açılmasının ertelenmesi kararı verilmiş ise, bunlardan usulüne uygun olarak verilip kesinleşen ilk kamu davasının açılmasının ertelenmesi kararının esas alınması gerektiği kabul edildiğinden, Cumhuriyet başsavcılığı ve/veya mahkemelerden ilgili dosyaların getirtilip dosya arasına alınıp, derdest ise temyize konu dava dosyası ile birleştirilmesi; hüküm verilmiş ve kesinleşmiş ise, gerektiğinde olağanüstü kanun yollarına başvurulabileceği, sonucuna göre, tüm deliller birlikte gözetilmek suretiyle ihlal niteliğinde eylem olup olmadığı ya da eylemlerin tek suç, ayrı suç veya zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra sanığın hukukî durumunun belirlenmesi gerektiğinin gözetilmemesi,
+
+Nedenleriyle hukuka aykırılık görülmüştür.
+
+V. KARAR
+
+Gerekçe bölümünde açıklanan nedenle Ankara 18. Asliye Ceza Mahkemesinin 30.12.2015 tarihli ve 2015/1209 Esas, 2015/1622 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden
+hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, diğer yönleri incelenmeksizin, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+21.11.2023 tarihinde karar verildi.
