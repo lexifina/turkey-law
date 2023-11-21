@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2021/18819 E. , 2023/10088 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/1170 E., 2016/578 K.
+SUÇ : 4708 sayılı Kanun'a muhalefet
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Kısmî ret, kısmî bozma
+
+Şikâyetçi Antalya Valiliği ...'nün 25.11.2015 havale tarihli katılma talebi hakkında olumlu veya olumsuz bir karar verilmeden yargılama sonlandırılmış ise de, katılan sıfatını alabilecek surette suçtan zarar görmüş olan ve 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği hükmü temyize hakkı bulunan Antalya Valiliği ...'nün 5271 sayılı Kanun'un 237 nci maddesinin ikinci fıkrası gereği davaya katılmasına karar verilerek yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanunun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I. GEREKÇE
+Gerekçeli karar başlığında suç tarihinin 18.08.2011 yerine 21.10.2014 olarak gösterilmesi, mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Antalya Valiliği ...'nün 25.11.2015 havale tarihli katılma talebi hakkında olumlu veya olumsuz bir karar verilmeden yargılamanın sonlandırılmış olduğunun anlaşılması ile 12.07.2011 tarihli yapı tatil zaptında inşaatın tamamlanma seviyesinin yüzde 90 olduğunun belirtilmesi, iddianameye esas olan ve 19.07.2011-18.08.2011 tarihleri arasında mahallinde yapılan inceleme sonucunda hazırlanan teknik inceleme raporunda ise inşaatın tamamlanma seviyesinin yüzde 95 olduğunun belirtildiğinin anlaşılması karşısında; gerek Antalya Valiliği ...'nün temyiz talebinin reddi gerektiğine, gerekse suç tarihinin 12.07.2011 olduğuna dair Tebliğname görüşlerine iştirak edilmemiştir.
+Sanıkların yargılama konusu eylemleri için, belirlenecek cezanın türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan, aynı Kanun'un 67 nci maddesinin dördüncü fıkrası gereği ise 12 yıllık olağanüstü zamanaşımı süresi öngörüldüğünden, suç tarihinden temyiz incelemesi tarihine kadar, 12 yıllık olağanüstü zamanaşımı sürelerinin gerçekleşmiş olduğunun anlaşılması bozmayı gerektirmiştir.
+II. KARAR
+Gerekçe bölümünde açıklanan nedenlerle o yer Cumhuriyet savcısı ile katılan vekilinin temyiz istekleri yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davalarının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.11.2023 tarihinde karar verildi.
