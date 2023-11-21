@@ -1,0 +1,28 @@
+2. Ceza Dairesi 2023/24600 E. , 2023/7227 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/423 Esas, 2016/64 Karar
+ŞİKÂYETÇİLER : İçişleri Bakanlığı, ..., ..., ..., ...
+SUÇLAR : Kamu malına zarar verme, görevi yaptırmamak için direnme, hakaret, trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : Şikâyetçi İçişleri Bakanlığı vekili, sanık
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma, ret
+
+Dosya incelenerek gereği düşünüldü:
+I) Şikâyetçi İçişleri Bakanlığı vekilinin, sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında görevi yaptırmamak için direnme suçundan açılan davada, suçtan doğrudan zarar görmeyen şikâyetçi İçişleri Bakanlığı vekilinin hükmü temyiz hakkı bulunmadığından şikâyetçi kurum vekilinin temyiz isteminin 1412 sayılı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+
+II) Sanığın hakkında görevi yaptırmamak için direnme ve hakaret suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adlî sicil kaydında yer ... ve tekerrüre esas alınan Isparta 3. Asliye Ceza Mahkemesinin, 19.11.2008 tarihli ve 2008/649 Esas, 2008/658 Karar sayılı ilâmında 4 ayrı suçtan hükümlülük kararı bulunması karşısında; 5275 sayılı Yasa'nın 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, ilâmın tamamının tekerrüre esas alınması ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı Kanun'un 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında Isparta 3. Asliye Ceza Mahkemesinin, 19.11.2008 tarihli ve 2008/649 Esas, 2008/658 Karar sayılı ilâmındaki hakaret suçundan verilmiş 10 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmek suretiyle diğer yönleri usûl ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+III) Sanığın hakkında trafik güvenliğini tehlikeye sokma suçundan kurulan hükme, İçişleri Bakanlığı vekili ile sanığın, kamu malına zarar verme suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde;
+Kamu malına zarar verme suçu bakımından katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan şikâyetçi İçişleri Bakanlığının, duruşmadan usûlüne uygun haberdar edilmediği, Dairemizin, 28.06.2022 tarihli ve 2021/1429 Esas, 2022/13508 Karar sayılı kararı sonrasında yapılan tebliğ işlemi üzerine şikâyetçi İçişleri Bakanlığı vekilinin hükmü süresinde temyiz ettiği anlaşılmakla, şikâyetçi kurumun 5271 sayılı Kanun'un 260/1. madde ve fıkrası uyarınca kamu malına zarar verme suçu bakımından yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+1.Kamu malına zarar verme suçu bakımından suçtan zarar gören kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle 5271 sayılı Kanun'un 233 ve 234. maddelerine aykırı davranılması,
+2. Anayasa Mahkemesinin, 02.08.2022 tarihli ve 31911 sayılı Resmî Gazete'de yayımlanan 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile; 5271 sayılı Kanun'a 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer ... "... kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "... Seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu 5237 sayılı Kanun'un 179/2. maddesinde tanımlanan suçun seri muhakeme usulüne tabi olması karşısında, trafik güvenliğini tehlikeye sokma suçu bakımından sanık hakkında 5271 sayılı Kanun'un 250. maddesinde düzenlenen seri muhakeme usûlünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığına tevdi edilmesinde zorunluluk bulunması,
+3. 24.10.2019 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarihli ve 7188 sayılı Kanun’un 24. maddesiyle değişik 5271 sayılı Kanun’un 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun’a, 7188 sayılı Kanun'la eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer ... “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 saylı Kanun’un 251/1. maddesi kapsamına giren trafik güvenliğini tehlikeye sokma suçu yönünden; Anayasa’nın 38. maddesiyle 5237 sayılı Kanun’un 7 ve 5271 sayılı Kanun’un 251. maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunması,
+4. Sanığın adlî sicil kaydında yer ... ve tekerrüre esas alınan Isparta 3. Asliye Ceza Mahkemesinin 19.11.2008 tarihli ve 2008/649 Esas, 2008/658 Karar sayılı ilâmında 4 ayrı suçtan hükümlülük kararı bulunması karşısında; 5275 sayılı Yasa'nın 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, ilâmın tamamının tekerrüre esas alınması ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, şikâyetçi İçişleri Bakanlığı vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan kamu malına zarar verme suçu bakımından diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı kısmen Tebliğname'ye uygun olarak BOZULMASINA, 21.11.2023 tarihinde oy birliğiyle karar verildi.
