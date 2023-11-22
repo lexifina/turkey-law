@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2023/63 E. , 2023/11698 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 28. Hukuk Dairesi
+SAYISI : 2022/1819 E., 2022/1510 K.
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : ... 6. İş Mahkemesi
+SAYISI : 2017/286 E., 2021/300 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; ... Bölge Adliye Mahkemesi kararının, temyiz yoluna başvurmayan davalı ... Mühendislik İnş. Taah. A.Ş.'ye usulüne uygun tebliğ edilmediği belirlenmiştir.
+
+1-Tebligat Kanunu'nun 12 nci maddesine göre, hükmi şahıslara tebliğin selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı Kanun'un 13 üncü maddesine göre de; tebliğ yapılacak bu kişiler her hangi sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde tebliği orada hazır bulunan memur veya müstahdemlerinden birine yapılır. 25.01.2012 tarihli ve 28184 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Tebligat Kanunun Uygulanmasına Dair Yönetmelik Hükümlerine göre, kendisine tebliğ yapılacak memur veya müstahdemin, tüzel kişinin o yerdeki teşkilatı veya personeli içinde görev itibariyle tebligatın muhatabı olan tüzel kişinin temsilcisinden sonra gelen bir kimse veya evrak müdürü gibi esasen bu tür işlerle görevlendirilmiş bir kişi olması gerektiği, bu kişilerin de bulunmaması halinde bu hususların tebliğ evrakına yazılarak tebligat, o yerdeki diğer bir memur veya müstahdeme yapılır.
+
+Hukuk Genel Kurulu'nun 14.12.2011 tarih ve 2011/21-882 Esas, 2011/767 sayılı kararında da vurgulandığı üzere, Tebligat Kanunu'nun 13 üncü maddesinde, kendisine tebligat yapılacak şahısların derecelendirildikleri görülmektedir. Bir kere, hükmi şahıslar namına kendilerine tebligat yapılabilecek salahiyetli mümessiller mutad iş saatlerinde işyerlerinde bulundukları ve o sırada evrakı bizzat alacak durumda oldukları takdirde memur ve müstahdemlere tebligat yapılamaz. Saniyen, memur veya müstahdemlere tebligat yapılabilecek hallerde de, önce kendisine tebligat yapılacak şahsın, şirketin o yerdeki teşkilatı veya personeli içinde vazife itibariyle muhatap hükmi şahsın mümessilinden sonra gelen veya evrak müdürü gibi esasen bu işlerle tavzif edilmiş bir kimse olması, böyle bir kimsenin bulunmaması halindedir ki (bu durum tebliğ mazbatasına dercedilmek suretiyle) o yerdeki diğer bir memur veya müstahdeme tebligat yapılabilir. Daha önce kendisine tebligat yapılması gereken kimselerin bulunmadıklarını veya tebligatı bizzat alamayacak durumda olduklarının ispatı bakımından mazbatada yer alacak kayıt bilhassa önemlidir (E. Moroğlu, Makalelerim I, ... 2001, s. 4-5).
+
+Karar ilamının davalı ... Müh....A.Ş.'ye doğrudan Tebligat Kanunu'nun 35 inci maddesine göre tebliğ edildiği, davacının temyiz dilek.esinin aynı adrese yine 35 inci maddeye göre yapılan tebligatta ise bu defa "her ne kadar 35 inci madde kapsamında tebligat olsa da gösterilen adresteki bina kentsel dönüşüm kapsamında yıkılmış olduğundan 6 no.lu örnek, adresin kapısına yapıştırılamamıştır, gönderici merciin bilgisine" şerhi olduğu anlaşılmakla; davalı şirketin kayıtlı olduğu Ticaret Sicil Müdürlüğünden tespit edilecek güncel adresinin tespit edilerek şirketin yetkili temsilcisine, bu kişilerin de bulunmaması halinde bu hususların tebliğ evrakına yazılarak tebligatın o yerdeki diğer bir memur veya müstahdeme yapılacağı hususu dikkate alınarak Tebligat Kanunu’na uygun olarak normal tebligat yapılması, yeni sevk adresi varsa o adrese, tebligatın iade gelmesi, tebligat yapılamaması, iade zarfında yeni bir adres tespit edilememesi durumunda, vergi dairesi, şirketin sahip olabileceği çalışma ruhsatı vs. gibi belediye vs ilgili kamu kuruluşlarında mevcut başkaca adresi olup olmadığı araştırılarak belirlenecek adresine usule uygun şekilde tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3 üncü maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432 nci maddesindeki prosedür işletildikten sonra dosyanın Dairemize gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+
+22.11.2023 tarihinde oy birliğiyle karar verildi
