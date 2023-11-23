@@ -1,0 +1,29 @@
+4. Hukuk Dairesi 2023/11682 E. , 2023/12509 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/637 - 2023/638
+HÜKÜM/KARAR : Davanın kabulü - İtirazın reddi
+
+Taraflar arasında sigorta tahkim yargılamasıyla görülen haksız fiilden kaynaklanan tazminat davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairemizce İtiraz Hakem Heyeti kararının bozulmasına karar verilmiştir.
+
+İtiraz Hakem Heyetince bozmaya uyularak yeniden yapılan yargılama sonucunda; davalı vekilinin itirazının reddine karar verilmiştir.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle;yapılan ön inceleme sonucunda gereği düşünüldü:
+
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+28.02.2023 tarihli ve 32118 sayılı Resmî Gazete’de yayımlanan Sigortacılık Kanununun 30 uncu Maddesinin On İkinci ve On Beşinci Fıkralarında Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğde değişiklik yapılmasına dair tebliğin 2. maddesi ; " Sigorta Tahkim Komisyonuna yapılan iki yüz otuz sekiz bin yedi yüz otuz Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen hakem kararları için temyize gidilebilir." şeklinde düzenlemiştir. Bu durumda tebliğin yürürlüğe girdiği tarih itibariyle 238.730,00 TL'yi geçmeyen kararları kesin olup, kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+
+Sigorta Tahkim Komisyonu İitraz Hakem Hakem Heyetince, davanın kısmen kabulü ile 69.558,00 TL tazminatın davalıdan tahsiline karar verilmiş, kararın davalı vekilince temyiz edilmesi üzerine Dairemizce kararının bozulmasına karar verilmiş, İtiraz Hakem Heyetince bozmaya uyularak yeniden yapılan yargılama sonucunda; itirazın reddine karar verilmiştir.
+
+İtiraz Hakem Heyetince hükmedilen tazminat 238.730,00 TL'nin altında kaldığından, karar miktar bakımından davalı yönünden kesin niteliktedir.
+
+KARAR
+Açıklanan sebeple;
+Davalı vekilinin temyiz dilekçesinin miktardan REDDİNE,
+
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+
+Dosyanın mahkemeye gönderilmesine,
+
+23.11.2023 tarihinde oy birliğiyle karar verildi.
