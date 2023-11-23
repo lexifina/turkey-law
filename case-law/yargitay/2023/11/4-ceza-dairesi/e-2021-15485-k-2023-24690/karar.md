@@ -1,0 +1,26 @@
+4. Ceza Dairesi 2021/15485 E. , 2023/24690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/22 E., 2016/158 K.
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret, 6136 sayılı Kanun'a muhalefet
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkeme kararı ile sanık hakkında; görevi yaptırmamak için direnme suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 265 inci maddesinin birinci fıkrası, 43 üncü, 62 nci ve 53 üncü maddeleri uyarınca 8 ay 10 gün hapis cezası, hakaret suçundan ise aynı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi ile dördüncü fıkrası, 43 üncü, 62 nci ve 53 üncü maddeleri uyarınca 1 yıl 2 ay 17 gün hapis cezası, 6136 sayılı Kanun'a muhalefet suçundan ise 15 inci maddesinin birinci fıkrası, 62 nci, 52 nci ve 53 üncü maddeleri uyarınca 5 ay hapis ve 400 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteğinin; kararın usul ve yasaya aykırı olduğuna ve re'sen tespit edilecek sebeplerle hükümlerin bozulmasına yönelik olduğu belirlenmiştir.
+
+III. OLAY VE OLGULAR
+Kavga ihbarı üzerine olay yerine giden katılan polis memurlarının müdahale etmek istedikleri sırada sanığın, temyiz dışı sanık ile birlikte katılanları basit tıbbi müdahale ile giderilebilir şekilde yaraladığı ve hakaret ettiği, üzerinden vahim bıçaklardan olmayan bıçak çıktığı, görevi yaptırmamak için direnme, hakaret ve 6136 sayılı Kanun'a muhalefet suçlarını işlediği, Yerel Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+1. 5271 sayılı Kanun'un 231 inci maddesinin on birinci fıkrası uyarınca, sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılıp, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra, hükmün açıklanmasına karar verilmesi gerektiği; ancak sanığa duruşmaya davet için gönderilen tebligatta, tebliğin sanığın en son bildirdiği adres ile aynı olan Merkezi Nüfus İdaresi Sistemi'ndeki adresine doğrudan Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrası uyarınca yapıldığı, bu nedenle tebliğin usulsüz olduğunun anlaşılması karşısında; sanığın savunması alınmadan ve duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına dair meşruhatlı davetiye de usule uygun tebliğ olunmadan yazılı şekilde karar verilmesi,
+2. Açıklanmasına karar verilecek yeni hükmün, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezaların şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan ve gerekçesiz karar verilerek, Anayasa'nın 141 inci ve 5271 sayılı Kanun'un 34 üncü, 223 üncü ve 230 uncu maddelerine aykırı davranılması,
+3. 6136 sayılı Kanun'a muhalefet suçu yönünden 17.10.2019 gün ve 7188 sayılı Kanun'un 23 üncü maddesiyle değişik 5271 sayılı Kanun'un 250 nci maddesinde Seri Muhakeme Usulü düzenlenmiş olup bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun' a 7188 sayılı Kanunla eklenen geçici 5 inci maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin Anayasa Mahkemesi’nin 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararıyla "seri muhakeme usulü" yönünden Anayasa'nın 38 inci maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 sayılı Kanun'un 250 nci maddesinin birinci fıkrasının a-3 bendi kapsamına giren suç yönünden; Anayasa'nın 38 inci maddesi ile 5237 sayılı Kanun'un 7 ve 5271 sayılı Kanun'un 250 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+
+Nedenleriyle hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkeme kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKÜMLERİN, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.11.2023 tarihinde karar verildi.
