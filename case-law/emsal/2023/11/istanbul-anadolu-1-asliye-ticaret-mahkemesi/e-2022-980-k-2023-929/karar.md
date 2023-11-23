@@ -1,0 +1,36 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO: 2022/980 Esas
+
+KARAR NO: 2023/929 Karar
+
+DAVA: İtirazın İptali (Ticari Satımdan Kaynaklanan)
+
+DAVA TARİHİ: 29/11/2022
+
+KARAR TARİHİ: 23/11/2023
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili tarafından sunulan dava dilekçesi ile özetle;
+Davalının ------- ve --------- plakalı araçları ile 27/04/2022- 25/03/2022 tarihleri arasında ücret ödemeksizin ihlalli geçişler gerçekleştirdiğini, geçiş ücretleri ve bu ücretlere ait 6001 s.k. m.30/5 hükmünün getirdiği yasal cezanın ödenmemesi üzerine icra takip dosyası üzerinden icra takibine girişildiği, araç maliki, ücret ödemeksizin yapılan ihlalli geçiş sebebiyle, 15 gün içerisinde ilgili geçiş ücreti de ödenmediğinden, açık kanun hükmü uyarınca 4 katı tutarındaki cezayı da ödemek durumunda kalacağını, İcra-İflas Yasası kapsamında takibe alınan borçların tahsili aşamasında 3095 sayılı kanuni faiz ve temerrüt faizine ilişkin kanun hükümleri çerçevesinde icra daireleri tarafından hesaplanmak suretiyle yürütülen faizler; katma değer vergisine tabi olacağını, belirterek itirazın iptaline icra takibine konu alacağın %20 sinden aşağı olmamak üzere belirlenecek icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+
+CEVAP: Davalı vekili tarafından sunulan cevap dilekçesi ile özetle;
+Davalının kanuni süresi içerisinde -------- hesabına yeterli yükleme yaptığını, bu nedenle söz konusu tutarı davacı tarafın hesaptan alma imkanı varken almadığı ve icra takibi başlattığı, bu nedenle icra takibi yapılmasının henüz yasal koşullarının oluşmadığı, bu nedenle öncelikle usuli itirazlarının kabulü ile davanın usulden reddini, sonrasında cevabının kabulü ile davacı yanın açmış olduğu haksız ve mesnetsiz davanın esastan tümden reddi ile takibin iptaline ve borçlu olmadığının tespitini , davacı aleyhine takip konusu alacağın %20'den az olmamak üzere müvekkili lehine kötüniyet tazminatına hükmedilmesini, yargılama harç ve masrafları ile vekâlet ücretinin karşı tarafa yükletilmesini talep ettiği anlaşılmıştır.
+
+İNCELEME ve GEREKÇE:
+Dava hukuki niteliği itibariyle, davacı tarafından işletilen otoyol ve köprülerden davalıya ait araçların ihlalli geçiş yapması sebebiyle ödenmeyen geçiş ücretleri ile cezanın tahsili istemiyle başlatılan icra takibine itirazın İİK 67. Maddesi kapsamında iptali davasıdır.
+Dava basit yargılama usulüne tabi olup bu usule tabi olarak oluşturulan tensibe istinaden yargılamaya başlanmış yöntemine uygun ön inceleme duruşması açılarak öncelikle dava şartları ve ilk itirazlar incelenmiş, hukuki ihtilaf noktaları belirlenmek suretiyle tahkikat aşamasına geçilmiş ve dava sonuçlandırılmıştır. İcra dosyası ve -------- kayıtlarına ilişkin yazı cevabı ve ekleri celp edilmiş ve incelenmiştir. Davacı vekili tarafından sunulan görüntü kayıt ve tutanaklarda davalıya ait olduğu trafik tescil şube kayıtlarından anlaşılan aracın ilgili tarihlerde davacının işlettiği köprü ve otoyoldan ücret ödemeksizin geçiş yaptığı görülmüştür.
+Taraflar arasındaki uyuşmazlık, işleteni davalı olan aracın işletmesi davacıya ait olan otoyoldan hatalı geçiş yapmış olması sebebiyle geçiş ücreti ile hatalı geçiş sonrası süresi içerisinde ödeme yapmamış olması sebebiyle kanunen ödemek zorunda olduğu ceza tutarından sorumlu olup olmadığı, söz konusu tutarın davacının hesabına ödenmiş olması sebebiyle başlatılan takip konusu borcun ödendiği dikkate alınarak davalının davanın açılmasına sebebiyet vermediği, yargılama giderleri ve icra inkar tazminatından sorumlu olup olmadığı noktalarında toplanmaktadır. Tüm dosya kapsamı ve sunulan deliller itibariyle davalıya ait aracın davacının işlettiği otoyoldan ücret ödemeksizin geçiş yaptığı, hatalı geçiş tebliğine rağmen ihtar edilen 15 günlük ödeme süresi içerisinde borcu ödemediği, davacının 3996 sayılı yasa kapsamında işletmesini üstlendiği köprü ve otoyolunda geçiş yapan araçlara dair geçiş ücretini ve 6101 sayılı yasanın 30.maddesinin 5. Fıkrası gereğince geçiş esnasında ücret ödemeyen araçlara ilişkin belirlenen 10 katı ceza tutarının tahsilini geçiş yapan araç malikinden talep edebileceği, 25/05/2018 tarihli, -------- sayılı --------- yayımlanan; 7144 sayılı Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun 18. maddesi ile; "25/06/2010 tarihli ve 6001 sayılı Karayolları Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun'un 30. maddesinin bir ve beş fıkrasında yer alan "on" ibareleri "dört" şeklinde değiştirildiği, dolayısı ile davacının yasa gereği ancak bu orandaki ceza tutarının tahsilini talep edebileceği, davalı taraf her ne kadar geçiş tarihlerinde -------- hesabında bakiyenin bulunduğunu, aracın ------- sistemine kayıtlı olduğunu, kendisine ceza keşide edilemeyeceğini belirtmiş ise de -------- sayılı ilamında belirtildiği üzere ------ ve ------- kartlarından çekilememesi halinde dahi davalının geçiş ücretini ödemek zorunda olduğu, provizyon alınamaması halinde gişe çıkışlarındaki bariyerler açılmadığından davalının ücret ödemeden geçiş yaptığını bildiği ve bu şekliyle geçiş yapılması halinde ceza alınacağı hususunun kanuni düzenlemeden kaynaklanması sebebiyle bu hususunun bilinmemesinin mazeret sayılamayacağı ve tebligata gerek olmadığı, sunulan geçiş tutanakları ve görüntüleri kapsamında davalıya ait araçların hatalı geçiş tutarlarını yasa kapsamında talep edebileceği kanaatine varılarak davanın kabulü ile ------- Esas sayılı dosyasına davalı yanca yapılan itirazın iptaline, takibin devamına, itirazın haksız ve alacağın likit olduğu değerlendirilerek kabul edilen alacağın takdiren %20'si oranında belirlenen 1.387,00-TL icra inkar tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere:
+1-Davanın kabulü ile ------ Esas sayılı dosyasına davalı yanca yapılan İTİRAZIN İPTALİNE- TAKBİN DEVAMINA-
+2-İtirazın haksız ve alacağın likit olduğu değerlendirilerek kabul edilen alacağın takdiren %20'si oranında belirlenen 1.387,00-TL icra inkar tazminatın davalıdan alınarak davacıya verilmesine,
+3-Harçlar kanunu gereğince dava değeri üzerinden alınması gereken toplam 473,90 TL harçtan daha önceden ödenen toplam 83,79 TL harç düşüldükten sonra eksik kalan 390,11 TL harcın davalıdan alınarak hazineye irad kaydına,
+4-Davacı tarafından yapılan; 80,70 TL Başvuru Harcı, 83,79 TL Peşin Harç, 131,00 TL Tebligat, Posta ve diğer masraflar, olmak üzere toplam 295,49 TL'nin davalıdan alınarak davacıya verilmesine,
+5-Davalı tarafından yapılan yargılama gideri olmadığından bu hususta karar verilmesine yer olmadığına,
+6-Davacı kendisini vekil ile temsil ettirdiginden A.A.Ü.T göre hesaplanan 6.937,50 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-Tarafların dava şartı olması nedeniyle başvurdukları ------- Arabuluculuk Bürosu --------- dosya numaralı görüşmeler neticesinde belirlenen 3.120,00 TL'nin davalıdan alınarak hazineye irat kaydına,
+8-Taraflarca yatırılan ancak sarf olunmayan gider avansının karar kesinleştiğinde yatıran tarafa iadesine,
+Dair, davalının yokluğunda, davacı vekilinin yüzüne karşı miktar itibariyle kesin olmak üzere verilen karar açıkça okunup anlatıldı.23/11/2023
