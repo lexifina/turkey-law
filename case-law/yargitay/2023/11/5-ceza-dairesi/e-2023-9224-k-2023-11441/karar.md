@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2023/9224 E. , 2023/11441 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, silahlı terör örgütüne bilerek isteyerek yardım etme suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Antalya 2. Ağır Ceza Mahkemesiyle Muğla 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamelerde olayların anlatılış biçimine göre, her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, Antalya 2. Ağır Ceza Mahkemesinin 2023/34 Esas sayılı davası ile Muğla 2. Ağır Ceza Mahkemesinin 2022/260 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA,
+Muğla 2. Ağır Ceza Mahkemesinin 20.06.2023 tarih ve 2022/260 Esas, 2023/202 Karar sayılı BİRLEŞTİRME KARARININ oy birliğiyle KALDIRILMASINA,
+Davaların ayrı ayrı YÜRÜTÜLMESİNE,
+5271 sayılı Ceza Muhakemesi Kanunu'nun 102 nci maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık ... müdafinin tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.11.2023 tarihinde oy birliğiyle karar verildi.
