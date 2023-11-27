@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2023/8165 E. , 2023/7848 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+...
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Somut olayda, davacının; iflas idaresi işleminin iptali (iflas idaresince yapılan ihalenin feshi) istemiyle icra mahkemesine başvurduğu, ... 2. İcra Hukuk Mahkemesinin 20.01.2023 tarih ve 2022/822 E 2023/60 K. sayılı kararı ile şikayetin reddine karar verildiği, davacı tarafından, şikayetin reddine dair İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurulduğu, Antalya Bölge Adliye Mahkemesi 12.Hukuk Dairesinin 05.07.2023 tarih ve 2023/1234 E. 2023/1799 K. sayılı kararı ile istinaf başvurusunun İİK’nın 365/3 maddesi gereği reddedildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
+02.03.2005 tarih ve 5311 sayılı Kanun'un 24. maddesi ile değişik 2004 sayılı İİK'nın 363/1. maddesi ile aynı Kanunun bazı maddelerinde (m. 134/4, m. 97/5, m. 36/5 gibi), istinaf yoluna başvurulamayacak icra mahkemesi kararları sayılmıştır.
+İlk derece mahkemesince verilen iflas idaresinin işleminin iptali talebinin (iflas idaresince yapılan ihalenin feshi talebinin) reddine dair karar konu itibariyle kesin nitelikte olduğundan, İİK’nın 365/3. maddesi gereğince istinaf isteminin reddi kararı doğru olup, anılan Bölge Adliye Mahkemesinin temyiz talebinin reddine ilişkin son kararının onanması gerekmiştir.
+SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi’nin temyiz talebinin reddine dair son kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca (ONANMASINA), alınması gereken 269,85 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 27.11.2023 tarihinde oy birliğiyle karar verildi.
+
+...
