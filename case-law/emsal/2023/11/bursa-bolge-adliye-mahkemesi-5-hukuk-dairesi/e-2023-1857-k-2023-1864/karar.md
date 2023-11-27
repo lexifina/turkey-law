@@ -1,0 +1,59 @@
+T.C. BURSA BAM 5. HUKUK DAİRESİ Esas-Karar No:...
+T.C.
+BURSA
+BÖLGE ADLİYE MAHKEMESİ
+5. HUKUK DAİRESİ
+
+DOSYA NO : ...
+KARAR NO :...
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN :...
+ÜYE : ...
+ÜYE : ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : BURSA 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 01.09.2023
+NUMARASI :...
+
+DAVACI : ...
+VEKİLİ : Av. ..
+DAVALI : ...
+VEKİLİ : Av. ...
+DAVANIN KONUSU : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+KARAR TARİHİ :25.10.2023
+KARAR YAZIM TARİHİ :25.10.2023
+Yukarıda bilgileri yazılı karara karşı yapılan istinaf başvurusunun incelenmesi neticesinde;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı, kasko sigortacısı davalı şirketin trafik kazası nedeni ile lehtara yapmış olduğu ödemeyi davalıdan rücu'en tahsilini talep etmektedir. İcra takibine konu dava değeri 6.049,59 TL'dir.
+Davacı tarafından tedbir talebinde bulunmuş, talebin ilk derece mahkemesince reddedilmesi üzerine istinaf yoluna gelinmiştir.
+HMK 355.maddesi gereğince istinaf incelemesi sadece istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak Bölge Adliye Mahkemesi kamu düzenine aykırılık gördüğü takdirde bunu resen gözetir. Kesinlik sınırı da kamu düzeni ile ilgilidir.
+6763 sayılı Kanunun 41.maddesi ile değişik 6100 sayılı HMK'nun 341/2 maddesi gereğince karar tarihi (2023 yılı) itibariyle 17.830,00 TL'nin altında olan red veya kabul kararları kesindir.
+Bu nedenle davacının istinaf başvurusunun usulden reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklanan gerekçe ile;
+1-Davacının istinaf kanun yolu başvurusunun USULDEN REDDİNE,
+2-Davacı tarafından yatırılan istinaf kanun yoluna başvuru harcı ile istinaf karar harcının istek halinde kendisine iadesine,
+3-Davacı tarafından istinaf yargılama gideri yapılmadığından, bu hususta karar verilmesine yer olmadığına,
+4-Kararın tebliği ve harç işlemlerinin ilk derece mahkemesince yerine getirilmesine,
+Dair dosya üzerinden yapılan inceleme sonucu oy birliği ile kesin olarak karar verildi. 25/10/2023
+
+...
+Başkan
+...
+¸e-imza
+...
+Üye
+...
+¸e-imza
+...
+Üye
+...
+¸e-imza
+...
+Katip
+...
+¸e-imza
