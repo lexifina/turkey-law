@@ -1,0 +1,52 @@
+Danıştay 12. Daire Başkanlığı 2021/4778 E. , 2023/6111 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2021/4778
+Karar No : 2023/6111
+
+TEMYİZ EDEN (DAVALI) : … Bakanlığı
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : …. Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Erzincan Taktik Elektronik Harp Tugay Komutanlığında astsubay olarak görev yapan davacının, 6413 sayılı Kanun'un 11. maddesinin birinci fıkrasının (f) bendi, 13. maddesi, 20. maddesinin birinci fıkrasının (c) bendi ile TSK Yüksek Disiplin Kurulları Yönetmeliği'nin 9. maddesinin birinci fıkrasının (c) bendi uyarınca silahlı kuvvetlerden ayırma cezası ile cezalandırılmasına ilişkin … tarih ve … karar sayılı işleminin iptali ile yoksun kaldığı parasal ve özlük haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacı ile K.Ö. ve M.Ö. çifti arasında dolandırıcılık, tehdit ve iftira suçlamasıyla ilgili olarak soruşturma ve dava bulunduğu görülmekle birlikte, davacı ile adı geçen şahıslar arasındaki ihtilafın, adli yargı merciilerine yansımasının, tek başına TSK'nın itibarının sarsılması olarak değerlendirilemeyeceği, öte yandan devam eden soruşturma ve davalarda alenileşen olayın, birlik huzuruna olumsuz etkisi bulunduğuna dair herhangi bir somut bulgunun mevcut olmadığı; bu durumda, davacının "hizmete engel davranışta bulunmak" disiplinsizliğini işlediğinin sübuta ermediği ve bu nedenle dava konusu işlemde hukuka uyarlık bulunmadığı; Anayasa'nın 125. maddesinde idarenin kendi eylem ve işlemlerinden doğan zararı ödemekle yükümlü olduğu kurala bağlandığından, hukuka aykırılığı saptanan dava konusu işlem nedeniyle davacının uğradığı zararın tazmini gerektiği gerekçesiyle dava konusu işlemin iptaline, bu işlem nedeniyle yoksun kaldığı tüm parasal ve özlük haklarının dava açma tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı hakkında dolandırıcılık, iftira ve benzeri suçlardan soruşturma ve kovuşturma dosyaları bulunduğu, atılı suçlar yönünden üzerindeki makul şüphenin ortadan kalkmadığı, hakkındaki soruşturma ve kovuşturmaların mahiyeti ve sayısı değerlendirilerek Türk Silahlı Kuvvetlerinin itibarına halel getirecek davranış ve eylemler içerisinde olduğu kabulüyle işlemin tesis edildiği, işlemin hukuka uygun olduğu, öte yandan 492 sayılı Harçlar Kanunu hükümlerine göre idarelerinin yargı harçlarından muaf olduğu, aleyhlerine harca hükmedilmesinin hukuka aykırı olduğu belirtilerek, kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin kabulü ile kararın bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+Erzincan Taktik Elektronik Harp Tugay Komutanlığında muhabere astsubay üstçavuş olarak görev yapan davacının, hizmete engel davranışlarda bulunmak disiplinsizliğini işlediğinden bahisle, 6413 sayılı Kanun'un 11. maddesinin birinci fıkrasının (f) bendi, 13. maddesi, 20. maddesinin birinci fıkrasının (c) bendi ile TSK Yüksek Disiplin Kurulları Yönetmeliği'nin 9. maddesinin birinci fıkrasının (c) bendi uyarınca silahlı kuvvetlerden ayırma cezası ile cezalandırılmasına ilişkin … tarih ve … karar sayılı işlemin tesis edilmesi üzerine, temyizen incelenen dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+6413 sayılı TSK Disiplin Kanununun "Disiplin cezaları" başlıklı 11. maddesinde, "(1) Subay, astsubay, uzman jandarma ve uzman erbaşlar ile sözleşmeli erbaş ve erler hakkında verilebilecek disiplin cezaları ağırlık derecesine göre aşağıda belirtilmiştir: a) Uyarma b) Kınama c) Hizmete kısmi süreli devam ç) Aylıktan kesme d) Hizmet yerini terk etmeme e) Oda hapsi f) Silahlı Kuvvetlerden ayırma (2) Uyarma, kınama, hizmete kısmi süreli devam ve aylıktan kesme cezaları disiplin amirleri tarafından; hizmet yerini terk etmeme ve oda hapsi cezaları disiplin kurulları ve disiplin amirleri tarafından; Silahlı Kuvvetlerden ayırma cezası yüksek disiplin kurulları tarafından verilir" hükmüne; "Silahlı Kuvvetlerden ayırma cezası" başlıklı 13. maddesinde, "(1) Silahlı Kuvvetlerden ayırma cezası, personelin tabi olduğu mevzuat hükümlerine göre Türk Silahlı Kuvvetlerinden ilişiğinin kesilmesi veya durumuna göre sözleşmesinin feshedilmesi sonucunu doğurur. Bu cezayı alanlar, seferberlik ve savaş hâlleri haricinde Türk Silahlı Kuvvetlerinde herhangi bir şekilde görev alamazlar. (2) Silahlı Kuvvetlerden ayırma cezası; kuvvet komutanlıkları, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığında oluşturulacak yüksek disiplin kurulları tarafından verilir ve ilgili kuvvet komutanı, Jandarma Genel Komutanı veya Sahil Güvenlik Komutanının onayı ile yerine getirilir. General ve amiraller hakkında ise Genelkurmay Başkanlığında teşkil edilecek yüksek disiplin kurulu tarafından verilir ve yerine getirilir." hükmüne; "Silahlı Kuvvetlerden ayırma cezasını gerektiren disiplinsizlikler" başlıklı 20. maddesinde, "(1) Silahlı Kuvvetlerden ayırma cezasını gerektiren disiplinsizlikler şunlardır: a) Aşırı borçlanmak ve borçlarını ödeyememek: ... b) Ahlaki zayıflık: Görevine, sosyal ve aile yaşantısına zarar verecek derecede menfaatine, içkiye, kumara düşkün olmak veya Türk Silahlı Kuvvetlerinin itibarını sarsacak şekilde yüz kızartıcı, utanç verici veya toplumun genel ahlak yapısına aykırı fiillerde bulunmaktır. c) Hizmete engel davranışlarda bulunmak: Devletin ve Türk Silahlı Kuvvetlerinin itibarına zarar verecek nitelikte tutum ve davranışlarda veya ağır suç veya disiplinsizlik teşkil eden fiillerde bulunmaktır... " hükmüne yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+6413 sayılı Kanunun anılan hükmü kapsamında ceza mahkemesi kararlarının, disiplin cezalarına etkisinin değerlendirilmesi gerekmektedir. Disiplin cezasının sebebini oluşturan eylem ve davranışlar, aynı zamanda Ceza Kanununda da suç sayılabilir. Bu durumda, disiplin cezası yaptırımı ile birlikte ceza yaptırımı da uygulanabilir. Bu iki yaptırım türünün hukuki dayanağı, amaç ve sonuçları birbirlerinden farklıdır. Ceza yargılamasında suçun niteliği ve delillerin takdirinde uygulanan ilke ve kurallar ile disiplin hukuku açısından uygulanan ilke ve kurallar birbirinden farklı olduğundan, idarenin, kamu görevlisi hakkında disiplin cezası vermemesi, ceza mahkemelerince ceza verilmesine hukuki engel oluşturmayacağı gibi, aynı şekilde, ceza yargılaması sonucu hükmün açıklanmasının geri bırakılması veya beraat kararı verilmiş olmasının da, kuramsal olarak, disiplin cezası verilmesine engel teşkil etmeyeceği açıktır.
+Ancak; ceza yargılaması neticesinde suçun unsurlarının oluşmadığı ya da suçun o kişi tarafından işlenmediği gerekçesiyle verilen beraat kararının, disiplin cezası bakımından da sadece aynı suç nev'i bakımından bağlayıcı olacağı; bir başka ifadeyle, ceza yargılamasının (beraat kararının) konusunu teşkil eden suç, disiplin hukuku yönünden de aynı suç kapsamında değerlendirilerek disiplin cezası verilemeyeceği kuşkusuzdur.
+Öte yandan, ceza yargılaması neticesinde suçun unsurlarının oluşmadığı gerekçesiyle beraat eden memurun eylem, tutum ve davranışlarının bir başka disiplin suçu kapsamına girmesi halinde, disiplin hukuku yönünden başka bir disiplin cezası ile cezalandırılmasına, delil yetersizliğinden dolayı beraat eden memurun eyleminin de disiplin hukuku yönünden değerlendirilerek aynı veya farklı cezayla cezalandırılmasında hukuki bir engel bulunmamaktadır.
+Bir memura isnat olunan disiplin cezasına konu fiillerin, Türk Ceza Kanunu hükümlerine göre cezalandırılmasının gerekli olması durumunda, disiplin cezası hakkında karar verilmesi için mevcut deliller yeterli görülmeyerek ceza mahkemesi kararına ihtiyaç duyulduğu kanaati hasıl olmuş ise, disiplin cezasına konu fiilin hukuki denetiminden önce ceza mahkemesi kararının kesinleşmesinin beklenmesi gerekmektedir.
+Uyuşmazlıkta, davacıya isnat edilen ve dava konusu disiplin cezasına konu eylemlerle ilgili olarak davacı hakkında "resmi belgede sahtecilik" ve "banka veya kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık" suçlarından ... Ağır Ceza Mahkemesinin E:… sayılı dosyasında kamu davası yürütüldüğü ve UYAP kayıtlarının incelenmesi sonucunda henüz karar verilmediği anlaşılmıştır.
+Bu durumda; söz konusu ceza davasının sonucunun İdare Mahkemesince araştırılması ve davacı hakkındaki ceza yargılaması sonuçlandıktan sonra disiplin cezasına konu fillerin işlenip işlenmediği konusunda bir değerlendirme yapılarak karar verilmesi gerekirken, bu husus gözetilmeksizin verilen İdare Mahkemesi kararında hukuki isabet görülmemiştir.
+Bu itibarla, dava konusu işlemin iptaline, bu işlem nedeniyle yoksun kaldığı tüm parasal haklarının dava açma tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine, özlük haklarının iadesine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan davalı idarenin temyiz isteminin kabulüne,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline, bu işlem nedeniyle yoksun kaldığı tüm parasal haklarının dava açma tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine, özlük haklarının iadesine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın … Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, kesin olarak 28/11/2023 tarihinde oybirliğiyle karar verildi.
