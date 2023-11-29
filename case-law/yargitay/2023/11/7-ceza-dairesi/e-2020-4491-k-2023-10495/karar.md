@@ -1,0 +1,27 @@
+7. Ceza Dairesi 2020/4491 E. , 2023/10495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/1099 E., 2020/431 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kanun iadesi üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Diyarbakır 1. Asliye Ceza Mahkemesinin, 24.12.2015 tarihli ve 2015/533 Esas, 2015/1164 Karar sayılı kararı ile sanığın kaçakçılık suçundan 2 yıl 6 ... hapis ve 100,00 TL adlî para cezası ile cezalandırılmasına, hak yoksunluklarına, eşya müsaderesine karar verilmiştir.
+2.Anılan kararın katılan ... İdaresi vekili ve sanık tarafından temyizi üzerine dava dosyası, Yargıtay Cumhuriyet Başsavcılığı tarafından, hükümden sonra 15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren, 7242 sayılı Kanun'un 61 ve 62 nci maddeleriyle değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3 ve 5 inci maddelerinde yapılan değişikliklerin, hakkında mahkûmiyet hükmü kurulmuş sanığın lehine olabileceğinden, 7242 sayılı Kanun'un 63 üncü maddesinin ikinci fıkrasındaki düzenleme gereği mahkemesine iade edilmiştir.
+3.Yargıtay Cumhuriyet Başsavcılığı tarafından dosyanın iade edilmesi üzerine duruşma açılarak yapılan yargılama sonucunda Diyarbakır 1. Asliye Ceza Mahkemesinin 03.07.2020 tarihli ve 2020/1099 Esas, 2020/431 Karar sayılı kararı ile sanığın kaçakçılık suçundan 10 ... hapis ve 20,00 TL adlî para cezası ile cezalandırılmasına, hapis cezasının ertelenmesine, eşya müsaderesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılan ... İdaresi vekilinin temyiz isteği; kamu zararı giderilmediği halde sanık hakkında hükmedilen hapis cezasının ertelenmesinin usul ve yasaya aykırı olduğuna, kaçak sigaraların ele geçtiği ticari taksinin müsaderesine karar verilmesi gerektiğinin gözetilmediğine ve re'sen belirlenecek nedenlere ilişkindir.
+III. OLAY VE OLGULAR
+1.Kolluk görevlileri tarafından icra edilen yol kontrolü sırasında, sanığın içerisinde yolcu olarak bulunduğu ticari takside önleme araması kararı ile yapılan aramada; sanığa ait 156 karton kaçak sigara ele geçirildiği anlaşılmıştır.
+2.Sanığın savunmasında atılı suçu ikrar ettiği belirlenmiştir.
+IV. GEREKÇE
+İddianamede araç müsadere talebinin bulunmaması ve mahkemece de bu konuda verilen herhangi bir karar bulunmaması karşısında, ortada araca ilişkin incelenecek bir karar bulunmadığından katılan ... İdaresi vekilinin araç müsaderesine yönelik temyiz istemi inceleme dışı bırakılmıştır.
+1.Ele geçen kaçak sigaraların Dairemiz uygulamalarına göre ticari miktar ve mahiyette olması ile sanığın ikrarına göre atılı kaçakçılık suçunun sübuta erdiği anlaşılmış olup hükümde bu yönüyle hukuka aykırılık bulunmamıştır.
+2.5237 sayılı Türk Ceza Kanunu'nun 51 inci maddesinin birinci fıkrasının (a) bendinde; sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması koşulu ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması hükmü getirilmiş olmakla; sanığın adlî sicil kaydına göre ertelemeye engel kaydın bulunmaması, sanık hakkında hükmedilen netice hapis cezasının süresinin 2 yıldan az olması, mahkemece sanığın suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda kanaatinin oluştuğuna ilişkin gerekçesi ve katılan ... İdaresi vekili tarafından ileri sürüldüğü gibi erteleme kararı verilebilmesi için kamu zararının giderilmesi şartının bulunmaması karşısında sanık hakkında hükmedilen hapis cezasının ertelenmesinde hukuka aykırılık bulunmamıştır.
+3.Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia
+ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların ... biçimde belirlendiği anlaşıldığından, katılan ... İdaresi vekilinin yerinde görülmeyen diğer temyiz sebepleri de reddedilmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Diyarbakır 1. Asliye Ceza Mahkemesinin 03.07.2020 tarihli ve 2020/1099 Esas, 2020/431 Karar sayılı kararında katılan ... İdaresi vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden katılan ... İdaresi vekilinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.11.2023 tarihinde karar verildi.
