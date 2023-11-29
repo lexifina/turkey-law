@@ -1,0 +1,23 @@
+Danıştay 6. Daire Başkanlığı 2023/4511 E. , 2023/8800 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2023/4511
+Karar No : 2023/8800
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı /ANKARA
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN ÖZETİ : Trabzon ili, Akçaabat ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın imar planında "okul alanı" olarak belirlenmesine rağmen kullanım amacı doğrultusunda kamulaştırılmaması ve kısıtlılığın kaldırılmaması sebebiyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle oluştuğu ileri sürülen 2.554.300,00-TL (ıslah neticesi) zararın yasal faizi ile birlikte tazminine karar verilmesi istemiyle açılan davanın görev yönünden reddi yolundaki ... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararına karşı davacı tarafından yargılama giderleri ve vekalet ücreti yönünden yapılan istinaf başvurusunun kabulü ile anılan mahkeme kararının bu kısmının kaldırılması, taraflar lehine vekalet ücretine hükmedilmemesi ve yargılama giderinin davalı idare tarafından davacıya ödenmesi yolunda ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+SAVUNMANIN ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve kanuna uygun olan kararın onanmasına karar verilmesi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Bölge İdare Mahkemesi İdari Dava Dairelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine 29/11/2023 tarihinde oybirliğiyle kesin olarak karar verildi.
