@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2023/6763 E. , 2023/5692 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/6763
+Karar No : 2023/5692
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Polis memuru olarak görev yapmakta iken 679 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılan ve Olağanüstü Hal İşlemleri İnceleme Komisyonu kararıyla göreve iade edilerek İçişleri Bakanlığı Araştırma Merkezine memur olarak atanan davacı ... vekili Av. ... tarafından; müvekkilinin, Araştırma Merkezine atanmasına ilişkin işlemin yargı kararıyla iptal edilmesi üzerine, atama işlemi nedeniyle yoksun kaldığı parasal hakların karşılığı olarak (fazlaya ilişkin hakları saklı kalmak kaydıyla) 9.000,00-TL maddi, 30.000,00-TL manevi tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle İçişleri Bakanlığına karşı açılan davada; Aksaray İdare Mahkemesi Hakimince; davanın iptal kararı üzerine açılan tam yargı davası niteliğinde olduğu, uyuşmazlığın görüm ve çözümünde, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 36/1-a maddesi uyarınca, dava konusu edilen atama işlemini karara bağlayan yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 15/05/2023 günlü, E:2023/448, K:2023/401 sayılı karar ile Ankara 4. İdare Mahkemesi Hakimince; uyuşmazlığın kamu görevlilerinin parasal ve özlük haklarına ilişkin olduğundan, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 33/3. maddesi uyarınca, davanın görüm ve çözümünde davacının görevli bulunduğu Aksaray İdare Mahkemesinin yetkili olduğu yolunda verilen 01/11/2023 günlü, E:2023/906, K:2023/1940 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Tam Yargı Davalarında Yetki" başlıklı 36. maddesinin (a) bendinde belirtilen "Zararı doğuran idari uyuşmazlığı çözümlemeye yetkili" yer mahkemesinin, idari sözleşmelerden doğanlar dışında kalan tam yargı davalarını çözmeye de yetkili olduğu kurala bağlanmıştır.
+Somut olayda uyuşmazlığı çözmeye yetkili yargı yeri belirlenirken, 2577 sayılı Kanun'un kamu görevlilerine ilişkin uyuşmazlıklarda yetki kurallarını düzenleyen 33. maddesinin 3. fıkrasının değil, 36. maddesinin (a) bendinde yer verilen hükmün dikkate alınması gerektiği, bu durumda zararı doğuran atama işlemini karara bağlayan Ankara İdare Mahkemesinin; bu uyuşmazlıktan kaynaklanan zararların tazminine ilişkin tam yargı davasını da çözmeye yetkili olduğu sonuç ve kanaatine varılmıştır.
+Açıklanan nedenlerle; dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 4. İdare Mahkemesine gönderilmesine, kararın Aksaray İdare Mahkemesi ile taraflara bildirilmesine, 30/11/2023 tarihinde oybirliğiyle karar verildi.
