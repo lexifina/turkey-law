@@ -1,0 +1,12 @@
+Danıştay 5. Daire Başkanlığı 2023/21200 E. , 2023/17980 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/21200
+Karar No : 2023/17980
+
+GÖNDERME KARARI
+672 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı ... tarafından, kamu görevine iade edilmesi talebiyle Olağanüstü Hal İşlemleri İnceleme Komisyonuna yapılan başvurunun reddine dair ... tarih ve... sayılı işlemin iptali ile işlem nedeniyle yoksun kalınan parasal haklarının yasal faiziyle birlikte ödenmesi ve özlük haklarının iadesine karar verilmesi istemiyle İçişleri Bakanlığına karşı açılan davanın Ankara 21. İdare Mahkemesinin 28/01/2022 tarih ve E:2019/1977, K:2022/333 sayılı kararıyla reddi üzerine yapılan istinaf başvurusunun reddine ilişkin Ankara Bölge İdare Mahkemesi 13. İdare Dava Dairesinin 14/09/2023 tarih ve E:2022/4450, K:2023/4444 sayılı kararının temyizi üzerine dosya incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Temyiz Dilekçesi" başlıklı 48. maddesinin üçüncü bendinde; "Temyiz dilekçeleri ilgisine göre kararı veren mahkemeye, Danıştaya veya 4 üncü maddede belirtilen mercilere verilir ve kararı veren mahkeme veya Danıştayca karşı tarafa tebliğ edilir. Karşı taraf tebliğ tarihini izleyen otuz gün içinde cevap verebilir. Cevap veren, kararı süresinde temyiz etmemiş olsa bile düzenleyeceği dilekçesinde, temyiz isteminde bulunabilir. Bu takdirde bu dilekçeler temyiz dilekçesi yerine geçer." hükmüne, 4001 sayılı Kanun ile değişik dördüncü bendinde, "Kararı veren Danıştay Dairesi veya mahkeme, cevap dilekçesi verildikten veya cevap süresi geçtikten sonra dosyayı dizi listesine bağlı olarak, Danıştay'a veya kurula gönderir." hükmüne yer verilmiştir.
+Ankara Bölge İdare Mahkemesi 13. İdare Dava Dairesinin 14/09/2023 tarih ve E:2022/4450, K:2023/4444 sayılı kararının temyizen incelenerek bozulması istemini içeren Danıştay Başkanlığına hitaplı dilekçenin Ankara Bölge İdare Mahkemesi 13. İdare Dava Dairesine veya bu Mahkemeye gönderilmek üzere 2577 sayılı Kanun'un 4. maddesinde belirtilen yerlere verilmesi gerekirken doğrudan Danıştaya gönderildiği ve Dairemizin E:2023/21200 esasına sehven kaydedildiği anlaşıldığından, dosya esas kaydının kapatılmasına, dosyada bulunan dilekçenin dava dosyasına konulmak üzere Ankara Bölge İdare Mahkemesi 13. İdare Dava Dairesine gönderilmesine, 30/11/2023 tarihinde oybirliğiyle karar verildi.
