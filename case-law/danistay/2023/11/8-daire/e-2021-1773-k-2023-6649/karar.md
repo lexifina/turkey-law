@@ -1,0 +1,57 @@
+Danıştay 8. Daire Başkanlığı 2021/1773 E. , 2023/6649 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2021/1773
+Karar No : 2023/6649
+
+TEMYİZ EDEN (DAVALI) : … Üniversitesi
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : ...'ı temsilen
+... Sendikası
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi …. İdari Dava Dairesinin .. gün ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Ondokuz Mayıs Üniversitesi İlahiyat Fakültesi'nde 2547 sayılı Kanunun 50/d maddesi kapsamında Araştırma Görevlisi olarak görev yapmakta olan davacının; azami doktora öğrenim süresi olan on iki yarıyılı tamamlamış olması nedeniyle görevi ile ilişiğinin kesilmesine ilişkin Ondokuz Mayıs Üniversitesi İlahiyat Fakültesi Yönetim Kurulu'nun ... tarih ve ... karar sayılı işleminin iptali ile işlem nedeniyle mahrum kaldığı özlük ve parasal hakların yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacının, doktora öğrenimini on iki yarıyılda tamamlaması gerektiği açık olmakla birlikte; 2547 sayılı Kanunun Geçici 67. maddesinin yürürlüğe girdiği 26.11.2014 tarihinden itibaren davacının azami öğrenim süresi hesabında önceki öğrenim sürelerinin dikkate alınmaması ve bu tarih itibariyle davacının öğrenim süresinin ilgili mevzuat gereği yeniden başlaması gerektiği, bu konuda araştırma görevlisi olan ya da olmayan öğrenciler arasında herhangi bir ayrıma gidilmediği gibi söz konusu hükmün araştırma görevlilerine uygulanmamasına yönelik bir istisnanın da Kanun'da yer almadığı dikkate alındığında, dava konusu işlemin tesis edildiği tarih itibariyle davacının henüz azami öğrenim süresini doldurmadığı , dolayısıyla azami öğrenim süresini doldurduğu gerekçesiyle görevinden ilişiğinin kesilmesine ilişkin tesis edilen işlemde hukuka uygunluk bulunmadığı sonucuna varılarak dava konusu işlemin iptaline, hukuka aykırılığı saptanan dava konusu işlem nedeniyle davacının yoksun kaldığı parasal haklarının davacıya ödenmesi gerektiğine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, 2547 sayılı Kanunun Geçici 67. madde hükmünün, 50/d maddesi kapsamında araştırma görevlisi kadrosunda bulunan araştırma görevlilerinin bu kadrolarda azami bulunma sürelerinin hesaplanmasında uygulanamayacağı, bu kapsamda yer alan araştırma görevlilerinin lisansüstü eğitim öğrencilik statülerinin hesaplanmasında uygulanabileceği ileri sürülerek istinaf mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI :Davacı tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'NUN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Davalı Ondokuz Mayıs Üniversitesi İlahiyat Fakültesi'nde 2547 sayılı Kanunun 50/d maddesi kapsamında Araştırma Görevlisi olarak görev yapan ve aynı zamanda da doktora eğitimine devam eden davacının, azami doktora öğrenim süresi içinde doktorasını tamamlamamış olması nedeniyle Ondokuz Mayıs Üniversitesi İlahiyat Fakültesi Yönetim Kurulu kararı ile görevi ile ilişiğinin kesilmesi üzerine anılan işlemin iptali ve mahrum kaldığı özlük ve parasal hakların yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılmakta olan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında 19.11.2014 tarih ve 6569 sayılı Kanun'un 28. maddesiyle yapılan değişiklik ile, ''Öğrenciler, bir yıl süreli yabancı dil hazırlık sınıfı hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın öğrenim süresi iki yıl olan önlisans programlarını azami dört yıl, öğrenim süresi dört yıl olan lisans programlarını azami yedi yıl, öğrenim süresi beş yıl olan lisans programlarını azami sekiz yıl, öğrenim süresi altı yıl olan lisans programlarını azami dokuz yıl içinde tamamlamak zorundadırlar. Hazırlık eğitim süresi azami iki yıldır. Azami süreler içinde katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin ilişikleri kesilmez. Ancak üniversite yetkili kurullarının kararı ve Yükseköğretim Kurulunun onayı ile dört yıl üst üste katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin ilişikleri kesilebilir. Yatay geçiş ve çift ana dal eğitiminin usul ve esasları ile azami öğrenim süreleri, lisansüstü eğitim usul ve esasları ile öğrenim süreleri
+
+Yükseköğretim Kurulu tarafından çıkarılan yönetmelikle belirlenir." düzenlemesine, 6569 sayılı Kanun'un 32. maddesi ile 2547 sayılı Kanun'a eklenen geçici 67. madde ile; ''Bu maddenin yürürlüğe girdiği tarihte yükseköğretim kurumlarında kayıtlı olan öğrenciler bakımından azami sürelerin hesaplanmasında, daha önceki öğrenim süreleri dikkate alınmaz.'' düzenlemesine yer verilmiştir.
+Aynı Kanun’un "Lisansüstü Öğretim" başlığını taşıyan 50. maddesinin d fıkrasında; lisansüstü öğretim yapan öğrencilerin, kendilerine tahsis edilebilecek burslardan yararlanabilecekleri gibi, her defasında bir yıl için olmak üzere araştırma görevlisi kadrosuna da atanabilecekleri kuralı yer almıştır.
+20.04.2016 tarihli Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin 7. maddesi: "(1) Tezli yüksek lisans programının süresi bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın dört yarıyıl olup, program en çok altı yarıyılda tamamlanır. (2) Dört yarıyıl sonunda öğretim planında yer alan kredili derslerini ve seminer dersini başarıyla tamamlayamayan veya bu süre içerisinde yükseköğretim kurumunun öngördüğü başarı koşullarını/ölçütlerini yerine getiremeyen; azami süreler içerisinde ise tez çalışmasında başarısız olan veya tez savunmasına girmeyen öğrencinin yükseköğretim kurumu ile ilişiği kesilir. (3) Yüksek lisans programından süresinden önce mezun olabilecek öğrenciler ile ilgili düzenlemeler senato tarafından kabul edilen yönetmelikle belirlenir." kuralına yer vermiştir.
+
+HUKUKİ DEĞERLENDİRME:
+2547 sayılı Yükseköğretim Kanunu'nun Geçici 67. maddesinde yer alan "Bu maddenin yürürlüğe girdiği tarihte yükseköğretim kurumlarında kayıtlı olan öğrenciler bakımından azami sürelerin hesaplanmasında, daha önceki öğrenim süreleri dikkate alınmaz." hükmünün halen ÖYP, 50. maddenin 1. fıkrasının (d) bendi ve 2547 sayılı Kanun'un 35. maddesi kapsamındaki araştırma görevlisi kadrolarında bulunanların lisansüstü eğitim sürelerinin hesaplanmasında uygulanmamasına ilişkin 29/07/2015 tarihli Yükseköğretim Yürütme Kurulu kararının iptali istemiyle açılan davada, Danıştay İdari Dava Daireleri Kurulu'nun 26/04/2017 tarih ve YD İtiraz No: 2017/231 sayılı kararıyla, anılan kararın yürütmesinin durdurulmasına karar verilmiş; yürütmeyi durdurma kararının yerine getirilmesini teminen Yükseköğretim Yürütme Kurulu'nun 29/07/2015 tarihli kararı değiştirilerek, 2547 sayılı Kanun'un geçici 67. maddesinin, 2547 sayılı Kanun'un 50. maddesinin 1. fıkrasının (d) bendi kapsamında atanan araştırma görevlileri ile ÖYP kapsamında araştırma görevlisi kadrosunda bulunanların araştırma görevlisi kadrolarında azami bulunma sürelerinin hesaplanmasında uygulanmamasına, bu kapsamda yer alan araştırma görevlilerinin lisansüstü eğitim öğrencilik statülerinin hesaplanmasında ise uygulanmasına ilişkin Yükseköğretim Yürütme Kurulunca 10/10/2017 tarihli karar alınmış olup, bu kararın iptali istemiyle açılan davada Dairemizin 10/02/2021 tarih ve E:2017/7164, K:2021/748 sayılı kararıyla davanın reddine karar verilmiş ve verilen bu karar İdari Dava Daireleri Kurulu'nun 03.03.2022 tarih ve E:2021/1878,K:2022/728 sayılı kararı ile onanmıştır.
+
+Yukarıda yer verilen mevzuat hükümleri ile YÖK Yürütme Kurulu kararları ve anılan kararlar hakkında verilen yargı kararlarının birlikte değerlendirilmesi neticesinde; araştırma görevlilerinin, lisansüstü eğitim azami öğrencilik sürelerinin hesaplanmasında Geçici 67. maddeden yararlanmalarını engelleyen ya da sınırlandıran bir düzenleme bulunmaması nedeniyle bu kapsamda yer alan araştırma görevlilerinin, lisansüstü eğitim azami öğrencilik sürelerinin hesaplanmasında Geçici 67. maddenin uygulanmasının mümkün olmasına karşın; araştırma görevliliği kadrosunda azami bulunma sürelerinin hesaplanmasında, açık hüküm olmaması ve bu konuda başkaca lehe bir düzenlemenin bulunmaması nedeniyle 2547 sayılı Kanun'un Geçici 67. maddesinin uygulanmasının mümkün olmadığı anlaşılmıştır.
+Diğer bir anlatımla; araştırma görevlilerinin, lisansüstü eğitim nedeniyle öğrencilikte azami bulunma süreleri ile araştırma görevliliği kadrosunda bulunma sürelerinin farklı şekilde değerlendirilmesi gerekmektedir. Üniversitelerde görev yapan araştırma görevlilerinin, eğitimlerini bitirmeleri için öngörülen azami süre içinde çalışmalarını tamamlayamamaları nedeniyle kadrolarıyla ilişiklerinin kesilmesi, kadronun amacı dışında uzun sürelerle kullanılmasının engellenmesi, kaynaklardan etkin ve verimli şekilde faydalanılması amacı taşımaktadır. Aksinin kabul edilmesi durumunda, bu kapsamdaki araştırma görevlilerinin, lisansüstü eğitimde başarısızlıklarının ödüllendirilmesine yol açacağı açıktır.
+Diğer taraftan; araştırma görevlilerinin, kadrolarında azami bulunma süreleri ile lisansüstü eğitim nedeniyle öğrencilikte azami bulunma sürelerinin farklı şekilde değerlendirilmesi gerekmekte olup, 2547 sayılı Kanun'un 50. maddesinin 1. fıkrasının (d) bendi ve ÖYP kapsamında atanan araştırma görevlilerinin, lisansüstü eğitim öğrencilik statülerinin hesaplanmasında Geçici 67. maddeden yararlanmalarını engelleyen ya da sınırlandıran bir düzenleme bulunmadığı görülmektedir.
+Dosyanın incelenmesinden, 02/09/2013 tarihinde doktora eğitimine başlayan davacının, dava konusu işlem tarihi itibariyle on iki yarı yıllık yasal sürede doktora eğitimini bitirmediği anlaşılmaktadır.
+Bu durumda; 2547 sayılı Kanun'un Geçici 67. maddesinin, yükseköğretim kurumlarında kayıtlı olan öğrenciler bakımından azami sürelerin hesaplanması için öngörülen bir düzenleme olması ve araştırma görevlisi kadrolarında azami bulunma sürelerinin hesaplanmasında uygulanması mümkün olmadığından, dava konusu işlemde hukuka aykırılık, dava konusu işlemi iptal eden İdare Mahkemesi kararına yönelik istinaf başvurusunu reddeden temyize konu Bölge İdare Mahkemesi kararında hukuki isabet bulunmadığı sonucuna ulaşılmaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan temyiz isteminin kabulüne,
+2. … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın yukarıda belirtilen Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine,
+4. Kesin olarak 30/11/2023 tarihinde oybirliği ile karar verildi.
