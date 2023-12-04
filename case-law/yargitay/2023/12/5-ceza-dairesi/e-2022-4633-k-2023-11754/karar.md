@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2022/4633 E. , 2023/11754 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2021/101 Esas, 2021/556 Karar
+SUÇ : Zimmet
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İstanbul 6. Ağır Ceza Mahkemesinin, 17.12.2021 tarihli ve 2021/101 Esas, 2021/556 sayılı Kararının, sanık ... müdafii ve katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Her ne kadar 7201 sayılı Tebligat Kanunu'nun 11 inci maddesi uyarınca vekil ile takip edilen işlerde tebligatların vekile yapılması gerektiği gözetilerek sanıklardan ...'un yokluğunda, müdafiinin yüzüne karşı verilen hükmün gerekçesine ilişkin karar, sanık ...'ye tebliğ edilmemiş ise de; sanık müdafii tarafından temyiz isteminde bulunulmadığı ve Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 sayılı Kararında "...sanığın ve müdafiinin yokluğunda verilen hükmün müdafiiden başka, kamu davasının tarafı, süjesi, cezanın sorumlusu kısacası ilgilisi olan sanığa da ayrıca tebliğ edilmesi gerekmektedir. Burada yapılan tebliğin, kararın içeriği hakkında bilgi sahibi olmayı ve müdafiinin kusurlu davranışı ile kanun yolu başvuru süresini geçirmiş olması halinde eski hâle getirme imkânının bulunup bulunmadığının incelenerek koşullarının bulunması hâlinde eski hâle getirme talebinde bulunma imkânı amacı taşıdığından kanun yollarına başvurma süresinin müdafie yapılan tebligat ile başladığı kabul edilmelidir" şeklinde yer alan kabul dikkate alındığında, sanık ...'un yokluğunda verilen kararın usulüne uygun şekilde sanığa (Ceza infaz kurumunda olması halinde cezaevinde karar içeriği kendisine okunup/anlatılmak ve Ceza Muhakemesi Kanunu'nun 263 üncü maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği belirtilmek suretiyle tebliği, aksi halde son ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebellüğ belgesi ile sanık ... tarafından sunulması halinde temyiz dilekçesi eklendikten ve ek tebliğname de düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 04.12.2023 tarihinde karar verildi.
