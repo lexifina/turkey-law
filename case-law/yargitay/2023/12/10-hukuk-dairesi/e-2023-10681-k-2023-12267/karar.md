@@ -1,0 +1,48 @@
+10. Hukuk Dairesi 2023/10681 E. , 2023/12267 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+SAYISI : 2022/3217 E., 2023/1386 K.
+KARAR : Esastan Ret
+İLK DERECE MAHKEMESİ : ... 2. İş Mahkemesi
+SAYISI : 2021/474 E., 2022/286 K.
+
+Taraflar arasındaki prime esas kazancın tespiti davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+Kararın davalılar vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davalılar vekilleri tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi ... tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davacının davalı ... nezdinde aralıksız ve kesintisiz hizmeti olduğunu, müvekkilinin çalışmaları neticesinde hak kazanarak kendisine ödenen ancak Kuruma bildirilmeyen hizmetlerin tespiti gerekeceğini, davacının davalı ... nezdinde normal mesai saatleri dışında çalıştırıldığını, bu hususun ... İş Mahkemesince hüküm altına alındığını, belirlenen bu tutarlardan % 14 SSK primi ve % 1 GK işsizlik primi mahsup edilerek ödeme yapıldığını, kesilen bu tutarların ödemesinin davalı Kuruma yapılmadığını, bu çalışmaların tespit edilip Kuruma bildirilmediğini beyanla ... İş Mahkemesince hüküm altına alınarak kesinleşen fazla mesai, UBGT ve hafta tatili hizmetlerinin ve bu hizmetlere karşılık gelen kazançların, malullük, yaşlılık ve ölüm sigortaları prime esas kazancının hesabında dikkate alınması gerektiğinin tespitini talep etmiştir.
+II. CEVAP
+Davalı Kurum vekili cevap dilekçesinde; hizmet tespiti amacıyla açılan davanın mahkemece Kuruma ihbar edilmesi gerektiğini, Kurumun davalı olma durumunun 6552 sayılı Kanun ile ortadan kaldırıldığını, Kurumun fer'i müdahil sıfatının bulunduğunu, davanın 5 yıllık hak düşürücü süre içerisinde açılmadığını, Kurumca işveren tarafından verilen belgelere göre işlem yaptığını, davacının çalıştığı prim ekstrelerinin Kurum kayıtlarında bulunmadığını beyanla davanın reddini istemiştir.
+Davalı ... vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, davacının hizmet sürelerinin SGK'ya tam ve eksiksiz bildirildiğini, aynı zamanda Mahkemece hüküm altına alınan alacakların prime esas kazanç olmadığını, açılan davada hukuki yarar olmadığını beyanla davanın reddini talep etmiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacının davasının kabulü ile davacının davalıya ait işyerinde 2010/Haziran ayında 2.403,93 TL ek sigorta primine esas kazanç ile çalıştığının tespitine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalılar vekilleri istinaf başvurusunda bulunmuşlardır.
+
+B. İstinaf Sebepleri
+1.Davalı ... vekili istinaf dilekçesinde; davanın 5 yıllık hak düşürücü süre geçtikten sonra açıldığını, işçilik alacağının tanık beyanına göre hesaplanmış olması nedeniyle prime esas kazanç yönünden yeniden hesaplanması gerektiğini, davacının bu davayı açmakta hukuki yararı olmadığını, vekalet ücretinin müddeabihi geçemeyeceğini ileri sürmüştür.
+
+2. Davalı Kurum vekili istinaf dilekçesinde; Yerel Mahkeme kararının usul ve kanuna aykırı olduğunu, Kurumun alacak davasında taraf olmadığını, zamanaşımının geçtiğini, alacak davasının kesinleşmesinden sonra Kuruma yapılan müracaat bulunmadığını, hükmedilen vekalet ücretinin hatalı olduğunu ileri sürmüştür.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile somut olayda, işçilik alacaklarına ilişkin kesinleşmiş mahkeme kararı uyarınca davacıya ödeme yapıldığı, söz konusu kararda hükmedilen ücretlerin, prime esas tavan kazanç da göz önünde bulundurularak hizmet akdinin daha önceki bir tarihte sona ermiş olması sebebi ile yapılan ödemelerin çalışmanın geçtiği son ayın prime esas kazanç matrahına mal edilmesi gerektiği yönündeki mahkeme kararının maddi vakıa ve hukuki değerlendirmesinde usul ve yasaya aykırılık bulunmadığı görülmekle davalı Kurum ve davalı ... vekillerinin istinaf istemlerinin 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalılar vekilleri temyiz isteminde bulunmuşlardır.
+B. Temyiz Sebepleri
+Davalılar vekilleri, istinaf dilekçelerinde ileri sürdükleri sebepleri belirterek Bölge Adliye Mahkemesi kararının bozulması istemi ile temyiz yoluna başvurmuşlardır.
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, davacının prime esas gerçek ücretinin tespiti istemine ilişkindir.
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, 5510 sayılı Kanun’un ilgili maddeleri.
+3. Değerlendirme
+1.Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+2. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup, dosyada yer alan tüm bilgi ve belgelerin incelenmesinde davalılar vekillerinin temyiz dilekçelerinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+04.12.2023 tarihinde oy birliğiyle karar verildi.
