@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/536",
+  "karar_no": "2023/1000",
+  "decision_date": "2023-12-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=974727300",
+  "source_id": "974727300",
+  "source_sha256": "d4fcd85c6333a3c3130d39bb3069e6c155063ca34df1b0ef5867bbd079fbe631",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:974727300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
