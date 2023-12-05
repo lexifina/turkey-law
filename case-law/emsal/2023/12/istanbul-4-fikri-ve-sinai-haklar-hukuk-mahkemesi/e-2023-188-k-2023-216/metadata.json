@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2023/188",
+  "karar_no": "2023/216",
+  "decision_date": "2023-12-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=971319700",
+  "source_id": "971319700",
+  "source_sha256": "8e5f83ec322e8c1c9078b20ced594d9183105bfaa93485162ccea0d6f6f50949",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:971319700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
