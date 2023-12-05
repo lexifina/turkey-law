@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2021/2415 E. , 2023/9549 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2015/378 E., 2017/118 K..
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: İade
+
+Ortaca 2. Asliye Ceza Mahkemesi'nin 20.03.2017 tarihli kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Muğla 2. Ağır Ceza Mahkemesince sanık hakkında yapılan yargılama sonucunda kurulan 11.07.2012 tarihli hükmün temyiz edilmesi üzerine Yargıtay 1. Ceza Dairesince verilen 28.04.2015 tarihli ilamla sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan açılmış bir kamu davasının bulunmadığı belirtilerek hükmün bozulmasına karar verildiği, ihbar üzerine 05.11.2015 tarihli iddianame ile kişiyi hürriyetinden yoksun kılma suçundan kamu davası açıldığı, Ortaca 2. Asliye Ceza Mahkemesince bu suçtan 20.03.2017 tarihli karar ile mahkûmiyet kararı verildiği, istinaf incelemesi için gönderildiği İzmir Bölge Adliye Mahkemesi 15. Ceza Dairesinin 05.06.2017 tarihli kararı ile hükmün Yargıtay temyiz yolu incelemesine tabii olduğu belirtilerek mahalline iade edilmiş ise de,
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8 inci maddesinin birinci fıkrası, "Bölge Adliye Mahkemelerinin, 26.09.2004 tarih ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un geçici 2'nci maddesi uyarınca Resmî Gazete'de ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." şeklinde düzenlendiği, hükümlü hakkında Muğla 2. Asliye Ceza Mahkemesinin 20.03.2017 tarihli kararı, Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilmiş olduğundan ve ilk mahkûmiyet hükmü daha önce Yargıtay incelemesinden geçmeden kesinleştiğinden, kanun yolu incelemesinin istinaf olduğu, bu nedenle İzmir Bölge Adliye Mahkemesi ilgili Ceza Dairesi'nce değerlendirilmesi gerektiği anlaşılmakla; sanığın talebi ile ilgili gereğinin mahallince yapılması için dosyanın Tebliğnameye uygun olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.12.2023 tarihinde karar verildi.
