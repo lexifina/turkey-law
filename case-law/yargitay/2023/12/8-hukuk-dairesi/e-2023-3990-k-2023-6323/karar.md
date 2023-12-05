@@ -1,0 +1,22 @@
+8. Hukuk Dairesi 2023/3990 E. , 2023/6323 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastroahkemesi
+
+KARARÜZELTME
+TALEPDENLER:....ekili,avalılar....eüşterekleriekili,avalılar....eüşterekleriekili
+Taraflarrasındakiadastroespitinetirazavasındanolayıapılanargılamaonundalkereceahkemesinceavanınabulüneararerilmiştir.
+
+....erkadaşları,sliüdahil....erkadaşlarıekili,avalı....erkadaşlarıekili,avalı....,avacı....irasçılarıerkadaşlarıekili,.....,üdahilrmandaresiekiliarafındanemyizdilmesizerine,airenin5.04.2022arihlie02113175sas,022/3333ararayılılamılelkereceahkemesiararınınnanmasınaararerilmiştir.
+
+...ekili,avalılar....eüşterekleriekili,avalılar....eüşterekleriekiliarafındanaireceerilenararınüzeltilmesistenilmişlmakla;esinlik,üreeiğersulksikliklerönündenapılannncelemeonucunda,ararüzeltmeilekçesininabulüneararerildikteneetkikakimiarafındanazırlananaporinlendiktenonraosyadakielgelerncelenipereğiüşünüldü:
+
+KARAR
+Dosyauhtevasına,avavrakıleutanaklaründerecatına,argıtaylâmındaçıklananerektiriciebeplereöreerindelmayane086ayılıukuksulüuhakemelerianunu'nun1086ayılıanun)40ncıaddesindeazılıallerdeniçbirisineymayanararüzeltmestemininEDDİNE,
+
+1086ayılıanun'un42ciaddesiyarıncaakdiren.470,00Laraezasınınararüzeltmesteyenlerdenyrıyrılınarakazineyeradaydına,
+
+375,10Leşinarcınedarcınaahsubulealan87,55L'ninararüzeltmesteyenler....eavalılar....eüştereklerindenyrıyrılınmasına,
+
+168,30Leşinarcınedarcınaahsubulealan94,35L'ninararüzeltmesteyenavalılar....eüşterelerindenlınmasına,
+
+05.12.2023arihindeyirliğiyleararerildi.
