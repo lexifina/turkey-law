@@ -1,0 +1,41 @@
+Danıştay 12. Daire Başkanlığı 2023/2011 E. , 2023/6319 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/2011
+Karar No : 2023/6319
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının iptale ilişkin kısmının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: İzmir Deniz Er Eğitim Merkezi Komutanlığında uzman erbaş olarak görev yapan davacının, arşiv araştırması ve güvenlik soruşturması olumsuz sonuçlandığından bahisle sözleşmesinin feshedilmesine ilişkin 29/05/2019 tarihli işlemin iptali ile atanamadığı süreler için yoksun kaldığı parasal hakların geriye dönük faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararla; dava konusu işlemin dayanağını oluşturan, güvenlik soruşturması ve arşiv araştırması sonucunda elde edilen ve davalı idarece kullanılan davacıya ait kişisel veri niteliğindeki bilgilere, güvenlik soruşturması yapmakla görevli birimler tarafından ulaşılabileceğine ve bu kapsamdaki bilgileri alabileceğine dair kanuni düzenlemenin (4045 sayılı Kanunun 1 inci maddesine eklenen ikinci fıkrası) Anayasa Mahkemesi kararıyla iptal edildiği ve bu kararın da Resmi Gazete'de yayımlanarak 28/04/2020 tarihinde yürürlüğe girdiği anlaşıldığından; Anayasa'nın 153. maddesinde yer alan, Anayasa Mahkemesi kararlarının bağlayıcı olduğuna dair hüküm ile Danıştay'ın yerleşmiş içtihatlarıyla istikrarlı bir şekilde belirtildiği üzere, Anayasa'ya aykırı bulunarak iptal edilmiş olduğu bilindiği halde görülmekte olan davaların Anayasa'ya aykırılığı saptanmış hükümler dikkate alınarak çözümlenmesinin, Anayasa'nın üstünlüğü ve hukuk devleti ilkesine aykırı olacağı hususu göz önünde bulundurulduğunda, Anayasaya aykırılığı nedeniyle iptal edilmiş olan Kanun hükmüne göre elde edilen kişisel verilere dayanılarak güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığından bahisle davacı hakkında tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı, kararın tek başına hiçbir işleme gerek olmadan doğrudan kamu görevine atanma sonucunu doğurmayacağı; öte yandan, Anayasa Mahkemesinin anılan iptal kararı üzerine, 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu 17/04/2021 tarih ve 31457 sayılı Resmi Gazete'de yayımlandığı ve aynı tarihte yürürlüğe konulduğu, bu duruma göre, dava konusu uyuşmazlık temyiz aşamasında iken, 17/04/2021 tarihinde 7315 sayılı Kanun'un Resmi Gazete'de yayımlanmak suretiyle yürürlüğe konulduğu, Kanun'un 13. maddesinin sekizinci fıkrası ile 4045 sayılı Kanun'un yürürlükten kaldırıldığı ve 14. maddesiyle, 4045 sayılı Kanun'a yapılan atıfların bu Kanun'a yapılmış sayılacağı düzenlemesine yer verilmiş olduğu hususları gözetildiğinde, davalı idarece, 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu'nda öngörülen temel ilkelere, usul ve esaslara uygun olarak, davacı hakkında yeniden bir değerlendirme yapılabileceği; bu itibarla, iş bu kararın tek başına davacının hiçbir işleme gerek olmadan doğrudan kamu görevine atanması sonucunu doğurmayacağı, yeni yapılan yasal düzenleme olan 7315 sayılı Kanun hükümlerinde öngörülen temel ilkelere, usul ve esaslara göre davacının durumu hakkında davalı idarece yeniden bir değerlendirme yapılabileceği açık olduğundan, bu aşamada davacının dava konusu işlem nedeniyle oluşan zararının yasal faiziyle birlikte ödenmesine karar verilmesi istemi hakkında karar verilmesine imkan bulunmadığı gerekçesiyle dava konusu işlemin iptaline, davacının işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesi istemi yönünden ise karar verilmesine yer olmadığına karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını gerektirecek nitelikte görülmediği; diğer taraftan, davalı idarenin ileri sürdüğü 492 sayılı Harçlar Kanunu'nun 13/j maddesinde düzenlenen genel bütçeye dahil idarelerin yaptığı iş ve işlemlere dair harç muafiyetinin; Milli Savunma Bakanlığının taraf olduğu davalarda anılan idarece yapılan iş ve işlemlere ilişkin olduğu, dolayısı ile Milli Savunma Bakanlığı aleyhine açıldığı sırada karşı tarafça ödenen ve Milli Savunma Bakanlığı aleyhine sonuçlanan davalarda 6100 sayılı Kanun'un 323. maddesinin 1/a bendi uyarınca yargılama giderine dönüşen yargı harçlarını kapsamaması nedeniyle anılan madde uyarınca, başvurma, karar ve ilam harçları ve dava nedeniyle yapılan tebliğ ve posta giderlerinin, 6100 sayılı Yasa'nın 326. maddesinde yer alan, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği kuralı uyarınca, yargılama giderlerinden yalnızca resmi posta pulundan karşılanan kısmının davalı idare üzerinde bırakılması şeklinde hüküm kurulmasında hukuka aykırılık bulunmadığından, davalı idarenin bu yöndeki iddiasına da itibar edilmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Türk Silahlı Kuvvetlerinde görev alacak personelde aranacak nitelliklerin tek tek sayıldığı, hakkında güvenlik soruşturması yapılanın, kurumun ve yürütülen hizmetin gereği olarak değerlendirmeye tabi tutulacağı, Türk Silahlı Kuvvetlerinin bir parçası olan davalı idarede emniyet ve asayişe dair görevlerin yürütüldüğü dikkate alındığında, kapsamına alınacak olan personel için takdir hakkının en uygun adaydan yana kullanılmasının hukuka uygun olduğu belirtilerek, Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Hakkında mahkumiyet kararı tesis edilmediği, sadece kovuşturmanın devam ettiğinin belirtildiği, güvenlik soruşturmasının olumsuz olmasına esas kovuşturma dosyasının bulunduğu Mahkeme dosyasının incelenmesinde mağdur olduğu bir dosyada sanık durumuna düştüğü, hukuki açıdan değerlendirildiğinde beraat edeceğinin kuvvetle muhtemel olduğu, kaldı ki atılı suçun 3269 sayılı Kanun'un 12. maddesinde sayılan katalog suçlardan olmadığı, konuyla ilgili emsal mahkeme kararlarının olduğu, aleyhine hiçbir somut delil olmadığı, temel hak ve hürriyetler kapsamında yer alan çalışma ve kamu görevine giriş hakkının elinden alınmasının ölçülülük ilkesine de aykırılık teşkil ettiği belirtilerek, temyiz isteminin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline, davacının işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesi istemi yönünden karar verilmesine yer olmadığına ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının iptale ilişkin kısmının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu kararın taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, kesin olarak, 05/12/2023 tarihinde, oybirliğiyle karar verildi.
