@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2023/5336 E. , 2023/6336 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasında ... Asliye Hukuk Mahkemesinde görülen dava sonucunda verilen hükme karşı ir kısım davalılar ... ve ... vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince başvurunun yapılmamış sayılmasına karar verilmiş olup, bu kez bir kısım davalılar ... ve ... vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiş olmakla; dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, dava konusu ... ili ... ilçesi ... Mahallesi, 186 ada 2 parsel ... taşınmaz içinde bulunan bir kısım yerin özel orman şartları taşımadığını ileri sürerek tapu kaydının iptali ile orman vasfı ile Hazine adına tapuya tescil edilmesini istemiştir.
+İlk Derece Mahkemesince davanın kabulüne karar verilmiş, kararın bir kısım davalılar ... ve ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf edenler vekili Avukat ...'nin istinaf giderlerine ilişkin eksik avansı muhtırada belirtilen kesin süre içinde yatırmadığı gerekçesiyle istinaf başvurusunun yapılmamış sayılmasına karar verilmiş, ... bu karar bir kısım davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya kapsamından; istinaf edenler vekili Avukat ...'ye istinaf giderlerine ilişkin eksik avansı yatırması için 25.12.2022 tarihinde muhtıra tebliğ edildiği, ancak vekilin dosya içinde bulunan nüfus kayıt örneğine göre tebliğ tarihinden önce 23.11.2021 tarihinde öldüğü anlaşılmaktadır. Bu halde, ölü vekile yapılan muhtıra tebliği usulsüz olduğundan Bölge Adliye Mahkemesi kararı kaldırılarak dosyanın istinaf incelemesi yapılmak üzere Bölge Adliye Mahkemesine gönderilmesine karar verilmesi gerekmişir.
+SONUÇ: Bir kısım davalılar ... ve ... vekilinin temyiz itirazlarının yukarıda açıklanan gerekçeyle kabulüyle Bölge Adliye Mahkemesinin istinaf başvurusunun yapılmamış sayılmasına dair 12.01.2023 tarihli kararının ORTADAN KALDIRILMASINA, dosyanın istinaf incelemesi yapılmak üzere kararı veren ... Bölge Adliye Mahkemesi 8. Hukuk Dairesine gönderilmesine, 06.12.2023 tarihinde oy birliğiyle karar verildi.
