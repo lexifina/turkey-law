@@ -1,0 +1,42 @@
+Danıştay 12. Daire Başkanlığı 2022/4818 E. , 2023/6405 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/4818
+Karar No : 2023/6405
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Afyonkarahisar 4. Mühimmat Bölük Komutanlığında sözleşmeli subay olarak görev yapan davacı tarafından, güvenlik soruşturması ve arşiv araştırmasının olumsuz sonuçlandığından bahisle sözleşmesinin yenilenmemesine ilişkin 29/08/2018 tarihli işlemin iptali ile yoksun kaldığı özlük ve parasal haklarının yasal faiziyle ödenmesine karar verilmesi istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararla; 4678 sayılı Kanun'un 4. maddesinde sözleşmeli subaylık için genel olarak hangi niteliklerin aranacağının sayma suretiyle belirlendiği, anılan nitelikler arasında güvenlik soruşturmasının olumlu sonuçlanmış olmasının da arandığı, bu kapsamda davacı hakkında yapılan güvenlik soruşturması sonucu elde edilen bilgi notunda, "kendisi hakkında, Asya Katılım Bankası'nda 01/01/2014 tarihinden sonra 3 hesap açtığı, aynı banka nezdinde 31/08/2015-07/04/2016 tarihleri arasında katılım hesabına toplamda 21.607,30-TL ödeme yaptığı; davacının kızı hakkında, 2015-2016 yılları arasında FETÖ/PDY'ye müzahir olduğu gerekçesiyle kapatılan Özel Aziziye İlkokulunda eğitim gördüğü; davacının eşi hakkında, geçmiş yıllarda FETÖ/PDY'ye müzahir olduğu gerekçesiyle kapatılan Turgut Özal Üniversitesinde SGK kaydının bulunduğu; davacının annesi hakkında, 2014 yılı sonrasında FETÖ/PDY'ye müzahir bankadaki hesabının aktif olduğu" şeklinde istihbari bilgiye ver verildiği; bu durumda, güvenlik soruşturması sonucu menfi olan davacının sözleşmeli statüde istihdam edildiği dikkate alındığında, davalı idarenin davacıyla sözleşme yenilemesi hususunda yargı kararı ile zorlanamayacağından, davacının sözleşmesinin yenilenmeyerek ilişiğinin kesilmesine ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi .... İdari Dava Dairesince, Danıştay Onikinci Dairesinin 24/06/2021 tarih ve E:2020/3373 K:2021/4231 sayılı bozma kararına uyularak; dava konusu işlemin dayanağını oluşturan güvenlik soruşturması ve arşiv araştırması sonucunda elde edilen ve davalı idarece kullanılan davacıya ait kişisel veri niteliğindeki bilgilere, güvenlik soruşturması yapmakla görevli birimler tarafından ulaşılabileceğine ve bu kapsamdaki bilgileri alabileceğine dair yapılan kanuni düzenlemenin (4045 sayılı Kanun'un 1. maddesine eklenen ikinci fıkrası) Anayasa Mahkemesi kararıyla iptal edildiği ve bu kararın da Resmi Gazete'de yayımlanarak 28/04/2020 tarihinde yürürlüğe girdiği anlaşıldığından; Anayasa'nın 153. maddesinde yer alan, Anayasa Mahkemesi kararlarının bağlayıcı olduğuna dair hüküm ile Danıştayın yerleşmiş içtihatlarıyla istikrarlı bir şekilde belirtildiği üzere, Anayasa'ya aykırı bulunarak iptal edilmiş olduğu bilindiği halde görülmekte olan davaların Anayasa'ya aykırılığı saptanmış hükümler dikkate alınarak çözümlenmesinin, Anayasa'nın üstünlüğü ve hukuk Devleti ilkesine aykırı olacağı hususu göz önünde bulundurulduğunda, Anayasa'ya aykırılığı nedeniyle iptal edilmiş olan Kanun hükmüne göre elde edilen kişisel verilere dayanılarak güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığından bahisle davacı hakkında tesis edilen işlemde hukuka uygunluk bulunmadığı; öte yandan, Anayasa Mahkemesinin anılan iptal kararı üzerine 17/04/2021 tarihinde 7315 sayılı Kanun'un Resmi Gazete'de yayımlanmak suretiyle yürürlüğe konulduğu, Kanun'un 13. maddesinin sekizinci fıkrası ile 4045 sayılı Kanun'un yürürlükten kaldırıldığı hususları gözetildiğinde; davalı idarece, 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu'nda öngörülen temel ilkelere, usul ve esaslara uygun olarak, davacı hakkında yeniden bir değerlendirme yapılabileceği; diğer yandan, davacının, hukuka aykırılığı saptanan dava konusu işlem neticesinde yoksun kaldığı parasal haklarının da davalı idarece Anayasa'nın 125. maddesinin son fıkrası uyarınca davacıya ödenmesi gerektiği gerekçesiyle istinaf başvurusunun kabulüne, İdare Mahkemesi kararının kaldırılmasına, dava konusu işlemin iptaline ve işlem nedeniyle yoksun kaldığı parasal haklarının dava tarihi olan 30/10/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya ödenmesine karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI : Dava konusu işlemin hukuka uygun olduğu, sözleşme feshi değil, sözleşme yenilememe kararı söz konusu olduğundan, takdir yetkisi içerisinde değerlendirilmesi gerektiği, harçtan muaf oldukları dikkate alınmaksızın yargılama giderlerinin idarelerine yüklenmesinin mevzuata aykırılık oluşturduğu belirtilerek, temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının bozulmasına karar verilmesi istenilmiştir.
+
+KARŞI TARAFIN SAVUNMASI : Usul ve yasaya uygun kararın onanması gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun kabulü, İdare Mahkemesi kararının kaldırılması, dava konusu işlemin iptali ve işlem nedeniyle yoksun kaldığı parasal haklarının dava tarihi olan 30/10/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya ödenmesi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin .. tarih ve E:..., K:... sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi .... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, 06/12/2023 tarihinde, kesin olarak oybirliğiyle karar verildi.
