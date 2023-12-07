@@ -1,0 +1,38 @@
+10. Ceza Dairesi 2023/15269 E. , 2023/10760 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Küçükçekmece Cumhuriyet Başsavcılığının, 2013/3197 tarihli ve 26.02.2013 Esas sayılı iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci, ikinci, üçüncü, dördüncü ve beşinci fıkraları uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+B. Küçükçekmece 7. Sulh Ceza Mahkemesinin, 23.01.2014 tarihli ve 2013/213 Esas, 2014/97 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı Kanun’un 191 inci maddesinin ikinci fıkrası gereğince tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilmiş, kararın itiraz edilmeksizin kesinleşmesi üzerine tedavi ve denetimli serbestlik tedbirinin infazı için dosya Denetimli Serbestlik Müdürlüğüne gönderilmiştir.
+C. Sanığın denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uymadığının bildirilmesi üzerine dosya yeniden ele alınarak yapılan yargılama sonucunda, Küçükçekmece 20. Asliye Ceza Mahkemesinin, 09.03.2015 tarihli ve 2014/1881 Esas, 2015/373 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, suç tarihinde yürürlükte bulunan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 53 üncü ve 58 inci maddeleri uyarınca 1 yıl 3 ay hapis cezası ile hak yoksunluklarına ve tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+D. Küçükçekmece 20. Asliye Ceza Mahkemesinin, 09.03.2015 tarihli ve 2014/1881 Esas, 2015/373 Karar sayılı kararının, sanık tarafından temyiz edilmesi üzerine Dairemizin 23.05.2022 tarihli ve 2020/9126 Esas, 2022/6582 Karar sayılı kararı ile;
+"1- Suç tarihi itibarıyla yürürlükte bulunan TCK'nın 191. maddesinde sanığa isnat edilen suç için temel ceza miktarının "bir yıldan iki yıla kadar hapis cezası" olarak belirlendiği; hükümden sonra yürürlüğe giren 5271 sayılı CMK'nın 17/10/2019 tarihli ve 7188 sayılı Kanun'un 24. maddesi ile başlığı ile birlikte yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251. maddesinin 1. fıkrasında yer alan "Asliye Ceza Mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye, 7188 sayılı Kanun'un geçici 5. maddesinin 1-d bendinde yer alan "01/01/2020 tarihi itibarıyla kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz." şeklindeki düzenleme ile sınırlama getirilmiş ise de; Anayasa Mahkemesinin 19/08/2020 tarihli 31218 sayılı Resmi Gazetede yayımlanan, 25/06/2020 tarihli, 2020/16 esas ve 2020/33 sayılı iptal kararı ile "...kovuşturma evresine geçilmiş..." ibaresinin, aynı bentte yer alan "... basit yargılama usulü..." yönünden Anayasaya aykırı
+bulunarak iptaline karar verilmesi sebebiyle kovuşturma evresine geçilmiş olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanun'un 5. maddesinin 1-d bendinde yer alan düzenlemenin iptal edildiği anlaşıldığından; Anayasa Mahkemesi kararlarının geriye yürümesi mümkün olmayıp, Ceza Muhakemesi Kanunu'nda yapılan değişikliklerin ise derhal uygulanması gerekmekle birlikte, basit yargılama usulü uygulanan olaylarda CMK'nın 251. maddesinin 3. fıkrasına göre; " mahkûmiyet kararı verildiği takdirde sonuç ceza dörtte bir oranında indirilir." şeklindeki düzenleme karşısında, Anayasa Mahkemesinin anılan iptal kararının neticeleri itibarıyla maddi ceza hukukuna ilişkin olduğunun ve CMK'nın 251. maddesinin 3. fıkrasında yer alan düzenlemenin sanık lehine sonuç doğurabilecek nitelikte olduğunun anlaşılması karşısında, TCK'nın 7. maddesi ile CMK'nın 251. maddesi hükümleri gözetilmek suretiyle sanığın hukuki durumunun "Basit Yargılama Usulü" yönünden değerlendirilmesinde zorunluluk bulunması,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun’un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,"
+Nedenleriyle bozulmasına karar verilmiştir.
+E. Küçükçekmece 20. Asliye Ceza Mahkemesinin, 26.01.2023 tarihli ve 2022/742 Esas, 2023/70 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, suç tarihinde yürürlükte bulunan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 53 üncü ve 58 inci maddeleri uyarınca 1 yıl 3 ay hapis cezası ile hak yoksunluklarına ve tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+F. Yargıtay Cumhuriyet Başsavcılığınca, "... yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASI," yönünde karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği özetle; kararın temyizen incelenmesine ilişkindir.
+
+III. OLAY VE OLGULAR (İlk Derece Mahkemesinin Kabulüne Göre)
+Kullanmak için uyuşturucu veya uyarıcı madde bulundurduğu gerekçesiyle sanığın mahkûmiyetine karar verilmiştir.
+
+IV. GEREKÇE
+Sanık hakkında kurulan hüküm,
+A. Dairemizin 23.05.2022 tarihli bozma ilamından sonra yapılan yargılamada, bozma ilamına karşı diyeceklerinin sorulması için sanığa davetiye tebliğ edilmeden, 5271 sayılı Kanun'un 307 nci maddesinin ikinci fıkrası ve 1412 sayılı Kanun'un 326 ncı maddesinin ikinci fıkrasına muhalefet edilmek suretiyle yargılamaya devamla hüküm kurulmak suretiyle savunma hakkının kısıtlanması,
+B. 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile 5237 sayılı Kanun'un 53 üncü maddesinin bazı hükümlerinin iptal edilmesi ve hükümden sonra 7242 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 10 uncu maddesiyle yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Nedeniyle hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Küçükçekmece 20. Asliye Ceza Mahkemesinin, 26.01.2023 tarihli ve 2022/742 Esas, 2023/70 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+07.12.2023 tarihinde karar verildi.
