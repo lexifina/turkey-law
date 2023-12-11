@@ -1,0 +1,24 @@
+5. Ceza Dairesi 2022/1268 E. , 2023/12050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/421 Esas, 2016/94 Karar
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+İstanbul Anadolu 55. Asliye Ceza Mahkemesinin, 11.02.2016 tarihli ve 2015/421 Esas, 2016/94 sayılı Kararının, katılan ve sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Katılan ...'ın hükümden sonra 23.03.2021 tarihinde öldüğünün anlaşılması ve 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 243 üncü maddesi hükmü karşısında, Yargıtay 9. Ceza Dairesinin 23.06.2021 tarihli ve 2020/8727 Esas, 2021/3249 sayılı tevdi Kararı üzerine katılanın yasal mirasçılarına yapılan tebligatlara rağmen kararın temyiz edilmediği anlaşılmakla, katılma kararının bu aşamada hükümsüz kaldığı ve Tebliğnamede ismine yer verilip hakkında görüş belirtilen sanık ... ile ilgili olarak temyiz talebinin bulunmadığı anlaşılmıştır.
+Sanık ... hakkında görevi kötüye kullanma suçundan kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesince temyiz edilebilir nitelikte olduğu, hüküm tarihinde yürürlükte bulunan 5271 sayılı Kanun’un 260 ıncı maddesinin birinci fıkrasınca sanığın hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi uyarınca temyiz isteminin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereğince sanığın temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.İstanbul Anadolu Cumhuriyet Başsavcılığının, 12.03.2015 tarihli ve 2014/136033 Soruşturma, 2015/12587 Esas, 2015/10742 numaralı İddianamesiyle sanık hakkında icrai davranışla görevi kötüye kullanma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 257 nci maddesinin birinci fıkrası ve 53 üncü maddesi uyarınca cezalandırılması ile hak yoksunlukları uygulanması talebiyle kamu davası açılmıştır.
+2.İstanbul Anadolu 55. Asliye Ceza Mahkemesinin, 11.02.2016 tarihli ve 2015/421 Esas, 2016/94 sayılı Kararı ile sanık hakkında icrai davranışla görevi kötüye kullanma suçundan, 5237 sayılı Kanun'un 257 nci maddesinin birinci fıkrası, 62 nci, 50 nci ve 52 nci maddeleri uyarınca 10 ay hapis cezası karşılığı 6.000,00 TL adlî para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri, hakkında görevi kötüye kullanma suçundan verilen mahkumiyet hükmünün bozulması istemine ilişkindir.
+III. OLAY VE OLGULAR
+Suç tarihinde Kartal PTT müdürlüğünde posta dağıtıcısı olarak çalışan sanığın, vefat eden katılan adına gönderilen gönderilerin teslimine ilişkin teslim listesini katılan adına imza atıp haber kağıtlarını teslim etmemek suretiyle gerçekleşen eyleminin icrai davranışla görevi kötüye kullanma suçunu oluşturduğu kabul edilerek, bu suçtan mahkumiyetine karar verilmiştir.
+IV. GEREKÇE
+Hakkında mahkumiyet hükmü kurulan sanığın yargılama konusu eyleminin mahkemenin kabulüne göre 5237 sayılı Kanun'un 257 nci maddesinin birinci fıkrası kapsamında yer alan suça ilişkin olduğu, 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24 üncü maddesiyle yeniden düzenlenen 5271 sayılı Kanun'un 251 inci maddesinin birinci fıkrası ile basit yargılama usulünün getirildiği ancak Anayasa Mahkemesinin 16.03.2021 tarihli ve 31425 sayılı Resmi Gazete'de yayımlanan 14.01.2021 tarihli, 2020/81 Esas ve 2021/4 sayılı Kararı ile yargılama aşamasında olup henüz "kesinleşmiş hükümle sonuçlanmamış" dosyalar açısından Anayasa'nın 38 inci maddesine aykırı olduğu gerekçesiyle 5271 sayılı Kanun'a 17.10.2019 tarihli ve 7188 sayılı Kanun'un 31 inci maddesiyle eklenen geçici 5 inci maddenin (d) bendinde yer alan "...hükme bağlanmış..." ibaresinin "basit yargılama usulü" bakımından iptal edildiği ve bu kararın sonuçları itibarıyla maddi ceza hukukuna ilişkin olduğu, öte yandan suç tarihinde PTT dağıtıcısı olan sanığın 399 sayılı Kanun Hükmünde Kararname'nin 11 inci maddesinin (d) bendi uyarınca soruşturma veya kovuşturmasının izne tabi olmadığı anlaşılmakla, 5237 sayılı Kanun'un 7 nci maddesinin ikinci fıkrası ve 5271 sayılı Kanun'un 251 inci maddesi gereğince "Basit Yargılama Usulü" yönünden yeniden değerlendirme yapılmasında zorunluluk bulunmaktadır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İstanbul Anadolu 55. Asliye Ceza Mahkemesinin, 11.02.2016 tarihli ve 2015/421 Esas, 2016/94 sayılı Kararına yönelik sanığın temyiz isteği yerinde görüldüğünden sair yönleri incelenmeyen hükmün, 1412 sayılı Kanun'un 321 inci maddesi ve 326 ncı maddesinin son fıkrası gereği, Tebliğname’ye farklı gerekçeyle uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+11.12.2023 tarihinde karar verildi.
