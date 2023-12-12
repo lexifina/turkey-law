@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2023/6930 E. , 2023/5959 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/6930
+Karar No : 2023/5959
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Gaziantep İl Jandarma Komutanlığında sözleşmeli astsubay olarak görev yapan davacı ... vekili Av. .... tarafından; müvekkilinin 2023 yılı sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş mülakatına çağrılmaması üzerine, mülakata çağrılması için yaptığı başvurunun reddine ilişkin işlemin iptali istemiyle Jandarma Genel Komutanlığına karşı açılan davada; Gaziantep 2. İdare Mahkemesince; sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş işlemi ve bu süreçteki değerlendirmelerin Jandarma Genel Komutanlığı tarafından tesis edildiği, uyuşmazlığın görevde yükselme olarak değerlendirilmeyecek işlemden kaynaklandığı ve 2577 sayılı Kanun veya diğer ilgili kanunlarda düzenlenen özel yetki hallerine girmediği anlaşıldığından, davanın görüm ve çözümünde ilgili kanun hükmü uyarınca işlemi tesis eden Jandarma Genel Komutanlığının bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 13/09/2023 günlü, E:2023/1526, K:2023/1628 sayılı karar ile Ankara 7. İdare Mahkemesince; dava konusu uyuşmazlığın, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrasında düzenlenen hallere ilişkin olduğu ve anılan maddede belirtilen özel yetki kuralı uyarınca, davanın görüm ve çözümünde davacının görev yaptığı yer idare mahkemesi olan Gaziantep İdare Mahkemesinin yetkili olduğu yolunda verilen 31/10/2023 günlü, E:2023/1868, K:2023/1881 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 3. fıkrasında; "Kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal hakları ve mahalli idarelerin organları ile bu organların üyelerinin geçici bir tedbir olarak görevden uzaklaştırılmalarıyla ilgili davalarda yetkili mahkeme ilgilinin görevli bulunduğu yer idare mahkemesidir." hükmüne yer verildiği görülmektedir.
+Dosyanın incelenmesinden, Gaziantep İl Jandarma Komutanlığında sözleşmeli astsubay olarak görev yapan davacının, 2023 yılı sözleşmeli astsubay statüsünden muvazzaf astsubaylığa geçiş sınavı mülakatına çağrılmaması üzerine açılan davaya konu uyuşmazlığın çözümünde, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrası uyarınca davacının görev yaptığı yer olan Gaziantep ilinin idari yargı yetkisi yönünden bağlı bulunduğu idare mahkemesi olan Gaziantep İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Gaziantep 2. İdare Mahkemesine gönderilmesine, kararın Ankara 7. İdare Mahkemesine ve taraflara bildirilmesine, 12/12/2023 tarihinde oybirliğiyle karar verildi.
