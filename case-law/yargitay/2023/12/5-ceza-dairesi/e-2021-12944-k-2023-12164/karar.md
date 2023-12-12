@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/12944 E. , 2023/12164 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2956 E., 2018/3245 K.
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜMLER : 1)İzmir 6. Ağır Ceza Mahkemesinin 17.05.2018 tarihli ve 2016/78 Esas, 2018/208 sayılı Kararı ile; atılı suçtan mahkumiyet,
+2)İzmir Bölge Adliye Mahkemesi 10. Ceza Dairesinin 07.11.2018 tarihli ve 2018/2956 Esas, 2018/3245 sayılı Kararı ile; düzeltilerek istinaf başvurularının esastan reddi.
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+İzmir Bölge Adliye Mahkemesi 10. Ceza Dairesinin, 07.11.2018 tarihli ve 2018/2956 Esas, 2018/3245 sayılı Kararının sanık müdafii tarafından temyizi üzerine yapılan ön incelemede:
+Bölge Adliye Mahkemesince verilen hükmün kesin olduğu belirtilmiş ise de; 15.07.2020 tarihli ve 31186 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7249 sayılı Kanun'un 10 uncu maddesi ile 1136 sayılı Avukatlık Kanunu'nun (1136 sayılı Kanun) 59 uncu maddesine eklenen 5 inci fıkra ile avukatların görevlerinden doğan veya görev sırasında işledikleri suçlar nedeniyle verilen bölge adliye mahkemesi ceza dairelerinin kararları hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının uygulanmayacağı hükmünün getirildiği ayrıca 7343 sayılı Kanun'un 15 inci maddesi ile 1136 sayılı Kanun'a eklenen ve 30.11.2021 tarihinde yürürlüğe giren geçici 24 üncü madde ile de anılan Kanun'un 59 uncu maddesinin 5 inci fıkrasının, bu tarihten itibaren 15 gün içinde talep etmek koşuluyla avukatların görevlerinden doğan veya görev sırasında işledikleri suçlar nedeniyle bölge adliye mahkemesi ceza dairelerince 15.07.2020 tarihinden önce verilmiş kesin nitelikteki kararları hakkında da uygulanmasına olanak sağlandığı, bu itibarla İlk Derece Mahkemesince 06.02.2018 tarihli duruşmada davaya katılmasına karar verilen ve ilk derece mahkemesinin kararını vekili aracılığıyla istinaf eden ...'e Bölge Adliye Mahkemesinin gerekçeli kararının tebliğ edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela hükmün adı geçen katılana bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilerek tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 12.12.2023 tarihinde karar verildi.
