@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/14401 E. , 2023/8924 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/501 E., 2016/316 K.
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlâli, tehdit , hakaret
+HÜKÜMLER : Mahkûmiyet, hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : İade, onama
+
+Dosya incelenerek gereği düşünüldü:
+... 19. Asliye Ceza Mahkemesinin, 14.04.2016 tarihli ve 2015/501 Esas, 2016/316 Karar sayılı kararının, sanıklar müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile ... kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkânsızlığı durumunda, tebligatın, Tebligat Kanunu’nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, katılan ...’nun yokluğunda verilen hükmün, katılanın doğrudan adres kayıt sisteminde kayıtlı olan adresine MERNİS şerhi yazılarak yapılan tebliğ işleminin geçersiz olması karşısında; gerekçeli kararın katılana usûlüne uygun olarak tebliğinin gerektiğinden bahisle Dairemizin 08.11.2022 tarihli ve 2021/6395 Esas, 2022/18459 Karar sayılı ilâmıyla iade edildiği hâlde gerekçeli kararın katılanın son bildirdiği adresten farklı olan adrese katılanın işte olması nedeniyle halasına tebliğ yapıldığının, yapılan bu karar tebliği işleminin ise usûlsüz olduğunun anlaşılması karşısında, katılanın bilinen son adresine (öncelikle katılanın son bilinen adresine MERNİS şerhi yazılmaksızın tebliğ yapılması, bu adrese tebligat yapılamaması hâlinde güncel MERNİS adresine MERNİS şerhi yazılarak tebliğ yapılmak suretiyle) gerekçeli kararın tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi hâlinde temyiz dilekçesi de eklendikten ve katılanın temyiz isteminde bulunması durumunda bu hususta ek Tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 12.12.2023 tarihinde oy birliğiyle karar verildi.
