@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2023/1784 E. , 2023/8709 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Menkul rehninin paraya çevrilmesi yoluyla başlatılan ilamlı icra takiplerinde, İİK’nın 150/h maddesi uyarınca; alacağın veya rehin hakkının yahut her ikisinin bir ilamda veya ilam mahiyetini haiz belgelerde tesbit edilmiş olması halinde, ilamların icrasına dair hükümler kıyasen uygulanacağı belirtildiği, buna göre takip dayanağı belge, düzenleme şeklinde mülkiyetin saklı tutulması kaydıyla satış sözleşmesi olup işbu belge uyarınca taraflar arasında yapılan rehin sözleşmesi bulunmadığı gibi alacağın ilam ya da ilam niteliğindeki belge ile tespit edilmediğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 269,85 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 13.12.2023 gününde oy birliğiyle karar verildi.
+
+...
