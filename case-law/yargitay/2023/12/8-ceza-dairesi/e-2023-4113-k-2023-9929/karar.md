@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2023/4113 E. , 2023/9929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/464 E., 2023/495 K.
+SUÇ : Köy tüzel kişiliğine ait veya köylünün ortak yararlanmasındaki taşınmazlara tecavüz
+HÜKÜM : Aynı konuda kesinleşmiş hüküm nedeniyle davanın reddi
+TEBLİĞNAME GÖRÜŞÜ : İncelenmeden İade
+
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8 inci maddesinin birinci fıkrasındaki 20.07.2016 tarihinden önce İlk Derece Mahkemelerince verilen hükümlerin temyiz incelemesinde bozulması üzerine mahkemesince yapılacak yargılama sonucunda kurulacak ikinci hükümlerin de temyiz incelemesine tabi olacağı yönündeki düzenleme gözetildiğinde; Of Asliye Ceza Mahkemesi'nin 05.07.2018 tarihli beraat kararının istinaf edilmesi üzerine Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi'nce, 19.06.2019 tarihli kararı ile kaldırılarak verdiği mahkûmiyet hükmünün temyiz incelemesi sonucu Dairemizce hükmün bozularak Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderildiği, davanın Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi'nce yürütülerek bir karar vermesi gerekirken, 07.12.2022 tarihli bozma kararı ile dava dosyasını Of Asliye Ceza Mahkemesi'ne gönderdiği, Of Asliye Ceza Mahkemesi'nin de 12.07.2023 tarihli kararı ile davanın reddine hükmettiği anlaşılmakla bozmadan sonraki hem Bölge Adliye Mahkemesi hem de İlk Derece Mahkemesi kararlarının hukuki değerden yoksun olduğu, temyiz incelemesi sonucu verilen bozma kararına istinaden davanın İlk Derece Mahkemesinin beraat hükmünü değiştirip mahkûmiyet kararı veren Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi'nce görülmesi ve hükme bağlanması gerektiğinden
+dava dosyasının davayı esastan karara bağlamak üzere Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderilmek üzere İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 304 üncü maddesinin birinci fıkrası uyarınca, Samsun Bölge Adliye Mahkemesi (4). Ceza Dairesine gönderilmek üzere Trabzon Bölge Adliye Mahkemesi (4). Ceza Dairesine, Yargıtay ilâmının bir örneğinin ise Of Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.12.2023 tarihinde karar verildi.
