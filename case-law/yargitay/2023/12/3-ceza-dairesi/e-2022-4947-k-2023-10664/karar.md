@@ -1,0 +1,34 @@
+3. Ceza Dairesi 2022/4947 E. , 2023/10664 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1339 E., 2018/725 K.
+SUÇ : Terör örgütü propagandası yapmak
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 ... Ceza Muhakemesi Kanunu’nun (5271 ... Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Hakkari 2. Ağır Ceza Mahkemesinin, 08.05.2018 tarihli ve 2017/352 Esas, 2018/101 ... Kararı ile sanık hakkında terör örgütü propagandası yapmak suçundan 3713 ... Terörle Mücadele Kanunu'nun 7 nci maddesinin ikinci fıkrası, 7 nci maddesinin ikinci fıkrasının ikinci cümlesi, 5237 ... ... Ceza Kanunu’nun 62 inci maddesi uyarınca mahkumiyet kararı verilmiştir.
+2.Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 11.12.2018 tarihli ve 2018/1339 Esas, 2018/725 ... Kararıyla sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik istinaf başvurusunun, "1-Her ne kadar sanık ... hakkında terör örgütünün propagandasını yapmak suçundan cezalandırılması talebi ile kamu davası açılmış ise de, sanığa yüklenen fiilin kanunda suç olarak tanımlanmamış olmaması nedeniyle CMK'nın 223/2-a maddesi uyarınca BERAATİNE,
+2-Yapılan yargılama giderlerinin kamu üzerinde bırakılmasına" ifadelerinin yazılması suretiyle 5271 ... Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 20.12.2021 tarihli ve bozma görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi özetle;
+1.Sanığın atılı suçtan mahkumiyeti yerine beraatine karar verildiğine,
+2.Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara,
+İlişkindir.
+
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Sanığın eyleminin terör örgütü propagandası yapma suçunu oluşturduğunun kabulü ile mahkumiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, sanık hakkında beraat kararı verilmesi gerektiği dışında Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+5271 ... Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi ve 303 üncü maddesinin birinci fıkrasının (a) bendinin; amaç, kapsam ve 303 üncü madde ile 05.08.2017 tarihli ve 30145 mükerrer ... Resmî Gazete'de yayımlanarak yürürlüğe giren 7035 ... Kanun'un 15 inci maddesiyle, 5271 ... Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi metninde yer alan "(c)" ibaresinin "(a), (c), (d)" şeklinde değiştirilmesine ilişkin 7035 ... Kanun'un gerekçelerine nazaran, ayrıntıları, Yüksek Yargıtay Ceza Genel Kurulunun, 15.06.2004 tarihli, 115-138 ... ve 17.05.2022 tarihli, 2020/(kapatılan)14-248 Esas, 2022/359 Karar ... ve Yargıtay (kapatılan) 16. Ceza Dairesinin 01.07.2020 tarih 2422-3204 ... ilamlarında açıklandığı üzere; temyiz olunan hükmün, maddî hukuk kurallarının veya yargılama hukukuna ilişkin kuralların uygulanmaması, eksik veya yanlış uygulanması hâlinde bir temyiz mercii olarak "hukuka aykırılık denetimi" yapan Yargıtayca "bozulmasının", İlk Derece Mahkemelerinin henüz kesinleşmemiş hükümlerini "hem maddi hem de hukuki yönden denetleyen" ve bu suretle gerekli gördüğü hususlarda öğrenme muhakemesi yapma imkanına sahip bir derece mahkemesi olarak Bölge Adliye Mahkemelerince ise "ıslah edilmesinin" kural olması itibariyle, Yargıtay'a nisbeten "hükmü ıslah"yönünden daha geniş bir takdir imkanına sahip olduğunda kuşku bulunmayan bölge adliye mahkemelerinin, "dosyayı ve dosyayla birlikte sunulmuş olan delilleri inceledikten sonra", (5271 ... Kanun'un "Bölge Adliye Mahkemesinde inceleme ve kovuşturma" başlıklı 280 inci maddesinin birinci fıkrası ) "hükme esas kabul edilen maddî olaylara hukuk kurallarının uygulanmasında hata yapılması" hallerinde hukuka aykırılığın giderilmesi suretiyle hükmün ıslahı için, yeniden yargılama yapılması, yani maddi sorunun daha fazla aydınlatılması için bir araştırmanın gerekmesi ve bu hususta mahkemeye bırakılmış serbest değerlendirme yetkisinin bulunması söz konusu değil ise, bir başka anlatımla, ilk derece mahkemesince verilen mahkumiyet hükmünü maddi vakıanın sübutu yönünden isabetli bulmakla birlikte, sübutu kabul edilen maddi vakıaya bağlanan hukuki neticenin hatalı olduğunu düşünmekte ise incelenen hükmün bütününü kaldırmaksızın 5271 ... Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi kapsamında duruşma açmadan " sanığın beraatine düzeltilerek istinaf başvurusunun esastan reddine, karar vermesinde usule aykırılık görülmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin usulünce tartışıldığı, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı anlaşılmakla, mahkemenin kovuşturma sonuçlarına uygun olarak yüklenen fiilin kanunda suç olarak tanımlanmamış olmasına dair ilgili ve yeterli gerekçelere dayanan kanaat ve takdirinde bir isabetsizlik bulunmadığından Bölge adliye mahkemesi Cumhuriyet savcısının temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmemekle, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 11.12.2018 tarihli ve 2018/1339 Esas, 2018/725 ... Kararında Bölge adliye mahkemesi Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve 5271 ... Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 ... Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 ... Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Hakkari 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.12.2023 tarihinde karar verildi.
