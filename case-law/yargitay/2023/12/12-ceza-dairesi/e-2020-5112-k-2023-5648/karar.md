@@ -1,0 +1,59 @@
+12. Ceza Dairesi 2020/5112 E. , 2023/5648 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/116 E., 2016/535 K.
+SUÇ : Taksirle öldürme
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü;
+
+I. HUKUKÎ SÜREÇ
+1.Küçükçekmece 14. Asliye Ceza Mahkemesinin, 02.05.2016 tarihli ve 2015/116 Esas, 2016/535 Karar sayılı kararı ile sanık hakkında taksirle öldürme suçundan, 5237 sayılı Türk Ceza Kanunu’nun 85 inci maddesinin birinci fıkrası uyarınca 3 yıl 6 ay hapis cezası ile cezalandırılmasına, 22 inci maddesinin üçüncü fıkrası uyarınca 1/2 artırım yapılarak 4 yıl 15 ay hapis cezası ile cezalandırılmasına, 63 üncü maddesi uyarınca tutuklulukta ve gözaltında geçirdiği sürelerini mahsubuna karar verilmiştir.
+
+2.Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 23.09.2020 tarihli katılanlar vekilinin temyizi yönünden temyizin reddine, sanık müdafiinin temyizi yönünden ise onama görüşlü Tebliğname ile Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+A.Sanık müdafiinin temyiz sebepleri;
+Kusura, bilirkişi raporlarının çelişkili olduğuna,
+İlişkindir.
+
+B.Katılanlar vekilinin temyiz sebepleri;
+Cezanın en üst sınırdan verilmesi gerektiğine,
+İlişkindir.
+
+III. OLAY VE OLGULAR
+Yerel Mahkemenin Kabulü
+1."...İstanbul Teknik Üniversitesi, Ulaştırma Ana Bilim Dalı, Karayolları ve Trafik Öğretim üyelerince hazırlanmış 01/02/2016 tarihli heyet raporunda da mevcut olduğu üzere havanın kar yağışlı, yol sathının ıslak olduğu kaza mahalinde aracını karşıdan gelen araçlar için ayrılmış şeritte kullanarak şerit tecavüzünde bulunan, sürücü belgesiz, her ne kadar buna ilişkin somut bir tespit yapılmamış olsa da dosyada tanık olarak beyanlarına başvurulan tüm tanıkların beyanlarına göre olay öncesinde uyuşturucu-uyarıcı madde kullandığı belirtilen, olay sırasında havanın kapalı, yağışlı, görüş mesafesinin düşük olduğunu ve hakkındaki yakalama kararlarının infazını engellemek amacıyla meskun mahalde polis takibinden kurtulmak için hız sınırlarına riayet etmediğine dair ikrarı da bulunan sanığın beyanı göz önüne alınarak, hızını mahal ve yol şartlarına uydurmadığından ve anlatılan sebeplerle suçun bilinçli taksirle işlenildiği yönünde mahkememizde kanaat oluşmuş olup, TCK'nın 22/3 maddesinde yer alan bilinçli taksir hali yönünden takdiren 1/2 oranında arttırım yapılmasına, failin geçmişi, sosyal ilişkileri, fiilden sonraki davranışları (maktule yardım etmeksizin olay yerinde bırakması ve kovuşturma aşamasına kadar olay sırasında yanında bulunan Tanık ...'nin aracı kullandığını iddia etmesi) göz önünde bulundurularak cezasında takdiri indirim yapılmasının sanığın üzerinde olumlu bir etki yaratacağı yolunda mahkememizce olumlu bir kanaat edinilememiş olması nedenleriyle sanık hakkında 5237 sayılı TCK’nın 62. maddesinin uygulanmasına yer olmadığına, sanığın işlemiş olduğu suçunu belli bir meslek veya sanat icrası sırasında işlememiş olması, tarafına verilmiş geçerli bir sürücü belgesinin bulunmaması sebebi ile hakkında TCK'nın 53/6 maddesinin uygulanmasına yer olmadığına karar vermek gerekmiştir..." şeklindedir.
+
+2.Sanığın olay yerinden kaçması nedeni ile kaza tespit tutanağının tanzim edilmediği, keşfe binaen alınan bilirkişi raporunda; olay yeri kamera görüntüsü de incelenmek suretiyle, sanığın idaresindeki kamyonet ile olay günü, saat 10:30 sıralarında, meskun mahalde, 10 metre genişliğindeki iki yönlü, yaya geçidinin bulunmadığı yolda, kar yağışlı havada seyir halinde iken, önünde seyreden aracı geçmek istediği sırada, seyrine göre sağ taraftan yola girerek, karşıdan karşıya geçen yayaya, sol şeritte çarptığı ve olay yerinden uzaklaştığı görüntüleri karşısında " sürücünün 2918 sayılı KTK'nun 47/d maddesinde öngörülen önlerindeki aracı geçme kurallarına uymadığından Asli Kusurlu, yayanın ise aynı Kanun'un 68. maddesindeki taşıtlara ilk geçiş hakkını verme gerektiği kuralını ihlal ettiği için Tali Kusurlu olduğu" şeklinde görüş verilmiştir.
+
+3. İstanbul Adli Tıp Kurumu Trafik İhtisas Dairesi Başkanlığınca tanzim edilen kusur raporunda; sürücü ve yayanın eşdeğer kusurlu olduğu görüşü verilmiştir.
+
+4. İstanbul Teknik Üniversitesi öğretim üyelerinden oluşan bilirkişi heyet raporunda "... Sanığın karşı yön şeridi sol şeritte çarptığı, havanın yağışlı olduğu, önündeki aracı tedbirsiz ve kontrolsüz şekilde sollamaya çıktığı, hız kurallarına uymadığı, kazayı önleyici hiçbir tedbir almadığı anlaşılmakla asli kusurlu, yayanın ise sol yan görüşünü sınırlayan hareketli bir taşıtın önünden kontrolsüzce girmesi nedeni ile tali kusurlu olduğu yönünde görüş verilmiştir.
+
+5. Sanık savunmasında "Daha önce de Savcılıkta ve emniyette ifade vermiştim, o an uyuşturucu krizindeydim, savunmamı yazılı olarak yapmak istiyorum, olay günü akşam benim evime ... geldi, polis tarafından arandığını söyledi, bizde kalmak istediğini söyledi, ne sebeple arandığını bilmiyorum, o gece bana ait evde eşim, çocuklarım ve ... hep beraber kaldık, sabahta uyuşturucu almaya gidelim takılırız diyerek beni uyandırdı, sonrasında ısrarları sonucu evden birlikte ayrıldık, aracı ben kullanmaya başladım, yolda peşimize polis ekipleri düştü, uyuşturucu almaya gidiyorduk, benim ehliyetim yoktu, uzun zamandır ehliyetsiz araba kullanırım, eniştemin ısrarları ile polisten kurtulmak amacıyla hızlandım, hava kapalı ve yağışlıydı, görüş mesafesi düşüktü, olay yerine yaklaştığımızda park halinde bir kamyon vardı, kız çocuğu kamyonun arkasından çıkmış olmalı, çarpma sesini duydum, aracı ben kullanıyordum, arkama bakıyordum, olay sebebi ile aracımın ön camı kırıldı, kaza bu şekilde gerçekleşti, aracı ben kullanıyordum, ... kullanmıyordu, bir insana çarptığımın farkında değildim, olaydan sonra durmak istedim, ancak ... halen devam etmemiz hususunda ısrar ediyordu, olay yerinde durmadan devam ettik, olaydan sonra da ... ile birlikte annem ...'ün evine gittik...Olay sonrası yakalandığımdan ve Savcılık aşamasında savunmamı yaparken uyuşturucu alamamış olmam sebebi ile krizdeydim, ne dediğimi net olarak hatırlamıyorum, olay anında aracı ben kullanıyordum, olay sonrasında tüm bunların olmasına sebebiyet veren ...'ye olan kızgınlığım sebebi ile bu şekilde beyan vermiştim." şeklinde beyanda bulunmuştur.
+
+6.Tanık ... bilgi ve görgüsünde; "Ben bu konu ile ilgili daha önce Emniyette ve Sulh Ceza Hakimliğinde ifade vermiştim, olaydan bir gece önce polis memurlarının eve geldiğinden haberdar oldum, beni aradıklarını sandım ve olay gecesi sanığın evine gittim, onlarda kaldım, olay sabahı da önce madde almak, sonrada hastanedeki çocuğumu görmek için sanığa benimle birlikte gelmesini istediğimi söyledim, o da kabul etti, birlikte önce uyuşturucu madde alacaktık, sonra hastanedeki çocuğuma bakmaya gidecektik, ikimizde madde bağımlısıyız, en son uyuşturucu maddeyi olaydan 8-10 saat önce kullanmıştık, yola çıktıktan sonra peşimize polis ekibi takıldı, ikimizde heyecanlandık, ...'nın da araması olduğundan kaçmaya başladık, hava kapalıydı, yerlerde don vardı, tahminen 50-60 km hız ile seyrediyorduk, maktul karşıdan karşıya geçmek için birden bire iki araç arasından çıktı, her şey bir anda gerçekleşti, aracı sanık sürüyordu, olaydan sonra olay yerine gittiğimde kızın öldüğünü öğrendim, olaya ilişkin bilgim ve görgüm bu kadardır." demiştir.
+
+7.Sanığın güncel adlî sicil kaydı dava dosyasına eklenmiş ve sabıkalı olduğu görülmüştür.
+
+IV. GEREKÇE
+A. Katılanlar vekilinin temyiz isteği açısından;
+Katılanlar vekilinin yüzüne karşı verilip 02.05.2016 tarihinde tefhim edilen karara karşı, karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra 27.10.2016 tarihinde temyiz isteğinde bulunulduğu anlaşılmıştır.
+
+B. Sanık müdafiinin temyiz isteği açısından;
+Sanık hakkında TCK’nın 85/1. maddesi gereğince verilen 3 yıl 6 ay hapis cezasının TCK'nın 22/3. maddesi gereğince 1/2 oranında arttırım yapılması sırasında hesaplama hatası yapılarak 5 yıl 3 ay hapis cezası yerine ; 4 yıl 15 ay hapis cezası verilmek suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Sürücü belgesiz sanığın idaresindeki kamyonet ile olay günü, saat 10:30 sıralarında, meskun mahalde, 10 metre genişliğindeki iki yönlü, yaya geçidinin bulunmadığı yolda, kar yağışlı havada seyir halinde iken, önünde seyreden aracı geçmek istediği sırada, seyrine göre sağ taraftan yola girerek, karşıdan karşıya geçen ölen yayaya, sol şeritte çarptığı ve olay yerinden uzaklaştığı, olaydan üç gün sonra kolluk güçleri tarafından yakalandığı , olay yeri kamera görüntüleri ile de olayın bu şekilde olduğunun tespit edildiği; sanığın havanın kar yağışlı, yol sathının ıslak olduğu kaza mahalinde aracını karşıdan gelen araçlar için ayrılmış şeritte kullanarak şerit tecavüzünde bulunan, sürücü belgesiz, her ne kadar buna ilişkin somut bir tespit yapılmamış olsa da, sanığın kendi ifadesi ve dosyada tanık olarak beyanlarına başvurulan tüm tanıkların beyanlarına göre olay öncesinde uyuşturucu-uyarıcı madde kullandığı belirtilen, meskun mahalde polis takibinden kurtulmak için hız sınırlarına riayet etmediğine dair ikrarı da bulunan sanığın beyanı da göz önüne alınarak, sanık hakkında bilinçli taksir hükümlerinin uygulanmasında, Mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık müdafiinin yerinde görülmeyen diğer temyiz sebepleri de reddedilmiştir.
+
+V. KARAR
+A.Katılanlar Vekilinin Temyiz İsteği Açısından;
+Katılanlar vekilinin yüzüne karşı verilip 02.05.2016 tarihinde tefhim edilen karara karşı, karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra 27.10.2016 tarihinde temyiz isteğinde bulunulduğu, hükmün, 1412 sayılı Kanun’un 305 inci maddesinin birinci fıkrası gereği re’sen temyize de tabi olmadığı anlaşılmakla, katılanlar vekilinin temyiz isteğinin, 1412 sayılı Kanun’un 317 nci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+
+B.Sanık Müdafiinin Temyiz İsteği Açısından;
+Gerekçe bölümünde açıklanan nedenlerle Küçükçekmece 14. Asliye Ceza Mahkemesinin, 02.05.2016 tarihli ve 2015/116 Esas, 2016/535 Karar sayılı kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık müdafinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.12.2023 tarihinde karar verildi.
