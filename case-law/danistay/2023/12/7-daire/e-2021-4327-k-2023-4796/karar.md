@@ -1,0 +1,39 @@
+Danıştay 7. Daire Başkanlığı 2021/4327 E. , 2023/4796 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2021/4327
+Karar No : 2023/4796
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı adına ... Gümrük Müdürlüğü
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına tescilli ...-... ile ...-... tarih ve sayılı serbest dolaşıma giriş beyannameleri muhteviyatı 48.11 pozisyonunda beyan edilen eşyaya ilişkin olarak 11/06/2018 tarih ve 2018/11973 sayılı Bakanlar Kurulu Kararı (2019/1130 sayılı Cumhurbaşkanı Kararı ile değişik) ile yürürlüğe konulan Amerika Birleşik Devletleri Menşeli Bazı Ürünlerin İthalatında Ek Mali Yükümlülük Uygulanmasına Dair Karar uyarınca tahakkuk ettirilen ek mali yükümlülük ve katma değer vergisi ile 4458 sayılı Gümrük Kanunu'nun 234. maddesinin 1. fıkrasının (a) bendi uyarınca karara bağlanan para cezasına vaki itirazın zımnen reddine dair işlemin iptali istemiyle dava açılmıştır.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; ithalat işlemlerinin tamamlanarak eşyanın serbest dolaşıma sokulmasından sonra, menşe şahadetnamesi sunulmadığından bahisle Amerika Birleşik Devletleri Menşeli Bazı Ürünlerin İthalatında Ek Mali Yükümlülük Uygulanmasına Dair Bakanlar Kurulu Kararı uyarınca işlem tesis edilmiş ise de, dosya içerisinde mevcut belgelerden, beyannameler muhteviyatı eşyanın Amerika menşeli olmadığı, Çin Halk Cumhuriyeti menşeli olduğu anlaşıldığından tesis edilen işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Menşe beyanına ilişkin tevsik edici belgeler sunulmadığından tesis edilen işlemde hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : İstemin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ ...'ÜN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin reddine,
+2. ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu kararın taraflara tebliği ve bir örneğinin de Bölge İdare Mahkemesine gönderilmesini teminen dosyanın ilk derece Mahkemesine gönderilmesine, 14/12/2023 tarihinde kesin olarak oybirliğiyle karar verildi.
