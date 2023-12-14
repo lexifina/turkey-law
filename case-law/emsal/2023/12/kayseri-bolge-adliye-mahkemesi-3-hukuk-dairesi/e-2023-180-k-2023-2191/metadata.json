@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2023/180",
+  "karar_no": "2023/2191",
+  "decision_date": "2023-12-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=972587600",
+  "source_id": "972587600",
+  "source_sha256": "1b4080d7ebd422d9326876260d42479cbe2daf8e23d1ac650a0d6a3a8ceea119",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:972587600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
