@@ -1,0 +1,27 @@
+5. Ceza Dairesi 2022/4670 E. , 2023/12348 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/821 Esas, 2021/1919 Karar
+SUÇLAR : Tefecilik
+HÜKÜMLER : Zincirleme tefecilik suçundan mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesince temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrasınca temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi uyarınca temyiz istemlerinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereğince temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Ankara Cumhuriyet Başsavcılığı tarafından 05.06.2013 tarihli ve 2013/5057 Soruşturma, 2013/21524 Esas, 2013/8674 numaralı İddianameyle sanıklar hakkında tefecilik suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 37 nci maddesi delaletiyle 241 inci maddesinin birinci fıkrası gereği cezalandırılmaları ve 53 üncü maddesi uyarınca hak yoksunluğu uygulanması talebiyle kamu davası açılmıştır.
+2.Ankara Cumhuriyet Başsavcılığı tarafından 02.12.2013 tarihli ve 2013/82040 Soruşturma, 2013/42098 Esas, 2013/16228 numaralı İddianameyle sanık ... hakkında zincirleme tefecilik suçundan, 5237 sayılı Kanun'un 241 inci maddesinin birinci fıkrası, 43 üncü maddesinin birinci fıkrası ve 53 üncü maddesi uyarınca cezalandırılması ve hak yoksunluğu uygulanması talebiyle kamu davası açılmış, Ankara 12. Asliye Ceza Mahkemesinin, 28.03.2014 tarihli ve 2013/717 Esas, 2014/136 sayılı Kararı ile bu davanın Ankara 5. Asliye Ceza Mahkemesinin 2013/439 Esas sayılı dava dosyası ile birleştirilmesine karar verilmiştir.
+3.Ankara Cumhuriyet Başsavcılığı tarafından 12.05.2015 tarihli ve 2014/155788 Soruşturma, 2015/20238 Esas, 2015/17503 numaralı İddianameyle sanıklar hakkında zincirleme tefecilik suçundan, 5237 sayılı Kanun'un 37 nci maddesinin birinci fıkrası delaletiyle 241 inci maddesinin birinci fıkrası, 43 üncü maddesi ve 53 üncü maddesi uyarınca cezalandırılmaları ve hak yoksunluğu uygulanması talebiyle kamu davası açılmış, Ankara 30. Asliye Ceza Mahkemesinin, 12.06.2015 tarihli ve 2015/772 Esas, 2015/947 sayılı Kararı ile bu davanın Ankara 5. Asliye Ceza Mahkemesinin 2013/439 Esas sayılı dava dosyası ile birleştirilmesine karar verilmiştir.
+4.Ankara 5. Asliye Ceza Mahkemesinin, 12.11.2015 tarihli ve 2013/439 Esas, 2015/950 sayılı Kararı ile sanıkların tefecilik suçundan ayrı ayrı beraatine hükmedilmiştir.
+5.Katılanlar vekillerinin temyizi üzerine beraat hükümleri Yargıtay 9. Ceza Dairesinin, 13.04.2021 tarihli ve 2020/6904 Esas, 2021/2177 sayılı Kararı ile zincirleme tefecilik suçunun tüm unsurlarının oluştuğu gözetilmeden sanıkların mahkumiyetleri yerine beraatlerine karar verildiğinden bahisle bozulmuştur.
+6.Bozma ilamı üzerine Ankara 5. Asliye Ceza Mahkemesinin, 11.11.2021 tarihli ve 2021/821 Esas, 2021/1919 sayılı Kararı ile sanıkların üzerlerine atılı zincirleme tefecilik suçundan, 5237 sayılı Kanun'un 241 inci, 43 üncü ve 62 nci maddelerinin birinci fıkraları, 52 nci maddesinin ikinci fıkrası ve 53 üncü maddesi uyarınca ayrı ayrı 3 yıl 1 ay 15'er gün hapis ve 104 tam gün karşılığı 2.080,00'er TL adli para cezası ile cezalandırılmalarına ve hak yoksunluğuna karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanıklar müdafiilerinin temyiz istemi, sanıkların para alışverişinin ticari ilişkiye dayanması nedeniyle tefecilik suçunun unsurlarının oluşmadığına ve alt sınırdan uzaklaşılarak hüküm kurulmasının hukuka aykırı olduğuna ilişkindir.
+
+III. OLAY VE OLGULAR
+Suçtan zarar gören ...'nın sanıklardan faiz karşılığında borç para aldığı, tanık ...'in sanık ...'den %15 faiz karşılığında 10.000 TL borç para aldığı, tanıklar ...ve ...'ın %12 faiz karşılığında sanıklara müşteri çekini kırdırdığı iddiası ile açılan kamu davalarında, Mahkemece; sanıkların kazanç elde etmek amacıyla faiz karşılığı borç para vermek sureti ile tefecilik yaptığı sabit görülerek atılı suçtan ayrı ayrı mahkumiyetlerine hükmedilmiştir.
+IV. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanıklar müdafiilerinin yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Ankara 5. Asliye Ceza Mahkemesinin, 11.11.2021 tarihli ve 2021/821 Esas, 2021/1919 sayılı Kararında sanıklar müdafileri tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanıklar müdafiilerinin temyiz sebeplerinin ayrı ayrı reddiyle hükümlerin, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+18.12.2023 tarihinde karar verildi.
