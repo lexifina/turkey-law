@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2021/11657 E. , 2023/10810 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/669 E. - 2021/605 K.
+SUÇLAR : Devletin birliğini ve ülke bütünlüğü bozma, kişiyi hürriyetinden yoksun kılma, Kamu malına zarar verme, trafik güvenliğini tehlikeye sokma
+HÜKÜM : İstinaf başvurularının esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Onama - Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanaatin oluştuğu, duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık müdafiinin duruşmalı inceleme isteminin, ilk derece mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, istinaf aşaması ve temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 ... Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, Devletin birliğini ve ülke bütünlüğü bozma ve kişiyi hürriyetinden yoksun kılma suçundan mahkumiyetine karar verilen sanık ile ilgili olarak hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı, kamu malına zarar verme ve trafik güvenliğini tehlikeye sokma suçlarından beraatine karar verilen sanık ilgili olarak ise yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğu anlaşılmakla; sanık müdafiiinin ve Bölge adliye mahkemesi Cumhuriyet savcısının temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraat kararları ve mahkumiyet hükümlerinin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 ... Kanunun 8. maddesiyle değişik 5271 ... Kanunun 304. maddesi uyarınca dosyanın Mardin 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Diyarbakır Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 18.12.2023 tarihinde oybirliğiyle karar verildi.
