@@ -1,0 +1,51 @@
+12. Ceza Dairesi 2022/13 E. , 2023/5679 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/862 E., 2020/3137 K.
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Esastan ret
+
+İlk Derece Mahkemesi kararına yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 361 inci maddesinin birinci fıkrası gereği temyiz edilebilir olduğu, davalı vekilinin yokluğunda verilen kararın, temyiz dilekçesinin tebliği üzerinde 16.11.2020 tarihinde verdiği dilekçesinde hükme ilişkin temyiz sebeplerini bildirerek katılma yolu temyiz isteminde bulunduğu, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 142 nci maddesinin sekizinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Davacı vekili 05.03.2018 havale tarihli dava dilekçesinde özetle; müvekkilininin 10.12.2011 tarihinde gözaltına alındığını ve 11.12.2011 tarihinde tutuklandığını, 06.07.2012 tarihinde tahliye olduğunu, yapılan yargılama nedeniyle beraatine karar verildiğini, davacının gözaltı ve tutuklanma tarihinden önce Turkuaz Ticaret A.Ş. İle Alfabe İletişim Ltd.Şti'nin pay sahibi olan davacının haksız koruma tedbiri uygulanması dolayısıyla 2011 yılında 28.970.209,87-TL net ciro yapmışken, tutuklanmanın gerçekleştiği 2012 yılında ciro rakamının 9.668.700,58-TL'ye düşmesi sonrası tutukluluğun sona erdiği 2013 yılında tekrar ciro artışı sağlanarak 17.083.226,49-TL tutarın elde edilmesi bağlamında, net zararın mevcudiyeti ile beraber haksız gözaltı ve tutuklamadan ötürü Beylikdüzü Belediye Başkanlığınca verilen ihaleyi ikinci en yüksek teklif veren firmaya bırakılması dolayısıyla da kazanç kaybı gerekçe gösterilip haksız yargılama nedeniyle 20.000,00 TL maddi ve 20.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek faizi ile birlikte verilmesini, talep etmiştir.
+Davacı vekili 28.02.2019 tarihli dilekçesinde maddi tazminat talebini 294.698,34 TL'yükselttiğine dair ıslah dilekçesi sunmuştur.
+
+2.Davalı vekili 21.03.2018 havale tarihli cevap dilekçesinde özetle; davanın zaman aşımı, husumet ve derdestlik itirazlarında bulunarak reddi gerektiğini, davacının zararını ispat edemediğini, talep edilen tazminatın yüksek olduğunu, davanın reddini, talep etmiştir.
+
+3.İstanbul Anadolu 4. Ağır Ceza Mahkemesinin, 16.04.2019 tarihli ve 2018/136 Esas, 2019/146 Karar sayılı kararı ile davanın kısmen kabulüne karar verilmiştir.
+
+4.İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesinin, 07.10.2020 tarihli ve 2020/862 Esas, 2020/3137 Karar sayılı kararı ile İlk Derece Mahkemesince kurulan hükme yönelik davalı vekilinin ve davacı vekilinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+
+5.Yargıtay Cumhuriyet Başsavcılığı 03.01.2022 tarihli tebliğnamesi ile davalı vekilinin ve davacı vekilinin temyiz isteminin esastan reddini, talep edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+A.Davacı vekilinin temyiz istemi;
+İstinaf merciinin hatalı ve eksik karar verildiğini, müvekkilinin haksız tutuklama ve yargılamanın gerçekleşmesinin, müvekkilinin ortak olduğu şirketin kamu ihalelerini, kaybetmesine, şirketin ihaleden yasaklanmasına, iflasa sürüklenmesine, şirketin büyümesinin yok edilmesine neden olduğunu, maddi tazminat olarak ilk derece mahkemesi gibi karar verilmesi gerektiğini, haksız tutuklama ile müvekkilinin ortak olduğu şirketlerin uğradığı zarar arasında illiyet bağının bulunduğunu, belirtmiştir.
+
+B.Davalı vekilinin temyiz istemi;
+Hükmedilen maddi ve manevi tazminatın fazla olduğunu, eksik inceleme ile hüküm kurulduğundan kararın bozulması gerektiğini, belirtmiştir.
+
+III. DAVA KONUSU
+Temyizin kapsamına göre;
+
+A. İlk Derece Mahkemesinin Kabulü
+Davacının tazminata esas İzmir 7. Ağır Ceza Mahkemesinin 2014/100 Esas – 2017/122 Karar sayılı ceza dosyasında suç işlemek amacıyla örgüt kurma, örgüte üye olma, yardım etme, eylemin ifasına fesat karıştırma, özel belgede sahtecilik, görevi kötüye kullanma, hizmet nedeniyle güveni kötüye kullanma, mimarı kirliliğe neden olma, kamu görevlisine suçu bildirmeme suçlarından 10.12.2011 - 06.07.2012 tarihleri arasında gözaltı ve tutuklu kaldığını, yapılan yargılama sonunda beraatine hükmedildiği, kararın 12.10.2017 tarihinde kesinleştiğini ve davanın 5271 sayılı Kanunun 142 inci maddesinin birinci fıkrasında belirlenen süre içerisinde yetkili ve görevli mahkemede açıldığı, davacının Alfabe ve Turkuaz isimli iki şirketin pay sahibi yöneticisi sıfatıyla, koruma tedbiri öncesi cari ticari faaliyette elde ettiği ciro miktarının gözaltı ve tutukluluk sürecindeki 2012 yılı içerisinde düşmesi ve akabinde tahliye sonrası devam eden ticari faaliyet içerisinde tekrar artış göstermesi ve Beylikdüzü Belediyesinden kazandığı ihalenin tutukluluk dolayısıyla ikinci en iyi teklif veren firmaya verilmesi bağlamında; haksız koruma tedbirinin illiyet bağı içerisinde ticari gelirlerinde azalma ve kazanç kaybı yaşamaya bağlı olarak, davacının maddi zararının varlığı sübuta erip, tazminin icap edeceği, bu yolda dile getirilen kazanç kaybına konu maddi zarar isteminin yerinde olduğu ve fakat beraatle sonuçlanan dava yargılaması sürecine tanımlı olmayan beraat kararının verilmesi sonrası düzenlenen serbest meslek makbuzuna özgü vekalet ücreti masrafının ise, maddi zarar kalemi içerisinde CMK 141. Maddedeki özel koruma normunun ihtiva ettiği zarar olmadığı için maddi zarar yekununa alınamayacağı anlaşılmakla; davacının gözaltına alındığı ve serbest bırakıldığı süreler gözetilerek uğramış olduğu bilirkişi raporuna ve dosyadaki delil durumuna göre 294.698,34 TL maddi tazminatın, 20.000 TL'sine 13.12.2011 tarihinden bakiye miktar olan 274.698,34 TL'sinin ise ıslah dilekçesinin verildiği 28.02.2019 tarihinden 4.322,00 TL manevi tazminatın 13.12.2011 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kurulan hükme yönelik davalı vekilinin ve davacı vekilinin istinaf başvurusu üzerine, istinaf merci, davacının gözaltı ve tutukluluk sürecinde ve öncesinde Turkuaz Tanıtım ve İletişim San. ve Tic. A.Ş. ile Alfabe İletişim Ltd.Şti'nin müdürü olmadığını, davacının pay sahibi olduğu şirketlerden maaş ya da huzur hakkı gibi maddi bir karşılık aldığına yönelik herhangi bir iddia bulunmadığını, (Yargıtay 12. Ceza Dairesinin 2019/1275 Esas 2019/6366 Karar sayılı ve benzer içtihatları), davacının 10.12.2011 tarihinde gözaltına alındığı, 11.12.2011 tarihinde tutuklandığı, 06.07.2012 tarihinde tahliye edildiği nazara alınarak Çalışma ve Sosyal Güvenlik Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak 4.815,84 TL'nin maddi tazminat olarak ödenmesine karar verilmesi gerektiğini ve hükmedilen manevi tazminatın eksik olduğundan 13.000,00 TL olması gerektiği ve buna göre değişen vekalet ücretinin 2.137,90 TL olması gerektiğini, davacının dava dilekçesinde tutuklama tarihinden faiz talep etmesi nedeniyle söz konusu tazminatlara tutuklama tarihinden faiz verilmesi gerektiğinden bu kısımların değiştirilmesi suretiyle, istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+
+IV. GEREKÇE
+Tazminat talebinin dayanağı olan İzmir 7. Ağır Ceza Mahkemesinin 2014/100 Esas – 2017/122 Karar sayılı ceza dosyasında davacının ihaleye fesat karıştırma suçundan 10.12.2011 - 06.07.2012 tarihleri arasında 209 gün gözaltı ve tutuklu kaldığını, yapılan yargılama sonunda beraatine hükmedildiği, kararın 12.10.2017 tarihinde kesinleştiği ve davanın 5271 sayılı Kanunun 142 inci maddesinin birinci fıkrasında belirlenen süre içerisinde yetkili ve görevli mahkemede açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmıştır.
+
+A.Davacı vekilinin temyiz talebi yönünden;
+Davacının dava dilekçesinde ve tazminat yargılanması boyunca tutuklandığı sırada sahibi olduğu iddia edilen şirketlere ait zararların tutuklanma ile illiyet bağı olduğuna ilişkin dosya arasında herhangi bir belge olmadığı gibi ilgili şirketin ayrı bir tüzel kişiliğe sahip olduğu da dikkate alındığında söz konusu zararların maddi tazminat kapsamında değerlendirilmemesinde bir isabetsizlik görülmemiştir.
+
+B.Davalı vekilinin temyiz talebi yönünden;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer gözetilmek suretiyle, hak ve nesafet ilkelerine uygun, makul bir manevi tazminat tayin edildiği ve davacı lehine asgari ücret üzerinden hesaplanan maddi tazminat miktarında isabetsizlik görülmemiş olup, davalı vekilinin temyiz nedenleri yerinde görülmemiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesinin, 07.10.2020 tarihli ve 2020/862 Esas, 2020/3137 Karar sayılı kararında davacı vekili ve davalı vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden aynı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İstanbul Anadolu 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.12.2023 tarihinde karar verildi.
