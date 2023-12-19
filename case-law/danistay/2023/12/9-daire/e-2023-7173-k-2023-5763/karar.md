@@ -1,0 +1,32 @@
+Danıştay 9. Daire Başkanlığı 2023/7173 E. , 2023/5763 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2023/7173
+Karar No : 2023/5763
+
+TEMYİZ EDENLER : 1- (DAVALI) ... İdaresi Başkanlığı- ...
+VEKİLİ : Av. ...
+2- (DAVALI YANINDA MÜDAHİL) ... İşletmesi Genel Müdürlüğü
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACILAR) : ... Grup Güvenlik Hizmetleri Ltd. Şti.
+... Güvenlik Hizmetleri Ltd. Şti.
+(... Toplu Konut İnşaat Turizm San.Tic.A.Ş.)
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU :Davacılar tarafından, Devlet Hava Meydanları İşletmesi Genel Müdürlüğünce ihale edilen... ihale kayıt numaralı "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü ve Bünyesinde Bulunan Havalimanları ile Havalimanlarına Bağlı Seyrüsefer Yardımcı İstasyonlarına 01/07/2021-31/08/2021 Tarihleri Arasında Toplam 3672 Personelle Özel Güvenlik Hizmeti Alımı İşi"ne ilişkin olarak ödenen ihale kararı damga vergisinin ödeme tarihinden itibaren hesaplanan tecil faiziyle birlikte iadesi talebiyle yapılan düzeltme-şikayet başvurusunun zımnen reddi işleminin iptali ile ödenen tutarın tecil faizi ile birlikte iadesi istemiyle açılan davayı kabul eden ... Vergi Mahkemesinin ... tarih ve E:... , K:... sayılı kararına karşı davalı ve müdahil tarafından yapılan istinaf başvurusunu reddeden ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+TEMYİZ EDENİN İDDİALARI:
+DAVALININ İDDİALARI: Dava konusu işlemin hukuka uygun olduğu iddiasıyla kararın bozulması istenilmektedir.
+MÜDAHİLİN (DAVALI YANINDA) İDDİALARI: Kamu tüzel kişiliğine haiz kurumlar tarafından alınan ihale kararlarının damga vergisine tabi olduğu, ihale kararı ve sözleşme giderlerinin teklif bedeline dahil olduğu, ihale sözleşmesinde damga vergisinin sözleşme bedeline dahil olup yüklenici tarafından ödeneceğinin düzenlendiği iddialarıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ... 'IN DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İleri sürülen iddialar temyize konu Bölge İdare Mahkemesi kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen dosyanın ... Vergi Mahkemesine gönderilmesine, 19/12/2023 tarihinde kesin olarak oybirliğiyle karar verildi.
