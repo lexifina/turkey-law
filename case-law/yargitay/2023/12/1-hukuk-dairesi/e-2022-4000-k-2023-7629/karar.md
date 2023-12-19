@@ -1,0 +1,59 @@
+1. Hukuk Dairesi 2022/4000 E. , 2023/7629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2019/36 E., 2021/694 K.
+HÜKÜM : Kabul
+
+Taraflar arasındaki kadastro çalışmalarında tespit harici bırakılan taşınmazın tapuya tescili davasından dolayı yapılan yargılama sonunda Mahkemece davanın kabulüne karar verilmiştir.
+
+Kararın, davalı Hazine vekili tarafından temyiz edilmesi üzerine, Yargıtay (Kapatılan) 16.Hukuk Dairesinin 28.06.2018 tarihli 2016/1324 Esas, 2018/4390 Karar sayılı kararı ile bozulmasına karar verilmiştir.
+
+Bozma kararına uyularak yapılan yargılama sonunda Mahkemece davanın kabulüne dair verilen karar, davalı Hazine temsilcisi tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hakimi tarafından hazırlanan rapor dinlendikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; Türkoğlu ilçesi ... köyü çalışma alanında bulunan ve yapılan kadastro çalışmaları sırasında tespit harici bırakıldığını iddia ettiği taşınmazın bir bölümü hakkında tapu kaydı, irsen intikal, satın alma, imar-ihya ve kazandırıcı zamanaşımı zilyetliğine dayanarak davacı adına tapuya tescilini istemiştir.
+
+II. CEVAP
+1.Davalı Hazine temsilcisi cevap dilekçesinde; davanın reddini savunmuş aynı zamanda dava konusu tespit harici bırakılan kısmın Hazine adına tapuya tescilini talep etmiştir.
+2.Davalı ... vekili cevap dilekçesinde; dava konusu bölüm hakkında ilçe belediyesinin sorumlu olduğunu, büyükşehir belediyesinin sorumluluk alanında olmadığını belirterek açılan davanın pasif husumetten ve esastan reddini savunmuştur.
+
+III. MAHKEME KARARI
+Türkoğlu Asliye Hukuk Mahkemesinin 06.05.2015 tarih ve 2015/900 Esas, 2015/1094 Karar sayılı kararıyla davanın kabulüne, tapu kaydı kapsamında kalan yerin zeminde ayrı ayrı kullanılması nedeniyle fen bilirkişi raporunda (E) ve (E1) harfi ile gösterilen 5.135,30 m2'lik kısmın davacı adına tapuya tesciline karar verilmiştir.
+
+IV. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde Hazine vekili temyiz talebinde bulunmuştur.
+
+B. Bozma Kararı
+Yargıtay (Kapatılan) 16. Hukuk Dairesinin 28.06.2018 tarihli 2016/1324 Esas- 2018/4390 Karar sayılı kararıyla; “ Davanın 4721 sayılı TMK’nın 713/1inci maddesi uyarınca açılan tescil davası olduğunu, bu nitelikteki davaların, aynı Kanun'un 713/3 üncü maddesi uyarınca yasal hasım konumunda olan Hazine ve ilgili Kamu Tüzel Kişiliğine birlikte yöneltilmesinin zorunlu olduğu, bu sebeple davacıya Hazine,Türkoğlu Belediye Başkanlığı ve Kahramanmaraş Büyükşehir Belediye Başkanlığını davaya dahil etmesi için yöntemince süre ve imkan tanınıp taraf teşkilinin sağlanması gerektiği” belirtilerek sair hususlar incelenmeksizin karar bozulmuştur.
+
+C. Mahkemece Bozmaya Uyularak Verilen karar
+Türkoğlu Asliye Hukuk Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; dava konusu taşınmazın öncesinin ... ait iken vefatı ile taşınmazın mirasçılarına kaldığı, davacının mirasçılardan payları oranında taşınmazı satın aldığı, toplam 5.706,72 m2'lik kısmın ( bilirkişi raporlarında belirtilen (E), (E1) ve (E2) harfleri ile gösterilen dağ sınırına kadar olan) uzun yıllar önce imar ve ihya edildiği, davacının eklemeli zilyetlik yoluyla dava tarihine kadar aralıksız olarak yaklaşık 40-45 yıl kullanımını sürdürdüğü, dava konusu edilen bölüm bakımından olağanüstü zamanaşımı ile iktisap şartlarının tamamının gerçekleştiği gerekçesiyle davanın kabulüne,tapu kaydı kapsamında kalan yerin zeminde ayrı ayrı kullanılması nedeniyle (E), (E)1 ve (E2) harfi ile gösterilen 5.706,72 metrekare olarak tashihi ile davacı adına tapuya kayıt ve tesciline karar verilmiştir.
+
+D. Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde davalı Hazine temsilcisi temyiz talebinde bulunmuştur.
+
+E.Temyiz Nedenleri
+Davalı Hazine temsilcisi temyiz dilekçesinde özetle; kabul kararının usul ve yasaya aykırı olduğunu, incelemenin eksik kaldığını, sadece zilyetlik hususunun araştırıldığını, Yargıtay bozma ilamının gereklerinin yerine getirilmediğini, bilirkişi raporlarının yetersiz olduğunu, yasada aranan şartların gerçekleşmediğini, bilirkişi raporuna itirazlarının Mahkemece değerlendirilmediğini belirtilerek ve re'sen görülecek eksiklikler nedeniyle kararın bozulmasını talep etmiştir.
+
+F. Gerekçe
+1.Uyuşmazlık ve Hukuki Nitelendirme
+Dava, kadastro çalışmaları sonucu tespit harici bırakılan taşınmazın tapuya tescili istemine ilişkindir.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 190 ıncı maddesi, 3402 sayılı Kadastro Kanunu'nun 14 ,17 ve 18 inci maddeleri, 4721 sayılı Türk Medeni Kanunu'nun 6 ve 713/1- 6 ıncı maddeleri.
+
+3. Değerlendirme
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına, temyiz olunan kararda belirtilen gerekçelere göre davalı Hazine temsilcisinin sair temyiz itirazları yerinde değildir.
+
+2.Bilindiği üzere; bozma ilamına uyulmakla taraflar yararına usuli kazanılmış hak oluşacağı gibi mahkemeye de bozma ilamı doğrultusunda işlem yapma ve bozma ilamında işaret edilen hususları eksiksiz olarak yerine getirme yükümlülüğü doğar.
+
+3.Ne var ki, Mahkemece verilen ilk kararda fen bilirkişi raporunda (E) ve (E)1 harfi ile gösterilen toplam 5.135,30 m2'lik kısmın kabulüne; (E2) harfi ile gösterilen bölüm yönünden reddine karar verildiği ve ret edilen kısmın davacı tarafından temyize getirilmemesi nedeniyle davalı taraf lehine usuli kazanılmış hak oluştuğu gözetilerek Mahkemece bozma ilamına uyularak yapılan keşif neticesinde düzenlenen 16.11.2020 tarihli fen bilirkişi raporunda (E) ve (E1) harfi ile gösterilen bölümler hakkında kabul kararı verilmesi gerekirken bu husus göz ardı edilerek bozmaya uyulmakla oluşan kazanılmış hakları ihlal edecek şekilde çekişmeli (E), (E1) ve (E2) harfleri ile gösterilen bölümlerin tamamı hakkında kabul kararı verilmesi isabetsiz olduğu gibi dava tescil davası olmasına rağmen Mahkemece, dava tapu kayıt miktarının düzeltilmesi davası gibi kararda fen bilirkişi raporunda (E), (E1) ve (E2) harfi ile gösterilen yerin yüz ölçümünün 5.706,72 metrekare olarak tashihine karar verilmesi de hatalı olmuştur.
+
+V. KARAR
+Açıklanan sebeplerle;
+Davalı Hazine temsilcisinin temyiz itirazlarının değinilen yönlerden kabulü ile; hükmün 6100 sayılı Kanun'un geçici 3 üncü maddesi yollaması ile 1086 sayılı HUMK'un 428 inci maddesi gereğince BOZULMASINA,
+
+1086 sayılı HUMK'un 440/III-1 inci maddesi uyarınca karar düzeltme yolu kapalı olmak üzere,
+
+19.12.2023 tarihinde oy birliği ile karar verildi.
