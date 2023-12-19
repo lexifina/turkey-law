@@ -1,0 +1,16 @@
+Danıştay 5. Daire Başkanlığı 2023/20414 E. , 2023/19551 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/20414
+Karar No : 2023/19551
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+İstanbul İli, ... Cumhuriyet Savcısı olarak görev yapmakta iken, 16/07/2016 tarihinde görevden uzaklaştırılan ve Hâkimler ve Savcılar Yüksek Kurulu Genel Kurulu'nun ... tarih ve ...sayılı kararıyla meslekten çıkarılmasına karar verilen davacı ... vekili Av.... tarafından, müvekkililin meslekten çıkarma kararının kesinleştiği 15/08/2016 - 29/11/2016 tarihleri arasında ödenmeyen parasal haklarının yasal faiziyle birlikte ödenmesi istemiyle yaptığı başvurunun reddine ilişkin Küçükçekmece Cumhuriyet Başsavcılığı'nın 22/09/2022 tarih ve 2022/2716 sayılı işleminin iptali ile bu işlem nedeniyle yoksun kaldığı parasal haklarının yasal faizi ile birlikte tazminine karar verilmesi istemiyle Adalet Bakanlığına karşı açılan davada verilen Bursa 4. İdare ve İstanbul 14. İdare Mahkemelerinin, davanın yetki yönünden reddine dair kararları üzerine gönderilen dosya, usul ekonomisi dikkate alınarak 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 4. fıkrasında; "Özel kanunlardaki hükümler saklı kalmak kaydıyla, hâkim ve savcıların mali ve sosyal haklarına ve sicillerine ilişkin konularla, müfettiş hal kâğıtlarına karşı açacakları ve idare mahkemelerinin görevine giren davalarda yetkili mahkeme, hâkim veya savcının görev yaptığı yerin idari yargı yetkisi yönünden bağlı olduğu bölge idare mahkemesine en yakın bölge idare mahkemesinin bulunduğu yer idare mahkemesidir." hükmü yer almıştır.
+Hakimler ve Savcılar Kurulu Birinci Dairesi tarafından belirlenen ve Hakimler ve Savcılar Kurulunun internet sitesinde yayınlanan listede İstanbul Bölge İdare Mahkemesine en yakın Bölge İdare Mahkemesi olarak İzmir Bölge İdare Mahkemesi gösterilmiştir.
+Ancak, 2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemelerinin Kuruluş ve Görevleri Hakkında Kanun'un 2. maddesi uyarınca, Adalet Bakanlığının 26/09/2014 tarihli Olur'u ile Bursa Bölge İdare Mahkemesinin kurulduğu ve anılan Mahkemenin 01/09/2021 tarihi itibarıyla faaliyete geçtiği dikkate alındığında, meslekten çıkarılmadan önce İstanbul Adliyesinde Cumhuriyet Savcısı olarak görev yapan davacı tarafından, meslekten uzaklaştırıldığı süreye ilişkin parasal haklarının ödenmesi talebiyle yaptığı başvurunun reddine dair işlemin iptali istemiyle açılan davada, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 4. fıkrasında düzenlenen özel yetki kuralı uyarınca uyuşmazlığın görüm ve çözümünde davacının son görev yaptığı İstanbul ilinin idari yargı yetkisi yönünden bağlı olduğu İstanbul Bölge İdare Mahkemesine coğrafi olarak en yakın Bursa Bölge İdare Mahkemesinin bulunduğu yerdeki Bursa İdare Mahkemelerinin yetkili olduğu sonucuna varılmıştır.
+
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Bursa 4. İdare Mahkemesine gönderilmesine, kararın İstanbul 14. İdare Mahkemesine ve taraflara bildirilmesine, 19/12/2023 tarihinde oybirliğiyle karar verildi.
