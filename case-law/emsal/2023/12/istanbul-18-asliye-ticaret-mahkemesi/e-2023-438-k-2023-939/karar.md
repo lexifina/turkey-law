@@ -1,0 +1,32 @@
+T.C.
+İSTANBUL
+18. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/438 Esas
+KARAR NO : 2023/939
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 05/07/2023
+KARAR TARİHİ : 20/12/2023
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkili şirket tarafından işletilen köprü ve otoyoldan, davalıya ait, dava dilekçesi ve delil listesi ekinde sunulan listede belirtilen ... plakalı araç ile gerçekleştirilen ihlalli geçişler nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı para cezasının tahsili amacıyla .... İcra Müdürlüğü 2021/... E. Sayılı dosyasından başlatılan icra takibinden gönderilen ödeme emrinin davalıya tebliğ edildiğini, borçlunun“ .. Benim böyle bir borcum yoktur...” ifadeleri ile müvekkili şirkete borcu olmadığını öne sürmek suretiyle borcun tamamına itiraz ettiğini, itiraz konusu alacak hakkında takibin devamı amacıyla işbu davanın ikame edildiğini, işbu davaya konu ihlalli geçişe/geçişlere ilişkin geçişe ait geçiş ücreti ve ceza tutarı Torba Kanun’un yürürlük tarihinden önce tahsil edilmediğinden uyuşmazlık konusuna ilişkin tutarların 4 katı üzerinden takibe konu edildiğini beyanla yapılacak yargılama neticesinde davalının ... İcra Müdürlüğü 2021/... E. sayılı dosyasına yaptığı itirazının iptali ile alacağın yasal faizi ve diğer tüm ferileri ile birlikte tahsili için takibin devamına ve borçlu aleyhine yüzde yirmiden az olmamak üzere icra inkâr tazminatına hükmedilmesine ve yargılama giderlerinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekiline usulüne uygun tebligat yapılmasına rağmen dosyaya cevap dilekçesi sunmadığı görülmüştür.
+...ne, ... Vergi Dairesi'ne ve ... 'ne yazılan müzekkerelere yanıt verildiği, cevabi yazıların dosyamız arasına kazandırıldığı görülmüştür.
+DELİLLERİN DEĞERLENDİRİLMESİ VE HUKUKİ GEREKÇE:
+Dava; davacının işletmesinde bulunan köprü ve otoyollardan, davalıya ait araç ile gerçekleştirilen ihlalli geçiş nedeniyle talep edilen alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
+Mahkememizce görev hususunun araştırılması için vergi dairesine ve ticaret sicil müdürlüğüne müzekkereler yazılmış, vergi dairesinden gelen yazı cevabında davalının terk mükellef olduğunun tespit edildiği bildirilmiş, mahkememizce uyap sisteminden yapılan sorgulamada da kişinin dava dilekçesine ek yapılan bilgi belgelerdeki ihlalli geçiş tarihleri öncesinde işi terk kaydının bulunduğu görülmüştür. Yine dosyamız arasına gönderilen ... yazı cevabında da davalının gerçek kişi ticari işletme kaydı, ortağı olduğu kollektif, komandit ve limited şirket kaydı bulunmadığı gibi tek pay sahibi olduğu anonim şirket kaydının da bulunmadığının bildirildiği görülmüştür. Ayrıca dosya arasında mevcut araç tescil özet raporunda da aracın kullanım şeklinin hususi olduğu görülmüştür.
+Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığı tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Somut olayda davalıya ait aracın ruhsatında kamyonet olduğunun belirtilmesi tek başına işleminin tüketici işlemi olmadığını göstermez. Davacıya ait otoyolu kullanan davalının ticari veya mesleki amaçla hareket etmemesi gerekir. Dava konusu aracın ruhsatında kullanım amacı yük nakli-hususi yazmaktadır. Aracın, davacı tarafından ticari veya mesleki amaçla kullanıldığına dair dosyada bir delil bulunmamaktadır.(Bkz. Yargıtay 13. Hukuk Dairesinin 05/10/2015 tarih, 2015/31448 E, 2015/28506 K. Sayılı ilamı) Buna göre, davacının tüketici olduğunun kabulü gerekir. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz.( İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi' nin 20/02/202 tarih 2019/1951 Esas, 2020/470 Karar sayılı kararı) Buna göre mahkememiz uyuşmazlık konusuna bakmakta görevli olmayıp görevli mahkeme Tüketici Mahkemesi'dir. Açıklanan nedenlerle davanın usulden reddine dair aşağıdaki şekilde hüküm kurulmuştur. (Benzer mahiyette İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi 2022/490 E., 2022/2826 K. Sayılı 15/11/2022 tarihli kararı)
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1-Davacı tarafından davalı aleyhine açılan davanın, davaya mahkememizin görevli olmaması nedeniyle dava şartı yokluğundan USULDEN REDDİNE,
+2-Davaya bakmaya İstanbul Tüketici Mahkemesi'nin görevli olması nedeniyle mahkememizin GÖREVSİZLİĞİNE,
+3- Görevsizlik kararı kesinleştiğinde (2 hafta içersinde istinaf edilmediğinde yahut istinaf başvurusu reddedildiği takdirde) ve süresinde (kararın istinaf edilmeyerek kesinleşmesinden yahut istinaf ret kararının tebliğinden itibaren 2 hafta içerisinde) talep edildiğinde dosyanın görevli ve yetkili İSTANBUL TÜKETİCİ MAHKEMESİNE GÖNDERİLMESİNE,
+4-HMK 20.maddesi uyarınca süresi halinde kanun yoluna başvurulmayarak kararın kesinleşmesi halinde kesinleşme tarihinden, kanun yoluna başvurulmuş ise bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde Mahkememize başvurarak dava dosyasının Görevli yada Yetkili Mahkemeye gönderilmesi taraflar tarafından talep edilmediği taktirde Davanın Açılmamış Sayılmasına karar verileceğinin taraflara ihtarına ,
+5-HMK 20.maddesi gereğince kararın kesinleşmesinden itibaren 2 haftalık kesin süre içerisinde dosyanın görevli ve yetkili mahkemeye gönderilmesi için taraflarca başvurulması halinde HMK 331/2.maddesi gereğince yargılama giderlerinin ve HMK 323/1-ğ maddesi gereğince yargılama giderlerinden sayılan vekalet ücretinin yetkili ve görevli mahkeme tarafından hüküm altına alınmasına, belirtilen sürede başvuru yapılmaması halinde talep üzerine yargılama giderlerinin ve vekalet ücretinin mahkememizce hüküm altına alınmasına,
+Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize verilecek dilekçe ile ... Mahkemesine İSTİNAF yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 20/12/2023
+
+Katip ...
+(e-imza)
+
+Hakim ...
+(e-imza)
