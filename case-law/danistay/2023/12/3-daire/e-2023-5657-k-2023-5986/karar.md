@@ -1,0 +1,37 @@
+Danıştay 3. Daire Başkanlığı 2023/5657 E. , 2023/5986 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2023/5657
+Karar No : 2023/5986
+
+TEMYİZ EDEN (DAVALI) : ... Vergi Dairesi Müdürlüğü/...
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : .... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararına yöneltilen istinaf başvurusuna ilişkin ... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı adına, ...'e ait sahte faturaların adi ortaklık şeklinde düzenlenerek komisyon karşılığı satılmasından elde edilen gelirin kayıt ve beyan dışı bırakıldığı yolundaki saptamaları içeren vergi tekniği raporunun done alındığı takdir komisyonu kararlarına dayanılarak 2017 ve 2018 yılı için re'sen salınan üç kat vergi ziyaı cezalı gelir vergisi ile 2017 yılının Temmuz-Eylül, Ekim-Aralık ve 2018 yılının tüm dönemleri için re'sen salınan üç kat vergi ziyaı cezalı geçici verginin kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: ... hakkında tanzim edilen vergi tekniği raporundaki saptamalar, davacı ve raporda belirtilen şahıslar tarafından adi ortaklık şeklinde komisyon karşılığı fatura düzenlendiğini kanıtlamaya yeterli olmadığından yapılan tarhiyatta hukuka uygunluk görülmediği gerekçesiyle dava konusu cezalı vergiler kaldırılmıştır.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusunun, usul ve hukuka uygun olduğu sonucuna varılan Vergi Mahkemesi kararının kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca reddine karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : Davacı adına yapılan tarhiyatta hukuka aykırılık bulunmadığı ileri sürülerek kararın bozulması istenilmektedir.
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Temyize konu Vergi Dava Dairesi kararının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de ilgili Vergi Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 20/12/2023 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X)-KARŞI OY :
+213 sayılı Vergi Usul Kanunu'nun, vergi kanunlarının uygulanması ve ispatı düzenleyen 3. maddesinin (B) bendinde; vergilendirmede, vergiyi doğuran olay ve bu olaya ilişkin muamelelerin gerçek mahiyetinin esas olduğu ve yemin hariç her türlü delille ispatlanabileceği, vergiyi doğuran olayla ilgisi doğal ve açık olmayan tanık anlatımının kanıtlama aracı olarak kullanılamayacağı, iktisadi, ticari ve teknik icaplara uymayan veya olayın özelliğine göre normal ve mutad olmayan bir durumun iddia olunması halinde ispat külfeti bunu iddia eden tarafa ait olduğu kurala bağlanmıştır.
+213 sayılı Kanun'un 30. maddesinin 4. bendinde defter kayıtları ve bunlarla ilgili vesikaların, vergi matrahının doğru ve kesin olarak tesbitine imkan vermeyecek derecede noksan, usulsüz ve karışık olması dolayısıyla ihticaca salih bulunmaması halinde matrahın re'sen takdir edileceği; aynı Kanun'un 134. maddesinde vergi incelemesinden maksadın ödenmesi gereken vergilerin doğruluğunun araştırılması, saptanması ve sağlanması olduğu hükme bağlanmış olup, 193 sayılı Gelir Vergisi Kanunu'nun 2. maddesinde ise gerçek gelirin vergilendirileceği ilkesi benimsenmiştir.
+Davacının, ...'e ait faturaların adi ortaklık şeklinde komisyon karşılığında sahte olarak düzenlenmesinden elde edildiği ileri sürülen gelirin vergilendirilmesi sonucu yapılan tarhiyata karşı açılan davada, öncelikle faturaların sahte olup olmadığı incelenmeli, faturaların sahte olduğu sonucuna varılması halinde ise bu üç kişinin ortak iradeyle hareket edip etmediği diğer bir deyişle davacının adi ortaklıkla bağlantısının incelenmesi gerekmektedir.
+Açıklanan nedenle, temyize konu kararın, ... hakkındaki vergi tekniği raporunda yer alan tespitler kapsamında adı geçen mükellefe ait faturaların adi ortaklık şeklinde sahte olarak düzenlenip düzenlenmediği hususunun öncelikle incelenerek karar verilmesi gerektiği görüşüyle karara katılmıyoruz.
