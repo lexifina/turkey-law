@@ -1,0 +1,32 @@
+12. Ceza Dairesi 2023/4892 E. , 2023/5789 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/341 E., 2022/405 K.
+SUÇ : Trafik güvenliğini tehlikeye sokma
+İNCELEME KONUSU
+KARAR : Mahkûmiyet
+KANUN YARARINA
+BOZMA YOLUNA
+BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'un 5237 sayılı Türk Ceza Kanunu'nun 179 uncu maddesinin üçüncü, ikinci fıkraları, 62 nci maddesinin birin fıkrası ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 251 inci maddesinin üçüncü fıkrasının son bendi gereğince 7 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231 inci maddesinin beşinci fıkrası gereğince hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetime tâbi tutulmasına dair İzmir 9. Asliye Ceza Mahkemesinin 09.11.2021 tarihli ve 2021/802 Esas, 2021/830 Karar sayılı kararının 30.11.2021 tarihinde kesinleşmesini müteakip, sanığın denetim süresi içerisinde 27.02.2022 tarihinde kasıtlı olarak işlediği suçtan mahkûm olduğunun ihbar edilmesi üzerine, hakkındaki hükmün açıklanması ile 5237 sayılı Türk Ceza Kanunu'nun 179 uncu maddesinin üçüncü, ikinci fıkraları ve 62 nci maddesinin birinci fıkrası uyarınca 10 ay hapis cezası ile cezalandırılmasına ilişkin istinaf edilmeden 03.06.2022 tarihinde kesinleşen İzmir 9. Asliye Ceza Mahkemesinin 20.05.2022 tarihli 2022/341 Esas, 2022/405 Karar sayılı kararını kapsayan dosya incelendi.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 02.05.2023 tarihli ve 94660652-105-35-20644-2022 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 05.06.2022 tarihli ve KYB-2023/52872 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 05.06.2023 tarihli ve KYB-2023/52872 sayılı kanun yararına bozma isteminin;
+
+"5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp hükmün açıklanmasına karar verildiğinde, aynı Kanun'un 231/11. maddesi hükmü uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması, ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumu değerlendirerek, cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesi ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesi veya seçenek yaptırımlara çevrilmesine dair cezanın bireyselleştirilmesi hükümlerinin tatbik edilebileceği, bunun dışındaki hususlarda hükmün değiştirilemeyeceği gözetilmeden, denetim süresi içerisinde suç işlediği anlaşılan sanık hakkında hükmün aynen açıklanması ile yetinilmesi gerekirken, yazılı karar verilmesinde isabet görülmemiştir.”
+
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1.Trafik güvenliğini tehlikeye sokmak suçundan sanık ... hakkında 5237 sayılı Türk Ceza Kanunu'nun 179 uncu maddesinin üçüncü fıkrası delaletiyle ikinci fıkrası, 62 nci maddesinin birinci fıkrası ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 251 inci maddesinin üçüncü fıkrasının son bendi gereğince 7 ay 15 gün hapis cezası ile cezalandırılmasına ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231 inci maddesinin beşinci fıkrası gereğince hükmün açıklanmasının geri bırakılmasına dair İzmir 9. Asliye Ceza Mahkemesinin 09.11.2021 tarihli ve 2021/802 Esas, 2021/830 Karar sayılı kararının 30.11.2021 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içerisinde 27.02.2022 tarihinde kasten işlediği suçtan mahkum olduğunun ihbar edilmesi üzerine, İzmir 9.Asliye Ceza Mahkemesinin 20.05.2022 tarihli 2022/341 Esas, 2022/405 Karar sayılı kararı ile hükmün açıklanması suretiyle sanığın 5237 sayılı Kanun'un 179 uncu maddesinin üçüncü fıkrası delaletiyle ikinci fıkrası ve 62 nci maddesinin birinci fıkrası uyarınca 10 ay hapis cezası ile cezalandırılmasına karar verilmiştir.
+2. 5271 sayılı Kanun’un, "Hükmün açıklanması ve hükmün açıklanmasının geri bırakılması" başlıklı 231 inci maddesinin, inceleme konusu ile ilgili olan on birinci fıkrası;
+“... (11) Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir...”Şeklinde düzenlenmiştir.
+3.5271 sayılı Ceza Muhakemesi Kanunu'nun 231 inci maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp hükmün açıklanmasına karar verildiğinde, aynı Kanun'un 231 inci maddesinin onbirinci fıkrası uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması, ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumu değerlendirilerek, cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesi ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesi veya seçenek yaptırımlara çevrilmesine dair cezanın bireyselleştirilmesi hükümlerinin tatbik edilebileceği, bunun dışındaki hususlarda hükmün değiştirilemeyeceği gözetilmeden, denetim süresi içerisinde suç işlediği anlaşılan sanık hakkında hükmün aynen açıklanması ile yetinilmesi gerekirken, bu hususa riayet edilmeyerek önceki cezadan farklı olarak 5271 sayılı Ceza Muhakemesi Kanunu'nun 251 inci maddesinin üçüncü fıkrasının son bendi gereğince basit yargılama usulü uygulanmayarak karar verilmesi, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. İzmir 9.Asliye Ceza Mahkemesinin 20.05.2022 tarihli 2022/341 Esas, 2022/405 Karar sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (b) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.12.2023 tarihinde karar verildi.
