@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/1209 E. , 2023/9017 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 20.01.2023 tarihli ve 2021/2 Esas, 2023/1 Karar sayılı kararı ile rehinle teminat altına alınmış ve ayrıca kambiyo senedine bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda ve sıra gözetilmeksizin hem rehnin paraya çevrilmesi yolu ile hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı yönünde karar verildiği de anlaşılmıştır.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesinin temyiz talebinin reddine dair son kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, 20.12.2023 tarihinde oy birliğiyle karar verildi.
