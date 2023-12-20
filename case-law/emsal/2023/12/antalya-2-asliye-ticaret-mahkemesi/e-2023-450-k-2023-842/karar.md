@@ -1,0 +1,28 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/450 Esas
+KARAR NO : 2023/842
+DAVA : Ticari Şirket (Pay Defteri Kaydına İlişkin)
+DAVA TARİHİ : 04/07/2023
+KARAR TARİHİ : 20/12/2023
+
+Mahkememizde görülmekte bulunan Ticari Şirket (Pay Defteri Kaydına İlişkin) davasının yapılan incelemesinde;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili mahkememize verdiği dava dilekçesinde özetle; müvekkili olan ...'nın aslen ... vatandaşı olduğunu, ... ile evli olduğunu, müvekkilinin vatandaşı olduğu ... ile ülkemiz arasındaki ikili ilişkilerin yakın süreçte artarak ilerlemiş olmasından, ticari ilişkilerin gelişmesi, yeni yatırım imkanlarının doğması, yaşam standartları açısından da ülkemizde çocuklarının daha rahat bir hayat kurabileceği düşüncesiyle ...'de ... iline yerleşerek yatırım yapmak istediklerini, eşi ... ile birlikte potansiyel yatırım fırsatlarını değerlendirerek ve daha önceden tanıdıkları davalı ... ile birlikte ortak bir yatırım yapma kararı aldıklarını, ...'in müvekkilinin eşi ...'ın ...'dan tanıdığı bir iş adamı olduğunu, davalı ile birlikte ...'da .../... ithalatı yapmaya başladıklarını, bu karar doğrultusunda davalılardan ... ... ili ... İlçesi ... Mahallesi ... Ada ... Parselde kayıtlı ... m2 yüz ölçümlü "tarla ve serası" vasıflı taşınmazı satın aldığını, taşınmaz üzerinde kurulu vaziyette ... m2 sera bulunduğunu, bu tesis topraksız tarımla ... üretimine uygun şekilde inşaa edildiğini, söz konusu arsanın atıl durumda bulunduğunu, bakım ve onarım gerektiğini, bu bağlamda ciddi bir yatırım ve sermaye gerektiğini, müvekkilinin eşi ...'ın tanıdığı olan ... vatandaşı ... (davalı ...) ile birlikte hareket ederek %50-%50 paylı bir şirket kurmaya karar verdiklerini, ... Şirketi ünvanlı firmayı kurduklarını, şirketin kuruluşu da Ticaret Sicil gazetesinde ... tarihinde tescil ve ilan edildiğini, bahse konu seranın bakım ve onarım, yatırım, sermaye işlemlerinin müvekkili ve davalı ... tarafından yürütüldüğünü, bu dönemde yüksek miktarda kâr edilmesinden dolayı 2. Etap sera yapımına başlandığını, davalılardan ... (...) başkaca yatırımlar yaparak Türk vatandaşlığına hak kazandığını, Türk vatandaşı olduktan sonra davalı ... (...)'ın tavır ve davranışları değiştiğini, müvekkilini baskılamaya başladığını, şirketteki hisselerinin %40'ını kendisine %10'unu davalı ...'e devretmesini sağladığını, hisse devri karşılığında davacı müvekkiline tek bir kuruş dahi ödemediğini, ... ünvanlı firmanın şuan halihazırdaki değeri takriben ... USD civarında olduğunu, Davanın kabulü ile müvekkilinin ... Şirketi'nde bulunan %50 oranındaki ... TL nominal tutarlı ... adet hissesinin ... TL/... pay'ının ...'a ve ... TL/... pay'ının ...'e devrine ilişkin Antalya ... Noterliğinin ... tarih ve ... sayıl ile onaylı, ... tarihli Ticaret Sicil Gazetesinde yayınlanan pay devrine ilişkin işlemin iptaline ve müvekkili adına tesciline karar verilmesini, ... Şirketi'nde mevcut davalı ...'ın ... payının ve davalı ...'in ... payının devrinin önlenmesi için tedbir kararı verilmesini, ... ili ... İlçesi ... Mahallesi ... Ada ... Parselde kayıtlı ... m2 yüz ölçümlü taşınmazın tapu kaydına tedbir konulmasını veya 3. Kişilere devredilemeyeceği yönünde beyanlar hanesine şerh konulmasına karar verilmesini, şirketin varlığını ve pay değerini koruyabilmesi davalı ...'ın yönetim hakkının ve temsil yetkilerinin kaldırılarak şirkete tedbiren yönetim kayyımı atanmasına karar verilmesini kabul edilmediği takdirde davalı ...'ın yönetim hakkının ve temsil yetkilerinin olağan yönetim sınırları dışında kalan işler yönünden sınırlandırılmasını bazı işlemler yönünden bir kayyım ile birlikte imzaya yetkili kılınmasını ve yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davacı vekilinin ... tarihli dilekçesi ile; davalıya karşı açılan davadan feragat ettiklerini belirterek davanın reddine karar verilmesini talep ettiği, vekilin vekaletnamesinde buna ilişkin özel yetkisinin olduğu görülmüştür.
+Davadan feragat HMK'nın 307 vd. maddelerinde düzenlenmiştir. Yasada yer alan ilgili düzenlemelerde feragat ve kabul beyanının dilekçeyle veya yargılama sırasında sözlü olarak yapılabileceği, feragatın ve kabulün hüküm kesinleşinceye kadar her zaman yapılabileceği, feragat ve kabulün kesin hüküm gibi hukuki sonuç doğuracağı belirtilmiştir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; davacının davadan feragat ettiği anlaşıldığından feragatin yargılamaya tek yönlü olarak son veren ve kesin bir hükmün sonuçlarını doğuran taraf işlemi olması nedeniyle davanın feragat nedeniyle reddine karar vermek gerektiği sonuç ve kanaatine varılarak aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M : Neden ve kanıtları yukarıda açıklandığı üzere,
+1-Davanın feragat nedeniyle REDDİNE,
+2-Harçlar Kanunu'nun 22. maddesi ve Harçlar Tarifesi gereğince alınması gerekli maktu red harcının 1/3'ü olan ...-TL harcın peşin olarak alınan ...-TL harçtan mahsubu ile fazla alınan ...-TL harcın karar kesinleştiğinde talep halinde davacıya İADESİNE,
+3-Davacı tarafından yapılan yargılama giderlerinin kendisi üzerinde bırakılmasına, arta kalanın karar kesinleştiğinde ve talep halinde İADESİNE,
+4-Davalı ... kendisini vekil ile temsil ettirdiğinden feragat ön incelemeden evvel yapıldığından karar tarihinde yürürlükte bulunan AAÜT'ye göre belirlenen ...-TL maktu vekalet ücretinin davacıdan alınarak davalı ...'a verilmesine,
+Dair; tarafların yokluğunda dosya üzerinden yapılan inceleme sonucunda, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde Antalya Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere karar verildi. 20/12/2023
+
+Katip ...
+(E-İmzalıdır)
+
+Hakim ...
+(E-İmzalıdır)
