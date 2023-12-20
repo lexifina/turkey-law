@@ -1,0 +1,34 @@
+2. Ceza Dairesi 2023/19141 E. , 2023/9543 K.
+
+"İçtihat Metni"K A N U N Y A R A R I N A
+B O Z M A
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/112 E., 2017/46 K.
+SUÇ : Hırsızlık
+İNCELEME KONUSU
+KARAR : Mahkûmiyet
+KANUN YARARINA
+BOZMA YOLUNA
+BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet
+Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 02.06.2023 tarihli ve KYB-2023/52468 sayılı kanun yararına bozma isteminin;
+"02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı Kanun’un 253. maddesinin 6. fıkrasında yer alan, "Resmî mercilere beyan edilmiş olup da soruşturma dosyasında yer alan adreste bulunmama veya yurt dışında olma ya da başka bir nedenle mağdura, suçtan zarar görene, şüpheliye veya bunların kanunî temsilcisine ulaşılamaması halinde, uzlaştırma yoluna gidilmeksizin soruşturma sonuçlandırılır." şeklindeki,
+Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 7/12. maddesinde yer alan, "Resmî mercilere beyan edilmiş olup da soruşturma veya kovuşturma dosyasında yer alan adreste bulunmama veya yurt dışında olma ya da başka bir nedenle mağdura, suçtan zarar görene, şüpheliye, sanığa veya kanunî temsilcisine ulaşılamaması hâlinde soruşturma veya kovuşturma konusu suçla ilgili uzlaştırma yoluna gidilmez." şeklindeki,
+Aynı Yönetmeliğin 29/7. maddesinde yer alan, "Uzlaşma teklifinde bulunmak için çağrı; telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle de yapılabilir. Ancak, bu çağrı uzlaşma teklifi anlamına gelmez." şeklindeki,
+Anılan Yönetmeliğin 29/6. maddesinde yer alan, "uzlaştırmacının uzlaşma teklifinde bulunacağı şüpheli, sanık, katılan, mağdur veya suçtan zarar gören ya da kanunî temsilcilerine iletişim araçlarıyla ulaşılamaması hâlinde açıklamalı uzlaşma teklifi büro aracılığıyla yapılır." şeklindeki,
+Bahsi geçen Yönetmeliğin 29/5. maddesinde yer alan, "Uzlaştırmacı, uzlaşma teklifini büro aracılığıyla açıklamalı tebligat, istinabe veya Ses ve Görüntü Bilişim Sistemi (SEGBİS) yoluyla da yapabilir." şeklindeki,
+7201 sayılı Tebligat Kanunu'nun 10/1. maddesinde yer alan, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır." şeklindeki,
+Aynı Kanun'un 21/1-2. maddesinde yer alan, "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır. Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." şeklindeki düzenlemeler hep birlikte değerlendirildiğinde;
+Kendisine uzlaştırma işlemlerini gerçekleştirmek üzere dosya tevdi edilen uzlaştırmacının öncelikle uzlaştırma teklifi yapılacak ilgililere telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle uzlaştırma teklifi yapmak üzere çağrı yapması, şayet belirtilen şekilde çağrı yapılamaz ise bu defa uzlaştırmacının ilgili savcılık nezdinde kurulmuş uzlaştırma bürosundan uzlaşma teklifi yapılmasını talep etmesi gerektiği, böyle bir taleple karşılaşan büronun da muhatabına ulaşamaması durumunda öncelikle muhatabın bilinen son adresine tebliğ yapması, tebligatın iade gelmesi durumunda bu defa muhatabın mernis adresinin tespitini yaparak, mernis adresi ile bilinen en son adresin aynı olduğunun anlaşılması halinde 7201 sayılı Kanun'un 21/2. maddesi gereğince işlem yapılması, mernis adresinin farklı bir adres olduğunun anlaşılması durumunda ise mernis adresine aynı Kanun'un 10/1. maddesi gereğince tebligat yapılması gerektiği,
+Somut olayda, uzlaştırmacı tarafından "uzlaştırma teklif formunun müştekiye 7201 sayılı Tebligat Kanunu'nun 21/1. Maddesi gereğince tebliğ edilmiş olup yasal süresi içerisinde herhangi bir dönüş yapılmaması sebebiyle sanığa uzlaşma teklifinde bulunulmadığı uzlaştırma sağlanamadığı" şeklinde rapor düzenlenmiş ise de; uzlaştırma bürosu tarafından müştekinin mernis adresinin tespiti yapıldığına ilişkin bir belge olmaksızın müştekinin "Bağcılar Mahallesi 1166. Sokak No:7/A İç Kapı No:20 Bağlar DİYARBAKIR " adresine doğrudan anılan Kanun'un 21/2. maddesi gereğince yapılan tebliğin usulsüz olduğu, bu nedenle uzlaşma sağlanamadığı şeklinde düzenlenen raporun usulünce tanzim edilmediği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir.” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1. 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca kanun yararına bozma yoluna, istinaf veya temyiz incelemesinden geçmeden kesinleşen hüküm ve kararlar aleyhine gidilebilir.
+2. Karar duruşmasında Diyarbakır E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan ve hükmün yasa yolu bildiriminde 5271 sayılı Kanun'un 263. maddesine göre “bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı istinaf edebileceği" belirtilmeyen kararın sanığın duruşmada beyan ettiği adresine 28.04.2017 tarihinde annesine tebliğ edildiği ancak UYAP’tan yapılan incelemede sanığın tebligatın yapıldığı 28.04.2017 tarihinde Diyarbakır E Tipi Kapalı Ceza İnfaz Kurumunda olduğunun anlaşılması karşısında yapılan tebligatın usûlsüz olduğu ve inceleme konusu hükmün kesinleşmediği anlaşılmıştır.
+3. Henüz kesinleşmediği belirlenen inceleme konusu hükmün, 5271 sayılı Kanun’un 272 vd. maddeleri uyarınca istinaf yoluna tabi olduğu, olağanüstü kanun yolu olan kanun yararına bozma talebine konu edilemeyeceği belirlenmekle, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma istemi doğrultusunda düzenlediği Tebliğnamedeki düşünce yerinde görülmediğinden 5271 sayılı Kanun’un 309. maddesindeki koşulları taşımayan KANUN YARARINA BOZMA İSTEMİNİN REDDİNE, dava dosyasının, Mahkemesine sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2023 tarihinde oy birliğiyle karar verildi.
