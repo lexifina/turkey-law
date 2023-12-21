@@ -1,0 +1,29 @@
+4. Ceza Dairesi 2021/18924 E. , 2023/26220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/113 E., 2016/251 K.
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı, yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemenin yukarıda tarih ve sayısı belirtilen incelemeye konu kararı ile sanık hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, 62 nci ve 52 nci maddeleri uyarınca 6080 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteğinin, kararın usul ve yasaya aykırı olduğuna ve re'sen tespit edilecek sebeplerle hükmün bozulmasına yönelik olduğu belirlenmiştir.
+O yer Cumhuriyet savcısının temyiz isteğinin, suçun kamu görevlisine karşı işlenmediğine, usul ve yasaya aykırı olan hükmün bozulmasına yönelik olduğu belirlenmiştir.
+
+III. OLAY VE OLGULAR
+Sanığın, vekalet ilişkisinden kaynaklanan borcuna ilişkin avukat olan katılanla telefonda konuşurken hakaret ettiği Mahkemece kabul edilmiştir.
+IV.GEREKÇE
+Katılan beyanı, CD çözüm tutanağı ve tüm dosya kapsamı birlikte değerlendirildiğinde; Mahkemenin kabulünde bozma sebepleri dışındaki nedenler yerinde görülmemiştir.
+1. Sanığın avukat olan katılanla arasındaki vekalet ilişkisinden kaynaklı tartıştığı ve hakaret ettiğinin kabul edilmesi karşısında, avukatın vekalet alacağının şahsi hakka ilişkin olduğu, eylemin kamu görevlisine hakaret suçunu oluşturmayacağı gözetilmeden 5237 sayılı Kanun'un üçüncü fıkrasının (a) bendine göre hüküm kurulması,
+2. (1) nolu bozma sebebine göre, yöntemince uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun belirlenmesinin gerekmesi,
+3. 17.10.2019 gün ve 7188 sayılı Kanun’un 24 üncü maddesiyle değişik 5271 sayılı Kanun’un 251 inci maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun’a 7188 sayılı Kanunla eklenen geçici 5 inci maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 sayılı kararıyla “basit yargılama usulü” yönünden Anayasa’nın 38 inci maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 sayılı Kanun’un 251 inci maddesinin birinci fıkrası kapsamına giren suç yönünden; Anayasa’nın 38 inci maddesi ile 5237 sayılı Kanun’un 7 nci ve 5271 sayılı Kanun’un 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+4. 6545 sayılı Kanun'un 81 inci maddesi ile değişik 5275 sayılı Kanun'un 106 ncı maddesinin üçüncü fıkrası uyarınca, adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verilebilecek olması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde para cezasının ödenmemesi halinde kalan cezanın hapse çevrilmesine karar verilmesi,
+Nedenleriyle kararda hukuka aykırılık bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkeme kararına yönelik sanığın ve O yer Cumhuriyet savcısının temyiz istekleri yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+21.12.2023 tarihinde karar verildi.
