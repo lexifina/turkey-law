@@ -1,0 +1,42 @@
+Danıştay 10. Daire Başkanlığı 2021/479 E. , 2023/8734 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2021/479
+Karar No : 2023/8734
+
+KARARIN DÜZELTİLMESİNİ
+İSTEYEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Valiliği
+
+İSTEMİN_KONUSU : ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının bozulmasına dair Danıştay Onuncu Dairesinin 18/06/2020 tarih ve E:2019/2848, K:2020/2143 sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanunu'nun Geçici 8. maddesi uyarınca uygulanmasına devam edilen 3622 sayılı Kanun ile değişik 54. maddesi uyarınca düzeltilmesi istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, Tunceli ili, Ovacık ilçesi, ... köyünde ikamet etmekte iken meydana gelen terör olayları nedeniyle köyünden göç etmek zorunda kaldığından bahisle uğranıldığı ileri sürülen zararın 5233 sayılı Kanun kapsamında tazmini talebiyle yapılan başvurunun kısmen reddine ilişkin Tunceli Valiliği 1 No'lu Zarar Tespit Komisyonunun ... tarih ve ... sayılı işleminin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi kararıyla, uyuşmazlıkta, davalı idarece ... İdare Mahkemesi kararı doğrultusunda işlem tesis edildiği, bu kapsamda köyün boş kaldığı sürenin, 1994 - 2001 yılları arası (7 yıl) olarak tespit edildiği, keşifte tespit edilen malvarlığının (tapularla karşılaştırılarak) dikkate alındığı, ayrıca idarece İçişleri Bakanlığı standartizasyon tablosunda belirtilen değer aralıkları içerisinde kalmak kaydıyla il tarım verileri de gözetilerek objektif birim fiyatlar üzerinden tarımsal zarar hesabının yapıldığı görüldüğünden, dava konusu işlemin hukuka uygun olduğu sonucuna varıldığı, öte yandan, davacının, taşınmazları üzerinde münavebe sistemi ile tarım yaptığını tespit edilmemesi nedeniyle, birim fiyatları belirlenirken münavebe sisteminin göz önüne alınmadan hesaplama yapılmasında da hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir.
+Daire kararının özeti: Danıştay Onuncu Dairesince, öncelikle köyün boşalıp/boşaltılıp, boşalmadığı/boşaltılmadığının tespit edilmesi ve köy boşsa, köyün boş kaldığı sürelerin resmi belgelerle desteklenerek somut olarak belirlenmesi gerektiği, Ovacık Kaymakamlığı İlçe Özel İdare Müdürlüğü'nün ... tarih ve ... sayılı yazısı ile köy ve mezralarında 1994 yılına kadar öğretmenlerin görev yaptığı, bu tarihten sonra öğrencilerin Yatılı İlköğretim Bölge Okullarına yerleştirildiği, köyde bir sağlık çalışanının görevlendirilmediğinin belirtildiği, yazı ekinde yer alan tabloda ise köyün 1985 yılında 352, 1990 yılında 472, 2000 yılında 95 nüfusa sahip olduğu, 1985 ve 1990 yıllarında köyde muhtarın olduğunun belirtildiği, Ovacık İlçe Seçim Kurulu Başkanlığının Tunceli İl Özel İdaresine hitaben yazdığı ... tarih ve ... sayılı yazıda, Ovacık ilçesine bağlı tüm köylerde 1994 yılında yerel ve genel seçimlerin yapıldığının belirtildiği, dava konusu Aşağıtorunoba köyünde seçim yapılmadığına ilişkin bir bilginin yer almadığı, Ovacık İlçe Seçim Kurulu Başkanlığının ... tarih ve ... sayılı yazısı ekindeki listeye göre köydeki seçmen sayısının 37 kişi olduğu, köyün 1997 yılı nüfusunun 54, 2000 yılı nüfusunun ise 95 kişi olduğunun belirtildiği, Ovacık Kaymakamlığı Asayiş ve Kozmik Büro Şefliğinin ... 2009 tarih ve ... sayılı yazısında, Ovacık ilçesine bağlı tüm köy ve mezralarda 1987-2004 yılları arası ve sonrasında herhangi bir yasaklama kararı alınmadığı, yerleşim birimlerinin güvenlik kaygıları nedeniyle boşalması hakkında idarece yapılan bir tespitin olmadığı, boşalan ... , ... , ... , ... , ... , ... köylerine dönüşlerin olduğu, idare tarafından dönüşlere izin verildiği, tüm köylerin yerleşime açık olduğu, yerleşime kapanan köy olmadığının bildirildiği, İçişleri Bakanlığı'nın boşalan/boşaltılan köylere ilişkin listesinde de ... köyünün kısmen boşalan köyler arasında olduğu, ... Jandarma Karakol Komutanlığı ve köy muhtarı tarafından düzenlenen 18/03/2015 tarihli tutanakta, köyün terör sebebiyle İdare veya halk tarafından boşaltılıp boşaltılmadığı hakkında bilgi belgenin olmadığı, köy muhtarı ... tarafından, 1993 yılı Ekim ayında köyün boşaltılarak şu an ikamet ettikleri ... köyü Sağlık mezrasına 9 hane olarak yerleştikleri, halen de bu adreste bulunduklarının belirtildiği, davacının zarar gördüğüne ilişkin Komutanlık kaydının olmadığının bildirildiğinin tespit edildiği, buna karşın Mahkeme kararında, İçişleri Bakanlığı'nın ... tarih ve ... sayılı yazısı ile Tunceli İl Özel İdaresi Genel Sekreterliği'nin ... tarih ve ... sayılı yazısı ekinde yer alan ve Tunceli ili genelinde terör olayları nedeniyle boşalan yerleşim birimlerini gösteren listelerde ... köyünün terör veya terörle mücadele nedeniyle tamamen boşaldığı/boşaltıldığının belirtildiğinin görüldüğü, Danıştay Onuncu Dairesinin E:2019/2905 sayılı dosyasında, ... tarafından, ... köyünde ikamet etmekte iken yaşanan terör olayları nedeniyle köyden göç ettiği ve uğradığını ileri sürdüğü zararların 5233 sayılı Kanun kapsamında tazmini istemiyle yapılan başvuru sonucunda, başvurunun müracaatçının dosyasının eşi ... 'ın dosyasıyla birleştiği, mükerrer ve birden fazla başvuru yapıldığı gerekçesi ile reddine karar verildiği, davacı tarafından anılan ret işleminin iptali için dava açıldığı, görülmekte olan davada da dava konusu Tunceli Valiliği 1 No'lu Zarar Tespit Komisyonu Başkanlığı'nın ... tarih ve ... sayılı işlemi ile 8.381,16 TL ödenmesine karar verildiği, davacı tarafından bu miktarın kabul edilmemesi üzerine işlemin iptali için dava açıldığı, her iki başvuruda da, idare tarafından köyün boşalmadığı hususunun ileri sürülmediği, E: ... sayılı dosyada köyün boşalmamasından başka nedenlerle ret kararı verildiği, bu dosyada da mal varlığına ulaşamama nedeniyle zararın tazminine karar verildiği, Danıştay Onuncu Dairesinin E:2019/2905 sayılı dosyasında idare tarafından, köyün boşalmadığı iddiasının ileri sürülmesine rağmen, Komisyon kararları ile zararın tazminine karar verilmesinin nedeninin anlaşılamadığı, dosyada, Tunceli ili, Ovacık ilçesi, ... köyünün terör olayları veya terörle mücadeleden kaynaklanan faaliyetler nedeniyle tamamen boşalıp/boşaltılıp boşalmadığı/boşaltılmadığı hususunda çelişkili bilgiler mevcut olduğu, Tunceli ili, Ovacık ilçesi, ... köyünün terör olayları veya terörle mücadeleden kaynaklanan faaliyetler nedeniyle tamamen boşalıp/boşaltılıp boşalmadığı/boşaltılmadığı hususundaki çelişkinin giderilerek, köyün tamamen boşalan/boşaltılan yerleşim yerlerinden olup olmadığı, boşaltılmadığının tespiti halinde köyde yaşayanların tamamının korucu ve korucu ailesi olup olmadığı ve davacının ya da yakınlarının terör olayı sonucu münferit olarak doğrudan zarar görüp görmediği hususunun araştırılarak bir karar verilmesi gerekirken eksik incelemeye dayalı olarak verilen kararda hukuki isabet görülmediği gerekçesiyle ... İdare Mahkemesi kararının bozulmasına karar verilmiştir.
+
+KARAR DÜZELTME
+TALEP_EDENİN_İDDİALARI : Davacı tarafından, köyün tamamen boşaltıldığının idarenin bilgisi dahilinde olduğu ileri sürülerek Daire kararının düzeltilmesi istenilmektedir.
+
+KARŞI_TARAFIN_SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Karar düzeltme isteminin kabulü ile Dairemizce verilen bozma kararı kaldırılarak, İdare Mahkemesi kararının onanmasına karar verilmesi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+Kararın düzeltilmesi dilekçesinde ileri sürülen nedenler, 2577 sayılı Kanun'un Geçici 8. maddesi uyarınca uygulanmasına devam edilen 3622 sayılı Kanun ile değişik 54. maddesi hükmüne uygun bulunduğundan, karar düzeltme istemlerinin kabulü ile Danıştay Onuncu Dairesinin 18/06/2020 tarih ve E:2019/2848, K:2020/2143 sayılı kararı kaldırılarak davacının temyiz istemi yeniden incelendi:
+
+HUKUKİ DEĞERLENDİRME :
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin REDDİNE,
+2. Davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:... , K: ... sayılı temyize konu kararının ONANMASINA, 21/12/2023 tarihinde oy birliğiyle kesin olarak karar verildi.
