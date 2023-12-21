@@ -1,0 +1,37 @@
+T.C.
+İSTANBUL
+ASLİYE 2.TİCARET MAHKEMESİ
+
+DOSYA NO : 2023/749
+KARAR NO : 2023/979
+
+DAVA : İTİRAZIN İPTALİ (Haksız Fiilden Kaynaklanan Rücu)
+DAVA TARİHİ : 14/11/2023
+KARAR TARİHİ : 21/12/2023
+
+Yukarıda açık kimliği yazılı taraflar arasında görülen İTİRAZIN İPTALİ davasının mahkememizde yapılan yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA;
+Davacı vekili dava dilekçesinde özetle; Müvekkil Şirket nezdinde, "..." adresinde bulunan konut, ... tarihleri arasında ... numaralı ... Sigortası ile ...'in sigortalı olduğunu, dava dışı sigortalı tarafından davalı şirketin üreticisi olduğu çamaşır makinesine ait elektrik fişinin kısa devre/ark yaparak kablo izolelerini eriterek tutuşması sonucu sigortalı konutta alevli yangın hadisesi meydana geldiğini, ilgili hasar nedeniyle müvekkili şirkete yapılan müracaat sonucu açılan hasar dosyası ile 5684 sayılı Kanun’un 22. maddesi uyarınca bağımsız ve uzman eksper tarafından hasarın niteliğinin ve miktarının tespiti için yaptırılan ekspertiz incelemelerine istinaden hazırlanan rapora dayanarak toplam 2.644,40-TL hasar tazminatı müvekkili şirket tarafından, poliçe kapsamında, ilgili hasar dosyası üzerinden dava dışı sigortalıya ödendiğini, 6102 sayılı Türk Ticaret Kanunu’nun 1472. Maddesi gereğince sigortalılarının haklarına halef olduklarını, davalının, üreticisi olduğu çamaşır makinesinin elektrik fişinin kısa devre/ark yapmasından kaynaklı gizli ayıp mahiyetindeki arıza yönünden ağır kusurlu olduğunu, hasar bedelinin rücuen tahsili için ... 19. İcra Dairesinin ... sayılı dosyasında icra takibi başlatıldığını, borca itiraz edildiğini, arabuluculuk görüşmelerinde anlaşma sağlanamadığını belirterek itirazın iptaline ve davalının en az %20 icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP:
+Davalı vekili cevap dilekçesinde özetle; Davaya bakmaya tüketici mahkemelerinin görevli olduğunu, arabuluculuğa başvurulmadan dava açıldığını, müvekkiline husumet yöneltilemeyeceğini belirterek davanın reddini istemiştir.
+DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME:
+Dava; sigortacının dava dışı sigortalısına aralarındaki kasko sigorta poliçesi gereğince ödediği hasar bedelinin 6102 Sayılı TTK'nın 1472.maddesi uyarınca sorumlulardan rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 1/1. maddesi uyarınca mahkemelerin görevi kanunla düzenlenir ve göreve ilişkin kurallar kamu düzenine ilişkindir. Bu nedenle yargılamanın her aşamasında re'sen dikkate alınması zorunludur.
+Bir davanın Ticaret Mahkemelerinde görülebilmesi için açılan davanın mutlak veya nispi ticari davalardan olması gerekmektedir. Mutlak ticari davalar 6102 sayılı TTK'nun 4. Maddesi uyarınca TTK'nda düzenlenmiş olan bütün hususlardan doğan davalar ile TTK'nun 4. Maddesinde belirtilen özel kanunlardaki davalardır.
+Türk Ticaret Kanununun 4. maddesinde, tarafların tacir olup olmadığına bakılmaksızın Türk Ticaret Kanunundan doğan hukuk davalar ticari dava sayılmıştır. Huzurdaki dava anılan maddede belirtile; Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde, 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde, Fikrî mülkiyet hukukuna dair mevzuatta, borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde, bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde yer alan mutlak ticari dava değildir.
+Nispi ticari davalar ise TTK.nun 5.maddesinde düzenlenmiş olup, her iki tarafın tacir olduğu ve dava konusu uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olduğu davalardır.
+Türk Ticaret Kanununun "Halefiyet" başlıklı 1472. maddesinde "Sigortacı, sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçer. Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder. Sorumlulara karşı bir dava veya takip başlatılmışsa, sigortacı, mahkemenin veya diğer tarafın onayı gerekmeksizin, halefiyet kuralı uyarınca, sigortalısına yaptığı ödemeyi ispat ederek, dava veya takibi kaldığı yerden devam ettirebilir." hükmü karşısında davacının dava dışı sigortalısının dava haklarına halefiyet yoluyla sahip olduğu açıktır. Davada onun sahip olduğu tüm haklara halefiyet gereği davacı da sahiptir. Diğer bir anlatımla somut olaya ilişkin dava, dava dışı sigortalı tarafından davalı aleyhine açılmış olsa idi nasıl aradaki ilişkinin ticari iş olup olmadığını araştırmak gerektiğini söyleyebiliyorsak, halefiyet prensibi gereği de aynı şeyi düşünmek zorunludur. Değişen tek şey davacının taraf sıfatındadır. Bu da halefiyet prensibi gereği davada davacıya aktif husumet ehliyeti tanımaktadır. Bu husus Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 22.03.1944 tarihli 37 Esas ve 9 Karar sayılı ilamında "sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak, sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır. Bu nedenle dava mutlak bir ticari dava değildir.
+Sonuç olarak, dava dışı sigortalı ...'in tacir olmadığı, söz konusu poliçe ile konutundaki risklerin teminat altına alındığı, hasara sebep olan çamaşır makinesinin üreticisine karşı dava açıldığı anlaşıldığından dava dışı sigortalı, davalı beyaz eşya üreticisine konutu için satın aldığı çamaşır makinesinin ayıplı olduğu iddiasıyla dava açmış olsa idi bu dava, söz konusu makine satın alma işlemi tüketici işlemi niteliğinde olduğundan davanın Tüketici Mahkemelerinde görülmesi gerekeceğinden görevsizlik kararı vermek gerekmiş olup aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Yukarıda açıklanan gerekçelerle;
+Mahkememizin GÖREVSİZLİĞİNE,
+Açılan davanın göreve ilişkin dava şartı yokluğu nedeniyle HMK.114/1-c ve 115/2 maddeleri gereğince davanın usulden REDDİNE,
+6100 sayılı HMK.nun 20 maddesi uyarınca kararın kesinleşmesinden sonra iki haftalık süre içerisinde talep edilmesi halinde dosyanın görevli İSTANBUL NÖBETÇİ TÜKETİCİ MAHKEMESİNE GÖNDERİLMESİNE,
+İki haftalık süre içinde dosyanın gönderilmesi için talepte bulunulmaması halinde davanın açılmamış sayılmasına karar verileceğinin İHTARINA,
+6100 sayılı HMK.nun 331.maddesi gereğince harç, vekalet ücreti ve yargılama giderlerin görevli mahkemece, davaya bir başka mahkemede devam edilmemesi ve davanın açılmamış sayılmasına karar verilmesi halinde ise yargılama giderlerinin mahkememiz dava dosyası üzerinden KARARA BAĞLANMASINA,
+Varsa artan gider avansının dosyasına AKTARILMASINA,
+Dair, dosya üzerinde yapılan inceleme sonunda, HMK.nun 345.maddesi gereğince, gerekçeli kararın taraflara tebliğinden itibaren 2 hafta içinde İstanbul Bölge Adliye Mahkemesi ilgili hukuk dairesinde İstinaf kanun yolu açık olmak üzere karar verildi.21/12/2023
+
+KATİP
+
+HAKİM
