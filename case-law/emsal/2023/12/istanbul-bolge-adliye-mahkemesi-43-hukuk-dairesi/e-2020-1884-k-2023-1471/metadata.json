@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "esas_no": "2020/1884",
+  "karar_no": "2023/1471",
+  "decision_date": "2023-12-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=990659000",
+  "source_id": "990659000",
+  "source_sha256": "acf730b550f0bacda24c78927bdb37a64908c3e7c4be720a10b64ca95c63c1b8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:990659000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
