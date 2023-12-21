@@ -1,0 +1,30 @@
+10. Ceza Dairesi 2022/13726 E. , 2023/11514 K.
+
+"İçtihat Metni" TUTUKLU
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+HÜKÜM : Hükümlerin düzeltilerek istinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Cumhuriyet savcısı (Alev aleyhine), sanık ... ve müdafii
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+
+A. Kayseri 4. Ağır Ceza Mahkemesinin, 25.01.2022 tarihli ve 2021/292 Esas, 2022/30 Karar sayılı kararı ile sanıkların uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü ve dördüncü fıkraları, 43 üncü maddesinin birinci ve ikinci fıkraları, 62 nci maddesinin birinci fıkrası, 52 nci maddesinin birinci, ikinci ve dördüncü fıkraları, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları uyarınca sanık ...'ın 14 yıl 7 ay hapis ve 29.160,00 TL adli para cezası; sanık ...'in 15 yıl 7 ay 15 gün hapis ve 31.240,00 TL adli para cezası ile cezalandırılmalarına ve hak yoksunluklarına; sanık ... hakkında ayrıca aynı Kanun'un 58 inci maddesinin altıncı fıkrası gereğince tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+
+B. Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 16.05.2022 tarihli ve 2022/488 Esas, 2022/984 Karar sayılı kararı ile sanıklar hakkında İlk Derece Mahkemesince kurulan ve sanık ... bakımından re'sen de istinafa tabi olan hükümlere yönelik sanıklar ve müdafilerinin istinaf başvurularına ilişkin olarak 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (g) bendi uyarınca duruşma açılmaksızın yapılan inceleme neticesinde aynı Kanun’un 280 inci maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanık ...'ın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Kanun’un 188 inci maddesinin üçüncü fıkrası, dördüncü fıkrasının (a) bendi, 62 nci maddesi, 62 nci maddesinin birinci fıkrası, 52 nci maddesinin birinci, ikinci ve dördüncü fıkraları, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları ve 58 inci maddesinin altıncı fıkrası uyarınca 12 yıl 6 ay hapis ve 25.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluğuna ve sanık hakkında tekerrür hükümlerinin uygulanmasına; sanık ...'in ise 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraatine karar verilmiştir.
+
+II. GEREKÇE
+
+5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi gereğince Bölge Adliye Mahkemesince "İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine" karar verilebileceği düzenlenmiş olup, sanık ... hakkında 5237 sayılı Kanun'un 43 üncü maddesinin uygulanmasına esas alınan ikinci eylem, Bölge Adliye Mahkemesince İlk Derece Mahkemesinin kabul ettiği maddi vakı'a kabul edilmeksizin dosyadaki tutanaklar ve beyanlar yönünden delil değerlendirilmesi yapılarak sabit
+görülmeyerek, İlk Derece Mahkemesi hükmünden, 5237 sayılı Kanun'un 43 üncü maddesinin uygulanmasına ilişkin kısım çıkartılıp; sanık ... hakkında ise birinci ve ikinci eylemlerde maddi vakıa değiştirilmemiş ise de, delil değerlendirilmesi yapılarak beraat kararı verilip; her iki sanık yönünden mahkûmiyet hükümleri düzeltilerek istinaf başvurularının esastan reddine karar verilmiş ise de; 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (c) bendine göre Bölge Adliye Mahkemelerince ancak "Başka bir araştırmaya ihtiyaç duyulmadan cezayı kaldıran veya cezada indirim yapılmasını gerektiren şahsî sebeplere ya da şahsî cezasızlık sebeplerine bağlı olarak daha az ceza verilmesini veya ceza verilmesine yer olmadığına karar verilmesini gerektiren hallerde, hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine," duruşma açılmaksızın karar verilebileceğinden, sanıklar hakkında şahsi nedenlere bağlı indirim sebebi veya şahsi cezasızlık sebebi olmayan Ercan yönünden "5237 sayılı Kanun'un 43 üncü maddesi uyarınca zincirleme suç hükümlerinin uygulanmaması" ve Alev yönünden "beraat kararı verilmesi" hususlarında karar verilebilmesi için, 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (g) bendi uyarınca duruşma açılarak, delil değerlendirilmesi yapıldıktan sonra takdir hakkı kullanılmak suretiyle hüküm kurulması gerektiği gözetilmeyerek, duruşma açılmadan istinaf başvurularının düzeltilerek esastan reddine karar verilmesi, 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrasının (h) bendi kapsamında hukuka kesin aykırılık hâli olarak saptanmıştır.
+
+III. KARAR
+
+Başkaca yönleri incelenmeyen Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 16.05.2022 tarihli ve 2022/488 Esas, 2022/984 Karar sayılı kararının, gerekçe bölümünde açıklanan nedenlerle, 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca takdîren Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+21.12.2023 tarihinde karar verildi.
