@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2021/19788 E. , 2023/9648 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1229 E., 2018/1469 K.
+KATILANLAR : ..., ...
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun reddi, istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : İade, bozma
+
+I.Mala Zarar Verme Suçundan Kurulan Hükümler Yönünden
+Sanık hakkında mala zarar verme suçundan verilen ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 272/3-a maddesine göre istinaf yoluna başvurulamayacak olan kesin nitelikteki 2.000,00 TL adli para cezaları ile ilgili olarak Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesinin istinaf isteminin reddine dair kararına karşı aynı Kanun’un 279/1-b maddesi uyarınca itiraz kanun yoluna başvurulabileceği anlaşılmakla sanığın mala zarar verme suçu ile ilgili kanun yolu başvurusu itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın Tebliğnameye uygun olarak, incelenmeksizin mahalline İADESİNE,
+II. Hırsızlık Suçundan Kurulan Hükümler Yönünden
+5237 sayılı Türk Ceza Kanunu’nun 142. maddesinde 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçların gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanığa zorunlu müdafi atanması ve savunmasının müdafii huzurunda alınması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 5271 sayılı Kanun'un 302/2. maddesi gereği isteme uygun olarak BOZULMASINA, dava dosyasının aynı Kanun'un 304/2-a maddesi uyarınca Çaldıran Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.12.2023 tarihinde oy birliğiyle karar verildi.
