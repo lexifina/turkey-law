@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2023/1758",
+  "karar_no": "2023/1751",
+  "decision_date": "2023-12-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=974460700",
+  "source_id": "974460700",
+  "source_sha256": "8f097724801e1d7f1c1c8f0902e0ee0c4df777d3b5c0bce9cfd1282667264d96",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:974460700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
