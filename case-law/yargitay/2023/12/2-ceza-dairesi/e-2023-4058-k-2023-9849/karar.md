@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/4058 E. , 2023/9849 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/321 E., 2016/45 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanığın yokluğunda verilen kararın tebliği için adı geçenin bilinen en son adresi esas alınarak 7201 sayılı Tebligat Kanunu’nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi hâlinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres, bilinen en son adres olarak kabul edilerek, Tebligat Kanunu’nun 21/2. maddesine göre bu adrese tebliğ yapılması gerekirken, bilinen en son adresine aynı Kanun'un 21/1. maddesine göre normal tebligat çıkarılmadan, MERNİS adresine aynı Kanun'un 21/2. maddesine göre tebligat yapılmasının usûlsüz olduğunun anlaşılması karşısında; gerekçeli kararın sanığa usûlüne uygun şekilde ( en son bilinen adresine kararın tebliği, bu adrese tebliğ yapılamaması hâlinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilmesi, tebliğ belgesi ile birlikte verilmesi hâlinde temyiz dilekçesinin eklenmesi ve katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan suçtan zarar gören kurum İçişleri Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, suçtan zarar gören kuruma kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı Kanun'un 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle suçtan zarar gören kurumun sanık hakkında açılan davadan usûlüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müşteki kuruma hükmün tebliğinin gerektiği gözetilerek, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen kuruma tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde suçtan zarar gören kuruma tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.12.2023 tarihinde oy birliğiyle karar verildi.
