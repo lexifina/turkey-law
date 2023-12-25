@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2022/32931 E. , 2023/11335 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/65 E., 2021/634 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesi'nin 14.04.2021 tarihli, 2020/65 Esas, 2021/634 ... Kararının sanık müdafii tarafından vekalet ücreti talebi ile sınırlı olarak temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+Dosya kapsamı itibarıyla; Balıkesir 3. Ağır Ceza Mahkemesince 14.11.2019 tarih ve 2019/350 Esas, 2019/414 ... kararı ile sanık hakkında aynı fiil nedeniyle silahlı terör örgütüne üye olma suçundan kesinleşmiş mahkumiyet hükmünün bulunduğu ve hukuki kesintinin gerçekleşmediği gerekçesiyle 5271 ... Ceza Muhakemesi Kanunu’nun (5271 ... Kanun) 223 üncü maddesinin yedinci fıkrası uyarınca davanın reddi kararı verildiği, kararın sanık ve müdafinin yüzüne karşı karar tarihinde tefhim edilmesine rağmen istinaf edilmeyerek 22.11.2019 tarihinde kesinleştiği, sanık müdafii tarafından 29.11.2019 tarihinde "gerekçeli karardaki maddi hatanın düzeltilmesi talebi" başlıklı dilekçe ile sanık lehine vekalet ücreti tayin edilmesi bakımından hükmün düzeltilmesinin talep edildiği anlaşılmakla; vekalet ücretinin hükmün eki niteliğinde olması, sanık müdafiinin vekalet ücretine yönelik talebinin niteliği itibarıyla tavzih talebine konu edilemeyecek taleplerden olması ve söz konusu talebin incelenebilmesi için yasal süresi içinde istinaf yasa yoluna başvurulması lüzumunun bulunması karşısında, yasal istinaf başvuru süresinin içinde istinaf kanun yoluna başvurulmaması neticesinde hükmün kesinleşmesinden sonra, Balıkesir 3. Ağır Ceza Mahkemesince verilen 03.12.2019 tarihli tavzih talebinin reddine dair ek kararın ve bu karara yönelik istinaf incelemesi sonucunda Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 14.04.2021 tarihli ve 2020/65 Esas, 2021/634 Karar ... istinaf başvurusunun esastan reddi kararının yok hükmünde olduğu, 5271 ... Kanunu'un 286 ncı maddesinin birinci fıkrası uyarınca bölge adliye mahkemesi ceza dairelerinin bozma dışında kalan hükümlerinin temyiz edilebileceği nazara alınarak, anılan taleple ilgili olarak temyiz incelemesine yer olmadığına, dava dosyasının, Tebliğnameye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+25.12.2023 tarihinde karar verildi.
