@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2021/25456 E. , 2023/11522 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/117 E., 2020/148 K.
+SUÇ : 1632 Sayılı Kanuna Aykırılık
+KARAR : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Muradiye Asliye Ceza Mahkemesinin, 30.09.2020 tarihli ve 2020/117 Esas, 2020/148 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+(Kapatılan) 5. Piyade Eğitim Tugay Komutanlığı Askerî Mahkemesinin, 23.09.2013 tarihli ve 2013/1228 Esas, 2013/473 Karar sayılı kararı ile; sanığın 05.06.2013 tarihinde işlediği arkadaşının bir şeyini çalmak suçundan, 1632 sayılı Askeri Ceza Kanunu'nun (1632 sayılı Kanun) 132 nci maddesi ve 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 62 nci maddesi uyarınca 5 ... hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 231 inci maddesinin beşinci fıkrası uyarınca sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8 inci fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına karar verildiği, söz konusu kararın yasal süresi içerisinde taraflarca itiraz edilmemek suretiyle 11.10.2013 tarihinde kesinleştiği;
+
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararının 11.10.2013 tarihinde kesinleşmesinin ardından 5 yıllık denetim süresi içerisinde 30.03.2017 tarihinde büyük ve küçükbaş hayvan hırsızlığı suçunu işlediğinin Batman 3. Asliye Ceza Mahkemesinin, 29.05.2018 tarihli ve 2017/167 Esas, 2018/319 Karar sayılı kararı ile ihbar edilmesi üzerine Muradiye Asliye Ceza Mahkemesinin, 30.09.2020 tarihli ve 2020/117 Esas, 2020/148 Karar sayılı kararı ile sanık hakkında
+açıklanması geri bırakılan (Kapatılan) 5. Piyade Eğitim Tugay Komutanlığı Askerî Mahkemesinin, 23.09.2013 tarihli ve 2013/1228 Esas, 2013/473 Karar sayılı kararının açıklanarak sanığın mahkumiyetine karar verildiği;
+
+5320 sayılı Ceza Mahkemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8 inci maddesinin birinci fıkrası "Bölge adliye mahkemelerinin 26.09.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un (5235 sayılı Kanun) geçici 2 nci maddesi uyarınca Resmî Gazete'de ilan edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ile 326 ncı maddeleri uygulanır. (Ek cümle: 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un (6723 sayılı Kanun) 33 üncü maddesi) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklinde düzenlendiği, buna göre Bölge Adliye Mahkemelerinin faaliyete başlama tarihi olan 20.07.2016 tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1412 sayılı Kanun'un 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddelerinin uygulanacağı, 20.07.2016 tarihinden sonra verilen kararlar hakkında ise 5271 sayılı Kanun hükümlerinin uygulanacağı, ayrıca 5271 sayılı Kanun'un 231 inci maddesinin 5 inci fıkrasının son cümlesindeki "Hükmün açıklanmasının geri bırakılması, kurulan hükmün sanık hakkında bir hukukî sonuç doğurmamasını ifade eder" hükmüne göre, hükmün ancak açıklandıktan sonra hukuki sonuç doğuracağı dikkate alındığında;
+
+Dosyanın daha önceden sanık yönünden Yargıtay incelemesinden geçmediği, 6723 sayılı Kanun’un 33 üncü maddesi ile değiştirilen 5320 sayılı Kanun'un 8 inci maddesinin birinci fıkrasının uygulanma koşullarının bulunmadığı, temyize konu hükmün Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra açıklanması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, temyiz dilekçesi istinaf talebi mahiyetinde kabul edilerek, gereği mahallince değerlendirilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 25.12.2023 tarihinde karar verildi.
