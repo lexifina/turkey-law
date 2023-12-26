@@ -1,0 +1,43 @@
+4. Ceza Dairesi 2021/19665 E. , 2023/26329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/324 E., 2016/73 K.
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkûmiyet, hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : Karar verilmesine yer olmadığı, onama
+
+Sanık ... hakkında hakaret suçundan, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231 inci maddesinin beşinci fıkrası uyarınca verilen hükmün açıklanmasının geri bırakılması kararının, aynı Kanun'un 231 inci maddesinin onikinci fıkrası gereği itiraz yoluna tabi olduğu anlaşılmıştır.
+Sanık ... hakkında görevi yaptırmamak için direnme, sanık ... hakkında görevi yaptırmamak için direnme ve hakaret suçlarından kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkemenin kararı ile;
+1. Sanık ... hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, 43 üncü maddesi, 62 nci maddesi uyarınca 1 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca da hükmün açıklanmasının geri bırakılmasına karar verilmiştir.
+2. Sanıklar ... ve ... hakkında görevi yaptırmamak için direnme suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 265 inci maddesinin birinci fıkrası,43 üncü maddesi, 62 nci maddesi uyarınca 2 yıl 6 ay hapis cezası ile, sanık ... hakkında hakaret suçundan 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi, 43 üncü maddesi, 62 nci maddesi uyarınca 1 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına, hapis cezasının kanuni sonucu olarak 5237 sayılı Kanun'un 53 üncü maddesindeki hak yoksunluklarının uygulanmasına ayrıca aynı Kanun'un 58 inci maddesi gereğince sanık ... hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanıkların temyiz istemlerinin özetle; atılı suçları işlemedikleri asıl amaçlarının olayı yatıştırmak olduğu, sosyal ekonomik durum araştırılması yapılmadan para cezası verildiği, suçlar işlediklerine dair delil olmadığı bu nedenlerle ve resen tespit edilecek sebeplerle hükümlerin bozulmasına yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Sanıkların olay günü polis memurlarına hakaret ettikleri ve direndiklerinden bahisle cezalandırılmaları talebi ile açılan kamu davasında Yerel Mahkemece; sanıkların soruşturma ve kovuşturma aşamasındaki savunmaları, katılanların yakınması, olay anını gösterir CD görüntüleri, olayın meydana geliş şekli ve tüm dosya kapsamı bir bütün olarak değerlendirilerek sanıkların savunmalarına itibar edilmemiş ve mahkumiyetlerine karar verilmiştir.
+IV. GEREKÇE
+A. Sanık ... Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+Hükmün açıklanmasının geri bırakılması kararlarının; Yargıtay Ceza Genel Kurulu'nun, 03.02.2009 tarihli ve 2008/11-250 Esas, 2009/13 Karar sayılı kararı ile 5271 sayılı Kanun’un 231 inci maddesinin onikinci fıkrası gereği itiraz yoluna tabi olup, temyizlerinin mümkün olmadığı, aynı Kanun’un 264 üncü maddesinin birinci fıkrasında yer verilen; “Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz.” şeklindeki düzenleme dikkate alınarak kanun yolu incelemesinin itiraz merciince yapılması gerektiği anlaşılmıştır.
+B. Sanık ... Hakkında Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+Tüm dosya kapsamı, katılanların ve şikâyetçilerin değişmeyen ve birbirleri ile çelişmeyen istikrarlı anlatımları, bu anlatımları destekler olay tutanağı ve tüm dosya kapsamı karşısında suçun sübuta erdiğinin kabulü ile sanığın mahkumiyeti yönündeki Mahkemenin inanç ve takdirinde hukuka aykırılık bulunmadığı, mahkemenin teşdit gerekçesinin yerinde olduğu anlaşılmakla sanığın temyiz istemleri yerinde görülmemiştir.
+Sanığa yükletilen görevi yaptırmamak için direnme eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Görevi yaptırmamak için direnme eylemini birden fazla kişiyle birlikte işleyen sanık hakkında 5237 sayılı Kanun'un 265 inci maddesinin üçüncü fıkrası uygulanmamış ise de aleyhe temyiz olmadığından bozma yapılamayacağı anlaşılmakla, sair yönlerden yapılan incelemede hukuka aykırılık görülmemiştir.
+C. Sanık ... Hakkında Hakaret ve Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hükümler Yönünden
+1. Tüm dosya kapsamı, katılanların ve şikayetçilerin değişmeyen ve birbirleri ile çelişmeyen istikrarlı anlatımları, bu anlatımları destekler olay tutanağı ve tüm dosya kapsamı karşısında suçların sübuta erdiğinin kabulü ile sanığın mahkumiyeti yönündeki Mahkemenin inanç ve takdirinde hukuka aykırılık bulunmadığı, mahkemenin teşdit gerekçesinin yerinde olduğu anlaşılmakla sanığın temyiz istemleri yerinde görülmemiştir.
+Sanığa yükletilen görevi yaptırmamak için direnme ve hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Sanığın hakaret eylemini polis merkezinin girişinde gerçekleştirmiş olması nedeniyle hakaret suçunun aleni olarak işlemiş olduğu gözetilmeyerek 5237 sayılı Kanun'un 125 inci maddesinin dördüncü fıkrası ve görevi yaptırmamak için direnme eylemini birden fazla kişiyle birlikte işlediği anlaşılan sanık hakkında 5237 sayılı Kanun'un 265 inci maddesinin üçüncü fıkrası uygulanmamış ise de, aleyhe temyiz olmadığından bu hususta bozma yapılamayacağı belirlenmiştir.
+2. Yargıtay tarafından düzeltilmesi mümkün görülen, tekerrüre esas alınan geçmiş mahkûmiyet hükmünün kesin nitelikte adli para cezasına ilişkin olması nedeni ile tekerrüre esas alınamayacağının gözetilmemesi dışında bir hukuka aykırılık görülmemiştir.
+V. KARAR
+A. Sanık ... Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (A) bendinde açıklanan nedenle sanığın kanun yolu başvurusu itiraz merciince incelenmek üzere esası incelenmeyen dava dosyasının, Tebliğname’ye uygun olarak, oy birliğiyle Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+B.Sanık ... Hakkında Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (B) bendinde açıklanan nedenlerle Yerel Mahkemenin kararında sanık ... tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+C. Sanık ... Hakkında Hakaret ve Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hükümler Yönünden
+Gerekçe bölümünün (C) bendinde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKÜMLERİN, 1412 sayılı Kanun’un 321 inci maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesi gereği hüküm fıkrasından "Tekerrüre hükümlerinin uygulanmasına ilişkin." paragrafın çıkarılması suretiyle HÜKMÜN, Tebliğname’ye aykırı olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+26.12.2023 tarihinde karar verildi.
