@@ -1,0 +1,54 @@
+Danıştay 8. Daire Başkanlığı 2020/4984 E. , 2023/7808 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2020/4984
+Karar No : 2023/7808
+
+TEMYİZ EDEN (DAVALI) :... Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. ...
+
+DİĞER DAVALI : ... Kaymakamlığı
+
+KARŞI TARAF (DAVACI) : ... Odası Başkanlığı
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, Tosmur Belediyesince Tosmur Belediyesi Servis Araçları Hizmet Yönetmeliği hükümlerine aykırı olarak ... adına ... plakalı servis aracının tescil edildiğinden bahisle söz konusu servis aracının tescil kaydının iptali istemiyle 21.07.2017 tarihinde yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı Antalya Büyükşehir Belediye Başkanlığı Ulaşım Planlama ve Raylı Sistem Dairesi Başkanlığı işleminin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; ... adına kayıtlı ... plakalı servis aracının kullanılmasında çalışma izin belgesinin bulunup bulunmadığı, ... Mahallesinde istenilen ikamet şartını gösterir bilgi belgenin Mahkemece yapılan ara kararına rağmen dosyaya sunulamadığı görüldüğünden, çalışma izin belgesi bulunmadığı gibi mülga ... Belediye Meclisi tarafından kabul edilen yönetmelik hükümlerinin yerine getirilmediğinin görüldüğü, öte yandan 6360 sayılı Kanun ile toplu taşıma ile ilgili sorumluluk alanı Antalya İl sınırları olan davalı idare tarafından kabul edilen ve anılan yönetmelik hükümleri uyarınca taşıma yetki belgesinin de bulunmadığı anlaşıldığından, tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu, ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, husumetin Alanya Belediye Başkanlığı ile Alanya Kaymakamlığına yöneltilmesi gerektiği, ilgili yönetmeliğin çalışma izin belgesine yönelik hükümler içerdiği, plaka tescili için bir hüküm 5 yıllık ikamet şartı bulunmadığı, dayanak il trafik komisyonu kararında da tescil için ikamet şartının aranmadığı, temyize konu kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından, savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyize konu Bölge İdare Mahkemesi kararının belirtilen gerekçe ile onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Davacı tarafından, Tosmur Belediyesince Tosmur Belediyesi Servis Araçları Hizmet Yönetmeliği hükümlerine aykırı olarak ... adına ... plakalı servis aracının tescil edildiğinden bahisle, söz konusu servis aracının tescil kaydının iptali istemiyle 21.07.2017 tarihinde Antalya Büyükşehir Belediye Başkanlığı'na başvurulmuştur.
+Söz konusu başvurunun incelenmesi neticesinde, iptali istenilen plaka tescil kaydı öncesi ve sonrası süreç açıklanarak, ... sayılı plakanın tahdit kapsamında olduğundan plakanın tescil kaydının iptal edilemeyeceğinden bahisle davacının başvurusu Antalya Büyükşehir Belediye Başkanlığı Ulaşım Planlama ve Raylı Sistem Dairesi Başkanlığının ... tarih ve ... sayılı işlemi ile reddedildiği, bunun üzerine anılan işlemin iptali istemiyle bakılan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+5216 sayılı Büyükşehir Belediyesi Kanununun 7. maddesinin (f) fıkrasında; "Büyükşehir ulaşım ana planını yapmak veya yaptırmak ve uygulamak; ulaşım ve toplu taşıma hizmetlerini plânlamak ve koordinasyonu sağlamak; kara, deniz, su ve demiryolu üzerinde işletilen her türlü servis ve toplu taşıma araçları ile taksi sayılarını, bilet ücret ve tarifelerini, zaman ve güzergâhlarını belirlemek; durak yerleri ile karayolu, yol, cadde, sokak, meydan ve benzeri yerler üzerinde araç park yerlerini tespit etmek ve işletmek, işlettirmek veya kiraya vermek; kanunların belediyelere verdiği trafik düzenlemesinin gerektirdiği bütün işleri yürütmek" büyükşehir belediyesinin görevleri arasında sayılmış, anılan Yasanın 9. Maddesinde; “Büyükşehir içindeki kara, deniz, su, göl ve demiryolu üzerinde her türlü taşımacılık hizmetlerinin koordinasyon içinde yürütülmesi amacıyla, büyükşehir belediye başkanı ya da görevlendirdiği kişinin başkanlığında, yönetmelikle belirlenecek kamu kurum ve kuruluşları ile, ... Federasyonunun görevlendireceği ilgili odanın temsilcisinin katılacağı Ulaşım Koordinasyon Merkezi kurulur. İlçe belediye başkanları kendi belediyesini ilgilendiren konuların görüşülmesinde koordinasyon merkezlerine üye olarak katılırlar. Ulaşım Koordinasyon Merkezi toplantılarına ayrıca gündemdeki konularla ilgili üye olarak belirlenmeyen ulaşım sektörü ile ilgili kamu kurumu niteliğindeki meslek kuruluşlarından ihtisas meslek odalarının temsilcileri de davet edilerek görüşleri alınır.
+Bu Kanun ile büyükşehir belediyesine verilen trafik hizmetlerini plânlama, koordinasyon ve güzergâh belirlemesi ile taksi, dolmuş ve servis araçlarının durak ve araç park yerleri ile sayısının tespitine ilişkin yetkiler ile büyükşehir sınırları dahilinde il trafik komisyonunun yetkileri ulaşım koordinasyon merkezi tarafından kullanılır. Ulaşım koordinasyon merkezi kararları, büyükşehir belediye başkanının onayı ile yürürlüğe girer. Ulaşım koordinasyon merkezi tarafından toplu taşıma ile ilgili alınan kararlar, belediyeler ve bütün kamu kurum ve kuruluşlarıyla ilgililer için bağlayıcıdır. Koordinasyon merkezinin çalışma esas ve usulleri ile bu kurullara katılacak kamu kurum ve kuruluş temsilcileri, İçişleri Bakanlığı tarafından çıkarılacak yönetmelikle belirlenir. Büyükşehir belediyelerine bu Kanun ile verilen görev ve yetkilerin uygulanmasında, 13.10.1983 tarihli ve 2918 sayılı Karayolları Trafik Kanununun bu Kanuna aykırı hükümleri uygulanmaz.” kuralına yer verilmiştir.
+15.06.2006 tarih ve 26199 sayılı Resmi Gazete'de yayımlanan Büyükşehir Belediyeleri Koordinasyon Merkezleri Yönetmeliğinin "Ulaşım Koordinasyon Merkezi" başlıklı üçüncü kısmının “Görev ve yetkileri” kenar başlıklı 18. maddesinde “(1) UKOME, büyükşehir içindeki kara, deniz, göl, nehir, kanal ve demiryolu üzerinde her türlü taşımacılık hizmetlerinin koordinasyon içinde yürütülmesini sağlamak üzere; ulaşım, trafik ve toplu taşıma konularında üst düzeyde yönlendirici karar alma, uygulama, uygulatma ve ilgili mevzuattaki usulüne göre gereken tesisleri kurma, kurdurma ve işletme hak ve yetkilerine haizdir. Bu amaçla; a) Büyükşehir belediyesinin sınırları içinde, mevzuatla yetkili kılındığı durumlarda mahalli ihtiyaç ve şartlara göre trafik düzeni ve güvenliğini sağlamak amacıyla gerekli tedbirleri almakla, … ç) Kara, deniz, göl, nehir, kanal ve demiryolu üzerinde işletilen her türlü servis ve toplu taşıma araçları ile taksi sayılarını, bilet ücret ve tarifelerini, zaman ve güzergâhlarını belirlemek; otobüs, taksi, dolmuş ve servis durak yerleri ile karayolu, yol, cadde, sokak, meydan ve benzeri yerler üzerinde araç park yerlerini tespit etmekle…d) Karayolu taşımacılığına ait mevzuat hükümleri saklı kalmak üzere, trafik düzeni ve güvenliği yönünden belediye sınırları içinde ticari amaçla çalıştırılacak yolcu ve yük taşıtları ile motorsuz taşıtların çalışma şekil ve şartları ile bu taşıtların teknik özelliklerini tespit etmek, çalıştırılabileceği yerler ile güzergâhlarını tespit etmek ve sayılarını belirlemek, bunlara izin ve çalışma ruhsatı vermekle, e) Büyükşehir belediyesinin sınırları içinde, ulaşım, toplu taşıma ve trafik mevzuatının büyükşehir belediyesine verdiği yetki doğrultusunda uygulamaya yönelik yönlendirici karar almak ve görüş oluşturmakla,...” görevli ve yetkilidir kuralı, “Ulaşım Koordinasyon Birimi” kenar başlıklı 21. maddesinde, “(1) UKOME'nin sekreterya hizmetleri, büyükşehir belediye başkanlığı bünyesinde bu amaçla oluşturulacak ulaşım koordinasyon birimi tarafından yürütülür.”; “Görevleri" kenar başlıklı 22. maddesinde ise, “(1) Ulaşım koordinasyon birimi; a) Başkanın emir ve talimatları doğrultusunda gündemi hazırlar ve üyelere duyurur. b) Görüşme tutanaklarını düzenler. c) Alınan kararları yazar, üyelerin imzalarını tamamlatır ve ilgili mercilere gönderir. ç) UKOME toplantılarına üye gönderen kurum ve kuruluşlarla irtibatı sağlar. d) Büyükşehir belediye ve mücavir alan sınırları içinde nazım plana uygun arazi kullanım ve ulaşım planlama çalışmaları doğrultusunda büyükşehir ulaşım planının yapılması için gereken ön çalışmaları yaparak kurula sunar.” hükümlerine yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Yukarıda anılan mevzuat hükümlerinin birlikte değerlendirilmesinden, toplu taşıma araçları ile servis ve taksi sayılarının, bu araçların güzergahları ile bunların çalışma şekil şartlarının belirlenmesi ile plakaların verilmesi/iptal edilmesi konusunda karar verme yetkisinin Ulaşım Koordinasyon Merkezine ait olduğu anlaşılmakta olup, büyükşehir belediye başkanlığı bünyesinde oluşturulan ulaşım koordinasyon biriminin ya da daire başkanlığının bu konuda işlem tesis etme yetkisinin bulunmadığı açıktır.
+Bu durumda, davacı tarafından, Tosmur Belediyesince Tosmur Belediyesi Servis Araçları Hizmet Yönetmeliği hükümlerine aykırı olarak ... adına ... plakalı servis aracının tescil edildiğinden bahisle söz konusu servis aracının tescil kaydının iptali istemiyle 21.07.2017 tarihinde yapılan başvurunun, davalı belediye Ulaşım Koordinasyon Merkezi Kurulu tarafından değerlendirilerek istem hakkında karar verilmesi gerekirken, bu konuda yetkisi bulunmayan davalı belediye Ulaşım Planlama ve Raylı Sistem Dairesi Başkanlığı tarafından tesis edilen dava konusu işlemde yetki yönünden hukuka uyarlık bulunmamaktadır.
+Bu itibarla, sonucu itibarıyla hukuka uygun olan temyize konu Bölge İdare Mahkemesi kararının belirtilen gerekçe ile onanması gerekmektedir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle,
+1. Temyiz isteminin reddine,
+2. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, posta gideri avansından artan tutarın Mahkeme tarafından iadesine,
+4. 2577 sayılı Kanunun 50. maddesi uyarınca onama kararının taraflara tebliğini ve bir örneğinin de belirtilen Bölge İdare Mahkemesine gönderilmesini teminen dosyanın İdare Mahkemesine gönderilmesine,
+5. Kesin olarak, 26/12/2023 tarihinde oybirliği ile karar verildi.
