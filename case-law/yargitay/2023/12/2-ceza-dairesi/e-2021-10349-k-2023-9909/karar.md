@@ -1,0 +1,21 @@
+2. Ceza Dairesi 2021/10349 E. , 2023/9909 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/672 E., 2016/258 K.
+SUÇLAR : Kamu malına zarar verme, trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre mahkemenin kabul ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+I-Sanık hakkında kamu malına zarar verme suçundan kurulan hüküm yönünden temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA,
+II-Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan kurulan hükme yönelik temyiz itirazlarına gelince:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1.Anayasa Mahkemesinin, 02.08.2022 tarihli ve 31911 sayılı Resmî Gâzete'de yayımlanan 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile; 5271 sayılı Kanun'a 17.10.2019 tarihli ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer ... "... kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "... Seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu 5237 sayılı Türk Ceza Kanunu'nun 179/3-2. maddesinde tanımlanan suçun seri muhakeme usûlüne tabi olması karşısında, sanık hakkında 5271 sayılı Kanun'un 250. maddesinde düzenlenen seri muhakeme usûlünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığına tevdi edilmesinde zorunluluk bulunması,
+2. Sanık hakkında trafik güvenliğini tehlikeye sokma suçu yönünden, 24.10.2019 tarihli Resmî Gâzete'de yayımlanarak yürürlüğe giren 17.10.2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile düzenlenen 5271 sayılı Kanun'un 251. maddesindeki "Basit Yargılama Usulü"nün uygulanmasıyla ilgili olarak, 7188 sayılı Kanun’un 31. maddesiyle 5271 sayılı Kanun'un eklenen geçici 5/1-d maddesi ile "01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" şeklinde sınırlama getirilmiş ise de; Hükümden sonra, 19.08.2020 tarihli ve 31218 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 25.06.2020 tarihli ve 2020/16 Esas, 2020/33 Karar sayılı iptal kararı ile yukarıda anılan geçici madde 5/1-d'de yer ... "Kovuşturma evresine geçilmiş" ibaresinin, bilahare 16.03.2021 tarihli ve 31425 sayılı Resmî Gâzete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı iptal kararı ile de yukarıda anılan geçici madde 5/1-d’de yer ... “Hükme bağlanmış” ibaresinin aynı bentte yer ..., “Basit yargılama usulü” yönünden Anayasa’nın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir. 5271 sayılı Kanun'un 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olması nedeniyle, temyize konu ve aynı Kanun'un 251/1. maddesi kapsamına giren, 5237 sayılı Kanun'un 179/3-2. maddesindeki suç yönünden, aynı Kanun’un 7. ve 5271 sayılı Kanun'un 251. maddeleri uyarınca yeniden değerlendirilme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 26.12.2023 tarihinde oy birliğiyle karar verildi.
