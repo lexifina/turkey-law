@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2023/8233 E. , 2023/9348 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+DAVALILAR : ...,...
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı banka tarafından aleyhine başlatılan ipoteğe dayalı ilamlı takipte borçlu şirketin, kıymet takdir raporlarının usulsüz tebliği ve sair şikayetler ile ihalelerin feshini talep ettiği, mahkemece; davanın reddine ve aleyhe ihale bedellerinin ayrı ayrı %1’i oranında para cezasına mahkum edilmesine karar verildi, karara karşı borçlu şirket tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince; istinaf başvurusunun esastan reddine karar verildiği, karara karşı borçlu şirket tarafından temyiz yoluna başvurulduysa da Bölge Adliye Mahkemesi tarafından ek karar ile; temyiz talebinin süresinde olmadığı gerekçesiyle reddine karar verildiği, işbu ek karara karşı da borçlu şirket tarafından temyiz talebinde bulunulduğu görülmektedir.
+2.3.2005 tarih ve 5311 sayılı Kanunun 25. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 364/2. maddesine göre, temyiz yoluna başvurma ve incelemesi, Hukuk Muhakemeleri Kanununa göre yapılır. 6100 Sayılı HMK’nın 361/1. maddesi uyarınca ise, Bölge Adliye Mahkemesi kararına karşı, kararın tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabilir.
+İcra ve İflas Kanununun 18. maddesi gereğince icra mahkemesine arz edilen hususlar ivedi işlerden sayılır. 6100 sayılı HMK’nın 103/1-h maddesi gereğince kanunlarda ivedi olduğu belirtilen veya taraflardan birinin talebi üzerine, mahkemece ivedi görülmesine karar verilen dava ve işler adli tatilde görülecek dava ve işlerdendir. Dolayısıyla bu tür dava ve işlerde; sürenin bitmesi adli tatile rastlarsa, süre, adli tatil içindeki bu son günün tatil saatinde biter; bu sürenin adli tatilin bitiminden itibaren bir hafta daha uzatılmış sayılmasına imkan yoktur.
+Somut olayda, Bölge Adliye Mahkemesi kararı temyiz edene 12.08.2023 tarihinde tebliğ edildiği halde, temyiz dilekçesi belirli süre geçirildikten sonra 04.09.2023 tarihinde verilip kaydettirilmiştir.
+Davacı vekilinin temyiz yoluna başvurusu süresinde olmadığından, 5311 sayılı Kanunla değişik İİK'nın 364/2. maddesi ve 6100 Sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca Bölge Adliye Mahkemesinin ESAS NO : 2023/8233
+
+temyiz talebinin reddi kararı doğru olup, Bölge Adliye Mahkemesi ek kararının onanması gerekmiştir.
+SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi ek kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi ek kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca (ONANMASINA), alınması gereken 269,85 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 27.12.2023 tarihinde oybirliğiyle karar verildi.
+
+...
