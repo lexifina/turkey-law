@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Ceza Dairesi",
+  "chamber_as_listed": "11. Ceza Dairesi",
+  "esas_no": "2023/3070",
+  "karar_no": "2023/11071",
+  "decision_date": "2023-12-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=997633300",
+  "source_id": "997633300",
+  "source_sha256": "644191ebe53429729ebc08e308bc6fc6cbc4e7343718a23ed41431fbf93a9936",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:997633300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
