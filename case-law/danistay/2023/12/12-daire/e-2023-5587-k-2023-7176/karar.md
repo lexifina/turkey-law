@@ -1,0 +1,23 @@
+Danıştay 12. Daire Başkanlığı 2023/5587 E. , 2023/7176 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/5587
+Karar No : 2023/7176
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+... vekili Av. ... tarafından Elazığ Valiliğine karşı açılan davada; Elazığ 1. İdare Mahkemesinin 26/07/2023 tarih ve E:2023/575, K:2023/838 sayılı kararı ile Ankara 28. İdare Mahkemesinin 03/08/2023 tarih ve E:2023/554, K:2023/1272 sayılı kararı üzerine çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin birinci fıkrasının (b) bendi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin üçüncü fıkrasında; kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin, ilgilinin görevli bulunduğu yer idare mahkemesi olduğu hükme bağlanmıştır.
+Dosyanın incelenmesinden; Elazığ Eğitim ve Araştırma Hastanesinde ... teknikeri olarak görev yapmakta iken 679 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılmakla birlikte, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 27. İdare Mahkemesinin 22/11/2022 tarih ve E:2021/319, K:2022/1696 sayılı kararı ile iptal edilmesi ve yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi üzerine, göreve iade edilerek açıkta kaldığı döneme ilişkin maaşları ödenen davacının, deprem tazminatı ve Covid-19 ek hizmet ödemelerinin ödenmesi için yaptığı başvurunun zımnen reddine ilişkin işlemin iptali ile açıkta kaldığı dönemde yoksun kaldığı deprem tazminatı ve Covid-19 ek ödemelerinin hak ediş tarihlerinden itibaren yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; kamu görevlisi olan davacının parasal haklarına ilişkin uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca, davacının görev yaptığı yerdeki Elazığ İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; davanın görüm ve çözümünde Elazığ İdare Mahkemesinin yetkili olduğuna, dava dosyasının Elazığ 1. İdare Mahkemesine gönderilmesine, kararın Ankara 28. İdare Mahkemesine ve taraflara bildirilmesine, 27/12/2023 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY:
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İptal ve tam yargı davaları” başlıklı 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde ise; idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Dosyanın incelenmesinden; Elazığ Eğitim ve Araştırma Hastanesinde ... teknikeri olarak görev yapmakta iken 679 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılmakla birlikte, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 27. İdare Mahkemesinin 22/11/2022 tarih ve E:2021/319, K:2022/1696 sayılı kararı ile iptal edilmesi ve yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi üzerine, göreve iade edilerek açıkta kaldığı döneme ilişkin maaşları ödenen davacının, deprem tazminatı ve Covid-19 ek hizmet ödemelerinin ödenmesi için yaptığı başvurunun zımnen reddine ilişkin işlemin iptali ile açıkta kaldığı dönemde yoksun kaldığı deprem tazminatı ve Covid-19 ek ödemelerinin hak ediş tarihlerinden itibaren yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı sonucuna varılan işbu tam yargı davasına ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Ankara İdare Mahkemesi olduğu görüşüyle karara katılmıyoruz.
