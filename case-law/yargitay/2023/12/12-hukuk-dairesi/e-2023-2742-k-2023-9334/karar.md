@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2023/2742 E. , 2023/9334 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Genel haciz yoluyla ilamsız icra takibinde, alacaklının icra mahkemesine başvurusunda, borçlu tarafından açılan menfi tespit davasının kabul edildiğini ancak kesinleşmediğini ileri sürerek borçludan tahsil edilen paranın alacaklıya ödenmesine ilişkin 27.04.2022 tarihli müdürlük kararı ile aynı tarihli hesap numarası bildirilmemesi halinde paranın muhtıranın tebliği tarihinden itibaren yedi gün içinde ödenmiş sayılacağına ilişkin muhtıranın iptalini istediği, İlk Derece Mahkemesince şikayetin reddine, alacaklının istinaf başvurusu üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği anlaşılmıştır.
+Somut olayda, borçlunun talebi üzerine, takip dosyasında tahsil edilen paranın alacaklıya ödenmesine ilişkin müdürlük işlemi yerinde ise de, tahsil edilen para alacaklıya ödenmeden, hesap numarası bildirilmemesi halinde paranın muhtıranın tebliği tarihinden itibaren yedi gün içinde ödenmiş sayılacağına ilişkin muhtırada yasaya uygunluk bulunmamaktadır.
+O halde, İlk Derece Mahkemesince, şikayetin kısmen kabulü ile 27.04.2022 tarihli muhtıranın iptaline karar verilmesi gerekirken, şikayetin tümden reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 09.02.2023 tarih ve 2022/1770 E. - 2023/170 K. sayılı kararının KALDIRILMASINA, ... 2. İcra Hukuk Mahkemesinin 17.07.2022 tarih ve 2022/267 E. - 2022/419 K. sayılı kararının BOZULMASINA, peşin harcın istek halinde iadesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 27.12.2023 tarihinde oy birliğiyle karar verildi.
+
+...
