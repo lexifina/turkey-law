@@ -1,0 +1,57 @@
+Danıştay 13. Daire Başkanlığı 2021/2970 E. , 2023/6512 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2021/2970
+Karar No:2023/6512
+
+TEMYİZ EDEN (DAVALI) : ... Kurumu
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ... Petrol Nakliyat İnşaat Gıda Otomotiv Sanayi ve Ticaret Ltd. Şti.
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Bayilik lisansı ile faaliyet gösteren davacıya, dağıtıcısı dışında akaryakıt ikmal ederek lisansının tanıdığı haklar dışında faaliyet gösterdiğinin tespit edildiğinden bahisle, 5015 sayılı Petrol Piyasası Kanunu'nun 8. maddesinin ikinci fıkrasının (a) bendi ve Petrol Piyasası Lisans Yönetmeliği'nin 38. maddesinin (d) bendine aykırılık nedeniyle aynı Kanun'un 19. maddesinin ikinci fıkrasının (e) bendinin (2) numaralı alt bendi ile aynı fıkranın (f) bendi uyarınca 87.815,00-TL idarî para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; Konya Küçük ve Orta Ölçekli Mükellefler Grup Başkanlığı tarafından davacı şirket hakkında 2016/2017 yılları hesap dönemine ilişkin düzenlenen ... tarih ve ... sayılı Vergi Tekniği Raporu'nda; davacı şirketin, 2016 yılı için 1.517.541,38-TL, 2017 yılı için ise 1.943.626,01-TL motorin alımına dair fatura sunamadığı, 2016 yılı hesap döneminde 523.091,22 litre motorini, 2017 yılı hesap döneminde 557.384,09 litre motorini belgesiz olarak temin ettiği, Z parorunda X raporundaki kadar satış bulunmadığı, yazarkasadan yapılan satışlar için fiş verildiği ancak yazarkasanın işlemcisine müdahale ederek satışların büyük kısmının Z raporuna ve yasal defterlere geçmesini engellediği hususlarının tespit edildiği anlaşıldığından, dava konusu işlemde hukuka aykırılık bulunmadığı;
+7164 sayılı Kanunla yapılan değişiklik kapsamındaki lehe hükümlerin olaya uygulanması açısından ise, 5015 sayılı Kanun'un 19. maddesine 7164 sayılı Kanun'un 32. maddesiyle getirilen değişik hükümlerin, davacının aleyhine olduğu değerlendirildiğinden tesis edilen işlemde bu yönüyle de hukuka aykırılık bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nce; olayda, davacı şirketin faaliyetini dağıtıcısı ile yapmış olduğu bayilik sözleşmesi kapsamında yürüttüğü; Kurul kararı ile davacı şirkete isnat edilen fiilin ise, dağıtıcısı haricinde akaryakıt ikmal edilmesi olarak tanımlandığı;
+Bu durumda, 5015 sayılı Kanun'un 19. maddenin 2. fıkrasının (e) bendinin (2) numaralı alt bendi ile (f) bendi uyarınca ceza tayinine gidilebilmesinin ancak "Sahip olunan lisansın verdiği haklar dışında faaliyet gösterilmesi" yükümlülüğünün ihlâl edilmesi şartına bağlı olduğu, dolayısıyla "dağıtıcısı dışında akaryakıt ikmali yapmak" fiiline karşılık olarak anılan Kanun'un 19. maddesinin 2. fıkrasının (e) bendinin (2) numaralı alt bendi ile (f) bendi uyarınca ceza verilmesine olanak bulunmadığı gibi, "Dağıtıcısı dışında akaryakıt ikmali yapmak" fiiline uygulanacak cezanın ise anılan Kanun'un 19. maddesinin 2. fıkrasının (c) bendinin 3 numaralı alt bendinde özel olarak düzenlenmiş olmakla birlikte, bu maddenin de Anayasa Mahkemesi'nin 03/05/2016 tarih ve 29701 sayılı Resmî Gazete'de yayımlanan 07/04/2016 tarih ve E:2015/109, K:2016/28 sayılı kararıyla iptal edilmiş olması karşısında, davacı hakkında bu madde yönünden de yaptırım uygulanmasına hukuken imkân bulunmadığından, anılan fiil için yukarıda sözü edilen madde dayanak gösterilerek tesis edilen dava konusu işlemde hukuka uygunluk, dava konusu fiilin sabit olduğundan bahisle davanın reddi yolunda verilen İdare Mahkemesi kararında hukuki isabet bulunmadığı sonucuna varılmıştır.
+Öte yandan, dağıtıcısı dışında akaryakıt ikmal etmeme yükümlülüğüne ilişkin olarak bu yükümlülüğün hukuka aykırı olduğundan bahisle verilmiş bir iptal kararı bulunmadığından, belirtilen yükümlülüğe riayet etmeyen bayilere, bu ihlâl nedeniyle verilecek cezayı özel olarak ayrıca düzenleyen Kanun maddesinin iptali nedeniyle oluşan hukukî durum dikkate alındığında, davalı idarece, Kanun'un 19. maddesinde özel olarak sayılmayan ihlâller nedeniyle uygulanacak cezaları düzenleyen aynı maddenin 7. fıkrası uyarınca değerlendirme yapılacağı açıktır.
+Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesi uyarınca istinaf başvurusunun kabulü ile İdare Mahkemesi'nin davanın reddi yolundaki kararının kaldırılmasına ve dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, Bölge İdare Mahkemesi'nce eksik inceleme ve araştırma neticesinde karar verildiği, dava konusu işlemin iptali yolundaki Bölge İdare Mahkemesi kararının gerekçesinde hukuka uygunluk bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge idare mahkemesi kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalının temyiz isteminin reddine,
+2. Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan Bölge İdare Mahkemesi kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Davalı idare harçtan muaf olduğundan, temyiz aşamasında yatırılan ...-TL harcın istemi hâlinde davalıya iadesine,
+5. Posta giderleri avansından artan tutarın davalıya iadesine,
+6. 2577 sayılı Kanun'un 50. maddesi uyarınca, bu kararın taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'ne gönderilmesini teminen dosyanın ... İdare Mahkemesi'ne gönderilmesine, 28/12/2023 tarihinde kesin olarak esasta oybirliğiyle, gerekçede oyçokluğuyla karar verildi.
+
+(X) GEREKÇEDE KARŞI OY :
+5015 sayılı Petrol Piyasası Kanunu'nun 8. maddesinin ikinci fıkrasının (a) bendinde, bayilerin, bayisi olduğu dağıtıcı haricinde diğer dağıtıcı ve onların bayilerinden akaryakıt ikmali yapılmaması ile yükümlü oldukları kurala bağlanmıştır.
+5015 sayılı Kanun'un "İdarî para cezaları" başlıklı 11/04/2013 tarih ve 28615 sayılı Resmî Gazete’de yayımlanan 6455 sayılı Kanun'un 44. maddesiyle değişik 19. maddesinin ikinci fıkrasının (c) bendinde yer alan "Aşağıdaki hâllerde, sorumlulara sekizyüzellibin Türk Lirası idarî para cezası verilir" kuralının, (3) numaralı alt bendindeki "8. maddenin ihlâli" yönünden Anayasa'nın 2. maddesine aykırı görülerek Dairemizce yapılan itiraz başvurusu üzerine, Anayasa Mahkemesi'nin 07/04/2016 tarih ve E:2015/109, K:2016/28 sayılı kararıyla, 5015 sayılı Kanun’un, 28/03/2013 tarih ve 6455 sayılı Kanun’un 44. maddesiyle değiştirilen 19. maddesinin ikinci fıkrasının (c) bendinin, "Aşağıdaki hâllerde, sorumlulara sekizyüzellibin Türk Lirası idarî para cezası verilir" bölümünün, 5015 sayılı Kanun’un 8. maddesinin ikinci fıkrasının (a) bendi yönünden Anayasa’ya aykırı olduğuna ve iptaline, iptal hükmünün, kararın Resmî Gazete'de yayımlanmasından başlayarak dokuz ay sonra yürürlüğe girmesine karar verilmiştir.
+Anılan iptal kararı, 03/05/2016 tarih ve 29701 sayılı Resmî Gazete'de yayımlanarak 03/02/2017 tarihinde yürürlüğe girmiş olmasına rağmen kanun koyucu tarafından, 5015 sayılı Kanun’un 8. maddesinin ikinci fıkrasının (a) bendi yönünden uygulanacak idarî para cezasına yönelik belirtilen tarihe kadar yeni bir yasal düzenleme yapılmamıştır.
+Anayasa Mahkemesi'nce, bayilerin dağıtıcı haricinde başka dağıtıcılardan veya onların bayilerinden akaryakıt ikmal etmeleri hâlinde fiilin haksızlık içeriği, bayilerin kusur durumu dikkate alınmadan, ekonomik büyüklüklerine ve sınıflarına göre adil bir denge gözetilmeden, itiraz konusu kuralla ölçülü ve makul olmayan idarî para cezası ile cezalandırılmalarının hukuk devletinin gereği olan "adalet" ve "hakkaniyet" ilkeleriyle bağdaşmadığı gerekçesiyle vermiş olduğu iptal kararının yürürlüğe girdiği tarih itibarıyla, iptal kararının gerekçesine uygun yasal bir düzenleme yapılmadığı göz ardı edilerek, davalı idarece 5015 sayılı Kanun'un 19. maddesinin ikinci fıkrasının (c-3) bendine göre verilemeyen idari para cezasının, bu kez anılan maddenin ikinci fıkrasının (e-2) bendi uyarınca verilmesinin hukuki güvenlik ve hukuki belirlilik ilkeleri açısından kabul edilmesi mümkün değildir.
+Kanun koyucu tarafından, 28/02/2019 tarih ve 30700 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren 7164 sayılı Kanun'un 32. maddesi ile getirilen düzenleme ile madde yeniden düzenlenmiş ve 5015 sayılı Petrol Piyasası Kanunu'nun "İdari para cezaları" başlıklı 19. maddesinin birinci fıkrasının (f) bendinin (3) numaralı alt bendinde, 8. maddenin ikinci fıkrasının (a) bendinin ihlâli hâlinde sorumlulara uygulanacak idari para cezası belirlenmiştir.
+Buna göre, 5015 sayılı Kanun’un 8. maddesinin ikinci fıkrasının (a) bendinde yer alan, bayisi olduğu dağıtıcı haricinde diğer dağıtıcı ve onların bayilerinden akaryakıt ikmali yapılmaması yükümlülüğünün ihlâli hâlinde, Anayasa Mahkemesi'nin iptal kararının yürürlüğe girdiği 03/02/2017 tarihinden, bu konuda gerekli yasal düzenlemenin yapıldığı 28/02/2019 tarihine kadar olan dönemde bayiler için uygulanacak herhangi bir idarî para cezası bulunmamakta olup, lehe olan bu durumun 28/02/2019 tarihinden önce söz konusu fiili işleyenlere aynen uygulanması hukuk devleti ilkesinin gereğidir.
+Bu itibarla, Anayasa Mahkemesi'nce, 5015 sayılı Petrol Piyasası Kanunu’nun, 28/03/2013 tarih ve 6455 sayılı Kanun’un 44. maddesiyle değiştirilen 19. maddesinin ikinci fıkrasının (c) bendinin, "Aşağıdaki hâllerde, sorumlulara sekizyüzellibin Türk Lirası idarî para cezası verilir" bölümünün, 5015 sayılı Kanun’un 8. maddesinin ikinci fıkrasının (a) bendi yönünden iptal edilmesi ve kanun koyucu tarafından uygulanacak yaptırım konusunda iptal kararında verilen süre içerisinde herhangi bir yasal düzenleme yapılmaması karşısında, 28/02/2019 tarihinden önce söz konusu fiili işleyenlere lehe olan durumun uygulanmayıp, Kanun'un 19. maddesinin ikinci fıkrasının (e) bendi uyarınca idari para cezası verilmesinde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
+Açıklanan nedenlerle, davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile dava konusu işlemin iptali yolundaki temyize konu Bölge İdare Mahkemesi kararının anılan gerekçe ile onanması gerektiği oyu ile, gerekçe yönünden karara katılmıyorum.
