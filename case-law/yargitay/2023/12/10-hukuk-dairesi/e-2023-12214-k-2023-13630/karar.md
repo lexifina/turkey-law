@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2023/12214 E. , 2023/13630 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+SAYISI : 2022/484 E., 2023/1763 K.
+HÜKÜM/KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : ... 3. İş Mahkemesi
+SAYISI : 2020/114 E., 2021/372 K.
+
+Taraflar arasındaki menfi tespit davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince, davanın kabulüne karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı, davalı Kurum tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davaya konu olan 09.12.2019 tarihli 4. 690.000 TL bedelli haciz bildirisine dayanak bilgi ve belgelerin açıkça haciz bildirisindeki miktarı karşılayacak şekilde dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
+
+Bu itibarla sözü geçen eksiklik giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+
+28.12.2023 tarihinde oy birliğiyle karar verildi.
