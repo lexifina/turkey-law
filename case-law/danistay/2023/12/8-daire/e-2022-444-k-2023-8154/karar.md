@@ -1,0 +1,49 @@
+Danıştay 8. Daire Başkanlığı 2022/444 E. , 2023/8154 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2022/444
+Karar No : 2023/8154
+
+TEMYİZ EDEN (DAVACI) : ... vasisi ...
+
+KARŞI TARAF (DAVALI) : ... Üniversitesi
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Karabük Üniversitesi Teknoloji Fakültesi ... Mühendisliği bölümü öğrencisi olan davacı tarafından, hakkında başlatılan soruşturma neticesinde üniversiteden ilişiğinin kesilmesine dair ... tarih ve ... sayılı işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Karabük Üniversitesi Teknoloji Fakültesi ... Mühendisliği bölümü öğrencisi olan davacı hakkında "silahlı terör örgütüne üye olmak" suçundan yargı kararlarıyla kesinleşmiş mahkumiyeti bulunduğu gerekçesiyle yükseköğretim kurumundan ilişiğinin kesilmesine karar verilmesi üzerine bakılan davanın açıldığı, disiplin hukukunda; disiplin cezasıyla cezalandırılmadan önce ilgilinin savunması alınırken disiplin suçunu oluşturan eylemin açık bir şekilde belirlenmesi ve savunma istem yazısında belirtilmesi, disiplin suçunu oluşturan eyleminin hangi disiplin kurallarını ihlal ettiğinin ortaya konulması ve hakkında disiplin soruşturması yapılan öğrenciye savunmasını yapacağı tarihten en az yedi gün önce yazılı olarak bildirilmesi gerektiği, aksi durumda soruşturulan kişinin Anayasa ile güvence altına alınan savunma hakkının kısıtlanmış olacağı, uyuşmazlık konusu olayda, Karabük Üniversitesi Teknoloji Fakültesi Dekanlığınca davacıya hitaben hazırlanan "savunma davetiyesi" başlıklı 18/06/2020 tarihli yazı ile davacıya isnat edilen suçun neden ibaret olduğu bildirilerek, savunmasını yazılı olarak açık ve anlaşılır bir şekilde yapması istenilmiş ise de, söz konusu yazıda davacının cezaya dayanak idari soruşturma kapsamında ifadesini vermek için belirli bir süre verilmediği, hakkında soruşturma yapılan öğrenciye en az 7 günlük savunma süresi tanınması gerekirken bu süre tanınmaksızın ve savunma için de ek süre verilmesi talebine ise idarece herhangi bir cevap verilmeksizin dava konusu işlemin tesis edildiği, bu nedenle işlemde hukuka uygunluk görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararında; somut uyuşmazlıkta, her ne kadar İdare Mahkemesince, Karabük Üniversitesi Teknoloji Fakültesi Dekanlığınca davacıya hitaben hazırlanan "savunma davetiyesi" başlıklı 18/06/2020 tarihli yazı ile davacıya cezaya dayanak idari soruşturma kapsamında ifadesini vermek için belirli bir süre verilmediği, dolayısıyla davacıya tanınan savunma hakkının kısıtlandığı, usul kurallarına aykırı olarak tesis edilen dava konusu işlemde bu yönüyle hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de; Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği'nin, 9/1-a maddesine göre suç işlemek amacıyla kurulan örgüte üye olmaktan kesinleşmiş mahkumiyet kararı bulunanların "yükseköğretim kurumundan çıkarma" disiplin cezasıyla cezalandırılacaklarının hükme bağlanması karşısında, davalı idareye bu hüküm gereği herhangi bir değerlendirme yapma ve takdir yetkisini kullanma hakkı tanınmadığı, anılan hüküm gereği davacı hakkında "bağlı yetki" kapsamında yüksek öğretim kurumundan çıkarılması yönünde işlem tesis edildiği, 2547 sayılı Kanunun 54. maddesi ile Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliğinin 15. maddesi gereği, öğrenciler hakkında yürütülen disiplin soruşturması sırasında savunmalarının alınması gerekmekle birlikte, bağlı yetki kapsamında olan işbu dava konusu işleme ilişkin uyuşmazlık bakımından, hakkında kesinleşmiş bir mahkumiyet kararı bulunduğu hususunda herhangi bir tereddüt bulunmayan davacının, disiplin soruşturması sırasında savunmasının alınmasının veya alınmamasının davacı hakkında alınan kararı değiştiremeyeceği, dolayısıyla dava konusu uyuşmazlık açısından savunmasının alınmasına gerek olmadığı kanaatine varılmakla, davalı idarece bağlı yetki çerçevesinde davacının hakkında terör örgütü üyesi olması sebebiyle kesinleşmiş mahkumiyet kararı bulunması sebebiyle yüksek öğretim kurumundan çıkarma disiplin cezasıyla cezalandırılması yönünde tesis edilen dava konusu işlemde hukuka aykırılık, aksi yöndeki İdare Mahkemesi kararında ise hukuki isabet görülmediği gerekçesiyle, davalı idare vekilince yapılan istinaf başvurusunun kabulüne, başvuruya konu mahkeme kararının kaldırılmasına; davanın reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, yasal savunma süresinin beklenilmediği, disiplin cezası verme yetkisinin zaman aşımına uğradığı, aleyhindeki cezanın kesinleşmediği ve hukuka aykırı olduğu, temyiz isteminin kabulü gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Davalı idare tarafından, davacı hakkında yapılan yargılama sonucunda “silahlı terör örgütüne üye olma” suçundan 7 yıl 6 ay hapis cezası kararının 07.02.2019 tarihinde kesinleştiği, soruşturma süresinin 15 gün ile sınırlandırılmış olduğu gerekçesiyle ek süre talebinin uygun görülmeyerek dava konusu işlemin tesis edildiği, tüm disiplin soruşturma sürecinin mevzuat hükümleri çerçevesinde yürütüldüğü belirtilerek istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ ...'İN DÜŞÜNCESİ : Temyiz isteminin kabulü ile isteme konu Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Dava, Karabük Üniversitesi Teknoloji Fakültesi ... Mühendisliği bölümü öğrencisi olan davacının üniversiteden ilişiğinin kesilmesine dair işlemin iptali istemiyle açılmıştır.
+
+İLGİLİ MEVZUAT:
+2547 sayılı Yükseköğretim Kanununun -işlem tarihi itibariyle yürürlükte olan- ''Öğrencilerin Disiplin İşleri'' başlıklı 54. maddesinde "... d. Hakkında kovuşturma yapılan öğrenciye sözlü veya yazılı savunma hakkı verilir. Tanınan süre içinde savunma yapmayan öğrenci bu hakkından vazgeçmiş sayılır....." hükmüne yer verilmiş,
+2547 sayılı Kanunun 54. maddesi ile 65. madde (a) fıkrası (9) numaralı bendine dayanılarak hazırlanan, 18.08.2012 tarihli ve 28388 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliğinin ''Savunma Hakkı'' başlıklı 15. maddesinde, hakkında disiplin soruşturması açılan öğrenciye isnat edilen suçun neden ibaret olduğunun savunmasını yapacağı tarihten en az yedi gün önce yazılı olarak bildirileceği, bu yazıda; öğrenciden belirtilen gün, saat ve yerde savunmasını yapmak üzere hazır bulunmasının isteneceği, öğrenciye gönderilecek davetiyede; çağrıya özürsüz olduğu halde uymadığı veya özrünü zamanında bildirmediği takdirde, savunmadan vazgeçmiş sayılacağı ve diğer delillere dayanılmak suretiyle hakkında gerekli kararın verileceğinin belirtileceği ve soruşturmanın öğrencinin kendini gereği gibi savunmasına imkân verecek şekilde yürütüleceği, "Yükseköğretim Kurumundan Çıkarma Cezasını Gerektiren Disiplin Suçları" başlıklı 9/1-a maddesinde ise; "mahkeme kararıyla kesinleşmiş olmak kaydıyla, suç işlemek amacıyla örgüt kurmak, böyle bir örgütü yönetmek veya bu amaçla kurulan örgüte üye olmak, üye olmamakla birlikte örgüt adına faaliyette bulunmak veya yardım etmek" fiilinin yükseköğretim kurumundan çıkarma cezası gerektirdiği düzenlemesine yer verildiği, yukarıda aktarılan mevzuat hükümlerine göre, herhangi bir öğrencinin, suç işlemek amacıyla örgüt kurmak, böyle bir örgütü yönetmek veya bu amaçla kurulan örgüte üye olmak, üye olmamakla birlikte örgüt adına faaliyette bulunmak veya yardım etmek fiillerini işlediğinin Mahkeme kararıyla ortaya konulması ve söz konusu kararın kesinleşmesi durumunda yükseköğretim kurumundan çıkarma cezası ile cezalandırılabileceği hükmüne yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Yukarıda yer verilen mevzuat hükümleri çerçevesinde, 2547 sayılı Yükseköğretim Kanununun ''Öğrencilerin Disiplin İşleri'' başlıklı 54. maddesi ile Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği kapsamında, öğrencilerin disiplin cezası gerektiren fiil ve halleri karşılığında öngörülen disiplin cezalarının uygulanabilmesi için, öncelikli olarak bahsi geçen Kanun ve Yönetmeliğe uygun olarak disiplin soruşturması sürecinin başlatılması ve bu bağlamda kendisine suç isnat edilen öğrencinin savunmasının alınması yasal bir zorunluluktur.
+Dava dosyası incelendiğinde; disiplin soruşturması sürecinde savunma verme süresi yönünden savunma hakkı usulüne uygun olarak kullandırılmadan davacı hakkında işlem tesis edildiği, bu itibar ile savunma hakkının kısıtlandığı görülmekte olup, bu yönüyle dava konusu işlemde hukuka uygunluk görülmemiştir.
+Bu itibarla, dava konusu işlemin iptali yönündeki ... İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulüne, başvuruya konu mahkeme kararının kaldırılmasına; davanın reddine ilişkin temyize konu ... Bölge İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan temyiz isteminin kabulüne,
+2. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Kullanılmayan ... TL yürütmeyi durdurma harcının davacıya iadesine,
+4. Yeniden bir karar verilmek üzere dosyanın yukarıda belirtilen Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine,
+5. Kesin olarak 29/12/2023 tarihinde oybirliği ile karar verildi.
