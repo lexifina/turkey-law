@@ -1,0 +1,23 @@
+T.C.
+İZMİR
+3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2023/1056 Esas
+KARAR NO : 2023/1009
+DAVA : Alacak (Cari Hesap Veya Ticari Kredi Sözleşmesi Kaynaklı)
+DAVA TARİHİ : 28/12/2023
+KARAR TARİHİ : 29/12/2023
+Mahkememizde görülmekte olan Alacak (Cari Hesap Veya Ticari Kredi Sözleşmesi Kaynaklı) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili tarafından Mahkememize sunulan dava dilekçesinin incelenmesinde; taraflar arasında vicat grup için üretilecek iş kıyafetlerinin imalatında kullanılmak üzere "...'' marka 10.925,1 metre kumaşın tedariki için anlaşmaya varıldığı davalının kumaş numunesi gönderdiği, bunun hem davacı hem de 3. Kişi konumundaki vicat grup tarafından uygun görüldüğü ancak davalının ilk başta gönderilen numuneden farklı bir kumaş göndermesi sebebi ile uyuşmazlık başladığı, kumaşların davalı tarafça yıkama ve dikim gibi işlemlere tabi tutularak 3. Kişi konumundaki şirkete satılmak üzere hazır hale getirilerek gönderildiği, vicat tarafından davacıya gönderilen mail ile numune ve işlenip gönderilen kumaşlar arasında fark olduğunun belirtilmesi üzerine davacı tarafça ürünlerin incelenmesinde boya akması tespit edildiğinden davalıya İzmir ... NOterliğinin 14/07/2023 tarihli ve ... no.lu ihtarnamesi ile durumun bildirildiği, kumaşlar arasında fark olduğunun DEU'dan alınana rapor ile anlaşıldığı, davalı yana teslimde önce bir kısım ödeme yapıldığı ancak ürünlerin ayıplı çıkması sebebi iledava dışı firma ile aralarında problem ortaya çıktığı, davalının edimini gereği gibi yerine getirmediği, bedelin ve ürünün işlenmesi için yapılan masrafların davacıya iade etmediği, davacının bu husus ile alakalı ekonomik yaptırımlara maruz kaldığı, dava dışı firmaya zamanında teslimat yapılamadığı belirtilerek fazlaya ilişkin haklar saklı kalmak kaydıyla ayıplı hizmet sebebi ile uğranılan şimdilik 150.000,00 TL tazminatın davalıdan alınarak davacıya verilmesine yönelik talebin yanı sıra davalı aleyhine teminatsız olarak ihtiyati haciz kararı verilmesi ile yargılama giderleri ve vekalet ücretinin davalı yana yükletilmesine karar verilmesinin talep edildiği görülmüştür.
+Dava, eser sözleşmesi temelinde ayıplı hizmetten kaynaklı uğranılan zararın giderilmesine yönelik maddi tazminat davasıdır.
+Davacı vekilince yukarıda belirtilen gerekçeler ile davalı aleyhine iş bu dava açılmakla davanın 6102 sayılı TTK'nın 4 maddesi ile belirlenen şekilde nispi nitelikte bir ticari dava olduğundan adı geçen yasanın 5/A maddesi uyarınca " Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." hükmüne göre davacı tarafça dava açılmadan evvel arabuluculuğa başvuru yapılmasının gerekli olduğu, bu hususa yönelik 6325 sayılı yasanın 18/A-2 maddesi göz önüne alındığında dava dilekçesinde arabuluculuk başvurusunda bulunulduğuna yönelik herhangi bir ibare bulunmamakla birlikte gerek dilekçe ekinde gerekse davanın doğrudan uyap'tan açıldığı anlaşılmakla uyap sistemi üzerinden yapılan kontrolde davadan evvel davacının arabuluculuk başvurusunda bulunduğu hususu anlaşılamadığından mahkememizce 18/A-2 maddesinin 2. cümlesi gereği davacıya bu hususta süre verilemeyeceği somut durumun 4. cümle kapsamında değerlendirilmesi gerektiği anlaşılmakla başkaca bir işlem yapılmasına gerek olmadığı kanaati ile açılı davanın 6102 sayılı TTK' nun 5/A maddesi ve HMK' nun 114/2 ile 115/2 maddeleri gereğince dava şartı yokluğundan reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:
+Yukarıda açıklanan nedenlerle;
+1- Davanın 6102 sayılı TTK.' nun 5/A maddesi aykırı olarak açıldığından 6100 sayılı HMK' nun 114/2 ile 115/2 maddeleri gereğince DAVA ŞARTI YOKLUĞUNDAN USULDEN REDDİNE,
+2- Karar tarihiyle alınması gereken 89,95 TL (ön inceleme aşamasına geçmeden evvel karar verilmekle harcın 1/3 olarak alınması gerektiği) karar ve ilam harcının başlangıçta alınan 2.561,63 TL peşin harçtan mahsubu ile hazineye gelir kaydına, fazladan alınan 2.471,68 TL harcın kararın kesinleşmesinden sonra ve talep helinde DAVACIYA İADESİNE,
+3- Davacı yanca yatırılan başvuru harcı yukarıda mahsubuna karar verilen peşin harç miktarının DAVACI ÜZERİNDE BIRAKILMASINA,
+4- Dair, tarafların yokluğunda dosya üzerinden yapılan inceleme ve değerlendirme neticesinde gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde mahkememize yahut başka bir yer mahkemesine dilekçe ile başvurmak ve istinaf harcı ile gerekli giderlerin tamamını ödemek suretiyle İzmir Bölge Adliye Mahkemesi ilgili Hukuk Dairesi nezdinde istinaf yolu açık olmak üzere karar verildi. 29/12/2023
+Katip...
+e-imzalı
+Hakim...
+e-imzalı
