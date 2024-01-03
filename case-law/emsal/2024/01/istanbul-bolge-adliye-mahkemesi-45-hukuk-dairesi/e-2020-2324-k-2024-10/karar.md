@@ -1,0 +1,19 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+45. HUKUK DAİRESİ
+DOSYA NO 2020/2324
+KARAR NO: 2024/10
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 07/07/2020
+ESAS NO: 2016/828
+KARAR NO: 2020/254
+DAVA: ALACAK
+DAVA TARİHİ 09/12/2015
+KARAR TARİHİ 03/01/2024
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353. Maddesi uyarınca dosya incelendi,
+GEREĞİ DÜŞÜNÜLDÜ: Dava, hizmet alım sözleşmeleri kapsamında çalıştırılan işçiye ödenen işçilik alacaklarından, davalıların sorumlu olduğu iddiası ile ödenen bedellerin davalılardan tahsili istemine ilişkindir. Mahkemece istinaf itirazında bulunan davalı ... Tic. Ltd. Şti. yönünden; ''Davacının davalı ... Tic. Ltd. Şti.'ye karşı açtığı davanın KISMEN KABULÜ ile; 2.069,77 TL'nin ödeme tarihinden (11/06/2015) itibaren işleyecek yasal faizi ile birlikte iş bu davalıdan tahsili ile davacıya verilmesine, '' şeklinde hüküm kurulmuştur. 6100 sayılı Hukuk Muhakemeleri Kanunun 341/2. maddesinde "Miktar veya değeri üç bin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Ancak manevi tazminat davalarında verilen kararlara karşı, miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir.", aynı yasanın "Parasal sınırların artırılması" üst başlığı ile Ek Madde 1'de, "(1) 200 üncü, 201 inci, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırlar her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz. (2) 200 üncü ve 201 inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır." hükümleri yer almaktadır. İstinaf incelemesine konu kararın verildiği tarih 07/07/2020 olup mahkemece istinaf yoluna başvuran davalı yönünden 2.069,77 TL'nin davalıdan alınarak davacıya verilmesine karar verilmiştir. Kararın verildiği tarih itibariyle istinaf kanun yoluna başvuru için parasal sınır 5.390,00 TL olarak belirlenmiştir. Yani bu miktarın altında olan kararlar kesin olup, istinafa konu kararın verildiği tarih itibariyle kesin olduğu tespit edilmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 346. maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi, bu konuda olumlu ya da olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1.b maddesi gereğince, istinaf mahkemesince karar verilir.Açıklanan yasal düzenlemeler gereğince, kanun yolu başvurusuna konu edilen kararın, kesin nitelikte olması nedeniyle, istinafı kabil bir karar olmadığı anlaşılmakla, davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 352/1.b maddesi uyarınca reddine dair aşağıdaki şekilde karar verilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nın 341 ve 352/1.b maddeleri uyarınca USULDEN REDDİNE,2-Davalı tarafından yatırılan başvuru harcının Hazineye irat kaydına, karar harcının ilk derece mahkemesince davalıya iadesine,3-İstinaf yargılaması için davalı tarafından yapılan giderlerin kendi üzerlerinde bırakılmasına,4-Yatırılan gider avansından kalan kısmın davalıya ilk derece mahkemesince iadesine,5-Kararın ilk derece mahkemesince taraflara tebliğine,Dosya üzerinden yapılan inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 352/1.b bendi gereğince kesin olmak üzere oybirliği ile karar verildi .03/01/2024
