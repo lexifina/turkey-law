@@ -1,0 +1,14 @@
+{
+  "court": "Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2024/21",
+  "karar_no": "2024/46",
+  "decision_date": "2024-01-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=980427100",
+  "source_id": "980427100",
+  "source_sha256": "c5141d858737280442cb913a9ab5b3a2963e44befb9d3639807e54f860a56243",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:980427100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
