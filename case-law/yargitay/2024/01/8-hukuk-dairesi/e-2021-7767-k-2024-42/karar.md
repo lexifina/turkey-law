@@ -1,0 +1,21 @@
+8. Hukuk Dairesi 2021/7767 E. , 2024/42 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+Kararın davacı vekilince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacı vekilinin başvurusunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... ili ... Köyü çalışma alanında bulunan 128 ada 2 parsel ... taşınmaz, arsa vasfıyla; 128 ada 3 ve 5 parsel ... taşınmazlar, susuz tarla vasfıyla ... adına tespit edilmiştir.
+
+Davacı vekili; ... ili ... Köyü sınırları dahilinde 3402 ... Kadastro Kanunu'nun geçici 8. maddesi gereğince yapılan kadastro çalışmaları sonucu dava konusu 128 ada 2, 3 ve 5 parsel ... taşınmazların davalı adına tespit edildiğini, dava konusu taşınmazlar yönünden imar, ihya ve zilyetlikle iktisap koşullarının gerçekleşmediğini, taşınmazların devletin hüküm ve tasarrufu altında bulunması gereken yerlerden olduğunu beyanla kadastro tespitlerinin iptali ile taşınmaların Hazine adına tespit ve tesciline karar verilmesini istemiştir.
+Davalı; davaya cevap vermemiştir.
+İlk Derece Mahkemesince yapılan yargılama sonunda; dava konusu yerin orman sayılmayan yer olduğu, dava konusu yerde 1985 ve 1999 tarihli hava fotoğraflarında kullanımın olduğu, belgesizden zilyetlik yoluyla kazandırıcı zamanaşımı ile taşınmaz edinilmesi için gerekli olan 20 yıllık sürenin dolduğu, ayrıca taşınmazın ekonomik amacına uygun olarak nizasız, fasılasız kullanıldığı, taşınmaz üzerindeki taşların boyut itibariyle tarıma engel teşkil etmediği, bu yönde verilen teknik bilirkişi raporlarının da mahalli bilirkişiler ve tespit bilirkişilerin beyanları ile desteklendiği, dava konusu yerle ilgili olarak mera tahsis kararının bulunmadığı, davalının sulu ve kuru toprakta 40-100 dönüm sınırını aşmadığı göz önünde bulundurulduğunda dava konusu taşınmazla ilgili olarak davalı yararına 3402 ... yasanın 14. ve 17. maddeleri uyarınca mülk edinme koşullarının gerçekleştiği anlaşıldığından davanın reddine karar verilmiştir.
+İlk Derece Mahkemesi hükmüne karşı, davacı vekili tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 16. Hukuk Dairesince, dava konusu taşınmazlara uygulanan 1985 ve 1999 yıllarına ait hava fotoğraflarının incelenmesinde, taşınmazlar üzerinde tarımsal faaliyet bulunduğunun tespit edildiği, zirai bilirkişi raporunda taşınmazların imar-ihya edildiğinin, orman bilirkişisinin raporunda da taşınmazların orman sayılmayan yerlerden olduğunun belirlendiği, dolayısıyla dava konusu taşınmazlar yönünden kazandırıcı zamanaşımı yoluyla taşınmaz iktisabına ilişkin yasal şartların davalı lehine gerçekleştiği, keşfin usulüne uygun olarak yapıldığı, bilirkişi raporlarının hüküm kurmaya yeterli ve elverişli olduğu, sonuç olarak yerel mahkeme kararının usul ve yasaya uygun olduğu anlaşıldığından, davacı vekilinin istinaf talebinin esastan reddine karar verilmiş ve iş bu karar davacı vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile İlk Derece Mahkemesi ve Bölge Adliye Mahkemesi kararlarındaki gerekçelere, 6100 ... Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri de bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davacı vekilinin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle; temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA, harçtan muaf olduğundan Hazineden harç alınmasına yer olmadığına, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 08.01.2024 tarihinde oy birliğiyle karar verildi.
