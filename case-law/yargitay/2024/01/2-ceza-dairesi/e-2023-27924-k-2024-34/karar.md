@@ -1,0 +1,25 @@
+2. Ceza Dairesi 2023/27924 E. , 2024/34 K.
+
+"İçtihat Metni" İ T İ R A Z
+
+İtirazname No : KD - 2021/85971
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1756 E., 2021/1038 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+İTİRAZNAME GÖRÜŞÜ : İade
+İTİRAZA KONU KARAR : Ret
+İTİRAZ EDEN : Yargıtay Cumhuriyet Başsavcılığı
+
+Yargıtay 2. Ceza Dairesinin, 19.06.2023 tarihli ve 2023/1273 Esas, 2023/3681 Karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının, 08.11.2023 tarihli ve KD - 2021/85971 sayılı itirazı üzerine yapılan inceleme neticesinde;
+
+I. İTİRAZ SEBEPLERİ
+Yargıtay Cumhuriyet Başsavcılığının itirazı; sanığa "Türkiye Cumhuriyeti Anayasası'nın 40/2, 5271 sayılı Ceza Muhakemesi Kanunu'nun 34/2, 231/2, 232/6 ve 291/1-2. maddeleri gereğince karar ve hükümlerde, başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, merci, başvuru şekli ve kanun yollarına başvurulmadığı takdirde hükmün kesinleşeceğinin tereddüde yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğunun belirtilmesi ve aynı kanunun 294/1. maddesinde yer alan; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' hükmü ile "Temyiz gerekçesi" başlığını taşıyan 295/1. maddesindeki; "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir.'' şeklindeki düzenlemeler karşısında; sanığın yokluğunda verilen ve 28.04.2021 tarihinde tebliğ olunan hükümde CMK 295/1. maddesi gereğince temyiz nedenlerini bildirmez ise temyiz isteminin reddedileceği hususunun bildirilmediği anlaşıldığından, sanığa yukarıda açıklanan ilkeler doğrultusunda usulüne uygun şekilde ''CMK 295. maddesinin birinci fıkrası gereğince temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi halinde temyiz talebinin incelenebileceği, aksi halde sebep yokluğundan temyiz talebinin reddedileceği'' hususlarını içeren meşruhatlı tebligat ile gerekçeli kararın tebliğ edilmesi, mahkemesince bu eksikliğin giderilmesi, tebligat belgesi ve verilmesi halinde gerekçeli temyiz dilekçesi ile birlikte dosyanın incelenmek üzere iadesinin temini" talebine ilişkindir.
+II. GEREKÇE
+Sanık hakkında Bursa Cumhuriyet Başsavcılığının, 12.10.2019 gün ve 2019/29357 Esas sayılı iddianamesi ile hırsızlık suçundan cezalandırılması istemiyle kamu davası açıldığı, Bursa 13. Asliye Ceza Mahkemesinin, 11.03.2020 tarihli ve 2019/730 Esas, 2020/198 Karar sayılı kararı ile 5237 sayılı Türk Ceza Kanunu'nun 142/2-h, 143, 62, 53. maddeleri gereğince 6 yıl 3 ay hapis cezası verildiği, hükmün sanık tarafından istinaf edilmesi üzerine Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 16.04.2021 tarihli ve 2020/1756 Esas, 2021/1038 Karar sayılı kararıyla istinaf başvurusunun esastan reddine hükmedildiği, kararın tebliği üzerine sanık, “Bursa 13. Asliye Ceza Mahkemesinden 6 yıl 3 ay hapis cezası almaktayım. Temiz etmek istiyorum gereğinin yapılmasını saygılarımla arz ve talep ederim.” şeklindeki gerekçe ile süresinde temyiz başvurusunda bulunduğu, sanığın yokluğunda verilen ve 28.04.2021 tarihinde tebliğ olunan hükümde 5271 sayılı Kanun'un 295/1. maddesi gereğince temyiz nedenlerini bildirmez ise temyiz isteminin reddedileceği hususunun bildirilmediği anlaşılmakla Yargıtay Cumhuriyet Başsavcılığı itirazının yerinde olduğu sonucuna varılmıştır.
+III. KARAR
+1. Gerekçe bölümünde belirtilen nedenle Yargıtay Cumhuriyet Başsavcılığının İTİRAZININ KABULÜNE,
+2. 5271 sayılı Kanun’un 308/2. maddesi gereği Yargıtay 2. Ceza Dairesinin, 19.06.2023 tarihli ve 2023/1273 Esas, 2023/3681 Karar sayılı kararı ile sanık hakkında hırsızlık suçundan verilen ret kararının KALDIRILMASINA,
+3.Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 16.04.2021 tarihli ve 2020/1756 Esas, 2021/1038 Karar sayılı kararında yalnızca 5271 sayılı Kanun'un 291. maddesinde belirtilen 15 günlük temyiz süresine ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun, 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere aynı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesi tarafından sanığa "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükmü gerekçeli olarak temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.01.2024 tarihinde oy birliğiyle karar verildi.
