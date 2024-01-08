@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2023/4769 E. , 2024/63 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2021/102 E., 2021/309 K.
+SUÇLAR : Rüşvet alma, rüşvet almaya aracılık, kamu görevlisinin resmi belgede sahteciliği, görevi kötüye kullanma
+HÜKÜMLER : Mahkumiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ : İade, onama
+
+... 1. Ağır Ceza Mahkemesinin, 07.12.2021 tarihli ve 2021/102 Esas, 2021/309 ... Kararının, katılanlar adına Hazine vekili ile sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Türkiye Cumhuriyeti Anayasası'nın (2709 ... Kanun) 40 ıncı maddesinin ikinci fıkrası, 5271 ... Ceza Muhakemesi Kanunu'nun (5271 ... Kanun) 34 üncü maddesinin ikinci fıkrası, 231 inci maddesinin ikinci fıkrası, 232 nci maddesinin altıncı fıkrası ve 291 inci maddesinin birinci ve ikinci fıkraları uyarınca karar ve hükümlerde, başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, merci, başvuru şekli ve kanun yollarına başvurulmadığı takdirde hükmün kesinleşeceğinin tereddüde yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğunun belirtilmesi ve 5271 ... Kanun'un 294 üncü maddesinin birinci fıkrasında, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır'', aynı Kanun'un "Temyiz gerekçesi" başlığını taşıyan 295 inci maddesinin birinci fıkrasında ise; "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir'' şeklindeki düzenlemeler karşısında;
+Sanık ... ve müdafiine 07.12.2021 tarihinde tefhim edilen ve 11.01.2022 tarihinde tebliğ olunan hükümde 5271 ... Kanun'un 295 inci maddesinin birinci fıkrası uyarınca temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi gerektiğinin bildirilmediği gibi bu hususun meşruhatlı tebligat ile de ihtar edilmediği anlaşıldığından, sanık müdafiine yukarıda açıklanan ilkeler doğrultusunda usulüne uygun şekilde ''5271 ... Kanun'un 295 inci maddesinin birinci fıkrası uyarınca gerekçeli temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi halinde temyiz talebinin incelenebileceği, aksi halde sebep yokluğundan temyiz talebinin reddedileceği'' hususlarını içeren meşruhatlı tebligat ile gerekçeli kararın tebliğ edilmesi,
+Temyiz nedenlerini bildirir ek dilekçe verilmesi halinde ise bu hususta ek tebliğname düzenlenmesi sonrasında iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 08.01.2024 tarihinde karar verildi.
