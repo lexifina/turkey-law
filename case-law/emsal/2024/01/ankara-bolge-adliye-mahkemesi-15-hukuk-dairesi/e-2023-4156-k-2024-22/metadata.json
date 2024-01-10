@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "esas_no": "2023/4156",
+  "karar_no": "2024/22",
+  "decision_date": "2024-01-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=990979100",
+  "source_id": "990979100",
+  "source_sha256": "bad4a13fbbca4c1b60cd587d4d48ca8efeab42dfbe23c6836bbae70c54681807",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:990979100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
