@@ -1,0 +1,24 @@
+1. Ceza Dairesi 2022/13654 E. , 2024/176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası ve ikinci fıkrasının (a) bendi uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... 8. Asliye Ceza Mahkemesinin, 17.05.2022 tarihli ve 2021/402 Esas, 2022/208 Karar sayılı kararı ile sanık hakkında kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86 ncı maddesinin birinci fıkrası, 86 ncı maddesinin üçüncü fıkrasının (e) bendi, 87 nci maddesinin birinci fıkrasının (d) bendi, 53 üncü maddesinin birinci fıkrası ve 58 ... maddesinin altıncı
+fıkrası uyarınca 6 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+2. ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 20.09.2022 tarihli ve 2022/1325 Esas, 2022/1930 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz nedenleri, meşru savunmaya, haksız tahrike ve fazla ceza tayinine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+1. ...'nın mağdurun babası, ...'ın ...'nın eşi olduğu, ... ile sanığın birlikte yaşadıkları, olay tarihinde sanığın, ...'nın evine gelerek yemek yedikten sonra ani bir şekilde ... ve ... ile birlikte evden çıkarak kendi evine gittikleri, ani bir şekilde çıkıp gittiklerinden şüphelenen mağdurun, ...'ı aradığı ve mağdurun, kuzeni ... ile birlikte sanığın evine gittikleri, burada ...'ın, sanığın ve ...'nın alkolün etkisinde oldukları, ...'nın ayakta duramayacak halde olduğunu gören mağdur ve ...'in ...'yı götürmek istedikleri, daha sonra sanığın yanlarına geldiği, ...'yı götürme meselesi nedeniyle ..., mağdur ve sanık arasında alkolün de etkisiyle tartışma meydana geldiği, tartışma sırasında sanığın, ...'e kafa atmasıyla ... ile sanık arasında arbede yaşandığı, daha sonra ise sanığın mutfaktan almış olduğu bıçağı savurmaya başladığı ve mağduru bir kez sağ göğüs bölgesinden basit tıbbi müdahale ile giderilemeyecek ve hayatını tehlikeye sokacak şekilde yaraladığı belirlenmiştir.
+2. Mağdur anlatımı, tanık beyanları, sanık savunması, mağdura ait ... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı 04.10.2021 tarihli adlî raporu, diğer adlî raporlar, olay yeri inceleme raporu, nüfus kayıtları, muhtelif tutanaklar ve tüm evrak dosyada mevcuttur.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+İleri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği ve dava dosyası tekemmül ettirilerek karar verildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, alınan raporların yeterli ve hüküm kurmaya elverişli olduğu, yargılama sürecindeki işlemlerin usûl ve
+kanuna uygun olarak yapıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, ilk haksız saldırının sanıktan gelmesi nedeniyle meşru savunma ve haksız tahrikin yasal koşullarının oluşmadığı anlaşıldığından, hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 20.09.2022 tarihli ve 2022/1325 Esas, 2022/1930 Karar sayılı kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
