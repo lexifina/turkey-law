@@ -1,0 +1,25 @@
+T.C. İstanbul Anadolu 13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/900
+KARAR NO : 2024/11
+
+DAVA : İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 28/12/2023
+KARAR TARİHİ : 10/01/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; Müvekkili, -----Vergi numaralı firmanın sahibi olduğunu, davalı şirket ile 05.05.2023 tarihinde "Tedarik ve Komisyon Sözlemesi" yaptığını, işbu sözleşmede tedarikçi firma olan müvekkili, davalı şirket tarafından belirlenmiş olan yemek listesini yaptığını, işbu yemeklerin yine davalı şirketçe belirlenmiş olan 3. şahıslara verilmesi hususunda anlaştığını, böylelikle, müvekkili ile borçlu-davalı şirket arasında yemek alım satımına dayalı ticari bir ilişki başladığını, lakin müvekkili üzerine düşen sorumluluğu yerine getirmesine rağmen borçlu-davalı şirket ödeme yapmadığını, sürekli müvekkilini oyaladığını, bunun sonucunda da müvekkili, borçlu-davalı hakkında 16.10.2023 tarihinde ----- İcra Müdürlüğü’nün -----numaralı dosyası ile 7 örnek ilamsız icra takibi başlattığını, borçlu-davalı taraf icra takibine 23.10.2023 tarihinde, herhangi bir borcu olmadığı ve işbu takibin dayanağını gösterir herhangi bir belgenin sunulmadığından bahisle itiraz ettiğini, bu nedenlerle; davamızın kabulüne, itirazın iptaline ve takibin devamına, asıl alacağın %20’ sinden aşağı olmamak üzere, davalı aleyhine icra inkar tazminatına hükmedilmesine, her türlü yargılama gideri ve vekalet ücretinin davalı taraf üzerine bırakılmasını karar verilmesini talep ve dava etmiştir.Dosya üzerinden karar verildiği için cevap dilekçesi bulunmamaktadır.
+
+DEĞERLENDİRME VE SONUÇ :
+Dava, itirazın iptali talebine ilişkindir.6100 sayılı HMK'nin 166/1 maddesinde 'Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar ,aralarında bağlantı bulunması durumunda, davanın her aşamasında talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı ikinci davanın açıldığı mahkemece verilir ve bu karar diğer mahkemeyi bağlar' hükmü bulunmaktadır. 6100 sayılı HMK'nin 166/4 maddesinde ise 'Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda bağlantı var sayılır' düzenlemesi bulunmaktadır.
+Davanın birleştirildiği ve incelenen -----Asliye Ticaret Mahkemesinin -----Esas sayılı dosyası ile dosyamızın davcısının aynı olduğu, her iki davanın konusunun aynı olduğu, diğer davanın daha önce açıldığı ve dosyanın derdest ve yargılamanın devam ettiği ve böylece iki dava arasında hukuki ve fiili irtibat bulunduğu ve hassaten birleştirme koşullarının gerçekleştiği değerlendirilmiştir.Yukarıda anılan yasal düzenleme ve açıklamalar, vaki birleştirme talebi ve tetkik edilen birleştirme yapılan dosyaya göre mahkememizin işbu dosyası ile----Asliye Ticaret Mahkemesinin ----- Esas sayılı dosyasının aynı hukuki ilişki ve sebepten doğduğu, birinden verilecek kararın diğerini etkileyebileceği, ayrı görülmeleri halinde çelişkili kararlar ortaya çıkabileceği, ikisi arasında hukuki ve fiili bağlantı bulunduğu ve davaların birlikte görülmesinin her iki taraf yönünden hukuki dinlenilme hakkı ve usul ekonomisi ilkesine uygun ve yerinde olacağı sonuç ve kanaatine ulaşılmıştır. Binaenaleyh, dosyamızın ------.Asliye Ticaret Mahkemesinin-----Esas sayılı dosyası ile birleştirilmesine ve yargılamaya -----Asliye Ticaret Mahkemesinin ----- Esas sayılı dosya üzerinden devam edilmesine; dosyamız esasının birleştirme kararı nedeniyle kapatılmasına da karar verilerek aşağıdaki şekilde hüküm ihdas edilmiştir.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-)Mahkememizin işbu dava dosyası ile-----.Asliye Ticaret Mahkemesinin -----Esas sayılı dosyası arasında hukuki ve fiili irtibat bulunduğu anlaşılmakla işbu dava dosyasının -----Asliye Ticaret Mahkemesinin -----Esas sayılı dosyası ile 6100 sayılı HMK'nin 166/1 MADDESİ GEREĞİNCE BİRLEŞTİRİLMESİNE,
+2-)Birleştirme kararı nedeniyle dosyanın-----.Asliye Ticaret Mahkemesinin ----- Esas sayılı dosyasına gönderilmesine ve yargılamaya bileştirilen dosya üzerinden devam edilmesine,
+3-)6100 sayılı HMK'nin 166/3 maddesi gereğince birleştirme kararının derhal birleştirilen -----.Asliye Ticaret Mahkemesinin----- Esas sayılı dosyasına bildirilmesine,
+4-)Yargılama harç ve giderlerinin birleştirilen dosyadan verilecek nihai kararla birlikte değerlendirilmesine,
+5-)Mahkememiz dosyasının esasının işbu birleştirme kararı gereğince kapatılmasına, Dair, dosya üzerinden yapılan inceleme sonucunda; 6100 sayılı HMK'nin 341/1, 342, 343, 344 ve 345/1 maddeleri gereğince gerekçeli kararın tebliğinden itibaren iki hafta içinde istinaf harç ve giderleri yatırılmak suretiyle mahkememize veya başka bir yer mahkemesine verilecek dilekçeyle; ----- Bölge Adliye Mahkemesinde İstinaf Kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
