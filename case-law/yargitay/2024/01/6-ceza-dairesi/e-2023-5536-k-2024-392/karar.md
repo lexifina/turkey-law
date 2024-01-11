@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2023/5536 E. , 2024/392 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/67 E., 2015/144 K.
+SUÇ : Silahla tehdit
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığa yüklenen 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 106/2-a maddesinde düzenlenen silahlı tehdit suçunun gerektirdiği cezanın alt ve üst sınırına göre aynı yasanın 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımının karar tarihi olan 31.03.2015 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş sanık ...’nin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 11.01.2024 tarihinde oy birliği ile karar verildi.
