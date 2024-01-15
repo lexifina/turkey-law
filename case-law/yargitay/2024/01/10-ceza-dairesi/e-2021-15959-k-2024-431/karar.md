@@ -1,0 +1,34 @@
+10. Ceza Dairesi 2021/15959 E. , 2024/431 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/537 E., 2021/481 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddiyle hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. Ankara 11. Ağır Ceza Mahkemesinin,17.03.2021 tarihli ve 2020/175 Esas, 2021/93 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, dördüncü fıkrasının (a) bendi, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi uyarınca 13 yıl 9 ay hapis ve 27.500,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+B. Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 02.06.2021 tarihli ve 2021/537 Esas, 2021/481 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık ve müdafiinin istinaf başvurularının 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+A. Sanık ve müdafiinin temyiz sebepleri özetle;
+1. Eylemin yardım etme niteliğinde olduğuna,
+2. Sanık hakkında etkin pişmanlık hükümlerinin uygulanması gerektiğine,
+3. Eksik inceleme yapıldığına,
+İlişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Ankara İl Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerinin uyuşturucu madde ticareti ve kullanımının önlenmesine yönelik yapılan istihbarati çalışmaları neticesinde, şüphelilerden ... ve ... isimli şahısların İstanbul İlinden Ankara iline getirdikleri uyuşturucu maddeleri 34 KB ... plaka sayılı araç ile satacaklarının belirlenmesi üzerine atılı suç yönünden soruşturma işlemlerine başlanıldığı, şüpheliler ... ve ...'ın ikamet adresi olarak Yenimahalle İlçesi ... Mahallesi .... Sokak No:... sayılı adresinin tespit edilerek bahsi geçen bu adreste
+günün nöbetçi Cumhuriyet savcısından arama ve el koyma yazılı kararı alındığı, ilgili adrese gidildiğinde ikamet içerisinde şüpheliler ..., ..., ... ve ...'ın bulunduğu ancak ikamette yapılan aramada herhangi bir suç delilinin bulunamadığı sadece istihbarata konu 34 KB ... plaka sayılı araca ait oto anahtarı ile 25 EG ... plaka sayılı araca ait oto anahtarı ele geçirildiği, 34 KB ... ve 25 EG ... plaka sayılı araçlarda suç unsuru bulunabileceği değerlendirilerek yine günün nöbetçi Cumhuriyet savcısından arama el koyma kararı alındığı, bu karara istinaden 34 KB ... plaka sayılı araç içerisinde yapılan aramada şoför koltuğunun altında 1 adet siyah renkli poşet içerisinde 7 adet şeffaf poşete paketlenmiş halde net ağırlığı 922 gram gelen kokain maddesine el konulduğu, 25 EG ... plaka sayılı araçta yapılan aramada ise herhangi bir suç unsuruna rastlanılmadığı, arama ve el koyma faaliyetleri sonlandırılacağı sırada şüphelilerden ...'ın söz alarak kolluk görevlilerine vermiş olduğu şifahi beyanında 34 KB ... plaka sayılı araç içerisinde bulunan uyuşturucu maddenin ismini bilmediği fakat 0539 654 ... numaralı GSM hattını kullanan şahsa ait olduğunu, bu şahsın Ulus Semtinde bulunan ... isimli Otelde kaldığını beyan ettiği, bunun üzerine bahsi geçen şahsın şüpheli ... olduğunun anlaşıldığı, şahsın ... Otelde 509 numaralı odasında kaldığının belirlendiği, usulüne uygun alınan karar doğrultusunda otel odasında yapılan aramada herhangi bir suç unsuruna rastlanılmadığı, Ankara 4. Sulh Ceza Hakimliğinin 27.03.2020 tarihli ve 2020/2517 D. İş sayılı karara istinaden cep telefonları içerisinde yapılan incelemede şüpheliler ... ve ... arasında uyuşturucu madde ticaretine ilişkin Whatsapp üzerinden yaptıkları konuşmalar ve yine aynı uygulama üzerinden birbirlerine atmış oldukları konum içeriklerinin tespit edildiği, ayrıca şüpheli ...'a yaptırılan fotoğraflı teşhiste uyuşturucu maddeyi kendisine getirip teslim eden kişinin şüpheli ... olduğunu teşhis ettiği, sanık ...'ın aşamalarda değişen savunmaları, 15.10.2020 tarihli celsedeki kısmi ikrarı, kullanımındaki araçta yüksek miktarda ve kokain içeren maddenin ele geçirilmesi, tanık anlatımları bir arada gözetilerek sanığın üzerine atılı suçu işlediği gerekçesiyle sanığın mahkûmiyetine karar verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgular konusunda, Bölge Adliye Mahkemesince, hükümde isabetsizlik görülmediği gerekçesiyle istinaf başvurularının esastan reddine karar verilmiştir.
+IV. GEREKÇE
+İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin, suçun vasfına ve sübutuna ilişkin takdirlerinde bir isabetsizlik bulunmadığı, sanık hakkında etkin pişmanlık hükümlerinin oluşmadığı ve kararın eksiksiz inceleme neticesinde verildiği anlaşılmakla, sanık ve müdafiinin temyiz sebepleri yerinde görülmemiş, hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usul ve yasaya uygun bulunarak, hükümde hukuka aykırılık tespit edilmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 02.06.2021 tarihli ve 2021/537 Esas, 2021/481 Karar sayılı kararında sanık ve müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Ankara 11. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.01.2024 tarihinde karar verildi.
