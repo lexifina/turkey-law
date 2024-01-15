@@ -1,0 +1,32 @@
+3. Ceza Dairesi 2021/1341 E. , 2024/490 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/615 E., 2019/1292 K.
+SUÇ : Silahlı terör örgütüne yardım etme
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince silahlı terör örgütüne yardım etme suçundan verilen mahkumiyet hükmüne yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen beraat hükmünün; 5271 sayılı Cezayönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen ; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun’un) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. İzmir 14. Ağır Ceza Mahkemesinin, 28.11.2018 tarihli ve 2018/308 Esas, 2018/517 sayılı Kararı ile sanık hakkında silahlı terör örgütüne yardım etme suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 220 nci maddesinin yedinci fıkrası delaletiyle 314 üncü maddesinin ikinci fıkrası, 220 nci maddesinin yedinci fıkrasının son cümlesi, 3713 sayılı Terörle Mücadele Kanunu'nun (3713 sayılı Kanun) 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun'un 62 inci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları uyarınca 1 yıl 13 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 12.07.2019 tarihli ve 2019/615 E., 2019/1292 sayılı Kararı ile, sanık müdafinin istinaf başvurusunun kabulü ile duruşma açılmaksızın dosya üzerinden yapılan inceleme neticesinde, İlk Derece Mahkemesince verilen hüküm 5271 sayılı Kanun’un 280 inci maddesinin ikinci fıkrası uyarınca kaldırılarak, sanık hakkında silahlı terör örgütüne yardım etme suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 20.10.2019 tarihli ve temyiz isteminin esastan reddi ile hükmün onanması görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+
+II. TEMYİZ SEBEPLERİ
+Bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi özet olarak; Bank ... hesap kayıtları ve Aktif Eğitim Sendikasına üyelik kaydı itibarıyla, silahlı terör örgütüne yardım etme suçunun unsurlarını oluşturduğuna ve bu suçtan mahkumiyet kararı verilmesi gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne yardım etme suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Bölge Adliye Mahkemesince davanın yeniden görülmesine karar verilerek duruşmasız yapılan yargılama sonucunda, İlk Derece Mahkemesince verilen hüküm 5271 sayılı Kanun’un 280 inci maddesinin ikinci fıkrası uyarınca kaldırılarak, silahlı terör örgütüne yardım etme suçunun sanık tarafından işlendiğinin sabit olmadığının kabulü ile sanık hakkında 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+IV. GEREKÇE
+Silahlı terör örgütüne yardım etme suçundan yargılanan sanığın, kovuşturma aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK'nın 156. maddesi uyarınca da re'sen müdafi görevlendirilmediği, sanığa isnat edilen suçun niteliği dikkate alındığında, Anayasanın 36 ve Avrupa İnsan Hakları Sözleşmesinin 6. maddelerinde teminat altına alınan adil yargılanma ilkesinin zorunlu sonucu olarak CMK'nın 150. maddesinin 2 ve 3. fıkraları uyarınca müdafi görevlendirilmesi gerektiği gözetilmeden, savunma hakkının kısıtlanmasını netice verecek biçimde müdafi hazır bulundurulmaksızın hüküm kurulmak suretiyle CMK'nın 150/3, 188/1, 197/1 ve 289/1-a-e maddelerine muhalefet edilmiş ise de, CMK'nın 290. maddesi içeriğine göre sanığın yararına olan iş bu hukuk kuralına aykırılığın, sanık aleyhine hükmün bozdurulması için Cumhuriyet savcısına bir hak vermeyeceği gözetilerek bu husus bozma nedeni yapılmamış olup;
+Sanık hakkında Bölge Adliye Mahkemesi Ceza Dairesince, 5271 sayılı Kanunun 280 inci maddesinin birinci fıkrasının (g) bendi gereğince duruşma açıp sonucuna göre aynı Kanun maddesinin ikinci fıkrası gereğince ilk derece mahkemesinin hükmünün kaldırarak yeniden hüküm kurulması gerekirken, kanun maddesine yanlış anlam yüklenerek duruşma açılmaksızın evrak üzerinde delillerin hatalı değerlendirildiğine istinaden beraat kararı verilmesi hukuka aykırı ise de; anılan uygulamanın sanık lehine olması ve aleyhe temyizin de bulunmaması hususları gözetilerek, işbu hukuka aykırılık da bozma nedeni yapılmamıştır.
+Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, Bölge Adliye Mahkemesinin kararında eleştiri sebepleri dışında bir isabetsizlik bulunmadığı anlaşılan sanık hakkında;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğu anlaşılmakla; Bölge adliye mahkemesi Cumhuriyet savcısının yukarıda ilgili bölümde ileri sürdüğü temyiz sebepleri ve sair hususlar yerinde görülmemekle, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 12.07.2019 tarihli ve 2019/615 Esas, 2019/1292 sayılı Kararında Bölge adliye mahkemesi Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca İzmir 14. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.01.2024 tarihinde karar verildi.
