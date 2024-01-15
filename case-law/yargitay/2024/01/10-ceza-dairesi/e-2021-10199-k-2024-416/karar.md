@@ -1,0 +1,28 @@
+10. Ceza Dairesi 2021/10199 E. , 2024/416 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/178 E., 2016/266 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Sanığın 02.04.2015 tarihli eylemi ile hakkında, kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin ikinci fıkrası uyarınca Patnos Cumhuriyet Başsavcılığınca 04.11.2015 tarihli kamu davasının açılmasının ertelenmesi ile tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+B. Sanığın 16.01.2016 tarihli eylemi ihlal kabul edilerek Patnos Cumhuriyet Başsavcılığının, 12.05.2016 tarihli iddianamesi ile sanığın 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 53 üncü maddesi ve 54 üncü maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+C. Patnos 2. Asliye Ceza Mahkemesi'nin 02.06.2016 tarih, 2016/178 Esas, 2016/266 Karar sayılı kararı ile 5237 sayılı Kanun'un 191 inci maddesinin birinci fıkrası, 62 nci maddesi, 53 üncü maddesi uyarınca 1 yıl 8 ay hapis cezasına, hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği özetle; kararın usul ve yasaya aykırı olduğuna ilişkindir.
+III. OLAY VE OLGULAR (İlk Derece Mahkemesinin Kabulüne Göre)
+02.04.2015 tarihinde içerisinde sanığın da bulunduğu araçta kolluk tarafından yapılan aramada şahısların üzerlerinde esrar ve metamfetamin olduğu değerlendirilen uyuşturucu madde ele geçirildiği, sanıktan alınan biyolojik örnekler üzerinde yapılan inceleme sonucunda Ankara Adli Tıp Kurumunca uyuşturucu madde kullandığının tespit edildiği, ele geçen maddelerin metamfetamin ve hint keneviri olduğu tespit edilmiş olup bunun üzerine 04.11.2015 tarihinde kamu davasının açılmasının ertelenmesine karar verilmiştir. Sanığın denetim süresi içerisinde 16.01.2016 tarihinde üzerinde kriminal rapora göre uyuşturucu niteliğine haiz maddeler ile yakalanmış, alınan kan örneklerinin incelenmesi sonucu yeniden uyuşturucu madde kullandığı tespit edilerek açılan kamu davasında sanığın mahkûmiyetine karar verilmiştir.
+IV. GEREKÇE
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+04.11.2015 tarihli kamu davasının açılmasının ertelenmesi kararının sanığın MERNİS adresinde doğrudan 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 21 inci maddesinin ikinci fıkrası uyarınca
+muhtara teslim edildiği anlaşılmış olup; aynı Kanun'un 10 uncu maddesinin ikinci fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntemin benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, aynı Kanun'un 21 inci maddesinin birinci fıkrasına göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21 inci maddesinin ikinci fıkrası uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata aynı Kanun'un 23 üncü maddesinin bir ila sekizinci fıkraları ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 16 ncı maddesinin ikinci fıkrası hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, 7201 sayılı Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin yapılan tebliğ usulsüz olduğundan 04.11.2015 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı anlaşıldığından;
+5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereğince kovuşturma şartının gerçekleşmesini beklemek üzere, kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak, kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine, yargılamaya devam edilerek sanığın mahkûmiyetine karar verilmesi, nedeniyle hukuka aykırılık görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Patnos 2. Asliye Ceza Mahkemesi'nin 02.06.2016 tarih, 2016/178 Esas, 2016/266 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, diğer yönleri incelenmeksizin 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.01.2024 tarihinde karar verildi.
