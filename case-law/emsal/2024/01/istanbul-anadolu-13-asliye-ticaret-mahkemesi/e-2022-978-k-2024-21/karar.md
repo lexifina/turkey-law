@@ -1,0 +1,43 @@
+T.C. İstanbul Anadolu 13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/978
+KARAR NO : 2024/21
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 22/12/2022
+KARAR TARİHİ : 15/01/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; Davacı şirket ile davalı borçlu şirket, ticari ilişki içerisinde olup, bu ilişki çerçevesinde davacı şirket davalı borçlu şirkete malzeme satışı yaptığını, yapılan tüm satışlar faturalandırılmış ve tarafların ticari defterlerine kaydedildiğini, davalı borçlu şirketin, dava konusu faturaların bedelini ödememesi üzerine davacı tarafından şifahen ve yazılı defaatle ödeme talebinde bulunulmuş fakat herhangi bir ödeme yapılmadığını, borcun ödenmemesi üzerine davalı borçlu şirket hakkında -----. İcra Müdürlüğü'nde başlatılan ----- Esas Sayılı dosyası marifetiyle icra takibi yapıldığını ve borçluya örnek-7 ödeme emri tebliğ edildiğini, davalı borçlu şirket gönderilen bu ödeme emrine karşılık kötüniyetli olarak itiraz ettiğini beyan ederek; davanın kabulü ile davalı borçlunun ----- İcra Müdürlüğü'nde başlatılan -----Esas sayılı icra takibine olan itirazının iptali ile 12.654,61 TL'ye vaki itirazına, takip tarihinden itibaren cari ticari faizleri ile birlikte tahsiline, takip konusu asıl alacağın % 20sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine, dava masraf, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
+
+CEVAP:
+Davalı cevap dilekçesi sunmamıştır.
+
+DELİLLER:
+---- İcra Müdürlüğü’nün----Esas sayılı icra takip dosyası, bilirkişi raporu.
+
+DELİLLERİN DEĞERLENDİRİLMESİ ve GEREKÇE:
+Dava; davacı tarafça davalı aleyhine başlatılan -----İcra Müdürlüğü’nün ----- Esas sayılı icra takip dosyasına vaki itirazın iptali talebine ilişkindir.
+Somut olayda; davacı şirketin davalı şirkete muhtelif zamanlarda mal satışı yaptığı, ancak davalı şirkete mal teslimine karşılık davacı şirkete ödeme yapılmadığından davalı şirket hakkında----- İcra Müdürlüğü’nün ----- Esas sayılı icra takip dosyası ile icra takibi başlatıldığı, 28/07/2020 tarihli -----yayımlanan 7251 sayılı kanunun 23.maddesi ile değişik 6100 sayılı HMK'nın 222.maddesinin 3.fıkrası ile ticari defterlerin sunulmaması halinde sunan tarafın kayıtlarına delil olarak dayanabileceği belirtilmiş ve dava sırasında yapılan ticari defterlerin delil niteliğine ilişkin bu değişiklik mahkememizce kurulan 22.05.2023 tarihli ihtaratlı ara kararla belirtilmiş ancak davalı taraf ihtarata rağmen ticari defterlerini sunmamış olduğu görülmüştür.Türk Medeni Kanunun 6. Maddesinde, Kanunda aksine bir hüküm bulunmadıkça, taraflardan her birinin hakkını dayandırdığı olguların varlığını ispatla yükümlü olduğunu belirtmiştir.Yine Türk Ticaret kanununun 83. Maddesinde, Ticari uyuşmazlıklarda mahkemenin yabancı gerçek veya tüzel kişi bile olsalar, tarafların ticari defterlerinin ibrazına, resen veya taraflardan birinin istemi üzerine karar verebileceğini belirtmiştir.6100 sayılı HMK'nın 222.maddesi; " (1) Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebilir.
+
+2) Ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır.
+
+(3) İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. (Ek cümle:22/7/2020-7251/23 md.) Diğer tarafın ikinci fıkrada yazılan şartlara uygun olarak tutulan ticari defterlerinin, ilgili hususta hiçbir kayıt içermemesi hâlinde ticari defterler, sahibi lehine delil olarak kullanılamaz. Bu şartlara uygun olarak tutulan defterlerdeki sahibi lehine ve aleyhine olan kayıtlar birbirinden ayrılamaz.
+
+(4) Açılış veya kapanış onayları bulunmayan ve içerdiği kayıtlar birbirini doğrulamayan ticari defter kayıtları, sahibi aleyhine delil olur.
+
+(5) Taraflardan biri tacir olmasa dahi, tacir olan diğer tarafın ticari defterlerindeki kayıtları kabul edeceğini belirtir; ancak, karşı taraf defterlerini ibrazdan kaçınırsa, ibrazı talep eden taraf iddiasını ispat etmiş sayılır. " şeklindedir. Yasal düzenleme emredici niteliktedir. Yasanın üçüncü fıkrasında açıkça ifade edildiği üzere, diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının kesin delillerle ispatlanmamış olması ifadelerine yer verilmiştir.Tüm dosya kapsamı ve bilirkişi raporu bir arada değerlendirildiğinde; 6100 sayılı HMK'nın 222. Maddesinde 22/7/2020 tarihinde 7251 sayılı kanunun 23. Maddesi ile yapılan değişiklik gereği ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerektiği, yapılan yargılama sırasında davacı tarafın ticari defter ve kayıtlarının bilirkişi marifetiyle incelenmesinde takibe konu alacağa dayanak faturanın davacı taraf defterlerinde kayıtlı olduğu ve takibe konu faturalara ilişkin 12.654,59 TL bakiye alacağının bulunduğu, davalı tarafın HMK'nın 222. Maddesi gereği yapılan ihtarata rağmen ticari defter ve kayıtlarını incelemeye sunmamış olması ve borcun ödendiğine dair herhangi bir ödeme belgesi de sunmamış olması nedeniyle faturaya konu malların davalı tarafa teslim edildiğinin kabulü gerekeceği, bu haliyle davacının 12.654,59 TL lik asıl alacak talebine ilişkin davasında haklı olduğu anlaşılmakla likit alacağa vaki haksız itiraz nedeniyle davalı yan aleyhine %20 oranında icra inkar tazminatına hükmedilerek davanın kabulüne dair aşağıdaki şekilde hüküm tesis olunmuştur.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KISMEN KABULÜNE; davalının-----. İcra Müdürlüğü’nün -----Esas sayılı icra takip dosyasına yapmış olduğu itirazın 12.654,59 TL asıl alacak bakımından iptali ile takibin bu miktar üzerinden DEVAMINA, fazlaya ilişkin taleplerin REDDİNE,
+-Davalının itirazında haksız ve kötü niyetli olduğu anlaşıldığından asıl alacak olan 12.654,59 TL nin % 20 si oranında olmak üzere 2.530,91 TL icra inkar tazminatının davalıdan tahsiliyle davacıya verilmesine,
+2-Harçlar Kanunu gereğince alınması gereken 864,43 TL karar ve ilam harcından baştan alınan 151,64 TL peşin harcın mahsubuyla bakiye 712,79 TL karar ve ilam harcının davalı taraftan tahsili ile hazineye gelir kaydına,
+3-Davacı tarafından yatırılan 80,70 TL başvurma harcı ve 151,64 TL peşin harcın davalı taraftan tahsili ile davacı tarafa ödenmesine,
+4-Davacı tarafından yargılama gideri olarak yapılan 2.658,00 TL'nin kısmen kabul red oranına göre 2.657,99 TL lik kısmının davalı taraftan tahsili ile davacı tarafa ödenmesine, bakiye kısmın davacı taraf üzerinde bırakılmasına,
+5-Davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T. 13/2 maddesi uyarınca hesaplanan 12.654,59 TL nispi vekalet ücretinın davalı taraftan tahsili ile davacı tarafa ödenmesine,
+6-Arabuluculuk Kanununun 18/A-(11),(13).maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği’nin 26/2. Maddeleri ile AÜT uyarınca Adalet Bakanlığı bütçesinden ödenen 3120,00 TL nin kısmen kabul red oranına göre 3.119,99 TL'lik kısmının davalıdan alınarak Hazineye gelir kaydına,
+7-Arabuluculuk Kanununun 18/A-(11),(13).maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği’nin 26/2. Maddeleri ile AÜT uyarınca Adalet Bakanlığı bütçesinden ödenen 3120,00 TL nin kısmen kabul red oranına göre 0,01 TL'lik kısmının davacıdan alınarak Hazineye gelir kaydına,
+8-6100 sayılı HMK'nın 333. maddesi gereğince hükmün kesinleşmesinden sonra kullanılmayan gider avansının yatırana iadesine, ( Yazı İşleri Müdürü tarafından Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 207/1 maddesi gereğince resen işlem yapılmasına,)Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda 6100 sayılı HMK 341/2 maddesi uyarınca miktar itibarıyle kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı.
