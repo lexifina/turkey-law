@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2023/10863 E. , 2024/415 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Şirvan Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Görev uyuşmazlığının 5235 ... Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanunun 25 ve geçici 2 nci maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20.07.2016 tarihinden sonraya ait olmasına ve anılan Kanun'un 37 nci maddesinin 2 nci fıkrası gereğince Bölge Adliye Mahkemesi ceza dairelerinin görevleri arasında "Yargı çevresi içerisinde bulunan adli yargı ilk derece ceza mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek" hususunun da bulunmasına göre;
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan Şirvan Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında meydana gelen görev uyuşmazlığının çözüm yeri 5271 ... Ceza Muhakemesi Kanunu'nun 4 üncü maddesi uyarınca ortak yüksek görevli Diyarbakır Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin oy birliğiyle GÖREVSİZLİĞİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.01.2024 tarihinde karar verildi.
