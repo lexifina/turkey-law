@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2023/13950 E. , 2024/438 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SAYISI : 2013/430 E., 2014/71 K.
+SUÇ : Tehdit
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın eylemine uyan ve 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 106/1-1 maddesinde tanımlanan tehdit suçunun gerektirdiği cezanın türü ve üst sınırına göre, aynı Kanun'un 66/1-e ve 67/2-d maddelerinde öngörülen 8 yıllık olağan dava zamanaşımının, mahkûmiyet tarihi olan 07.02.2014 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğname gerekçesine aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun’un 8/1. maddesi yollamasıyla 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun)
+322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 223/8 inci maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 15.01.2024 tarihinde oy birliği ile karar verildi.
