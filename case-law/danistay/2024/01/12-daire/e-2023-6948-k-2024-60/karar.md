@@ -1,0 +1,23 @@
+Danıştay 12. Daire Başkanlığı 2023/6948 E. , 2024/60 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/6948
+Karar No : 2024/60
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+... vekili Av.... tarafından ... Bakanlığına karşı açılan davada; Van 2. İdare Mahkemesinin 30/10/2023 tarih ve E:2023/1536, K:2023/2497 sayılı kararı ile Ankara 8. İdare Mahkemesinin 06/12/2023 tarih ve E:2023/2110, K:2023/2284 sayılı kararı üzerine çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin birinci fıkrasının (b) bendi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin üçüncü fıkrasında; kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin, ilgilinin görevli bulunduğu yer idare mahkemesi olduğu hükme bağlanmıştır.
+Dosyanın incelenmesinden; 2017/5 KPSS yerleştirme sonucuna göre Hakkari Yüksekova Devlet Hastanesine sözleşmeli tıbbi laboratuvar teknikeri olarak yerleştirilen ve 657 sayılı Kanun'un 48. maddesindeki şartları taşımadığından bahisle atamasının yapılmamasına ilişkin ... tarih ve ... sayılı işlemin Ankara 2. İdare Mahkemesinin 21/01/2022 tarih ve E:2022/21, K:2022/77 sayılı kararıyla iptal edilmesi üzerine 23/03/2022 tarihinde göreve başlatılan davacı tarafından; fazlaya ilişkin hakları saklı kalmak kaydıyla, mahkemece iptal edilen işlem nedeniyle 23/06/2017-23/03/2022 tarihleri arasında yoksun kaldığı maaşlar için 2.500,00-TL, performans, nöbet ve diğer ek ödemeler için 2.500,00-TL olmak üzere şimdilik toplam 5.000,00-TL maddi ve 50.000,00-TL manevi tazminatın faiziyle birlikte ödenmesine ve özlük haklarının iadesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; kamu görevlilerinin özlük ve parasal haklarına ilişkin uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca, davacının görev yaptığı Hakkari İlinin idari yargı çevresi yönünden bağlı olduğu Van İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; davanın görüm ve çözümünde Van İdare Mahkemesinin yetkili olduğuna, dava dosyasının Van 2. İdare Mahkemesine gönderilmesine, kararın Ankara 8. İdare Mahkemesine ve taraflara bildirilmesine, 15/01/2024 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İptal ve tam yargı davaları” başlıklı 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde ise; idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Dosyanın incelenmesinden; 2017/5 KPSS yerleştirme sonucuna göre Hakkari Yüksekova Devlet Hastanesine sözleşmeli tıbbi laboratuvar teknikeri olarak yerleştirilen ve 657 sayılı Kanun'un 48. maddesindeki şartları taşımadığından bahisle atamasının yapılmamasına ilişkin 13/01/2018 tarih ve E.232 sayılı işlemin Ankara 2. İdare Mahkemesinin 21/01/2022 tarih ve E:2022/21, K:2022/77 sayılı kararıyla iptal edilmesi üzerine 23/03/2022 tarihinde göreve başlatılan davacı tarafından; fazlaya ilişkin hakları saklı kalmak kaydıyla, mahkemece iptal edilen işlem nedeniyle 23/06/2017-23/03/2022 tarihleri arasında yoksun kaldığı maaşlar için 2.500,00-TL, performans, nöbet ve diğer ek ödemeler için 2.500,00-TL olmak üzere şimdilik toplam 5.000,00-TL maddi ve 50.000,00-TL manevi tazminatın faiziyle birlikte ödenmesine ve özlük haklarının iadesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı açık olan işbu davaya ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin 1. fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Ankara İdare Mahkemesi olduğu görüşüyle karara katılmıyorum.
