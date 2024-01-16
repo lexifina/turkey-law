@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2023/12453 E. , 2024/349 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/558 E., 2021/283 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesinin 02.03.2022 tarihli ve 2021/2327 Esas, 2022/891 Karar sayılı kararının katılan Gümrük İdaresi vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+Edirne 1. Asliye Ceza Mahkemesinin 31.03.2016 tarihli ve 2015/370 Esas, 2016/220 Karar sayılı kararı ile sanık hakkında 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na (5607 sayılı Kanun) muhalefet suçundan mahkûmiyetine karar verildiği, anılan hükmün katılan Gümrük İdaresi vekili ve sanık müdafii tarafından temyizi üzerine dava dosyasının Yargıtay Cumhuriyet Başsavcılığının 28.05.2020 tarihli ve 2016/254813 sayılı yazısı ile "5607 sayılı Kanun'da 7242 sayılı Kanun ile yapılan değişiklikler çerçevesinde yeniden değerlendirme yapılması zorunluluğu" nedeniyle mahkemesine iade edildiği ve yeniden yapılan yargılama sonucunda sanık hakkında Edirne 1. Asliye Ceza Mahkemesinin 18.03.2021 tarihli ve 2020/558 Esas, 2021/283 Karar sayılı kararı ile mahkûmiyet hükmü kurulduğu anlaşılmakla,
+Her ne kadar anılan hükümde istinaf yasa yolu gösterilmiş ise de 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8 inci maddesinin birinci fıkrasının, "Bölge Adliye Mahkemelerinin, 26.09.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete'de ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1412 sayılı Ceza Muhakemeleri Usûlü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." şeklindeki düzenleme karşısında; hükmün katılan Gümrük İdaresi vekili ve sanık müdafii tarafından temyizi üzerine İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi tarafından kurulan 02.03.2022 tarihli kararın hukuki değerden yoksun olduğu cihetle, Edirne 1. Asliye Ceza Mahkemesinin 18.03.2021 tarihli ve 2020/558 Esas, 2021/283 Karar sayılı kararına yönelik katılan Gümrük İdaresi vekili ve sanık müdafiinin temyiz taleplerine ilişkin olarak tebliğname düzenlenmesinin ardından Dairemize iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, oy birliğiyle, 16.01.2024 tarihinde karar verildi.
