@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2023/4572 E. , 2024/376 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+... Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 19.01.2023 tarihli ve 2021/1154 Esas, 2023/147 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+08.02.2023 tarihli ve 32098 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6785 sayılı Cumhurbaşkanı Kararıyla, Anayasanın 119'uncu maddesi ile 2935 sayılı Olağanüstü Hal Kanunu'nun 3 üncü maddesinin birinci fıkrasının (a) bendine göre ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... illerinde, 08.02.2023 Çarşamba günü saat 01.00'dan itibaren üç ay süreyle olağanüstü hal (OHAL) ilan edilmesine karar verilmiştir. OHAL kararının akabinde, 08.02.2023 tarihli ve 6785 sayılı Cumhurbaşkanı kararıyla OHAL ilan edilen illerde yargı alanında hak kayıplarının önlenmesi amacıyla bazı tedbirlerin alındığı 11.02.2023 tarihli ve 32101 Sayılı OHAL Kapsamında Yargı Alanında Alınan Tedbirlere İlişkin Cumhurbaşkanlığı Kararnamesi'nin
+2 nci maddesinin A fıkrasına göre "08.02.2023 tarihli ve 6785 sayılı Cumhurbaşkanı Kararıyla olağanüstü hal ilan edilen illerde, yargı alanında hak kayıplarının önlenmesi amacıyla; a) Dava açma, icra takibi başlatma, başvuru, şikâyet, itiraz, ihtar, bildirim, ibraz ve zamanaşımı süreleri, hak düşürücü süreler ve zorunlu idari başvuru süreleri de dâhil olmak üzere bir hakkın doğumu, kullanımı veya sona ermesine ilişkin tüm süreler; 6.1.1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu, 4.12.2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu ve 12.1.2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu ile usûl hükmü içeren diğer kanunlarda taraflar veya ilgililer bakımından belirlenen süreler ve bu kapsamda hâkim tarafından tayin edilen süreler ile arabuluculuk ve uzlaştırma kurumlarındaki süreler 6.2.2023 (bu tarih dâhil) tarihinden itibaren 6.4.2023 (bu tarih dâhil) tarihine kadar durur. Bu süreler, durma süresinin sona erdiği günü takip eden günden itibaren işlemeye başlar." şeklinde düzenleme nedeniyle sanık müdafiinin 06.02.2023 tarihinde tebliğ olunan hükme yönelik 23.03.2023 tarihli temyiz isteminin süresinde kabulü gerektiğinden;
+
+Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan Tebliğname’de sanık ... hakkında maktule yönelik kasten öldürme suçu nedeniyle esasa ilişkin görüş bildirilmediği anlaşılmakla; esasa ilişkin görüş bildirilmesi için ek Tebliğname düzenlenmek üzere dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 17.01.2024tarihinde karar verildi.
