@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2023/3477 E. , 2024/453 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı/alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Uyuşmazlık, takibin kesinleşmesinden sonraki dönemde zamanaşımı süresinin dolduğundan bahisle icranın geri bırakılmasına karar verilmesi istemine ilişkindir.
+Somut olayda, kesinlik sınırının takip talebindeki alacak miktarına göre değil, dosya hesabına göre belirleneceği ve bu miktarın İİK'nın 363. maddesinde öngörülen temyiz sınırının üstünde olduğu anlaşılmakla, temyiz talebinin reddine dair ... Bölge Adliye Mahkemesi 3. Hukuk Dairesinin 9.03.2023 tarih ve 2022/1986 Esas 2023/159 Karar sayılı ek kararının kaldırılmasına oybirliğiyle karar verildikten sonra aynı Mahkemenin 20.02.2023 tarih ve aynı sayılı asıl kararına yönelik temyiz itirazlarının incelenmesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 2.107,80 TL temyiz yoluna başvurma harcı ile 427,60 TL temyiz karar harcının temyiz edenden tahsiline, 17.01.2024 tarihinde oy birliğiyle karar verildi.
