@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2022/13394 E. , 2024/442 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Uyuşmazlık, takibin kesinleşmesinden sonraki dönemde zamanaşımı süresinin dolduğundan bahisle icranın geri bırakılmasına karar verilmesi istemine ilişkindir.
+Somut olayda, kesinlik sınırının takip talebindeki alacak miktarına göre değil, dosya hesabına göre belirleneceği ve bu miktarın İİK'nın 363. maddesinde öngörülen temyiz sınırının üstünde olduğu anlaşılmakla, temyiz talebinin reddine dair ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 23.11.2022 tarih ve 2022/578 Esas 2022/2402 Karar sayılı ek kararının kaldırılmasına oybirliğiyle karar verildikten sonra aynı Mahkemenin 19.10.2022 tarih ve aynı sayılı asıl kararına yönelik temyiz itirazlarının incelenmesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 427,60 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 17.01.2024 gününde oy birliğiyle karar verildi.
