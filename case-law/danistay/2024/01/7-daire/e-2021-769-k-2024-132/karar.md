@@ -1,0 +1,43 @@
+Danıştay 7. Daire Başkanlığı 2021/769 E. , 2024/132 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2021/769
+Karar No : 2024/132
+
+TEMYİZ EDEN (DAVALI): … Bakanlığı adına … Gümrük Müdürlüğü
+VEKİLİ: Av. …
+
+KARŞI TARAF (DAVACI): … İhracat İthalat Pazarlama Gıda Tarım Sanayi ve Ticaret Limited Şirketi
+VEKİLİ: Av. …
+
+İSTEMİN KONUSU: … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava Konusu İstem: Davacı adına 2018, 2019 ile 2020 yıllarında tescilli muhtelif tarih ve sayılı 40 adet serbest dolaşıma giriş beyannamesi muhteviyatı eşya için tahakkuk ettirilerek ödenen gümrük ve katma değer vergilerinin eşyaya ait faturada gösterilen kıymete göre hesaplanan tutardan fazlasının 4458 sayılı Gümrük Kanunu'nun 211. maddesi uyarınca iadesi istemlerinin reddine dair karara vaki itirazın reddi yolundaki işlemin iptali ile fazladan ödenen tutarın tahsil tarihinden itibaren işleyecek tecil faiziyle birlikte iadesine hükmedilmesi istemiyle dava açılmıştır.
+İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayda belirlenen kıymet gümrük mevzuatı çerçevesinde esas alınacak kıymet olmayıp, gözetim belgesinin ibraz edilip edilmeyeceğinin tespitinde esas alınacak değer olduğundan, yurt dışı gider olarak beyan edilerek gerçekleştirilen tahakkuk üzerine fazladan ödenen gümrük ve katma değer vergilerinin geri verilmesi istemiyle yapılan başvuruların reddine dair karara vaki itirazın reddine ilişkin işlemde hukuka uyarlık görülmediği; 4458 sayılı Gümrük Kanunu'nun 216. maddesinin 07/11/2019 tarih ve 30941 sayılı Resmi Gazete'de yayımlanan 24/10/2019 tarih ve 7190 sayılı Kanun'un 8. maddesiyle değişik 1. fıkrasında yer alan hüküm gereğince, İthalatta Gözetim Uygulamasına İlişkin Tebliğ'de öngörülen birim kıymete ulaşmak için davacı tarafından yurt dışı gider olarak beyan edilmesi nedeniyle yapılan fazla tahsilatın yükümlüden kaynaklandığı, fazladan tahsil edilen vergilerin başvuru tarihinden itibaren 6183 sayılı Kanun'a göre belirlenen tecil faizi oranında hesaplanacak faiziyle birlikte iade edilmesinin gerektiği gerekçesiyle dava konusu işlemin iptaline, fazladan ödenen vergilerin geri verme başvurusunun yapıldığı tarihten iade tarihine kadar 6183 sayılı Kanun'a göre belirlenen tecil faizi oranında hesaplanacak faizi ile birlikte davacıya iadesine, tahsil tarihinden geri verme başvurusunun yapıldığı tarihe kadar olan faiz talebinin ise reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurularına konu kararın işlemin iptaline ve fazladan ödenen tutarın başvuru tarihinden itibaren hesaplanacak tecil faiziyle birlikte iadesine ilişkin hüküm fıkralarında hukuka aykırılık bulunmadığından davalı idarenin istinaf talebinin reddine; 4458 sayılı Gümrük Kanunu'nun 07/11/2019 tarihinde yürürlüğe giren 7190 sayılı Kanun ile değişik 216. maddesi gereğince, iadesi istenen vergilerin tahsil tarihinden itibaren 6183 sayılı Kanun'a göre belirlenen tecil faizi oranında hesaplanacak faiziyle birlikte iadesinin icap ettiği gerekçesiyle davacının istinaf başvurusunun kabulü ile mahkeme kararının tahsil tarihi ile başvuru tarihi arasındaki faiz istemi yönünden davanın reddine ilişkin hüküm fıkrasının kaldırılmasından sonra, fazladan ödenen tutarın tahsil tarihinden itibaren hesaplanacak tecil faiziyle birlikte iadesine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Uyuşmazlık konusu beyannamelerden kaynaklanan gümrük işlemlerinin yükümlünün beyanı doğrultusunda gerçekleştirilerek vergilerin tahsil edildiği, ödenmemesi gerektiği halde ödenmiş bir vergiden söz edilemeyeceği, 4458 sayılı Gümrük Kanunu kapsamında geri verme şartlarının oluşmadığı, ithal edilen eşyalar için 2013/2 sayılı İthalatta Gözetim Tebliği uyarınca gözetim belgesi ibraz edilmesi gerekirken, davacı firma tarafından gözetim belgesi almamak amacıyla ithal eşyasının kıymetinin anılan Tebliğ'de beliritilen gözetim kıymetine ulaşmasını sağlamak için yurt dışı giderlere ek beyan yapıldığı, tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'İN DÜŞÜNCESİ: Temyiz isteminin kısmen reddi ile kararın, dava konusu işlemin iptaline ve fazladan ödenen vergilerin iadesine ilişkin kısmı ile tahsil tarihinden itibaren hesaplanmak üzere iadesine hükmedilen tecil faizinin 16/12/2019 ilâ 14/01/2020 tarihleri arasında tescilli 8 adet serbest dolaşıma giriş beyannamesine isabet eden kısmı ile kalan 32 adet beyannamenin yasal faiz tutarıyla iadesine isabet eden kısmının onanması; 32 adet beyannamenin, 4458 sayılı Gümrük Kanunu'nun 216. maddesindeki değişikliğin yürürlüğe girdiği 07/11/2019 tarihinden önce tescil edilmesi nedeniyle fazladan ödenen tutarın 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'da öngörülen yasal faiz oranında hesaplanacak faiziyle birlikte iade edilmesi icap ettiğinden, temyiz isteminin kısmen de kabulü ile kararın, faize ilişkin hüküm fıkrasının 32 adet beyannameye isabet eden ve yasal faiz oranını aşan kısmının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan bölge idare mahkemesi kararının, işlemin iptali ile fazladan ödenen vergilerin tahsil tarihinden itibaren hesaplanacak tecil faiziyle birlikte iadesine ilişkin hüküm fıkrasının 16/12/2019 ilâ 14/01/2020 tarihleri arasında tescilli 8 adet serbest dolaşıma giriş beyannamesine isabet eden kısmı ile kalan 32 adet beyannamenin yasal faiz tutarıyla iadesine isabet eden kısmı aynı gerekçe ve nedenlerle Dairemizce de uygun görülmüş olup, temyiz dilekçesinde ileri sürülen iddialar, anılan hüküm fıkralarının bozulmasını gerektirecek nitelikte bulunmamıştır.
+Temyiz isteminin, kararın, faiz istemine ilişkin hüküm fıkrasının 32 adet beyannameye isabet eden kısmının yasal faiz oranını aşan kısmına yönelik bölümüne gelince;
+4458 sayılı Gümrük Kanunu'nun 216. maddesinin 07/11/2019 tarih ve 30941 sayılı Resmi Gazete'de yayımlanan 24/10/2019 tarih ve 7190 sayılı Kanun'un 8. maddesiyle değişik 1. fıkrasında, gümrük vergileri ile bunların ödenmelerine bağlı olarak tahsil edilmiş gecikme faizinin veya gecikme zammının geri verilmesinde, geri vermeye konu fazla tahsilatın yükümlüden kaynaklanması durumunda geri verme başvurusunun yapıldığı tarihten, diğer durumlarda ise tahsilat tarihinden geri verme kararının tebliğ edildiği tarihe kadar geçen süre için geri verilecek tutar üzerinden, aynı dönemde 6183 sayılı Kanun'a göre belirlenen tecil faizi oranında hesaplanacak faizin ödeneceği hükmü yer almaktadır.
+Dosyanın incelenmesinden, yurt dışı giderin artırılması suretiyle beyan edilen 32 adet serbest dolaşıma giriş beyannamesinin 14/05/2018 ile 07/10/2019 tarihleri arasında tescil edildiği, vergilerin geri verilmesinde 6183 sayılı Kanun'a göre belirlenen tecil faiziyle iade edilmesine ilişkin yasal değişikliğin ise 07/11/2019 tarihinde yürürlüğe girdiği anlaşılmaktadır. Buna göre, fazla ödemeye konu bu serbest dolaşıma giriş beyannamelerinin 07/11/2019 tarihinden önce tescil edilmiş olması karşısında, gümrük yükümlülüğünün başladığı beyannamelerin tescil tarihi itibarıyla 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'da öngörülen yasal faiz oranında hesaplanacak faiziyle iade edilmesi gerekmekte olup, anılan tarihte yürürlükte olmayan hükme dayanılarak tecil faiziyle iadeye ilişkin hüküm fıkrasının 32 adet beyannameye isabet eden ve yasal faiz oranını aşan kısmında hukuka uygunluk görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin kısmen reddine, kısmen de kabulüne,
+2. … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, işlemin iptaline ve fazladan ödenen vergilerin iadesine ilişkin kısmı ile tahsil tarihinden itibaren hesaplanmak üzere iadesine hükmedilen tecil faizinin 8 adet beyannameye isabet eden kısmı ve kalan 32 adet beyannamenin yasal faiz tutarıyla iadesine isabet eden kısmının ONANMASINA,
+3. Kararın, faize ilişkin hüküm fıkrasının 32 adet beyannameye isabet eden ve yasal faiz oranını aşan kısmının ise BOZULMASINA,
+4. Bozulan kısım hakkında yeniden bir karar verilmek üzere, dosyanın anılan Daireye gönderilmesine,
+5. 492 sayılı Harçlar Kanunu'nun 13. maddesinin (j) bendi parantez içi hükmü uyarınca alınması gereken harç dahil olmak üzere, yargılama giderlerinin yeniden verilecek kararda karşılanması gerektiğine, 17/01/2024 tarihinde kesin olarak oybirliğiyle karar verildi.
