@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi",
+  "esas_no": "2023/1982",
+  "karar_no": "2024/60",
+  "decision_date": "2024-01-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1045456100",
+  "source_id": "1045456100",
+  "source_sha256": "c71e69048cfca4395cb8380ddaf22a1bf2195862eadc21ace12d19b0cc6fa4f4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1045456100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
