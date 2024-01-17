@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2021/3296 E. , 2024/651 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/269 E., 2020/1264 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi ve düzeltilerek esastan reddi kararları
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık ... müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdiren reddine karar verilmekle, gereği düşünüldü:
+I. GEREKÇE
+Elazığ E Tipi Kapalı Ceza İnfaz Kurumunda tutuklu bulunup, duruşmalara bizzat katılma telebinde bulunan sanıkların talebi doğrultusunda, duruşmada bizzat hazır edilerek savunmalarının alındığı, sonraki celsede hazır edilmesine ilişkin mahkemece yazılan müzekkereye, güvenli yol uygulaması olmadığı için hazır edilemeyeceklerine ilişkin cevabi yazılarının duruşmada sanık ve müdafiine okunduğu, sanık ve müdafiinin de SEGBİS yöntemi ile esas hakkındaki savunmalarını yaptığı, son celsede ise sanıkların duruşmada bizzat hazır edilerek mütalaya karşı beyanlarının ve son sözlerinin sorulduğu gözetildiğinde; savunma esnasında SEGBİS sisteminde savunmayı zafiyete uğratacak kesinti olduğuna dair tespitin bulunmaması, silahların eşitliği ve yargılama ilkesi çerçevesinde savunmada zaafiyet yaratmadığının anlaşılması karşısında, sanık ... müdafiinin bu yöndeki temyiz itirazları yerinde görülmeyerek bozma nedeni yapılmamıştır.
+Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin kararlarında bir isabetsizlik bulunmadığı anlaşılan sanıklar hakkında;
+
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak eksiksiz yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafilerinin ileri sürdüğü temyiz sebepleri ve sair hususlar yerinde görülmemekle, sanıklar hakkında kurulan hükümlerde hukuka aykırılık bulunmamıştır.
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 17.06.2020 tarihli ve 2020/269 Esas, 2020/1264 sayılı Kararında sanıklar müdafilerince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Tunceli 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+17.01.2024 tarihinde karar verildi.
