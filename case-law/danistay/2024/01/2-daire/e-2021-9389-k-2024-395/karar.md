@@ -1,0 +1,42 @@
+Danıştay 2. Daire Başkanlığı 2021/9389 E. , 2024/395 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2021/9389
+Karar No : 2024/395
+
+TEMYİZ EDEN (DAVACI) : …
+
+KARŞI TARAF (DAVALI) : … Bakanlığı
+VEKİLİ : 1. Hukuk Müşaviri Yrd. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi …. İdari Dava Dairesince verilen … günlü, E:…, K:… sayılı kararın, dilekçede yazılı nedenlerle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca temyizen incelenerek bozulması isteminden ibarettir.
+
+YARGILAMA SÜRECİ :
+Dava Konusu İstem : Dava, Mersin İl Emniyet Müdürlüğünde komiser olarak görev yapan davacının, yetkisini veya nüfuzunu kendisine veya başkalarına çıkar sağlamak amacıyla veya kin veya dostluk nedeniyle kötüye kullanmak eylemi nedeniyle, Emniyet Teşkilatı Disiplin Tüzüğü'nün 8/7 maddesi uyarınca meslekten çıkarma cezası ile cezalandırılmasına ilişkin İçişleri Bakanlığı Yüksek Disiplin Kurulunun …. günlü, .. sayılı kararının iptali ile yoksun kalınan parasal hakların yasal faiziyle ödenmesi istemiyle açılmıştır.
+
+İlk Derece Mahkemesi Kararının Özeti : ... İdare Mahkemesinin … günlü E:…, K:.. sayılı kararıyla; Hakim A. A'nın, hukuken geçerli bir mahkeme kararı olmaksızın fiziki olarak takip edildiği ve bu takibin polislerin amiri konumunda olan davacının bilgisi haricinde yapılmasının, takip edilen şahsın hakim sıfatını taşıdığı göz önünde bulundurulduğunda mümkün olmadığı görülmüş olup, yetkisini veya nüfuzunu kendisine veya başkalarına çıkar sağlamak amacıyla kötüye kullanmak fiilinin sübuta erdiği anlaşıldığından, dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+
+Bölge İdare Mahkemesi Kararının Özeti : … Bölge İdare Mahkemesi …. İdari Dava Dairesinin temyize konu kararıyla; istinaf başvurusuna konu kararın usul ve hukuka uygun olduğu ve kaldırılmasını gerektiren bir neden bulunmadığı belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından; Tüzük ile belirlenen cezanın kanunilik ilkesine aykırı olduğu ve fiziki takip yapılmadığı belirtilerek, Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN CEVABI : Temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HAKİMİ : ….
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İkinci Dairesince, Danıştay Beşinci Dairesi tarafından, Danıştay Başkanlık Kurulunun 18/12/2020 günlü, K:2020/62 sayılı kararının "Ortak Hükümler" kısmının 6. fıkrası uyarınca, ayrıca bir gönderme kararı verilmeksizin Dairemize iletilen dosyada, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, davacının adli yardım talebinin … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … günlü, E:… sayılı kararı ile kabul edildiği görüldüğünden, 6100 Hukuk Muhakemeleri Kanunu'nun 335. maddesinin 3. fıkrasında yer alan "Adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi uyarınca, temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge İdare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. DAVACININ TEMYİZ İSTEMİNİN REDDİNE,
+2. … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … günlü, E:…, K:… sayılı kararın ONANMASINA,
+3. Adli yardım kararından dolayı ertelenmiş olan temyiz giderlerinin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin 1. fıkrası uyarınca davacıdan tahsili için Mahkemesince müzekkere yazılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 7035 sayılı Kanun ile değişik 50. maddesi uyarınca, bu onama kararının taraflara ve bir örneğinin de … Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın … İdare Mahkemesine gönderilmesine, 18/01/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
