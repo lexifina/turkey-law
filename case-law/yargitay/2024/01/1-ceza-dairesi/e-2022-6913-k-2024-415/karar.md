@@ -1,0 +1,42 @@
+1. Ceza Dairesi 2022/6913 E. , 2024/415 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇLAR : Kasten öldürmeye teşebbüs, tehdit, trafik güvenliğini kasten tehlikeye sokma
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanık ... müdafii, sanık ... müdafii
+TEBLİĞNAME GÖRÜŞÜ : Ret, Temyiz istemlerinin esastan reddi ile hükümlerin onanması
+Sanık ... hakkında tehdit ve sanık ... hakkında trafik güvenliğini kasten tehlikeye sokma suçlarından verilen mahkûmiyet hükümleri yönünden 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçların temyizi kabil olmadığı, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı tespit edilmiştir.
+Sanıklar ... ve ... ... hakkında katılan ...'a yönelik kasten öldürmeye teşebbüs suçundan İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Kanun'un 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+Sanıklar müdafilerinin duruşmalı inceleme taleplerinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. ... 5. Ağır Ceza Mahkemesinin, 16.07.2020 tarihli ve 2019/422 Esas, 2020/206 Karar sayılı kararı ile;
+1. Sanık ... hakkında tehdit suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 106 ncı maddesinin ikinci fıkrasının (a) bendi ve 53 üncü maddesinin birinci fıkrası uyarınca 3 yıl hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+2. Sanık ... hakkında trafik güvenliğini kasten tehlikeye sokma suçundan 5237 sayılı Kanun'un 179 uncu maddesinin üçüncü fıkrası delaletiyle ikinci fıkrası, 53 ncü maddesinin birinci fıkrası ve 58 ... maddesinin altıncı fıkrası uyarınca 6 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine,
+3. Sanık ... hakkında kasten öldürmeye teşebbüs suçundan 5237 sayılı Kanun'un 37 nci maddesinin birinci fıkrası delaletiyle, 81 ... maddesinin birinci fıkrası, 35 ... maddesinin ikinci fıkrası, 53 üncü maddesinin birinci fıkrası ve 58 ... maddesinin altıncı fıkrası uyarınca 11 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine,
+4. Sanık ... hakkında kasten öldürmeye teşebbüs suçundan 5237 sayılı Kanun'un 37 nci maddesinin birinci fıkrası delaletiyle, 81 ... maddesinin birinci fıkrası, 35 ... maddesinin ikinci fıkrası, 53 üncü maddesinin birinci fıkrası uyarınca 11 yıl hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+Karar verilmiştir.
+B. ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 23.10.2020 tarihli ve 2020/2133 Esas, 2020/2087 Karar sayılı kararı ile sanıklar hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik sanık ... müdafii, sanık ... müdafilerinin istinaf başvurularının 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+1. Sanık ... müdafiinin temyiz istemi; delillerin mahkûmiyete yeterli olmadığına, sanığın iştirak iradesinin bulunmadığına, suç vasfına, kararın usul ve yasaya aykırı olduğuna ilişkindir.
+2. Sanık ... müdafiinin temyiz istemi; suç vasfına ve haksız tahrik hükümlerinin uygulanması gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+1. Olay günü sanıklar ... ve ... ...'in saat 22.00 sırasında katılanın evinin önüne geldikleri ve seslendikleri, ardından sanık ...'in tüfekle havaya iki el ateş ettiği, katılanın evinden çıkarak aşağıya inmesi üzerine sanık ...'in katılanın arkasından gelerek katılana yumruk attığı, bu esnada diğer sanık ...'in katılanı bileklerinden tuttuğu, ardından sanık ...'in bıçakla katılanı bıçakladığı anlaşılmıştır.
+
+2. Sanıkların savunmaları, katılan ve tanık beyanları dava dosyasında bulunmaktadır.
+3. ... Adlî Tıp Şube Müdürlüğünün, 08.11.2019 tarihli raporuna göre; "Katılanın tarif edilen batın sağ üst kadrandaki (üstteki) iç organ yaralanması ve iç kanamaya neden olan kesici delici alet yaralanmasının şahsın yaşamını tehlikeye sokan bir durum olduğu, basit bir tıbbî müdahale ile giderilebilecek ölçüde hafif nitelikte olmadığı; batın sağ üst kadrandaki (alttaki) cilt yaralanmasına neden olan kesici delici alet yaralanmasının şahsın yaşamını tehlikeye sokan bir durum olmadığı, basit bir tıbbî müdahale ile giderilebilecek ölçüde hafif nitelikte olduğu; sağ lombere alandaki (sırtta sağ bel bölgesindeki) iç organ yaralanması ve iç kanamaya neden olan kesici delici alet yaralanmasının şahsın yaşamını tehlikeye sokan bir durum olduğu, basit bir tıbbî müdahale ile giderilebilecek ölçüde hafif nitelikte olmadığı," belirtilmiştir.
+4. Olay yeri inceleme raporu, bilirkişi raporları, uzmanlık raporları, kriminal raporlar, ekspertiz raporları, adlî tıp raporları ve tedavi evrakları, kolluk tutanakları, yakalama, üst arama, muhafaza ve teslim tutanağı, teşhis tutanakları, sanıklara ait nüfus ve adlî sicil kayıtları dava dosyasında bulunmaktadır.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+İleri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eksik inceleme bulunmadığı, eylemin sanıklar tarafından iştirak iradesi ile gerçekleştirildiği, meşru savunma koşullarının oluşmadığı, eyleme uyan suç vasfının isabetli olarak belirlendiği, mağdurdan sanıklara yönelen ve haksız tahrik oluşturan eylem bulunmadığı, takdîri indirimin Mahkemenin takdîr yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmamasına karar verildiği anlaşıldığından sanıklar müdafilerinin temyiz istemlerinin incelenmesinde hükümlerde hukuka aykırılık bulunmamıştır.
+V. KARAR
+1. Sanık ... hakkında tehdit ve sanık ... hakkında trafik güvenliğini kasten tehlikeye sokma suçlarından verilen mahkûmiyet hükümleri yönünden; 5271 sayılı Kanun’un 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme dikkate alındığında, sanık ... müdafii, sanık ... müdafiinin temyiz istemilerinin, 5271 sayılı Kanun’un 298 ... maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+2. Sanıklar ... ... ve ... hakkında katılan ...'a yönelik kasten öldürmeye teşebbüsten verilen mahkûmiyet hükümleri yönünden gerekçe bölümünde açıklanan nedenlerle ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 23.10.2020 tarihli ve 2020/2133 Esas, 2020/2087 Karar sayılı kararında sanık ... müdafii, sanık ... müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan inceleme neticesinde hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+18.01.2024 tarihinde karar verildi.
