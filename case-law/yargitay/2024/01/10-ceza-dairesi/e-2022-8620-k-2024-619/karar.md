@@ -1,0 +1,34 @@
+10. Ceza Dairesi 2022/8620 E. , 2024/619 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/140 E., 2022/505 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddiyle hükmün onanması
+
+Sanık hakkında bozma üzerine kurulan hükmün; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İnegöl Ağır Ceza Mahkemesinin, 12.10.2017 tarihli ve 2017/140 Esas, 2017/154 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, dördüncü fıkrasının (b) bendi, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 58 inci maddesi uyarınca 12 yıl 6 ay hapis ve 300,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+B. Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 05.02.2018 tarihli ve 2018/100 Esas, 2018/175 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+C. Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesi kararının, sanık ve müdafii tarafından temyiz edilmesi üzerine Yargıtay 20. Ceza Dairesinin, 15.01.2019 tarihli ve 2018/4162 Esas, 2019/337 Karar sayılı kararı ile;
+"5237 sayılı TCK'nın 188. maddesinin 4. fıkrasının (b) bendinde "Üçüncü fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askeri ve sosyal amaçla toplu bulunan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi halinde verilecek ceza yarı oranında artırılır" şeklinde düzenlemenin bulunduğu, 01.03.2017 tarihli olay tutanağına göre, sanık araç içerisinde iken haklarında kullanmak için uyuşturucu madde bulundurma suçundan ayrı işlem yapılan ..., ... ve ...’in araç içine binmesi üzerine uyuşturucu madde satışının aracın içerisinde gerçekleşmiş olması ve aracın TCK'nın 188. maddesinin 4. fıkrasının (b) bendinde belirtilen umumi veya umuma açık yerlerden olmaması karşısında, TCK’nın 188. maddesinin 4. fıkrasının (b) bendinin sanık hakkında uygulanamayacağının gözetilmemesi," nedeniyle bozulmasına ve dava dosyasının 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca Bölge Adliye Mahkemesine gönderilmesine karar verilmiştir.
+D. Yargıtay 20. Ceza Dairesi kararına, Yargıtay Cumhuriyet Başsavcılığınca yapılan itiraz üzerine Yargıtay Ceza Genel Kurulunun, 30.03.2021 tarihli ve 2020/20-327 Esas, 2021/145 Karar sayılı kararı ile;
+
+"1. Özel Dairenin bozma kararından, "Sanığın suç tarihinde kullanıcı şahıslar ..., ... ve ...'e uyuşturucu madde satarak zincirleme suretiyle uyuşturucu madde ticareti yapma suçunu işlediği sabit ise de; sanık hakkında TCK 43. maddesinin uygulanmaması aleyhe temyiz olmadığından ve CMK 302/2. maddesi gereğince bu husus temyiz nedenleri arasında gösterilmediğinden bozma nedeni yapılmamıştır." şeklindeki eleştirinin ÇIKARTILMASINA,
+Karara; "Sanığın suç tarihinde kullanıcı şahıslar ..., ... ve ...'e uyuşturucu madde satarak zincirleme suretiyle uyuşturucu madde ticareti yapma suçunu işlediği sabit ise de; sanık hakkında TCK 43. maddesinin uygulanmaması" isabetsizliğinin bozma nedeni olarak EKLENMESİNE,
+Yine kararın son kısmına; "5271 sayılı CMK'nun 307/4. maddesine göre ceza miktarı bakımından kazanılmış hakkın saklı tutulması kaydıyla" ifadesinin İLAVE EDİLMESİNE,"
+Karar verilmiştir.
+E. Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 08.03.2022 tarihli ve 2022/140 Esas, 2022/505 Karar sayılı kararı ile sanık hakkında, uyuşturucu madde ticareti yapma suçundan 5237 sayılı Kanun’un 188 inci maddesinin üçüncü fıkrası, 43 üncü maddesi, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 58 inci maddesi uyarınca 11 yıl 1 ay 10 gün hapis ve 260,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafiinin temyiz sebepleri özetle;
+1. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine, 2. Sanık hakkında zincirleme suç hükümlerinin uygulanmaması gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Bölge Adliye Mahkemesince, sanığın haklarında kullanmak için uyuşturucu madde bulundurma suçundan soruşturma yürütülen tanıklar Ümit, Baruhan ve Alican'a uyuşturucu madde sattığının fiziki takip, olay yakalama, uzmanlık raporu, tanık beyanları ve teşhis tutanakları ile sabit olduğu, sanığın aynı suç işleme kastı altında birden fazla kişiye uyuşturucu madde satmak sureti ile yüklenen suçu zincirleme şekilde işlediği gerekçesiyle zincirleme şekilde uyuşturucu madde ticareti yapma suçundan sanığın mahkûmiyetine karar verilmiştir.
+
+IV. GEREKÇE
+Bölge Adliye Mahkemesinin, suçun vasfı ile sübutuna ve sanık hakkında zincirleme suç hükümlerinin uygulanmasına ilişkin takdirinde bir isabetsizlik bulunmadığı anlaşılmakla sanık ve müdafiinin temyiz sebepleri yerinde görülmemiş; hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usul ve yasaya uygun bulunarak, hükümde hukuka aykırılık tespit edilmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 08.03.2022 tarihli ve 2022/140 Esas, 2022/505 Karar sayılı kararında sanık ve müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İnegöl Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+18.01.2024 tarihinde karar verildi.
