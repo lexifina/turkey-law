@@ -1,0 +1,31 @@
+4. Ceza Dairesi 2021/19963 E. , 2024/771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/656 E., 2016/207 K.
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. Hakaret Suçuna Yönelik
+1. Yerel Mahkemece sanık hakkında hakaret suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin birinci fıkrası, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası ile 43 ve 62 nci maddeleri uyarınca 442 gün adli para cezası ile cezalandırılmasına ilişkin hükmün, 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca açıklanmasının geri bırakılmasına,
+2. Açıklanması geri bırakılan hüküm, sanığın denetim süresinde kasıtlı suç işlemesi sebebiyle açıklanarak sanık hakkında 5237 sayılı Kanun'un 125 inci maddesinin birinci fıkrası, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası ile 43 ve 62 nci maddeleri uyarınca 8.840,00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+B. Görevi Yaptırmamak İçin Direnme Suçuna Yönelik
+1. Yerel Mahkemece sanık hakkında görevi yaptırmamak için direnme suçundan 5237 sayılı Kanun'un 265 inci maddesinin birinci fıkrası ile 43 ve 62 nci maddeleri uyarınca 6 ay 7 gün hapis cezası ile cezalandırılmasına ilişkin hükmün, 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca açıklanmasının geri bırakılmasına,
+2. Açıklanması geri bırakılan hüküm, sanığın denetim süresinde kasıtlı suç işlemesi sebebiyle açıklanarak sanık hakkında 5237 sayılı Kanun'un 265 inci maddesinin birinci fıkrası ile 62 ve 51 inci maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına ve verilen cezanın 1 yıl denetim süresi ile ertelenmesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, kararı temyiz ettiğine vesaire ilişkindir
+III. OLAY VE OLGULAR
+Sanığın, polis memuru olarak görev yapan mağdurları görmesi üzerine aracını hareket ettirerek kaçtığı, şikayetçi ve mağdur polis memurları tarafından takip edildiği, sanığın araçtan iner gibi yapıp yeniden aracını hareket ettirdiği, görevli polis memurlarının ikaz etmesine rağmen durmadığı, polis memurları tarafından sanığın kullandığı aracın sıkıştırılarak durdurulduğu, sanığın da araçtan indiği ve bu sefer yaya olarak kaçmaya başladığı, neticeten yakalandığı sırada da görevli polis memurlarına direndiği ve sinkaflı sözlerle hakaret ettiği Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+1. Hükmün açıklanmasının geri bırakılması kararının açıklanmasına dayanak alınan ilama konu mahkûmiyet hükmünün 5237 sayılı Kanun'un 151 inci maddesinin birinci fıkrasında düzenlenen mala zarar verme suçuna ilişkin olması ve bu suçun 6763 sayılı Kanun'un 34 üncü maddesiyle değişik 5271 sayılı Kanun'un 253 üncü maddesinin üçüncü fıkrasında yer alan “...etkin pişmanlık hükümlerine yer verilen suçlar ile...” ibaresinin madde metninden çıkarılması dolayısıyla uzlaştırma kapsamına alınmış olması karşısında, sözü edilen suçtan mahkûmiyeti içeren ilam yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkûm olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükümlerin açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunduğu,
+2. Görevi yaptırmamak için direnme suçundan kurulan hükme ilişkin kabule göre de;
+i. Mahkemece kendisine herhangi bir yükümlülük yüklenmeyen ve denetim süresi içerisinde kasıtlı suç işleyen sanık hakkında, önceki hükmün aynen açıklanması ile yetinilmesi gerekirken, yeniden değerlendirme sonucu sanık hakkında hapis cezalarına hükmedilerek, söz konusu hapis cezalarının 5237 sayılı Kanun'un 51 inci maddesi uyarınca ertelenmesi ve görevi yaptırmamak için direnme suçunda mağdur sayısının zincirleme suç hükümlerinin uygulanmasını gerektirmeyeceği şeklindeki yerinde görülmeyen gerekçeyle açıklanması geri bırakılan hükümde uygulanan 5237 sayılı Kanun'un 43 üncü maddesinin ikinci fıkrasının uygulanmaması suretiyle 5271 sayılı Kanun'un 231 inci maddesinin on birinci fıkrasında yer alan düzenlemeye aykırı davranılması,
+ii. 5237 sayılı Kanun'un 265 inci maddesinde "görevi yaptırmamak için direnme" başlığıyla "seçenekli hareketli" ve "amaçlı bir fiil" olarak düzenlenen ve görevin yapılmasını önleme maksadıyla kamu görevlisine karşı gelinmesi eylemleri cezalandırılan suç tipinde; hareketin "cebir veya tehdit" şeklindeki icrai davranışlarla işlenebileceğinin öngörüldüğü ve belirtilen tipik hareketleri içermeyen pasif direnme fiillerinin bu suçu oluşturmayacağı göz önüne alındığında; sanığın somut olarak hangi eylemleri gerçekleştirdiğinin kabul edildiği ve bunların ne surette direnme suçunda aranan cebir veya tehdit unsurlarına vücut verdiği kanıtlara dayalı olarak tartışılıp gösterilmeden, yetersiz gerekçeyle görevi yaptırmamak için direnme suçundan hüküm kurulması,
+Nedenleriyle hukuka aykırılık görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğnameye kısmen uygun olarak, oy birliğiyle BOZULMASINA, yeniden hüküm kurulurken (2-i) bendindeki bozma yönünden 5320 sayılı Kanunun 8 inci maddesi gereğince yürürlükte olan 1412 sayılı Kanunun 326 ncı maddesinin son fıkrası uyarınca sanık hakkında cezayı aleyhe değiştirme yasağının dikkate alınmasına,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+22.01.2024 tarihinde karar verildi.
