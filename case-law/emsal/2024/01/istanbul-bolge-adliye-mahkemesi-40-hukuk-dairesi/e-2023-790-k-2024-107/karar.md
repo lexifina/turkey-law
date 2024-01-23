@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2023/790
+KARAR NO: 2024/107
+İNCELENEN KARARIN
+MAHKEMESİ: Bakırköy 4. Asliye Ticaret Mahkemesi
+TARİHİ: 13/02/2023
+NUMARASI: 2022/1052 (E) - 2023/149 (K)
+DAVANIN KONUSU: İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+KARAR TARİHİ 23/01/2024
+Yukarıda yazılı İlk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulması üzerine, Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Dava, kasko sigortacısı tarafından sigortalısına ödenen hasar bedelinin zarar sorumlusundan rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir. İlk derece mahkemesince; davaya bakmaya Asliye Hukuk Mahkemesi görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.Karara karşı davalı vekili; görevli mahkemenin Bakırköy Asliye Ticaret Mahkemesi olduğunu belirterek istinaf başvurusunda bulunmuştur. HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Sigortacının halefiyete dayalı olarak açacağı rücuen tazminat davasında, görevli mahkemenin belirlenmesi konusunda Yargıtay İçtihadı Birleştirme Kurulu 22/03/1944 Tarih 37 Esas, 9 Karar sayılı kararında "Sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava olmayıp; aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa, aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur." ilkesi benimsenmiştir. TTK'nin “Halefiyet” başlıklı 1472. maddesinde“Sigortacı, sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçer. Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder.” hükmüne yer verilmiştir. Buna göre; sigortacının halefiyete dayalı olarak açtığı davada, davanın nitelendirmesi yapılırken, davacının sigortalısı ile zarara neden olduğu iddia edilen arasındaki hukuki ilişkiye bakılması gerekir.Somut olayda, davacı sigorta şirketi Türk Ticaret Kanunu anlamında tacir olmasına karşın dava dışı sigortalısı ...'nin tacir olduğuna dair dosyada delil olmadığı gibi sigortalı ... plakalı aracın ruhsatında kullanım amacının hususi olduğu belirtilmiştir. Taraflar arasındaki uyuşmazlık sigorta sözleşmesinden değil, haksız fiilden kaynaklandığına göre davanın genel mahkeme olan asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir. Mahkemece görevsizlik kararı verilmesinde usul ve yasaya aykırılık bulunmamaktadır.
+KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine,2-Harçlar Kanununa göre alınması gereken 427,60 TL karar ve ilam harcından peşin alınan 179,90 TL harcın mahsubu ile bakiye 247,70 TL karar ve ilam harcının davalıdan tahsili ile Hazineye gelir kaydına,3-Davalının istinaf başvurusu nedeniyle sarf ettiği yargılama giderinin üzerinde bırakılmasına,4-İstinaf incelemesi duruşmalı yapılmadığından vekâlet ücretine hükmedilmesine yer olmadığına, 5-İstinaf yargılama giderleri için yatırılan gider avansından artan kısmın yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda, HMK'nin 362/1-c maddesi gereğince kesin olmak üzere oy birliğiyle karar verildi.23/01/2024
