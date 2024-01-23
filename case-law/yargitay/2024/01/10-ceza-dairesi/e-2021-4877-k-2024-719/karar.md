@@ -1,0 +1,25 @@
+10. Ceza Dairesi 2021/4877 E. , 2024/719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/711 E., 2016/89 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. Sanık hakkında, kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 6545 sayılı Kanun ile değişik 191 inci maddesinin ikinci fıkrası uyarınca Kütahya Cumhuriyet Başsavcılığınca 14.10.2014 tarihli kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+B. Sanığın, kendisine yüklenen tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uygun davranmamakta ısrar ettiğinin bildirilmesi üzerine, Kütahya Cumhuriyet Başsavcılığının, 04.12.2015 tarihli iddianamesi ile sanığın 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası ile 53 üncü maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+C. Kütahya 3. Asliye Ceza Mahkemesinin, 17.02.2016 tarihli ve 2015/711 Esas, 2016/89 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan, 5271 sayılı Kanun’un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Cumhuriyet savcısının temyiz sebepleri özetle; sanığın 20.07.2014 tarihinde bonzai olarak tabir edilen uyuşturucu maddeyi kullandığı ve rahatsızlanarak hastaneye kaldırıldığı, DPÜ Kütahya Evliya Çelebi Eğitim ve Araştırma Hastanesince düzenlenen 21.07.2014 tarihli adli raporda, sanığın "muhtemel sentetik uyuşturucu bonzai kullanması nedeniyle" rahatsızlandığının belirtildiği, sanığın ikrarı ile uyuşturucu kullandığını kabul ettiği, yine sanığın ısrarla denetim serbestlik yükümlülüklerini ihlal etmesi nedeniyle uyuşturucu kullanma suçundan cezalandırılması gerekirken, beraat kararı verilmesinin usul ve yasaya aykırı olduğuna ilişkindir.
+III. OLAY VE OLGULAR
+Sanığın hazırlıkta vermiş olduğu ifadesinde bir yerde otururken yanındaki şahıslardan tanımadığı birisinin cebinden bir miktar uyuşturucu ot şeklinde esrar veya bonzai olabilecek bir madde çıkarttığını, bu maddeyi sigara yapıp içtiğini, içtikten sonrasını hatırlamadığını beyan ettiği, Mahkemede vermiş olduğu ifadesinde ise olay günü uyuşturucu madde kullanmadığını, arkadaşlarından birinin ikram ettiği sigara paketinden aldığı bir dal sigarayı içmesinden sonra kötü olduğunu ifade ettiği, suç tarihinde sanıktan uyuşturucu madde ele geçirilmediği dolayısıyla sanığın kullandığını belirttiği maddenin uyuşturucu olup olmadığı yönünde rapor alınamadığı, ayrıca sanığın olay günü uyuşturucu madde
+kullandığının tıbben kesin ve net olarak saptanamadığı, sadece 21.07.2014 tarihli Adli Muayene Raporunda "madde kullanımı muhtemel..." şeklinde rapor tanzimi ile kesin ve net olmayan ifadelerle sanık hakkında Adli Muayene Raporu tutulduğu, sanığın hazırlık ifadesinde uyuşturucu ot şeklinde bir miktar esrar veya bonzai olabilecek madde içtiğini söylemiş ise de; sanıkta uyuşturucu madde ele geçirilememesi, kullandığını belirttiği maddenin uyuşturucu olup olmadığının tespit edilememesi karşısında sanığın atılı suçu işlediğine ilişkin kuşkuyu aşan yeterli ve kesin delil bulunmadığı, gerekçesiyle sanığın beraatine karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, Mahkemenin, sanığın atılı suçu işlediğine dair yeterli delil bulunmadığına ilişkin takdirinde bir isabetsizlik görülmediğinden Cumhuriyet savcısının temyiz sebepleri yerinde görülmemiş, hükümde hukuka aykırılık tespit edilmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Kütahya 3. Asliye Ceza Mahkemesinin, 17.02.2016 tarihli ve 2015/711 Esas, 2016/89 Karar sayılı kararında Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden Cumhuriyet savcısının temyiz sebeplerinin reddiyle, hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.01.2024 tarihinde karar verildi.
