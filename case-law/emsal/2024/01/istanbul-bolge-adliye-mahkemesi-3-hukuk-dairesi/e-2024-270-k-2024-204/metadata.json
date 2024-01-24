@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2024/270",
+  "karar_no": "2024/204",
+  "decision_date": "2024-01-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=984414500",
+  "source_id": "984414500",
+  "source_sha256": "91d51862d7ef340192cd8518d0dbdb329519f38bf9ab5e07ed08a175bb5e8eea",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:984414500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
