@@ -1,0 +1,42 @@
+4. Ceza Dairesi 2021/18516 E. , 2024/993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/453 E., 2016/158 K.
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret, 6136 sayılı Kanun'a muhalefet
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Sanık hakkında 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a (6136 sayılı Kanun) muhalefet suçundan, neticeten hükmolunan 1500 TL adlî para cezasına ilişkin mahkûmiyet kararının tür ve miktarı itibarıyla 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarihli ve 6217 sayılı Kanun’un 26 ncı maddesi ile 5320 sayılı Kanun’a eklenen geçici 2 nci maddesi uyarınca kesin nitelikte bulunduğu anlaşılmıştır.
+Sanık hakkında hakaret ve görevi yaptırmamak için direnme suçlarından kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. İstanbul 32. Asliye Ceza Mahkemesinin 08.10.2013 tarihli ve 2009/779 Esas, 2013/306 Karar sayılı kararı ile sanık hakkında, a. Görevi yaptırmamak için direnme suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 265 inci maddesinin birinci ve üçüncü fıkrası ile 62 nci maddesi uyarınca 6 ay 20 gün hapis cezasıyla cezalandırılmasına, b. Hakaret suçundan, 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi ile dördüncü fıkrası, 43 üncü ve 62 nci maddeleri uyarınca 1 yıl 2 ay 17 gün hapis cezasıyla cezalandırılmasına,
+c. 6136 sayılı Kanun'a muhalefet suçundan, 6136 sayılı Kanun'un 15 inci maddesinin son fıkrası, 5237 sayılı Kanun'un 62 ve 52 nci maddeleri uyarınca "1500 TL adli para cezasıyla cezalandırılmasına ve hükmolunan adli para cezasının 4 eşit taksitte tahsiline, d. Tüm suçlar yönünden, 5271 sayılı Kanun'un 231 inci maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ve sanığın 5 yıl denetim süresine tabi tutulmasına,
+2. İstanbul 32. Asliye Ceza Mahkemesinin 29.03.2016 tarihli ve 2015/453 Esas, 2016/158 Karar sayılı kararıyla sanığın, denetim süresi içerisinde, 03.02.2014 tarihinde kasten yaralama suçunu işlediğinden bahisle yapılan ihbar üzerine, 6136 sayılı Kanun'a muhalefet suçundan açıklanması geri bırakılan hükmün aynen açıklanması suretiyle mahkûmiyetine; hakaret ve görevi yaptırmamak için direnme suçlarından açıklanması geri bırakılan hükümlerin açıklanmasına ve her iki suça ilişkin hükmolunan hapis cezalarının 5237 sayılı Kanun'un 51 inci maddesi uyarınca ertelenmesine ve sanık hakkında 2 yıl denetim süresi belirlenmesine,
+Karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz ve ek beyan dilekçelerinde, hükümleri temyiz etmek istediğini, böyle bir olaya karışmadığını, atılı suçları işlemediğini ve savunmasının alınmadığını belirttiği anlaşılmıştır.
+III. OLAY VE OLGULAR
+Sanık ile özel güvenlik görevlisi olan mağdurlar arasında hasta ziyareti nedeniyle çıkan tartışmada, sanığın, mağdurlara hakaret ettiği, temyiz dışı sanıklarla birlikte mağdur ... B.'ye saldırdığı, çakı bıçağını çıkarıp mağdur ... C.'ye salladığı, sanık savunması, mağdur beyanları ve tüm dosya kapsamıyla Yerel Mahkemece kabul olunmuştur.
+IV. GEREKÇE
+A. 6136 Sayılı Kanun'a Muhalefet Suçundan Kurulan Hüküm Yönünden,
+Hükmün tür ve miktarı itibarıyla 5320 sayılı Kanun’un geçici 2 nci maddesi uyarınca kesin nitelikte bulunduğu anlaşılmakla, sanığın temyiz isteğinin reddine karar verilmesi gerektiği anlaşılmıştır.
+B. Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+Tüm dosya kapsamından, sanığın görevi yaptırmamak için direnme eylemini temyiz dışı sanıklarla birlikte ve 5237 sayılı Kanun'un 6 ncı maddesi kapsamında silahtan sayılan çakı bıçağını sallaması suretiyle gerçekleştirdiği anlaşılmakla, yargılama konusu bu eylemin, 5237 sayılı Kanun'un 265 inci maddesinin birinci, üçüncü ve dördüncü fıkraları uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (d) bendi ve 67 nci maddesinin dördüncü fıkrası gereğince 22 yıl 6 aylık olağanüstü zamanaşımı süresine tabi olduğu ve bu nedenle olağanüstü zamanaşımı süresinin dolmadığı belirlenmiştir.
+Sanık savunması, mağdur beyanları, 12.04.2009 tarihli tutanak içeriği, bir kısım mağdurların basit tıbbi müdahale ile giderilebilecek şekilde yaralandığına ilişkin 29.05.2009 tarihli Adli Tıp Şube Müdürlüğü raporu ve tüm dosya kapsamıyla atılı suçun unsurları itibarıyla oluştuğuna ilişkin Yerel Mahkemenin takdir ve gerekçesinde isabetsizlik görülmemiştir.
+Sanığa yükletilen görevi yaptırmamak için direnme eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Görevi yaptırmamak için direnme eyleminin 5237 sayılı Kanun'un 6 ncı maddesi kapsamında silahtan sayılan bıçakla ve birden fazla mağdura karşı gerçekleştirilmesine karşın, aynı Kanun'un 265 inci maddesinin dördüncü fıkrası ve 43 üncü maddesinin ikinci fıkrası uygulanmamış ve 5271 sayılı Kanun'un 231 inci maddesinin 11 inci fıkrasına göre, mahkemece kendisine herhangi bir yükümlülük yüklenmeyen ve denetim süresi içerisinde kasıtlı suç işleyen sanık hakkında, önceki hükmün aynen açıklanması ile yetinilmesi gerekirken, yeniden değerlendirme sonucu, görevi yaptırmamak için direnme suçundan hükmolunan hapis cezasının ertelenmesine karar verilmiş ise de, aleyhe temyiz olmadığından bu hususlarda bozma yapılamayacağı,
+Anlaşıldığından, sair yönlerden yapılan incelemede hukuka aykırılık görülmemiştir.
+
+C. Hakaret Suçundan Kurulan Hüküm Yönünden
+Sanığın yargılama konusu eylemi için 5237 sayılı Kanun'un 125 inci maddesinin birinci fıkrasının (a) bendi uyarınca belirlenecek cezanın türü ve üst haddine göre, aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası gereği 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 nci maddesinin dördüncü fıkrası uyarınca, önceden verilen hükmün açıklanmasının geri bırakılması kararı ile yeniden suç işlediği tarih arasındaki durma süresi de gözetildiğinde, 12 yıllık olağanüstü zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+V. KARAR
+A. 6136 Sayılı Kanun'a Muhalefet Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (A) bendinde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteğinin, 1412 sayılı Kanun’un 317 nci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+B. Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında, sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+C. Hakaret Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünün (C) bendinde açıklanan nedenle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.01.2024 tarihinde karar verildi.
