@@ -1,0 +1,60 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2023/2406 E. , 2024/68 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2023/2406
+Karar No : 2024/68
+
+TEMYİZ EDEN (DAVACILAR) : 1- ...
+2- ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALILAR) : 1- ...
+2- ... Başkanlığı
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : Danıştay Onüçüncü Dairesinin 08/06/2023 tarih ve E:2021/5001, K:2023/2948 sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Muğla ili, Bodrum ilçesi, ... Mahallesi, ... ada, ... parselde kayıtlı bulunan taşınmazın 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun uyarınca satış yöntemiyle özelleştirilmesini teminen gerçekleştirilerek 12/11/2021 tarih ve 31657 sayılı Resmî Gazete'de yayımlanan 11/11/2021 tarih ve 4762 sayılı Cumhurbaşkanı kararı ile onaylanan ihalenin iptaline karar verilmesi istenilmiştir.
+Daire kararının özeti: Danıştay Onüçüncü Dairesinin 08/06/2023 tarih ve E:2021/5001, K:2023/2948 sayılı kararıyla;
+Davalı idarenin usule ilişkin itirazları geçerli bulunmamış,
+4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun'un 1. maddesinin 1. fıkrasının (A) bendinde, 2. maddesinde, 3. maddesinin 2. fıkrasının (a), (c) ve (d) bentlerinde, 17. maddesinin 1. fıkrasının (B) bendinde, 18. maddesinin 1. fıkrasının (A) ve (C) bentlerinde yer alan kurallar aktarılarak,
+4046 sayılı Kanun'a göre, özelleştirme kapsam ve programına alınan kuruluşların, belirtilen usul ve esaslar çerçevesinde, satış, kiralama, işletme hakkı devri, mülkiyetin gayri ayni hak tesisi ve işin gereğine uygun sair hukukî tasarruflarla gerçek ve/veya özel hukuk tüzel kişilerine devredilmesi yöntemleriyle özelleştirilmelerinin, ekonomide verimlilik artışı ve kamu giderlerinde azalma sağlamak ve Hazineye ait taşınmazları değerlendirmek suretiyle kamuya gelir elde etme amaçlarıyla yapılabileceği, özelleştirme programına alınarak Özelleştirme İdaresi Başkanlığı'na devredilen kuruluşların (somut olayda ihaleye konu taşınmazın), bu hususa ilişkin Kurul kararının alındığı tarihte başka bir işleme gerek olmadan ve bedel alınmaksızın idareye devredilmiş sayılacağı ve Kurul kararı tarihinden itibaren bağlı oldukları bakanlık ve kurumla ilişkileri kesilerek idareye bağlanmış sayılacağı,
+Bu itibarla, ihaleye konu taşınmazın özelleştirme kapsam ve programına alındığı 02/04/2018 tarihli Kurul kararı itibarıyla davalı idareye devredilerek bağlı oldukları bakanlık ve kurumla ilişkileri kesilerek idareye bağlanmış sayıldığı, bu kapsamda davalı idarece ihaleye konu taşınmazın tapu kaydının "Taşınmaz Şerh/Beyan/İrtifak" bölümünün "Beyan" hanesine ... tarih ve ... yevmiye numarası ile “Kullanım amacı: 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun hükümlerine tâbidir.” açıklamasının da eklendiği, taşınmaza ilişkin 1/5000 ölçekli Nazım İmar Planı değişikliği ile 1/1000 ölçekli Uygulama İmar Planı değişikliğinin iptali istemiyle açılan davaların reddedilerek kesinleştiği ve toplam 25 teklifin bulunduğu ihalenin 242.000.000,00-TL bedel ile en yüksek teklifi veren şirket üzerinde bırakılarak ihale sonucunun Cumhurbaşkanınca onaylandığı hususları birlikte değerlendirildiğinde, taşınmazın 4046 sayılı Kanun'da yer alan usul ile ekonomide verimlilik artışı, kamu giderlerinde azalma sağlamak ve Hazineye ait taşınmazları değerlendirmek suretiyle kamuya gelir elde etme amacına uygun olarak gerçekleştirilen satış ihalesinde hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI : Davacılar tarafından, taşınmazın imar planının iptali istemiyle açılan davada verilecek karar beklenmeden işlemlere devam edilmesinin hukuka uygun olmadığı; taşınmazla ilgili imar plan değişikliklerinin şehircilik ve planlama ilkelerine tamamen aykırı olarak yapıldığı; taşınmazın ... sitesinin tam ortasında olduğu, Hazineden satın alınmayarak Devletin korumasına bırakılan bir yeşil alan olarak kullanıldığı ve site sakinleri ile site içinde kurulan ... Derneği tarafından özenle yeşillendirilerek yöreye özgü yüzlerce endemik bitki ve ağaç dikildiği; planın mevcut yapılaşma yoğunluğunu iyice arttıracağı; işlemlerin rant amaçlı olduğu; taşınmaz sitenin ortasında olduğundan sitenin ikiye bölüneceği ve hukuki uyuşmazlıklar çıkacağı; Kat Mülkiyeti Kanunu'ndan gelen hakların ihlal edildiği; plan değişikliğine ilişkin hususların konuyla ilgili davada belirtildiği ve değişikliğin hukuka uygun olmadığı; mevcut yeşil alanın yok edileceği; plan yapma yetkisinin dışına çıkılarak siteyi de etkileyecek şekilde işlem yapıldığı; bölgeyle ilgili daha önce de yapılan çeşitli planlara ilişkin davaların sonuçlandığı; ihale üzerinde kalan şirketin taşınmazdaki ağaçları kesmeye başladığı; planın iptali istemiyle açılan davada düzenlenen bilirkişi raporu dikkate alınmadan karar verildiği belirtilerek Daire kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMALARI : Davalı idareler tarafından, Danıştay Onüçüncü Dairesince verilen kararın usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ ...'ÜN DÜŞÜNCESİ : Temyiz isteminin reddi ile Daire kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra 2577 sayılı İdari Yargılama Usulü Kanunu'nun 20/A maddesi uyarınca gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Danıştay dava dairelerinin nihai kararlarının temyizen incelenerek bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan;
+"a) Görev ve yetki dışında bir işe bakılmış olması,
+b) Hukuka aykırı karar verilmesi,
+c)Usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması" sebeplerinden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, temyiz dilekçesinde ileri sürülen iddialar kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davacıların temyiz isteminin reddine,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 08/06/2023 tarih ve E:2021/5001, K:2023/2948 sayılı kararının ONANMASINA,
+3. Kesin olarak, 24/01/2024 tarihinde oyçokluğu ile karar verildi.
+
+KARŞI OY
+X- Anayasa'nın "Devletleştirme ve Özelleştirme" başlıklı 47. maddesinin ikinci fıkrasında, "Devletin, kamu iktisadi teşebbüslerinin ve diğer kamu tüzelkişilerinin mülkiyetinde bulunan işletme ve varlıkların özelleştirilmesine ilişkin esas ve usuller kanunla gösterilir." düzenlemesine yer verilmiştir.
+18/05/2018 tarih ve 30425 sayılı Resmî Gazete'de yayımlanan 7142 sayılı Kanun'un verdiği yetkiye dayanılarak Bakanlar Kurulunca 02/07/2018 tarihinde kararlaştırılan 703 sayılı KHK'nın 85. maddesi ile 4046 sayılı Kanun'un "Özelleştirme Yüksek Kurulu ve Görevleri" başlıklı 3. maddesinin birinci fıkrasında yer alan "Başbakanın başkanlığında, Başbakanın belirleyeceği dört bakandan oluşan Özelleştirme Yüksek Kurulu (Kurul) kurulmuştur. Kurul, üyelerin tamamının katılımı ile toplanır ve kararları oybirliği ile alır. Kurulun sekretarya hizmetleri Özelleştirme İdaresi Başkanlığınca yürütülür." düzenlemesi yürürlükten kaldırılmakla birlikte, 4046 sayılı Kanun'un, Özelleştirme Yüksek Kurulunun görevlerinin sayıldığı 3. maddesinin ikinci fıkrasındaki düzenleme yürürlükte bulunmaktadır.
+Her ne kadar, 703 sayılı Kanun Hükmünde Kararname'nin "Kurulların Görevleri" başlıklı geçici 8. maddesinde; bu Kanun Hükmünde Kararname ile yürürlükten kaldırılan kanun ve kanun hükmünde kararnamelerle bakanlıklar ve kamu kurum ve kuruluşları bünyesinde yapısı ve görevleri düzenlenmiş olan Kurul ve benzeri birimlerin bu maddenin yürürlüğe girdiği 09/07/2018 tarihinde yayımlanan Cumhurbaşkanlığı Kararnamesine aktarılmayanlara ait ve politika belirlemeye ilişkin görev ve yetkiler haricindeki diğer görev ve yetkilerin Cumhurbaşkanlığına veya yetkilendirilecek kurum ya da makama devredilmiş sayılacağı belirtilmiş ise de, Özelleştirme Yüksek Kuruluna 4046 sayılı Kanun'la verilmiş görev ve yetkilerin bizzat kimin tarafından kullanılacağı konusunda açık bir kurala yer verilmemiştir.
+Nitekim, 703 sayılı Kanun Hükmünde Kararname'nin geçici 8. maddesine dayanılarak hazırlanan 01/08/2018 tarih ve 2018/3 sayılı Cumhurbaşkanlığı Genelgesiyle 703 sayılı KHK ile yürürlükten kaldırılan 4046 sayılı Kanun'un 3. maddesinin birinci fıkrasında yapısı düzenlenen Özelleştirme Yüksek Kuruluna 4046 sayılı Kanun'la verilmiş görev ve yetkileri kullanacak makamın bizzat "Cumhurbaşkanı" olduğu belirtilmiştir. Görüleceği üzere, 703 sayılı Kanun Hükmünde Kararname veya yasal bir düzenleme ile yetkili makam tespit edilmediğinden, Genelge'ye ekli 1 sayılı Cetvelin üçüncü sırasında Özelleştirme Yüksek Kuruluna ait görev ve yetkileri kullanacak Makamı gösteren ayrık bir düzenlemeye daha gerek duyulmuştur.
+Öte yandan, 4046 sayılı Kanun'un 3. maddesinin birinci fıkrasında yapısı düzenlenen Özelleştirme Yüksek Kurulunun görev ve yetkisinin tevdi edildiği makamın Cumhurbaşkanı olduğu 01/08/2018 tarih ve 2018/3 sayılı Cumhurbaşkanlığı Genelgesi'ne ekli 1 sayılı Listenin üçüncü sırasında tespit edilmiş ise de, Özelleştirme Yüksek Kuruluna ait görev ve yetkiler arasındaki özelleştirme kapsam ve programına alınan taşınmazlara ilişkin her tür ve ölçekte plan, imar planı ile değişiklik ve revizyonlarının onaylanması hususunda karar verecek makamın, Genelge hükümleri ile tespit edilmesi, normlar hiyerarşisine açıkça aykırıdır.
+Yetki kuralları, idari kararların, Anayasa ve kanunların yetkili kıldığı organ, makam ve kamu görevlileri tarafından alınmasını ifade etmektedir. "Görev ve yetki" kamu düzeninden olup, varlıkların özelleştirme kapsam ve programına alınması hususunda karar verecek makamın da alt düzenleyici işlem niteliğindeki Genelge ile değil, ancak üst hukuk normu niteliğindeki ve Anayasa'nın 47. maddesinin ikinci fıkrasının açık hükmü gereğince, kanun ile düzenlenmesi gerekmektedir.
+Bu nedenle, Özelleştirme Yüksek Kuruluna ait görev ve yetkiler konusunda bizzat karar alacak makamın, üst hukuk normlarında belirlenmediği, 01/08/2018 tarih ve 2018/3 sayılı Genelge'ye ekli 1 sayılı Listenin üçüncü numarasında Genelge ile tespit edilmiş yetkiye dayalı şekilde işlem tesis edildiği dikkate alınarak dava konusu işlemin, yetki kuralları yönüyle hukuka aykırı olduğu sonucuna varılmıştır.
+Öte yandan, 703 sayılı Kanun Hükmünde Kararname'nin 85. maddesinin (f) bendi ile 4046 sayılı Kanun'a eklenen geçici 29. madde, 09/07/2018 tarihinde yürürlüğe girmiştir. Dolayısıyla 703 sayılı KHK'nın yürürlüğe girdiği 09/07/2018 tarihinde "görülmekte olan işler"in, bu tarih itibarıyla devam eden özelleştirmeye ilişkin işlemler olduğu ve bu işlemlere yönelik yetkinin de "geçici" nitelikteki yasa hükmü ile eklendiği göz önüne alındığında, 703 sayılı KHK yürürlüğe girdikten sonra tesis edilen 11/11/2021 tarihli işlemin, 09/07/2018 tarihi itibarıyla devam eden işler kapsamında olduğundan söz edilemez.
+Bu itibarla, 11/11/2021 tarih ve 4762 sayılı Cumhurbaşkanı Kararı, 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun'un geçici 29. maddesi kapsamındaki görülmekte olan işler niteliğinde bulunmadığından, bu maddeye dayanılarak işlem tesis edilmesi hukuken mümkün değildir.
+Kaldı ki, geçici 29. maddeyle, sadece bu Kanun hükmünde Kararname'nin yürürlüğe girdiği tarih itibarıyla Özelleştirme Yüksek Kurulunca "görülmekte olan işlerin" Cumhurbaşkanı veya yetkilendireceği makam tarafından sonuçlandırılacağına ilişkin düzenlemeye gerek duyulmuş olması da, Özelleştirme Yüksek Kurulunun geçici 8. madde kapsamında olmadığını göstermektedir.
+Açıklanan nedenlerle, yetki yönünden hukuka aykırı olan dava konusu işlemde hukuka uyarlık bulunmadığından, davacıların temyiz isteminin kabulü ile temyize konu kararın bozulmasına ve dava konusu işlemin iptaline karar verilmesi gerektiği oyuyla, karara katılmıyoruz.
