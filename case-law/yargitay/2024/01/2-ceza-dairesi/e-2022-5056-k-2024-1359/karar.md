@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/5056 E. , 2024/1359 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI :2018/3347 E., 2019/1415 K.
+UÇLAR:Hırsızlık, konut dokunulmazlığının ihlâli,
+başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜMLER :İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ :Ret, bozma
+
+İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 27.06.2019 tarihli ve 2018/3347 Esas, 2019/1451 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Sanık hakkında hırsızlık, konut dokunulmazlığının ihlâli, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçlarından mahkûmiyet hükümleri verildiği, sanığın 04.06.2018 istinaf dilekçesinin içeriğine göre hırsızlık ve konut dokunulmazlığının ihlâli suçlarından kurulan hükümleri istinaf ettiği, İstanbul Bölge Adliye Mahkemesinin 27.06.2019 tarihli kararı ile, hırsızlık ve konut dokunulmazlığının ihlâli suçlarından inceleme yapılak istinaf başvurularının esastan reddine karar verildiği, sanığın 24.09.2019 tarihli dilekçesi ile bu kararı temyiz ettiği, Mahkemece, dosyanın başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan istinaf incelemesi yapılmadığından bahisle Bölge Adliye Mahkemesine 21.11.2019 tarihinde gönderilmesi üzerine, Bölge Adliye Mahkemesinin 18.02.2020 tarihli yazısında "Sanığın 04.06.2018 tarihli temyizinde bu suç bakımından temyiz talebinde bulunmadığı, bu nedenle sadece hırsızlık ve konut dokunulmazlığının ihlâli suçları bakımından istinaf incelemesi yapıldığı" belirtilerek dosyanın iade edildiği, ancak UYAP kayıtlarında yapılan incelemede İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin 06.12.2021 tarihli kararı ile, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan istinaf başvurusunun esastan reddine karar verildiğinin anlaşılması karşısında; 06.12.2021 tarihli kararın sanığa tebliğ edilip edilmediği, bu karar ile ilgili bir temyiz talebinin bulunup bulunmadığı, var ise bu talebe ilişkin ek tebliğname düzenlenmesi, yok ise sanığın 24.09.2019 tarihli temyiz dilekçesine hasren inceleme yapılmak üzere dosyanın iadesinin sağlanması için incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 24.01.2024 tarihinde oy birliğiyle karar verildi.
