@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/337
+KARAR NO: 2024/74
+DAVA: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 10/05/2023
+KARAR TARİHİ: 25/01/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; Müvekkilinin depolama ve dağıtım işi ile iştigal ettiğini, bu kapsamda davalı şirket ile müvekkili şirket arasında davalının ürünlerinin nakliyesi hakkında ticari ilişki kurulduğunu, davalının siparişi üzerine belirtilen adresten ürünleri alıp kendisine belirtilen adrese ürünleri teslim ettiğini, taraflarca ürünlerin sevkiyatı ilişkisinden kaynaklanan ödemeler için cari hesap ekstresi açıldığını ancak davalı şirketin sevkiyat bedeli olan ödemeleri yapmadığını bununla birlikte davalı tarafın yasal süresi içerisinde de bir fatura itirazında da bulunmadığını, müvekkili tarafından davalı şirket aleyhine ------- E. Sayılı dosyası ile icra takibi başlatıldığını, davalı tarafından işbu icra takibine haksız olarak itiraz edildiğini beyanla davanın kabulü ile davalının itirazının iptaline, davalının %20'den aşağı olmamak üzere icra inkâr tazminatına mahküm edilmesine karar verilmesini talep ve dava etmiştir.Dava dilekçesi ve tensip zaptının davalıya tebliğ edildiği, cevap dilekçesi sunulmadığıgörülmüştür.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :Dava, cari hesaba dayalı alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali ve icra inkar tazminatı isteminden ibarettir.Davaya konu -------- Esas sayılı icra dosyası Uyap üzerinden mahkememiz dosyası içerisine alınmıştır. İcra dosyasının incelenmesinde; dosyamız davacısı tarafından dosyamız davalısı aleyhine 35.689,85-TL asıl alacak 77,00-TL işlemiş faiz olmak üzere 35.766,85-TL toplam alacağın işleyecek reeskont avans faiziyle tahsili istemiyle ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde itirazı üzerine takibin durduğu, iş bu itirazın iptali davasının asıl alacak değeri üzerinden açıldığı anlaşılmıştır.Tarafların 2022 yıllarına ait defter ve kayıtlarının incelenmesi amacıyla dosyanın mali müşavir bilirkişiye tevdine karar verilmiş, bilirkişi raporunu özetle: ''Davacı şirketin ibraz ettiği, 2022 yılı ilişkin ticari defterlerin; ------- onaylı beratlarını süresinde almış olduğu, davalı tarafın incelemeye gelmediği ve yerinde inceleme talebinde bulunmadığı, cari hesap muavinine göre davacı şirketin takip tarihi itibariyle davalıdan 35.689,85-TL alacaklı gözüktüğü ''görüş ve kanaatiyle sunmuştur.Tüm dosya kapsamı ve deliller birlikte değerlendirildiğinde; davacının davalıya verdiği hizmete istinaden faturalar düzenlediği, mahkememizce tarafların 2022 yılına ait ticari defter ve kayıtlarının mali müşavir bilirkişi tarafından incelenmesine karar verildiği, tarafına muhtıra çıkarılmasına rağmen davalının usulüne uygun ihtara rağmen ticari defterlerini inceleme günü sunmadığı, davacının ticari defter ve kayıtlarına göre takip tarihi itibariyle davalıdan 35.689,85 TL alacaklı olduğu anlaşılmış, davacının davalıdan cari hesaba dayalı alacağının tahsili için başlattığı takibe davalı tarafından yapılan itirazın haksız olduğu kanaatine varılarak davanın kabulüne ve alacak likit ve belirlenebilir olduğundan icra inkar tazminatına hükmedilerek aşağıdaki şekilde hüküm kurulmuştur.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜ İLE,
+Davalının --------- Esas sayılı dosyasına yaptığı itirazın iptali ile takibin 35.689,85-TL asıl alacak üzerinden, takip tarihinden itibaren işleyecek ticari avans faiziyle devamına,
+2-Alacak likit ve belirli olduğundan asıl alacağın %20'si oranında icra inkar tazminatının DAVALIDAN TAHSİLİ İLE DAVACIYA VERİLMESİNE,
+3-Harçlar Kanununa göre alınması gerekli 2.437,97-TL harcın, davacı tarafından yatırılan 430,67-TL peşin harçtan mahsubu ile kalan 2.007,30 TL harcın davalıdan alınarak hazineye gelir kaydına,
+4-Davacı tarafından peşin olarak yatırılan 430,67-TL harcın davalıdan alınarak DAVACIYA VERİLMESİNE,
+5-Davacı tarafından yapılan 2.660,00-TL yargılama giderinin davalı taraftan tahsili ile davacı tarafa ödenmesine,
+6-Davacı vekili lehine AAÜT göre hesaplanan 17.900,00-TL vekalet ücretinin davalı taraftan tahsili ile davacı tarafa ödenmesine,
+7-Arabuluculuk Kanunu'nun 18/A-(13) maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Yönetmeliğinin 26/2 maddeleri ile Arabuluculuk Asgari Ücret Tarifesi uyarınca ------- bütçesinden ödenen 1.560,00-TL arabuluculuk ücretinin davalıdan tahsili ile HAZİNEYE GELİR KAYDINA,
+8-Dosyada mevcut gider avansının karar kesinleştiğinde ve talep halinde yatıran tarafa iadesine,
+Dair, Gerekçeli kararın taraf vekillerine tebliğinden itibaren 2 haftalık süre içinde istinaf kanun yolu açık olmak üzere davacı vekilinin yüzüne karşı davalı tarafın yokluğunda verilen karar açıkça okundu, usulen anlatıldı. 25/01/2024
