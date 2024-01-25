@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2023/6709 E. , 2024/658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+EK KARAR TARİHİ : ...
+SAYISI : 2022/136 E., 2022/207 K.
+...
+KARAR DÜZELTME İSTEYEN : ...
+
+Karar düzeltme dilekçesinde ileri sürülen hususlar 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3 üncü maddesi gereğince uygulanması gereken HUMK'un 440 ıncı maddesinde gösterilen dört halden hiçbirine uymadığından ve özellikle Dairenin 12.09.2023 tarihli ve 2022/8205 Esas, 2023/4275 Karar sayılı kararının değerlendirme başlıklı kısmının “3” numaralı bendinde dava konusu 1464 ada 1 parsel sayılı taşınmazın 1461 ada 1 parsel şeklinde yazılmasının maddi hatadan kaynaklandığı anlaşıldığından davacı vekilinin karar düzeltme isteminin REDDİNE,
+
+Davacıdan HUMK'un 442 nci maddesinin üçüncü fıkrası ve 4421 sayılı Kanun uyarınca takdiren 2.320,00 TL para cezası ile 492 sayılı Harçlar Kanunu uyarınca bakiye 328,85 TL karar düzeltme harcının alınmasına, 25.01.2024 tarihinde oy birliğiyle karar verildi.
+
+...
