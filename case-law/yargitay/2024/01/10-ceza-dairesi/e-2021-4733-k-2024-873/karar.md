@@ -1,0 +1,32 @@
+10. Ceza Dairesi 2021/4733 E. , 2024/873 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/93 E., 2016/396 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ :Bozma
+
+Aralarındaki bağlantı nedeniyle Dairemizin 2021/4733 Esas sayılı dosyası ile birlikte incelenmiştir.
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. Iğdır Cumhuriyet Başsavcılığı'nın, 22.09.2013 tarihli ve 2013/1288 Esas sayılı iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası, 53 üncü ve 58 inci maddeleri uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+B. Iğdır 2. Sulh Ceza Mahkemesinin, 12.11.2013 tarihli ve 2013/396 Esas, 2013/749 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı Kanun’un 191 inci maddesinin ikinci fıkrası gereğince tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilmiş, kararın itiraz edilmeksizin kesinleşmesi üzerine tedavi ve denetimli serbestlik tedbirinin infazı için dosya denetimli serbestlik müdürlüğüne gönderilmiştir.
+C. Sanığın denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uymadığının bildirilmesi üzerine dosya yeniden ele alınarak yapılan yargılama sonucunda, Iğdır 4. Asliye Ceza Mahkemesinin, 07.04.2015 tarihli ve 2015/7 Esas, 2015/326 Karar sayılı kararı ile, Iğdır 2. Sulh Ceza Mahkemesinin, 12.11.2013 tarihli ve 2013/396 Esas, 2013/749 Karar sayılı kararı ile verilen tedavi ve denetimli serbestlik tedbirinin infazının devamına karar verilmiştir.
+D. Sanığın denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uymadığının bildirilmesi üzerine dosya yeniden ele alınarak yapılan yargılama sonucunda, Iğdır 4. Asliye Ceza Mahkemesinin, 11.05.2016 tarihli ve 2016/93 Esas, 2016/396 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, suç tarihinde yürürlükte bulunan 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 53 üncü ve 58 inci maddeleri uyarınca 1 yıl 3 ay hapis cezası ile hak yoksunluklarına ve tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği özetle; kararın temyizen incelenmesine ilişkindir.
+III. OLAY VE OLGULAR (İlk Derece Mahkemesinin Kabulüne Göre)
+Uyuşturucu veya uyarıcı madde kullandığı gerekçesiyle sanığın mahkûmiyetine karar verilmiştir.
+
+IV. GEREKÇE
+Sanık hakkında kurulan hüküm,
+A. Suç tarihi itibariyle yürürlükte bulunan 5237 sayılı Kanun’un 191 inci maddesinde sanığa isnat edilen suç için temel ceza miktarının "bir yıldan iki yıla kadar hapis cezası" olarak belirlendiği; 5271 sayılı kanunun'un hükümden sonra yürürlüğe giren 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24 üncü maddesiyle başlığı ile birlikte yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251 inci maddesinin birinci fıkrasında yer alan "Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye, 7188 sayılı Kanun'un geçici 5 inci maddesinin birinci fıkrasının (d) bendinde yer alan "01.01.2020 tarihi itibarıyla kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz." şeklindeki düzenleme ile sınırlama getirilmiş ise de; Anayasa Mahkemesinin 19.08.2020 tarihli 31218 sayılı Resmi Gazete'de yayımlanan, 25.06.2020 tarihli ve 2020/16 Esas, 2020/33 Karar sayılı iptal kararı ile, "...kovuşturma evresine geçilmiş..." ibaresinin, aynı bentte yer alan "... basit yargılama usulü..." yönünden Anayasa'ya aykırı bulunarak iptaline karar verilmesi sebebiyle kovuşturma evresine geçilmiş olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanun'un geçici 5 inci maddesinin birinci fıkrasının (d) bendinde yer alan düzenlemenin iptal edildiği anlaşıldığından; Anayasa Mahkemesi kararlarının geriye yürümesi mümkün olmayıp, 5271 sayılı Kanun'da yapılan değişikliklerin ise derhal uygulanması gerekmekle birlikte, basit yargılama usulü uygulanan olaylarda 5271 sayılı Kanun'un 251 inci maddesinin üçüncü fıkrasına göre; " mahkûmiyet kararı verildiği takdirde sonuç ceza dörtte bir oranında indirilir." şeklindeki düzenleme karşısında, Anayasa Mahkemesinin anılan iptal kararının neticeleri itibarıyla maddi ceza hukukuna ilişkin olduğunun ve 5271 sayılı Kanun'un 251 inci maddesinin üçüncü fıkrasında yer alan düzenlemenin sanık lehine sonuç doğurabilecek nitelikte olduğunun anlaşılması karşısında, 5237 sayılı Kanun’un 7 nci maddesi ile 5271 sayılı Kanun'un 251 inci maddesi hükümleri gözetilmek suretiyle sanığın hukuki durumunun "Basit Yargılama Usulü" yönünden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre;
+B. 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih 2014/140 Esas, 2015/85 Karar sayılı kararına yanlış anlam verilerek 5237 sayılı Kanun'un 53 üncü maddesinin birinci fıkrasının (b) bendinin uygulanmaması ve hükümden
+sonra 7242 sayılı Kanun’un 10 uncu maddesiyle yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Nedeniyle hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Iğdır 4. Asliye Ceza Mahkemesinin, 11.05.2016 tarihli ve 2016/93 Esas, 2016/396 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+25.01.2024 tarihinde karar verildi.
