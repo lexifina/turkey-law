@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2023/5009 E. , 2024/1201 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/1123 E., 2016/213 K.
+SUÇ : Silahla tehdit
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1. Anayasanın 141/3, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 34, 230 ve 1412 sayılı Ceza Muhakemeleri Kanunu'nun 308/7. maddelerine göre mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak, Yargıtay denetimine olanak verecek biçimde olması, Yargıtay'ın gerekçelerle tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianamenin, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, sanığın hangi eyleminin suç sayıldığı açıklandıktan sonra kabul edilen bu eylemin hukuki nitelendirilmesinin yapılması gerektiği gözetilmeden, 5271 sayılı Kanun'un 34, 230. maddelerine aykırı şekilde hükmün gerekçesiz bırakılması,
+2. Sanık hakkında açıklanması geri bırakılan hükmün açıklanmasına esas alınan mahkûmiyetin 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 106/1, 1. maddesinde düzenlenen basit tehdit suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun (6763 sayılı Kanun) 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı Kanun'un 106/1, 1 maddesinde tanımı yapılan tehdit suçunun uzlaşma kapsamına alındığının anlaşılması ile sanık ile şikâyetçiler arasında 6763 sayılı Kanun'un 35. maddesi ile değişik 5271 sayılı Kanun'un 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup sonucuna göre hükmün açıklanıp açıklanamayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’nin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle Tebliğnameye uygun olarak BOZULMASINA, 25.01.2024 tarihinde oy birliği ile karar verildi.
