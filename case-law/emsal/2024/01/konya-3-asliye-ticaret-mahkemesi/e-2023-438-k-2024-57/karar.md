@@ -1,0 +1,52 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+T.C. KONYA
+. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+
+ESAS NO :
+KARAR NO :
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI :... - ...
+VEKİLİ :
+DAVALI :... - T.C...., ...
+VEKİLİ :
+DAVA :İtirazın İptali
+DAVA TARİHİ :
+KARAR TARİHİ :
+GEREKÇELİ KARARIN
+YAZIM TARİHİ :
+
+Davacı tarafından davalı aleyhine açılan davanın yapılan yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekilinin dava dilekçesinde özetle; Müvekkili şirketin inşaat işiyle uğraştığını, müvekkili ile davalı arasında gerçekleşen ticari ilişki nedeniyle25.05.2023 Tarihli ... Belge Nolu 274.430,00 Tl Bedelli, 26.05.2023 Tarihli ... Belge Nolu 49.760,60 TL Bedelli faturaların düzenlendiğini, müvekkilinin işini bitirip dükkanı teslim ettikten sonra iş bedelinin ödenmesi için çaba göstermiş ise de davalı tarafın bu faturaların tutarı olan toplamda 324.190,60-TL'yi müvekkili şirkete ödemediğini, bunun üzerine faturaların tahsili için Konya .İcra Müdürlüğü ... Esas sayılı dosya ile takip başlatıldığını, ancak davalı tarafın itirazı sonucunda takibin durduğunu, haricen edindikleri bilgilere göre dava konusu dükkanın içinin boşaltıldığını ve müvekkilinin yapmış olduğu tadilat emarelerinin sökülmeye başlandığını, davalının delil karartma ve kaçırma yoluna başvurduğunu, bu sebeple davalının borcu olduğu halde müvekkiline ödeme yapmaması ve ileride müvekkilinin söz konusu alacağını tahsil edememesi ihtimalinin mevcudiyeti sebebi ile davalının üzerine kayıtlı taşınmazlar ve araçlar üzerine ihtiyati haciz konulmasına, borçlunun Konya .İcra Dairesi ... esas sayılı dosyasına yapılmış olan itirazın iptali ile takibin devamına, borçlunun dayanaktan yoksun ve mesnetsiz itirazı nedeniyle kötü niyetli olan borçlunun takip tutarının %20'den aşağı olmamak kaydıyla icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini dava ve talep etmiştir.
+Davalı vekilinin cevap dilekçesi özetle; dava konusu olayda dükkan hakkında yapılan değişikliklerin müvekkil tarafından yapıldığını, bu konuda davacı ile aralarında yazılı veya sözlü bir sözleşme bulunmadığını, dava dosyası içeriğindeki faturanın ise bu sözleşmeyi ispat etme niteliğine haiz bir belge olmadığını, iddia edilen miktar göz önüne alınınca da taraflar arasında yapıldığı iddia edilen sözleşmenin yazılı delille ispat edilmesinin zorunlu olduğunu, Müvekkili hakkında yapılan takipte yetkili yerin Karaman olduğunun bildirildiği, bu nedenle davanın yetkisiz yerde açıldığını, eser sözleşmesinin oluşmadığını ve ispat yükünün davacı tarafta olduğunu, dosyaya ekli belgelerlerin de ispat külfetini yerine getiremeyeceğini, bu nedenle müvekkilinin icra inkar tazminatı borcunun oluşmasının olduğunu, iş bu nedenlerle mahkememize alacaklı tarafından açılmış olan işbu itirazın iptali davasının reddine karar verilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafından ödenmesine karar verilmesini talep etmiştir.
+Dilekçeler aşaması tamamlanmış, taraflara duruşma gününü bildirir davetiye tebliğ edilerek duruşma açılmıştır.
+Karaman Ticaret Sicil Müdürlüğü'nden, Karaman Defterdarlığı'ndan, Konya Ticaret Sicil Müdürlüğü'nden, Karaman Esnaf ve Sanatkarlar Odası Birliği'nden, ilgili belgeler temin edilmiş, Konya . İcra Müdürlüğü'nün ... Esas sayılı dosyasından ilgili belgeler temin edilerek dosya arasına alınmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, itirazın iptali talebine ilişkindir.
+Konya . İcra Dairesi'nin ... esas sayılı dosyasının incelenmesinde; alacaklının ...Ltd.Şti., borçlunun ..., borç dayanağının 49.760,60 TL ve 274.430,00 TL bedelli faturalar olduğu görülmüştür.
+HMK'nun 2.maddesinde; "Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir. (2) Bu Kanunda ve diğer kanunlarda aksine düzenleme bulunmadıkça, asliye hukuk mahkemesi diğer dava ve işler bakımından da görevlidir." şeklinde düzenlendiği, yine 01/07/2012 tarihinde yürürlüğe giren 6335 Sayılı Kanun ile değişik 6102 sayılı TTK'nın 5/3.maddesinde; "Asliye Ticaret Mahkemesi ile Asliye Hukuk ve diğer Hukuk Mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır." şeklinde düzenlemenin yapıldığı, Bu düzenleme ile Ticaret Mahkemeleri genel mahkemeler içinde yer alan Asliye Hukuk Mahkemelerinin bir dairesi olmaktan çıkarılarak genel mahkemeler arasındaki ilişkinin görev ilişkisi olduğunun kabul edildiği, yine 6102 sayılı TTK'nın 4. Maddesinde Ticaret Mahkemelerinin görevine giren dava ve çekişmesiz yargı işlerinin düzenlendiği, dava şartlarına ilişkin düzenlemenin HMK'nın 114.ve 115.maddelerinde düzenlendiği, HMK'nın 114/1-c maddesinde mahkemenin görevli olmasının dava şartı olduğunun, aynı kanunun 115.maddesinde mahkemenin dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağının ve taraflarında her zaman ileri sürebileceğinin, dava şartlarının noksan olması halinde davanın usulden reddine karar verileceğinin, HMK'nın 138/1.maddesinde mahkemenin öncelikle dava şartları ve ilk itirazlar hakkında dosya üzerinden karar verebileceğinin düzenlendiği, Aynı zamanda TTK 4. maddesinde " Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın;
+a) Bu Kanunda,
+b) Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde,
+c) 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde,
+d) Fikrî mülkiyet hukukuna dair mevzuatta,
+e) Borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde,
+f) Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ticari dava ve ticari nitelikte çekişmesiz yargı işi[3] sayılır. Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır.
+(2) Ticari davalarda da deliller ile bunların sunulması 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu hükümlerine tabidir; miktar veya değeri yüz bin Türk lirasını geçmeyen ticari davalarda basit yargılama usulü uygulanır. " denildiği yine TTK 5. maddesinde ise; " (1) Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir.
+(2) Bir yerde asliye ticaret mahkemesi varsa, asliye hukuk mahkemesinin görevi içinde bulunan ve 4 üncü madde hükmünce ticari sayılan davalarla özel hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere asliye ticaret mahkemesinde bakılır. Bir yerde ticaret davalarına bakan birden çok asliye ticaret mahkemesi varsa, iş durumunun gerekli kıldığı yerlerde Hâkimler ve Savcılar Yüksek Kurulunca, asliye ticaret mahkemelerinden biri veya birkaçı münhasıran bu Kanundan ve diğer kanunlardan doğan deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilebilir.
+(3) Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır.
+(4) Asliye ticaret mahkemesi bulunmayan yargı çevresindeki bir ticari davada görev kuralına dayanılmamış olması, görevsizlik kararı verilmesini gerektirmez; asliye hukuk mahkemesi, davaya devam eder." hükmünün bulunduğu,
+Tüm dosya kapsamı üzerinden yapılan değerlendirmede; Karaman Defterdarlığı'nın 04/08/2023 tarihli cevabi yazısında ...'ın 27/12/2022 tarihinden itibaren basit usul ticari kazanç mükellefi olduğunun, BA-BS bildirim verme yükümlülüğünün bulunmadığının, Karaman Ticaret Sicili Müdürlüğü'nün 04/08/2023 tarihli yazısında ...'ın önceden ve güncel olarak herhangi bir şirket ortaklığının bulunmadığının ve gerçek kişi tacir kaydına rastlanmadığının, belirtildiği anlaşılmakla, fatura düzenlenme ve dava tarihinde davalının tacir olmadığı anlaşıldığından, tüm dosya kapsamı ve kanunun yukarıdaki maddeleri bir bütün olarak değerlendirildiğinde, Konya Nöbetçi Asliye Hukuk Mahkemelerinin görevli olduğu anlaşıldığından dava dilekçesinin dava şartı yokluğu nedeniyle usulden reddi ile mahkememizin görevsizliğine karar verilerek aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçelerle ;
+1-Davanın dava şartı yokluğu nedeniyle usulden REDDİ ile mahkememizin GÖREVSİZLİĞİNE,
+2- Konya Nöbetçi Asliye Hukuk Mahkemelerinin GÖREVLİ olduğuna,
+3-6100 sayılı HMK.nun 20/1.maddesi gereğince kararın kesinleşmesinden itibaren 2 hafta içinde taraflardan birinin mahkememize başvurması halinde dava dosyasının görevli KONYA NÖBETÇİ ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE, kararın kesinleşmesinden itibaren 2 hafta içinde taraflardan birinin başvurmaması halinde davanın açılmamış sayılmasına KARAR VERİLMESİNE,
+4-6100 sayılı HMK.nun 20/1.maddesi gereğince kanun yoluna başvuru halinde bu başvurunun reddi halinde red kararının veya görevli yargı yerinin belirlenmesi halinde bu kararın tebliğinden itibaren 2 hafta içinde taraflardan birinin başvurması halinde dava dosyasının Konya Nöbetçi Asliye Hukuk Mahkemesine GÖNDERİLMESİNE, bu süre içerisinde taraflardan birinin başvurmaması halinde davanın açılmamış sayılmasına KARAR VERİLMESİNE,
+5-6100 sayılı HMK.nun 331/2.maddesi gereğince harç ve yargılama giderlerinin davaya görevli mahkemece devam edilmesi halinde görevli mahkemece, aksi takdirde talep halinde mahkememizce DEĞERLENDİRİLMESİNE,
+Dair, davacı vekilinin ve davalı vekilinin yüzüne karşı gerekçeli kararın tebliğinden itibaren iki haftalık süre içerisinde mahkememize veya başka bir yer Asliye Ticaret Mahkemesi'ne verilecek dilekçe ile Konya Bölge Adliye Mahkemesine İSTİNAF yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 25/01/2024
+
+Katip ... Hakim ...
