@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2022/1717 E. , 2024/1458 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1477 E., 2019/748 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü:
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanık ...'in temyiz isteminin hakkında etkin pişmanlık hükümlerinin uygulanmasını istediğine, epilepsi hastası olduğundan bilinçli davranmadığına; sanık ...'in temyiz isteminin, lehine dosyanın bozulmasına, hakkında etkin pişmanlık hükümlerinin uygulanmasını istediğine; sanık ...'in temyiz isteminin ise lehine dosyanın bozulmasına, hakkında etkin pişmanlık hükümlerinin uygulanmasını istediğine ilişkin olduğu belirlenerek ve aynı Kanun'un 289. maddesinin birinci fıkrası ve birici fıkrasının (h) bendindeki düzenlemeler ile hukuka kesin aykırılık hallerinin var sayıldığı durumlarda temyiz dilekçesi veya beyanında bu husus gösterilmiş olmasa dahi Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun, 14.05.2020 tarihli ve 2019/20-358 Esas, 2020/197 Karar sayılı içtihadında da belirtildiği gibi hiçbir temyiz nedeni içermediği tespit edilen bir temyiz başvurusu bakımından aynı Kanun'un 289. maddesinde yer alan hukuka kesin aykırılık hallerinin kendiliğinden gözetilemeyeceği, ancak bir temyiz nedeninin varlığı hâlinde mutlak hukuka aykırılık hâlleri kapsamında temyiz incelemesi yapılabileceğinden hukuka kesin aykırılık sebebiyle hükmün bozulacağı hususu da nazara alınarak yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde 6545 sayılı Kanun’un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanıklara yüklenen 5237 sayılı Kanun'un 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezaların alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun'un 150/3. maddesi uyarınca sanıklara zorunlu müdafii atanması ve savunmalarının müdafii huzurunda alınması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 5271 sayılı Kanun'un 302/2. maddesi gereği istem gibi BOZULMASINA, aynı Kanun'un 304/2-a maddesi uyarınca gereği için dosyanın İncesu Asliye Ceza Mahkemesine, kararın bir örneğinin de Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.01.2024 tarihinde oy birliğiyle karar verildi.
