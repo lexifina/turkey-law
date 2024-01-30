@@ -1,0 +1,38 @@
+T.C.
+ANTALYA
+4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/545
+KARAR NO : 2024/78
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 15/08/2023
+KARAR TARİHİ : 30/01/2024
+
+Mahkememizde görülmekte bulunan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:Davacı vekili dava dilekçesinde özetle;Davavalı şirketin malik olduğu ve davalı ...'in sevk ve idaresindeki ... plakalı aracın ... tarihinde müvekkiline ait ... plakalı araca çarparak hasarlanmasına sebebiyet verdiğini, davalı sürünün %100 kusurlu olduğunu, müvekkilinin aracının yaklaşık 5 ay bakım, onarım, tamir, parça bekleme gibi nedenlerle kullanılmadığını, aracın kullanılamadığı gün için iş hayatı ve sosyal hayatı için ikame araç kullanmak zorunda kalındığını ve müvekkilinin yaklaşık 5 ay mahrum kaldığını belirterek bilirkişi raporu sonrasında arttırmak üzere şimdilik 1.000,00 TL araç mahrumiyet bedelinin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsili ile yargılama gideri ve vekalet ücretinin davalılar üzerinde bırakılmasını talep ve dava etmiştir.
+CEVAP : Davalılar vekili cevap dilekçesinde özetle; Görevsizlik itirazında bulunarak davacının tacir olmadığını, 6102 sayılı TTK'nun 4. Maddesi içeriğinde belirtilen nitelikte bir ticari davadan söz edilemeyeceğinin açık olduğunu, kusur oranını kabul etmediklerini, davacı tarafın aracının 5 aylık bir süre boyunca tamir gördüğünden ve mahrum kaldığından bahsetmekte ise de bu iddianın hayatın olağan akışına aykırı olduğunu belirterek, davanın reddi ile yargılama gideri ve vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava, haksız fiil niteliğindeki trafik kazası nedeniyle kusurlu olduğu belirtilen sürücü ve araç maliki aleyhine açılan araç mahrumiyetine dayalı maddi tazminat istemine ilişkindir.
+Antalya Üçkapılar ve Kalekapı Vergi Dairesine, Antalya Esnaf ve Sanatkarlar Odası Başkanlığı'na, Antalya Ticaret ve Sanayi Odası'na müzekkere yazılarak, davacı ile davalı asil için tacir araştırması yapılmış ve gelen yazı cevaplarından davacı ile davalı asilin tacir sıfatı taşımadığı anlaşılmıştır.
+Bir davanın ticari dava olup olmadığı TTK'nın 4. maddesinde gösterilen ilkelere göre belirlenmektedir.
+Ticari davalar, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır. Mutlak ticari davalar TTK'nın 4/1-a bendi uyarınca; tarafların tacir olup olmadıklarına bakılmaksızın TTK'da düzenlenen hususlardır. Mutlak ticari davalar, TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz.
+TTK'nın 4/1. maddesi uyarınca nisbi ticari dava olması için, her iki tarafın tacir olması ve davanın ticari işletmelerinden doğması gerekir. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, Kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+Ticari işletme, TTK'nın 11/1.maddesindeki tanıma göre; esnaf işletmesi için öngörülen sınırı aşan düzeyde gelir sağlamayı hedef tutan faaliyetlerin devamlı ve bağımsız şekilde yürütüldüğü işletmedir. Esnaf işletmesi ile ticari işletme arasındaki sınırın ise Bakanlar Kurulu tarafından çıkarılacak kararname ile belirleneceği hükme bağlanmıştır.Kanunda ticari işletme için herhangi bir miktarda gelir değil, esnaf işletmesi için öngörülen sınırı aşar düzeyde gelir sağlama amacı aranmıştır.
+Türk Ticaret Kanunu'nun 3.maddesinde; "ticari iş" kavramı açıklanmış ve "Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir." denilmiştir.
+Ticaret hayatının temel öznesi olan "tacir" de yine işletme kavramı bağlamında tanımlanmış ve "bir ticari işletmeyi kısmen de olsa kendi adına işleten kişi"ye tacir deneceği TTK'nın 12/1.maddesinde belirtilmiştir.
+Türk Ticaret Kanunu tacir kavramını gerçek kişiler ve tüzel kişilerde ayrı ayrı ele almış, gerçek kişilerde tacir sıfatının kazanılması bir ticari işletmenin mevcut olması, bir ticari işletmenin işletilmesi ve ticari işletmenin kısmen de olsa o kişi adına işletilmesi unsurlarına bağlanmıştır. Tüzel kişi tacir kavramının kapsamı ise TTK'nın 16/1. maddesinde düzenlenmiştir.
+Yukarıda açıklanan kanun maddeleri ve tanımlar doğrultusunda olayda; dava TTK.nun 4/1-a-f bentlerinde sayılan mutlak ticari davalardan (tarafların tacir olup olmadığına bakılmaksızın) değildir. Davacı ve davalı asil hakkında vergi dairesinden getirtilen yazı cevapları ile tarafların tacir olmadıkları gibi davacı ve davalıya ait araçların ticari araç niteliğinde de bulunmadığı anlaşılmaktadır. Tarafların tacir olmadığı dolayısıyla davanın da hukuki niteliği itibariyle ticari dava olmadığı, bu nedenle uyuşmazlığın mahkememiz görev alanına girmediği anlaşılmıştır.
+Görev, 6100 Sayılı HMK’nın 1. maddesi hükmü gereği kamu düzenine ilişkin olduğundan mahkemece yargılamanın her safhasında kendiliğinden gözetilmelidir. Bu durumda, davanın Asliye Hukuk Mahkemesinin görevine girdiği gözetilerek görevsizlik kararı verilmesi gerekmiş aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Ayrıntısı gerekçeli kararda açıklandığı üzere;
+1-Davanın 6100 sayılı Kanunun 114/1-c maddesi gereğince dava şartı yokluğu nedeniyle HMK'nun 115/2. Maddesi gereğince USULDEN REDDİ ile, Mahkememizin GÖREVSİZLİĞİNE, karar kesinleştikten sonra talep halinde dosyanın görevli ANTALYA NÖBETÇİ ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE,
+2-Taraflardan birinin, H.M.K.'nun 20. Maddesi gereğince görevsizlik kararının kesinleşmesinden itibaren iki hafta içinde mahkememize başvurarak dava dosyasının görevli mahkemeye gönderilmesini talep edebileceği, aksi takdirde mahkememizce davanın açılmamış sayılacağına karar verileceğinin ihtarına,
+3-Yargılama giderlerinin görevli mahkemece dikkate alınmasına,
+Dair, davacı vekili Av. ...'nun yüzüne karşı davalının yokluğunda verilen kararın tebliğinden itibaren 6100 Sayılı Kanunun 345.maddesi gereğince 2 hafta içerisinde ilgili İstinaf Dairesi Başkanlığına sunulmak üzere Mahkememize verilecek dilekçe ile İstinaf yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 30/01/2024
+
+Katip ...
+e-imza
+
+Hakim ...
+e-imza
