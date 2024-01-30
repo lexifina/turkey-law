@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2021/13685 E. , 2024/332 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Kadastro Mahkemesi
+KARAR : Davanın reddine
+
+Taraflar arasındaki kadastro tespitine itiraz davasında yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün asli müdahil ..., davalı ... vekili ve davalı ... tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+1-Davalı ... Çalın vekili ile davalı ..., hükmün bozulmasını talep etmiş ise de; davalı ... Çalın vekili ile davalı ... tarafından temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzuna dosya arasında rastlanmamıştır. Temyiz harcının kaynağı, 6100 ... Hukuk Muhakemeleri Kanunu'nun (6100 ... Kanun) Geçici 3 üncü maddesi yollamasıyla uygulanması gereken 1086 ... Hukuk Usulü Muhakemeleri Kanunu'nun (1086 ... Kanun) 434/2 nci maddesi ve 10.05.1965 tarihli ve 1965/1-1 ... Yargıtay İçtihadı Birleştirme Kurulu kararıdır. Bu İçtihadi Birleştirme Kurulu kararına göre temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının 1/4'ünün peşin olarak alınması gerekir. Bu nedenle hükmü temyiz eden davacı, temyiz karar harcı ile temyiz başvuru harcını yatırmış ise buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, temyiz karar harcı hiç yatırılmamış ya da eksik yatırılmış ise 25.01.1985 tarihli ve 5/1 ... Yargıtay İçtihadı Birleştirme Kurulu Kararı ve 6100 ... Kanun'un Geçici 3 üncü maddesi yollamasıyla uygulaması gereken 1086 ... Kanun'un 434/3 üncü maddesi gereğince temyiz karar harcını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının yatırılması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harcının yatırılmaması halinde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın yatırılması halinde dosyanın temyiz incelemesi için gönderilmesi, yatırılmaması halinde ise Mahkemece kararın temyiz edilmemiş sayılmasına karar verilerek yedi günlük temyiz süresinin beklenmesi,
+2-Asli müdahil ... vekiline, davalı ... Çalın ve arkadaşları vekiline, davalı ..., davalı ..., davalı ..., Asli Müdahil ... ve arkadaşları vekiline hükmün tebliğ edildiğine dair tebliğ şerhini içerir mazbataya dosya içerisinde rastlanmadığından varsa tebliğ evrakı ya da PTT sorgu belgesinin evraka eklenmesi, olmaması halinde ilgililere hükmün tebliğ edilerek temyiz süresinin beklenmesi ve ondan sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE, 30.01.2024 tarihinde oybirliğiyle karar verildi.
