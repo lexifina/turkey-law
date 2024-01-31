@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 13. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 13. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/144",
+  "karar_no": "2024/89",
+  "decision_date": "2024-01-31",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1002161000",
+  "source_id": "1002161000",
+  "source_sha256": "c70ebe689cf335a2577e615dac0afa6485af9475c17c0ad9318531595da74709",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1002161000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
