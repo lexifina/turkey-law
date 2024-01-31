@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2024/878 E. , 2024/868 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Somut uyuşmazlıkta; davacının ihalenin feshi istemiyle icra mahkemesine başvurduğu, ... İcra Hukuk Mahkemesinin 21.04.2022 tarih ve 2022/54 E. - 2022/250 K. sayılı kararı ile ihalenin feshi isteminin reddine karar verildiği, işbu karara karşı davacı vekili tarafından istinaf talebinde bulunulduğu, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 13.07.2023 tarih ve 2023/1147 E. - 2023/1942 K. sayılı kararı ile; istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına ve yeniden esas hakkında karar verildiği, bu karara karşı temyiz yoluna başvurulması üzerine, Dairemizin 13.11.2023 tarih ve 2023/7874 E. - 2023/7428 K. sayılı ilâmı ile temyiz başvuru talebinin süre aşımından reddine karar verildiği anlaşılmaktadır.
+Davacı vekili tarafından temyiz başvuru talebinin reddine dair kararın tebliği üzerine, maddi hata nedeniyle Dairemiz kararının düzeltilerek temyiz başvurusunun esastan incelenmesi talebinde bulunulmuştur.
+Bölge Adliye Mahkemesi kararının 22.08.2023 tarihinde davacı vekiline tebliğ edildiği, temyiz dilekçesinin ise 06.09.2023 tarihinde ibraz edildiği uyap kayıtlarından anlaşılmakla Dairemizce verilen temyiz başvuru talebinin süre aşımından reddine dair kararın yerinde olduğu, maddi hata bulunmadığı anlaşılmaktadır.
+SONUÇ : Yukarıda yazılı nedenlerle maddi hatanın düzeltilmesine yönelik 15.01.2024 tarihli dilekçenin REDDİNE, 31.01.2024 tarihinde oy birliğiyle karar verildi.
