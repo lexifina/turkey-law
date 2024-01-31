@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2023/6904 E. , 2024/555 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2023/6904
+Karar No : 2024/555
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Siirt Kurtalan İlçe Jandarma Birliğinde sözleşmeli astsubay olarak görev yapan davacı ... vekili Av. ... tarafından; müvekkilinin, 2023 Yılı Muvazzaf Subay ve Astsubaylığa Geçiş Mülakat Sınavına davet edilmemesine ilişkin işlemin iptali istemiyle Jandarma Genel Komutanlığı ve İçişleri Bakanlığına karşı açılan davada; Siirt İdare Mahkemesince; ilgili yasal düzenlemeler uyarınca muvazzaf subay ve astsubaylığa geçme işlemi ve bu süreçteki değerlendirmelerin Jandarma Genel Komutanlığı tarafından tesis edildiği ve uyuşmazlığın görevde yükselme olarak değerlendirilmeyecek işlemden kaynaklandığı anlaşılmakla, ilgili Kanun hükmü uyarınca uyuşmazlığın görüm ve çözümünde, işlemi tesis eden Jandarma Genel Komutanlığının idari yargı yeri bakımından bağlı bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 07/08/2023 (Mahkemece sehven karar tarihi yazılmamıştır) günlü, E:2023/605, K:2023/532 sayılı karar ile Ankara 4. İdare Mahkemesince; söz konusu uyuşmazlığın, kamu görevlilerinin özlük ve parasal hakları kapsamında kaldığı dikkate alındığında, davanın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca davacının davanın açıldığı tarihte görevli bulunduğu yer olan Siirt ilinin idari yargı yetkisi bakımından bağlı bulunduğu Siirt İdare Mahkemesinin yetkili olduğu yolunda verilen 03/11/2023 günlü, E:2023/1918, K:2023/1957 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 3. fıkrasında; "Kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal hakları ve mahalli idarelerin organları ile bu organların üyelerinin geçici bir tedbir olarak görevden uzaklaştırılmalarıyla ilgili davalarda yetkili mahkeme ilgilinin görevli bulunduğu yer idare mahkemesidir." hükmüne yer verildiği görülmektedir.
+Dosyanın incelenmesinden, Siirt Kurtalan İlçe Jandarma Birliğinde sözleşmeli astsubay olarak görev yapan davacının, 2023 Yılı Muvazzaf Subay ve Astsubaylığa Geçiş Mülakat Sınavına davet edilmemesi üzerine açılan davaya konu uyuşmazlığın çözümünde, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrası uyarınca davacının görev yaptığı yer olan Siirt ilinin idari yargı yetkisi yönünden bağlı bulunduğu idare mahkemesi olan Siirt İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Siirt İdare Mahkemesine gönderilmesine, kararın Ankara 4. İdare Mahkemesine ve taraflara bildirilmesine, 31/01/2024 tarihinde oybirliğiyle karar verildi.
