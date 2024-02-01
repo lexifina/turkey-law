@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 1. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 1. Hukuk Dairesi",
+  "esas_no": "2024/279",
+  "karar_no": "2024/205",
+  "decision_date": "2024-02-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=997843200",
+  "source_id": "997843200",
+  "source_sha256": "51716e8a7b4ac5b5be91bf7c3db6e613008ad94c992a61449f4a14b1c3f1664a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:997843200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
