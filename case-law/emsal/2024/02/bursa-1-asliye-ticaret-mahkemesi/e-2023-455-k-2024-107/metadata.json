@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/455",
+  "karar_no": "2024/107",
+  "decision_date": "2024-02-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=995142600",
+  "source_id": "995142600",
+  "source_sha256": "3c09f1880866f9debf2b13a34023bfa06c277ffedefb0280d5eb571e679cd047",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:995142600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
