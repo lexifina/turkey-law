@@ -1,0 +1,27 @@
+2. Ceza Dairesi 2023/20943 E. , 2024/1506 K.
+
+"İçtihat Metni"
+K A N U N Y A R A R I N A
+B O Z M A
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2020/1190 D.İş
+HÜKÜMLÜ : ...
+SUÇ : Karşılıksız yararlanma
+İNCELEME KONUSU KARAR : Uyarlama talebinin reddine dair ek karara yönelik itirazın reddi
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+GEREĞİ DÜŞÜNÜLDÜ:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 05.07.2023 tarihli ve KYB-2023/60204 sayılı kanun yararına bozma isteminin;
+
+"Dosya kapsamına göre;
+1- Bakırköy 14. Asliye Ceza Mahkemesinin, 16/12/2008 tarihli kararını müteakip, 05/07/2012 tarihli ve 28344 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanun’un yürürlüğe girdiği, anılan Kanun’un 82. maddesi ile elektrik hırsızlığını düzenleyen 5237 sayılı Kanun'un 142/1-f bendinin yürürlükten kaldırıldığı, aynı Kanun’un 83. maddesi ile 5237 sayılı Kanun'un 163 üncü maddesine eklenen 3. fıkra ile elektrik hırsızlığı suçunun karşılıksız yararlanma suçu olarak düzenlendiği, dolayısıyla 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9/3. maddesindeki “Lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir.” şeklindeki düzenleme karşısında, önceki ve sonraki temel ceza kanunlarının ilgili bütün hükümlerinin olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği gözetilmeksizin, yazılı şekilde karar verilmesinde,
+2- 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun’un geçici 2/2. maddesinde "Abonelik esasına göre yararlanılabilen elektrik enerjisi...hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaz, verilen ceza tüm sonuçlarıyla ortadan kalkar." şeklinde yer alan düzenleme nazara alınarak, sanığa bilirkişi tarafından normal tarifeye göre hesaplanacak olan cezasız kaçak kullanım bedelini ödeyerek şikâyetçi kurumun zararını gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair usulüne uygun olarak "bildirimde" bulunularak sonucuna göre hukukî durumunun belirlenmesi gerekirken, yazılı şekilde karar verilmesinde, isabet görülmemiştir." şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+6352 sayılı Kanun'un yürürlüğe girmesi nedeni ile, sanık müdafiinin uyarlama yargılaması yapılmasına yönelik talebinin reddine Bakırköy 14. Asliye Ceza Mahkemesince 20.11.2020 tarihli ek karar sonucunda karar verilmiş ve Bakırköy 5. Ağır Ceza Mahkemesinin, 16.12.2020 tarihli kararı ile, itirazın reddine karar verilmiş ise de; 6352 sayılı Kanun'un geçici 2. maddesinin 2. fıkrası uyarınca uyarlama yapılması gerekeceğinden, karşılıksız yararlanma olarak 5237 sayılı Türk Ceza Kanunu'nun 163/3. maddesi kapsamına alınan suçun, 6352 sayılı Kanun'un yürürlüğe girmesinden önce işlenmiş olması nedeniyle zararı tazmin etmesi halinde, hükümlü hakkında ceza verilmesine yer olmadığına karar verilmesi gerekeceği gözetilerek, mahkemece duruşma açılıp, öncelikle hükümlünün kurum zararını giderip gidermediği katılan kurumdan sorularak, gidermediğinin belirlenmesi halinde normal tarifeye göre vergili ve cezasız olarak bilirkişiye hesaplattırılacak kurum zararını gidermesi halinde, 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair hükümlüye bildirimde bulunulması, ödeme için makul bir süre verildikten sonra ödemesi halinde ceza verilmesine yer olmadığına karar verilmesi, ödememesi halinde ise hüküm tarihinden sonra yürürlüğe giren 6352 sayılı Kanun'un 82. maddesi ile elektrik hırsızlığını düzenleyen 5237 sayılı Kanun'un 142/1-f bendinin yürürlükten kaldırıldığı, aynı Kanun’un 83. maddesi ile aynı Kanun’un 163. maddesine eklenen 3. fıkra ile elektrik hırsızlığı suçunun karşılıksız yararlanma suçu olarak düzenlendiği, dolayısıyla 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9/3. maddesindeki “Lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir.” şeklindeki düzenleme karşısında, önceki ve sonraki temel ceza kanunlarının ilgili bütün hükümlerinin olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi için uyarlama yargılaması yapılıp sonucuna göre karar verilmesi gerektiği anlaşılmakla; bu itibarla hükümlü hakkında uyarlama talebinin reddine dair ek karara yönelik itirazın kabulü yerine yazılı şekilde reddine karar verilmesi hukuka aykırı bulunmuştur
+III. KARAR
+Gerekçede açıklanan nedenle, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, Bakırköy 5. Ağır Ceza Mahkemesinin, 16.12.2020 tarihli ve 2020/1190 Değişik İş sayılı kararının 5271 sayılı Ceza Muhakemesi Kanunu’nun 309/3. maddesi gereği, KANUN YARARINA BOZULMASINA, 5271 sayılı Kanun’un 309/4. maddesinin (a) bendi uyarınca sonraki işlemlerin itiraz merciince yerine getirilmesine, 05.02.2024 tarihinde oy birliğiyle karar verildi.
