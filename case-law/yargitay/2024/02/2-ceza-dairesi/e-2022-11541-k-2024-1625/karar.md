@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2022/11541 E. , 2024/1625 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafileri
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve 5271 sayılı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık ... müdafiinin temyiz isteminin, sanığın atılı suçu işlemediğine ve beraat etmesi gerektiğine; sanık ... müdafiinin temyiz isteminin sanığın atılı suçu işlemediğine ve şüpheden sanık yararlanır ilkesi gereğince beraat etmesi gerektiğine ve sanık ... müdafiinin temyiz isteminin de sanık hakkında beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+1- Sanıklar ... ve ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanıklar hakkında hırsızlık suçundan verilen istinaf başvurularının esastan reddine dair kararlarda herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA,
+2- Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun'un 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun'un 150/3 ve 196/2. maddeleri uyarınca sanığın savunmasının müdafii huzurunda alınması gerekirken, atanan müdafiin yokluğunda alınıp, hükmün açıklandığı 24.03.2021 tarihli oturumda da sanığın müdafiinin bulunması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e, h maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle 5271 sayılı Kanun'un 302/2. maddesi gereği Tebliğname'ye uygun olarak BOZULMASINA, aynı Kanun'un 304/2-a maddesi gereğince bozma kararı doğrultusunda işlem yapılmak üzere dosyanın ilk derece mahkemesine, kararın bir örneğinin de Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 05.02.2024 tarihinde oy birliğiyle karar verildi.
