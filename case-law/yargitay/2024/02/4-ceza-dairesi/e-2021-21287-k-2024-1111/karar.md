@@ -1,0 +1,24 @@
+4. Ceza Dairesi 2021/21287 E. , 2024/1111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/62 E., 2016/229 K.
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Küçükçekmece 7. Asliye Ceza Mahkemesinin 10.07.2012 tarih, 2011/70 Esas, 2012/1242 Karar sayılı kararı ile sanık hakkında;
+a. Hakaret suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, aynı maddenin dördüncü fıkrası, adı geçen Kanun'un 62 ve 53 üncü maddeleri uyarınca 11 ay 20 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve 5271 sayılı Kanun'un 231 inci maddesi uyarınca hükmün açıklanmasının geri bırakılmasına,
+
+b.Hakaret suçundan 5237 sayılı Kanun'un 125 inci maddesinin birinci fıkrası, aynı maddenin dördüncü fıkrası, adı geçen Kanun'un 62 ve 53 üncü maddeleri uyarınca 2 ay 27 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve 5271 sayılı Kanun'un 231 inci maddesi uyarınca hükmün açıklanmasının geri bırakılmasına,
+c.Görevi yaptırmamak için direnme suçundan 5237 sayılı Kanun'un 265 inci maddesinin birinci fıkrası, adı geçen Kanun'un 62 ve 53 üncü maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve 5271 sayılı Kanun'un 231 inci maddesi uyarınca hükmün açıklanmasının geri bırakılmasına,
+Karar verilmiş ve bu karar 17.09.2012 tarihinde kesinleştirilmiştir.
+2.Sanığın denetim süresi içerisinde 21.02.2014 tarihinde hakaret ve kasten yaralama suçlarını işlediğinin ihbar edilmesi üzerine yukarıda tarih ve sayısı belirtilen incelemeye konu Küçükçekmece 7. Asliye Ceza Mahkemesinin kararı ile sanık hakkında hükümlerin aynen açıklanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, atılı suçlamaları kabul etmediğine, kararın yeniden incelenmesi gerektiğine, vesaire ilişkindir.
+III. GEREKÇE
+Küçükçekmece 7. Asliye Ceza Mahkemesi’nin 10.07.2012 tarih, 2011/70 Esas, 2012/1242 Karar sayılı hükmün açıklanmasının geri bırakılmasına ilişkin kararın sanığın yokluğunda verildiği, gerekçeli karara ilişkin, sanığın bildirdiği adresi yerine başka bir adresine çıkarılan tebligatın Tebligat Kanunu'nun 35 inci maddesine göre tebliğ edildiği anlaşılmakla, sanığa yapılan tebligat işleminin usulsüz olduğu, bu nedenle hükmün açıklanmasının geri bırakılması kararının kesinleşmediği ve denetim süresinin de işlemeye başlamayacağının anlaşılması karşısında; Yargıtay Ceza Genel Kurulu’nun 04.10.2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında da açıklandığı üzere, hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı, denetim süresi başlamadığı için de, bu süre içerisinde kasıtlı suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanması koşullarının bulunmadığı cihetle, Yerel Mahkemece verilen 21.04.2016 tarihli 2016/62 esas ve 2016/229 karar sayılı hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkumiyet kararının da dava zamanaşımını kesmeyeceği, sanığın yargılama konusu eylemleri için, 5237 sayılı Kanun'un 125 ve 265 inci maddeleri uyarınca belirlenecek cezaların türü ve üst hadlerine göre aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, 5237 sayılı Kanun'un 67 nci maddesinin ikinci fıkrasının (a) bendi uyarınca zamanaşımı süresini kesen son işlemin14.02.2012 tarihli savunması olduğu ve bu tarihten itibaren, 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükümlerin,1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davalarının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+05.02.2024 tarihinde karar verildi.
