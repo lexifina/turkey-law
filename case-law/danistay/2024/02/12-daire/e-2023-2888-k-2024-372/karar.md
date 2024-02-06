@@ -1,0 +1,61 @@
+Danıştay 12. Daire Başkanlığı 2023/2888 E. , 2024/372 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/2888
+Karar No : 2024/372
+
+TEMYİZ EDEN (DAVACI) : …
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALILAR): 1- … Bakanlığı
+2- … Valiliği
+VEKİLLERİ : Av. …
+
+İSTEMİN KONUSU: … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ... Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesinde taşeron firma işçisi olarak görev yapmakta iken, 696 sayılı Kanun Hükmünde Kararname ile 375 sayılı Kanun Hükmünde Kararname'ye eklenen Geçici 23. madde uyarınca … tarihinde sürekli işçi kadrosuna atanan davacının, yaşlılık aylığı almaya hak kazandığından bahisle 13/10/2021 tarihinde sözleşmesinin feshedilmesine ilişkin işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; 7036 sayılı İş Mahkemeleri Kanunu’nun 5. maddesine göre, 4857 sayılı İş Kanunu'na tabi işçiler ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarda iş mahkemelerinin görevli olduğu; uyuşmazlıkta, taşeron firma işçisi olarak çalışmakta iken 696 sayılı Kanun Hükmünde Kararname hükümleri uyarınca 02/04/2018 tarihinde sürekli işçi kadrosuna atanan davacının, emekliliğe hak kazandığından bahisle sözleşmesinin feshedilmesi üzerine bakılan davanın açıldığı; bu durumda, davacının sürekli işçi statüsüne geçiş yaptığı tarihten sonra emekli edilmesine ilişkin işlemin iptali istemiyle açılan işbu davanın, işçi-işveren arasında ortaya çıkan uyuşmazlık kapsamında kaldığı ve bu haliyle davanın görüm ve çözümünde 4857 sayılı Kanun ve 7036 sayılı Kanun hükümleri uyarınca iş mahkemelerinin görevli olduğu gerekçesiyle davanın görev yönünden reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını gerektirecek nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : İdarenin tasarrufuyla zorla emekli edildiği, uyuşmazlığın idari yargıda çözümlenmesi gerektiği hususunda Uyuşmazlık Mahkemesinin emsal nitelikte kararlarının bulunduğu; ayrıca, esasa yönelik olmayan kararda, idare lehine vekalet ücretine hükmedilmesinin de hukuka aykırı olduğu belirtilerek, Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMALARI : Davalı idareler tarafından, davacının hizmet alımı kapsamında taşeron firma işçisi olarak çalışmakta iken 02/04/2018 tarihinde 375 saylı Kanun Hükmünde Kararname'nin Geçici 23. maddesi uyarınca sürekli işçi kadrosuna geçirildiği; İstanbul Sosyal Güvenlik İl Müdürlüğü Bağcılar Sosyal Güvenlik Merkezinin 12/10/2021 tarihli yazısı ile davacının yaşlılık aylığı almaya hak kazandığının anlaşıldığı; Geçici 23. maddenin beşinci fıkrasındaki düzenleme ve Devlet Personel Başkanlığının konuyla ilgili görüşü çerçevesinde dava konusu işlemin tesis edildiği; iş ilişkisinden kaynaklanan tüm uyuşmazlıklarda iş mahkemelerinin görevli olduğu, benzer nitelikteki bir uyuşmazlığın adli yargıda çözümlenmesi gerektiği hususunda Uyuşmazlık Mahkemesi kararının olduğu belirtilerek, temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin kabulü ile usul ve yasaya aykırı olan Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Davacı, ... Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesinde taşeron firma işçisi olarak görev yapmakta iken 696 sayılı Kanun Hükmünde Kararname ile 375 sayılı Kanun Hükmünde Kararname'ye eklenen Geçici 23. madde uyarınca 02/04/2018 tarihinde sürekli işçi kadrosuna atanmıştır.
+375 sayılı Kanun Hükmünde Kararname'nin Geçici 23. maddesinin beşinci fıkrasında; "...Bunların istihdam süreleri hiçbir şekilde sosyal güvenlik kurumlarından emeklilik, yaşlılık veya malullük aylığı almaya hak kazandıkları tarihi geçemez. ..." şeklindeki düzenleme uyarınca, davacının yaşlılık aylığı almaya hak kazandığından bahisle, 13/10/2021 tarihinde davacının sözleşmesinin feshedilmiştir.
+Bunun üzerine, temyizen incelenmekte olan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesinde, idari dava türleri olarak; idari işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptali için menfaatleri ihlal edilenler tarafından açılan iptal davaları, idari eylem ve işlemlerinden dolayı kişisel hakları doğrudan muhtel olanlar tarafından açılan tam yargı davaları, kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idari sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davaların sayıldığı ve idari yargının, idari eylem ve işlemlerin hukuki denetimini yapmakla görevli olduğu kurala bağlanmıştır.
+7036 sayılı İş Mahkemeleri Kanunu'nun 1. maddesinde, bu Kanun'un amacının; iş mahkemelerinin kuruluş, görev, yetki ve yargılama usullerini düzenlemek olduğu; 5. maddesinde ise iş mahkemelerinin; 5953 sayılı Kanun'a tabi gazeteciler, 854 sayılı Kanun'a tabi gemiadamları, 22/5/2003 tarih ve 4857 sayılı İş Kanunu'na veya 11/01/2011 tarih ve 6098 sayılı Türk Borçlar Kanunu'nun İkinci kısmının altıncı bölümünde düzenlenen hizmet sözleşmelerine tabi işçiler ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına; idari para cezalarına itirazlar ile 5510 sayılı Kanun'un Geçici 4. maddesi kapsamındaki uyuşmazlıklar hariç olmak üzere Sosyal Güvenlik Kurumu veya Türkiye İş Kurumunun taraf olduğu iş ve sosyal güvenlik mevzuatından kaynaklanan uyuşmazlıklara; diğer kanunlarda iş mahkemelerinin görevli olduğu belirtilen uyuşmazlıklara ilişkin dava ve işlere bakmakla görevli oldukları belirtilmiştir.
+Dava konusu işlemin tesis edildiği tarihte yürürlükteki haliyle 375 sayılı Kanun Hükmünde Kararname'nin Geçici 23. maddesinin birinci fıkrasında; "5018 sayılı Kanuna ekli (I), (II), (III) ve (IV) sayılı cetvellerde yer alan kamu idareleri (MİT Müsteşarlığı hariç) ile bunlara bağlı döner sermayeli kuruluşlar, bu Kanun Hükmünde Kararnameye ekli (I) sayılı listede yer alan idarelerin merkez ve taşra teşkilatlarında; ödemeleri merkezi yönetim, sosyal güvenlik kurumu, fon, kefalet sandığı, yatırım izleme ve koordinasyon başkanlığı, gençlik hizmetleri ve spor il müdürlüğü bütçelerinden veya döner sermaye bütçelerinden, anılan liste kapsamındaki diğer idareler için ise kendi bütçelerinden karşılanan 4734 sayılı Kanun ve diğer mevzuattaki hükümler uyarınca personel çalıştırılmasına dayalı hizmet alım sözleşmeleri kapsamında yükleniciler tarafından 4/12/2017 tarihi itibarıyla çalıştırılmakta olanlar; ... b) Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almaya hak kazanmamış olmak,... kaydıyla, bu fıkranın yürürlüğe girdiği tarihten itibaren on gün içinde idaresinin hizmet alım sözleşmesinin yapıldığı birimine, sürekli işçi kadrolarında istihdam edilmek üzere yazılı olarak başvurabilirler... Sınavlarda başarılı olanlar,... sürekli işçi kadrolarına idarelerince topluca geçirilir...." kuralına; beşinci fıkrasında da, "Sürekli işçi kadrolarına geçirilenler, birinci fıkrada öngörülen şartları taşıdıkları sürece ve çalıştırıldıkları teşkilat ve birimde geçiş işlemi yapılmadan önceki ihale sözleşmesi kapsamındaki hizmetleri yürütmek üzere istihdam edilebilir. Bunların istihdam süreleri hiçbir şekilde sosyal güvenlik kurumlarından emeklilik, yaşlılık veya malullük aylığı almaya hak kazandıkları tarihi geçemez..." kuralına yer verilmiştir.
+01/01/2018 tarih ve 30288 sayılı Resmi Gazete'de yayımlanan "Kamu Kurum ve Kuruluşlarında Personel Çalıştırılmasına Dayalı Hizmet Alımı Sözleşmeleri Kapsamında Çalıştırılmakta Olan İşçilerin Sürekli İşçi Kadrolarına veya Mahalli İdare Şirketlerinde İşçi Statüsüne Geçirilmesine İlişkin 375 sayılı Kanun Hükmünde Kararnamenin Geçici 23 ve Geçici 24 üncü Maddelerinin Uygulanmasına Dair Usul ve Esaslar"ın "İşçi statüsüne geçirilme" başlıklı 41. maddesinin ikinci fıkrasında da, "...Bu şekilde işçi statüsüne geçirilenlerin istihdam süresi hiçbir şekilde emeklilik, yaşlılık ve malullük aylığını kazanma tarihini geçemez." hükmü yer almıştır.
+
+HUKUKİ DEĞERLENDİRME:
+İdari işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için menfaatleri ihlal edilenler tarafından açılan iptal davalarının, idari dava türlerinden biri olduğu, idare hukukunun bilinen ilkelerindendir.
+İdare; idare hukuku alanında, kamu gücüne dayalı olarak re'sen ve tek yanlı irade açıklaması sonucu tesis etmiş olduğu işlemlerle, hukuk alanında yeni durum oluşturmasıyla işleme idari işlem kimliği kazandırmakta ve kural olarak bu işlemler, özel yasal düzenlemeler dışında idari yargı denetimine tabi bulunmaktadır.
+Uyuşmazlıkta, Prof. Dr. Mazhar Osman Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesinde taşeron firma işçisi olarak çalışmakta iken 375 sayılı Kanun Hükmünde Kararname'nin Geçici 23. maddesi uyarınca sürekli işçi kadrosuna atanan davacının, söz konusu maddenin beşinci fıkrasında yer alan "Bunların istihdam süreleri hiçbir şekilde sosyal güvenlik kurumlarından emeklilik, yaşlılık veya malullük aylığı almaya hak kazandıkları tarihi geçemez." şeklinde düzenleme uyarınca, yaşlılık aylığı almaya hak kazandığından bahisle, 13/10/2021 tarihinde sözleşmesi feshedilmiştir.
+Buna göre, davacının sözleşmesinin feshedilmesi yolunda tesis edilen dava konusu işlemin, doğrudan özel hukuk hükümleri uyarınca eşit taraflarca düzenlenmiş ya da İş Kanunu uyarınca tesis edilmiş bir işlem olmadığı, işlemin 375 sayılı Kanun Hükmünde Kararname'nin Geçici 23. maddesi uyarınca ve idarenin tek taraflı irade beyanıyla kamu gücüne dayanarak tesis edildiği anlaşılmaktadır.
+Tüm bu hususlar göz önünde bulundurulduğunda; 375 sayılı Kanun Hükmünde Kararname hükümlerine istinaden davacının sözleşmesinin feshedilmesine ilişkin dava konusu işlemin, idarenin kamu gücüne dayalı tek yanlı tasarrufu ile tesis edilen idari nitelikte bir işlem olduğu ve bu nitelikteki işlemlerden kaynaklanan uyuşmazlıkların görüm ve çözümünde idare mahkemelerinin görevli olduğu açıktır.
+Nitekim, benzer mahiyetteki bir uyuşmazlıkta (375 sayılı Kanun Hükmünde Kararname'nin Geçici 23. maddesi uyarınca sürekli işçi kadrosuna atanan ve güvenlik soruşturması olumsuz sonuçlandığından bahisle aynı Kanun Hükmünde Kararname uyarınca görevine son verilen bir kişinin açtığı davada), Uyuşmazlık Mahkemesinin 18/04/2022 tarih ve E:2022/196, K:2022/217 sayılı kararıyla davanın çözümünde idari yargı yerinin görevli olduğuna karar verilmiştir.
+Bu durumda; İdare Mahkemesince uyuşmazlığın esasının incelenmesi gerekirken, davanın görev yönünden reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne,
+2. Yukarıda özetlenen gerekçeyle davanın görev yönünden reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın … Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 06/02/2024 tarihinde, kesin olarak oyçokluğuyla karar verildi.
+
+(X) KARŞI OY:
+Temyize konu karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir neden de bulunmadığından, davacının temyiz isteminin reddi ile Bölge İdare Mahkemesi kararının onanması gerektiği görüşüyle, aksi yönde verilen karara katılmıyorum.
