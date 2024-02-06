@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2023/1898
+KARAR NO: 2024/377
+KARAR TARİHİ: 06/02/2024
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 17. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 27/04/2023
+NUMARASI: 2022/521 2023/179
+DAVANIN KONUSU: İtirazın İptali
+Taraflar arasındaki davada Bakırköy 5. Asliye Ticaret Mahkemesi ile İstanbul 17. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R Dava, itirazın iptali istemine ilişkindir. Bakırköy 5. Asliye Ticaret Mahkemesince, "...Dava, davacı tarafından gerçekleştirilen gemi taşımacılığında oluşan bekleme ücretinin davalıdan tazminine yöneliktir, bu haliyle uyuşmazlık deniz ticaretine ilişkindir. Dolayısıyla deniz ticaretine ilişkin bir uyuşmazlıktan kaynaklanan eldeki bu davada asliye ticaret mahkemesi değil, deniz ihtisas mahkemesi görevlidir ..." denilmek suretiyle görevsizlik kararı verilmiştir. İstanbul 17. Asliye Ticaret Mahkemesi ise, "...Davalı tarafından verilen hizmete ilişkin olarak "Genel yük supalan liman vinci" açıklamalı fatura tanzim edildiği görülmüştür. Buna göre davacının yükleme işlemini davalı tarafa yaptırdığı anlaşılmaktadır. Taraflar arasındaki ilişki iş görme sözleşmesi niteliğinde olup uyuşmazlığa TBK' nın 502/2 maddesi uyarınca niteliğine uygun düştüğü ölçüde vekalete ilişkin hükümler uygulanacaktır. Mahkememiz Deniz Hukukuna ilişkin ihtilaflara bakmak üzere Denizcilik İhtisas Mahkemesi adıyla kurulmuş olup, 01/07/2012 tarihinde yürürlüğe giren 6102 sayılı TTK'nun 5.maddesi uyarınca Hakimler ve Savcılar Yüksek Kurulu 1.Dairesinin 10/07/2012 tarih ve 1888 sayılı kararıyla Türk Ticaret Kanunundan ve diğer kanunlardan doğan Deniz Ticaretine ve Deniz Sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilmiştir..." gerekçesiyle karşı görevsizlik yönünde karar vermiştir.6102 sayılı Türk Ticaret Kanununun, görev hususunu düzenleyen 5. maddesinin ikinci fıkrasında " Bir yerde asliye ticaret mahkemesi varsa, asliye hukuk mahkemesinin görevi içinde bulunan ve 4. madde hükmünce ticari sayılan davalarla özel hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere asliye ticaret mahkemesinde bakılır. Bir yerde ticaret davalarına bakan birden çok asliye ticaret mahkemesi varsa, iş durumunun gerekli kıldığı yerlerde Hâkimler ve Savcılar Yüksek Kurulunca, asliye ticaret mahkemelerinden biri veya birkaçı münhasıran bu Kanundan ve diğer kanunlardan doğan deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilebilir." hükmü getirilmiştir. Denizcilik İhtisas Mahkemeleri'nin davaya bakabilmesi için TTK' düzenlenen deniz ticaret hukukuna ilişkin hükümlerin uygulanması gerekli ve yeterli olup, somut olayda, emtianın limanda yüklenmesi sırasında geminin hasarlanmasından kaynaklı geminin beklemesi nedeniyle oluşan zarar talep edilmektedir. Buna göre, gemi bekleme zararının oluşup oluşmadığı ve oluşmuş ise yükleme işinden sorumlu olduğu iddia edilen davalının bundan mütevellit mesuliyetine gidilip gidilmeyeceği meselesine ilişkin olarak deniz ticaretine mütedair hükümler kapsamında da değerlendirme yapılması gerektiğinden uyuşmazlığa münhasır görevli deniz ihtisas mahkemesinde bakılıp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 17. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 06/02/2024 gününde oy birliğiyle karar verildi.
+KANUN YOLU: Kesin olmak üzere
