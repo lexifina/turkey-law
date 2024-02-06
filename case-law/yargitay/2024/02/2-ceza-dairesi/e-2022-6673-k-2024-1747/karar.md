@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/6673 E. , 2024/1747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/805 E., 2022/281 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : Sanık ve müdafii
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Bozma öncesi yapılan yargılamada, sanığın hırsızlık suçundan neticeten 1 yıl 6 ay 12 gün, iş yeri dokunulmazlığının ihlâli suçundan 2 ay 15 gün hapis cezası ile cezalandırıldığı ve anılan hüküm aleyhine bir temyiz istemi bulunmadığı, sanık hakkında hırsızlık suçundan tayin olunan 3 yıl 1 ay 15 gün ve iş yeri dokunulmazlığının ihlâli suçundan 5 ay hapis cezalarının 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak gereği sonuç olarak 1 yıl 6 ay 12 gün hapis cezası ve 1.500.00 TL adli para cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, 1 yıl 6 ay 12 gün hapis 1.500.00 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı Kanun'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarının hüküm fıkralarından ".. sonuç cezanın 1 yıl 6 ay 12 gün ve 2 ay 15 gün hapis cezası ile cezalandırılmasına" ibareleri çıkarılarak yerine ".... sanığın kazanılmış hakkı gözetilerek aynı Kanun'un 326/son maddesi uyarınca hırsızlık suçundan tayin olunan 3 yıl 1 ay 15 gün hapis cezasının 1 yıl 6 ay 12 gün hapis cezası olarak: iş yeri dokunulmazlığının ihlâli suçundan tayin olunan 5 ay hapis cezasının 1.500,00 TL adli para cezası olarak infazına" ibareleri eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 06.02.2024 gününde oy birliğiyle karar verildi.
