@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/7200 E. , 2024/1829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/228 E., 2015/112 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanığın 18.05.2015 tarihli dilekçesindeki anlatımından temyiz başvurusu ile birlikte eski hâle getirme isteminde bulunduğunun anlaşılması ve eski hâle getirme istemi hakkındaki karar verme yetkisinin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 42/1. maddesi uyarınca Yargıtayın ilgili dairesine ait olması nedeniyle talebin Dairemizce incelenmek üzere dosyanın gönderildiği anlaşılmakla; sanık ...'ın yokluğunda verilen kararın, askerlik görevini yaptığı yerde “evrak memuru Adnan Şahin" imzasına tebliğ edildiği, ancak asker olan sanığın birlik adresine çıkarılan tebligatın 7201 sayılı Tebligat Kanunu'nun 14. maddesinin 1. fıkrası ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 22. maddesi hükümleri uyarınca kıta komutanı ve kurum amiri gibi en yakın üste yapılacağı şeklindeki düzenleme dikkate alındığında, evrak memuruna yapılan tebligatın usûlüne uygun olmaması nedeniyle sanığın eski hâle getirme talebinin kabulüyle öğrenme üzerine yaptığı temyiz isteminin süresinde olduğu kabul edilerek 04.03.2015 tarihli kararın yapılan incelemesinde;
+Sanık hakkında kurulan hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun’un 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+İş yeri dokunulmazlığının ihlâli suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, iş yeri dokunulmazlığının ihlâli suçundan verilen cezanın 5237 sayılı Türk Ceza Kanunu'nun 119/1-c maddesi uyarınca artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 07.02.2024 tarihinde oy birliğiyle karar verildi.
