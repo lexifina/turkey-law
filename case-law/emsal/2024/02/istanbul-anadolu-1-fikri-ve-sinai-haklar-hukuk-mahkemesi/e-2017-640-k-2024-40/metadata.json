@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 1. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 1. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "esas_no": "2017/640",
+  "karar_no": "2024/40",
+  "decision_date": "2024-02-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1000098900",
+  "source_id": "1000098900",
+  "source_sha256": "d2f720929b54bffc25240b0c287b86f4b1d8d6471cb8794dcda9e9d55e9a5772",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1000098900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
