@@ -1,0 +1,64 @@
+Danıştay 13. Daire Başkanlığı 2022/1135 E. , 2024/610 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2022/1135
+Karar No:2024/610
+
+TEMYİZ EDEN (DAVACI) : …Ltd. Şti.
+
+KARŞI TARAF (DAVALI) : … Kurumu (E-Tebligat)
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Bayilik lisansı sahibi davacı şirkete ait akaryakıt istasyonunda 10/09/2015 tarihinde yapılan denetimde, ilan panosunda belirtilenin üstünde bir fiyattan akaryakıt satıldığının tespit edildiğinden bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin yedinci fıkrası uyarınca 80.106,00-TL idarî para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen … tarih ve E:…, K:… sayılı kararda; dava konusu edilen ... tarih ve ... sayılı Kurul kararının iptali istemiyle daha önce ... İdare Mahkemesi'nin E:… sayılı esasına kayıtlı dosyasıyla dava açıldığı anlaşıldığından, anılan Mahkemenin E:… sayılı esasına kaydedilen dava ile tarafları, sebebi ve konusu aynı olan işbu davanın derdestlik nedeniyle esasının incelenme olanağı bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle, derdestlik nedeniyle davanın incelenmeksizin reddine, Avukatlık Asgari Ücret Tarifesi uyarınca 2.040,00-TL vekâlet ücretinin davacıdan alınarak davalı idareye verilmesine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nce; istinaf başvurusuna konu İdare Mahkemesi kararının usul ve hukuka uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, davaya konu Kurul kararının iptali istemiyle daha önce dava açılmasına karşın aynı Kurul kararının ikinci kez tebliğ edildiği, bu durum belirtilerek verilen yeni dilekçenin ayrı bir dava olarak kabul edildiği, aleyhe yargılama giderine ve vekâlet ücretine hükmedilmemesi gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'UN DÜŞÜNCESİ : Temyiz isteminin reddi ile Bölge İdare Mahkemesi kararının düzelterek onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+Bayilik lisansı sahibi davacı şirkete ait akaryakıt istasyonunda 10/09/2015 tarihinde yapılan denetimde, ilan panosunda belirtilenin üstünde bir fiyattan akaryakıt satıldığının tespit edildiğinden bahisle davacıya Kurul'un ... tarih ve ... sayılı kararıyla 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin yedinci fıkrası uyarınca 80.106,00-TL idarî para cezası verilmiştir.
+Anılan Kurul kararının … tarih ve … sayılı yazı ile 16/07/2020 tarihinde tebliğ edilmesi üzerine, iptali istemiyle 05/08/2020 tarihinde ... İdare Mahkemesi'nin E:… sayılı dosyasında dava açılmıştır.
+Ancak sonrasında, … tarih ve E… sayılı yazının davacıya 19/08/2020 tarihinde tekrar tebliğ edilmesi üzerine ... tarih ve ... sayılı Kurul kararının iptali istemiyle 02/09/2020 tarihinde bakılan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+2577 sayılı İdarî Yargılama Usûlü Kanunu'nun 24. maddesinin (f) bendinde, kararlarda yargılama giderleri ve hangi tarafa yükletildiğinin belirtileceği; 31. maddesinde, yargılama giderleri hususunda Hukuk Usûlü Muhakemeleri Kanunu hükümlerinin uygulanacağı kurala bağlanmış; anılan madde ile atıfta bulunulan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Yargılama giderlerinin kapsamı" başlıklı 323. maddesinin (ğ) bendinde, "vekille takip edilen davalarda kanun gereğince takdir olunacak vekâlet ücreti" yargılama giderleri arasında sayılmış; 326. maddesinin (1) numaralı fıkrasında, yargılama giderlerinin aleyhine hüküm verilen taraftan alınmasına karar verileceği; 331. maddesinin (1) numaralı fıkrasında ise, davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkimin, davanın açıldığı tarihteki haklılık durumuna göre yargılama giderlerini takdir ve hükmedeceği; 332. maddesinde ise, yargılama giderlerine mahkemece re'sen hükmedileceği belirtilmiştir.
+
+2577 sayılı Kanun'un "İstinaf" başlıklı 45. maddesinin üçüncü fıkrasında, "Bölge idare mahkemesi, yaptığı inceleme sonunda ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine karar verir. Karardaki maddi yanlışlıkların düzeltilmesi mümkün ise gerekli düzeltmeyi yaparak aynı kararı verir."; 49. maddesinin birinci fıkrasında, "Temyiz incelemesi sonunda Danıştay; a) Kararı hukuka uygun bulursa onar. Kararın sonucu hukuka uygun olmakla birlikte gösterilen gerekçeyi doğru bulmaz veya eksik bulursa, kararı, gerekçesini değiştirerek onar. b) Kararda yeniden yargılama yapılmasına ihtiyaç duyulmayan maddi hatalar ile düzeltilmesi mümkün eksiklik veya yanlışlıklar varsa kararı düzelterek onar." kuralı yer almıştır.
+1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde, avukatlık ücretinin, avukatın hukukî yardımının karşılığı olan meblağı veya değeri ifade ettiği belirtilmiştir.
+HUKUKİ DEĞERLENDİRME:
+Temyize konu Bölge İdare Mahkemesi kararının, derdestlik nedeniyle incelenmeksizin reddine ilişkin kısmı incelendiğinde;
+Bölge idare mahkemesi kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+Temyize konu Bölge İdare Mahkemesi kararı, davalı idare lehine hükmedilen vekâlet ücreti yönünden incelendiğinde;
+Yargılama giderleri genel olarak, yargılama faaliyetin başlaması, devamı ve sonuçlanması için ödenmesi lazım gelen harç, masraf ve ücretlerin tamamını ifade etmektedir. Kural olarak yargılama giderlerinin, yargılama sonunda aleyhine hüküm kurulan taraftan alınmasına karar verilir. Yargılama giderlerine tarafların talepte bulunmalarına gerek olmaksızın mahkemece re'sen hükmedilir.
+Vekâlet ücreti, vekille takip edilecek davalarda kanun gereğince takdir olunacak vekâlet ücreti ve avukatlık sözleşmesinden kaynaklanan vekâlet ücreti olmak üzere ikiye ayrılmaktadır. İdarî Yargılama Usûlü Kanunu ve Hukuk Muhakemeleri Kanunu'nun yargılama giderlerine ilişkin kuralları incelendiğinde, vekille takip edilen davalarda kanun gereğince takdir olunacak vekâlet ücretinin yargılama gideri olarak kabul edildiği anlaşılmaktadır. Dolayısıyla, yargılama giderleri arasında sayılan vekâlet ücretinin hangi tarafa yükletildiğinin kararda gösterilmesi gerekmektedir. Takdir olunacak vekâlet ücreti tutarı ise, Avukatlık Asgari Ücret Tarifesi'ne göre belirlenmektedir.
+Görüldüğü üzere yargılama giderleri; harçlar, yargılama sırasında yapılan masraflar ve vekâlet ücretinden oluşmaktadır.
+Hukuk Muhakemeleri Kanunu'nun 294. maddesinde yargılama sonunda uyuşmazlığın esası hakkında verilen nihaî kararın "hüküm" olduğu, 297. maddesinde ise yargılama giderlerinin hükmün kapsamı içerisinde yer aldığı kurala bağlanmış olup yargılama sonunda verilen nihaî kararda (hüküm) yargılama giderlerinin hangi tarafa yükletildiğinin belirtilmesi gerekmektedir. Bu çerçevede, derdestlik durumunda esas hakkında yargılamaya devam edilerek karar verilmesine gerek kalmamakta ise de, yargılama giderleri hakkında bir karar verilmesi gerekmektedir.
+Davacı tarafından, davalı idarenin "davanın açılmasına sebebiyet verdiğinden" bahisle yargılama giderlerinden sorumlu olması gerektiği ileri sürülmekteyse de söz konusu kavramın ne mevzuatımızda ne de öğretide yeri bulunmamaktadır. Esasen, davalı idareler tesis ettiği işlemler veya yaptığı düzenlemelerle idarî yargıda görülen davaların tamamının açılmasına sebebiyet vermektedirler. Bu düşünceden hareketle esası incelenmeyen davaların tamamında, davanın açılmasına sebep olunduğundan bahisle davalı idareler aleyhine yargılama giderine hükmedilmesi hukuka aykırı sonuçların doğmasına yol açar. Bu itibarla, esası incelenmeyen davalarda, davanın esası bakımından yargılama sona ermekte ise de, yargılama giderleri açısından yargılamaya devam edilerek tarafların davanın açıldığı tarihteki haklılık durumlarının tespit edilmesi gerekmektedir.
+Bununla birlikte, tarafların haklılık durumunun nihaî olarak tespiti esasen yargılama sonunda verilen hüküm ile birlikte mümkün olduğundan, davanın açıldığı tarihteki haklılık durumunun tespiti, uzun bir yargılama faaliyetine ihtiyaç duyulduğundan çoğu zaman pek mümkün olamamaktadır. Bu nedenlerle, davanın açıldığı tarihteki haklılık durumunun tespit edilememesi hâlinde, herhangi bir haklılık değerlendirmesi yapılamadığından bahisle tarafların kendi yaptıkları yargılama giderlerinin üzerlerinde bırakılmasına ve vekâlet ücretine hükmedilmemesine karar verilmesi seçeneği usûl ekonomisi ve yargılama faaliyetinin amacına daha uygun düşmektedir.
+Dosya incelendiğinde, İdare Mahkemesi tarafından davanın derdestlik nedeniyle incelenmeksizin reddine karar verilmekle birlikte "2.040,00-TL vekâlet ücretinin davacı tarafından davalı idareye ödenmesine" karar verildiği görülmektedir.
+Uyuşmazlıkta, ... tarih ve ... sayılı Kurul kararının davacıya 16/07/2020 tarihinde tebliğ edildiği, anılan kararın iptali istemiyle dava açılmasının ardından aynı Kurul kararının 19/08/2020 tarihinde tekrar tebliğ edildiği, ikinci kez tebliğ edilmesi üzerine davacı tarafından, anılan Kurul kararının iptali istemiyle daha önce dava açıldığı belirtilerek "dava dilekçesi" formatında bir dilekçenin verildiği, ayrı bir esas numarası alan söz konusu dilekçenin, ilk derece mahkemesince ayrı bir dava açma iradesi olarak kabul edilerek davacıdan harçların tamamlatılmasının istenildiği, harçların tamamlanmasının ardından bakılan davanın, derdestlik nedeniyle incelenmeksizin reddine karar verildiği anlaşıldığından, davanın açılmasında davacının kusurlu olduğundan bahsedilmesine olanak bulunmamaktadır.
+Bu itibarla, esası hakkında karar verilmesine gerek bulunmayan davanın açıldığı tarihteki tarafların haklılık durumu tespiti yapılamadığından yargılama giderlerinin taraflar üzerinde bırakılmasına ve vekâlet ücretine hükmedilmemesine karar verilmesi gerekirken, derdestlik hâli "dava dilekçesi" ile öğrenildiğinden savunma dilekçesinin davaya "hukukî yardım" sağlamadığı hususu da göz önüne alındığında, davalı idare lehine vekâlet ücretine hükmedilmesinde usûl kurallarına uygunluk bulunmamaktadır. Ancak, bu eksikliğin giderilmesi yeniden yargılamayı gerektirmemektedir.
+Bu itibarla, temyizen incelenen Bölge İdare Mahkemesi kararında, İdare Mahkemesi kararının hüküm fıkrasında yer alan "Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 2.040,00-TL vekâlet ücretinin davacıdan alınarak davalı idareye verilmesine" ibaresinin çıkarılması suretiyle düzeltilmesi gerektiğinden, 2577 sayılı Kanun'un 49. maddesinin birinci fıkrasının (b) bendi uyarınca, temyize konu Bölge İdare Mahkemesi kararının hüküm fıkrasında yer alan "istinaf başvurusunun reddine" ibaresinin, "istinaf başvurusunun reddine, 2577 sayılı Kanun'un 45. maddesinin üçüncü fıkrası uyarınca, İdare Mahkemesi kararının hüküm fıkrasında yer alan 'Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 2.040,00-TL vekâlet ücretinin davacıdan alınarak davalı idareye verilmesine' ibaresinin çıkarılması suretiyle düzeltilmesine" ibaresi eklenerek düzeltilmesi gerekmektedir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine,
+2. Davanın incelenmeksizin reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararının hüküm fıkrasında yer alan "istinaf başvurusunun reddine" ibaresinin, "istinaf başvurusunun reddine, 2577 sayılı Kanun'un 45. maddesinin üçüncü fıkrası uyarınca, İdare Mahkemesi kararının hüküm fıkrasında yer alan 'Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 2.040,00-TL vekâlet ücretinin davacıdan alınarak davalı idareye verilmesine' ibaresinin çıkarılması suretiyle düzeltilmesine" ibaresi eklenmek suretiyle DÜZELTİLEREK ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Posta giderleri avansından artan tutarın davacıya iadesine,
+5. 2577 sayılı Kanun'un 50. maddesi uyarınca, bu kararın taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... İdari Dava Dairesi'ne gönderilmesini teminen dosyanın ... İdare Mahkemesi'ne gönderilmesine, 07/02/2024 tarihinde kesin olarak oybirliğiyle karar verildi.
