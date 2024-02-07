@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/248",
+  "karar_no": "2024/92",
+  "decision_date": "2024-02-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=994399000",
+  "source_id": "994399000",
+  "source_sha256": "a500d5d9ed14e510b51796e8c6516490a11036c714d022fdcad8e227983a7f82",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:994399000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
