@@ -1,0 +1,35 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/854 Esas
+KARAR NO : 2024/101
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 06/09/2023
+KARAR TARİHİ : 08/02/2024
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 09/02/2024
+
+DAVA; Davacı vekili tarafından hasımsız olarak açılan iş bu davanın dava dilekçesinde özetle; müvekkilinin ... Bankası .../İstanbul Şubesi, Keşide Yeri: İstanbul, Tarih: 07/09/2023, Miktar: 160.000,00 TL, Keşideci: ... San. Tic. Ltd. Şti., Çek Seri No: ..., ... Bankası ..../Bolu Şubesi, Keşide Yeri: Göynük, Tarih: 15/09/2023, Miktar: 100.000,00 TL, Keşideci: ... , Çek Seri No: ..., ... A.Ş. (... Bankası A.Ş.) ... şubesi, Keşide Yeri: İstanbul, Tarih: 06/10/2023 Miktar: 130.000,00 TL, Keşideci: ... San. Tic. A.Ş. , Çek Seri No: ..., .../Konya Şubesi, Keşide Yeri: Konya, Tarih: 23/10/2023, Miktar: 45.736,94 TL, Keşideci: ... Gıda ve Pazarlama Limited Şirketi, Çek Seri No: ..., ... .... Şubesi/İstanbul, Keşide Yeri: İstanbul, Tarih: 30/10/2023, Miktar: 250.000,00 TL, Keşideci:... Ve Dış Ticaret Anonim Şirketi, Çek Seri No: ..., ... Bankası A.ş. ... Şubesi, Keşide Yeri:..., Tarih: 30/10/2023, Miktar: 100.000,00 TL, Keşideci:..., Çek Seri No: ...,... A.ş. .... Şubesi, Keşide Yeri: İstanbul, Tarih: 31/10/2023, Miktar: 100.000,00 TL, Keşideci: .... San. Ve Tic. Ltd. Şti., Çek Seri No: ..., ... Şubesi, Keşide Yeri: İstanbul, Tarih: 25/11/2023, Miktar: 50.000,00 TL, Keşideci: ... Çek Seri No : ..., .../İst Şubesi, Keşide Yeri: İstanbul, Tarih: 30/11/2023, Miktar: 300.000,00 TL, Keşideci: ... San. Ve Tic. Anonim Şti., Çek Seri No: ..., ... Bankası .../Konya Şubesi, Keşide Yeri: Konya, Tarih: 30/11/2023, Miktar: 75.000,00 TL, Keşideci: ... , Çek Seri No: ..., ... Bankası A.Ş. .../... Şubesi, Keşide Yeri: Diyarbakır, Tarih: 31/11/2023, Miktar: 28.500,00 TL, Keşideci: ..., Çek seri No: ..., ... Bankası .../... şubesi, Keşide Yeri: Aralık, Tarih: 31/12/2023, Miktar: 150.000,00 TL, Keşideci: ... , Çek Seri No: ..., ... Bankası ... Şubesi, Keşide Yeri: İstanbul, Tarih: 31/12/2023, Miktar: 250.000,00 TL, Keşideci: ... , Çek Seri No: ... çeklerin çamaşır makinesinde yıkandığını ve okunmayacak hale gelerek zayi olduğunu, çek bedellerinin talep edilebilmesi bakımından çeklerin iptaline karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava; zayi nedeniyle çeklerin iptali talebine ilişkinlidir.
+
+Zayi edildiği bildirilen çekler hakkında ilanlar yapılmış ve muhatap bankalara ibrazına ilişkin müzekkereler yazılmıştır.
+Dava konusu ... Bankası .../İstanbul Şubesi, Keşide Yeri: İstanbul, Tarih: 07/09/2023, Miktar: 160.000,00 TL, Keşideci: ... San. Tic. Ltd. Şti., Çek Seri No: ..., ... Bankası .../... Şubesi, Keşide Yeri: ..., Tarih: 15/09/2023, Miktar: 100.000,00 TL, Keşideci..., Çek Seri No: ...., ... A.Ş. ... şubesi, Keşide Yeri: İstanbul, Tarih: 06/10/2023 Miktar: 130.000,00 TL, Keşideci: ... Tic. A.Ş. , Çek Seri No: ..., ... ..../Konya Şubesi, Keşide Yeri: ...., Tarih: 23/10/2023, Miktar: 45.736,94 TL, Keşideci: ... ve Pazarlama Limited Şirketi, Çek Seri No: ..., ... ... Şubesi/İstanbul, Keşide Yeri: İstanbul, Tarih: 30/10/2023, Miktar: 250.000,00 TL, Keşideci: ... Ticaret Anonim Şirketi, Çek Seri No: ...,... Bankası A.ş. ... Şubesi, Keşide Yeri:..., Tarih: 30/10/2023, Miktar: 100.000,00 TL, Keşideci:... , Çek Seri No: ..., ... A.ş. .... Şubesi, Keşide Yeri: İstanbul, Tarih: 31/10/2023, Miktar: 100.000,00 TL, Keşideci: ... İn. San. Ve Tic. Ltd. Şti., Çek Seri No: ..., ... Bankası .../... Şubesi, Keşide Yeri: Aralık, Tarih: 31/12/2023, Miktar: 150.000,00 TL, Keşideci: ..., Çek Seri No: ..., ... Bankası ... Şubesi, Keşide Yeri: İstanbul, Tarih: 31/12/2023, Miktar: 250.000,00 TL, Keşideci: ..., Çek Seri No: ... çeklerin süresi içinde bulunduğuna dair herhangi bildirimde bulunulmadığı ve yasal süresi içinde mahkemeye ibraz edilmediği anlaşılmakla anılan çekle ilgili davanın kabulüne karar vermek gerekmiştir.
+Davacı vekili 15/01/2024 ve 31/01/2024 tarihli dilekçeleri ile; ... Bankası ..../Konya Şubesi, Keşide Yeri: Konya, Tarih: 30/11/2023, Miktar: 75.000,00 TL, Keşideci:..., Çek Seri No: ... çek ile ... Bankası A.Ş. .../Dağkapı Şubesi, Keşide Yeri: ..., Tarih: 31/11/2023, Miktar: 28.500,00 TL, Keşideci: ..., Çek seri No: ..., ... Şubesi, Keşide Yeri: İstanbul, Tarih: 25/11/2023, Miktar: 50.000,00 TL, Keşideci: ..., Çek Seri No : ... çeklerin dava dilekçesinde sehven belirtildiğini, çeklerin zayi olmadığının tespit edildiği beyan etmiş olmakla, çeklerin zayi olmadığına yönelik açık beyan uyarınca işbu çekler yönünden karar verilmesine yer olmadığına karar verilerek aşağıda yazılı olduğu biçimde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:
+AÇILAN DAVANIN KISMEN KABULÜ İLE,
+a)Dava konusu ... Bankası .../İstanbul Şubesi, Keşide Yeri: İstanbul, Tarih: 07/09/2023, Miktar: 160.000,00 TL, Keşideci: ... San. Tic. Ltd. Şti., Çek Seri No: ..., ... Bankası .../Bolu Şubesi, Keşide Yeri: Göynük, Tarih: 15/09/2023, Miktar: 100.000,00 TL, Keşideci:... , Çek Seri No: ..., ... A.Ş. ... şubesi, Keşide Yeri: İstanbul, Tarih: 06/10/2023 Miktar: 130.000,00 TL, Keşideci:... San. Tic. A.Ş. , Çek Seri No: ..., .../Konya Şubesi, Keşide Yeri: Konya, Tarih: 23/10/2023, Miktar: 45.736,94 TL, Keşideci:... Gıda ve Pazarlama Limited Şirketi, Çek Seri No: ..., ... Şubesi/İstanbul, Keşide Yeri: İstanbul, Tarih: 30/10/2023, Miktar: 250.000,00 TL, Keşideci: ... Dış Ticaret Anonim Şirketi, Çek Seri No: ...., ... Bankası A.ş. ... Şubesi, Keşide Yeri:Çorum, Tarih: 30/10/2023, Miktar: 100.000,00 TL, Keşideci:... , Çek Seri No: ..., ... A.ş. ... Şubesi, Keşide Yeri: İstanbul, Tarih: 31/10/2023, Miktar: 100.000,00 TL, Keşideci: .... San. Ve Tic. Ltd. Şti., Çek Seri No: ..., ... Bankası .../Hatay Şubesi, Keşide Yeri: Aralık, Tarih: 31/12/2023, Miktar: 150.000,00 TL, Keşideci:..., Çek Seri No: ..., .... Bankası ... Şubesi, Keşide Yeri: İstanbul, Tarih: 31/12/2023, Miktar: 250.000,00 TL, Keşideci:..., Çek Seri No: ... çeklerle ile ilgili davanın kabulü ile anılan çeklerin ZAYİ NEDENİYLE İPTALLERİNE,
+b)Dava konusu ... Bankası .../Konya Şubesi, Keşide Yeri: Konya, Tarih: 30/11/2023, Miktar: 75.000,00 TL, Keşideci: ..., Çek Seri No: ... çek ile ... Bankası A.Ş. .../Dağkapı Şubesi, Keşide Yeri: Diyarbakır, Tarih: 31/11/2023, Miktar: 28.500,00 TL, Keşideci: ..., Çek seri No: ..., ... Şubesi, Keşide Yeri: İstanbul, Tarih: 25/11/2023, Miktar: 50.000,00 TL, Keşideci: ..., Çek Seri No : ... çekler hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Alınması gereken 427,60-TL harçtan peşin alınan 269,85-TL harcın mahsubu ile bakiye 157,75-TL eksik harcın davacıdan alınarak hazineye irad KAYDINA,
+3-Yapılan masrafların davacı üzerinde BIRAKILMASINA,
+4-Karar kesinleştiğinde ve talep halinde davacı tarafça yatırılan ve bakiye kalan gider avansının davacı tarafa İADESİNE,
+Dair, dosya üzerinden yapılan inceleme neticesinde kararın tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize müracaatla İstanbul Bölge Adliye Mahkemesi istinaf yolu açık olmak üzere oybirliğiyle karar verildi.09/02/2024
+
+Başkan ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Katip ...
+¸e-imzalıdır
