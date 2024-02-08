@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2021/12027 E. , 2024/1942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/111 E., 2016/258 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, bozma
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanığın “Bir hukuki ilişkiye dayanan alacağı tahsil amacıyla hırsızlık” suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+14.04.2011 tarihli Resmî Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dâhil adlî para cezasına mahkûmiyet hükümlerinin temyizi mümkün olmadığından sanığın temyiz isteminin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi gereğince istem gibi REDDİNE,
+2-Sanığın konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı Türk Ceza Kanunu’nun 116/1. maddesinde düzenlenen konut dokunulmazlığının ihlâli suçunun takibi şikâyete bağlı suçlardan olduğu ve katılanların dosyaya şikâyetten vazgeçtiklerini bildirdiklerine dair 02.03.2017 tarihli dilekçe sunduklarının anlaşılması karşısında, sanığa 5237 sayılı Kanun'un 73/6. maddesi gereğince şikâyetten vazgeçmeyi kabul edip etmediği hususu sorulup, sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2-Kabule göre de;
+a- 24.10.2019 tarihli Resmî Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 17.10.2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile düzenlenen 5271 sayılı Kanun'un 251/1. maddesindeki “Basit Yargılama Usulü”nün uygulanmasıyla ilgili olarak, 7188 sayılı Kanun’un 31. maddesiyle 5271 sayılı Kanun'a eklenen geçici 5/1-d maddesi ile “01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz” şeklinde sınırlama getirilmiş ise de; hükümden sonra, Anayasa Mahkemesinin 14.01.2021 tarihli iptal kararı ile yukarıda anılan geçici madde 5/1-d’de yer alan hükme bağlanmış ibaresinin aynı bentte yer alan, "Basit yargılama usulü" yönünden Anayasa’nın 38. maddesine aykırı olduğuna ve iptaline karar verilmiştir. 5271 sayılı Kanun'un 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olması nedeniyle, temyize konu ve aynı Kanun'un 251/1. maddesi kapsamına giren, 5237 sayılı Kanun'un 116/1. maddesinde düzenlenen konut dokunulmazlığının ihlâli suçu yönünden, aynı Kanun’un 7. ve 5271 sayılı Kanun'un 251. maddeleri uyarınca yeniden değerlendirilme yapılmasında zorunluluk bulunması,
+b-Sanık hakkında hükmedilen adlî para cezasının taksitlendirilmesine dair uygulama maddesinin gösterilmemesi suretiyle 5271 sayılı Kanun'un 232/6. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 08.02.2024 tarihinde oybirliğiyle karar verildi.
