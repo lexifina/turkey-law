@@ -1,0 +1,80 @@
+T.C.
+SAKARYA
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+
+ESAS NO : 2022/2055
+KARAR NO : 2024/289
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ... (...)
+ÜYE : ... (...)
+ÜYE : ... (...)
+KATİP : ... (...)
+
+İNCELENEN KARARIN
+MAHKEMESİ : KOCAELİ 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 22.09.2022
+NUMARASI : 2018/620 Esas - 2022/510 Karar
+
+İSTİNAF YOLUNA
+BAŞVURAN DAVALI : 1 -... - ...
+VEKİLİ : Av. ... - ...
+
+DAVALI : 2 -MAPFRE SİGORTA ANONİM ŞİRKETİ
+VEKİLİ : Av. ... - ...
+
+DAVALI : 3 -ÖZDAĞ BİLİŞİM VE MOTORLU ARAÇLAR SANAYİ TİCARET ANONİM ŞİRKETİ
+VEKİLİ : Av. ... - ...
+
+DAVACI : ... - ...
+VEKİLİ : Av. ... - ...
+
+DAVANIN KONUSU : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+
+BAŞVURU TARİHİ : 27.10.2022
+İSTİNAFA GELİŞ TARİHİ : 01.12.2022
+KARAR TARİHİ : 08.02.2024
+YAZIM TARİHİ : 08.02.2024
+
+İstinaf incelemesi için dairemize gönderilen dosyadaki tüm belgeler ve dairemiz üyesi tarafından hazırlanan raporlar incelendi. Davanın dairemizin görev alanına girdiği, ilk derece mahkemesi kararının kesin olmadığı, istinaf başvurusunun süresi içinde yapıldığı, başvuru şartlarının yerine getirildiği anlaşılmakla;
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde; davacının idaresindeki ... plakalı motosikleti ile seyir halinde iken davalı sürücü ...'ün idaresindeki ... plakalı aracın çarpışması neticesinde yaralamalı trafik kazası meydana geldiğini, düzenlenen kaza tespit tutanağında kazanın oluşumunda davalı sürücünün %100 kusurlu, davacının kusursuz olduğu kanaatine varıldığını, davacının trafik kazası neticesinde vücudunun çeşitli bölgelerinden ağır şekilde yaralandığını, kemik kırıkları meydana geldiğini, uzun süre hastanede tedavi gördüğüni, maddi zararlara uğradığını, tedavi masrafları ödediğini, halen sağlık sorunları ile uğraştığını evde yatalak olarak yattığını, eski sağlığına kavuşamayağını, kazadan önce evlere temizlikçi olarak gittiğini, kaza nedeniyle artık hiçbir işte çalışamaz, bakıma muhtaç hale geldiğini, psikoloj olarak çöküntü içerisine girdiğini, psikolojisinin halen düzelemediği, vücut fonksiyon kaybı oranının %10 olarak belirlendiğini, davalı sürücünün kullandığı ... plakalı aracın davalı Özdağ Bilişim ve Motorlu Araçlar San. ve Tic. A.Ş. adına kayıtlı, davalı Mapfre Sigorta A.Ş.'ye ZMMS poliçesi ile sigortalı olduğunu, maddi tazminattan davalıların müştereken ve müteselsilen sorumlu oldukları, 07.05.2016 tarihinde yapılan başvuruya istinaden Mapfre Sigorta A.Ş.'nin 21.07.2016 tarihinde 58.000,00 TL ödeme yaptığını, ödemede davacının vinç operatörü olduğu ve asgari ücretin yaklaşık 2,5 katı kadar maaş aldığının göz ardı edilerek eksik ödeme yapıldığını, maddi ve manevi zararların karşılanabilmesi için belirsiz alacak ve tespit davasının açılması zorunluluğunun doğduğu diğer hususlarla birlikte belirtilerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL sürekli iş görmezlik ve iş gücü kaybına ilişkin maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile davalılardan müştereken ve müteselsilen tahsiline, şimdilik 40.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... ve davalı Özdağ Bilişim ve Motorlu Araçlar San. ve Tic. A.Ş.'den tahsili talep edilmiştir.
+Davalı ... cevap dilekçesinde; iddia edildiği gibi iş yeri önünden ana yola dönmek için her gün kullandığı park yerinden yolu kontrol ederek mevcut araçlar geçip yol boşaldıktan sonra sinyal verip yola çıktığını, yola çıktıktan sonra davacının motoruyla saracının sol arka tarafına çarptığını, iş yeri kamerasından izlediğinde motorun çok hızlı geldiğinini, aracıyla yol arasında yaklaşık 2 metrelik mesafe olmasına rağmen direksiyon hakimiyetini kaybedip aracına çarptığını gördüğünü, trafik kurallarını ihlal edecek hiçbir eylemde bulunmadığını, kusur oranını tümüyle reddettiğini, keşif talep ettiğini, hız limiti düşük olan yolda aşırı hızla motorlu taşıt kullanması, araçla kaldırım arasındaki 2 metrelik mesafede bulunan yoldan geçmeyen, ehliyeti dahi olmayan davacının kusurlu olduğu inceleme neticesinde ortaya çıkacağını, ... plakalı aracın Mapfre Sigorta A.Ş.'den trafik sigortası, Eureko Sigorta A.Ş.'den kasko poliçesinin mevcut olduğu diğer hususlarla birlikte belirtilerek mahallinde keşif yapılarak kusur oranının yeniden tespitine, kasko şirketinin davaya dahil edilmesini, davanın reddini talep etmiştir.
+Davalı Özdağ Bilişim ve Motorlu Araçlar San. Tic. A.Ş.'nin vekili cevap dilekçesinde; haksız ve mesnetsiz davayı kabul etmediklerini, davalının sorumlu olduğunun kabulü halinde tüzel kişiliği haiz şirket olması dolayısı ile ceza zaman aşımına hukuken tabi olamayacağı, kanunda öngörülen zaman aşımı süresini dava dilekçesinde kazadan önce evlere temizlikçi olarak gittiği ve kaza sebebi ile artık hiçbir işte çalışamaz durumda olduğunun beyan edildiği, davacının vinç operatörü olduğu beyanının çelişkili olduğu, iddia edilen ücrete, kusura, maluliyet oranına itiraz ettiklerini, inceleme yapılması gerektiği, davacının öncelikle sigortaya başvuru yapması, husumetini sigortaya yöneltmesi gerektiği, manevi tazminat talebinin yersiz ve fahiş olduğu, hukuki koşullarının oluşmadığı, iddia ve taleplerin reddi gerektiği, ceza dosyası bulunması halinde davanın bekletici mesele yapılması gerektiği diğer hususlarla birlikte belirtilerek davanın reddini talep etmiştir.
+Davalı Mapfre Sigorta A.Ş. vekili cevap dilekçesinde; davanın süresinde açılmadığı, kazanın 07.04.2014 tarihinde gerçekleştiği, daha önce yapılan başvuru neticesinde davacıya 58.173,80 TL ödendiğini, ibraname alındığını,imzalanan ibranamenin üzerinden 2 yıldan fazla geçtiğini, davanın zamanaşımı nedeniyle reddine karar verilmesi gerektiğini, kazaya karışan ... plakalı aracın müvekkili şirkete ZMS poliçesi ile sigortalı olduğunu, teminatın kişi başı 250.000,00 TL olduğu, üçüncü kişilerin uğradığı bedeni zararlardan limitlerle ve kusur oranında sorumlu tutulabileceğini, davacıya ödeme yapıldığını, ödemenin genel şartlara uygun olarak hesaplandığını, hesaplanan tüm tazminatın hak sahibine ödendiğini, müvekkili şirketin sorumluluğunun kalmadığını, ibranamede ancak açıkça ve fahiş bir fark olması halinde aradaki tazminata hükmedilebileceğini, dava konusu olayda böyle bir durumun söz konusu olmadığını, kusur tespiti için dosyanın Adli Tıp Kurumu Trafik İhtisas Dairesi'ne gönderilmesini talep ettiklerini, müterafik kusur durumunun göz önünde bulundurulması gerektiğini, fahiş fark yok ise ödemeye dair anlaşmanın geçerli kabul edilmesi, gelir durumunu gösteren bir belge yoksa asgari ücret üzerinden hesaplama yapılması, vergilendirilmiş gelirine esas alınması, bilinen verilerin gözetilmesi gerektiğini, geçici iş görmezlik, geçici bakıcı gideri ve tedavi gideri tazminatının poliçe kapsamında olmadığını, SGK'dan ödeme alınıp alınmadığının araştırılması ödemelerin hesaplamadan düşürülmasi gerektiğini, ödeme yapıldığından temerrüde düşülmediği, faizin temerrüt ile başladı ancak dava tarihinden itibaren yasal faiz talep edilebileceği, dava açılmasına sebebiyet verilmediğini belirtilerek davanın reddini talep etmiştir.
+İlk derece mahkemesi tarafından, davacının maddi tazminat davası konusuz kaldığından esası hakkında karar verilmesine yer olmadığına, davacının manevi tazminat davasının kısmen kabulü ile: 15.000,00 TL manevi tazminatın kaza tarihi olan 17.04.2014 tarihinden itibaren işleyen yasal faizi ile birlikte davalılar ... ve Özdağ Bilişim ve Motorlu Araçlar Sanayi Tic Aş'den müştereken ve müteselsilen tahsili ile davacıya verilmesine, davacının fazlaya ilişkin isteminin reddine karar verilmiştir.
+Yerel mahkemenin bu kararına karşı davalı ... vekili tarafından istinaf yoluna başvurulmuştur.
+Davalı ... vekili istinaf dilekçesinde; davaya konu trafik kazasının meydana gelmesinde davacı taraf asıl kusurlu olmasına rağmen davalının beyanları hiçbir şekilde dikkate alınmayarak 15.000,00 Türk Lirası manevi tazminat ödemeye mahkum edildiğini, davalının çalıştığı iş yeri önünden ana yola dönmek için her gün kullandığı park yerinden yolu kontrol ederek mevcut araçlar geçip yol boşaldıktan sonra sinyal verip yola çıktığı, yola çıktıktan sonra davacının motoruyla saracının sol arka tarafına çarptığı, iş yeri kamerasından izlediğinde motorun çok hızlı geldiğini, aracıyla yol arasında yaklaşık 2 metrelik mesafe olmasına rağmen direksiyon hakimiyetini kaybedip aracına çarptığını gördüğü, trafik kurallarını ihlal edecek hiçbir eylemde bulunmadığını iddia etmesine rağmen Mahkemece bu hususların hiçbir şekilde dikkate alınmadığını ve davalının asli kusurlu görüldüğünü, hız limiti düşük olan yolda aşırı hızla motorlu taşıt kullananan davacı tarafın aslen kusurlu olduğunu, araçla kaldırım arasındaki 2 metrelik mesafede bulunan yoldan geçmeyen, ehliyeti dahi olmayan davacının eksik inceleme ve beyanların dikkate alınmaması sebebiyle 15.000 Türk Lirası manevi tazminata çarptırıldığının görülmekte olduğunu, Mahkemece görevlendirilen bilirkişiler hiçbir şekilde maddi vakıayı yeterli bir şekilde incelemediklerini, manevi zararın para ile tazmin ve telafisi, hiç bir zaman haksız kazanca ve sebepsiz zenginleşmeye kaynak teşkil etmemesi gerektiğini, Yargıtay Hukuk Dairelerinin yerleşik içtihatları göz önünde bulundurulduğunda, manevi tazminatın miktarı bir tarafın zararına ve diğer tarafın zenginleşmesine neden olmaması gerektiğini, bununla birlikte manevi tazminatın amacı zarar uğrayanda huzur duygusu uyandırmak olup, miktarın belirlenmesinde takdir hakkı kullanılırken objektif ölçülere dikkat edilmesinin gerekmekte olduğunu, davacı, kaza sebebiyle acı ve ızdırap duyduğundan bahisle fahiş miktarda manevi tazminat talep ettiğini, davacının manevi tazminat talepleri günümüz şartlarına, tarafların sosyal ve ekonomik durumlarına ve kazadan sonra meydana geldiği iddia olunan maluliyete uygun olmadığını, davalıya bir kusur izafesi halinde bile hükmedilen tazminat miktarının fahiş ve nedensiz zenginleşme niteliğinde olduğunu, davalı özel sektörde maaşlı bir çalışan olduğunu, hükmedilen tutarı ödemesi halinde evli olmasından sebep zorlanacağının aşikar olduğunu, manevi tazminat davalarında en önemli unsur tarafların sosyo-ekonomik durumları olduğunu belirterek, ilk derece mahkemesi kararının kaldırılmasını ve davanın reddini talep etmiştir.
+Dava; haksız fiil(trafik kazası) nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Davalı ... vekilinin kısmen kabul edilen manevi tazminata ilişkin istinaf itirazları incelendiğinde;
+Somut olayda davacı sürücü ... sevk ve idaresindeki ... plaka sayılı motosiklet ile seyir halindeyken olay mahalline geldiğinde yolun kaldırım kesiminden hareketlenerek sola dönüş manevrası ile cadde yoluna çıkan davalı sürücü ...'ün sevk ve idaresindeki ... plaka sayılı otomobilin arka kısmına çarpması neticesinde davacı sürücünün yaralandığı, bu kaza nedeniyle davalı sürücü ...'ün %90, davacı sürücü ...'in ise %10 oranında kusurlu olduğu, yine bu kaza nedeniyle davacının engellik oranının % 4 olduğu, geçici işgöremezlik süresinin ise kaza tarihinden itibaren 9 ay olduğu anlaşılmıştır.
+Dava konusu trafik kazası ile ilgili olarak Kocaeli 5 Asliye Ceza Mahkemesinin 11.06.2015 gün ve 2014/410 esas, 2015/440 sayılı kararıyla davalı sürücü ...'ün taksirle yaralama suçundan TCK'nun 89/1, 89/2-b-e, 62 ve 52 maddeleri gereğince adli para cezası ile cezalandırılmasına, şartları oluştuğundan hükmün açıklanmasının geri bıkılmasına karar verildiği, işbu kararın 10/08/2015 tarihinde kesinleştiği görülmüştür.
+Mahkemece; İTÜ makine mühendislerinden oluşan üçlü bilirkişi heyetinin 25.07.2022 tarihli raporunda davalı sürücü ...'ün %90, davacı sürücü ...'in ise %10 oranında kusurlu olduğu mütalaa edilmiş olması, işbu raporun ceza dosyasından hükme esas alınan kusur belirlemesine uygun olup ayrıca kaza tespit tutanağı ile 25/07/2022 tarihli diğer rapor arasındaki çelişkiyi giderir mahiyette olduğundan rapora itibar edilerek hükme esas alınmasında usul ve yasaya aykırılık olmadığından davalı ... vekilinin kusura ilişkin istinaf itirazı yerinde görülmemiştir.
+Manevi tazminat, 6098 sayılı Türk Borçlar Kanunu'nun 56.maddesinde düzenlenmiştir. Anılan hükme göre,Manevi zarar; mutlak hak olan ve dolayısıyla herkese karşı korunmuş bulunan kişilik haklarının kapsamına giren değerlerden birisinin ihlali ile doğar. Şahsiyet hakkı hukuka aykırı bir şekilde tecavüze uğrayan kişi, uğradığı manevi zarara karşılık manevi tazminat namı ile bir miktar para ödenmesini talep edebilir. Şahsi menfaatleri ihlal edilen kimseye ihlalin ve kusurun özel ağırlığının haklı kılması halinde hakimin manevi tazminat olarak verilmesine hükmedeceği para miktarının belirlenmesinde hakkaniyet gözetilmelidir. Çünkü kanunun takdir hakkı verdiği hususlarda hakimin hak ve nisfetle hüküm vereceği Medeni Kanun'un 4. maddesinde belirtilmiştir. Ödettirilecek para miktarı ise aslında ne tazminat, ne de cezadır. Çünkü mamelek hukukuna ilişkin bir zararın karşılanmasını amaç edinmediği gibi kusurlu olana yalnız hukukun ihlalinden dolayı yapılan bir kötülük de değildir. Aksine olarak zarara uğrayanda bir huzur duygusunu doğurmaktır. Aynı zamanda ruhi ızdırabın dindirilmesini amaç edindiğinden tazminata benzer bir fonksiyonu da vardır. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hâkim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hâkimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, olay tarihi gibi özellikleri göz önünde tutması ve buna göre manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. (HGK 23/06/2004, 13/291-370)
+Tüm bu hususlar birlikte değerlendirildiğinde; somut olayın özellikleri, olay tarihi, tarafların ekonomik ve sosyal durumları, davacının yaralanmasının niteliği ve zararın ağırlığı gözetildiğinde Mahkemece yaralanan davacı yararına takdir edilen manevi tazminatın, 6098 sayılı Türk Borçlar Kanunu’nun 56. maddesi hükmünde ve 22/06/1966 gün ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtilen ilkelere uygun bulunduğundan davalı ... vekilinin istinaf itirazları yerinde görülmemiştir.
+Dairemizce ilk derece mahkemesinin kararı hem maddi olay, hem de hukuka uygunluk yönünden incelenmiş olup, kararda esası etkileyen bir usul hatası bulunmadığı, vakıa tespitlerinin tam ve doğru olarak yapıldığı, maddi hukuk normlarının doğru olarak uygulandığı, delillerin değerlendirilmesinde de usule aykırılık bulunmadığı anlaşıldığından, davalı ... vekilinin istinaf başvurusunun HMK'nun 353/1-b-1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle;
+1-Kocaeli 1. Asliye Ticaret Mahkemesi'nin 22.09.2022 tarih ve 2018/620 Esas, 2022/510 Karar sayılı kararı usul ve yasaya uygun bulunduğundan, HMK'nun 353/1-b-1 maddesi gereğince davalı ... vekili'nin istinaf başvurusunun ESASTAN REDDİNE,
+2-Yürürlükteki Yargı Harçları Tarifesi gereğince davalıdan alınması gereken 1.024,65 TL nispi istinaf karar harcından peşin alınan toplam 336,87 TL harcın mahsubu ile bakiye 687,78 TL harcın davalıdan tahsili ile Hazine'ye gelir kaydına,
+3-Davalının istinaf başvurusu için yaptığı giderlerin üzerinde bırakılmasına, harcanmayan istinaf gider avansının yatırana iadesine,
+4-Karar tebliği, harç takibi ve avans iade işlemlerinin ilk derece mahkemesince yerine getirilmesine,
+Dair, dosya üzerinde yapılan inceleme sonunda HMK.362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.08.02.2024
+
+Başkan ...
+e imzalıdır
+
+Üye ...
+e imzalıdır
+
+*Üye ...
+e imzalıdır
+
+Katip ...
+e imzalıdır
+
+*İşbu evrak 5070 sayılı Kanunun 5. Maddesi gereğince Güvenli Elektronik İmza ile imzalanmıştır*
