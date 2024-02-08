@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2023/22768 E. , 2024/708 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/22768
+Karar No : 2024/708
+
+Temyiz İsteminde Bulunan (Davacı): …
+
+Karşı Taraf (Davalı) : … Bakanlığı / ANKARA
+Vekili : Hukuk Müşaviri …
+
+İstemin Özeti : 683 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptali ile yoksun kaldığı özlük haklarının iadesine, parasal haklarının ve 300.000,00TL manevi tazminatın ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY terör örgütü ile irtibat ve iltisakının bulunmadığı, masumiyet karinesinin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi: İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "Adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek işin gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirine uymamaktadır.
+Bununla birlikte, dava dosyasında yer alan davacı hakkındaki tespitler ile davacı hakkında yürütülen ceza yargılaması neticesinde, ... Ağır Ceza Mahkemesinin … tarih ve E:…, K:… sayılı kararında yer alan; "... sanığın kullandığı … numaralı GSM hattından … IMEI numaralı cihazlar ile ByLock sunucusunun hizmet verdiği ip adreslerinden olan … ve … (hedef ip) numaralı adrese 08/12/2014 tarihinden itibaren başlamak ve 12/09/2015 tarihinde son bulacak şekilde 9 ay 4 gün süre ile toplam 170 satır bağlandığının tespit edildiği; Bilgi Teknolojileri ve İletişim Kurumunun yazısı ekinde gönderilen CD içeriğinde sanığın üzerine kayıtlı … nolu GSM hattını ... IMEI numaralı telefonlar ile kullandığının bildirildiği ve IMEI numaralarının eşleşmiş (BTK açıklaması: IMEI görüşme sorgularında ilk 14 hane belirleyicidir, bu nedenle IMEI sorgularda ilk 14 basamağı uyuşan tüm sonuçlar listelenmektedir) olmaları ve bu cihazın sanığın kullanımında olduğunun anlaşıldığı, … numaralı GSM hattının yoğunlukla … opr:…(…) - ... CADDE OVECLER ANKARA,ANKARA, … opr:…(…) … MAH. … CD. … SK. NO:… CENGELKOY,ISTANBUL, … opr:…(…) … MAH. …MEVKI BOZKURT / KASTAMONU,KASTAMONU (sanığın memleketi), … opr:...(…) - … AVM … DURAGI … KAVSAGI TEKIRDAG,TEKIRDAG, … opr:...(…) - … MAHALLESI ... CADDE ... SOKAK NO:… EMEK ANKARA,ANKARA gibi baz istasyonlarından; bağlantı kurması karşısında baz istasyonlarının sanığın çalıştığı veya ikamet ettiği yer, memleketi yada seyahat güzergahı yakınlarında bulunan baz istasyonları olduğu, alınan bilirkişi raporunun da bu hususları doğruladığı, sanığın … numaralı hattı üzerinden, ele geçirilemeyen ... İmei numaralı telefon ile ayrıntıları Yargıtay ... Ceza Dairesinin … tarih ve … Esas, … Karar sayılı kararında da açıklandığı üzere teknik özellikleri, indirilmesi, dahil olunması ve kullanılması itibariyle münhasıran FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan kapalı devre kriptolu iletişim ve haberleşme programı olan ByLock adlı programı kullandığı ve bu pograma giriş yaptığının belirlendiği, bu hususun yukarıda belirtilen BTİK kayıtları, KOM Daire Başkanlığından alınan Bylock kayıtları, bilirkişi raporu ve BAZ bilgilerinin örtüşmesi karşısında sabit bulunmuştur.." tespitleri dikkate alındığında davacının örgütün gizli haberleşme programı olan ByLock programını kullandığı ve FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 08/02/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
