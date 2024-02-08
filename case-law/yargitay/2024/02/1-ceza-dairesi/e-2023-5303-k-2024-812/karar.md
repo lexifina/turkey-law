@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2023/5303 E. , 2024/812 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 ... maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 ... maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... 4. Ağır Ceza Mahkemesinin, 29.12.2020 tarihli ve 2019/551 Esas, 2020/422 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine Yargıtay 1. Ceza Dairesinin, 09.11.2022 tarihli ve 2022/9293 Esas, 2022/8732 Karar sayılı kararı ile özetle; sanık hakkında 5237 sayılı Kanun'un 82 nci maddesinin birinci fıkrasının (e) bendi ve 35 ... maddesi uyarınca kasten nitelikli öldürmeye teşebbüs
+suçundan hüküm kurulması gerektiği gözetilmeden, suçun niteliğinde hataya düşülerek kasten nitelikli yaralama suçundan hüküm kurulması nedeniyle bozulmasına ve 1412 sayılı Kanun'un 326 ncı maddesinin son fıkrası uyarınca sanığın ceza miktarı bakımından kazanılmış hakkının dikkate alınmasına karar verilmiştir.
+2. ... 4. Ağır Ceza Mahkemesinin, 28.02.2023 tarihli ve 2022/476 Esas, 2023/66 Karar sayılı kararı ile sanık hakkında nitelikli kasten öldürmeye teşebbüs suçundan, 5237 sayılı Kanun’un 82 nci maddesinin birinci fıkrasının (e) bendi, 35 ... maddesinin ikinci fıkrası, 29 uncu maddesinin birinci fıkrası, 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası ve 54 üncü maddesinin birinci fıkrası uyarınca 10 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve müsadereye, 1412 sayılı Kanun'un 326 ncı maddesinin son fıkrası uyarınca hapis cezasının 3 yıl 1 ay 15 gün hapis cezası üzerinden infazına karar verilmiştir.
+II. GEREKÇE
+Hukukî Süreç başlığı altında (1) numaralı paragrafta bilgilerine ve içeriğine yer verilen Yargıtay bozma ilâmı ile Mahkeme tarafından verilen hükmün sanık aleyhine bozulmuş olması karşısında, sanığa aleyhe bozmaya karşı diyecekleri sorulmadan hüküm kurulması suretiyle, 1412 sayılı Kanun'un 326 ncı maddesinin ikinci fıkrasına aykırı davranılarak sanığın savunma hakkının kısıtlanması, hukuka aykırı bulunmuştur.
+III. KARAR
+Başkaca yönleri incelenmeyen ... 4. Ağır Ceza Mahkemesinin, 28.02.2023 tarihli ve 2022/476 Esas, 2023/66 Karar sayılı kararına yönelik sanık müdafiinin temyiz isteği, gerekçe bölümünde açıklandığı üzere savunma hakkının kısıtlanması nedeniyle yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 ... maddesinin birinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+08.02.2024 tarihinde karar verildi.
