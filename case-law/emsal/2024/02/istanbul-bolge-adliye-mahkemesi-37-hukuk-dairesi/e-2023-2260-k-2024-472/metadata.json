@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi",
+  "esas_no": "2023/2260",
+  "karar_no": "2024/472",
+  "decision_date": "2024-02-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1002581800",
+  "source_id": "1002581800",
+  "source_sha256": "8c8893c1c8eda506d3c982d10deb7f72aa42f77584142c79a4b79cf6937f87a7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1002581800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
