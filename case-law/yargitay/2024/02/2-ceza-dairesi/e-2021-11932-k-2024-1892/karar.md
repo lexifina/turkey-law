@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/11932 E. , 2024/1892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/1101 E., 2016/605 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : Sanıklar
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317, maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya kapsamına göre hırsızlık eyleminin gece sayılan zaman dilimi içerisinde gerçekleştirildiğinin anlaşılması nedeniyle 5237 sayılı Türk Ceza Kanunu'nun 141/1 ve 143. maddelerinde düzenlenen hırsızlık suçu uzlaşma kapsamında bulunmadığından, Tebliğname görüşüne iştirak olunmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+1.UYAP ortamından alınan nüfus kayıt örneğine göre, sanık ...'ın karar tarihinden sonra 11.02.2022 tarihinde öldüğü anlaşılmakla, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca, ölüm nedeniyle hakkında düşme kararı verilip verilmeyeceğinin yerel mahkemece değerlendirilmesinde zorunluluk bulunması,
+2. Katılanlara ait suça konu kasaların sanık ... tarafından götürüldüğünü öğrenen katılan ...'ın kolluk görevlilerine yaptığı ihbar üzerine kolluk görevlilerinin saat 23.00'da olay yerine gelip sanıkları uyararak kasaları kamyondan indirttiklerinin, saat 04.00 sıralarında kolluk görevlilerinin kontrol amaçlı olay yerine gittiklerinde kasaların yerinde olmadığını gördüklerinin ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre yaz saati uygulaması da dikkate alındığında suç tarihinde gece vaktinin saat 06.15'te bittiğinin anlaşılması karşısında; atılı suçun gece sayılan zaman dilimi içerisinde işlendiğinin kabul edilmesi gerektiği gözetilmeden sanık ... hakkında hırsızlık suçundan kurulan hükümde 5237 sayılı Kanun'un 143/1. maddesinin uygulanmaması suretiyle eksik ceza tayin edilmesi,
+3. Sanık ...'un lehe hükümlerin uygulanmasına dair isteğinin, hakkında daha lehe olan 5237 sayılı Kanun'un 50. maddesi uyarınca tayin olunan kısa süreli hapis cezasının seçenek tedbirlere çevrilmesi talebini de içerdiği hâlde, bu konuda olumlu ya da olumsuz bir karar verilmeden sanık hakkında hükmedilen cezanın ertelenmesine karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümlerde 1412 sayılı Kanun'un 326/son maddesinin gözetilmesine, 08.02.2024 tarihinde oy birliğiyle karar verildi.
