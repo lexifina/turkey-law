@@ -1,0 +1,23 @@
+Danıştay 12. Daire Başkanlığı 2024/560 E. , 2024/519 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2024/560
+Karar No : 2024/519
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+... tarafından Şırnak Valiliğine karşı açılan davada; Mardin 1. İdare Mahkemesinin 08/12/2023 tarih ve E:2023/1511, K:2023/1467 sayılı kararı ile Ankara 6. İdare Mahkemesinin 09/01/2024 tarih ve E:2023/2306, K:2024/25 sayılı kararı arasında çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin birinci fıkrasının (b) bendi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin üçüncü fıkrasında; kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin, ilgilinin görevli bulunduğu yer İdare Mahkemesi olduğu hükme bağlanmıştır.
+Dosyanın incelenmesinden; Şırnak İli Cizre Devlet Hastanesinde hemşire olarak görev yapmakta iken 675 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılmakla birlikte, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 28. İdare Mahkemesinin 18/05/2023 tarih ve E:2022/771, K:2023/889 sayılı kararıyla iptal edilmesi ve yoksun kaldığı özlük/parasal haklarının hak ediş tarihlerinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi üzerine görevine iade edilerek, açıkta kaldığı döneme ilişkin olarak ödeme yapılan davacı tarafından; davalı idarece eksik ödeme yapıldığından bahisle, bu konuda yaptığı 05/09/2023 tarihli başvurunun kısmen reddine ilişkin işlemin iptali ile ödenmeyen performansa dayalı döner sermaye ücretleri, nöbet ücretleri ve banka promosyonlarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; kamu görevlisi olan davacının parasal haklarına ilişkin uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca, davacının görev yaptığı Şırnak İlinin idari yargı çevresi yönünden bağlı olduğu Mardin İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; davanın görüm ve çözümünde Mardin İdare Mahkemesinin yetkili olduğuna, dava dosyasının Mardin 1. İdare Mahkemesine gönderilmesine, kararın Ankara 6. İdare Mahkemesine ve taraflara bildirilmesine, 12/02/2024 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İptal ve tam yargı davaları” başlıklı 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde ise, idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Dosyanın incelenmesinden; Şırnak İli Cizre Devlet Hastanesinde hemşire olarak görev yapmakta iken 675 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılmakla birlikte, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 28. İdare Mahkemesinin 18/05/2023 tarih ve E:2022/771, K:2023/889 sayılı kararıyla iptal edilmesi ve yoksun kaldığı özlük/parasal haklarının hak ediş tarihlerinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi üzerine görevine iade edilerek, açıkta kaldığı döneme ilişkin olarak ödeme yapılan davacı tarafından; davalı idarece eksik ödeme yapıldığından bahisle, bu konuda yaptığı 05/09/2023 tarihli başvurunun kısmen reddine ilişkin işlemin iptali ile ödenmeyen performansa dayalı döner sermaye ücretleri, nöbet ücretleri ve banka promosyonlarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı açık olan işbu tam yargı davasına ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Ankara İdare Mahkemesi olduğu görüşüyle karara katılmıyoruz.
