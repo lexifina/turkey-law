@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/2903 E. , 2024/1150 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Bakırköy 10. İcra Hukuk Mahkemesinin 14.09.2022 tarih ve 2022/486 Esas 2022/546 Karar sayılı kararına karşı davacılar tarafından istinaf yoluna başvurulduğu, İlk Derece Mahkemesince verilen karar ile istinaf başvurusundan vazgeçmiş sayılmasına hükmedildiği, işbu karara karşı da istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 12.01.2023 tarih ve 2023/56 E.-2023/90 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacılar vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 10.10.2023 havale tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak temyizden feragat ettiği anlaşılmakla, temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ : Davacılar vekilinin temyiz isteminin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 366 ve 349/2. maddeleri uyarınca (REDDİNE), 12.02.2024 tarihinde oybirliğiyle karar verildi.
