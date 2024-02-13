@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2023/120 Esas
+KARAR NO:2024/93
+DAVA:Bankalarca Kullandırılan Ticari Kredilerden Ve Ticari Kredili Mevduatlardan Kaynaklanan Davalar (İtirazın İptali)
+DAVA TARİHİ:20/02/2023
+KARAR TARİHİ:13/02/2024
+
+Mahkememizde görülmekte olan Bankalarca Kullandırılan Ticari Kredilerden Ve Ticari Kredili Mevduatlardan Kaynaklanan Davalar (İtirazın İptali) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; müvekkili banka ile kredili müşteri --------- arasında imzalanan ---- gereğince müvekkili banka tarafından davalı şirkete krediler kullandırıldığı, diğer davalı ------ ise sözleşmeleri müteselsil kefil sıfatıyla imzaladığı için borçtan müteselsil kefil sıfatıyla sorumlu olduğu, davalı borçluların sözleşmeden kaynaklanan edimlerini yerine getirmemeleri ve ayrıca imzalanan sözleşmenin ilgili maddeleri gereğince alacağın muaccel hale gelmesi nedeniyle kredi hesabı kat edilerek --------- yevmiye numaralı ihtarnamesinin keşide edildiği, keşide edilen ihtarnameye rağmen borç ödenmediğinden davalı borçlular hakkında,-------- kayıtlı dosyası ile davalı-borçlular aleyhine -----ilamsız icra takibi başlatmış olup, davalı-borçlular kendilerine tebliğ edilen Örnek No:7 ödeme emrine itiraz etmeleri neticesinde davaya konu icra takibinin durdurulduğu, Borcun tamamına karşı yapılan itirazların haksız olduğu, --------- Sözleşme'den doğabilecek itilaflarda HMK 193. Maddesi uyarınca delil sözleşmesi niteliğinde olmak üzere, Banka'nın işlemle ilgili oldukları ölçüde uluslararası kredi kartı kuruluşlarının, -------- Banka'nın kanuni defter ve kayıtları ile bilgisayar kayıtlarının ve---------- üzerinden gerçekleştirilen işlemlere ilişkin görüntü, ses ve log kayıtlarının muteber delil olacağını kabul, beyan ve taahhüt eder.” hükmünü içermekte olup, iş bu sözleşme hükmü gereğince Banka kayıtlarının kesin delil hükmünde olduğu, borçlularla imzalanan ---------- maddesi gereğince, temerrüt faiz oranının krediye uygulanan akdi faizin iki katı olarak belirlendiği, bu bakımdan talep edilen faiz ve faiz oranlarının sözleşmeye uygun olduğu, müvekkili banka alacağı likid olup, davalıların %20 icra inkar tazminatına mahkum edilmesini talep etmiştir.Davacı vekilinin mahkememize sunduğu 31/01/2024 tarihli dilekçe ile davalı vekilinin ise 02/02/2024 tarihli dilekçe ile davadan feragate ilişkin beyan sunduğu görülmüştür.Davadan feragat HMK mad. 307. Uyarınca davacının talep sonucundan kısmen veya tamamen vazgeçmesidir. Feragat dilekçe ile veya yargılama sırasında sözlü olarak yapılır. Feragatın hüküm ifade etmesi karşı tarafın ve mahkemenin muvafakatine bağlı değildir. Feragat hüküm kesinleşinceye kadar her zaman yapılabilir. HMK md. 311 uyarınca feragat kesin hüküm gibi hukuki sonuç doğurur. Bu doğrultuda davacı vekilinin mahkememizde açılan davadan feragat ettiği anlaşılmakla açılan davanın feragat nedeniyle reddine dair karar vermek gerekmiş ve aşagıdaki gibi hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklanan nedenlerle ;
+1-Davanın feragat nedeni ile REDDİNE,
+2-Alınması gereken 427,60 TL maktu karar ve ilam harcının, peşin alınan 1.589,27 TL harçtan mahsubu ile fazla alınan 1.161,67 TL harcın karar kesinleştiğinde istek halinde yatırana iadesine,
+3-Taraflarca vekalet ücreti talebi olmadığından bu hususta karar verilmesine yer olmadığına,
+4-Davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+5-Davalı tarafça sarfedilen yargılama gideri olmadığından bu konuda karar verilmesine yer olmadığına,
+6-Davacı tarafından dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde davacıya iadesine,
+7-Arabuluculuk aşamasında yapılan ve Hazine tarafından karşılanan 1.320,00 TL arabuluculuk ücretinin 6831 sayılı Kanuna göre davanın açılmasına sebebiyet veren davacıdan tahsili ile hazineye gelir kaydına, buna ilişkin harç tahsil müzekkeresi yazılmasına,
+İlişkin; dosya üzerinden yapılan inceleme sonunda kararın, taraflara tebliğinden itibaren 2 hafta içerisinde istinaf/ kanun yolu açık olmak üzere oy birliğiyle karar verildi. 13/02/2024
