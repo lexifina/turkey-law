@@ -1,0 +1,45 @@
+11. Ceza Dairesi 2021/31157 E. , 2024/1608 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/91 E., 2016/57 K.
+SUÇLAR : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER: Mahkûmiyet
+
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Sanık hakkında kurulan kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Elbistan Ağır Ceza Mahkemesinin, 25.02.2016 tarihli ve 2014/91 Esas, 2016/57 Karar sayılı kararı ile sanık hakkında;
+a) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 158 nci maddesinin birinci fıkrasının (f) ve (son) cümlesi, 52 nci maddesinin ikinci ve dördüncü fıkraları ve 53 üncü maddesi uyarınca 3 yıl 6 ay hapis ve 70.000,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına,
+b) Resmi belgede sahtecilik suçundan 5237 sayılı Kanun'un 204 üncü maddesinin birinci fıkrası ve 53 üncü maddesi uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+Karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Cumhuriyet Savcısı ve sanık müdafiinin temyiz isteği; suçların sübut bulmadığına ve yasal unsurlarının oluşmadığına, ilişkindir.
+
+III. OLAY VE OLGULAR
+1. Sanık ...'ın internet sitesinde rastladığı ilan üzerine Elbistan'a gidip gördüğü katılana ait ...plaka sayılı Toyota Hılux model aracı 35.000,00 TL bedel karşılığında almak üzere katılan ile anlaştığı, aracı 05.07.2013 tarihinde katılandan fiilen teslim aldığı karşılığında suça konu Finansbank ...şubesine ait, keşidecisi ...Alümünyum Doğrama Panjur Sanayii ve Tic. Ltd. Şti., keşide yeri İzmir, keşide tarihi 10.09.2013 meblağ 35.000 TL olan ... Cephe Sistemleri San. ve Tic. Ltd. Şti. emrine düzenlenmiş çek ve borçlusu ... alacaklısı ..., keşide tarihi 29.07.2013 olan, keşide yeri bulunmayan 34.000,000 TL bedelli senedi düzenleyip verdiği, suça konu çeki bankadan soran katılanın çekin sahte olduğunu öğrenmesi üzerine başlatılan soruşturmada sanığın bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunmuştur.
+2. Sanık savunmasında, katılana ait aracı aralarında düzenledikleri protokol uyarınca 35.000,00 TL bedelli senet karşılığında aldığını, katılana çek vermediğini, herhangi bir çeki ciro da etmediğini, bir dönem babasının kullandığı aracın katılan ... Coşan'a iade ettiklerini beyan ederek suçu inkar etmiştir.
+4. Katılan beyanında, ...plakalı Toyota Hilux marka araç için sahibinden.com isimli siteye ilan verdiğini, sanık ...ın aracı çek karşılığı almak istediğini, Finans Bank'a ait çeki Garanti Bankasına sorduğunu, firmanın sağlam olduğunu söylemeleri üzerine sanığın teklifini kabul ettiğini, sanığın 1.000,00 TL nakit ve dava konusu Finans Bank'a ait vadeli çeki verdiğini, eğer para alabilirse vade tarihinden önce aracın bedelini ödeyebileceğini söyleyerek 34.000,00 TL'lik bir de senet imzalayarak verdiğini, senedin günü geldiğinde sanığı arayıp ulaşamaması üzerine çekten şüphelenip Finansbank'a sorduğunda çekin sahte olduğu öğrendiğini, zararının giderilmediğini, sanıkla aracın satımına ilişkin yaptıkları protokolü bulamadığını, sanığın babasıyla telefonda yaptığı konuşmada oğlu için dolandırıcılık yaparak geçindiğini söylediğini, katılmak istediğini beyan etmiştir.
+5. Finansbank'ın 22.10.2013 havale tarihli müzekkeresinde, suçu konu çekin ibrazına dair banka kayıtlarında herhangi bir bilgiye rastlanmadığını, çek fotokopisi üzerinde yapılan incelemede çekin orjinal çek yaprağı olmadığı ve yine çek üzerinde yazı karakterlerinin orjinal çek dizgisi olmadığından sahte olduğu, bu seri numaralı gerçek çek aslının bankalarına iade edildiğini bildirmiştir.
+6. Adana Kriminal Polis Laboratuvarının 27.09.2013 tarihli uzmanlık raporuna göre, inceleme konusu çekte keşideci ile ilgili bilgilerin bulunduğu makina ile yazılmış yerlerde fiziksel silinti izleri bulunduğu, orjinal yazılar silinerek mevcut bölümlerin tahrifen yazıldıkları, çekin aldatma kabiliyeti olduğunu; inceleme konusu senette ise düzenleme yazılarında tahrifat tespit edilemediğini, senedin sahte olup olmadığını söyleyebilmek için ...'ın imza ve yazı örnekleri alınması gerektiği kanaatine varılmıştır. Cumhuriyet savcılığınca sanığa ait imza ve yazı örnekleri dosya arasına alınmıştır.
+7. Adana Kriminal Polis Laboratuvarının 31.01.2014 tarihli uzmanlık raporuna göre, inceleme konusu senet ve çekteki imza ve yazıların sanığın eli ürünü olup olmadığının tespiti için sanığın önceden imzaladığı belgelerdeki imza ve yazıları örneklerinin ilgili kurumlardan temin edilmesi istenmiştir.
+8. Adana Kriminal Polis Laboratuvarının 18.03.2015 tarihli uzmanlık raporuna göre, ...'ın 30.12.2013 ve 15.12.2014 tarihlerinde huzurda alınan imzalarının birbirinden farklı olması ve bu yazıların inceleme konusu çek ve senetteki yazıların tamamını içermemesi nedeniyle sanığa ait mevcut imzalarla inceleme konusu senet ve çek üzerinde bulunan yazılar arasında benzerlik olup olmadığı konusunda menfi ya da müspet bir kanaat edinilememiştir.
+9. Adana Kriminal Polis Laboratuvarının 23.06.2015 tarihli uzmanlık raporuna göre,inceleme konusu çek üzerindeki imza ve yazıların sanığın elinden çıktığını gösterir nitelikte ve yeterlilikte uygun kaligrafik bulgu tespit edilememiştir.
+10. Mahkemece, suça konusu çekteki yazı ve imzaların, mevcut mukayese yazı ve imzalarına atfen; ...'ın elinden çıktığını gösterir nitelik ve yeterlikte uygun kaligrafik bulgular tespit edilemediği, çekin katılan yanında düzenlenip verilmediği, sanığın cebinden çıkarttığı çeki katılana verdiği, bunun başkası tarafından doldurulup imzalanmasının hayatın olağan akışına uygun olduğu, her ne kadar sanık suçlamaları kabul etmese de; çekin ödeme günü geldiğinde borcunu katılana ödemediği, yine ödeme gününde borcunu ödeyememesinden dolayı sanığa ulaşıp bilgilendirmediği, çekin vadesinin geldiği tarih ve bu tarihten sonra katılan tarafından sanığa ulaşılamadığı, bu hususların sanığın dolandırıcılık kastı ile hareket ettiğini gösterdiği, aracın halen katılanın elinde olmadığı, 34.000,00 TL'lik zararının devam ettiği, sanığın üzerine atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği kabul edilmiştir.
+
+IV. GEREKÇE
+A. Sanık Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Hüküm Yönünden
+1. 5271 sayılı Kanun'un 217 nci maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip yüklenen suçun sübutu yönünden vicdani kanıya ulaşan Mahkemenin kabulünde hukuka aykırılık bulunmamıştır. Ancak,
+2. Sanık ...'ın 15.12.2014 tarihli celsede, alım satıma konu aracı katılan ...'a iade ettiğini savunmuş olmasına rağmen, katılan ...'ın aracı geri alıp almadığı hakkında beyanının alınmaması karşısında; sanık hakkında etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tespiti bakımından; katılan ...'ın satışa konu ...plakalı aracın kendisine iade edilip edilmediği konusunda ayrıntılı şekilde bilgi ve görgüsünün tespit edilmesi, sanık ...'a aracı katılana iade ettiğine dair belgesi olup olmadığının sorularak sonucuna göre nitelikli dolandırıcılık suçunda etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılması gerekirken eksik inceleme ve araştırma neticesinde sanığın mahkûmiyetine hükmedilmesi hukuka aykırı bulunmuştur.
+B. Sanık Hakkında Resmi Belgede Sahtecilik Suçundan Kurulan Hüküm Yönünden
+Belgede sahtecilik suçlarında, aldatma yeteneğinin bulunup bulunmadığının takdir ve tayini hakime ait olup, suça konu çek aslının duruşmaya getirtilip incelenmek suretiyle özellikleri duruşma tutanağına yazılarak gerekçeli kararda; sahteciliğin aldatma niteliğini taşıyıp taşımadığının tartışılması; sonucuna göre sanığın hukuki durumunun değerlendirilmesi kurulması gerekirken eksik inceleme ve araştırma neticesinde sanığın mahkûmiyetine hükmedilmesi hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ilk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararına yönelik sanık müdafii ve Cumhuriyet savcısının temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+13.02.2024 tarihinde karar verildi.
