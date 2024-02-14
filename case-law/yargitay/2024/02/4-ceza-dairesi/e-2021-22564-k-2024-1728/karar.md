@@ -1,0 +1,26 @@
+4. Ceza Dairesi 2021/22564 E. , 2024/1728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/24 E., 2016/575 K.
+SUÇ : Hakaret
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı, yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkemenin kararıyla; sanığın hakaret suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca, beraatine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılanlar vekilinin temyizinin; Hakimin objektif ve tarafsız davranması gerektiği, dosya kapsamında sanığın atılı hakaret suçunu işlediğinin sabit olduğu halde beraatine karar verildiği, hakimin taraflı
+davrandığının duruşmadaki tutumundan anlaşıldığı, sanığın ikrarına rağmen beraat kararı verilmesinin haksız olduğu, bu nedenlerle ve re'sen tespit edilecek sebeplerle hükmün bozulması talebine yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Olay tarihinde, oy kullanmak için oy kullanma alanında fotoğraf çekmesi nedeniyle sanık ... ile katılan ... arasında çıkan tartışma sırasında sanığın, katılan ...'ye hitaben "Sen kimsin, senin gibi giyinmediğim için mi müdahil oluyorsun, tahsilin ne sıfatın ne, senin gibi değiliz ben öğretmenim sen ne mezunusun, başındaki örtüden utan, örtüyü takma." diyerek hakaret ettiği, olayın devamında oy kullanmak üzere olay yerinde bulunan diğer katılan ...'nün "Neden hakaret ediyorsunuz." demesi üzerine sanığın, "Siz bayanın yalakası mısınız, neden yalakalık yapıyorsunuz, sizler kim oluyorsunuz." diyerek hakaret ettiği, olay yerinde bulunan diğer katılan ...'ya ise "Sende yandaşsın, yalan söylüyorsun, sen ne iş yapıyorsun, ben 15 yıllık resim öğretmeniyim." diyerek hakaret ettiği iddia olunarak açılan kamu davasında, Yerel Mahkemece sanığın üzerine atılı suçu işlediği yönünde her türlü kuşkudan uzak cezalandırılmaya yeter ve kesin delil elde edilemediğinden beraatine karar verilmiştir.
+IV. GEREKÇE
+A. Katılanlar Vekilinin Temyiz Sebepleri Yönünden
+Sanık hakkında kurulan hükme yönelik yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, temyiz sebebi olarak ileri sürülen hakimin tarafsız olmadığı ve adil yargılama yapılmadığı iddiası yönünden, Anayasa ve uluslararası sözleşmelerde güvence altına alınan adil yargılanma hakkı ile hakimin tarafsızlığı ve bağımsızlığı ilkesinin kısıtlanması sonucuna neden olacak herhangi bir durumun incelemeye konu dosyada oluşmadığı anlaşıldığından hükümde bu yönlerden hukuka aykırılık bulunmadığı anlaşılmakla, katılanlar vekilinin temyiz sebepleri yerinde görülmemiştir.
+B. Sair Hususlar Yönünden
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir.
+Yargılamaya konu somut olayda; sanığın, katılanlara yönelik sözleri söylediğinin sübut bulması ve bu sözlerin bir bütün olarak değerlendirildiğinde; muhatapların onur, şeref ve saygınlığını rencide edici boyutta olmayıp, nezaket dışı ve kaba söz niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı ve sanık hakkında 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca beraat kararı verilmesi gerekirken aynı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmesi hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik katılanlar vekilinin temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesi gereği hüküm fıkrasından "sanığın CMK 223/2-e maddesi uyarınca beraatine" şeklindeki kısmın hükümlerden çıkarılması, yerine "Yüklenen eylemlerin Kanunda suç olarak tanımlanmamış olması nedeniyle 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca sanığın beraatine" ibaresi eklenmesi suretiyle hükümlerin, Tebliğname'ye uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.02.2024 tarihinde karar verildi.
