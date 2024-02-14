@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2023/12311 E. , 2024/1473 K.
+
+"İçtihat Metni"5395 ... Yasa gereğince tedbir istemi hakkında yapılan inceleme sırasında; Antalya 3. Çocuk Mahkemesiyle Şanlıurfa 1. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulunun 20.06.1960 tarih ve 1960/14 ... Kararıyla; "Hukuk ve ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde hukuk dairesinin, cezaya ilişkin olduğu takdirde de ceza dairesinin mercii tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusu olayda herhangi bir suç soruşturması bulunmaksızın korunmaya ihtiyacı olan çocuk hakkında 5395 ... Kanun hükümleri uyarınca tedbir uygulanmasına ilişkin talepte bulunulmasına göre; Antalya 3. Çocuk Mahkemesiyle Şanlıurfa 1. Çocuk Mahkemesi arasında meydana gelen yetki uyuşmazlığını çözme görevi 6100 ... Hukuk Muhakemeleri Kanunu'nun 21, 22 ve 23 üncü maddeleri gereğince Yüksek 5. Hukuk Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE,
+Dava dosyasının ilgili Daireye gönderilmesine,
+Oy birliğiyle, 14.02.2023 tarihinde karar verildi.
