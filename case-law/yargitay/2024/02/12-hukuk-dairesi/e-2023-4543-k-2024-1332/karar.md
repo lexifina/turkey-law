@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2023/4543 E. , 2024/1332 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alanya 2. İcra Hukuk Mahkemesinin 14.12.2022 tarih ve 2022/273 E. 2022/664 K. sayılı kararına karşı taraf vekilleri tarafından istinaf yoluna başvurulduğu, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi 22.03.2023 tarih ve 2023/603 E. 2023/810 K. sayılı kararı ile istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddine karar verildiği, verilen karara karşı taraf vekilleri tarafından temyiz yoluna başvurulduğu anlaşılmaktadır.
+Şikayet eden vekili ...’nin vekil olarak tayin edildiği .... Noterliğinin 26.07.2010 tarih 6950 yevmiye numaralı vekaletnamesinde(süresiz) davadan feragat yetkisinin bulunduğu ve şikayet eden vekili tarafından temyiz yoluna başvurulduktan sonra 06.07.2023 tarihli dilekçesi ile davadan ve temyiz başvurusundan feragat edildiği anlaşılmıştır.
+HGK'nın 20/09/1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ :Şikayet eden vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 14.02.2024 tarihinde oy birliğiyle karar verildi.
