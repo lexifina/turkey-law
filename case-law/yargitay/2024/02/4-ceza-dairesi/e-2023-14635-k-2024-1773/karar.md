@@ -1,0 +1,24 @@
+4. Ceza Dairesi 2023/14635 E. , 2024/1773 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/219 E., 2022/119 K.
+SUÇ : Suç işlemek amacıyla kurulan örgüte üye olma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Kahramanmaraş 1. Asliye Ceza Mahkemesinin, 30.03.2012 tarihli ve 2009/750 Esas, 2012/463 Karar sayılı kararı ile sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 220 nci maddesinin ikinci fıkrası ve 62 nci maddesi uyarınca 10 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Kanun'un 231 inci maddesinin beşinci ve altıncı fıkraları uyarınca hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetim süresine tabi tutulmasına,
+2. Kahramanmaraş 1. Asliye Ceza Mahkemesinin 19.04.2016 tarihli ve 2016/23 Esas, 2016/367 Karar sayılı kararıyla sanığın, denetim süresi içerisinde, suç tarihi 10.09.2014 olan dolandırıcılık suçunu işlediğinden bahisle yapılan ihbar üzerine, suç işlemek amacıyla kurulan örgüte üye olma suçundan açıklanması geri bırakılan hükmün açıklanması suretiyle 5237 sayılı Kanun'un 220 nci maddesinin ikinci fıkrası, 62 ve 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+3. (2) Nolu bölümde belirtilen kararın, sanık tarafından temyizi üzerine Dairemizin 04.03.2021 tarihli ve 2020/33485 Esas, 2021/7784 Karar sayılı ilamıyla bozulmasına,
+4. Kahramanmaraş 1. Asliye Ceza Mahkemesinin 17.02.2022 tarihli ve 2021/219 Esas, 2022/119 Karar sayılı kararıyla sanık hakkında suç işlemek amacıyla kurulan örgüte üye olma suçundan 5237 sayılı Kanun'un 220 nci maddesinin ikinci fıkrası, 62 ve 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına,
+Karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri, kararın usûl ve yasaya aykırı olduğuna, atılı suçu işlemediğine, telefon kayıtlarının kendisine ait olmadığına, taksici olması nedeniyle temyiz dışı bir kısım sanığı tanıdığına, lakabı olmadığına ve resen belirlenecek nedenlere ilişkindir.
+III. GEREKÇE
+Kahramanmaraş 1. Asliye Ceza Mahkemesinin, 30.03.2012 tarihli ve 2009/750 Esas, 2012/463 Karar sayılı kararı ile sanığın yokluğunda verilen hükmün açıklanmasının geri bırakılmasına ilişkin gerekçeli kararın sanığa yöntemince tebliğ edilmemesi nedeniyle hükmün açıklanmasının geri bırakılması kararının usulünce kesinleşmediğinin ve denetim süresinin başlamadığının anlaşılması karşısında; Yargıtay Ceza Genel Kurulu’nun 04.10.2018 tarihli ve 2017/8-952 Esas, 2018/403 Karar sayılı kararında da açıklandığı üzere, hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı, denetim süresi başlamadığı için de, bu süre içerisinde kasıtlı suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanmasının koşullarının bulunmadığı anlaşılmakla, Mahkemece verilen hükmün açıklanmasına ilişkin kararların hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkûmiyet kararlarının da dava zamanaşımını kesmeyeceği ve bu nedenle sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 220 nci maddesinin ikinci fıkrası uyarınca belirlenecek cezanın türü ve üst sınırına göre aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği öngörülen 8 yıllık olağan zamanaşımı süresinin, anılan Kanun'un 67 nci maddesinin ikinci fıkrasının (a) bendi uyarınca zamanaşımı süresini kesen son işlem olan sanığın savunmasının alındığı 09.10.2009 tarihinden itibaren gerçekleşmiş olduğu belirlenmiştir.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun'un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.02.2024 tarihinde karar verildi.
