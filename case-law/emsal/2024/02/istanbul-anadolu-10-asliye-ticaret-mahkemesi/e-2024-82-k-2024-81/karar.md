@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 10. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2024/82 Esas
+KARAR NO:2024/81
+DAVA: Tazminat (Haksız Rekabetten Kaynaklanan)
+DAVA TARİHİ:05/02/2024
+KARAR TARİHİ:14/02/2024
+
+Mahkememizde görülmekte olan Tazminat (Haksız Rekabetten Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:Davacı vekili dava dilekçesinde özetle; Davalının müvekkiline yönelik tahkir edici sözleri ve gerçeğe aykırı suç isnadı ile müvekkilinin kişilik haklarına saldırıda bulunulduğundan işbu saldırının durdurulması için ihtiyati tebdir kararı verilmesine, yapılacak yargılama neticesinde -------- adresine erişimin kalıcı olarak engellenmesine, davalının eylemleri sebebiyle meydana gelen haksız rekabetin tespiti ve men’i, kişilik haklarına yönelik saldırının tespiti ve kınanmasına davalarının kabulü ile, 100.000,00-TL manevi tazminatın, haksız fiil tarihinden itibaren işleyecek yasal faizi ile birlikte müvekkiline ödenmesine, yargılama giderleri ve vekalet ücretinin davalı taraf üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+
+İNCELEME VE GEREKÇE: Dava, sosyal medya yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir.Türk Medeni Kanunu'nun 24. maddesine göre, Hukuka aykırı olarak kişilik hakkına saldırılan kimse, hâkimden, saldırıda bulunanlara karşı korunmasını isteyebilir.Türk Borçlar Kanunu'nun 58. maddesine göre, Kişilik hakkının zedelenmesinden zarar gören, uğradığı manevi zarara karşılık manevi tazminat adı altında bir miktar para ödenmesini isteyebilir.Benzer konuya ilişkin---------sayılı ilamında; "Asliye Hukuk Mahkemelerinin Görevi başlıklı HMK Madde 2(1) Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.
+(2) Bu Kanunda ve diğer kanunlarda aksine düzenleme bulunmadıkça, asliye hukuk mahkemesi diğer dava ve işler bakımından da görevlidir.
+Somut uyuşmazlıkta, Türk Medeni Kanunu'nun 24. maddesi ve Türk Borçlar Kanunu'nun 58. maddesi gereğince kişisel değerlere saldırı halinde manevi tazminat istemli davada Asliye Hukuk Mahkemesi görevlidir. Şu halde, davanın yargılama yeri genel görevli Asliye Hukuk Mahkemesi olduğuna göre, işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan yazılı gerekçeyle görevsizlik kararı verilmiş olması usul ve yasaya uygun düşmediğinden davalı vekilinin istinaf istemi yerindedir." şeklindeki açıklamalarının ışığı altında, davalıya karşı açılan davanın sosyal medya yolu ile davacının kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkin olduğu, manevi tazminat istemli davalarda Asliye Hukuk Mahkemesinin görevli olduğu hususları hep bir aradadeğerlendirilerek aşağıdaki şekilde karar verilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-6102 sayılı Türk Ticaret Kanunun 4 ve 5 maddeleri gereğince görevli mahkeme ----------- Nöbetçi Asliye Hukuk Mahkemesi olması sebebi ile MAHKEMEMİZİN GÖREVSİZLİĞİNE,
+2-HMK 20. Maddesi uyarınca kararın kesinleşme tarihinden, İstinaf yoluna başvurulması halinde bu başvurunun reddi kararının tebliğ tarihinden itibaren taraflardan birinin 2 hafta içerisinde mahkememize başvurması halinde dosyanın görevli----------- Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine, aksi taktirde mahkememizce Resen davanın açılmamış sayılmasına karar verileceğinin ihtarına( ihtarat yapıldı)
+3-HMK 331/2. Maddesi uyarınca yargılama giderleri hakkında görevli mahkemece karar verilmesine,
+4-Görevsizlik kararının kesinleşmesinden itibaren iki (2) hafta içerisinde dava dosyasının görevli mahkemeye gönderilmesi için taraflardan biri tarafından başvuruda bulunulmadığı takdirde, mahkememizce dosyanın re'sen ele alınarak, 6100 Sayılı HMK'nın 20/1. maddesi gereğince davanın AÇILMAMIŞ SAYILMASINA karar verilmesine, harç, yargılama gideri, vekalet ücreti, gider avansı vd hususların talep halinde, 6100 Sayılı HMK'nın 331/2. ve 331/2. maddesi gereğince mahkememizce hüküm altına alınmasına,
+Dair karar, 6100 Sayılı Hukuk Muhakemeleri Kanununun İstinafa ilişkin hükümleri doğrultusunda, kararın tebliğ tarihinden itibaren iki (2) haftalık süre içerisinde (HMK'nın 345. maddesi), mahkememize veya başka bir yer mahkemesine dilekçe ile başvurmak (HMK'nın 343. maddesi) ve istinaf harcı ile gerekli giderlerin tamamen ödemek (HMK'nın 344. maddesi) suretiyle, -------- Adliye Mahkemesi nezdinde İstinaf kanun yolu açık olmak üzere, tarafların yokluğunda açıkça okunup usulen anlatıldı. 14/02/2024
