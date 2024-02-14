@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2023/9092 E. , 2024/1289 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde kesin bozmaya uyma kararı verildikten sonra bozma kararına uygun olarak verilen karar nedeniyle usuli kazanılmış hak oluştuğundan bozma kararına aykırı olarak ikinci bozma kararı verilemeyeceğinden ve bozma kararının kapsamı dışında kalarak kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunduğundan ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma kararına uygun olarak verilen Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 427,60 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 14.02.2024 tarihinde oybirliğiyle karar verildi.
