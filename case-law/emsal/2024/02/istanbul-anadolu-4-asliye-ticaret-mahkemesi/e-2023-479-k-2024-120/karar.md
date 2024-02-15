@@ -1,0 +1,19 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/479
+KARAR NO: 2024/120
+DAVA: Zayi Belgesi Verilmesi
+DAVA TARİHİ: 10/07/2023
+KARAR TARİHİ: 15/02/2024
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:İlgili vekili dava dilekçesinde özetle; Müvekkili şirketin adresi olan ------- Mah. ------- Cad. ------- Apt. No:------- ------- adresinde bulunan iş yerinin bir odasında 01.07.2023 tarihinde vanaların gevşemesi sebebiyle su baskını yaşanmış ve müvekkilinin elinde olmayan sebeple, müvekkilinin kusuru olmamasına rağmen müvekkili şirketin bir odasında su baskını yaşanmış ve müvekkili şirketin Pay Defterinin zayi olmuş olduğunu, müvekkili şirkette tutulmakta olan evraklara gerekli dikkat ve özenin gösterilmesine rağmen elde olmayan bir sebeple müvekkilinin pay defterinin zayi olduğunu beyan ederek müvekkili şirkete ait ortaklar Pay Defteri'nin zayi olduğuna dair zayi belgesi verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :Dava, TTK'nın 82/7. maddesi gereğince zayi belgesi verilmesi istemine ilişkindir.TTK'nın 82/1. maddesi gereğince, "Tacir, ticari defterlerini, envanterleri, finansal tablo, bilanço ve faaliyet raporlarını, aldığı mektupları (bir ticari işe ait yazışmaları), gönderdiği mektup suretlerini, kayıtlara esas olan belgeleri, sınıflandırılmış şekilde saklamakla yükümlüdür."Saklanması gereken defter ve belgeler, saklama süresi içinde, yangın, deprem, su baskını gibi bir afet veya hırsızlıktan dolayı zayi olursa, tacirin (ölmüşse mirasçılarının), durumu öğrendikten itibaren bir ay içerisinde işletmenin olduğu yerdeki mahkemeye başvurarak zayi belgesi alması gerekir. Kanun’da “isteyebilirler” denmiş ise de bu bir zorunluluk niteliğindedir. Zayi belgesi için açılan dava, çekişmesiz yargı işidir (TTK m.82/7).Mahkememizde yapılan yargılamada, ilgili taraf tanık deliline dayanmış ve Mahkememizce tanık dinletme talebi kabul edilmiştir. Tanık --------- Mahkememizin 15/02/2024 tarihli celsesinde alınan beyanında;''Ben -------- şirketinde yayın koordinatörü olarak çalışmaktayım. Bizim şirketimiz 1+1 ofiste faaliyet göstermektedir. Ofisin bir odasında çamaşır makinesi için ayrılan bölüme biz şirketin tüm defterlerini, muhasebe kayıtlarını doğrudan zemine koymak suretiyle üst üste dizmiştik. Çamaşır makinesi için yapılan musluk yerinden su sızıntısı olmuş, akan suyu buraya koyduğumuz şirket evrakları çekmiştir. Yaklaşık 5-10 cm yüksekliğindeki yığılmış evraklarda zayi oluşmuştur. Kullanılamayacak kadar zarar görmüşlerdir. Bu olay hafta sonu olmuştur. Ben hafta başında işe geldiğimde olayı ilk ben gördüm. Şirket yetkilisi ---------- durumu bildirdim. Sonrasında biz evrakları yayarak kurtarma işlemi yapmaya çalıştık. Kurtardığımız evraklar arasında şirketin pay defteri yoktu.'' şeklinde yemin ve imzası tahtında beyanda bulunmuştur.İlgilinin iddiası, yapılan tahkikat ve tüm dosya içeriği birlikte değerlendirildiğinde; 30 günlük hak düşürücü süresi içinde açılan davada, davacı şirketin pay defterinin su baskını sonucunda zayi olduğu anlaşılmakla aşağıdaki şekilde karar verilmiştir.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile, ---------Ş'nin (...) pay defterinin zayi olduğunun tespitine,
+2-Harçlar Kanunu uyarınca alınması gerekli 427,60 TL harcın ilgili tarafça dava açılırken peşin olarak yatırılan 269,80-TL harçtan mahsubu ile bakiye 157,80 TL'nin ilgiliden alınarak HAZİNEYE GELİR KAYDINA,
+3-İlgili tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Arta kalan gider avansının karar kesinleştiğinde ilgilisine iadesine,
+Dair, Gerekçeli kararın ilgili vekiline tebliğinden itibaren 2 haftalık süre içinde istinaf kanun yolu açık olmak üzere ilgili vekilinin yüzüne karşı verilen karar açıkça okundu, usulen anlatıldı.15/02/2024
