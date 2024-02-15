@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2021/12276 E. , 2024/2424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/1448 E. 2016/745 K.
+SUÇLAR : Mala zarar verme, basit yaralama, 6136 sayılı kanuna muhalefet
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : Sanıklar ve katılan vekili
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. Sanık ... Hakkında Basit Yaralama ve 6136 Sayılı Kanuna Muhalefet Suçundan Kurulan Hükümler Yönünden
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarihli ve 7188 sayılı Kanun’un 24. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun'a 7188 sayılı Kanunla eklenen geçici 5. maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 E., 2021/4 K. sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve aynı Kanun'un 251/1. maddesi kapsamına giren 6136 sayılı Kanun'un 15/1. maddesinde düzenlenen suç ve 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e maddesinde düzenlenen suç yönünden; Anayasa’nın 38. maddesiyle 5237 sayılı Kanun'un 7 ve 5271 sayılı Kanun'un 251. maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunması,
+2- Anayasa Mahkemesinin, 02.08.2022 tarihli ve 31911 sayılı Resmî Gazete'de yayımlanan 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile; 5271 sayılı Kanun'a 17.10.2019 tarih ve 7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan "... kovuşturma evresine geçilmiş, hükme bağlanmış..." ibaresinin "... Seri muhakeme usulü..." yönünden Anayasaya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu 5237 sayılı Kanun'un 206. maddesinde tanımlanan suçun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Kanun'un 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için yerel mahkemece dosyanın Cumhuriyet Başsavcılığına tevdi edilmesinde zorunluluk bulunması,
+
+II. Sanık ... Hakkında Mala Zarar Verme Suçundan Kurulan Hüküm Yönünden
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1-Hükümden sonra 02.12.2016 tarihli Resmî Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı Kanun’un 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, aynı Kanun'un 253/3. maddesinde yer alan “etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metninden çıkarılmakla 5237 sayılı Kanun'un 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2-Sanığın tekerrüre esas alınan ilâmın işlendiği tarihte yaşının 18'den küçük olması nedeniyle tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanıkların ve katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.02.2024 tarihinde oy birliğiyle karar verildi.
