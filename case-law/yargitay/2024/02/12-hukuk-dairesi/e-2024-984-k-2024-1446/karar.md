@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2024/984 E. , 2024/1446 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İnegöl 2. İcra Hukuk Mahkemesi'nin 07/09/2022 tarih ve 2022/106 E. 2022/255 K. sayılı kararına karşı davacılar tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 15/11/2023 tarih ve 2022/3474 E. 2023/2454 K. sayılı istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılması kararına karşı davalı tarafından temyiz yoluna başvurulduktan sonra davacılar vekilinin 09/02/2024 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, gerekli inceleme yapılarak oluşacak sonuca göre davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ :Davacılar vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 16.02.2024 gününde oybirliğiyle karar verildi.
