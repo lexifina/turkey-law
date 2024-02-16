@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/301",
+  "karar_no": "2024/35",
+  "decision_date": "2024-02-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1023678700",
+  "source_id": "1023678700",
+  "source_sha256": "65368b9a5eb9201e7d589c3fcf67a0ec1235eb83b3ee3705886a315b8e7a3f0e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1023678700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
