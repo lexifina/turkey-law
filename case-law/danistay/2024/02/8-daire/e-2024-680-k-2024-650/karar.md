@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2024/680 E. , 2024/650 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2024/680
+Karar No : 2024/650
+
+GÖNDERME KARARI
+Davacı ... tarafından; Hitit Üniversitesi ... Meslek Yüksekokulu kadrosunda okutman olarak görev yapmakta iken 672 sayılı Kanun Hükmünde Kararname (KHK) ile kamu görevinden ihraç edilen ve Olağanüstü Hal (OHAL) İşlemleri İnceleme Komisyonu kararıyla göreve iade edilerek Amasya Üniversitesi Suluova Meslek Yüksekokuluna atanan davacının ihraç işlemi öncesindeki görev yeri olan Hitit Üniversitesi Sosyal Bilimler Meslek Yüksekokuluna atamasının yapılması istemiyle 21/02/2023 tarihinde yapmış olduğu başvurunun reddine ilişkin ...tarih ve ... sayılı işlemin iptali istemiyle Yükseköğretim Kurulu Başkanlığı'na karşı açılan davada yetkili yargı yerinin belirlenmesi için gönderilen dosya incelendi.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Görevsizlik ve yetkisizlik hallerinde yapılacak işlem" başlıklı 43. maddesinin birinci fıkrasının (b) bendinde; "Görevsizlik veya yetkisizlik sebebiyle dosyanın gönderildiği mahkeme kendisini görevsiz veya yetkisiz gördüğü takdirde, söz konusu mahkeme ile ilk görevsizlik veya yetkisizlik kararını veren mahkeme aynı bölge idare mahkemesinin yargı çevresinde ise, uyuşmazlık bölge idare mahkemesince, aksi halde Danıştayca çözümlenir." hükmüne yer verilmiştir.
+Dosyanın incelenmesinden; Hitit Üniversitesi ... Meslek Yüksekokulu'nda okutman olarak görev yapmakta iken 672 sayılı KHK ile kamu görevinden ihraç edilen ve OHAL İşlemleri İnceleme Komisyonu kararıyla görevine dönen davacının ihraç işlemi öncesindeki görev yeri olan Hitit Üniversitesi Sosyal Bilimler Meslek Yüksekokuluna atamasının yapılması istemiyle yaptığı başvurunun reddine ilişkin işlemin iptali istemiyle bakılan davanın açıldığı, Ankara 3. İdare Mahkemesinin 20/10/2023 tarihli ve E:2023/495, K:2023/1909 sayılı kararıyla davanın yetki yönünden reddine karar verilerek dava dosyasının Çorum İdare Mahkemesine gönderildiği, Çorum İdare Mahkemesinin 14/12/2023 tarihli ve E:2023/926, K:2023/962 sayılı kararıyla Samsun İdare Mahkemesinin yetkili olduğu gerekçesiyle davanın yetki yönünden reddine karar verildiği ve 2577 sayılı Kanunun 43/1-b maddesi uyarınca yetkili yargı yerinin belirlenmesi için dava dosyasının Danıştay'a gönderildiği anlaşılmaktadır.
+Bu durumda, Çorum İdare Mahkemesi ve Samsun İdare Mahkemesi arasında henüz bir yetki uyuşmazlığı doğmadığından, Çorum İdare Mahkemesinin Samsun İdare Mahkemesini yetkili görmesi nedeniyle, yetki yönünden ret kararı verildikten sonra dosyanın Samsun İdare Mahkemesine gönderilmesi gerektiği anlaşılmaktadır.
+Açıklanan nedenlerle; dava dosyasının Çorum İdare Mahkemesine gönderilmesine, kararın Ankara 3. İdare Mahkemesine ve taraflara bildirilmesine 16/02/2024 tarihinde oy birliğiyle karar verildi.
