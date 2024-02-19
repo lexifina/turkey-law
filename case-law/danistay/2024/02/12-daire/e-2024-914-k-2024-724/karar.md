@@ -1,0 +1,23 @@
+Danıştay 12. Daire Başkanlığı 2024/914 E. , 2024/724 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2024/914
+Karar No : 2024/724
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+... vekili Av. ... tarafından Sağlık Bakanlığına karşı açılan davada; Diyarbakır 4. İdare Mahkemesinin 04/12/2023 tarih ve E:2023/993, K:2023/992 sayılı kararı ile Ankara 5. İdare Mahkemesinin 11/01/2024 tarih ve E:2024/4, K:2024/29 sayılı kararı arasında çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin birinci fıkrasının (b) bendi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin üçüncü fıkrasında; kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin, ilgilinin görevli bulunduğu yer idare mahkemesi olduğu hükme bağlanmıştır.
+Dosyanın incelenmesinden; Diyarbakır Gazi Yaşargil Eğitim ve Araştırma Hastanesinde sağlık hizmetleri sınıfında görev yapmakta iken 675 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılan, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 21. İdare Mahkemesinin 08/06/2023 tarih ve E:2022/513, K:2023/771 sayılı kararıyla iptal edilmesi ve yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi üzerine görevine iade edilerek açıkta kaldığı döneme ilişkin maaşları ödenen davacı tarafından; yapılan ödeme sırasında parasal haklarından mahsup edilen, kamu görevinden ayrı kaldığı dönemde özel/kamu sektöründe çalışarak elde ettiği gelir tutarı olan 88.080,18-TL'nin enflasyon değer kaybıyla, mümkün değilse yasal faiziyle birlikte iadesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; daha önce iptal ve tam yargı davasını birlikte açarak lehine karar verilmiş olan davacının, parasal haklarının eksik ödendiği iddiasıyla açtığı bu davanın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca, davacının görev yaptığı yerdeki Diyarbakır İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; davanın görüm ve çözümünde Diyarbakır İdare Mahkemesinin yetkili olduğuna, dava dosyasının Diyarbakır 4. İdare Mahkemesine gönderilmesine, kararın Ankara 5. İdare Mahkemesine ve taraflara bildirilmesine, 19/02/2024 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İptal ve tam yargı davaları” başlıklı 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde ise; idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Dosyanın incelenmesinden; Diyarbakır Gazi Yaşargil Eğitim ve Araştırma Hastanesinde sağlık hizmetleri sınıfında görev yapmakta iken 675 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılan, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 21. İdare Mahkemesinin 08/06/2023 tarih ve E:2022/513, K:2023/771 sayılı kararıyla iptal edilmesi ve yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi üzerine görevine iade edilerek açıkta kaldığı döneme ilişkin maaşları ödenen davacı tarafından; yapılan ödeme sırasında parasal haklarından mahsup edilen, kamu görevinden ayrı kaldığı dönemde özel/kamu sektöründe çalışarak elde ettiği gelir tutarı olan 88.080,18-TL'nin enflasyon değer kaybıyla, mümkün değilse yasal faiziyle birlikte iadesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı sonucuna varılan işbu tam yargı davasına ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Ankara İdare Mahkemesi olduğu görüşüyle karara katılmıyoruz.
