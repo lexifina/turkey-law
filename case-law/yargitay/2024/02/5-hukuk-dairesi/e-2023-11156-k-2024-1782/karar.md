@@ -1,0 +1,46 @@
+5. Hukuk Dairesi 2023/11156 E. , 2024/1782 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+SAYISI : 2023/179 Esas, 2023/16 Karar
+
+I. YARGI YERİ BELİRLENMESİNE KONU KARARLAR
+A. İstanbul Anadolu 1. Tüketici Mahkemesinin 14.06.2023 Tarihli ve 2022/184 Esas, 2023/812 Karar Sayılı Kararı
+Devremülk satış sözleşmesinin feshinin koşullarının oluştuğunun anlaşılması halinde davacı üzerinde yer alan tapunun sözleşmenin feshinin doğal sonucu olarak davalıya iadesi gerekeceği, davadaki talepler de birbirine bağlı olduğundan birbirinden ayırma imkanın olmadığı, bu haliyle davanın taşınmazın bulunduğu yer mahkemesinde görülüp sonuçlandırılması gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
+
+B. Yalova Tüketici Mahkemesinin 04.10.2023 Tarihli ve 2023/179 Esas, 2023/16 Karar Sayılı Kararı
+Davanın taşınmazın aynına ilişkin olmadığı bu sebeple kesin yetkinin de söz konusu olmayacağı gerekçesiyle yetkisizlik kararı verilmiştir.
+
+II. GEREKÇE
+A. Uyuşmazlık
+Uyuşmazlık, taraflar arasında düzenlenen devremülk sözleşmesinin iptali ile ödenen bedelin iadesi istemine ilişkindir.
+
+B. İlgili Hukuk
+1. Farklı bölge adliye mahkemelerinin yargı çevresinde kalan ilk derece mahkemeleri ile bölge adliye mahkemeleri arasındaki yetki ve görev uyuşmazlıklarının giderilmesi isteminin hukuki dayanağı, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 21 ve 22 nci maddeleri ile 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un (5235 sayılı Kanun) 36 ncı maddesinin üçüncü fıkrasında yer alan düzenlemelerdir.
+
+2. 634 sayılı Kat Mülkiyeti Kanunu’nun (634 sayılı Kanun) “Devre mülk hakkı” başlıklı 57 nci maddesi şöyledir:
+“Mesken olarak kullanılmaya elverişli bir yapı veya bağımsız bölümün ortak maliklerinden her biri lehine bu yapı veya bağımsız bölümden yılın belli dönemlerinde istifade hakkı, müşterek mülkiyet payına bağlı bir irtifak hakkı olarak kurulabilir. Bu hakka devre mülk hakkı denir.”
+
+3. 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un (6502 sayılı Kanun) 73 üncü maddesinin beşinci fıkrası şöyledir:
+“Tüketici davaları, tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir.”
+
+4. 6100 sayılı Kanun’un “Genel yetkili mahkeme” başlıklı 6 ıncı maddesinin birinci fıkrası şöyledir:
+“Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.”
+
+5. 6100 sayılı Kanun'un "Yetki itirazının ileri sürülmesi" başlıklı 19 uncu maddesinin 4 üncü fıkrası
+şöyledir.
+" Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir."
+
+C. Değerlendirme
+1. Dosya kapsamından, uyuşmazlık taraflar arasında düzenlenen devremülk sözleşmesinin iptali ile ödenen bedelin iadesi istemine ilişkin olup, dava dilekçesi ve dosya kapsamından taşınmazın aynına ilişkin bir dava olmadığı anlaşılmaktadır.
+
+2. 6502 sayılı Kanun'un 73 üncü maddesinin beşinci fıkrasında tüketici davalarının, tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabileceği belirtilmişse de bu kural 6100 sayılı Kanun'un yetkiye ilişkin kurallarının yanında bir ek yetki kuralıdır.
+
+3. Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman seçme hakkı davalılara geçer.
+
+4. Somut olayda, davacının yerleşim yeri adresinin Keçiören /Ankara, davalı ... Otel İşletmeleri Turizm İnşaat Ticaret Anonim Şirketinin yerleşim yeri adresinin ise Ataşehir/İstanbul olduğu, davacı davayı davalının yerleşim yerindeki İstanbul Anadolu Mahkemelerinde açarak tercih hakkını bu yönde kullandığından uyuşmazlığın İstanbul Anadolu 1. Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+
+III. KARAR
+Açıklanan sebeplerle;
+6100 sayılı Kanun’un 21 ve 22 nci maddeleri ile 5235 sayılı Kanun’un 36 ncı maddesinin üçüncü fıkrası gereğince İstanbul Anadolu 1. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE,
+
+19.02.2024 tarihinde oy birliğiyle kesin olarak karar verildi.
