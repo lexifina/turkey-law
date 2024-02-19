@@ -1,0 +1,32 @@
+12. Ceza Dairesi 2023/538 E. , 2024/694 K.
+
+"İçtihat Metni"
+B O Z M A Ü Z E R İ N E
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+DAVA : Koruma tedbirleri nedeniyle tazminat
+DAVA TARİHİ : 07.10.2015
+KARAR : Davanın kısmen kabulü
+TEMYİZ EDENLER : Davacı vekili, davalı vekili
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Davacının tazminat talebi hakkında dairemizce verilen bozma kararı üzerine kurulan hükmün; davacı vekili ve davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde, HMUK'un 427. ve CMUK'un 317. maddeleri gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Mahkemece; davacı vekilinin haksız gözaltı ve tutukluluk nedeniyle 100.000,00 TL maddi, 200.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile 4.418,44 TL maddi, 15.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Dairemizce davacı vekilinin ve davalı vekilinin temyiz istemlerinin kabulü ile yerel mahkemece kurulan hükmün bozulmasına karar verilmiş, bozma üzerine yapılan yargılamada davanın kısmen kabulü ile 4.168,24 TL maddi, 12.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davacı vekilinin ve davalı vekilinin temyiz istemlerinin reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz sebepleri; hükmedilen tazminat miktarının az olduğuna, ilişkindir.
+
+Davalı vekilinin temyiz sebepleri; davanın reddi gerektiğine, hükmedilen tazminat miktarının fazla olduğuna, faiz başlangıç tarihinin hatalı olduğuna, yargılama giderlerinin tamamının Hazineye yüklenemeyeceğine, ilişkindir.
+
+III. DAVANIN KONUSU
+Yerel mahkemece, tazminat talebinin dayanağı olan Ankara (kapatılan) 12. Ağır Ceza Mahkemesinin 2011/72 Esas – 2013/13 Karar sayılı ceza dosyası kapsamında,devletin birliğini ve ülke bütünlüğünü bozma ve kasten öldürme suçlarından 09.11.2010 – 31.05.2011 tarihleri arasında 203 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 30.06.2015 tarihinde kesinleştiği, kesinleşen beraat hükmünün davacı asile tebliğ edilmediği, tutuklama tarihi itibariyle yürürlükte bulunan CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı, tutukluluk süresinin infaz gördüğü ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Bozma ilamına uyularak yapılan yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşıldığından, davacı vekilinin ve davalı vekilinin yukarıda ilgili bölümde ileri sürdüğü tüm temyiz sebeplerinin reddi ile hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+19.02.2024 tarihinde karar verildi.
