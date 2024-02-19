@@ -1,0 +1,40 @@
+8. Ceza Dairesi 2023/4151 E. , 2024/1453 K.
+
+"İçtihat Metni"BOZMA ÜZERİNE
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/138 E., 2023/164 K.
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan usul hükümlerine göre temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz isteklerinin süresinde olduğu, ve reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Kırıkhan Cumhuriyet Başsavcılığının 05.04.2013 tarihli iddianamesi ile sanığın başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan 5237 sayılı Türk Ceza Kanunu’nun 245 inci maddesinin birinci fıkrası, 53 üncü ve 58 inci maddeleri uyarınca cezalandırılması talebi ile dava açılmıştır.
+2. Kırıkhan 2. Asliye Ceza Mahkemesinin, 16.01.2015 tarihli kararı ile sanık hakkında başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama
+suçundan, 5237 sayılı Kanun’un 245 inci maddesinin birinci fıkrası ve 58 inci maddesinin altıncı fıkrası uyarınca 3 yıl hapis ve 10.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+3. Kırıkhan 2. Asliye Ceza Mahkemesinin, 16.01.2015 tarihli kararının sanık tarafından temyizi üzerine Yargıtay 8. Ceza Dairesinin 16.12.2019 tarihli ve 2019/20602 Esas, 2019/15018 Karar sayılı kararı ile ''Hüküm tarihinde başka suçtan Hatay (Kapatılan) E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olması nedeniyle kendiliğinden duruşmaya gelme olanağı bulunmayan, duruşmalardan bağışık tutulma talebi olmayan, duruşmalarda bulunmaktan bağışık tutulması hususunda da karar verilmemiş olan sanığın, hükmün esasını oluşturan kısa kararın açıklandığı son oturumda hazır bulundurulması veya SEGBİS sisteminde hazır edilmesi gerektiği gözetilmeden yargılamaya devamla CMK.nın 196. maddesine aykırı davranılması,'' nedeniyle bozulmasına karar verilmiştir.
+4. Yargıtay bozma ilamına uyularak yapılan yargılamada; Kırıkhan 2. Asliye Ceza Mahkemesinin, 25.03.2022 tarihli kararı ile sanığın başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan, 5237 sayılı Kanun’un 245 inci maddesinin birinci fıkrası ve 62 nci maddesinin ikinci fıkrası ve 58 inci maddesinin altıncı fıkrası uyarınca 2 yıl 6 ay hapis ve 8.320,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+5.Yargıtay 8. Ceza Dairesinin 20.03.2023 tarihli kararı ile "1. 5271 sayılı Kanun'un 225 inci maddesinin birinci fıkrasında öngörülen düzenlemeye göre, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği; iddianamedeki anlatıma göre, sanık hakkında; sahte kredi kartları üretmek suçundan kamu davası açıldığı, ancak sevk maddesi olarak 5237 sayılı Kanun'un 245 inci maddesinin birinci fıkrasının gösterildiği ''başkasına ait banka veya kredi kartının kullanılması suretiyle yarar sağlamasına'' ilişkin 5237 sayılı Kanun'un 245 inci maddesinin birinci fıkrasında düzenlenen suçtan 5271 sayılı Kanun'un 170 inci maddesine uygun olarak açılmış bir dava bulunmadığı anlaşılmakla; hükmün konusunun iddianamede gösterilen eylemlerle sınırlı olduğu dikkate alınarak sanık hakkında 5237 sayılı Kanun'un 245 inci maddesinin ikinci fıkrası gereğince hüküm kurulması gerektiğinin gözetilmeden aynı Kanun'un 5237 sayılı Kanun'un 245 inci maddesinin birinci fıkrası gereğince hüküm kurulması, 2. Sanık hakkında kurulan hükümde, "Temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması, 3. Sanık hakkında hükmedilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi sırasında uygulama maddesinin belirtilmemesi suretiyle 5271 sayılı Kanun'un 232 nci maddesinin altıncı fıkrasına muhalefet edilmesi" nedenleri ile bozulmasına karar verilmiştir.
+6.Kırıkhan 2. Asliye Ceza Mahkemesinin, 09.06.2023 tarihli kararı ile sanığın başkalarına ait hesaplarla ilişkinlendirilerek sahte kredi kartı üretmek vb. suçundan, 5237 sayılı Kanun’un 245 inci maddesinin ikinci fıkrası ve 62 nci maddesinin ikinci fıkrası ve 58 inci maddesinin altıncı fıkrası uyarınca 2 yıl 6 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+1.Sanığın temyiz isteği herhangi bir hukuki nedene dayanmamaktadır.
+2.Katılan ...Ş vekilinin temyiz isteği; cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğine ve Türk Ceza Kanunun 62 nci maddesinin uygulanmaması gerektiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+1. Dava konusu olay, sanığın, mağdur ait kimlik bilgileri kullanılarak sahte olarak oluşturulan QNB ... A.Ş.'ye ait kredi kartını teslim aldığı iddiasına ilişkindir.
+2. QNB ... A.Ş'nin 14.12.2011 tarihli cevabi yazısında; ...'un adına 4155 **** **** 6062 nolu kredi kartı düzenlendiğinin bildirildiği anlaşılmıştır.
+3. QNB ... A.Ş.'nin 16.11.2011 tarihli cevabi yazısında; ... adına düzenlenen kredi kartının 15.02.2011 tarihinde Aktif Dağıtım İletişim Hizmetleri Pazarlama Sanayi ve Ticaret A.Ş. adlı kurye tarafından ..... Mahallesi ..... No:16 Kırıkhan adresinde ... adına teslim edildiğinin bildirildiği anlaşılmıştır.
+4. 08.12.2011 tarihli kolluk tutanağında; ... Mahallesi, .... No:16 Kırıkhan adresinde sanık ve eşinin ikamet ettiğinin bildirildiği anlaşılmıştır.
+5. QNB ... A.Ş. tarafından gönderilen ekstreye göre 4155 **** **** 6062 nolu kredi kartı ile 15.02.2011 tarihinde saat; 13:07;57'de 750,00 TL'lik işlem yapıldığı anlaşılmıştır.
+6. Adana Polis Kriminal Laboratuvar Amirliği tarafından düzenlen 17.10.2012 tarihli raporda: ''.......bankacılık işlem sözleşmesindeki mağdur ... adına atılı imzaların mağdur ... ve sanık ...'ın ellerinden çıktığının beyanına imkan verecek nitelikte aralarında uygun ve yeterli kaligrafik bulgular tespit edilemediği ' bildirilmiştir.
+7. Sanık savunmasında; ... isimli arkadaşının Kırıkhan merkezde tebligata yarar bir adrese ihtiyacı olduğunu söylediğini, oturduğum adres bilgilerini verdiğini, ...'ın arayarak bir kredi kartı geldiğini, bu kredi kartını teslim alıp alamayacağımı sorduğunu, bunu kabul ederek mağdur ... adına olan kredi kartını teslim aldığını, daha sonra ... gelerek kredi kartını aldığını, birlikte markete giderek söz konusu bu kredi kartı ile market alışverişi yaptıklarını beyan etmiştir.
+
+IV. GEREKÇE
+1.Oluşa ve dosya kapsamına göre; sanığın mağdur ... adına katılan ...Ş ye başvurarak sahte kredi kartı düzenlettirdiği ve teslim aldığı anlaşılmakla; mahkemenin sübuta ve suç vasfına ilişkin kabulünde bir hukuka aykırılık bulunmamıştır.
+2.Bozmadan sonraki yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın ve katılan vekilinin yerinde görülmeyen diğer temyiz sebepleri de reddedilmiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Kırıkhan 2. Asliye Ceza Mahkemesinin, 09.06.2023 tarihli kararında sanık ve katılan ...Ş vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın ve katılan vekilinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.02.2024 tarihinde karar verildi.
