@@ -1,0 +1,29 @@
+Danıştay 5. Daire Başkanlığı 2021/6575 E. , 2024/1161 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/6575
+Karar No : 2024/1161
+
+Temyiz İsteminde Bulunan (Davacı): …
+Vekili : Av. …
+
+Karşı Taraf (Davalılar) : 1- … Bakanlığı / ANKARA
+2- …
+Vekili : Av. …
+
+İstemin Özeti : Davacı tarafından, 7145 sayılı Kanun ile 375 sayılı Kanun Hükmünde Kararname'ye eklenen geçici 35. maddenin (B) fıkrası uyarınca kamu görevinden çıkarılmasına ilişkin İçişleri Bakanlığının … tarih ve … sayılı işleminin iptali ile işlemden kaynaklanan mahrum kaldığı tüm haklarının iadesine, alacaklarının ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Hakkında yürütülen ceza yargılaması sonucunda … Ağır Ceza Mahkemesi kararıyla beraat ettiği, dosya içerisindeki belgelere göre 17/25 Aralık öncesi 3-5 kez ile sınırlı olmak üzere sohbetlere katıldığı ve hakkında SCB fişlemesinin olduğu, ancak fişlemeye uygun bir eyleminin bulunmadığı, katıldığı sohbet toplantılarının dini olduğu, örgütsel saik ile yapılan sohbet toplantılarından olmadığı, hakkında somut bilgi ve belge ortaya konulmaksızın dava konusu işlemin tesis edildiği iddia edilmektedir.
+
+Davalı İdarelerin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi: İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 19/02/2024 tarihinde, oybirliğiyle, kesin olarak karar verildi.
