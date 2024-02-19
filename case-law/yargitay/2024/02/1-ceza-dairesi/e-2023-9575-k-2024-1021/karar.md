@@ -1,0 +1,22 @@
+1. Ceza Dairesi 2023/9575 E. , 2024/1021 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... Asliye Ceza Mahkemesinin, 09.06.2023 tarihli ve 2023/349 Esas, 2023/300 Karar sayılı kararı ile hükümlü hakkında basit yargılama usûlü uygulanması suretiyle kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86 ncı maddesinin ikinci fıkrasının ikinci cümlesi, üçüncü fıkrasının (a) ve (e) bentleri, 62 nci maddesinin birinci fıkrası, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 251 ... maddesinin üçüncü fıkrası, 5237 sayılı Kanun'un 53 üncü maddesinin birinci fıkrası, 58 ... maddesinin altıncı fıkrası uyarınca 8 ay 12 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına, cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin hükmün, itiraz edilmeksizin 03.07.2023 tarihinde usûlüne uygun şekilde kesinleştiği belirlenmiştir.
+Adalet Bakanlığının, 5271 sayılı Kanun'un 309 uncu maddesinin birinci fıkrası uyarınca, 01.11.2023 tarihli ve 2023/20828 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 12.12.2023 tarihli ve KYB-2023/118438 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 12.12.2023 tarihli ve KYB-2023/118438 sayılı kanun yararına bozma isteminin; resmî nikahlı eşini silahtan sayılan tırmık ile yaralayan hükümlünün, 5237 sayılı Kanun'un 86 ncı maddesinin ikinci fıkrasına göre temel cezanın alt sınırdan uzaklaşılarak belirlenmesini müteakip, aynı maddenin üçüncü fıkrasının (a) ve (e) bentlerine göre tek artırım yapılması yerine ayrı ayrı artırım yapılması suretiyle fazla ceza tayin edilmesi ve adlî sicil kaydında tekerrüre esas alınabilecek birden fazla hükümlülüğün bulunması hâlinde en ağırının tekerrüre esas alınması gerektiği dikkate alınmadan karar verilmesinde isabet görülmediği şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1. Kasten yaralama eylemini silahtan sayılan bir cisim ile eşine karşı gerçekleştiren hükümlü hakkında 5237 sayılı Kanun'un 86 ncı maddesinin ikinci fıkrasının ikinci cümlesi uyarınca belirlenen temel cezanın aynı olayda iki nitelikli hâlin (5237 sayılı Kanun'un 86 ncı maddesinin üçüncü fıkrasının (a) ve (e) bentlerinin) birleşmesi nedeniyle alt sınırdan uzaklaşılarak tayin edilmesi gerektiği belirlenmiştir.
+
+5237 sayılı Kanun'un 86 ncı maddesinde düzenlenen kasten yaralama suçunun nitelikleri hâllerinin birden fazla olması durumunda bir kez artırım yapılacağı, her bir nitelikli hâl için ayrı ayrı artırım yapılamayacağı gözetilmeden Mahkemece 5237 sayılı Kanun'un 86 ncı maddesinin ikinci fıkrasının ikinci cümlesi gereği belirlenen temel cezanın aynı Kanun'un aynı maddesinin üçüncü fıkrasının (a) bendi gereği (½) oranında artırılmasının ardından eylemin silahla gerçekleştirilmesi nedeniyle aynı Kanun'un aynı maddesinin üçüncü fıkrasının (e) bendi gereği tekrar (½) oranında artırılması suretiyle hükümlünün belirlenen cezasından mükerrer artırım yapılması, Kanun’a aykırı olup (1) numaralı kanun yararına bozma talebi yerinde görülmüştür.
+
+2. 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un inceleme konusu ile ilgili 108 ... maddesinin ikinci fıkrasında yer alan; "(2) Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınan cezanın en ağırından fazla olamaz." şeklindeki düzenleme uyarınca hükümlü hakkında tekerrür hükümleri uygulanırken en ağır cezayı içeren ... Asliye Ceza Mahkemesinin, 31.05.2022 tarihli ve 2022/477 Esas, 2022/609 Karar sayılı ilâmının tekerrüre esas alınması gerektiği gözetilmeden, daha az cezayı içeren ... Asliye Ceza Mahkemesinin, 23.03.2022 tarihli ve 2022/366 Esas, 2022/329 Karar sayılı ilâmının tekerrüre esas alınması da Kanun’a aykırı olup (2) numaralı kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. ... Asliye Ceza Mahkemesinin, 09.06.2023 tarihli ve 2023/349 Esas, 2023/300 Karar sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (b) bendi uyarınca hükümlünün kazanılmış hakkının dikkate alınması suretiyle gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+19.02.2024 tarihinde karar verildi.
