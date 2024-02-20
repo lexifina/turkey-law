@@ -1,0 +1,21 @@
+8. Hukuk Dairesi 2023/3620 E. , 2024/998 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+
+Taraflar arasındaki 6292 ... Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun gereğince yapılan satış sonucu oluşan tapu kaydının iptali ve tescil davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+
+Kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacılar vekili tarafından temyiz edilmekle;kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sonucunda, ...Mahallesi çalışma alanında bulunan 1789 parsel ... 9.674,87 metrekare yüzölçümündeki taşınmazın, kadastro tutanağının beyanlar hanesine, 6831 ... Orman Kanunu'nun (6831 ... Kanun) 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'un fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tespit ve tescil edildikten sonra, önce 6292 ... Kanun uyarınca 24.07.2013 tarihinde ...'a satış işlemi yapılmış, daha sonra 07.12.2015 tarihinde Tahsin Keskin'e, ardından yargılama sırasında 06.07.2017 tarihinde ise son kayıt maliki olan Gülşah Atlı adına satış yoluyla kayden intikal ettirilmiştir.
+
+Davacılar vekili dava dilekçesinde, 1789 parsel ... taşınmazı kendisinin kullandığını ve bu yerin gerçek hak sahibinin kendisi olduğunu belirterek taşınmazın tapu kaydının iptal edilerek davacılar adına tesciline karar verilmesini istemiştir.
+
+Davalı, davanın reddini savunmuştur.
+
+İlk Derece Mahkemesince yapılan yargılama sonunda, "kullanım kadastrosu kesinleşerek tapuya tescil edilen taşınmazın beyanlar hanesindeki şerhe yönelik davanın dinlenebilmesi için davanın, 6292 ... Kanun uyarınca taşınmazın satış işleminden önceki bir tarihte ve Hazineye yöneltilerek açılması gerektiği, taşınmazı satın alan kişi adına tapuya tescil edilip mülkiyet belirlendikten sonra, şahsi hak niteliğindeki şerhe yönelik olarak açılacak davaların dinlenme olanağı bulunmadığı" gerekçesiyle davanın reddine karar verilmiş; hükmün davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince "kullanım kadastrosu kesinleşerek tapuya tescil edilen taşınmazın beyanlar hanesindeki şerhe yönelik davanın dinlenebilmesi için davanın, 6292 ... Kanun uyarınca taşınmazın satış işleminden önceki bir tarihte ve Hazineye yöneltilerek açılması gerektiğine, taşınmazı satın alan kişi adına tapuya tescil edilip mülkiyet belirlendikten sonra, şahsi hak niteliğindeki şerhe yönelik olarak açılacak davaların dinlenme olanağı bulunmayan eldeki davada davacı yanın tazminat talebi hakkında da karar verilemeyeceği, bu nedenle ilk derece mahkemesi kararının usul ve kanuna uygun olduğu" gerekçesiyle davacılar vekilinin istinaf başvurusunun esastan reddine karar verilmiş; karar, davacılar vekili tarafından temyiz edilmiştir.
+
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile Bölge Adliye Mahkemesi kararlarındaki gerekçelere, 6100 ... Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri de bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davacılar vekilinin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazları yerinde görülmediğinden reddiyle Bölge Adliye Mahkemesi kararının ONANMASINA, 179,90 TL peşin harcın onama harcına mahsubu ile kalan 247,70 TL'nin temyiz eden davacılardan alınmasına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 20.02.2024 tarihinde oy birliğiyle karar verildi.
