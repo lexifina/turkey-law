@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2024/2154 E. , 2024/2752 K.
+
+"İçtihat Metni"
+T U T U K L U D O S Y A
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/3459 E., 2023/2946 K.
+KATILANLAR : ..., ..., ..., ..., ...
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+
+HÜKÜM : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafileri ile sanık ...
+TEBLİĞNAME GÖRÜŞÜ : Ret, temyiz istemlerinin esastan reddi ile hükmün onanması
+
+Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 11.10.2023 tarihli ve 2023/3459 Esas, 2023/2946 Karar sayılı kararının, sanıklar müdafileri ile sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+1.7201 sayılı Tebligat Kanunu'nun 10/2. fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (Bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi hâlinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği dikkate alındığında; katılanlar ... ve ...'in yokluklarında verilen kararın en son bildirdikleri adreslerden farklı olan adreslerde yakınlarına tebliğ edilmesi sebebiyle yapılan tebliğ işlemlerinin geçersiz olduğunun anlaşılması karşısında; yokluklarında verilen karar ile temyiz dilekçelerinin öncelikle katılanların kovuşturma aşamasında bildirdikleri en son adreslerine başvurabilecekleri kanun yolları ve başvuru süresini bildirir biçimde usûlüne uygun olarak tebliğinin yapılması, bu adreslerine tebliğ yapılamaması hâlinde katılanların güncel MERNİS adreslerine usûlüne uygun olarak tebliğ edilmesi, tebliğ - tebellüğ evrakının ve hükümleri temyiz etmeleri durumunda temyiz dilekçelerinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+2.Katılanlar ... ve ...'e Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 11.10.2023 tarihli ve 2023/3459 Esas, 2023/2946 Karar sayılı kararının tebliğ edildiğine dair dosya içerisinde bilgi ve belgeye rastlanmadığından, 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi uyarınca hükmü temyize hakkı bulunan katılanlara gerekçeli kararın usûlüne uygun olarak (öncelikle katılanların son bilinen adreslerine MERNİS şerhi yazılmaksızın tebliğ yapılması, bu adreslere tebligat yapılamaması hâlinde güncel MERNİS adreslerine tebliğ yapılmak suretiyle) tebliğiyle, tebligat belgesi ile birlikte verilmesi hâlinde temyiz dilekçeleri de eklenerek ve ek Tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.02.2024 tarihinde oy birliğiyle karar verildi.
