@@ -1,0 +1,65 @@
+11. Hukuk Dairesi 2022/5166 E. , 2024/1350 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+SAYISI : 2020/502 Esas, 2022/850 Karar
+DAVA TARİHİ :
+HÜKÜM : Esastan ret
+İLK DERECE MAHKEMESİ : İstanbul 21.Asliye Hukuk Mahkemesi
+SAYISI : 2018/257 E., 2019/405 Karar
+
+Taraflar arasındaki itirazın iptali davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+
+Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin 12.04.2014 tanzim, 30.09.2010 vade tarihli keşidecisi davalı olan 500.000,00 TL bedelli bonoya istinaden davalı hakkında 150.000,00 TL esas alacak ve ferilerinin tahsili için ilamsız icra takibi başlattığını, davalının bonodaki imzasını inkar etmemesine rağmen takip konusu bononun zamanaşımına uğradığı ve bedelsiz olduğu iddiası ile icra takibine ve borca itiraz ederek icra takibinin durduğunu ileri sürerek itirazın iptali ile % 20 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; dava konusu bononun 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 749 uncu maddesi uyarınca zamanaşımına uğradığını, zamanaşımına uğrayan kıymetli evrakın ancak 6102 sayılı Kanun nezdinde sebepsiz zenginleşmeye dayalı takip ve dava edilebileceğini, müvekkilinin 19.09.2003-31.08.2012 tarihleri arasında Arden Gıda İnş. San. Tic. Lmt. Şti.'nde satın alma sorumlusu sıfatıyla çalıştığını, kendisinden hesap mutabakatları yapılacağı, bu mutabakatlar sağlanıncaya kadar teminat olarak alındığı ileri sürülerek tediye ve tanzim tarihleri olmayan, alacaklısı, yetkili mahkeme kısımları boş olan, yazı ile (beşyüz bin) meblağı nakden ibaresi ihtiva etmeyen boş bir baskılı emre mukerrer senede adresi ve imzasının zaruri tutularak 500,000,00 ibaresi yazdırıldığını, senedin bu şekilde boş olarak teslim alındığına ilişkin olarak boş senedin bir fotokopisi çekilerek bu fotokopinin üzerine "Arden Gıda adına mutabakatlar sonuçlanıncaya kadar 500,000,00 TL tutarlı senedi aldık/..." ibaresi yazılarak kendisine verildiğini, müvekkili tarafından işvereni Arden Gıda İnş. San. Tic. Lmt. Şti.'ne karşı ödenmeyen işçilik alacakları ile kıdem ve ihbar tazminatı alacaklarının tahsili talebiyle İstanbul Anadolu 10. İş Mahkemesinin 2014/667 E.-2017/150 K. sayılı ilamı ile açılan davada kabul kararı verildiğini, mezkur kararın işlemiş faizler ve sair alacaklar ile birlikte toplam 90.521,00 TL alacak talebi ile cebri icraya konu edildiğini, bu nedenle Arden Gıda İnş. San. Tic. Ltd. Şti. boş olarak teslim edilen senedin doldurularak üçüncü bir kişi üzerinden borç ilişkisi doğurulmaya çalışıldığını, bedelsiz kalmış bir senedin kullanılması suçu nedeniyle İstanbul Cumhuriyet Başsavcılığı 2017/84182 Soruşturma sayılı dosyası nezdinde Arden Gıda yetkilisi ... ve evrak metni üzerinde ismi geçen ... ve ... hakkında suç duyurusunda bulunulduğunu, netice itibariyle zamanaşımı itirazının kabulü ile davanın usulden reddini, kötü niyetli olarak icra takibi başlatan ve müvekkilin işverenden olan alacağının tahsilini engelleyen davacının yüzde % 20 kötü niyet tazminatına mahkum edilmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; 12.04.2010 tanzim tarihli 500,000,00 TL bedelli, 30.09.2010 vade tarihli düzenleyeni ... olan bonoya istinaden 150,000,00 TL esas alacak ve ferilerinin tahsili talep edildiği, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 202 nci madde içeriği ve Yargıtay uygulamalarında zamanaşımına uğramış kambiyo senetlerinin kambiyo senedi niteliğini kaybederek yazılı delil başlangıcı niteliğini kazandığının istikrarlı olarak benimsendiği, zamanaşımına uğramış senedin senetle ispat durumunun da ortadan kalktığı, yazılı delil başlangıcı olması nedeniyle ispat kuralları genişletilerek her türlü delille ispat kuralı getirtildiği, davanın 6102 sayılı Kanun'un 732 nci maddesinde belirtilen sürede açılmadığı, sebepsiz zenginleşme hükümlerine göre zamanaşımına uğrayan bononun yazılı delil başlangıcı olduğu ileri sürülerek talepte bulunduğu anlaşıldığından davacının alacaklı olduğuna dair temel ilişkiye dayalı alacağını ispatla yükümlü olup 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 202 nci maddesi gereğince delil başlangıcı iddia konusu hukuki işlemi tamamen ispata yeterli olmadığı, davacının alacağın varlığını ispata elverişli herhangi bir delil bildirmediği, yemin deliline dayanmadığı, tanık bildirmediği, bilirkişi incelemesi talep etmişse de bilirkişi incelemesine esas delil olmadığından davacının bilirkişi incelemesi talebinin reddi ile ispatlanamayan davanın reddine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin kararına karşı süresi içinde davacı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davacı vekili istinaf dilekçesinde özetle; bilirkişi incelemesi ve raporu ile ilgili taleplerinin delilleri arasında mevcut olduğunu, deliller tam olarak toplanmaksızın hüküm oluşturulmasının usul ve yasaya aykırı olduğunu, kaldı ki, Mahkemenin bilirkişi raporu alınması taleplerinin reddi gerekçesinin de hukuka uygun olmadığını, davalı taraf savunmalarında, dava konusu senedin teminat senedi olduğunu iddia ettiğini, oysa senedin üzerinde teminat senedi olduğuna yönelik bir kaydın olmadığını, ayrıca davalı taraf dava konusu senedin teminat senedi olduğuna yönelik yazılı bir sözleşmede sunamadığını, kaldı ki takip konusu olan senet 500.000,00 TL bedelli olsa da 150.000,00 TL olarak takibe konulduğunu, müvekkilinin dava konusu senette yetkili hamil, davalının ise keşideci olduğunu, müvekkilinin sadece ciranta ... ’a dava hakkının bulunduğuna yönelik savunmanın hukuka aykırı olduğunu, yetkili hamilin, senetten doğan her türlü yasal haklarını keşideci ve cirantalara karşı ileri sürebileceğini, senedin yazılı delil başlangıcı vasfında bulunmasında dahi durumun böyle olduğunu, zira alacak davası açma hakkı senedin yazılı delil başlangıcı vasfından doğduğunu, dava konusu olan senedin yazılı delil başlangıcı olduğu Mahkeme tarafından da tespit edilmekle birlikte davalının dava konusu senet üzerindeki imzanın ve yazının kendisine ait olduğunu ikrar ettiğini, kaldı ki senedin sebepten mücerret soyut borç ikrarı anlamını taşıdığını, bununla birlikte davalı tarafın hak düşürücü süreye yönelik savunmasının da hukuki mesnetten yoksun olduğunu, dava konusu bononun imzası inkar edilmemiş ve yazılı delil başlangıcını haiz olduğunu, bu sebeple 10 yıl boyunca alacak davasına konu edilebileceğini, davalı tarafın savunmalarının sırf şahsi def’i niteliğinde iken, davalı lehine hüküm oluşturulmasının usul ve yasaya aykırı olduğunu, 6100 sayılı Kanun'un 202 nci maddesinin birinci fıkrasında senetle ispat zorunluluğu bulunan hâllerde delil başlangıcı bulunursa tanık dinlenebilir ifadesinden her türlü takdiri delil ile ispatlanabileceğinin aşikar olduğunu, delil başlangıcı komşu vakıaları içermesi halinde delil başlangıcı ispatı söz konusu hukuki işlemin unsurlarını ikna edici bir şekilde doğruluyorsa bu takdirde tanık beyanına başvurmanın zorunlu olmadığını, müvekkilinin iyi niyetli üçüncü kişi konumunda olduğunu, senedi ciranta ... 'dan ciro yolu ile iktisap ettiğini, senet üzerindeki imzasını inkar etmeyen davalının önce zamanaşımı itirazında bulunması daha sonra senedin bedelsizliği iddiasında bulunmasının kötü niyetinin açık bir göstergesi olduğunu, dava konusu olan senedin şekli koşullarının tam olduğunu, diğer taraftan davacı tarafın ibraz etmiş olduğu belgedeki ifadelerden davalı/borçlunun Arden Gıda isimli firmaya borcunun olduğunu, bu borcun teminatı olarak senedin düzenlenmiş olduğunu, ancak öyle dahi olsa senet metninden anlaşılmayan bu iddianın iyi niyetli üçüncü kişi konumundaki müvekkiline karşı ileri sürülmesinin mümkün olmadığını, Mahkeme tarafından davalı lehine vekalet ücretine de itiraz ettiklerini, vekalet ücretinin miktarının da usul ve yasaya aykırı olduğunu, yazılı ve kesin bir delil karşında şahsi def’ilerin hukuki bir hükmünün olmadığının gözetilmemesinin usul ve yasaya aykırı olduğunu ileri sürerek kararın kaldırılarak davanın kabulüne karar verilmesini talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; davacı tarafından davalı aleyhine senede dayalı olarak 26.05.2017 tarihinde takip başlatıldığı, takip dayanağı senedin 12.04.2010 tanzim ve 30.09.2010 vade tarihli olduğu, bonoya dayalı olarak bonoda öngörülen vade tarihinden itibaren 3 yıl içerisinde kambiyo senetlerine özgü yolla takip yapılabileceği, somut olayda takibin bu 3 yıllık zamanaşımı süresinden sonra başlatıldığı, senedin keşidecisinin davalı, hamilinin ise davacı olduğu, senet metnine bakıldığında davacı ile davalı arasında temel ilişki bulunmadığı, 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 732 nci maddesinin uygulanması gerektiği, davalının davanın süresinde açılmadığını, zamanaşımına uğradığını savunduğu, gerçekten de 6102 sayılı Kanun'un 732 nci maddesinin dördüncü fıkrası uyarınca zamanaşımı süresinin poliçenin zamanaşımına uğradığı tarihi takip eden tarihten itibaren 1 yıl olduğu, davaya konu senedin 30.09.2010 vade tarihli olup, 3 yıllık zamanaşımının 30.09.2013 tarihinde sona erdiği, 6102 sayılı Kanun'un 732 nci maddesinin dördüncü fıkrasındaki 1 yıllık zamanaşımı süresinin ise 30.09.2014 tarihinde dolduğu, davanın zamanaşımına uğradığı anlaşıldığından salt bu gerekçe ile davanın reddi gerekirken hem bu gerekçe ile hem de davacının davasını ispatlayamadığı gerekçesiyle reddinin doğru olmadığı ancak kararın sonuç itibariyle doğru olduğu gerekçesiyle davacı vekilinin istinaf talebinin esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürülen sebepleri tekrarlamış, dava dilekçesinde delilleri arasında her türlü delil denilmesine rağmen Mahkemece yemin haklarının hatırlatılmadığını ileri sürerek ve re'sen dikkate alınacak sebeplerle Bölge Adliye Mahkemesi kararının bozulmasına karar verilmesini istemiştir.
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Dava, zamanaşımına uğramış bono nedeniyle başlatılan icra takibine yapılan itirazın iptali davasıdır.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri
+
+3. Değerlendirme
+1.İlk Derece Mahkemesi’nce davanın reddine karar verilmiş, davacı vekilinin istinaf başvurusu üzerine Bölge Adliye Mahkemesince İlk Derece Mahkemesi'nin bu gerekçesi değiştirilerek istinaf başvurusu 6100 sayılı Kanun’un 353 üncü maddesinin birinci fıkrasının (b) bendinin 1 inci alt bendi uyarınca esastan reddedilmiştir.
+
+2.Bölge Adliye Mahkemesince, 6100 sayılı Kanun’un 353 üncü maddesinin ikinci fıkrasında yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında karar verileceği, Bölge Adliye Mahkemesince esastan yeni bir karar verilmesinin gerekli kılındığı, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilemeyeceği, bu gibi hâllerde de esastan yeni bir hüküm kurulması gerektiği kuşkusuzdur. Aksi halde, incelenen kararda olduğu gibi, bir yandan kararın gerekçesinde yargılama eksikliğine ve bunun giderildiğine değinilirken, bir yandan da ancak ilk derece yargılamasında usul ve yasaya hiçbir aykırılık bulunmayan hâllerde verilmesi gereken istinaf başvurusunun esastan reddi biçimindeki hüküm fıkrası arasında çelişki ve infazda tereddüt oluşacağı, bu durumun ise kanuna açık aykırılık nedeniyle re’sen bozma nedeni teşkil edeceği açıktır.
+
+3. Bölge Adliye Mahkemesince yeniden esas hakkında bir karar tesis edilmesi gerekirken 6100 sayılı Kanun’un 353 üncü maddesinin birinci fıkrasının (b) bendinin 1 inci alt bendi kapsamında istinaf başvurusunun reddine karar verilmesi doğru görülmemiş, kararın bu nedenle ve 6100 sayılı Kanun’un 369 uncu maddesinin birinci fıkrası ve 371 inci maddesi uyarınca bozulması gerekmiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının usulden BOZULMASINA,
+
+Bozma sebebine göre davacı vekilinin temyiz itirazlarının incelenmesine şimdilik yer olmadığına,
+
+Peşin alınan temyiz karar harcının istek hâlinde davacıya iadesine,
+
+Dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+21.02.2024 tarihinde oy birliğiyle karar verildi.
