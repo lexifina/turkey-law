@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2024/429 E. , 2024/1534 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi/borçlular ... Danış. Ve Yazı. Tic. Ltd. Şti. ve ... ile katılma yolu ile dava dışı borçlu ... ortak vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Dava dışı borçlu ... vekilinin katılma yoluyla temyiz talebinin incelenmesinde;
+5311 sayılı Kanun ile değişik 2004 sayılı İİK’nın 364. maddesinin 2. cümlesi göndermesi ile uygulanması gereken 6100 sayılı HMK'nun 361. maddesi uyarınca; kural olarak istinaf yoluna başvurmayan taraf temyiz yoluna başvuramaz. Ancak hukuki yararının bulunması halinde temyiz yoluna başvurabilecektir. Bir başka deyişle, diğer tarafın istinaf başvurusu üzerine, bölge adliye mahkemesi tarafından aleyhine hüküm kurulması halinde temyiz yoluna başvurabilecektir.
+Somut olayda, ilk derece mahkemesi kararı, şikayetçi/borçlu şirket ve diğerleri vekili olarak Av. ...’ya 12.07.2023 tarihinde elektronik şekilde tebliğ edildiği halde, adı geçen borçlu ... ya da yine anılan borçlu adına vekili tarafından istinaf yoluna başvurulmamıştır. Bu durumda ilk derece mahkemesi kararı ... yönünden kesinleşmiştir.
+O halde, şikayet yoluna başvurmadığı gibi İlk Derece Mahkemesinin verdiği karara karşı da istinaf yoluna başvurmayan borçlu ... tarafından temyiz yoluna başvurulamayacağının kabulü ile TEMYİZ DİLEKÇESİNİN REDDİNE,
+2- Şikayetçi/borçlular ... Danış. Ve Yazı. Tic. Ltd. Şti. ve ... vekilinin temyiz talebinin incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 427,60 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 21.02.2024 gününde oy birliğiyle karar verildi.
