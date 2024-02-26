@@ -1,0 +1,42 @@
+1. Ceza Dairesi 2024/1090 E. , 2024/1226 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... 3. Asliye Ceza Mahkemesinin, 09.01.2020 tarihli ve 2019/1579 Esas, 2020/39 Karar sayılı kararı ile hükümlünün, tabi tutulduğu denetim süresi içinde yeni bir kasıtlı suç işlediğinin ihbarı üzerine 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 231 ... maddesinin onbirinci fıkrası uyarınca hükmün açıklanması ile hükümlü hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 86 ncı maddesinin birinci fıkrası, 87 nci maddesinin üçüncü fıkrası, 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası uyarınca 11 ay 20 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ilişkin hükmün, istinaf edilmeksizin 06.02.2020 tarihinde usûlüne uygun şekilde kesinleştiği belirlenmiştir.
+Adalet Bakanlığının, 5271 sayılı Kanun'un 309 uncu maddesinin birinci fıkrası uyarınca, 29.12.2023 tarihli ve 2023/20208 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 16.01.2024 tarihli ve KYB-2024/2481 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 16.01.2024 tarihli ve KYB-2024/2481 sayılı kanun yararına bozma isteminin; açıklanması geri bırakılan hükmün açıklanmasına ilk kararı veren ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin yetkili ve görevli olduğu, bu itibarla sanığın denetim süresi içerisinde kasıtlı suç işlediğinin ihbar edilmesi üzerine hükmün açıklanıp açıklanmayacağı hususunda karar vermek üzere dosyanın ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmesi gerektiği gözetilmeden ... 3. Asliye Ceza Mahkemesince dosyanın ele alınıp yazılı şekilde hükmün açıklanmasına karar verilmesinde isabet görülmediği şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. Öğretide olağanüstü temyiz olarak adlandırılan kanun yararına bozma olağanüstü kanun yolunun koşulları ve sonuçları, 5271 sayılı Kanun'un 309 uncu maddesi ile aynı Kanun'un 310 uncu maddesinde düzenlenmiştir.
+
+5271 sayılı Kanun’un, Kanun yararına bozma başlıklı 309 uncu maddesinin inceleme konusu ile ilgili birinci, ikinci ve üçüncü fıkralarında yer alan;
+"(1) Hâkim veya mahkeme tarafından verilen ve istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümde hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirir.
+(2) Yargıtay Cumhuriyet Başsavcısı, bu nedenleri aynen yazarak karar veya hükmün bozulması istemini içeren yazısını Yargıtayın ilgili ceza dairesine verir.
+(3) Yargıtayın ceza dairesi ileri sürülen nedenleri yerinde görürse, karar veya hükmü kanun yararına bozar."
+Şeklindeki düzenlemeler uyarınca, hâkim veya mahkemece verilip istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümlerde, maddi hukuka veya yargılama hukukuna ilişkin hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca bozulması istemini yasal nedenlerini açıklayarak, Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirecektir. Bunun üzerine Yargıtay Cumhuriyet Başsavcılığı da hükmün veya kararın bozulması istemini içeren yazısına bu nedenleri aynen yazarak Yargıtay ceza dairesine verecek, ileri sürülen nedenlerin Yargıtayca yerinde görülmesi halinde karar veya hüküm kanun yararına bozulacak, yerinde görülmezse istem reddedilecektir.
+
+Buna göre hâkim veya mahkemece verilen karar veya hükümlerin kanun yararına bozma konusu yapılabilmesi için, bu karar veya hükmün hukuken geçerli olması ve istinaf veya temyiz incelemesinden geçmeksizin kesinleşmesi gerekmektedir.
+
+2. Hâkim veya mahkemenin, kovuşturma aşaması sonucunda verdiği karar ya da hüküm, kanun yolu incelemesi ile ortadan kaldırılmadıkça veya yargılamanın yenilenmesi isteminin kabulü söz konusu olmadıkça aynı davaya bakma imkânı olmadığı hâlde, mahkemenin, yeniden dosyayı ele alarak verdiği karar ya da hüküm hukuken geçersizdir. Bu hüküm veya karar, kural olarak olağan kanun yolu olan itiraz, istinaf ve temyiz yoluna konu olamayacağı gibi olağanüstü kanun yolu olan kanun yararına bozma yoluna da konu olamaz.
+
+3. Yargıtay Ceza Genel Kurulunun, 27.10.2009 tarihli ve 2009/206 Esas, 2009/250 Karar sayılı kararında; "...Hukuken geçerli olmayan karar ve hükümlere karşı yasa yararına bozma yasa yoluna başvurulması olanaklı olmadığından Yargıtay Cumhuriyet Başsavcılığı itirazının bu nedenlerle kabulü ile Özel Daire kararının kaldırılmasına ve Adalet Bakanlığının yasa yararına bozma isteminin bu nedenlerle reddine karar verilmesi” gerektiği kabul edilmiştir.
+
+4. Bu açıklamalar ışığında inceleme konusu dava dosyasının değerlendirilmesinde; ... 3. Asliye Ceza Mahkemesinin, 12.07.2018 tarihli ve 2018/477 Esas, 2018/655 Karar sayılı kararı ile hükümlü hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan 5237 sayılı Kanun'un 86 ncı maddesinin birinci fıkrası, 87 nci maddesinin üçüncü fıkrası, 62 nci maddesinin birinci fıkrası uyarınca hükmolunan 11 ay 20 gün hapis cezasının ertelenmesine karar verilmiştir.
+
+... 3. Asliye Ceza Mahkemesinin, 12.07.2018 tarihli ve 2018/477 Esas, 2018/655 Karar sayılı kararına yönelik istinaf başvurusunda bulunulması üzerine ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 14.02.2019 tarihli ve 2018/2830 Esas, 2019/578 Karar sayılı kararı ile İlk Derece Mahkemesince kurulan hükme yönelik istinaf başvurusunun kabulüne karar verilerek 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (g) bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280 ... maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile hükümlü hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Kanun'un 86 ncı maddesinin birinci fıkrası, 87 nci maddesinin üçüncü fıkrası, 62 nci maddesinin birinci fıkrası uyarınca 11 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Kanun'un 231 ... maddesinin beşinci fıkrası uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiştir.
+
+5271 sayılı Kanun'un 231 ... maddesinin onbirinci fıkrasının ilgili bölümünün "...(11) (Ek: 6/12/2006-5560/23 md.) Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar." şeklinde düzenlendiği belirlenmekle, hükümlünün tabi tutulduğu denetim süresi içinde yeni bir kasıtlı suç işlediğinin ihbarı üzerine ... 3. Asliye Ceza Mahkemesinin inceleme konusu kararı ile hükmün açıklanması suretiyle hükümlünün yazılı şekilde cezalandırılmasına karar verilmiştir.
+
+Oysa hükmün açıklanmasının geri bırakılmasına karar veren ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin hükmün açıklanmasına da karar vermesi gerektiği dikkate alındığında 5271 sayılı Kanun'un Görevli olmayan hâkim veya mahkemenin işlemleri başlıklı 7 nci maddesinin birinci fıkrasında yer alan; "(1) Yenilenmesi mümkün olmayanlar dışında, görevli olmayan hâkim veya mahkemece yapılan işlemler hükümsüzdür." şeklindeki düzenleme gereği inceleme konusu hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu belirlenmiştir.
+
+Hukuken varlık kazanmayan bir kararın kanun yararına bozma istemine konu edilmesi de olanaklı değil ise de mevzuatta hukuken geçersiz nitelikteki kararların kendiliğinden yok sayılmasını düzenleyen bir hüküm de bulunmamaktadır. Hukuken geçersiz ve yok hükmündeki kararlar, olağan veya olağanüstü kanun yolları vasıtasıyla, hukuken geçersiz olduklarına ilişkin bir tespit yapılmadıkça şeklen varlığını koruyacaktır.
+
+5. Yukarıda (3) numaralı paragrafta zikredilen Yargıtay Ceza Genel Kurulu, 2009/206 Esas, 2009/250 Karar sayılı kararında açıklandığı üzere hukuken geçerli olmayan, yok hükmünde olan inceleme konusu kararın kanun yararına bozma talebine konu edilemeyeceği belirlenmekle, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
+
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma istemi doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görülmediğinden 5271 sayılı Kanun’un 309 uncu maddesindeki koşulları taşımayan KANUN YARARINA BOZMA İSTEMİNİN oy birliğiyle REDDİNE,
+
+Dava dosyasının, Mahkemesine sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+26.02.2024 tarihinde karar verildi.
