@@ -1,0 +1,24 @@
+4. Hukuk Dairesi 2023/12831 E. , 2024/2022 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2021/795 Değişik İş, 2021/940 Karar
+SAYISI : 2021/İHK-301
+DAVA TARİHİ : 01.02.2021
+HÜKÜM/KARAR : İtirazın Kabulü ile Davanın Reddine
+SAYISI : K-2021/8060
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda Uyuşmazlık Hakem Heyetince başvurunun reddine karar verilmiştir.
+
+Karara davacı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyetince itirazın reddine karar verilmiştir.
+
+... kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede, kaza tespit zaptı ile kaza sırasında davacının alkollü olduğuna dair alkol muayane raporu ya da diğer tespit içeren belgelerin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
+
+Bu itibarla sözü geçen eksiklikler gerekirse taraflardan sorularak ve davalı da bulunan hasar dosyası da dosya içine alınarak giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın İtiraz Hakem Heyetine iletilmek üzere mahkemeye GERİ ÇEVRİLMESİNE,
+
+26.02.2024 tarihinde oy birliğiyle karar verildi.
