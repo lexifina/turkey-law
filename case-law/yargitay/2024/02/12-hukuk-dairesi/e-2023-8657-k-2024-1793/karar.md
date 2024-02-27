@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2023/8657 E. , 2024/1793 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Alacaklıyı zarara uğratmak için mevcudu eksiltmek
+HÜKÜM : Düşme
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Ceza muhakemesinin amacının hukuken geçerli kanıtlarla hiç bir duraksamaya yer vermeden maddi gerçeğin ortaya çıkarılması olması ve temyiz kanun yolundaki hukuki denetimin maddi gerçeğin tespitinde muhakeme ve mantık kurallarına, bilimsel gerçeklik ve bulgulara uyulup uyulmadığını da kapsadığı gözetilerek yapılan incelemede,
+İlk derece mahkemesince, sanığın eyleminin sübut bulduğundan bahisle mahkumiyetine dair karar verildiği, kararın istinaf edilmesi sonucu, Bölge Adliye Mahkmesince, istinaf başvurusunun kabulü ile şikayete konu icra takip dosyası kesinleşmeden şikayette bulunulması gerekçesiyle ilk derece mahkemesince verilen mahkumiyet kararı kaldırılarak sanık hakkında açılan davanın düşmesine dair karar verildiği anlaşılmaktadır.
+Bölge Adliye Mahkemesince, 7201 Sayılı Tebligat Kanunu'nun 13. maddesi ve yönetmeliğin 21. maddesine göre tebliğ yapılacak kişilerin iş yerinde bulunup bulunmadıklarının yapılan tebligat evrakında yazılı olmadığı, bu nedenle ödeme emrinin tebliğinin usulsüz olduğu, bu nedenle de kesinleşmiş bir icra takibinin bulunmadığı gerekçesiyle sanık hakkında açılan davanın “düşmesine” karar verilmişse de, şikayete konu ... 16. İcra Dairesinin 2019/6057 sayılı icra dosyasında takip borçlusunun ... Organizasyon ve Gıda Ticaret Ltd. Şti. olduğu, icra emri tebligat mazbatasında tebligatın tebellüğe yetkili kişiye tebliğ edildiğinin yazılı bulunduğu, icra dosyasındaki icra emrinin tüzel kişinin yetkilisi olan sanık ...'a bizzat tebliğ edildiği ve yapılan tebliğ işleminin 7201 sayılı Tebligat Kanunu'nun 12. maddesine göre usulüne uygun olduğu ve icra takibinin usulüne uygun olarak kesinleştiği anlaşılmakla; Bölge Adliye Mahkemesince davanın esasına ilişkin inceleme yapılarak sonucuna göre bir karar verilmesi gerekirken, icra dosyasının kesinleşmediğinden bahisle davanın düşürülmesine karar verilmesi,
+
+Bozmayı gerektirmiş ve müştekiler vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, ... Bölge Adliye Mahkemesi 16. Ceza Dairesi'nin 06/07/2023 tarihli, kararının 5271 sayılı CMK'nin 302/2 ve 28.02.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Yasa ile değişik CMK'nin 304. maddeleri gereğince tebliğnameye uygun olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın ... Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne gönderilmesine, 27.02.2024 tarihinde oy birliğiyle karar verildi.
