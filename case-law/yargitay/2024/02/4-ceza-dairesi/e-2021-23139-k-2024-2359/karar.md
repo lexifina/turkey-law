@@ -1,0 +1,34 @@
+4. Ceza Dairesi 2021/23139 E. , 2024/2359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/119 E., 2016/437 K.
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemece; sanık hakkında hakaret suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi ve 62 nci maddesi uyarınca iki kez 10 ay hapis cezası ile görevi yaptırmamak için direnme suçundan 5237 sayılı Kanun'un 265 inci maddesinin birinci fıkrası ve 62 nci maddesi gereğince 5 ay hapis cezası ile cezalandırılmasına, hapis cezalarının Kanuni sonucu olarak 5237 sayılı Kanun'un 53 üncü maddesindeki hak yoksunluklarının uygulanmasına ve hükmolunan cezaların aynı Kanun'un 58 inci maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteminin özetle; atılı suçlamayı kabul etmediği, kendisine iftira atıldığı bu nedenlerle hükümlerin bozulmasına yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Sanığın, rahatsızlığı nedeni ile ambulansla hastaneye götürülmek istenildiği sırada sağlık görevlileri ile yaşadığı tartışmada hemşire olan mağdur G.K.'ye hakaret ettiği daha sonra ambulanstan inmemekte ısrar etmesi üzerine olay yerine gelerek müdahale eden kolluk görevlilerinden şikayetçi F.D.'ye hakaret ettiği ve tehditte bulunarak kafa atmak suretiyle görevi yaptırmamak için direndiğinden bahisle cezalandırılması talebi ile açılan kamu davasında Yerel Mahkemece; sanığın savunmaları, şikayetçi ve mağdur anlatımları ve bu anlatımları destekler adli muayene raporu ve tanık beyanları ile tüm dosya kapsamı karşısında sanığın atılı suçları işlediği kabul edilerek mahkumiyetine karar verilmiştir.
+IV.GEREKÇE
+A.Sanık Hakkında Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+Tüm dosya kapsamı, şikayetçinin aşamalarda değişmeyen istikrarlı anlatımları, şikayetçiye ait adli muayene raporu ve tanık beyanları karşısında sanığın üzerine atılı suçları işlediğine dair Mahkemenin kararında hukuka aykırılık bulunmamış ve sanığın temyiz istemleri yerinde görülmemiştir.
+Sanığa yükletilen görevi yaptırmamak için direnme eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın, kanuni bağlamda uygulandığı anlaşılmakla, sair yönlerden yapılan incelemede hukuka aykırılık görülmemiştir.
+B. Sanık Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, başkaca nedenler yerinde görülmemiştir.
+Dairemizce de benimsenen Ceza Genel Kurulu'nun 2013/13-293 Esas, 2013/297 Karar sayılı ve 11.06.2013 tarihli kararında da kabul edildiği üzere 5237 sayılı Kanun'un 43 üncü maddesinin ikinci fıkrası; "Aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda da, birinci fıkra hükmü uygulanır" hükmünü içermekte olup, zincirleme suçtan farklı bir müessese olan ve aynı neviden fikri içtima olarak kabul edilen bu durumda, fiil yani hareket tektir ve bu fiille aynı suç birden fazla kişiye karşı işlenmektedir. Burada, hareket tek olduğu için, fail hakkında bir cezaya hükmolunacağı, ancak bu cezanın Kanun'un 43 üncü maddesinin birinci fıkrasına göre artırılacağı öngörülmüştür. Ancak burada kastedilen, fiil ya da hareketin, doğal anlamda değil hukuki anlamda tekliğidir. Hakaret suçunun farklı mağdurlara karşı tek fiille gerçekleştirildiğinden söz edilebilmesi için hakaretin mutlaka ortak söz veya davranışlarla gerçekleştirilmiş olması şart değildir. Her bir mağdura veya mağdurlardan bazılarına özel olarak hitap edilerek hakaret içeren sözler söylenmiş veya davranışlarda bulunmuş olsa bile objektif bir gözlemcinin bakış açısıyla bakıldığında failin hareketlerinin tek bir iradi karara dayalı olduğu, aralarında yer ve zaman bakımından bağlantı bulunduğu, bu nedenle bir bütünlük oluşturduğu sonucuna ulaşılması durumunda, fiilin hukuken tek olduğu kabul edilmelidir.
+Yukarıdaki açıklamalar ışığında somut olayda, sanığın ambulans içerisinde hangi hastaneye götürüleceği hususunda tartıştığı mağdur G.K.'ye., daha sonra da ambulanstan inmemekte direnç göstermesi üzerine olaya müdahale eden polis memuru şikâyetçi F.D.'ye hakaret ettiğinin kabul edilmesi karşısında, sanığın şikâyetçi ve mağdura yönelik hakaret eylemlerinin aynı suç işleme kararıyla, birbirini takip eden söz ve davranışlarla gerçekleşmesi dikkate alınarak, hukuken bir bütün halinde tek bir hakaret fiilini oluşturduğu anlaşıldığından, sanık hakkında 5237 sayılı Kanun'un 43 üncü maddesinin ikinci fıkrasında düzenlenen aynı nev’iden fikri içtima hükümleri uyarınca tek ceza verilip, bu cezanın aynı Kanun'un 43 üncü maddesinin birinci fıkrası uyarınca arttırılması gerektiği gözetilmeyerek yazılı şekilde ayrı ayrı mahkûmiyet kararları verilmesi nedeni ile karar hukuka aykırı bulunmuştur.
+V. KARAR
+A. Sanık Hakkında Görevi Yaptırmamak İçin Direnme Suçundan Kurulan Hüküm Yönünden
+
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemece verilen hükümde sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+B. Sanık Hakkında Hakaret Suçundan Kurulan Hüküm Yönünden
+Gerekçe bölümünde açıklanan nedenle Yerel Mahkeme kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğnameye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.02.2024 tarihinde karar verildi.
