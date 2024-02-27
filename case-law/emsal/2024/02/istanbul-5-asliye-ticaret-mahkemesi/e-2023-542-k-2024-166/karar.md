@@ -1,0 +1,37 @@
+T.C.
+İSTANBUL
+5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/542 Esas
+KARAR NO : 2024/166
+
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 15/08/2023
+KARAR TARİHİ : 27/02/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davalının kullanımında olan ... hizmet numaralı tüketim noktasında Kurum tarafından yapılan kontrolde "Sözleşmesiz sayaçtan enerji kullanıldığı" tespiti üzerine zabıt tarihinde cari olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği gereği ... tarih ve ... seri numaralı Kaçak Elektrik Tespit Tutanağı tanzim edildiğini, bu tutanağa istinaden Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin ilgili maddeleri doğrultusunda tahakkuk hesaplaması yapıldığını, söz konusu tahakkuk doğrultusunda Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin ilgili maddelerine uygun olarak 10.07.2017 son ödeme tarihli 1.208,60-TL tutarında kaçak elektrik kullanım faturası düzenlendiğini, davalı borçlu aleyhine arz edilen bakiye kaçak elektrik bedeline gecikmiş gün faizi ve faizin KDV'sinin ilave edilerek 1.349,69-TL'nin tahsili amacıyla ... 16. İcra Müdürlüğü ... Esas sayılı takip dosyası ile ödeme emri gönderildiğini, davalı borçlu tarafından borca itiraz edilmesi üzerine takibin durduğunu, taraflar arasındaki ilişkinin kaçak elektrik kullanımından doğması sebebiyle taraflar arasındaki uyuşmazlık, 6502 sayılı Kanun kapsamında olmadığından davanın "haksız fiil" hükümlerine göre Asliye Ticaret Mahkemesinde görülüp sonuçlandırılmasının gerektiğini, zorunlu arabuluculuk yoluna başvurulduğunu, görüşme sonunda anlaşılamaması üzerine ilgili anlaşamama tutanağının tanzim edildiğini, kaçak elektrik kullanım hususunun tutanaklar ile sabit olduğundan bahisle, davalı/borçlu tarafından ileri sürülen borca itirazın yerinde olmadığını, borçlunun itirazının iptalini ve hükmolunacak meblağın % 20’sinden az olmamak üzere icra inkâr tazminatı ödemeye hükmedilmesini, alacağın likit olması sebebiyle icra inkar tazminatı talebinin karşılanmasını, karşı tarafın haksız çıkması halinde avukatlık asgari ücret tarifesi uyarınca arabuluculuk vekalet ücreti hükmedilmesini, davalının ... 16. İcra Dairesi ... Esas sayılı takip dosyasına yapmış olduğu haksız ve yersiz itirazının iptalini, davalı aleyhine hükmolunacak meblağın %20’sinden az olmamak kaydıyla icra inkâr tazminatı ödemeye mahkûm edilmesini, arabuluculuk vekalet ücreti, yargılama giderleri ile vekâlet ücretinin davalı yana tahmiline karar verilmesini talep ve dava etmiştir.
+Davalıya usulüne uygun olarak dava dilekçesinin tebliğ edildiği, süresi içerisinde dosyaya cevap dilekçesi sunmadığı, duruşmalara katılmadığı görülmüştür.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava, davalı hakkında düzenlenen kaçak elektrik kullanım tespitine istinaden tahakkuk ettirilmiş fatura alacağının tahsili için yapılan icra takibine itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkememizce ... 16. İcra Dairesi'nin... Esas sayılı dosyası celp edilmiş incelenmiş ve dosya arasına alınmıştır.
+Mahkememizce Vergi Dairesi, ... Ticaret Sicil Müdürlüğü ve Esnaf ve Sanatkarlar odasına yazılan müzekkerelere yanıt verilmiş olup incelenerek dosya arasına alınmıştır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde,
+6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Buna göre bir uyuşmazlığın ticari dava niteliğinde olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.
+Dosya incelendiğinde, ... Ticaret Sicil Müdürlüğü müzekkere yanıtında davacının ticari işletme kaydının bulunmadığının bildirildiği, ... Vergi Dairesinden gelen yazı cevabına göre davalı ...'in son verdiği gelir vergisi beyannamesinin 2017 yılı gelir vergisi beyannamesi olduğu, 31/01/2017 tarihinde mükellefiyetinin re'sen terk edildiğinin bildirildiği görülmüştür.
+6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Buna göre bir uyuşmazlığın ticari dava niteliğinde olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.
+Somut olayda, dosyada yer alan beyan ve tutulan kaçak elektrik tutanaklarına göre iş yerinde kullanılan elektrik yönü ile işlem yapıldığı, talep edilen bedelin iş yerine ait olduğu, davanın kaçak elektrik kullanımına dayalı olduğu bu nedenle iddia edilen kaçak elektrik kullanım tarihinde davalının tacir olması halinde mahkememizin görevli olacağı, tacir sıfatının ayrıca dava tarihi itibari ile de mevcut olması gerektiği (Bkz. İstanbul B.A.M. 3. H.D.'nin 2017/1485 Esas ve 2018/149 Karar sayılı ilamı ) anlaşılmakla somut olayda 31/01/2017 tarihinden sonra artık davalının tacir olmadığı, bunun dışında takiplere konu tutunaklara konu yerin "ticarethane" olmasının da mahkememizin görevini belirleyici unsurlardan olmadığı, davalının tacir ve tüketici sıfatı bulunmaması, davanın da mutlak yada nispi ticari davalardan olmaması nedeniyle uyuşmazlığın genel hükümler uyarınca İstanbul Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiği kanaatine varılarak (Bkz. aynı yönde İstanbul B.A.M. 37. H.D.'nin 2022/567 Esas ve 2022/2788 Karar sayılı ilamı) mahkememizin görevli olmadığı kanaatine varılarak karşı görevsizlik kararı vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle;
+1-Mahkememizin görevsizliğine, görevsizlik nedeniyle davanın usulden REDDİNE,
+2-Karar kesinleştiğinde ve talep halinde dosyanın görevli İstanbul Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine,
+3-HMK' nun 331/2 maddesi gereğince görevsizlik ve yetkisizlik kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderleri, harç ve vekalet ücretlerinin o mahkemenin hükmedeceği, gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkemenin dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkum edeceği ön görüldüğünden yargılama giderleri, harç ve vekalet ücretleri konusunda bu aşamada bir karar verilmesine yer olmadığına,
+Dair; Davacı vekilinin yüzüne karşı davalı tarafın yokluğunda, gerekçeli kararın tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde, mahkememize ya da mahkememize gönderilmek üzere her hangi bir Asliye Ticaret Mahkemesine verilecek bir dilekçe ile İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere karar verildi.27/02/2024
+
+Katip
+e-imzalı
+
+Hakim
+e-imzalı
+
+"Bu belge 5070 Sayılı Kanun hükümlerince elektronik imza ile imzalanmıştır."
