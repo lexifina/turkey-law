@@ -1,0 +1,37 @@
+6. Ceza Dairesi 2024/659 E. , 2024/2599 K.
+
+"İçtihat Metni"K A N U N Y A R A R I N A B O Z M A
+
+Hakaret, tehdit ve silahla yaralamaya teşebbüs suçlarından şüpheli ... hakkında yapılan soruşturma evresi sonunda Burdur Cumhuriyet Başsavcılığınca verilen 29.03.2023 tarihli ve 2023/1454 soruşturma, 2023/841 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii Burdur Sulh Ceza Hâkimliğinin 11.05.2023 tarihli ve 2023/1098 değişik iş sayılı kararına karşı, Adalet Bakanlığı'nın 29.12.2023 gün ve 94660652-105-15-17746-2023-Kyb sayılı yazısı ile Yargıtay Cumhuriyet Başsavcılığı'nın 16.01.2024 gün ve 2024/2440 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+I. İSTEM
+
+Dosya kapsamına göre, müştekinin ifadesinde özetle, şüpheli ...'nin olay günü "sen s.. git lan" şeklinde hakaret içerikli sözler söylediğini, bu sözlerinden sonra kendisinin eve doğru yöneldiği sırada şüphelinin aracı üzerine sürerek kendisini yaralamaya çalıştığını ve şüphelinin "nereye kaçıyorsun o.. çocuğu" şeklinde hakaret içerikli sözlerine devam ettiğini, daha sonra evlerinin önüne tekrar gelerek "gel, caminin oraya gel ayaklarını uçurtturuvereyim" şeklinde tehditte bulunduğunu beyan ederek şikâyetçi olması üzerine yürütülen soruşturma neticesinde, dinlenilen tanıkların müştekinin beyanını teyit ettiği ancak tanıklar ile müşteki arasında akrabalık ilişkisi bulunduğu, anılan tanık beyanları dışında objektif kamu tanığı bulunmadığından bahisle kovuşturmaya yer olmadığına karar verilmiş ise de; atılı eylemler yönünden müştekinin beyanı ve olay sırasında müştekinin yanında bulunan tanıklar Z.E. ve A.Ş.'nin müştekinin ifadesi ile uyumlu beyanları dikkate alındığında, mevcut delillerin kamu davasının açılmasını gerektirir nitelikte bulunduğu ve bu delillerin mahkemesince takdir ve değerlendirilmesi gerektiği gözetilmeden, itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+II. GEREKÇE
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 160 ıncı maddesinin birinci fıkrasında, "Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.", 160 ıncı maddesinin ikinci fıkrasında "Cumhuriyet savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür.'', 170 inci maddesinin ikinci fıkrasında, "Soruşturma evresi sonunda toplanan deliller, suçun işlendiği hususunda yeterli şüphe oluşturuyorsa; Cumhuriyet savcısı, bir iddianame düzenler.", 172 nci maddesinin birinci fıkrasında, "Cumhuriyet savcısı, soruşturma evresi sonunda, kamu davasının açılması için yeterli şüphe oluşturacak delil elde edilememesi veya kovuşturma olanağının bulunmaması hâllerinde kovuşturmaya yer olmadığına karar verir." hükümleri düzenlenmiştir.
+
+Aynı Kanun'un 6545 sayılı Kanunla yapılan değişiklikten sonraki “Cumhuriyet savcısının kararına itiraz” başlıklı 173 üncü maddesinde;
+"(3) Sulh ceza hâkimliği, kararını vermek için soruşturmanın genişletilmesine gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder; itiraz edeni giderlere mahkûm eder ve dosyayı Cumhuriyet savcısına gönderir. Cumhuriyet savcısı, kararı itiraz edene ve şüpheliye bildirir.
+(4) Sulh ceza hâkimliği istemi yerinde bulursa, Cumhuriyet savcısı iddianame düzenleyerek mahkemeye verir.” hükümleri yer almaktadır.
+
+Yukarıda yer verilen düzenlemelerden de anlaşılacağı üzere, 5271 sayıl Kanun'un “soruşturma” başlıklı ikinc kitabında, Cumhuriyet savcısının suç soruşturmasına ilişkin süreci nasıl yürüteceği ve kovuşturmaya yer olmadığına karar verilmesi durumunda, itirazı incelemekle görevli mahkemenin görevleri açık bir şekilde düzenlenmiş bulunmaktadır.
+
+Bu çerçevede, kovuşturmaya yer olmadığına dair kararı itiraz üzerine inceleyen hakimlik, kamu davası açılması için yeterli delil bulunmaması durumunda itirazın reddine, yeterli delil bulunması durumunda itirazın kabulüne veya eksik soruşturma nedeniyle soruşturmanın genişletilmesine karar verebilecektir.
+
+5271 sayılı Kanun'un 170 inci maddesinin ikinci fıkrasına göre kamu davası açılabilmesi için soruşturma aşamasında toplanan delillere göre suçun işlendiğine dair yeterli şüphe bulunması gerekir. Suç ihbar veya şikayeti yoluyla soruşturma yaparak maddi gerçeğe ulaşma yükümlülüğü ve yetkisi bulunan Cumhuriyet savcısı, soruşturma sonucunda elde edilen delilleri değerlendirerek kamu davası açmayı gerektirir nitelikte yeterli şüphe olup olmadığını takdir edecektir. Ancak soruşturma aşamasında Cumhuriyet savcısının delil değerlendirmesiyle, kovuşturma aşamasında hakimin delilleri değerlendirmesi birbirinden farklı özelliklere sahiptir. Anılan maddeye göre soruşturma aşamasında toplanan deliller kamu davası açılması için yeterli şüphe oluşturup oluşturmadıkları çerçevesinde incelemeye tabi tutulurken, kovuşturma aşamasında, isnad edilen suçun işlenip işlenmediği hususunda mahkumiyete yeter olup olmadığı ve tam bir vicdani kanaat oluşturup oluşturmadığı çerçevesinde değerlendirilmektedir.
+
+5271 sayılı Kanun'un 172 nci maddesinin üçüncü fıkrasında; “Kovuşturmaya yer olmadığına dair kararın etkin soruşturma yapılmadan verildiğinin Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmesi veya bu karar aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi üzerine, kararın kesinleşmesinden itibaren üç ay içinde talep edilmesi hâlinde yeniden soruşturma açılır.” denilmek suretiyle, etkin soruşturma yapılması zorunluluğu vurgulanmıştır.
+
+İncelenen dosyada; şüpheli hakkında hakaret, tehdit ve kasten yaralamaya teşebbüs suçları bakımından, şikâyetçi ile şikâyetçiyi doğrulayan tanıklar arasında akrabalık ilişkisi bulunması nedeniyle bilgi sahiplerinin tarafsız tanık olarak kabul edilemeyeceğinden kovuşturmaya yer olmadığına karar verilmişse de, soruşturma dosyası kapsamında tanıklar A.Ş. ve Z. E.'nin 13.03.2023 tarihli kolluk ifadelerinde, telefondaki şahsın, şikâyetçiye hitaben söylediği sözleri duyduklarını ve aracı şikayetçinin üzerine doğru sürerken gördüklerini belirtmeleri karşısında, mevcut delillerin kamu davasının açılmasını gerektirir nitelikte olduğu ve şüpheli hakkında kamu davası açılması için yeterli şüphe bulunduğu, bu delillere ve suçun unsurlarına yönelik takdir ve değerlendirmenin mahkemesince yapılması gerektiği gözetilmeksizin, merciince itirazın kabulüne karar verilmesi yerine reddedilmesi hukuka aykırı bulunmuştur.
+
+III. KARAR
+
+1.Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2.Burdur Sulh Ceza Hâkimliğinin 11.05.2023 tarihli ve 2023/1098 değişik iş sayılı kararının, 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+27.02.2024 tarihinde karar verildi.
