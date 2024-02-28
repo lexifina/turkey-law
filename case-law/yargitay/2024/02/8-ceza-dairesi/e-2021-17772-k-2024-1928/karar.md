@@ -1,0 +1,46 @@
+8. Ceza Dairesi 2021/17772 E. , 2024/1928 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/745 E., 2020/626 K.
+SUÇ : Halkı kin ve düşmanlığa alenen tahrik etme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Bursa Cumhuriyet Başsavcılığının 20.12.2018 tarihli iddianamesi ile sanığın halkı kin ve düşmanlığa alenen tahrik etme suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 216 ncı maddesinin birinci fıkrası ve 43 üncü maddesinin birinci fıkrası uyarınca cezalandırılması talebi ile dava açılmıştır.
+2. Bursa 27. Asliye Ceza Mahkemesinin, 14.03.2019 tarihli kararı ile sanık hakkında atılı suçtan 1yıl 15 gün hapis cezası ile cezalandırılmasına karar verilmiştir.
+3. Bu kararın sanık tarafından istinaf edilmesi üzerine, dosya üzerinden yapılan incelemede, Bursa Bölge Adliye Mahkemesi 11. Ceza Dairesinin 26.11.2020 tarihli kararı ile, istinaf başvurusunun esastan reddine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, suçun oluşumu için kamu güvenliği açısından açık ve yakın bir tehlikenin ortaya çıkması gerektiğine ancak bu şartın gerçekleşmediğine, suçun unsurlarının oluşmadığına, paylaşımlarının ifade özgürlüğü kapsamında kaldığına ve diğer nedenlere ilişkindir.
+
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+Dava konusu olay, sanığın, 16.07.2016 tarihinde "İstanbul gazi mahallesinde yeni karakol yönünden tekbir getirerek saldırmaya çalışan düzen islamcı güruhları devrimciler ve alevi halk püskürttü.Karakoldan ismetpaşa caddesine direniş nedeniyle inemeyen gerici güruhlar geri çekilirken polisin zırhlı araçlarla mahalleye saldırıya geçtiği gözlemleniyor.Aleviler birbirlerine sahip çıkmalı gerici saldırılara karşı yaşam alanlarını savunmalıdırlar" " Askerin kafasını kesenleri lince çıkanları yani tekbir getirip höykürenleri demokrasi havarileri diye pazarlayan hödüklere hadi oradan diyorum örgütlü gericilik hayalini kurduğu ve tüm farklılıkları ezeceği elverişli imkanlara kavuştu" " Medyanın hükümet yetkililerine dayandırdığı darbe püskürtüldü başlıklı haberler gerçeği yansıtmıyor olaylar daha da ciddi bir boyut aldı TSK ....'ı ve ... yönetilerini vatana ihanetten yargılayacağını açıkladı",
+17.07.2016 tarihinde "İstanbul'da askerleri linç eden ve kafa kesen düzen islamcı güruhlar Suriye'deki selefi islamcı barbarlarla aynı zihinsel koda sahip aralarında bir fark bulmazsın Hepsi günümüzün yezidleri" " Camilerden verilen selalarla höykürmek için toplanan selefi-selefileşen örgütlü gericiliğin cinin şişeden çıkması gibi kazandığı aksiyondan geri adım atacağını düşünmüyorum.Bu linçci örgütlü gericiliğin cadı avı için tetikçi güç olarak kullanılacağı aşikar, mevcut muhalefet dinamitlerinin ana gövdesinin içi boş darbe karşıtlığı üzerinden teslimiyet göstermesi örgütlü gereciliğin kullanılması hususunda engelleyici bir faktör değildir. Hitler Almanya'sı ile benzerlik teşkil eden tasfiye operasyonları devam edecektir. Yaşam alanına yönelik tedip, tenkit ve tehcir temelinde gerici kalkışmalara karşı meşru direnme hakkı doğmuştur" ".... sokaklara davet ettiği her telden demokrasi sevdalısı hazır kıtalara bir hafta boyunca sokakları terketmeyin çağrısında bulunuyor. Bu şu demektir; en azından ilk etapta bir hafta boyunca alevilerin nüfus yoğunluğu olan mahallelerde savunma amaçlı olası saldırılara karşı halk nöbet tutmalıdır. Meşrepçi temelde sokakta islami vahdeti sağlayan yobazlar alevilere saldırı için fırsat kolluyor"
+31.07.2016 tarihinde "Rabiacılar gecenin bu saatini Tatvan'da darbe girişimi panik atağı geçiriyor. Benden duymuş olmasınlar ama askerler Bitliste beş minare türküsü eşliğinde kışladan çıkıp yönetime el koyacakmış. Acil tüm rabiacılar Tatvan'a gitsin"
+26.08.2016 tarihinde "Yavuz Sultan Selim Köprüsü'nün açılışını Çaldıran Savaşı'nın yıl dönümüne getiren alevi düşmanı Neo Osmanlılar Şam seferleri yalan olunca yine halayi Türkmen Dağı güme gidince el mahkum Celabrus nahiyesinin fethi üzerinden gönderme yapmakta yetindi"şeklinde yaptığı yorum paylaşımı ile, halkın sosyal sınıf, ırk, din, mezhep veya bölge bakımından farklı özelliklere sahip bir kesimini, diğer bir kesimi aleyhine kin ve düşmanlığa alenen tahrik ettiği iddiasına ilişkindir.
+A. İlk Derece Mahkemesinin Kabulü;
+Sanığın suç işlemeye alenen tahrik suçundan mahkumiyetine karar verilmiştir.
+B. Bölge Adliye Mahkemesinin kabulü;
+Sanığın istinaf başvurusu üzerine, istinaf başvurusunun esastan reddine dair karar vermiştir.
+
+IV. GEREKÇE
+Somut bir tehlike suçu olarak 5237 sayılı Kanun'un 216 ncı maddesinin birinci fıkrasında düzenlenen ve kamu düzenini, toplum huzurunu ve barışını himaye eden, esas itibariyle nefret söylemini sınırlandırmayı
+
+hedefleyen halkı kin ve düşmanlığa tahrik etmek suçu; halkı, sosyal sınıf, ırk, din, mezhep veya bölge farklılığına dayanarak birbirine karşı kamu düzeni için tehlikeli olabilecek şekilde düşmanlığa veya kin beslemeye alenen tahrik edilmesini cezalandırmaktadır.
+Mahiyeti ve yapısı itibariyle 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın 26 ncı maddesi ve Avrupa İnsan Hakları Sözleşmesinin (AİHS) 10 uncu maddesi ile teminat altına alınan düşünceyi açıklama ve yayma hürriyeti bağlamında suç tanımında gösterilen hassasiyetin uygulamada da gözetilmesinde zaruret bulunduğundan, kamu düzeni ve toplum huzurunu korumak gibi meşru bir amaca yöneldiğinde kuşku bulunmayan müdahalenin, demokratik bir toplumda zorlayıcı bir toplumsal ihtiyaçtan kaynaklanıp kaynaklanmadığının ve hakkın özüne dokunmadan ölçülü ve orantılı bir müdahale olup olmadığının olaysal olarak mahkemece değerlendirilmesi gerekir.
+Madde gerekçesinde de açıklandığı üzere; suçu oluşturan “tahrik”, soyut saygısızlık ve reddin ötesinde, bir halk kesimine karşı düşmanca tavırlar gösterilmesini sağlamaya veya bu tür tavırları pekiştirmeye objektif olarak elverişli olmalıdır. Fail sübjektif olarak da bu amacı gütmeli, halk kesimini kin ve nefrete tahrik etmelidir. Bu kapsamda salt yüz çevirme, soyut bir red veya saygısızlık ifade eden bir davranışta bulunma veya bu yönde sözler sarfetme, suçun gerçekleşmesi bakımından yeterli değildir. Fiilin suç teşkil etmesi için bunların ötesinde, ağır ve yoğun bir tarzda kin ve düşmanlığa tahrikin var olması gerekir. Diğer bir tabirle etkili bir şiddet çağrısı ya da nefret söylemi içermelidir. Failin fiili, adet ve şahıs olarak muayyen olmayan toplum kesimi üzerinde kin ve nefret duygularının oluşumuna veya mevcut duyguların pekişmesine etkide bulunmalıdır.
+Kin ve düşmanlık; “husumet beslenen konuya karşı tasarlayarak zarar vermeye, öç almayı gerektirecek şiddette nefret duymaya yönelik hareketlerin zemini oluşturan psikolojik bir hal" olarak açıklanabilir,
+“kin ve düşmanlık” ibaresinin anlamı da dikkate alındığında sadece “şiddet içeren ya da şiddet tavsiye eden tahrikler” madde kapsamında değerlendirilebilecektir.
+Kamu güvenliğinin bozulması tehlikesinin somut olgulara dayalı olarak varlığı gereklidir. Bu tehlike, somut bir tehlikedir. Somut tehlikenin gerçekleşip gerçekleşmediği belirlenirken failin söz ve davranışlarının neden olduğu tehlike neticesine bakmak gerekir. Hakim, kullanılan ifadeler dolayısıyla bu tehlikenin gerçekleşip gerçekleşmediğini, dayanak ve noktalarını göstermek suretiyle belirleyecektir.
+Bu açıklamalar ışığında sanık tarafından yapılan paylaşımlar bir bütün olarak değerlendirildiğinde ;
+sanığın ülkemizde gerçekleştirilen darbe girişimi sonrası yaşanan olaylar karşısında kin ve nefret söylemi içermeyen düşünce açıklamalarında bulunduğu "....Aleviler birbirlerine sahip çıkmalı gerici saldırılara karşı yaşam alanlarını savunmalıdırlar" ; "... sokaklara davet ettiği her telden demokrasi sevdalısı hazır kıtalara bir hafta boyunca sokakları terketmeyin çağrısında bulunuyor. Bu şu demektir; en azından ilk etapta bir hafta boyunca alevilerin nüfus yoğunluğu olan mahallelerde savunma amaçlı olası saldırılara karşı halk nöbet tutmalıdır. Meşrepçi temelde sokakta islami vahdeti sağlayan yobazlar alevilere saldırı için fırsat kolluyor" şeklindeki paylaşımların ise bir mezhebe mensup kişilerin kendilerini korumaları gerektiğine yönelik olduğu , halkın sosyal sınıf, ırk, din, mezhep veya bölge bakımından farklı özelliklere sahip bir kesimini, diğer bir kesimi aleyhine kin ve düşmanlığa alenen tahrik etme suçunun unsurlarının oluşmadığı, bu nedenle sanığın atılı suçtan beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde görüldüğünden Bursa Bölge Adliye Mahkemesi 11. Ceza Dairesinin 26.11.2020 tarihli kararının 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 302 nci maddesinin ikinci fıkrası ve gereği, Tebliğnameye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Bursa Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.02.2024 tarihinde karar verildi.
