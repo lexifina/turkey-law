@@ -1,0 +1,41 @@
+Danıştay 8. Daire Başkanlığı 2023/733 E. , 2024/974 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2023/733
+Karar No : 2024/974
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Üniversitesi
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:.., K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Atatürk Üniversitesi ... Enstitüsü ... doktora öğrencisi olan davacının, doktora kaydının silinmesine ilişkin ... tarih ve ... sayılı işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Atatürk Üniversitesi Lisansüstü Eğitim ve Öğretim Uygulama Esasları'nın 22/4. maddesine göre; ''...süresi içerisinde sunulmayan tez izleme komitesi raporları başarısız tez izleme komitesi raporu olarak değerlendirilir. Komite tarafından üst üste iki kez veya aralıklı olarak üç kez başarısız bulunan öğrencinin ilgili Enstitü ile ilişiği kesilir. Komite tarafından üst üste iki kez veya aralıklı olarak üç kez başarısız bulunan öğrencinin ilgili Enstitü ile ilişiği kesilir.'' hükmünü getirdiği, davacının 2018 yılı Ocak-Haziran, 2019 yılı Temmuz-Aralık, 2020 yılı Temmuz-Aralık dönemlerinde tez ara raporlarını vermediği ve bu nedenle tez izleme komitesince başarısız sayıldığı hususunun sabit oluduğu, aralıklı olarak üç kez başarısız bulunduğu gerekçesiyle doktora kaydının silinmesine ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılarak, davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, ara rapor sunmadığı iddiasının kötü niyetli olduğu, sorumluluğun sadece kendisine yüklenemeyeceği, başarılı olduğu TİK raporlarının dikkate alınmadan işlem tesis edildiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle,
+1. Temyiz isteminin reddine,
+2. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, posta gideri avansından artan tutarın Mahkeme tarafından iadesine,
+4. 2577 sayılı Kanunun 50. maddesi uyarınca onama kararının taraflara tebliğini ve bir örneğinin de belirtilen Bölge İdare Mahkemesine gönderilmesini teminen dosyanın İdare Mahkemesine gönderilmesine,
+5. Kesin olarak, 28/02/2024 tarihinde oybirliği ile karar verildi.
