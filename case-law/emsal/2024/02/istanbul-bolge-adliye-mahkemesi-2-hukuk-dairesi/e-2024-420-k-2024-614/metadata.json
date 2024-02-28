@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "esas_no": "2024/420",
+  "karar_no": "2024/614",
+  "decision_date": "2024-02-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1003336600",
+  "source_id": "1003336600",
+  "source_sha256": "69c01d47f2c2a5b3ff577317666c3536e267bef3b3adfca6094d78195e931614",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1003336600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
