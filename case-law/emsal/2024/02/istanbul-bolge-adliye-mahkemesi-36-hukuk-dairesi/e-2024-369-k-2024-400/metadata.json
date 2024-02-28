@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi",
+  "esas_no": "2024/369",
+  "karar_no": "2024/400",
+  "decision_date": "2024-02-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1012578700",
+  "source_id": "1012578700",
+  "source_sha256": "7a8b8f1a738b7b0e6f56f9dcc8645aa5caf5937eb82c6656b3ce245164cfcf48",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1012578700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
