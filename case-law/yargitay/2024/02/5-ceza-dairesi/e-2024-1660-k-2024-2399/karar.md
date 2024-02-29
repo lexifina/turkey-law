@@ -1,0 +1,25 @@
+5. Ceza Dairesi 2024/1660 E. , 2024/2399 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2017/471 Esas, 2019/191 Karar
+SUÇ : Muhafızın görevini kötüye kullanması
+İNCELEME KONUSU KARAR : Yargılamanın durmasına ilişkin
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+
+Çerkezköy 1. Asliye Ceza Mahkemesinin, 27.02.2019 tarihli ve 2017/471 Esas, 2019/191 ... Kararıyla sanıklar hakkında muhafızın görevini kötüye kullanması suçundan yapılan yargılama sonucunda 5271 ... Ceza Muhakemesi Kanunu'nun (5271 ... Kanun) 223 üncü maddesinin sekizinci fıkrası uyarınca yargılamanın durmasına dair kararın itiraz edilmeksizin kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 ... Kanun'un 309 uncu maddesinin birinci fıkrası uyarınca, 02.01.2024 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 29.01.2024 tarihli ve KYB-2024/4875 ... yazısı ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 29.01.2024 tarihli ve KYB-2024/4875 ... kanun yararına bozma isteminin;
+"Dosya kapsamına göre, her ne kadar Çerkezköy 1. Asliye Ceza Mahkemesince 4483 ... Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uyarınca sanıklar hakkında soruşturma yapılmasının izne tabi olduğu ve soruşturma izni alınmadan iddianame düzenlendiği gerekçesiyle 5271 ... Ceza Muhakemesi Kanunu'nun 223/8. maddesi uyarınca soruşturma izni şartının gerçekleşmesini beklemek üzere yargılamanın durmasına karar verilmiş ise de,
+5271 ... Ceza Muhakemesi Kanunu'nun 161/5. maddesinde yer alan, "Kanun tarafından kendilerine verilen veya kanun dairesinde kendilerinden istenen adliye ile ilgili görev veya işlerde kötüye kullanma veya ihmalleri görülen kamu görevlileri ile Cumhuriyet savcılarının sözlü veya yazılı istem ve emirlerini yapmakta kötüye kullanma veya ihmalleri görülen kolluk âmir ve memurları hakkında Cumhuriyet savcılarınca doğrudan doğruya soruşturma yapılır..." şeklindeki düzenleme karşısında, somut olayda polis memuru olarak görev yapan şüphelilere Çerkezköy 2. Asliye Ceza Mahkemesinin 19.07.2013 tarihli yakalama emri gereğince yakalanarak adliyeye sevk edilen ... isimli kişinin adliyeye naklinin sağlanması ve ifade işlemleri tamamlanıncaya kadar adliyeden kaçmasını önlemek amacıyla ona nezaret etme konusunda görev verildiği halde adliyede iken anılan kişinin kaçması üzerine polis memurları hakkında soruşturma başlatıldığı nazara alındığında, bir kişinin adliyeye nakli ve ifadesinin alınmasını teminen nezaret etme görevinin "adliye ile ilgili görev" kapsamında değerlendirilmesi gerektiği gözetilmeden, yazılı şekilde durma kararı verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1.Çerkezköy Cumhuriyet Başsavcılığının, 05.10.2017 tarihli ve 2014/5974 Soruşturma, 2017/1292 Esas, 2017/971 numaralı İddianamesi ile sanıklar hakkında muhafızın görevini kötüye kullanması suçundan 5237 ... Türk Ceza Kanunu'nun (5237 ... Kanun) 295 inci maddesinin birinci fıkrası delaletiyle 257 nci maddesinin ikinci fıkrası uyarınca cezalandırılmaları, aynı Kanun’un 53 üncü maddesi gereğince hak yoksunluklarına karar verilmesi talebiyle kamu davası açılmıştır.
+2.Çerkezköy 1. Asliye Ceza Mahkemesinin, 27.02.2019 tarihli ve 2017/471 Esas, 2019/191 ... Kararı ile polis memuru olan sanıkların görevleri sırasında veya görevleri sebebiyle işledikleri suçların 4483 ... Kanun gereğince izne tabi olduğu halde haklarında yetkili merciince verilmiş soruşturma izni bulunmadığı gerekçesiyle 5271 ... Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca yargılamanın durmasına karar verilmiştir.
+3.5271 ... Kanun'un 161 inci maddesinin beşinci fıkrası "Kanun tarafından kendilerine verilen veya kanun dairesinde kendilerinden istenen adliye ile ilgili görev veya işlerde kötüye kullanma veya ihmalleri görülen kamu görevlileri ile Cumhuriyet savcılarının sözlü veya yazılı istem ve emirlerini yapmakta kötüye kullanma veya ihmalleri görülen kolluk âmir ve memurları hakkında Cumhuriyet savcılarınca doğrudan doğruya soruşturma yapılır..." şeklinde düzenlenmiş olup, suç tarihinde polis memuru olan sanıkların 4483 ... Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 2 nci maddesinin son fıkrası ile 5271 ... Kanun'un 161 inci maddesinin beşinci fıkrası uyarınca soruşturma veya kovuşturmasının izne tabi olmadığı anlaşılmakla mahkemece yargılamaya devamla hüküm kurulması gerekirken yargılamanın durmasına karar verildiğinden kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1.Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2.Çerkezköy 1. Asliye Ceza Mahkemesinin, 27.02.2019 tarihli ve 2017/471 Esas, 2019/191 ... Kararının 5271 ... Kanun'un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 ... Kanun'un 309 uncu maddesinin dördüncü fıkrası uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+29.02.2024 tarihinde karar verildi.
