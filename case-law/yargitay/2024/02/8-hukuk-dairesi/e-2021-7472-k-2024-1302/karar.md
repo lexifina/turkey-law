@@ -1,0 +1,27 @@
+8. Hukuk Dairesi 2021/7472 E. , 2024/1302 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+SAYISI : 2020/1091 E., 2020/1126 K.
+KARAR : İstinaf başvurusunun esastan reddine
+İLK DERECE MAHKEMESİ : Kocaeli Kadastro Mahkemesi
+SAYISI : 2017/6 E., 2020/59 K.
+
+Taraflar arasındaki kadastro tespitine itiraz davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davacının kullanım kadastrosuna itiraza ilişkin talebinin reddine, 2/B işlemine itiraza ilişkin talebi yönünden mahkemenin görevsizliğine karar verilmiştir.
+
+Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine, kamu düzenine ilişkin olarak ilk Derece Mahkemesi kararının kaldırılmasına, davanın reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Kocaeli ili Dilova ilçesi ... Mahallesi 17 ada 123 parsel sayılı taşınmaz, yörede 2016 yılında yapılan kullanım kadastrosu sırasında 187,56 m2yüzölçümü ile Hazine adına bahçe vasfı ile tescil edilmiş, beyanlar hanesine, 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 2B maddesine göre Hazine adına orman sınırları dışına çıkarıldığına, 2004 yılından beri ...’in kullanımında bulunduğuna ve krokide 123/A ile gösterilen 15,90 m2'lik kısmının Karayolları Kamulaştırma alanında kaldığına dair şerh konulmuştur.
+
+Davacı ... İdaresi vekili, dava konusu 17 ada 123 parsel sayılı taşınmazın ... kamulaştırma sahasında kalmasına rağmen 2/B çalışmasına konu edildiğini, bu işlemin hatalı olduğunu, taşınmazla ilgili daha sonra kullanım kadastrosu işlemi yapıldığını açıklayarak taşınmaz hakkında yapılan kadastro tespitinin iptali ile askı tutanağında yer alan ve taşınmazın orman niteliği ile bağdaşmayan şerhlerin kaldırılarak taşınmazın Devlet ormanı vasfı ile Hazine adına tesciline karar verilmesini talep ve dava etmiştir.
+
+Yargılama sonunda Mahkemece; dava konusu taşınmazın eylemli orman niteliğinde bulunmadığı gerekçesi ile davacının kullanım kadastrosuna itiraza ilişkin talebinin reddine, davacının 2/B uygulamasının iptaline ilişkin talebi hakkında mahkemenin görevsizliğine karar verilmiş, karara karşı davacı vekili tarafından istinaf yoluna başvurulmuş, Sakarya Bölge Adliye Mahkemesi 6. Hukuk Dairesince; taşınmazın eylemli orman niteliğinde olmaması nedeniyle kullanım kadastrosuna ilişkin talebin reddine karar verilmesinin doğru olduğu, ancak davanın reddi ile yetinilmesi gerekirken, davacı tarafın 2/B işlemine itirazı varmış gibi değerlendirme yapılarak bu talep hakkında mahkemenin görevsizliğine karar verilmesinin doğru olmadığı gerekçesiyle İlk Derece Mahkemesinin kararın kaldırılmasına, davanın reddine karar verilmiş olup, bu kez hüküm davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+
+Çekişmeli taşınmazın bulunduğu yerde 1948 yılında 3116 sayılı Orman Kanunu'na (3116 sayılı Kanun) göre yapılan tahdit işlemi, 1986 yılında yapılan aplikasyon ve 3302 sayılı 31.08.1956 Tarihli ve 6831 Sayılı Orman Kanununda Değişiklik Yapılmasına Dair Kanun'la (3302 sayılı Kanun) değişik 2/B uygulaması, 2016 3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) 5831 sayılı Tapu Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'la (5831 sayılı Kanun) eklenen Ek-4 üncü madde uyarınca yapılan kullanım kadastrosu bulunmaktadır.
+
+Her ne kadar Sakarya Bölge Adliye Mahkemesi tarafından; “Taşınmazın eylemli orman niteliğinde olmaması nedeniyle kullanım kadastrosuna ilişkin talebin reddine karar verilmesinin doğru olduğu, ancak davanın reddi ile yetinilmesi gerekirken, davacı tarafın 2/B işlemine itirazı varmış gibi değerlendirme yapılarak bu talep hakkında mahkemenin görevsizliğine karar verilmesinin doğru olmadığı” gerekçesiyle İlk Derece Mahkemesinin kararın kaldırılmasına ve davanın reddine karar verilmiş ise de, dava, kullanım kadastrosuna ve 2/B işlemine itiraz istemlerine ilişkindir. Bu durumda, Bölge Adliye Mahkemesinin, davacının 2/B işlemlerine itirazı bulunmadığı yönündeki değerlendirmesi doğru değil ise de, yörede yapılan 2/B işlemleri 1987 yılında ilan edilmiş olup, dava tarihi itibariyle, 2/B işlemlerine itiraza ilişkin 10 yıllık hak düşürücü süre geçmiştir. Hal böyle olunca, her iki talep yönünden davanın reddine karar verilmiş olması netice itibariyle doğrudur.
+
+SONUÇ: Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, dava konusu taşınmazın eylemli orman durumunda olmamasına ve 2/B işlemine itiraz yönünden 10 yıllık hak düşürücü sürenin geçmiş olmasına göre, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri de bulunmadığına göre, davacı vekilinin temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve Kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA, 7139 sayılı Kanun'un 33 üncü maddesi uyarınca Orman İdaresinden harç alınmasına yer olmadığına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 29.02.2024 tarihinde oybirliği ile karar verildi.
