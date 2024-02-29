@@ -1,0 +1,27 @@
+11. Ceza Dairesi 2023/1883 E. , 2024/2515 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2022/541 E., 2022/791 K.
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜMLER: Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ: Düzeltilerek onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Bozma sonrasında Trabzon 3. Asliye Ceza Mahkemesinin 29.12.2022 tarihli ve 2022/541 Esas, 2022/791 Karar sayılı kararı ile 2010, 2011 ve 2012 takvim yılların ilişkin eylemleri nedeniyle bir kez 3 yıl 9 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına, defter kayıt ve gizleme suçundan 15 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık herhangi bir temyiz sebebi bildirmemiş, katılan vekilinin temyiz istemi, vekalet ücreti verilmesi gerektiğine, resen belirlenecek diğer sebeplerle bozulmasına ilişkindir.
+
+III.GEREKÇE
+1. 213 sayılı Kanuna göre dava şartı olan ve Maliye Bakanlığı Vergi Denetim Kurulu Trabzon Küçük ve Ortak Ölçekli Mükellefler Grup Başkanlığının 31.05.2013 tarihli yazısı ekinde bulunduğu belirtilen 22.05.2013 tarih ve 14022484/RDK/30 sayılı rapor değerlendirme komisyon mütalaasının dosya arasında bulunmadığı anlaşılmakla, söz konusu bu belgenin temin edilmesinden sonra diğer delillerle birlikte sanığın hukuki durumun belirlenmesi gerekirken eksik inceleme ile hüküm kurulması,
+2. Defter, kayıt ve belgeleri gizleme suçunun oluşabilmesi için,"..varlığı noter tasdik kayıtları veya sair suretlerle sabit olan" defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin gerektiği, dosya kapsamında defter, kayıt ve belgelerin isteme yazısı ve tebliğe ilişkin tebligat parçasının dosya arasında bulunmadığının anlaşılması karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; defter ve belge isteme yazısı ve tebligat parçası asıllarının ya da onaylı suretlerinin ilgili vergi dairesinden getirtilerek dosya arasına konulması sonra sonucuna göre işlem yapılması gerektiği gözetilmeden eksik inceleme ile hüküm kurulması,
+3. 15.04.2022 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7394 sayılı Kanun’un 4 üncü maddesi ile 213 sayılı Kanun'un 359 uncu maddesinin son fıkrasından önce gelmek üzere; “Bu maddede yazılı fiillerle verginin ziyaa uğratıldığının tespit edilmesine bağlı olarak tarh edilen verginin, gecikme faizi ve gecikme zammının tamamı ile kesilen cezaların yarısı ve buna isabet eden gecikme zammının; soruşturma evresinde ödenmesi halinde verilecek ceza yarı oranında, kovuşturma evresinde hüküm verilinceye kadar ödenmesi halinde ise verilecek ceza üçte bir oranında indirilir. Tarh edilen vergi ve vergi aslına bağlı olarak kesilen cezanın bulunmadığı durumlarda verilecek ceza yarı oranında indirilir.” fıkralarının eklendiği ve 7394 sayılı Kanun’un 6 ncı maddesi ile 213 sayılı Kanun'a eklenen geçici 34 üncü maddesinde; "Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, 359 uncu maddede yazılı fiillerle verginin ziyaa uğratıldığının tespit edilmesine bağlı olarak tarh edilen verginin, gecikme faizi ve gecikme zammının tamamı ile kesilen cezaların yarısı ve buna isabet eden gecikme zammını, bu maddeyi ihdas eden Kanunun yürürlüğe girdiği tarihten itibaren bir yıl içinde Hazineye ödedikleri takdirde 359 uncu maddede bu maddeyi ihdas eden Kanunla soruşturma evresi için yapılan etkin pişmanlık düzenlemesinden faydalanabilir.” hükmünün getirildiği anlaşılmakla; defter, kayıt ve belgelerin ibraz edilmemesi hâlinde bir vergi ziyaı oluşmadığı gibi tarh edilen vergi ve vergi aslına bağlı olarak kesilen bir cezanın da bulunmadığı, yine özel usulsüzlük cezasının aynı Kanun'un 359 uncu ve 371 inci maddelerinde belirtilen tarh edilen vergi ve vergi aslına bağlı olarak kesilen bir ceza olmadığı nazara alındığında; 213 sayılı Kanun'un 359 uncu maddesine 7394 sayılı Kanun'un 4 üncü maddesi ile eklenen "Tarh edilen vergi ve vergi aslına bağlı olarak kesilen cezanın bulunmadığı durumlarda verilecek ceza yarı oranından indirilir." şeklindeki hüküm uyarınca sanık hakkında, alt sınırdan tayin edilen temel ceza üzerinden 1/2 oranında indirim yapılması gerektiğinin gözetilmemesi hukuka aykırı bulunmuştur.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Trabzon 3. Asliye Ceza Mahkemesinin 29.12.2022 tarihli ve 2022/541 Esas, 2022/791 Karar sayılı kararına yönelik sanık ile katılan vekilinin temyiz istekleri yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+29.02.2024 tarihinde karar verildi.
