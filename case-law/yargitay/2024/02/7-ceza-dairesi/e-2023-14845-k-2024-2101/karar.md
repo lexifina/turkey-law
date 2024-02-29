@@ -1,0 +1,31 @@
+7. Ceza Dairesi 2023/14845 E. , 2024/2101 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/1335 E., 2022/26 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+İNCELEME KONUSU
+KARAR : Uyarlama sonucu mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+5607 sayılı Kaçakçılıkla Mücadele Kanunu'na (5607 sayılı Kanun) muhalefet suçundan sanık ... Varlıkhanli'nin, anılan Kanun'un 3 üncü maddesinin birinci fıkrası, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 50 nci, 62 nci maddesinin birinci fıkrası ve 52 nci maddesinin ikinci fıkrası gereğince hapisten çevrili 6.000,00 TL adlî para cezası ve doğrudan 1.000,00 TL adlî para cezası ile cezalandırılmasına ilişkin Bakırköy 1. Asliye Ceza Mahkemesinin 22.04.2013 tarihli ve 2010/397 Esas, 2013/593 Karar sayılı kararının temyiz edilmeksizin kesinleşmesini müteakip, 15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (7242 sayılı Kanun) ile değişik 5607 sayılı Kanun uyarınca uyarlama yapılması talebi üzerine aynı Mahkemenin 21.04.2020 tarihli ve 2010/397 Esas, 2013/593 Karar sayılı ek kararı ile infazın durdurulmasına karar verildiği, uyarlama yargılaması sonucunda Bakırköy 1. Asliye Ceza Mahkemesinin 11.01.2022 tarihli ve 2020/1335 Esas, 2022/26 Karar sayılı kararı ile sanığın 5607 sayılı Kanun'un 3 ncü maddesinin onsekizinci fıkrası delaletiyle aynı Kanun'un 3 ncü maddesinin birinci fıkrası, yirmiikinci fıkrası, 5237 sayılı Kanun'un 62
+ve 52 nci maddeleri gereğince 3 ay 10 gün hapis ve 320,00 TL adlî para cezası ile cezalandırılmasına ve aynı Kanun'un 51 nci maddesi gereğince hapis cezasının ertelenmesine ve 1 yıl denetim süresi belirlenmesine ilişkin kararın itiraz edilmeksizin kesinleştiği anlaşılmıştır.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 12.05.2023 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 21.06.2023 tarihli ve KYB-2023/57978 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 21.06.2023 tarihli ve KYB-2023/57978 sayılı kanun yararına bozma isteminin;
+
+“Dosya kapsamına göre, sanık hakkında Bakırköy 1. Asliye Ceza Mahkemesince 22/04/2013 tarihinde hükmedilen 6.000,00 Türk lirası ve 1.000,00 Türk lirası adlî para cezasına ilişkin hükmün temyiz edilmeden 07/11/2014 tarihinde kesinleşmesini müteakip, 15/04/2020 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 7242 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunla 5607 sayılı Kaçakçılıkla Mücadele Kanun'unda yapılan değişiklik sebebiyle yapılan uyarlama yargılaması sonucunda aynı mahkemenin 31/12/2021 tarihli kararıyla 3 ay 10 gün erteli hapis ve 320,00 Türk lirası adli para cezasına mahkumiyetine karar verilmiş ise de,
+
+Uyarlama yargılamasında, hükümlünün aleyhe bozma yasağından yararlanma ve kazanılmış hakkı bulunmamakta ise de, uyarlama yargılamasında, kesinleşen ve uyarlamaya konu edilen hükümdeki ceza miktarından daha fazla bir ceza verilmesinin söz konusu olamayacağı, bu kapsamda somut olarak karşılaştırma yapıldıktan sonra kesinleşen hükümdeki ceza miktarından daha fazla bir ceza verilmesi düşünüldüğünde uyarlama isteminin reddine karar verilmesi gerektiği nazara alındığında, 22/04/2013 tarihinde verilen ilk hükümdeki 6.000,00 Türk lirası adlî para cezasının, uyarlama yargılaması sonucu verilen ikinci hükümdeki 11/01/2022 tarihli 3 ay 10 gün erteli hapis cezasından sonuçları itibariyle sanığın daha lehine olduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1.5237 sayılı Kanun'un 7 nci maddesinin ikinci fıkrasında "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur." ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9 ncü maddesinin üçüncü fıkrasında "Lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir." şeklinde yer alan düzenlemeler karşısında,
+
+10.12.2022 tarihli Resmî Gazete'de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Kanun'un 8 inci maddesi ile 5607 sayılı Kanun'un 3 üncü maddesinin yirmiikinci fıkrasının, yirmiüçüncü fıkra olarak değiştirildiği gözetilerek; 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61 inci maddesi ile 5607 sayılı Kanun'un 3 üncü maddesinin yirmiikinci fıkrasına eklenen
+"Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin, 6545 sayılı Kanun'un 89 uncu maddesi ile değişik 5607 sayılı Kanun'da hüküm altına alınması nedeniyle, suç tarihinde yürürlükte olan 5607 sayılı Kanun'un 3 ncü maddesinin birinci fıkrası ile 6455 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3 üncü maddesinin onsekizinci fıkrası ve sonradan yürürlüğe giren 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3 üncü maddesinin onsekizinci fıkrası delaletiyle 3 üncü maddesinin birinci fıkrası, onuncu fıkrası ve yirmiüçüncü fıkrası ayrı ayrı uygulanarak lehe Kanun'un tespiti yerine, 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3 üncü maddesinin birinci fıkrasına göre belirlenen temel ceza ile birlikte doğrudan 7242 sayılı Kanun ile değiştirilen 3 üncü maddesinin yirmiikinci fıkrasının uygulanması suretiyle hüküm kurulması, hukuka aykırı bulunmuştur.
+2.Belirlenen bu husus yönünden de kanun yararına bozma isteminde bulunulup bulunulmayacağına ilişkin Adalet Bakanlığından görüş istenilmesine karar vermek gerekmiştir.
+III. KARAR
+Gerekçe bölümünde tespit edilen hususlar yönünden kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dava dosyasının, Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle, 29.02.2024 tarihinde karar verildi.
