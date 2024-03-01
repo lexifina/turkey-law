@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2023/2763
+KARAR NO: 2024/748
+KARAR TARİHİ: 01/03/2024
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 08/09/2023
+NUMARASI: 2023/707 2023/700
+Taraflar arasındaki davada Bakırköy 5.Asliye Ticaret Mahkemesi ve Bakırköy 3. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R. Dava, satış vaadi sözleşmesi uyarınca tapu iptal ve tescil, mümkün olmaması durumunda tazminat talebine ilişkindir.Bakırköy 3. Tüketici Mahkemesince, uyuşmazlığın ticari nitelikte olduğu gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 5. Ticaret Mahkemesince, uyuşmazlığın tüketici işleminde kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir. 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde, Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır. Kanunun “Tanımlar” başlıklı 3/1-(l) maddesinde de, tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.” biçiminde tanımlanmıştır. 6502 sayılı TKHK'nın 73. maddesi uyarınca, tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda, tüketici mahkemesi görevli kılınmıştır. Bunun yanında, Kanunun 83. maddesinde de, taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir. Diğer taraftan 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. Somut olayda davacı satış vaadi sözleşmesi uyarınca tapu iptal ve tescil, mümkün olmaması durumunda tazminat talebinde bulunmuş olup davacının davaya konu bağımsız bölümü davalı alt yüklenici ...İnşYap.Kuy.Oto.A.Ş.den aldığı ve tüketici konumunda olduğu, davalı şirketin, diğer davalılar ile arasındaki ilişkinin ticari olması davayı ticari hale getirmeyeceği, davacı tarafından temlik ilişkisine dayanılmadığı anlaşılmakla davanın Tüketici mahkemesinde görülmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Bakırköy 3.Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 01/03/2024 gününde oy birliğiyle karar verildi.
