@@ -1,0 +1,17 @@
+T.C. İstanbul Anadolu 2. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2024/131 Esas
+KARAR NO: 2024/147
+DAVA: İflas (İflasın Kapanması (İİK 254))
+DAVA TARİHİ: 01/10/2014
+KARAR TARİHİ: 04/03/2024
+
+İflasın kapatılması istemi ile ilgili olarak dosya -------- İflas Müdürlüğünün 14.02.2024 havale tarihli -------- iflas sayılı dosyası Mahkememize gönderilmekle;
+
+GEREĞİ DÜŞÜNÜLDÜ:-------- İflas Müdürlüğü 14.02.2024 havale tarihli dilekçesinde özetle; davalı şirketin Mahkememizin -------- esas sayılı dosyası ile 21.10.2015 günü saat 15.30'dan itibaren iflasına karar verildiğini iflası kesinleşen masada hiç bir mal bulunmadığından iflas dairesi taraf 28.01.2016 tarihinde tasfiyenin tatiline karar verildiğini, vaki kararın 50 bin üstü tirajlı gazetelerde ilan edildiğini, söz konusu tatil kararının ticaret sicil müdürlüğüne bildirildiğini, alacaklılardan hiç birisinin masrafların bundan sonraki bölümünün ödenmesi taahhüdü ile tatil edilen iflasın kaldığı yerden devamını talep etmediğini belirterek iflasın kapatılmasını talep edilmekle, iflasın kapatılması koşullarının oluşup oluşmadığı hususunda bilirkişiden rapor alınmıştır. Düzenlenen bilirkişi raporu gerekçeli ve denetime elverişli bulunmakla hükme esas alınmıştır.Bu itibarla toplanan deliller, mahkememizce benimsenen bilirkişi raporu, iflas dosyası hep birlikte değerlendirildiğinde;Müflisin iflas keyfiyetinin İİK 166 maddesi gereğince 21.10.2015 tarihli --------- Gazetesinde ve -------- ayrı ayrı ilan edildiği, müflisin mal varlığı bulunabilecek muhtemel kurum ve kuruluşlara tezkere yazılarak mal varlıkları bulunduğu takdirde kayıtlarına iflas şerhinin konularak bildirilmesinin talep edildiği, ------- iflas sayılı dosyası ile iflas tasfiyesine başlandığı, müflisin iflasının açılması için gerekli avansının celbi için iflasa karar veren Ticaret Mahkemesine müzekkere yazılmasına, defter ve iflasın açılma harcının yatırılmasına, iflasın keyfiyetinin yurt düzeyinde basısı olan ve tirajı 50.000'in üzerindeki gazetelerden birinde ve --------- ayrı ayrı ilan edilmesine, bunun için ilanın bir örneğinin -------- Müdürlüğüne ve --------- gönderilmesine, masrafların mevcut avanstan karşılanmasına, müflis adına kayıtlı araç ve taşınmazların uyap sisteminden sorgulanarak kayıtlarına iflas şerhi konulmasına için ilgili müdürlükleri müzekkere yazılmasına, müflisin hak ve alacaklarının kaydına iflas şerhi konularak sonucunun dosyaya bildirilmesine karar verildiği belirlenmiştir. Tüm dosya kapsamı itibariyle; İflası kesinleşen müflis şirketin masada hiç bir mal varlığının bulunmadığından iflas dairesi tarafından 28.01.2016 tarihide tasfiyesinin tatiline karar verildiği, kararın 50 bin tirajı gazetelerde ilan edildiği, söz konusu tatil kararının ticaret sicil müdürlüğüne bildirildiği, alacaklılardan hiç birisi masrafların bundan sonraki bölümünün ödenmesi taahhüdü ile tatil edilen iflasın kaldığı yerden devamını talep etmediği, tatil kararından sonra yeni bir masa malı da bulunmadığı belirlenmekle; --------ŞTİ hakkında İFLASIN KAPATILMASINA karar verilmesinin uygun olacağı kanaatine varılmış ve aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1- DAVANIN KABÜLUNE,
+İ.İ.K nun 254. madde hükmü gereğince -------- iflas sayılı dosyasında işlem gören, ---------ŞTİ 'nin İFLASIN KAPATILMASINA,
+2- Kaldırma kararının ---------İcra Müdürlüğünce ilanına,
+3- Dosyanın ve karar örneğinin İflas Müdürlüğüne tevdiine,
+Dosya üzerinde yapılan inceleme sonucunda oy birliğiyle karar verildi. 04/03/2024
