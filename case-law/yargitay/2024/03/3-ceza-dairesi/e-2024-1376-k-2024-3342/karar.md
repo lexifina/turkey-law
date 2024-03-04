@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2024/1376 E. , 2024/3342 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2023/2024 E., 2023/262 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : Sanıklar ayrı ayrı TCK'nın 314/2 ve 3713 sayılı Kanunun 3, 5/1 maddeleri ile TCK'nın 62/1-2, 53/1-2-3, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet kararları
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükümler temyiz edilmekle temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık ... müdafiilerinin duruşmalı inceleme istemlerinin CMK'nın 299. maddesi uyarınca REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe
+
+içeriğine göre yapılan incelemede;
+BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107 nci maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası A.Ş.'de örgüt liderinin talimatı üzerine işlem yapıldığı yönünde delil bulunmayan hesaba ait mutad hesap hareketlerinin örgütsel faaliyet yada delil olarak değerlendirilemeyeceğinin gözetilmemesi, diğer delillerin suçun sübutu, vasfının tayini ve cezanın bireyselleştirilmesi için yeterli olduğu değerlendirildiğinden sonuca etkili bulunmamıştır.
+I-Sanıklar ..., ..., ... ve ... ile ilgili olarak;
+Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla sanıklar müdafiilerinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1 inci maddesi gereğince temyiz davalarının esastan reddiyle hükümlerin ONANMASINA,
+II-Sanıklar ..., ..., ... ve ... ile ilgili olarak;
+Bozmaya uyularak yapılan yargılama sürecindeki usuli işlemlerin Kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği, Kanunda öngörülen suç tipine uyduğu anlaşılmakla sanıklar ..., ... ve ... ile sanıklar müdafiilerinin yerinde görülmeyen sair temyiz itirazlarının REDDİNE. Ancak;
+Anayasanın 138/1 inci maddesi hükmü, TCK'nın 61 inci maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1 inci maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi ve kasta dayalı kusurun ağırlığı bağlamında, sanıkların örgütteki konumları, kaldıkları süre, faaliyetlerinin önem ve yoğunluğu ile faaliyet alanları, örgütün yapılanma ve ideolojisi itibariyle özellikle göz önünde bulundurularak dosya kapsamına ve hakkaniyete uygun adil bir cezaya hükmedilmesi gerekirken, sanıklar ... ve ... ( ... isimli kişiye ait olduğu tespit edilen ... ID nolu Bylockun sanık ... tarafından kullanıldığına ilişkin kabule de yer verilmek suretiyle) yönünden de bozma ilamını sonuçsuz bırakacak şekilde tüm sanıklar hakkında teşdidin derecesinde yanılgıya düşülerek yerinde olmayan gerekçe ile fazla ceza tayini,
+Kanuna aykırı, sanıklar ..., ... ve ... ile sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin CMK'nın 302/2 nci maddesi uyarınca BOZULMASINA, sanık ...'in tutuklulukta geçirdiği süre, bozma nedeni, atılı suçun niteliği ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8 inci maddesiyle değişik 5271 sayılı
+Kanunun 304/2-a maddesi uyarınca dosyanın Ankara 24. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+04.03.2024 tarihinde oybirliğiyle karar verildi.
