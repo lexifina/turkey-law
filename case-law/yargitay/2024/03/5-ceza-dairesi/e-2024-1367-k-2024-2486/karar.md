@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2024/1367 E. , 2024/2486 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bingöl 1. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, Bingöl 1. Ağır Ceza Mahkemesinin 2015/181 Esas ... dosyası ile ... 1. Ağır Ceza Mahkemesinin 2023/125 Esas ... dosyası arasındaki birleştirilme uyuşmazlığının çözümü için dava dosyası Dairemize gönderilmiş ise de; ... 1. Ağır Ceza Mahkemesi tarafından birleştirmeye muvafakat verilmediği ancak Bingöl 1. Ağır Ceza Mahkemesi dosyasında usulüne uygun şekilde verilmiş bir birleştirme kararı bulunmadığı, bu itibarla ortada çözümü gereken olumsuz birleştirme uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,
+04.03.2024 tarihinde karar verildi.
