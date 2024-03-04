@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2023/3492 E. , 2024/3477 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/3243 E., 2020/1689 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma, temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında konut dokunulmazlığının ihlâli suçundan verilen karara yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-b. maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, katılan vekilinin temyiz isteminin aynı Kanun'un 298. maddesi uyarınca isteme uygun olarak REDDİNE,
+2- Sanık hakkında hırsızlık suçundan verilen karara yönelik temyiz isteminin incelenmesinde;
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin suçun gece vakti işlenmesi nedeniyle sanığın cezasından artırım yapılması gerektiğine, suça konu iş yerine alkollüyken gidip yalnızca kapıyı kırdığına, iş yerinden herhangi bir şey almadığına, verilen cezanın fazla olduğuna ve hakkında lehe hükümlerin uygulanması gerektiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik -ancak aynı Kanun'un 289. maddesinin birinci fıkrası ve birinci fıkrasının (h) bendindeki düzenlemeler ile hukuka kesin aykırılık hallerinin var sayıldığı durumlarda temyiz dilekçesi veya beyanında bu husus gösterilmiş olmasa dahi Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14.05.2020 tarihli ve 2019/20-358 Esas, 2020/197 Karar sayılı içtihadında da belirtildiği gibi hiçbir temyiz nedeni içermediği tespit edilen bir temyiz başvurusu bakımından 5271 sayılı Kanun'un 289. maddesinde yer alan hukuka kesin aykırılık hallerinin kendiliğinden gözetilemeyeceği, ancak bir temyiz nedeninin varlığı hâlinde mutlak hukuka aykırılık hâlleri kapsamında temyiz incelemesi yapılabileceğinden hukuka kesin aykırılık sebebiyle hükmün bozulacağı hususu da nazara alınarak- yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun'un 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun'un 150/3. maddesi uyarınca sanık için zorunlu olarak görevlendirilen müdafi, hükmün esasını oluşturan kısa kararın açıklandığı son oturumda hazır bulundurulmaksızın yargılamaya devam edilerek hükmün açıklanması suretiyle aynı Kanun’un 188/1. ve 289/1-e maddelerine aykırı davranılarak sanığın savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 5271 sayılı Kanun'un 304/2-b maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın İzmir 5. Asliye Ceza Mahkemesine, kararın bir örneğinin de İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 04.03.2024 tarihinde oy birliğiyle karar verildi.
