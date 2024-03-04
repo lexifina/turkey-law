@@ -1,0 +1,25 @@
+6. Ceza Dairesi 2022/6363 E. , 2024/2959 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/2805 E., 2022/10 K.
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi kararı
+TEMYİZ EDENLER : Sanıklar müdafileri
+TEBLİĞNAME GÖRÜŞÜ : Esastan ret ile hükmün onanması
+
+5271 sayılı Kanun'un 288 inci maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun’un 294 üncü maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun’un 301 inci maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek temyiz dilekçelerinde ileri sürülen sebeplere yönelik yapılan incelemede:
+
+I-Sanık ... Hakkında Nitelikli Yağmaya Teşebbüs Suçundan Kurulan Hüküm Yönünden
+Yapılan yargılamaya, dosya içeriğine göre, sanık ... hakkında nitelikli yağmaya teşebbüs suçundan kurulan hükümde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası uyarınca, sanık müdafiinin yerinde görülmeyen TEMYİZ İSTEMİNİN ESASTAN REDDİ ile Tebliğname'ye uygun olarak HÜKMÜN ONANMASINA,
+
+II-Sanık ... Hakkında Nitelikli Yağmaya Teşebbüs Suçundan Kurulan Hüküm Yönünden
+Diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+
+Sanık ...'ın, 29.05.2020 tarihinde saat 20.00 ile 22.00 arası katılan ...'a ait inşaat alanına gelerek burada bekçi olarak çalışan mağdur ...'a tornavida tevcih edip "...benim işime karışmayacaksın yoksa seni öldürürüm..." diyerek hurdaları almaya yönelik eylem ve söylemde bulunduğu, mağdur ...'ın sanık ...'ı hurdaların bulunduğu odaya götürdüğünde fırsatını bularak kaçtığı ve olayı patronu olan katılan ...'a haberdar ettikten sonra inşaat alanından ayrıldığı, aynı gün saat 22.00 sularında katılan ...'un inşaat alanına geldiği, bu sırada sanıklar ... ve ...'in de gelip katılan ...'a "...burada ne var ne yok bana vereceksin seni öldürürüz..." dedikleri ve sanık ...'ın elindeki bira şişesi ile katılan ...'a vurmaya çalıştığı sırada katılan ...'un tanık Murat'ın marketine kaçtığı ve arkasından gelen sanıkların katılanı darp etmeye devam ettikleri sırada ihbar üzerine olay yerine gelen polis ekiplerince yakalandıkları ve katılan ... beyanına göre her iki olayda alınan bir eşyanın bulunmadığının anlaşıldığı olayda; Düzce 1. Ağır Ceza Mahkemesinin, 17.06.2021 tarihli ve 2020/182 Esas, 2021/200 Karar sayılı kararı ile sanık ...'ın saat 19:00-20.00 sularında tek başına gerçekleştirdiği eyleminden dolayı tamamlanmış yağma suçundan 5237 sayılı Kanun'un 149/1-a maddesi uyarınca mahkûmiyetine; aynı gün saat 22.00 sularında suç arkadaşı ... ile birlikte gerçekleştiği eyleminden dolayı nitelikli yağmaya teşebbüs suçundan 5237 sayılı Kanun'un 149/1-a-c-h, 35 inci maddeleri uyarınca mahkûmiyetine karar verildiği, sanık ... müdafisinin istinaf başvurusu üzerine Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 03.01.2022 tarihli ve 2021/2805 Esas, 2022/10 Karar sayılı kararı ile sanığın saat 22.00 sularında işlediği nitelikli yağmaya teşebbüs suçundan dolayı verilen mahkûmiyet hükmüne yönelik istinaf başvurusunun esastan reddine karar verildiği, saat 19.00-20.00 sularında işlediği nitelikli yağma suçundan verilen mahkûmiyet hükümüne yönelik istinaf başvurusunun kabulü ile tefrik kararı verildiği ve yapılan yargılama sonucunda Sakarya Bölge Adliye Mahkemesinin 4. Ceza Dairesinin, 02.03.2022 tarihli ve 2022/1 Esas, 2022/614 Karar sayılı kararı ile ilk Derece Mahkemesince tamamlanmış yağma suçundan verilen mahkûmiyet hükmü kaldırılarak, nitelikli yağmaya teşebbüs suçundan 5237 sayılı Kanun'un 149/1-a, 35 uyarınca cezalandırılmasına karar verildiği anlaşılmıştır. Hal böyle olunca sanığın olayın en başından itibaren katılan ...'a ait inşaat alanında bulunan malzemeleri aynı gün içinde ve devam eden saat aralığında zorla almaya yönelik eylemlerinin tek bir yağmaya teşebbüs suçunu oluşturduğu anlaşıldığından incelenen mevcut dosya ile aralarındaki bağlantı nedeniyle temyiz incelemesi aynı gün yapılan ve aynı gerekçe ile bozulmasına karar verilen Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 02.03.2022 tarihli ve 2022/1 Esas, 2022/614 Karar sayılı dava dosyasının birleştirilip sanık ... hakkında tek bir yağmaya teşebbüs suçundan mahkûmiyet hükmü kurulması gerektiğinin gözetilmemesi,
+
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Düzce 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+04.03.2024 tarihinde oy birliğiyle karar verildi.
