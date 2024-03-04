@@ -1,0 +1,34 @@
+3. Ceza Dairesi 2023/16070 E. , 2024/3104 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/26 E., 2022/402 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi
+
+İlk Derece Mahkemesince silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükmüne yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen beraat hükmünün; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun’un) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 09.09.2021 tarihli ve 2021/943 Esas, 2021/1213 sayılı bozma Kararı üzerine;
+1. Karaman Ağır Ceza Mahkemesinin, 09.11.2021 tarihli ve 2021/331 Esas, 2021/555 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun (3713 sayılı Kanun) 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun'un 62 inci maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası, 58 inci maddesinin dokuzuncu fıkrası ve 63 üncü maddesi uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına, cezanın mükerrirlere özgü infaz rejimine göre infazına ve mahsubuna karar verilmiştir.
+2. Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 14.03.2022 tarihli ve 2022/26 Esas, 2022/402 sayılı Kararı ile, sanık müdafinin istinaf talebi üzerine duruşmalı yapılan inceleme sonucunda, İlk Derece Mahkemesince verilen hüküm 5271 sayılı Kanun’un 280 inci maddesinin ikinci fıkrası uyarınca kaldırılarak, sanık hakkında silahlı terör örgütüne üye olma suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 01.06.2023 tarihli ve temyiz isteminin reddi görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+
+II. TEMYİZ SEBEPLERİ
+Bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi özet olarak; tanık beyanları ve dosya kapsamı itibarıyla, örgüt evlerinde kalan, BTM’lik yapan, örgütle iltisaklı şirkette SGK kaydı bulunan ve aynı suçtan işlem yapılan şahıslarla HTS irtibatı olan sanık hakkında silahlı terör örgütüne üye olma suçunun unsurlarını oluşturduğuna ve bu suçtan mahkumiyet kararı verilmesi gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Bölge Adliye Mahkemesince davanın yeniden görülmesine karar verilerek duruşmalı yapılan yargılama sonucunda, İlk Derece Mahkemesince verilen hüküm 5271 sayılı Kanun’un 280 inci maddesinin ikinci fıkrası uyarınca kaldırılarak, silahlı terör örgütüne üye olma suçunun sanık tarafından işlendiğinin sabit olmadığının kabulü ile sanık hakkında 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+IV. GEREKÇE
+Ayrıntıları ve hukuki mahiyeti Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Yargıtay (kapatılan) 16. Ceza Dairesinin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas 2017/3 Karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere;
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır. Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir.
+Bu açıklamalar ışığında;
+Sanığın kollukta müdafi huzurunda alınan savunmaları, 28.03.2018 tarihli fotoğraftan teşhis tutanağı, tanık beyanları, SGK kayıtları ve tüm dosya kapsamı itibarıyla; örgüt evlerinde kalıp örgütsel sohbetlere katılan, örgüt adına ev ablalığı ve bölge talebe mesullüğü (BTM) görevleri yürüten, FETÖ/PDY silahlı terör örgütünün operasyonel faaliyetleri başlayıp gerçek yüzünün ortaya çıkmasından sonraki süreç de dahil olacak şekilde örgütle iltisaklı yurtta çalışan sanığın, örgüt hiyerarşisine dahil olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylemleri itibarıyla örgüt üyesi olduğu anlaşılmakla, soruşturma aşamasında kendisinin ve başka şahısların örgütle iltisakına ilişkin birtakım bilgiler veren, ancak mahkeme huzurunda etkin pişmanlık hükümleri anlatılmaksızın savunmaları alınan sanığa, Bölge Adliye Mahkemesince etkin pişmanlık hükümlerinin kapsamlı şekilde anlatılarak hatırlatılması, sanığın etkin pişmanlık hükümlerinden yararlanmak istemesi halinde ayrıntılı savunmalarının alınması neticesinde, verdiği bilgilerin konum ve faaliyetleri ile uyumlu ve yeterli olup olmadığı, eldeki mevcut bilgiler ile örtüşüp örtüşmediği de mahkemece takdir edilip, bu bağlamda beyanlarının doğruluğunun denetlenmesi suretiyle, sonucuna göre aynı Kanun'un 221 inci maddesinin dördüncü fıkrasının uygulanıp uygulanmayacağının karar yerinde tartışılması gerekirken, delillerin hatalı değerlendirilmesi neticesinde yazılı şekilde örgüt üyeliğinden beraat kararı verilmesi, hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemleri yerinde görüldüğünden, Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 14.03.2022 tarihli ve 2022/26 Esas, 2022/402 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+04.03.2024 tarihinde karar verildi.
