@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/2944 E. , 2024/3719 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI :2019/1558 E. 2019/2893 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM :Düzeltilerek istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, bozma
+
+I) Sanıklar hakkında mala zarar verme ve ...'ya yönelik hırsızlık suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-b. maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan düzeltilerek istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ... müdafii ve sanık ...'ın temyiz istemlerinin 5271 sayılı Kanun'un 298. maddesi uyarınca istem gibi REDDİNE,
+II) Sanıklar hakkında ...'e yönelik hırsızlık suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+1- 5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde, 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanıık ...'a zorunlu müdafii atanması ve savunmasının müdafii huzurunda alınması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-h maddelerine aykırı davranılması suretiyle sanığın savunma hakkının kısıtlanması hukuka aykırı bulunduğundan,
+2- UYAP ortamından alınan nüfus kayıt örneğine göre sanık ...'nın karar tarihinden sonra, 11.01.2021 tarihinde öldüğü anlaşılmakla, TCK’nın 64/1 ve CMK'nın 223/8. maddeleri uyarınca bu durum araştırılarak ölüm nedeniyle hakkında düşme kararı verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Başkaca yönleri incelenmeyen Konya Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 31.12.2019 tarihli ve 2019/1558 Esas, 2019/2893 Karar sayılı kararına yönelik sanık ... müdafii ve sanık ...'ın temyiz istemleri yerinde görüldüğünden hükümlerin, 5271 sayılı Kanun’un 302/2. maddesi gereği tebliğnameye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2-a maddesi uyarınca Çumra Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2024 tarihinde oy birliğiyle karar verildi.
