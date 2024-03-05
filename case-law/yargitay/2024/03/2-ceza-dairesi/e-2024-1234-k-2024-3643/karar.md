@@ -1,0 +1,23 @@
+2. Ceza Dairesi 2024/1234 E. , 2024/3643 K.
+
+"İçtihat Metni"
+T U T U K L U
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/3782 E., 2023/4182 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanık ve müdafii
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I - İş yeri dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde,
+İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 19.09.2023 tarihli ve 2023/3782 Esas, 2023/4182 Karar sayılı kararının sanık ve müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında, İzmir 8. Asliye Ceza Mahkemesinin, 17.07.2023 tarihli ve 2023/531 Esas ve 2023/561 Karar sayılı kararı ile iş yeri dokunulmazlığının ihlâli suçundan, 5237 sayılı Türk Ceza Kanunu'nun 116/4, 53 ve 58. maddeleri uyarınca kurulan 2 yıl hapis cezası ile mahkûmiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a. maddesinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık ve müdafiinin temyiz istemlerinin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II - Hırsızlık suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde,
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin '”Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır” ve aynı Kanun'un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir” şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin sabıkalı oluşu nedeniyle hakkında üst sınırdan ceza tayin edildiğine, işlemediği bir suç nedeniyle ceza aldığına, lehe olan hükümler uygulanmayarak mağduriyetine sebep olunduğuna, sunmuş olduğu deliller görmezden gelinerek ceza verildiğine; sanık müdafiinin temyiz isteminin ise, delillerin hukuka uygun değerlendirilmediğine, kamera görüntülerindeki kişinin müvekkili olmadığına, bu hususta bilirkişi incelemesi yapılmasını talep ettikleri halde bu talebin reddedildiğine, gerekçenin ve verilen kararın hukuka aykırı olduğuna, yasada belirtilmeyen gerekçelerle 5237 sayılı TCK'nın 62. maddesinin uygulanmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık ve müdafiinin diğer temyiz sebepleri reddedilmiştir. Ancak;
+Sanık hakkında 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108/3. maddesinde belirlenen ikinci defa tekerrür hükümlerinin uygulanması durumunda cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilemeyeceği bu hususun 5275 sayılı Kanun'un 108/4.maddesi uyarınca infaz hakiminin görevi kapsamında infaz aşamasında değerlendirilebileceği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5271 sayılı CMK'nın 302. maddesi gereğince BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, tekerrür hükümlerinin uygulanmasına ilişkin hüküm fıkrasından “TCK'nun 58/7 maddesi gereğince cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibaresinin çıkartılmasına karar verilmek suretiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İzmir 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2024 tarihinde oy birliğiyle karar verildi.
