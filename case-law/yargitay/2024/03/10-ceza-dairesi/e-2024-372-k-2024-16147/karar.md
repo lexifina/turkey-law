@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2024/372 E. , 2024/16147 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2023/187 E., 2023/222 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Kocaeli Cumhuriyet Başsavcılığının, 18.11.2011 tarihli iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası ile 53 üncü maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+B. Kocaeli 1. Ağır Ceza Mahkemesi Mahkemesinin, 29.02.2012 tarihli ve 2011/482 Esas, 2012/90 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, karar tarihinde yürürlükte bulunan 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası ve 62 nci maddesi uyarınca 10 ay hapis cezası ile birlikte aynı Kanun'un 191 inci maddesinin altıncı fıkrası uyarınca tedavi ve denetimli serbestlik tedbirine hükmedilmiştir.
+C.Kararın sanık tarafından temyizi üzerine, Yargıtay 9. Ceza Dairesinin 03.03.2016 tarihli ve 2015/15588 Esas, 2016/2190 Karar sayılı kararı ile 29.02.2012 tarihli hükmün bozulmasına karar verilmiştir.
+D. Bozmaya uyularak, Kocaeli 1. Ağır Ceza Mahkemesinin, 12.05.2016 tarihli ve 2016/157 Esas, 2016/238 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 6545 sayılı Kanun'un 85 inci maddesi ile eklenen 5320 sayılı Kanun'un geçici 7 nci maddesinin ikinci fıkrası çerçevesinde suç tarihi itibarıyla lehine olan 5560 sayılı Kanun ile değişik 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi uyarınca takdir edilen 10 ay hapis cezasına dair hükmün açıklanmasının geri bırakılmasına karar verilmiştir. Karar 20.05.2016 tarihinde itiraz edilmeksizin kesinleşmiştir.
+E. Sanığın denetim süresi içinde 08.02.2021 tarihinde işlediği kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan Kocaeli 9. Asliye Ceza Mahkemesince verilen 03.02.2022 tarihli ve 2021/676 Esas, 2022/88 Karar sayılı mahkûmiyet kararının 09.03.2022 tarihinde kesinleştiğinin ihbar olunması üzerine dosya yeniden ele alınarak yapılan yargılama sonucunda, Kocaeli 1. Ağır Ceza Mahkemesinin, 02.06.2022 tarihli ve 2022/76 Esas, 2022/154 Karar sayılı kararı ile 5271 sayılı Kanun'un 231 inci maddesinin onbirinci fıkrası uyarınca hüküm açıklanarak, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan lehine olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, aynı Kanun'un 62 nci ve 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılması ile hak yoksunluğuna hükmedilmiştir.
+F. Kararın sanık tarafından temyizi üzerine, Dairemizin 13.06.2023 tarihli ve 2023/3890 Esas, 2023/5469 Karar sayılı kararı ile, 02.06.2022 tarihli hükmün bozulmasına karar verilmiştir.
+
+G. Bozmaya uyularak, yapılan yargılama sonucunda, Kocaeli 1. Ağır Ceza Mahkemesinin yukarıda belirtilen kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan lehine olan 5237 sayılı Kanun’un 5560 sayılı Kanun ile değişik 191 inci maddesinin birinci fıkrası, aynı Kanun'un 62 nci ve 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılması ile hak yoksunluğuna hükmedilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri özetle; hapis cezasının kaldırılmasını ya da adli para cezasına çevrilmesini istediğine, uzun zaman geçtiğine, kararı temyiz ettiğine ilişkindir.
+III. GEREKÇE
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği, temyiz inceleme tarihi itibariyle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 20.05.2016 tarihi ile hükmün açıklanmasının geri bırakılması kararının ihlali niteliğindeki eylemin gerçekleştiği tarih olan 08.02.2021 tarihi arasında duran süre eklendiğinde de, 12 yıllık olağanüstü zamanaşımı süresinin dolmadığı anlaşıldığından; sanığın temyiz sebepleri yerinde görülmemiş ve hükümde hukuka aykırılık tespit edilmemiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Kocaeli 1. Ağır Ceza Mahkemesinin kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden, sanığın temyiz isteminin reddiyle, hükmün Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+05.03.2024 tarihinde karar verildi.
