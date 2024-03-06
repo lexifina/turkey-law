@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/573 E. , 2024/2559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/165 Esas, 2016/219 Karar
+SUÇ : İhaleye fesat karıştırma, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi, onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+5271 ... Kanun'un 260/1. maddesine göre ihaleye fesat karıştırma suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 ... Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi karşısında, 3628 ... Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde müdahil sıfatını kazandığı kabul edilmiş, Hazinenin, sanıklara isnat edilen hizmet nedeniyle güveni kötüye kullanma suçundan doğrudan zarar görmediği, bu itibarla bahse konu suçtan verilen beraat hükümlerini temyiz hakkının bulunmadığı nazara alınarak, vekilinin bu suçtan kurulan hükümlere yönelik temyiz isteminin 5320 ... Yasa'nın 8/1. maddesi de gözetilerek CMUK'un 317. maddesi uyarınca REDDİNE, başvurularının kapsamına göre incelemenin; katılan Hazine vekilinin sanıklar hakkında ihaleye fesat karıştırma, katılan ... Büyükşehir Belediyesi Başkanlığı vekilinin ise ihaleye fesat karıştırma ve hizmet nedeniyle güveni kötüye kullanma suçlarından kurulan hükümlere yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıkların eylemlerinin sübutu halinde 5237 ... Kanun'un 257/1. maddesinde düzenlenen icrai davranışla görevi kötüye kullanma suçunu oluşturacağı ve bu suçun kanunda öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesine göre 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlemler olan 15.07.2014 ve 02.12.2014 tarihli sorgular ile inceleme günü arasında bu sürenin gerçekleştiği, zamanaşımını kesen başkaca bir sebebin de bulunmadığı anlaşıldığından hükümlerin 5320 ... Kanun'un 8/1. maddesi de gözetilerek 1412 ... Kanun'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 ... Kanun'un 223/8. maddeleri gereğince sanıklar haklarında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 06.03.2024 tarihinde oy birliğiyle karar verildi.
