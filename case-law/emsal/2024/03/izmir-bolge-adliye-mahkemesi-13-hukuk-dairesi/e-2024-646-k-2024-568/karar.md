@@ -1,0 +1,52 @@
+T.C.
+İZMİR
+BÖLGE ADLİYE MAHKEMESİ
+13. HUKUK DAİRESİ
+
+DOSYA NO : 2024/646
+KARAR NO : 2024/568
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : İZMİR 5. ASLİYE TİCARET MAHKEMESİ
+NUMARASI : 2024/2-2024/5
+KARAR TARİHİ : 03/01/2024
+DAVA TARİHİ : 02/01/2024
+DAVANIN KONUSU : İhtiyati Haciz
+DAİRE KARAR TARİHİ : 06/03/2024
+KARAR YAZIM TARİHİ : 06/03/2024
+
+İzmir 5. Asliye Ticaret Mahkemesinin 2024/2 Esas 2024/5 Karar sayılı dosyasında verilen 03/01/2024 tarihli kararının, davacı vekili tarafından istinaf başvurusu yoluyla incelenmesinin istenilmesi üzerine, dairemize gönderilen dosya incelendi, gereği konuşulup düşünüldü.
+İSTEM:
+Davacı avukatı tarafından verilen dava dilekçesinde özetle;
+"... Müvekkil şirket kayıtlı lisansına istinaden Perakende Elektrik Satış faaliyeti yürütmektedir. Borçlu Şirket , Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği madde 4/1-çç 'de tanımlanan serbest tüketici sıfatına haizdir. Yine aynı yönetmeliğin 21/7 maddesi kapsamında borçlu Son kaynak tedariki kapsamında bölgede görevli olan müvekkil şirketten enerji hizmeti satın almıştır. Son kaynak tedariği: Serbest tüketici niteliğini haiz olduğu hâlde elektrik enerjisini, son kaynak tedarikçisi olarak yetkilendirilen tedarik lisansı sahibi şirket dışında bir tedarikçiden temin etmeyen tüketicilere elektrik enerjisi tedariğini ifade etmektedir. Müvekkille abone arasında imzalanan abonelik sözleşmesi gereği müvekkil şirket muaccel faturaları talep etme yetkisini haizdir. Dosya kapsamında sunduğumuz tüm deliller dikkate alındığında alacağın muaccel olduğu hususunda yaklaşık ispat gerçekleşmiştir. Borçlunun mallarını kaçırıp, müvekkilin haklarını daha fazla ihlal etmemesi ve zarara uğratmaması için 93.352,46-TL tutarındaki mallarının ve 3. şahıslardaki hak ve alacaklarının ihtiyaten haczine karar verilmesini yargılama gideri ile avukatlık ücretinin borçlu tarafa yükletilmesini ..." ifadesini içeren gerekçelerle ihtiyati haciz kararı kararı verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ:
+İlk derece mahkemesi 03/01/2024 Tarih ve 2024/2 Esas, 2024/5 Karar sayılı kararında özetle;
+..."İhtiyati haciz isteyen tarafından her ne kadar karşı tarafın tahakkuk eden talep konusu faturanın ödenmediği iddiasında bulunulmuş ise de, alacağın varlığı ve ödenmesi hususlarının karşı tarafın bu hususta ki beyan ve savunmaları alınmaksızın doğrudan ihtiyati haciz kararına konu edilemeyeceği, istemin yargılamayı gerektirir hususlar içerdiği, İİK md. 257 ve devamı hükümleri uyarınca ihtiyati haciz isteminin kabulünü gerektirir yaklaşık ispat kuralının varlığını gösterir delillerin tam tespit edilemediğinden..."ifadelerini içeren gerekçelerle ihtiyati haciz talebinin reddine, harç peşin alındığından yeniden alınmasına yer olmadığına, dair istinaf yolu açık olmak üzere karar verilmiştir.
+İSTİNAF TALEBİNDE BULUNAN:
+Davacı vekili tarafından istinaf talebinde bulunmuştur.
+İSTİNAF NEDENLERİ:
+Davacı avukatı tarafından verilen ---- tarihli istinaf kanun yoluna başvuru dilekçesinde özetle;
+"....İhtiyati haciz isteyen tarafından her ne kadar karşı tarafın tahakkuk eden talep konusu faturanın ödenmediği iddiasında bulunulmuş ise de, alacağın varlığı ve ödenmesi hususlarının karşı tarafın bu hususta ki beyan ve savunmaları alınmaksızın doğrudan ihtiyati haciz kararına konu edilemeyeceği, istemin yargılamayı gerektirir hususlar içerdiği, İİK md. 257 ve devamı hükümleri uyarınca ihtiyati haciz isteminin kabulünü gerektirir yaklaşık ispat kuralının varlığını gösterir delillerin tam tespit edilemediğinden " gerekçesi ile talebinin reddedildiğini, davacı şirket faaliyeti kayıtlı ve gerek EPDK gerekse ... denetimi altında sürdürülmekte olup, dayanak faturalar sıradan bir satışa ilişkin değil, borçlunun tükettiği elektriğe ilişkin faturalar olduğunu, davacı şirket alacağı rehinle teminat altına alınmış olmadığını, ihtiyati haciz adına öngörülen koşullar açıkça belirtildiğini, İlk derece mahkemesine sunulan başvuru dilekçesi ve deliller ile bütün bu koşullar sağlanarak muaccel alacağın ispat olunduğunu ..." belirten gerekçelerle ilk derece mahkemesinin kararının kaldırılmasına karar verilmesini talep etmiştir .
+
+GEREKÇE:
+Dava değişik iş yoluyla açılan elektrik faturasından kaynaklanan ihtiyati haciz istemine ilişkindir.
+2004 sayılı İcra İflas Kanunu'nun 257. maddesinde, “Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. Vadesi gelmemiş borçtan dolayı yalnız aşağıdaki hallerde ihtiyati haciz istenebilir: 1–Borçlunun muayyen yerleşim yeri yoksa; 2–Borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeğe, kaçırmağa veya kendisi kaçmağa hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlâl eden hileli işlemlerde bulunursa; Bu suretle ihtiyati haciz konulursa borç yalnız borçlu hakkında muacceliyet kesbeder.”;
+258. maddesinde, “İhtiyati hacze 50 nci maddeye göre yetkili mahkeme tarafından karar verilir. Alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeğe mecburdur. Mahkeme iki tarafı dinleyip dinlememekte serbesttir. İhtiyatî haciz talebinin reddi halinde alacaklı istinaf yoluna başvurabilir. Bölge adliye mahkemesi bu başvuruyu öncelikle inceler ve verdiği karar kesindir.”
+265. maddesinde ise; “Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuruyla yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Menfaati ihlâl edilen üçüncü kişiler de ihtiyatî haczi öğrendiği tarihten itibaren yedi gün içinde ihtiyatî haczin dayandığı sebeplere veya teminata itiraz edebilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder. İtiraz eden, dilekçesine istinat ettiği bütün belgeleri bağlamaya mecburdur. Mahkeme, itiraz üzerine iki tarafı davet edip gelenleri dinledikten sonra, itirazı varit görürse kararını değiştirebilir veya kaldırabilir. Şu kadar ki, iki taraf da gelmezse evrak üzerinde inceleme yapılarak karar verilir. İtiraz üzerine verilen karara karşı istinaf yoluna başvurulabilir. Bölge adliye mahkemesi bu başvuruyu öncelikle inceler ve verdiği karar kesindir. İstinaf yoluna başvuru, ihtiyatî haciz kararının icrasını durdurmaz.” hükümleri yer almaktadır.
+Somut olayda davacı elektrik şirketi vekili davalı şirketin davacı şirketten sözleşme uyarınca enerji hizmeti aldığını, davalı şirketin 31/08/2023 düzenleme tarihli 15/09/2023 son ödeme tarihli 48.205,00 TL'lik 30/09/2023 düzenleme tarihli 11/10/2023 son ödeme tarihli 30.240,00 TL'lik 02/11/2023 düzenleme tarihli 13/11/2023 son ödeme tarihli 11.280,00 TL'lik 06/12/2023 düzenleme tarihli 18/12/2023 son ödeme tarihli 1.115,23 TL 19/12/2023 düzenleme tarihli 19/12/2023 son ödeme tarihli 2.512,23 TL bedelli (gecikme faturası) elektrik faturalarından ötürü davalı şirketin borçlu olduğunu bu borçların ödenmediğini karşı tarafın piyasaya olan borçları nedeniyle diğer ödemelerini tatil ettiğini ve mal kaçırma hazırlığının olduğunun öğrenildiğini belirtilerek ihtiyati haciz talebinde bulunmuştur .
+İlk Derece Mahkemesi alacağın varlığı ve ödenmesi hususlarının karşı tarafın bu hususları beyan ve savunmaları alınmaksızın doğrudan ihtiyati haciz kararına konu edilemeyeceği istemin yargılamayı gerektirdiği yaklaşık ispatın tespit edilemediği gerekçesiyle ihtiyati haciz isteminin reddine karar vermiştir. Karara karşı davacı vekili tarafından kararın haksız olduğu, aksi yönde Yargıtay içtihatlarının olduğu, yaklaşık haklılığın ispatlandığı gerekçesiyle istinaf kanun yoluna başvurulmuştur.
+Somut olayda ihtiyati haciz talebinin taraflar arasındaki sözleşmeye dayalı olarak düzenlenen faturalara dayandığı, faturaların ve sözleşmenin dava dilekçesi ekinde sunulduğu, davacı tarafın dosya kapsanımdaki belgelere göre yaklaşık haklılığını kanıtladığı anlaşılmakla davacı vekilinin istinaf isteminin HMK 353/(1)-b-2 maddesi uyarınca kabulü ile İlk Derece Mahkemesinin 03/01/2024 tarihli kararının kaldırılmasına ve davacı vekilinin ihtiyati haciz isteminin %10 teminat karşılığında kabulüne karar verilmesi gerekmiştir.( Yargıtay 11. Hukuk dairesinin 2012/5431 esas 2012/7701 karar sayılı ve Yargıtay 19. Hukuk Dairesinin 2015/1906e 2015/14536 karar sayılı ilamlarıda aynı doğrultudadır.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Davacı vekilinin istinaf isteminin KABULÜ ile HMK 353/(1)-b-2 maddesi uyarınca İzmir 5. Asliye Ticaret Mahkemesinin 03/01/2024 tarihli 2024/2 D. İş, 2024/5 Karar sayılı değişik iş kararının KALDIRILMASINA,
+2-Davacı vekilinin ihtiyati haciz talebinin KABULÜ ile (icra iflas kanunun 257/1 maddesi gereğince) talep konusu olan 93.352,46 alacakla sınırlı olmak üzere bu miktarın %10 tekabül eden 9.335,24 Tl teminat ( nakit veya kesin, koşulsuz ve süresiz banka teminat mektubu karşılığında) karşı tarafın menkul ve gayrimenkul malları 3. Şahıslardaki hak ve alacakları üzerine ihtiyati haciz konulmasına,
+3-Belirtilen miktar nakti teminat veya süresiz teminat mektubu İlk Derece Mahkemesi dosyasına yatırıldığında veya sunulduğunda işlemlerin İlk Derece Mahkemesince yerine getirilmesine,
+4-Kararın verildiği tarihten (10) gün içinde infaz edilmemesi halinde kendiliğinden kalkmış sayılacağına,
+5-Alınması gereken 704,50 TLihtiyati haciz harcı peşin alındığından yeniden harç tahsiline yer olmadığına,
+6-Davacı tarafından yatırılan 704,50 TL ihtiyati haciz harcının davalıdan alınarak davacıya verilmesine,
+7-Davacı kendisini vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT'nin 2. kısmının 1. bölümünün 1. bendi uyarınca 4.700,00 TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+8-İstinaf talebinde bulunan davacı tarafından yatırılan 427,60 TL istinaf karar harcının karar kesinleştiğinde yatırana iadesine,
+9-Davacı tarafından mahkeme ve istinaf aşamasında karşılanan 130,00 TL tebligat gideri, 427,60 TL başvurma harcı ile 1.169,40 TL istinaf kanun yoluna başvurma harcı olmak üzere toplam 1.727,00 TL yargılama giderlerinin davalıdan tahsili ile davacıya verilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda, 2004 sayılı İcra ve İflas Kanunu'nun 258/3 ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/(1)-f maddesi gereğince kesin olmak üzere 06/03/2024 tarihinde oy birliği ile karar verildi.
