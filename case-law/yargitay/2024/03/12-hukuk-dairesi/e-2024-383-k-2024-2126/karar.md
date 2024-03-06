@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2024/383 E. , 2024/2126 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-İşin niteliği bakımından temyiz tetkikatının duruşmalı olarak yapılmasına, HUMK'un 438. ve İİK'nın 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi:
+2-Sair temyiz itirazları yerinde değil ise de;
+Kambiyo senetlerine özgü haciz yolu ile icra takibinde, borçlunun icra mahkemesine başvurusunda, takibe konu senedin 1.500,00 TL olarak düzenlendiğini ancak senet miktarını gösteren rakam ve yazı kısımlarında tahrifat yapılarak 65.000,00 TL'ye dönüştürüldüğünü ileri sürererek borca ve faize itiraz ettiği, Mahkemece, takibin 1.500,00 TL çek bedeli (asıl alacak) ve takip tarihi itibariyle işlemiş 232,12 TL faizi aşan kısım yönünden iptaline, tazminata hükmedilmesine yer olmadığına karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
+Kambiyo senetlerine mahsus haciz yolu ile icra takibine dayanak yapılan senedin bedelinde tahrifat olduğu iddiası, İİK'nın 169. maddesi uyarınca borca itiraz niteliğindedir. Borca itiraz hakkında uygulanması gereken İİK'nın 169/a maddesinin 5. fıkrasında; “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiş olmakla mahkemece durma kararı yerine takibin iptaline karar verilmesi isabetsiz olup açıklanan nedenle kararın bozulması gerekir ise de bu hatanın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması cihetine gidilmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile, İstanbul 9. İcra Hukuk Mahkemesinin 10.12.2020 tarih ve 2017/284 E. -2020/578 K. sayılı kararının hüküm bölümünde yer alan “takibin iptaline” sözcüklerinin karar metninden çıkartılmasına, yerine “takibin durdurulmasına” sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nın 366. ve HUMK’un 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek
+
+onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06.03.2024 gününde oybirliğiyle karar verildi.
