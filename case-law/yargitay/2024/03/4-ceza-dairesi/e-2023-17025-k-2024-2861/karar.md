@@ -1,0 +1,29 @@
+4. Ceza Dairesi 2023/17025 E. , 2024/2861 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SAYISI : 2007/12 E., 2008/507 K.
+SUÇ : Hakaret
+KARAR : Mahkumiyet
+KANUN YARARINA BOZMA YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkeme kararı ile sanık hakkında hakaret suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 125 inci ve 43 üncü maddelerinin birinci fıkraları, 62 ve 52 nci maddeleri uyarınca 2.000,00 YTL adli para cezası ile cezalandırılmasına karar verilmiştir.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 30.10.2023 tarih ve 94660652-105-34-20695-2023-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının 13.12.2023 tarihli ve KYB-2023/119436 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+" ...Dosya kapsamına göre; suç tarihinin 27/07/2006 olması ve cezaların alt sınırdan hükmolunduğunun anlaşılması karşısında, 19/12/2006 tarihinde yürürlüğe giren 5560 sayılı Kanun’un 1. maddesi ile 5237 sayılı Kanun'un 61. maddesine eklenen “Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.” şeklindeki 9. fıkranın suç tarihinde yürürlükte bulunmadığı cihetle, 5237 sayılı Kanun'un 52/1. maddesinde yer alan “Adlî para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hâllerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir.” şeklindeki düzenleme gözetilmeden, sanığın üzerine atılı hakaret suçuna ilişkin adlî para cezasının alt sınırının 5 gün olarak belirlenmesi yerine, 90 gün adli para cezası olarak belirlenmesi suretiyle fazla ceza tayininde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+5237 sayılı Kanun’un 125 inci maddesinin birinci fıkrasında; “(1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden ... veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilât ederek işlenmesi gerekir…..”
+Aynı Kanun’un 52 nci maddesinde ise; “(1) Adlî para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hâllerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir.
+(2) En az yirmi ve en fazla yüz Türk Lirası olan bir gün karşılığı adlî para cezasının miktarı, kişinin ekonomik ve diğer şahsî hâlleri göz önünde bulundurularak takdir edilir…..” hükümlerine yer verilmiştir.
+1 Haziran 2005 tarihinde yürürlüğe giren, 5237 sayılı Kanun’un 52 nci maddesinin birinci fıkrasında adli para cezasının alt sınırının beş günden az olamayacağının belirtilmesi ve aynı Kanun’un 125 inci maddesinin birinci fıkrasında alt sınırı açıklanmaksızın seçimlik adli para cezasının öngörülmesi nedeniyle, hakaret suçundan dolayı adli para cezasının tercih edilmesi ve alt sınırdan uygulama halinde, 5 gün adli para cezasına hükmedilmesi gerekmekte iken, 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Kanunla değişik 5237 sayılı Kanun’un 61 inci maddesinin dokuzuncu fıkrasında; "Adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da hapis cezasının üst sınırından fazla olamaz." kuralı kabul edilmiştir.
+Ancak sözü edilen yasal değişikliğin yürürlüğe girmesinden önce işlenen suçlar bakımından, 5237 sayılı Kanun’un 7 nci maddesinin ikinci fıkrası uyarınca önceki hükmün ve dolayısıyla alt sınır olarak 5 gün adli para cezasının esas alınması gerekmektedir.
+Bu kapsamda inceleme konusu dava dosyası değerlendirildiğinde; Mahkemece alt sınırdan temel ceza belirlenmesine karşın, suç tarihinde yürürlükte olmayan 5560 sayılı Kanun’un 1 inci maddesi dikkate alınıp temel ceza olarak 90 gün adli para cezasının uygulanmış olması hukuka aykırı bulunmuştur.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Yerel Mahkemenin sanık hakkında hakaret suçundan kurulan kararının 5271 sayılı Kanun'un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3. Karardaki hukuka aykırılık 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendine göre, sanığa daha hafif bir cezanın verilmesini gerektirmekle, mahkeme uygulaması da gözetilerek;
+"Sanık hakkında 5237 sayılı Kanun'un 125 inci maddesi gereğince belirlenen 5 gün adli para cezasından sanığın eylemini zincirleme şeklinde gerçekleştirmesi nedeniyle aynı Kanun’un 43 üncü maddesinin birinci fıkrası uyarınca 1/3 oranında artırım uygulanarak 6 gün adli para cezası ile cezalandırılmasına, aynı Kanun'un 62 nci maddesi uyarınca 1/6 oranında indirim uygulanarak 5 gün adli para cezasıyla cezalandırılmasına, 52 nci maddesi uyarınca bu cezanın günlüğü 20,00 TL üzerinden hesaplanarak sanığın neticeten 100,00 TL adli para cezası ile cezalandırılmasına, infazın bu miktar üzerinden yapılmasına, kararda yer alan diğer hususların olduğu gibi bırakılmasına,"
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+06.03.2024 tarihinde karar verildi.
