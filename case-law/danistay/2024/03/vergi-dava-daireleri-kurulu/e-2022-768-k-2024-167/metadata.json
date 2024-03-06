@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "Vergi Dava Daireleri Kurulu",
+  "chamber_as_listed": "Vergi Dava Daireleri Kurulu",
+  "esas_no": "2022/768",
+  "karar_no": "2024/167",
+  "decision_date": "2024-03-06",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1063209800",
+  "source_id": "1063209800",
+  "source_sha256": "7527a4f4203fa75598122f3ca776c1bb64d139d419cd2c2bbc7fb16f742f8a03",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1063209800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
