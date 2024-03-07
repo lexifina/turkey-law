@@ -1,0 +1,20 @@
+8. Hukuk Dairesi 2022/2835 E. , 2024/1494 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hüküm, davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dava, vakıf senedinden kaynaklanan alacak istemine ilişkin olup, İş Mahkemesince 15.10.2015 tarihinde verilen görevsizlik kararı Yargıtay 10. Hukuk Dairesinin 03.07.2019 tarih ve 2016/7935 Esas, 2019/5830 Karar ... ilamı ile onanmış ve görevsizlik kararına istinaden dava dosyasının gönderildiği Asliye Hukuk Mahkemesince 14.12.2021 tarihinde temyiz inceleme istemine konu karar verilmiştir.
+01.10.2011 tarihinde yürürlüğe giren 6100 ... Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi gereği; Bölge Adliye Mahkemelerinin, 26.09.2004 tarihli ve 5235 ... Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un Geçici 2. maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar 1086 ... Kanun'un temyize ilişkin yürürlükteki hükümlerinin, bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 ... Kanun'un 26.09.2004 tarihli ve 5236 ... Kanun'la yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunacağı, 341 inci maddesinde ise İlk Derece Mahkemelerinden verilen nihai kararlara karşı istinaf yoluna başvurulabileceği, 361 inci maddesinde de bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı temyiz yoluna başvurulabileceği hükme bağlanmış; 07.11.2015 tarihli ve 29525 ... Resmi Gazete'de yayımlanan karara göre de Bölge Adliye Mahkemelerinin 20.07.2016 tarihinde göreve başlaması kararlaştırılmıştır.
+
+Anılan Kanun'un 373/4 üncü maddesi; "Yargıtayın bozma kararı üzerine İlk Derece Mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, geçici 3/2. maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 ... Kanun'un 26.09.2004 tarihli ve 5236 ... Kanun'la yapılan değişiklikten önceki 427 ilâ 454'üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." hükmünü içermektedir.
+
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtayın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi amaçlanmıştır.
+
+Somut uyuşmazlıkta, ... Anadolu 12. İş Mahkemesinin görevsizlik kararı, Yargıtay 10. Hukuk Dairesinin 03.07.2019 tarihli ve 2016/7935 Esas, 2019/5830 Karar ... ilamı ile onanarak, dava dosyası uyuşmazlığın esasına yönelik her hangi bir denetim yapılmadan mahkemesine iade edilmiş, incelemeye konu karar ise ... Anadolu 32. Asliye Hukuk Mahkemesince verilmiştir.
+
+Temyize konu mahkeme kararı Bölge Adliye Mahkemelerinin 20.07.2016 tarihinde göreve başlamasından sonra 14.12.2021 tarihinde verildiğine göre, kanun yoluna dair 1086 ... HUMK hükümleri değil 6100 ... HMK hükümlerinin uygulanması gerektiğinden 6100 ... HMK’nin 6723 ... Kanun'un 34 üncü maddesi ile değişik Geçici 3 üncü maddesi gereği dosyanın incelenmeksizin Bölge Adliye Mahkemesine gönderilmek üzere mahkemesine iadesine karar vermek gerekmiştir.
+
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Bölge Adliye Mahkemesi ilgili Hukuk Dairesine gönderilmek üzere Yerel Mahkemeye İADESİNE, peşin harcın istek halinde temyiz eden davacıya iadesine, 07.03.2024 tarihinde oy birliğiyle karar verildi.
