@@ -1,0 +1,13 @@
+Danıştay 8. Daire Başkanlığı 2023/5772 E. , 2024/1257 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No :...
+Karar No : 2024/1257
+
+DOSYA ESAS KAYDININ KAPATILMASI KARARI
+Davacı ... vekili Av. ... tarafından, Türkiye Barolar Birliği Yönetim Kurulu üyeleri ... ve ... hakkında soruşturma izni verilmemesine ilişkin 11.01.2021 tarihli Olur işleminin iptali istemiyle Adalet Bakanlığı'na karşı açılan davada, davanın reddi yönündeki ... İdare Mahkemesinin ... tarih ve E:... K:... sayılı kararına karşı yapılan istinaf başvurusunda, davacı tarafından 19.01.2023 tarihli dilekçe ile ... Bölge İdare Mahkemesi ... İdari Dava Dairesi başkanı ve altı üyesi hakkında reddi hakim talebinde bulunulması üzerine Dairemizin reddi hakim talebinin reddine yönelik 02.05.2023 tarih ve E:2023/2403 K:2023/2544 sayılı kararına karşı Danıştay Sekizinci Dairesinin başkanı ... ve üyeler ..., ... ve ... hakkında davacının başka bir davası nedeniyle hakimin hukuki sorumluluğu dolayısıyla açtığı tazminat davası kendilerine ihbar edildiğinden 6100 sayılı Hukuk Muhakemeleri Kanununun 34/1-a maddesi gereğince çekinmelerini gerektiren yasaklılık hallerinin bulunduğu iddiasıyla kararın iptaline ve söz konusu durumun aynı Kanunun 36/1-d maddesi uyarınca hakimin reddi sebebi olduğu iddiasıyla retlerine 2577 sayılı Kanunun 56. maddesi gereğince karar verilmesi istemiyle Danıştay İdari Dava Daireleri Kuruluna yapılan başvurunun 06.11.2023 tarihli karar ile incelenmeksizin reddine karar verilmesi üzerine dosya incelendi işin gereği görüşüldü:
+Davacının 17.07.2023 tarihli dilekçesi ile Dairemiz başkan ve üyeleri hakkında reddi hakim talebinde bulunulması üzerine Danıştay Sekizinci Daire Başkanlığının 14.09.2023 tarih ve E:2023/2403 sayılı yazısı ile 6100 sayılı Hukuk Muhakemeleri Kanununun 38. maddesinin 5. fıkrasında yer alan prosedürün uygulanabilmesi için ... İdare Mahkemesinden dava dosyasının istenildiği, dosyanın Dairemize gönderilmesi üzerine... esasına kaydedildiği, 6100 sayılı Kanunun 38/5. maddesi gereği reddi istenen hakimlerin ret sebepleri hakkındaki yazılı düşüncelerinin alınmasını müteakiben dosyanın talep hakkında karar verecek merci olan Danıştay İdari Dava Daireleri Kuruluna gönderildiği, merciince talebin incelenmeksizin reddine karar verilerek reddi hakim talebine ilişkin yasal prosedürün tamamlandığı anlaşılmaktadır.
+Buna göre, Dairemizin... esasına kaydedilen işbu dosyanın esas kaydının kapatılması gerekmektedir.
+Açıklanan nedenlerle, dosya esas kaydının kapatılmasına ve dosyanın ... İdare Mahkemesine gönderilmesine, 07/03/2024 tarihinde oybirliğiyle karar verildi.
