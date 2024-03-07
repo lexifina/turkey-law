@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/345",
+  "karar_no": "2024/181",
+  "decision_date": "2024-03-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1101707700",
+  "source_id": "1101707700",
+  "source_sha256": "931b93f51b75d6e478fb6eed93e29dbff8fc5f8288c5df933d7ffe9db072f99e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1101707700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
