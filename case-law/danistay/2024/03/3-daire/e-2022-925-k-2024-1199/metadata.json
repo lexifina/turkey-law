@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "3. Daire",
+  "chamber_as_listed": "3. Daire",
+  "esas_no": "2022/925",
+  "karar_no": "2024/1199",
+  "decision_date": "2024-03-07",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1060314800",
+  "source_id": "1060314800",
+  "source_sha256": "e95a08fbed252369160406f1c75e8162ee46b8927e90dacc8eea1dabfdf3ddff",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1060314800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
