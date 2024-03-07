@@ -1,0 +1,34 @@
+11. Ceza Dairesi 2021/7384 E. , 2024/2954 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/172 E., 2016/68 K.
+SUÇLAR : Resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Kısmi onama, kısmi bozma
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Dicle Asliye Ceza Mahkemesinin 09.03.2016 tarihli ve 2014/172 Esas, 2016/68 Karar sayılı kararı ile sanık hakkında;
+1. Resmi belgede sahtecilik suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 204 üncü maddesinin birinci fıkrası, 62, 58 ve 53 üncü maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, mükerrirlere özgü infaz rejiminin uygulanmasına ve hak yoksunluklarına,
+2. Resmi belgenin düzenlenmesinde yalan beyan suçundan, 5237 sayılı Kanun’un 206 ncı maddesinin birinci fıkrası, 62, 58 ve 53 üncü maddeleri uyarınca 2 ay 15 gün hapis cezası ile cezalandırılmasına, mükerrirlere özgü infaz rejiminin uygulanmasına ve hak yoksunluklarına,
+Karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği; pişman olduğuna, verilen cezanın ağır olduğuna, ilişkindir.
+
+III. OLAY VE OLGULAR
+Katılan ...'nın kimlik bilgilerinin kullanılarak adına trafik idari para cezası karar tutanağı düzenlendiğini belirterek şikayetçi olması üzerine başlatılan soruşturma kapsamında, sanığın olay tarihinde sürücü belgesinin yanında olmadığını beyan ederek görevlilere kendisini ... olarak tanıtıp katılanın kimlik bilgilerine göre düzenlenmiş nüfus cüzdanını ibraz ederek trafik idari para cezası karar tutanağı, 16.10.2012 tarihli araç teslim tutanağı ve genel adli muayene raporunun katılan ... adına düzenlenmesine sebebiyet verdiği iddiasıyla açılan kamu davasının yargılaması neticesinde, sanığın ikrarı, aslı ele geçirilemeyen nüfus cüzdanı fotokopisinin aldatma kabiliyetini haiz olduğuna dair uzmanlık raporunun içeriği, mahkeme gözlemi ve tüm dosya kapsamından edinilen kanaat ile sanığın üzerine atılı suçların sübut bulduğu kabul edilerek temyize konu mahkumiyet kararları verilmiştir.
+
+IV. GEREKÇE
+1. Resmi belgede sahtecilik suçundan kurulan hüküm yönünden, Yargıtay Ceza Genel Kurulunun 14.10.2008 tarihli ve 49/219 sayılı kararında da açıklandığı üzere; ceza yargılamasının amacı, somut gerçeğin ortaya çıkarılması olup bunun için başvurulan kanıtlama araçlarından biri de belgelerdir. Yargılama makamları suç isnadı nedeniyle oluşan uyuşmazlığı çözümlerken ele geçirilen ve kendiliğinden getirilen ya da iddia ve savunma doğrultusunda sunulan belgelerin aldatma kabiliyetini denetlemek durumundadırlar. Aldatma kabiliyetinin denetlenebilmesi için, belgenin aslının veya bunun olanaklı olmaması halinde de aslına uygunluğu yetkili makam veya kişilerce onaylanmış örnek ya da kopyalarının dosyaya konulması gerekir. Ayrıca Ceza Genel Kurulunun 14.10.2003 tarihli ve 232/250 sayılı kararında açıklandığı üzere, suça konu belgenin fotokopi olması durumunda hukuki sonuç doğurmaya elverişli nitelikte olmayacağı, aslı bulunamayan belgelerin aldatma niteliği bulunup bulunmadığının da tespit edilemeyeceği ve fiili iğfalin de aldatıcılık niteliğini göstermeyeceğinden; somut olayda, suça konu nüfus cüzdanı belgesinin aslı elde edilmeden fotokopisi üzerinden dava açıldığının anlaşılması karşısında, belgenin hukuki sonuç doğurmaya elverişli nitelikte olmadığı ve aldatıcılık niteliğinin bulunmadığı gözetilmeden, sağın beraati yerine eksik inceleme ile mahkûmiyet hükmü kurulması,
+2. Sanığa yüklenen resmi belgenin düzenlenmesinde yalan beyan suçundan dolayı kurulan hükümde, 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 17.10.2019 tarih ve 7188 sayılı Kanun’un 23 üncü ve 24 üncü maddeleri ile düzenlenen 5271 sayılı Kanunun 250 ve 251 inci maddelerindeki "Seri Muhakeme Usulü” ve “Basit Yargılama Usulü"nün uygulanmasıyla ilgili olarak, 7188 sayılı Kanun’un 31 inci maddesiyle 5271 sayılı Kanun'a eklenen geçici 5 inci maddesinin (d) bendi ile "01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" şeklinde sınırlama getirilmiş ise de; Hükümden sonra, 16.03.2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Kanun’a 17.10.2019 tarih ve 7188 sayılı Kanun’un 31 inci maddesiyle eklenen geçici 5 inci maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin basit yargılama usulü yönünden; 02.08.2022 tarih ve 31911 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 21.04.2022 tarihli 2020/87 Esas ve 2022/44 Karar sayılı kararı ile 5271 sayılı Kanun'a 17.10.2019 tarih ve 7188 sayılı Kanun’un 31 inci maddesiyle eklenen geçici 5 inci maddesinin (d) bendinde yer alan “kovuşturma evresine geçilmiş, hükme bağlanmış” ibaresinin seri muhakeme usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+3. Sanık hakkında kasıtlı suçtan hapis cezasına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı Kanun'un 53 üncü maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde, yürürlüğe giren 7242 sayılı Kanun’un 10 uncu maddesi ile 5237 sayılı Kanun'un 53 üncü maddesinin üçüncü fıkrasının birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin yeniden değerlendirilmesi gerekliliği,
+Nedenleriyle hukuka aykırılık görülmüştür.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Dicle Asliye Ceza Mahkemesinin 09.03.2016 tarihli ve 2014/172 Esas, 2016/68 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye kısmen aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+07.03.2024 tarihinde karar verildi.
