@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2023/1267",
+  "karar_no": "2024/320",
+  "decision_date": "2024-03-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1012505200",
+  "source_id": "1012505200",
+  "source_sha256": "75f2a8f889e38b1e17eab9171d940187460e0cc25e871b989ed3c00be24ab5c8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1012505200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
