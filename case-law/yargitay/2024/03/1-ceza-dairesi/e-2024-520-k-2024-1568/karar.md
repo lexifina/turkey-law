@@ -1,0 +1,37 @@
+1. Ceza Dairesi 2024/520 E. , 2024/1568 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+
+... 2 Nolu F Tipi Yüksek Güvenlikli Kapalı Ceza İnfaz Kurumunda hükümlü ...'ın, kargo yoluyla kendisine gelen akort cihazının kendisine teslim edilmemesine ilişkin şikayetinin kabulü ile cihazın hükümlüye verilmesine dair ... 1. İnfaz Hakimliğinin 21.07.2023 tarihli ve 2023/2314 Esas, 2023/2631 Karar sayılı kararına karşı yapılan itirazın reddine ilişkin mercii ... 1. Ağır Ceza Mahkemesinin 09.08.2023 tarihli ve 2023/1154 değişik ... sayılı kararı ile ilgili olarak;
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin birinci fıkrası uyarınca, 19.12.2023 tarihli ve 94660652-105-59-27849-2023-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 09.01.2024 tarihli ve 2023/138612 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü;
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 09.01.2024 tarihli ve 2023/138612 sayılı kanun yararına bozma isteminin;
+“Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmeliğin "Dışarıdan gönderilen hediyeleri kabul etme hakkı" başlıklı 77 nci maddesinde yer alan, "Kapalı kurumlardaki hükümlü, mensup olduğu dinin ... günlerinde, yılbaşında ve nüfus kaydında belirtilen doğum günlerinde dışarıdan gönderilen ve kurum güvenliği için tehlikeli olmayan hediyeyi, aşağıda belirtilen esaslar dahilinde kabul etme hakkına sahiptir: a) Hükümlü, hediye olarak ancak kitap veya giyim eşyası kabul edebilir...." şeklinde,
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un "Oda ve eklentilerinde bulundurulabilecek kişisel eşyalar" başlıklı 35 ... maddesinde yer alan, “Kapalı ceza infaz kurumlarında bulunan hükümlülerin oda ve eklentilerinde bulundurabilecekleri veya bulunduramayacakları kişisel eşya, gıda, tıbbî malzeme ve diğer ihtiyaç maddeleri yönetmelikle düzenlenir.” şeklindeki düzenleme ile,
+Ceza İnfaz Kurumlarında Bulundurulabilecek Eşya ve Maddeler Hakkında Yönetmeliğin 7 nci maddesinde yer alan, "Hükümlülerin koğuş, oda ve eklentilerinde birer adet palto, manto ve mont, iki adet ceket veya ceket yerine kullanılabilen hırka, dört adet pantolon ve/veya etek, bayan için iki adet elbise, bir takım eşofman, dört adet gömlek, iki adet kazak, iki takım pijama, bir spor ayakkabısı, bir kışlık ayakkabı, bir iskarpin, üç adet tişört, iki adet kravat, bir adet ..., gerektiği kadar iç çamaşırı, çorap, bir terlik, havlu ve bir bornoz ile kaşkol, 25/11/1925 tarihli ve 671 sayılı Şapka İktisâsı Hakkında Kanuna aykırı olmayan bir adet şapka bulundurulmasına izin verilir." şeklinde,
+Anılan Yönetmeliğin ''Elektronik eşyalar'' başlıklı 9 uncu maddesinde; ''Koğuş, oda ve eklentilerinde, kantinden temin edilmek koşuluyla, bir adet otuzyedi ekran televizyon ile elektrikli su ısıtıcısı, saç kurutma makinesi ve büro tipi buzdolabı ile kurumun bulunduğu coğrafi bölgenin iklim koşulları dikkate alınarak, her koğuş veya odada bir adet vantilatör bulundurulmasına izin verilebilir. Ayrıca her hükümlü, kurum kantininden satın almak kaydıyla bir adet kulaklıklı küçük el radyosu bulundurabilir.'' şeklinde yer alan düzenlemelere nazaran,
+İnfaz Hakimliğince, başvurucuya annesi tarafından gönderilen akort cihazının İnfaz Kurumu açısından tehlike teşkil ettiğine dair bir bilgi ve belge olmaması, İnfaz Kurumuna ait bir akort cihazının kurumda mevcut olduğu anlaşılsa da oda sayısının çokluğu nedeniyle kuruma ait akort cihazının ihtiyacı olan odalara götürülmesinde gecikmeler olacağından, odada başka bir akort cihazı da bulunmuyorsa, başvurucuya dışarıdan gelen akort cihazının kendisine verilmesi gerektiğinden bahisle şikayetin kabulüne karar verilmiş ise de, hükümlünün dışarıdan gönderilen kitap ve giyim eşyası dışında hediye kabul etmesinin mümkün bulunmadığı, oda içerisinde Ceza İnfaz Kurumlarında Bulundurulabilecek Eşya ve Maddeler Hakkında Yönetmelikte belirtilen kişisel eşya, gıda, tıbbî malzeme ve diğer ihtiyaç eşyalarının bulundurulabileceği, yine anılan yönetmelikte kantinden temin edilmek koşulu ile belirtilen elektronik eşyaları hükümlünün bulundurabileceği düzenlemeleri karşısında, somut olayda hükümlüye kargo yolu ile hediye olarak gönderilen akort cihazının infaz kurumunun düzeni ve güvenliği için oluşturulan mevzuat uyarınca kabul edilemeyeceği gözetilmeden, itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde, isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1. 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin (1), (2) ve (3) üncü fıkraları;
+(1) Hâkim veya mahkeme tarafından verilen ve istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümde hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirir.
+(2) Yargıtay Cumhuriyet Başsavcısı, bu nedenleri aynen yazarak karar veya hükmün bozulması istemini içeren yazısını Yargıtayın ilgili ceza dairesine verir.
+(3) Yargıtayın ceza dairesi ileri sürülen nedenleri yerinde görürse, karar veya hükmü kanun yararına bozar.
+Şeklinde düzenlenmiştir.
+
+2. 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un hükümlüye dışarıdan gönderilen hediyeyi kabul etme hakkı başlıklı 69 uncu maddesine göre; “(Değişik madde 14.04.2020 - 7242 S.K./34. md) (1) Kapalı ceza infaz kuramlarındaki hükümlü, iki ayda bir kez, ayrıca dinî ..., yılbaşı veya kendi doğum günlerinde dışarıdan gönderilen ve kuram güvenliği için tehlikeli olmayan bir hediyeyi kabul etme hakkına sahiptir. Çocuk ve altmış beş yaşım tamamlamış hükümlüler ile beraberinde çocuğu bulunan kadın hükümlüler, idare ve gözlem kurulu tarafından alınacak karar doğrultusunda belirtilen zaman dilimi dışında da hediye kabul edebilir. Bunun esas ve usulleri yönetmelikle belirlenir.”
+
+3. Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmeliğin, dışarıdan gönderilen hediyeleri kabul etme hakkı başlıklı 77 nci maddesine göre; (1) Kapalı kuramlardaki hükümlü, mensup olduğu dinin ... günlerinde, yılbaşında vc nüfus kaydında belirtilen doğum günlerinde dışardan gönderilen ve kurum güvenliği için tehlikeli olmayan hediyeyi, aşağıda belirtilen esaslar dahilinde kabul etme hakkına sahiptir:
+a) Hükümlü, hediye olarak ancak kitap veya giyim eşyası kabul edebilir,
+b) Hediye, ziyaretçi tarafından verilebileceği gibi posta veya kargo yolu ile de gönderilebilir.
+
+4. 5275 sayılı Kanunun 69 uncu maddesi, Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmeliğin 77 nci maddesi hükümleri birlikte değerlendirildiğinde kapalı ceza infaz kurumunda bulunan hükümlülerin kitap ve giyim eşyası dışında hediye kabul etmesinin mümkün bulunmadığı anlaşılmakla; somut olayda hediye olarak gönderilen ancak kitap ve giyim eşyası olmayan akort cihazının hükümlüye verilmesine dair verilen karar hukuka aykırı olduğundan, kanun yararına bozma talebinin kabulüne karar vermek gerekmiştir.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. ... 1. Ağır Ceza Mahkemesince verilen 09.08.2023 tarihli ve 2023/1154 değişik ... sayılı kararın 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+08.03.2024 tarihinde karar verildi.
