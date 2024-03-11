@@ -1,0 +1,27 @@
+4. Ceza Dairesi 2021/24800 E. , 2024/3076 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/105 E., 2016/505 K.
+SUÇ : Hakaret
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemece sanık hakkında hakaret suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin birinci fıkrası, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası ile 43 ve 62 nci maddeleri uyarınca 1 yıl 1 ay 17 gün hapis cezası ile cezalandırılmasına ilişkin 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrası uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde kasıtlı suç işlemesi sebebiyle aynen açıklanmasına ve 5237 sayılı Kanun'un 53 üncü maddesi uyarınca hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz isteği, kararın eksik inceleme sonucu verildiği ile usul ve yasaya aykırı olduğuna vesaire ilişkindir
+III. OLAY VE OLGULAR
+Sanığın da dahil olduğu bir kasten yaralama olayının ihbar edilmesi üzerine olay yerine gelen emniyet görevlileri katılanlar.... Y. ve .... A.'ya sanığın "siz şerefsizsiniz bizi buradan alamazsınız, siz devlet değilsiniz" sözleriyle hakaret ettiği Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+1. Olaya ilişkin soruşturma evrakları ile bir kısım kovuşturma evraklarının aslının ya da onaylı örneklerinin denetime imkan verecek şekilde dosya içerisine alınmaması,
+2. Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, denetim süresi içerisinde kasıtlı bir suç işlenmesi nedeniyle açıklanmasına karar verilecek yeni hükmün, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, gerekçesiz karar verilerek Anayasa'nın 141, 5271 sayılı Kanun'un 34, 223 ve 230 uncu maddelerine aykırı davranılması nedeniyle hukuka aykırılık görülmüştür.
+3. 5271 sayılı Kanun'un 231 inci maddesinin on birinci fıkrası uyarınca, sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılıp, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra hükmün açıklanmasına karar verilmesi gerektiği; ancak sanığa duruşmaya davet için gönderilen ihtarlı tebligatın, en son bildirdiği adres ile aynı olan Merkezi Nüfus İdare Sistemi adresine doğrudan 7201 sayılı Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrası uyarınca tebliğinin usulsüz olduğu anlaşılmakla; sanık hakkında hükmün açıklanması ile mahkumiyet kararı verilmek suretiyle Avrupa İnsan Hakları Mahkemesinin (Correia de Matos/Portekiz, No: 48188/99, 15.11.2001; Foucher/Fransa, No: 22209/93, 18.03.1997, P. 36) kararlarında belirtildiği üzere sanığa kendini savunma hakkının tanınmaması suretiyle Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6 ıncı maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36 ncı maddesine ve 5271 sayılı Kanun'un 193 üncü maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+4. Sanığa ek savunma hakkı verilmeden, iddianamede gösterilmeyen 5237 sayılı Kanun'un 125 inci maddesinin dördüncü fıkrasının uygulanması suretiyle 5271 sayılı Kanun'un 226 ncı maddesinin ikinci fıkrasına aykırı davranılması,
+5. 5237 sayılı Kanun'un 43 üncü maddesi uyarınca sanık hakkında verilen cezada yasal alt sınır olan 1/4 oranında artırım uygulanmasına karşın artırım oranının 1/4 yerine 1/6 olarak gösterilmesi,
+6. 5237 sayılı Kanun'un 43 üncü maddesinin uygulanmasıyla belirlenen 1 yıl 5 ay 15 gün hapis cezasından aynı Kanun'un 62 nci maddesi uyarınca 1/6 oranında indirim yapılırken hesap hatası neticesinde sonuç cezanın "1 yıl 2 ay 17 gün" yerine, "1 yıl 1 ay 17 gün" hapis cezası olarak belirlenmesi suretiyle eksik ceza tayini, nedenleriyle hukuka aykırılık görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden sair yönleri incelenmeksizin hükmün, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğnameye aykırı olarak, oy birliğiyle BOZULMASINA, yeniden hüküm kurulurken aynı Kanun'un 326 ncı maddesinin son fıkrasının gözetilmesine,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+11.03.2024 tarihinde karar verildi.
