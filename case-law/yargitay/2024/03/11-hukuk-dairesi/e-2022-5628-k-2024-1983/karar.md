@@ -1,0 +1,68 @@
+11. Hukuk Dairesi 2022/5628 E. , 2024/1983 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+SAYISI : 2021/989 Esas, 2022/943 Karar
+
+HÜKÜM : Esastan ret
+İLK DERECE MAHKEMESİ : Elazığ 1. Asliye Hukuk Mahkemesi
+(Tüketici Mahkemesi Sıfatıyla)
+SAYISI : 2021/87 E., 2021/164 K.
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiştir.
+
+Kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin 18.11.1996 tarihinde Almanya'nın Köln kentinde bulunan Emlak (Halk) Bankası Çankaya şubesine vadeli mevduat hesabı açılması için 65.000,00 mark yatırdığını, 02.06.1997 yılında tutuklanarak 16 yıl hapis yattığını, 15.07.2013 tarihinde cezaevinden çıktığını, Elazığ'a yerleşip burada ikamet etmeye başladığını, Halkbankasına parasını çekmeye gittiğinde parasının zamanaşımı süresinin dolması sebebiyle Tasarruf Mevduatı Sigorta Fonu'na (TMSF) devredildiğinin beyan edildiğini, müvekkiline devir işlemiyle ilgili öncesinde her hangi bir bildirimde bulunulmadığını, davacının kimsesi olmadığından vasisinin de bulunmadığını, bu süre zarfında cezaevinde tutuklu bulunmasının mücbir sebeplerden olduğunu ve bu sebeple devrolunan paranın iadesi gerektiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak şartıyla 10.000,00 TL alacağın 18.11.1996 tarihinden itibaren işleyecek en yüksek mevduat hesabı faiziyle birlikte Türk parasına çevrilerek davalıdan tahsilini talep etmiş, 21.09.2019 tarihli ıslah dilekçesi ile de talebini 400.000,00 TL'ye yükseltmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davacının açmış olduğu davasının tamamen yasal dayanaktan yoksun olduğunu, davacının hesap ekstresi ve müşteri bilgilerinin incelenmesinde hesapların 10 yıl hareket görmemesi nedeniyle zamanaşımına uğradığını ve 2014 yılında TMSF'ye devredildiğini, davacının adres bilgisi bulunmadığından adrese ihbar gönderilemediğini, davacının talebinin TMSF'ye iletildiğini, TMSF tarafından söz konusu belgelerde zamanaşımı süresini kesen her hangi bir unsur olmadığından hesabın iadesinin uygun bulunmadığının bildirildiğini, ilgili mevzuat gereğince TMSF'ye yapılan aktarım neticesinde davacının bankadan herhangi bir alacağının bulunmadığını savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacının, davalı bankanın Çankaya şubesinde vadeli mevduat hesabı açtığı, açtığı hesaba 65.000,00 mark tutarında para yatırdığı, davalı banka tarafından hesapta bulunan paranın 30.06.2014 tarihinde 60.169,50 euro olarak TMSF'ye devredildiği, davacının 02.06.1997 tarihinde yurt dışında iken tutuklandığı ve 16 yıl hapis yattığı, ceza evinden 15.07.2013 tarihinde çıktığı, davalı bankanın hesapta bulunan parayı TMSF'na devretmeden önce Mevduat ve Katılım Fonunun Kabulüne, Çekilmesine ve Zamanaşımına Uğrayan Mevduat, Katılım Fonu, Emanet ve Alacaklara İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 8 inci maddesi uyarınca gerekli ilan ve tebliğleri yapması gerektiği, Dairemizin 17.11.2014 tarih ve 2014/10606 E. 17766 K. sayılı ilamında belirtildiği üzere, 5411 sayılı Bankacılık Kanunu'nun (5411 sayılı Kanun) 62 nci maddesi ile Mevduat ve Katılım Fonunun Kabulüne, Çekilmesine ve Zamanaşımına Uğrayan Mevduat ve Katılım Fonu, Emanet Alacaklara ilişkin Usul ve Esaslar Hakkındaki Yönetmeliğin 8 inci maddesinin ikinci fıkrasına göre gerekli ilanların yapılmadığı, davacı vekilince 21.01.2019 tarihli ıslah dilekçesi sunularak 400.000,00 TL olarak davanın ıslah edildiği, davacı vekilince hesap açılış tarihinden itibaren mevduat faizinin talep edildiği, davacı vekilinin ıslah dilekçesi ile alacağını Türk lirası cinsinden talep ettiği, alacağın TMSF'ye devredildiği 30.06.2014 tarihinde 60.169,50 euronun Türk lirası cinsinden değerinin 275.395,80 TL olduğu, yine alacağa 3095 sayılı yasa 2/2 md gereğince avans faizi işletilmesi gerektiği gerekçesiyle davanın kısmen kabulü ile 275.395,80 TL'nin davaya konu mevduatın TMSF' ye devir tarihi olan 30.06.2014 tarihinden itibaren 3095 sayılı yasa 2/2 md gereğince yürütülecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri istinaf başvurusunda bulunmuşlardır.
+
+B. İstinaf Sebepleri
+1.Davacı vekili istinaf dilekçesinde özetle; mahkeme tarafından verilen kararda davalı taraf için vekâlet ücretine hükmedilmesinin usul ve yasalara aykırı olduğunu, istinaf mahkemesince, ilk yerel mahkeme kararı kaldırılmadan önce yaptıkları ıslahın bilirkişi raporu doğrultusunda yapıldığını, yeniden yapılan yargılamadaki hesaplama, kaldırma kararına göre yapıldığı için burada kendilerine atfedilecek bir kusurun bulunmadığını, kendilerinin ileri tarihi baz alarak yaptıkları ıslahın o tarihteki euronun, Türk Lirası (TL) karşılığı olduğunu, fazla talebin sözkonusu olmadığını, bu durumda karşı tarafa vekalet ücretine hükmedilmemesi gerektiğini, zaten kabul edilen rakamla, işleyecek avans faizi birlikte hesaplandığında taleplerini fazlasıyla karşıladığını, önemli olanın, müvekkilinin talebi olan Euro cinsinden olan alacağı olduğunu, bu alacaklarında bir farklılığın söz konusu olmadığını, yabancı para cinsinden alacağın TL karşılığı olana değeri her gün farklılık gösterdiğini, son karar tarihi itibari ile alacaklarının TL karşılığının yaklaşık 600.000,00 TL olduğunu belirterek İlk Derece Mahkemesi kararının kaldırılmasını istemiştir.
+
+2.Davalı vekili istinaf dilekçesinde özetle; davacı tarafın müvekkili banka nezdindeki mevduatının 5411 sayılı Bankacılık Kanunu'nun 62 nci maddesi kapsamında zamanaşımına uğradığını, yerel mahkemece mevduatın zamanaşımına uğramadığından bahisle davanın kabulüne karar verilmesinin usul ve yasaya aykırı olduğunu, dava dilekçesinde 18.11.1996 tarihinde Köln/Emlakbank'ta açıldığı belirtilen 65.000 Mark tutarlı hesaba ilişkin, Mülga Emlak Bankası sistemi kayıtlarında bilgiye ulaşılmadığını, müvekkili banka sisteminde en eski tarihten itibaren yapılabilen incelemede ... adına Çankaya/Ankara Şubesinde bir hesap tespit edildiğini, 219-HS000007 no.lu hesabın ekstreleri ve müşteri bilgileri incelendiğinde, hesapların 10 yıl hareket görmemesi 5411 sayılı Kanun'un 62 nci maddesi gereği zamanaşımına uğraması nedeniyle 60.169,50 euro bakiye ile 2014 yılında TMSF'ye devredilerek hesabın kapatıldığını, anılan hesaba ilişkin olarak yukarıda arz edilen madde hükmü Bankacılık Düzenleme ve Denetleme Kurumu'nun (BDDK) uygulama esaslarını içeren Yönetmenlik hükümleri ve yine 5411 sayılı Kanun'un ilanla ilgili hükümleri gereği tüm yapılması gerekenler işlemlerin yerine getirildiğini, ancak davacıya ulaşılmadığını, zamanaşımına uğrayan mevduata ilişkin gazete ilanının 2014 yılı şubat ayında Posta ve Sabah gazetesinde yayımlandığını, ardından mevduatın yasal düzenlemeye uygun olarak TMSF'ye devredildiğini, müvekkili banka tarafından BDDK'nın uygulama esaslarını içeren Yönetmenlik hükümleri ve yine Bankacılık Kanunu'nun ilanla ilgili hükümleri gereği tüm yapılması gerekenlerin yerine getirildiğini, mahkemece müvekkili bankanın özen yükümlülüğüne aykırı davrandığı belirtilmişse de müvekkili tarafından yapılması gereken tüm işlemlerin yapıldığını, bu hususun 29.05.2018 tarihli bilirkişi raporunda da belirtildiğini, davacının müvekkili bankadan talep edebileceği herhangi bir hakkı olmadığını, mahkemece talep edilen alacağa kamu bankaları tarafından uygulanan en yüksek faiz oranının uygulanmasının da doğru olmadığını, zira mevduat hesaplarında vadenin sonunda faizli bakiye ile ilgili ne şekilde tasarrufta bulunulacağı konusunda müşteri talimatı ve anlaşma bulunmadığı takdirde faizli bakiyenin aynı vade ile ve ilan edilen faiz oranı ile temdit edildiğini, bu nedenle mevduata uygulanan en yüksek faiz üzerinden hesaplama yapılmasının mümkün olmadığını, aksinin kabulü halinde davacının sebepsiz zenginleşmiş olacağını belirterek İlk Derece Mahkemesi kararının kaldırılmasını istemiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile bankalarda bulunan mevduat ve bu cümleden sayılan emanet ve alacakların 10 yıl geçmekle zamanaşımına uğraması, bankaca gerçekleştirilecek ilan ve tebligatların yapılması koşuluna bağlı olduğu, başka bir anlatımla, sahipleri hakkında bu yönde uygulama yapılmadan banka nezdindeki hakları ve alacakları kendiliğinden zamanaşımına uğramayacağı, gönderilen iadeli taahhütlü mektubun bila tebliğ dönmesinden sonra Bankaca tebligatın yapılabilmesi girişiminde bulunulması, davacının Mernis adresinin araştırılması, Tebligat Kanunu hükümlerine göre tebligatın yapılmasına çalışılması gerektiği, dava konusu somut olayda davacıya ihbar yapılmadığı hususunun davalı banka tarafından da kabul edildiği, bu nedenle mahkemece davalı bankanın davacı tarafa ait mevduatı iade etmekle yükümlü olduğunun kabulünde usul ve yasaya aykırı bir yönün bulunmadığı, ancak, Bölge Adliye Mahkemesinin 26.01.2021 tarihli, 2019/750 E., 2021/117 K. sayılı kaldırma kararında; "davacı taraf dava dilekçesinde dava değerini 10.000,00 TL olarak göstermiş, ancak netice-i talep kısmında ana para olarak yatırılan 65.000 Alman Markı'nın hesabın açıldığı 1996 yılından itibaren faiziyle birlikte tahsilini istemiş, 21.01.2019 tarihli ıslah dilekçesi ile de "87.526,37 Euronun dava tarihindeki karşılığı olarak 390.000 TL artırarak 400.000,00 TL olarak ıslah ediyoruz" şeklinde beyanda bulunmuştur. dosyada mevcut bilgi ve belgelere göre davacının 65.000 Alman Markı ana parasına TMSF'na devrine kadar vadeli döviz hesabı gereğince faiz eklendiği, mevduatın Euro'ya çevrilmesi sonucu TMSF'ye devir tarihi itibariyle mevduatın 60.169,50 Euro'ya ulaştığı anlaşılmaktadır. Bu durumda dava değerinin 60.169,50 Euro'nun dava tarihindeki Türk Lirası karşılığı olarak belirlenmesi, hükmedilecek vekalet ücreti ve yargılama giderlerinin bu miktar üzerinden değerlendirilmesi, ayrıca davacının yabancı para cinsinden alacak talebinde bulunduğu, TBK 99. Maddesi gereğince davacının alacağının fiili ödeme günündeki rayiç üzerinden talep etmesi mümkün olduğu dikkate alınarak davacının talep ettiği alacağa ilişkin olarak yabancı para esas alınarak verilmesi ve alacağa işletilecek faizin de Devlet bankalarının o yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı esas alınarak belirlenmesi gerekirken yazılı şekilde karar verilmesi doğru olmamıştır" denilmek suretiyle yabancı para cinsinden hüküm kurulması ve faizin de yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı esas alınarak belirlenmesi gerektiği belirtilmesine ve davacının ıslah dilekçesinde talebini 87.526,37 Euro olarak belirleyip ıslah dilekçesine 21.11.2017 tarihli döviz kurlarını eklemesine rağmen dosya kapsamına aykırı olarak davacının Türk Lirası cinsinden talepte bulunduğu gerekçesiyle Türk Lirası üzerinden hüküm kurulması ve avans faizine hükmedilmesinin doğru olmadığı, ancak; taraflarca Türk Lirası üzerinden hüküm kurulması ve alacağa avans faizi işletilmesi hususlarına yönelik istinaf nedeni ileri sürülmediğinden mahkemece yapılan hataya işaret edilmekle yetinildiği gerekçesiyle davacı vekilinin ve davalı vekilinin istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; istinaf dilekçesinde ileri sürdüğü hususları tekrar ederek kararın bozulmasını istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, bankacılık işleminden kaynaklanan alacak istemine ilişkindir.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, 5411 sayılı Bankacılık Kanunu'nun (5411 sayılı Kanun) 62 nci maddesi, Mevduat ve Katılım Fonunun Kabulüne, Çekilmesine ve Zamanaşımına Uğrayan Mevduat ve Katılım Fonu, Emanet Alacaklara İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin 8 inci maddesinin ikinci fıkrası.
+
+3. Değerlendirme
+1.Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun’un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2.Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve yasaya uygun olup davalı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+12.03.2024 tarihinde oy birliğiyle karar verildi.
