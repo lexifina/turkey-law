@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2021/4102 E. , 2024/2756 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/159 Esas, 2017/281 Karar
+SUÇ : Rüşvet vermeye teşebbüs
+HÜKÜM : Açıklanması geri bırakılan hükmün açıklanması suretiyle atılı suçtan mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+CMK’nın 231/11. madde ve fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde, mahkemenin hükmü açıklayacağı belirtilmiştir. Öte yandan, kararın kesinleşmesi yoklukta verilenlerin yöntemince tebliğinden, huzurda verilenlerin de usulünce tefhiminden itibaren yasada öngörülen sürede kanun yoluna başvurulmaması ya da başvurulup reddedilmesi durumunda mümkün olacaktır. Bu açıklamalar ışığında, açıklanması geri bırakılan hükmün açıklanması için öncelikle hükmün açıklanmasının geri bırakılması kararının kesinleşmesi gerekmektedir. Hükmün açıklanmasının geri bırakılması kararı kesinleşmemiş ise denetim süresi başlamayacak ve sanığın denetim süresi içinde suç işlediğinden de bahsedilemeyecektir.
+Sanık hakkında 06.06.2006 tarihinde işlediği iddia olunan rüşvet vermeye teşebbüs suçundan açılan kamu davasında ... Ağır Ceza Mahkemesince yapılan yargılama sonunda verilen 16.03.2010 tarihli ve 2010/43 Esas, 2010/37 ... hükmün açıklanmasının geri bırakılmasına dair Kararın suçtan zarar gören Hazineye tebliğ edilmeksizin 20.04.2010 tarihinde kesinleştirilmesini müteakip sanığın denetim süresi içinde kasten yeni bir suç işlediğine ilişkin ihbarda bulunulması üzerine temyiz incelemesine konu 27.04.2017 tarihli hükmün kurulduğu,
+Hükmün açıklanmasının geri bırakılmasına dair verilen karar tarihi itibarıyla 3628 ... Yasa'nın 17 ve 18. maddelerine göre rüşvet vermeye teşebbüs suçunun zarar göreni olan ve davaya katılma ... bulunan Hazinenin CMK'nın 231/12. madde ve fıkra hükmü uyarınca ... Ağır Ceza Mahkemesince verilen 16.03.2010 tarihli hükmün açıklanmasının geri bırakılmasına dair karara itiraz hakkının bulunduğu ancak Hazineye tebliğ edilmediğinden sanık hakkındaki anılan kararın kesinleşmediği, bu kararın kesinleşmemesi nedeniyle de denetim süresinin başlamadığı ve denetim süresi içinde kasıtlı bir suç işlendiğinden bahisle hükmün açıklanma koşullarının da bulunmadığı dikkate alınmadan ihbar üzerine sanık hakkında açıklanması geri bırakılan hükmün kesinleşmeden açıklanmasına karar verilerek yazılı şekilde hüküm tesisi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 ... Kanun'un 8/1. maddesi de gözetilerek CMUK'un 321 ve 326/son maddeleri uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA 13.03.2024 tarihinde oy birliğiyle karar verildi.
