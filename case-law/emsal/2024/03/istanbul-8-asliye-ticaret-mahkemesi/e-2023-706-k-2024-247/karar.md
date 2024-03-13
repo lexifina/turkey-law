@@ -1,0 +1,31 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2023/706 Esas
+KARAR NO :2024/247
+
+DAVA:Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ:12/11/2023
+KARAR TARİHİ:13/03/2024
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; müvekkilinin ticari işlemler sebebiyle edindiği ... ... İstanbul Şubesi, ... nolu, 10/11/2023 vadeli, 180.000,00TL bedelli, keşidecisi...San. Ve Ltd. Şti. Olan yetkili hamili olduğu çeki muhafaza ettiği çekmecede bulamadığını, çekin vadesinin 10/11/2023 olması ve bankaya ibraz edilmesi halinde ödenme risklerine karşılık ödeme yasağı konulmasını, çekin bulunamama ihtimaline karşın çekin zayii nedeniyle iptaline karar verilmesini talep etmiştir.
+DELİLLER, DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; zayii nedeniyle kıymetli evrak iptali istemine ilişkindir.
+Resen yapılan incelemede; mahkememizin yetkili ve görevli olduğu anlaşılmakla işin esasına girişilmiştir.
+Davacının zayi olduğunu iddia ettiği çek hakkında; TTK 762. maddesi uyarınca Türkiye Ticaret Sicili Gazetesinde iptal istemli dava açıldığına ilişkin ilan birer hafta ara ile üç kez yaptırılmış ve gazete örnekleri dosyaya sunulmuştur. Yapılan ilana rağmen öngörülen bekleme süresi içinde çekin ibraz edildiğine ilişkin dosyaya bilgi, belge yansımadığı gibi Mahkememize de getirilmemiştir. Bu hali ile davaya konu çekin yetkili hamilinin davacı olduğuna ve senedin zayi olduğuna ilişkin Mahkememizde yeterince kanaat oluşmakla iptaline karar vermek gerekmiş, aşağıdaki şekilde hüküm fıkrası oluşturulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere ;
+1-Davanın KABULÜ ile; Keşidecisi...San. ve Tic. Ltd. Şti. olan, davacı emrine düzenlenen, ... ... şubesine ait, ... nolu hesaptan keşide edilmiş, 10/11/2023 keşide tarihli, ... seri nolu ve 180.000,00-TL bedelli bir adet çekin T.T.K.'nın 818/1-s maddesi yollamasıyla TTK'nın 764. maddesi gereğince zayi nedeniyle İPTALİNE,
+2-Karar kesinleştiğinde ödeme yasağının kaldırılmasına, teminatın karar kesinleştiğinde ve talep halinde davacıya İADESİNE,
+3-Harç peşin olarak alındığından yeniden alınmasına YER OLMADIĞINA,
+4-Davacının yaptığı yargılama giderlerinin davanın mahiyeti gereği üzerinde BIRAKILMASINA,
+5-Davacı tarafından yatırılan gider ve delil avansının kullanılmayan kısmın karar kesinleştiğinde davacıya İADESİNE,
+Dair; davacı vekilinin yüzüne karşı,HMK'nın 341/1 ve 345. maddeleri gereğince gerekçeli kararın tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere karar verildi.13/03/2024
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
