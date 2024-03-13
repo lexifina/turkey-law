@@ -1,0 +1,39 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KONYA
+. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+
+BAŞKAN :
+ÜYE :
+ÜYE :
+KATİP :
+
+DAVACILAR :1-
+2-
+VEKİLLERİ :
+DAVALI :1-
+VEKİLLERİ :
+DAVALI :2-
+TASFİYE MEMURU :
+DAVA :Yargılamanın Yenilenmesi
+KARAR TARİHİ :
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+Davacı tarafın bireysel başvuruda bulunması üzere; Anayasa Mahkemesi’nin 19/12/2023 tarihli ve ... Başvuru Numarası ile başvuru hakkının ihlal edildiğine ve yeniden yargılama yapılmak üzere ekli listenin (C) sütununda belirtilen mahkemelere gönderilmesi kararı üzerine; 6216 sayılı Anayasa Mahkemesi'nin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50/2.maddesi gereğince yeniden yargılama yapılmak üzere re'sen mahkememizin yukarıda yazılı esas sırasına kaydı yapılıp incelendi;
+HEYETİMİZCE GEREĞİ DÜŞÜNÜLDÜ:
+Mahkememizin 25/02/2020 tarih ... Esas ... Karar sayılı dosyasından yapılan yargılama sonucu davanın kısmen kabul kısmen reddine karar verildiği, verilen kararın istinafı üzerine dosyanın Konya Bölge Adliye Mahkemesi .Hukuk Dairesi’ne göderildiği, istinaf incelemesi aşamasında 07/12/2019 gün ve 30971 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7194 sayılı Kanun'un 41. maddesi ile "25/03/1987 tarihli ve 3332 s. Sermaye Piyasasının Teşviki, Sermayenin Tabana Yaygınlaştırılması ve Ekonomiyi Düzenlemede Alınacak Tedbirler ile 3182 sayılı Kurumlar Vergisi Kanunu, 213 sayılı Vergi Usul Kanunu ve 3182 sayılı Bankalar Kanunun da Değişiklik Yapılması Hakkında Kanun'a Geçici 4. maddenin eklendiği, Konya Bölge Adliye Mahkemesi . Hukuk Dairesi’nin 19/11/2021 tarih ... Esas ... Karar sayılı ilamı ile mahkememiz kararının kaldırılarak karar verilmesine dair karar verildiği, verilen kararın temyizi üzerine Yargıtay .Hukuk Dairesi’nin 12/09/2022 tarih ... Esas ... Karar Sayılı ilamı ile onanarak kararın 12/09/2022 tarihinde kesinleştiği anlaşılmıştır.
+Davacı tarafın bireysel başvuruda bulunması üzere; Anayasa Mahkemesi’nin 19/12/2023 tarihli ve ... Başvuru Numarası sayılı kararı ile yeniden yargılama yapılmak üzere ekli listenin ( C ) sütununda belirtilen mahkemelere gönderilmesine dair verilen karar üzerine; ekli listenin (C) sütununda gösterilen Mahkememizin 25/02/2020 tarih ... Esas ... Karar sayılı dosyası için yeniden yargılama yapılmak üzere mahkememizin yukarıda belirtilen esas numarası alınmıştır.
+Mahkememizin benzer mahiyette ... Esas sayılı dosyası üzerinden Anayasa Mahkemesi Başkanlığı Genel Sekreterliği'ne yazılan müzekkere cevabi yazısında özetle; yeniden yargılama yapacak olan mahkemenin hak ihlaline neden olan kararı veren Konya Bölge Adliye Mahkemesi . Hukuk Dairesi olduğuna dair görüş bildirildiğinden usul ekonomisi, zaman kaybı ve gereksiz yargılama giderine sebebiyet verilmemesi, yargılamanın sürüncemede bırakılarak yeni hak ihlallerine sebebiyet verilmemesi amacıyla mahkememiz esas dosyasından karar verilmesine yer olmadığına, esasın kapatılmasına, yargılamanın yenilenmesinde mahkememiz görevli olmadığından Anayasa Mahkemesi kararının geriği yapılmak üzere karardan bir örneğinin Anayasa Mahkemesi kararı ve ekli listesi de eklenmek suretiyle uyap sistemi üzerinden Konya Bölge Adliye Mahkemesi .Hukuk Dairesi'ne gönderilmesine karar vermek gerekmiş olup aşağıdaki gibi hüküm kurulmuştur
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin ... Es. Sayılı dosyası hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Esas defterinin ilgili sütununun bu şekilde KAPATILMASINA,
+3-Karardan bir örneğinin karar kartonuna TAKILMASINA,
+4-Anayasa Mahkemesi kararının gereği yapılmak üzere mahkememiz kararından bir örneğinin Anayasa Mahkemesi Kararı ve ekli listesi de eklenmek suretiyle Uyap sistemi üzerinden Konya Bölge Adliye Mahkemesi .Hukuk Dairesi'ne GÖNDERİLMESİNE,
+5- Konya Bölge Adliye Mahkemesi . Hukuk Dairesi'nce mahkememizin ilgili dosya aslının istenilmesi ve gider avansının gönderilmesi halinde dosya aslının Konya Bölge Adliye Mahkemesi .Hukuk Dairesi'ne GÖNDERİLMESİNE,
+Dair, tarafların yokluğunda kesin olarak verilen karar açıkça okunup usulen anlatıldı.13/03/2024
+
+Başkan Üye Üye Katip
