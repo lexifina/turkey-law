@@ -1,0 +1,48 @@
+Danıştay 9. Daire Başkanlığı 2023/5803 E. , 2024/1316 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2023/5803
+Karar No : 2024/1316
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı-…
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı adına, bandrolsüz sigara bulundurduğunun tespit edildiğinden bahisle, Tarım ve Orman Bakanlığı tarafından düzenlenen değerlendirme raporu ile tespit edilen emsal bedel dikkate alınarak 3065 sayılı Katma Değer Vergisi Kanunu'nun 9/2. maddesi uyarınca takdir komisyonu kararına dayanılarak 2018/Ekim dönemine ilişkin re'sen tarh edilen katma değer vergisi ile kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacının, yapılan denetimlerde ele geçirilen kaçak sigaraların yurt içinde ticaretini yaptığı ve ticari amaçla satarak başkalarına teslim ettiği veya başka bir şekilde katma değer vergisine tabi olacak herhangi bir işleme konu ettiği yolunda davalı idarece yapılmış bir tespit bulunmadığı, aksine anılan sigaralara el konulmuş olması sonucunda bir başkasına satılma (teslim) imkanının da kalmamış olması karşısında, davacı bakımından katma değer vergisine ilişkin vergiyi doğuran olay olan mal teslimi gerçekleşmediğinden, dava konusu cezalı tarhiyatta hukuka uyarlık bulunmadığı gerekçesiyle davanın kabulüne, cezalı tarhiyatın kaldırılmasına karar verimiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Katma Değer Vergisi Kanunu'nun 9/2. maddesi uyarınca davacı adına salınan vergi ziyaı cezalı katma değer vergisinde hukuka aykırılık bulunmadığı iddiasıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ: Bölge İdare Mahkemesi kararının Daire kararında belirtilen gerekçe ile onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY:
+Davacı adına, bandrolsüz sigara bulundurduğunun tespit edildiğinden bahisle, Tarım ve Orman Bakanlığı tarafından düzenlenen değerlendirme raporu ile tespit edilen emsal bedel dikkate alınarak 3065 sayılı Katma Değer Vergisi Kanunu'nun 9/2. maddesi uyarınca takdir komisyonu kararına dayanılarak 2018/Ekim dönemine ilişkin re'sen tarh edilen katma değer vergisi ile kesilen bir kat vergi ziyaı cezasının kaldırılması istemiyle dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+3065 sayılı Katma Değer Vergisi Kanunu'nun "Vergi sorumlusu" başlıklı 9/2. maddesinde, "Fiili ya da kaydi envanter sırasında belgesiz mal bulundurulduğu veya belgesiz hizmet satın alındığının tespiti halinde, bu alışlar nedeniyle ziyaa uğratılan katma değer vergisi, belgesiz mal bulunduran veya hizmet satın alan mükelleften aranır. Belgesiz mal bulundurdukları veya hizmet satın aldıkları tespit edilen mükelleflere, bu mal ve hizmetlere ait alış belgelerinin ibrazı için tespit tarihinden itibaren 10 günlük bir süre verilir. Bu süre içinde alış belgelerinin ibraz edilememesi halinde, belgesi ibraz edilemeyen mal ve hizmetlerin tespit tarihindeki emsal bedeli üzerinden hesaplanan katma değer vergisi, alışlarını belgeleyemeyen mükellef adına re'sen tarh edilir. Bu tarhiyata vergi ziyaı cezası uygulanır. Ancak belgesiz alınan mal ve hizmetleri satanlara, bu satışlarla ilgili olarak, vergi inceleme raporuna dayanılarak katma değer vergisi tarhiyatı yapıldığı takdirde, ziyaa uğratılan vergi ve buna ilişkin ceza ayrıca alıcılardan aranmaz." düzenlemesi yer almaktadır.
+
+HUKUKİ DEĞERLENDİRME:
+Mal ve hizmetlerin belgesiz olarak ticari hayattaki dolaşımının önlenmesini amaçlayan yukarıdaki Kanun maddesinin değerlendirilmesinden, Katma Değer Vergisi Kanunu'nun 9/2. maddesi uyarınca sorumlu sıfatıyla vergi salınabilmesi için öncelikle, mükellefin, belgesiz mal bulundurduğu ya da belgesiz hizmet satın aldığının, fiili ya da kaydi envanter sırasında tespit edilmesi gerektiği anlaşılmaktadır. Bu aşamanın usulüne uygun tamamlanmasından sonra, belgesiz mal bulundurduğu veya belgesiz hizmet satın aldığı tespit edilen mükellefe, mal veya hizmete ait belgelerin ibrazı için 10 günlük bir süre verilmesi gerekli olup bu süre içerisinde alış belgesini ibraz etmeyen mükellef adına, belgesi ibraz edilmeyen mal ve hizmetlerin tespit tarihindeki emsal bedeli üzerinden hesaplanan katma değer vergisi re'sen tarh edilecek ve bu tarhiyata vergi ziyaı cezası uygulanabilecektir.
+Dosyanın incelenmesinden; davacının da içinde bulunduğu araçta yapılan aramada 83.600 paket bandrolsüz kaçak sigara ele geçirilmesi üzerine, durumun emniyet görevlilerince düzenlenen 17/10/2018 tarihli tutanak ile kayıt altına alındığı ve ele geçirilen sigaralar nedeniyle, her bir sigara için tespit tarihindeki özel tüketim vergisi dahil emsal bedel nazara alınarak hesaplanan katma değer vergisi ile vergi ziyaı cezasının, 3065 sayılı Katma Değer Vergisi Kanunu'nun 9/2. maddesi uyarınca, takdir komisyonu kararıyla davacı adına salındığı anlaşılmaktadır.
+Olayda, davacı adına re'sen tarhiyat yapılırken, yukarıda yer verilen Katma Değer Vergisi Kanunu'nun 9/2. maddesi uyarınca, öncelikle, mükellefin, belgesiz mal bulundurduğu ya da belgesiz hizmet satın aldığının, fiili ya da kaydi envanter sırasında tespit edilmesi, ardından, mükellefe, mal veya hizmete ait belgelerin ibrazı için 10 günlük süre verilmesi gerekirken bu yol izlenmeden, emniyet ekiplerince tutulan tutanağa ve Tarım ve Orman Bakanlığı değerlendirme raporuna dayanan takdir komisyonu kararına istinaden yapılan vergi ziyaı cezalı katma değer vergisi tarhiyatında hukuka uyarlık görülmemiştir.
+Bu durumda, yukarıda belirtilen gerekçeyle davayı kabul eden Vergi Mahkemesi kararına karşı davalı tarafından yapılan istinaf başvurusunu reddeden Bölge İdare Mahkemesi kararında sonucu itibarıyla isabetsizlik görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davalının temyiz isteminin reddine,
+2.Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Vergi Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA,
+3.2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesini teminen dosyanın … Vergi Mahkemesine gönderilmesine, 14/03/2024 tarihinde, kesin olarak oybirliğiyle karar verildi.
