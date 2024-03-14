@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2021/7705 E. , 2024/4709 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1363 Esas, 2018/1772 Karar
+İLK DERECE MAHKEMESİ : Samsun 3. Ağır Ceza Mahkemesinin 28.02.2018 tarih ve 2017/87
+Esas ve 2018/106 sayılı Kararı
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜMLER : İstinaf başvurularının esastan reddi ve düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama - Bozma
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Hükmolunan cezaların sürelerine göre şartları bulunmadığından duruşmalı inceleme istemlerinin 5271 sayılı CMK'nın 299 uncu maddesi uyarınca reddine,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede:
+I. Sanık ... hakkında kurulan beraat kararına ilişkin Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz talebi yönünden:
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin ispat edilemediği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğu anlaşılmakla; Bölge adliye mahkemesi Cumhuriyet savcısının temyiz dilekçesinde ileri sürdüğü temyiz sebepleri ve sair hususlar yerinde görülmediğinden 5271 sayılı CMK'nın 302 inci maddesinin birinci fıkrası gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II. Sanıklar ..., ..., ..., ... hakkkında kurulan mahkumiyet hükümlerine ilişkin sanıklar müdafilerinin temyiz talepleri yönünden:
+A. Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 Karar sayılı kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 sayılı Kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock kullanıcısı olmadığını bildiren sanıkların savunmalarının denetlenmesi bakımından ByLock tespit ve değerlendirme tutanaklarında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak görünen şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanıklar ile ilgili aşama beyanları getirtilip, tanık sıfatıyla usulüne uygun biçimde dinlenmelerinden sonra sanıkların hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+B. Sanık ...'ın temyiz aşamasında 12.12.2023 tarihli dilekçe ile etkin pişmanlıktan yararlanmak istediğini bildirmesi karşısında, sanığın duruşmada hazır edilip etkin pişmanlık kurumunun mahiyet ve şartları da anlatılarak ayrıntılı beyanlarının alınması, vereceği bilgilerin örgüt içerisinde kaldığı süre, örgütsel faaliyet ve konumuna uygun faydalı bilgiler olup olmadığı eldeki bilgiler ile örtüşüp örtüşmediği ilgili birimlerden de sorulup değerlendirilerek sonucuna göre sanığın hukuki durumunun ve 5237 sayılı TCK'nın 221/4-2 nci maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükümlerin 5271 sayılı CMK'nın 302 nci maddesinin ikinci fıkrası uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanunun 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca dosyanın Samsun 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.03.2024 tarihinde oy birliğiyle karar verildi.
