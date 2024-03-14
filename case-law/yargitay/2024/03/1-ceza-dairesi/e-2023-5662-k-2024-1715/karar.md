@@ -1,0 +1,26 @@
+1. Ceza Dairesi 2023/5662 E. , 2024/1715 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 ... maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 ... maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. ... 2. Asliye Ceza Mahkemesinin, 29.01.2018 tarihli ve 2011/494 Esas, 2018/93 Karar sayılı kararı ile sanık hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86 ncı maddesinin birinci fıkrası, aynı maddenin üçüncü fıkrasının (e) bendi, 87 nci
+
+maddesinin üçüncü fıkrası, 53 üncü maddesinin birinci fıkrası ve 58 ... maddesinin altıncı fıkrası uyarınca 1 yıl 9 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+2. ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 23.10.2018 tarihli ve 2018/1037 Esas, 2018/2199 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanığın istinaf başvurusunun kabulü ile 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (g) bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280 ... maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılmasına karar verilerek sanık hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Kanun’un 86 ncı maddesinin birinci fıkrası, 87 nci maddesinin üçüncü fıkrası, 62 nci maddesinin birinci fıkrası uyarınca 11 ay 20 gün hapis cezası ile cezalandırılmasına ve 5271 sayılı Kanun'un 231 ... maddesinin beşinci fıkrası uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiştir.
+
+3. ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 20.12.2022 tarihli ve 2022/1579 Esas, 2022/3948 Karar sayılı kararı ile sanığın denetim süresi içerisinde kasıtlı bir suç işlediği ihbarı üzerine 5271 sayılı Kanun'un 231 ... maddesinin on birinci maddesi uyarınca hükmün açıklanması suretiyle sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Kanun’un 86 ncı maddesinin birinci fıkrası, 87 nci maddesinin üçüncü fıkrası, 62 nci maddesinin birinci fıkrası ve 53 üncü maddesinin birinci fıkrası uyarınca 11 ay 20 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. GEREKÇE
+1. Katılan ...'ın olay tarihinde sanık ... ve temyiz dışı sanık ... ... tarafından işletilen bara gittiği, katılanın yan masadan sandalye alması nedeniyle çıkan tartışmanın kavgaya dönüştüğü ve sanık ... ile temyiz dışı sanık ...'ın, katılanı tekme ve yumrukla vurmak suretiyle hayat fonksiyonlarını hafif (1) derecede etkileyecek nitelikte kemik kırığına neden olacak şekilde yaraladıkları anlaşılmıştır.
+
+2. Sanığa yüklenen suçun gerektirdiği cezanın türü ve üst haddine göre, 5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e), 67 nci maddesinin dördüncü fıkraları gereğince 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü, 5271 sayılı Kanun'un 231 ... maddesinin sekizinci fıkrasının son cümlesi uyarınca hükmün açıklanmasının geri bırakılmasından sonra denetim süresi içerisinde dava zamanaşımının durduğu gözetilerek, suç tarihi olan 27.03.2011 tarihi ile hükmün açıklanmasının geri bırakılması kararının kesinleştiği 04.01.2019 tarihi arasındaki süre ve denetim süresi içinde işlenen suçun suç tarihi olan 11.03.2019 tarihi ile açıklanan hükmün temyiz inceleme tarihi arasındaki sürenin 5271 sayılı Kanun'un 231 ... maddesinin sekizinci fıkrasının son cümlesi gereği birleştirilmesi durumunda, yargılamaya konu suç tarihi olan 27.03.2011 tarihi ile temyiz inceleme tarihi arasında 5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendinde ve 67 nci maddesinin dördüncü fıkrasında öngörülen 12 yıllık olağanüstü zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+
+III. KARAR
+Gerekçe bölümünün (2) numaralı paragrafında açıklandığı üzere olağanüstü zamanaşımı süresinin gerçekleşmiş olması nedeniyle sanık müdafiinin temyiz istemi yerinde görüldüğünden ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 20.12.2022 tarihli ve 2022/1579 Esas, 2022/3948 Karar sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303 üncü maddesinin birinci fıkrasının (a) bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca ... 2. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+14.03.2024 tarihinde karar verildi.
