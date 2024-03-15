@@ -1,0 +1,51 @@
+TÜRK MİLLETİ ADINA
+T.C.
+...
+2. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2024/ Esas
+KARAR NO : 2024/
+
+HAKİM :
+KATİP :
+
+DAVACI : ... SİGORTA ANONİM ŞİRKETİ -
+VEKİLİ : Av.
+DAVALI : ... ÜNİVERSİTESİ REKTÖRLÜĞÜ İKTİSADİ İŞLETMESİ - .../ ...
+
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 14/03/2024
+KARAR TARİHİ : 15/03/2024
+KARAR YAZIM TARİHİ : 29/03/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA VE SAVUNMA:
+Davacı vekili dava dilekçesinde özetle: Müvekkili sigorta şirketi tarafından ... poliçe numarası ile ...'ye ait ... plakalı araç sigortalanmış olduğunu, 30.04.2022 tarihinde müvekkili şirket tarafından kasko poliçesiyle sigortalı bulunan ... plakalı araç park halindeyken ... ... Üniversitesi'nin ... Yerleşkesi'nde bulunan kütüphanenin amfi tiyatroya bakan kısmındaki ağacın devrilmesi sonucu hasar meydana gelmiş olduğunu, bu hasarın oluşumunda davalı/borçlunun gerekli önlemleri almadığını, müvekkili şirket tarafından ödenen bedelin davalı yana rücu edilerek ... 5. İcra Müdürlüğü 2023/... E. Sayılı dosyasından icra takibi başlatmış olduğunu, davalı tarafından icra takibine itiraz edilmesi nedeniyle icra takibinin durdurulmuş olduğunu, bu nedenlerle davalının icra dosyasına yapmış olduğu itirazın reddine karar verilerek, alacağın % 20 den az olmamak şartıyla icra inkar tazminatının davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine talep ve dava etmiştir.
+DELİLLER:
+Dava dilekçesi ve tüm dosya kapsamı.
+DELİLLERİN DEĞERLENDİRİLMESİ VE HUKUKİ SONUÇ:
+Dava, 2004 sayılı İcra ve İflas Kanunun 67. Maddesine göre açılan itirazın iptali istemine ilişkindir.
+Eldeki dava, 6102 Sayılı Türk Ticaret Kanunu’nun yürürlüğe girdiği 01/07/2012 tarihinden sonra, 30/09/2015 tarihinde açılmıştır.
+6102 sayılı Türk Ticaret Kanunu (TTK)’nın 3. maddesi hükmüne göre bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir. Bir işin ticari veya adi olması, farklı kuralların uygulanmasını gerektirir. Bir işin ticari olup olmadığını kanunda öngörülen kurallar uyarınca saptamak gerekir. Eğer iş ticari ise özel ticari kuralların uygulanması zorunlu olur. Ticari işletmeyi ilgilendiren bütün işler, yani, haklı veya haksız fiil yahut işletmeyi ilgilendiren her iş ayrık durumlar dışında, ticari iş sayılır. Bu işler, eğer bir ticari işletmeyi ilgilendirmiyorsa, ticari iş sayılmazlar.
+Ticari davalar ise aynı Kanunun 4/1 maddesinde tanımlanmıştır. Bu maddeye göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile ticari nitelikteki çekişmesiz yargı işleri ve tarafların tacir olup olmadıklarına bakılmaksızın Türk Medenî Kanunu’nun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde, 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde; fikrî mülkiyet hukukuna dair mevzuatta; borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde ve bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Bu maddeye göre bir davanın ticari dava sayılabilmesi için tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın maddede altı bent halinde sayılan davalardan olması gerekir. Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ticari işletmeyle ilgisi yoksa ticari davanın varlığından söz edilemez.
+Ticari davalar, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. 6102 sayılı TTK, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+Davacı sigorta şirketinin; Kasko Sigorta Poliçesi ile sigortalanan dava dışı gerçek kişi ruhsat sahibi ...'ye ait aracın hususi araç olduğu, davalı üniversitenin ... Yerleşkesi'nde bulunan kütüphanenin amfi tiyatroya bakan kısmındaki ağacın devrilmesi sonucu meydana gelen hasarın kasko tazminatı ödemesine dayalı olarak TTK 1472 gereğince sigortalısına halef olduğu , eldeki davanın rücu davası olduğu anlaşılmış olmakla,
+Konuyla ilgili ... ... Genel Kurulunun 22.03.1944 tarih ve E.- K. sayılı kararında bu husus "Sigortacının sorumlu kişi aleyhine açacağı dava sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava da sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur." şeklinde vurgulanmaktadır.
+Gerçek kişi(hususi araca sahip) sigortalının zarar sebebiyle açacağı dava haksız fiilden kaynaklı maddi tazminat alacağı olup bu davanın görülme yeri genel mahkemeler olan Asliye Hukuk Mahkemesidir.Somut olayda davanın TTK 'dan düzenlenen mutlak ticari dava özelliği olmadığı, sigortalı aracın ticari araç olmadığı gibi davanın da haksız fiilden kaynaklı bir dava olması ayrıca davalı üniversitenin de tacir sayılmadığı hususu dikkate alındığında, sigortalı hangi mahkemede dava açacak ise ilgili sigorta şirketinin de o mahkemede dava açması gerektiği yönündeki ... İBGK emsal bağlayıcı içtihadı da göz önüne alınmak suretiyle, somut olayda araç hususi nitelikte olmakla birlikte,uyuşmazlık; 6102 sayılı TTK veya diğer özel yasalarda belirtilen uyuşmalıklardan da olmayıp ortada bir mutlak veya nispi ticari bir dava olmadığı, davalı üniversitenin de tacir sayılmadığı sabittir. Dolayısı ile TTK 4/1. maddesinin ilk cümlesine göre bu dava ticari dava olarak kabul edilemez.Diğer yandan uyuşmazlık, TTK'da düzenlenen ve TTK 4. maddesinin b ve devamı bentlerinde de yazılı hususlardan da doğmadığından ticari dava olarak kabul edilmesi mümkün değildir.Bu nedenle davanın görev dava şartı noksanlığı sebebiyle usulden reddine,mahkememizin görevsizliğine,... Asliye Hukuk Mahkemeleri’nin görevli olduğuna,HMK’nın 20. maddesi gereğince hükmün kesinleşmesinden itibaren iki haftalık kesin süre içerisinde talep halinde dosyanın ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine, talep olmadığı takdirde dosya üzerinden davanın açılmamış sayılmasına dair karar verilmesine dair aşağıdaki şekilde karar verilmiştir.
+H Ü K Ü M : Yukarıda açıklanan nedenlere,
+1-Davanın görev dava şartı noksanlığı sebebiyle usulden reddine,mahkememizin GÖREVSİZLİĞİNE, ... Asliye Hukuk Mahkemeleri’nin görevli olduğuna,
+2-HMK’nın 20. maddesi gereğince hükmün kesinleşmesinden itibaren iki haftalık kesin süre içerisinde talep halinde dosyanın ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine, talep olmadığı takdirde dosya üzerinden davanın açılmamış sayılmasına dair karar verilmesine,
+3-HMK'nın 331. Maddesine göre yargılamanın görevli mahkemede devam etmesi halinde yargılama giderlerin görevli ... Asliye Hukuk Mahkemesince takdirine, yargılamanın görevli mahkemede devam etmediği takdirde talep üzerine mahkememizce dosya üzerinden yargılama giderlerinin tespiti ve hükmedilmesine,
+Dair,dosya üzerinden yapılan inceleme neticesinde gerekçeli kararın taraflara tebliğinden itibaren HMKnın 341. Ve 345. Maddeleri gereğince 2 haftalık yasal süre içinde ... Bölge Adliye Mahkemesine İstinaf kanun yolu açık olmak üzere karar verildi.15/03/2024
+
+Katip
+¸E-imzalıdır.
+
+Hakim
+¸E-imzalıdır.
