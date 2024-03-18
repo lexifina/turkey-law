@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2024/1902 E. , 2024/2901 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 13. Ağır Ceza Mahkemesi, İstanbul Anadolu 14. Ağır Ceza Mahkemesi ve Kocaeli 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 13. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İstanbul Anadolu 14. Ağır Ceza Mahkemesince Kocaeli Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, Kocaeli 5. Ağır Ceza Mahkemesince Gebze Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, Gebze Ağır Ceza Mahkemesince verilmiş bir karşı yetkisizlik kararı olmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,
+18.03.2024 tarihinde karar verildi.
