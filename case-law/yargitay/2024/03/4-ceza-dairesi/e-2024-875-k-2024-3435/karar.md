@@ -1,0 +1,32 @@
+4. Ceza Dairesi 2024/875 E. , 2024/3435 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2020/293 E., 2021/45 K.
+SUÇ : Suç işlemek amacıyla kurulan örgüte bilerek ve isteyerek yardım etme
+KARAR : Mahkumiyet
+KANUN YARARINA BOZMA YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Sanık hakkında Yerel Mahkeme kararı ile suç işlemek amacıyla kurulan örgüte bilerek ve isteyerek yardım etme suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 220 nci maddesinin yedinci fıkrası delaletiyle ikinci fıkrası, 62 inci maddesi, 58 inci maddesinin dokuzuncu fıkrası yollaması ile altıncı fıkrası uyarınca 1 yıl 3 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231 inci maddesinin beşinci fıkrası gereğince hükmün açıklanmasının geri bırakılmasına dair karar verilmiş olup, kararın kesinleşmesini müteakip, sanığın denetim süresi içerisinde kasıtlı suç işlediğinden bahisle ihbar edilmesi üzerine hükmün aynen açıklanmasına karar verilmiştir.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 15/11/2023 tarih ve 94660652-105-67-18790-2021-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının 18.12.2023 tarihli ve KYB-2023/124598 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 18.12.2023 tarihli ve KYB-2023/124598 sayılı kanun yararına bozma isteminin;
+"Dosya kapsamına göre, Mahkemesince sanığın suç işlemek amacıyla kurulan örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçu bakımından mahkumiyetine karar verildiğinin anlaşılması karşısında, sanığın örgüt mensubu suçlu kabul edilemeyeceği cihetle, cezasının 5237 sayılı Kanun'un 58/9. maddesi delaletiyle 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine ve dolayısıyla 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107/4. maddesi gereğince infaz edilemeyeceği hususunun gözetilmeyerek, yazılı şekilde karar verilmesinde isabet görülmemiştir." şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 325 inci maddesi "Hüküm, cezanın tatbikatında kanuna muhalefet edilmesinden dolayı maznun lehine olarak bozulmuşsa ve bozulan cihetlerin temyiz talebinde bulunamamış olan diğer maznunlara da tatbiki kabil olursa bu maznunlar dahi temyiz talebinde bulunmuşçasına hükmün bozulmasından istifade ederler." şeklindedir.
+Maddenin uygulanabilmesi için
+-Birden fazla sanığın aynı suçu işlemiş olması,
+-Aynı mahkemede yargılanıp aynı ilamla mahkûmiyetlerine karar verilmesi,
+-Hükmün temyiz edilebilir nitelikte olması,
+-Kanuna muhalefet edilmesi nedenine dayalı bozma kararının, sanıkların lehine olması, gerekir.
+Bozma kararının, hükmü temyiz etmeyen sanığa sirayet ettirilmesi için bu hususun açıkça bozma kararında belirtilmesine ya da sanığın talep etmesine gerek yoktur. Mahkemenin kendiliğinden anılan düzenlemenin gereğini yerine getirmesi mümkündür.
+İnceleme konusu somut olayda; resmi belgede sahtecilik ve suç örgütü kurma, kurulan örgüte üye olma, yardım etme suçlarından diğer sanıklar hakkında 01.02.2016 tarihli mahkumiyet kararının temyiz edilmesi üzerine, Yargıtay 11. Ceza Dairesinin 14.02.2019 tarihli, 2018/5168 esas, 2019/1501 sayılı kararı ile "TCK'nin 220. maddesinde tanımlanan "örgütün" varlığının kabul edilebilmesi için hiyerarşik ilişki içinde olan en az üç kişiden teşekkül etmesi, örgütün yapısının sahip bulunduğu üye sayısı ile araç ve gereç bakımından amaçlanan belirsiz sayıda suçları işlemeye elverişli bulunması, suç işlemek amacı etrafında fiili bir birleşme ile işbirliği, eylemli paylaşım anlayışı içinde hareket etmesi ve bu amaçlar doğrultusunda faaliyette bulunup, "devamlılık" göstermesi gerekir.
+Örgüt niteliği itibarıyla devamlılığı gerektirdiğinden, kişilerin belli bir suçu işlemek veya bir suç işlemek için bir araya gelmesi halinde, örgütten değil iştirak iradesinden söz edilebilecektir. Ancak, amaçlanan suçları işlemede kolaylık sağladığı için işlenmesi amaçlanan suçlar açısından hazırlık hareketi niteliğinde olan örgütün varlığı için, amaç suçları işleme zorunluluğu olmadığı da dikkate alındığında, devamlılığın belirlenmesi noktasında yalnız amaç suçların sürekli bir şekilde işlenmesi değil, öncelikli olarak amaç, suçları sürekli biçimde işleme kararlılığının mevcut olup olmadığının araştırılması zorunludur.
+Örgüt soyut bir birleşme değildir, bünyesinde hiyerarşik bir ilişki hakimdir. Bu hiyerarşik ilişki, bazı örgüt yapılanmalarında gevşek bir nitelik taşıyabilir. Bu ilişki dolayısıyla örgüt, mensupları üzerinde hakimiyet tesis eden bir güç kaynağı niteliğini kazanmaktadır.
+Somut olayda; iletişimin dinlemesine ilişkin tutanaklar, sanık beyanları, soruşturma evrakları ve tüm dosya kapsamından; sanıklar arasında iştirak iradesinin ötesinde hiyerarşik bir birlikteliğin olduğunu gösterir nitelik ve yeterlilikte delil bulunmadığı anlaşıldığından atılı suçlardan beraatleri yerine, mahkûmiyetlerine karar verilmesi" şeklinde bozma kararı verildiği anlaşılmıştır.
+Yapılan bozmanın, aynı suçu, hakkında bozma yapılan sanıklarla ile birlikte işleyen sanık ...'in de hukuki durumunu da etkilemesi nedeniyle, temyiz davası açma hakkından yararlanamayan sanığın yasal şartları oluştuğundan 1412 sayılı Kanun'un 325 inci maddesi gereğince, bozma kararının sirayet ettirilmesi suretiyle mahallinde yargılamaya devam edilebilecektir. Bozma ilamına uyulması veya farklı gerekçeyle karara direnilmesi yönünde yeni bir hüküm kurulması da mümkündür.
+İncelenen dosyada, yasaya aykırılığı, hükmün kesinleşmesini ve infazını engelleyen usule ilişkin yasal düzenleme mevcut iken, bu yolun kullanımına başvurulmaksızın, olağanüstü yasa yolu olan kanun yararına bozma yoluna gidilmesi hukuka aykırıdır.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma isteği doğrultusunda düzenlediği Tebliğname'deki düşünce yerinde görülmediğinden, 5271 sayılı Kanun'un 309 uncu maddesi koşullarını taşımayan KANUN YARARINA BOZMA İSTEMİNİN oy birliğiyle REDDİNE,
+Dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+18.03.2024 tarihinde karar verildi.
