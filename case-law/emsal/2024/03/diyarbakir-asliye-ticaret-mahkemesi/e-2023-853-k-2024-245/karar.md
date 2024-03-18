@@ -1,0 +1,46 @@
+TÜRK MİLLETİ ADINA
+T.C.
+DİYARBAKIR
+ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVALI :
+VEKİLİ :
+
+DAVA : Sigorta (Trafik Sigortası Kaynaklı)
+DAVA TARİHİ : 29/08/2023
+KARAR TARİHİ : 18/03/2024
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+Mahkememizde görülmekte olan Sigorta (Trafik Sigortası Kaynaklı) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkili olduğu şirketin sahibi olduğu ..... Plakalı Aracın .....tarihinde Diyarbakır İlinde kırmızı ışıkta beklediği esnada, davalı sigorta şirketince sigortalı olan, .....Plakalı Aracın müvekkilinin aracına çarptığını ve trafik kazası gerçekleştiği, maddi hasarlı bu kazada karşı tarafın %100 kusurlu olduğunu, araçta 18.353 TL maddi zarar oluştuğu, bu sebepten araçta değer kaybı meydana geldiğini belirterek, oluşan bu değer kaybı miktarının tazminini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; Davacının sigorta şirketine başvurduğu fakat müvekkili sigorta şirketinin değer kaybı tazminatı için davacı tarafa herhangi bir ödeme yapılmadığının belirtildiği, davacının aracında onarılmış ve kendisine teslim edilmiş, araçta değer kaybı olmamasından kaynaklı davanın reddinin talep edildiği, kusur durumuna itiraz edildiği, müvekkili sigorta şirketinin sorumluluğu, sigortalı araç sürücüsünün kusuru oranında poliçe limiti ile sınırlı olduğu, kusur oranlarının bilirkişi marifeti ile tespitinin talep edildiği, kaza tespit tutanağında yer alan kroki, sürücü beyanları ile tramerde mevcut kaza yeri fotoğrafları incelendiğinde müvekkilinin haklı olduğu, davacı tarafın KTK'a uymadığından davanın reddi talep edilmiştir, değer kaybına neden olan zararın dava konusu kazadan önce meydana gelmiş hasarlardan kaynaklanıp kaynaklanmadığının tespiti ile bu hususlarının tümüyle araştırılması gerektiği belirtilmiştir, kaza tarihinden itibaren faiz talebinin reddine karar verilmesi talep edilmiştir, ticari faiz talebinin ve davanın usulden ve esastan reddi talep edilmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+Taraflarca dosyaya sunulan deliller incelenmiş, sigorta poliçesi, hasar dosyası, araç tescil özetleri ve davacıya ait aracın tramer kayıtları celp edilerek dosya arasına kazandırılmış, davaya konu kaza nedeniyle davacıya ait araçta değer kaybı meydana gelip gelmediğinin tespiti yönünden makine mühendisinden bilirkişi raporu alınmıştır.
+Dava, trafik kazasında kaynaklı davacının aracında oluşan hasara bağlı meydana geldiği ileri sürülen değer kaybının kazaya sebebiyet verdiği ileri sürülen aracın zorunlu mali sorumluluk sigorta poliçesini düzenleyen davalı sigorta şirketinden tahsili istemine ilişkindir.
+Davacıya ait .....Plakalı Aracın .....tarihinde kırmızı ışıkta beklediği esnada, davalı sigorta şirketince sigortalı olan, .....plakalı aracın .....plakalı araca kısımlarından çarpması neticesinde maddi hasarlı trafik kazasının gerçekleştiği, bu sebepten ilgili araçta değer kaybı talebine yönelik dava açılmadan önce arabuluculuk sürecinin görüşme sonucunda anlaşama ile sonuçlandığı dosya içerisinde yer alan bilgi ve belgelerden anlaşılmaktadır.
+Taraflar arasındaki uyuşmazlık; davaya konu kazanın meydana gelmesinde davalı sigorta şirketince sigortalanan araç sürücüsünün kusurlu olup olmadığı, kusurlu ise oranı, kaza nedeniyle davacının aracında oluşan hasara bağlı değer kaybı meydana gelip gelmediği, değer kaybı meydana geldiğinin kabulü halinde buradan varılacak sonuca göre davacının değer kaybı talep edip edemeyeceğine ilişkindir.
+2918 sayılı Karayolları Trafik Kanunu’nun 91/1. maddesinde, “İşletenlerin, bu kanunun 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur."; 85/1 maddesinde, “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün ünvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.”; 85/son maddesinde ise, “İşleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” düzenlemelerine yer verilmiştir. Anılan yasal düzenlemeler gereğince davalı sigorta şirketi, düzenlenen sigorta poliçesi ile sigortalı aracın sürücüsünün kusuru nedeniyle meydana gelen trafik kazalarında üçüncü kişilere verilen zararı, zararın türüne göre poliçede belirtilen teminat üst limiti ile üstlenmiştir.
+Somut olayda, kaza sonrası araç sürücüleri tarafından düzenlenen anlaşmalı kaza tespit tutanağında yer alan sürücüsü beyanları ile kaza yeri krokisinden, .....tarihinde davalı sigortalı .....plaka sayılı aracın kırmızı ışıkta bekler vaziyette duran .....plakalı araca arka kısmından çarpması sonucu davaya konu kazanın meydana geldiği anlaşılmakla, kusura ilişkin bilirkişi raporu alınmasına gerek görülmemiş ve davalı sigortalı araç sürücüsünün kazanın meydana gelmesinde %100 kusurlu olduğu kabul edilmiştir.
+Trafik kazası neticesinde oluşan değer kaybı "gerçek zarar" olduğundan, zarar TBK hükümlerince ve Yargıtay tarafından belirlenen ilkeler çerçevesinde belirlenmelidir. Anayasa Mahkemesi’nin .....tarihli ve .....E., .....K. sayılı Kararı ile, 2918 Sayılı Yasanın 90. Maddesinin birinci cümlesinde yer alan “…ve bu Kanun çerçevesinde hazırlanan genel şartlarda…” ibaresinin ve ikinci cümlesinde yer alan “…ve genel şartlarda…” ibaresinin Anayasa’ya aykırı olduğuna ve iptaline karar verilmiş olması, Anayasa Mahkemesi kararlarının, devam eden uyuşmazlıklar açısından uygulanacak olması karşısında, hesaplamanın ZMMS Genel Şartları ekindeki hesaplama yöntemine göre yapılamayacağından, bu nedenle öncelikle değer azalması veya değer kaybının belirlenmesinde dikkate alınması gereken ölçütler her olayın somut özelliğine göre değişebilecek ise de aracın markası, özellikleri ve model yılı, kullanım amacı, kullanım süresi, yıpranma payı, aracın gördüğü hasarın ağırlığı ve hasara uğrayan bölgeleri, hasarın giderilmesinde kullanılan parçaların niteliği (orijinal olup olmadığı) hususları değer kaybında göz önüne alınmalı, aracın hasarsız hali ile onarıldıktan sonraki değer arasındaki fark bilirkişi tarafından değerlendirilerek, değer kaybı olup olmadığı belirlenmelidir. (Ankara BAM 26. H.D.-26/05/2022 tarih,2020/120 E.-2022/1380 K.)
+Anılan ilkeler doğrultusunda değerlendirme yapılarak değer kaybının tespitine yönelik makine mühendisi tarafından düzenlenen bilirkişi raporunda, dava konusu .....plakalı, .....Model, .....marka otomobilin, .....tarihli kazası sonrası .....T.L değer kaybına uğradığı mütalaa edilmiştir. Düzenlenen rapor, denetime ve hüküm kurmaya elverişli olması nedeniyle mahkememizce de benimsenmiş ve davaya konu kaza nedeniyle davacıya ait araçta .....TL değer kaybı meydana geldiği kabul edilmiştir.
+Davalı sigorta şirketi, sigortalısının kusuru oranında tazminatla yükümlü olup, sigortalının %100 kusurlu olmasına göre tespit edilen değer kaybının tamamının ödenmesinden sorumludur. D avalı sigorta şirketinin sorumlu olduğu miktar .....TL kabul edilmiş ve bu miktar üzerinden davanın kabulüne karar verilmesi gerekmiş, davanın belirsiz alacak davası olduğu gözetilerek, dava dilekçesinde gösterilen ve tahkikat sonucu arttırılan ve nihai olarak kabul edilen alacağın tamamına davalı sigorta şirketinin temerrüt tarihi olan .....tarihinden itibaren sigortalı aracın ticari taksi olduğu gözetilerek avans faizi işletilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın Kabulü ile; .....TL değer kaybı tazminatının davalı sigorta şirketinin temerrüt tarihi olan .....tarihinden itibaren, hesaplanacak avans faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine,
+2-Harçlar Kanunu gereğince alınması gereken 819,72 TL peşin harçtan, başlangıçta yatırılan 269,85 TL peşin harç ile sonradan yatırılan 205,00 TL tamamlama harcının mahsubu sonucu bakiye kalan 344,87 TL harcın davalıdan tahsili ile hazineye irad kaydına,
+3-Davacı tarafından başlangıçta yatırılan 269,85 TL başvuru harcı ve 269,85 TL peşin harç ile sonradan tamamlama harcı olarak yatırılan 205,00 TL'nın toplamı olan 744,70 TL'nın davalıdan tahsili ile davacıya verilmesine,
+4-Davacı tarafından 65,50 TL tebligat ve posta masrafı ile 1.200,00 TL bilirkişi ücreti olarak sarf edilen toplamda 1.265,50 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine,
+5-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT gereğince hesaplanan 12.000,00 TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+6-Arabuluculuk aşaması görüşme sonucunda anlaşamama ile sonuçlandığından, 6325 Sayılı HUAK'nun 18/A-13 maddesi ve Arabuluculuk Kanunu Yönetmeliği tarife hükümleri gereğince Adalet Bakanlığı bütçesinden ödenen 3.120,00 TL arabuluculuk ücretinin davalıdan tahsili ile Hazineye irad kaydına,
+7-Davacı yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde davacıya iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalı sigorta şirketi vekilinin yokluğunda, dava değeri itibari ile kesin olmak üzere karar verildi.
+
+Katip Hakim
