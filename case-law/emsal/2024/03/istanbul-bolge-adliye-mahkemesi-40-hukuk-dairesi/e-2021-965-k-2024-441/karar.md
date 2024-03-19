@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2021/965
+KARAR NO: 2024/441
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul 19. Asliye Ticaret Mahkemesi
+TARİHİ: 18/1/2021
+NUMARASI: 2020/135 (E) - 2021/50 (K)
+DAVANIN KONUSU: İtirazın İptali
+KARAR TARİHİ: 19/3/2024
+Yukarıda yazılı İlk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulması üzerine, Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ Davacı vekili dava dilekçesinde özetle; İstanbul İl Sağlık Müdürlüğü envanterine kayıtlı, davalı nezdinde sigortalı ... plakalı ambulansın yaptığı kaza nedeniyle oluşan hasarın sigorta şirketinin anlaşmalı olduğu yetkili serviste onarıldığını, davalı onarım bedelini ödenmediği için başlattıkları İstanbul ... İcra Müdürlüğü'nün ... E. sayılı dosyasında yapılan icra takibine itirazın iptalini talep etmiştir.İlk derece mahkemesince; davanın kabulü ile davalı tarafından İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasına yapılan itirazın iptali ile takibin aynen devamına, alacak likit olmayıp alacak miktarının tespiti yargılamayı gerektirdiğinden icra inkar tazminat talebinin reddine karar verilmiştir. Davacı vekili, Yargıtay kararlarına göre, kasko sigortası yapılmış aracın uğradığı zararın tazmini alacağı likit olduğundan bu sebeple davacı lehine icra inkar tazminata da hükmedilmesi gerekeceğini, kararın icra inkar tazminatı yönünden düzeltilmesini talep ederek istinaf kanun yoluna başvurmuştur. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: 2004 Sayılı İİK'nın 67/2. maddesinde icra inkar tazminatı düzenlenmiştir. Bu maddeye göre; borçlu itirazında haksız görülürse, davacı tarafından açıkça talep edilmiş olması şartıyla icra inkar tazminatına hükmedilecektir. Borçlunun, itirazında haklı veya haksız olması ise alacağın, likit (belirli) olup olmamasına bağlıdır. Eğer alacak likit (belirli) ise, borçlu itirazında haksızdır; alacak likit (belirli) değilse borçlu itirazında haklıdır. Borçlunun inkar tazminatına mahkum edilebilmesi için onun ödeme emrinden kötü niyetle itiraz etmiş olması şart değildir. İtirazın haksızlığına karar verilen borçlu, iyi niyetle itiraz etmiş olsa bile, icra inkar tazminatına mahkum edilecektir. Dava dosyasında, davacı tarafından talep edilen tazminat miktarı likit (muayyen, belirli) olmayıp, gerçek zarar miktarının tespiti ile davacının davalı tarafa rücusu için gerekli şartların oluşup oluşmadığının saptanması, yargılama ve bilirkişi incelemesi yaptırılmasını gerektirmektedir. Bu nedenle, icra inkar tazminatı talebinin reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Davacı vekilinin istinaf itirazının reddine karar verilmiştir.
+KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine,2-Sağlık Bakanlığı harçtan muaf olduğundan bu davalı bakımından harç ile ilgili hüküm kurulmasına yer olmadığına,3-Davacının istinaf başvurusu nedeniyle sarf ettiği yargılama giderinin üzerinde bırakılmasına,4-İstinaf incelemesi duruşmalı yapılmadığından vekâlet ücretine hükmedilmesine yer olmadığına, 5-İstinaf yargılama giderleri için yatırılan gider avansından artan kısmın yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda, HMK'nin 362/1-a maddesi gereğince kesin olmak üzere oy birliği ile karar verildi.19/3/2024
