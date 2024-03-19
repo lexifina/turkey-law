@@ -1,0 +1,38 @@
+T.C.
+İSTANBUL
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/100 Esas
+KARAR NO : 2024/212
+
+DAVA : Sıra Cetveline İtiraz (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235))
+DAVA TARİHİ : 25/07/2019
+KARAR TARİHİ : 19/03/2024
+
+Mahkememizde görülmekte olan Sıra Cetveline İtiraz (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Dava: Davacı vekili dava dilekçesinde özetle; Müvekkilinin 05/04/2013-11/02/2019 tarihleri arasında davalı iş yerinde çalıştığını, iş sözleşmesinin haksız ve geçersiz şekilde feshedildiğini, agi dahil net 1.915,00-TL ücret ile çalıştığını, ücretlerin banka aracılığıyla ödendiğini, iş sözleşmesinin haksız şekilde feshedilmesi nedeniyle kıdem ve ihbar tazminatına hak kazandığınını, işyerinde günlük yemek verildiğini, ulaşım servis ile sağlandığını, kullanmadığı izinlerin bulunduğunu, davalı şirketin dava tarihi olan 25/07/2019 tarihinden önce, 13/06/2019 tarihinde iflası nedeniyle ... 2. İş Mahkemesi'nin 14/01/2021 tarih ... Esas ... Karar sayılı kararı ile davaya kayıt kabul davası olarak devam edebilmesi için İstanbul Asliye Ticaret Mahkemesi'ne görevsizlik kararı verildiğini, dosyanın en son mahkememize kaydının yapıldığını, kıdem tazminatı, ihbar tazminatı ve yıllık izin ücreti alacaklarının davalıdan tahsiline karar verilmesini, talep ve dava etmiştir.
+Cevap: Davalı vekili cevap dilekçesinde özetle; ... 3. Asliye Ticaret Mahkemesi'nin ...Esas sayılı dosyasında 13/06/2019 tarihinden geçerli olmak üzere davalı şirketin iflasına karar verildiğini, kararın davalının iflas etmiş olması nedeniyle davaya kayıt kabul davası olarak devam edildiğini, şirketin iflası nedeniyle iş akitlerinin sonlandırılmasının söz konusu olduğunu, feshin geçerli bir sebebe dayandığını, davanın belirsiz alacak davası olarak ikame edilemeyeceğini, davanın reddine karar verilmesini talep etmiştir.
+... 2.İş Mahkemesi'nin ...Esas ...Karar sayılı kararı ile görevsizlik kararı verildiği anlaşılmakla yargılamaya devam olunmuştur.
+Toplanan Deliller:
+... tarafından hazırlanan 14/07/2023 tarihli bilirkişi raporu celp edilerek dosya arasına alınmıştır.
+Delillerin Değerlendirilmesi ve Gerekçe:
+Dava, 2004 sayılı İcra ve İflas Kanunu'nun 235.maddesi gereğince açılmış olan sıra cetveline itiraz (İflas Tasfiye Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul ve Terkin Talebi (İİK 235)) davasıdır.
+2004 sayılı İİK'nın 235 maddesinde, sıra cetveline itiraz edenlerin, cetvelin ilanından itibaren 15 gün içinde iflasa karar verilen yerdeki asliye ticaret mahkemesine dava açmaya mecbur oldukları, 223’üncü maddenin üçüncü fıkrası hükmünün mahfuz olduğu belirtilmiştir. Maddede düzenlendiği üzere, sıra cetveline itiraz davası açma süresi 15 gündür. Süre, sıra cetvelinin ilanından itibaren başlar. 2004 sayılı İİK'nın 166.maddesindeki gazetelerde yapılan ilanlardan, en son ilan tarihinden itibaren işlemeye başlar. İflas masasına alacak yazdırırken, tebligatı kabule elverişli adres gösterilerek, Adalet Bakanlığınca çıkarılan tarifede gösterilen yazı ve tebliğ giderlerini avans olarak vermek suretiyle, İflas idaresince alınacak kararların kendisine tebliğ edilmesini istemiş olan alacaklılara, alacaklarının kabul veya ret edildiği ayrıca tebliğ edilir (İİK m.223. Bu alacaklılar için sıra cetveline itiraz davası açma süresi, sıra cetvelinin ilanından itibaren değil, bu tebligatın yapıldığı tarihten itibaren işlemeye başlar.
+... 3.Asliye Ticaret Mahkemesi'nin 13/06/2019 tarih ... Esas ... Karar sayılı dava dosyasında iflasına karar verilen müflis ... ve ... Şirketi'nin tasfiye işlemlerinin ... 2.İflas Müdürlüğünün ... iflas sayılı dosyası üzerinden yürütüldüğü, iflas kararının 15/04/2021 tarihinde kesinleştiği, iş bu davanın ise 25/07/2019 tarihinde açıldığı ve yargılama sırasında iflas kararı kesinleştiğinden davaya kayıt ve kabul davası olarak devam edilmesi gerektiği anlaşılmıştır.
+Dosya kapsamına göre, davacının, 05/04/2013-11/02/2019 tarihleri arasında müflis şirkette çalıştığını iddia ettiği, davacıya ait hizmet döküm cetveli kayıtlarının incelenmesinde, 05/04/2013 tarihinden 11/02/2019 tarihine dek müflis şirkette çalışma kaydının bildirildiği, buna göre hizmet süresinin 5 yıl 10 ay 7 gün olduğu, giydirilmiş brüt ücretinin taraf iddiası ve tanık anlatımları ile 3.010,40-TL olarak tespit edildiği, iş sözleşmesinin iflas sebebiyle sona erdiği, bilirkişi raporu ile kıdem tazminatının 17.484,68-TL, ihbar tazminatının 4.733,85-TL ve yıllık izin ücretinin 4.267,73-TL olarak hesaplandığı, davacının iş akdinin kıdem ve ihbar tazminatı ödenmesini gerektirmeyecek şekilde sona erdiğini ispat yükünün davalı işverene ait olduğu, davalı işverence iş akdinin kıdem ve ihbar tazminatı ödenmesini gerektirmeyecek şekilde sona erdiği ispatlanamadığı, bu nedenle de davacının kıdem ve ihbar tazminatına hak kazandığı, aynı şekilde yıllık izinlerin kullandığını ispat yükü altında olan davalı tarafından delil sunulmadığı bu itibarla davacının bilirkişi raporunda yer alan hesaplamalar uyarınca kıdem tazminatı, ihbar tazminatı ve yıllık izin ücretine hak kazandığı değerlendirilmiştir.
+Tüm dosya içeriğine göre, tanzim edilen rapor denetime açık, kapsamlı hüküm kurmaya elverişli nitelikte olduğundan bilirkişi raporunda yapılan açıklama ve hesaplamaların, dosya içeriğine, tarafların ileri sürdükleri delillere ve taraflar arasındaki ilişkilere göre değerlendirildiği, raporun sonuç kısmının mahkememizce de yerinde görüldüğü, raporun uygulama ve mevzuata göre hükme esas alınmaya elverişli olduğu kanaatiyle, davacının müflis davalıdan iflas tarihi itibari ile toplam 26.486,26-TL alacaklı olduğu anlaşılmakla davanın kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: İzah olunan gerekçelerle,
+Davanın KABULÜ ile,
+1-Davacının 26.486,26-TL işçilik alacağının Müflis ... ve ... Şirketi'nin ... 2.İflas Müdürlüğü'nün ... İflas sayılı dosyasında iflas masasında düzenlenen sıra cetveline 1.SIRADAN KAYIT VE KABULÜNE,
+2-Harçlar Kanunu uyarınca alınması gereken 427,60-TL karar ve ilam harcından peşin alınan 44,40-TL peşin harç ve 452,00-TL ıslah harcı olmak üzere toplam 496,40-TL harçtan mahsubu ile fazla alınan 68,80-TL harcın karar kesinleştiğinde ve talebi halinde davacıya iadesine,
+3-Davacı taraftan tahsil edilen 427,60-TL harcın davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yargılama nedeniyle yapılan 2.118,45-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-Davalı tarafından herhangi bir yargılama gideri yapılmadığından bu hususta karar verilmesine yer olmadığına,
+6-Davacı taraf dava ve duruşmalarda kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan ve takdir olunan 17.900,00-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-Taraflarca yatırılan gider avansından artan kısmın karar kesinleştiğinde ilgilisine re'sen iadesine,
+Dair, tarafların yokluğunda gerekçeli kararın taraflara tebliğinden itibaren 10 (on) gün içinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İstanbul Bölge Adliye Mahkemesi'ne istinaf yasa yolunun açık olduğu, istinaf dilekçesinde istinaf yoluna başvuru konusu edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde karara karşı istinaf yoluna başvurulmaması halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle verilen karar açıkça okunup usulen anlatıldı.19/03/2024
+
+Katip
+
+Hakim
