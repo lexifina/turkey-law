@@ -1,0 +1,36 @@
+T.C.
+İSTANBUL
+10. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/442 Esas
+KARAR NO : 2024/213
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 06/10/2022
+KARAR TARİHİ : 21/03/2024
+
+İstanbul ...Tüketici Mahkemesi'nin... Esas,...Karar, 06/04/2023 tarihli görevsizlik kararı üzerine Mahkememiz yukarıdaki esasına kaydı yapılan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; davacı şirket tarafından işletilen köprü ve otoyoldan, davalıya ait olduğu belirtilen muhtelif plakalı araç ile gerçekleştirilen ihlalli geçiş[ler] nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı para cezasının tahsili amacıyla İstanbul... İcra Müdürlüğü ... sayılı dosyasından başlatılan icra takibinden gönderilen ödeme emri, davalıya tebliğ edildiğini, borçlu, borca ve tüm ferilerine itiraz ettiğini, itiraz konusu alacak hakkında takibin devamı amacıyla işbu dava ikame edildiğini, yapılan itiraz haksız ve yersiz olup itirazın iptali gerektiğini belirterek davanın kabulüne karar verilerek, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
+
+CEVAP: Davalı tarafa usulüne uygun davetiyeler tebliğ edilmiş ancak davaya cevap vermemiştir.
+DELİLLER VE GEREKÇE:
+Taraflara usulune uygun davetiye tebliğ edilmiş olup, İstanbul ...İcra Müdürlüğünün... esas sayılı dosya UYAP sureti, davacı vekili tarafından sunulan ihlalli geçiş bilgilerini içerir CD, araç tescil kayıtları dosyamız içerisine alınmıştır.
+İstanbul ... İcra Müdürlüğünün... esas sayılı dosyası incelendiğinde; davacı tarafından davalı aleyhine toplam 216,00 TL üzerinden takip başlatıldığı, davalının itirazı üzerine takibin durdurulduğu anlaşılmıştır.
+Dosya Otoyol Geçiş konusunda nitelikli hesap uzmanı bilirkişiye tevdi edilmiş, düzenlenen 29/02/2024 tarihli raporda; Geçişin ücret ödemeden yapıldığı konusunda bir tereddüt bulunmadığı, geçiş anında veya takip eden 15 gün içinde HGS hesabında geçiş ücretinin tahsiline yetecek miktarda bakiye bulundurmanın davalı yükümlülüğünde olduğu, yeterli bakiye bulundurulduğunun ispata muhtaç olduğu, Mahkememizin taktirinin geçiş anında veya takip eden 15 gün içinde geçiş ücretinin tahsili için yeterli bakiye bulundurulduğunun ispat yükümlülüğünün davalıda bulunduğu yönünde olması halinde davacının 06.10.2020 takip tarihi itibarı ile davacıdan alacağının 216,- TL olduğu, 216,- TL anapara alacağa takip tarihinden tahsil tarihine kadar adi kanuni faiz talep edilebileceği, Mahkememiz taktirinin HGS etiketinde yeterli bakiye bulunduğu konusunda ispat yükümlülüğünün sadece davalıya yüklenemeyeceği kanaatinde olması halinde bakiye bilgilerinin PTT’den celbini takiben yapılacak incelemeye göre kanaat bildirilmesinin gerekeceği, delillerin değerlendirilmesi ve nihai takdiri ile hukuki tavsif 6100 sayılı HMK’nın 266/c.2 hükmü gereği tamamen Mahkememize ait olduğu, tarafların icra inkâr ve diğer tüm taleplerinin değerlendirilmesinin Mahkememiz taktirinde olduğu belirtilmiştir.
+Dava; itirazın iptali davasıdır.
+Tarafların iddia ve savunmaları, toplanan deliller, alınan bilirkişi raporu ve tüm dosya kapsamı birlikte değerlendirildiğinde; taraflar arasındaki uyuşmazlığın davalı adına kayıtlı bulunan... plaka sayılı aracın işletme hakkı davacıya ait köprü ve otoyolları kullanması nedeniyle ihlalli geçişlerinden doğan alacağın tahsili amacıyla davacı tarafından başlatılan icra takibine davalının itirazı noktasında toplandığı, mahkememizce ihlalli geçiş görüntüleri ve araç bilgileri üzerinde yapılan incelemede, davalıya ait aracın 12/08/2019 tarihinde ihlalli geçişinin tespit edildiği, 6001 sayılı yasanın 30. maddesi gereğince yapılan değerlendirmede, Anayasa Mahkemesi'nin ilgili kanunun 7. maddesinde belirlilik ilkesine aykırılık bulunmadığı tespiti karşısında ihtar şartının aranmayacağı yolundaki İstanbul BAM 17. HD. 02.06.2020 T. 2017/2867 E. 2020/955 K. sayılı ilamı da gözetilerek kayıtlarda düzeltme süresi olan 15 gün içerisinde ödemenin mevcut olmadığı, HGS bakiyesinde yeterli miktar para bulundurma yükümlülüğünün davalıda olduğu, HGS hesabından geçişlerin çekilememe durumunun banka ile müşteri arasındaki bir durum olduğu, aracın geçişlerine ilişkin sorgulamalarında tahsilat kaydı olmadığı, dava konusu aracın araç tescil özet raporlarından anlaşılacağı üzere sahibinin geçiş tarihindeki malik bilgilerine göre davalı olduğu, davacının ödenmeyen geçiş ücreti ve bunun 4 katı olan cezası ile birlikte toplam 216-TL talep edebileceği, dava konusu aracın geçiş ücretlerinin davalı yana ait banka hesabından veya kredi kartı hesabından tahsil edildiğine, otomatik ödeme talimatı verildiğine dair bir belgeye rastlanmadığı, davalı tarafından borcun ödendiğine ilişkin herhangi bir bilgi ve belgenin de sunulmadığı, davacının 216-TL alacaklı olduğunun kabulü gerektiği, işbu alacağın tahsili amacıyla davalı aleyhine başlatılan takibine davalının itirazının haksız olduğu anlaşılmakla, davanın kabulü ile İstanbul ...İcra Müdürlüğü'nün...Esas sayılı icra dosyasına yapmış olduğu itirazların iptali ile, icra takibinin takip talebindeki şartlarla aynen devamına, İİK 67/2. md. uyarınca alacağın %20'si (43,2-TL) oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+HÜKÜM: Gerekçeleri yukarıda açıklandığı üzere;
+1-Davanın KABULÜNE, davalının İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasına yapmış olduğu itirazların iptali ile, icra takibinin takip talebindeki şartlarla aynen devamına,
+2-İİK 67/2. md. uyarınca alacağın %20'si (43,2-TL) oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-Harçlar Kanunu gereğince dava değeri üzerinden alınması gereken toplam 427,60-TL harçtan daha önceden ödenen toplam 80,70-TL harç düşüldükten sonra eksik kalan 346,90-TL harcın davalıdan alınarak hazineye irad kaydına,
+4-Davacı kendisini vekil ile temsil ettirdiginden A.A.Ü.T gereğince hesaplanan 216,00-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından yapılan; 80,70-TL Peşin/nisbi Harcı, 2.500,00-TL Bilirkişi ücreti, 234,25-TL Tebligat, Posta ve diğer masraflar, olmak üzere toplam 2.814,95 TL'nin davalıdan alınarak davacıya verilmesine,
+6-6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-(11)-(13)- (14) maddesi ve Arabuluculuk Kanunu Yönetmeliği tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 800,00 TL arabuluculuk ücretinin davalıdan alınarak Hazine adına gelir kaydına,
+7-Dosyada kullanılmayan bakiye gider avansının HMK.’nın 333. ve HMK. yönetmeliğinin 47/1. maddeleri uyarınca karar kesinleştiğinde ve talep halinde yatıran tarafa ödenmesine,
+Dair, tarafların yokluğunda, gerekçeli kararın tebliği tarihinden itibaren iki hafta içinde, HMK 342.maddesine uygun olarak düzenlenmiş dilekçenin, HMK 343.maddesi gereğince Mahkememize ve Mahkememize gönderilmek üzere başka yer Asliye Ticaret Mahkemesine verilmesi ve HMK 344.maddesinde belirtilen harç ve giderlerin yatırılması sureti ile İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar tefhim edildi, usulen anlatıldı.21/03/2024
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
