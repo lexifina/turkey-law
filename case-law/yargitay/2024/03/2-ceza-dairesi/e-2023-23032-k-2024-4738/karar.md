@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/23032 E. , 2024/4738 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/3801 E., 2023/533 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanık ve müdafii
+TEBLİĞNAME GÖRÜŞÜ : İade
+
+Dosya incelenerek gereği düşünüldü;
+Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 01.03.2023 tarihli ve 2021/3801 Esas, 2023/533 Karar sayılı kararının sanık ve müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+İnegöl 3. Asliye Ceza Mahkemesinin 14.10.2021 tarihli ve 241-807 sayılı kararı ile, sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlerin, sanık ve müdafii tarafından istinaf edildiği, İlk Derece Mahkemesinin mahkûmiyet hükmüne yönelik sanık müdafiinin istinaf isteminin Bölge Adliye Mahkemesince değerlendirilmeksizin yalnızca sanığın istemi incelenerek istinaf başvurusunun esastan reddine karar verildiği anlaşılmakla, Yargıtay Ceza Genel Kurulunun 18.10.2023 tarihli ve 205-542 sayılı kararında da belirtildiği üzere; Bölge Adliye Mahkemesince bu talep değerlendirilmeden karar verilmesinin hükmün kanun yolu incelemesi bakımından bütünlüğünü bozması, ilk derece mahkemesince verilen bir kararın istinaf edilmesi üzerine bölge adliye mahkemesi denetiminden geçmiş olmasının, söz konusu kararın olay tespiti bakımından hatasız olduğu konusunda kesin bir güvence oluşturmaması, Yargıtayın görevi olan hukuksal denetimi sağlıklı bir şekilde gerçekleştirebilmesi için somut olayın objektif bir bakış açısıyla, hukuksal açıdan duraksamaya yer bırakmayacak biçimde tespit edilmiş ve delil değerlendirmesinin hatasız şekilde gerçekleştirilmesine bağlı olması, sanık hakkında kurulan hükmün bir bütün teşkil etmesi ve herhangi bir noktadan kanun yoluna gidilmesi veya bozulması hâlinde diğer noktalarının kesinleşmesinin, diğer bir deyişle kısmi kesinleşmenin mümkün olmaması, sanık ve müdafii aynı hükme karşı istinaf yoluna başvurmuş olmalarına rağmen sadece müdafinin talebi üzerine verilen kararın usulüne uygun olarak istinaf yolu incelemesinin sonuçlandırılmış olduğunu göstermemesi, verilen bu karar hukuk aleminde varlığını sürdürürken bu kez sanığın istinaf talebi ayrıca değerlendirilerek aynı hüküm hakkında yeni bir istinaf kararı verilememesi, sanık hakkındaki hükme dair daha önce istinaf merciince karar verilmiş olması hâlinde merciin bu hükmü yeniden incelemesinin ancak daha önce verilmiş kararın bozularak ortadan kaldırılması hâliyle sınırlı bulunması hususları bir bütün hâlinde değerlendirildiğinde;
+İlk Derece Mahkemesinin mahkûmiyet hükmüne yönelik sanık müdafiinin istinaf isteminin Bölge Adliye Mahkemesi tarafından değerlendirilmeksizin yalnızca sanığın istemi incelenerek esastan ret kararı verilmesi nedeniyle sanık ve müdafiinin istinaf talepleri birlikte değerlendirilerek yeniden karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin açıklanan nedenlerle BOZULMASINA, bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 21.03.2024 gününde oy birliğiyle karar verildi.
