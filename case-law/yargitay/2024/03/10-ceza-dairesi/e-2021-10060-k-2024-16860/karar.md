@@ -1,0 +1,29 @@
+10. Ceza Dairesi 2021/10060 E. , 2024/16860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/888 E., 2016/318 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Aralarındaki bağlantı nedeniyle Dairemizin 2021/10478 Esas sayılı dosyası ile birlikte incelenmiştir.
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Beyşehir 1. Asliye Ceza Mahkemesinin, 05.05.2016 tarihli ve 2015/888 Esas, 2016/318 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, suç tarihinde yürürlükte bulunan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası, 62 nci ve 53 üncü maddeleri uyarınca 1 yıl 8 ay hapis cezası ile hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği özetle; usûl ve yasaya aykırı kararın bozulmasına ilişkindir.
+III. GEREKÇE
+Sanık hakkında kurulan hüküm,
+5237 sayılı Kanun'un 191 inci maddesinin altıncı fıkrasında yer alan "Dördüncü fıkraya göre kamu davasının açılmasından sonra, birinci fıkrada tanımlanan suçun tekrar işlendiği iddiasıyla açılan soruşturmalarda ikinci fıkra uyarınca kamu davasının açılmasının ertelenmesi kararı verilemez" hükmü gereği, KDAE kararı bu suçtan yürütülen soruşturmalarda sadece bir kez verilebilecektir. Buna göre, usulüne uygun verilip kesinleşen herhangi bir KDAE kararı bulunmamasına rağmen aynı sanık hakkında birden fazla soruşturma bulunması halinde, soruşturmaların birleştirilmesi sonrası KDAE kararı verilmesi gerekmektedir. Dairemiz yerleşik içtihatlarına göre, KDAE kararının kesinleşmesi tarihine kadar aynı şüpheli/sanık tarafından kullanmak için uyuşturucu madde bulundurma suçundan işlenen tüm eylemler tek suç olarak kabul edilmekte ve 5237 sayılı Kanun'un 61 inci maddesi kapsamında temel cezanın belirlenmesinde alt sınırdan uzaklaşma gerekçesi olarak kabul edilmektedir. KDAE kararının kesinleşmesinden sonra işlenen kullanmak için uyuşturucu madde bulundurma suçu ise, 5237 sayılı Kanun'un 191 inci maddesinin dördüncü fıkrası kapsamında ihlal sebebi olarak sayılarak aynı maddenin beşinci fıkrası uyarınca ayrı bir soruşturma ve kovuşturma konusu yapılamayacağı, bu ihlalden sonra işlenen kullanmak için uyuşturucu madde bulundurma suçlarının soruşturma ve kovuşturma konusu olabileceği, ancak iddianame düzenlenmeden aynı suçtan işlenen eylemlerin ise 5237 sayılı Kanun'un 43 üncü maddesi kapsamında zincirleme suça esas alınması gerektiği kabul edilmektedir. İddianame düzenlendikten sonra aynı suçtan işlenen suçlar ise ayrı suçtur ve 5237 sayılı Kanun'un 191 inci maddesinin altıncı fıkrası kapsamında doğrudan dava konusu edilebilir.
+
+Uygulamada sıklıkla karşılaşılması nedeniyle, kullanmak için uyuşturucu madde bulundurma suçundan birden fazla kamu davasının açılmasının ertelenmesi kararı var ise, Dairemizce bunlardan usulüne uygun olarak verilip kesinleşen ilk KDAE kararının esas alınması gerektiği kabul edilmektedir.
+Yukarıda yer verilen açıklamalar doğrultusunda;
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde;
+Sanığın UYAP sisteminde görülen ve Beyşehir 1. Asliye Ceza Mahkemesi'nin 29.01.2024 tarihli ve 2023/755 Esas sayılı yazısında da belirtildiği üzere birden fazla kullanmak için uyuşturucu madde bulundurma suçundan Mahkeme ve Cumhuriyet Başsavcılıkları nezdinde açık ve kapalı dosyalarının bulunduğu, ayrıca sanığa Seydişehir Denetimli Serbestlik Şube Müdürlüğünün 31.03.2015 tarihli davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; bu davetten sonra sanığın denetime başladığı, sanığın 15.09.2015 ve 14.10.2015 tarihli görüşmeye katılmaması üzerine, sanığa Seydişehir Denetimli Serbestlik Şube Müdürlüğü tarafından 15.10.2015 tarihli uyarının elden tebliğ edilerek ihtarda bulunulduğu; sanığın uyarıdan sonra 25.11.2015 tarihli görüşmeye katılmaması üzerine, sanığa yeni bir süre verilerek başvuru yapması konusunda ihtaratta bulunulmadan dosyasının kapatıldığının ancak "25.11.2015 tarihli görüşmeye gelmemesinin" kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etme olarak kabul edilemeyeceği de gözetilerek, Beyşehir 1. Asliye Ceza Mahkemesi'nin 29.01.2024 tarihli ve 2023/755 Esas sayılı yazısında belirtilen soruşturma ve kovuşturma dosyaları ile UYAP üzerinden yapılan araştırma kayıtları da denetime olanak verecek şekilde dosya arasına alınıp, gerektiğinde Cumhuriyet Başsavcılığından da başkaca kayıt bulunup bulunmadığı da sorularak, dosya ve soruşturma kayıtlarının akıbeti araştırılıp, aslı veya onaylı örneklerinin getirtilip incelenen dosya arasına konulması ve tüm deliller tartışılıp değerlendirildikten sonra sanığın hukukî durumunun belirlenmesinde zorunluluk bulunması,
+Nedeniyle hukuka aykırı bulunmuştur.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemi yerinde görüldüğünden Beyşehir 1. Asliye Ceza Mahkemesinin kararının 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA;
+
+Dava dosyasının, mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+21.03.2024 tarihinde karar verildi.
