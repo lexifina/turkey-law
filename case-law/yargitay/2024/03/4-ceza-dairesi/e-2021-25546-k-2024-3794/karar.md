@@ -1,0 +1,33 @@
+4. Ceza Dairesi 2021/25546 E. , 2024/3794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/171 E., 2016/485 K.
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet ..., O yer Cumhuriyet savcısı
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Zonguldak 5. Asliye Ceza Mahkemesinin kararı ile;
+1. Sanıklar ... ve ... hakkında hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, adı geçen Kanun'un 43 üncü maddesinin ikinci fıkrasının yollamasıyla birinci fıkrası ve 52 nci maddeleri uyarınca ayrı ayrı 9.120,00 şer TL adli para cezası ile cezalandırılmalarına,
+2. Sanıklar ..., ... ve ... hakkında görevi yaptırmamak için direnme suçundan 5237 sayılı Kanun'un 265 inci maddesinin birinci ve üçüncü fıkraları, adı geçen Kanun'un 43 üncü maddesinin ikinci fıkrasının yollamasıyla birinci fıkrası ve 53 üncü maddeleri uyarınca ayrı ayrı 10 ay hapis cezası ile cezalandırılmalarına ve hak yoksunluklarına,
+Karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+1.Sanık ... müdafiinin temyiz isteği, şikâyetçilerin sanık aleyhine beyanları olmadığına, sanığın atılı suçu işlediğine ilişkin şüphe oluştuğuna, sanığın görevi yaptırmamak için direnme suçunu oluşturan bir fiili olmadığına, beraatine karar verilmesi gerektiğine, vesaire ilişkindir.
+2.Sanık ...'ın temyiz isteği, hükmün yokluğunda verildiğine ve son söz hakkının tanınmadığına, lehine hükümlerin uygulanmadığına, polis tutanakları ve beyanlarına göre karar verildiğine, suçlamaları kabul etmediğine ve şüpheden sanığın yararlanması gerektiğine, vesaire ilişkindir.
+3.Sanık ...'ın temyiz isteği, atılı suçlamaları kabul etmediğine, sağlık ve aile durumu nedeniyle duruşmaları takip edemediğine, hakkında lehine hükümlerin uygulanması gerektiğine, vesaire ilişkindir.
+4. O yer Cumhuriyet savcısının temyiz isteği, sanıkların adli sicil kayıtlarının olmaması, ilk kez suç işlemeleri ve meydana gelen zararın bulunmamasına karşın haklarında 5237 sayılı Kanun'un 51 inci ve 5271 sayılı Kanun'un 231 inci maddelerinin uygulanmamasının usul ve yasaya aykırı olduğuna ilişkindir.
+III. OLAY VE OLGULAR
+Suç tarihinde Bahçelievler mahallesi ....Sokak ....okulunun yanındaki park içerisinde çevreye rahatsızlık veren şahıslar olduğunun ihbar edilmesi üzerine görevli polis memurları olay yerine gittiklerinde sanıkların fiziki ve sözlü saldırıda bulundukları ve ekip otosuna alınmaları sırasında sanıklardan ...'ın katılan ... K.'nın yakasına yapışarak "Sen benim kim olduğumu biliyor musun ben muhtarım benim adım ... sana adımı ezberlettireceğim ve yarın görev bitimi seni bulacağım." şeklinde sözler söylediği, diğer sanıkların birlikte hareket ederek polis memurlarına yönelik olarak "Siz bizi nasıl gözaltına alırsınız, siz kim oluyorsunuz a... koduğumun çocukları, yarın ben sizden bunun hesabını soracağım sizi kendi silahımla vuracağım, sizi sivilde görürsem bunun hesabını soracağım, siz kelepçe takamazsınız ben muhtarım benim kim olduğumu biliyor musun." şeklinde sözler söyleyerek katılan ve şikâyetçi polis memurlarına hakaret edip, görev yapmalarını yumruk ve kafa atmaya çalışarak engel olmaya çalıştıkları iddiasıyla açılan davada Yerel Mahkemece katılan ve şikâyetçilerin beyanları ile raporları, tutanak ve tanık beyanlarına göre sanıkların görevi yaptırmamak için direnme suçundan, sanıklar ... ve ...'ın ise hakaret suçundan mahkumiyetlerine karar verilmiştir.
+IV. GEREKÇE
+A. Sanık ... Müdafii, Sanıklar ... ve ... ile O yer Cumhuriyet Savcısının Temyiz İstekleri Yönünden
+Tüm dosya kapsamı, katılan ve şikâyetçi polis memurlarının aşamalarda istikrarlı ve uyumlu beyanları, tanık polis memurlarının iddiayı doğrulamaları, şikâyetçilerden ... A. ve ... Ö.'nün basit tıbbi müdahale ile giderilebilir nitelikte yaralandıklarına ilişkin adli raporları ve 03.02.2015 tarihli olay tutanağı karşısında, sanıkların iştirak iradesiyle, haklarında işlem yapmak isteyen polis memurlarını tehdit ederek, yumruk ve kafa atmaya çalışarak direndiklerinden ve sanıklardan ... ve ...'ın sinkaflı sözlerle hakarette bulunduklarından bahisle haklarında mahkumiyet kararları verilmesine ve 5237 sayılı Kanun'un 50 ve 51 inci maddeleri ile 5271 sayılı Kanun'un 231 inci maddesinin uygulanmasına yer olmadığına ilişkin Yerel Mahkemenin takdir ve gerekçesinde bir isabetsizlik görülmemiştir.
+B. Sair Temyiz Sebepleri Yönünden
+Sanıklara yükletilen görevi yaptırmamak için direnme, sanıklar ... ve ...'a yükletilen hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Sanıkların eylemlerini birden fazla kamu görevlisine karşı işlemeleri nedeniyle verilen cezalarında 5237 sayılı Kanun'un 43 üncü maddesi uyarınca arttırım yapılırken, mağdur sayısına göre arttırım oranının, alt sınırdan uzaklaşılarak belirlenmesi gerektiği gözetilmemiş ise de aleyhe temyiz olmadığından bozma yapılamayacağı anlaşıldığından,
+Sair yönlerden yapılan incelemede eleştiri dışında hukuka aykırılık görülmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık ... müdafii, sanıklar ... ve ... ile O yer Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükümlerin, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+25.03.2024 tarihinde karar verildi.
