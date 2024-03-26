@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2021/26774 E. , 2024/3235 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/582 E., 2015/588 K.
+SUÇLAR : 1632 sayılı Askeri Ceza Kanunu'na aykırılık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. GEREKÇE
+Sanığın yargılama konusu eylemlerine göre belirlenecek cezaların türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan, aynı Kanun'un 67 nci maddesinin dördüncü fıkrası gereği ise 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü, anılan Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği, zamanaşımını kesen son işlem olan, (Kapatılan) 5. Piyade Eğitim Tugay Komutanlığı Askeri Mahkemesinin, 24.02.2015 tarihli ve 2013/707 Esas, 2013/638 Karar sayılı mahkumiyet kararından, temyiz inceleme tarihine kadar, 8 yıllık olağan zamanaşımı süresinin gerçekleştiğinin anlaşılması bozmayı gerektirmiştir.
+
+II. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+26.03.2024 tarihinde karar verildi.
