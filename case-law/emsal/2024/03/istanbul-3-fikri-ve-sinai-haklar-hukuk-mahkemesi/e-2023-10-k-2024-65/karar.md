@@ -1,0 +1,30 @@
+T.C.
+İSTANBUL
+3.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+ESAS NO : 2023/10
+KARAR NO : 2024/65
+
+DAVA : KULLANMAMA NEDENİYLE MARKANIN İPTALİ
+DAVA TARİHİ : 13/01/2023
+KARAR TARİHİ : 27/03/2024
+
+Mahkememizde görülmekte bulunan Kullanmama Nedeniyle Markanın İptali davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle: Müvekkili ... 1975 yılında ... tarafından Amerika Birleşik Devletleri'nde kurulmuş bir şirket olduğunu, yarım asra yaklaşan faaliyet süresi içinde dünyanın en büyük kişisel bilgisayar yazılım sistemleri ve uygulamaları geliştirici firması haline geldiğini, müvekkilinin dünyaca ünlü işletim sistemi ..., yaygın olarak bilinen ... web tarayıcısı, ... internet üzerinden sesli iletişim hizmeti, ... uygulama paketi, ..., ... arama moturu, ... bulutu platformu ve ... kurumsal yazılım çözümleri gibi sayısız uygulama ve ürünün sahibi olduğunu, Türk Paten ve Marka Kurumu nezdinde diğer markalarının yanı sıra ... ve ... gibi tanınmış markalarıyla birlikte ülkemizde de dahil olmak üzere dünya çapında bulut bilgi işlem platformu hizmetine verdiği isim olan ... markalarının da sahibi olduğunu, müvekkilinin ilk olarak Ekim 2008'de ... altyapısını açıkladığını ve Şubat 2010'da ...E olarak tanındığını, ... çatı markası altında piyasaya çıktığını, Mart 2014'den sonra ise yine müvekkiline ait olan ... çatı markası altına girdiğini, günümüzde ise tek başına ... olarak da bilinirliğini sürdürdüğünü, müvekkilinin ... markalarının zaten halihazırda müvekkili adına kullanımda ve tescilli olduğunu, 08/12/2010 başvuru tarihli ... sayılı ... markasının .... sınıfta 10/04/2011 tarihten bu yana, 28/05/2013 başvuru tarihli ... sayılı ... markasının da ... ve ... sınıflarda 25/06/2014 tarihinden bu yana tescilli olduğunu, müvekkilinin yakın zamanda TPMK nezdinde başvurusunu yaptığı ve ...sınıflarda tescili istenilen ...sayılı ... marka başvurusunun ise davalı şirket adına .... sınıflarda tescilli ... sayılı ... markası sebebiyle SMK 5/1(ç) maddesi kapsamında re'sen reddedildiğini, ret gerekçesinin ise müvekkilinin marka başvurusunun davalı şirkete ait marka ile aynı veya ayırt edilemeyecek kadar benzer görüldüğünü, ayrıca markaların kapsadığı hizmetlerin de aynı veya aynı türden görülmesi olarak gösterildiğini, müvekkilinin yaptığı araştırmalarda; davalının, dava konusu ... markasını tescilli olduğu hizmetler üzerinde ciddi biçimde markasal olarak kullanılmadığını tespit ettiğini, işbu davanın açılarak davalı adına... numara ile tescilli ... markasının kullanmama sebebiyle tümden iptalini talep etmenin zorunlu olduğunu, SMK'nın 9/1. maddesinde "tescil tarihinden itibaren beş yıl içinde haklı bir sebep olmadan tescil edildiği mal veya hizmetler bakımından marka sahibi tarafından Türkiye'de ciddi biçimde kullanılmayan ya da kullanıma beş yıl kesintisiz ara verilen markanın iptaline karar verilir" hükmüne yer verildiğini, her ne kadar SMK'nın 26. maddesinde bir markanın kullanmama nedeniyle iptal yetkisinin TPMK tarafından kullanılacağı düzenlenmişse de, SMK'nın 192. maddesinde 26. maddenin SMK'nın Resmi Gazetede yayınlandığı tarihten itibaren yedi yıl sonra yürürlüğe gireceği, geçici madde 4/1'de de 26. madde hükmü yürürlüğe girene kadar iptal yetkisinin ilgili maddedeki usul ve esaslara göre mahkemeler tarafından kullanılacağı düzenlendiğini, dava konusu ...sayı ile tescilli ... markasının tescil tarihinin 10/03/2008 olduğunu, markanın tescil tarihinden itibaren 5 yıllık sürenin 10/03/2013 tarihinde dolduğunu, yapılan araştırmalara göre davalının bu markayı tescil tarihinden itibaren beş yıllık bir süre içinde gerçek anlamda kullanılmadığını ve ayrıca tescil süresi boyunca kullanımına beş yıl kesintisiz ara verdiğini, SMK'nın 27/2. maddesinde markanın iptaline karar verilmesi halinde kararın iptal talebinin sunulduğu tarihten itibaren etkili olacağının düzenlendiğini, ancak talep üzerine iptal hallerinin daha önceki bir tarihte doğmuş olması halinde iptal kararının bu tarihten itibaren etkili olacağına karar verebileceğinin de açıkça belirtildiğini, işbu davaya konu markanın, kullanmama nedeniyle iptale konu edilebileceği ilk tarihten itibaren kullanmama sebebiyle tümden iptaline karar verilmesini, olumsuz bir durum olan kullanmama halinin ispatının çoğu zaman mümkün olmayacağından bu hususta markanın kullanıldığının ispatının davalı tarafa ait olduğunu, açıkladıkları nedenlerle: TPMK nezdinde davalı adına tescilli ... numaralı ... markasının kullanmama sebebiyle tümden iptalini, HMK 389 ve 390 maddeleri uyarınca ... tescil numaralı ... markasının, dava sonucu kesinleşinceye kadar üçüncü kişilere devrinin engellenmesi yönünde teminatsız olarak ihtiyati tedbirkararı verilmesini, yargılama giderleri ile vekalet ücretlerinin davalı yana yüklenmesine karar verilmesini talep ve dava etmiştir.
+Davacı vekili 25/03/2024 tarihli dilekçesinde: Davadan feragat ettiklerini beyan etmiştir.
+Davacı vekilinin vekaletnamesi incelendiğinde: Davadan feragat yetkisinin bulunduğu anlaşılmıştır.
+HMK'nın 309/2. maddesi gereği feragatın hüküm ifade etmesi karşı tarafın ve mahkemenin muvafakatine bağlı olmadığından, feragat nedeni ile davanın reddine karar verilmiştir.
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1-FERAGAT NEDENİ İLE DAVANIN REDDİNE,
+2-492 Sayılı Harçlar Kanunun 22. maddesine istinaden alınması gereken 285,06 TL harçtan, peşin harcın mahsubu ile eksik 105,16 TL harcın davacıdan tahsiline,
+3-Davacının yaptığı yargılama giderinin üzerinde bırakılmasına,
+4-Avukatlık Asgari Ücret Tarifesi uyarınca 25.500,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+5-Davacı tarafından fazla yatırılan gider avansının karar kesinleştiğinde ve talep halinde iadesine,
+Dair tarafların/vekillerin yokluğunda HMK 345/1.maddesi gereğince gerekçeli kararın tebliğinden itibaren iki hafta içerisinde Mahkememize veya başka bir yer mahkemesine dilekçe ile başvurmak ve İstinaf harcı ile gerekli giderlerin tamamı ödenmek sureti ile İstanbul Bölge Adliye Mahkemesine İSTİNAF YOLU AÇIK olmak üzere karar verildi. 27/03/2024
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
