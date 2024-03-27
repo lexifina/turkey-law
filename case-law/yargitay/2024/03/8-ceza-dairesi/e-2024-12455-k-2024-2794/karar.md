@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2024/12455 E. , 2024/2794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/20 E., 2021/449 K.
+
+Temyiz incelemesine konu eylem bakımından Bakırköy 3. Sulh Ceza Mahkemesinin 2014/310 Esas ve 2014/659 Karar sayılı kararı ile mahkumiyet kararı verildiği, hükmün temyiz edilmesi üzerine, Yargıtay 20. Ceza Dairesinin 16.02.2017 tarihli, 2015/6049 Esas, 2017/1166 Karar sayılı ilamı incelenip bozulmasına karar verildiği, temyiz incelemesine konu kararın söz konusu bozma ilamı üzerine verildiği anlaşılmakla; 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 23.01.2024 tarihli ve 32438 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 18.01.2024 tarihli ve 2024/1 sayılı iş bölümü kararının 4 üncü fıkrası uyarınca "daha önce başka Dairelerde görülmekte olup da Dairesi değiştirilen dava dosyaları tekrar Yargıtaya gelmesi hâlinde mevcut hâlleriyle ilgili Daireye/Dairelere gönderilir ve bu Dairece sonuçlandırılır" hükmü gereği, kurulan hükme yönelik temyiz başvurusunun incelenmesine ilişkin görev ve yetkinin Yüksek Yargıtay (10.) Ceza Dairesine ait oduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, oy birliğiyle, 27.03.2024 tarihinde karar verildi.
