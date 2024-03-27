@@ -1,0 +1,24 @@
+10. Ceza Dairesi 2021/16110 E. , 2024/17068 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2020/86 E., 2020/277 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında, bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. Bartın Ağır Ceza Mahkemesinin 12.03.2015 tarihli ve 2014/108 Esas ve 2015/31 Karar sayılı kararı ile sanığın kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası, 62 nci maddesi, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 58 inci maddesi uyarınca 10 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+B. Bartın Ağır Ceza Mahkemesi kararının Cumhuriyet savcısı tarafından temyizi üzerine Dairemizin, 13.02.2020 tarihli ve 2019/4612 Esas, 2020/958 Karar sayılı kararı ile, sanığın ikrarı ile suçunun ortaya çıkmasına yardım ettiği anlaşıldığından hakkında etkin pişmanlık hükmünün de uygulanması suretiyle uyuşturucu madde ticareti yapma suçundan hüküm kurulması gerektiği gözetilmeden, kullanmak için uyuşturucu madde bulundurma suçundan hüküm kurulması, nedeniyle bozulmasına karar verilmiştir.
+C. Bartın Ağır Ceza Mahkemesinin, yukarıda belirtilen kararı ile, sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Kanun'un 188 inci maddesinin üçüncü fıkrası, 192 nci maddesinin üçüncü fıkrası, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 58 inci maddesi uyarınca 2 yıl 1 ay hapis ve 20,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluğuna ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle; sanığın kastının birlikte içmek olması nedeni ile eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturacağına ilişkindir.
+III. GEREKÇE
+Sanığın adli sicil kaydında yer alan ve ikinci kez tekerrüre esas alınan hükümlülüğünün “kullanmak için uyuşturucu madde bulundurma” suçuna ilişkin olması ve hükümden sonra yürürlüğe giren 5271 sayılı Kanun'un 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24 üncü maddesi ile başlığı ile birlikte yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251 inci maddesinde yer alan düzenlemenin sanık lehine sonuç doğurabilecek nitelikte olduğunun anlaşılması karşısında, belirtilen yasal düzenleme uyarınca sanığın hukuki durumunun yeniden belirlenmek sureti ile sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, hakkında kullanmak için uyuşturucu madde bulundurma suçundan düşme kararı verilen temyiz dışı sanık ...'ın beyanlarından, kendisinin sanık ... tarafından çağrılmasından önce uyuşturucu kullanma niyetinde olmadığının anlaşılması, ihbarı yapanın sanık ... oluşu ve sanık ...'ın zaten olay öncesinde bulundurduğu uyuşturucuyu sanık ...'la içtiklerini beyan etmesi karşısında sanık ...'ın uyuşturucu madde temin etmesindeki kastının Sanık ... ile birlikte uyuşturucu kullanma olmayıp, ticari amaçla bulundurduğu uyuşturucuyu sanık ...'a vermek olduğu anlaşıldığından, sanık müdafiinin temyiz sebepleri yerinde görülmemiş, eleştiri dışında hükümde hukuka aykırılık tespit edilmemiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Bartın Ağır Ceza Mahkemesi kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle, hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.03.2024 tarihinde karar verildi.
