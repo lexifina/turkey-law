@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2023/9424 E. , 2024/3365 K.
+
+"İçtihat Metni"İdari para cezasının iadesi istemi hakkında yapılan inceleme sırasında; Trabzon 3. İş Mahkemesiyle Trabzon 1. Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulunun 20.06.1960 tarih ve 1960/14 ... Kararıyla; "Hukuk ve ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde hukuk dairesinin, cezaya ilişkin olduğu takdirde de ceza dairesinin mercii tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusu olayda herhangi bir suç soruşturması bulunmaksızın hizmet kusuru nedeniyle tazminata ilişkin talepte bulunulmasına göre; Trabzon 3. İş Mahkemesiyle Trabzon 1. Sulh Ceza Hakimliği arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 ... Hukuk Muhakemeleri Kanunu'nun 21, 22 ve 23 üncü maddeleri gereğince Yüksek 5. Hukuk Dairesine ait olduğundan Dairemizin oy birliğiyle GÖREVSİZLİĞİNE,
+Dosyanın ilgili Daireye GÖNDERİLMESİNE,
+
+27.03.2024 tarihinde karar verildi.
