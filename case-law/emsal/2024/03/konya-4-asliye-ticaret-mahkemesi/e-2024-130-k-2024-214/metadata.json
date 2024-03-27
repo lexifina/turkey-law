@@ -1,0 +1,14 @@
+{
+  "court": "Konya 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Konya 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/130",
+  "karar_no": "2024/214",
+  "decision_date": "2024-03-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1021125900",
+  "source_id": "1021125900",
+  "source_sha256": "1f6f120e3bd664227f30bbcfc9701a9d9b34bbece9736382bc80d64d781971f5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1021125900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
