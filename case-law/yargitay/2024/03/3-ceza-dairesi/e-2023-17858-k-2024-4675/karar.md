@@ -1,0 +1,36 @@
+3. Ceza Dairesi 2023/17858 E. , 2024/4675 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/527 E., 2022/632 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği hükmü temyize hak ve yetkisinin bulunduğu, 291 nci maddesinin birinci fıkrası gereği temyiz isteğinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Konya 2. Ağır Ceza Mahkemesinin 07.03.2022 tarihli ve 2021/330 Esas ve 2022/107 sayılı kararı ile sanık hakkında Silahlı terör örgütüne üye olma suçundan, CMK'nın 221/4-1 inci cümle ve CMK'nın 223/4-a maddesi uyarınca ceza verilmesine yer olmadığın ilişkin karar verilmiştir.
+2.Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin 21.04.2022 tarihli ve 2022/527 Esas, 2022/632 sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 10.07.2023 tarihli, hükmün onanması görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle;
+- Sanık hakkında ankesörlü arama dışında suç teşkil eden bir eyleminin bulunmadığına,
+-Kendisiyle aynı durumda olan sanıklar hakkında beraat kararı verildiğine,
+-Kararın gerekçesiz olduğuna, usul ve kanuna aykırı olduğuna,
+-Sanığın savunmasına itibar edilmediğine,
+- Hakkında beraat kararı verilmesi gerektiğine,
+- Temyiz dilekçesinde belirtilen sair temyiz sebeplerine ve sair hususlara
+İlişkindir.
+
+III. OLAY VE OLGULAR
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın, 19.08.2021 tarihinde Konya Cumhuriyet Başsavcılığına müracaat ederek etkin pişmanlık kapsamında dilekçe ibraz ettiği, yine Konya İl Emniyet Müdürlüğü TEM Şube Müdürlüğü tarafından tanzim olunan rapor kapsamında sanığın 02.09.2021 tarihinde kendiliğinden Konya TEM Şube Müdürlüğüne giderek ifadesini verdiği belirtilmiş olup ifadesinde kendi bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisi ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstererek 8 kişi hakkında teşhis işlemlerini gerçekleştirdiği, soruşturma aşamasında göstermiş olduğu etkin pişmanlığını yargılama aşamasında da devam ettiren sanık hakkında ceza verilmesine yer olmadığına karar verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır. Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir. Silahlı örgüte üyelik suçunun oluşabilmesi için örgütle organik bağ kurulması ve kural olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylem ve faaliyetlerin bulunması aranmaktadır. Ancak niteliği, işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığı, örgütün amacı ve menfaatlerine katkısı itibariyle süreklilik, çeşitlilik ve yoğunluk özelliği olmasa da ancak örgüt üyeleri tarafından işlenebilen suçların faillerinin de örgüt üyesi olduğunun kabulü gerekir. Örgüte sadece sempati duymak ya da örgütün amaçlarını, değerlerini, ideolojisini benimsemek, buna ilişkin yayınları okumak, bulundurmak, örgüt liderine saygı duymak gibi eylemler örgüt üyeliği için yeterli değildir (Evik, Cürüm işlemek için örgütlenme, Syf 383 vd.). Örgüt üyesinin, örgüte bilerek ve isteyerek katılması, katıldığı örgütün niteliğini ve amaçlarını bilmesi, onun bir parçası olmayı istemesi, katılma iradesinin devamlılık arz etmesi gerekir. Örgüte üye olan kimse, bir örgüte girerken örgütün kanunun suç saydığı fiilleri işlemek amacıyla kurulan bir örgüt olduğunu bilerek üye olmak kastı ve iradesiyle hareket etmelidir. Suç işlemek amacıyla kurulmuş örgüte üye olmak suçu için de saikin "suç işlemek amacı" olması aranır (Toroslu özel kısım syf.263-266, Alacakaptan Cürüm İşlemek İçin Örgüt syf. 28).
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Aksi kanıtlanamayan samimi savunmalarına göre, üniversite öğrenciliği dönemde ekonomik sebeplerle anılan yapının öğrenci evlerinde kalan ve fakat nihai amacının kamuoyunca da görülmeye başlandığı operasyonel olaylar üzerine örgütten ayrılmaya çalışan ve dönemden sonra örgütsel bir faaliyeti tespit edilemeyen, yapılanma içinde özel bir konumu da belirlenemeyen sanığın örgütle organik bağ içine girip sürekli şekilde çeşitlilik ve yoğunluk gösteren eylemlerde bulunduğuna ilişkin her türlü şüpheden uzak mahkumiyete yeterli kesin ve inandırıcı delil bulunmadığından beraati yerine yazılı ceza verilmesine yer olmadığına karar verilmesi hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin 21.04.2022 tarihli ve 2022/527 Esas, 2022/632 sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Konya 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.03.2024 tarihinde karar verildi.
