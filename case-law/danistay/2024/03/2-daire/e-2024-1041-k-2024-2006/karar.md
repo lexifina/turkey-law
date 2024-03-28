@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2024/1041 E. , 2024/2006 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2024/1041
+Karar No : 2024/2006
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Isparta ili Şarkikaraağaç İlçe Jandarma Komutanlığında karakol komutanı üsteğmen olarak görev yapan davacı ... vekili Av. ... tarafından; 657 sayılı Kanun'un 125/E-g maddesi uyarınca devlet memurluğundan çıkarılmasına ilişkin 10/10/2023 günlü, K:2023/274 sayılı işlemin iptali istemiyle İçişleri Bakanlığına ve Jandarma Genel Komutanlığına karşı açılan davada; Ankara 23. İdare Mahkemesince; uyuşmazlığın, 2577 sayılı Kanun'un 33. maddesinin 2. fıkrası uyarınca davanın görüm ve çözümünde davacının son görev yerinin bulunduğu Isparta ilinin idari yargı yetkisi bakımından bağlı bulunduğu Isparta İdare Mahkemesinin yetkili olduğu yolunda verilen 15/02/2024 günlü, E:2024/211, K:2024/211 sayılı karar ile Isparta 2. İdare Mahkemesince; 2577 sayılı Kanun'un 32. maddesinin birinci fıkrasında düzenlenen genel yetki kuralına göre, dava tarihinde kamu görevlisi sıfatını taşımayan davacı hakkında dava konusu işlemi tesis eden İçişleri Başkanlığının bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 06/03/2024 günlü, E:2024/233, K:2024/203 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 2. fıkrasında; kamu görevlilerinin görevlerine son verilmesi, emekli edilmeleri veya görevden uzaklaştırılmaları ile ilgili davalarda yetkili mahkemenin, kamu görevlisinin son görev yaptığı yer idare mahkemesi olduğu kurala bağlanmıştır.
+Dosyanın incelenmesinden; uyuşmazlığın, davacının Isparta ili Şarkikaraağaç İlçe Jandarma Komutanlığında karakol komutanı üsteğmen olarak görev yaptığı dönemde, hakkında yürütülen disiplin soruşturması neticesinde memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak fiilini işlediğinden bahisle 657 sayılı Devlet Memurları Kanunu'nun 125/E-(g) hükmü uyarınca "devlet memurluğundan çıkarma" cezasıyla cezalandırılmasına ilişkin işlemden kaynaklandığı, devlet memurluğundan çıkarma cezası tarihi itibarıyla davacının görev yerinin Isparta ili, Şarkikaraağaç ilçesi olduğu anlaşıldığından; davanın görüm ve çözümünün, davacının son olarak görev yaptığı yer idare mahkemesi olan Isparta İdare Mahkemesinin yetkisinde olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Isparta 2. İdare Mahkemesine gönderilmesine, kararın Ankara 23. İdare Mahkemesine ve taraflara bildirilmesine, 28/03/2024 tarihinde oybirliğiyle karar verildi.
