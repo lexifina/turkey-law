@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2024/403 E. , 2024/3156 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı İlk Derece Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemizin 10/11/2022 tarih ve 2022/9209 Esas, 2022/11850 Karar nolu kararı ile Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi’nin 06.12.2021 tarih 2021/1379 E. - 2021/1724 K. sayılı kararının kaldırılmasına, Afyonkarahisar 2. İcra Hukuk Mahkemesi’nin 15.04.2021 tarih 2020/265 E. - 2021/176 K. sayılı kararının bozulmasına karar verilmesi üzerine Afyonkarahisar 2. İcra Hukuk Mahkemesi'nin bozma kararımıza uyma ara kararı doğrultusunda verdiği 08/06/2023 tarih ve 2023/70 E. 2023/227 K. sayılı kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 27/03/2024 havale tarihli dilekçesi ile davadan ve temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nun 20.09.1995 tarih ve 1995/12-661 E. 1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ :Davacı vekilinin davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 29.03.2024 gününde oybirliğiyle karar verildi.
