@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2024/923 E. , 2024/3161 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul 11. İcra Hukuk Mahkemesi'nin 11.05.2022 tarih ve 2021/1225 E. 2022/654 K. sayılı kararına karşı davacılar tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 30.11.2023 tarih ve 2022/2890 E. 2023/3962 K. sayılı istinaf başvurusunun kısmen kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı taraflarca temyiz yoluna başvurulduktan sonra, davacılar vekilinin 20.03.2024 havale tarihli dilekçesi ile davadan feragat ettiği anlaşılmakla, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iadesi gerekmiştir.
+SONUÇ : Davacılar vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 29.03.2024 gününde oybirliğiyle karar verildi.
