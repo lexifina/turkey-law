@@ -1,0 +1,27 @@
+4. Ceza Dairesi 2021/26517 E. , 2024/4200 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/59 E., 2016/586 K.
+SUÇLAR : Hakaret, kasten yaralama
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkemenin kararı ile sanık hakkında;
+1. Hakaret suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 nci maddesinin birinci fıkrası, 43 üncü, 53 üncü ve 58 inci maddeleri uyarınca 3 ay 22 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine,
+2. Kasten yaralama suçundan 5237 sayılı Kanun'un 86 ncı maddesinin ikinci fıkrası, üçüncü fıkrasının (a) bendi, 53 üncü ve 58 inci maddeleri uyarınca 6 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, suçu işlemediğine, beraat etmesi gerektiğine, kararı temyiz ettiğine vesaire ilişkindir.
+III. OLAY VE OLGULAR
+Sanık ...'ın sanık ...'ın babası katılan ...'in eşi olduğu, suç tarihinde sanık ... ile ... arasında ...'ın çalışmamasından kaynaklı gelişen tartışma neticesinde sanık ...'ın mağdur sanık ...'ı basit tıbbi müdahale ile giderebilecek şekilde yaraladığı, bu sırada katılan ...'in araya girdiği, sanık ...'ın araya giren ...'e yönelik olarak "Or..u, fahişe." şeklinde sözler söylediği, böylece üzerine atılı suçları işlediği Yerel Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+Tüm dosya kapsamı, sanık savunması, şikayetçi ve tanık beyanı karşısında sanığın üzerine atılı suçları işlediğine dair Mahkemenin inanç ve takdirinde hukuka aykırılık bulunmadığı belirlenmekle sanığın bozma sebebi dışındaki temyiz istemleri ile vesair nedenler yerinde görülmemiştir.
+Ancak,
+1. Hükümden sonra 24.10.2019 tarihinde yürürlüğe giren, 7188 sayılı Kanun'un 26 ncı maddesi ile değişik 5271 sayılı Kanun'un 253 ncü maddesi uyarınca, uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte ve aynı mağdura karşı işlenmiş olması hâlinde uzlaşma hükümlerinin uygulanamayacağı, somut olayda, sanık hakkında 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının birinci cümlesi uyarınca açılan kamu davasının mağdurunun ... olduğu, kasten yaralama suçunun mağdurunun farklı olması nedeniyle anılan Kanun hükümleri ile değişik 5271 sayılı Kanun'un 253 ncü maddesinin üçüncü fıkrasının artık uygulama alanı bulmayacağı ve suç tarihinde sanığın katılan ... 'ya yönelik 5237 sayılı Kanun'un 106 ncı maddesinin birinci fıkrasının birinci cümlesinde düzenlenen tehdit suçunun 6763 sayılı Kanun ile değişik 5271 sayılı Kanun'un 253 ncü maddesinin birinci fıkrası uyarınca uzlaştırma kapsamına alınmış ve sanık hakkında bu suçtan beraat kararı verilmiş olması karşısında; sanık hakkında katılan ... 'ya yönelik hakaret suçundan uzlaştırma işlemi yapılması ve anılan Kanun'un 35 inci maddesiyle değişik 5271 sayılı Kanun'un 254 üncü maddesi gereğince sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+2. Sanık hakkında hakaret suçundan kurulan hükümde "sanık ...'ın şikayetçi ...'ya yönelik hakaret içerikli eylemlerinin değişik tarihlerde aynı suçun icrası kapsamında olduğu anlaşıldığından" şeklindeki gerekçeyle 5237 sayılı Kanun'un 43 üncü maddesi uygulanmış ise de, şikayetçi ...'ya yönelik hakaret iddiasının bulunmaması nedeniyle koşulları oluşmadığı halde hakaret suçundan zincirleme suç hükümleri uygulanmak suretiyle fazla ceza tayini,
+3. 17.10.2019 gün ve 7188 sayılı Kanun'un 24 üncü maddesiyle değişik 5271 sayılı Kanun'un 251 inci maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun'a 7188 sayılı Kanun'la eklenen geçici 5 inci maddenin birinci fıkrasının (d) bendinde yer alan “hükme bağlanmış” ibaresinin, Anayasa Mahkemesinin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı kararıyla "basit yargılama usulü" yönünden Anayasa'nın 38 inci maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 sayılı Kanun'un 251 inci maddesinin birinci fıkrası kapsamına giren suçlar yönünden; Anayasa'nın 38 inci maddesi ile 5237 sayılı Kanun'un 7 ve 5271 sayılı Kanun'un 251 vd. maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunduğu belirlendiğinden karar bu yönleriyle hukuka aykırı görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.04.2024 tarihinde karar verildi.
