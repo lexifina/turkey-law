@@ -1,0 +1,22 @@
+Danıştay 12. Daire Başkanlığı 2024/1061 E. , 2024/1666 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2024/1061
+Karar No : 2024/1666
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+... vekili Av. ... tarafından Bursa Valiliğine karşı açılan davada; Bursa 3. İdare Mahkemesinin 13/12/2023 tarih ve E:2023/1801, K:2023/1754 sayılı kararı ile Ankara 14. İdare Mahkemesinin 19/01/2024 tarih ve E:2023/2287, K:2024/97 sayılı kararı üzerine çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin birinci fıkrasının (b) bendi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin üçüncü fıkrasında; kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin, ilgilinin görevli bulunduğu yer idare mahkemesi olduğu hükme bağlanmıştır.
+Dosyanın incelenmesinden; Bursa İl Emniyet Müdürlüğünde tekniker olarak görev yapmakta iken 677 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılan, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 26. İdare Mahkemesinin 31/03/2023 tarih ve E:2022/486, K:2023/497 sayılı kararıyla iptal edilmesi üzerine göreve iade edilerek aynı İlde çalışmaya başlayan ve açıkta kaldığı döneme ilişkin maaşları ödenen davacı tarafından; yapılan ödemeye yasal faiz işletilmesi gerektiğinden bahisle, bu konuda yaptığı başvurunun reddine ilişkin Bursa İl Emniyet Müdürlüğünün 03/11/2023 tarihli işleminin iptali ile ihraçta geçen döneme ilişkin olarak ödenen maaşlarının hak ediş tarihlerinden itibaren her bir ay için ayrı ayrı hesaplanacak faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; kamu görevlisi olan davacının parasal haklarına ilişkin uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca, davacının görev yaptığı yerdeki Bursa İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; davanın görüm ve çözümünde Bursa İdare Mahkemesinin yetkili olduğuna, dava dosyasının Bursa 3. İdare Mahkemesine gönderilmesine, kararın Ankara 14. İdare Mahkemesine ve taraflara bildirilmesine, 01/04/2024 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İptal ve tam yargı davaları” başlıklı 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde ise; idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Dosyanın incelenmesinden; Bursa İl Emniyet Müdürlüğünde tekniker olarak görev yapmakta iken 677 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılan, Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 26. İdare Mahkemesinin 31/03/2023 tarih ve E:2022/486, K:2023/497 sayılı kararıyla iptal edilmesi üzerine göreve iade edilerek aynı İlde çalışmaya başlayan ve açıkta kaldığı döneme ilişkin maaşları ödenen davacı tarafından; yapılan ödemeye yasal faiz işletilmesi gerektiğinden bahisle, bu konuda yaptığı başvurunun reddine ilişkin Bursa İl Emniyet Müdürlüğünün 03/11/2023 tarihli işleminin iptali ile ihraçta geçen döneme ilişkin olarak ödenen maaşlarının hak ediş tarihlerinden itibaren her bir ay için ayrı ayrı hesaplanacak faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı sonucuna varılan işbu davaya ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Ankara İdare Mahkemesi olduğu görüşüyle karara katılmıyoruz.
