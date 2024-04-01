@@ -1,0 +1,27 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/1160 Esas
+KARAR NO : 2024/325
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 04/12/2023
+KARAR TARİHİ : 01/04/2024
+KARARIN YAZILDIĞI TARİH : 02/04/2024
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan dosya incelemesi neticesinde;
+DAVA; Davacı vekili tarafından açılan iş bu davanın dava dilekçesinde özetle; ..... bank ..... Şubesi'ne ait TR.... iban no'lu hesaba tanımlı keşidecisi .... olan 31.11.2023 keşide tarihli .... çek seri no'lu 55.000,00 TL bedelli çekin kaybolmak sureti ile zayi olduğunu, çekin 3. Kişilerin eline geçmesi durumunda davacının mağdur olacağından ödemeden men kararı verilmesi ve çeklerin iptaline karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;Dava konusu çek ile ilgili usulüne uygun ilanlar yapılmış, üç aylık yasal süre içerisinde başvuru olmamıştır.
+İlgili bankaya/bankalara müzekkere yazılmış, keşide tarihi beklenilmiş, çekin bankaya ibraz edilmediği anlaşılmıştır.
+Tüm dosya kapsamından; davacı zayi nedeniyle çekin iptaline karar verilmesini talep etmiş, mahkememizce gerekli ilanlar yapılmış, üç aylık yasal süre içerisinde herhangi bir başvuru olmaması ve bankaya da ibraz edilmemesi karşısında davanın kabulüne, dava konusu çekin zayi nedeniyle iptaline karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Gerekçesi Yukarıda Açıklandığı Üzere:
+AÇILAN DAVANIN KABULÜ ile;
+1- .... bank .... Şubesi'ne ait TR.... iban no'lu hesaba tanımlı keşidecisi ... olan 31.11.2023 keşide tarihli .... çek seri no'lu 55.000,00 TL bedelli çekin ZAYİ NEDENİYLE İPTALİNE,
+2-Alınması gereken 427,60 TL harçtan peşin alınan 269,85 TL harcın mahsubu ile bakiye 157,75 TL eksik harcın davacıdan alınarak hazineye gelir KAYDINA,
+3-Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde BIRAKILMASINA,
+4-Karar kesinleştiğinde ve talep halinde davacı tarafça yatırılan ve bakiye kalan gider avansının davacı tarafa İADESİNE,
+Dair, dosya üzerinden yapılan inceleme sonucunda gerekçeli kararın tebliğ tarihinden itibaren iki hafta içerisinde mahkememize müracaatla İstanbul Bölge Adliye Mahkemesinde İstinaf yasa yolu açık olmak üzere karar verildi. 01/04/2024
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
