@@ -1,0 +1,41 @@
+8. Ceza Dairesi 2021/18373 E. , 2024/2945 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2628 E., 2020/1064 K.
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Polatlı Cumhuriyet Başsavcılığının 17.10.2017 tarihli iddianamesiyle sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 109 uncu maddesinin ikinci fıkrası ile üçüncü fıkrasının (a) ve (b) bentleri uyarınca cezalandırılmaları istemiyle kamu davası açılmıştır.
+
+2. Polatlı 1. Asliye Ceza Mahkemesi'nin 21.06.2018 tarihli kararıyla sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmiştir.
+3. Ankara Bölge Adliye Mahkemesi 17. Ceza Dairesinin, 23.09.2020 tarihli ve 2018/2628 Esas, 2020/1064 Karar sayılı kararı ile sanıklar hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik Cumhuriyet savcısının istinaf başvurusu üzerine ilk derece mahkemesinin kişiyi hürriyetinden yoksun kılma suçundan verilen beraat kararlarının kaldırılmasına, sanıkların, kişiyi hürriyetinden yoksun kılma suçundan 5237 sayılı Kanun'un 109 uncu maddesinin ikinci fıkrası ile üçüncü fıkrasının (a) ve (b) bentleri, 62 nci maddesi uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılmalarına, sanık ... hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+1. Sanık ... Müdafiinin Temyiz İsteği;
+Müştekinin çelişkili beyanlarına itibar edilmemesi gerektiğine, sanığın olayla ilgisinin bulunmadığına, diğer sanık beyanlarından da bu durumun anlaşılması gerektiğine, kamera kayıtlarından sanığın atılı suçu işlemediğinin sabit olduğuna, dosya kapsamındaki şüphenin giderilmediğine, şüpheden sanık yararlanır ilkesi gözetilerek verilen cezanın bozulması gerektiğine, re'sen belirlenecek nedenlerle kararın bozulması gerektiğine ilişkindir.
+2. Sanık ...'in Temyiz İsteği;
+Atılı suçu işlemediğine, müştekinin şikayetinden vazgeçtiğine, re'sen yapılacak inceleme sonunda kararın bozulması gerektiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+Dava konusu olay, mağdurun, olay öncesinde sanık ... ile telefon görüşmesi yaptığı ve telefondaki konuşmada aralarında tartışma çıktığı, mağdurun yanında birkaç kişiyle Polatlı İlçesinde faaliyet gösteren .......,Çorbacısı isimli işyeri önüne geldikleri sırada karşı tarafta ticari taksi içerisinde sanık ... ile sanık ...'in araçtan indikleri, sanık ... ile mağdur arasında sözlü münakaşa yaşandığı, tartışma sırasında sanıkların elinde bıçak bulunduğu, mağdurun telefonla görüşme yapacağı sırada sanık ...'in telefonu mağdurun elinde aldığı ve sanıkların mağduru zorla araca bindirerek ayrıldıkları, sanıkların sallama diye tabir edilen döner bıçağı ile cebir ve tehdit kullanarak kişiyi hürriyetinden yoksun kılma suçunu işledikleri iddiasına ilişkindir.
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk derece mahkemesince; sanıkların kişiyi hürriyetinden yoksun kılma suçunu işlediklerine dair mahkumiyetlerine yeterli her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediğinden, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmaması ve "şüpheden sanık yararlanır" ilkesi çerçevesinde ayrı ayrı beraatlerine karar verildiği anlaşılmıştır.
+B. Bölge Adliye Mahkemesinin Kabulü
+Bölge Adliye Mahkemesince; "...tanıkların beyanlarında mağdurun zorla kaçırıldığını beyan ettikleri, olay yerini gösteren kamera kayıtlarının incelenmesinde de sanık ...'in arabadan elinde bıçağa benzer bir alet alarak geldiğinin görüldüğü, her iki sanığın mağdurun koluna girerek onu arabaya doğru götürdükleri, bu götürmenin normal dışında bir şiddet içermiyor gibi görünse de sanık ...'in elinde bıçak olması sanıkların iki kişi olması, ve sanıkların kararlılığı sebebiyle mağdur üzerinde korku oluşturduğu, kaldı ki kollarından tutarak onu araca doğru çektikleri, araç içerisinde mağduru yaraladıkları, mağdurun yaralandığının doktor raporu ile sabit olduğu, gitmek istememesine rağmen geceleyin zorla ıssız bir yere götürüldüğü ve mağdurun dövülmeye başlaması üzerinden olay yerinden kaçtığı,...sanıkların mağduru zorla arabaya bindirerek uzun bir mesafe götürdükleri ve böylece kişiyi hürriyetinden yoksun kılma suçunu işledikleri anlaşıldığından..." şeklindeki gerekçeyle ilk derece mahkemesince verilen beraat kararının kaldırılarak sanıkların kişiyi hürriyetinden yoksun kılma suçundan mahkumiyetlerine karar verildiği anlaşılmıştır.
+
+IV. GEREKÇE
+Sanık ... hakkında kurulan hükümde, tekerrüre esas alınan ilamda yer alan 5237 sayılı Kanun'un 151 inci maddesinin birinci fıkrasında düzenlenen mala zarar verme suçunun, hükümden sonra yürürlüğe giren 6763 sayılı Kanun'un 34 üncü maddesiyle değişik 5271 sayılı Kanun'un 253 üncü maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı infaz aşamasında gözetilebileceğinden bozma nedeni yapılmamıştır.
+1. Dava dosyası içeriği, mağdur beyanları, mağdur hakkında düzenlenen adli rapor, olayın kolluğa intikal şekli, kolluk görevlileri tarafından hazırlanan tutanaklar, tanık beyanları, görüntü izleme tutanağı, sanıkların savunmaları ve tüm dosya kapsamı birlikte değerlendirildiğinde Bölge Adliye Mahkemesince verilen kararda hukuka aykırılık bulunmadığından, sanık ... müdafiinin, müştekinin çelişkili beyanlarına itibar edilmemesi gerektiğine, sanığın olayla ilgisinin bulunmadığına, diğer sanık beyanlarından da bu durumun anlaşılması gerektiğine, kamera kayıtlarından sanığın atılı suçu işlemediğinin sabit olduğuna, dosya kapsamındaki şüphenin giderilmediğine, şüpheden sanık yararlanır ilkesi gözetilerek verilen cezanın bozulması gerektiğine, sanık ...'in, atılı suçu işlemediğine yönelik yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+2. Mağdurun şikayetçi olmadığını beyan etmiş olmasının suçun sübutuna etki etmeyeceği zira kişiyi hürriyetinden yoksun kılma suçunun şikayete bağlı olmadığı anlaşılmakla karar da bu yönüyle hukuka aykırılık bulunmamıştır.
+3. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık ... müdafii ve sanık ...'in yerinde görülmeyen diğer temyiz sebepleri de reddedilmiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Ankara Bölge Adliye Mahkemesi 17. Ceza Dairesinin, 23.09.2020 tarihli ve 2018/2628 Esas, 2020/1064 Karar sayılı kararında sanık ... müdafii ve sanık ... tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Polatlı 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.04.2024 tarihinde karar verildi.
+...
