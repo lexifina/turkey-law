@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2023/8220 E. , 2024/3677 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Bölge Adliye Mahkemesi 33. Ceza Dairesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Silivri Ağır Ceza Mahkemesinin 16.12.2022 tarih ve 2022/4637 Değişik İş ... usulden red kararı ile İstanbul Bölge Adliye Mahkemesi 33. Ceza Dairesinin 14.03.2023 tarih ve 2023/25 Esas, 2023/407 Karar ... istinaf başvurusunun reddine dair kararının mahiyetleri itibarıyla görevsizlik kararları niteliğinde olduğu ve karşılıklı verilen görevsizlik kararları sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Bölge Adliye Mahkemesi 33. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 16.12.2022 tarih ve 2022/4637 Değişik İş ... GÖREVSİZLİK olarak değerlendirilen usulden red kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.04.2024 tarihinde karar verildi.
