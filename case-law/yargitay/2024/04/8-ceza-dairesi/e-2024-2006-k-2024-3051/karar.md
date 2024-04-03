@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2024/2006 E. , 2024/3051 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1033 (E) ve 2022/2395 (K)
+SUÇ : Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahkeme kararındaki nitelendirmeye, 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi hükmü ile Yargıtay Büyük Genel Kurulu'nun 25.01.2023 tarih ve 1 sayılı iş bölümü kararına ve Yargıtay Ceza Daireleri Başkanlar Kurulu'nun 19.04.2016 tarih ve 2016/63-63 sayılı ve bunun gibi emsal kararlarına göre, dosyanın Yüksek 10.Ceza Dairesi'nde inceleme için bekleyen 2022/6501 Esas sayılı dosya ile doğrudan bağlantılı ve birlikte incelenmesi gerektiğinden, Dairemizin GÖREVSİZLİĞİNE; dosyanın Yargıtay 10. Ceza Dairesi'ne gönderilmesine, 03.04.2024 tarihinde oybirliğiyle karar verildi.
