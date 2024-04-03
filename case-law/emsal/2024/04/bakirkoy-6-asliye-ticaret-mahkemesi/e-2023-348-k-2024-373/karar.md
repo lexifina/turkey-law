@@ -1,0 +1,41 @@
+T.C. BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/348 Esas
+KARAR NO : 2024/373
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 10/01/2023
+KARAR TARİHİ : 03/04/2024
+KARARIN YAZILMA TARİHİ :14/04/2024
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili tarafından sunulan dava dilekçesinde ÖZETLE; müvekkili bankanın davalı ile arasında tanzim ve imza olunan kredi sözleşmesiyle kredi kullandırıldığı, müvekkili tarafından keşide edilen ihtarnameye kadar, dosya borçlusu asgari ödeme tutarlarını dahi ödemediğinden kredisinin kapandığı ve hesabın kat edildiği, ihtarnameden sonra da herhangi bir ödeme yapılmadığını, bu sebeple borçlu hakkında Bakırköy Banka Alacakları icra müdürlüğü ..... esas sayılı dosyası üzerinden ilamsız icra takibi başlatıldığı, ödeme merinin borçluya tebliğ edildiği, davalının itiraz ederek takibi durdurduğu, haksız ve mesnetsiz itirazın iptali ile takibin kaldığı yerden devamına alacağın işlemiş faiziyle birlikte tahsilini yargılama giderlerinin davalıya yükletilmesine karar verilmesini talep etmiştir.
+Davalı tarafından süresinde cevap dilekçesi sunmadığı görüldü.
+Bakırköy Banka Alacakları İcra Müdürlüğü'nün ...... esas sayılı icra takip dosyasının incelenmesinde; alacaklının ..... BANK ANONİM ŞİRKETİ borçlunun ....... olduğu, takibe konu alacağın 82.517,82.TL olduğu, ödeme emrinin borçluya yasal süresi içerisinde tebliğ edildiği, borçlunun ödeme emrine itiraz ettiği takibin durdurulduğu anlaşılmıştır.
+Bilirkişi tarafından hazırlanan rapor sonuç kısmı "Davacı ...... bank A.Ş. ile davalı kredi lehtarı davalı ...... arasında 21.07.2017 tarihinde 500.000,00 TL lık Genel Kredi sözleşmesi akdedildiği, Davacı ...... bank A.Ş. ile davalı kredi borçlusu/kredi lehtarı ...... arasında Genel Kredi Sözleşmesi akdedildiği, işbu sözleşmeyi davalı, anılan sözleşme kapsamında kullandırılan krediyi öngörülen süre içinde ödenmemiş oldukları nazara alındığında, davacı bankanın davalı hakkında takip ve dava hakkının bulunduğu kanaati edinildiği, Davalının kredili mevduat hesabındaki borcunu 01.03.2022 tarihinde davalı talimatı ile taksitli İHTKTİC (İhtiyaç Tüketici Ticari) kredisi adı altında TİCARİ KREDİ olarak yapılandırıldığı, Davacı ...... bank A.Ş. tarafından 01.03.2022 tarihinde 21.07.2017 tarihinde 500.000,00 TL lık Genel Kredi sözleşmesi kapsamında davalı/kredi lehdarı ...... 'ya 67.816,00 TL taksitli ticari kredi kullandırıldığı, Davalının 18.07.2022 tarihli ihtarnameye rağmen hiç taksit ödemesi yapmadığı, Sayın Mahkemece raporun benimsenmesi halinde, işlemiş faizin az bile talep edilmiş olduğu nazara alınarak, TAKİP TARİHİNDEN asıl alacak tutarı tamamen tahsil edilinceye kadar % 38,88 oranında sözleşmesel temerrüt faizi ve bu faiz üzerinden %5 gider vergisi (BSMV) ile birlikte istenilebileceği, Davacı ...... bank A.Ş. nin davalı ..... 'dan Bakırköy Banka Alacakları İcra müdürlüğü ...... E. sayılı dosyası ile 84.352,74 TL tutarında alacağı hesaplanmış, Davacı banka ise takip talebinde 82.517,82 TL alacak talep etmiş, farkın ödenmeyen taksitlerin gecikme faizinden kaynaklandığı, bu durumda takdiri sayın mahkemeye ait olmak üzere taleple bağlı kalınmasının yerinde olacağı mütalaa edilmekte "şeklinde düzenlenerek rapor mahkememize sunulmuştur.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava itirazın iptali istemine ilişkindir.
+Taraflar arasındaki uyuşmazlığın davacı bankanın ödeme emrinde kredi alacağı olarak belirttiği alacak talebinin dosya kapsamında sunduğu bir kısım ihtar ve birden fazla ihtiyaç kredileri belgeler de dikkate alınarak kullandırılan kredinin ticari kredi olup olmadığı, ödeme emrindeki alacak talebinin hangi krediye ilişkin olduğu, kredinin faiz oranlarının ne olduğu, bu krediye ilişkin ödenmeyen miktar olup olmadığı, davalıya ihtar çekilip temerrüte düşürülüp düşürülmediği, ödeme emrindeki alacak kalemleri ile krediye ilişkin kalemler karşılaştırılarak davacının varsa talep edebileceği alacak miktarının hesaplanmasına ilişkin Bakırköy Banka Alacakları İcra Müdürlüğü'nün ..... esas sayılı icra takip dosyasına vaki itirazın iptali ile icra inkar tazminatı ve kötüniyet tazminatı talebine ilişkin olduğu görülmektedir.
+Dosyanın yapılan incelemesinde; davacı tarafın kredi sözleşmesinden kaynaklı keşide edilen ihtarnamelerde belirtilerek davalı hakkında başlatılan icra takibine itirazın iptalini talep ettiği, davalı tarafın süresinde cevap dilekçesi sunmayarak iddia edilen maddi vakıaları inkar etmiş sayıldığı, Mahkememizce yapılan ilk yargılamada verilen görevsizlik kararının davacı tarafça istinaf edilmesi üzerine kredinin türü belirlendikten sonra görev hususunun belirlenmesi gerektiği belirtilerek görevsizlik kararının İstanbul BAM ...... HD'nin ..... esas ..... karar sayılı ilamıyla kaldırıldığı, kaldırma kararından sonra tensip yapılarak yargılamaya devam olunduğu, davacı tarafın 19/04/2023 tarihli açıklama dilekçesini sunduğu, delillerin celp edilerek bilirkişi .......'dan rapor alındığı, bilirkişi raporunda hesaplamaların yapıldığı, bu hesaplamaların icra dosyasında talep edilen alacak kalemleri ile karşılaştırılmasının yapıldığı, raporun denetime ve hüküm kurmaya elverişli olduğu, kullandırılan krediden kaynaklı Mahkememizin görevli olduğu, rapora karşı davacı tarafın soyut itirazı dışında esasa ilişkin itirazının olmadığı, bu nedenle ek rapor alınmasına gerek olmadığı, davalı tarafında itirazının olmadığı, raporda davacının talep edebileceği asıl alacak miktarının 67.816,00TL olarak hesaplandığı, bu miktarın, icra dosyasında talep edilen miktardan daha az olduğu, bu nedenle hesaplanan miktarın dikkate alındığı, davacının talep edebileceği faiz miktarının ve BSMV miktarının, icra dosyasında gösterdiği miktardan daha fazla hesaplandığı, talebin aşılmasının mümkün olmadığından icra dosyasında talep edilen 13.907,57 TL işlemiş faiz ile 428,49 TL BSMV'nin dikkate alındığı, icra dosyasındaki ihtarname giderinin talep edilebileceği değerlendirilerek aşağıdaki şekilde hüküm kuruldu.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1- Davanın KISMEN KABULÜ İLE,
+Davalının Bakırköy Banka Alacakları İcra Müdürlüğünün ...... Esas sayılı takip dosyasına yaptığı itirazın kısmen iptali ile icra takibin;
+67.816, 00TL asıl alacak miktarı,
+13.907,57 TL işlemiş faiz,
+98,88 TL ihtar gideri,
+428,49 TL BSMV üzerinden devamına, fazlaya dair talebin reddine
+-Devamına karar verilen asıl alacağa takip tarihinden itibaren yıllık %38,88 oranında ticari temerrüt faizi işletilmesine,
+2- alacağın faturaya dayalı olduğu likit olduğu anlaşılmakla takibe konu miktar olan 82.250,94 TL üzerinden hesaplanacak %20 icra inkar tazminatının davalıdan alınarak davacıya ödenmesine,
+3-492 Sayılı Harçlar Kanunu uyarınca alınması gereken 5.618,56.-TL karar harcından mahkememiz veznesine yatırılan 996,61.-TL peşin harç ile icra veznesine yatırılan 412,59.-TL harcın mahsubu ile eksik kalan 4.209,36.-TL karar harcının davalıdan tahsili ile hazineye gelir kaydına,
+4-Davacı tarafından yatırılan 179,90.-TL başvurma harcı ile 996,61.-TL peşin harcın davalıdan tahsili ile davacı tarafa verilmesine,
+5-Davacı tarafından yapılan toplam 3.283,25.-TL yargılama giderinin kabul ve red oranına göre hesaplanan 3.272,63.-TL'sının davalıdan tahsili ile davacı tarafa verilmesine, bakiye kısmın davacı üzerinde bırakılmasına,
+6-Davalı tarafından dosyada herhangi bir yargılama gideri yapılmadığından bu hususta karar verilmesine yer olmadığına,
+7-Davacı taraf kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre kabul edilen miktar üzerinden hesaplanan 17.900,00.-TL vekalet ücretinin davalıdan tahsili ile davacı tarafa verilmesine,
+8-Bakiye avansın karar kesinleşince yatırana iadesine,
+9-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-11-13.maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 3.120,00TL arabuluculuk ücretinin davalıdan alınarak hazineye irat kaydına,
+Dair davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda verilen kararının, gerekçeli kararın taraflara tebliğ tarihinden itibaren 2 haftalık yasal sürede İstanbul BAM ‘ne İstinaf Başvuru hakları olduğu hatırlatılarak verilen karar açıkça okunup, usulen anlatıldı. 03/04/2024
+Katip ......
+¸e-imzalıdır
+
+Hakim ....
+¸e-imzalıdır
