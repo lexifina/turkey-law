@@ -1,0 +1,46 @@
+3. Ceza Dairesi 2023/22324 E. , 2024/4959 K.
+
+"İçtihat Metni"
+
+¸
+
+T. C.
+Y A R G I T A Y
+3. C E Z A D A İ R E S İ
+
+T Ü R K M İ L L E T İ A D I N A
+Y A R G I T A Y İ L Â M I
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/913 - 2022/1051
+İLK DERECE MAHKEMESİ: Antalya 8. Ağır Ceza Mahkemesinin 03.03.2021 tarih ve 2018/107 - 2021/71 sayılı kararı
+..., ...
+SUÇ : Silahlı terör örgütüne üye olma, silahlı terör örgütüne yardım
+etme
+HÜKÜMLER :1-Sanıklar ..., ..., ... ve ... hakkında TCK'nın 314/2 ve 3713 sayılı Kanunun 3, 5/1 maddeleri ile TCK'nın 62, 53/1-2-3, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+2-Sanıklar ... ve ... hakkında TCK'nın 314/3 ve 220/7 maddeleri delaletiyle, TCK'nın 314/2, 220/7-2. cümlesi ve 3713 sayılı Kanunun 3, 5/1 maddeleri ile TCK'nın 62, 53/1-2-3 ve 63 maddeleri uyarınca verilen mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafiileri
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanıklar ... ve ... müdafiilerinin duruşmalı inceleme istemlerinin CMK'nın 299. maddesi uyarınca REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede;
+Ayrıntıları ve hukuki mahiyeti Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı ilamında açıklandığı üzere;
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır.
+Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir.
+Silahlı örgüte üyelik suçunun oluşabilmesi için örgütle organik bağ kurulması ve kural olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylem ve faaliyetlerin bulunması aranmaktadır. Ancak niteliği, işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığı, örgütün amacı ve menfaatlerine katkısı itibariyle süreklilik, çeşitlilik ve yoğunluk özelliği olmasa da ancak örgüt üyeleri tarafından işlenebilen suçların faillerinin de örgüt üyesi olduğunun kabulü gerekir. Örgüte sadece sempati duymak ya da örgütün amaçlarını, değerlerini, ideolojisini benimsemek, buna ilişkin yayınları okumak, bulundurmak, örgüt liderine saygı duymak gibi eylemler örgüt üyeliği için yeterli değildir (Evik, Cürüm işlemek için örgütlenme, Syf 383 vd.).
+Örgüt üyesinin, örgüte bilerek ve isteyerek katılması, katıldığı örgütün niteliğini ve amaçlarını bilmesi, onun bir parçası olmayı istemesi, katılma iradesinin devamlılık arz etmesi gerekir. Örgüte üye olan kimse, bir örgüte girerken örgütün kanunun suç saydığı fiilleri işlemek amacıyla kurulan bir örgüt olduğunu bilerek üye olmak kastı ve iradesiyle hareket etmelidir. Suç işlemek amacıyla kurulmuş örgüte üye olmak suçu için de saikin "suç işlemek amacı" olması aranır (Toroslu özel kısım syf.263-266, Alacakaptan Cürüm İşlemek İçin Örgüt syf. 28, Özgenç Genel Hükümler syf.280).
+Suç örgütünün tanımlanıp yaptırıma bağlandığı 5237 sayılı TCK’nın 220. maddesinin 7. fıkrasında yardım fiiline yer verilmiştir. “Örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım eden kişinin, örgüt üyesi olarak” cezalandırılacağı belirtilmiş, anılan normun konuluş amacı, gerekçesinde; “örgüte hakim olan hiyerarşik ilişki içinde olmamakla beraber, örgütün amacına bilerek ve isteyerek hizmet eden kişi, örgüt üyesi olarak kabul edilerek cezalandırılır.” şeklinde açıklanmış, 765 sayılı TCK’nın sistematiğinden tamamen farklı bir anlayışla düzenlenen maddede yardım etme fiilleri de örgüt üyeliği kapsamında değerlendirilerek, bağımsız bir şekilde örgüte yardım suçuna yer verilmemiştir.
+Yardım fiilini işleyen failin örgütün hiyerarşik yapısına dahil olmaması, yardımda bulunduğu örgütün TCK’nın 314. maddesi kapsamında silahlı terör örgütü olduğunu bilmesi, yardımın örgütün amacına hizmet eder nitelikte bulunması yardım ettiği kişinin örgüt yöneticisi ya da üyesi olması gereklidir. Yardımdan fiilen yararlanmak zorunlu değildir. Örgütün istifadesine sunulmuş olması ve üzerinde tasarruf imkanının bulunması suçun tamamlanması için yeterlidir.
+Yardım fiilleri örgüte silah sağlama ve terörün finansmanı dışında tahdidi olarak sayılmamıştır. Her ne surette olursa olsun örgütün hareketlerini kolaylaştıran ve yaşantısını sürdürmeye yönelik eylemler yardım kapsamında görülebilir (Yargıtay Ceza Genel Kurulu 11.11.1991 tarih, esas 9-242, karar 305). Yardım teşkil eden hareketin başlı başına suç teşkil etmesi gerekmez. Yardım bir kez olabileceği gibi birden çok şekilde de gerçekleşebilir. Ancak yardım teşkil eden faaliyetlerde devamlılık, çeşitlilik veya yoğunluk var ise örgüt üyesi olarak da kabul edilebilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+I. Sanıklar ... ve ... haklarında kurulan mahkumiyet hükümlerine ilişkin temyiz talepleri ilgili olarak;
+Mahallinde hukuka uygun olarak ikame olunan ve usulünce tartışılan delillere, dosya kapsamına ve aksi kanıtlanamayan savunmalara göre örgüte müzahir dernek ve sendika üyelikleri dışında örgütün hiyerarşik yapısına organik bağ ile katıldıklarının BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası AŞ'de örgüt liderinin talimatı üzerine hesap açıktıkları, işlem yaptıkları yönünde dair mahkumiyetlerini gerektirir her türlü şüpheden uzak yeterli delil bulunmayan sanıkların atılı suçtan beraatleri yerine, olgu ve delillerin hatalı değerlendirilmesi neticesinde ve yerinde olmayan gerekçe ile yazılı şekilde silahlı terör örgütüne yardım etme suçundan mahkumiyetlerine karar verilmesi,
+Kabul ve uygulamaya göre de; silahlı terör örgütüne yardım etme suçundan hüküm kurulan sanıklarla ilgili olarak suç tarihinin yardım niteliğindeki en son eylem tarihi yerine ilk derece ve Bölge adliye mahkemesi karar başlıklarında 13.07.2017 olarak yazılması,
+II. Sanıklar ..., ..., ... ve ... haklarında kurulan mahkumiyet hükümlerine ilişkin temyiz talepleri ile olarak;
+Sanıkların örgütün hiyerarşik yapısına organik bağ ile katılıp katılmadığına ilişkin maddi gerçeğin kuşkuya yer bırakmayacak biçimde ortaya konulması, savunmaların denetlenmesi ve örgütle irtibatlarının, örgütün nihai amacının kamuoyunca da açıkça bilinir hale geldiği dönemden sonra devam edip etmediğinin tespiti bakımından belirleyici delil olan ve CMK'nın 210. Maddesine aykırı olarak talimatla beyanı alınan tanık Mevlüt Kuk'un doğrudan aleni duruşmada 5271 sayılı CMK’nın 180/1-2-5 maddesi gereğince SEGBİS kullanılmak ya da anılan Kanunun 181/1 maddesinde öngörülen usule riayet edilmek suretiyle istinabe yoluyla dinlenilmesinden sonra sanıkların hukuki durumlarının takdir ve tayininde zorunluluk bulunması,
+Kabul ve Uygulamaya göre de; BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası AŞ'de örgüt liderinin talimatı üzerine hesap açtıkları ve işlem yaptıkları yönünde delil bulunmayan sanıkların anılan banka nezdinde açılmış hesaplarının bulunmasının ve bu hesaplara ait mutad hesap hareketlerinin örgütsel faaliyet yada delil olarak değerlendirilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/2-a maddesi uyarınca dosyanın Antalya 8. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.04.2024 tarihinde oybirliğiyle karar verildi.
