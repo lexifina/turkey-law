@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/13742 E. , 2024/5604 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/369 E., 2022/473 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin; olay günü şikâyetçinin cep telefonunu markette unutması üzerine kendisinin markete girdiği ve market sahibinin telefonu kendisine teslim ettiği, yakın akrabasına satmasındaki amacının telefonu yeniden satın alarak şikâyetçiye vermek istediği ve şikâyetçinin yeniden dinlenmesi talebine ilişkin olduğu belirlenerek temyiz sebeplerine yönelik yapılan incelemede;
+Atılı suçun karşılığı olan cezanın alt sınırı dikkate alınarak 5271 sayılı CMK'nın 150/3.maddesi uyarınca sanığa 26.01.2021 tarihli karar celsesinde zorunlu müdafii atandığı ve sanığın müdafii eşliğinde savunmasının alındığı anlaşıldığından Tebliğname'de yer alan bozma düşüncesine iştirak edilmemiş, sanık hakkında TCK’nın 142/2-h ve 143. maddelerine göre belirlenen 7 yıl 6 ay hapis cezasından aynı Kanun'un 62. maddesi gereği 1/6 oranında indirim yapılırken sonuç cezanın 6 yıl 3 ay hapis cezası yerine 5 yıl 15 ay hapis cezası olarak eksik tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin düzeltilen kararı hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Cizre 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2024 tarihinde oy birliğiyle karar verildi.
