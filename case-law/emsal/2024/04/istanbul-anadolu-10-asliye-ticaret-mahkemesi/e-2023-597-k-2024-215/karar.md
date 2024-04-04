@@ -1,0 +1,27 @@
+T.C. İstanbul Anadolu 10. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/597
+KARAR NO : 2024/215
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 28/08/2023
+KARAR TARİHİ : 04/04/2024
+
+Mahkememize tevzi edilen dava dilekçesi mahkememiz esasının yukarıda belirtilen sırasına kaydedilip incelendi
+
+DAVA: Davacı vekili 28/08/2023 harç tarihli dava dilekçesinde özetle; Davalının siparişi üzerine hazır giyim üretimi bulunan ürünleri davalının yönlendirmesi ile istenilen noktalara taşındığını, sipariş teslimlerinden davalının itirazının bulunmadığını, müvekkil şirket tarafından gönderilen faturalara da itiraz edilmediğini ve toplamda 28.476,56 Euro tutarlı borcun ödenmediğini, takipten önce davalıya hatırlatma metni gönderildiğini, borcun ödenmemesi nedeniyle takip başlatıldığını ancak davalının takibe itiraz ettiğini, anılan nedenlerle itirazın iptali ile takibin devamını, davalı itirazının haksız ve kötü niyetli olması nedeniyle %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini iddia ve talep etmiştir.
+
+CEVAP: Davalı vekili cevap dilekçesinde; Uyuşmazlığın Deniz ticaretinden kaynaklandığını, bu nedenle Mahkemenin yetkisiz olduğunu ileri sürerek görevsizlik kararı verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, deniz taşıma sözleşmesinden kaynaklı faturalara dayanan alacağa yönelik itirazın iptali istemine ilişkindir.6102 Sayılı Türk Ticaret Kanunu(TTK)’nun 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ticari dava sayılır. TTK'nın 5/1. Maddesine göre de, aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın tüm ticari davalara asliye ticaret mahkemesi bakmakla görevlidir. Ancak TTK'nın 5/2. Maddesinde ise, bir yerde ticaret davalarına bakan birden çok asliye ticaret mahkemesi varsa, iş durumunun gerekli kıldığı yerlerde Hâkimler ve Savcılar Yüksek Kurulunca, asliye ticaret mahkemelerinden biri veya birkaçı münhasıran bu Kanundan ve diğer kanunlardan doğan deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilebileceği düzenlenmiştir.
+6103 Sayılı Kanunun 8. maddesi gereğince HSK'ca---- İlinde 6102 Sayılı TTK'nun Denizcilik Kitabından kaynaklanan uyuşmazlıkları görmek üzere görevli özel yetkili ------ Denizcilik İhtisas Mahkemesi belirlenmiştir. Bu durumda, 01.07.2012 tarihinden sonra 6102 Sayılı Kanunun Deniz Ticaret Kitabından doğan uyuşmazlıklar ticari dava sayılacak, ticari davalar ise 6102 sayılı TTK'nun 5. maddesi gereğince ihtisas mahkemesi olan Denizcilik İhtisas Mahkemesince görülecektir.
+Yargıtay ----. HD.-----. Sayılı ilamında"....Somut olayda dava konusu taşıma, deniz yoluyla gerçekleştirilmiştir. Uyuşmazlık, TTK.'nun “Deniz Ticareti” başlıklı 4 ncü kitabındaki 893 ve onu izleyen maddelerde düzenlenen hükümler dikkate alınarak çözümlenecektir. Dolayısıyla görevli mahkeme, Denizcilik İhtisas Mahkemesidir." bu tür davalarda görevli mahkemenin deniz ihtisas mahkemesi olduğunu belirtmiştir. ( Bkz. Yargıtay -----. HD. ------Yargıtay ----- HD. ----- Sayılı ilamı, ----- HD. ----- Sayılı ilamı,)Dava, davacının deniz taşıma sözleşmesi(------limanları arası) sebebiyle alacağının tahsili sebebiyle açılmış olup bu haliyle uyuşmazlık deniz ticaretine ilişkindir. Dolayısıyla deniz ticaretine ilişkin bir uyuşmazlıktan kaynaklanan eldeki bu davada asliye ticaret mahkemesi değil, deniz ihtisas mahkemesi görevlidir. Asliye ticaret mahkemesi ile deniz ihtisas mahkemesi arasındaki ilişki görev ilişkisi olup HMK'nın 114/1-c maddesine göre dava şartlarından olan mahkemenin görevli olması davanın her aşamasında mahkemece kendiliğinden(HMK m. 115/1)nazara alınır.
+Açıklanan gerekçe nedeni ile davacı tarafından davalı aleyhine açılan iş bu davanın mahkememizin görevsizliği nedeniyle; HMK 115-2 md uyarınca dava şartı noksanlığından usulden reddine, karar kesinleştiğinde ve talep halinde dosyanın görevli denizcilik ihtisas davalarına bakmaya görevli ------. Asliye Ticaret Mahkemesine gönderilmek üzere Hukuk Mahkemeleri Tevzi Bürosuna gönderilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
+
+Hüküm; Ayrıntısı ve yasal gerekçesi yukarıda açıklandığı üzere;
+1-1-Mahkememizin Görevsizliği Nedeniyle Usulden Reddine, Mahkememizin GÖREVSİZLİĞİNE,
+2-HMK 20. Maddesi uyarınca kararın kesinleşme tarihinden, İstinaf yoluna başvurulması halinde bu başvurunun reddi kararının tebliğ tarihinden itibaren taraflardan birinin 2 hafta içerisinde mahkememize başvurması halinde dosyanın görevli -----Asliye Ticaret Mahkemesine GÖNDERİLMESİNE, aksi taktirde mahkememizce Resen davanın açılmamış sayılmasına karar verileceğinin İHTARINA,
+3-HMK 331/2. Maddesi uyarınca yargılama giderleri hakkında görevli mahkemece KARAR VERİLMESİNE,
+4-Görevsizlik kararının kesinleşmesinden itibaren iki (2) hafta içerisinde dava dosyasının görevli mahkemeye gönderilmesi için taraflardan biri tarafından başvuruda bulunulmadığı takdirde, mahkememizce dosyanın re'sen ele alınarak, 6100 Sayılı HMK'nın 20/1. maddesi gereğince davanın AÇILMAMIŞ SAYILMASINA karar verilmesine, harç, yargılama gideri, vekalet ücreti, gider avansı vd hususların talep halinde, 6100 Sayılı HMK'nın 331/2. ve 331/2. maddesi gereğince mahkememizce hüküm altına ALINMASINA,
+Dair; gerekçeli mahkeme kararının taraflara tebliğinden itibaren 2 hafta içerisinde istinaf yolu açık olduğuna dair davacı vekilinin ve davalı vekilinin yüzüne karşı verilen karar açıkça okunup usulen anlatıldı.
