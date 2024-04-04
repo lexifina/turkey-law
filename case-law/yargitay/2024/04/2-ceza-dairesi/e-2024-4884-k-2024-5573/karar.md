@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2024/4884 E. , 2024/5573 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanık hakkında sonuç cezanın 2 yıl hapis cezası olarak tayin edilmesi gerekirken 1 yıl 12 ay hapis cezası olarak eksik tayin edilmesi aleyhe temyiz olmadığından; bozma nedeni yapılmamış, sanığın adlî sicil kaydında yer alan Bursa 4. Sulh Ceza Mahkemesinin 2008/1103 Esas, 2009/370 karar sayılı ilâmına konu suçun, 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile yeniden düzenlenen uzlaştırma hükümleri uyarınca uzlaşma kapsamına alınan TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçu olduğu nazara alındığında, tekerrüre esas alınan bu ilâm sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2024 tarihinde oy birliğiyle karar verildi.
