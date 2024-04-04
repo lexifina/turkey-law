@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2023/7669 E. , 2024/4445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/24 E., 2016/171 K.
+SUÇ : Şantaj
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Sanığa yüklenen ve 5237 sayılı Türk Ceza Kanunu'nun 107/1. maddesine uyan şantaj suçunun gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasa'nın 66/1-e maddesinde belirtilen, 8 yıllık olağan dava zamanaşımı süresinin, karar tarihi olan 03.03.2016 gününden incelemenin yapıldığı tarihe kadar geçmiş bulunması,
+
+Bozmayı gerektirmiş, sanık ...'in temyiz isteği bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı Kanun'un 322 nci maddesinin verdiği yetkiye dayanılarak, 5271 sayılı Kanun'un 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+04.04.2024 tarihinde oy birliği ile karar verildi.
