@@ -1,0 +1,63 @@
+T.C. ANKARA 3. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2024/112 Esas - 2024/272
+T.C.
+ANKARA
+3. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : 2024/112
+KARAR NO : 2024/272
+
+BAŞKAN :.....
+ÜYE :...
+ÜYE :...
+KATİP : ....
+
+DAVACI : ....
+
+İLGİLİ :...
+VEKİLİ : Av. ....
+
+İLGİLİ : ...
+VEKİLİ : Av. ....
+
+İLGİLİ : ....
+VEKİLİ : Av. ....
+
+İLGİLİ : ...
+VEKİLİ : Av. ....
+
+İLGİLİ : ....
+VEKİLİ : Av. ....
+
+DAVA : İflasın Kapanması
+DAVA TARİHİ : 15/02/2024
+KARAR TARİHİ : 04/04/2024
+K.YAZIM TARİHİ : 04/04/2024
+
+Mahkememizde görülen İflasın Kapatılması davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP: .... 15/02/2024 tarih ve .... sayılı yazısı ile; İflas kararının verilmesine ilişkin kararı gereği İ.İ.K.’nun 166. Maddesi gereği ilgili kurumlara iflasın açıldığının ihbar edildiğini, iflas kararının yine ilgili gazetelerde yayınlandığını, müflis şirketin yetkilisinin sorguya davet için gönderilen ve tebliğ yapılmasına karşın yetkilinin sorguya gelmemesi nedeniyle sorgusunun yapılamadığını, mal varlığı (menkul) tespitine gidildiğini, iş yerinde menkul malın bulunmadığını, müdürlükçe UYAP veri tabanından sorgulamalarının yapıldığını, mal varlığının tespit edilemediğini, iflas alacaklıları tarafından da borçluya ait herhangi bir mal varlığının bildirilmediğini, iflas kararının kesinleştiğini, müdürlükçe tasfiyenin tatiline ilişkin karar verildiğini, bu kararın gazetelerde ilan edilmesine müteakip iflas alacaklıları tarafından alacak kayıtları için başvurulduğunu, ancak tasfiyenin tatiline ilişkin gazetelerde ilan edilmesine rağmen en son ilan tarihinden itibaren 30 günlük süre içerisinde tasfiyenin devamına ilişkin talep olmadığını belirterek İİK.'nun 254. maddesi uyarınca iflasın borçlu olarak kapatılmasına karar verilmesi talep edilmiş, tasfiye dosyası gönderilmiştir.
+MAHKEMENİN GEREKÇESİ: Dava, İİK nun 254. maddesi gereği iflasın borçlu olarak kapatılması istemine ilişkindir.
+... İnş. Tur. Gıda Medikal Taah. Tic. Ltd. Şti.'nin .... sayılı ilamı ile iflasına karar verildiği, müflisin tasfiye işlemlerinin .... sayılı iflas dosyası üzerinden yürütüldüğü anlaşılmıştır.
+Alacak talebinde bulunanların duruşmada dinlenmeleri yönünde meşruhatlı davetiye çıkartılmış ve usulüne uygun tebligatlar yapılmış, alacaklılar duruşmaya katılmamıştır.
+İİK 254. maddesinde; ''Paralar dağıtıldıktan sonra idare iflasa hükmeden mahkemeye son bir rapor verir. Mahkeme iflasın idaresinde hata ve noksan görürse icra mahkemesine bundan haber verir. Mahkeme, tasfiyenin bittiğini anladıktan sonra kapanma kararı verir. İflâsın kapanması hakkında verilen hükme karşı tebliğ tarihinden itibaren on gün içinde istinaf yoluna başvurulabilir. Bölge adliye mahkemesi kararına karşı tebliğ tarihinden itibaren on gün içinde temyiz yoluna başvurulabilir. İstinaf ve temyiz incelemeleri, Hukuk Usulü Muhakemeleri Kanunu hükümlerine göre yapılır. ... kapanmayı ilan eder. '' düzenlemesi mevcuttur.
+Yukarıda belirtilen madde metnine göre, ... talebini ticaret mahkemesine vereceği bir son rapor ile yapar. ..., ticaret mahkemesinden iflasın kapatılmasını isteyebilmesi için iflas tasfiyesini bitirmiş olması gerekir. Yani masaya ait bütün mal ve haklar satılmış, elde edilen paralar alacaklılara kesin olarak dağıtılmış ve alacağını tamamen alamamış olan alacaklılara aciz belgelerinin verilmiş olması gerekir. İflas tasfiyesi bitmiş sayılabilmesi ve iflasın kapanmasının istenebilmesi için iflas masasının taraf olduğu bütün davaların sonuçlanmış ve kararların kesinleşmiş olması gerekir.
+Tasfiyenin tatili başlıklı İİK’nun 217.maddesinde ise “Masaya ait hiç bir mal bulunmazsa ... tasfiyenin tatiline karar verir ve ilan eder. Bu ilanda alacaklılar tarafından otuz gün içinde iflasa mütaallik muamelelerin tatbikına devam edilmesi istenilerek masrafı peşin verilmediği takdirde iflasın kapatılacağı yazılır” düzenlemesi mevcuttur.
+... mahkememize verilen son raporda iflas tasfiyesinin yapılış şekli hakkında detaylı bilgi verildiği, verilen bilgi ve sunulan belgeler ile alınan bilirkişi raporuna göre, müflis şirketin malvarlığının bulunmadığı, bu nedenle ... tasfiyenin İcra İflas Kanununun 217.maddesi uyarınca tatiline karar verildiği, aciz vesikası düzenlenmediği, tatil kararının genel ve ticaret sicili gazetesinde ilan edildiği, ilandan itibaren yasal 30 günlük süre içinde alacaklılarca müflis şirketin malvarlığı bildirilerek tasfiyenin devamının talep edilmediği, iflas masasının taraf olduğu dava bulunmadığı anlaşılmıştır.
+.... sayılı ilamında belirtildiği şekilde; müflis şirket hakkında tasfiyenin tatiline ilişkin ilanların yapıldığı, herhangi bir malvarlığı bulunmadığının tespit edildiği, İİK’nın 217. maddesi uyarınca, tasfiyenin tatiline karar verilerek ilan edildiği, alacaklılarca müflis şirketin malvarlığı bildirilerek tasfiyenin devamının talep edilmediği, tasfiyenin tatiline karar verilmesi halinde, alacaklılar toplantıları, sıra cetveli ve aciz belgesinin düzenlenmesinin söz konusu olmayacağı, yapılacak başkaca bir işlem kalmadığı, iflas tasfiyesinin İİK nun 254/3 maddesi gereğince kanun hükümlerine uygun olarak yapılıp bitirildiği anlaşılmakla talebin kabulü ile; İİK'nun 254. maddesi gereğince, .... sayılı ilamı ile iflasına karar verilen ve .... sayılı iflas dosyasında tasfiye işlemleri yapılan, .... sicil numarasına kayıtlı ... İnş. Tur. Gıda Medikal Taah. Tic. Ltd. Şti.'nin iflasının borçlu olarak kapatılmasına karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan gerekçelerle,
+Talebin KABULÜ İLE,
+İİK'nun 254. maddesi gereğince, ... Mahkemesi'nin ... sayılı ilamı ile iflasına karar verilen ve .... sayılı iflas dosyasında tasfiye işlemleri yapılan, ... sicil numarasına kayıtlı ... İnş. Tur. Gıda Medikal Taah. Tic. Ltd. Şti.'nin iflasının borçlu olarak kapatılmasına,
+İİK'nun 254/4 ve 166/3.maddeleri gereğince ilamın kesinleşmesi beklenmeksizin, iflasın kapanmasına ilişkin kararın ilanı için bir suretinin .... gönderilmesine,
+Kararın kesinleşmesini müteakip, iflas dairesince iflasın açıldığını bildirdiği yerlere kapandığına ilişkin bildirimin yapılması ve karar gereğinin yerine getirilmesi için, iflas dosyası ile kesinleşmiş mahkememize ait kararın bir suretinin ... gönderilmesine,
+Davanın mahiyeti gereği harç alınmasına yer olmadığına,
+Dair; Tarafların yokluğunda, İİK’nun 254/4.maddesi gereğince gerekçeli kararın tebliğ tarihinden itibaren 10 gün içinde ... Bölge Adliye Mahkemesi'ne başvurmak suretiyle istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 04/04/2024
+
+Başkan ...
+¸[e-imzalıdır]
+Üye ...
+¸[e-imzalıdır]
+Üye ...
+¸[e-imzalıdır]
+Katip ...
+¸[e-imzalıdır]
