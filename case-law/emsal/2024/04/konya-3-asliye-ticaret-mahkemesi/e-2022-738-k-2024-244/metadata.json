@@ -1,0 +1,14 @@
+{
+  "court": "Konya 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Konya 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/738",
+  "karar_no": "2024/244",
+  "decision_date": "2024-04-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1013129500",
+  "source_id": "1013129500",
+  "source_sha256": "1752256599673f704f62729dfbfc3a1ed6340f989d7d21d06eda01b7b656c585",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1013129500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
