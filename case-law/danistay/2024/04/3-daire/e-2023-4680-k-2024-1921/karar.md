@@ -1,0 +1,44 @@
+Danıştay 3. Daire Başkanlığı 2023/4680 E. , 2024/1921 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2023/4680
+Karar No : 2024/1921
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Müdürlüğü/…
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararına yöneltilen istinaf başvurusuna ilişkin … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacının muhasebecilik hizmeti sunduğu ...'in sahte fatura düzenleme eyleminden kaynaklanan vergi kaybından 213 sayılı Vergi Usul Kanunu'nun mükerrer 227. maddesi uyarınca müştereken ve müteselsilen sorumlu tutulduğu rapora istinaden değinilen mükellefin 2013 ve 2014 yıllarına ait muhtelif kamu alacağının tahsili amacıyla adına müteselsil sorumlu sıfatıyla düzenlenen … tarih ve … takip numaralı ödeme emrinin iptali istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: Davacı hakkında düzenlenen sorumluluk raporunda, komisyon geliri elde etmek maksadıyla sahte fatura düzenleme eylemine ne şekilde iştirak ettiği, böyle bir organizasyon varsa ne tür bir rol aldığı, hangi şirketler ve kişilerle irtibat halinde olduğu, ne tür bir menfaat sağladığı, beyannameleri verirken hangi işlemleri kayıt altına almadığı ya da fazla ya da farklı tutarlara yer verdiğine ilişkin tespitler bulunmadığı gibi davacının sahte belge düzenleme tespiti bulunan başkaca mükelleflerin de muhasebeciliğini yapması dışında söz konusu mükellefin faaliyetlerine iştirak ettiği hususu hukuken geçerli tespitlerle ortaya konulmadan müteselsil sorumlu sıfatıyla takibinde hukuka uyarlık görülmediği gerekçesiyle dava konusu ödeme emri iptal edilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusunun, usul ve hukuka uygun olduğu sonucuna varılan Vergi Mahkemesi kararının kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Dava konusu ödeme emirlerinin hukuka uygun olduğu ileri sürülerek kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Kararın hukuka uygun olduğu belirtilerek istemin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ …'NİN DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Üçüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Davacının muhasebecilik hizmeti sunduğu ...'in sahte fatura düzenleme eyleminden kaynaklanan vergi kaybından 213 sayılı Vergi Usul Kanunu'nun mükerrer 227. maddesi uyarınca müştereken ve müteselsilen sorumlu tutulduğu rapora istinaden değinilen mükellefin 2013 ve 2014 yıllarına ait muhtelif kamu alacağının tahsili amacıyla adına müteselsil sorumlu sıfatıyla dava konusu ödeme emrinin düzenlendiği anlaşılmıştır.
+
+İLGİLİ MEVZUAT:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Davaların karara bağlanması" başlıklı 22. maddesinin 1. fıkrasında; konular aydınlandığında meselelerin sırasıyla oya konulacağı ve karara bağlanacağı, "Kararlarda bulunacak hususlar" başlıklı 24. maddesinin (b) bendinde, davacının ileri sürdüğü olaylar ve hukuki sebepler ile istem sonucunun kararda belirtileceği, (e) bendinde, kararın dayandığı hukuki sebeplerin, gerekçe ve hükmün kararda gösterilmesinin zorunlu olduğu kurala bağlanmış, 49. maddesinin 2. fıkrasının (c) bendinde ise usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması bozma sebebi olarak sayılmıştır.
+3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu'nun serbest muhasebeci, serbest muhasebeci ve mali müşavirler ile yeminli mali müşavirlere vermiş olduğu yetkiye ilişkin mali sorumluluğu düzenleyen 213 sayılı Vergi Usul Kanunu'nun mükerrer 227. maddesinde; tasdik raporunu düzenleyen meslek mensuplarının, düzenledikleri tasdik raporlarında yer alan bilgilerin defter kayıtlarına ve bu kayıtların dayanağını teşkil eden belgelere uygun olmamasından dolayı ortaya çıkan vergi ziyaına bağlı olarak salınacak vergi, ceza ve gecikme faizlerinden mükellefle birlikte müştereken ve müteselsilen sorumlu tutulacağı hüküm altına alınmıştır.
+
+HUKUKİ DEĞERLENDİRME:
+Davacı adına müteselsil sorumlu sıfatıyla düzenlenen ödeme emrinin dava konusu edildiği uyuşmazlıkta, 213 sayılı Vergi Usul Kanunu'nun 227. maddesindeki koşulların oluşup oluşmadığı yönünden değerlendirme yapılması gerekirken maddi olayın yanlış nitelendirilmesi suretiyle davacının sahte fatura düzenleme eylemine iştirak edip etmediği irdelenerek verilen Vergi Mahkemesi kararına yöneltilen istinaf başvurusunun reddi yolundaki karar yargılama usulüne uygunluk düşmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1.Temyize konu Vergi Dava Dairesi kararının BOZULMASINA, 04/04/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
