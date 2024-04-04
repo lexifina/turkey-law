@@ -1,0 +1,32 @@
+T.C. DİYARBAKIR BAM 2. HUKUK DAİRESİ Esas-Karar No: 2024/271 - 2024/500
+T.C.
+DİYARBAKIR
+BÖLGE ADLİYE MAHKEMESİ
+2. HUKUK DAİRESİ
+
+DOSYA NO: 2024/271
+KARAR NO : 2024/500
+
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+
+İNCELENEN KARARIN
+MAHKEMESİ : DİYARBAKIR ASLİYE TİCARET MAHKEMESİ
+DAVANIN KONUSU : Merci Tayini
+KARAR TARİHİ : 04/04/2024
+
+Taraflar arasındaki davada Diyarbakır ... Asliye Hukuk Mahkemesi ve Diyarbakır Asliye Ticaret Mahkemesi tarafından ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+GEREĞİ DÜŞÜNÜLDÜ :
+Dava, sebepsiz zenginleşmeye dayalı alacak talebine ilişkidir.
+Diyarbakır ... Asliye Hukuk Mahkemesi "Davalı ....Hakkındaki Kanunun 5. maddesinde belirtildiği üzere, Sanayi ve Ticaret Bakanlığının onayı ile kurulmuş bir özel hukuk tüzel kişisi olduğu, davaya konu uyuşmazlığın kanal katılım payından kaynaklandığı, netice olarak davacının tacir olduğu tartışmasız olmakla birlikte davalının da tacir olduğu, 6102 sayılı TTK'nın 4.maddesine göre, bir davanın ticari dava olabilmesi için uyuşmazlığın her iki tarafının da tacir olması ve ticari işletmeleriyle ilgili hususlardan doğmuş bulunması veya anılan yasa maddesinde sayılan mutlak ticari davalardan olması gerekli ve yeterli olduğu, bu tür ticari davalara ise Asliye Ticaret Mahkemesinde bakılacağı" gerekçesi ile görevsizlik kararı verilmiştir.
+Diyarbakır Asliye Ticaret Mahkemesince; "Dava konusu uyuşmazlık, 6102 sayılı TTK’nın 4. maddesinde tahdidi olarak sayılan mutlak ticarî davalardan değildir. Dolayısıyla, taraflar arasındaki uyuşmazlığın ticarî dava sayılabilmesi için tarafların her ikisinin de tacir ve dava konusunun tarafların ticarî işletmeleriyle ilgili olması gerekir. Davacı tarafın 6102 sayılı TTK md. 124(1) hükmü uyarınca tüzel kişi tacir olduğu ve uyuşmazlığın davacının ticarî işletmesi ile ilgili olduğunda tereddüt bulunmamaktadır. Ne var ki, Yargıtay 11. Hukuk Dairesinin 15/06/2023 tarih ve 2022/4599 E., 2023/3797 K. sayılı uyuşmazlığın giderilmesi kararında OSB'lerin tacir olmadığına, taraf olduğu davalarda diğer taraf tacir olsun ya da olmasın, uyuşmazlığın mutlak ticari dava olmadığı hâllerde yargılamanın asliye hukuk mahkemelerinde görülmesi gerektiğine karar vermiştir. Bu nedenlerle, davalı ....tacir sıfatına haiz olmadığından, eldeki dava nispî ticarî dava niteliğinde olmadığından, görevli mahkemenin Asliye Hukuk Mahkemesi olduğu" gerekçesiyle karşı görevsizlik kararı verilmiştir.
+6102 sayılı TTK md. 4 hükmünde, bir davanın ticarî dava niteliğinde olup olmadığının tespiti bakımından üç ayrı kıstas kabul edilmiştir:
+(i) Bunlardan ilki, tarafların sıfatına ve işin ticarî işletme ile ilgili olup olmadığına bakılmaksızın ve başka hiçbir şart aranmaksızın TTK veya diğer kanunlarda ticarî sayılan davalardır (mutlak ticarî davalar). Mutlak ticarî davalar herhangi bir unsurun, bağlama noktasının veya sebebin davanın ticarî niteliğini değiştirmediği, mahkemenin kanaatinin rol oynamadığı davalardan olup; TTK md. 4(1) hükmünde (a) ilâ (f) bentlerinde sayılmıştır.
+(ii) İkincisi ise, yalnızca bir ticarî işletmeyle ilgili olmasına rağmen ticarî nitelikte kabul edilen davalardır. TTK md. 4(1)-son cümle hükmü uyarınca ikinci grup ticarî davalar, yalnızca bir tarafın ticarî işletmesini ilgilendiren havale, vedia (saklama) sözleşmesi ile fikir ve sanat eserlerine ilişkin haklardan doğan davalardır. Bu nevi davaların ticarî nitelikte sayılması için yalnızca bir tarafın ticarî işletmesiyle ilgili olması TTK’da gerekli ve yeterli görülmüştür.
+(iii) Üçüncü grup ise, nispî ticarî davalar olup, TTK md. 4(1) hükmü uyarınca her iki tarafın ticarî işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticarî dava sayılır. Bu hükme göre bir davanın ticarî dava sayılabilmesi için, hem iki tarafın ticarî işletmesini ilgilendirmesi, hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticarî iş niteliğinde olması veya ticarî iş karinesi sebebiyle diğer taraf için de ticarî sayılması davanın ticarî dava olması için yeterli değildir. TTK m. 19/2 hükmü uyarınca, taraflardan biri için ticarî iş niteliğindeki bir sözleşmenin diğer taraf için de ticarî sayılması, davanın niteliğini ticarî hale getirmeyecektir. Zira TTK, kanun gereği ticarî dava sayılan davalar haricinde, ticarî davayı “ticarî iş” esasına göre değil, “ticarî işletme” esasına göre belirlemiştir. Hâl böyle olunca, işin ticarî nitelikte olması tek başına davayı ticarî dava haline getirmez.
+Somut olayda, taraflar arasındaki uyuşmazlığın; davalının, katılım payı adı altındaki ödemeler nedeniyle sebepsiz olarak zenginleşip zenginleşmediğine ilişkin olduğu anlaşılmıştır. Dava konusu uyuşmazlık, 6102 sayılı TTK’nın 4. maddesinde tahdidi olarak sayılan mutlak ticarî davalardan değildir. Dolayısıyla, taraflar arasındaki uyuşmazlığın ticarî dava sayılabilmesi için tarafların her ikisinin de tacir ve dava konusunun tarafların ticarî işletmeleriyle ilgili olması gerekir. Davacı tarafın 6102 sayılı TTK md. 124(1) hükmü uyarınca tüzel kişi tacir olduğu ve uyuşmazlığın davacının ticarî işletmesi ile ilgili olduğunda tereddüt bulunmamaktadır. Ne var ki, Yargıtay 11. Hukuk Dairesinin 15/06/2023 tarih ve 2022/4599 E., 2023/3797 K. sayılı uyuşmazlığın giderilmesi kararında "OSB'lerin tacir olmadığına, taraf olduğu davalarda diğer taraf tacir olsun ya da olmasın, uyuşmazlığın mutlak ticari dava olmadığı hâllerde yargılamanın Asliye Hukuk Mahkemelerinde görülmesi gerektiğine" karar vermiştir. Bu nedenlerle, davalı ... tacir sıfatına haiz olmadığından, eldeki dava nispî ticarî dava niteliğinde değildir.
+6100 sayılı HMK'nın 2/1. maddesine göre, dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça Asliye Hukuk Mahkemesidir. Bu nedenle Diyarbakır .... Asliye Hukuk Mahkemesinin yargı yeri olarak belirlenmesine karar vermek gerekmiştir.
+HÜKÜM : Yukarıda açıklanan sebeplerle,
+1-Hukuk Muhakemeleri Kanunu’nun 21. ve 22. maddeleri gereğince Diyarbakır .... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE,
+2-Dosyanın merci tayini isteminde bulunan mahkemeye gönderilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 22/2 ve 362/1-c maddeleri gereğince KESİN olmak üzere oybirliği ile karar verildi.04/04/2024
