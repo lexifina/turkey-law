@@ -1,0 +1,14 @@
+{
+  "court": "Diyarbakır Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "chamber_as_listed": "Diyarbakır Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "esas_no": "2024/219",
+  "karar_no": "2024/516",
+  "decision_date": "2024-04-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1023458700",
+  "source_id": "1023458700",
+  "source_sha256": "f9191bd77dedc4ec36bb86a8e03af75b70701c1ff61696fb0b705ac79544fd15",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1023458700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
