@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/15045 E. , 2024/5656 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1911 E., 2022/1016 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin 26.04.2022 tarihli ve 1911-1016 sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin 26.04.2022 tarihli ve 1911-1016 sayılı kararında yalnızca 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinde belirtilen 15 günlük temyiz süresine ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere 5271 sayılı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesi tarafından sanığa "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, ayrıca temyiz incelemesine konu 26.04.2022 tarihli gerekçeli kararın, kamu davasına katılan sıfatı ile taraf olan ve hükmü temyize hak ve yetkisi bulunan ...'a tebliğ edildiğine dair dava dosyasında herhangi bir tebligat mazbatasına rastlanılmadığı, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde katılana tebliği ile tebliğ - tebellüğ evrakının ve süresi içerisinde hükmü gerekçeli olarak temyiz etmeleri hâlinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise mevcut hâliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2024 tarihinde oy birliğiyle karar verildi.
