@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2024/2486 E. , 2024/3962 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 24. Ağır Ceza Mahkemesiyle Tokat 1. Ağır Ceza Mahkemesi ve Zile Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Ankara 24. Ağır Ceza Mahkemesinin 22.08.2023 tarihli kararı ile Tokat Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, Tokat 1. Ağır Ceza Mahkemesinin 11.10.2023 tarihli kararı ile Zile Ağır Ceza Mahkemesine yetkisizlik kararı ile gönderildiği, Zile Ağır Ceza Mahkemesince Ankara 24. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı vermesi üzerine uyuşmazlığın doğduğu, Ankara 24. Ağır Ceza Mahkemesinin 11.01.2024 tarih ve 2024/19 Esas, 2024/19 Karar sayılı ikinci kez verilen yetkisizlik kararının yok hükmünde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Zile Ağır Ceza Mahkemesinin 07.12.2023 tarih ve 2023/184 Esas, 2023/209 Karar sayılı YETKİSİZLİK kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.04.2024 tarihinde karar verildi.
