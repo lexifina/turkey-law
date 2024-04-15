@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2023/6667 E. , 2024/5766 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve 5271 sayılı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, yalnızca beraat eden sanıklar lehine vekâlet ücreti hükmedilmesi gerektiğine yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına hazine aleyhine maktu vekâlet ücreti tayin olunması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz isteği bu itibarla yerinde görüldüğünden hükümlerin, 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen anılan hukuka aykırılığın aynı Kanun'un 303/1-f maddesi gereğince düzeltilmesi mümkün olduğundan; hüküm tarihine göre 2021 yılı için 4.080,00 TL maktu vekâlet ücretinin hazineden alınarak sanıklara verilmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün Tebliğname'ye uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2024 tarihinde oy birliğiyle karar verildi
