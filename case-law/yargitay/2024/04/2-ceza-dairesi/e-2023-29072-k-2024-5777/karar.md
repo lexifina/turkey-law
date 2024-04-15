@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2023/29072 E. , 2024/5777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : İade
+
+Dosya incelenerek gereği düşünüldü:
+28.04.2018 tarihli eylem sebebiyle 06.05.2019 tarihli iddianameyle açılan davada, ilk derece mahkemesi sıfatıyla Konya 2. Asliye Ceza Mahkemesinin 11.06.2019 tarihinde kurduğu mahkûmiyet hükmünün Bölge Adliye Mahkemesince 17.07.2019 tarihinde incelenip istinaf başvurusunun esastan reddine karar verildiği, bu kararın sebep içermeyen bir dilekçe ile temyizi üzerine Yargıtay 17. Ceza Dairesinin 18.02.2020 tarihli ilâmıyla sebep yokluğundan reddine karar verilmesi suretiyle kesinleşmiş mahkûmiyet hükmüne yönelik sanığın 10.06.2022 tarihinde müdafii bulunmadan yargılama yapıldığından bahisle verdiği dilekçe, ilk derece mahkemesince "yargılamanın yenilenmesi" sebebi olarak değerlendirilmesi sonucu verilen hükmün Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilmiş bulunması karşısında, anılan hükmün CMK'nın 272. maddesi uyarınca istinaf yoluna tâbi olduğu, istinaf talebinin görevli ve yetkili Bölge Adliye Mahkemesi tarafından incelenmesinin gerektiği anlaşıldığından, sanık hakkında istinaf talebi ile ilgili karar verilmek üzere görevli ve yetkili Bölge Adliye Mahkemesine gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 15.04.2024 tarihinde oy birliğiyle karar verildi.
