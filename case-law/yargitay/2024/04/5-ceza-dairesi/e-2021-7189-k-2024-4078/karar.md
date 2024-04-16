@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2021/7189 E. , 2024/4078 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/16 Esas, 2015/100 Karar
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Hükmün açıklanmasının geri bırakılması (sanık ... hakkında değişen suç vasfına göre 5253 sayılı Dernekler Kanunu'na muhalefet suçundan), beraat (diğer sanıklar hakkında)
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi, onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar hakkında icrai davranışla görevi kötüye kullanma suçundan açılan kamu davasında, katılan sıfatını alabilecek surette doğrudan zarar görmesi söz konusu olmayan, bu nedenle söz konusu suçtan kurulan hükümleri temyiz etme hakkı bulunmadığı anlaşılan İçişleri Bakanlığının vekili aracılığı ile yapmış olduğu temyiz isteminin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 317. maddesi uyarınca REDDİNE, sanıklardan ... hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231/12. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığından, aynı Kanun'un 264. maddesi hükmü de gözetilerek katılan ... vekilinin temyiz dilekçesinin itiraz mahiyetinde kabulü ile bu karar yönünden dosyanın incelenmeksizin mahalline İADESİNE, incelemenin katılan ... vekilinin beraat hükümlerine yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+1-Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanıklara yüklenen icrai davranışla görevi kötüye kullanma suçunun 5237 sayılı Kanun'un 257/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesine göre 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 09.07.2013 tarihli sorgu ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Kanun’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davalarının aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince zamanaşımı sebebiyle ayrı ayrı DÜŞMESİNE,
+2-Sanık ... ve ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde ise;
+Sanıklardan ...'ın hükümden sonra 14.04.2018, ...'in 20.09.2023 tarihlerinde öldükleri UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, bu hususlar mahallinde araştırılarak sonucuna göre 5237 sayılı Kanun'un 64 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321. maddesi gereğince BOZULMASINA 16.04.2024 tarihinde oy birliğiyle karar verildi.
