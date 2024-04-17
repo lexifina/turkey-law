@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2023/26073 E. , 2024/5943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Şarköy Asliye Ceza Mahkemesinin, 17.01.2023 tarihli ve 2021/356 Esas, 2023/68 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Sanığın eylemine uyan 5237 sayılı Kanun'un 142/1-b ve 143. maddelerinde düzenlenen suçun zorunlu müdafilik gerektirmediği, sanığın celselerde müdafii istemediğini beyan ettiği, soruşturma aşamasında atanan müdafiin yargılama sürecinde görevinin sona ereceği gözetilmeksizin gerekçeli kararın sanık müdafiine tebliğ edildiği, ancak sanığa tebliğin yapılmadığı, sanık müdafiinin gerekçeli kararı temyiz yetkisinin bulunmadığı anlaşılmakla; kararı temyiz yetkisi bulunmayan sanık müdafii yerine sanığın bizzat kendisine gerekçeli kararın tebliğ edilmesi gerektiği, sanığın yokluğunda verilen kararın usûlüne uygun şekilde (Ceza infaz kurumunda olması halinde cezaevinde karar içeriği kendisine okunup/anlatılmak ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği belirtilmek suretiyle tebliği, aksi hâlde son ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması hâlinde güncel MERNİS adresine tebliğ yapılmak suretiyle) “tebliğden itibaren 7 gün içinde temyiz edilmediği takdirde hükmün kesinleşeceği ihtarı ile birlikte tebliği, tebliğ belgesi ve sanık tarafından sunulması hâlinde temyiz dilekçesi de eklenerek ve bu hususta ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının, mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 17.04.2024 gününde oy birliğiyle karar verildi.
