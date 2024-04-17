@@ -1,0 +1,33 @@
+11. Ceza Dairesi 2021/7480 E. , 2024/5200 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/157 E., 2016/365 K.
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen incelemeye konu kararı ile sanık hakkında resmi belgede sahtecilik suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 204 üncü maddesinin birinci fıkrası, 43, 62 ve 53 üncü maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi, suç unsurları oluşmadığı ve sanığın cezalandırılmasını gerektirir yeterli delil olmadığından beraatine karar verilmesi gerekir iken delillerin takdirinde hataya düşülerek eksik inceleme ile usul ve yasaya aykırı karar verildiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+1. Sanığın, özel güvenlik görevlisi kimlik kartı almak için İstanbul Emniyet Müdürlüğü Özel Güvenlik Şube Müdürlüğü'ne gerekli evraklarla müracaatta bulunduğu, yapılan incelemede sanığın ibraz ettiği Sakarya Atatürk Lisesi tarafından düzenlenmiş gözüken 26.06.1999 tarihli diplomayla ilgili tereddüt oluşması üzerine Sakarya İl Milli Eğitim Müdürlüğü ile yapılan yazışma sonrası sözkonusu diplomanın sahte olduğunun anlaşıldığı, bu suretle sanık hakkında resmi belgede sahtecilik suçundan kamu davası açılmıştır.
+2. Sanık, temyiz dışı sanık ... aracılığıyla diplomayı temin ettiğini, ancak sahte olduğunu bilmediğini, güvenlik görevlisi olabilmek amacıyla kursa gittiğini, sınavları geçip kimlik alabilmek amacıyla emniyete başvurduğunda diplomanın sahte olduğunu söylediklerini beyan etmiştir.
+3. Uzmanlık raporuna göre, diplomadaki mühür izlerinin standartlarıyla uygunluk göstermediğinden sahte olduğu, arka yüzlerinde basılı bulunan kaşe basım izleri, mühür basım izleri ve yetkili imzaların renkli fotokopi veya bilgisayar yazıcısı yardımıyla husule getirilmiş olduğu, belirlenen bulgulara atfen bahse konu lise diplomasının tamamen sahte olarak hazırlanıp düzenlendiği, yapılan sahteciliğin aldatıcılık niteliğinin bulunduğu belirlenmiştir.
+4. Mahkemece, suça konu belge incelenerek, aldatıcılık niteliğinin olduğu, sanığın sahte olduğunu bildiği lise diplomasını kullanarak eğitim aldığı, akabinde İstanbul Valiliğine başvurarak özel güvenlik eğitim sertifikası düzenlendiği ve bu sertifikayı alarak İstanbul Emniyet Müdürlüğü Özel Güvenlik Şube Müdürlüğüne müracaat ederek özel güvenlik kimlik kartı çıkartmaya çalıştığından zincirleme resmi belgede sahtecilik suçunu işlediği kabul edilerek mahkumiyet hükmü kurulmuştur.
+
+IV. GEREKÇE
+1. Belgede sahtecilik suçlarında, belgenin nesnel olarak aldatıcılık niteliğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği ve fotokopi üzerinde mahkemece söz konusu belgenin objektif olarak aldatma yeteneğinin bulunup bulunmadığının tespitinin mümkün olmaması nazara alındığında, sanığın sanığın sahte olduğunu bildiği lise diploması fotokopisini kullanarak İstanbul Emniyet Müdürlüğü Özel Güvenlik Şube Müdürlüğüne güvenlik kimlik kartı alabilmek amacıyla başvurduğunda diplomanın sahte olduğunun anlaşıldığı, sanığın savunmasına ve 08.01.2014 tarihli tutanağa göre diplomanın aslını evinden getirip teslim ettiği, ancak uzmanlık raporunun fotokopi belge üzerinde inceleme yapılarak düzenlendiği ve mahkemenin de diplomanın fotokopisini incelediği, emanetteki diplomanın fotokopi mi belge aslı mı olduğu belli olmadığı anlaşıldığından, sanığın teslim ettiği diploma aslının temin edilmeye çalışılması, bulunmaması halinde Yargıtay Ceza Genel Kurulunun 14.10.2003 tarih ve 232/250 sayılı kararında açıklandığı üzere, onaysız fotokopi niteliğinde olup suret belge özelliği taşımayan belgenin hukuki sonuç doğurmaya elverişli nitelikte olmadığı ve aldatıcılık niteliği bulunmadığının gözetilerek sanığın beraatine karar verilmesi; aslının bulunması halinde ise duruşmaya getirilerek hakim tarafından incelenip özelliklerinin zapta geçirilmesi, aldatıcılık niteliği bulunup bulunmadığının gerekçeli kararda tartışılması ve belge aslının denetime olanak verecek şekilde dosya içerisinde bulundurulması gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+2. Kabule göre de, 5271 sayılı Kanun'un 225 inci maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı nazara alındığında; Beykoz Cumhuriyet Başsavcılığının 06.02.2015 tarihli ve 2015/267 Esas sayılı iddianamesi ile sanığın sahte olduğunu bildiği lise diploması fotokopisini kullanarak İstanbul Emniyet Müdürlüğü Özel Güvenlik Şube Müdürlüğüne güvenlik kimlik kartı alabilmek amacıyla başvurması nedeniyle resmi belgede sahtecilik suçundan kamu davası açıldığı halde, iddianame anlatımı dışına çıkılarak sanığın sahte olduğunu bildiği lise diplomasını kullanarak eğitim aldığı, akabinde İstanbul Valiliğine başvurarak özel güvenlik eğitim sertifikası düzenlendiği ve bu sertifikayı alarak İstanbul Emniyet Müdürlüğü Özel Güvenlik Şube Müdürlüğüne müracaat ederek özel güvenlik kimlik kartı çıkartmaya çalıştığından zincirleme resmi belgede sahtecilik suçunu işlediği kabul edilip ek savunma ile zincirleme resmi belgede sahtecilik suçundan sanığın cezalandırılması suretiyle fazla ceza tayini,
+Hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen incelemeye konu kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+17.04.2024 tarihinde karar verildi.
