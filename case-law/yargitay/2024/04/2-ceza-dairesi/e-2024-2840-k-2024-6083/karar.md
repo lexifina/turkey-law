@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/2840 E. , 2024/6083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR: Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ :Düşme, bozma
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın yokluğunda verilen mahkûmiyet hükümlerinin tebliği sırasında cezaevinde bulunan sanığa karar içeriğinin okunup anlatılmak suretiyle tebliğ edilmesinde yasal zorunluluk bulunduğu, ancak cezaevi idaresince sanık hakkında düzenlenen 18.06.2015 tarihli tebligat belgesi içeriğine göre gerekçeli kararın sanığa "alarak" tebliğ edildiği, bu işlemlerin CMK'nın 35/3. maddesinde öngörülen usûle uygun olmayıp geçersiz olduğu, ayrıca hükmün yasa yolu bildiriminde sanığa CMK'nın 263. maddesine göre “bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin” belirtilmediği anlaşıldığından, sanığın eski hâle getirme talebinin kabulü ile öğrenme üzerine 02.11.2023 tarihli temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+1.Sanık hakkında iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanığın gece vakti saat 03.00-04.00 sıralarında şikâyetçiye ait iş yerinin kapısına zarar vererek, hırsızlık amacıyla iş yerine girmesi şeklindeki eyleminin 5237 sayılı TCK'nın 116/2-4, 151/1. maddelerinde tanımlanan iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarını oluşturduğu, bu suçlar için öngörülen cezaların üst sınırına göre aynı Kanun’un 66/1-e maddesi uyarınca hesaplanan 8 yıllık zamanaşımının, 28.05.2015 olan karar tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca hâlen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davalarının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle istem gibi DÜŞÜRÜLMESİNE,
+2. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde, 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca müdafii atanarak yargılama yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı diğer yönleri incelenmeksizin istem gibi BOZULMASINA, 17.04.2024 tarihinde oy birliğiyle karar verildi.
