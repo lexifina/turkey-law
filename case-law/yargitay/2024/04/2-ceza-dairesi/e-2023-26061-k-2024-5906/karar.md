@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2023/26061 E. , 2024/5906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Kartal 3. (İstanbul Anadolu 37. ) Asliye Ceza Mahkemesinin, 29.01.2013 tarihli ve 2012/346 Esas, 2013/55 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında Kartal 3. Asliye Ceza Mahkemesinin 29.01.2013 tarihli ve 2012/346 Esas, 2013/55 Karar sayılı kararıyla hırsızlık ve mala zarar verme suçlarından mahkûmiyet kararı verildiği, sonrasında Kartal 3. Asliye Ceza Mahkemesinin kapatıldığı, kararın kesinleştirme işlemlerinin İstanbul Anadolu 37. Asliye Ceza Mahkemesince 2012/27 Esas ve 2013/78 Karar sayılı numaralarıyla yapıldığı, sanığın bu kararı temyiz ettiği, 31.07.2013 tarihli ek kararla temyizin süreden reddine karar verildiği, sanığın bu ek kararı da temyiz etmesi sonucu Yargıtay 2. Ceza Dairesinin, 25.09.2014 tarihli ve 2014/29035 Esas, 2014/22154 Karar sayılı ilâmıyla 31.07.2013 tarihli temyiz isteminin reddine ilişkin ek kararın onanmasına karar verilmesine rağmen sanık tarafından 01.09.2023 tarihli dilekçesiyle yeniden eski hâle iade istemiyle temyiz isteminde bulunduğunun anlaşılması karşısında; esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.04.2024 tarihinde oy birliğiyle karar verildi.
