@@ -1,0 +1,41 @@
+T.C. ... 4. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2024/203 Esas - 2024/310
+TÜRK MİLLETİ ADINA
+
+T.C.
+...
+4. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2024/203 Esas
+KARAR NO : 2024/310
+
+DAVA : İtirazın iptali (Haksız fiilden Kaynaklanan)
+DAVA TARİHİ : 21/03/2024
+KARAR TARİHİ : 18/04/2024
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 18/04/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA :
+Davacı vekili dilekçesinde özetle; Davalı ... 'ın maliki, davalı Serkan İmrak'ın sürücüsü olduğu ... plakalı araç dava dışı kasko sigortalıya ait araca çarparak trafik kazası meydana gelmesine sebebiyet verdiğini, müvekkil şirket tarafından dava dışı kasko sigortalı araç için ödenen tazminatın kazanın meydana gelmesinde kusurlu ve sorumlu olan davalılara rücu edilmesi amacıyla ... 2. Genel İcra Müdürlüğü 2023/235322 E. sayılı dosyası ile ilamsız icra takibi başlatıldığını, söz konusu takibe davalıların haksız ve mesnetsiz itiraz etmesi üzerine takibin durduğunu beyan ederek davamızın kabulü ile, ... 2. Genel İcra Müdürlüğü 2023/235322 E. sayılı dosyasına yaptığı haksız ve mesnetsiz itirazının iptaline, takibin 259.001TL asıl alacak ve 6.769,51-TL işlemiş faiz olmak üzere 265.770,51-TL üzerinden devamına, davalıların asıl alacağın % 20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
+CEVAP :
+Davalıların davaya cevap verme sürelerinin henüz dolmamış olması nedeniyle davaya cevap vermedikleri anlaşılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, 6102 sayılı TTK 1472.m. gereğince dava dışı kasko sigortalısına ödenen hasar tazminatının davalılardan rücuen tahsiline yönelik olarak başlatılan icra takibine vâki itirazın iptali istemine ilişkindir.
+Dava dilekçesi ekinde bulunan delillerin incelenmesinde; davacı tarafından kasko poliçesiyle sigortalanan dava dışı Şenlioğlu İnş. Tic. Ltd. Şti. adına kayıtlı 06 JPR 08 plakalı aracın kullanım şeklinin hususi otomobil olarak belirtildiği anlaşılmaktadır.
+Davalıların gerçek kişi olması nedeniyle görev hususunun öncelikle değerlendirilmesi gerekmektedir.
+Bilindiği üzere; Davacı sigorta şirketi, bu davayı sigortalısının halefi olarak açtığına göre, görevli mahkemenin tayininde sigortalı ile davalı arasındaki ilişkinin hukuki mahiyeti nazara alınır. Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 22.03.1944 tarihli 37 Esas ve 9 Karar sayılı ilamında bu husus "Sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak, sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır.
+Öte yandan, 6102 sayılı TTK'nın "Halefiyet" başlığı altındaki 1472. maddesinde; "Sigortacı, sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçer. Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder" hükmüne yer verilmiştir.
+6102 sayılı Türk Ticaret Kanunu (TTK)’nun 3. maddesi hükmüne göre ise, bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir.
+Ticari davalar ise; aynı Kanunun 4/1 maddesinde tanımlanmıştır. Bu maddeye göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile ticari nitelikteki çekişmesiz yargı işleri ve tarafların tacir olup olmadıklarına bakılmaksızın sözkonusu düzenlemelerde öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. Bu maddeye göre bir davanın ticari dava sayılabilmesi için tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın maddede altı bent halinde sayılan davalardan olması gerekir. Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ticari işletmeyle ilgisi yoksa ticari davanın varlığından söz edilemez.
+Bu bağlamda, ticari davalar, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Nispi ticari davalar ise; her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre; bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. Üçüncü grup ticari davalar ise; yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır.
+Somut olayda uyuşmazlık, haksız fiilden kaynaklanmakta olup, bu nevi davaların ticari dava olduğuna ya da asliye ticaret mahkemelerinde görüleceğine ilişkin bir yasal düzenleme bulunmamaktadır. O halde, eldeki davanın ticari dava olarak kabulü ve asliye ticaret mahkemesi'nin görevli olması için uyuşmazlık konusu işin her iki tarafın birden ticari işletmesi ile ilgili olması ve her iki tarafın da tacir olması zorunludur. Davalıların tacir sıfatı bulunmadığından görevli mahkemenin ticaret mahkemesi olmadığı sonucuna varılmıştır.
+Mahkemelerin görevi ancak kanunla belirlenir (HMK m.1). Göreve ilişkin kurallar kamu düzeninden sayıldığından yargılamanın her aşamasında mahkeme tarafından re’sen nazara alınması gerekir (HMK 20,114,115). Görev konusunda taraflar için kazanılmış hak doğmaz ve yeni bir kanunla kabul edilen görev kuralları kanunda aksine düzenleme yapılmadığı sürece geçmişe de etkilidir (HGK 14.04.2004 tarih 2004/19-218 Esas 2004/221 sayılı kararı).
+Bu bilgiler ışığında somut uyuşmazlıkta davacının sigortalısı olan Şenlioğlu İnş. Tic. Ltd. Şti. tacir ise de davalıların tacir olmadığı ve uyuşmazlığın haksız fiilden kaynaklandığı anlaşıldığından, davanın genel hükümler çerçevesinde asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir. Ayrıca davalıların sürücüsü ve işleteni olduğu aracın ticari olmasının tek başına nispi ticari davaya vücut vermediği açıktır.
+Yukarıda açıklanan nedenlerle; açılan bu davada Asliye Hukuk Mahkemesinin görevli olduğundan davanın mahkememizin görevsizliği nedeniyle (HMK 114/1-c, 115/2) davanın usulden reddine karar vermek gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklanacağı üzere;
+1-6100 sayılı HMK’nın 114/1-c.m. delaleti ile 115/2.m. gereğince davanın göreve ilişkin dava şartı yokluğu sebebiyle USULDEN REDDİNE,
+2-HMK 20.m. gereğince kararın kesinleştiği tarihten itibaren 2 hafta içerisinde talepte bulunulması halinde dava dosyasının davaya bakmaya ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine, aksi takdirde davanın açılmamış sayılacağının davacı vekiline ihtarına, (ihtar edildi)
+3-Yargılama giderlerinin görevli Mahkeme tarafından değerlendirilerek karara bağlanmasına, davanın açılmamış sayılmasına karar verilmesi halinde HMK 331/2.m. gereğince yargılama giderlerinin dosya üzerinden Mahkememiz’ce karara bağlanmasına,
+Dair; davacı vekilinin yüzüne karşı davalının yokluğunda, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde verilecek dilekçe ile ... Bölge Adliye Mahkemesine istinaf yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 18/04/2024
