@@ -1,0 +1,35 @@
+11. Ceza Dairesi 2021/37068 E. , 2024/5217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/676 E., 2021/15 K.
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Konya (Kapatılan) 4.Sulh Ceza Mahkemesinin 06.05.2014 tarihli ve 2014/71 Esas, 2014/516 Karar sayılı kararı ile sanık hakkında güveni kötüye kullanma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 155 inci maddesinin birinci fıkrası, 62 nci maddesi, 52 nci maddesi ve 53 üncü maddesi uyarınca 5 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verildiği, kararın sanık tarafından temyiz edilmesi üzerine Yargıtay (Kapatılan) 15. Ceza Dairesinin 03.07.2017 tarihli ve 2017/15962 Esas ve 2017/16719 Karar sayılı kararı ile uzlaştırma işlemlerinin yapılması amacıyla bozulmasına karar verildiği, bozma üzerine, taraflar arasında uzlaşmanın sağlanamaması nedeniyle Konya 14.Asliye Ceza Mahkemesinin 16.10.2018 tarihli ve 2017/631 Esas, 2018/640 Karar sayılı kararı ile 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 155 inci maddesinin birinci fıkrası, 62 nci maddesi, 52 nci maddesi ve 53 üncü maddesi uyarınca 5 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verildiği anlaşılmıştır.
+2. Konya 14.Asliye Ceza Mahkemesinin 16.10.2018 tarihli ve 2017/631 Esas, 2018/640 Karar sayılı kararının sanık tarafından temyiz edilmesi üzerine, Yargıtay (Kapatılan) 15. Ceza Dairesinin, 20.10.2020 tarihli ve 2019/128 Esas, 2020/10138 Karar sayılı kararı ile; "...Sanığın yargılama konusu eyleminin, 5237 sayılı TCK’nın 155/1. maddesi kapsamında yer alan “Basit güveni kötüye kullanma” suçuna ilişkin olduğu, bahse konu eylem yönünden öngörülen ceza miktarının “altı aydan iki yıla kadar hapis ve adli para cezası”na ilişkin olduğu anlaşılmakla; 17/10/2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile yeniden düzenlenen 5271 sayılı CMK’nın 251/1. maddesine göre, “Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.” şeklindeki hükme, 7188 sayılı Kanun’un 31. maddesinde yer alan geçici 5/1-d. maddesi ile “01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz.” şeklinde sınırlama getirilmiş ise de, Anayasa Mahkemesinin, 19/08/2020 tarih ve 31218 sayılı Resmi Gazete’de yayımlanan, 25/06/2020 tarihli, 2020/16 Esas ve 2020/33 Karar sayılı iptal kararı ile “...kovuşturma evresine geçilmiş...” ibaresine ilişkin esas incelemenin aynı bentte yer alan “...basit yargılama usulü...” yönünden Anayasaya aykırı olduğuna ve iptaline karar verildiği, böylece “kovuşturma evresine geçilmiş basit yargılama usulü uygulanabilecek dosyalar yönünden iptal kararı” verildiği anlaşılmakla; her ne kadar Anayasa Mahkemesi kararları geriye yürümez ise de, CMK’da yapılan değişikliklerin derhal uygulanması ilkesi geçerli olsa da, iptal kararının sonuçları itibariyle Maddi Ceza Hukukuna ilişkin olduğu, zira CMK’nın 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olduğundan TCK'nın 7. ve CMK’nın 251. maddeleri uyarınca dosyanın “Basit Yargılama Usulü" yönünden değerlendirilmesinde zorunluluk bulunması" nedeniyle bozulmasına karar verilmiştir.
+3. Bozma üzerine, Konya 14.Asliye Ceza Mahkemesinin 08.01.2021 tarihli ve 2020/676 Esas, 2021/15 Karar sayılı kararı ile sanık hakkında güveni kötüye kullanma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 155 inci maddesinin birinci fıkrası, 62 nci maddesinin birinci fıkrası, 52 nci maddesinin ikinci ve üçüncü fıkrası ve 53 üncü maddesi uyarınca 5 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına hükmedilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık, neden belirtmeden hükmü temyiz etmiştir.
+
+III. OLAY VE OLGULAR
+1.Katılanın Eskişehir' de Rent A Car işi ile uğraştığı, sanığın 08.05.2012 tarihinde katılana ait aracı 6 günlüğüne kiraladığı, sanığın aracı iade etmesi gereken sürede katılana iade etmeyip Konya'da bir başka kişiye sahte kimlikle satıp devrettiği iddiasıyla güveni kötüye kullanma suçundan sanık hakkında kamu davası açılmıştır.
+2. Sanık savunmasında üzerine atılı suçu kabul etmiştir.
+3. Katılan aşamada ki beyanında, sanığın kendisinden 6 günlüğüne araç kiraladığını, süre sonunda aracı getirmeyip Konya'da başka birisine sattığını, sanıktan şikayetçi olduğunu ve davaya katılmak istediğini beyan etmiştir.
+4. 03.07.2017 tarihli bozma kararı sonrası dosya uzlaştırma bürosuna gönderilmiş ve katılanın kabul etmemesi nedeniyle uzlaşmanın gerçekleşmediğine ilişkin 24.08.2017 tarihli uzlaştırmacı raporu dosya arasına alınmıştır.
+
+5. Mahkemece tüm dosya kapsamından sanığın atılı suçu işlediği kabul edilerek temyize konu mahkumiyet hükmü kurulmuştur.
+
+IV. GEREKÇE
+5271 sayılı Kanun'un 253 üncü maddesi yirmi birinci fıkrası gereği uzlaşma teklifinde bulunulduğu tarihten uzlaştırma girişiminin sonuçsuz kaldığı tarihe kadar dava zamanaşımının durduğu dikkate alınarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Konya 14.Asliye Ceza Mahkemesinin 08.01.2021 tarihli ve 2020/676 Esas, 2021/15 Karar sayılı kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+18.04.2024 tarihinde karar verildi.
