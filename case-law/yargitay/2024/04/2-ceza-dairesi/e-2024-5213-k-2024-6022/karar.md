@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/5213 E. , 2024/6022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : Sanıklar
+TEBLİĞNAME GÖRÜŞÜ : İade, bozma
+
+İzmir 39. Asliye Ceza Mahkemesinin, 22.04.2016 tarihli ve 2014/740 Esas, 2016/309 Karar sayılı kararının sanıklar tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+I.Sanık ... Hakkında Konut Dokunulmazlığının İhlâli Suçundan Kurulan Hüküm Yönünden
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/12. maddesi uyarınca itiraza tabi olduğu, bu kararın temyizi mümkün olmadığından, 5271 sayılı Kanun'un 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, sanığın temyiz talebi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın istem gibi, incelenmeksizin mahalline İADESİNE,
+II. Sanık ... Hakkında Hırsızlık ve Mala Zarar Verme Suçları İle Sanık ... Hakkında Hırsızlık, Konut Dokunulmazlığının İhlâli ve Mala Zarar Verme Suçlarından Kurulan Hükümler Yönünden
+Sanık ...'ın yokluğunda verilen kararın, kovuşturma aşamasında alınan ifadesinde bildirdiği adrese tebliğe çıkartıldığı, tebligatın bila tebliğ iade edilmesi üzerine aynı adrese Tebligat Kanunu’nun 35. maddesi uyarınca 16.06.2016 tarihinde tebligat yapıldığı, ancak bu adreste daha önceden usulüne uygun olarak yapılmış herhangi bir tebligatın bulunmaması nedeniyle yapılan tebliğ işleminin geçersiz olduğu ve sanığın öğrenme üzerine sunduğu 08.11.2019 tarihli temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu’nun 142. maddesinde 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanıklara yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanıklara zorunlu müdafi atanması ve savunmalarının zorunlu müdafii eşliğinde alınması ayrıca hırsızlık suçu ile birlikte işlenen ve temyiz kapsamında olan konut dokunulmazlığının ihlâli ve mala zarar verme suçlarının da savunmanın bölünmezliği ilkesi gereğince bu kapsamda değerlendirilmesi gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-h maddelerine aykırı davranılması suretiyle savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle isteme uygun olarak BOZULMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.04.2024 tarihinde oy birliğiyle karar verildi.
