@@ -1,0 +1,52 @@
+Danıştay 12. Daire Başkanlığı 2023/719 E. , 2024/1946 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/719
+Karar No : 2024/1946
+
+TEMYİZ EDEN TARAFLAR :
+1- DAVACI : ...
+VEKİLİ : Av. ...
+
+2- DAVALI : ... Bakanlığı
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının; davalı idare tarafından esasa ilişkin kısmının, davacı tarafından ise vekalet ücreti yönünden hüküm kurulmamasına ilişkin kısmının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ... ili, ... Adliyesinde hizmetli olarak görev yapan davacının; 657 sayılı Devlet Memurları Kanunu'nun 94. maddesi uyarınca Devlet memurluğundan çekilmiş sayılmasına ilişkin Adalet Bakanlığı Personel Genel Müdürlüğünün ... tarihli işleminin iptali ve bu işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:..., K:...... sayılı kararıyla; davacının 31/07/2017 tarihinde yıllık izne ayrıldığı, toplam 21 gün yıllık izninin bulunduğu ve bu iznin bitimini müteakip 21/08/2017 tarihinde göreve başlaması gerektiği, ancak bu tarihte göreve başlamayarak 19 gün sonra 09/09/2017 tarihinde göreve başladığı, davacının anılan tarih aralığında göreve gelmediği gün sayısının 9 iş günü olduğu, göreve gelinmeyen günler arasındaki 10 günün ise resmî ve idarî tatil olduğu; ancak, 657 sayılı Kanun'un 94. maddesinde görevden çekilmiş sayılma için aranan görevi terk süresinin, kesintisiz devam eden 10 gün olarak ifade edildiği, iş günü olarak bir ayrıma gidilmediği, kaldı ki göreve gelinmeyen sürelerin yalnızca iş günü için hesaplanması durumunda kesintisiz olarak 10 gün göreve gelmeme durumu fiilen mümkün olamayacağından, göreve gelinmeyen günler arasındaki tatil günlerinin de dikkate alınması gerektiği, bu nedenle davacının 21/08/2017 tarihinde başlayan göreve gelmeme fiilinin kesintisiz olarak 19 gün devam ettiği, böylelikle Kanun'da Devlet memurluğundan çekilme isteminde bulunulmuş sayılma için aranan "görevi terkin kesintisiz 10 gün devam etmesi" hâlinin gerçekleştiğinin görüldüğü; öte yandan, davacının müstafi sayılabilmesi için, kesintisiz olarak 19 gün devam eden göreve gelmeme fiilinin "mezuniyetsiz veya kurumlarınca kabul edilen mazereti olmaksızın" gerçekleşmesi gerektiğinden, göreve gelmeme fiilinin haklı ve kabul edilebilir bir mazarete dayanıp dayanmadığının da değerlendirilmesi gerektiği; davacı tarafından göreve geç başlamasının tek gerekçesi, önceki yıldan kalan yıllık izinlerinin bulunması nedeniyle daha fazla yıllık izni olduğunu zannetmesi ve kaç gün yıllık izninin bulunduğunu bilmemesi olarak ileri sürülmüş ise de, davacının bu fiiliyle ilgili olarak hakkında yapılan disiplin soruşturması kapsamında verdiği savunmasında, yıllık izin süresini 30 gün olarak bildiğini belirttiği, bu nedenle davacının yıllık izninin kaç gün olduğunu bilmediği yönündeki iddiasının bu beyanıyla tutarlı olmadığı ve gerçeği yansıtmadığı; ayrıca, davacının yıllık iznini 30 gün olarak bildiği yönündeki beyanı doğru kabul edilebilecek olsa bile, buna göre 30/08/2017 tarihinde yıllık izninin sona ermiş olacağı ve tatilden sonraki ilk iş günü olan 05/09/2017 tarihinde göreve başlamış olması gerektiği, ancak davacının bu tarihte de göreve başlamadığı ve 06-07-08/09/2017 tarihlerinde de göreve gelmeme fiilinin devam ettiği, göreve başladığı 09/09/2017 tarihi ile yıllık izne ayrıldığı 31/07/2017 tarihi arasında 39 gün bulunduğu, bu nedenle davacının yıllık iznini 30 gün olarak bildiği yönündeki beyanının da itibar edilebilir olmadığı, dolayısıyla davacının 21/08/2017 - 25/08/2017 ve 05/09/2017 - 08/09/2017 tarihleri arasında (bu tarihler de dâhil) göreve gelmemesinin haklı ve hukuken kabul edilebilir bir mazerete dayanmadığı kanaatine varıldığı; bu durumda, haklı ve geçerli bir mazarete dayanmaksızın 21/08/2017 - 08/09/2017 tarihleri arasında (bu tarihler de dâhil) kesintisiz olarak 19 gün göreve gelmeyen davacının 657 sayılı Kanun'un 94. maddesi uyarınca görevden çekilmiş sayılmasına ilişkin dava konusu işlemde hukuka aykırılık görülmediği, diğer taraftan; dava konusu işlem hukuka uygun görüldüğünden, bu işlemden dolayı yoksun kalınan parasal hakların tazmini talebinin de kabulüne olanak bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince, Danıştay Onikinci Dairesinin 23/02/2022 tarih ve E:2020/5172, K:2022/641 sayılı bozma kararına uyularak; uyuşmazlık konusu olayda, dava dosyasında mevcut olan bilgi ve belgelerin incelenmesinden; davacının 28/07/2017 tarihli dilekçeyle 31/07/2017 tarihinden itibaren 2017 yılı yıllık izinlerini kullanmak için başvuruda bulunduğu, bu dilekçenin aynı tarihte onaylandığı ve 31/07/2017 tarihinde görevden ayrılışının yapıldığı; mübaşir olarak görev yaptığı ... Asliye Hukuk Hakimliğinin... tarih ve... sayılı yazısı ile ... Adli Yargı İlk Derece Mahkemesi Adalet Komisyonuna davacının 2017 yılına ait yıllık izninden kullanmak üzere 31/07/2017 tarihinde mahkemedeki görevinden ayrıldığının bildirildiği; ancak, davacının yıllık izin kullanma talepli dilekçesine karşılık olarak davalı idare tarafından kaç gün yıllık izin verildiğine ilişkin bir onay yazısı mevcut olmadığı gibi, davacıya kaç gün yıllık izin verildiğine ilişkin yapılmış bir bildirimin de bulunmadığı; bu durumda; davacıya 2017 yılına ait 21 gün yıllık izin verildiğinin ve buna göre 21/08/2017 tarihinde göreve başlaması gerektiğinin somut olarak ortaya konulamaması ve bu hususun davacıya bildirilmemiş olması karşısında, 657 sayılı Kanun'un 94. maddesinin birinci fıkrasında öngörülen "mezuniyetsiz veya kurumlarınca kabul edilen mazereti olmaksızın görevin terk edilmesi" hâlinin söz konusu olmadığı sonucuna ulaşıldığından, davacının görevden çekilmiş sayılmasına ilişkin işlemde hukuka uygunluk bulunmadığı gerekçesiyle, istinaf başvurusunun kabulü ile İdare Mahkemesi kararının kaldırılmasına, dava konusu işlemin iptaline ve yoksun kaldığı özlük ve parasal haklarının dava tarihinden (07/10/2019) itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI:
+Davacı tarafından; dosyaya vekaletname sunulduğu ve davayı vekil eliyle takip ettiği halde, lehine vekalet ücretine hükmedilmediği belirtilerek, Bölge İdare Mahkemesi kararının bu kısım yönünden bozulması gerektiği ileri sürülmektedir.
+Davalı idare tarafından; dava konusu işlemin mevzuata ve hukuka uygun olduğu belirtilerek, Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMALARI : Davacı tarafından temyiz isteminin reddi gerektiği savunulmuş; davalı idare tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ : Temyiz istemlerinin reddi ile kararın vekalet ücreti yönünden düzeltilerek onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesinin ikinci fıkrası uyarınca davacının duruşma istemi yerinde görülmeyerek, işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen kararın esasa ilişkin kısmı usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+Kararın, davacı lehine vekalet ücretine hükmedilmemesine ilişkin kısmına gelince;
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin birinci fıkrasının (b) bendinde, kararda yeniden yargılama yapılmasına ihtiyaç duyulmayan maddi hatalar ile düzeltilmesi mümkün eksiklik veya yanlışlıklar varsa kararın düzeltilerek onanacağı hükmüne yer verilmiştir.
+Öte yandan, 2577 sayılı Kanun'un 31. maddesinin yollamada bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Yargılama Giderleri" başlıklı 323. maddesinde, vekille takip edilen davalarda kanun gereğince takdir olunacak vekâlet ücreti yargılama giderleri arasında sayılmıştır.
+1136 sayılı Avukatlık Kanunu'nun 164. maddesinin ilk fıkrasında, avukatlık ücretinin avukatın hukukî yardımının karşılığı olan meblağı veya değeri ifade ettiği, son fıkrasında ise dava sonunda, mahkeme kararıyla Avukatlık Asgari Ücret Tarifesine dayanılarak karşı tarafa yüklenecek vekâlet ücretinin avukata ait olduğu; 168. maddesinin son fıkrasında da, avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı kurala bağlanmıştır.
+Dava dosyasının incelenmesinden; davacı tarafından 10/06/2021 tarihinden itibaren davanın vekil aracılığıyla takip edildiği; davacı vekilince 10/06/2021 tarihinde dosyaya vekâletname ve 25/06/2021 tarihinde de ek beyan dilekçesi sunulduğu halde, Bölge İdare Mahkemesince davacı lehine, Avukatlık Asgari Ücret Tarifesinde öngörülen avukatlık ücretine hükmedilmediği anlaşılmaktadır.
+Bu durumda, temyize konu Bölge İdare Mahkemesi kararının hüküm fıkrasına "kararın verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 5.500,00-TL vekalet ücretinin davalı idareden alınarak davacıya verilmesine" ibaresi eklenmek suretiyle, söz konusu kararın düzeltilerek onanması gerekmektedir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davacının ve davalı idarenin temyiz istemlerinin reddine,
+2. Davanın reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü ile İdare Mahkemesi kararının kaldırılması, dava konusu işlemin iptali ve yoksun kaldığı özlük ve parasal haklarının dava tarihinden (07/10/2019) itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, yukarıda belirtildiği şekilde düzeltilerek ONANMASINA,
+3. Temyiz giderlerinin istemde bulunanlar üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu kararın taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, kesin olarak 18/04/2024 tarihinde oybirliğiyle karar verildi.
