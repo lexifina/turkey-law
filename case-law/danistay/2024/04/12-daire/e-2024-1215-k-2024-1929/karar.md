@@ -1,0 +1,41 @@
+Danıştay 12. Daire Başkanlığı 2024/1215 E. , 2024/1929 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2024/1215
+Karar No : 2024/1929
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E: ... , K: ... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Aile ve Sosyal Hizmetler Bakanlığında istihdam edilecek Sözleşmeli Personel Alımı için 11/03/2022 tarihinde yapılan sözlü sınava katılan davacı tarafından, başarısız sayılmasına ilişkin işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ... , K: ... sayılı kararıyla; davacının girdiği sözlü sınavda, sınav komisyonunca sınavda sorulacak soruların önceden hazırlandığı ve tutanağa bağlandığına, adaylara sorulan soruların kayda alındığına ilişkin, kesin ve şüpheye yer vermeyecek nitelikte bilgi ve belge bulunmadığı; ara karar cevabı olarak "adaya sorulan soru ve cevaplar" başlıklı "kayıtlarımıza uygundur" ibareli bir belgenin gönderildiği görülmekle beraber, adaya sorulan soru tutanağına ilişkin evrakın, sözlü sınavda adaya sorulan sorular olduğuna ilişkin bir ibare taşımadığı; diğer taraftan, sözlü sınav 02/03/2022 - 12/04/2022 tarihleri arasında gerçekleştirilmesine rağmen "puan birleştirme cetvelinin" düzenlenme tarihinin 05/05/2022 olduğu, sözlü sınava katılan adaylara verilen puanların aynı gün tutanak altına alınması gerektiği, aradan uzun zaman geçtikten sonra sınav kurulu üyelerinin adaylar hakkında sağlıklı değerlendirme yapmaları mümkün olmadığından bu durumun keyfiliğe yol açacağı, hukuk devletinde de bu durumun kabulü mümkün olmadığından, davacının başarısız sayılmasına ilişkin işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince, istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını gerektirecek nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Sınav sürecinde, mezun olunan bölüme dair alan bilgisi ve Bakanlığın görev alanına ilişkin mevzuat ve uygulama bilgilerine yönelik soru numarası bulunan iki kutudan soru numarası çektirilmek suretiyle rastgele belirlenen soruların adayların önüne yansıtıldığı, soru ve cevapların ise sadece komisyon üyelerinin görebileceği şekilde adayların arkasına yansıtılmak suretiyle sınavın gerçekleştirildiği, davacının sınav kurulu üyelerince kendisine ayrı ayrı verilen sözlü notlarının aritmetik ortalamasının alınarak sınav notunun belirlendiği; dava konusu işlemin usule ve mevzuata uygun olduğu belirtilerek, temyize konu Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmüştür.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E: ... , K: ... sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, kesin olarak, 18/04/2024 tarihinde oybirliğiyle karar verildi.
