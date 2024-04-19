@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2024/710 E. , 2024/3691 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı mahallinden Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dosyanın incelenmesinde; satışın durdurulması talebi üzerine Dairemizin 27.01.2015 tarih ve 2014/31709 Esas, 2015/1974 Karar nolu bozma kararı doğrultusunda Çanakkale Sulh Hukuk Mahkemesinin 2015/449 Esas, 2015/758 Karar nolu kararı ile şikayetin reddine karar verildiği, söz konusu kararın temyiz ve karar düzeltme kanun yollarından geçtiği, böylece olağan kanun yollarının tüketildiği, kaldı ki; söz konusu kararın kesin nitelikte bir karar olduğu, davacının 11.07.2023 tarihli dilekçesinde birtakım ifadelere yer verildikten sonra ihtiyati tedbir talep etmesi üzerine Mahkemece 25.07.2023 tarihli ek karar ile talebin reddine karar verildiği, bu defa davacının 16.08.2023 tarihli dilekçe ile; ... Köyü ve mahallesi hudutları içerisindeki orman tapu kadastro geçtiği dönemlerdeki bilirkişi raporlarının Bursa Bölge Adliye Mahkemesine gönderilmesini talep etmesi ve Bursa Bölge Adliye Mahkemesinin de geri çevirme kararı üzerine dosyanın Dairemize gönderildiği anlaşılmaktadır.
+Yukarıda yer verilen açıklamalar gözetildiğinde; 16.08.2023 tarihli dilekçe ile ilgili olarak Dairemizce yapılacak herhangi bir işlem bulunmadığından dosyanın işlemsiz olarak mahalline iadesi, Dairemiz esasının bu şekilde kapatılması gerekmiştir.
+SONUÇ : Dosyanın mahalline İADESİNE, 19.04.2024 tarihinde oy birliğiyle karar verildi.
