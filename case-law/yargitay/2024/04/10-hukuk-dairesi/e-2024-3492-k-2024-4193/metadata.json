@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Hukuk Dairesi",
+  "chamber_as_listed": "10. Hukuk Dairesi",
+  "esas_no": "2024/3492",
+  "karar_no": "2024/4193",
+  "decision_date": "2024-04-22",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1029402900",
+  "source_id": "1029402900",
+  "source_sha256": "b61c39316cc4f025ae200183f4ad67e1318894375183e46081e715f1dd0029e7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1029402900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\"); 1 further identifiers masked by the dataset compiler"
+}
