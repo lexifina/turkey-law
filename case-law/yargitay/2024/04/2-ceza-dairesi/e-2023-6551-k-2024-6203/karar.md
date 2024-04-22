@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/6551 E. , 2024/6203 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR :Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek Onama
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir oldukları, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanık müdafiinin temyiz isteminin sanık lehine vekâlet ücretine hükmedilmesi gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 14/4. maddesinde yer verilen; “Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir.” şeklindeki düzenleme karşısında, kendisini vekille temsil ettiren sanık lehine vekâlet ücreti ödenmesine karar verilmesi gerektiğinin gözetilmemesi hukuka aykırı bulunmuştur.
+Açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 22.02.2021 tarihli ve 2020/635 Esas, 2021/406 Karar sayılı kararının 5271 sayılı Kanun’un 302/2. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303/1-h. maddesi gereği hüküm fıkralarına; “Hüküm tarihine göre 4.080.00 TL maktu vekâlet ücretinin hazineden alınarak sanığa verilmesine” ibaresinin eklenmesi suretiyle, Tebliğname’ye uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKÜMLERİN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Edremit 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2024 tarihinde oy birliğiyle karar verildi.
