@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/6832 E. , 2024/6345 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Yargıtay Ceza Genel Kurulunun, 08.11.2022 tarihli ve 2022/11-436 Esas, 2022/705 Karar sayılı kararı uyarınca beraat ile sonuçlanan davalarda; iddianamedeki suçun vasıflandırılması doğrultusunda; temel şekline göre daha az ve fazla cezayı gerektiren nitelikli haller ve ağırlaştırıcı nedenlere ilişkin 5237 sayılı Kanun'un 61/5. maddesindeki indirimler hariç olmak üzere sevk maddelerinde öngörülen cezanın üst sınırı bakımından 10 yılı geçme olanağı bulunan kararların temyiz edilebileceği anlaşıldığından tebliğnamedeki ret düşüncesine katılınmamıştır.
+İlk Derece Mahkemesince sanık hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, aynı Kanun'un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı, yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 07.01.2021 tarihli ve 2020/148 Esas, 2021/63 Karar sayılı kararında Bölge Adliye Mahkemesi Cumhuriyet Savcısı tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, istem gibi TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Çarşamba 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.04.2024 tarihinde oy birliğiyle karar verildi.
