@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/29435 E. , 2024/6438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Dosya incelenerek gereği düşünüldü:
+Yokluğunda verilen kararın, sanığın 11.02.2014 tarihindeki sorgusunda bildirdiği bilinen en son adresi yerine doğrudan MERNİS adresine Tebligat Kanunu'nun 21/2. maddesi uyarınca 01.08.2014 tarihinde yapılan tebliğ işlemi usûle aykırı olsa da dosya içerisindeki evraklardan, Mahkemenin 2013/526 E., 2014/515 K. sayılı erteli hapis cezasının aynen infazına ilişkin 15.11.2019 tarihli ek kararının 19.11.2019 tarihinde sanığa tebliğ edildiği, anılan ek kararda inceleme konusu olan 16.07.2014 tarihli karardan bahsedildiği; sanığın buna rağmen hükümleri temyiz etmediği, 03.11.2020 tarihli dilekçesi ile sanığın 7188 Sayılı Kanun'un basit yargılama usulüne ilişkin ilgili maddelerinden yararlanmayı talep ettiği, sanığın bu isteminin Mahkemenin 19.11.2020 tarihli ek kararıyla reddine karar verildiği (bu ek kararın da sanığa tebliğ edildiği), daha sonrasında sanığın 07.12.2022 tarihli dilekçesi ile Mahkemenin 16.07.2014 tarihli hükümlerine yönelik eski hâle getirme ve temyiz isteminde bulunduğu anlaşılmakla, eski hâle getirme isteği hakkında karar verme yetkisinin 5271 sayılı CMK'nın 42/1. maddesi uyarınca Yargıtayın ilgili dairesine ait olduğu belirlenerek yapılan incelemede;
+Yokluğunda verilen; ancak 19.11.2019 tarihinde (15.11.2019 tarihli ek kararın tebliği ile) öğrendiği hükümleri 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 07.12.2022 tarihli dilekçesi ile temyiz eden sanığın yerinde görülmeyen eski hâle getirme ve süresinde olmayan temyiz isteminin aynı Kanun'un 317. maddesi gereğince istem gibi REDDİNE, 24.04.2024 tarihinde oy birliğiyle karar verildi.
