@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2021/20563 E. , 2024/6343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/1245 E., 2016/788 K.
+SUÇTAN ZARAR GÖREN : İçişleri Bakanlığı
+SUÇLAR : Kamu malına zarar verme, kasten yaralama
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : Sanık, suçtan zarar gören Bakanlık vekili
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Kamu malına zarar verme suçu yönünden katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi uyarınca hükmü temyiz hakkı bulunduğu belirlenen suçtan zarar gören Bakanlığın, duruşmadan usulüne uygun haberdar edilmediği, Yargıtay Cumhuriyet Başsavcılığınca yapılan iade işlemi üzerine Bakanlık vekilinin 29.04.2021 tarihli dilekçesi ile kararı temyiz ettiği anlaşılmakla, suçtan zarar gören kurumun 5271 sayılı Kanun'un 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+I. Sanık Hakkında Kasten Yaralama Suçundan Kurulan Mahkûmiyet Hükümlerine İlişkin Sanığın Temyiz İstemi Yönünden
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Kanun’un 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın adlî sicil kaydında yer alan ve tekerrüre esas alınan Eskişehir 7. Asliye Ceza Mahkemesinin 21.10.2014 tarihli, 2014/82 Esas, 2014/82 Karar sayılı ilâmına konu tehdit suçundan aldığı mahkûmiyet hükmü tekerrüre esas alınarak, sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 58. maddesi uygulanmış ise de; 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34.maddesi ile değişik 5271 sayılı Kanun'un 253.maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan 5237 sayılı Kanun'un 106/1-1.cümle maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alındığında, tekerrüre esas alınan bu ilâm sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II. Sanık Hakkında Kamu Malına Zarar Verme Suçundan Kurulan Hükme İlişkin Sanığın ve Suçtan Zarar Gören Bakanlık Vekilinin Temyiz İstemleri Yönünden
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Kanun’un 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Suçtan zarar gören kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanığın hukukî durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle 5271 sayılı Kanun'un 233 ve 234. maddelerine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ve suçtan zarar gören Bakanlık vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 24.04.2024 tarihinde oy birliğiyle karar verildi.
