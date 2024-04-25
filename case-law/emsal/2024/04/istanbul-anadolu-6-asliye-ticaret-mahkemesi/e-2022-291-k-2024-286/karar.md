@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2022/291 Esas
+KARAR NO:2024/286
+DAVA: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 18/04/2022
+KARAR TARİHİ: 25/04/2024
+
+----- maddesine göre ---- adına yargılama yetkisini kullanan bağımsız ---- Mahkemesince, tarafça açılan dava üzerine yapılan yargılama nihayetinde;
+
+GEREĞİ DÜŞÜNÜLDÜ:
+I.DAVA: Davacı vekili;------- işletmesinin müvekkili şirketi tarafından yürütüldüğünü, davalı şirkete ait ------ tarihleri arasında ücret ödenmeksizin ihlâlli geçişler yaptığını, geçiş ücretlerinin süresi içerisinde ödenmemesi üzerine müvekkili şirketinin davalı şirket aleyhine ------- dosyası ile ödenmeyen geçiş ücretleri ve geçiş ücretlerine tahakkuk ettirilen geçiş ücretinin 4 katı tutarındaki gecikme cezası alacağının tahsili amacıyla icra takibi başlatıldığını, takibin davalıya tebliğ edildiğini, davalı şirketin takibe süresinde itiraz edilerek takibi durdurduğunu, icra dosyasında haksız bir şekilde takibe itiraz ederek takibin durmasına sebep olmasından davacı yararına İİK' nın 67/2 maddesi uyarınca %20'den az olmamak kaidesiyle icra inkâr tazminatına hükmedilmesi gerektiğini, müvekkili şirketinin fazlaya ilişkin ve başkaca tüm yasal talep ve dava haklarının saklı kalması kaydıyla, davalarının kabulü ile ----- sayılı dosyasına yapmış olduğu itirazın iptaline, avans faiz oranlarında yapılan değişiklikler uyarınca faizin değişen oranlarda kademeli olarak hesaplanması gerektiği göz önünde bulundurularak devamına, davalı tarafça ------ sayılı dosyasına konu alacağın %20'sinden aşağı olmamak üzere belirlenecek icra inkâr tazminatının davalıdan tahsili ile müvekkili şirkete ödenmesine, ihtiyati haciz talebinin kabulü ile, davalı/borçlunun menkul ve gayrimenkul malları ile üçüncü kişilerdeki hak ve alacaklarının, müvekkili şirketin güncel alacağı olan 55.082,29 TL yi karşılayacak miktarının ihtiyaten haczine, yargılama giderleri ve vekâlet ücretinin davalıdan tahsili ile müvekkili şirkete ödenmesine karar verilmesini talep etmiştir.
+
+ll. CEVAP: Davalı tarafın davaya cevap dilekçesi sunmadığı görülmüştür.
+
+lll.İNCELEME ve GEREKÇE:Dava, Karayolları Genel Müdürlüğü Teşkilat Yasasının 30/5 ve 7. maddesi uyarınca geçiş ücretinin ve cezanın ödenmemesi nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Uyuşmazlık, davacının işlettiği otoyoldan davalıya ait aracın ihlalli geçiş yapıp yapmadığı geçiş ücreti ve eklenen cezadan davalı tarafın bir sorumluluğunun bulunup bulunmadığı noktasındadır. İcra dosyası tetkikinde, davacı alacaklı şirket tarafından otoyol kullanım ücreti ve ceza bedeline ilişkin alacağın tahsili için takip yapıldığı, borçlunun süresi içinde borca itiraz ettiği, süresinde takibe itiraz neticesinde takibin durduğu, itiraz dilekçesinin davacı/alacaklıya tebliğ edilmediği anlaşılmıştır. İİK madde 67 gereğince, itirazın iptali davasının itirazın tebliğinden itibaren, 1 yıl içinde açılması gerekir. Hak düşürücü süreler, dava şartı olup taraflar ileri sürmese de mahkemece resen gözetilir. Somut olayda icra takibindeki, itiraz dilekçesinin davacı alacaklıya tebliğ edilmemesi nedeniyle İİK nun 67.Maddesinde belirtilen bir yıllık hak düşürücü sürenin başlamadığı anlaşıldığından, davanın süresi içinde açıldığı kabul edilmiştir. --- tarihinde-----dosyaya vaki itirazın iptali davası devam ederken, borçlu/davalı tarafından ---- dosyasına ödeme gerçekleştiği, davacı şirketin alacağı karşılanmış olduğu, davacı vekilinin yargılama gideri, icra inkar tazminatı ile vekalet ücreti talebi de bulunmadığı anlaşılmakla, itirazın iptali davası konusuz kalması nedeni ile esas hakkında karar verilmesine yer olmadığına karar verilmiştir.
+
+IV.HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Dava konusuz kaldığından KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Davacının icra inkar tazminatı talebi olmadığından icra inkar tazminatına hükmedilmesine yer olmadığına,
+3-Hüküm altına alınan miktar üzerinden hesaplanan 1.999,38 TL karar ve ilam harcından 499,85 TL peşin harcın mahsubu ile bakiye 1.499,53 TL karar harcının davacıdan tahsili ile hazineye irat kaydına,
+4-Davacı tarafça yargılama gideri talebi olmadığından bu konuda karar verilmesine yer olmadığına,
+5-Davacı tarafından yatırılan gider avansından artan kısmın HMK. 333.maddesi gereğince talep halinde karar kesinleştikten sonra yatırana iadesine,
+6-Arabuluculuk aşamasında yapılan ve Hazine tarafından karşılanan 1.320,00 TL arabuluculuk ücretinin 6831 sayılı Kanuna göre davacıdan tahsili ile hazineye gelir kaydına, buna ilişkin harç tahsil müzekkeresi yazılmasına,
+Dair; davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde---------Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 25/04/2024
