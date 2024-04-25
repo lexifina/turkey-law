@@ -1,0 +1,46 @@
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2023/ Esas
+KARAR NO : 2024/
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ : Av.
+DAVALI :
+TEMSİLCİ : ...
+
+DAVA : Sıra Cetveline İtiraz (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235))
+DAVA TARİHİ : 04/01/2023
+KARAR TARİHİ : 25/04/2024
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 30/07/2024
+
+Mahkememizde görülmekte olan Sıra Cetveline İtiraz (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Dava dilekçesinde özetle; Müvekkilinin ( İflas nedeniyle ) Tasfiye halinde ... Deri ve Tekstil Ürünleri San. VeTic. Ltd. Şti.'den alacaklı olduğunu, ... Deri ve Tekstil Ürünleri San. ve Tic. Ltd. Şti. ... 1. Asliye Ticaret Mahkemesinin 2018/... E. sayılı dosyası ile 26.10.2018 tarihinde açtığı dava ile konkordato talebinde bulunduğunu, yargılama sonrasında mahkemesince verilen 30.03.2021 tarihli karar ile borçlu şirketin iflasına karar verildiğini, Tasfiye işlemlerine ... 7. İcra Müdürlüğü'nün 2021/... iflas dosyası ile başlandığını iflas idare memurları seçilmediğinden iflas müdürlüğünce tasfiye işlemlerine devam edildiğini, Tasfiye işlemlerini yürüten iflas dosyasından icra ve iflas kanunu'nun 206 ve 207'nci Maddeleri gereğince düzenlenen sıra cetveli, vekil olarak tarafımıza e tebligatla 03.01.2022 tarihinde gönderilmiş olup yasal olarak 08.01.2023 tarihinde tebliğ edildiğini, sıra cetvelinde ve tensip tutanağında 31 sıra numarası ile yer alan müvekkilinin alacak kayıt talebinin :“213.600,02 TL. alacak kaydının dayanak evraklarının, çekin verilmesine esas teşkil eden temel hukuki ilişkinin belgeleri olmadığından, alacağın varlığını ispatlayan evrak bulunmadığından 4. Sırada REDDİNE “ şeklindeki gerekçeyle reddedildiğini İflas Müdürlüğünce düzenlenen sıra cetveli hatalı olup İİK 235. Maddesi kapsamında sıra cetveline itiraz ettiklerini, müvekkilinin alacaklarının iflas masasına kaydının kabulüne karar verilmesini talep ettiklerini, müvekkili şirket müflis ... Ltd. Şti.” den alacaklı olduğunu, taraflar arasındaki akdi ticari ilişkinin varlığı tartışmasız ticari kayıtlarla açıkça ortada bir gerçek olduğunu, — taraflar arasındaki akdi ilişki tarafların ticari defteri incelendiğinde bu durum ortaya çıkacağını, diğer yandan taraflar arasındaki akdi alım satım ilişkisi tarafların vergi dairelerinden istenecek BA BS form kayıtlarıyla da sabit olacağını, müvekkilinin, Müflis ... Deri ve Tekstil inleri San. ve Tic. Ltd. Şti.” den iflasın açıldığı tarih itibariyle asıl alacak olarak 213.600,02 TL. ve tespit olunacak işlemiş faizleri oranında alacaklı olduğunu, Müvekkilinin bu alacaklarını büyük bir kısmı müflisin müvekkilinden satın aldığı ürünlerden kaynaklı doğmuş borçları sebebiyle müvekkiline verilmiş ancak müflis şirketçe ödenmemiş olan karşılıksız çekler ve senetlerden kaynaklandığını, karşılıksız çek ve senetler haricinde kalan diğer bakiye alacaklar ise, muavin defter hesap özetinde gözüken faturalardan kaynaklı kambiyo evrakına bağlanmamış bakiye Cari alacaklar olduğunu, arz edilen ve Sayın mahkemece resen göz önüne alınacak diğer nedenlerle ( İflas nedeniyle ) Tasfiye halinde ... Deri ve Tekstil Ürünleri San.ve Tic. Ltd.Şti.'nin tasfiye işlemlerini yürüten ... 7. İcra Müdürlüğü'nün 2021/... İflas sayılı dosyasından düzenlenen sıra cetveline itirazlarının ve davanın kabulüne, İflas açılış tarihine kadar işlemiş faizleriyle birlikte tespit olunacak müvekkil şirket alacaklarının (iflas nedeniyle) Tasfiye halinde ... Deri ve Tekstil Ürünleri San. ve Tic. Ltd. Şti” nin iflas masasına alacak olarak kaydının yapılmasına / alacaklarımızın iflas masasına kaydının kabulüne, Yargılama giderleri ve maktu olarak tespit olunacak ücreti vekaletin davalı/iflas masasından tahsiline karar verilmesini arz ve talep etmiştir.
+Davalı davaya cevap vermemiş, yazılan müzekkereye cevaben ... Deri Ve Tekstil Ürünleri San.Ve Tic.Ltd.Şti.'nin ... 1. Asliye Ticaret Mahkemesi'nin 30/03/2021 tarih ve 2018/... E. sayılı kararları ile iflaslarına, iflasın aynı tarih ve saat 14:59'da açılmasına karar verilmekle tasfiye işlemleri 2021/... İflas sayılı dosyalarından devam ettiğini, dosyası tetkikinde 1. Alacaklılar toplantısının yapıldığı adi tasfiyeye karar verildiği iflas idaresinin oluşmadığı tespit edilmiştir. İflas kararı 09/09/2022 tarihinde kesinleşmiş olduğunu bildirmiştir.
+Deliller; ... 1. Asliye Ticaret Mahkemesinin 2018/... Esas sayılı dosyası ve ... 7. İcra Müdürlüğü 2021/... İflas sayılı dosyasına yazılan müzekkereye cevap verildiği cevabi yazının dosya arasında olduğu anlaşılmaktadır.
+SMMM Bilirkişi Raporunun Sonuç Kısmı: "Davacının ... Deri ve Tekstil Ürünleri San.Tic Ltd Şti'den 34.459,33TL tutarında cari hesap kaynaklı ve tahsil edemediği karşılıksız senet ve çeklerden kaynaklı 179.140,71 TL tutarında olmak üzere toplam 213.600,04TL alacaklı olduğu görüş ve kanaatinde olduğumu, Sayın Mahkemenin takdirlerine saygıyla arz ederim." şeklindedir.
+DELİLLERİN DEĞERLENDİRMESİ, HUKUKİ KABUL VE GEREKÇE;Dava, İİK 235. maddesi gereğince açılmış olan sıra cetveline itiraz (kayıt kabul) davasıdır. İİK 235. maddede, sıra cetveline itiraz edenlerin, cetvelin ilanından itibaren 15 gün içinde iflasa karar verilen yerdeki ticaret mahkemesine dava açmaya mecbur oldukları, 223. maddenin üçüncü fıkrası hükmünün mahfuz olduğu belirtilmiştir. Maddede düzenlendiği üzere, sıra cetveline itiraz davası açma süresi 15 gündür. Süre, sıra cetvelinin ilanından itibaren başlar. İİK 166. maddedeki gazetelerde yapılan ilanlardan en son ilan tarihinden itibaren işlemeye başlar. İflas masasına alacak yazdırırken, tebligatı kabule elverişli adres gösterilerek, Adalet Bakanlığınca çıkarılan tarifede gösterilen yazı ve tebliğ giderlerini avans olarak vermek suretiyle, İflas idaresince alınacak kararların kendisine tebliğ edilmesini istemiş olan alacaklılara, alacaklarının kabul veya ret edildiği ayrıca tebliğ edilir (İİK 223). Bu alacaklılar için sıra cetveline itiraz davası açma süresi, sıra cetvelinin ilanından itibaren değil, bu tebligatın yapıldığı tarihten itibaren işlemeye başlar. Kayıt kabul davası için yasada öngörülen 15 günlük süre özel dava şartıdır.
+Kayıt kabul davaları, iflasından önce müflisten alacaklı olanların, bir diğer ifade ile iflas alacaklılarının alacaklarını iflas masasına kaydettirmek için açtıkları ve dayanağını İİK’nın 235. maddesinden alan davalardır.İflas masasının safi (net) mevcudu (masaya giren mal, alacak ve haklar), "alacakların ödenmesine tahsis olunur" (İİK m.184,I,c.1). Buradaki "alacaklar" teriminden maksat, aslında yalnız "iflas alacaklarıdır." İflas alacağı, iflas açıldığı anda müflise karşı hukuken mevcut olan alacaklar yani müflisin iflasın açıldığı andaki borçları olup, iflas masasından istenebilir. ... İflas Dairesinin 2023/... İflas sayılı dosyasında cetvelin davacıya tebliğinden itibaren 15 günlük sürede davanın açıldığı anlaşılmaktadır. Mahkememizce davacı ve davalı defterleri üzerinde inceleme yapılması için dosya bilirkişiye tevdi edilmiş, gerek davacının defterleri ve gerekse davalının defterleri incelenmiştir. Bilirkişi raporlarında özetle; tarafların defterlerinin usulüne uygun tutulduğu, davacının defter kayıtlarına göre davalının davacıya 213.600,02 TL borçlu olduğu, davalının kendi defter kayıtlarında karşılıksız çıkan çeklerin deftere işlenmediği ve davalının karşılıksız çıkan çeklerden kaynaklı 179.140,71 TL davacıya borçlu olduğu, ayrıca davalının açık hesaptan kaynaklı 34.459,33 TL davacıya borçlu göründüğü, davacının defter kayıtları ile davalının defter kayıtlarının birbiri ile örtüştüğü, sadece davalının karşılıksız çıkan çeklerden kaynaklı defterine kayıt yapmadığı, ancak söz konusu çeklerin karşılıksız olduğunun dava dilekçesi ekinde sunulan belgelerden anlaşıldığı, bu bağlamda davacının davalıdan 213.600,02 TL alacaklı olduğu anlaşılmakla; aşağıdaki şekilde iflas masasına kayıt kabul kararı verilmiştir.
+HÜKÜM: Ayrıntısı ve yasal gerekçesi izah edildiği üzere;
+1-Davanın Kabulü ile; davalı Müflis ... Deri Ve Tekstil Ürünleri Sanayi Ve Ticaret Limited Şirketinin ... İflas Dairesinin 2023/... İflas sayılı dosyasında yürütülen iflas tasfiyesinde düzenlenen sıra cetvelinde, davacının alacağının 213.600,02 TL olarak, iflas masasına kayıt ve kabulüne,
+2-Hüküm tarihi itibariyle alınması gereken 427,60 TL karar ve ilam harcından; 179,90 TL peşin harcın mahsubu ile bakiye 247,70 TL karar ve ilam harcının davalıdan alınarak, hazineye irat kaydına,
+3-Davacı tarafından yapılan 179,90 TL başvurma harcı, 179,90 TL peşin harç, 3.100,00 TL bilirkişi ücreti ve 750,00 TL posta ve tebligat gideri olmak üzere toplam 4.209, 80TL yargılama giderinin davalıdan alınarak, davacıya verilmesine,
+4-Davacı kendisini vekil ile temsil ettirdiğinden AAÜT m.13 hükümlerine göre hesaplanan 17.900,00 TL maktu vekalet ücretinin davalıdan alınarak, davacıya verilmesine,
+...-HMK m.333 gereğince yatırılan avansın kullanılmayan kısmının karar kesinleştiğinde yatırana iadesine,
+6-Gerekçeli kararın talep halinde taraflara tebliği ile tebliğ giderinin eksik olması halinde giderin talepte bulunandan alınmasına,
+Dair; kararın tebliğinden itibaren iki hafta içerisinde ... Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi. 25/04/2024
+
+Katip
+¸e-imzalıdır
+
+Hakim
+¸e-imzalıdır
