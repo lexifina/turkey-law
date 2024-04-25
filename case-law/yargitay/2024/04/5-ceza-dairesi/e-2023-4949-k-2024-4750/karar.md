@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2023/4949 E. , 2024/4750 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2017/60 Esas, 2022/68 Karar
+SUÇ : İcrai davranışla görevi kötüye kullanma (tüm sanıklar hakkında), rüşvet verme (sanıklar ..., ..., ..., ..., ... ve ... hakkında)
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi, onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Kamu davasından haberdar edildiği halde duruşmalara iştirak etmeyen, davaya katılma talebinde bulunmayan ve katılan sıfatını almayan Hazinenin temyiz hakkı olmadığı, diğer yandan Dairemizce de benimsenen Ceza Genel Kurulunun 14.02.2017 tarihli ve 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, bu nedenle sanıklar ..., ..., ..., ... ve ... hakkında icrai davranışla görevi kötüye kullanma suçundan açılan kamu davasında suçtan doğrudan zarar görmeyen Hazinenin, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereğince adı geçen sanıklar hakkındaki hükümleri temyize hak ve yetkisinin bulunmadığı anlaşılmakla, vekilinin temyiz isteminin 5320 sayılı Kanun'un 8 inci maddesinin birinci fıkrası da gözetilerek 1412 sayılı Kanun'un 317. maddesi uyarınca REDDİNE, incelemenin Hazine vekilinin sanıklar ..., ..., ..., ..., ... ve ... hakkında verilen beraat hükümlerine yönelik temyiz itirazlarıyla SINIRLI OLARAK YAPILMASINA karar verildikten sonra gereği düşünüldü:
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 inci ve geçici 2 nci maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 07.11.2015 tarihli ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığı, bu itibarla sanıklar ..., ..., ..., ..., ... ve ... hakkında atılı suçlardan 22.02.2022 tarihinde ilk kez verilen beraat hükümlerinin 5271 sayılı Kanun'un 272 nci maddesi uyarınca istinaf kanun yoluna tabi olduğu, aynı Kanun'un 264 üncü maddesinin birinci fıkrasında yer verilen; "Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz" şeklindeki düzenleme de dikkate alınarak kanun yolu incelemesinin Bölge Adliye Mahkemesince yapılması gerektiği anlaşıldığından dava dosyasının, Tebliğname'ye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+25.04.2024 tarihinde karar verildi.
