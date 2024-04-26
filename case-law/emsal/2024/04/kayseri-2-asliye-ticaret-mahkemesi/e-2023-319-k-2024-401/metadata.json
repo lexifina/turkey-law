@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Kayseri 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/319",
+  "karar_no": "2024/401",
+  "decision_date": "2024-04-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1046317300",
+  "source_id": "1046317300",
+  "source_sha256": "a2d39d3987cf9618a199be56b93a8775c4813c7cfa3a0373408e8f9dc8cb5429",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1046317300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
