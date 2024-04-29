@@ -1,0 +1,53 @@
+Danıştay 6. Daire Başkanlığı 2020/6445 E. , 2024/2516 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2020/6445
+Karar No : 2024/2516
+
+TEMYİZ EDEN (DAVACI) : … Ticaret ve Sanayi Anonim Şirketi
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU: … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Tekirdağ ili, Çorlu ilçesi, … Mahallesi, … ada … parsel sayılı taşınmaza yönelik imar planı değişikliği talebiyle yapılan başvurunun reddine ilişkin … tarih ve E… sayılı Tekirdağ Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacı tarafından imar planı değişikliği talebinin yalnızca bir dilekçe ile yapıldığı, bu başvurunun bir plan müellifince hazırlanan plan paftası, plan raporu ve plan notları gibi belgeleri içermediğinden Mekansal Planlar Yapım Yönetmeliği uyarınca geçerli ve yeterli bir plan teklifi mahiyetinde kabul edilemeyeceği, bu nedenle anılan talebin karar mercii olan belediye meclisine sunulmaksızın belediye başkanlığı işlemi ile reddedilmesinde hukuka aykırılık bulunmadığı, öte yandan davacının plan değişikliği talebinin yükseklik ve emsal artışına, dolayısıyla yoğunluk artışına yönelik olduğu, böyle bir değişikliğin sosyal donatı ile yoğunluk dengesi gözetilmeksizin yapılmasının Mekansal Planlar Yapım Yönetmeliğinin 26. maddesinde düzenlenen plan değişikliği esaslarına uygun olmayacağı, dava konusu işlemde bu yönüyle de hukuka aykırılık bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle, dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi İdari Dava Dairesi kararının özeti: İstinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve istinaf dilekçelerinde ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanununun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, imar planı değişikliğine ilişkin talebinin yetkili merci olan belediye meclisi tarafından değerlendirilerek karara bağlanması gerekirken bu talebi değerlendirme yetkisi olmayan İmar ve Şehircilik Müdürlüğü tarafından değerlendirildiğinden dava konusu işlemde yetki yönünden hukuka uyarlık bulunmadığı, imar planı değişikliği yapılmasının kamu yararına uygun olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Temyiz edilen kararda bozma nedenlerinden hiçbirisi bulunmadığından, usul ve kanuna uygun olan kararın onanması gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HAKİMİ …'İN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi İdari Dava Dairesi kararının bozulması gerektiği düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Dava, Tekirdağ ili, Çorlu ilçesi, … Mahallesi, … ada … parsel sayılı taşınmaza yönelik imar planı değişikliği talebiyle yapılan başvurunun reddine ilişkin … tarih ve E… sayılı Tekirdağ Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali istemiyle açılmıştır.
+
+MEVZUAT:
+Anayasa'nın "Hak arama hürriyeti" başlıklı 36. maddesinde; "Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir..." hükmü bulunmaktadır.
+İşlem tarihi itibariyle yürürlükte olan şekliyle 3194 sayılı İmar Kanununun "Planların Hazırlanması ve Yürürlüğe Konulması" başlıklı 8. maddesinde; "Planların hazırlanmasında ve yürürlüğe konulmasında aşağıda belirtilen esaslara uyulur...b) İmar Planları; Nazım İmar Planı ve Uygulama İmar Planı'ndan meydana gelir. Mevcut ise Bölge planı ve çevre düzeni plan kararlarına uygunluğu sağlanarak, belediye sınırları içinde kalan yerlerin nazım ve uygulama imar planları ilgili belediyelerce yapılır veya yaptırılır. Belediye meclisince onaylanarak yürürlüğe girer. Bu planlar onay tarihinden itibaren Belediye Başkanlığı’nca tespit edilen ilan yerlerinde bir ay süre ile ilan edilir. Bir aylık ilan süresi içinde planlara itiraz edebilir. Belediye Başkanlığı'nca Belediye Meclisi'ne gönderilen itirazlar ve planları Belediye Meclisi onbeş gün içinde inceleyerek kesin karara bağlar. Belediye ve mücavir alan dışında kalan yerlerde yapılacak planlar valilik veya ilgilisince yapılır veya yaptırılır. Valilikçe uygun görüldüğü takdirde onaylanarak yürürlüğe girer. Onay tarihinden itibaren valilikçe tespit edilen ilan yerinde ve ilgili idarelerin internet sayfalarında bir ay süreyle eş zamanlı olarak ilan edilir. Bir aylık ilan süresi içinde planlara itiraz edilebilir. İtirazlar valiliğe yapılır, valilik itirazları ve planları onbeş gün içerisinde inceleyerek kesin karara bağlar. Onaylanmış planlarda yapılacak değişiklikler de yukarıdaki usullere tabidir." hükmüne yer verilmiştir.
+Mekansal Planlar Yapım Yönetmeliğinin "Planların sunulması" başlıklı 31. maddesinde; " İdare; onaylanmak üzere iletilen plan tekliflerini, öncelikle eksik belgesinin olup olmadığı yönünden inceler, eksik belgesi bulunanların eksikliklerinin ilgilisince 30 gün içinde tamamlanmak üzere iade eder. Plan teklifleri; Kanun ve bu Yönetmelik hükümleri uyarınca, planın kademesi ve türüne göre üst kademe planlar, planlama esasları, yapılan analiz ve kararlar ile birlikte gerekçesi, planın kent bütününe ve çevresine etkisi ve uyumu, ulaşım sistemi ile bütünleşmesi, kentsel, sosyal ve teknik altyapı alanlarının sağlanması, kentsel doku ve yaşanabilirlik hususları kapsamında değerlendirilir. Plan paftası, plan notları, plan raporu bulunmayan ve plan teklifi niteliğini haiz olmayan, müellif tarafından yapılmayan ve imzalanmayan planlar, idarelerin karar mercilerine sunulamaz. İmar planı teklifleri, planın kapsadığı alanın maliki veya maliklerinin yasal vekilleri tarafından sunulabilir. Planlanan alan içinde maliklerine ulaşılamayan, malikleri belli olmayan veya maliki bulunmayan yerlerin mevcudiyeti halinde, bunların ilgili idarece belgelendirilmesi ve planlanan alanın %20’sini aşmaması şartı aranır. " kuralına yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Anayasa'nın "Hak arama hürriyeti" başlıklı 36. maddesi ile Anayasal güvenceye bağlanan hak arama hürriyeti, temel hak kategorisinde yer almasının yanında, diğer temel hak ve hürriyetlerin korunması ve kullanılmasında üstlendiği görev nedeniyle de hukukun temel ilkelerinden birini teşkil etmektedir.
+İdari faaliyetlerin gerçekleştirilmesi sırasında güçsüz durumda olan bireylerin hak ve menfaatlerinin korunması demokratik yönetimin gereğidir. Ülkemizde; bireylerin, en yoğun hak ve menfaat ihlalleri yaşadıkları konulardan biri olan idare ile ilişkiler alanında cereyan eden sorunlar karşısında yeni sayılabilecek bazı haklara sahip oldukları kabul edilmektedir. Bu hakların doğumunda meşruiyetin en temel kaynağı, bireyin idare karşısında güçsüz oluşudur. Bu dezavantajlı durumun, bireye ancak bazı hakların verilmesi ile giderilebileceği realitesi göz önünde bulundurulduğunda, idare karşısında, yeni bireysel hakların doğmasının yanı sıra mevcut hakların kapsam bakımından re’sen genişlemeleri de meşru bir zemine dayanmaktadır. İdari faaliyetlerin, iyi idare ilkeleri olarak adlandırılan birtakım ilkeler doğrultusunda gerçekleşmesi, hukuk devleti olgusuna da önemli kazanımlar sağlayabilme potansiyeline sahiptir. (Zeyrek, İlker Birey- İdare İlişkisi Bağlamında İyi İdare Hakkı ve Türk Pozitif Hukukunda Görünümü, Türkiye Barolar Birliği Dergisi, Temmuz-Ağustos 2021, syf.295-297).
+Bireylerin idarelere yaptıkları başvuruları hızlandırmak ve başvuru usullerini kolaylaştırmak iyi idare hakkının gereğidir. İyi idare hakkının sağlanması durumunda hak arama özgürlüğüne ilişkin engellerin bir kısmının da ortadan kalkacağı açıktır.
+Yukarıda yer verilen Yönetmeliğin ilgili maddesinde, plan paftası, plan notları, plan raporu bulunmayan ve plan teklifi niteliğini haiz olmayan, müellif tarafından yapılmayan ve imzalanmayan planların idarelerin karar merciilerine sunulmayacağı düzenlenmiş ise de, bu düzenlemenin İmar Kanununda yer almayan idarenin iç işleyişine yönelik bir düzenleme olduğu, ilgili idare meclislerinin plan değişikliği talepleri hakkında karar verme yetkisini kaldırmadığı kuşkusuzdur.
+Aksi bir yorumda, aynı tüzel kişiliğin organları arasında bulunması gereken iletişim ve organizasyonda olması gereken iç işleyişe ilişkin kurallardan kaynaklanan külfetin, bu tüzel kişilikten, hizmet alanlara yüklenmesi, yasa ile kendilerine bahşedilen başvuru haklarının sürüncemede kalması sonucunu doğuracağı, ayrıca belirtilen şartların yerine getirilmesinin, imar plan değişikliği talebinde bulunanlardan beklenmesi durumunda bu tekliflerin sadece bu nedenle ilgili idare mercilerine sunulmamasının bireyler üzerine aşırı bir külfet yükleneceği açıktır.
+Bu itibarla, Anayasa ve normlar hiyerarşisi gereğince Kanun'da yer almayan ancak Yönetmelikle plan değişikliği tekliflerinin ilgili karar merciine sunulmaması yetkisini veren bu kuralın, Kanun'da yer alan ilgili idare meclisinin karar alma yetkisini ortadan kaldırması hukuken olanaklı değildir. Yargısal incelemenin, doğrudan yasanın tanımladığı kurallara uygunluğu yönünden gerçekleştirilmesi, bu itibarla da, imar planı değişikliği tekliflerinin ilgili idare mercilerince değerlendirilip karara bağlanması gerektiği kuşkusuzdur.
+Bu durumda, davacının mülkiyetindeki taşınmaza yönelik imar planı değişikliğiyle ilgili talebinin şehircilik ilkeleri, planlama esasları ve kamu yararı yönünden uygun olup olmadığı hususunda değerlendirme yapılarak karar verilmesi gerektiğinden davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolunda verilen temyize konu Bölge İdare Mahkemesi kararında hukuki isabet görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanunun 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine, 29/04/2024 tarihinde, kesin olarak, oybirliğiyle karar verildi.
