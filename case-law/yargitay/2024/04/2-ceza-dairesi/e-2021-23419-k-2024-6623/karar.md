@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/23419 E. , 2024/6623 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu malına zarar verme, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkûmiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Sanık ...'in yokluğunda verilen kararın tebliği için adı geçenin bilinen en son adresi esas alınarak 7201 sayılı Tebligat Kanunu’nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres, bilinen en son adres olarak kabul edilerek, Tebligat Kanunu’nun 21/2. maddesine göre bu adrese tebliğ yapılması gerekirken, bilinen en son adresine aynı Kanun'un 21/1. maddesine göre normal tebligat çıkarılmadan, MERNİS adresine aynı Kanun'un 21/2. maddesine göre tebligat yapılmasının usulsüz olduğunun anlaşılması karşısında; gerekçeli kararın sanık ...'e usulüne uygun şekilde ( en son bilinen adresine kararın tebliği, bu adrese tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilmesi, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi eklenmesi, bu durumda ileri sürülen yeni temyiz istemi ve suçtan zarar gören vekilinin sanıklar ..., ..., ..., ..., ..., ... hakkında kamu malına zarar verme suçundan kurulan hükümlere karşı temyiz talebi hakkında tebliğnamede görüş bildirilmediği anlaşılmakla; sanıklar ..., ..., ..., ..., ... hakkında kamu malına zarar verme suçundan kurulan hükümlere ilişkin söz konusu temyiz istemi ile ilgili ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2024 tarihinde oy birliğiyle karar verildi.
