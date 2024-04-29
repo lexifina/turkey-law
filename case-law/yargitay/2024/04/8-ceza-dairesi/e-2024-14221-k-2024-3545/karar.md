@@ -1,0 +1,28 @@
+8. Ceza Dairesi 2024/14221 E. , 2024/3545 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2018/149 Esas, 2019/40 Karar
+SUÇ : Kullanmak için uyuşturucu madde bulundurmak
+İNCELEME KONUSU
+KARAR : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Silivri 7. Asliye Ceza Mahkemesinin 29.01.2019 tarihli ve 2018/149 Esas, 2019/40 Karar sayılı kararı ile, sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 191 inci maddesinin birinci fıkrası ve 62 nci maddesi uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına dair hükmün 12.02.2019 tarihi itibarıyla kesinleştirildiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 28.11.2022 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 07.02.2023 tarihli ve KYB-2022/153714 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 07.02.2023 tarihli ve KYB-2022/153714 sayılı kanun yararına bozma isteminin;
+“28/06/2014 tarihli ve 29044 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 68. maddesi ile değişik 5237 sayılı Kanun'un 191. maddesinin 8. fıkrasında, 'Bu Kanunun;...188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti, suçundan dolayı yapılan kovuşturma evresinde, suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.' şeklinde, aynı maddenin 5. fıkrasında, 'Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.' şeklinde ve 9. fıkrasında yer alan 'Bu maddede aksine düzenleme bulunmayan hâllerde, Ceza Muhakemesi Kanununun kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümleri uygulanır' şeklindeki düzenlemeler birlikte dikkate alındığında,
+Gaziosmanpaşa 10. Asliye Ceza Mahkemesinin 20/01/2015 tarihli ve 2014/758 esas, 2015/46 sayılı hükmün açıklanmasının geri bırakılması kararının, 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 68. maddesi ile 5237 sayılı Kanun'un 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7/2. Maddesi kapsamında verilerek söz konusu kararın 26/03/2015 tarihinde kesinleştiği anlaşılmakla; kanuni zorunluluk nedeniyle verilmiş olan hükmün açıklanmasının geri bırakılması kararlarının Cumhuriyet savcılıkları tarafından verilen kamu davasının açılmasının ertelenmesi kararı ile aynı hukuki sonuçları doğuracağı nazara alındığında, sanığın incelemeye konu 25/04/2018 tarihli eylemini, Gaziosmanpaşa 10. Asliye Ceza Mahkemesince zorunlu olarak verilen hükmün açıklanmasının geri bırakılması kararının denetim süresi içerisinde gerçekleştirmesi nedeniyle, 6545 sayılı Kanunla değişik 5237 sayılı Kanun’un 191/5. maddesi uyarınca ayrı bir soruşturma ve kovuşturma yapma yasağı bulunduğu ve bu suçun sadece ilk suçtan verilen hükmün açıklanmasının geri bırakılması kararının ihlâli sayılabileceği, kanunî zorunluluk üzerine verilmiş olan hükmün açıklanmasının geri bırakılması kararının denetim süresi içerisinde işlendiği anlaşılan eylem nedeniyle, mahkemesince “düşme kararı” verilip ihbarda bulunulması gerektiği gözetilmeden, yazılı şekilde sanığın mahkumiyetine karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+A. 5271 sayılı Kanun’un 309 uncu maddesi uyarınca kanun yararına bozma yoluna, istinaf veya temyiz incelemesinden geçmeden kesinleşen hüküm ve kararlar aleyhine gidilebilir.
+B. Anayasa’nın 40 ıncı maddesinin ikinci fıkrası, 5271 sayılı Kanun'un 34 üncü maddesinin ikinci fıkrası, 231 inci maddesinin ikinci fıkrası, 232 nci maddesinin altıncı fıkrası ve 291 inci maddesi uyarınca karar ve hükümlerde, başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, mercii, başvuru şekli ve kanun yollarına başvurulmadığı takdirde hükmün kesinleşeceğinin tereddüte yer vermeyecek şekilde açıkça gösterilmesinin gerektiği, başka bir suçtan dolayı Silivri 3 Nolu L Tipi Kapalı Ceza İnfaz Kurumunda tutuklu olarak bulunan sanığın yüzüne karşı verilen 29.01.2019 tarihli kararda, ceza infaz kurumu müdürüne beyanda bulunmak veya bu hususta bir dilekçe vermek suretiyle de kararı istinaf edebileceği hususu gösterilmediğinden, kanun yolu bildiriminin eksik olduğu ve sanığın yanıltıldığı, bu nedenle anılan kararın da kesinleşmediği anlaşılmıştır.
+C. Henüz kesinleşmediği belirlenen inceleme konusu hükmün, 5271 sayılı Kanun’un 272 vd. maddeleri uyarınca istinaf yoluna tabi olduğu, olağanüstü kanun yolu olan kanun yararına bozma talebine konu edilemeyeceği belirlenmekle, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
+
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma istemi doğrultusunda düzenlediği Tebliğnamedeki düşünce yerinde görülmediğinden 5271 sayılı Kanun’un 309 uncu maddesindeki koşulları taşımayan KANUN YARARINA BOZMA İSTEMİNİN oy birliğiyle REDDİNE,
+Dava dosyasının, Mahkemesine sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2024 tarihinde karar verildi.
+...
