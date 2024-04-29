@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/3460 E. , 2024/4800 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2019/228 Esas, 2020/249 Karar
+SUÇ : Zimmet
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dairemizce de benimsenen Ceza Genel Kurulunun 17.06.2021 tarihli ve 2021/5-43 Esas, 2021/287 sayılı Kararında da açıklandığı üzere; sanık ile katılan arasındaki vekalet ilişkisinde kamu otoritesi ve kamu gücünün kullanılmadığı, söz konusu paranın teslim edilmesinin sanığın avukat olmasının doğal sonucu değil katılan tarafından şahsına duyulan güven ilişkisi nedeniyle verilen ahzu kabz yetkisi kapsamında gerçekleştirildiği ve buna bağlı olarak da aralarındaki ilişkinin hizmet ilişkisi kapsamında kaldığı gözetildiğinde, sanığın eyleminin 5237 sayılı Kanun'un 155 inci maddesinin ikinci fıkrasında tanımı yapılan hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağı ve 24.10.2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26 ncı maddesi ile değişik 5271 sayılı Kanun'un 253 üncü maddesinin birinci fıkrasının (b) bendine eklenen alt bentler arasında yer alan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı Kanun'un 7 nci maddesinin ikinci fıkrasının ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur'' hükmü de gözetilerek, 6763 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 35 inci maddesi ile değişik 5271 sayılı Kanun'un 254 üncü maddesi uyarınca aynı Kanun'un 253 üncü maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321 ve 326/son maddeleri uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA 29.04.2024 tarihinde oy birliğiyle karar verildi.
