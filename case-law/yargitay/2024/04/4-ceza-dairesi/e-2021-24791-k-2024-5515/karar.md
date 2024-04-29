@@ -1,0 +1,38 @@
+4. Ceza Dairesi 2021/24791 E. , 2024/5515 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/3 E., 2016/238 K.
+SUÇLAR : Kasten yaralama, hakaret
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun'un 33 üncü maddesiyle değişik 5320 sayılı Kanun'un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun'un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Yerel Mahkemece sanık hakkında katılan ... ile şikayetçi ... 'ye yönelik kasten yaralama suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 86 ncı maddesinin ikinci fıkrası, üçüncü fıkrasının (a) ve (e) bentleri, 62 nci maddesi ve 50 nci maddesinin birinci fıkrasının (a) bendi uyarınca ayrı ayrı 3000 TL adli para cezası ile cezalandırılmasına,
+2. Yerel Mahkemece sanık hakkında katılan ... 'ye yönelik kasten yaralama suçundan 5237 sayılı Kanun'un 86 ncı maddesinin ikinci fıkrası ile 62 nci maddesi ve 50 nci maddesinin birinci fıkrasının (a) bendi uyarınca 2000 TL adli para cezası ile cezalandırılmasına,
+3. Yerel Mahkemece sanık hakkında hakaret suçundan 5237 sayılı Kanun'un 125 inci maddesinin birinci ve dördüncü fıkraları ile 62 nci maddesi ve 50 nci maddesinin birinci fıkrasının (a) bendi uyarınca 1780 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, kararın usul ve yasaya aykırı olduğuna, kendisine iftira atıldığına, üzerine atılı suçlamaları kabul etmediğine vesaire ilişkindir
+III. OLAY VE OLGULAR
+Sanığın iş yerinin önünde eşi katılan ... 'nin yeğeni olan katılan ... 'yi elle darp ettiği sırada eşi katılan ... ve oğlu olan diğer şikâyetçi ... B.'nin ayırmak için araya girdikleri, sanığın bu sefer şikâyetçi ... 'ye elle, katılan ... 'ye ise sopa ile vurarak şikâyetçi ve katılanları kasten yaraladığı, bu esnada katılan ... 'ye ''Pavyonda çalış para kazanırsın.'' sözleriyle hakaret ettiği Mahkemece kabul edilmiştir.
+IV. GEREKÇE
+A. Sanığın Temyiz Sebepleri Yönünden
+Birbirini doğrulayan şikâyetçi ve katılan beyanları ile tarafların basit bir tıbbi müdahale ile yaralandıklarına ilişkin adli rapor içerikleri doğrultusunda sanığın üzerine katılı kasten yaralama eylemlerini gerçekleştirdiğinin sübut bulduğu yönündeki Mahkemenin takdir ve gerekçesinde bir hukuka aykırılık görülmemiştir.
+B. Sair Sebepler Yönünden
+1. Hakaret Suçundan Kurulan Hükme İlişkin
+Sanığın üzerine atılı suçu kabul etmemesi, olay hakkında görgüye dayalı bilgisi bulunan bir tanığın bulunmaması, katılan ... G.'nin sanığın katılan ... G. D.'ye hakaret ettiğini duymadığını beyan etmesi, katılan ... G. D.'nin oğlu olan şikâyetçi ... B.'nin ise soruşturma aşamasında hakaret eyleminden bahsetmemesi, Mahkemede ise sanığın katılana ağza alınmayacak küfürler ettiğini belirtmesi karşısında; atılı suçun sübutuna ilişkin hangi kanıtlara dayanıldığı ve katılan ... G. D.'nin oğlu olan şikâyetçi ... B.'nin beyanlarına ne suretle itibar edildiği açıklanıp tartışılmadan, yetersiz gerekçeyle sanık hakkında hakaret suçundan mahkumiyet hükmü kurulması,
+
+2. Şikâyetçi ... B.'ye Yönelik Kasten Yaralama Suçundan Kurulan Hükme İlişkin
+Sanığa ek savunma ... verilmeden, iddianamede gösterilmeyen 5237 sayılı Kanun'un 86 ncı maddesinin üçüncü fıkrasının (e) bendinin uygulanması suretiyle 5271 sayılı Kanun'un 226 ncı maddesinin ikinci fıkrasına aykırı davranılması,
+3. Katılan ... 'ye Yönelik Kasten Yaralama Suçundan Kurulan Hükme İlişkin
+Hükümden sonra 24.10.2019 tarihinde yürürlüğe giren, 7188 sayılı Kanun'un 26 ncı maddesi ile değişik 5271 sayılı Kanun'un 253 üncü maddesinin üçüncü fıkrası uyarınca uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması hâlinde uzlaştırma hükümlerinin uygulanamayacağının hüküm altına alındığı, somut olayda 5237 sayılı Kanun'un 86 ncı maddesinin ikinci fıkrasında düzenlenen kasten yaralama suçu ile aynı maddenin ikinci fıkrası ve üçüncü fıkrasının (a) ve (e) bentlerinde düzenlenen kasten yaralama suçunun mağdurlarının farklı olması nedeniyle anılan Kanun hükümleri ile değişik 5271 sayılı Kanun’nun 253 üncü maddesinin üçüncü fıkrasının uygulama alanı bulmayacağı, sanığa isnat edilen 5237 sayılı Kanun'un 86 ncı maddesinin ikinci fıkrasında düzenlenen kasten yaralama suçu önceden de uzlaşma kapsamında ise de, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7 nci maddeleri de gözetilip uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Katılan ... 'ye Yönelik Kasten Yaralama Suçundan Kurulan Hükme İlişkin ve Hakaret Suçu ile Katılan ... ve Şikâyetçi ... 'ye Yönelik Kasten Yaralama Suçlarından Kurulan Hükümlere İlişkin Kabule Göre de,
+i. Adli sicil kaydına göre mükerrir olan sanık hakkında seçimlik ceza öngören kasten yaralama ve hakaret suçlarında hapis cezası seçilerek tekerrür hükümlerinin uygulanması yerine belirlenen hapis cezasının adli para cezasına çevrilmesi suretiyle 5237 sayılı Kanun'un 50 nci maddesinin ikinci fıkrası ile 58 inci maddesinin üçüncü fıkrasına aykırı davranılması,
+ii. Sanığın savunmasında, şikâyetçi ve katılanların iş yerine gelip kendisini darp ettiklerini belirtmesi, olay yerinin sanığın iş yerinin önü olması ve sanığın basit bir tıbbi müdahale ile giderilebilir şekilde yaralandığına ilişkin adli rapor içeriği karşısında; olayın çıkış sebebi ve gelişimi üzerinde durularak sanık hakkında hakaret suçunda 5237 sayılı Kanun'un 129, kasten yaralama suçunda ise aynı Kanunun 29 uncu maddelerinin uygulanıp uygulanmayacağının tartışılmaması,
+iii. Katılanlar ... ile ... 'ye yönelik kasten yaralama suçunun eş ve altsoya karşı, silahla işlendiğinin kabul edilmesi karşısında, 5237 sayılı Kanun'un 61 inci maddesi gereğince temel ceza belirlenirken, aynı Kanun'un 86 ncı maddesinin üçüncü fıkrasının (a) ve (e) bentlerindeki iki nitelikli halin gerçekleştiği değerlendirilerek, alt sınırdan uzaklaşmak suretiyle ceza tayin edilmesi gerektiğinin gözetilmemesi,
+iv. Hakaret suçundan kurulan hükümde 5237 sayılı Kanun'un 62 nci maddesi uygulanırken hesap hatası yapılarak cezanın "2 ay 27 gün" yerine ''2 ay 29 gün" hapis olarak belirlenmesi ve buna bağlı olarak aynı Kanun'un 50 nci maddesinin birinci fıkrasının (a) bendi uyarınca adli para cezasına çevrilirken sonuç cezanın "1740 TL adli para cezası" yerine "1780 TL adli para cezası" olarak fazla tayin edilmesi,
+Nedenleriyle hukuka aykırılık görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA, yeniden hüküm kurulurken 5320 sayılı Kanun'un 8 inci maddesi gereğince yürürlükte olan 1412 sayılı Kanun'un 326 ncı maddesinin son fıkrası uyarınca sanık hakkında cezayı aleyhe değiştirme yasağının dikkate alınmasına,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+29.04.2024 tarihinde karar verildi.
