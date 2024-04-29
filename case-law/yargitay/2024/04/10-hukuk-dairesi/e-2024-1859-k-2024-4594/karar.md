@@ -1,0 +1,26 @@
+10. Hukuk Dairesi 2024/1859 E. , 2024/4594 K.
+
+"İçtihat Metni"MAHKEMESİ : Van Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+SAYISI : 2023/1772 E., 2023/1661 K.
+KARAR : Esastan Ret
+İLK DERECE MAHKEMESİ : Muş İş Mahkemesi
+SAYISI : 2021/480 E., 2023/922 K.
+
+Taraflar arasındaki kurum işleminin iptali ve alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı Kurum vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurusunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı Kurum vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede;
+1-Dava dosyasının seri dava olup olmadığının tetkiki açısından, İlk Derece Mahkemesi tarafından 10.07.2023 tarihinde dava dosyası ile birlikte seri dava olarak kaç adet karar verildiği (aynı vekil tarafından ... Başkanlığına karşı açılmış, yaşlılık aylıklarından yapılan kesinti işleminin iptali ile kesintilerin faiziyle tahsili içerikli) tespit edilerek, tespit edilen dosyaların karar örneklerinin UYAP sistemi üzerinden eklenerek gönderilmesi gerektiği,
+
+2-İptaline karar verilen 17.12.2020 tarih ve 16100060 sayılı Kurum işlemine ilişkin belgenin davalı Kurumdan ikmal edilerek gönderilmesi gerektiği anlaşılmıştır.
+
+Bu itibarla sözü geçen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+
+29.04.2024 tarihinde oy birliğiyle karar verildi.
