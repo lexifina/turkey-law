@@ -1,0 +1,53 @@
+8. Ceza Dairesi 2024/1772 E. , 2024/3702 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/2478 E., 2023/2044 K.
+SUÇLAR : Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama, 2313 sayılı Kanun'a aykırılık
+HÜKÜMLER : Temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararlardan; 2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanun (2313 sayılı Kanun) ile ilgili olarak verilen hüküm dışındakilerin 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü;
+
+I. HUKUKİ SÜREÇ
+A. Yozgat Cumhuriyet Başsavcılığının, 09.03.2023 tarihli ve 2023/1462 Soruşturma, 2023/470 Esas sayılı iddianamesi ile sanığın 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası ve 2313 sayılı Kanun'un 23 üncü maddesinin beşinci fıkrası gereğince cezalandırılması istemiyle kamu davası açılmıştır.
+
+B. Yozgat 1. Ağır Ceza Mahkemesinin 12.06.2023 tarihli ve 2023/99 Esas, 2023/195 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan 5237 sayılı Kanun’un 188 inci maddesinin üçüncü fıkrası, 62, 52, 53, 63 ve 54 üncü maddeleri gereğince 8 yıl 4 ay hapis ve 16.660,00 TL adli para cezası ile cezalandırılmasına, 2313 sayılı Kanun'un 23 üncü maddesinin beşince fıkrasının birinci cümlesi, 5237 sayılı Kanun'un 62, 52, 53, 63 ve 54 üncü maddeleri gereği 5 yıl hapis ve 20.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarının uygulanmasına karar verilmiştir.
+C. Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 01.11.2023 tarihli ve 2023/2478 Esas, 2023/2044 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik olarak sanık müdafiince yapılan istinaf başvurusunun esastan reddine dair, 5237 sayılı Kanun'un 188 inci maddesinin üçüncü fıkrası kapsamında verilen mahkumiyet hükmü bakımından temyiz yolu açık, 2313 sayılı Kanun'un 23 üncü maddesinin beşinci fıkrası kapsamındaki hüküm bakımından kesin olmak üzere karar verilmiştir.
+D. Sanık müdafiinin kesin nitelikli hükme yönelik temyiz başvurusu, Kayseri Bölge Adliye Mahkemesinin 14.12.2023 tarihli ek kararı ile 5237 sayılı Kanun'un 296 ncı maddesinin birinci fıkrası gereği temyiz yolu açık olmak üzere reddedilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi;
+1.Delillerin hukuka aykırı olarak elde edildiğine,
+2.Tutanak içeriğinde ele geçirilen maddelerin fazla yazıldığına,
+3.Bilirkişi raporlarının yetersiz olduğuna,
+4.Eksik inceleme ile hüküm kurulduğuna,
+5.Sanığın uyuşturucu madde ticareti yaptığına dair somut delil bulunmadığına,
+6.Sanığın hint keneviri ekme fiili bakımından suç kastının bulunmadığına, ilişkindir.
+
+III. OLAY VE OLGULAR
+1. Dava konusu olay, sanığın esrar elde etmek amacı ile hint keneviri yetiştirdiği ve elde etmiş olduğu esrar maddesinin ticaretini yaptığı iddiasına ilişkindir.
+2. Kolluk kuvvetlerine yapılan 19.09.2022 tarihli isimsiz ihbar ile ilgili tutanak, ihbar üzerine sanığın evinde, müştemilatında, evin yanında bulunan araçta ve evinin bahçesinde yapılan arama ve el koyma, sayım ve tartım ile ilgili tutanaklar, Sulh Ceza Hakimliğinin arama ve el koyma işlemlerine ilişkin kararları dava dosyasında mevcuttur.
+3. Akdağmadeni Sulh Ceza Hakimliği'nin, 2022/400 Değişik İş sayılı kararı üzerine yapılan arama el koyma işlemleri kapsamında sanığın konutunun yaklaşık 40 metre yakınında garaj ve odunluk olarak kullanılan binanın arkasındaki bahçede yapılan aramada otların içerisinde boyları 5 cm ile 50 cm arasında değişen, büyük bir kısmının kafa kesimleri kesilmiş toplam 3100 kök kenevir bitkisi tespit edildiği, bitkilerin sökülerek el konulduğu anlaşılmıştır.
+4. Dava dosyasında yer alan tutanakta, sanığın evinde yapılan aramada, ardiye olarak kullanılan eklentide yerde kırmızı renkli bez parçası içerisinde kurumaya bırakılmış esrar maddesi, aynı yerde girişte duvara dayalı vaziyette, kanepe üzerinde beyaz çuval içerisinde; ardiyede bulunan camlı vitrin içerisinde 2 adet gazete kağıdına sarılı şekilde çeşitli miktarlarda esrar maddelerinin ele geçirildiği, mutfak dolabının en alt çekmecesinde poşet içerisinde, mutfak dolabının üst kısmında kurumaya bırakılmış vaziyette kubar esrar olduğu değerlendirilen maddeye el konularak muhafaza altına alındığı, yine evde yerde üzerinde esrar maddesi kırıntısı bulunan elektronik terazinin ele geçirildiği bildirilmiştir.
+5. Adli Tıp Kurumu Ankara Grup Başkanlığı'nın 27.10.2022 tarihli raporuna göre sanığın kanında veya idrarında herhangi bir uyuşturucu ve uyarıcı madde bulgusuna rastlanılmadığı anlaşılmıştır.
+6.Ankara Jandarma Kriminal Laboratuvarı Amirliği'nin 06.10.2022 tarihli uzmanlık raporunda; incelemeye konu toplam 3100 kök bitkiden net 6889 gr toz esrar elde edilebileceği, yine evde ele geçirilen kenevir bitkilerinden muhtelif miktarlarda toz esrar elde edilebileceği tespit olunmuştur.
+7. Sanığın el konulan telefonunda yapılan bilirkişi incelemesinde, uyuşturucu maddelerin fotoğraflarının bulunduğu anlaşılmıştır.
+8. Sanığın soruşturma aşamasındaki ifadesinde uyuşturucu maddeyi kendi kullanımı için ektiğini beyan ettiği, kovuşturma aşamasındaki savunmasında ise önceki ifadesini inkar ederek bu maddeyi kavurga ve çedene elde etmek amacı ile ektiğini, suç kastının bulunmadığını beyan ettiği anlaşılmıştır.
+A. İlk Derece Mahkemesinin Kabulü
+Sanığın ikametinin bahçesinde hint keneviri yetiştirdiği ve bu kenevirleri kurutarak satışa sunduğuna ilişkin kolluğa ihbarda bulunulduğu, yapılan aramada sanığın ikametin bahçesinde ekili ve bakımı yapılmış 3100 kök kenevir bitkisi tespit edildiği, elde edilecek esrar miktarı nazara alındığında ekimi yapılan hint kenevirinin kişisel kullanım sınırını aştığı, sanığın üzerine atılı esrar elde etmek amacıyla kenevir ekmek suçunu işlediğinin sabit olduğu, suçun işleniş biçimi, sanığın kastının yoğunluğu, ele geçirilen dikili haldeki kenevir miktarı nazara alındığında ceza tayininde alt sınırdan uzaklaşıldığı, yapılan aramada sanığın evinde çeşitli miktarlarda uyuşturucu madde ele geçirildiği, kurutulup poşet, çuval ve gazetelerde saklanmak üzere zulalanmış bir şekilde bulunduğu, yeni kesilen kenevirlerin ise evin çeşitli yerlerinde kurutulmaya bırakıldığı, sanığın ikametinin bahçesinde 3.100 kök kenevir bitkisinin dikili olduğu, yine sanığın ikamet ettiği evde, üzerinde esrar parçaları tespit edilen elektronik terazi bulunduğu, ele geçen uyuşturucu maddenin, miktar olarak kişisel kullanımın üzerinde bulunduğu, sanığın aşamalardaki savunmalarının çelişkili ve hayatın olağan akışına aykırı olduğu, elde edilen deliller bir bütün olarak incelendiğinde, sanığın "uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama" suçunu işlediği, gerekçesiyle sanığın mahkûmiyetine karar verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgular konusunda, Bölge Adliye Mahkemesince, isabetsizlik görülmediği gerekçesiyle sanık müdafiinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+IV. GEREKÇE
+A. 2313 sayılı Kanun'un 23 üncü maddesinin beşinci fıkrası uyarınca sanık hakkında kurulan hüküm yönünden
+İlk Derece Mahkemesince 2313 sayılı Kanunun 23 üncü maddesinin beşinci fıkrasının ilk cümlesi uyarınca sanık hakkında 5 yıl hapis ve 20.000,00 TL adli para cezası ve hak yoksunluğu uygulanmasına karar verildiği, hükme karşı sanık müdafiinin istinaf başvurusunda bulunduğu, istinaf başvurusunun esastan reddine karar verildiği, sanık müdafiinin red kararını temyiz ettiği, temyiz başvurusunun, Bölge Adliye Mahkemesince verilen ek karar ile reddedildiği anlaşılmıştır. 5237 sayılı Kanun'un 286 ncı maddesinin ikinci fıkrasının (a) bendinde İlk Derece Mahkemelerince verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarına karşı temyiz kanun yoluna başvurulamayacağı düzenlenmiş olup, Bölge Adliye Mahkemesinin, sanık müdafiinin bu hükme yönelik temyiz başvurusunun reddine dair kararında isabetsizlik bulunmadığı anlaşılmıştır.
+B. 5237 sayılı Kanun'un 188 inci maddesinin üçüncü fıkrası kapsamında verilen mahkumiyet hükmü yönünden;
+İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin, suçun vasfına, sübutuna, sanık hakkında etkin pişmanlık hükümlerinin uygulanmamasına, arama ve el koyma kararlarında hukuka aykırılık bulunmadığına, delillerin hukuka uygun olarak toplandığına, ele geçirilen uyuşturucu maddenin miktarı, ele geçiriliş şekli ve niteliği göz önünde bulundurulduğunda sanığın üzerine atılı suçu işlediğine dair takdirlerinde bir isabetsizlik bulunmadığı anlaşılmakla sanık müdafiinin temyiz sebepleri yerinde görülmemiş, hükümde açıklanan gerekçeler, tüm dava dosyası kapsamına göre usul ve kanuna uygun bulunarak, hükümde hukuka aykırılık tespit edilmemiştir.
+
+V. KARAR
+Gerekçe bölümünde (A) bendinde açıklanan sebeple sanık hakkında Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 2023/2478 Esas, 2023/2044 Karar sayılı dosyasından verilen 14.12.2023 tarihli ek karara karşı sanık müdafiinin temyiz isteminin 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Gerekçe bölümünde (B) bendinde açıklanan nedenlerle Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 01.11.2023 tarihli ve 2023/2478 Esas, 2023/2044 Karar sayılı kararında, sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Yozgat 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2024 tarihinde karar verildi.
+...
