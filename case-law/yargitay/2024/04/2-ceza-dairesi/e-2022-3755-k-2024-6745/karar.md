@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/3755 E. , 2024/6745 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/92 E., 2016/181 K.
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : O yer Cumhuriyet savcısı, sanık ...
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10. maddesine göre öncelikle sanığın kovuşturma aşamasındaki ifadesinde bildirdiği son bilinen adres (Bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkânsızlığı durumunda, tebligatın, Tebligat Kanunu’nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, hakkında mahkûmiyet kararı verilmiş olan sanık ...'nın yokluğunda verilen karar ile o yer Cumhuriyet savcısının temyiz talebinin, bilinen son adresi ve aynı zamanda MERNİS adresi olan adresine doğrudan “MERNİS adresi” ibaresi ile çıkarılan tebligat işleminin usûle aykırı olduğu anlaşılmakla; yokluğunda verilen karar ile o yer Cumhuriyet savcısının temyiz talebinin sanık ...'ya usulüne uygun şekilde (Sanığın cezaevinde olması hâlinde 5271 sayılı Kanun'un 263. maddesi ihtarını içerecek şekilde ve aynı Kanun'un 35/3. maddesi gereğince okunup anlatılmak suretiyle cezaevinde tebliği, aksi halde son ifadesinde bildirdiği son bilinen adresine MERNİS şerhi yazılmaksızın kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, sunması halinde temyiz dilekçesi de eklenerek ve ek tebliğname düzenlenerek dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 30.04.2024 tarihinde oy birliğiyle karar verildi.
