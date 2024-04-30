@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/12142 E. , 2024/6800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Önceki hükümlerin onaylanması
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Sanık müdafiinin yüzüne karşı tefhim edilen karar, sanık müdafii tarafından yasal süreden sonra temyiz edilmiş ise de; Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı ilâmında da bahsedildiği üzere, 7201 sayılı Tebligat Kanunu'nun 11/1. maddesinin son cümlesi ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/2. maddesi gereğince sanığın yokluğunda verilen hükmün müdafiden başka sanığa da ayrıca tebliğ edilmesinin gerektiği, ancak sanığa kararın tebliğ edildiğine dair dava dosyasında herhangi bir tebligat belgesine rastlanılmadığından, gerekçeli kararın hükümlü ...'e usûlüne uygun olarak (sanığın cezaevinde olması hâlinde cezaevinde bizzat kendisine okunup anlatılmak ve cezaevi idaresine beyanda bulunarak veya dilekçe vererek temyiz edebileceği bildirilmek suretiyle tebliği, aksi hâlde sanığın ifadesinde bildirdiği son bilinen adresine MERNİS şerhi yazılmaksızın kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2024 tarihinde oy birliğiyle karar verildi.
