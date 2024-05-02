@@ -1,0 +1,29 @@
+8. Ceza Dairesi 2024/13311 E. , 2024/3732 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/331 E., 2016/385 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilerek gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Gaziantep Cumhuriyet Başsavcılığının 25.04.2016 tarihli iddianamesi ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan cezalandırılması istemiyle dava açılmıştır.
+2. Gaziantep 13. Asliye Ceza Mahkemesinin 28.06.2016 tarihli kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, somut bir nedene dayanmamaktadır.
+
+III. OLAY VE OLGULAR
+Dava konusu olay, Gaziantep 1. Sulh Ceza Hakimliğinin önleme arama kararına istinaden kolluk görevlilerinin sanığında içerisinde bulunduğu aracı durdurduğu, sanığın araçtan inerken, oturduğu koltuğun önündeki paspas üzerine bir şeyler attığının görüldüğü, yapılan incelemede sanığın attığı
+şeyin 2 adet kağıda sarılı vaziyette uyuşturucu madde olduğundan şüphelenilen madde olduğu, ekspertiz raporunda söz konusu maddelerin uyuşturucu madde olduğunun tespit edildiği, sanığın uyuşturucu maddenin kendisine ait olduğunu kabul ettiği, bu suretle sanığın üzerine atılı suçu işlediği iddiasına ilişkindir.
+
+IV. GEREKÇE
+28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 85 inci maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 7 nci maddenin ikinci fıkrasında yer alan; "Bu Kanun'un yürürlüğe girdiği tarih itibarıyla 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 191 inci maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191 inci madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir." amir hükmü ve 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasında yer alan, "Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz." şeklindeki ve dokuzuncu fıkrasında yer alan "Bu maddede aksine düzenleme bulunmayan hâllerde, 5271 sayılı Kanun'un kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümleri uygulanır" şeklindeki düzenlemeler birlikte dikkate alındığında;
+Somut olayda, sanık hakkında, 29.09.2010 tarihli eylemi nedeniyle daha önceden Gaziantep 27. Asliye Ceza Mahkemesinin 07.10.2015 tarihli ve 2015/1062 Esas, 2015/1223 Karar sayılı kararı ile, 5237 sayılı Kanun'un 191 inci maddesinin birinci fıkrası ve 62 nci maddesinin birinci fıkrası uyarınca 10 ay hapis cezası ile cezalandırılmasına ve 6545 sayılı Kanun’un 85 inci maddesi ile 5320 sayılı Kanun’a eklenen geçici 7 nci maddenin ikinci fıkrası uyarınca hükmün açıklanmasının geri bırakılmasına, 5 yıl denetim süresine tabi tutulmasına karar verildiği, kararın 15.10.2015 tarihinde itiraz edilmeksizin kesinleştiği, hükmün açıklanmasının geri bırakılması kararının 5320 sayılı Kanun'a eklenen geçici 7 nci maddenin ikinci fıkrası uyarınca verildiği anlaşılmakla, kanuni zorunluluk üzerine verilen hükmün açıklanmasının geri bırakılması kararı ile hükmedilen erteleme süresi içerisinde kullanmak için uyuşturucu madde bulundurma suçundan işlenen ilk eylem, anılan Kanun hükümleri, açık bir şekilde 5237 sayılı Kanun'un 191 inci maddesi hükümleri çerçevesinde hareket edilmesi gerektiğini düzenlediğinden, ihlal niteliğinde sayılacaktır. Ancak, sanık hakkında anılan geçiş hükümlerinin uygulanmasından sonra, kullanmak için uyuşturucu madde suçundan işlenen soruşturma ve kovuşturma konusu edilebilen sonraki eylem ile ilgili olarak, sanık lehine olması nedeniyle, 5237 sayılı Kanun'un 6545 sayılı Kanun ile değişik 191 inci maddesinin ikinci ve üçüncü fıkraları doğrultusunda kamu davasının açılmasının ertelenmesi kararı verilmesi gerekecektir. Bu durumda, incelemeye konu suç tarihinin 16.04.2016 olması ve kanunî zorunluluk uyarınca verilen hükmün açıklanmasının geri bırakılması kararının denetim süresi içerisinde gerçekleştirmesi nedeniyle, 6545 sayılı Kanun'la değişik 5237 sayılı Kanun’un 191 inci maddesinin beşinci fıkrası uyarınca ayrı bir soruşturma ve kovuşturma yapma yasağı bulunduğu ve bu suçun sadece ilk suçtan verilen hükmün açıklanmasının geri bırakılması kararının ihlali sayılabileceği, kanunî
+zorunluluk üzerine verilmiş olan hükmün açıklanmasının geri bırakılması kararının denetim süresi içerisinde işlendiği anlaşılan eylem nedeniyle açılan kamu davasında "düşme" kararı verilip hükmün açıklanmasının geri bırakılması kararı veren mahkemeye ihbarda bulunulması gerekirken yazılı şekilde mahkumiyet hükmü kurulması hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Gaziantep 13. Asliye Ceza Mahkemesinin, 28.06.2016 tarihli ve 2016/331 Esas, 2016/385 Karar sayılı kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.05.2024 tarihinde karar verildi.
