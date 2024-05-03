@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2024/1240 E. , 2024/2586 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2024/1240
+Karar No : 2024/2586
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Şırnak İl Jandarma Komutanlığında sözleşmeli astsubay olarak görev yapan davacı ... vekili Av. ... tarafından; müvekkilinin 2024 yılı sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş mülakat sınavına girebilmek amacıyla davalı idareye yapmış olduğu başvurunun reddine ilişkin işlemin iptali istemiyle İçişleri Bakanlığına karşı açılan davada; Mardin 2. İdare Mahkemesince; astsubaylıktan subaylığa geçme işlemi ve bu süreçteki değerlendirmelerin Jandarma ve Sahil Güvenlik Akademisi tarafından gerçekleştirildiği, uyuşmazlığın görevde yükselme olarak değerlendirilmeyecek işlemden kaynaklanması karşısında, 2577 sayılı Kanun'da veya diğer kanunlarda düzenlenen özel yetki hallerine girmediği anlaşılan davanın görüm ve çözümünde işlemi tesis etmeye yetkili Jandarma ve Sahil Güvenlik Akademisinin bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemelerinin yetkili olduğu yolunda verilen 21/02/2024 günlü, E:2024/275, K:2024/288 sayılı karar ile Ankara 7. İdare Mahkemesince; davaya konu uyuşmazlığın 2577 sayılı Kanunun 33/3. maddesi uyarınca davacının görevli olduğu Şırnak ilinin idari yargı yetkisi yönünden bağlı olduğu Mardin İdare Mahkemelerinin yetkili olduğu yolunda verilen 13/03/2024 günlü, E:2024/406, K:2024/438 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 3. fıkrasında; "Kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal hakları ve mahalli idarelerin organları ile bu organların üyelerinin geçici bir tedbir olarak görevden uzaklaştırılmalarıyla ilgili davalarda yetkili mahkeme ilgilinin görevli bulunduğu yer idare mahkemesidir." hükmüne yer verildiği görülmektedir.
+Dosyanın incelenmesinden, Şırnak İl Jandarma Komutanlığında sözleşmeli astsubay olarak görev yapan davacının, 2024 yılı sözleşmeli astsubay statüsünden muvazzaf astsubaylığa geçiş mülakat sınavına girebilmek amacıyla davalı idareye yapmış olduğu başvurunun reddine ilişkin işlemin iptali istemiyle açılan davaya konu uyuşmazlığın çözümünde, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrası uyarınca davacının görev yaptığı yer olan Şırnak ilinin idari yargı yetkisi yönünden bağlı bulunduğu idare mahkemesi olan Mardin İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Mardin İdare Mahkemesine gönderilmesine, kararın Ankara 7. İdare Mahkemesine ve taraflara bildirilmesine, 03/05/2024 tarihinde oybirliğiyle karar verildi.
