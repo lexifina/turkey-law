@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesi",
+  "esas_no": "2024/839",
+  "karar_no": "2024/939",
+  "decision_date": "2024-05-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1029991600",
+  "source_id": "1029991600",
+  "source_sha256": "bfdaf8e4d98f700391dcedc50aa6be5cc4a4ebb0e952ca75f3772e4a4198d929",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1029991600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
