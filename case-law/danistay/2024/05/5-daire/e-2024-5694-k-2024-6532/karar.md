@@ -1,0 +1,29 @@
+Danıştay 5. Daire Başkanlığı 2024/5694 E. , 2024/6532 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/5694
+Karar No : 2024/6532
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : 692 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Anayasa'nın 15. ve 121. maddeleri uyarınca OHAL döneminde sadece OHAL'in gerektirdiği ölçüde ve OHAL'e neden olan konularla ve OHAL süresiyle sınırlı geçici tedbirlerin alınabileceği, kamu görevinden çıkarılmasına ilişkin KHK'nın Anayasa'nın 121. ve TBMM İç Tüzüğü'nün 128. maddelerine göre 30 gün içerisinde TBMM Genel Kurulu'nda onaylanmadığı, bu nedenle kamu görevinden çıkarma işleminin hukuki dayanağının kalmadığı,Bakanlar Kurulu kararıyla tesis edilen işlemin fonksiyon gaspı ile malul olduğu, Anayasa'nın 2., 6/3., 9., 11., 13., 15., 38/4., 70., 129., 130., 138., 142. maddelerine aykırı işlem tesis edildiği, FETÖ/PDY'nin ilk olarak 26 Mayıs 2016 tarihli MGK kararında terör örgütü olarak kabul edildiği, bu tarihten önceki faaliyetlerden sorumlu tutulamayacağı, suç ve cezaların şahsiliği prensibi dikkate alındığında, genel suçlamalara dayalı olarak sadakat yükümlülüğünü ihlal ettiği iddiasında bulunulmasının hukuken mümkün olmadığı, terör örgütü üyeliği suçunun kasten işlenebilen bir suç olduğu, irtibat ve iltisak kavramlarının muğlak ve keyfiliğe açık olduğu net, belirgin ve öngörülebilir olmadığı, AİHS'in Ek 7. Protokolünün 4. maddesine göre aynı eylem ya da suçlamalar nedeniyle bir kişi hakkında iki ayrı yargılama yapılamayacağı gibi iki ayrı cezaya da hükmedilemeyeceği, ayrımcılık yasağının ihlal edildiği, davanın sonucunu esastan etkileyebilecek nitelikte olan argümanların incelenmeden verilen Bölge İdare Mahkemesi karar ile gerekçeli karar hakkının ihlal edildiği, temyize konu kararın Anayasa'ya, AİHS'e, BM MSHS'ye, hukukun genel ilkelerine, kanunlara aykırı olduğu belirtilerek Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Her ne kadar İdare Mahkemesi kararının gerekçesinde davacının terör örgütü üyeliğinden hapis cezası ile cezalandırıldığı belirtilerek hüküm kurulmuş ise de, söz konusu mahkumiyet kararın ... Bölge Adliye Mahkemesi ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla bozulduğu ve bozma sonrası yargılamanın ... Ağır Ceza Mahkemesinin E:... sayılı dosyasında derdest olduğu görülmüş olup, yargılama süreci devam eden ceza davasının davacı aleyhine bir durum olarak değerlendirilmesi masumiyet karinesi gereğince mümkün değildir.
+Bununla birlikte, dava konusu Komisyon kararında yer alan; davacının, Kurumu tarafından Komisyona intikal ettirilen personel bilgi dosyasında; Ankara Cumhuriyet Başsavcılığı ... hazırlık numaralı dosyası kapsamında ele geçirilen emniyet teşkilatı personeline ait örgüt arşivinde bulunan detay bilgisinde: mahrem yapıda EA (FETÖ/PDY içerisinde olup, örgüt benim örgütüm diyen ancak bazı zaafları olan kişilerdir.) seviyesinde, Kurs Taksidi: 200 (himmet adı altında örgüte verilen maddi destek), Etüt 2015:1 (sohbet adı altında katıldığı örgütsel toplantı ve faaliyet sayısı), Ofis: Evet (Örgüte ait evde kalıp kalmadığı), Zümre Başkanı (bağlı olduğu üst düzey mahrem yapı örgüt üyesi) ve Öğretmen (bağlı olduğu mahrem yapı örgüt üyesi) verilerinin bulunduğu şeklindeki tespit bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, davacının FETÖ/PDY silahlı terör örgütü ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderlerinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 06/05/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
