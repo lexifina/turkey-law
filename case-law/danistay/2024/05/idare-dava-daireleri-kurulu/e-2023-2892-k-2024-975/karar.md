@@ -1,0 +1,51 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2023/2892 E. , 2024/975 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2023/2892
+Karar No : 2024/975
+
+TEMYİZ EDEN (DAVALILAR) : 1- ...
+2- ... Bakanlığı
+VEKİLİ: I. Hukuk Müşaviri Yrd. V....
+3- ... Genel Müdürlüğü
+VEKİLİ: Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+
+İSTEMİN_KONUSU : Danıştay İkinci Dairesinin 22/12/2022 tarih ve E:2021/9271, K:2022/6833 sayılı kararının, davalı idareler tarafından iptale ve iptal kararı nedeniyle karar verilmesine yer olmadığına ilişkin kısımlarının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: 4. sınıf emniyet müdürü olarak görev yapan davacı tarafından, rütbe terfi sözlü sınavında başarısız sayılmasına ilişkin işlemin, 25-29/06/2015 tarihleri arasında 4. sınıf emniyet müdürlerine yönelik olarak yapılan rütbe terfi sözlü sınavlarının, bu sınavlar sonucunda 4. sınıf emniyet müdürü rütbesinden 3. sınıf emniyet müdürü rütbesine yapılan terfi işlemlerinin, 10/05/2015 tarih ve 29351 sayılı Resmi Gazete'de yayımlanan Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik'in 29. maddesinin 1. fıkrasında yer alan ''sözlü sınavda en az elli puan almış olmak kaydıyla'' ibaresinin iptaline karar verilmesi istenilmiştir.
+Daire kararının özeti: Danıştay İkinci Dairesinin 22/12/2022 tarih ve E:2021/9271, K:2022/6833 sayılı kararıyla;
+Davacının katıldığı sözlü sınav sonucunda başarısız sayılmasına ilişkin işlem yönünden,
+Davacının rütbe terfi sözlü sınavı sonucunda başarısız sayılmasına ilişkin işlemin dayanağı olan Yönetmelik hükümlerinin Danıştay Beşinci Dairesinin 20/06/2018 tarih ve E:2016/24760, K:2018/15074 sayılı kararı ile hukuka aykırılığı tespit edilerek iptal edilmiş olması, kararın Danıştay İdari Dava Daireleri Kurulunun 25/11/2020 tarih ve E:2019/179, K:2020/2522 sayılı kararıyla onanarak kesinleşmesi karşısında, söz konusu hukuka aykırı düzenlemelere dayanılarak tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı,
+25-29/06/2015 tarihleri arasında 4. sınıf emniyet müdürlerine yönelik yapılan rütbe terfi sözlü sınavları yönünden,
+Danıştay Beşinci Dairesinin 16/11/2020 tarih ve E:2016/23196, K:2020/5173 sayılı kararıyla 25-29/06/2015 tarihleri arasında 4. sınıf emniyet müdürlerine yönelik yapılan rütbe terfi sözlü sınavlarının iptal edildiği, anılan kararın Danıştay İdari Dava Daireleri Kurulunun 15/06/2022 tarih ve E:2021/2270, K:2022/2177 sayılı kararıyla onandığı ve iptal kararının kesinleştiği görüldüğünden, 25-29/06/2015 tarihleri arasında 4. sınıf emniyet müdürlerine yönelik yapılan rütbe terfi sözlü sınavlarının iptali istemine ilişkin olarak bu davada yeniden bir karar verilmesine gerek görülmediği,
+Terfi işlemleri yönünden;
+Dairelerinin ... tarih ve E:..., K:... sayılı kararıyla, 14/08/2015 tarihinde açıklanan 4. sınıf emniyet müdürlüğünden 3. sınıf emniyet müdürlüğüne terfi işlemlerinin iptal edildiği görüldüğünden, bu isteme yönelik olarak bu davada yeniden bir karar verilmesine gerek görülmediği gerekçeleriyle,
+Davacının katıldığı sözlü sınav sonucunda başarısız sayılmasına ilişkin işlemin iptaline, dava konusu edilen diğer kısımlar yönünden ise karar verilmesine yer olmadığına karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI : Davalı idareler tarafından, iptali istenen idari işlemin ve dayanağı Yönetmelik hükümlerinin Anayasa ve kanunlara uygun olduğu, Yönetmelik'te, dayanağı 3201 sayılı Emniyet Teşkilat Kanunu'nun amir hükümleri uyarınca rütbe terfiinde yazılı ve sözlü sınavlarda başarılı olunması şartının arandığı, sözlü sınavında başarı barajının aday lehine düşük tutulduğu, elli puan alma şartı konulmasının kamu yararı ve hizmet gereği olduğu, sözlü sınavın, adaylara önceden bastırılan sorular arasından soru kartı çektirilmek suretiyle icra edildiği, bu yönüyle farklı komisyonlar tarafından farklı değerlendirme yapıldığı iddiasının hukuki dayanaktan yoksun olduğu, adayların değerlendirme kriterlerinin Yönetmelik'te açıkça ortaya konulduğu, dolayısıyla, dava konusu Yönetmelik hükümleri ile bu hükümlere dayanılarak tesis edilen idari işlemlerde hukuka aykırılık bulunmadığı belirtilerek, Daire kararının aleyhlerine olan kısımlarının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI :Davacı tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'ÜN DÜŞÜNCESİ : Temyiz istemlerinin reddi ile Daire kararının temyize konu kısmının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden davalı idarelerin yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Danıştay dava dairelerinin nihai kararlarının temyizen incelenerek bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan;
+"a) Görev ve yetki dışında bir işe bakılmış olması,
+b) Hukuka aykırı karar verilmesi,
+c) Usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması" sebeplerinden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen kararın temyize konu kısımları usul ve hukuka uygun olup, temyiz dilekçelerinde ileri sürülen iddialar kararın temyize konu kısımlarının bozulmasını gerektirecek nitelikte görülmemiştir.
+Öte yandan, Danıştay İkinci Dairesinin 24/11/2022 tarih ve E:2021/1112, K:2022/5991 sayılı kararı, Danıştay İdari Dava Daireleri Kurulunun 27/11/2023 tarih ve E:2023/1183, K:2023/2895 sayılı kararı ile kesin olarak onanmıştır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davalı idarelerin temyiz istemlerinin reddine,
+2. Yukarıda özetlenen gerekçeyle kısmen iptale, kısmen karar verilmesine yer olmadığına yönelik Danıştay İkinci Dairesinin 22/12/2022 tarih ve E:2021/9271, K:2022/6833 sayılı kararının temyize konu kısımlarının ONANMASINA,
+3. 06/05/2024 tarihinde oybirliği ile kesin olarak karar verildi.
