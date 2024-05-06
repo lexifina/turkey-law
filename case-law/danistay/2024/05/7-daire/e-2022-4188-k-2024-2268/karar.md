@@ -1,0 +1,39 @@
+Danıştay 7. Daire Başkanlığı 2022/4188 E. , 2024/2268 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2022/4188
+Karar No : 2024/2268
+
+TEMYİZ EDEN (DAVALI) :... Vergi Dairesi Başkanlığı (... Vergi Dairesi Müdürlüğü)
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı adına, hakkında düzenlenen vergi tekniği ve vergi inceleme raporları ile kaçak akaryakıt alıp sattığı ve bunu gizleyebilmek için de sahte belgelerle sentetik tinerli yüzey temizleyici ticareti faaliyetinde bulunmuş gibi gösterdiğinden bahisle 2012 yılının Aralık ayının (2.) dönemi için re'sen tarh edilen özel tüketim vergisi ile üç kat tutarında kesilen vergi ziyaı cezasının iptali istemiyle dava açılmıştır.
+
+Bölge İdare Mahkemesi kararının özeti: Kısmen bozma kararına uymak suretiyle, uyuşmazlığın cezalı tarhiyatın sentetik tinerli yüzey temizleyici satışlarına ilişkin kısmına hasren incelendiği, hakkındaki tespitlerden davacı adına düzenlenen sentetik tinerli yüzey temizleyici içerikli faturaların gerçek mal teslimine dayanmayan sahte belgeler olduğu sonucuna ulaşılabilirse de, yapılan incelemede bu belgelerin aslında kaçak motorine ilişkin olduğu, muhteviyatı itibariyle yanıltıcı olarak düzenlenen belge tutarları kadar kaçak motorin satıldığı yönünde varsayımdan öte kanaat oluşturacak somut bir tespitin bulunmadığının anlaşıldığı gerekçesiyle cezalı tarhiyatın sentetik tinerli yüzey temizleyici satışlarına ilişkin kısmının iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacının düzenlediği sentetik tinerli yüzey temizleyici, akışkanlı pas giderici ve madeni yağ içerikli faturaların gerçeği yansıtmadığı ve bu ürünlerin kaçak motorin olarak teslim edildiği saptandığından, kayıt dışı bırakılan özel tüketim vergisi tutarı üzerinden yapılan cezalı tarhiyatta hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ......'İN DÜŞÜNCESİ : Temyiz istemine konu yapılan kararın Dairemizin 23/11/2021 tarih ve E:2018/742, K:2021/5131 sayılı kararındaki esaslar doğrultusunda verildiği anlaşıldığından, temyiz konusu karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte bulunmadığından temyiz isteminin reddi ile usul ve yasaya uygun olan kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür. Anılan Kanun'un 50. maddesinin 4. fıkrasında, "Danıştayın bozma kararına uyulduğu takdirde, bu kararın temyiz incelemesi, bozma kararına uygunlukla sınırlı olarak yapılır." hükmü bulunmaktadır.
+Bu durumda, kararlarının Danıştay tarafından bozulması halinde, bölge idare mahkemelerince bozmaya ilişkin kararlar üzerine yeniden verilen kararlara karşı yapılan temyiz başvuruları, bozma kararındaki esaslara uyulup uyulmadığı yönünden incelenebilecektir.
+Temyiz istemine konu yapılan kararın Dairemizin 23/11/2021 tarih ve E:2018/742, K:2021/5131 sayılı kararındaki esaslar doğrultusunda verildiği anlaşıldığından, temyiz konusu karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin reddine,
+2.... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:... K:... sayılı kararının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu kararın taraflara tebliği ve bir örneğinin de Bölge İdare Mahkemesine gönderilmesini teminen dosyanın ilk derece Mahkemesine gönderilmesine, 06/05/2024 tarihinde kesin olarak oybirliğiyle karar verildi.
