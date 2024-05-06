@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/18223 E. , 2024/7050 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1754 E., 2022/2351 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAMEGÖRÜŞÜ : Temyiz isteminin reddi, onama
+
+Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin, 10.10.2022 tarihli ve 2021/1754 Esas, 2022/2351 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık müdafiinin mala zarar verme suçuna ilişkin olarak temyizi hususunda 24.10.2022 tarihinde ek karar ile temyiz isteminin reddine karar verildiği, bu ek kararın sanık müdafiine tebliğ edildiği; ve fakat temyiz edilmediği belirlenerek hırsızlık suçuna ilişkin yapılan incelemede;
+Sanık müdafiinin temyizine ilişkin olarak;
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 10.10.2019 tarihli ve 2019/9.MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanık müdafiinin yokluğunda verilen ve 24.10.2022 tarihinde usûlüne uygun şekilde tebliğ edilen karara karşı, 5271 sayılı Ceza Muhakemesi Kanunu’nun 291/1. maddesinde belirlenen kanunî süre içerisinde 24.10.2022 tarihli, temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu; ancak aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+5271 sayılı Ceza Muhakemesi Kanunu’nun 293/2. maddesinde yer alan "Hüküm, temyiz eden Cumhuriyet Savcısına veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin Bölge Adliye Mahkemesince öğrenilmesinden itibaren gerekçe, yedi gün içinde tebliğ edilir." şeklindeki düzenleme karşısında; hüküm yokluğunda verilen sanığa Bölge Adliye Mahkemesi gerekçeli kararının aynı Kanun'un 295/1. maddesi uyarınca "7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin" ihtaratı ile tebliğ edilmesi zorunluluğuna uyulmaması nedeniyle gerekçeli kararın sanığa usulüne uygun şekilde (sanığın cezaevinde olması halinde cezaevinde tebliği, aksi halde son ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel mernis adresine tebliğ yapılmak suretiyle)tebliğ edilerek, tebliğ belgeleri ile birlikte verilmesi halinde temyiz dilekçesi de eklendikten ve ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.05.2024 tarihinde oy birliğiyle karar verildi.
