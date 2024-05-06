@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/548",
+  "karar_no": "2024/241",
+  "decision_date": "2024-05-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1088131200",
+  "source_id": "1088131200",
+  "source_sha256": "d847c2a7a7a85fc2012a9fad0c841b4c93b756b5ea50dc9bc49498f179223759",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1088131200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
