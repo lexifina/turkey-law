@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2024/316
+KARAR NO: 2024/698
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 2. Asliye Ticaret Mahkemesi
+TARİHİ: 07/11/2023
+NUMARASI: 2022/1017 Esas - 2023/839 Karar
+DAVANIN KONUSU: Maddi tazminat
+KARAR TARİHİ: 07/05/2024
+Yukarıda yazılı İlk Derece Mahkemesi kararına karşı istinaf kanun yoluna başvurulması üzerine, Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle, gerçekleşen kaza nedeniyle, araç içinde bulunan davacının yaralandığını, aracında hasar oluştuğunu ve aracın değer kaybına uğradığını ve şimdilik 5.000 TL bedensel zarar ve 1.000 TL araçta oluşan değer kaybı olmak üzere toplam 6.000 TL maddi tazminatın davalılardan tahsilini talep etmiştir. Davalı ... Şti. vekili ve davalı ... Dağ. ve Tic.AŞ vekili cevap dilekçelerinde özetle; davanın reddini savunmuşlardır.İlk derece mahkemesince; davanın HMK'nin 119/1-ğ ve 119/2.maddeleri gereği davanın açılmamış sayılmasına karar verilmiştir. Davacı vekili, dava dilekçelerindeki taleplerinin açık olup, HMK'nin 119.maddesinin gerekli gördüğü kriterlerin sağlandığını, talebin detaylandırılmasının ancak bilirkişi raporuyla mümkün olacağını belirterek istinaf kanun yoluna başvurmuştur.HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Mahkemece 16/05/2023 tarihli ilk celsede ara kararıyla; "Davacı vekiline HMK'nin 119/1-ğ ve 2. fıkrası gereğince maddi tazminat talebinin hangi kalemlerden oluştuğunu, parasal karşılıklarını da yazarak belirtmesi için bir hafta kesin süre verilmesine, aksi halde maddi tazminat talebinde bulunmamış olacağının ihtarına, (ihtarat yapıldı.)" karar verilmiştir. Davacı vekili ara kararı gereğince 30/05/2023 tarihli dilekçe davasının bedensel zarara ilişkin olan kısmını geçici ve sürekli olarak ayrı ayrı belirterek açıklamıştır. Davacının verilen kesin süreden sonra talebini açıkladığı gerekçesiyle Mahkemece maddi tazminat yönünden davanın açılmamış sayılmasına karar verilmiştir. Dava dilekçesinde, talep edilen maddi tazminat kalemlerinin bedensel zarar ve araç hasarı olarak ayrı şekilde belirtildiği anlaşılmıştır. Bu aşamada, henüz bilirkişi incelemesi yapılmamış olup, bedensel zararın ayrı ayrı belirtilmesi yargılamanın devamı için zorunlu unsur değildir. Dolayısıyla ilk derece mahkemesince bu konuda kesin süre verilerek davanın açılmamış sayılmasına karar verilmesi doğru olmamıştır. Kabule göre de; davalı sigorta şirketi yönünden feragat edildiği görülmekle, davacı vekilin feragat dilekçesinin mahkemesince değerlendirilmemesi de hatalıdır.
+KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun kabulü ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nin 353/1-a/5. maddesi gereğince kaldırılmasına,2-Davanın yeniden görülmesi için dosyanın Mahkemesine gönderilmesine,3-İstinaf başvurusu için yatırılan karar ve ilam harcının istek halinde İlk Derece Mahkemesince yatırana iadesine,4-İstinaf incelemesi duruşmalı yapılmadığından, vekâlet ücretine hükmedilmesine yer olmadığına, 5-Davacı tarafından sarf edilen istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda dikkate alınmasına, 6-İstinaf talep eden tarafından istinaf aşaması için yatırılan gider avansının yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda HMK'nin 353/1-a maddesi gereğince kesin olmak üzere oy birliği ile karar verildi.07/05/2024
