@@ -1,0 +1,32 @@
+11. Ceza Dairesi 2021/42295 E. , 2024/6112 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/406 E., 2021358 K.
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Erdemli 1.Sulh Ceza Mahkemesinin 12.03.2014 tarihli ve 2013/36 Esas, 2014/306 Karar sayılı kararı ile sanık hakkında güveni kötüye kullanma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 155 nci maddesinin birinci fıkrası, 52 nci, 53 üncü ve 58 inci maddesi uyarınca 6 ay hapis ve 100 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve tekerrür hükümlerinin uygulanmasına hükmedilmiştir.
+2. Sanığın temyiz talebinde bulunması üzerine Yargıtay (Kapatılan) 15. Ceza Dairesinin, 18.12.2017 tarihli ve 2017/28775 Esas, 2017/27552 Karar sayılı kararı ile anılan hükmün uzlaştırma işlemlerinin uygulanması zorunluluğu nedeniyle bozulmasına karar verilmiştir.
+3. Bozma üzerine, Erdemli 3.Asliye Ceza Mahkemesinin 19.02.2019 tarihli ve 2018/7 Esas, 2019/117 Karar sayılı kararı ile sanık hakkında güveni kötüye kullanma suçundan, 5237 sayılı Kanun’un 155 nci maddesinin birinci fıkrası, 52 nci maddenin birinci fıkrası, 53 üncü ve 58 inci maddesi uyarınca 6 ay hapis ve 100 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve tekerrür hükümlerinin uygulanmasına hükmedilmiştir.
+4. Sanığın temyiz talebinde bulunması üzerine Yargıtay (Kapatılan) 15. Ceza Dairesinin, 19.10.2020 tarihli ve 2019/5635 Esas, 2020/10017 Karar sayılı kararı ile "bahse konu eylem yönünden öngörülen ceza miktarının “altı aydan iki yıla kadar hapis ve adli para cezası”na ilişkin olduğu anlaşılmakla; 17/10/2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile yeniden düzenlenen 5271 sayılı CMK’nın 251/1. maddesine göre, “Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.” şeklindeki hükme, 7188 sayılı Kanun’un 31. maddesinde yer alan geçici 5/1-d. maddesi ile “01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz.” şeklinde sınırlama getirilmiş ise de, Anayasa Mahkemesinin, 19/08/2020 tarih ve 31218 sayılı Resmi Gazete’de yayımlanan, 25/06/2020 tarihli, 2020/16 Esas ve 2020/33 Karar sayılı iptal kararı ile “...kovuşturma evresine geçilmiş...” ibaresine ilişkin esas incelemenin aynı bentte yer alan “...basit yargılama usulü...” yönünden Anayasaya aykırı olduğuna ve iptaline karar verildiği, böylece “kovuşturma evresine geçilmiş basit yargılama usulü uygulanabilecek dosyalar yönünden iptal kararı” verildiği anlaşılmakla; her ne kadar Anayasa Mahkemesi kararları geriye yürümez ise de, CMK’da yapılan değişikliklerin derhal uygulanması ilkesi geçerli olsa da, iptal kararının sonuçları itibariyle Maddi Ceza Hukukuna ilişkin olduğu, zira CMK’nın 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olduğundan TCK'nın 7. ve CMK’nın 251. maddeleri uyarınca dosyanın “Basit Yargılama Usulü" yönünden değerlendirilmesinde zorunluluk bulunması" nedeniyle bozulmasına karar verilmiştir.
+5. Bozma üzerine, Erdemli 3.Asliye Ceza Mahkemesinin 18.06.2021 tarihli ve 2020/406 Esas, 2021/358 Karar sayılı kararı ile sanık hakkında güveni kötüye kullanma suçundan, 5237 sayılı Kanun’un 155 nci maddesinin birinci fıkrası, 52 nci maddenin birinci, 53 üncü ve 58 inci maddesi uyarınca 6 ay hapis ve 100 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği; usul ve yasaya aykırı olan kararın bozulması isteğine ilişkindir.
+
+III. OLAY VE OLGULAR
+Sanığın, katılanın işlettiği Dölek Oto Kiralama isimli işyerinden suç tarihinde 33 VHU 22 plakalı aracı 15 günlüğüne kiraladığı, aralarında "oto kira sözleşmesi" düzenlendiği, süre bitiminde sanığın aracı teslim etmediği, ayrıca zilyetliğin devri amacı dışında kullanıldığı, daha sonra 22.09.2012 tarihinde aracın Malatya Asayiş Şube Müdürlüğü görevlilerince Malatya ilinde bulunarak katılana teslim edildiği, böylelikle sanığın atılı suçu işlediğinden bahisle açılan kamu davasında Mahkemece hukuki süreç başlığının 2 ve 4 numaralı bentlerinde belirtilen bozma ilamlarına uyularak sanık savunması, katılan beyanı ile tüm dosya kapsamı dikkate alınarak sanığın atılı suçu işlediğinin kabulü ile hakkında temyize konu mahkûmiyet hükmü kurulmuştur.
+
+IV. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Erdemli 3.Asliye Ceza Mahkemesinin 18.06.2021 tarihli ve 2020/406 Esas, 2021/358 Karar sayılı kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+07.05.2024 tarihinde karar verildi.
