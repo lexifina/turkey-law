@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2022/232 Esas
+KARAR NO: 2024/351
+DAVA: İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 30/03/2022
+KARAR TARİHİ: 07/05/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; Müvekkili şirket -------- şirketi ile davalı --------- Şirketi arasında kurumsal tip abonelik sözleşmesi akdedildiğini, davalı borçlu adına düzenlenen faturaların ödenmemesi sebebiyle davalı aleyhine ---------- İcra Müdürlüğünün ---------- Esas sayılı dosyası ile yasal takibe başlandığını, borçlunun süresi içerisinde takibe itiraz etmesi sebebiyle takibin durduğunu, ilamsız icra takibine itiraz eden takip borçlusunun yapmış olduğu itirazın takibi durdurması,haksız itiraza karşı vekil eden ---------- şirketi adına açılacak olan itirazın iptali davasında Kurumsal abonelik sözleşmesinde doğan uyuşmazlığın söz konusu olması ve ilgili kanunda belirtilen "6102 sayılı kanunun dava şartı olarak arabuluculuk başlıklı 5/a maddesi uyarınca arabuluculuğa başvurma zorunluluğu" hükmü uyarınca dava şartı olan arabuluculuk başvurusunun yapıldığı, olumlu bir anlaşmaya varılamadığını açıklanan nedenlerle davanın kabulüne,--------- İcra Müdürlüğünün ---------- Esas sayılı dosyasına vakii itirazın iptaline ve takibin devamına, davalı aleyhine % 20 oranında icra inkar tazminatı hükmedilmesine, yargılama giderleri ve sair tüm masrafların borçlu davalıya yükletilmesine karar verilmesini talep etmiştir.Usulüne uygun çağrı kağıdı tebliğine rağmen davalı taraf davaya cevap vermemiş, duruşmalara katılmamıştır.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava; hukuki niteliği itibariyle davalı aleyhine başlatılan -------- İcra Müdürlüğünün -------- Esas sayılı dosyası ile başlatılan icra takibine davalı tarafından yapılan itirazın iptali ve icra inkar tazminatı isteminden ibarettirMahkememizce dosyanın hesap uzmanı bilirkişiye tevdii ile rapor alınmasına karar verilmiş, alınan 03/02/2024 tarihli son ek raporun sonuç kısmında,"Önceki ek rapordaki İndirim başlangıç ve bitiş, fatura edilen indirimler ve -------- faturasının toplu kullanımlara ait olduğu tespitlerine taraflarca karşı bir beyanda bulunulmadığını,Tespitlerimizin doğru olduğu kabul edildiğinde, davaya konu toplam Eylül ve Ekim 2020 dönemine ait 10 fatura olduğunu, faturalardaki toplam tutarın 2.095,40 TL olduğunu, dava dilekçesinde yer alan tutarla aynı tutar olduğunu, sonrasında Davacının toplam alacağı 2.374,74 TL olarak düzelttiğini, ancak dosyada yer alan bilgi ve belgelere Davacının hesaplanmış alacağının 2.095,40 TL olduğunu"Yönünde görüş bildirmiştir.Tüm dosya kapsamı ve aldırılan bilirkişi raporu nazara alındığında, davacı tarafın kurumsal tip abonelik sözleşmesinden kaynaklanan fatura alacağının bulunduğu, 10 adet faturaya ilişkin olarak yapılan icra takibi ile ilgili olarak davalı tarafça yapılan bir ödemenin bulunmadığı, asıl alacak tutarının 2.095,40-TL olduğu, işlemiş faiz ve masraflar ile birlikte davacı tarafın talep edebileceği alacak tutarının 2.374,74-TL olduğu anlaşıldığından davanın kabulüne karar vermek gerekmiştir. Alacak faturaya dayalı olduğundan likit olduğu kabul edilerek davacının icra inkar tazminatına hak kazandığı değerlendirilerek aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+Davanın KABULÜ İLE,
+1---------- İcra Müdürlüğü'nün -------- E sayılı takip dosyasında davalı tarafça yapılan itirazın iptali ile 2.095,40 TL asıl alacak,275,10 TL işlemiş faiz ve 4,24 TL masraf olmak üzere toplam 2.374,74 TL üzerinden takibin DEVAMINA
+2-2.095,40 TL nin % 20 si (419,08 TL) İcra İnkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-Alınması gerekli 427,60-TL harcın davacı tarafından yatırılan 80,70-TL peşin harçtan mahsubu ile bakiye 346,90-TL'nin davalıdan tahsili ile hazineye irad kaydına,
+4-Davacı tarafından dava açılırken yatırılan 80,70-TL başvurma harcı, 80,70-TL peşin harç toplamı olan 161,40-TL'nin davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından sarfedilen toplam 2.450,00-TL yargılama giderlerinin davalıdan alınarak davacıya verilmesine,
+6-Davacı kendisini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre davacı vekili için takdir olunan 2.374,74-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-6325 Sayılı Kanun'un 18-A/13. bendi uyarınca --------- tarafından karşılanan 1.560,00-TL zorunlu arabuluculuk ücretinin davalıdan alınarak Hazineye gelir olarak kaydedilmesine,
+8- Kullanılmayan gider avansının karar kesinleştikten sonra yatırana iadesine,
+Dair, davacı vekilinin yüzüne karşı davalı tarafın yokluğunda verilen karar KESİN olmak üzere açıkça okundu, usulen anlatıldı.07/05/2024
