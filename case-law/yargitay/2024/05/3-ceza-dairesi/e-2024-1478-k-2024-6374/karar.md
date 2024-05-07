@@ -1,0 +1,29 @@
+3. Ceza Dairesi 2024/1478 E. , 2024/6374 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1348 E., 2022/930 K.
+İLK DERECE MAHKEMESİ: İstanbul 33. Ağır Ceza Mahkemesinin 20.05.2021 tarih ve 2019/67 E., 2021/171 K.
+..., ..., ..., ...,
+...
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜMLER : Sanıklar hakkında TCK'nın 314/2 ve 3713 sayılı Kanun'un 3, 5/1 inci maddeleri ile TCK'nın 62/1, 53/1-2-3, 58/9 ve 63 üncü maddeleri uyarınca verilen mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanık ... ve sanıklar müdafiileri
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Hükmolunan cezaların süresine göre şartları bulunmadığından sanık ... ve müdafii ile sanıklar ... ve ... müdafiilerinin duruşmalı inceleme istemlerinin CMK'nın 299 uncu maddesi uyarınca REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede;
+I. Sanıklar ..., ..., ..., ..., ... ve ... haklarında kurulan mahkumiyet hükümlerine ilişkin temyiz talepleri ile olarak;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen esasa müessir iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla sanık ... ve sanıklar müdafiilerinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1 inci maddesi gereğince temyiz davalarının esastan reddiyle hükümlerin ONANMASINA,
+II. Sanıklar ... ve ... haklarında kurulan mahkumiyet hükümlerine ilişkin temyiz talepleri ilgili olarak;
+Yargılama sürecindeki usuli işlemlerin Kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği, Kanunda öngörülen suç tipine uyduğu anlaşılmakla sanıklar müdafiilerinin yerinde görülmeyen sair temyiz itirazlarının REDDİNE, ancak;
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı Kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadale bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu yasa dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır.
+5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi, maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 E. 2015/1292 K., 26.10.2015 tarih, 2015/1565 E. 3464 K. sayılı kararları).
+5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde, bu suçtan dolayı verilecek cezada 1/3'ten 3/4'e kadar bir indirim yapılacağı öngörülmektedir. Buna göre, belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında etkin pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; aşamalarda dosyada etkin pişmanlık beyanları bulunan diğer sanıkların beyanları ile kısmen uyacak şekilde mahrem sınıfında bulunan örgüt üyesinin yaptığı sohbetlere öğrencilik dönemlerinde kısa bir süre katıldıklarını daha sonrasında da bağlarını koparttıklarını beyan eden sanıklara, verdikleri bilgilerin faydalılık derecesi ve etkin pişmanlıkta bulunduğu aşamalar gözetilerek, verilen cezada üçte birden dörtte üçe kadar indirim öngören 5237 sayılı Kanun'un 221 inci maddesinin ikinci fıkrasının ikinci cümlesi gereğince dosya kapsamına ve hakkaniyete uygun adil ve makul oranda indirim uygulanması gerekirken, yerinde olmayan gerekçe ile yazılı şekilde hüküm kurulması
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükümlerin CMK'nın 302/2 nci maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8 inci maddesiyle değişik 5271 sayılı Kanun'un 304/2-a maddesi uyarınca dosyanın İstanbul 33. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 27. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+07.05.2024 tarihinde oybirliğiyle karar verildi.
