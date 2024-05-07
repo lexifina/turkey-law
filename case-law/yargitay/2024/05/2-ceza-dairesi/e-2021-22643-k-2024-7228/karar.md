@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/22643 E. , 2024/7228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunun’un 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I-Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme suçlarından kurulan hükümlere yönelik sanığın temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II-Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme suçlarından kurulan hükümlere yönelik sanık müdafiinin temyiz isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Zonguldak 1. Asliye Ceza Mahkemesinin 15/03/2012 tarih ve 2007/539 Esas sayılı ilamı uyarınca verilen 2 yıl hapis cezasının TCK'nın 141/1. maddesi uyarınca verilmiş olduğu, bahse konu suçun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi uyarınca uzlaştırma kapsamına alındığı, UYAP'tan yapılan kontrolde yapılan uyarlama yargılaması sonucunda uzlaşma sağlanarak 16.09.2008 tarihli ek karar ile düşme kararı verildiğinden bu suçun tekerrüre esas alınamayacağı, ancak sanığa ait adli sicil kaydındaki TCK'nın 491/4. maddesi uyarınca verilmiş 1 yıl 1 ay hapis cezasını içeren Bursa 7. Asliye Ceza Mahkemesinin 08/02/2008 tarih ve 2005/1190 E.-2008/114 K. sayılı ilâmın tekerrüre esas olduğu ve bu mahkûmiyet hükmünün tekerrüre esas alınmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkralarından sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılmasına; yerine " Bursa 7. Asliye Ceza Mahkemesinin 08.02.2008 tarih ve 2005/1190 E.-2008/114 K. sayılı ilamının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 07.05.2024 tarihinde oy birliğiyle karar verildi.
