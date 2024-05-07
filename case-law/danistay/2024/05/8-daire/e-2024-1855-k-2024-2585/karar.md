@@ -1,0 +1,39 @@
+Danıştay 8. Daire Başkanlığı 2024/1855 E. , 2024/2585 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2024/1855
+Karar No : 2024/2585
+
+DAVACI : ...
+VEKİLİ : Av. ...
+
+DAVALILAR : 1- ...Kurulu Başkanlığı
+2- ...Üniversitesi
+
+DAVANIN ÖZETİ : Mısır'da bulunan ...University'den aldığı hukuk fakültesi diploması ile Yükseköğretim Kuruluna yapmış olduğu denklik başvurusu neticesinde Yükseköğretim Yürütme Kurulunun 26.08.2020 tarihli toplantısında muhtelif derslerin İstanbul Üniversitesinde alınarak başarılı olunması kaydı ile adına hukuk alanında lisans diploma denklik belgesi düzenlenmesine karar verilen ve bu kapsamda İstanbul Üniversitesi Hukuk Fakültesine kaydı yapılan davacı tarafından, Yükseköğretim Kurulu Başkanlığı Tanıma ve Denklik Hizmetleri Daire Başkanlığı’nın ...tarihli ve ...sayılı "Denklik Lisans Tamamlama" konulu yazısının tamamının ve düzenlemenin tarafına uygulanıp uygulanmayacağına yönelik İstanbul Üniversitesine yapılan 22.01.2024 tarihli başvuru sonucu tesis edilen İstanbul Üniversitesi Hukuk Fakültesi Dekanlığının ...tarih ve ...sayılı işleminin iptaline ve yürütmenin durdurulmasına karar verilmesi istenilmektedir.
+
+DANIŞTAY TETKİK HAKİMİ : ...
+DÜŞÜNCESİ : 2577 sayılı Kanunun 3. maddesine uygun bulunmayan dava dilekçesinin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Sekizinci Dairesince, 2577 sayılı İdari Yargılama Usulü Kanununun 14. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü.
+
+İNCELEME VE GEREKÇE:
+USUL YÖNÜNDEN:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. maddesinde; idarî davaların, Danıştay, idare mahkemesi ve vergi mahkemesi başkanlıklarına hitaben yazılmış imzalı dilekçelerle açılacağı, dilekçelerde tarafların ve varsa vekillerinin veya temsilcilerinin ad ve soyadları veya unvanları ve adreslerinin, davanın konusu ve sebepleri ile dayandığı delillerin, davaya konu olan idarî işlemin yazılı bildirim tarihinin, tam yargı davalarında uyuşmazlık konusu miktarın gösterileceği, dava konusu kararın ve belgelerin asılları veya örneklerinin dava dilekçesine ekleneceği, dava dilekçelerinin ve bunlara ekli evrakın örneklerinin karşı taraf sayısından bir fazla olacağı; 14. maddesinin 3. fıkrasında dava dilekçelerinin, görev ve yetki, idarî merci tecavüzü, ehliyet, idarî davaya konu olabilecek kesin ve yürütülmesi gereken bir işlem olup olmadığı, süre aşımı, husumet ve 3. ve 5. maddelere uygun olup olmadıkları yönlerinden sırasıyla inceleneceği, aynı maddenin 6. fıkrasında, anılan hususların ilk incelemeden sonra tespit edilmesi halinde de davanın her safhasında 15. madde hükmü uygulanacağı belirtilmiş, 15. maddesinin 1. fıkrasının (d) bendinde; dilekçelerde 14. maddenin 3/g bendine aykırılık görülmesi halinde otuz gün içinde 3. ve 5. maddelere uygun şekilde düzenlemek veya noksanları tamamlamak üzere dilekçenin reddine karar verileceği, aynı maddenin 5. fıkrasında, 1. fıkranın (d) bendine göre dilekçenin reddedilmesi üzerine yeniden verilen dilekçelerde aynı yanlışlıklar yapıldığı takdirde davanın reddedileceği hükme bağlanmıştır.
+İdari Yargılama Usulünde geçerli olan resen araştırma ve yazılılık ilkesi gereği dava dilekçelerinin, 2577 sayılı Kanunda belirtilen şekil kurallarına uygun bir biçimde ve yargılamanın gerektirdiği bilgileri içerecek nitelikte düzenlenmesi gerekmektedir. Bunu sağlamak için, dava dilekçelerinde; dava konusu edilen işlemlerin ve dava sebeplerinin, bir başka ifadeyle; idari işlemin içerdiği iddia edilen hukuka aykırılığın dayandığı hukuk kurallarının açık ve net bir biçimde somut olarak belirtilmesi şarttır. Ayrıca birden fazla işlemin davaya konu edilmesi ya da bir işlemin birden fazla madde, fıkra veya bendinin iptalinin istenilmesi halinde söz konusu işlemler ve bu işlemlerin hangi madde veya fıkralarının iptalinin istendiğinin tek tek sayılmak suretiyle belirtilmesi de yukarıda alıntısı yapılan düzenlemeler ve idari yargılama usulü ilkelerinin bir gereğidir.
+Öte yandan yargılama hukukunun temel ilkelerinden biri taleple bağlılıktır. Bu ilke uyarınca iptali istenen idarî işlemle sınırlı olarak yargı merciince inceleme yapılması gerekmekte olup, talebin incelemeye konu olabilecek nitelikte açık, belirli ve somut olması gerektiği kuşkusuzdur.
+İptali istenilen düzenleyici işleme bakıldığında, Yükseköğretim Kurulu Başkanlığı Tanıma ve Denklik Hizmetleri Daire Başkanlığının ...tarih ve ...sayılı "Denklik Lisans Tamamlama" konulu yazısının, Yükseköğretim Yürütme Kurulunun 24.10.2023 tarihli toplantısında alınan SYBS Usul ve Esaslarına ek olarak kararlaştırılan birtakım düzenlemelerden ibaret olduğu, dava konusu işlemin 3.1. maddesinde, ders tamamlama kapsamında herhangi bir üniversiteye yerleştirilen adayın, tamamlaması istenilen ders/derslerin herhangi birinden iki kez başarısız olması durumunda, bir defaya mahsus olmak üzere, Kurul tarafından belirlenen bir devlet üniversitesine yerleştirilmesi ve 3.4. maddesinde ise, halihazırda ders tamamlama eğitimine devam eden öğrenciler için de daha önce almış oldukları ders/sınavlara bakılmaksızın yukarıdaki hükümlerin uygulanması yönünde kurallar getirildiği anlaşılmaktadır.
+Öte yandan, davaya konu edilen ve davacının bilgi edinme başvurusuna da cevap mahiyeti taşıyan bireysel işleme bakıldığında, İstanbul Üniversitesi Hukuk Fakültesinde lisans tamamlaması uygun görülen öğrenciler için 2023-2024 öğretim yılından itibaren uygulanmak üzere Fakültelerinin 19.09.2023 tarihli ilke kararının davaya konu YÖK Tanıma ve Denklik Hizmetleri Başkanlığının ...tarihli ve ...sayılı yazısı üzerine revize edilmesinin görüşülmesi sonucunda alınan birtakım kararların davacıya bildiriminden ibaret olduğu, bireysel işleme konu yazının 6. maddesinin devamında ise, "2023-2024 öğretim yılından önce kayıt yaptıran öğrencilerin durumlarının, gelinen aşama dikkate alınarak, final ve bütünleme sınavlarının neticelerine göre öğretim yılı sonunda değerlendirilmesine" şeklinde ilke kararı alındığı anlaşılmaktadır.
+Dava dilekçesinde, davacı tarafından dava konusu düzenleyici işlemin 3.1. ve 3.4. maddeleri yönünden ve bireysel işlemin ise 6. maddenin devamında yer alan "2023-2024 öğretim yılından önce kayıt yaptıran öğrencilerin durumlarının, gelinen aşama dikkate alınarak, final ve bütünleme sınavlarının neticelerine göre öğretim yılı sonunda değerlendirilmesine" kısım yönünden hukuka aykırılık iddiasında bulunulduğu görülmekte olup işlemlerin diğer maddeleri hakkında herhangi bir hukuka aykırılık iddiasına yer verilmediği halde dava konusu Yükseköğretim Kurulu işleminin ve bireysel işlemin tamamının iptalinin istenildiği görülmektedir.
+Buna göre, dava konusu işlemlerin tamamının iptali istenilmekle birlikte bu hususta sahip olunan menfaatin ve hukuki sebeplerin dava dilekçesinde belirtilmediği, diğer maddelerde yer alan düzenlemelerin davacının menfaatini nasıl etkilediğinin ortaya konulmadığı anlaşılmaktadır.
+Bu itibarla, dava konusu işlemlerin davacıya yönelik olan madde veya kısımlarının iptali isteniyorsa, iptali istenen kısımlarının açıkça, tek tek ve tereddüte yer bırakmayacak şekilde gerekçeleri ile belirtilmesi gerekmekte olup bu haliyle 2577 sayılı Kanunun 3. maddesine uygun bulunmayan dava dilekçesinin reddine karar verilmesi gerekmektedir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanunun 3. maddesine uygun bulunmayan DAVA DİLEKÇESİNİN aynı Kanunun 15. maddesinin 1/d bendi uyarınca bu kararın tebliğ tarihinden itibaren 30 gün içerisinde usulüne uygun biçimde düzenlenecek dilekçe ile yeniden dava açılabilmek üzere REDDİNE,
+2. Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlışlıkların yapılması halinde davanın reddine karar verileceğinin davacı vekiline bildirilmesine,
+3. Davanın yenilenmemesi durumunda kullanılmayan ...-TL yürütmeyi durdurma harcı ile posta gideri avansından artan miktarın istemi halinde davacıya iadesine,
+07/05/2024 tarihinde oybirliğiyle karar verildi.
