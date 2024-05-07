@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/6294 E. , 2024/5225 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/654 E., 2015/492 K.
+SUÇ : Tefecilik, sahte fatura düzenleme, defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Tefecilik, sahte fatura düzenleme, defter ve belgeleri gizleme suçlarından katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin vekili marifetiyle 19.03.2015 havale tarihli dilekçe ile katılma talebinde bulunduğu halde bu talebinin karara bağlanmaması, kanun yoluna başvurma hakkının bulunması ve hükümleri temyiz etmesi karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 237/2. maddesinin verdiği yetkiye dayanılarak kamu davasına katılan olarak KABULÜNE, incelemenin katılan ... vekili ile sanığın temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığın üzerine atılı defter ve belgeleri gizleme suçunun, 213 sayılı Kanun'un 359/a-2; tefecilik suçunun, suç tarihi itibarıyla lehe olan 7242 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile yapılan değişiklik öncesi 5237 sayılı Kanun'un 241/1; sahte fatura düzenleme suçunun, suç tarihi itibarıyla lehe olan 7394 sayılı Hazineye Ait Taşınmaz Malların Değerlendirilmesi ve Katma Değer Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun ile Bazı Kanunlarda ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun ile yapılan değişiklik öncesi 213 sayılı Kanun'un 359/b maddesi uyarınca belirlenecek cezasının üst sınırına göre 5237 sayılı Kanun'un 66/1-e maddesine göre 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 16.04.2015 tarihli mahkumiyet hükümleri ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasa'nın 322/1 ve 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddeleri gereğince sanık hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE, 07.05.2024 tarihinde oy birliğiyle karar verildi.
