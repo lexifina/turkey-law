@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2024/4808 E. , 2024/7141 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : İstinaf başvurularının düzeltilerek esastan reddi
+TEMYİZ EDENLER : Sanık ve müdafii
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I.Sanık Hakkında Katılanlar ..., ..., ... ve ...'ya Karşı Hırsızlık ile Katılanlar ... ve ...'na Karşı Mala Zarar Verme Suçlarından Verilen Hükümlerin Temyiz İncelemesi
+Sanık hakkında hükmolunan cezaların miktar ve türü ile ikinci kez mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ilişkin ibarelerin hüküm fıkralarından çıkarılması suretiyle istinaf mahkemesince verilen istinaf başvurularının düzeltilerek esastan reddine dair karar gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurularının esastan reddine dair bölge adliye mahkemesi kararlarının ve aynı Kanun'un 286/2-b maddesi uyarınca ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ve müdafiinin temyiz istemlerinin 5271 sayılı Kanun'un 298. maddesi uyarınca istem gibi REDDİNE,
+
+II. Sanık Hakkında Katılanlar ... ve ...'na Karşı Hırsızlık Suçundan Kurulan Hükmün Temyiz İncelemesi
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin teşdit gerekçesinin belirtilmediğine ve takdiri indirime, sanığın temyiz isteminin lehe hükümlerin uygulanmasına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf başvurularının düzeltilerek esastan reddine dair karar hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik temyiz istemlerinin esastan reddi ile hükmün ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Tavas Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.05.2024 tarihinde oy birliğiyle karar verildi.
