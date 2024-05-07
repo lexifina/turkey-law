@@ -1,0 +1,24 @@
+Danıştay 5. Daire Başkanlığı 2024/5362 E. , 2024/6843 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/5362
+Karar No : 2024/6843
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Hukuk Müşaviri ...
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali ile bu işlem nedeniyle yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin Ankara Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Ceza yargılamasında aleyhine delil olarak kullanılan faaliyet ve bulguların yapıldığı zaman diliminde yasal ve gündelik hayatta herkesin yaptığı ve yapacağı eylemler olduğu, mahkumiyet kararının KHK ile kamu görevinden çıkarıldığı tarihten çok sonra ortaya çıkmış bir durum olduğu, sonradan ortaya çıkan bir hususun daha önce verilmiş bir cezayı hukuka uygun hale getirmeyeceği, somut olayda ceza hukuku anlamında bir suçlama bulunduğundan ceza hukukuna ilişkin tüm ilke ve güvenceler dikkate alınarak yargılama yapılması gerektiği, aynı eylem veya suçlamalar nedeniyle bir kişi hakkında iki ayrı yargılama yapılamayacağı, yasal olarak faaliyet gösteren (banka, sendika, dernek, vakıf, okul, şirket gibi) tüzel kişilerle geçmişte kurulan hukuk ilişkilerin suç unsuru olarak değerlendirilmesinin Anayasa ve AİHS'e aykırı olduğu, yasal bir sendikaya üye olunmasının kamu görevinden çıkarılmaya gerekçe yapılamayacağı, üyesi olduğu sendika hakkında, terör örgütüyle bağlantısı olduğu yönünde verilmiş ve kesinleşmiş herhangi bir yargı kararı olmadığı, derneğe, sendika veya diğer bir tüzel kişiliğe üye olmasının ve faaliyetlerine katılmasının, Avrupa İnsan Hakları Sözleşmesi'nin 11. maddesinde korunan örgütlenme özgürlüğünün kapsamı ve koruması altında olduğu, bir kişinin örgütlenme özgürlüğünü kullandığı için cezalandırılmasının bu özgürlüğü açıkça ihlal edeceği, olumlu referanslarının olması ve haklarının daha iyi korunacağı amacıyla sendikaya üye olduğu, sendikanın hiçbir faaliyetine katılmadığı, yasal olarak faaliyet gösteren Kimse Yok mu Derneği'ne veya benzeri bir STK'ya bağış yapmanın suç teşkil etmeyeceği, insani yardım kuruluşuna bağış yapmasının örgütlenme özgürlüğü kapsamında olduğu, insani duygularla yaptığı bağışın yasal nitelik taşıdığı, bu bağışın irtibat ve iltisak kapsamında değerlendirilemeyeceği, kişisel verilerinin herhangi bir mahkeme kararı olmadan ele edildiğinden yasa dışı delil niteliğinde olduğu ve hiçbir yargılamada kullanılamayacağı, gazete aboneliği kapsamında Cihan Medya Dağıtım A.Ş.'ye yaptığı ödemelerin örgütle irtibata delil olarak sayılmaması gerektiği, OHAL döneminde sadece OHAL'in gerektirdiği ölçüde, OHAL'e neden olan konularla ve OHAL süresiyle sınırlı geçici tedbirlerin alınabileceği, söz konusu KHK'nın 30 gün içerisinde TBMM Genel Kurulu'nda onaylanmadığı, bu nedenle kamu görevinden çıkarma işleminin hukuki dayanağı kalmadığı, masumiyet karinesinin, suç ve cezaların geriye yürümezliği ve kanuniliği ilkelerinin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+Danıştay Tetkik Hakimi : ....
+Düşüncesi: İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 07/05/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
