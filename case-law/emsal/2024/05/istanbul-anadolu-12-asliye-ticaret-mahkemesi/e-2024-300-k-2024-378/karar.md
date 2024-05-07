@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/300
+KARAR NO : 2024/378
+
+DAVA : Tespit
+DAVA TARİHİ : 02/05/2024
+KARAR TARİHİ : 07/05/2024
+
+Mahkememizde görülmekte olan Tespit davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı dava dilekçesinde özetle; iş bu dosyanın ------. Asliye Ticaret Mahkemesi ---- Esas dosya numaralı yargılaması devam eden hukuk davasıyla aralarında hukuki ve fiili bağlantı bulunması, biri hakkında verilecek kararın diğerini etkileyeceğinden Hukuk Muhakemeleri Kanunu 166. maddesi gereği,----. Asliye Ticaret Mahkemesi-----Esas dosya numaralı hukuk dava dosyasıyla birleştirilmesine karar verilmesini, yetkisiz kişilerce ve sahte olarak düzenlenen, ... tarafından -----. Noterliğine ibraz edilen, imzaya yetkili noter başkatibi ... tarafından mühürlenen, imzalanıp onaylanan bir örneği ibraz edilen defterle birlikte geri verilen bir örneği dairede saklanan, ----- Noterliğinin 1.6.2016 tarih ----- yevmiye numarasıyla onaylı ------ticaret sicil no'lu ... genel kurul toplantı ve müzakere defterinin ve 13.6.2022 tarihli genel kurul toplantı tutanağının 15.6.2022 tarih ve ----- yevmiye no'lu örneklerin sahte olduğunun tespitine, yetkisiz kişilerce ve sahte olarak düzenlenen, ... tarafından ----. Noterliğine ibraz edilen, ... imzaya yetkili noter başkatibi ... tarafından mühürlenen, imzalanıp onaylanan bir örneği ibraz edilen defterle birlikte geri verilen bir örneği dairede saklanan, -----. Noterliğinin 1.6.2016 tarih ve ---- yevmiye numarasıyla onaylı ------ ticaret sicil no'lu ... genel kurul toplantı ve müzakere defterinin ve 13.6.2022 tarihli genel kurul toplantı tutanağının 15.6.2022 tarih ve ----- yevmiye no'lu örneklerin yokluğunun tespitine, yapılacak sahtelik incelemesinden sonra sahteliği mahkeme kararıyla sabit olacak dava konusu ----. Noterliği 1.6.2016 tarih ----- yevmiye no'lu ... genel kurul toplantı ve müzakere defteri ve 13.6.2022 tarihli genel kurul toplantı tutanağının 15.6.2022 tarih ----- yevmiye no'lu sahte örneklerinin herhangi bir işleme esas alınmaması için davacı asil yönünden iptaline karar verilmesini talep ve dava etmiştir.Dava; davalı ... genel kurul toplantı ve müzakere defteri ve 13.6.2022 tarihli genel kurul toplantı tutanağının 15.6.2022 tarih ----- yevmiye no'lu örneğinin sahte olduğu ve yokluğunun tespiti istemine ilişkindir.Mahkememizce -----. Asliye Ticaret MAhkemesi'nin ---- esas sayılı dosyası celp edilmiş, yapılan incelemede söz konusu dosyanın davalı ... 15.6.2022 tarih ve------ yevmiye no'lu örneklerin iptali istemine ilişkin olarak açıldığı ve dosyanın derdest olduğu görülmüştür.
+Mahkememizin işbu dava dosyası ile bu davadan önce açılan -----. Asliye Ticaret Mahkemesi'nin ----- esas sayılı dava dosyasının aynı tarihli genel kurul kararının iptali ve butlanına yönelik olduğu, işbu davanın, elde edilen ilave bilgi ve delillere istinaden davanın esas kısımlarına delil ve vakıa ilave edilmesi suretiyle, dava sonu talebinin genişletilmesi ve dosyaya davalı eklenmesi nedeniyle ikame edilmiş olduğu, dolayısıyla dosyalar aralarında hukuki ve fiili bağlantı bulunduğu, biri hakkında verilecek kararın diğerinide etkileyeceği anlaşılmış, 6100 Sayılı Hukuk Muhakemeleri Kanununun 166. maddesi gereğince mahkememiz dosyasının, ------ Asliye Ticaret Mahkemesi'nin ---- esas sayılı dosyası ile birleştirilmesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki şekilde karar verilmiştir.
+
+HÜKÜM (Yukarıda Açıklanan Nedenlerle):
+1-)Aralarında hukuki ve fiili irtibat bulunan mahkememizin işbu ----- Esas sayılı dosyası ile -----. Asliye Ticaret Mahkemesi'nin ---- Esas sayılı dosyasının HMK'nın 166/1. maddesi gereğince BİRLEŞTİRİLMESİNE,
+2-)Esasın bu şekilde kapatılmasına,
+3-)Yargılamanın----Asliye Ticaret Mahkemesi'nin ------ Esas sayılı dosyası üzerinden devamına,
+4-)Birleştirme kararının HMK 166/3 maddesi uyarınca derhal -----. Asliye Ticaret Mahkemesi'nin ---- Esas sayılı dosyasına bildirilmesine,
+5-)Harç ve yargılama giderlerinin birleştirilen dosya üzerinden nihai karar ile birlikte değerlendirilmesine,Dair; tarafların yokluğunda, esas hükümle birlikte yasa yolu açık olmak üzere oy birliği ile verilen karar açıkça okunup usulen anlatıldı.
