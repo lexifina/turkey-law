@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2024/5163 E. , 2024/6838 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/5163
+Karar No : 2024/6838
+
+Temyiz İsteminde Bulunan (Davacı): ...' vesayeten ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av....
+
+İstemin Özeti : 668 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: İstinaf başvurusunun gerekçesiz şekilde reddedildiği, savunma hakkı kullandırılmaksızın işlem tesis edildiği, KHK eki listede ismine yer verilmek suretiyle somut hiçbir delil gösterilmeden terör örgütü üyesi olmakla suçlandığı, kamu görevinden çıkarılmaya ilişkin usul ve esasların Anayasa ve kanunlarda düzenlendiği, bu usul ve esaslara uyulmaksızın tesis edilen işlemin açıkça hukuka aykırı olduğu, FETÖ/PDY ile bağını gösteren hiçbir somut delil bulunmadığı, olağanüstü hal döneminde yalnızca olağanüstü halin gerekli kıldığı konularda ve olağanüstü hal süresiyle sınırlı geçici tedbirler alınabileceği, durumun gerektirdiği ölçüde geçici tedbirler alınması gerekirken kalıcı sonuçlar doğuran kamu görevinden çıkarma işleminin uygulandığı, Anayasa'nın 15. ve 121. maddelerinin ihlal edildiği, Resmi Gazete'de yayımlanan OHAL KHK'larının TBMM tarafından 30 gün içerisinde onaylanmadığı, bu nedenle kamu görevinden çıkarma işleminin yasal dayanağının ortadan kalktığı, OHAL döneminde alınan tedbirler çerçevesinde kamu görevinden çıkarıldığı ve 19 Temmuz 2018 tarihinde OHAL uygulamasına son verildiğinden hakkında uygulanan kamu görevinden çıkarma işleminin Anayasal dayanağının kalmadığı, idarenin, yürütme veya yasama organının bir işlemi ile kişilere ceza hukuku anlamında ceza verilemeyeceği, yürütme ve yasama organlarının kişileri yargılama, suçlu ilan etme ve cezalandırma yetkisinin bulunmadığı, somut olayda bu iki devlet organının suçlu ilan edip cezalandırdığı için Anayasa'nın emredici hükümlerine aykırı olarak karar aldıkları, Anayasa'dan almadıkları bir devlet yetkisi kullanarak fonksiyon gaspı yapıldığı, terör örgütlerine veya Milli Güvenlik Kurulunca Devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara üyeliği, mensubiyeti veya iltisakı yahut bunlarla irtibatı olduğuna ilişkin hiçbir delil bulunmadığı, ceza yargılamasında da bu konuda herhangi bir tespit yapılamadığı, KHK ile kamu görevinden çıkarıldığı tarihte hakkında hiçbir delil bulunmadığı, hakkındaki suçlamaların tamamının soyut olduğu, bu hususlarda her bir iddianın sabit olduğu açısından kesinleşmiş mahkeme kararı gösterilmediği, ceza mahkemesi kararının hükme esas alındığı ancak idare mahkemesinin karardaki deliller hakkında herhangi değerlendirme yapmadığı, ceza yargılamasının kamı görevinden çıkarılmasından sonra yapıldığı için işleme gerekçe olarak gösterilemeyeceği, ceza hukukunda da bir yargılama mevcut olduğundan aynı suçtan dolayı iki kez yargılama yapılamayacağı, suç ve cezaların geriye yürümezliği, kanuniliği ve şahsiliği ilkelerinin, adil yargılanma hakkının, mahkemeye erişim hakkının, masumiyet karinesinin, özel hayata ve aile hayatına saygı hakkının, ayrımcılık yasağının, gerekçeli karar hakkının ihlal edildiği, dava konusu işlemin yetki, şekil, sebep, konu ve maksat yönlerinden hukuka aykırı olduğu iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+Danıştay Tetkik Hakimi : ...
+Düşüncesi: İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Diğer taraftan, davacı vekili tarafından dava dosyasına sunulan 29/11/2023 tarihli temyiz dilekçesinde; yargılama giderlerinden tamamen muaf tutulmasına karar verilmesi talebinde bulunulduğu görülmüş ise de, anılan fıkrada yer alan koşulların davacı yönünden gerçekleşmediği sonucuna ulaşıldığından davacının yargılama giderlerinden tamamen muaf tutulması istemi kabul edilmemiştir.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 07/05/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
