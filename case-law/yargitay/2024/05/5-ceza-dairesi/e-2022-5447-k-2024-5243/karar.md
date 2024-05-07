@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2022/5447 E. , 2024/5243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/18 E., 2022/377 K.
+SUÇ : Zincirleme tefecilik
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 26.04.2016 gün ve 2014/118 Esas, 2016/208 sayılı Kararında da belirtildiği üzere, tefecilik suçu ile korunan hukuki yarar ve bu bağlamda suçun topluma karşı suçlar bölümünde düzenlenmesi karşısında, bu suçun mağdurunun toplumu oluşturan bireylerin tamamı, diğer bir ifadeyle kamu olduğu, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağı, bu bağlamda 5237 sayılı Kanun'un 241. maddesinde düzenlenen tefecilik suçunun kazanç elde etmek amacıyla borç para verilmesiyle oluşacağı, bunu meslek haline getirmenin suçun unsurları içerisinde yer almadığı, değişik zamanlarda veya farklı kişilere karşı tefecilik eylemini zincirleme olarak işleyen sanık hakkında aynı Kanun'un 43. maddesinin uygulanması gerektiği, zincirleme suçlarda son suçun işlendiği günün suç tarihi olduğu, bu itibarla hukuki kesinti oluşturan iddianame tarihinden evvel sanık hakkında dava konusu olsun ya da olmasın tüm eylemlerin teselsülün içerisinde değerlendirilmesi, iddianame tarihinden sonraki eylemlerin ise gerçek içtima hükümleri ve varsa kendi içinde teselsül hükümleri değerlendirilmek suretiyle karara bağlanması gerektiği nazara alındığında; UYAP sisteminden yapılan sorgulamada, Gaziantep 4. Ağır Ceza Mahkemesinin 2024/202 Esas sayılı dava dosyası kapsamında sanık hakkında zincirleme tefecilik suçundan kamu davası açıldığı, söz konusu dava dosyasında suç tarihinin 2013 yılı, iddianame tarihinin 12.01.2015 olduğu, temyize konu bu davada ise suç tarihinin 2010 yılı, iddianame tarihinin de 06.01.2015 olması karşısında, anılan davanın akıbetinin araştırılması, derdest ise birleştirilmesi, karara çıkmış ve kesinleşmiş ise onaylı örneğinin getirtilip incelenmesi, keza sanık hakkında tefecilik suçundan açılmış başkaca kamu davası bulunup bulunmadığının belirlenmesi sonrasında suç ve iddianame tarihlerine göre eylemler arasında hukuki kesinti oluşup oluşmadığı, zincirleme suç hükümlerinin uygulanıp uygulanmayacağı ve mükerrer dava olup olmadığının saptanması, sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA 07.05.2024 tarihinde oy birliğiyle karar verildi.
