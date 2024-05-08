@@ -1,0 +1,85 @@
+9. Hukuk Dairesi 2024/5878 E. , 2024/7965 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2022/895 E., 2024/162 K.
+KARAR : Davanın kısmen kabulü
+TEMYİZ EDENLER : Taraf vekilleri
+
+Taraflar arasında İlk Derece Mahkemesinde görülen ve istinaf incelemesinden geçen alacak davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece Diyarbakır Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararının kaldırılmasına ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+
+İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
+
+İlk Derece Mahkemesi kararı davacı ve davalı vekilleri tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda gereği düşünüldü:
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 341 inci maddesinin ikinci fıkrası uyarınca, ilk derece mahkemeleri tarafından verilen ve miktar veya değeri 28.250.00 TL'yi geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+
+Dosya içeriğine göre Dairenin bozma kararından sonra İlk Derece Mahkemesince, 6100 sayılı Kanun’un 373 üncü maddesinin dördüncü fıkrası uyarınca bozmaya uygun olarak verilen kararda hüküm altına alınan ve temyize konu edilen toplam miktar dönemsel nitelikte olup bu yönüyle karar ileriye etkili olmadığından, İlk Derece Mahkemesinin karar tarihi itibarıyla kesinlik sınırı olan 28.250,00 TL’nin altında kalmaktadır. Bu nedenle davalı vekilinin temyiz dilekçesinin miktardan reddine karar vermek gerekir.
+
+Davacı vekilinin gerekli şartları taşıdığı anlaşılan temyiz dilekçesinin kabulüne karar verilerek her ne kadar davacı vekilince temyiz incelemesinin duruşmalı olarak yapılması istenilmiş ise de 6100 sayılı Kanun'un 369 uncu maddesinin ikinci fıkrası gereğince duruşma isteğinin miktardan reddi ile incelemenin dosya üzerinden yapılmasına karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin ... Sendikası ile davalı işverenin üyesi olduğu ... Kamu İşverenleri Sendikası (...) arasında 10.08.2020 tarihinde imzalanan ve 01.01.2019-31.12.2020 yürürlük süreli toplu iş sözleşmesi kapsamında bulunduğunu, buna rağmen toplu iş sözleşmesinden yararlandırılmayarak ücretinin eksik belirlendiğini ve haklarının eksik ödendiğini veya hiç ödenmediğini ileri sürerek bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davanın belirsiz alacak davası olarak açılamayacağını, davalının temerrüde düşürülmediğini, alacak kalemlerine faiz işletilmeyeceğini, talep edilen alacakların zamanaşımına uğradığını, alacak kalemlerinin her biri açısından arabuluculuk süreci işletilmesi gerektiğini, sürekli işçi kadrosuna alınan işçilerin ücret ile mali ve sosyal haklarının Yüksek Hakem Kurulu tarafından karara bağlanan ve süresi en son sona erecek toplu iş sözleşmesinin bitimine kadar bu toplu iş sözleşmesinin uygulanması suretiyle oluşan ücret ile diğer mali ve sosyal haklardan fazla olamayacağının düzenlendiğini, 12.04.2018 tarihinde yayımlanan bu toplu iş sözleşmesinin hükümlerinin geçici 23 üncü madde kapsamındaki idareler için 31.10.2020 tarihine kadar uygulanmasının kararlaştırıldığını, dolayısıyla 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) gereğince sürekli işçi kadrosuna geçirilen kişilerin bağlı oldukları toplu iş sözleşmesinin 31.10.2020 tarihinde sona ermesiyle birlikte 01.01.2019-31.12.2020 yürürlük süreli toplu iş sözleşmesinin uygulanmasına başlanılacağını, davacının sendikal haklardan yararlanmasının koşullarının gerçekleşip gerçekleşmediğinin araştırılması gerektiğini, davacıya hak ettiği alacaklarının ödendiğini, toplu iş sözleşmesinden kaynaklı hak ettiği tüm alacakların bordrolara yansıtılarak ödendiğini savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin kararı ile; dosya kapsamına alınan 01.01.2019-31.12.2020 yürürlük süreli toplu iş sözleşmesinin ilgili maddeleri göz önüne alınarak düzenlenen bilirkişi raporunun usul ve kanuna uygun olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. Gerekçe ve Sonuç
+Diyarbakır Bölge Adliye Mahkemesi Hukuk Dairesinin kararı ile; 375 sayılı Kanun Hükmünde Kararname'nin (375 sayılı KHK) anılan maddesinin sürekli işçi kadrosuna geçirilme tarihinden sonra 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu (6356 sayılı Kanun) uyarınca usulünce imzalanan ve tarafları kapsamına alan toplu iş sözleşmesinin yürürlüğe girmesine engel teşkil etmediği, aksi yönde bir kabulün toplu iş sözleşmesi yapma ... ile eşitlik ilkesine aykırı düşeceği gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+A.Bozma Kararı
+1. Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+2. Dairemiz ilâmı ile; sürekli işçi kadrosuna geçirilen davacı bakımından ... Sendikası ve (...) arasında 10.08.2020 tarihinde imzalanan ve 01.01.2019-31.12.2020 yürürlük süreli toplu iş sözleşmesinden en erken 01.11.2020 tarihinde mümkün olabileceği gözetilmeksizin hüküm kurulmasının hatalı olduğu, 01.11.2020-31.12.2020 tarihleri arasındaki dönem yönünden toplu iş sözleşmesinden yararlanmanın sendika üyeliği, aidat ödeme gibi belirli şartlara tâbi olduğunun da gözden kaçırılmaması ve varsa işverence yapılan ödemelerin dikkate alınması gerektiği gerekçeleriyle Bölge Adliye Mahkemesi kararının bozularak ortadan kaldırılması ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+
+B. İlk Derece Mahkemesince Bozmaya Uyularak Verilen Karar
+İlk Derece Mahkemesi tarafından bozma ilâmı doğrultusunda alınan bilirkişi ek raporu hükme esas alınmak suretiyle davanın kısmen kabulüne karar verilmiştir.
+
+VI. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+1. Davacı vekili; davalı ... Bakanlığının savunduğu ve İlk Derece Mahkemesinin de kabul ettiği toplu iş sözleşmesinin davalı ... Bakanlığına ait olan toplu iş sözleşmesi olmadığını, her iki Bakanlığın ayrı toplu iş sözleşmesi yaptığını, davalının kendi imzaladığı toplu iş sözleşmesini kabul etmeyip başka Bakanlığın toplu iş sözleşmesi ve duyurusunu emsal göstermesinin hukuka aykırı olduğunu, toplu iş sözleşmesi normlar hiyerarşisinde Aile Çalışma ve Sosyal Hizmetler Bakanlığı duyurusundan ve 375 sayılı KHK'dan önce geldiğinden bertaraf edilemeyeceğini, Aile Çalışma ve Sosyal Hizmetler Bakanlığına ait toplu iş sözleşmesinin genel nitelikte olup sonradan imzalanan toplu iş sözleşmesinin daha özel nitelikte bulunduğunu, İlk Derece Mahkemesi kararında takdir hatası bulunduğunu, sendikal haklarının ihlal edildiğini, yürürlük tarihi ve şartlarının birbirinden farklı olduğunu ileri sürerek İlk Derece Mahkemesi kararının bozulması istemi ile temyiz yoluna başvurmuştur.
+
+2. Davalı vekilinin temyiz dilekçesi miktardan reddedildiğinden, temyiz sebeplerine yer verilmemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık; davacının ... Sendikası ile ... arasında 10.08.2020 tarihinde imzalanan ve 01.01.2019-31.12.2020 yürürlük süreli toplu iş sözleşmesinden hangi tarihten itibaren yararlanabileceği ile yararlanmanın kapsamına ve harca ilişkindir.
+
+2. İlgili Hukuk
+1. 6100 sayılı Kanun'un 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+
+2. 6356 sayılı Kanun'un 36 ve 39 uncu maddesi, 696 sayılı KHK’nın 127 nci maddesi ile 375 sayılı KHK’ya eklenen geçici 23 üncü madde.
+
+3. 492 sayılı Harçlar Kanunu'nun (492 sayılı Kanun) 13 üncü maddesi.
+
+3. Değerlendirme
+1.Temyizen incelenen İlk Derece Mahkeme kararında ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı ve bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+
+2. Kamu düzeni yönünden resen yapılan incelemede ise 492 sayılı Kanun uyarınca harçtan muaf olan davalı Bakanlık aleyhine harca hükmedilmesi hatalı olup bozmayı gerektirir.
+
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin ikinci fıkrası hükmü uyarınca düzeltilerek onanması gerekir.
+
+VII. KARAR
+A. Davalı Temyizi Yönünden
+Davalı vekilinin temyiz dilekçesinin miktardan REDDİNE,
+
+B. Davacı Temyizi Yönünden
+1.Davacı vekilinin temyiz itirazlarının reddine,
+
+2.Kamu düzeni yönünden yapılan inceleme ile; İlk Derece Mahkemesi kararının, hüküm fıkrasının harçlara ilişkin (7) numaralı bendinin hükümden tamamen çıkartılarak yerine; "7-Davalı ... harçtan muaf olduğundan hakkında harca hükmedilmesine yer olmadığına, davacının yatırmış olduğu 59,30 TL başvuru harcı, 59,30 TL peşin harç ve 576,00 TL ıslah harcının karar kesinleştiğinde ve isteği hâlinde davacıya iadesine" bendinin yazılması suretiyle DÜZELTİLEREK ONANMASINA,
+
+Peşin alınan temyiz karar harcının istek hâlinde davacı tarafa iadesine,
+
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+
+08.05.2024 tarihinde oy birliğiyle karar verildi.
