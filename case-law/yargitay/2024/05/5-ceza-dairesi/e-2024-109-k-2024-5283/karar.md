@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2024/109 E. , 2024/5283 K.
+
+"İçtihat Metni"Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 07.03.2023 tarih ve 75723908-106-02-2022/2568- BSN-E.2688/27555 sayılı yazısıyla;
+Türk vatandaşı ...'in Cumhurbaşkanına hakaret eylemi nedeniyle hakkında başlatılan soruşturmada 5271 sayılı Ceza Muhakemesi Kanununun 14 üncü maddesinin üçüncü fıkrası gereğince yetkili yargı yerinin tayini talebinde bulunulması üzerine dosya Yargıtay Cumhuriyet Başsavcılığının 17.12.2023 tarih ve 5-2023/120887 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Yabancı ülkede işlenen ve kanun hükümleri uyarınca Türkiye'de soruşturulması ve kovuşturulması gereken bir suç söz konusu olduğundan ve suçun şüphelisi Türkiye'de yakalanmamış, yerleşmemiş veya adresi bulunmadığından bahisle yargı yerinin belirlenmesi için dava dosyası Dairemize gönderilmiş ise de; UYAP kayıtlarına sanığın Yamaçlı Mahallesi .... Sokak 28/1 ..../Adana adresinin 15.02.2007 tarihinde mernis adresi olarak kaydedildiği, sanığın suç tarihi itibariyle Türkiye'de yerleşim yeri adresi bulunmasa da; 5271 sayılı Kanunun 13 üncü maddesinin ikinci fıkrası ve 14 üncü maddesi gözetildiğinde sanığın Türkiye'de en son adresinin bulunduğu yer olan Adana Cumhuriyet Başsavcılığının ve mahkemesinin oy birliğiyle YETKİLİ KILINMASINA,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+08.05.2024 tarihinde karar verildi.
