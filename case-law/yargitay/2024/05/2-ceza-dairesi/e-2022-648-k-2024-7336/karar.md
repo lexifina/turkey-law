@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/648 E. , 2024/7336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Onama, düzelterek onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü;
+A)Sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükmün temyiz incelemesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+B)Sanık hakkında kamu malına zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı Türk Ceza Kanunu'nun 51. maddesinin 3. fıkrası, "Cezası ertelenen hükümlü hakkında, 1 yıldan az 3 yıldan fazla olmamak üzere bir denetim süresi belirlenir. Bu sürenin alt sınırı mahkum olunan ceza süresinden az olamaz" şeklinde olup; somut olayda, ceza süresinin 1 yıl 3 ay olmasına karşılık, denetim süresinin 1 yıl olarak belirlenmesi yasaya açıkça aykırılık oluşturduğu gibi bu husus aleyhe değiştirmeme yasağı kapsamında da değerlendirilemeyeceğinden; sanık hakkında hapis cezasının ertelenmesine karar verilirken 5237 sayılı Kanun'un 51/3. maddesi uyarınca denetim süresinin tayin olunan hapis cezasından az olacak şekilde 1 yıl olarak belirlenmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında 5237 sayılı Kanun'un 51/3. maddesi uyarınca "1 yıl" olarak belirlenen denetim süresinin "1 yıl 3 ay" olarak düzeltilmesine karar verilmek suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.05.2024 gününde oy birliğiyle karar verildi.
