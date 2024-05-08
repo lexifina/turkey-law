@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2023/16353 E. , 2024/7351 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Dosya incelenerek gereği düşünüldü:
+İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 20.03.2023 tarihli ve 2023/69 Esas, 2023/822 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön incelemede;
+İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 20.03.2023 tarihli ve 2023/69 Esas, 2023/822 Karar sayılı kararında her ne kadar " CMK'nın 295. maddeleri uyarınca temyiz sebeplerini içerir şekilde bir dilekçe verilmesi gerektiği" belirtilmiş ise de anılan dilekçenin kaç gün içinde verilmesi gerektiğinin ve bu dilekçenin verilmemesi hâlinde temyiz isteminin reddolunacağının kararda belirtilmediğinin anlaşılması karşısında, Yargıtay Ceza Genel Kurulunun, 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere 5271 sayılı Kanun'un 295. maddesine uygun şekilde sanığa, "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesince yapılması, süresi içerisinde sanığın kararı gerekçeli olarak temyiz etmesi hâlinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması hâlinde ise dava dosyasının mevcut hâliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet başsavcılığına TEVDİİNE, 08.05.2024 tarihinde oy birliğiyle karar verildi.
