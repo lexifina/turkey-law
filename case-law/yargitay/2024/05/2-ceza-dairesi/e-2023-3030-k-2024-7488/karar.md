@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/3030 E. , 2024/7488 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü;
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin özetle; kanuna ve hukuka aykırı kararın bozulması talebine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında Yerel Mahkemece hırsızlık suçundan kurulan mahkûmiyet hükmüne karşı yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince mahkûmiyet hükmünün kaldırılarak duruşma açılmaksızın CMK'nın 280/1-a maddesi delaletiyle aynı Kanunun 303/1-a maddesi uyarınca beraat kararı verilmiş ise de; anılan Kanun hükmünün delil değerlendirilmesi yapılmaksızın derhal beraat kararı verilebilecek hallerde uygulanabileceği; sanık hakkındaki mahkûmiyet hükmü bakımından ise CMK'nın 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda sanığın beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle istem gibi BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmesine, 09.05.2024 tarihinde oy birliğiyle karar verildi.
