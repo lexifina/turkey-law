@@ -1,0 +1,78 @@
+5. Hukuk Dairesi 2024/403 E. , 2024/5683 K.
+
+"İçtihat Metni"
+MAHKEMESİ: Gaziantep Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+SAYISI : 2023/1653 Esas, 2023/2110 Karar
+DAVA TARİHİ: 30.06.2014
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ: ...4. Asliye Hukuk Mahkemesi
+SAYISI : 2021/411 Esas, 2023/147 Karar
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davacı idare vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince başvurunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak, davanın yeniden görülmesi için dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+
+Bölge Adliye Mahkemesinin kaldırma kararı üzerine yeniden yargılama yapan İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın taraf vekillerince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvuruların esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı taraf vekillerince temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle; ... ili, ... ilçesi,... Mahallesi 114 ada 19
+parsel sayılı taşınmazın kamulaştırılan bölümünün bedelinin tespiti ve davacı idare adına tescilini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde özetle; davalı idare tarafından müvekkilinin taşınmazının içinden geçirilen demir yolunun sağ ve sol tarafından arta kalan kısımlar için değer düşüklüğü ve tarım yapabilme niteliğini kaybeden alan olarak 2942 sayılı Kanun'un 12 nci maddesi uyarınca değerinin hesap edilerek davalıya ödenmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne, kamulaştırma bedelinin tespiti ile bu bedelin davalıya ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile davacı idare adına tesciline karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+1.Davacı idare vekili istinaf dilekçesinde özetle; dava konusu taşınmazın kuru arazi vasfında olduğunu, sulu olarak değerlendirilmesinin hatalı olduğunu, %80 oranında objektif değer artışının hatalı olduğunu, İlk Derece Mahkemesince belirlenen kamulaştırma bedelinin yüksek olduğunu ileri sürerek istinaf yoluna başvurmuştur.
+
+2.Davalı vekili istinaf dilekçesinde özetle; dava konusu taşınmazın güncel ve gerçek değerinin tespit edilmediğini, faiz hükmünün hatalı olduğunu ileri sürerek istinaf yoluna başvurmuştur.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu taşınmazın sulu tarım arazisi niteliğinde olduğu, bu niteliğine uygun olarak buğday, silajlık mısır, pamuk ürünleri münavebeye alınarak ve %4 oranında kapitalizasyon faiz oranı uygulanmak suretiyle değerlendirme tarihi itibarıyla metrekare birim değerinin 20,65 TL, taşınmazın raporda belirtilen özellikleri dikkate alınarak %80 oranında objektif değer artışı uygulanmak suretiyle sonuç metrekare birim değerinin ise 37,17 TL olarak tespit edilmesi yerinde olduğu, İlk Derece Mahkemesince verilen ve kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından taraf vekillerinin istinaf başvurularının esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+1.Davacı idare vekili temyiz dilekçesinde özetle; dava konusu taşınmazın kuru arazi vasfında olduğunu, sulu olarak değerlendirilmesinin hatalı olduğunu, %80 oranında objektif değer artışının hatalı olduğunu, İlk Derece Mahkemesince belirlenen kamulaştırma bedelinin yüksek olduğunu ileri sürerek kararı temyiz etmiştir.
+
+2.Davalı vekili temyiz dilekçesinde özetle; Mahkemenin bilirkişi görüşüne rağmen, soyut yorumla değer kaybı olmayacağına dair kararının doğru olmadığını, arta kalan alanda demir yolunun derin kazılması nedeniyle ulaşılması ve tarım yapılmasının mümkün olmadığını, İlk Derece Mahkemesinin yeniden faiz işletilmesine yer olmadığına dair kararının da usul ve kanuna aykırı olduğunu, Anayasa Mahkemesi iptal kararı ve genel hukuk kuralları da gözetilerek kamulaştırma bedeline özel bankalarca mevduata uygulanan en yüksek faiz işletilmesi ve faizin başlangıç tarihinin de dava tarihi olarak esas alınması gerektiğini ileri sürerek kararı temyiz etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, dava konusu taşınmazın kamulaştırma bedelinin tespitine ilişkindir.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+
+2. 2942 sayılı Kanun'un 10 uncu maddesinin sekizinci fıkrası, 11 inci ve 12 nci maddeleri.
+
+3. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun’un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arazi niteliğindeki dava konusu taşınmaza 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (f) bendi uyarınca olduğu gibi kullanılması hâlinde getireceği net geliri üzerinden bilimsel yolla değer biçilmesi, adil ve hakkaniyete uygun olarak tespit edilen bedelin davalı tarafa ödenmesi, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile davacı idare adına tesciline karar verilmesi yerindedir.
+
+3. 01.08.2023 tarihli ve 32266 sayılı Resmî Gazete'de yayımlanan Anayasa Mahkemesinin 05.04.2023 tarihli ve 2022/83 Esas, 2023/69 Karar sayılı kararı ile 04.11.1983 tarihli ve 2942 sayılı Kanun’un 24.04.2001 tarihli ve 4650 sayılı Kanun’un 5 inci maddesiyle değiştirilen 10 uncu maddesine 11.04.2013 tarihli 6459 sayılı Kanun’un 6 ncı maddesiyle eklenen dokuzuncu fıkrası iptal edilmiştir. Dava 01.08.2023 tarihinden önce açılmıştır. Anayasa’nın 153 üncü maddesinin beşinci fıkrasında yer alan; “İptal kararları geriye yürümez.” hükmü ve Yargıtay İçtihadı Birleştirme Kurulunun; “Her davada açıldığı tarihte tespit edilen vaziyet hükme ittihaz olunması iktiza eylemesine…” gerekçesini içeren 28.11.1956 tarihli ve 15/15 sayılı kararı ile; “Her dava açıldığı tarihteki fiili ve hukukî duruma göre karara bağlanır.” genel hukukî prensibini hâvi Yargıtay Hukuk Genel Kurulunun 10.05.2017 tarihli ve 2017/3-990 Esas, 2017/954 Karar sayılı kararları nazara alındığında fark kamulaştırma bedeline 2942 sayılı Kanun’un 10 uncu maddesinin dokuzuncu fıkrası gereğince davanın açıldığı tarihten 4 ay sonrasından başlamak üzere yasal faiz uygulanması yerindedir.
+
+4. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukukî ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup temyiz dilekçelerinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Taraflardan peşin alınan temyiz harçlarının Hazineye irat kaydedilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+09.05.2024 tarihinde oy birliğiyle karar verildi.
