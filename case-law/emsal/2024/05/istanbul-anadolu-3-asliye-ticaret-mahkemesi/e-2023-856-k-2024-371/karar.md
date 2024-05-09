@@ -1,0 +1,19 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/856 Esas
+KARAR NO: 2024/371
+DAVA: 3. Şahıs Tarafından Açılan Menfi Tespit
+DAVA TARİHİ: 08/11/2023
+KARAR TARİHİ: 09/05/2024
+
+Mahkememizde görülmekte olan 3. şahıs tarafından açılan menfi tespit davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; Davalı takip alacaklısı, dava dışı takip borçlusu ------- aleyhine takip başlatıldığını, davalı taraf, dosya borçlusu ------ adına kayıtlı herhangi bir mal varlığına ulaşamadığını,-------- babası olan davacı ... haciz ihbarnameleri gönderildiğini, dava dışı -------- davacıdan hiç hak ve alacağının bulunmadığını, açıklanan nedenlerden dolayı davanın kabulüne, %20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ettiği görülmüştür.Davalıya usulüne uygun şekilde dava dilekçesi ile duruşma davetiyesinin tebliğine rağmen cevap dilekçesi sunulmadığı anlaşılmıştır.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava, hukuki niteliği itibariyle, 3. şahıs tarafından açılan menfi tespit davasıdır.Bilindiği gibi, bir davanın Ticaret Mahkemelerinde görülebilmesi için açılan davanın mutlak veya nispi ticari davalardan olması gerekmektedir. Mutlak ticari davalar 6102 sayılı TTK'nun 4. Maddesi uyarınca TTK'nda düzenlenmiş olan bütün hususlardan doğan davalar ile TTK'nun 4. Maddesinde belirtilen özel kanunlardaki davalardır. Nispi ticari davalar ise her iki tarafın tacir olduğu ve dava konusu uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olduğu davalardır. Öte yandan 6335 sayılı Yasanın 2. Maddesi ile 6102 Sayılı TTK.'nın 5. maddesinin 3 ve 4 nolu fıkraları değiştirilerek Ticaret Mahkemeleri ile Asliye Hukuk Mahkemeleri arasındaki iş bölümü ilişkisi görev ilişkisine dönüştürülmüştür ve görev hususu HMK'nun 114/c maddesi uyarınca dava şartlarından olup yargılamanın her aşamasında re'sen dikkate alınır.Uyuşmazlıkların çözümünde asıl olan bir davanın genel mahkemelerde görülmesidir. Özel mahkemede görüleceğine dair açık bir kanuni düzenleme bulunmayan her davanın, genel mahkemelerde görülmesi esastır. 2004 sayılı Kanun'un 89 uncu maddesinin üçüncü fıkrasına istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasında görevli mahkeme konusunda Kanun'da özel bir düzenleme bulunmamaktadır. Buna göre davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığı anlaşıldığından görevsizlik kararı verilmiştir.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Mahkememizin görevsizliği nedeniyle HMK.'nın 114(1)/c maddesinin yollamasıyla HMK.'nın 115(2). Maddesi uyarınca davanın dava şartı yokluğu nedeniyle usulden REDDİNE,
+2-HMK.'nın 20.maddesi uyarınca, iş bu kararın kesinleştiği tarihten itibaren iki haftalık süre içerisinde başvuru halinde, dava dosyasının görevli -------- Nöbetçi Asliye Hukuk Mahkemesine GÖNDERİLMESİNE,
+3-HMK.'nın 331/2 maddesi uyarınca yargılama giderleri ve vekalet ücretinin görevli mahkemece DEĞERLENDİRİLMESİNE,
+4-Karar kesinleştiğinde HMK'nun 20/1. maddesi uyarınca 2 haftalık kesin süre içinde başvurulması halinde dosyanın görevli mahkemesine gönderilmesine, belirlenen süre içinde başvurulmadığı takdirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin ihtarına,
+Dair, taraf vekillerinin yüzüne karşı gerekçeli kararın tebliğden itibaren 2 hafta süre içinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.09/05/2024
