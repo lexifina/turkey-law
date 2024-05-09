@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2020/4883 E. , 2024/5423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2010/468 Esas, 2016/235 Karar
+
+SUÇ : Suç işlemek için örgüt kurma ve yönetme, suç işlemek için kurulan örgüte üye olma, örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte örgüte bilerek ve isteyerek yardım etme, rüşvet, kamu görevlisinin resmi belgede sahteciliği, nitelikli dolandırıcılık, zimmet, suç uydurma, resmi belgeyi bozmak, yok etmek veya gizlemek, kişilerin hayatını ve sağlığını tehlikeye sokacak biçimde ilaç yapma veya satma, icrai davranışla görevi kötüye kullanma, ihmali davranışla görevi kötüye kullanma, 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun'a muhalefet, 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun'a muhalefet, 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a muhalefet, gizliliğin ihlali, sağlık mesleği mensuplarının suçu bildirmemesi
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklardan ... hakkında zimmet suçundan verilen beraat hükmü suçtan zarar gören Hazine vekili, ... hakkında nitelikli dolandırıcılık ve kamu görevlisinin resmi belgede sahteciliği suçlarından verilen beraat hükümleri ise katılan SGK Başkanlığı vekili tarafından temyiz edilmesine rağmen 04.09.2020 tarihli ve 11-2020/74318 sayılı tebliğnamede bu hususlarda görüş bildirilmediği anlaşıldığından açıklanan noksanlıkların giderilip ek tebliğname düzenlenmesinden ve söz konusu tebliğnamenin sanık ...'a tebliğinin sağlanmasından sonra iade edilmek üzere esası incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE 09.05.2024 tarihinde oy birliğiyle karar verildi.
