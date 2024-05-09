@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/3479 E. , 2024/7411 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2758 E., 2020/1091 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 141/1, 168//1 ve 62. maddeleri uyarınca 3 ay 10 gün hapis cezasının verildiği, o yer Cumhuriyet savcısının aleyhe olarak istinaf talebi üzerine Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılıp, sanık hakkında hırsızlık suçundan 5237 sayılı Kanun'un 142/1-e, 168//1 ve 62. maddeleri uyarınca 6 ay 20 gün hapis cezasına hükmedildiği anlaşılmakla, hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca hükmün temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanık hakkında değer azlığı hükümlerinin uygulanması gerektiği, hükmün hukuka aykırı olduğuna ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında ilk derece mahkemesinin hırsızlık suçundan verdiği mahkumiyet kararı kaldırılarak ve verilen ceza artırılarak verilen mahkumiyet kararında isabetsizlik bulunmadığı anlaşılmakla, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN istem gibi ONANMASINA, 09.05.2024 tarihinde oy birliğiyle karar verildi.
