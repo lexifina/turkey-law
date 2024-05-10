@@ -1,0 +1,36 @@
+T.C.
+İSTANBUL
+ASLİYE 2.TİCARET MAHKEMESİ
+
+DOSYA NO : 2024/214
+KARAR NO : 2024/355
+
+DAVA : İTİRAZIN İPTALİ (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 01/04/2024
+KARAR TARİHİ : 10/05/2024
+
+Yukarıda açık kimliği yazılı taraflar arasında görülen İTİRAZIN İPTALİ davasının mahkememizde yapılan yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA;
+Davacı vekili dava dilekçesinde özetle; ... markasıyla ve ... alan adlı internet sitesi üzerinden e-ticaret sektöründe faaliyetlerini sürdüren müvekkili şirketin, akdedilen sözleşmelere istinaden ülke genelindeki birçok gerçek ve/veya tüzel kişi tacirin ürünlerin satışına da aracılık ettiğini, davalı tarafla da "Satıcı İş Ortaklığı ve İlan Sözleşmesi" akdedildiğini, sözleşmeyi elektronik ortamda onayladıklarını, sözleşme uyarınca davalıya ait ürünlerin ... alan adlı internet sitesi üzerinden tüketicilere satışa sunulduğunu, her bir satış işlemiyle ilgili olarak da müvekkilin kararlaştırılan oranlardaki komisyonlar başta olmak üzere cezai şart, hediye çeki, kargo ve iade bedellerinden kaynaklı sair hak ediş bakiyeleri doğduğunu, hak edişlerin faturalandırılarak cari hesaba kaydedildiğini, davalı tarafın cari hesabı da 105.678,02 TL tutarında borç bakiyesi vermesine rağmen ilgili tutar kararlaştırılan vade tarihinde ödenmediğini, yapılan görüşmelerden de olumlu bir netice elde edilemediğini, davalı aleyhine ... 3. İcra Müdürlüğünün ...sayılı dosyasıyla ilamsız icra takibi başlatıldığını, borca itiraz edildiğini, takibin durdurulduğunu, dava şartı olan zorunlu arabuluculuk görüşmelerinde anlaşma sağlanamadığını belirterek, itirazın iptali ve takibin devamına, kötü niyetli itiraz nedeniyle dosya borçlusu - davalının %20’den az olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME:
+Dava; ticari mal satım ilişkisi nedeniyle "Satıcı İş Ortaklığı ve İlan Sözleşmesi"ne dayalı açık hesap borcunun ödenmemesi üzerine alacağın tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 1/1. maddesi uyarınca mahkemelerin görevi kanunla düzenlenir ve göreve ilişkin kurallar kamu düzenine ilişkindir. Bu nedenle yargılamanın her aşamasında re'sen dikkate alınması zorunludur.
+Yargıtay 13.Hukuk Dairesinin 19/02/2019 tarih ve 2016/14786 E. 2019/2165 K. Sayılı ilamı ile benzer içtihatlarında da işaret edildiği üzere: 6102 sayılı TTK'nın 4. maddesine göre bir davanın ticari dava sayılabilmesi için tarafların tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğmuş bulunması veya anılan yasa maddesinde sayılan mutlak ticari davalardan sayılması gerekir. Kanunun 5. maddesi uyarınca ticari davalarda görevli mahkeme Asliye Ticaret Mahkemesi olup, dava tarihi itibariyle de Asliye Hukuk Mahkemesi ile Asliye Ticaret Mahkemesi arasındaki ilişki görev ilişkisidir.
+Bir davanın Ticaret Mahkemelerinde görülebilmesi için açılan davanın mutlak veya nispi ticari davalardan olması gerekmektedir. Mutlak ticari davalar 6102 sayılı TTK'nun 4. Maddesi uyarınca TTK'nda düzenlenmiş olan bütün hususlardan doğan davalar ile TTK'nun 4. Maddesinde belirtilen özel kanunlardaki davalardır.
+Huzurdaki dava; Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde, 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde, Fikrî mülkiyet hukukuna dair mevzuatta, borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde, bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde yer alan mutlak ticari dava değildir.
+Nispi ticari davalar ise her iki tarafın tacir olduğu ve dava konusu uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olduğu davalardır.
+Gelir İdaresi Başkanlığı ... Vergi Dairesi Başkanlığı ... Vergi Dairesi Müdürlüğü'nün 22.04.2024 ile ... Vergi Dairesi Müdürlüğü'nün 09.05.2024 tarihli cevabi yazılarına göre davalının tacir olmadığı esnaf büyüklüğünde işletme hesabı esasına göre defter tuttuğu, ... sayılı Bakanlar Kurulu Kararı çerçevesinde Gelir Vergi Beyannameleri ile eki performans bilgileri tablosu ve işletme hesap özetlerine göre VUK 177/1-3 madde hükümleri uyarınca 1. sınıf tacir olmadığı, bilanço esasına göre defter tutan kimselerden olmadığı, yıllık alış satış hadlerine göre esnaf olduğu anlaşılmıştır.
+6335 Sayılı Yasanın 2. Maddesi ile 6102 Sayılı TTK'nun 5. Maddesinin 3 ve 4 nolu fıkraları değiştirilerek Ticaret Mahkemeleri ile Asliye Hukuk Mahkemeleri arasındaki iş bölümü ilişkisi görev ilişkisine dönüştürülmüştür ve görev hususu HMK'nun 114/c maddesi uyarınca dava şartlarından olup yargılamanın her aşamasında re'sen dikkate alınır.
+Açıklanan nedenlerle huzurdaki dava, davacının esnaf olması nedeniyle ticari bir dava değildir. Davada, mahkememiz görevli olmayıp, genel mahkemeler görevli olduğundan görevsizlik kararı verilerek Asliye Hukuk mahkemesine gönderilmesine karar vermek gerekmiş olup (Emsal: Yargıtay 3.HD.nin 24.11.2022 tarih ve 2022/4889 E. 2022/8933 K.ile 06.10.2022 tarih ve 2022/5582 E. 2022/7419 K.ile 16/06/2022 tarih ve 2022/3117 E. 2022/5926 K. ile 19.01.2016 tarih ve 2015/19946 E. 2016/245 K.ile Yargıtay 23.HD.nin 28.12.2015 tarih ve 2015/1543 E. 2015/8520 K.ile 25.11.2015 tarih ve 2015/1671 E. 2015/7566 K. Yargıtay 11.HD.nin 23.05.2023 tarih ve 2022/496 E. 2023/3184 K. İle 29.04.2015 tarih ve 2015/1591 E. 2015/6025 K.ile Yargıtay 17.HD.nin 16.04.2015 tarih ve 2014/25145 E. 2015/5962 K. Vb) aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Yukarıda açıklanan gerekçelerle;
+Mahkememizin GÖREVSİZLİĞİNE,
+Açılan davanın göreve ilişkin dava şartı yokluğu nedeniyle HMK.114/1-c ve 115/2 maddeleri gereğince davanın usulden REDDİNE,
+6100 sayılı HMK.nun 20 maddesi uyarınca kararın kesinleşmesinden sonra iki haftalık süre içerisinde talep edilmesi halinde dosyanın görevli İSTANBUL NÖBETÇİ ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE,
+İki haftalık süre içinde dosyanın gönderilmesi için talepte bulunulmaması halinde davanın açılmamış sayılmasına karar verileceğinin İHTARINA,
+6100 sayılı HMK.nun 331.maddesi gereğince harç, vekalet ücreti ve yargılama giderlerin görevli mahkemece, davaya bir başka mahkemede devam edilmemesi ve davanın açılmamış sayılmasına karar verilmesi halinde ise yargılama giderlerinin mahkememiz dava dosyası üzerinden KARARA BAĞLANMASINA,
+Dair, tarafların yokluğunda, dosya üzerinde yapılan inceleme sonucu, tarafların gerekçeli kararı tebliğ tarihinden itibaren 2 HAFTA içerisinde mahkememize verecekleri bir dilekçe ile veya bulundukları yerdeki başka bir mahkeme aracılığıyla mahkememize gönderecekleri dilekçe ile HMK. 341.maddesi uyarınca İstanbul BAM. nezdinde İSTİNAF kanun yolu açık olmak üzere karar verildi.10/05/2024
+
+KATİP
+
+HAKİM
