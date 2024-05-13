@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2024/5728 E. , 2024/7570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Şanlıurfa 2. Asliye Ceza Mahkemesinin, 21.05.2015 tarihli ve 2015/120 Esas, 2015/644 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Dosya içeriğine göre, sanığın yokluğunda verilen 21.05.2015 tarihli kararın, doğrudan MERNİS adresine, 03.06.2015 tarihinde tebliğ edildiği, sanığın babası tarafından Mahkemeye sunulan dilekçede, sanığın 14.05.2015 tarihi itibari ile askerlik vazifesini yerine getirmeye başladığını ifade ettiği, Mahkeme tarafından askerlik şubesine yazılan müzekkere cevabında, sanığın 14.05.2015 tarihi itibarî ile sanığın askerlik emrine alındığı ve 14.06.2016 tarihinde muhtemel terhise tabi olduğunun tespit edildiği, bunun üzerine Amasya 15. ...Komutanlığı'na yazılan 09.09.2015 tarihli müzekkere ile gerekçeli kararın sanığa tebliği ve tebliğ tebellüğ belgesinin gönderilmesinin istendiği, asker olan sanığın birlik adresine çıkarılan tebligatın 7201 sayılı Tebligat Kanunu'nun 14. maddesinin 1. fıkrası ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 22. maddesi hükümleri uyarınca ‘’kıta komutanı ve kurum amiri gibi en yakın üste yapılacağı şeklindeki düzenleme‘’ dikkate alınarak 08.10.2015 tarihinde usulüne uygun olarak tebliğ edildiğinin anlaşılması karşısında; 08.10.2015 tarihinde tebliğ edilen hükmü 1412 sayılı Kanun'un 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 13.06.2016 tarihinde temyiz eden sanığın süresinde olmayan temyiz isteminin aynı Kanun'un 317. maddesi gereği Tebliğname’ye aykırı olarak REDDİNE, esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.05.2024 tarihinde oy birliğiyle karar verildi.
