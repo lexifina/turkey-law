@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/18531 E. , 2024/7650 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü;
+CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık müdafiinin temyiz isteminin; sanık hakkında etkin pişmanlık hükümlerinin uygulanması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin ilk derece mahkemesinde katılmış olduğu 03.07.2017 tarihli karar duruşmasında sanığın katılan ile iletişime geçtiğini; fakat katılanın zararını gidermediğini kendisine bildirdiğini beyan etmesinden sonra dosyanın Bölge Adliye Mahkemesinde istinaf incelemesi devam ettiği sırada katılan tarafından verilen 27.07.2017 tarihli dilekçe içeriğinden katılanın zararının sanık tarafından kovuşturma evresinde 03.07.2017 tarihli duruşmadan önce giderildiğinin belirtildiği, dosya kapsamı dikkate alındığını katılanın sunmuş olduğu dilekçenin aksine zararın giderilmediği ve etkin pişmanlık hükümlerinin oluşmadığı anlaşıldığından mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiş ve bu nedenle Tebliğname'de bozma isteyen görüşe iştirak edilmemiştir.
+Sanık hakkında hırsızlık suçundan verilen istinaf başvurusunun esastan reddine dair kararda herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı Kanun’un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin kararına yönelik temyiz isteminin ESASTAN REDDİ ile hükmün isteme aykırı olarak ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Karadeniz Ereğli 3. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.05.2024 tarihinde oy birliğiyle karar verildi.
