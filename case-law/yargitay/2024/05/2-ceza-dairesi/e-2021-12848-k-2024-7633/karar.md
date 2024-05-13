@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/12848 E. , 2024/7633 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+HÜKÜMLER: Ceza verilmesine yer olmadığına, mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın, öğrencisi olan katılan ... ve babası olan diğer katılan ... arasında ilişki olmasından şüphelenmesi üzerine 12.02.2015’te katılan ... ve annesi olan diğer katılan ... ile karşılıklı hakaretlerde bulunup, 13.02.2015 ve 14.02.2015’te katılanlar ... ve ...’ı “sizi öldüreceğim” diyerek tehdit edip, 14.02.2015’te de katılan ...’a hakaret ve “o iftiraları sana yedireceğim” diyerek tehdit edip, evinin kapısına zarar vermesi şeklinde gerçekleşen olayda, sanığın eylemlerinin 5237 sayılı TCK'nın 129/3, 106/1-1, 106/1-2, 125/1 ve 151/1. maddelerinde tanımlanan hakaret, tehdit ve mala zarar verme suçlarını oluşturduğu, bu suçlar için öngörülen cezaların üst sınırına göre, aynı Kanun’un 66/1-e maddesine göre hesaplanan 8 yıllık zamanaşımının, katılanlar ... ve ...’a yönelik karşılıklı hakaret suçu bakımından 05.05.2015 olan sorgu tarihinden, katılanlar ... ve ...’a yönelik tehdit ve katılan ...’a yönelik hakaret, tehdit ve mala zarar verme suçları bakımından 17.09.2015 olan mahkûmiyet tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme değişik gerekçeyle uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun’un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 13.05.2024 tarihinde oy birliğiyle karar verildi.
