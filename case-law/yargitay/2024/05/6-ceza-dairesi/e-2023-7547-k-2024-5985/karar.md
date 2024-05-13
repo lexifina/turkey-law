@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2023/7547 E. , 2024/5985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/382 E., 2016/368 K.
+SUÇLAR :Silahla tehdit, hakaret, kasten yaralama, 6136 sayılı Kanun'a muhalefet
+HÜKÜMLER :Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama-Bozma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu kararlarında istikrarla vurgulandığı üzere;
+"Amacı, somut olayda maddi gerçeğe ulaşarak adaleti sağlamak, suçu işlediği ... olan faili cezalandırmak, kamu düzeninin bozulmasını önlemek ve bozulan kamu düzenini yeniden tesis etmek olan ceza muhakemesinin en önemli ve evrensel nitelikteki ilkelerinden biri de, öğreti ve uygulamada "suçsuzluk" ya da "masumiyet karinesi" olarak adlandırılan kuralın bir uzantısı olan ve Latincede "in dubio pro reo" olarak ifade edilen "şüpheden sanık yararlanır" ilkesidir. Bu ilkenin özü, ceza davasında sanığın mahkûmiyetine karar verilebilmesi bakımından göz önünde bulundurulması gereken herhangi bir soruna ilişkin şüphenin, mutlaka sanık yararına değerlendirilmesidir. Oldukça geniş bir uygulama alanı bulunan bu kural dava konusu suçun işlenip işlenmediği, işlenmişse sanık tarafından işlenip işlenmediği veya gerçekleştirilme biçimi konusunda bir şüphe belirmesi halinde de geçerlidir. Sanığın bir suçtan cezalandırılmasına karar verilebilmesinin ... şartı, suçun hiçbir şüpheye mahal bırakmayacak kesinlikle ispat edilebilmesidir. Gerçekleşme şekli şüpheli veya tam olarak aydınlatılamamış olaylar ve iddialar sanığın aleyhine yorumlanarak mahkumiyet hükmü kurulamaz. Ceza mahkûmiyeti; herhangi bir ihtimale değil, kesin ve açık bir ispata dayanmalıdır. Bu ispat, toplanan delillerin bir kısmına dayanılıp diğer kısmı göz ardı edilerek ulaşılan kanaate değil, kesin ve açık bir ispata dayanmalı ve hiçbir şüphe veya başka türlü oluşa imkân vermeyecek açıklıkta olmalıdır. Yüksek de olsa bir ihtimale dayanılarak sanığı cezalandırmak, ceza muhakemesinin en önemli amacı olan gerçeğe ulaşmadan hüküm vermek anlamına gelecektir."
+Ceza yargılaması sonucunda mahkûmiyet kararının verilebilmesi için suç oluşturan fiilin sanık tarafından işlendiğinin hiçbir kuşkuya yer bırakmayacak, herkesi inandıracak şekilde kanıtlanması ve şüphenin masumiyet karinesinin gereği olarak sanık lehine değerlendirilmesi gerektiği (Türkiye Cumhuriyeti Anayasası 38/4. maddesi, İnsan Hakları Avrupa Sözleşmesi 6/2. maddesi, İnsan Hakları Evrensel Beyannamesi 11. maddesi) de nazara alınarak,
+Sanığın savunmalarında üzerine atılı suçlara ilişkin suçlamayı ısrarla kabul etmemesi, sanığın olay günü olay yerinde olup olaya karıştığına ilişkin katılanların soyut beyanı dışında, hükümlülüğüne yeterli hukuka uygun, her türlü şüpheden uzak, somut, kesin ve inandırıcı bir delil elde edilemediğinden, şüpheden sanık yararlanır ilkesi de nazara alınarak, sanığın silahla tehdit, hakaret, kasten yaralama, 6136 sayılı Kanu'na muhalefet suçlarından ayrı ayrı beraati yerine ile yazılı şekilde mahkûmiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+13.05.2024 tarihinde oybirliği ile karar verildi.
