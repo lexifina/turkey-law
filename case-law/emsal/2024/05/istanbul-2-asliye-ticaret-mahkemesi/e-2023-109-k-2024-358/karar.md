@@ -1,0 +1,49 @@
+T.C.
+İSTANBUL
+ASLİYE 2.TİCARET MAHKEMESİ
+
+DOSYA NO : 2023/109
+KARAR NO : 2024/358
+
+DAVA : İTİRAZIN İPTALİ (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 13/02/2023
+KARAR TARİHİ : 13/05/2024
+
+Yukarıda açık kimliği yazılı taraflar arasında görülen İTİRAZIN İPTALİ davasının mahkememizde yapılan yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA;
+Davacı vekili dava dilekçesinde özetle; Taraflar arasında imzalanan 23.08.2017 tarihli ''...'' ve tarafların imzasına haiz Protokol gereğince davalının bakiye17.117,36-TL borcunun bulunduğunu, alacaklarının tahsili amacıyla ... 26. İcra Müdürlüğünün ... sayılı dosyası üzerinden icra takibi başlattıklarını, borca itiraz edildiğini, arabuluculuk görüşmelerinde anlaşma sağlanamadığını belirterek, itirazın iptali ile davalı şirket aleyhine alacağın %20' sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+CEVAP:
+Davalı davaya cevap vermemiştir.
+DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME:
+Dava; ticari satım (...) nedeniyle faturalardan kaynaklanan borcun ödenmemesi üzerine alacağın tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
+İtirazın iptali davalarının 2004 sayılı İİK’nın 67/1. fıkrası gereğince Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
+Davacının ... 26. İcra Müdürlüğünün ...sayılı dosyası ile 02/03/2018 tarihinde, davalı aleyhine, sözleşmeye dayanarak, 16.449,47.-TL asıl alacak, 667,89.-TL işlemiş faiz olmak üzere toplam 17.117,36.-TL üzerinden ilamsız icra takibi başlattığı, (...) ödeme emrinin borçlu/davalıya 25/05/2021 tarihinde tebliğ edildiği, borçlunun 26/05/2021 tarihinde hiçbir borcu olmadığını, borcun tamamına ve faize itiraz ettiğini belirterek takibi durdurduğu, itiraz dilekçesinin davacı/alacaklı vekiline tebliğ edildiğine dair belgeye rastlanmadığı, davacının da 13/02/2023 tarihinde 1 yıllık yasal hak düşürücü süre içinde 17.117,36.-TL toplam alacak üzerinden huzurdaki itirazın iptali davasını açtığı kabul edilmiştir.
+Davalı davaya cevap vermediğinden, taraflar arasında uzlaşılan bir nokta bulunmamaktadır.
+Çözümlenmesi gereken sorun, davacının dava ve icra takibine konu ettiği fatura içeriğindeki malları davalıya teslim edip etmediği, teslim etmiş ise alacağının miktarının ne olduğu noktasında toplanmaktadır.
+Tarafların iddia ve savunmaları, dosyaya sundukları deliller, icra dosyası ile tüm dosya kapsamı ile beraber alınan bilirkişi raporları ve yapılan yargılama sonunda;
+Taraf defterleri üzerinde inceleme yapmaya ihtiyaç bulunduğundan ve bu iş uzmanlık gerektirdiğinden, bilirkişi incelemesi yaptırılmıştır.
+Davacının ibraz ettiği defter ve belgeler incelendiğinde, 2017 yılı ticari defterlerinin TTK.nun 64/3.maddesi gereğince açılış/kapanış tasdiklerinin yapıldığı, e-beratların alındığı, defterlerin usulüne uygun olarak tutulduğu bilirkişi tarafından tespit edilmiş, bu nedenle defterlerin sahibi lehine delil oluşturma vasfına sahip olduğu kabul edilmiştir.
+Bilirkişi raporunda, Davacının ticari defter kayıtlarına göre 31.12.2017 tarihli kapanış yevmiye kaydında davacının davalıdan 16.449,47.- TL alacaklı olduğu, TBK. 100. maddesi gereğince işlenmiş faiz (Ticari) 667,89.-TL eklenerek 17.117,36.-TL ile birlikte takibe ve davaya konu edildiği, TTK. 18/3. maddesi kapsamında temerrüde düştüğüne dair bir bildirimde bulunulmadığı, işlemiş faiz hesabı yapılarak 667,89.-TL hesaplandığı yönünde görüş bildirilmiştir. Rapor taraflara tebliğ edilmiş, davalı rapora itiraz etmemiş, beyanda bulunmamıştır.
+Davalı defter ve belgelerini ibraz etmemiştir. Bu konuda yani ibraz edilmemesi nedeniyle defterlerin incelenemediğine ilişkin olarak verilen bilirkişi raporu davalıya tebliğ edilmiş, davalı beyanda bulunmamış, itiraz etmemiştir.
+6100 sayılı HMK.nun Ticari defterlerin ibrazı ve delil olması başlıklı 222.maddesi gereğince; Ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır. Usulüne uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir. Diğer tarafın usulüne uygun olarak tutulan ticari defterlerinin, ilgili hususta hiçbir kayıt içermemesi hâlinde ticari defterler, sahibi lehine delil olarak kullanılamaz. Bu şartlara uygun olarak tutulan defterlerdeki sahibi lehine ve aleyhine olan kayıtlar birbirinden ayrılamaz.
+Davacı kayıtlarına göre taraflar arasında ticari ilişki olduğu, davacının usulüne uygun defter kayıtlarına göre davalıdan toplamda 16.449,47.-TL açık hesaptan kaynaklı bakiye alacağı bulunduğu kabul edilmiştir.
+6102 sayılı Türk Ticaret Kanununun "Tacir Olmanın Hükümleri" başlıklı 18.maddesi gereğince her tacirin, ticaretine ait bütün faaliyetlerinde basiretli bir iş adamı gibi hareket etmesi gerekir.
+Tacirler arasında, diğer tarafı temerrüde düşürmeye, sözleşmeyi feshe, sözleşmeden dönmeye ilişkin ihbarlar veya ihtarlar noter aracılığıyla, taahhütlü mektupla, telgrafla veya güvenli elektronik imza kullanılarak kayıtlı elektronik posta sistemi ile yapılır.
+Davacı her ne kadar icra takibinde işlemiş faiz de talep etmekte ise de davalının TTK.nun 18/3 ve TBK.nun 117.maddeleri doğrultusunda temerrüde düşürüldüğüne dair bir belge ibraz edilmediğinden bu talebi kabul edilmemiş, likit (belirlenebilir) olduğu anlaşılan faturaya dayalı asıl alacak üzerinden davalının haksız itirazı nedeniyle takdiren % 20 oranında icra inkar tazminatına mahkum edilmesine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Yukarıda açıklanan gerekçelerle;
+Davanın KISMEN KABULÜNE,
+1-Davacının ... 26. İcra Müdürlügünün... sayılı dosyası ile davalı/borçlu aleyhine başlattığı icra takibine İTİRAZIN KISMEN İPTALİNE,
+Takibin 16.449,47.-TL asıl alacak (işlemiş faiz çıkartılmak suretiyle) üzerinden DEVAMINA,
+Asıl alacağa takip tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine ilişkin Kanunun 2. Maddesine göre takip tarihinden itibaren değişen oranlarda ticari faizi UYGULANMASINA,
+İcra takibine yapılan itiraz haksız olduğundan ve likit (belirlenebilir) hüküm altına alınan alacak (16.449,47.-TL) üzerinden % 20 hesabıyla 3.289,89.-TL İcra inkar tazminatının davalıdan alınarak DAVACIYA VERİLMESİNE,
+2-Alınması gereken karar ve ilam harcı 1.123,66-TL olup, peşin alınan 292,33-TL harcın mahsubu ile bakiye 831,33-TL karar ve ilâm harcının DAVALIDAN ALINARAK HAZİNEYE GELİR KAYDINA,
+3-Davacı tarafça yapılan posta ve tebligat masrafı 846,00-TL, bilirkişi ücreti 2.815,18-TL toplamı 3.661,18-TL yargılama giderinden davanın kabul/red oranına göre hesaplanan 3.518,37-TL yargılama gideri ile ilk dava açma gideri (başvuru harcı, peşin harç toplamı) 472,23-TL'nin toplamı 4.133,41-TL yargılama giderinin DAVALIDAN ALINARAK DAVACIYA VERİLMESİNE, BAKİYESİNİN DAVACI ÜZERİNDE BIRAKILMASINA,
+4-Davacı kendisini vekil ile temsil ettirdiğinden yürürlükteki AAÜT gereğince hesap ve takdir olunan (kabul olan dava değeri üzerinden) 16.449,47-TL vekâlet ücretinin DAVALIDAN ALINARAK DAVACIYA VERİLMESİNE,
+5-Davacı tarafından yatırılan gider avansından yargılama sırasında yapılan masraflar ile karar tebliğ giderlerinden geriye kalan avansın karar kesinleştiğinde DAVACIYA İADESİNE,
+6-Dava şartı arabuluculuk sürecinde Adalet Bakanlığı bütçesinden ödenen 1.560,00-TL arabuluculuk ücretinin davanın kabul/red oranına göre 1.499,13-TL'sinin davalıdan, 60,87-TL'sinin davacıdan 6183 sayılı Kanuna göre tahsili ile HAZİNEYE GELİR KAYDINA,
+Dair, davacı vekilinin yüzüne karşı, davalının yokluğunda, HMK.nun 341/2.maddesi gereğince, kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı.13/05/2024
+
+KATİP
+
+HAKİM
