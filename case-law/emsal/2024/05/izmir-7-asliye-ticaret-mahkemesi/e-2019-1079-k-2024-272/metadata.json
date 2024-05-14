@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/1079",
+  "karar_no": "2024/272",
+  "decision_date": "2024-05-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1039050100",
+  "source_id": "1039050100",
+  "source_sha256": "63a34211d9d9c23fe5a2089c91ee0c6d8b41b1d18a5028a752df81c93fcc8af5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1039050100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
