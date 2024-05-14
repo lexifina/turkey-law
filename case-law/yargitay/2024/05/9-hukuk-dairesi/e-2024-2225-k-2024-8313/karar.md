@@ -1,0 +1,24 @@
+9. Hukuk Dairesi 2024/2225 E. , 2024/8313 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+SAYISI : 2023/3010 E., 2023/4559 K.
+İLK DERECE MAHKEMESİ : Ankara 32. İş Mahkemesi
+SAYISI : 2022/5 E., 2023/232 K.
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiştir.
+
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+
+Dosya içeriğine göre dava dilekçesinde 01.11.2020-15.01.2021 tarihleri arasındaki dönem için toplu iş sözleşmesinden kaynaklanan alacak talebinde bulunulduğu, hükme esas alınan bilirkişi raporunda bu dönem için hesaplama yapıldığı ve somut davada verilen hükmün temyiz kesinlik sınırını aşacak mahiyette ileriye yönelik etkisinin bulunmadığı anlaşılmakla; hüküm altına alınan ve temyize konu edilen miktar Bölge Adliye Mahkemesinin karar tarihi itibarı ile kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
+
+KARAR
+Açıklanan sebeple;
+Davalı vekilinin temyiz dilekçesinin miktardan REDDİNE,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine
+
+14.05.2024 tarihinde oy birliğiyle karar verildi.
