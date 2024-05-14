@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/27932 E. , 2024/7713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Dosya incelenerek gereği düşünüldü;
+I-Katılan vekilinin temyiz isteminin incelenmesinde;
+Katılan kurumun yokluğunda verilen 29.09.2015 tarihli hükmün katılan vekiline 05.12.2022 tarihinde tebliğ edildiği, katılan vekilinin 24.02.2023 tarihli dilekçesinin, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 310/1. maddesinde belirlenen bir haftalık kanunî süre geçtikten sonra sunulduğu gibi hükmün, 1412 sayılı Kanun’un 305/1. maddesi gereği re’sen temyize de tabi olmadığı anlaşılmakla, katılan vekilinin temyiz isteğinin, 1412 sayılı Kanun’un 317. maddesi gereği, Tebliğname’ye uygun olarak REDDİNE,
+II-Sanığın temyiz itirazlarına gelince;
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın eylemine uyan 5237 sayılı TCK'nın 152/1-a, 265/1, 125/3-a-4. maddelerindeki kamu malına zarar verme, görevi yaptırmamak için direnme, kamu görevlisine görevinden dolayı hakaret suçları için öngörülen cezanın türü ve üst sınırına göre, aynı Yasa'nın 66/1-e, maddesine göre hesaplanan 8 yıllık zamanaşımının, zamanaşımını en son kesen işlem olan 29.09.2015 tarihli mahkûmiyet hükmünden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 14.05.2024 gününde oy birliğiyle karar verildi.
