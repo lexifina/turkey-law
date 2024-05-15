@@ -1,0 +1,32 @@
+11. Ceza Dairesi 2021/33275 E. , 2024/6599 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/144 E., 2016/210 K.
+SUÇLAR : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Nevşehir Ağır Ceza Mahkemesinin, 03.06.2016 tarihli ve 2016/144 Esas, 2016/210 Karar sayılı kararı ile sanık hakkında resmi belgede sahtecilik suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 204 üncü maddesinin birinci fıkrası, 62, ve 53 üncü maddesi uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına, nitelikli dolandırıcılık suçundan 5237 sayılı Kanun'un 158 inci maddesinin birinci fıkrasının d bendi, 35 inci maddesinin ikinci fıkrası, 62 ve 53 üncü maddesi uyarınca 1 yıl 3 ay hapis ve 26.540,00 TL adli para cezası ile cezalandırılmasına, karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık, mahkumiyet kararının haksız ve hukuka aykırı olduğunu, eksik inceleme ile hüküm kurulduğunu beyan ederek bozulması istemi ile hükmü temyiz etmiştir.
+
+III. OLAY VE OLGULAR
+1.Katılanın, şikayet dilekçesi ile sanık ile birlikte çalıştıkları işyerinden kendilerine verilmeyen işçi alacakları olduğunu ve kendilerine haksızlık yapıldığını ileri süren 20.03.2015 tarihli sözleşme hazırlattığını, 20.05.2015 ödeme tarihli 42.500,00 TL bedelli senet tanzim ettirdiğini ve bu senedi Nevşehir 1.İcra Müdürlüğü'nün 2015/2143 sayılı dosyasında takibe konu ettiğini, takip ile taşınmazına haciz koydurduğunu beyan ederek şikayetçi olması üzerine başlatılan soruşturmada; sanığın resmi belge olarak kabul edilen iki ayrı belgeyi düzenleyerek kullanmak suretiyle üzerine atılı zincirleme biçimli resmi belgede sahtecilik, kamu kurumu niteliğindeki İcra Dairesi aracı kılınarak, ilgili senedin takibe konulduğu cihetle nitelikli dolandırıcılık suçlarını gerçekleştirdiği iddia olunmuştur.
+2.Sanık savunmasında; katılanı aynı iş yerinde çalışmaları nedeni ile tanıdığını, katılan ile aralarında evi kendisine sattığına dair protokol yaptıklarını, katılana boş kağıt imzalatmadığını, protokolde katılandan evini 65.000,00 TL karşılığında aldığını, 40.000,00 TL nakit verdiğini, 2.500,00 TL masraflar için verdiğini, kalan miktarını da tapu devrinden sonra vereceğine ilişkin yazılar bulunduğunu, sonra kendi aralarında bono yaptıklarını, bu bononun üzerindeki yazıların kendisine ait olduğunu, imzanın katılana ait olduğunu, alacaklı olarak görünmesinin evi ve tapuyu kendisine vermediği için olduğunu, tapuyu devraldığında üstünü verecek olduğunu, ancak katılan işten ayrılınca kendisine para ödemediğini, dairenin satışı yapılamadığı için tapuyu da devralamadığını, suça konu senedi ve protokolü düzenlerken yanlarında ...'ın da bulunduğunu, 42500 TL verdiğine dair herhangi bir belgenin olmadığını, imzanın ...'a ait olabileceğini, çünkü senetlerin teminat ...'da durduğunu, kendisi patronu olduğu ve ona güvendiği için senedi ona teslim ettiğini, katılanın senedi yanında imzaladığını, boş bir senedi imzaladığını, senedin üzerinin boş olduğunu, alacağını alamayınca senedin üzerini doldurup icra takibine koyduğunu, suçlamaları kabul etmediğini beyan etmiştir.
+3.Kriminal raporda; senet üzerinde borçlu imzasının katılana el ürünü olmadığı, sanığın elinden çıkmış olması muhtemel olarak değerlendirildiği, sözleşmedeki satıcı bölümündeki imzanın katılanın el ürünü olduğu, katılanın olduğu beliritilen yazı ve imza dışında kalan yazı, rakam ve alıcı bölümündeki imzanın sanığa ait olduğu tespit edilmiştir.
+4.26.05.2016 tarihli celsede suça konu senedin yapılan incelemesinde; senedin sol kısmında Kayseri KPL 15/01006 Tetkik ibaresinin yazılı olduğu, tevdiye tarihinin 20/05/2015, 42.500 türk lirası tutarında, ... adına düzenlenmiş, ödeyecek kısmında Tc Kimlik No ..., isim ..., adres ... Nevşehir yazılı olduğu, iki adet imzanın bulunduğu ve imzaların altında 20/03/2015 tarihinin yazılı olduğu, senedin arka kısmında Nevşehir 1. İcra Müdürlüğünün Kaşesinin bulunduğu 2015/3143 sayısının yazılı olduğu, senedin bu haliyle TTK daki unsurları ihtiva ettiği, aldatma ve iğfal kabiliyetinin bulunduğu tespit edilmiştir.
+5.Tanık ... beyanında; taraflar arasında sadece bir bono vasfındaki senedin varlığından haberdar olduğunu, bu senedin neden düzenlendiği konusunda herhangi bir bilgisi olmadığını, aralarındaki tartışma sırasında senedi de gördüğünü, senedin altında sadece ... isminin yazdığını hatırladığını, sanığın senedi kendisine verdiğini, kendisinin de senedi yırttığını, taraflar arasında konut devrine dair bir sözleşme yapıldığına dair bir bilgisi olmadığını beyan etmiştir.
+6.Mahkemece sanığın üzerine atılı suçları işlediği kabul edilerek hakkında mahkumiyet hükümleri kurulmuştur.
+
+IV. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasıfları ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen diğer temyiz sebepleri de reddedilmiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Nevşehir Ağır Ceza Mahkemesinin, 03.06.2016 tarihli ve 2016/144 Esas, 2016/210 Karar sayılı kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle hükümlerin, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+15.05.2024 tarihinde karar verildi.
