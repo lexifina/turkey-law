@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2024/3883 E. , 2024/5722 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 8. Ağır Ceza Mahkemesiyle Balıkesir 2. Ağır Ceza Mahkemesi ve Bandırma 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Bandırma 1. Ağır Ceza Mahkemesinin, Gaziantep 8. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı vermesi neticesinde mahkemeler arasında olumsuz yetki uyuşmazlığının doğduğu, uyuşmazlık sonrası verilen Gaziantep 8. Ağır Ceza Mahkemesinin 03.01.2024 tarih ve 2023/688 Esas, 2024/1 Karar sayılı, Bandırma 2. Ağır Ceza Mahkemesinin 06.02.2024 tarih ve 2024/45 Esas, 2024/34 Karar sayılı yetkisizlik kararlarının yok hükmünde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bandırma 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 8. Ağır Ceza Mahkemesinin 10.05.2023 tarih ve 2023/192 Esas, 2023/101 Karar sayılı YETKİSİZLİK kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.05.2024 tarihinde karar verildi.
