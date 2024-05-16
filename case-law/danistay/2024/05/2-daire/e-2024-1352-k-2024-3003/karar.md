@@ -1,0 +1,21 @@
+Danıştay 2. Daire Başkanlığı 2024/1352 E. , 2024/3003 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2024/1352
+Karar No : 2024/3003
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Şırnak ili, ... İlçe Jandarma Komutanlığı emrinde uzman jandarma olarak görev yapan davacı ... vekili Av. ... tarafından, müvekkilinin astsubaylığa geçiş için yapmış olduğu başvurunun reddi üzerine anılan işlemin iptali istemiyle Güçlükonak Kaymakamlığına karşı açılan davada; Mardin 2. İdare Mahkemesince; uzmanlıktan astsubaylığa geçme işlemi ve bu süreçteki değerlendirmelere ilişkin uyuşmazlığın görevde yükselme olarak değerlendirilemeyeceği, 2577 sayılı Kanun'da veya diğer kanunlarda düzenlenen özel yetki hallerine girmediği anlaşılan davanın görüm ve çözümünde genel yetki kuralı uyarınca işlemi tesis etmeye yetkili Jandarma Genel Komutanlığının bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 15/02/2024 günlü, E:2024/83, K:2024/267 sayılı karar ile Ankara 23. İdare Mahkemesince; davacının astsubaylığa geçiş için yapmış olduğu başvurunun Güçlükonak İlçe Jandarma Komutanlığınca incelenip durumunun olumsuz değerlendirilerek davacıya tebliğ edildiği, uyuşmazlığın görüm ve çözümünde Güçlükonak İlçe Jandarma Komutanlığının bulunduğu Şırnak ilinin idari yargı yetkisi yönünden bağlı bulunduğu Mardin İdare Mahkemesinin yetkili olduğu yolunda verilen 01/03/2024 günlü, E:2024/317, K:2024/336 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü;
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinde; "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmüne yer verilmiştir.
+Bakılan davada, astsubaylığa geçme işlemi ve bu süreçteki değerlendirmelerin Jandarma Genel Komutanlığı tarafından tesis edilecek olması ve uyuşmazlığın görevde yükselme olarak değerlendirilmeyecek işlemden kaynaklanması karşısında, 2577 sayılı Kanun'da veya diğer kanunlarda düzenlenen özel yetki hallerine girmediği anlaşılan davanın görüm ve çözümünde, yukarıda anılan kanun hükmü uyarınca Jandarma Genel Komutanlığının bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu sonucuna ulaşılmıştır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 23. İdare Mahkemesine gönderilmesine, kararın Mardin 2. İdare Mahkemesine ve taraflara bildirilmesine, 16/05/2024 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun, idari davalarda genel yetkiyi düzenleyen 32. maddesinin 1. fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla bu Kanun'da veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesi olduğu hükme bağlanmış; aynı maddenin 2. fıkrasında ise bu Kanun'un uygulanmasında yetkinin kamu düzeninden olduğu vurgulanmıştır.
+Aynı Kanunun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin 3. fıkrasında ise; "Kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal hakları ve mahalli idarelerin organları ile bu organların üyelerinin geçici bir tedbir olarak görevden uzaklaştırılmalarıyla ilgili davalarda yetkili mahkeme ilgilinin görevli bulunduğu yer idare mahkemesidir." hükmü yer almaktadır.
+Uyuşmazlık; Şırnak ili, ... İlçe Jandarma Komutanlığı emrinde Jandarma Uzman Çavuş olarak görev yapan davacının, 2024 yılı Kıta Kaynağından astsubaylığa geçiş için yaptığı başvurunun reddine ilişkin işlemden kaynaklanmaktadır.
+Bu durumda, davanın görüm ve çözümünde, 2577 sayılı Kanun'un 33/3. maddesinde öngörülen özel yetki kuralı uyarınca, davacının görev yaptığı Şırnak ilinin idari yargı yetkisi yönünden bağlı bulunduğu Mardin İdare Mahkemesi yetkili olduğundan, yetkili yargı yeri olarak Ankara İdare Mahkemesinin belirlenmesi yolundaki çoğunluk kararına katılmıyorum.
