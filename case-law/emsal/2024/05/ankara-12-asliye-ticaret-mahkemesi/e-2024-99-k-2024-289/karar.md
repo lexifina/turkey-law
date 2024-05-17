@@ -1,0 +1,40 @@
+T.C. ... 12. ASLİYE TİCARET MAHKEMESİ
+T. C.
+A N K A R A
+12. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+YARGILAMA YETKİSİNİ KULLANAN MAHKEMEMİZCE VERİLEN KARAR
+
+ESAS NO : 2024/99 Esas
+KARAR NO : 2024/289
+
+HAKİM : Dr. ... ...
+KATİP : ... ...
+
+DAVALI : HASIMSIZ
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 07/02/2024
+KARAR TARİHİ : 16/05/2024
+GEREKÇELİ KARARIN YAZIM TARİHİ : 21/05/2024
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davacının... ... ... keşide edildiğini ve daha sonra ... Elt Eğitim Hiz. Tic. Ltd. Şti tarafından davacı şirkete ciro edildiğini, ancak söz konusu çekin kaybolduğunu ve tüm araştırmalara rağmen bulunamadığını, kaybolan çekin üçüncü şahısların eline geçmesi halinde davacı şirketin mağdur olacağını, bu nedenle kötü niyetli üçüncü kişilerin haksız şekilde yararlanarak sebepsiz zenginleşmesine mahal vermeden ve davacının mağdur olmaması için ihtiyati tedbir kararı verilerek ödeme yasağı konulmasını ve çekin kayıp nedeni ile iptaline karar verilmesini talep ve dava etmiştir.
+Türkiye ... ... ... Şubesine müzekkere yazıldığı görüldü.
+Dava, TTK m. 818/1-s bendi göndermesi ile aynı Kanunu' nun 757. ve devamı maddeleri gereğince zayi nedeniyle çek iptali istemine ilişkindir.
+Davaya konu senet örnekleri, 01/04/2024, 09/04/2024 ve 17/04/2024 tarihli Ticaret Sicil Gazetesinde yapılan ilan ve gazete suretleri ve diğer belgeler dosyada mevcuttur.
+6102 sayılı TTK'nun 757. madde hükmünde kıymetli evrakın iptali ve önleyici önlemler konusunda düzenleme yapılmıştır. Yapılan düzenlemede iradesi dışında poliçe elinden çıkan kişi ödeme veya hamilin yerleşim yerindeki Asliye Ticaret Mahkemesi'nden muhatabın poliçeyi ödemekten men edilmesini isteyebilir. Mahkeme, ödemeyi men eden kararında ayrıca muhataba vadenin gelmesi üzerine poliçe bedelini tevdii etmeye izin verir ve tevdii yerini gösterir. TTK. 758 madde hükmünde yapılan düzenleme uyarınca poliçeyi eline geçiren kişinin bilinmesi durumunda mahkeme dilekçe sahibine iade davası açması için uygun bir süre verir. Verilen süre içinde dava açılmazsa mahkeme muhatap hakkındaki ödeme yasağını kaldırır. TTK 759 madde hükmünde yapılan düzenleme uyarınca, poliçeyi eline geçiren kişinin bilinmemesi halinde poliçenin iptaline karar verilmesi istenebilir.
+Kıymetli evrakın iptali isteminde bulunan kişi poliçe elindeyken ziyaa uğradığını inandırıcı delillerle ispatlamak ve senedin bir suretini ibraz etmek veya senedin esas içeriği hakkında bilgi vermekle yükümlüdür. Poliçe ile ilgili yapılan bu düzenlemeler TTK 818/1.fıkra (s) bendinde yapılan düzenleme uyarınca çek hakkında ve TTK m 778/1 fıkra (ı) bendi uyarınca bono hakkında da uygulanır.
+Kıymetli evrak iptali veya çekin zayii edilmesi nedeniyle iptalini talep etme hakkı TTK 757 madde hükmünde yapılan açık düzenleme uyarınca kıymetli evrak (bono, poliçe, çek) elinden çıkan kişi yani yetkili hamil bu davayı açma hakkına sahiptir.
+Toplanan deliller, yapılan ilanlar ve tüm dosya içeriği incelendiğinde; kıymetli evrakın/çekin zayii nedeniyle açılan iptal davasında kanunda öngörülen şekilde ticaret sicil gazetesinde gerekli ilanların yapıldığı ve yasal süre içerisinde çekle ilgili herhangi bir hak iddiasının yapılmadığı, mahkememize müracaat edenin olmadığı, çekin bankaya ibraz edilmediği anlaşıldığından davanın kabulüne, dava konusu kıymetli evrakın/çekin zayi nedeniyle iptaline karar vermek gerekmiştir.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Davacının davasının KABULÜ ile; Türkiye Garanti Bankası A.Ş. Çallı/Antalya şubesine ait keşidecisi Edex Akademi Eğitim Yay. Reklam Pazarlama San. Ve Ticaret Ltd. Şti. olan 8036058 numaralı, 31/01/2024 vadeli ve 150.000,00-TL bedelli çekin zayi nedeni ile iptaline,
+2-Alınması gerekli harç peşin alındığından başkaca harcın alınmasına yer olmadığına,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-6100 sayılı HMK'nın 333. maddesi gereğince yatırılan gider avansından kalanın karar kesinleştiğinde yatırana iadesine,
+Dair, davacı vekilinin yüzüne karşı verilen karar tebliğden itibaren iki haftalık süre içerisinde ... Bölge Adliye Mahkemesine istinaf kanun yolu açık olmak üzere açıkça okunup usulen anlatıldı. 16/05/2024
+
+Katip ...
+✍e-imzalıdır
+
+Hakim ...
+✍e-imzalıdır
