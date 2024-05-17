@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi",
+  "esas_no": "2022/2085",
+  "karar_no": "2024/1175",
+  "decision_date": "2024-05-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1075246300",
+  "source_id": "1075246300",
+  "source_sha256": "142e3fb273614726f595c01e43b489a346326cacb3fd63793773eaa2e73e766a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1075246300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
