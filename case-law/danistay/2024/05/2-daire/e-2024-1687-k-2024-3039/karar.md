@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2024/1687 E. , 2024/3039 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2024/1687
+Karar No : 2024/3039
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Hakkari İl Jandarma Komutanlığında sözleşmeli astsubay olarak görev yapan davacı ... vekili Av. ... tarafından; müvekkilinin 2023 yılı sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş mülakatına çağrılmaması üzerine, mülakata çağrılması için yaptığı başvurunun reddine ilişkin işlemin iptali istemiyle İçişleri Bakanlığı ve Jandarma Genel Komutanlığına karşı açılan davada; Van 1. İdare Mahkemesince; davacı her ne kadar kamu görevlisi olarak Hakkari ilinde görev yapmakta ise de, işbu uyuşmazlığın kamu görevlisinin yükselmesi ve özlük haklarına ilişkin olmadığı anlaşılmakla, 2577 sayılı Kanun'un 32/1. maddesi uyarınca uyuşmazlığın görüm ve çözümünde, söz konusu işlemi tesis eden Jandarma ve Sahil Güvenlik Akademisi Başkanlığının bulunduğu yer mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 10/07/2023 günlü, E:2023/1586, K:2023/1825 sayılı karar ile Ankara 25. İdare Mahkemesince; uyuşmazlığın Hakkari İl Jandarma Komutanlığı emrinde sözleşmeli astsubay rütbesiyle görev yapmakta iken sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş sözlü sınavına yaptığı başvurunun reddine ilişkin işlemden kaynaklandığı, dolayısıyla görüm ve çözümünde, 2577 sayılı Kanun'un 33/3. maddesi uyarınca davacının görev yaptığı yerin yargı çevresine dahil olduğu yer idare mahkemesi olan Van İdare Mahkemesinin yetkili olduğu yolunda verilen 04/04/2024 günlü, E:2024/555, K:2024/520 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 3. fıkrasında; "Kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal hakları ve mahalli idarelerin organları ile bu organların üyelerinin geçici bir tedbir olarak görevden uzaklaştırılmalarıyla ilgili davalarda yetkili mahkeme ilgilinin görevli bulunduğu yer idare mahkemesidir." hükmüne yer verildiği görülmektedir.
+Dosyanın incelenmesinden, Hakkari İl Jandarma Komutanlığında sözleşmeli astsubay olarak görev yapan davacının, 2023 yılı sözleşmeli astsubay statüsünden muvazzaf astsubaylığa geçiş sınavı mülakatına çağrılmaması üzerine açılan davaya konu uyuşmazlığın çözümünde, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrası uyarınca davacının görev yaptığı yer olan Hakkari ilinin idari yargı yetkisi yönünden bağlı bulunduğu yer idare mahkemesi olan Van İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Van 1. İdare Mahkemesine gönderilmesine, kararın Ankara 25. İdare Mahkemesine ve taraflara bildirilmesine, 20/05/2024 tarihinde oybirliğiyle karar verildi.
