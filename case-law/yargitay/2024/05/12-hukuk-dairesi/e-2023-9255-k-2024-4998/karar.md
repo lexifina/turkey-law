@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2023/9255 E. , 2024/4998 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Somut olayda, davalı temyiz dilekçesiyle birlikte adli yardım talebinde bulunmuş olup, dosya kapsamı, temyiz dilekçe içeriği ve ekinde sunulan belgelerin incelenmesi sonrasında 6100 sayılı HMK'nın 334. ve 336/3 maddeleri koşullarının oluştuğu anlaşıldığından davalının adli yardım talebinin kabulüne karar verilerek yapılan temyiz incelemesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre tarafların yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 2.107,80 TL temyiz yoluna başvurma harcı ile 427,60 TL maktu harcın temyiz eden davalıdan tahsiline, 427,60 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz eden davacıdan tahsiline, 20.05.2024 tarihinde oy birliğiyle karar verildi.
