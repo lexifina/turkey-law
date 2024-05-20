@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/16557 E. , 2024/7997 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kamu malına zarar verme
+KARAR : Temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Katılan ...'nın, istinaf başvurusuna konu ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma ve korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme suçlarından doğrudan zarar görmemesi nedeniyle kamu davasına bu suçlar yönünden katılma hakkının bulunmadığı, talep üzerine verilmesinden dolayı hukuken geçersiz olan katılma kararının beraat hükmünü temyiz etme yetkisi de vermeyeceğinden; vekili aracılığı ile yaptığı temyiz başvurusunun CMK'nın 279/1-b maddesi uyarınca sıfat yokluğu nedeniyle reddine dair kararın itiraza tabi olması nedeniyle kamu malına zarar verme suçuna hasren yapılan incelemede;
+Bölge Adliye Mahkemesi tarafından verilen 25.05.2022 tarihli ve 2020/2547 E., 2022/904 K. sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 296/2. maddesi gereği temyiz isteminin süresinde olduğu, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 286/2-g maddesi uyarınca on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararlarının temyizinin mümkün olmaması karşısında; temyiz isteminin reddine dair 25.05.2022 tarihli ek kararda bir isabetsizlik görülmediğinden katılan vekilinin temyiz isteminin, aynı Kanun'un 296/2. maddesi gereği, Tebliğname’ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İstanbul Anadolu 40. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.05.2024 tarihinde oy birliğiyle karar verildi.
