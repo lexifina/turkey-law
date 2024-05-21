@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2023/15468 E. , 2024/8176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın Ankara Batı 5. Asliye Ceza Mahkemesinin 07.03.2018 tarihli ve 2018/200 Esas, 2018/167 Karar sayılı kararı 2 yıl 6 ay hapis cezası ile cezalandırılmasına dair kararın sanık tarafından istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 06.11.2018 tarihli ve 2018/1172 Esas, 2018/1923 Karar sayılı ilâmı ile sanık hakkında verilen mahkûmiyet kararı kaldırılarak hükmün açıklanmasının geri bırakılmasına karar verildiği ve denetim süresi içerisinde suç işleyen sanık hakkında açıklanması geri bırakılan hükmün bölge adliye mahkemesince 23.05.2022 tarihinde açıklanması suretiyle sanığın 10 ay hapis cezası ile cezalandırıldığı, 5271 sayılı Kanun'un 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin aynı Kanun'un 298. maddesi uyarınca istem gibi REDDİNE, dava dosyasının, aynı Kanun'un 304/1. maddesi gereği Ankara Batı 5. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.05.2024 tarihinde oy birliğiyle karar verildi.
