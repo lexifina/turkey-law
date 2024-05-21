@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2023/6473 E. , 2024/6015 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1468 Esas, 2022/890 Karar
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : İlk Derece Mahkemesince verilen kararın kaldırılarak sanık hakkında ihmali davranışla görevi kötüye kullanma suçundan mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Türkiye Cumhuriyeti Anayasası'nın (2709 sayılı Kanun) 40/2 ile 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 34/2, 231/2, 232/6 ve 291/1-2. madde ve fıkraları uyarınca karar ve hükümlerde, başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, merci, başvuru şekli ve kanun yollarına başvurulmadığı takdirde hükmün kesinleşeceğinin tereddüde yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğunun belirtilmesi ve 5271 sayılı Kanun'un 294/1. maddesinde ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır'', aynı Kanun'un "Temyiz gerekçesi" başlığını taşıyan 295/1. maddesinde ise; "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir'' şeklindeki düzenlemeler karşısında;
+25.05.2022 havale tarihli dilekçe ile hükmü temyiz eden sanığa, Bölge Adliye Mahkemesince temyiz nedenlerini bildirir ek dilekçenin verilmesi ihtaratını içeren tebligatın sanığın bilinen en son adresi olan "Sanatoryum Caddesi No:142/9 Keçiören/Ankara" adresine gönderildiği ancak sanığın söz konusu adreste tanınmadığından tebligatın iade edildiği anlaşılmakla; 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 10/1. maddesinde yer alan "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır" şeklindeki düzenleme ile aynı Kanun'un 21/2. maddesi hükmü birlikte değerlendirildiğinde, bilinen en son adresine gönderilen tebligatın bila tebliğ gelmesinden sonra MERNİS şerhli olarak adres kayıt sistemindeki adrese tebligat yapılması gerektiği hususu nazara alınarak, sanığın aynı zamanda mernis adresi de olan bahsi geçen adrese 7201 sayılı Kanun'un 21/2. maddesine göre meşruhatlı tebligat ile gerekçeli kararın tebliğ edilmesi,
+Temyiz nedenlerini bildirir ek dilekçe verilmesi halinde ise bu hususta ek tebliğname düzenlenmesi sonrasında iadesinin temini için dosyanın Ankara Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 21.05.2024 tarihinde karar verildi.
