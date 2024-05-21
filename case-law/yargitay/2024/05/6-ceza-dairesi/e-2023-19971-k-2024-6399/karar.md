@@ -1,0 +1,20 @@
+6. Ceza Dairesi 2023/19971 E. , 2024/6399 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/536 E., 2023/581 K.
+SUÇ : Nitelikli yağma
+HÜKÜM : Esastan ret
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafinin temyiz isteminde öne sürdüğü sebeplere yönelik yapılan incelemede;
+
+Sanığın olay günü yeğeni olan katılan ve ailesi ile aralarında çıkan tartışmanın arbedeye dönüştüğü, yaşanan arbede esnasında katılanın delil elde etmek amacıyla cep telefonu ile video kaydı yaptığı esnada sanığın katılanın kafasını demir kapıya vurduğu akabinde katılanın elinde bulunan telefonunu rızasına muhalif çekip almak suretiyle hakimiyet alanına aldığı şeklinde iddia edilen olayda;
+Katılanın atılı suça konu telefonunu ve sanığın telefonunun sinyal baz bilgileri üzerinde yapılan inceleme sonucunda sunulan bilirkişi raporunun sonuç bölümünde yer alan “... adına kayıtlı 535 ... .. .. Numarasına ait İletişim Tespiti (HTS) kayıtlarında 18.12.2020 Tarih ve akşam saatlerinde 539 ... .. .. Numarasının ... IMEI numaralı cihaz ile kullanıldığı baz bilgilerinin örtüşmediği (h-maddesi), her iki cihazı kullanan kişi veya kişilerin belirtilen zaman aralığında birbirlerine yakın olmadıkları değerlendirilmiştir. 535 ... .. .. Numarası ile 539 ... .. .. Numarasının verilen HTS kayıtlarındaki olay günü ve diğer tarih aralıklarında, aynı tarih ve yaklaşık saatlerdeki ortak baz kayıtları GPRS ve GSM sorgularına göre olduğu değerlendirilmiş olup, raporun (ı) maddesinde ayrıntılı olarak sunulmuştur.” tespiti ile katılan vekili tarafından sunulan uzman mütalaasında sanığın da aralarında bulunduğu kişilerle birlikte adli muayene için getirildiği Elazığ ... Sekin Şehir Hastanesi’ne ait kamera kayıtlarındaki görüntüler ile katılana ait cihazın sinyal baz bilgileri değerlendirildiğine şahısların hastaneye geliş ve ayrılış saatleri ile suça konu cihazın söz konusu hastaneden sinyal-baz vermeye başladığı saat ile son baz aldığı saatin birbirine paralel olduğu yönünde tespit yapıldığı,
+
+İlk derece mahkemesi tarafından sanığın mahkûmiyetine ilişkin hükmün gerekçesinin “... katılanın elinde video çekmek üzere bulunan telefon, sanık tarafından katılan darp edilmek suretiyle elinden alındığı; bu hususun telefona ait sinyal baz bilgilerinden ... olduğu zira katılanın olay nedeniyle tedavi görmek amacıyla Elazığ Fırat Üniversitesine gittiği; sanığın ise Elazığ ... Sekin Şehir Hastanesine gittiği; suça konu katılana ait cep telefonunun ise sanığın muayene saatiyle uyumlu olacak şekilde Elazığ ... Sekin Şehir Hastanesin’de sinyal verdiği; katılana ait 0 539 ... .. .. numaralı HTS baz kayıtlarını içerir bilirkişi raporunun incelenmesinde de somut olayın gerçekleştiği tarih ve saatte, sanık ...'e ait cep telefonu kayıtları ile ortak baz verdiği anlaşıldığından...” şeklinde açıklandığı, bilirkişi raporu ile uzman mütalaası arasındaki çelişkiler giderilmeden ve katılan vekili tarafından kovuşturma sırasında itiraz edilen bilirkişi raporunun eksik ve yetersiz gerekçe ile hükme esas alınarak yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5271 sayılı Kanun'un 304/2. maddesi uyarına yeniden incelenmek ve hüküm verilmek üzere dosyanın Elazığ 3. Ağır Ceza Mahkemesine gönderilmesine,
+
+21.05.2024 tarihinde oy birliğiyle karar verildi.
