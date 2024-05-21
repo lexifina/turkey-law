@@ -1,0 +1,39 @@
+T.C. ANKARA 1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+T.C.
+ANKARA
+1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+GEREKÇELİ KARAR
+ESAS NO : 2022/195
+KARAR NO : 2024/213
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ...
+....
+VEKİLİ : Av. ... - ....
+DAVALI : 1- ...
+Mersis No: ...
+...
+VEKİLİ : Av. ... - ....
+DAVALI : 2- ...
+VEKİLİ : Av. ...
+
+DAVA : Marka İle İlgili Kurum Kararının İptali, Marka Hükümsüzlüğü
+DAVA TARİHİ : 30/05/2022
+İŞL.KLD.TARİHİ : 13/02/2024
+KARAR TARİHİ : 21/05/2024
+
+Davacı tarafından davalılar aleyhine açılan davanın, işlemden kaldırıldığı 13/02/2024 tarihinden itibaren üç aylık yasal süre içinde yenilenmediği anlaşıldığından dosya incelendi.
+HÜKÜM:
+1-Davanın HMK'nun 150. maddesi uyarınca 13/05/2024 tarihi itibariyle AÇILMAMIŞ SAYILMASINA,
+2-Davacı tarafça yatırılmış olan peşin harç yatırıldığı anda yeterli olduğundan yeniden değerleme oranı dikkate alınarak karar tarihinde geçerli olan harç miktarına tamamlanmasının davacının mülkiyet hakkını ihlal edeceği dikkate alınarak yeterli olduğuna ve yeniden harç alınmasına yer olmadığına,
+3-Avukatlık Asgari Ücret Tarifesine göre hesap olunan takdiren 25.500,00-TL maktu ücreti vekâletin davacıdan alınarak davalılara verilmesine,
+4-Davacının yapmış olduğu yargılama giderinin davacı üzerinde bırakılmasına,
+5-Davalılar tarafından yargılama gideri sarfedilmediğinden bu hususta karar verilmesine yer olmadığına,
+6-Yatırılan ve kullanılmayan gider avansının, hükmün kesinleşmesini müteakip re'sen yatırana iadesine (HMK m.333),
+Dair, verilen karar tarafların yokluğunda, kararın taraflara tebliğ tarihinden itibaren 2 hafta içinde Bölge Adliye Mahkemelerinde istinaf yolu açık olmak üzere açıkça okunup usulen anlatıldı. 21/05/2024
+Katip ... Hakim ...
+e-imzalıdır ¸ e-imzalıdır
