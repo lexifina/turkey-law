@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/2941 E. , 2024/8144 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir oldukları, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve 5271 sayılı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteminin, sanıkların atılı suçlardan mahkûmiyetleri gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+
+Yargıtay Ceza Genel Kurulunun 05.07.2022 tarihli ve 2021/9-359 Esas, 2022/528 Karar sayılı kararı dikkate alnarak Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesince oluş değiştirilmeden, dosyadaki mevcut deliller değerlendirilerek ve yeni bir araştırmaya girilmeksizin İlk Derece Mahkemesince verilen mahkûmiyet hükümleri kaldırılarak beraat kararı verilmesinde hukuka aykırılık görülmediğinden Tebliğname'deki bozma görüşüne iştirak edilmemiştir.
+Sanıklar hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteminin ESASTAN REDDİ ile hükümlerin ONANMASINA, dava dosyasının aynı Kanun'un 304/1. maddesi uyarınca Antalya 14. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.05.2024 tarihinde oy birliğiyle karar verildi.
