@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/14650 E. , 2024/8324 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR: Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER: Mahkûmiyet hükümleri kaldırılarak düşme kararı verilmek suretiyle istinaf başvurusunun düzeltilerek esastan reddi.
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+İlk derece mahkemesi kararının istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin 06.12.2022 tarihli ve 2022/2294 Esas, 2022/2563 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+1.Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında, Bakırköy 13. Asliye Ceza Mahkemesinin, 22.03.2022 tarihli ve 2021/442 Esas, 2022/289 Karar sayılı kararı ile konut dokunulmazlığının ihlâli suçundan, 5237 sayılı Türk Ceza Kanunu’nun 116/1, 62. maddeleri uyarınca verilen 5 ay hapis cezası ile mahkûmiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen düşme kararı ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemeleri Kanunu'nun 286/2-d maddesi uyarınca, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname'ye uygun olarak REDDİNE,
+2.Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+İlk derece mahkemesince sanık hakkında hırsızlık suçundan TCK'nın 142/1-b, 35, 62. maddeleri gereğince 10 ay hapis, mala zarar verme suçundan aynı Kanun'un 151/1, 62. maddeleri gereğince 3 ay 10 gün hapis cezası ile cezalandırılmasına karar verildiği, sanığın istinaf talebi üzerine İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesince ilk derece mahkemesinin mahkûmiyet hükümleri bozularak, hırsızlık ve mala zarar verme suçlarından zamanaşımı nedeniyle düşme kararı verildiği anlaşılmakla, hükümlerin temyizi kabil olduğu belirlenerek yapılan incelemede;
+Sanığın temyiz dilekçesinde "Ceza alması durumunda eşinin ve çocuklarının çok mağdur olacağını, kararın bozulmasını talep ettiği", bu itibarla sanığın temyiz isteminin düşme kararının gerekçesine yönelik olmadığı ve kararı temyiz etmesinde de hukuki yarar bulunmadığından, sanığın temyiz isteminin 5271 sayılı Kanun’nun 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak, REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304. maddesi uyarınca Bakırköy 13. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.05.2024 tarihinde oy birliğiyle karar verildi.
