@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2024/5923 E. , 2024/8300 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SUÇLAR: Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Düzeltilerek istinaf başvurularının esastan reddi, istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan düzeltilerek istinaf başvurularının esastan reddine dair karara yönelik temyiz istemlerinin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ile müdafiinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+
+2-Sanık hakkında hırsızlık suçundan kurulan istinaf başvurularının esastan reddine dair karara yönelik temyiz istemlerinin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ile müdafiinin temyiz istemlerinin " her türlü şüpheden uzak, kesin, inandırıcı deliller bulunmaksızın mahkumiyet hükmü kurulduğuna, suçun maddi ve manevi unsurlarının oluşmadığına, kast unsurunun bulunmadığına, lehe hükümlerin uygulanması gerektiğine, atılı suçtan beraate hükmedilmesi gerektiğine" yönelik olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 108/3. maddesinde belirlenen "ikinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlü koşullu salıverilmez" hükmü uyarınca, hakkında ikinci kez tekerrür hükümleri uygulanan sanığın cezasının infazından sonra denetimli serbestlik hükümlerinin uygulanmasına mahkemesince karar verilemeyeceği, bu hususun 5275 sayılı Kanun'un 108/4. maddesi uyarınca infaz hâkiminin görevi kapsamında infaz aşamasında değerlendirilebileceği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ile müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303/1. maddesine göre düzeltilmesi mümkün olduğundan tekerrüre ilişkin hüküm fıkrasında yer alan, "cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin çıkarılmasına karar verilmek suretiyle diğer yönleri usûl ve yasaya uygun olan Bursa Bölge Adliye Mahkemesi 16. Ceza Dairesi kararına yönelik TEMYİZ İSTEMLERİNİN DÜZELTİLEREK ESASTAN REDDİ ile HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Burhaniye 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 16. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.05.2024 tarihinde oy birliğiyle karar verildi.
