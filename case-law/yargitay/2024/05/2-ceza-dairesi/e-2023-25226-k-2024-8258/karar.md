@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/25226 E. , 2024/8258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 06.10.2023 tarihli ve KYB-2023/103421 sayılı kanun yararına bozma isteminin;
+"1- Sanığın suç tarihi itibariyle uzlaşma kapsamında olmayan suç eşyasının satın alınması suçundan yargılanması nedeniyle uzlaştırma işlemleri yapılmadığı, ancak suç tarihinden sonra, hükmün açıklandığı 01/07/2020 tarihinden ise önce yürürlüğe giren 6763 sayılı Kanun ile 5271 sayılı Kanun'un 253. maddesinde yapılan değişiklik ile 5237 sayılı Kanun'un 165. maddesinde yer alan suç eşyasının satın alınması suçunun da uzlaştırma kapsamına alındığı gözetilerek, mahkemesince 5271 sayılı Kanun’un 253. ve 254. maddeleri uyarınca uzlaştırma işlemlerinin yaptırılması ve sonucuna göre bir karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde,
+2- Sanık hakkında nitelikli hırsızlık suçu iddiasıyla 5237 sayılı Kanun'un 142/2-d ve 143/1. maddeleri gereğince cezalandırılması istemiyle kamu davası açıldığı hâlde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 226. maddesi uyarınca sanığa ek savunma hakkı tanınmadan, 5237 sayılı Kanun'un 165/1. maddesi gereğince "suç eşyasının satın alınması veya kabul edilmesi" suçundan mahkûmiyetine karar verilmesinde, isabet görülmemiştir. ” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1.Hükümlünün suç tarihi itibarıyla uzlaşma kapsamında olmayan suç eşyasının satın alınması veya kabul edilmesi suçundan yargılanması nedeniyle uzlaştırma işlemleri yapılmadığı, ancak suç tarihinden sonra, hükmün açıklandığı 01.07.2020 tarihinden ise önce yürürlüğe giren 6763 sayılı Kanun ile 5271 sayılı Ceza Muhakemesi Kanunu'nun 253. maddesinde yapılan değişiklik ile 5237 sayılı Türk Ceza Kanunu'nun 165. maddesinde yer alan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaştırma kapsamına alındığı gözetilerek, mahkemesince 5271 sayılı Kanun'un 253. ve 254. maddeleri uyarınca uzlaştırma işlemlerinin yaptırılması ve sonucuna göre bir karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+2.Hükümlü hakkında nitelikli hırsızlık suçu iddiasıyla 5237 sayılı Kanun'un 142/2-d ve 143/1. maddeleri gereğince cezalandırılması istemiyle kamu davası açıldığı hâlde, 5271 sayılı Kanun'un 226. maddesi uyarınca hükümlüye ek savunma hakkı tanınmadan, 5237 sayılı Kanun'un 165/1. maddesi gereğince "suç eşyasının satın alınması veya kabul edilmesi" suçundan mahkûmiyetine karar verilmesi, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, İstanbul 54. Asliye Ceza Mahkemesinin, 01.07.2020 tarihli ve 2020/172 Esas, 2020/200 Karar sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği KANUN YARARINA BOZULMASINA, 5271 sayılı Kanun’un 309/4. maddesinin (b) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.05.2024 tarihinde oy birliğiyle karar verildi.
