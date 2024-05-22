@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/211 E. , 2024/8376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Hükümlünün 19.10.2023 tarihli dilekçesindeki anlatımından eski hâle getirme ve temyiz isteminde bulunduğunun anlaşılması ve eski hâle getirme isteği hakkındaki karar verme yetkisinin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 42/1. maddesi uyarınca Yargıtayın ilgili dairesine ait olduğu, hükümlünün yokluğunda verilen 26.01.2015 tarihli kararın, tebligat tarihinde cezaevinde bulunan hükümlüye tebliğ edilirken, tebliğ edilen karar içeriğinin okunup, anlatılma suretiyle tebliğ edilmesinde yasal zorunluluk bulunması karşısında; cezaevi idaresince hükümlü hakkında düzenlenen gerekçeli karar tebliğinin 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/3. maddesinde öngörülen usûle uygun olmayıp geçersiz olduğu anlaşıldığından hükümlünün 19.10.2023 tarihli temyiz ve eski hâle getirme isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+A)Hükümlü hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26.maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkumiyet hükmünün temyizi mümkün olmadığından, hükümlünün temyiz isteminin 1412 sayılı Kanun'un 317. maddesi gereğince REDDİNE,
+B)Hükümlü hakkında hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarından kurulan hükümlerin temyiz incelemesinde;
+Hükümlü hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+İş yeri dokunulmazlığının ihlâli suçundan kurulan hükümde eylemin birden fazla kişi ile birlikte işlenmesi nedeniyle 5237 sayılı Kanun'un 119/1-c maddesi uyarınca artırım yapılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA, 22.05.2024 gününde oy birliğiyle karar verildi.
