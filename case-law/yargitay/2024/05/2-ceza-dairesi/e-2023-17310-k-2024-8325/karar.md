@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/17310 E. , 2024/8325 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi,istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 06.01.2022 tarihli ve 2021/3332 Esas, 2022/88 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında, Kayseri 14. Asliye Ceza Mahkemesinin, 09.11.2021 tarihli ve 2019/727 Esas, 2021/772 Karar sayılı kararı ile konut dokunulmazlığının ihlâli suçundan, 5237 sayılı Türk Ceza Kanunu’nun 116/1, 119/1-c maddesi uyarınca verilen "1 yıl" hapis cezası ile mahkûmiyete ilişkin hükmün, Bölge Adliye Mahkemesince kaldırılarak "12 ay" hapis cezası ile mahkûmiyete hükmedilmesi ve bu karara yönelik temyizin niteliği karşısında;
+Sanık hakkında konut dokunulmazlığının ihlâli suçu açısından, 5271 sayılı Kanun'un 286/2-b maddesinde yer verilen “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı; hırsızlık suçu açısından ise, aynı Kanun'un 286/2-a maddesinde yer verilen, “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme birlikte dikkate alındığında, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca ayrı ayrı REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304. maddesi uyarınca Kayseri 14. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.05.2024 tarihinde oy birliğiyle karar verildi.
