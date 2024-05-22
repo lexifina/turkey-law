@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Hukuk Dairesi",
+  "chamber_as_listed": "11. Hukuk Dairesi",
+  "esas_no": "2023/662",
+  "karar_no": "2024/4181",
+  "decision_date": "2024-05-22",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1056293700",
+  "source_id": "1056293700",
+  "source_sha256": "e77b49e485350e44e2140f462624c233b4119f1de5cb8b814a24d37c24b98bea",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1056293700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
