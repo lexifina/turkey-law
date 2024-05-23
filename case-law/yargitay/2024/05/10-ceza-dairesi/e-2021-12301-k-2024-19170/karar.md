@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2021/12301 E. , 2024/19170 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2154 E., 2020/933 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Hükümlerin düzeltilerek istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞLERİ : 1. Temyiz isteminin reddi ( sanık ... için)
+2. Temyiz istemlerinin esastan reddiyle hükümlerin onanması (diğer sanıklar için)
+3. Bozma (sanık ... için)
+
+İstanbul Bölge Adliye Mahkemesi 28. Ceza Dairesinin yukarıda belirtilen kararının sanıklar müdafileri ile sanıklar Ahmet ve Mikdat tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Anayasanın 40 ıncı maddesinin ikinci fıkrası, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 34 üncü maddesinin ikinci fıkrası ve 232 nci maddesinin altıncı fıkrası gereğince, kararlar ve hükümlere karşı başvurulabilecek yasa yolları, süreleri, sürelerin ne zaman başlayacağı, başvuru mercii, şekli ve sonuçlarının, kuşkuya yer vermeyecek şekilde ilgililere açıkça bildirilmesinin gerekmesi, anılan Kanun'un 294 üncü maddesinin birinci fıkrasında “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.” şeklinde, aynı Kanun'un 295 inci maddesinin birinci fıkrasında "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir" biçiminde düzenlemeler bulunması, sanıklar ... ve ... müdafiinin 08.01.2021 tarihli yasal süresinde vermiş olduğu temyiz dilekçesinin hükmün hukuki yönüne ilişkin bir sebep içermediğinin ve kararın son bölümünde veya gerekçeli karar tebligat mazbatasında, temyiz başvurusunda hükmün neden dolayı bozulmasının istendiğine dair temyiz sebebi gösterilmesinin zorunlu olduğuna, gösterilmemesi halinde ise temyiz isteminin reddedileceğine dair bildirimi içeren ihtaratın yer almadığının anlaşılması karşısında; Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı ilamında belirtildiği üzere, hak kaybının önlenmesi bakımından sanıklar ... ve ... ile müdafiine yukarıda açıklanan ilkeler doğrultusunda yapılacak meşruhatlı tebligatla, tebliğden itibaren yedi günlük süre içerisinde, yasal düzenlemeye uygun şekilde temyiz nedenlerini bildirir ek dilekçe verebileceği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususunda ihtar yapılmasının gerektiği anlaşılmakla;
+
+Yukarıda belirtilen şekilde sanıklar ... ve ... ile müdafiine tebligatın yapıldığı tarihten itibaren 5271 sayılı Kanun'un 295 inci maddesinin birinci fıkrası uyarınca 7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin ihtaratlı tebligatın yapılarak buna ilişkin evrakın dosyaya konulması, sanıklar ... ve ... ile müdafiinin süresi içerisinde gerekçeli olarak hükmü temyiz etmeleri halinde temyiz dilekçeleri
+ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, gerekçeli temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmesi için, dosyanın incelenmeksizin oy birliğiyle Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.05.2024 tarihinde karar verildi.
