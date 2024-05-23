@@ -1,0 +1,51 @@
+Danıştay 4. Daire Başkanlığı 2023/8407 E. , 2024/3371 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2023/8407
+Karar No : 2024/3371
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Belediye Başkanlığı .
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: İstanbul İli, ... İlçesi, ... Mahallesi, ... Sokak, No:...adresinde bulunan dairede yapılan kontrollerde pansiyon (apart daire) olarak ruhsatsız faaliyet gösterildiğinden bahisle mühürlenmesine ilişkin Zabıta Müdürlüğü'nün 21/06/2022 tarihli işleminin iptali istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; mühürlemeye konu adreste davalı idarece yapılan tespitte kiracı olduğu öne sürülen kişi dışında yedi kişinin daha bulunduğu, ilgili tutanakta bu kişilere odaların kişi başı 3.000,00 TL karşılığında aylık olarak kiralandığının belirtildiği, davalı idarece yapılan tespitin aksini ortaya koyan herhangi bir bilgi ve belgenin davacı tarafından dosyaya sunulamadığı görüldüğünden, ruhsatsız olarak işletme yönetimi anlayışıyla günü birlik konaklama yeri şeklinde faaliyet gösterdiği sonucuna varılan konutun mühürlenmesine ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı; öte yandan, taşınmazın maliki tarafından mülkiyet hakkının kullanımı kapsamında, bağımsız bölümün tapudaki vasfı da dikkate alınmak suretiyle ilgili idarelerden gerekli izinler alınmak kaydıyla taşınmazda tasarrufta bulunulabileceğinin açık olduğu sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; istinaf başvurusuna konu İdare Mahkemesi kararının usul ve hukuka uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Dava konusu mühürleme tutanağının eksik ve hatalı değerlendirmeye dayalı olarak düzenlendiği, usul ve hukuka uygun olmadığı, dava konusu taşınmazın kira sözleşmesi ile kiralandığı, kira sözleşmesinde alt kiracıya verilmesinin yasaklanmış olmasına rağmen, sözleşmeye aykırı hareket eden dava dışı kiracının eyleminden dolayı taşınmazının mühürlenmesinin davacının mülkiyet hakkının kullanılmasını engellendiği ileri sürülmüştür.
+
+KARŞI TARAFIN SAVUNMASI: Cevap verilmemiştir.
+
+TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdari Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+Polis Vazife ve Salâhiyet ve Kanunu'nun 7. maddesinde; "Kişilerin tek tek veya toplu olarak eğlenmesi, dinlenmesi veya konaklaması için açılan otel, motel, pansiyon… ve benzeri yerler umuma açık istirahat ve eğlence yeri sayılır... Umuma açık istirahat ve eğlence yerlerinin ruhsatı bağlı olduğu kolluk kuvvetinin görüşü alındıktan sonra belediye ve mücavir alan sınırları içinde belediyeler; bu alanların dışında il özel idareleri tarafından verilir. Kolluk kuvveti görüşünü yedi gün içinde verir. Ruhsat talepleri bir ay içinde sonuçlandırılır. İzin alınmadan açılan umuma açık istirahat ve eğlence yerleri kapatılır.
+Bu iş yerlerinin faaliyet göstereceği alanları belirlemeye veya mevcut umuma açık istirahat ve eğlence yerlerinin bu amaç için ayrılan yerlerde toplanmasına, belediye ve mücavir alan sınırları içinde belediyeler; bu alanlar dışında il özel idareleri yetkilidir. Umuma açık istirahat ve eğlence yerlerinin bulunacağı alanların tespiti ve bu yerlerin ruhsatlandırılmasında uygulanacak usul ve esaslar İçişleri Bakanlığı tarafından çıkarılacak bir yönetmelikle düzenlenir. Bu iş yerleri için düzenlenen iş yeri açma ve çalışma ruhsatlarının bir örneği yetkili kolluk kuvvetine gönderilir. Bu iş yerleri genel güvenlik ve asayiş yönünden genel kolluk tarafından denetlenir.
+Bu yerlerin ruhsatlandırılmasında 14/06/1989 günlü, 3572 sayılı İş Yeri Açma ve Çalışma Ruhsatlarına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabulüne Dair Kanun'un 5. ve 6. maddelerinin hükümleri uygulanmaz.” hükmü yer almıştır.
+3572 sayılı İşyeri Açma ve Çalışma Ruhsatlarına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabulüne Dair Kanun’un umuma açık istirahat ve eğlence yerlerinin açılması başlıklı 32. maddesinde; "Umuma açık istirahat ve eğlence yeri açmak ve işletmek isteyen gerçek ve tüzel kişiler… beyan formu ile yetkili idareye başvurur. Umuma açık istirahat ve eğlence yerinin açılması ve faaliyette bulunmasına belediye sınırları ve mücavir alan sınırları içinde belediye, bu alanlar dışında il özel idaresi tarafından izin verilir. İl özel idaresi ve belediyeler, umuma açık istirahat ve eğlence yeri ruhsatını vermeden önce kolluk kuvvetinin görüşünü alır. Yetkili kolluk kuvveti, açılacak yerin genel güvenlik ve asayişin korunması açısından kolaylıkla kontrol edilebilecek bir yerde ve konumda olup olmadığını dikkate alarak, işyeri hakkındaki görüşünü mülki idare amiri vasıtasıyla yedi gün içinde bildirir. Umuma açık istirahat ve eğlence yeri açılması hususundaki başvurular yetkili idareler tarafından bir ay içinde sonuçlandırılır… İzin almadan açılan umuma açık istirahat ve eğlence yerleri, yetkili idarelerin ilgili birimleri tarafından sebebi bir tutanakla belirlenmek ve mühürlenmek suretiyle re’sen kapatılır. Kollukça, izin almadan açıldığı tespit edilen umuma açık istirahat ve eğlence yerleri düzenlenecek bir tutanakla kapatılmak üzere yetkili idareye bildirilir. Yetkili idare yapılan bildirim üzerine izin almadan açılan yeri kapatarak en geç üç gün içinde kolluğa bilgi verir…” düzenlemesine yer verilmiştir.
+11/04/2007 günlü, 26490 sayılı Resmî Gazete'de yayımlanan, Belediye Zabıta Yönetmeliğinin; zabıtanın görevlerini düzenleyen 10. maddesinin; (1). fıkrası, (a) bendi 3. alt bendinde; belediye karar organları tarafından alınmış kararları, emir ve yasakları uygulamak ve sonuçlarını izlemek; (19). alt bendinde; 14/6/1989 tarihli ve 3572 sayılı İşyeri Açma Ruhsatlarına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabulüne Dair Kanun ile 14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan, İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik hükümleri gereğince, işyerinin açma ruhsatı alıp almadığını kontrol etmek, yetkili mercilerce verilen işyeri kapatma cezasını uygulamak ve gereken işlemleri yapmak; Belediye zabıtasının yetkilerini düzenleyen 11. maddesi (1). fıkrası, (a) bendinde ise “Belediye zabıtası; kanun, tüzük, yönetmeliklerin ve yetkili belediye organlarının yüklediği görevleri yerine getirebilmek için belediye sınırları içinde; a)Umuma açık yerlere girer, gerekli kontrolleri yapar, sahip veya işletenlerinden kontrol konusu ile ilgili belgeler ister ve haklarında tutanak düzenlemek.” kurallarına yer verildiği görülmektedir.
+Dosyasının incelenmesinden; İstanbul İli, ... İlçesi, ... Mahallesi, ... Sokak, No:...adresinde bulunan dairenin pansiyon (apart daire) olarak işletilmek suretiyle ruhsatsız işyeri olarak faaliyet gösterdiğinden bahisle 2559 sayılı Kanun'un 7. maddesi ile İşyeri Açma ve Çalışma Ruhsatlarına ilişkin Yönetmelik'in 32. maddesine istinaden mühürlenerek faaliyetten men edilmesine ilişkin Zabıta Müdürlüğünce tesis edilen 21/062022 tarihli işlemin iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
+Uyuşmazlıkta, dava konusu işlemin dayanağı niteliğindeki 21/06/2022 tarihli tutanakta; mühürlemeye konu yerde davalı idarece yapılan tespit anında kiracı olduğu öne sürülen şahıs dışında yedi şahsın bulunduğu, ilgili tutanakta bu kişilere odaların kişi başı 3.000,00 TL karşılığında aylık olarak kiralandığı ve pansiyon (apart daire) olarak kullanıldığının belirtildiği, evrak kontrolünde de pasaportlarının olduğu, ancak oturma izni ve kira kontratı olmadığının tespit edildiği, şahısların beyanı ve evrakların incelenmesinden; yerin günübirlik pansiyon olarak kullanıldığının anlaşıldığı, 1 adet denetim tutanağı, 1 adet Kimlik Bildirme Kanunu gereği tutanak düzenlenerek ve mesken mühürlenerek faaliyetten men edildiği belirtilerek tesis edilen dava konusu işlemin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+Olayda, davacı tarafından dosyaya sunulan belgeler incelediğinde; söz konusu dairenin, davacının oğlu ...'ya vekaleten ... tarafından ... adlı yabancı uyruklu kişiye, 08/12/2021 kira başlangıçlı, aylık 108.000-TL kira bedelli kira sözleşmesi ile kiralandığı, ayrıca yine davacı tarafından dosyaya sunulan ve ...'ya ait ... Bankası ... Şubesinde bulunan hesaba, ... tarafından Şubat, Mart, Nisan ve Mayıs ayı kirası olarak para gönderildiği, davalı idarece, tutulan matbu tutanak harici dava konusu taşınmazın günlük ya da aylık kiraya verilmek suretiyle ruhsatsız pansiyon olarak kullanıldığına dair iddialarını destekleyecek somut bilgi ve belgelerin sunulamadığı, dosyaya sunulan bilgi ve belgelerden de dava konusu taşınmazın mevzuatına uygun olarak uzun süreli kiralık daire olarak kiralandığı anlaşıldığından, dava konusu işlemde hukuka uyarlık, davanın reddi yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi kararında ise hukuki isabet görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1.Temyiz isteminin kabulüne,
+2.Temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3.Yeniden bir karar verilmek üzere dosyanın İdare Dava Dairesine gönderilmesine, 23/05/2024 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X) KARŞI OY :
+Temyiz dilekçesinde öne sürülen hususlar 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde yazılı nedenlerden hiçbirisine uymadığından, temyiz isteminin reddi ile Bölge İdare Mahkemesi İdare Dava Dairesi kararının onanması gerektiği oyuyla, çoğunluk kararına katılmıyorum.
