@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/20820 E. , 2024/8636 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanık ... müdafii, sanık ...
+TEBLİĞNAMEGÖRÜŞÜ : Temyiz isteminin reddi
+
+İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesinin, 04.10.2022 gün ve 2022/2564 Esas,2022/1735 Karar sayılı kararının, sanık ... müdafii ve sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Kanun’un 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hallerin sınırlı olarak sayıldığı, dosya içeriğine göre, Şile Asliye Ceza Mahkemesinin, 10.03.2020 tarihli ve 2017/805 Esas, 2020/369 Karar sayılı dosyasında verilen mahkûmiyet hükümlerine yönelik yapılan istinaf incelemesi neticesinde, İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesinin, 31.03.2021 tarihli ve 2020/1504 Esas, 2021/622 Karar sayılı kararı ile duruşma açılmaksızın mahkûmiyet hükümlerinin bozulmasına karar verildiği, ancak verilen bu bozma kararında belirtilen nedenlerin aynı Kanun’un 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği, Bölge Adliye Mahkemesi Ceza Dairesinin duruşma açarak karar vermek yerine dosya üzerinden yapılan inceleme neticesinde bozma kararı vermesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulması kanuna aykırı olmakla beraber 5271 sayılı Kanun'un 308/A maddesi uyarınca mahallince işlem yapılabileceği belirlenerek yapılan incelemede;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanık ... müdafii ve sanık ...'ın temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Şile Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.05.2024 tarihinde oy birliğiyle karar verildi.
