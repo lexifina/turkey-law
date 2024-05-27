@@ -1,0 +1,24 @@
+6. Ceza Dairesi 2022/12544 E. , 2024/6661 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz dilekçesinde özetle; tanığın çelişkili beyanlarından başka delil bulunmadığını, suçun unsurlarının oluşmadığını ileri sürdüğü görülmekle belirtilen sebeplere yönelik yapılan incelemede;
+
+Sanığın aşamalardaki savunmalarında askerlik arkadaşı olduğunu kabul ettiği katılanla yargılamaya konu olayın yaşanmadığını, kendisinin böyle bir olayla ilgisinin bulunmadığını söyleyerek yargılamaya konu iddiayı inkara yönelik savunmada bulunması, katılan ve tanıkların soruşturma ve yargılama aşamasındaki beyanları arasında kısmi farklılıklar bulunması, özellikle katılanın yargılamada alınan beyanlarında, kolluğa verdiği beyanında bahsetmediği ikinci bir kişiyi olaya dahil etmesi, ilk derece mahkemesince taraflar arasında telefon irtibatı olup olmadığı ve katılanın sanığın kendisini ararken kullandığını belirttiği ancak sanık tarafından kabul edilmeyen 0 538 ... .. .. numaralı hattın, sanık tarafından kullanılıp kullanılmadığının tespiti için bu hat ile sanığın kullandığı 0 533 ... .. .. numaralı hatların ayrıntılı HTS kayıtlarının merciinden istendiği görülse de; suç tarihi 12.06.2018 olmasına rağmen kayıt aralığının 12.04.2016 - 12.07.2016 tarihleri olarak yanlış talep edildiğinin, 0 538 ... .. .. numaralı hattın Kazım Güngör adına kayıtlı olduğunun belirlendiğinin ve sanığın tanıklara teşhis ettirilmediğinin anlaşılması karşısında;
+
+1.0 538 ... .. .. ve 0 533 ... .. .. numaralı hatların ayrıntılı arayan, aranan numaralar, baz bilgileri ve mesaj bilgilerini içerir HTS kayıtlarının suç tarihi ile uyumlu şekilde merciinden istenmesiyle bu hatlarla katılanın aranıp aranmadığı, her iki hattın aynı telefon cihazı ile kullanılıp kullanılmadığının araştırılması ve ayrıca katılanın kolluk beyanında, suç tarihinden bir hafta önce sanığın kendisiyle facebook üzerinden irtibata geçtiğini beyan etmesi dikkate alınarak, bu kayıtların mevcut ise katılandan sorulup istenmesi,
+
+2.Katılanın, sanığın kendisini aradığını bildirdiği 0 538 ... .. .. numaralı hattın adına kayıtlı olduğu Kazım Güngör'ün tanık olarak dinlenerek, söz konusu hattı kimin kullandığı, sanığı ve katılanı tanıyıp tanımadığının belirlenmesi,
+
+3.Tanıklar İ. Ç. ve C. K.'nın aşamalardaki beyanlarında; "...katılanın asker arkadaşı olduğunu söylediği şahsı gördüklerini, şahsın katılanın yalnız gelmesini isteyerek yanlarından uzaklaştıklarını..." beyan ettiklerinin anlaşılması karşısında; tanıklar İ.Ç. ve C.K.'nın sanık teşhis ettirilerek olay günü beyanlarında geçen şahsın sanık olup olmadığı kesin olarak belirlendikten sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması, hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, sanık müdafiinin temyiz istemi yerinde görüldüğünden, Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 14.10.2021 tarihli ve 2021/2134 Esas, 2021/2255 Karar sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Niğde 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+27.05.2024 tarihinde karar verildi.
