@@ -1,0 +1,20 @@
+5. Ceza Dairesi 2022/61 E. , 2024/6341 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2527 Esas, 2020/1060 Karar
+SUÇ : Zincirleme şekilde basit zimmet
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Gaziantep 4. Ağır Ceza Mahkemesinin, 22.03.2019 tarihli ve 2017/385 Esas, 2019/180 sayılı Kararı ile sanık hakkında zincirleme basit zimmet suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 247/1, 43/1 ve 62/1. maddeleri uyarınca 5 yıl 2 ay 15 gün hapis cezası ile cezalandırılmasına ve 53. maddesi gereği hak yoksunluklarına hükmolunmuştur.
+2.Kararın sanık tarafından istinaf edilmesi üzerine Gaziantep Bölge Adliye Mahkemesi 14. Ceza Dairesinin, 09.10.2020 tarihli ve 2019/2527 Esas, 2020/1060 sayılı Kararı ile duruşmasız olarak yapılan inceleme sonrası ilk derece mahkemesi hükmünün kaldırılarak sanığın zincirleme basit zimmet suçundan, 5237 sayılı Kanun'un 247/1, 249, 43/1 ve 62. maddeleri uyarınca 2 yıl 7 ay 7 gün hapis cezası ile cezalandırılmasına, aynı Kanun'un 53. maddesi uyarınca hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi; dosyada mevcut bilirkişi raporunun dikkate alınmadığına, katılanların vekalet ücreti ve masraf vermemek için şikayetçi olduklarına ve yüklenen suçun maddi ve manevi unsurlarının oluşmadığına ilişkindir.
+III. GEREKÇE
+Dairemizce de benimsenen Ceza Genel Kurulunun 17.06.2021 tarihli ve 2021/5-43 Esas, 2021/287 sayılı Kararında da açıklandığı üzere; sanık ile katılanlar arasındaki vekalet ilişkisinde kamu otoritesi ve kamu gücünün kullanılmadığı, söz konusu paraların teslim edilmesinin sanığın avukat olmasının doğal sonucu değil katılan tarafından şahsına duyulan güven ilişkisi nedeniyle verilen ahzu kabz yetkisi kapsamında gerçekleştirildiği ve buna bağlı olarak da aralarındaki ilişkinin hizmet ilişkisi kapsamında kaldığı gözetildiğinde, sanığın mal edinme eyleminin sübutu halinde 5237 sayılı Kanun'un 155. maddesinin ikinci fıkrasında tanımı yapılan hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağı ve 24.10.2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesi ile değişik 5271 sayılı Kanunu'un 253. maddesinin birinci fıkrasının (b) bendine eklenen alt bentler arasında yer alan hizmet nedeniyle güveni kötüye kulanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı Kanun'un 7. maddesinin ikinci fıkrasının "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek, 6763 sayılı Kanun'un 35. maddesi ile değişik 5271 sayılı Kanun'un 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması nedeniyle ilk derece mahkemesi kararının bozulması yerine düzeltilerek istinaf başvurusunun esastan reddine karar verilmesi hukuka aykırı görülmüştür.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle başkaca yönleri incelenmeyen hükmün, 5271 sayılı Kanun'un 302. maddesinin ikinci fıkrası ve 307. maddesinin beşinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304. maddesinin ikinci fıkrasının (b) bendi uyarınca gereği için kararı veren Gaziantep 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.05.2024 tarihinde karar verildi.
