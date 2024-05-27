@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2021/15087 E. , 2024/8607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, düzeltilerek onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I-Sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan hükme ilişkin temyiz isteminin incelemesinde;
+İddianame içeriğine göre sanığın 28.10.2013 tarihli eyleminde mala zarar verme suçu ile birlikte iş yeri dokunulmazlığının ihlâline teşebbüs suçlarının anlatıldığı 10.12.2013 tarihli Mahkeme ilamına ve 24.01.2018 tarihli dairemizin bozma ilamındaki kabule göre katılana ait aynı iş yerinde 3 gün ara ile hırsızlık ve mala zarar verme suçu ile birlikte iş yeri dokunulmazlığının ihlali suçlarını işleyen sanık hakkında her iki tarihteki eylemlerinden ağır olan eylemi nedeniyle hüküm kurulup TCK’nın 43. maddesi gereğince cezasından artırım yapılması gerektiği gözetilmeden yazılı şekilde karar verilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükme ilişkin temyiz isteminin incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+
+Bozma öncesi yapılan yargılamada, sanığın katılana yönelik hırsızlık suçundan neticeten 2 yıl 5 ay 5 gün hapis cezası ile cezalandırılmasına karar verildiği ve anılan hüküm aleyhine bir temyiz istemi bulunmadığı, sanık hakkında CMUK'un 326/son maddesi uyarınca kazanılmış hak gereği sonuç olarak 2 yıl 5 ay 5 gün hapis cezası üzerinden infazının yapılmasına karar verilmesi gerektiği gözetilmeden 2 yıl 7 ay 7 gün hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'un 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasına "CMUK'un 326/son maddesi uyarınca kazanılmış hak nedeniyle sanığın cezasının 2 Yıl 5 AY 5 GÜN HAPİS CEZASI ÜZERİNDEN İNFAZINA" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+III-Sanık hakkında mala zarar verme suçundan kurulan hükme ilişkin temyiz isteminin incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Bozma öncesi yapılan yargılamada, sanığın katılana yönelik mala zarar verme suçundan neticeten 3 ay 10 gün hapis cezası ile cezalandırıldığı ve anılan hüküm aleyhine bir temyiz istemi bulunmadığı, sanık hakkında CMUK'un 326/son maddesi uyarınca kazanılmış hak gereği sonuç olarak 3 ay 10 gün hapis cezası üzerinden infazının yapılmasına karar verilmesi gerektiği gözetilmeden, 4 ay 5 gün hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'un 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasına "CMUK'un 326/son maddesi uyarınca kazanılmış hak nedeniyle sanığın cezasının 3 AY 10 GÜN HAPİS CEZASI ÜZERİNDEN İNFAZINA" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 27.05.2024 tarihinde oy birliğiyle karar verildi.
