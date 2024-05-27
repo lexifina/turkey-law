@@ -1,0 +1,20 @@
+5. Ceza Dairesi 2021/5417 E. , 2024/6211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/1552 Esas, 2018/758 Karar
+SUÇ : Zimmet
+HÜKÜM : İlk derece mahkemesince verilen kararın kaldırılarak zincirleme basit zimmet suçundan mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesine istinaden temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereğince temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKİ SÜREÇ
+1)Mersin 6. Ağır Ceza Mahkemesinin, 15.06.2017 tarihli ve 2017/3 Esas, 2017/185 sayılı Kararı ile sanığın zincirleme basit zimmet suçundan, 5237 sayılı Kanun'un 247/1, 43/1 ve 62/1. maddeleri uyarınca 5 yıl 2 ay 15 gün hapis cezası ile cezalandırılmasına, hakkında aynı Kanun'un 53/1, 53/5. maddeleri gereğince hak yoksunluğu uygulanmasına hükmolunmuştur.
+2)Antalya Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 17.05.2018 tarihli ve 2017/1552 Esas, 2018/758 sayılı Kararı ile ilk derece mahkemesince verilen kararın kaldırılarak sanığın zincirleme basit zimmet suçundan, 5237 sayılı Kanun'un 247/1, 43/1, 249/1 ve 62/1. maddeleri gereği 3 yıl 5 ay 20 gün hapis cezası ile cezalandırılmasına, hakkında aynı Kanun'un 53/1, 53/5. maddeleri uyarınca hak yoksunluğu uygulanmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri; zimmet suçunun yasal unsurlarının oluşmadığı, mahkemece tanık ...'ın kendisine ödeme yapıldığına ilişkin beyanlarının dikkate alınmadığı, katılanın şikayetinin azilden yaklaşık 4 yıl sonra yapıldığı ile sair hususlara ilişkindir.
+III. GEREKÇE
+Dairemizce de benimsenen Ceza Genel Kurulunun 17.06.2021 tarihli ve 2021/5-43 Esas, 2021/287 sayılı Kararında da açıklandığı üzere; sanık ile katılan arasındaki vekalet ilişkisinde kamu otoritesi ve kamu gücünün kullanılmadığı, söz konusu paraların teslim edilmesinin sanığın avukat olmasının doğal sonucu değil katılan tarafından şahsına duyulan güven ilişkisi nedeniyle verilen ahzu kabz yetkisi kapsamında gerçekleştirildiği ve buna bağlı olarak da aralarındaki ilişkinin hizmet ilişkisi kapsamında kaldığı gözetildiğinde, sanığın mal edinme eyleminin sübutu halinde 5237 sayılı Kanun'un 155/2. maddesinde tanımı yapılan hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağı ve 24.10.2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesi ile değişik 5271 sayılı Kanun'un 253/1. maddesinin (b) bendine eklenen alt bentler arasında yer alan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı Kanun'un 7/2. maddesinin ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur'' hükmü de gözetilerek, 6763 sayılı Kanun'un 35. maddesi ile değişik 5271 sayılı Kanun'un 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması nedeniyle hukuka aykırılık görülmüştür.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden başkaca yönleri incelenmeyen hükmün, 5271 sayılı Kanun'un 302/2 ve 307/5. maddeleri gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304/2-b maddesi uyarınca gereği için Mersin 6. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.05.2024 tarihinde karar verildi.
