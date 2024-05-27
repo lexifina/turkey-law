@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2024/4722 E. , 2024/6247 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas 6. Asliye Ceza Mahkemesi, Edirne 7. Asliye Ceza Mahkemesi ve Bursa 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, Sivas 6. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Edirne 7. Asliye Ceza Mahkemesince Bursa Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, Bursa 23. Asliye Ceza Mahkemesince Ezine Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, Ezine Asliye Ceza Mahkemesince verilmiş bir karşı yetkisizlik kararı olmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.05.2024 tarihinde oy birliğiyle karar verildi.
