@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2024/5423 E. , 2024/8552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç Eşyasının Satın Alınması veya Kabul Edilmesi
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Yargıtay 2. Ceza Dairesi'nin 21.12.2020 tarihli bozma ilâmından önce verilen ve yalnızca sanık tarafından temyiz edilen 10.11.2015 tarihli kararda sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan 5237 sayılı TCK'nın 165/1 ve 62. maddeleri uyarınca hükmolunan hapisten çevrili 6.000,00 TL ve 820,00 TL adlî para cezasının 1412 sayılı CMUK'un 326/son maddesi uyarınca sanık lehine infaz bakımından kazanılmış hak teşkil ettiği gözetilmeyerek, suç eşyasının satın alınması veya kabul edilmesi suçundan 5237 sayılı TCK'nın 165/1 ve 62. maddeleri uyarınca 10 ay hapis ve 820,00 TL adlî para cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılıkların aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan; ''sanık hakkında hükmolunan 10 ay hapis ve 820,00 TL. adlî para cezasının, 6.000,00 TL ve 820,00 TL adlî para cezası üzerinden infazının yapılmasına'' karar verilmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.05.2024 tarihinde karar verildi.
