@@ -1,0 +1,55 @@
+Danıştay 7. Daire Başkanlığı 2022/1144 E. , 2024/2736 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No : 2022/1144
+Karar No : 2024/2736
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı adına
+... (...) Gümrük Müdürlüğü - (E-Tebligat)
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ... Sanayi Dış Ticaret Limited Şirketi
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava Konusu İstem: Temsilci ithalatçı olan davacı adına tescilli ... tarih ve ... ve ... sayılı, ... tarih ve ... sayılı serbest dolaşıma giriş beyannameleri ile ... tarih ve ... Tekstil Nakliye Sanayi ve Ticaret Limited Şirketi adına kayıtlı ... sayılı dahilde işleme izin belgesi kapsamında geçici olarak ithal edilen eşyaya isabet eden gümrük, ilave gümrük ve katma değer vergileri ile dampinge karşı vergi ile 4458 sayılı Gümrük Kanunu'nun 238. maddesinin 1. fıkrasının (a) bendi uyarınca karara bağlanan para cezasının tahsili amacıyla düzenlenen ödeme emrinin iptali istemiyle dava açılmıştır.
+
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; ödeme emrinin dayanağı ek tahakkuk ve ceza kararının davacı şirketin elektronik tebligat adresine tebliğ edilmesi ve 4458 sayılı Gümrük Kanunu'nun 242. maddesine göre itiraz ve itiraz üzerine tesis edilecek olumsuz işleme karşı idari yargı mercilerine başvurma haklarının kullandırılması gerekirken, ek tahakkuk ve ceza kararının 213 sayılı Vergi Usul Kanunu'na göre Gelir İdaresi Başkanlığınca verilen e-tebligat adresine gönderildiğinin anlaşıldığı dolayısıyla, ek tahakkuk ve ceza kararının usulüne uygun olarak tebliğ edildiğinin kabulüne olanak bulunmadığından, ödeme emri ile takip edilebilecek usulüne uygun kesinleşmiş bir amme alacağından söz edilemeyeceği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Usulüne uygun tebliğ edilen tahakkukların ve ceza kararının kesinleştiği, amme alacağının tahsili amacıyla düzenlenen ödeme emrine karşı açılan davanın süresinde olmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Yedinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Temsilci ithalatçı olan davacı adına tescilli ... tarih ve ... ve ... sayılı, ... tarih ve ... sayılı serbest dolaşıma giriş beyannameleri ile ... tarih ve ... Tekstil Nakliye Sanayi ve Ticaret Limited Şirketi adına kayıtlı 2017/D1-03019 sayılı dahilde işleme izin belgesi kapsamında geçici olarak ithal edilen eşyaya isabet eden gümrük, ilave gümrük ve katma değer vergileri ile dampinge karşı vergi ile 4458 sayılı Gümrük Kanunu'nun 238. maddesinin 1. fıkrasının (a) bendi uyarınca karara bağlanan para cezasının tahsili amacıyla düzenlenen ödeme emrinin iptali istemiyle dava açılmıştır.
+İLGİLİ MEVZUAT:
+7201 sayılı Tebligat Kanunu'nun, "Elektronik Tebligat" başlıklı 7/A maddesinde, Tebligata elverişli bir elektronik adres vererek bu adrese tebligat yapılmasını isteyen kişiye, elektronik yolla tebligat yapılabileceği, Anonim, limited ve sermayesi paylara bölünmüş komandit şirketlere elektronik yolla tebligat yapılmasının zorunlu olduğu, birinci ve ikinci fıkra hükümlerine göre elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde bu Kanunda belirtilen diğer usullerle tebligat yapılacağı, Elektronik yolla tebligatın, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı kuralı getirilmiştir.
+5326 sayılı Kabahatler Kanunu'nun "Kararların tebliği" başlıklı 26. maddesinin 4. fıkrasında, idari yaptırım kararlarının, Maliye Bakanlığı ile idari yaptırım kararı verenler arasında yapılacak protokoller çerçevesinde, kararı verenler adına 213 sayılı Kanun'un 107/A maddesi hükümlerine göre kurulan teknik altyapı kullanılmak suretiyle Maliye Bakanlığı tarafından elektronik ortamda tebliğ edilebileceği, elektronik ortamda yapılan tebligatın, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı, bu şekilde yapılan tebligatların, birinci fıkra kapsamındaki tebliğ yerine geçeceği düzenlenmiştir.
+
+640 sayılı Gümrük Personeli İle Bazı Düzenlemeler Hakkında Kanun Hükmünde Kararnamenin ''Elektronik ortamda tebliğ'' başlıklı 40/A maddesinde, Bakanlık görev alanı kapsamındaki tebliğlerin, ilgili kanunlarda belirtilen usullerle bağlı kalınmaksızın, Maliye Bakanlığı ile yapılacak protokol çerçevesinde 04/01/1961 tarihli ve 213 sayılı Vergi Usul Kanununun 107/A maddesi hükümlerine göre kurulan teknik altyapı kullanılarak elektronik ortamda yapılabileceği, elektronik ortamda yapılan tebligatın muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı, Ticaret Bakanlığının, tebliğe elverişli elektronik adres kullanma zorunluluğu getirmeye, kendisine elektronik ortamda tebliğ yapılacakları ve elektronik tebliğe ilişkin diğer usul ve esasları belirlemeye yetkili olduğu düzenlenmiştir.
+
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 55. maddesinde; amme alacağını vadesinde ödemeyenlere, 15 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları lüzumunun bir ödeme emri ile tebliğ olacağı; 58. maddesinde ise; kendisine ödeme emri tebliğ olunan şahsın, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren 15 gün içinde itirazda bulunabileceği kuralına yer verilmiştir.
+HUKUKİ DEĞERLENDİRME:
+7201 sayılı Kanun'un 7/a maddesine istinaden 19/01/2013 tarihinden itibaren uygulanmaya başlayan elektronik tebligat, PTT vasıtasıyla bu tarihten itibaren kayıtlı elektronik posta (KEP) adresine, 01/01/2019 tarihinden sonra da ulusal elektronik tebligat sistemi (UETS) adresine yapılırken, 213 sayılı Kanun'un 107/A maddesi kapsamında yer alan elektronik tebligat 01/04/2016 tarihinden itibaren uygulanmaya başlayan ve buna göre elektronik tebligat adresi almaları ve elektronik tebligat sistemini kullanmaları zorunlu bulunan mükelleflere Gelir İdaresi Başkanlığı aracılığıyla verilen internet vergi dairesi kullanıcı kodu, parola ve şifresi ile edinilmiş kabul edilen elektronik tebligat adreslerine elektronik tebligat iletimi gerçekleştirilmektedir.
+Öte yandan, 27/05/2017 tarihinde Kabahatler Kanunu'nun 26. maddesine eklenen 4. fıkra ile, idari yaptırım kararlarının, veren kurum adına 7201 sayılı Kanun gereğince yapılan tebliğ yerine geçmek üzere 213 sayılı Kanun'un 107/A maddesi hükümlerine göre kurulan teknik altyapı kullanılmak suretiyle Maliye Bakanlığı tarafından elektronik ortamda tebliğ edilebileceği düzenlemesine yer verilmiştir.
+Benzer bir düzenleme 640 sayılı Kanun Hükümünde Kararnameye eklenen ve 27/05/2017 tarihinde yürürlüğe giren 40/A maddesinde de mevcuttur. Buna göre; Gümrük ve Ticaret Bakanlığının görev alanı kapsamındaki tebliğlerin, ilgili kanunlarda belirtilen usullere bağlı kalınmaksızın, Maliye Bakanlığı ile yapılacak protokol çerçevesinde Vergi Usul Kanunu'nun 107/A maddesi hükümlerine göre kurulan teknik altyapı kullanılarak elektronik ortamda yapılabileceği belirtilmiştir.
+Bununla birlikte, 640 sayılı Kanun Hükmünde Kararnamenin elektronik tebligata ilişkin 40/A maddesi ile bu maddenin uygulanmasına ilişkin çıkarılan Tebliğ'deki düzenlemelerin, gümrük vergilerine ve cezalara ilişkin kararların Tebligat Kanunu hükümlerine, süresi içinde ödenmeyen kesinleşmiş ve 6183 sayılı Kanun kapsamında takip edilen gümrük vergileri hakkında tebligatın ise, Vergi Usul Kanunu hükümlerine istinaden yapılacağı yolundaki prensipte bir değişikliğe yol açmayıp, muhatap ve göndericinin aynı olmasına karşın, sadece elektronik tebligatı gönderen kurumun farklılaştırıldığı, bu farkın gönderilen açısından bir hak kaybına neden olmadığı anlaşıldığından, tebliğ edilecek evrakın sırf Vergi Usul Kanunu'nun 7/a maddesine istinaden kurulan teknik altyapı kullanılmak suretiyle muhatabın bu sistem üzerinden üretilen elektronik posta adresine gönderilmesinin, tebligata konu hukuki işlemin niteliğine göre uygulanacak tebliğ hükümlerini içeren Kanunu değiştirmediği, bir başka anlatımla; 7201 sayılı Kanun kapsamında tebliğ edilecek evrakın, sözü edilen mevzuat gereğince muhatabın internet vergi dairesi üzerinden elektronik posta adresine gönderilmesinin Vergi Usul Kanunu'nda yer alan tebligata ilişkin hükümlere göre yapıldığı anlamına gelmeyeceği gibi, elektronik tebligatın herhangi bir nedenle yapılamaması durumunda da, 7201 sayılı Kanun hükümleri çerçevesinde diğer tebliğ yöntemleri ile tebliğ edilebileceği tabiidir.
+Yukarıda yer verilen yasal düzenlemelerle, Gümrük ve Ticaret Bakanlığı faaliyet konusu kapsamındaki işlemlerini, muhatabın 7201 sayılı Kanun kapsamında oluşturulan elektronik posta adresi veya 213 sayılı Kanun'un 107/A maddesi hükümlerine göre İnternet Vergi Dairesi üzerinden oluşturulan elektronik posta adresine tebliğ edebilecektir. Belirtilen adreslerden herhangi birine yapılan elektronik tebligatın usulüne uygun olarak kabulü gerektiğinden, kararın, İntvd portalı üzerinden gerçekleştirilen tebligatın 7201 sayılı Kanun uyarınca usulüne uygun bir tebligat olarak kabul edilemeyeceğine dair yargısına katılma olanağı bulunmamaktadır.
+Bu itibarla; ödeme emri içeriği ek tahakkuk ve para cezası kararlarının davacının İnternet vergi dairesi portalı kanalıyla tebligat adresine ulaştığı 5. günün sonunda 13/10/2020 tarihinde elektronik olarak tebliğ edildiği, itiraz ve dava yolu kullanılmaksızın kesinleşen alacakların tahsili amacıyla düzenlenen ödeme emrinin de aynı usulle davacının adresine ulaştığı 5. günün sonunda 02/12/2020 tarihinde elektronik olarak tebliğ edildiği anlaşıldığından, usulüne uygun tebliğ edilen ödeme emrine karşı on beş günlük dava açma süresi geçirilerek, 23/12/2020 tarihinde açılan davanın süre aşımından reddine karar verilmesi gerekirken uyuşmazlığın esasının incelenmesi suretiyle verilen temyize konu kararda hukuki isabet görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin kabulüne,
+2.... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın anılan Daireye gönderilmesine,
+4. 492 sayılı Harçlar Kanunu'nun 13. maddesinin (j) bendi parantez içi hükmü uyarınca alınması gereken harç dahil olmak üzere, yargılama giderlerinin yeniden verilecek kararda karşılanması gerektiğine, 28/05/2024 tarihinde kesin olarak oybirliğiyle karar verildi.
