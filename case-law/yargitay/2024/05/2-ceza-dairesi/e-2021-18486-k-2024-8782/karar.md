@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/18486 E. , 2024/8782 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Ret, temyiz isteminin esastan reddi ile hükmün onanması
+
+Dosya incelenerek gereği düşünüldü;
+I-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5271 sayılı Ceza Muhakemesi Kanunun’un 286/2-a maddesinde yer verilen; ‘İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyiz incelemesine/iabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, 5271 sayılı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz istemlerinin, aynı Kanun'un 298/1. maddesi uyarınca, Tebliğname'ye uygun olarak, REDDİNE,
+Il- Sanık hakkında hırsızlık suçundan verilen istinaf başvurusunun esastan reddi kararlarına yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması neden dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteminin, sanık hakkında mala zarar verme suçundan cezanın alt hadden belirlenmesine rağmen hırsızlık suçundan cezanın alt hadden uzaklaşılarak belirlenerek hükümlerde çelişkiye neden olunduğuna, kararın usûl ve yasaya aykırı olup bozulmasına yönelik olduğu belirlenerek temyiz sebeplerine yönelik yapılan incelemede;
+Sanıklar hakkında hırsızlık suçlarında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyet hükümlerine yönelik istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, Bölge Adliye Mahkemesi Cumhuriyet savcısının yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararma yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Kars 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.05.2024 tarihinde oy birliğiyle karar verildi.
