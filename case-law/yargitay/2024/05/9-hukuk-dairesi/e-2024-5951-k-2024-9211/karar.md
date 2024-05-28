@@ -1,0 +1,84 @@
+9. Hukuk Dairesi 2024/5951 E. , 2024/9211 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+SAYISI : 2022/2343 E., 2023/2190 K.
+KARAR : İstinaf başvurusunun esastan reddi
+İLK DERECE MAHKEMESİ : Karşıyaka 3. İş Mahkemesi
+SAYISI : 2022/123 E., 2022/718 K.
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin davalı ... Bakanlığına bağlı işyerinde hizmet alım sözleşmesi kapsamında alt işveren şirketler nezdinde çalışmakta iken 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) hükümlerine göre 02.04.2018 tarihinde sürekli işçi kadrosuna geçirildiğini, davalı Bakanlık ile davacı arasında sürekli işçi kadrosuna geçirilirken imzalanan belirsiz süreli iş sözleşmesinde asgari ücretin belirli bir oran fazlasının davacının ücreti olarak öngörüldüğünü, sözleşme hükmüne göre ücretin her yıl asgari ücretin belirli bir oran fazlası olarak belirlenmesi gerekirken davalı tarafından sözleşmeye aykırı ücret belirlendiğini ve eksik ödeme yapıldığını iddia ederek fark ücret, fark ikramiye, fark ilave tediye ve fark fazla çalışma ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, belirsiz alacak davası olarak açılması nedeniyle hukuki yarar yokluğundan davanın reddi gerektiğini, 696 sayılı KHK kapsamında kadroya geçiş sonrası işçi ücretlerinin Yüksek Hakem Kurulu tarafından karara bağlanan toplu iş sözleşmesi dikkate alınarak belirlendiğini, davacının ücretinin düşürülmesi gibi bir uygulama söz konusu olmadığından dava konusu alacaklara hak kazanamayacağını, yanı sıra talep edilen faiz oranı ile faiz başlangıç tarihlerinin de hatalı olduğunu savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; davacı ile davalı İdare arasında imzalanan belirsiz süreli iş sözleşmesinde davacının ücretinin her ay asgari ücretin belirli bir oran fazlası olacağına dair açık düzenleme olduğu gerekçesiyle fark alacak taleplerinin kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı vekili; dava konusu alacakların zamanaşımına uğradığını, Bakanlık nezdinde sürekli işçi kadrosuna 696 sayılı KHK ile değişik 375 sayılı Kanun Hükmünde Kararname'nin (375 sayılı KHK) geçici 23 üncü maddesi uyarınca 02.04.2018 tarihinde geçirildiğini, bundan önceki dönemlerde Bakanlıktan hizmet alım yoluyla ihale alan şirketlerle akdettiği bireysel iş sözleşmelerine göre çalışan davacının sürekli işçi kadrosuna geçirildikten sonra da hizmet alım sözleşmelerinin devam ettiği döneme ilişkin kural, uygulama ve ücretleri isteme beklentisi içinde olmasının doğru olmadığını, davalı İdare ile davacı arasında asgari ücretin belli oranda fazlasının ödeneceğine dair bireysel iş sözleşmesi hükmü olmayıp davacı işçinin tümüyle 375 Sayılı Kanun Hükmünde Kararnamenin Geçici 23. Maddesi Gereğince İdarelerce Sürekli İşçi Kadrolarına Geçirilen İşçilerin Ücret ile Diğer Mali ve Sosyal Haklarının Belirlenmesinde Esas Alınacak Toplu İş Sözleşmesi hükümlerine tâbi olduğunu, bu kapsamda davacıya ücret ve mali haklarına ilişkin Bakanlıkça yapılan ödemelerin Aile, Çalışma ve Sosyal Hizmetler Bakanlığının görüşü alınarak bu doğrultuda yapıldığını, hükme esas alınan bilirkişi raporunda, davacının 2019 yılı Ocak ayı için ücretinin artık geçerliliği olmayan hizmet alım sözleşmesi ekindeki zam oranının uygulanması ve üzerine Yüksek Hakem Kurulu zammının ilave edilmesi suretiyle hesaplanmasının hatalı olduğunu, bu durumun Kamu Denetçiliği Kurumuna yapılan başvuru üzerine verilen 17.07.2020 tarihli karar ile de açıkça teyit edildiğini belirterek İlk Derece Mahkemesi kararının ortadan kaldırılması ve davanın reddine karar verilmesi istemi ile istinaf yoluna başvurmuştur.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; kadroya geçirildiği sırada yapılan bireysel iş sözleşmesinde ücretin, asgari ücretin belli oranda fazlası olacağına dair düzenlemenin mevcut olduğu, ücret bordroları dikkate alındığında tahakkuk ve ödemelerde aylık ücretin eksik belirlendiği ve davacının fark alacaklarının bulunduğu gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar ederek Bölge Adliye Mahkemesi kararının ortadan kaldırılması ve İlk Derece Mahkemesi kararının bozulması istemi ile temyiz yoluna başvurmuştur.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçirilen davacı işçiye kadroya geçişte düzenlenen belirsiz süreli iş sözleşmesi hükümlerine göre ödenmesi gereken ücretin tespiti ile fark alacaklarının bulunup bulunmadığına, varsa alacakların hesabına ilişkindir.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 371 inci maddesi.
+
+2. 4857 sayılı İş Kanunu'nun 22, 32 ve 34 üncü maddeleri, 696 sayılı KHK ile 375 sayılı KHK'ya eklenen geçici 23 üncü madde, 6772 sayılı Devlet ve Ona Bağlı Müesseselerde Çalışan İşçilere İlave Tediye Yapılması ve 6452 Sayılı Kanunla 6212 Sayılı Kanunun 2 nci Maddesinin Kaldırılması Hakkında Kanun'un 1 vd. maddeleri, 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 39 ve 53 üncü maddeleri.
+
+3. 696 sayılı KHK kapsamında kadroya geçen işçilerin geçiş aşamasındaki ücretlerinin tespiti ile bireysel iş sözleşmesinin ücrete ilişkin hükmünün ileriye etkisine ilişkin ilke ve esaslar, Dairemizin 03.05.2023 tarihli ve 2023/3001 Esas, 2023/6593 Karar sayılı ilâmında şu şekilde açıklanmıştır:
+"...
+2. 696 sayılı KHK'nın 127 nci maddesi ile 375 sayılı KHK'ya eklenen geçici 23 üncü madde çerçevesinde sürekli işçi kadrosuna geçirilen işçiler ile işveren arasında imzalanan iş sözleşmesinin ücrete ilişkin hükümlerinin doğru değerlendirilmesi son derece önemlidir. Dairemiz uygulamasına göre kadroya geçiş sırasında düzenlenen iş sözleşmesinde ücretin sadece asgari ücretin belli bir oranda fazlası yahut geçiş öncesindeki hizmet alım sözleşmesinde öngörülen ücret veya bu ücretin katları olarak belirlenmesi hâlinde, bu ücretin işçinin kadroya geçiş aşamasındaki ilk (temel) ücreti olduğu, taraflar arasında sonraki dönemler yönünden işvereni ücret artışı yapmakla yükümlü kılan bir düzenleme olmadığı kabul edilmektedir. Diğer taraftan iş sözleşmesinde ücretin her ay için asgari ücretin belli bir oranda fazlası şeklinde ödeneceğine yönelik hükümler ileriye etkili hükümler olarak değerlendirilmeli, bu hükümlerin sonraki dönemlere ilişkin ücret artışları yönünden işvereni bağlayacağı kabul edilmelidir.
+..."
+3. Değerlendirme
+1. İş sözleşmesinde her ay için asgari ücretin belli bir oranda fazlası şeklinde ücret ödeneceğinin kararlaştırıldığı hâllerde, önce uyuşmazlık konusu dönemdeki asgari ücret oranı dikkate alınarak işçinin alması gereken ücreti belirlenmekte, daha sonra bu ücrete uygulanması gereken zam oranları ilave edilerek sonuca gidilmektedir. 375 sayılı KHK'nın geçici 23 üncü maddesine göre sürekli işçi kadrosuna geçirilen işçiler yönünden işçinin bireysel iş sözleşmesine göre alması gereken aylık ücret belirlendikten sonra, bu ücrete 375 Sayılı Kanun Hükmünde Kararnamenin Geçici 23. Maddesi Uyarınca İdarelerce Sürekli İşçi Kadrolarına Geçirilen İşçilerin Ücret ile Diğer Mali ve Sosyal Haklarının Belirlenmesinde Esas Alınacak Toplu İş Sözleşmesi Hükümleri'nde öngörülen %4 oranındaki ücret zamları uygulanarak işçiye ödenmesi gereken ücret miktarı belirlenmelidir. Ancak burada dikkat edilmesi gereken husus, ilgili toplu iş sözleşmesinde öngörülen son ücret zammının (%4 oranındaki) Temmuz 2020 dönemine ait olduğudur. Bu tarihten sonraki dönem için zam (%4 oranında) yapılmış ücret aynen korunur ise de; sona eren toplu iş sözleşmesinin art etkisi söz konusu değildir. İşçinin toplu iş sözleşmesinin yürürlük süresinin bitim tarihi olan 31.10.2020 tarihinden sonra bir başka toplu iş sözleşmesinden yararlanması hâlinde, bu toplu iş sözleşmesi ve iş sözleşmesine göre belirlenen ücretin uygulanması gerekir. İşçinin yararlandığı herhangi bir toplu iş sözleşmesinin bulunmaması hâlinde ise sona eren toplu iş sözleşmesinin art etkisi bulunduğu kabul edilerek 31.10.2020 tarihinden sonraki dönem için bu toplu iş sözleşmesi hükümlerine göre hesaplama yapılması mümkün değildir. İş sözleşmesinde ücretin her ay için asgari ücretin belirli bir oranda fazlası şeklinde ödeneceğine yönelik bir hüküm bulunduğu takdirde, işçiye o yıl için ödenecek ücretin Ocak 2021 dönemindeki yeni asgari ücret miktarına göre belirlenmesi yerinde ise de; bu ücrete ayrıca %4 oranında zam uygulanması mümkün değildir. Çünkü hem toplu iş sözleşmesinin yürürlük tarihi 31.10.2020 itibarıyla sona ermekte, hem de bu süreden sonra toplu iş sözleşmesinin art etkisi bulunmamaktadır.
+
+2. Somut olayda, davalı Bakanlığa bağlı işyerinde ihale ile hizmet alımı yapılan alt işveren şirketler nezdinde çalışmakta iken 696 sayılı KHK’nın 127 nci maddesi ile 375 sayılı KHK’ya eklenen geçici 23 üncü madde kapsamında 02.04.2018 tarihinde sürekli işçi kadrosuna geçirilmiş olan davacı işçinin, geçiş esnasında düzenlenen belirsiz süreli iş sözleşmesinin aylık ücretin düzenlendiği 7 nci maddesinde yazılı bulunan oran dikkate alınmaksızın temel ücretinin hatalı belirlenmesi nedeniyle eksik ödeme yapıldığı iddia edilmiştir. Kadroya geçiş aşamasında davacı işçi tarafından imzalanan iş sözleşmesinde, ücretin her ay için ileriye etkili olarak asgari ücretin belli bir oranda fazlası şeklinde ödeneceği kararlaştırılmış olduğundan sözü edilen kural her asgari ücret artış dönemi için işvereni bağlar.
+
+3. Mahkemece hükme esas alınan bilirkişi raporunda davacının 2019 ve 2020 yıllarına ait ücretinin kadroya geçiş aşamasında işverenle imzalanan belirsiz süreli iş sözleşmesinde belirlenen oran ile Yüksek Hakem Kurulu tarafından karara bağlanan toplu iş sözleşmesinde öngörülen oran dikkate alınarak belirlenmesinde hata bulunmamaktadır. Davacının 2021 ve 2022 yılına ait ücretlerinin belirlenmesine gelindiğinde ise iş sözleşmesinde yazılı asgari ücretin oran olarak fazlası bulunduktan sonra bu ücrete %4 zam oranı uygulanarak 28.02.2022 tarihine kadar hesaplama yapılmak suretiyle belirlenen alacaklar hüküm altına alınmıştır. Yukarıda yapılan açıklamalardan anlaşılacağı üzere sona eren toplu iş sözleşmesinin art etkisi söz konusu değildir.
+
+4. Bu nedenle 2021 ve 2022 yılı ücretinin hesaplanması hatalı olduğundan, davacının yararlandığının anlaşılması hâlinde; 08.09.2021 imza tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu iş sözleşmesine göre 2021 yılı ücretinin belirlenmesi şu şekilde olmalıdır:
+01.01.2021 tarihinde asgari ücrete iş sözleşmesindeki oran uygulandığında belirlenen ücret 136,67 TL’nin altında kalıyorsa davacının ücreti toplu iş sözleşmesinin 33 üncü maddesinin (1) inci bendinde taban ücreti olan 136,67 TL olarak kabul edilir. Bu miktara toplu iş sözleşmesinde öngörülen zamlar uygulanır. Böylelikle başka bir toplu iş sözleşmesi yürürlüğe girmiş olsa dahi iş sözleşmesinde belirtilen asgari ücretin fazlası tutarındaki oran uygulanamaz. Bir başka ifade ile işçinin ücretinin, bireysel iş sözleşmesinde öngörülen asgari ücret fazlası tutarındaki oranla bağı kesilir. 01.01.2021 tarihinde asgari ücrete iş sözleşmesindeki oran uygulandığında bulunan ücret 136,67 TL’nin üzerinde ise yukarıda belirtilen şekilde bağın kesildiğinden söz edilemeyeceğinden, iş sözleşmesine göre belirlenen bu ücrete ayrıca toplu iş sözleşmesinde öngörülen zamlar uygulanır.
+
+5. Taban ücreti uygulaması sebebiyle iş sözleşmesi ile belirlenen asgari ücretin belirli bir oran fazlası şeklinde öngörülen ücret ile bağlantı kesilmiş ise bu şekilde belirlenen ücrete 2022 yılı ve sonrasında yürürlüğe girecek toplu iş sözleşmelerinde öngörülen zamlar uygulanır.
+
+6. Belirtilen şekilde bağlantı kesilmemişse; 2022 yılı birinci dönem ücreti tespit edilirken, 31.12.2021 tarihinde ödenmesi gereken ücrete 01.01.2022 tarihinde başlayan dönemdeki ilk altı ay için %5 oranında ücret zammı ile toplu iş sözleşmesinin 33 üncü maddesinin (2) nci bendinin (b) alt bendinin ikinci paragrafında belirtilen enflasyon farkı ve bu şekilde bulunan son ücrete 03.02.2022 tarihli 2021 yılı Kamu Toplu İş Sözleşmeleri Anlaşma Protokolü’ne Ek Çerçeve Anlaşma Protokolü (III) uyarınca %2,5 oranında zam uygulandıktan sonra bulunacak ücret, iş sözleşmesinde belirlenen 01.01.2022 tarihindeki asgari ücretin belirli bir oran fazlası uygulanarak bulunan ücretten daha yüksek ise artık bireysel iş sözleşmesine göre belirlenecek ücret değil toplu iş sözleşmesine göre belirlenecek ücret uygulanır. Şayet 01.01.2022 tarihindeki asgari ücretin belirli bir oran fazlası tutarındaki ücret, toplu iş sözleşmesi hükümlerine göre belirlenen ücretten yüksek ise bu durumda da sadece iş sözleşmesi ile belirlenen ücret uygulanır.
+Burada dikkat edilmesi gereken husus, iş sözleşmesindeki orana göre belirlenen ücretin üzerine ayrıca toplu iş sözleşmesinde öngörülen ücret zammının uygulanmaması gerektiğidir. Zira toplu iş sözleşmesi hükmü ile asgari ücrette 01.01.2022 tarihinde meydana gelen artıştan önceki (31.12.2021 tarihli) ücrete zam yapılması öngörülmüştür. Bu durumda yukarıda belirtildiği üzere işçi, toplu iş sözleşmesinde belirlenen ücret ile bireysel sözleşme uyarınca ödenmesi gereken ücretten hangisi yüksekse onu talep edebilir.
+
+7. 2022 yılı ikinci dönem ücretinin tespitinde ise, 01.07.2022 tarihinde asgari ücrete zam uygulandığından şu şekilde karşılaştırma yapılır: İşçinin 01.07.2022 tarihindeki asgari ücretin belirli oranda fazlası tutarındaki ücreti ile 30.06.2022 tarihinde ödenmesi gereken ücretine toplu iş sözleşmesinde öngörülen 2. yıl 2. altı ay için %5 ücret zammının ve toplu iş sözleşmesinin 33 üncü maddesinin (2) nci bendinin (c) alt bendinin ikinci paragrafında belirtilen enflasyon farkının uygulanması suretiyle bulunan ücreti karşılaştırıldığında; bu şekilde belirlenen ücretlerden hangisi daha yüksek ise o uygulanır.
+Yine burada da dikkat edilmesi gereken husus, iş sözleşmesindeki orana göre belirlenen ücretin üzerine ayrıca toplu iş sözleşmesinde öngörülen ücret zamlarının (%5+enflasyon farkı) uygulanmaması gerektiğidir.
+
+8. Somut uyuşmazlıkta İlk Derece Mahkemesince hükme esas alınan bilirkişi raporunda yapılan ücret tespitinin, yukarıda belirtilen hesaplama yöntemine uygun olmadığı anlaşılmaktadır. Bu dosyada yapılacak ücret tespitinin ileriye yönelik etkisi göz önüne alındığında; belirtilen ilkeler doğrultusunda aldırılacak denetime elverişli bilirkişi raporuna göre ücret tespit edilmeli ve buna göre usuli kazanılmış haklar da gözetilerek fark alacakların bulunup bulunmadığı belirlenmelidir.
+
+9. 696 sayılı KHK ile 375 sayılı KHK'ya eklenen geçici 23 ncü madde kapsamında kamuda sürekli işçi kadrosuna geçirilen işçilerin ücretlerinin tespitinde uygulanacak kurallar belirlenmiş olup burada söz konusu olan ve Yüksek Hakem Kurulu kararıyla uygulanan toplu iş sözleşmesi davacının 6356 sayılı Kanun hükümlerine göre yararlandığı bir toplu iş sözleşmesi değildir. Söz konusu toplu iş sözleşmesinde sürekli işçi kadrosuna geçen işçilere ocak ve temmuz aylarında beşer günlük ücret tutarında ikramiye ödenmesi öngörülmüş olup 31.10.2020 tarihinde sona eren toplu iş sözleşmesinin art etkisi bulunmadığı halde hükme esas alınan bilirkişi raporunda, Yüksek Hakem Kurulu kararıyla uygulanan toplu iş sözleşmesinin art etkisi bulunduğu kabul edilerek 2021 yılı için beşer gün üzerinden ikramiye alacağı hesaplamış olması da bir başka hatalı yöndür.
+
+VI. KARAR
+Açıklanan sebeplerle;
+1. Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+2. İlk Derece Mahkemesi kararının BOZULMASINA,
+
+Dosyanın kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+28.05.2024 tarihinde oy birliğiyle karar verildi.
