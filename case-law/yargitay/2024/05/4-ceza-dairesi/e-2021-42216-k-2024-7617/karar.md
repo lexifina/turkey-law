@@ -1,0 +1,25 @@
+4. Ceza Dairesi 2021/42216 E. , 2024/7617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/434 E., 2021/745 K.
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Bozma üzerine, sanık hakkında imar kirliliğine neden olma suçundan 5237 Sayılı Türk Ceza Kanunu'nun 184 üncü maddesinin birinci fıkrası, 62 nci ve 53 üncü maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık 18.11.2021 ve 29.11.2021 tarihli, katılan vekili 25.11.2021 ve 01.12.2021 tarihli temyiz dilekçelerinde belirttikleri sebeplerle hükmün bozulması talebinde bulunmuşlardır.
+III. OLAY VE OLGULAR
+Sanığın, belediye imar planına göre "okul alanı" vasfındaki taşınmaza ruhsatsız bir şekilde müştemilat yapmak suretiyle üzerine atılı imar kirliliğine neden olma suçunu işlediği, Yerel Mahkemece; sanık savunması, yapı tatil zaptı, Çevre ve Şehircilik İl Müdürlüğü'nün cevabi yazısı ile tüm dosya kapsamına göre kabul edilerek mahkûmiyet kararı verilmiştir.
+IV. GEREKÇE
+1. Tüm dosya kapsamına göre; sanığın üzerine atılı suçun sübuta erdiğinin kabulü ile mahkûmiyeti yönündeki Mahkemenin inanç ve takdirinde isabetsizlik bulunmadığı anlaşıldığından, temyiz sebepleri yerinde görülmemiştir.
+2. Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşıldığından, sair yönlerden yapılan incelemede hukuka aykırılık görülmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık ve katılan vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+28.05.2024 tarihinde karar verildi.
