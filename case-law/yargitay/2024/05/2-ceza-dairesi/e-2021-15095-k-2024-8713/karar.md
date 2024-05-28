@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/15095 E. , 2024/8713 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkûmiyet
+TEMYİZ EDENLER : Sanık ile katılan vekili
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, katılan lehine vekalet ücretine hükmedilmemesi gerektiğine; katılan vekilinin temyiz isteminin, sanığa teşdiden ceza verilmesi gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun, 04.10.2023 tarihli ve 2023/11-347 Esas, 2023/500 Karar sayılı içtihadında belirtildiği üzere, sanık hakkında istinaf incelemesi neticesinde 5237 sayılı TCK'nın 58. maddesinin ek bir yaptırım olarak ilk kez hükme ilave edilmesi nedeniyle hükmün temyize kabil olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümde, 5237 sayılı TCK'nın 53. maddesinin 1. fıkrasındaki hak yoksunluklarının uygulanması hususunda bir karar verilmemiş ise de, anılan madde ve fıkrada belirtilen hak yoksunluklarının uygulanması hapis cezasına mahkumiyetin kanuni sonucu olup, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 tarihinde yürürlüğe giren, 08.10.2015 gün ve 2014/140 Esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının 15.04.2020 gün ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında kamu malına zarar verme suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyet hükmüne dair karar hukuka uygun bulunduğundan, sanık ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Karşıyaka 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.05.2024 tarihinde oy birliğiyle karar verildi.
