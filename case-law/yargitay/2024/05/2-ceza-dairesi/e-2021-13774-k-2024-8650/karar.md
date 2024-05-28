@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/13774 E. , 2024/8650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Mahkûmiyet
+TEMYİZ EDENLER : O yer Cumhuriyet savcısı, sanık, katılan
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 maddesi uyarınca temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Kanun'un öngördüğü sınırlar arasında ceza tayini hakimin takdir ve değerlendirme yetkisinde ise de; bu yetkinin kullanılmasında adalet ve nesafet kurallarına bağlı kalınması, bu konudaki gerekçenin suçun işleniş şekli, kanuna aykırılığın derecesi, suç sebepleri, sanığın kişiliği, kastın yoğunluğu gibi hususların dosya içeriğine uygun olması, emsal olaylar ile genel uygulama dikkate alınarak 5237 sayılı TCK'nın 3/1. maddesine uygun olarak işlenen fiilin ağırlığı ile orantılı cezaya hükmolunması gerekmektedir. Somut olayda, sanığın boşandığı eşinin babası olan katılanın ikametini yakarak eşyalarının zarar görmesine sebebiyet vermesi şeklinde gerçekleşen eyleminde, yangın raporunda evin içerisinde bulunan tüm eşyaların kullanılamaz hâlde olduğu ve yangından tamamen zarar gördüğü, olay yeri inceleme raporunda, çeyiz malzemelerinin de olduğu oda içindeki tüm eşyaların yanmış olduğu ve kullanılamaz hale geldiğinin belirtilmesi karşısında, verilecek cezada hak ve nesafet kuralları ile 5237 sayılı TCK'nın 3/1. maddesinde yer alan orantılılık ilkesi gözetilmeden yetersiz gerekçe ile sanık hakkında temel cezanın alt sınırdan uzaklaşılmadan ve seçenek cezalardan adli para cezası seçilmek suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısı, sanık ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 28.05.2024 gününde oy birliğiyle karar verildi.
