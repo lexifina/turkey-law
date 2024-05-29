@@ -1,0 +1,38 @@
+6. Ceza Dairesi 2022/11740 E. , 2024/6845 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2339 E., 2020/2338 K.
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzelterek Onama
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir oldukları, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun’un 288 inci maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294 üncü maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301 inci maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin ve katılan kurum vekilinin temyiz isteminin bu kapsamda olduğu belirlenerek yapılan incelemede;
+
+Yargıtay Ceza Genel Kurulu kararlarında istikrarla vurgulandığı üzere; "Amacı, somut olayda maddi gerçeğe ulaşarak adaleti sağlamak, suçu işlediği ... olan faili cezalandırmak, kamu düzeninin bozulmasını önlemek ve bozulan kamu düzenini yeniden tesis etmek olan ceza muhakemesinin en önemli ve evrensel nitelikteki ilkelerinden biri de, öğreti ve uygulamada "suçsuzluk" ya da "masumiyet karinesi" olarak adlandırılan kuralın bir uzantısı olan ve Latincede "in dubio pro reo" olarak ifade edilen "şüpheden sanık yararlanır" ilkesidir. Bu ilkenin özü, ceza davasında sanığın mahkumiyetine karar verilebilmesi bakımından göz önünde bulundurulması gereken herhangi bir soruna ilişkin şüphenin, mutlaka sanık yararına değerlendirilmesidir. Oldukça geniş bir uygulama alanı bulunan bu kural dava konusu suçun işlenip işlenmediği, işlenmişse sanık tarafından işlenip işlenmediği veya gerçekleştirilme biçimi konusunda bir şüphe belirmesi halinde de geçerlidir. Sanığın bir suçtan cezalandırılmasına karar verilebilmesinin ... şartı, suçun hiçbir şüpheye mahal bırakmayacak kesinlikle ispat edilebilmesidir. Gerçekleşme şekli şüpheli veya tam olarak aydınlatılamamış olaylar ve iddialar sanığın aleyhine yorumlanarak mahkûmiyet hükmü kurulamaz. Ceza mahkûmiyeti; herhangi bir ihtimale değil, kesin ve açık bir ispata dayanmalıdır. Bu ispat, toplanan delillerin bir kısmına dayanılıp diğer kısmı göz ardı edilerek ulaşılan kanaate değil, kesin ve açık bir ispata dayanmalı ve hiçbir şüphe veya başka türlü oluşa imkân vermeyecek açıklıkta olmalıdır. Yüksek de olsa bir ihtimale dayanılarak sanığı cezalandırmak, ceza muhakemesinin en önemli amacı olan gerçeğe ulaşmadan hüküm vermek anlamına gelecektir."
+
+Ceza yargılaması sonucunda mahkûmiyet kararının verilebilmesi için suç oluşturan fiilin sanık tarafından işlendiğinin hiçbir kuşkuya yer bırakmayacak, herkesi inandıracak şekilde kanıtlanması ve şüphenin masumiyet karinesinin gereği olarak sanık lehine değerlendirilmesi gerektiği (Türkiye Cumhuriyeti Anayasası 38/4. maddesi, İnsan Hakları Avrupa Sözleşmesi 6/2. maddesi, İnsan Hakları Evrensel Beyannamesi 11. maddesi) de nazara alınarak;
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere göre,
+
+Bölge Adliye Mahkemesince Sanık ... hakkında, mağdur ...'a yönelik yağma suçunu işlediği gerekçesiyle sanığın 5237 sayılı Türk Ceza Kanunu'nun 149/1-h maddesi uyarınca cezalandırılmasına karar vermiş ise de,
+
+Sanığın tüm aşamalarda yağma suçunu inkar etmesi, sanığın olayın hemen akabinde gece vakti şikayetçi sıfatıyla ifade vererek kendisini yaralayanlardan şikayetçi olduğuna yönelik ifade verdiği, katılanın sanığın şikayetçi olduğu tarihten sonra karakola giderek sanıktan yağma suçundan şikayetçi olduğu anlaşıldığı, sanığın katılanın iddiasını öğrendikten sonra olaya ilişkin tanıklar da belirttiği ve mahkemece dinlenen tanıkların beyanları, adli muayene raporu ve katılanın aşamalarda değişen ve birbiriyle çelişen itibar edilmeyen beyanları, mağdurun yaralanmasının kendi beyanı ve tanık beyanından anlaşılacağı üzere bir gün önce yapmış olduğu halı saha maçından kaynaklı olabilecek mahiyette olması ve tüm dosya kapsamı hep birlikte değerlendirildiğinden sanığın "şüpheden sanık yararlanır" ilkesi gereği beraatine karar verilmesi gerekirken yazılı şekilde yağma suçundan mahkûmiyetine karar verilmesi ,
+
+Bozmayı gerektirmiş, sanık müdafiinin ve katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca takdîren Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+29.05.2024 tarihinde oy çokluğu ile karar verildi.
+
+K A R Ş I O Y
+
+Dosyanın incelenmesinde Karabük Ağır Ceza Mahkemesinin 2019/46 Esas 2019/218 Karar sayılı kararı ile yağma suçundan sanığın beraatine karar verildiği, bu karara Cumhuriyet savcısının aleyhe istinaf yoluna gitmesi üzerine Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin 2019/2339 Esas, 2020/2338 sayılı kararı ile duruşma açılarak yapılan yargılama sonunda beraat kararı kaldırılarak sanığın TCK'nın 149/1-h, 35/2, 145, 62 maddeleri gereğince 2 yıl 1 ay hapis cezasıyla cezalandırılmasına karar verildiği anlaşılmış olup, olay günü saat 00.30 sıralarında sanık tarafından mağdur ...'ın sigara almasını istediği mağdurun da üzerinde bulunan 20 TL ile sanığa sigara aldığı ancak bu aşamada herhangi bir tehditin söz konusu olmadığı bilahare mağdurdan bu kez de bira almasını istediği mağdurun bira almayacağını belirtmesi üzerine mağduru darp ettiği dosya içindeki doktor raporuna göre mağdurun yaralandığının anlaşıldığı,
+
+Buna göre sanığın eyleminin yağmaya teşebbüs suçunu oluşturduğu ancak İstinaf Mahkemesi kararında her ne kadar TCK'nın 145. maddesine göre uygulanma yapılmış ise de yağma suçunun konusunu oluşturan malın değerinin azlığı nedeni ile TCK'nın 150/2. maddesinin uygulanabileceği anlaşıldığından hüküm fıkrasındaki TCK'nın 145. maddesi ifadesi çıkarılarak yerine 150/2. maddesi eklenmek suretiyle kararın düzeltilerek onanması gerektiği kanaatinde olduğumdan Sayın Çoğunluğun görüşüne katılmıyorum.
+K A R Ş I O Y
+
+Olay tarihinde gece 03.00 sıralarında parkta bulunan sanık ...'nün yanından geçen mağdur ...'yi yanına çağırdığı, sanık ...'ın alkol aldığı, mağdur ...'ye parasının olup olmadığını sorduğu, 20,00 TL'sinin olduğunu söylemesi üzerine kendisine sigara almasını istediği, mağdurun sanıktan korkarak benzinlikten sigara aldığı, sanığa getirdiği, sanığın kalan para ile bira almasını istediği, almak istemeyen mağdura iki tokat attığı, onu düşürerek BTM ile giderilebilir şekilde yaraladığı, tanık beyanı, sanığın tevilli ikrarı ile anlaşıldığından teşebbüs aşamasında kalan sanığın mahkûmiyetine dair Ankara Bölge Adliye Mahkemesinin 14. Ceza Dairesinin kararının onanması gerektiği düşüncesi ile sayın çoğunluğun görüşüne katılmıyorum.
