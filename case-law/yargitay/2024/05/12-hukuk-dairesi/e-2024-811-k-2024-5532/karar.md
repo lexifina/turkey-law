@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2024/811 E. , 2024/5532 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 427,60 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 29.05.2024 tarihinde oy çokluğuyla karar verildi.
+
+Dr. ...'in Karşı Oy Yazısı:
+Borçlu hakkında başlatılan taşınmazların ilamsız icra yolu ile tahliyesine ilişkin takipte, borçluya henüz ödeme emri tebliğ edilmediği zamanda borçlunun itiraz etmesi üzerine alacaklı icra mahkemesinde itirazın kaldırılması isteminde bulunduğu, icra mahkemesince itirazın kaldırılması kararı verildiği, kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesince “Ödeme emri tebliğ edilmeden itiraz ve ödeme süreleri işlemeyeceği için
+
+alacaklının itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, itirazın kaldırılması ve alacaklı lehine tazminata hükmedilmesi yerinde değildir.” şeklinde karar verildiği görülmektedir.
+Borçluya ödeme emri tebliğ edilmediği için 30 günlük ödeme süresi başlamayacağı ve dolayısı ile temerrüde düşmesi söz konusu olmayacağı için tahliye kararı verilemez. Somut olayda icra mahkemesinden sadece itirazın kaldırılması istenmiş olup, tahliye talep edilmemiştir.
+Ödeme emri tebliğ edilmemiş olsa da itiraz ile icra takibi durmuş olup alacaklının takibe devam edebilmesi için icra mahkemesinden itirazın kaldırılmasını istediği böylece takibi sürdürme iradesi gösterdiğine göre icra mahkemesi itirazın kaldırılması konusunda bir karar vermek durumundadır.
+Aksinin kabulü halinde ödeme emri tebliği üzerine borçlu ikinci kere borca itiraz etmek durumunda kalacak, belki de itiraz ettiğini düşünerek ödeme emri tebliğ sonrası icra dairesine itiraz dilekçesi veremeyecektir. Bu hal borçlu yönünden hak kaybına yol açacaktır.
+Öte yandan alacaklı ödeme emri tebliğini bekleyip tebliğ sonrası borçlunun itirazı olduğu takdirde ikinci kere icra mahkemesinden itirazın kaldırılmasını talep etmek durumunda olacaktır. Böyle bir durumun usul ekonomisine aykırı olduğu şüphesizdir.
+Yargıtay 12. Hukuk Dairesi genel haciz yolu ile ilamsız icra takibinde örnek 7 ödeme emri tebliğ edilmeden itiraz halinde itirazın kaldırılması talebinin esasının incelenmesine karar verdiği halde ( 12.HD. 13.1.2012, 2021/7341E. 2022/376K.) örnek 13 tahliye ihtarlı ödeme emrinde itirazın kaldırılması isteminin reddi yönünde verdiği kararlar birbiri ile çelişkilidir. Örnek 13 ödeme emri edilmemiş ise ödeme süresi başlamayacağı için sadece tahliye istemi reddolunur ancak itirazın kaldırılması isteminin esası incelenmelidir.
+Yukarıda belirtilen gerekçelerle kararın bozulması görüşünde olduğumdan, çoğunluğun kararın onanması yönündeki görüşüne katılamıyorum. 29.05.2024
