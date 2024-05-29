@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/4047 E. , 2024/8849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlâli
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Konut dokunulmazlığının ihlâli suçunun birden fazla kişi ile birlikte işlenmesi hâlinde uygulanan 5237 sayılı Kanun'un 119/1-c maddesi yerine hükümde uygulama maddesinin 119/c yazılması mahallinde düzeltebilir maddi hata olarak değerlendirilmiştir.
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir.Ancak;
+Bozma öncesi 27.12.2007 tarihli hükümde, sanık ...'un konut dokunulmazlığının ihlali suçundan 10 ay erteli hapis cezasıyla cezalandırıldığı ve anılan hüküm aleyhine bir temyiz istemi bulunmadığı, bozma sonrası sanık hakkında konut dokunulmazlığının ihlâli suçundan hükmün açıklanması suretiyle tayin olunan 1 yıl 8 ay hapis cezasının 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 326/son maddesi uyarınca kazanılmış hak gereği sonuç olarak 10 ay erteli hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken sanığın kazanılmış hakkı gözetilmeksizin konut dokunulmazlığının ihlâli suçundan 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı Kanun'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; konut dokunulmazlığının ihlâli suçuna ilişkin hüküm fıkrasından sanığın "1 yıl 8 ay hapis cezası ile cezalandırılmasına" ibaresinden sonra gelmek üzere "Sanık hakkında hükmolunan 1 yıl 8 ay hapis cezasının 1412 sayılı Kanun'un 326/son maddesi gereği 10 ay erteli hapis cezası üzerinden infazına" ibaresi eklenmek suretiyle diğer yönleri usûl ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 29.05.2024 gününde oy birliğiyle karar verildi.
