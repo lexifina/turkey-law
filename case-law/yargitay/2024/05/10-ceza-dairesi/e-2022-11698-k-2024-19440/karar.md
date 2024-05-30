@@ -1,0 +1,24 @@
+10. Ceza Dairesi 2022/11698 E. , 2024/19440 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1188 E., 2022/1392 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Esastan ret
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddiyle hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+Sanık müdafiinin duruşmalı inceleme talebinin, 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKİ SÜREÇ
+A. Söke 2. Ağır Ceza Mahkemesinin, 22.03.2022 tarihli ve 2022/114 Esas, 2022/143 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesi ve 58 inci maddesi uyarınca 10 yıl hapis ve 20.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+B. İzmir Bölge Adliye Mahkemesi 26. Ceza Dairesinin, yukarıda belirtilen kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık ve müdafiinin istinaf başvurularının 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık ve sanık müdafiinin temyiz sebepleri özetle; 1. Suçun unsurlarının oluşmadığına, 2. Arama kararının hukuka aykırı olduğuna, 3. Aramanın hukuka aykırı şekilde yapıldığına, 4. Lehe delillerin toplanmaması sebebiyle eksik inceleme yapıldığına, 5. İddianamenin sanığa tebliğ edilmediğine ve savunma hakkının kısıtlandığına, 6. Sanığa yargılandığı suçun vasıf ve mahiyetiyle ilgili belgelerin okunmadığına, 7. Yakalanan ve incelemeye gönderilen madde miktarları arasında çelişki bulunduğuna, 8. Kararın usûl ve yasaya aykırı olduğuna, 9. Delillerin hukuka aykırı şekilde toplandığına, 10. Adil yargılanma ilkesinin ihlal edildiğine ilişkindir.
+III. GEREKÇE
+Sanığın sicil kaydında yer alan ve ikinci kez tekerrüre esas hükümlülüğünün "hükümlünün kaçması" suçuna ilişkin olması ve hükümden sonra yürürlüğe giren 5271 sayılı Kanun'un 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24 üncü maddesi ile başlığı ile birlikte yeniden düzenlenmiş olan "Basit Yargılama Usulü" başlıklı 251 inci maddesinde yer alan düzenlemenin sanık lehine sonuç doğurabilecek nitelikte olduğunun anlaşılması karşısında, belirtilen yasal düzenleme uyarınca sanığın hukuki durumunun yeniden belirlenmek sureti ile sonucuna göre ikinci kez tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin, suçun vasfına ve sübutuna, delillerin değerlendirilmesine, 5237 sayılı Kanun'un 62 nci maddesinin sanık hakkında uygulanmamasına, arama kararında ve yapılan aramada bir hukuka aykırılık bulunmadığına, delillerin hukuka uygun olarak toplandığına ilişkin takdirlerinde bir isabetsizlik bulunmadığı, iddianamenin sanığa cezaevinde tebliği ile duruşma tarihi arasında 5271 sayılı Kanun'un 176 ncı maddesinin dördüncü fıkrasında belirlenen sürenin geçmiş olduğu ve savunma hakkının kısıtlanmadığı anlaşılmakla, sanık ve müdafiinin temyiz sebepleri yerinde görülmemiş; hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usûl ve yasaya uygun bulunarak, hükümde hukuka aykırılık tespit edilmemiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 26. Ceza Dairesi kararında sanık ve müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme taleplerinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Söke 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 26. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,30.05.2024 tarihinde karar verildi.
