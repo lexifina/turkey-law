@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/17355 E. , 2024/9010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+İlk derece mahkemesince sanık hakkında karşılıksız yararlanma suçundan 5237 sayılı Türk Ceza Kanunu'nun 163/3. maddesi uyarınca mahkûmiyet kararı verildiği, sanığın istinaf talebi üzerine Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesince, ilk derece mahkemesinin hükmü kaldırılarak, kurum zararının giderildiğinden bahisle TCK'nın 168/5. ve CMK'nın 223/8. maddesi gereği kamu davasının düşürülmesine karar verildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz isteminin, kurum zararının kovuşturma aşamasında giderilmesi sebebiyle düşme yerine cezada indirim yapılması gerektiğine yönelik olduğu belirlenerek temyiz sebeplerine yönelik yapılan incelemede;
+Sanık hakkında karşılıksız yararlanma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, kamu davasının düşürülmesine dair karar hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. fıkrası uyarınca Bolu 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.05.2024 tarihinde oy birliğiyle karar verildi.
