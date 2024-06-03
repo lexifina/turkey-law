@@ -1,0 +1,47 @@
+Danıştay 4. Daire Başkanlığı 2023/4984 E. , 2024/3617 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2023/4984
+Karar No : 2024/3617
+
+TEMYİZ EDEN (DAVALI) : ... Belediye Başkanlığı
+VEKİLİ: Av. ...
+
+KARŞI TARAF (DAVACI) : ... Sağlık Hizmetleri Limited Şirketi
+VEKİLİ: Av. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ... İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın batısında bulunan ve imar planında park alanı olarak görünen 735,36 metrekarelik yerin davacı şirket tarafından fuzulen işgal edildiğinden bahisle 165.926,10 TL ecrimisil bedeli istenilmesine ilişkin ... tarihli ecrimisil ihbarnamesinin ve ecrimisil ihbarnamesinin dayanağı olan... tarih ve ... sayılı ... Belediye Encümeni kararının iptali istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararla; davalı idarenin özel mülkiyetinde bulunmayan ve belediyeye protokol veya başka bir suretle terk veya devri yapılmayan Devletin hüküm ve tasarrufu altındaki taşınmazla ilgili olarak davalı idare tarafından ecrimisil istenilmesinin mümkün olmadığı, bu nedenle idarece bu yönde tesis edilen Encümen kararı ile ecrmisil ihbarnamesinde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçeyle dava konusu işlemlerin iptaline karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; istinaf başvurusuna konu İdare Mahkemesi kararının usul ve hukuka uygun olduğu ve davalı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Belediye taşınmazı vasfındaki yerin işgalinden dolayı ecrimisil istenilmesinde hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Cevap verilmemiştir.
+
+TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+2886 sayılı Devlet İhale Kanunu'nun 75. maddesinde, "Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları ve ... Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz malların, gerçek ve tüzelkişilerce işgali üzerine, fuzuli şagilden, bu Kanunun 9 uncu maddesindeki yerlerden sorulmak suretiyle, idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek ecrimisil istenir. Ecrimisil talep edilebilmesi için, Hazinenin işgalden dolayı bir zarara uğramış olması gerekmez ve fuzuli şagilin kusuru aranmaz.'' hükmü yer almaktadır.
+5393 sayılı Belediye Kanunu'nun 15. maddesinde, belediye mallarına karşı suç işleyenlerin Devlet malına karşı suç işlemiş sayılacağı, 2886 sayılı Devlet İhale Kanunu'nun 75. maddesi hükümlerinin belediye taşınmazları hakkında da uygulanacağı hükme bağlanmıştır.
+3194 sayılı İmar Kanunu'nun "Kamuya ait gayrimenkuller" başlıklı 11. maddesinde, "İmar planlarında; meydan, yol, su yolu, park, yeşil saha, otopark, toplu taşıma istasyonu ve terminal gibi umumi hizmetlere ayrılmış yerlere rastlayan ... Genel Müdürlüğüne ait gayrimenkuller ile askeri yasak bölgeler, güvenlik bölgeleri ile ülke güvenliği ile doğrudan doğruya ilgili Türk Silahlı Kuvvetlerine ait harekat ve savunma amaçlı yerler hariç Hazine ve özel idareye ait arazi ve arsalar belediye veya valiliğin teklifi, Maliye ve Gümrük Bakanlığının onayı ile belediye ve mücavir alan sınırları içinde belediyeye; belediye ve mücavir alan hudutları dışında özel idareye bedelsiz terk edilir ve tapu kaydı terkin edilir. Ancak, bu yerlerin üzerinde bina bulunduğu takdirde, arsası hariç yalnız binanın halihazır kıymeti için takdir edilecek bedel ödenir. Bedeli ve ödeme şekli taraflarca tespit olunur. Bu suretle maledilen arazi ve arsalar belediye veya özel idare tarafından satılamaz ve başka bir maksat için kullanılamaz. Bu hususta tapu kütüğünün beyanlar hanesine gerekli şerh konur." hükmü yer almaktadır.
+Öte yandan; 2886 sayılı Kanun'un 74. maddesine dayanılarak çıkarılan Hazine Taşınmazlarının İdaresi Hakkında Yönetmelik'in 85. maddesinin 1. fıkrasında, "Hazine taşınmazlarının kişilerce işgale uğradığının tespit edilmesi hâlinde, tespit tarihinden itibaren onbeş gün içinde taşınmaz tespit tutanağına dayanılarak, ecrimisil idarece tespit edilir ve Yönetmelikte belirtilen komisyonca karara bağlanır." hükmü; aynı maddenin 2. fıkrasında ise, "Ecrimisilin tespit ve takdirinde; İdarenin zarara uğrayıp uğramadığına, işgalcinin kusurlu olup olmadığına ve taşınmazın işgalci tarafından kullanım şekline bakılmaksızın idarenin bu taşınmazdan işgalden önceki haliyle elde edebileceği muhtemel gelir esas alınır. Ecrimisilin tespitinde aynı yer ve mahalde bulunan emsal nitelikteki taşınmazlar için oluşmuş kira bedelleri veya ecrimisiller, varsa bunlara ilişkin kesinleşmiş yargı kararları, gerektiğinde ilgisine göre belediye, ticaret odası, sanayi odası, ziraat odası, borsa gibi kuruluşlardan veya bilirkişilerden soruşturulmak suretiyle edinilecek bilgiler ile taşınmazın değerini etkileyecek tüm unsurlar göz önünde bulundurulur." hükmü yer almaktadır.
+2886 sayılı Devlet İhale Kanunu'nun 75. ve Geçici 3'üncü maddeleri ile 19/06/2007 tarih ve 26557 sayılı Resmi Gazete'de yayımlanarak 01/07/2007 tarihinde yürürlüğe giren Hazine Taşınmazlarının İdaresi Hakkında Yönetmelik hükümlerine dayanılarak hazırlanan, 20/08/2011 tarih ve 28031 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 336 sayılı Milli Emlak Genel Tebliği'nin "Ecrimisilin Tespit ve Takdir Edilmesi" başlıklı 5. maddesinin 3. fıkrasında; Hazine taşınmazlarının gerçek veya tüzel kişilerce işgale uğradığının tespit edilmesi hâlinde; tespit tarihinden itibaren onbeş gün içinde taşınmaz tespit tutanağına dayanılarak bedel tespit komisyonunca tespit tarihinden geriye doğru beş yılı geçmemek üzere, tarımsal amaçlı kullanımlar ile belediye ve mücavir alan sınırları dışında gelir getirici unsur taşımayan kullanımlar için taşınmazın emlak vergisine esas asgari değerinin yüzde birbuçuğundan; belediye ve mücavir alan sınırları içinde ve planlı alanlarda tarım dışı kullanımlar için ise taşınmazın emlak vergisine esas asgari değerinin yüzde üçünden az olmamak üzere ecrimisil tespit ve takdir edileceği; 5. fıkrasında, emlak vergisine esas asgari metrekare birim değeri belirlenmemiş olan yerler için, birim değeri belirlenen en yakın emsal taşınmazın emlak vergisine esas metre kare birim değerinin dikkate alınacağı; 10. fıkrasında, ecrimisilin tespit ve takdirinde, İdarenin zarara uğrayıp uğramadığına ve işgalcinin kusurlu olup olmadığına bakılmaksızın, taşınmazın işgalci tarafından kullanım şekli, fiili ve hukuki durumu ile işgalden dolayı gelir elde edilip edilmediği gibi hususların göz önünde bulundurulacağı; 11. fıkrasında, ecrimisil tespit ve takdir edilirken, Hazine taşınmazının değerini etkileyebilecek; imar durumu, yüzölçümü, niteliği, verimi (tarım arazilerinde), alt yapı hizmetlerinden yararlanıp yararlanmadığı, konumu, taşınmazın kullanım şekli ve işgalden dolayı gelir elde edilip edilmediği gibi her türlü ölçütlerin dikkate alınacağı; 12. fıkrasında da; aynı yer ve mahalde bulunan emsal nitelikteki taşınmazlar için oluşmuş kira bedelleri veya ecrimisiller, varsa bunlara ilişkin kesinleşmiş yargı kararları, ilgisine göre belediye, ticaret odası, sanayi odası, ziraat odası, borsa gibi kuruluşlardan veya bilirkişilerden soruşturulmak suretiyle edinilecek bilgiler ile taşınmazın değerini etkileyecek tüm unsurların göz önünde bulundurulacağı düzenlemelerine yer verilmiştir.
+Yukarıda belirtilen mevzuat hükümleri uyarınca imar plânlarında umumi hizmetlere ayrılan, 3194 sayılı İmar Kanunu'nun 11. maddesinde sayılan (otopark, yol ... gibi) yerlerin belediyelerin hüküm ve tasarrufuna girdiği tarihten itibaren, bu yerleri kullanan işgalcilerden 5393 sayılı Kanun'un 15. ve 2886 sayılı Kanun'un 75. maddelerine istinaden belediyeler tarafından ecrimisil istenilebileceği açıktır.
+Bu durumda, uygulama imar planında park olarak tanımlanan davalı Belediyenin hüküm ve tasarrufunda bulunan alandan dolayı fuzuli işgali sabit olan davacıdan ecrimisil isteyebileceği açık olup Bölge İdare Mahkemesince, keşif ve bilirkişi incelemesi yapılmak suretiyle işgal edilen taşınmazların hüküm ve tasarrufunun davalı idareye geçtiği tarihin de tespit edilmesi suretiyle idarece tespit edilen işgal alanın ve hesaplanan ecrimisil bedelinin Hazine Taşınmazlarının İdaresi Hakkında Yönetmeliğin 85. maddesiyle 336 sayılı Milli Emlak Tebliğinin 5. maddesi uyarınca isabetli olup olmadığının saptanması gerekirken bu hususlar yerine getirilmeden verilen temyize konu kararda hukuki isabet bulunmaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin kabulüne,
+2.Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3.Yeniden bir karar verilmek üzere dosyanın İdare Dava Dairesine gönderilmesine, 03/06/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
