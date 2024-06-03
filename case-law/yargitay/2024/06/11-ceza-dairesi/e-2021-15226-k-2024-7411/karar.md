@@ -1,0 +1,35 @@
+11. Ceza Dairesi 2021/15226 E. , 2024/7411 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI : 2018/91 E., 2018/494 K.
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Antalya 2. Asliye Ceza Mahkemesinin, 15.09.2015 tarihli ve 2014/39 Esas, 2015/606 Karar sayılı kararı ile sanık hakkında dolandırıcılık suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 157 nci maddesinin birinci fıkrası, 62 inci maddesi, 52 ve 53 üncü maddeleri uyarınca 2 yıl 6 ay hapis ve 5.000 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2.Antalya 2. Asliye Ceza Mahkemesinin, 15.09.2015 tarihli ve 2014/39 Esas, 2015/606 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine Yargıtay (Kapatılan) 15. Ceza Dairesinin 22.11.2017 tarihli ve 2017/19975 Esas, 2017/24300 Karar sayılı kararı ile "sanığın eyleminin hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile 5237 sayılı TCK'nın sayılı TCK'nın 158/1. maddesine eklenen (I) bendi kapsamında öngörülen nitelikli dolandırıcılık fiiline ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu" gerekçesiyle bozulmasına karar verilmiştir.
+3.Bozma üzerine, Antalya 7. Ağır Ceza Mahkemesinin, 11.12.2018 tarihli ve 2018/91 Esas, 2018/494 Karar sayılı kararı ile sanık hakkında dolandırıcılık suçundan, 5237 sayılı Kanun'un 157 nci maddesinin birinci fıkrası, 62 nci maddesi, 52 nci maddesi, 53 ve 51 inci maddeleri uyarınca 1 yıl 8 ay hapis ve 3.320 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve hapis cezasının ertelenmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafii, sanığın atılı suçu işlemediğini belirterek, usul ve yasaya aykırı mahkûmiyet kararının kaldırılması talebi ile hükmü temyiz etmiştir.
+
+III. OLAY VE OLGULAR
+1.Suç tarihinde katılanın cep telefonundan arandığı, arayan erkek şahsın emniyetten aradığını, katılanın nüfus cüzdanının ve telefon hattının kopyalandığını, kopyalayan şahısların kim olduklarını tespit ettiklerini ve bu şahısların terör örgütleriyle bağlantılı olduklarını öğrendiklerini ancak bu şahısları suçlayabilmek için suçüstü yakalamaları gerektiğini, telefon hattının kopyalandığı için de telefonu hiç kapatmaması gerektiğini söylediği, katılanı savcıyla görüştürdüğünü iddia ederek bir şahısla görüştürdüğü, kimlik bilgilerini kopyalayan şahısları suçüstü yakalayabilmek için hesaplarına para göndermesi gerektiğini söylediği, katılanın da inanarak şahsın vermiş olduğu temyiz dışı sanık ... İnal adına kayıtlı hesaba 17.369,00 TL'yi gönderdiği, yatırılan paranın Muratpaşa/ANTALYA ilinde temyiz dışı sanık ... tarafından çekildiği, temyiz dışı sanık ...'in sanık ...'in kendisinden hesap açtırmasını istediğini, parayı çekip sanık ...'e verdiğini beyan etmesi, sanık ...'in alınan savunmasında da atılı suçu kendisinin işlemediğini, temyiz dışı sanık ...'un kendisinden hesap istediğini ve yatırılan parayı temyiz dışı sanık İbrahim'e verdiğini beyan etmesi karşısında, sanık ... ile temyiz dışı sanıkların birlikte hareket ettikleri, katılanı kandırarak haksız menfaat temin ettikleri ve atılı dolandırıcılık suçunu işledikleri iddia olunmuştur.
+2.Sanık aşamalarda değişen savunmalarında katılanın gönderdiği paranın dolandırıcılık suçu ile ilgili olduğunu bilmediğini söyleyerek atılı suçlamayı kabul etmemiş ise de, dosyada mevcut banka dekontları, CD inceleme tutanağı, temyiz dışı sanık ...'in beyanları, sanığın ...'in beyanlarını doğrulayan ve ...'den diğer temyiz dışı sanık İbrahim'in isteği üzerine hesabını istediğine, gelen parayı da ... ile birlikte bankaya giderek ...'den alıp sanık İbrahim'e verdiğine ilişkin tevil yollu beyanları, temyiz dışı sanık İbrahim'in atılı suçlamayı kabul etmemiş olması, katılan beyanları ve tüm dosya kapsamından sanığın atılı suçu işlediği kanaatine varılarak hakkında mahkûmiyet hükmü kurulmuştur.
+3.Bozmadan sonra, sanığa yüklenen dolandırıcılık suçunun 6763 sayılı Kanun’un 34 üncü maddesi ile değişik 5271 sayılı Kanun'un 253 ve 254 üncü maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı yönünde rapor düzenlendiği, sanığın uzlaştırma işlemlerinden sonra da atılı suçu işlemediği için katılanın zararını gidermek istemediğini beyan ettiği anlaşılmıştır.
+4.Yapılan yargılama sonunda, temyiz dışı sanık ...'in alınan savunmasında, sanık ...'in ricası üzerine bankaya gidip hesap açtırdığına, hesap numarasını ...'e teslim ettiğine, parayı da birlikte çekip sanığa verdiğine ilişkin beyanları ve temyiz dışı sanık ... hakkında ilgili suçtan beraat kararı verilmesi karşısında sanığın katılandan haksız menfaat temin ettiği, savunmalarının da suçtan kurtulmaya yönelik olduğu kanaatine varılarak sanığın atılı suçu işlediği kabulü ile, eylem tarihi (07/11/2012) itibariyle TCK'nın 158/1-l maddesinin yürürlükte olmaması nedeniyle TCK'nun 157/1 maddesi uyarınca cezalandırılmasına karar verilmiş ve temyize konu mahkumiyet hükmü kurulmuştur.
+
+IV. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık müdafiinin yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+
+V.KARAR
+Gerekçe bölümünde açıklanan nedenlerle Antalya 7. Ağır Ceza Mahkemesinin, 11.12.2018 tarihli ve 2018/91 Esas, 2018/494 Karar sayılı kararına yönelik sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık müdafiinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+03.06.2024 tarihinde karar verildi.
+
+Hükme iştirak eden Başkan Vekili ...'ün 30.08.2024 tarihinde vefat etmesi nedeniyle imza eksikliğinin giderilemediğine dair 5271 sayılı Ceza Muhakemesi Kanunu’nun 232 nci maddesinin beşinci fıkrasına istinaden düşülen işbu şerhin altı imzalanmıştır.
