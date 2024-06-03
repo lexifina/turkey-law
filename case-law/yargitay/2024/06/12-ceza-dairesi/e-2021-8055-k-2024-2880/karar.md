@@ -1,0 +1,38 @@
+12. Ceza Dairesi 2021/8055 E. , 2024/2880 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/100 E., 2019/2849 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+DAVA TARİHİ : 05.07.2018
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEMYİZ EDENLER : Davacı vekili, Davalı vekili
+TEBLİĞNAME GÖRÜŞÜ: Temyiz isteminin esastan reddi ile hükmün onanması
+
+Davalı vekilinin temyiz istemi yönünden; Bölge Adliye Mahkemesi tarafından verilen hükmün, 6100 sayılı HMK'nın 24.11.2016 tarihli ve 6763 sayılı Kanun’un 42. maddesi ile değişik 362/1-a maddesi uyarınca kesin olduğu belirlenmiştir.
+
+Davacı vekilinin temyiz istemi yönünden; İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı, tutukluluk ve adli kontrol nedeniyle 10.000,00 TL maddi, 300.000,00 TL manevi tazminatın tutuklama tarihinden yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile maddi tazminatın redddine, 20.000,00 TL manevi tazminatın tutuklama tarihinden yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının manevi tazminatın fazla olduğundan 18.000,00 TL'ye indirilmesi gerektiğinden düzeltilerek esastan reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin ve davacı vekilinin temyiz isteminin reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz istemi; maddi tazminatın reddi kararının hatalı olduğunu, davacının tutuklanmasa idi asgari ücret seviyesinde geliri olacağını, tazminata esas dosyada ödenen vekalet ücretinin ve ceza evi masraflarının tazminat kapsamında verilmesi gerektiğini, hükmedilen manevi tazminatın eksik olduğunu, Davalı vekilinin temyiz istemi; kararın usul ve yasaya aykırı olduğunu, mahkemece yeterince araştırma yapılmadığını, manevi tazminat yönünden temyiz sınırı bulunmadığını, davanın reddi gerektiğini, belirtmiştir.
+
+III. DAVANIN KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan Adana 11. Ağır Ceza Mahkemesinin 2016/32 Esas – 2017/274 Karar sayılı dava dosyasında silahlı terör örgütüne üye olma suçundan yargılandığı, 04.10.2017 – 25.12.2017 tarihleri arasında toplam 82 gün tutuklu kaldığı, yapılan yargılama sonunda mahkumiyetine karar verildiği, yapılan istinaf incelemesi ile beraatine karar verildiği, hükmün 26.05.2018 tarihinde kesinleştiği, kesinleşmiş kararın davacı asile tebliğ yapılmadığını, davanın 5271 sayılı Kanunun 142 inci maddesinin birinci fıkrasında belirlenen süre içerisinde yetkili ve görevli mahkemede açıldığı, davacının gözaltında ve tutuklulukta kaldığı süreye ilişkin mahsup işleminin yapıldığına dair belgenin bulunmadığı, davacı tarafından iş bu davaya konu haksız gözaltı ve tutuklama sebebiyle başka mahkemelerde açılmış bir tazminat davası kaydının olmadığı, memur olarak görev yapan davacının, 20.10.2016 tarihinde konutunu terk etmeme adli kontrolü uygulandığı, 06.01.2017 tarihinde ihraç edildiği, her ne kadar ihraç edildiği tarihe kadar kesinti yapılmak sureti ile eksik maaş ödenmiş ve ihraç edildiği tarihten sonra tutuklu geçirdiği dönem bulunmuş ve bu dönemde maaş ödemesi yapılmamış ise de; davacının 12.01.2018 tarihinde KHK ile göreve iade edildiği, açığa alındığı, ihraç edildiği ve tutuklu kaldığı dönemlerde ödenmeyen maaşlarının göreve iade edildikten sonra kendisine geri ödendiği bu durumda tutuklulukta kaldığı ve konutu terk etmeme adli kontrolüne tabi tutulduğu dönemlerine ait maddi kaybının bulunmadığı anlaşılmakla davacının haksız adli kontrole tabi tutulma ve tutuklanma nedeni ile uğradığı bir zarardan bahsedilemeyeceğinden maddi tazminat talebinin reddine; her ne kadar cezaevinde yaptığı harcamaları da talep etmiş ise de; cezaevinde yapılan harcamaların kişinin yaşamını devam ettirebilmesi için yapılması gereken zorunlu harcamalar olup salt tutuklu kaldığı için yapılmış giderler olmadığından talebinin reddine; her ne kadar vekalet ücreti ödendiğinden bahisle maddi kayba uğradığını ileri sürmüş ise de; vekalet ücreti ödendiğine ilişkin dosyaya belge ibraz edilmediği anlaşıldığından talebinin reddine, manevi tazminatın zenginleşme aracı olarak kullanılamayacağı, davacının üzerine atılı suçun niteliği, gözaltında ve tutuklu kaldığı süre, sosyal ve kişisel durumu, özgürlüğün önemi birlikte değerlendirildiği, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+İlk Derece Mahkemesince kurulan hükme yönelik davalı vekilinin ve davacı vekilinin istinaf başvurularının, düzeltilerek esastan reddine karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+A. Davalı Vekilinin Temyiz İstemi Yönünden;
+Karar tarihi itibariyle temyiz kesinlik sınırının 58.800,00 TL olduğu ve silahlı terör örgütüne üye olma suçundan 04.10.2017 – 25.12.2017 tarihleri arasında toplam 82 gün tutuklu kalan davacının tazminat talebinin kısmen kabulü ile İlk Derece Mahkemesince maddi tazminatın reddine, 20.000,00 TL manevi tazminat takdir edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusunun manevi tazminatın fazla olduğundan 18.000,00 TL'ye indirilerek düzeltilerek esastan reddine karar verilmesi nedeniyle kabul edilen toplam 18.000,00 TL tazminata ilişkin hükmün davalı açısından kesin olduğu görülmekle; davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın 24.11.2016 tarih ve 6763 sayılı Kanun'un 42. maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve kabul edilen tazminat miktarına göre hükmün kesin olması nedeniyle, davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince isteme aykırı olarak REDDİNE;
+
+B. Davacı Vekilinin Temyiz İstemi Yönünden;
+5271 sayılı Kanun'un 142/9. Maddesinde belirtilen, tazminat davaları nedeniyle Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan nisbî avukatlık ücreti ödeneceği, ancak, ödenecek miktarın tarifede sulh ceza hâkimliklerinde takip edilen işler için belirlenen maktu ücretten az, ağır ceza mahkemelerinde takip edilen davalar için belirlenen maktu ücretten fazla olamayacağı hususu dikkate alınarak davacı lehine 2.160,00 TL nispi vekalet ücreti ödenmesi gerekirken 2.400,00 TL nispi vekalet ücretine hükmedilmesi, temyiz eden sıfatına göre bozma nedeni yapılmamıştır.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşılmakla, Adana Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararında davacı vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Adana 10. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+03.06.2024 tarihinde karar verildi.
