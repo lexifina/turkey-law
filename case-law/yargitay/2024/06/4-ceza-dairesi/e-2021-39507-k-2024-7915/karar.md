@@ -1,0 +1,33 @@
+4. Ceza Dairesi 2021/39507 E. , 2024/7915 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2745 E., 2020/875 K.
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5237 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. İlk Derece Mahkemesince sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 184 üncü maddesinin ilk fıkrası kapsamında açılan kamu davasının anılan Kanun maddesinin beşinci fıkrası uyarınca düşmesine, birleşen dosya bakımından ise 5271 sayılı Kanun'un 223 üncü maddesinin yedinci fıkrası uyarınca davanın reddine karar verilmiştir.
+2. Yukarıda tarih ve sayısı belirtilen incelemeye konu Bölge Adliye Mahkemesi Ceza Dairesi kararı ile İlk Derece Mahkemesince kurulan hükmün kaldırılarak sanığın 5237 sayılı Kanun'un 184 üncü maddesinin birinci fıkrası ve 62 nci maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi;pergolenin yapı kapsamında kaldığına, yapı kayıt belgesinin geçerli olduğuna, suçun unsurlarının oluşmadığına, lehe hükmün uygulanmadığına, kararın bozularak sanığın beraatine karar verilmesi gerektiğine yönelik olduğu belirlenmiştir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İddianame ve yapı tatil zaptı içeriği itibariyle suça konu tadilatların 3194 sayılı İmar Kanunu'nun 5 inci maddesinde yer alan "...Bina; kendi başına kullanılabilen, üstü örtülü ve insanların içine girebilecekleri ve insanların oturma, çalışma, eğlenme veya dinlenmelerine veya ibadet etmelerine yarıyan, hayvanların ve eşyaların korunmasına yarayan yapılardır..." şeklindeki bina tanımına uyduğu, sanığın üzerine atılı suçun unsurlarının somut olayda oluştuğu fakat suça konu taşınmaz hakkında kovuşturma evresinde 7143 sayılı Kanun'la 3194 sayılı İmar Kanunu'na eklenen geçici 16 ncı madde kapsamında gerekli müracaat ve işlemler tamamlanarak yapı kayıt belgesi alındığı, Çevre ve Şehircilik İl Müdürlüğünden bu hususun araştırıldığı, yapı kayıt belgesi içeriğinin yapı tatil zaptında ve iddianamede adresi belirtilen taşınmaz ile örtüştüğü yapı tatil zaptı içeriği ve sanığın savunmaları itibariyle suça konu tadilatların 2018 yılı içinde yapıldığına ilişkin bir tespitin bulunmadığı göz önüne alınarak, suça konu imara aykırılığa yasal dayanak teşkil eden, yapı ruhsatı niteliğindeki yapı kayıt belgesi alındığından 5237 sayılı Kanun'un 184/5 inci maddesinde "...Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar plânına ve ruhsatına uygun ... getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar..." şeklinde belirtilen Kanun'un amir hükmü uyarınca sanık hakkında imar kirliliği suçundan esas dosya iddianamesi ile açılan kamu davasının düşmesine,
+Sanık hakkında birleşen dosya iddianamesi ile imar kirliliğine neden olma suçundan dolayı cezalandırılması istemi ile kamu davası açılmış ise de, birleşen dosya iddianame tanzim tarihinin daha sonra olduğu ve suçun konusunun aynı olduğu, sanık hakkında aynı olay sebebiyle mükerrer dava açıldığı gözetilerek 5271 sayılı Kanun'un 223/7 nci maddesi gereğince mükerrer davanın reddine karar verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Sanığın belirtilen adreste 2786-2788 parsel nolu taşınmazları üzerinde iki ayrı ruhsat ve projesi bulunmadan bina inşa ettirdiği, binaların inşai faaliyetleri hakkında yapı tatil zaptının düzenlendiği, iki ayrı suç duyurusunda bulunduğu ve iki ayrı kamu davasının açıldığı, yapı tatil zabıtlarına konu yapılaşmaların 31.12.2017 tarihi sonrasında yapıldığı, her iki binanın ayrı binalar olduğunun tespit edildiği, yapım tarihi itibariyle imar barışı kapsamında olmadığı, sanığın imar kirliliğine neden olma suçundan alt sınırdan uzaklaşılarak takdiren ve teşdiden cezalandırılmasına karar verilmesi gerekirken, açılan kamu davasının düşmesine ve diğerinin reddine yönelik karar usul ve yasaya aykırı bulunarak kararların kaldırılmasına ve sanığın atılı suçtan mahkumiyetine karar verildiği anlaşılmıştır.
+IV. GEREKÇE
+A. Sanık Müdafiinin İleri Sürdüğü Temyiz Sebepleri Yönünden
+Sanık savunması, yapı tatil zaptı, keşif ve bilirkişi raporu ve tüm dosya kapsamı karşısında; sanığın mahkûmiyeti yönündeki Mahkemenin inanç ve takdiri yerinde olduğundan temyiz sebepleri yerinde görülmemiştir.
+B. 5271 Sayılı Kanun'un 289 uncu Maddesinde Sayılan Kesin Hukuka Aykırılık Halleri de Gözetilerek Maddi Ceza Hukukuna İlişkin Sair Yönlerden Yapılan İncelemede
+Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı;
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı anlaşıldığından yapılan incelemede sair temyiz sebepleri yerinde görülmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle yukarıda tarih ve sayısı belirtilen incelemeye konu Bölge Adliye Mahkemesi Ceza Dairesi kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sair nedenler yönünden yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Seferihisar Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.06.2024 tarihinde karar verildi.
