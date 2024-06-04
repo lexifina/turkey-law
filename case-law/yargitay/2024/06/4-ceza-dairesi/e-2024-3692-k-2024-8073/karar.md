@@ -1,0 +1,50 @@
+4. Ceza Dairesi 2024/3692 E. , 2024/8073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/275 Esas 2023/386 Karar
+SUÇLAR : Hakaret, kasten yaralama
+KARAR : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Kasten yaralama ve hakaret suçlarından sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 86 ncı maddesinin ikinci fıkrası (2kez), 125 inci maddesinin birinci fıkrası (2 kez) ve 62 nci maddesinin birinci fıkrası (4 kez) maddeleri uyarınca 80,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 231 inci maddesinin beşinci fıkrası gereğince hükmün açıklanmasının geri bırakılmasına dair Bakırköy 3. Sulh Ceza Mahkemesinin 25.12.2009 tarihli ve 2008/594 Esas, 2009/1213 sayılı kararının 03.03.2010 tarihinde kesinleşmesini müteakip, sanığın denetim süresi içerisinde 31.12.2011 tarihinde işlediği kasıtlı suçtan mahkum olduğunun ihbar edilmesi üzerine yapılan yargılama sonucunda 5271 sayılı Kanun'un 223/8 inci maddesi gereğince davanın durmasına ve dosyanın uzlaştırma işlemlerinin yapılması amacıyla uzlaştırma bürosuna gönderilmesine ilişkin Bakırköy 37. Asliye Ceza Mahkemesinin 12.11.2020 tarihli ve 2018/618 Esas 2020/172 sayılı kararını takiben, uzlaşma sağlanamaması sebebiyle yargılamaya devamla hükmün aynen açıklanmasına ilişkin Bakırköy 37. Asliye Ceza Mahkemesinin 21.09.2023 tarihli ve 2022/275 Esas 2023/386 sayılı kararının ... Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 02.04.2024 gün ve 2024/31789 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+"Dosya kapsamına göre, sanığın eylemine uyan suçlar için kanunda öngörülen cezanın türü ve üst sınırına göre olağan dava zamanaşımının aynı Kanun’un 66/1-e maddesi gereğince 8 yıl, anılan Kanun'un 66/1-e ve 67/4 üncü maddeleri uyarınca da olağanüstü dava zamanaşımı süresinin 12 yıl olduğu, suç tarihinin 01.10.2006 olduğu, sanığın savunmasının 14.08.2009 tarihinde alındığı ve sanık hakkında verilen 25.12.2009 tarihli hükmün açıklanmasının geri bırakılması kararının 03.03.2010 tarihinde kesinleştiği, sanığın denetim süresi içerisinde 31.12.2011 tarihinde yeniden suç işlediği, 5271 sayılı Kanun'un 231/8-son cümlesi gereğince 1 yıl 9 ay 28 gün süre ile dava zamanaşımı süresinin durduğu, denetim süresinde işlenen suçun tarihi olan 31.11.2011 tarihinden itibaren zamanaşımının işlemeye devam ettiği, suç tarihi olan 01.10.2006 ile hükmün açıklandığı 21.09.2023 tarihleri arasındaki (16 yıl 11 ay 20 gün) süreden ... zamanaşımı süresi mahsup edildiğinde, 12 yıllık olağanüstü dava zamanaşımı süresinin gerçekleşmiş olduğu gözetilmeden, sanık hakkında düşme kararı verilmesi gerekirken, yazılı şekilde mahkûmiyetine karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+"5237 sayılı Kanun'un 66 ncı maddesinde:
+Suç tarihinde yürürlükte bulunan ve zamanaşımı açısından sanık hakkında uygulanması gereken 5237 sayılı Kanun’un 66 ncı maddesi;
+"(1) Kanun'da başka türlü yazılmış olan hâller dışında kamu davası;
+a)Ağırlaştırılmış müebbet hapis cezasını gerektiren suçlarda otuz yıl,
+b)Müebbet hapis cezasını gerektiren suçlarda yirmi beş yıl,
+c)Yirmi yıldan aşağı olmamak üzere hapis cezasını gerektiren suçlarda yirmi yıl,
+d)Beş yıldan fazla ve yirmi yıldan az hapis cezasını gerektiren suçlarda onbeş yıl,
+e)Beş yıldan fazla olmamak üzere hapis veya adlî para cezasını gerektiren suçlarda sekiz yıl geçmesiyle düşer.
+(2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlar hakkında, bu sürelerin yarısının; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında ise, üçte ikisinin geçmesiyle kamu davası düşer.
+(3) Dava zamanaşımı süresinin belirlenmesinde dosyadaki mevcut deliller itibarıyla suçun daha ağır cezayı gerektiren nitelikli hâlleri de göz önünde bulundurulur.
+(4) Yukarıdaki fıkralarda yer alan sürelerin belirlenmesinde suçun kanunda yer alan cezasının yukarı sınırı göz önünde bulundurulur; seçimlik cezaları gerektiren suçlarda zamanaşımı bakımından hapis cezası esas alınır.
+(5) (Değişik fıkra: 29.06.2005-5377 S.K./8.mad) Aynı fiilden dolayı tekrar yargılamayı gerektiren hallerde, mahkemece bu husustaki talebin kabul edildiği tarihten itibaren fiile ilişkin zamanaşımı süresi yeni baştan işlemeye başlar.
+(6) Zamanaşımı tamamlanmış suçlarda suçun işlendiği günden, teşebbüs hâlinde kalan suçlarda son hareketin yapıldığı günden, kesintisiz suçlarda kesintinin gerçekleştiği ve zincirleme suçlarda son suçun işlendiği günden, çocuklara karşı üstsoy veya bunlar üzerinde hüküm ve nüfuzu olan kimseler tarafından işlenen suçlarda çocuğun onsekiz yaşını bitirdiği günden itibaren işlemeye başlar.
+(7) Bu Kanunun İkinci Kitabının Dördüncü Kısmında yazılı ağırlaştırılmış müebbet veya müebbet veya on yıldan fazla hapis cezalarını gerektiren suçların yurt dışında işlenmesi hâlinde dava zamanaşımı uygulanmaz." şeklinde,
+Anılan Kanun'un 67 nci maddesi;
+"(1) Soruşturma ve kovuşturma yapılmasının, izin veya karar alınması veya diğer bir mercide çözülmesi gereken bir meselenin sonucuna bağlı bulunduğu hâllerde; izin veya kararın alınmasına veya meselenin çözümüne veya kanun gereğince hakkında kaçak olduğu hususunda karar verilmiş olan suç faili hakkında bu karar kaldırılıncaya kadar dava zamanaşımı durur.
+(2) Bir suçla ilgili olarak;
+a) Şüpheli veya sanıklardan birinin savcı huzurunda ifadesinin alınması veya sorguya çekilmesi,
+b) Şüpheli veya sanıklardan biri hakkında tutuklama kararının verilmesi,
+c) Suçla ilgili olarak iddianame düzenlenmesi,
+d) Sanıklardan bir kısmı hakkında da olsa, mahkûmiyet kararı verilmesi, halinde, dava zamanaşımı kesilir.
+(3) Dava zamanaşımı kesildiğinde, zamanaşımı süresi yeniden işlemeye başlar. Dava zamanaşımını kesen birden fazla nedenin bulunması halinde, zamanaşımı süresi son kesme nedeninin gerçekleştiği tarihten itibaren yeniden işlemeye başlar.
+(4) Kesilme halinde, zamanaşımı süresi ilgili suça ilişkin olarak Kanun'da belirlenen sürenin en fazla yarısına kadar uzar." biçiminde düzenlenmiştir.
+Görüleceği gibi 5237 sayılı Kanun’da bütün suçlar bakımından kesme nedenleri ortak olarak düzenlenmiştir. Anılan Kanun'un 67 nci maddesinin ikinci fıkrasında, suçla ilgili olarak şüpheli veya sanıklardan birinin savcı huzurunda ifadesinin alınması veya sorguya çekilmesi, şüpheli veya sanıklardan biri hakkında tutuklama kararının verilmesi, iddianame düzenlenmesi, sanıklardan bir kısmı hakkında da olsa, mahkûmiyet kararı verilmesi halinde dava zamanaşımının kesileceği kabul edilmiştir.
+Dava zamanaşımının durması ise, Kanun'da açıkça sayılan bazı hallerde soruşturma veya kamu davasının yürütülememesinden dolayı, bu halin ortaya çıkmasından, kalkması anına kadar geçen sürede zamanaşımının işlememesini ifade etmektedir. Zamanaşımını durduran nedenlerin varlığı halinde, zamanaşımı süresi en son kesen işlemden itibaren, durdurucu nedenin ortaya çıktığı ana kadar işleyecek, bu engelin kalkmasıyla ... zamanaşımı süresi kaldığı yerden işlemeye başlayacaktır. Zamanaşımı süresinin hesaplanmasında ise önceden işleyen süre ile sonradan işleyen süreler birbirine eklenmek suretiyle zamanaşımı süresi belirlenecektir.
+Anayasanın 38 inci maddesinde dava zamanaşımının kanunilik ilkesi kapsamında olduğu benimsenmiş olup dava zamanaşımını durduran veya kesen nedenlerin kanunda açıkça gösterilmesi gerekir, bu nedenlerin yorum veya kıyas yoluyla genişletilmesi mümkün değildir.
+Yargıtay Ceza Genel Kurulu'nun 07.03.2017 tarihli ve 2015/8-268 Esas ve 2017/124 sayılı, 17.01.2017 tarihli ve 2015/15-536 Esas ve 2017/14 sayılı, 01.03.2016 tarihli ve 2015/3-599 Esas ve 2016/99 sayılı ilamlarında ayrıntıları açıklandığı üzere; hükmün açıklanmasının geri bırakılmasına karar verilmesi durumunda dava zamanaşımı, hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarihte durmaya başlayıp, denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde yeni suç işlendiği veya denetimli serbestlik tedbiri yükümlülüklerine aykırı davranıldığı tarihte yeniden işlemeye başlayacaktır.
+İncelenen dosyada; sanık hakkında hakaret ve kasten yaralama suçlarından kovuşturmanın yapılarak hükümlerin açıklanmasının geri bırakıldığı, sanığın denetim süresi içerisinde suç işlemesinden dolayı ihbar üzerine yapılan yargılamada uzlaştırma işlemleri yapılmak üzere muhakemenin durmasına karar verildiği, uzlaştırmanın sağlanamaması nedeniyle 21.09.2023 tarihinde hükümlerin açıklandığı anlaşılmıştır.
+5237 sayılı Kanun’un 67 nci maddesinin dördüncü fıkrası uyarınca önceden verilen hükmün açıklanmasının geri bırakılması kararı ile yeniden suç işlediği tarih arasındaki durma süresi ve uzlaştırma işlemleri nedeniyle ... süre de eklendiğinde, suç tarihinden itibaren 12 yıllık olağanüstü zamanaşımı süresinin karar tarihinden önce gerçekleşmiş olduğu gözetilmeden, zamanaşımı nedeniyle düşme kararı verilmesi gerekirken mahkumiyet hükmü kurulması Kanun'a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Yerel Mahkeme kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3.5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca hükümlünün cezasının kaldırılmasına karar verilmesi gerektiğinden CEZANIN KALDIRILMASINA,
+"Sanık hakkında hakaret ve kasten yaralama suçlarından açılan kamu davalarının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca DÜŞMESİNE, sanık hakkında açılan kamu davalarının düşmesi nedeniyle bu suçlar için yapılan yargılama giderlerinin Hazine üzerinde bırakılmasına."
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+04.06.2024 tarihinde karar verildi.
