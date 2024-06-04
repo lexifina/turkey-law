@@ -1,0 +1,25 @@
+11. Ceza Dairesi 2020/2540 E. , 2024/7493 K.
+
+"İçtihat Metni"MAHKEMESİ: İzmir 15. Asliye Mahkemesi
+SAYISI : 2014/7 E., 2015/831 K.
+SUÇ : Sahte fatura düzenleme
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun’un 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İzmir 15. Asliye Ceza Mahkemesinin, 12.11.2015 tarihli ve 2014/7 Esas, 2015/831 Karar sayılı kararı ile, sanıklar ... ve ... hakkında 2009, sanık ... hakkında 2009, 2010 ve 2011, sanık ... hakkında 2009 ve 2011 takvim yıllarında sahte fatura düzenleme düzenleme suçlarından 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e,a) bentleri uyarınca beraat kararları verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz istemi; beraat kararlarının usul ve yasaya aykırı olduğuna ilişkindir.
+
+III. GEREKÇE
+1.Sanık ... hakkında 2010 takvim yılında sahte fatura düzenleme suçundan da kamu davası açıldığı ancak hüküm kurulmadığı anlaşılmakla, Mahkemesince hüküm kurulması mümkün görülmüştür.
+2. Sanıkların yargılama konusu sahte belge düzenleme eylemleri için, 213 sayılı Vergi Usul Kanunu'nun (213 sayılı Kanun) 359 uncu maddesinin (b) fıkrası uyarınca belirlenecek cezaların türü ve üst hadlerine göre, 5237 sayılı Kanun'un (5237 sayılı Kanu) 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, aynı Kanun’un 67 nci maddesinin ikinci fıkrasının (a) bendi uyarınca zamanaşımı süresini kesen son işlemin 13.05.2014 ve 06.01.2015 tarihli sorgular olduğu ve bu tarihlerden, temyiz inceleme tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu anlaşılmıştır.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle, İzmir 15. Asliye Ceza Mahkemesinin, 12.11.2015 tarihli ve 2014/7 Esas, 2015/831 Karar sayılı kararlarına yönelik katılan vekilinin temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321 inci maddesinin birinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davalarının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen olağan zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+04.06.2024 tarihinde karar verildi.
