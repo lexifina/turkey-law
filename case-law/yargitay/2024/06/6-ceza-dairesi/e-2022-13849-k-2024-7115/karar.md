@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2022/13849 E. , 2024/7115 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1017 E., 2021/3056 K.
+SUÇ : Nitelikli yağmaya teşebbüs
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyizin kabulü ile hükmün onanması
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız bozulmasını istediği temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanun'un 301. maddesinin "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, katılanın temyiz dilekçesinde; iyi niyetinin kötüye kullanıldığı, kasıtlı tehdit ve kasıtlı yaralamadan da ceza verilmesi gerektiğini ileri sürdüğü, sanık müdafinin ise temyiz dilekçesinde, yağma suçunu işlediğine dair somut hiçbir delilin mevcut olmadığı, şüpheden sanık yararlanır ilkesinin dikkate alınmadığı, yerel Mahkemenin vermiş olduğu karar ile Anayasal olarak güvence altına alınan, adil yargılanma hakkına ve Avrupa insan hakları sözleşmesine aykırı davranıldığı, yerel Mahkemenin, HTS kayıtlarını, esas hakkında hüküm vermeye yeterli delil olarak değerlendirmemesi gerektiği ve sanık hakkında beraat kararı verilmesi gerektiğine ilişkin yönelik yapılan incelemede;
+Yapılan yargılamaya, dosya içeriğine, kararın dayandığı gerekçeye ve takdire göre göre, sanık hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 08.12.2021 gün ve 2021/1017 E. 2021/3056 K. sayılı “esastan red” kararına yönelik temyiz itirazlarının esastan reddi ile hükmün 5271 sayılı Kanun'un 302/1. maddesi uyarınca, tebliğnameye uygun olarak ONANMASINA, dosyanın Alaşehir Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na iadesine, 04.06.2024 tarihinde oy birliği ile karar verildi.
