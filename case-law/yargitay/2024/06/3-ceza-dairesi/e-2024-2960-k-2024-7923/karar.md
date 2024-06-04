@@ -1,0 +1,32 @@
+3. Ceza Dairesi 2024/2960 E. , 2024/7923 K.
+
+"İçtihat Metni"
+
+SAYISI : 2023/540 E., 2023/1359 K.
+SUÇ : Silahlı terör örgütü kurma veya yönetme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanık müdafii
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Gümüşhane Ağır Ceza Mahkemesinin, 10.05.2023 tarihli ve 2022/93 Esas, 2023/103 sayılı kararı ile sanık hakkında silahlı terör örgütü kurma ve yönetme suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin yedinci fıkrası gereğince davanın reddine karar verilmiştir.
+2. Trabzon Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 19.12.2023 tarihli ve 2023/540 Esas, 2023/1359 sayılı kararı ile, sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafii ve O yer Cumhuriyet savcısının istinaf başvurularının esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 27.01.2024 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle; mahkemece davanın reddi kararı verilmesine rağmen kendisini vekille temsil eden sanık lehine vekalet ücreti takdir edilmemesinin hukuka aykırı olduğuna, yeniden yargılamayı gerektirmeyen vekalet ücreti takdiri ile hukuka uygun mahkeme kararının düzeltilerek onanmasına karar verilmesi gerektiğine, temyiz dilekçesinde belirtilen sair temyiz sebepler ve diğer hususlara ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince, "...sanık hakkında Mahkememiz 31/09/2019 tarih, 2018/180 Esas, 2019/64 Karar sayılı ilamı ile silahlı terör örgütüne üye olma suçundan mahkumiyet kararı verildiği, verilen kararın Yargıtay 3. Ceza Dairesi'nde temyiz incelemesinde olduğu, nihayetinde aynı fiilden aynı sanık için önceden verilmiş hüküm bulunması nedeniyle..." gerekçesiyle 5271 sayılı Kanun'un 223 üncü maddesinin yedinci fıkrası uyarınca davanın reddine karar verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Sanık müdafiinin temyiz talebinin kapsamına göre vekalet ücreti ile sınırlı olarak yapılan incelemede;
+Yargılama giderleri 5271 sayılı Kanun'un 324 ila 330 uncu maddeleri arasında düzenlenmiş olup, yargılama giderlerinin kapsamı 325 inci maddedeki düzenleme ile kural olarak, hakkında "cezaya veya güvenlik tedbirine" hükmolunması halinde sanığın yargılama giderlerinden sorumlu olacağı belirtilmiştir.
+Anılan Kanunun “beraat veya ceza verilmesine yer olmadığı kararı verilmesi halinde gider” başlıklı 327 nci maddesindeki düzenleme ise açıkca anlaşılacağı üzere, yalnızca "beraat veya ceza verilmesine yer olmadığı" kararları verilmesi halinde yargılama giderlerinin kimden ve ne şekilde tahsil edileceği konusuna ilişkin istisnai bir hükümdür.
+1136 sayılı Avukatlık Kanununun “Avukatlık ücret tarifesinin hazırlanması” başlıklı 168/3 üncü maddesi ile bu maddeye uygun olarak düzenlenen Avukatlık Asgari Ücret Tarifesinin ceza davalarında ücret başlıklı 14 üncü maddesinin 4 üncü fıkrasının “Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilir” şeklindeki düzenlemesi birlikte değerlendirildiğinde; yargılama giderinin ne olduğunu, kime, hangi hallerde ve ne şekilde yükletileceğine ilişkin kuralın yanında düzenlenen istisnai hükümlerin kıyas yolu ile genişletilmesi mümkün değildir. 5271 sayılı Kanun'un 327 nci maddesi, başlığında hükmü, beraat ve ceza verilmesine yer olmadığına dair verilen kararlar yönünden istisnai olarak saymış ve sınırlamıştır. 5271 sayılı Kanun'un 223 üncü maddesinin yedinci fıkrası uyarınca "Ret" kararı verilmesi halinde 327 nci maddesinin kıyas yolu ile uygulama olanağı da bulunmadığından, kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilmesi olanaklı olmadığından; sanık müdafiinin yukarıda ilgili bölümde ileri sürdüğü temyiz sebepleri ve sair hususlar yerinde görülmemekle, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle, Trabzon Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 19.12.2023 tarihli ve 2023/540 Esas, 2023/1359 sayılı kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Gümüşhane Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Trabzon Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+04.06.2024 tarihinde karar verildi.
