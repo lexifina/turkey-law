@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/15996 E. , 2024/9312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I. Sanık hakkında iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarıdan kurulan hükümlerin temyiz incelemesi;
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA,
+II. Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesi;
+5237 sayılı Kanun'un 142-2-h, 143. maddeleri uyarınca tayin olunan 7 yıl 6 ay hapis cezası üzerinden aynı Kanun'un 43. maddesi ile 1/4 oranında artırım yapılırken hesap hatası sonucu 8 yıl 16 ay 15 gün yerine, 9 yıl 4 ay 15 gün hapis cezasına hükmolunarak fazla ceza tayini, sonraki uygulama ile sonuç cezanın doğru hesaplandığı anlaşıldığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak,
+17. Ceza Dairesinin 21.04.2015 tarihli bozma ilâmı öncesi yapılan yargılamada sanığın neticeten 7 yıl 6 ay hapis cezası ile cezalandırıldığı ve anılan hükmün yalnızca sanık tarafından temyiz edildiği, bu hüküm aleyhine bir temyiz istemi bulunmadığı gözetilerek sanık hakkında tayin olunan cezanın 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak gereği 7 yıl 6 ay hapis cezası üzerinden infazı yerine,''...Sanık aleyhine temyiz talebinin bulunmadığı ve bozma öncesi tayin edilen cezadan daha fazla ceza verilemeyeceğinden CMK'nun 326/son maddesi gözönünde bulundurularak sonuç olarak 6 yıl 3 ay hapis cezası ile cezalandırılmasına...'' şeklinde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "... 6 yıl 3 ay hapis cezası ile cezalandırılmasına" ibaresi çıkarılarak yerine ".... sanık hakkında tayin olunan cezanın CMUK'un 326/son maddesi uyarınca kazanılmış hak gereği 6 yıl 3 ay hapis cezası üzerinden infazına" ibaresi eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 04.06.2024 tarihinde oy birliğiyle karar verildi.
