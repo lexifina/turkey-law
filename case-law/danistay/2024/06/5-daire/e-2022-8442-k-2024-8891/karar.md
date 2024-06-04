@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2022/8442 E. , 2024/8891 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2022/8442
+Karar No : 2024/8891
+
+Temyiz İsteminde Bulunan (Davacı): ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : 29/12/2019 tarihinde yapılan adli yargı hakim ve savcı adaylığı yazılı yarışma sınavını kazanarak mülakata katılmaya hak kazanan davacı tarafından, 19/06/2020 tarihli mülakat sınavından başarısız sayılmasına ilişkin işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Mülakat sınavının usule aykırı olarak yapıldığı, mülakat sınavı esnasında sorulan soruların ve verilen cevapların kayıt altına alınmadığı, davalı idarenin keyfi davranıp davranmadığının denetlenemediği, sınavın nesnel yapılmadığı ileri sürülmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : Davacının mülakat sınavında başarısız sayılmasına ilişkin işlemin, diğer tüm idari işlemlerin yargısal denetiminde olduğu gibi yetki, şekil, sebep, konu ve maksat yönlerinden yargısal denetiminin yapılması gerektiği, bu bağlamda mülakat sınavı öncesinde, sınav komisyonunca sınavda sorulacak soruların önceden hazırlanması ve tutanağa bağlanması, her adaya sorulan soruların kayda geçirilmesi ve sorulan sorulara adayların verdiği yanıtlara hangi komisyon üyesince, hangi notun takdir edildiğinin tutanakta ayrı ayrı gösterilmesi, böylece mülakat sınavının nesnel olarak yapılması ve yargısal denetimin tüm unsurlarıyla gerçekleştirilmesi gerekirken, söz konusu sınavın yargısal denetiminin yapılmasını sağlayacak biçimde sınav komisyonunca sınavda sorulacak soruların önceden hazırlanarak tutanağa bağlanmadığı ve her adaya sorulan soruların kayda geçirilmediği anlaşıldığından dava konusu işlemde hukuka uygunluk bulunmadığı, bu itibarla, temyiz isteminin kabulü ile usul ve yasaya aykırı olan istinaf isteminin reddine ilişkin İdare Dava Dairesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 04/06/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
