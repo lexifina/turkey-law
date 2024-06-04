@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/41135 E. , 2024/7553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/126 E., 2016/139 K.
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Dava ve duruşma gününden usulüne uygun biçimde haberdar edilmesine rağmen katılma talebinde bulunmayan suçtan zarar gören ...'in kamu davasına katılma ve hükmü temyiz etme hakkı bulunmadığı, hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesinin birinci fıkrası gereği re’sen temyize de tabi olmadığı anlaşılmakla, suçtan zarar gören ...'in temyiz isteminin, 1412 sayılı Kanun’un 317 nci maddesi gereği, oy birliğiyle REDDİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+04.06.2024 tarihinde karar verildi.
