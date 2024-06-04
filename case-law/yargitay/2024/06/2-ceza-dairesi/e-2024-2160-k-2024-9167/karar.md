@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2024/2160 E. , 2024/9167 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEMYİZ EDENLER : Sanık ve müdafii
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma sonrası kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 21.06.2011 tarihli 2011/6-94 Esas ve 2011/133 Karar sayılı kararı uyarınca; mahkûmiyete ilişkin hükmün Özel Daire tarafından onandığı tarih ile bu karara yönelik Yargıtay Cumhuriyet Başsavcılığı'nın itirazının Yargıtay Ceza Genel Kurulu'nca kabul edildiği tarih arasında geçen sürenin dava zamanaşımının hesaplanmasında göz önünde bulundurulmaması gerektiğinin kabulü zorunludur. Ancak itirazın kabulü üzerine dosyanın derdest hale gelmesi nedeniyle yargılamaya devam edildiğinde, Özel Daire tarafından itirazın kabulü tarihinden itibaren geçerli olmak üzere süre işlemeye devam edeceğinden dava zamanaşımının buna göre hesaplanması gerektiği nazara alınarak; sanık hakkındaki mahkûmiyet hükümlerinin onanmasına ilişkin Yargıtay (Kapatılan) 13. Ceza Dairesinin 03/12/2013 tarihli 2012/14498 Esas 2013/37671 Karar sayılı kararından sonra, Yargıtay Cumhuriyet Başsavcılığı’nın 04/10/2022 tarihli itirazı sonrası 6. Ceza Dairesinin 15/11/2022 tarihli 2022/10739 Esas sayılı kararıyla bahse konu “onama” kararının kaldırılması ile sanık hakkındaki mahkûmiyet hükmünün bozulmasına karar verildiği tarihe kadar dava zamanaşımının durduğu ve durma süreleri de eklendiğinde henüz zamanaşımı sürelerinin dolmadığı belirlenerek yapılan incelemede;
+Bozma sonrası yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 04.06.2024 gününde oy birliğiyle karar verildi.
