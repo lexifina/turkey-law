@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2024/7453 E. , 2024/8942 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/7453
+Karar No : 2024/8942
+
+Temyiz İsteminde Bulunan (Davacı): ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : 701 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Somut delile dayanmadan tesis edilen dava konusu işlemde takdir yetkisinin yerinde kullanılmadığı ve gerekçe yükümlülüğünün yerine getirilmediği, hakkında açılmış ceza soruşturması dahi bulunmadığı, kamu görevinden çıkarılmasına sebep gösterilen hususların hukuki dayanağı olmadığı ve bu kapsamda güvence altına alınan temel hak ve özgürlüklerinin ihlal edildiği, ele geçirilen SD kartta belirtilen verilerin içeriğinin, elde edilme ve dosyaya kazandırılma yönteminin hukuka aykırı olduğu, veri inceleme raporunda tutarsızlık bulunduğu, Devlete olan sadakat yükümlülüğüne aykırı hareket etmediği, AHİM ve Anayasa Mahkemesi içtihatları yönünde tesis edilen işlemin hukuka aykırı olduğu, FETÖ/PDY terör örgütü ile iltisakı veya irtibatı bulunmadığı, gerekçeli karar ile adil yargılanma haklarının ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, davacının adli yardım istemi kabul edildiğinden, bu aşamada yatırılması gerekmediği halde yatırılan temyiz başvuru ve karar harçlarının mahsubu ile adli yardım kararından dolayı tahsili ertelenmiş olan varsa temyiz aşamasındaki yargılama giderlerinin davacıdan tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 04/06/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
