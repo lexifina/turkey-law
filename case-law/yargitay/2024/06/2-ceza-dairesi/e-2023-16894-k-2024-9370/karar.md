@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2023/16894 E. , 2024/9370 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+TEBLİĞNAME GÖRÜŞÜ : Ek kararın onanması
+
+Antalya Bölge Adliye Mahkemesi 8.Ceza Dairesinin, 01.09.2022 tarihli ek kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında hırsızlık suçundan Alanya 3. Asliye Ceza Mahkemesi tarafından 30.03.2021 tarihinde mahkûmiyet kararı verildiği, sanık tarafından yasal süre geçtikten sonra hükmün istinaf edilmesi üzerine, Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin 06.07.2021 tarihli kararı ile istinaf başvurusunun süre yönünden reddine karar verildiği, sanığın karara yönelik yaptığı itiraz üzerine itirazı değerlendiren Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesi 06.09.2021 tarihli kararı ile itirazı reddettiği, sanığın 23.05.2022 tarihli dilekçe ile itirazın reddine dair kararı temyiz etmesi üzerine Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesi tarafından 01.09.2022 tarih ve 2021/1649 esas ve 2021/2018 karar sayılı kararı ile verilen kararın kesin olması nedeniyle temyiz talebinin reddine ilişkin karar verildiği, sanığın bu kararı temyiz ettiği, Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesi 06.09.2021 tarihli itirazın reddi kararının kesin nitelikte olduğunun ve temyizinin mümkün olmadığının anlaşılması karşısında; sanığın temyiz isteminin incelenmeksizin dosyanın Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine İADESİNE, 05.06.2024 gününde oy birliğiyle karar verildi.
