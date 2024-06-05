@@ -1,0 +1,34 @@
+11. Ceza Dairesi 2021/27991 E. , 2024/7648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2019/112 E., 2020/67 K.
+SUÇLAR : Dolandırıcılık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama, bozma
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Antalya 14. Asliye Ceza Mahkemesinin, 12.11.2013 tarihli kararı ile sanık hakkında katılanlara yönelik dolandırıcılık suçundan, üç kez 10 ay hapis, 80,00 TL adli para cezası ile cezalandırılmasına, hapis cezalarının ertelenmesine ve hak yoksunluklarına karar verilmiştir.
+2. Yargıtay (Kapatılan) 15. Ceza Dairesi tarafından anılan hükümlerin; eylemlerin, hükümlerden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 158 inci maddesinin birinci fıkrasına eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık fiiline ilişkin delillerin takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi zorunluluğu nedeniyle bozulmasına karar verilmiştir.
+3. Antalya 14. Asliye Ceza Mahkemesinin, 12.12.2017 tarihli kararı ile bozmaya uyularak görevsizlik kararı verilmiştir.
+4. Antalya 6. Ağır Ceza Mahkemesinin, 19.02.2020 tarihli ve 2019/112 Esas, 2020/67 Karar sayılı kararı ile sanık hakkında katılanlar ... ve ...'a yönelik dolandırıcılık suçundan, 5237 sayılı Kanun'un 157 nci maddesinin birinci fıkrası, 43 üncü, 62 nci, 52 nci ve 53 üncü maddeleri uyarınca iki kez 1 yıl 15 gün hapis ve 100,00 TL adli para cezası ile cezalandırılmasına,1412 sayılı Kanun'un 326 ncı maddesinin son fıkrası uyarınca kazanılmış hakkı gözetilerek neticeten iki kez 10 ay hapis, 80,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına; katılan ...,'ya yönelik dolandırıcılık suçundan, 5237 sayılı Kanun'un 157 nci maddesinin birinci fıkrası, 62 nci, 52 nci ve 53 üncü maddeleri uyarınca 10 ay hapis, 80,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafiinin temyiz isteği özetle; bozma öncesi verilen hükümde hapis cezaları ertendiği halde temyize konu hükümde ertelenmesine karar verilmemesine ilişkindir.
+
+III. OLAY VE OLGULAR
+Sanığın Eskişehir adliyesinde Cumhuriyet savcısı olduğunu söyleyerek katılanlardan ... ile tanıştığı, ilerleyen aşamada evlenmek istediğini söylediği, bilahare kendisine miras kaldığını, bu nedenle vergi borcu bulunduğunu, acil paraya ihtiyacı olduğunu, mirası aldıktan sonra bu parayı ödeyeceğini söyleyerek hile ile kandırması ve yönlendirmesi neticesinde, katılanın 22.10.2012 tarihinde 1.788,00 TL kredi, 24.10.2012 tarihinde de 270,00 TL nakit avans çekerek kendisine vermesini sağladığı, ...'ın kardeşi olan katılan ... ile arkadaşı olan katılan ...'ya da kendilerinin atamalarını yaptırarak işe sokabileceğini söyleyerek hile ile kandırması ve yönlendirmesi neticesinde harç ve masraf adı altında Zeynep'in toplam 7.186,00 TL, Arzu'nun da 2.750,00 TL'yi kendisine vermesini sağlayarak dolandırıcılık suçlarını işlediği iddia ve kabul olunmuştur.
+
+IV. GEREKÇE
+Sanık ile katılanların edimin ileri tarihte ifası suretiyle uzlaştıkları, belirlenen vadenin katılanlar ... ve ... yönünden hüküm tarihinden önce, katılan ... yönünden ise temyiz inceleme tarihi itibarıyla dolduğu anlaşılmakla, sanığın 19.02.2020 tarihli diğer katılanları yönünden cezaevinde olduğu için ödeme yapamadığına dair beyanı ile zararın giderildiğine dair herhangi bir iddia, belge ve bilgi bulunmaması karşısında; sonuca etkili bulunmadığından, sanık hakkında 5271 sayılı Kanun'un 254 üncü maddesinin ikinci fıkrası uyarınca aynı Kanun'un 231 inci maddesindeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğinin gözetilmemesi bozma nedeni yapılmamıştır.
+
+1. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç vasıfları ile düzeltilen husus dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık ve müdafiinin yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.
+2. Sanık hakkında kurulan hükümlerde, Yargıtay tarafından düzeltilmesi mümkün görülen, bozmaya konu erteli hapis cezalarını içerir hükümlerin sadece sanık tarafından temyiz edilmesi ve sanık lehine bozulması nedeniyle, 1412 sayılı Kanun'un 326 ncı maddesinin son fıkrası gereğince sanık hakkında kazanılmış hak ilkesi gözetilerek hapis cezalarının ertelenmesine karar verilmesi gerektiğinin ve lehe bozma sonrası yapılan yargılama giderlerinin sanığa yükletilemeyeceğinin gözetilmemesi dışında hukuka aykırılık görülmemiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Antalya 6. Ağır Ceza Mahkemesinin, 19.02.2020 tarihli ve 2019/112 Esas, 2020/67 Karar sayılı kararına yönelik sanık ve müdafiinin temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321 inci maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesi gereği hüküm fıkrasından yargılama giderine ilişkin paragraflar ile hapis cezasının ertelenmesine yer olmadığına karar verilen paragrafların tümüyle çıkartılarak yerlerine "Yargılama nedeniyle bozma öncesi yapılan 1 davetiye gideri 8,00 TL'nin20 TL altında kalması nedeniyle ve bozma sonrasında yapılan yargılama giderinin bozma sanık lehine olduğundan Hazine üzerinde bırakılmasına”," 1412 sayılı Kanun'un 326 ncı maddesinin son fıkrası gereğince kazanılmış hak ilkesi gözetilerek sanık hakkında hükmolunan hapis cezasının ertelenmesine" şeklindeki paragrafların eklenmesi suretiyle hükümlerin, kısmen Tebliğname’ye uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+05.06.2024 tarihinde karar verildi.
