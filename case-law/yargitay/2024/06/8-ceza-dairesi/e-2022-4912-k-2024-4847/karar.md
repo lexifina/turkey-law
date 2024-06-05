@@ -1,0 +1,38 @@
+8. Ceza Dairesi 2022/4912 E. , 2024/4847 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/504 E. 2022/711 K.
+SUÇ : Kişi Hürriyetinden Yoksun Kılma
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin, hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. Ereğli Cumhuriyet Başsavcılığının, 13.06.2014 tarihli iddianamesi ile sanığın cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçundan cezalandırılması talep olunmuştur.
+B. Ereğli 2. Asliye Ceza Mahkemesinin, 14.04.2015 tarihli ve 2014/240 Esas, 2015/150 sayılı kararı ile sanığın eyleminin 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 109 uncu maddesinin ikinci fıkrası, üçüncü fıkrasının (f) bendi, 29 uncu maddesi, 62 nci maddesi uyarınca 2 yıl 6 ay hapis cezası ile
+
+cezalandırılmasına ve yine 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86 ncı maddesinin
+ikinci fıkrası, 86 ncı maddesinin üçüncü fıkrasının (e) bendi, 29 uncu maddesi, 62 nci maddesi uyarınca
+3 ay 22 gün hapis cezası ile cezalandırılmasına, hak yoksunluğuna ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+C. Kararın, sanık müdafii tarafından temyiz edilmesi üzerine dairemizin 21.03.2022 tarihli ve 2019/7867 Esas, 2022/4734 Karar sayılı kararı ile sanığın eylemlerinin bir bütün halinde 5237 sayılı Kanunu’nun 109 uncu maddesinin ikinci fıkrası ve 109 uncu maddesinin üçüncü fıkrasının (f) bendinde düzenlenen cebir kullanmak suretiyle kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu gözetilmeden, fiil vasıf yönünden bölünerek kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından ayrı ayrı hükümler kurularak 5271 sayılı Kanun'un 225 inci maddesinin birinci fıkrasına aykırı davranılması nedeniyle hükmün bozulmasına karar verilmiştir.
+D. Ereğli (Konya) 2. Asliye Ceza Mahkemesinin 17.05.2022 tarihli ve 2022/504 Esas, 2022/711 Karar sayılı kararı ile sanığın, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 109. Maddesinin ikinci fıkrası, üçüncü fıkrasının (f) bendi, 29 uncu maddesi, 62 nci maddesi, 53 üncü maddesinin birinci fıkrası, 54 üncü maddesinin 1 inci fıkrası ve 58 inci maddesi uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+A. Sanık temyiz isteminde özetle; üzerine atılı kişiyi hürriyetinden yoksun kılma suçunu işlemediğini, mağdurun olay yerine kendi rızasıyla geldiğini, mağduru olay yerine kilitlemediğini, ellerini iple bağlamadığını, mağdurun üzerine mum dökmediğini, bıçakla tehditte bulunmadığını, yalnızca mağdurun kendisine hakaret etmesi üzerine sinirlerine hakim olamayıp mağduru darp ettiğini, üzerine atılı fiilin yalnızca kasten yaralama olduğuna ve gerçek doğum tarihinin 23.04.1996 olduğuna ve mahkemeden kemik testi talebinde bulunduğuna ilişkindir.
+B. Sanık müdafiinin temyiz istemi özetle; mağdurun ve müştekinin sanıktan şikayetçi olmadığını, verilen cezanın hukuka aykırı olduğunu belirterek verilen hükmün sanık lehine bozulması talebine ilişkindir.
+C. Katılan vekili temyiz isteminde özetle; sanığın üzerine atılı suçun çocuğa eziyet suçu kapsamında kaldığını, olay tarihinde 18 yaşını doldurmamış olan mağdurun her ne kadar hazırlık aşamasındaki beyanlarından dönmüş olsa da, 22.03.2014 tarihli adli muayene raporunun mağdurun soruşturma aşamasındaki beyanlarını doğrular nitelikte olduğunu, olayda haksız tahrik şartlarının oluşmadığını, alt sınırdan ceza tayininin ve takdiri indirim uygulanmasının hukuka aykırı olduğunu, sanığa en üst hadden ceza verilmesi gerektiğini, katılan lehine vekalet ücretine hükmedilmesi gerektiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+1. Dava konusu olay, sanığın suç tarihinde akrabası olan mağduru rızası dahilinde evinden alarak bir ticari taksiye bindirdiği, birlikte Hacı Mütahir Mahallesi, ... Sokak, ...sayılı kerpiç bir eve gittikleri ve belirtilen evin kapısını kilitleyen sanığın mağduru yumruk ve sopayla darp ettiği, mağduru orada bulunan sandalyeye oturtarak kablo ile ellerini ve ayaklarını bağladığı iddialarına ilişkindir.
+2. Mağdura ait 22.03.2014 tarihli geçici adli muayene raporunda, mağdurun kafa bölgesinde 3 cm kesi , bel bölgesinde künt cisimle vurma sonucu oluşmuş 10 cm boyutunda 4 adet şişlik ve morluk tespit edildiği, her iki kol ve ön kol bölgesinde uzunluğu 3-8 cm arasında değişen toplam 8 adet şişlik ve morluk, sol bacak ve uylukta 5 ve 8 cm uzunluğunda şişlik ve morluk tespit edildiği, mağdurun 07.04.2014 tarihli kesin raporunda ise, mağdurdaki yaralanmanın basit tıbbi müdahale ile giderilebilir ölçüde hafif olduğunun tespit edildiği anlaşılmıştır.
+
+IV. GEREKÇE
+1. Mağdur ve müştekinin olay nedeniyle şikayetçi olmadıklarını belirtmelerine karşın 5237 sayılı Kanun'un 109 uncu maddesinde düzenlenen suçun soruşturulması ve kovuşturulması şikayete bağlı olmayıp re'sen takibi gerektiren suçlardan olması nedeniyle sanık müdafiinin bu hususa ilişkin temyiz sebebi reddedilmiştir.
+2. Mahkemenin sanık hakkında takdiri indirim nedenleri ile haksız tahrik hükümlerinin uygulanmasına ve temel cezanın tayini konusundaki takdirlerinde bir isabetsizlik bulunmadığı, 5271 sayılı Kanun'un 237 nci ve devamı maddelerindeki katılma hakkına ilişkin suçtan doğrudan zarar görme şartının katılan Bakanlık için söz konusu olmadığı gözetilerek yapılan değerlendirmede, katılan Aile ve Sosyal Hizmetler Bakanlığı vekilinin vekalet ücretine hükmedilmesi gerektiğine ve sanığın eziyet suçundan cezalandırılmasına dair temyiz itirazları da eziyet suçunun temyize konu olayda unsurlarının oluşmaması nedeniyle katılan vekilinin temyiz sebepleri yerinde görülmemiştir.
+3. Olay ve olgular bölümünde belirtilen hususlar ile dava dosyası kapsamındaki tüm deliller birlikte değerlendirildiğinde, sanığın üzerine atılı suçu işlediğine yönelik Mahkemenin suçun sübutu ve kabulünde isabetsizlik görülmemiş olup, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ve yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık ve müdafii ile katılan vekilinin diğer temyiz sebepleri de reddedilmiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Ereğli (Konya) 2. Asliye Ceza Mahkemesinin, 17.05.2022 tarihli, 2022/504 Esas ve 2022/711 sayılı kararında sanık ve müdafii ile katılan Bakanlık vekili tarafından ileri sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden katılan Bakanlık vekili, sanık ve müdafiinin temyiz sebeplerinin reddiyle hükmün, Tebliğnameye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.06.2024 tarihinde karar verildi.
