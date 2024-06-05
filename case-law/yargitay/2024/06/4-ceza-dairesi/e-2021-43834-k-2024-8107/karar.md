@@ -1,0 +1,32 @@
+4. Ceza Dairesi 2021/43834 E. , 2024/8107 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2837 E., 2020/1841 K.
+SUÇ : İmar kirliliğine neden olma
+HÜKÜMLER : Düzeltilerek istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen hükümlerin; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir oldukları, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. İlk Derece Mahkemesinin kararı ile sanıklar hakkında imar kirliliğine neden olma suçundan açılan kamu davalarının, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 184 üncü maddesinin beşinci ve 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkraları uyarınca düşmesine karar verilmiştir.
+2. Karar başlığında tarih ve sayısı belirtilen incelemeye konu İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararı ile sanıklar hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik katılan vekilinin istinaf başvurusu üzerine düşme kararı kaldırılarak 5237 sayılı Kanun'un 184 üncü maddesinin birinci fıkrası, 62 nci, 50 nci ve 52 nci maddeleri uyarınca 6.000,00 TL adli para cezası ile cezalandırılmalarına ve cezaların taksitlendirilmesine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+1. Sanık ... müdafiinin temyiz istemi; tüm işlemleri yasal olarak yerine getiren sanığın hukuki sorumluluğunun bulunmadığına, yetki ve sorumluluğun yönetim kurula ait olduğuna, kooperatif ile belediye arasında takasa mahsup kiralama ilişkisi devam etmekte olduğundan kooperatif ile hiçbir ilgili olmayan müvekkili hakkında mahkumiyet hükmü kurulmasının yerinde olmadığına, yapı kayıt belgesini geçerliliği devam ettiğinden verilen kararın usul ve yasaya aykırı olduğuna ilişkindir.
+2. Sanık ... müdafiinin temyiz istemi; geçerli yapı kayıt belgesine rağmen ve suç deposunun inşaa edildiği tarihte yönetim kurulu üyesi olmayan sanık hakkında mahkumiyet hükmü kurulmasının yerinde olmadığına, aynı eylem nedeniyle yönetim kurulu başkanı aleyhine açılmış ve kesinleşmiş karar olduğundan sanık aleyhine açılan kamu davasının düşmesine karar verilmesi gerektiğine, yerindelik denetiminin yapılmasının hukuka aykırı olduğuna, suçta ve cezada şahsilik ilkesinin ihlal edildiğine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Sanıklar hakkında, park alanında kamuya veya başkasına ait parselde uygulama imar planında veya parselasyon planında " kamu tesis alanı veya umumi hizmet alanı" olarak belirlenmiş bir alanda ruhsatsız olarak su deposu yapıldığı iddia olunarak imar kirliliğine neden olma suçundan açılan kamu davasında Yerel Mahkemece, suça konu yapıya ilişkin yapı kayıt belgesi düzenlendiğinden sanıklar hakkında açılan kamu davalarının 5237 sayılı Kanun'un 184 üncü maddesinin beşinci fıkrası ve 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca düşmesine karar verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince yapılan yargılama sırasında ise suça konu depo yönünden yapı kayıt belgesi alınmış olması nedeni ile sanıklar hakkında açılan kamu davalarının 7143 sayılı Kanun'un geçici 16 ncı maddesi yollamasıyla 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca düşmesine karar verilmiş ise de; deponun park olarak tahsisinin kamusal alanda yapıldığı, imar barışına ilişkin düzenlemede park, yeşil alan ve sosyal donatı alanı gibi kamuya ait alanlarda yapılan yapılar yönünden yapı kayıt belgesi düzenlenemeyeceğinin belirtildiği halde yasaya aykırı olarak yapı kayıt belgesi düzenlendiği, bu nedenle düzenlenen yapı kayıt belgesinin hüküm ifade etmeyeceği kabul edilerek ve sanıkların üzerlerine atılı suçu işledikleri sabit görülerek İlk Derece Mahkemesinin düşme kararı kaldırılarak mahkumiyetlerine karar verilmiştir.
+IV. GEREKÇE
+A. Sanıklar Müdafiilerinin Belirttiği Hukuka Aykırılık Nedenleri Yönünden Yapılan İncelemede
+Sanıkların savunmaları, yapı durdurma tutanağı, keşif, bilirkişi raporu, ilgili belediyenin yazıları, tapu kayıtları, karar defteri, yüklenici firma ile yapılan sözleşme ve genel kurul kararı fotokopileri ile tüm dosya kapsamından; sanıkların mahkumiyetleri yönündeki Mahkemenin inanç ve takdirinin yerinde olduğu anlaşılmakla, sanıklar müdafiilerinin temyiz sebepleri yerinde görülmemiştir.
+B. 5271 Sayılı Kanun'un 289 uncu Maddesinde Sayılan Kesin Hukuka Aykırılık Halleri de Gözetilerek Maddi Hukuka İlişkin Sair Yönlerden Yapılan İncelemede
+Sanıklara yükletilen imar kirliliğine neden olma eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezaların kanuni bağlamda uygulandığı anlaşıldığından, sair yönlerden yapılan incelemede hukuka aykırılık görülmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararında sanıklar müdafiileri tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile maddi ceza hukukuna ilişkin sair nedenler yönünden yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Milas 3. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+05.06.2024 tarihinde karar verildi.
