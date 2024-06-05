@@ -1,0 +1,23 @@
+6. Ceza Dairesi 2022/12785 E. , 2024/7142 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/501 E., 2021/2643 K.
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir oldukları, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I- Sanık ... Hakkında Kurulan Hükme Yönelik İncelemede:
+5271 sayılı Kanun'un 288 inci maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294 üncü maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301 inci maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin bu kapsamda olduğu belirlenerek yapılan incelemede;
+
+Mahkemece, yargılama aşamasında eylemin bütün yönleriyle değerlendirildiği, kararın gerekçe bölümünde de ayrıntılı olarak yer verildiği gibi, ayrıca belgeler ve gerekçe içeriğine göre yapılan incelemede; yargılama sürecindeki usule veya esasa ilişkin işlemlerin hukuka uygun olarak yapıldığı, delil ve işlemlerde herhangi bir eksik husus bırakılmadığı, vicdanî kanının, dosyadaki deliller ve bilgilerle uyumlu olarak kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, fiile uyan suç tipi ile yaptırımların, cezayı azaltıcı ve artırıcı sebeplerin, Kanuni bağlamda hak ve nesafetle belirlenip, doğru biçimde uygulanması nedeniyle mahkemenin kararında sanık müdafiince öne sürülen temyiz sebepleri ile resen incelenmesi gereken konular yönünden 5271 sayılı Kanun'un 288 inci ve 289 uncu maddeleri kapsamında yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+II-Sanıklar ... ve ... Hakkında Kurulan Hükme Yönelik İncelemede:
+5271 sayılı Kanun'un 288 inci maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294 üncü maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301 inci maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin bu kapsamda olduğu belirlenerek yapılan incelemede;
+
+Olay tarihinde katılanın İstanbul'a yeni geldiği ve taksi amacıyla bir araca binerek İstanbul'u gezmeye çıktığı, aracı kullanan kişi tarafından eğlenmek amacıyla sanıkların bulundukları işletmeye gittikleri, dosya arasında bulunan CD inceleme bilirkişi tutanağı ile de katılanın beyanlarının doğru olduğunun anlaşıldığı ayrıca daha önceden tanımadığı ve iftira atması için bir neden veya önceye dayalı aralarında husumet bulunmayan sanıklar ... ve ...'in abartılmış hesap ödemesine katılanın itiraz etmesi sebebiyle sanıkların parayı tahsil edemedikleri bu sebeple katılanı darp ederek üzerindeki parayı aldıklarının anlaşıldığı olayda sanıkların nitelikli yağma suçundan mahkûmiyetlerine hükmedilmesi gerektiği gözetilmeden, yazılı gerekçe ile beraatlerine karar verilmesi,
+
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 5271 sayılı Kanun'un 304/2. maddesi uyarınca yeniden incelenmek ve hüküm verilmek üzere dosyanın Bakırköy 4. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+05.06.2024 tarihinde oy birliğiyle karar verildi.
