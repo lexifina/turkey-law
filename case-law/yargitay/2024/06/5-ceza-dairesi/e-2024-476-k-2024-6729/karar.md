@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2024/476 E. , 2024/6729 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğerleri hakkında yapılan yargılama sırasında; İstanbul Anadolu 14. Ağır Ceza Mahkemesiyle Gebze 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul Anadolu 14. Ağır Ceza Mahkemesinin 2021/183 Esas sayılı dosyası ile Gebze 1. Ağır Ceza Mahkemesinin 2020/183 Esas sayılı dosyası arasındaki birleştirilme uyuşmazlığının çözümü için dava dosyası Dairemize gönderilmiş ise de; Gebze 1. Ağır Ceza Mahkemesi tarafından birleştirmeye muvafakat verilmediği ancak İstanbul Anadolu 14. Ağır Ceza Mahkemesi dosyasında usulüne uygun şekilde verilmiş bir birleştirme kararı bulunmadığı, bu itibarla ortada çözümü gereken olumsuz birleştirme uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,
+05.06.2024 tarihinde karar verildi.
