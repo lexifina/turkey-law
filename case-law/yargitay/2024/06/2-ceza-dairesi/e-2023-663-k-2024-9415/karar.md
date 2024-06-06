@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/663 E. , 2024/9415 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İş yeri dokunulmazlığının ihlâli
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260. maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığn adlî sicil kaydında bulunan tekerrüre esas ilâmlardan, en ağırı olan Bursa 5. Asliye Ceza Mahkemesinin 28.01.2014 tarih, 2012/976 Esas ve 2014/35 Karar sayılı kararının tekerrüre esas alınması gerekirken, Bursa 3. Asliye Ceza Mahkemesinin, 20.11.2013 tarih, 2012/881 Esas ve 2013/851 Karar sayılı kararının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında Bursa 5. Asliye Ceza Mahkemesinin 28.01.2014 tarih, 2012/976 Esas ve 2014/35 Karar sayılı kararının tekerrüre esas alınması, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrer olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Bursa 3. Asliye Ceza Mahkemesinin, 20.11.2013 tarih, 2012/881 Esas ve 2013/851 Karar sayılı kararına konu 1 yıl 8 ay hapis cezası esas alınarak belirlenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.06.2024 tarihinde oy birliğiyle karar verildi.
