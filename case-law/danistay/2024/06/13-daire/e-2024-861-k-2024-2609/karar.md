@@ -1,0 +1,53 @@
+Danıştay 13. Daire Başkanlığı 2024/861 E. , 2024/2609 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2024/861
+Karar No:2024/2609
+
+TEMYİZ EDEN (DAVACI) : ... İletişim Hizmetleri A.Ş.
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Kurumu
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Elektronik Haberleşme Sektöründe Tüketici Hakları Yönetmeliği'nin 18. maddesinin birinci fıkrasına aykırı olarak örnekleme yoluyla seçilen 51 bayisinden 31'inin abonelik sözleşmesi yaptığı halde fesih başvurularını kabul etmediğinden bahisle Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin 12. maddesinin birinci fıkrasının (a) bendi uyarınca, anılan Yönetmeliğin "Tekerrür" başlıklı 43. maddesi ile "Yaptırım ölçütleri" başlıklı 44. maddesi çerçevesinde, 2013 yılı net satışlarının %0,018'i (yüzbinde onsekiz) oranında idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Bilgi Teknolojileri ve İletişim Kurulu (Kurul) kararının 15. maddesinin, bu karara istinaden düzenlenen 1.681.070,00-TL tutarlı idari para cezası karar tutanağı ile tahakkuk fişinin ve anılan kararın geri alınması istemiyle yapılan 22/03/2016 tarihli başvurunun zımnen reddine ilişkin işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; davacı şirkete bağlı bayilerin müşterilere abonelikle ilgili her türlü hizmeti verme zorunluluğunun bulunduğu, bu kapsamda şirket adına abonelik işlemi başlatabilen bayilerin ya da birimlerin yine şirket adına yapılan fesih başvurularını kabul etmesinin gerektiği, buna rağmen davalı idare tarafından örnekleme yoluyla seçilen bayilerde yapılan denetim ve inceleme sonucunda, bayilerin, abonelik sözleşmesi yaptığı halde fesih başvurularını kabul etmediğinin tespit edildiği, bu durumun 11/11/2014 tarihli denetim tutanağıyla sabit olduğu anlaşıldığından, dava konusu işlemlerde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle dava konusu işlemler hukuka uygun bulunarak davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nce, Dairemizin 11/10/2023 tarih, E:2018/261, K:2023/4000 sayılı bozma kararına uyularak verilen kararda; istinaf başvurusuna konu İdare Mahkemesi kararının usul ve hukuka uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, davalı idare düzenlemelerine uyum noktasında azami özen gösterilmesine rağmen fahiş miktarda idari yaptırıma maruz bırakılmalarının hukuka aykırı olduğu, Yönetmeliğin tekerrüre ilişkin hükmünün haksız ve hatalı bir biçimde uygulandığı, fesih taleplerinin iletilmesi konusunda abonelere imkan sağlanmadığı iddiasının kabul edilemeyeceği, incelemeye konu dönem içerisinde 1.579.312 adet fesih talebinden 1.579.056'sının bayi kanalı ile kendilerine iletildiği, ihlale konu eylemlerin gerçekleştiği tarih aralığının büyük bir kısmında yürürlükte olan mülga yönetmelik hükümlerinin dikkate alınmasının gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, fesih taleplerinin %99'unun bayi kanalı ile gerçekleştirilmesinin ihlali ortadan kaldırmadığı, dava konusu işlemde hukuka aykırılık bulunmadığı belirtilerek istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ ...'İN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge İdare Mahkemesi kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür. Anılan Kanun'un 50. maddesinin 4. fıkrasında, "Danıştayın bozma kararına uyulduğu takdirde, bu kararın temyiz incelemesi, bozma kararına uygunlukla sınırlı olarak yapılır." hükmü bulunmaktadır.
+Aktarılan kurallar göz önünde bulundurulduğunda, dilekçede ileri sürülen temyiz nedenleri, Dairemizin bozma kararındaki esaslara uyularak verilen temyize konu kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Posta giderleri avansından artan tutarın davacıya iadesine,
+5. 2577 sayılı Kanun'un 50. maddesi uyarınca, bu kararın taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'ne gönderilmesini teminen dosyanın ... İdare Mahkemesi'ne gönderilmesine, 06/06/2024 tarihinde kesin olarak oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+Dosyanın incelenmesinden, 2013-2014 tarihleri arasında davacı şirketin örnekleme yoluyla seçilen 51 bayisinden 31'inin abonelik sözleşmesi yaptığı halde fesih başvurularını kabul etmediğinin tespit edildiğinden bahisle, ... tarih ve ... sayılı Kurul kararı ile söz konusu işletmeciye aynı ihlal fiili ile ilgili olarak idari yaptırım uygulandığı hususu da gözetilerek, Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin “Tekerrür” başlıklı 43. maddesi çerçevesinde davacı şirkete 2013 yılı net satış tutarının %0,018'i (yüzbinde onsekiz) oranında idari para cezası verilmesine karar verilmesi üzerine bakılan dava açılmıştır.
+5326 sayılı Kabahatler Kanunu’nun “Genel kanun niteliği” başlıklı 3. maddesinde, bu Kanun'un, idarî yaptırım kararlarına karşı kanun yoluna ilişkin hükümlerinin, diğer kanunlarda aksine hüküm bulunmaması hâlinde; diğer genel hükümlerinin ise, idarî para cezası veya mülkiyetin kamuya geçirilmesi yaptırımını gerektiren bütün fiiller hakkında uygulanacağı kurala bağlanmış olup, 5809 sayılı Kanun’da aksine bir hüküm yer almadığından, Bilgi Teknolojileri ve İletişim Kurumu tarafından idarî para cezaları alanında yapılacak düzenlemelerde ve verilen idarî para cezalarında, belirtilen Kanun’un genel hükümlerinde yer alan düzenlemelerin dikkate alınması gerektiği açıktır.
+Kabahatler Kanunu'nun "Zaman bakımından uygulama" başlıklı 5. maddesinin 1. fıkrasında, 5237 sayılı Türk Ceza Kanunu'nun zaman bakımından uygulamaya ilişkin hükümlerinin kabahatler bakımından da uygulanacağı belirtilmiş, bu madde ile atıf yapılan 5237 sayılı Kanun'un "Zaman bakımından uygulama" başlıklı 7. maddesinin 1. fıkrasında ise, "İşlendiği zaman yürürlükte bulunan kanuna göre suç sayılmayan bir fiilden dolayı kimseye ceza verilemez ve güvenlik tedbiri uygulanamaz. İşlendikten sonra yürürlüğe giren kanuna göre suç sayılmayan bir fiilden dolayı da kimse cezalandırılamaz ve hakkında güvenlik tedbiri uygulanamaz." kuralına yer verilmiştir.
+Görüldüğü üzere, Türk Ceza Kanunu'nda "suçun, işlendiği zamanın kanununa tâbi olacağı" prensibi benimsenmiştir. Bu prensibe göre, işlendiği tarihte yürürlükte bulunan kanuna göre suç sayılmayan bir fiilin, sonradan yürürlüğe giren bir kanunla suç sayılmış olması hâlinde fail cezalandırılmaz. Söz konusu prensip kabahatler bakımından da aynen geçerlidir.
+05/09/2004 tarih ve 25574 sayılı Resmî Gazete'de yayımlanan mülga Telekomünikasyon Kurumu Tarafından İşletmecilere Uygulanacak İdari Para Cezaları ile Diğer Müeyyide ve Tedbirler Hakkında Yönetmelik'in 30. maddesinde, " Aynı takvim yılı içinde aynı nitelikteki ihlâlin tekrarı hâlinde tekrar edilen ihlâl için bu Yönetmelikte öngörülen idari para cezası oranlarının üst sınırı ile bağlı kalınmaksızın işletmecisinin bir önceki takvim yılındaki cirosunun %3'ünü (yüzde üç) aşmamak kaydıyla idari para cezası uygulanabilir." kuralı yer almaktayken, 15/02/2014 tarih ve 28914 sayılı Resmî Gazete'de yayımlanan Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin 43. maddesinin 1. fıkrasında, "İdari para cezası uygulanmış bir işletmeci tarafından, üç yıl içinde aynı yükümlülüğün ihlâl edilmesi durumunda söz konusu ihlâl için, 23'üncü, 24'üncü ve 25'inci maddeler saklı kalmak kaydıyla, uygulanacak idari para cezası işletmecinin bir önceki takvim yılındaki net satışlarının yüzde üçüne (%3) kadar arttırılabilir." kuralı getirilmiştir.
+Bu itibarla, mülga Yönetmelikte ihlâlin tekrarı nedeniyle yaptırımın ağırlaştırılması aynı takvim yılı içindeki ihlâller için uygulanmakta iken, 15/02/2014 tarihinde yürürlüğe giren Yönetmelikte, yaptırım uygulandıktan sonraki 3 yıl içinde aynı ihlâlin tekrarı durumunda yaptırımın ağırlaştırılması söz konudur.
+Uyuşmazlıkta, davacı şirketin bazı bayilerinin abonelik sözleşmesi yaptığı halde fesih başvurularını kabul etmemesi nedeniyle 2012 yılında idari yaptırım uygulandığı, dava konusu işlem ile aynı mahiyetteki ihlalinden bahisle tekerrürden idari yaptırım oranın artırıldığı görülmektedir.
+Dava konusu işlem ile tekerrüre esas alınan fiillerin işbu dava konusu yaptırımın dayanağı Yönetmeliğin yürürlüğe girdiği 15/02/2014 tarihinden önce (mülga yönetmelik döneminde) işlendiği, mülga Yönetmelikte aynı takvim yılındaki ihlalin ağırlaştırıcı sebep sayıldığı ve cezanın ağırlaştırılmasının ilk ihlale yaptırım uygulanmış olması koşuluna bağlanmadığı, 15/02/2014 tarihinde yürürlüğe giren Yönetmelikte ise cezanın ağırlaştırılarak uygulanmasının ilk ihlale yaptırım uygulanması koşuluna bağlandığı, tekerrüre esas alınan ilk ihlal ile tekerrür ettiği belirtilen ikinci ihlale yaptırım uygulama usulünün farklı olduğu dikkate alındığında, bu durumun davacı açısından öngörülebilir olmadığı, "cezaların kanunîliği" ve "suç ve cezaların geçmişe yürümezliği" ilkeleri açısından Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin “Tekerrür” başlıklı 43. maddesi uyarınca, davacı şirkete 2013 yılı net satışlarının %0,018'i (yüzbinde onsekiz) oranında idarî para cezası uygulanmasının, tekerrür uygulaması yönünden hukuka uygun olmadığı sonucuna varılmıştır.
+Bu nedenlerle, temyiz isteminin kabul edilerek Bölge İdare Mahkemesi kararının bozulmasına karar verilmesi gerektiği oyu ile karara katılmıyoruz.
