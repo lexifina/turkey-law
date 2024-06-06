@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/5727 E. , 2024/9469 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi, bozma
+
+Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 28.02.2018 tarihli ve 2017/3035 Esas, 2018/380 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+I.Sanık hakkında katılanlar ... ve ...'e yönelik iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçları ile katılan ...'a yönelik hırsızlık, iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde,
+5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-a maddesinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın ve aynı Kanun'un 286/2-b maddesinde yer verilen "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan Bölge Adliye Mahkemesi kararlarının" temyiz incelemesine tabi olmadığına ilişkin düzenlemeler ile incelemeye konu suçların, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında katılanlar ... ve ...'e yönelik hırsızlık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde,
+5237 sayılı Türk Ceza Kanunu’nun 142. maddesinde 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanığa zorunlu müdafi atanması ve savunmasının zorunlu müdafii eşliğinde alınması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-h maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304/2-a maddesi uyarınca Devrek Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.06.2024 tarihinde oy birliğiyle karar verildi.
