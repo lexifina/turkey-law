@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2024/5011 E. , 2024/6867 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Gaziantep 12. Ağır Ceza Mahkemesiyle Samsun 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, Gaziantep 12. Ağır Ceza Mahkemesi tarafından Samsun 3. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, yetkisizlik kararı üzerine Samsun 3. Ağır Ceza Mahkemesi tarafından ele alınan dosyanın görevsizlik kararı verilmek suretiyle Samsun 9. Asliye Ceza Mahkemesine gönderildiği, Samsun 9. Asliye Ceza Mahkemesinin de görevsizlik kararı vermek suretiyle dosyayı Samsun Ağır Ceza Mahkemesine göndermesi veya yetkisizlik kararıyla Gaziantep Asliye Ceza Mahkemesine göndermesi gerekirken, Gaziantep 12. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verdiği, ortada usulüne uygun olarak verilmiş bir yetkisizlik kararı bulunmadığı bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,
+06.06.2024 tarihinde karar verildi.
