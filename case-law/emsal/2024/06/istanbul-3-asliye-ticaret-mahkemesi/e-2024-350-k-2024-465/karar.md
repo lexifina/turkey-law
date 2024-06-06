@@ -1,0 +1,26 @@
+T.C.
+İSTANBUL
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/111 Esas
+KARAR NO : 2024/456
+
+DAVA : İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 14/09/ 2022
+KARAR TARİHİ : 05/06/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılamaları sonunda :
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili 14/09/2022 tarihli dava dilekçesinde özetle,.... Müvekkili şirket ile davalı arasında 25.11.2020 tarihli Sermaye Piyasası Araçlarının Alım Satımına Aracılık Çerçeve Sözleşmesi akdedilmiştir. İşbu sözleşmede Müvekkil Aracı Kurum “yatırım kuruluşu”, davalı ise “müşteri” sıfatıyla yer almaktadır. Davalı, Müvekkil Şirket ile imzalamış olduğu 25.11.2020 tarihli sözleşme uyarınca ... A.Ş. (“...”) nezdinde bulunan ... (“...”) alım satım işlemleri gerçekleştirmektedir. Müvekkil Şirket, bu işlemlerde sadece Davalının alım satım emirlerini Borsa İstanbul nezdindeki ilgili piyasaya iletmekte ve gerçekleşen işlemlerden komisyon geliri elde etmektedir. Davalıya, Sermaye Piyasası mevzuatının bir gereği olarak hesap açılışında kendisine gerekli bütün risk bildirimleri yapılmış, Risk Bildirim Formu kendisine sunulmuş, okuması ve her bir sayfayı imzalaması sağlanmıştır. Davalıya defalarca teminat eksiğini tamamlaması çağrısı yapılmış, ancak davalı bu çağrıların hiçbirine icabet etmemiş, nihayetinde borcunu ödemekten imtina etmiştir. Davalı yanın, mevcut eksi bakiye ödeme yükümlülüğünü yerine getirmemesi üzerine, ... 14.İcra Müdürlüğü’nün ...Esas sayılı dosyası üzerinden yasal takip başlatılmıştır. Davalı 23.02.2022 tarihinde bu takibe itiraz ettiğini belirten dilekçesini mezkur icra dosyasına sunmuş ve icra takibi, davalının haksız ve kötü niyetli itirazları sebebiyle durmuştur. Davalı tarafından yapılan itiraz haksız ve kötü niyetli olup, itirazın iptali ile takibin devamına ve davalı hakkında asıl alacağın %20’sinden az olmamak üzere icra inkâr tazminatına mahkûm edilmesi gereklidir. Müvekkil Şirket sadece Borsa İstanbul’da gerçekleşmesine aracılık ettiği, makul bir oranda komisyondan başka bir gelir elde etmediği bu işlemler nedeniyle Davalı’nın kötü niyetli tavırları nedeniyle 91.585,03TL tutarında zarara katlanmıştır. Davalı-borçlunun yapmış olduğu itiraz haksız, yersiz ve hakkaniyete aykırı olup kötü niyetli olduğundan itirazın iptali ile takibin devamına karar verilmesi, davalı aleyhine, asıl alacağın %20’sinden az olmamak üzere icra inkâr tazminatına hükmedilmesi, yargılama giderleri ile vekâlet ücretinin davalılara yükletilmesine karar verilmesini" talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle;... " Davacı ile SPK arasındaki ilişkiden kaynaklı bir yükümlülüğün davalıya yükletilmesi amaçlandığı ortadadır. Davacı gayet açık bir şekilde dava dilekçesinde tüm yasal ilişkilerin SPK ile kurulduğunu buna ilişkin sorumlulukları ilgili kurumlara taahhüt ettiğini, stopaj ve vergi yükümlülüğünü üstlendiğini kabul etmiştir. Bu sebeple ticari bir işletme olan davacı tarafın talebi haksız ve hukuki dayanaktan yoksundur. İleri sürülenin aksine müvekkili adına tahakkuk ettirilmiş bir borç bulunmamaktadır. Davacı tarafından ödenen teminattan da anlaşılacağı üzere davacı taraf kendi ediminden müvekkili sorumlu tutmaktadır. Bu durumun kabulü mümkün değildir. Müvekkili hiçbir şekilde yaptığı veya yapacağı işlemlere ilişkin olarak davacı şirketin kendi adına teminat yatırma ve sair yükümlülüklerini üstlenmiş değildir. Davacı matbu sözleşmeler ile davalı müvekkile ilgili belgeleri imzalatmıştır. davacı tamamıyla usulsuz olarak davalı aleyhine işlem yapmış ve icra takibi başlatmıştır. Davalının tacir olmamakla beraber davacı ile bir ticari ortaklık/kazanç ilişkisi içerisine girmemiştir. Yetki hususunda da davacının beyanlarını kabul etmek mümkün değildir. Müvekkilinin ikametgahı Kahramanmaraş İli'dir. Bu sebeple eldeki dava yönünden Kahramanmaraş Tüketici Mahkemesi yetkilidir. Yetki itirazların kabulü ile dosyanın Kahramanmaraş Tüketici Mahkemesine gönderilmesini şayet görev yönünden aksi kanaat hasıl ise dosyanın ... Asliye Hukuk Mahkemesine gönderilmesini, davacının davasının reddini, davacının haksız icra takibi başlattığı gözetilerek ve kötü niyetli olduğu değerlendirilerek %20'den aşağı olmamak üzere kötü niyet tazminatına, yargılama giderleri ile vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini ...." talep etmiştir.
+İş bu davaya Hakim ve Savcılar Kurulu'nun 25/11/2021 tarihli ve 1232 sayılı kararı gereğince İstanbul 6. 7. 8. ve 9. Asliye Ticaret Mahkemeleri bakmakla görevli olduğundan, iş bu esasın kapatılarak dosyanın tevzi bürosuna gönderilmesine dair aşağıdaki şekilde karar verilmiştir.
+HÜKÜM : Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere:
+1- Hakim ve Savcılar Kurulu Dairesi'nin... tarihli ... numaralı ihtisas kararı uyarınca dosyanın Finans Mahkemeleri sıfatıyla bakılmak üzere 6, 7, 8 ve 9 numaralı Asliye Ticaret Mahkemelerinden birine tevzi olunması için İstanbul Hukuk Mahkemeleri Tevzi Bürosu'na gönderilmesine,
+2- Esasın bu şekilde kapatılmasına,
+Dair; davacı vekili ve davalı vekilinin yüzene karşı esas hüküm ile birlikte yasa yolu açık olmak üzere karar verildi. 05/06/2024
+
+Katip ...
+E-imza
+
+Hakim ...
+E-imza
