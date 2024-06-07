@@ -1,0 +1,44 @@
+T.C.
+İZMİR
+4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/175
+KARAR NO : 2024/469
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 26/02/2024
+KARAR TARİHİ : 07/06/2024
+Mahkememizde görülen davanın yapılan açık yargılaması sonucunda;
+İDDİA ;
+Davacı vekili dava dilekçesi ile özetle; müvekkili tarafından Karaburun Asliye Hukuk Mahkemesi’nden ... ve Ticaret Limited Şirketi aleyhine ... Esas sayılı dosyada elatmanın önlenmesi davasının açıldığını ve derdest olduğunu, dava sürecinde mahkemece... İşletmecilik Sanayi ve Ticaret Limited Şirketi’nin davaya dahil edilmesi gerektiği kanaatine varıldığını ve şirketin ihyası gereğinin doğduğunu, bu şirketin sicil kaydının 6102 sayılı TTK’nın geçici 7. maddesi uyarınca silindiğini, mahkemece taraflarına ihya davası açmak üzere süre verildiğini belirterek, ... İşletmecilik Sanayi ve Ticaret Limited Şirketi’nin ihyasına, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini istemiştir.
+CEVAP ;
+Davalı İzmir Ticaret Sicil Müdürlüğü cevap dilekçesi ile özetle; Müdürlüklerinin “Karaburun-...” sicil numarasında kayıtlı ...Sanayi ve Ticaret Limited Şirketi’nin 24/03/1988 tarihinde kuruluş ile müdürlüklerine tescil edildiğini, sermayesinin 500,00 TL olduğunu, 6103 sayılı Kanun’un 20. maddesinin 1. fıkrası uyarınca sermayesini zorunlu miktara yükseltmemesi sebebiyle, 6102 sayılı TTK’nın geçici 7. maddesi gereğince çıkarılan Münfesih Olmasına veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler ile Kooperatiflerin Tasfiyeleri ile Ticaret Sicil Kayıtlarının Silinmesine İlişkin Tebliğin 5. maddesinin a bendi uyarınca 22/03/2013 tarihinde münfesih sayılarak tescilli adresine ihtarda bulunulduğunu, bu hususun 25/04/2013 tarihli 8394 sayılı Türkiye Ticaret Sicili Gazetesi’nde yayınlandığını, yasal süre içinde ihtara yanıt verilmemesi nedeniyle 20/08/2013 tarihinde sicil kaydının resen silindiğini, bu hususun 29/08/2013 tarihli 8633 sayılı Türkiye Ticaret Sicil Gazetesi’nde yayınlandığını, müdürlükleri tarafından gerçekleştirilen resen terkin işlemlerinin 6102 sayılı TTK’nın geçici 7. maddesine ve tebliğde belirtilen usul ve esaslara bağlı olarak gerçekleştirildiğini, şirkete ve yetkililere ihtarnamelerin gönderildiğini ancak yasal sürede müdürlüklerine herhangi bir başvurunun olmadığını, yapılan kayıt silme işleminin kanun hükmünün uygulanması olduğunu, müdürlüklerinin, davanın türü itibariyle yasal hasım konumunda olduğunu ve davanın açılmasına sebebiyet vermediğini, diğer taraftan 6102 sayılı TTK’nın geçici 7. maddesinin uygulandığı dönemde derdest, dava konusu şirket leyh ve aleyhine açılan icra takibi ve davanın olup olmadığı hususunun müdürlükleri tarafından bilinmesinin mümkün olmadığını belirterek müdürlükleri aleyhine harç, yargılama gideri ve vekalet ücretine hükmedilmemesini istemiştir.
+DELİLLER ;
+Ticaret sicil kayıtları, Karaburun Asliye Hukuk Mahkemesi’nin ... Esas sayılı dava dosyası.
+GEREKÇE ;
+Dava; sicildeki kaydı TTK’nın geçici 7. maddesi gereğince silinen şirketin yeniden ihyası istemine ilişkindir.
+İzmir Ticaret Sicil Müdürlüğü’nden gönderilen belgeler incelendiğinde; dava dışı şirketin “Karaburun- ...” sicil numarasında kayıtlı olduğu, adresinin “.../İZMİR” olduğu, şirketin 20/08/2013 tarihinde 6102 sayılı kanunun geçici 7. maddesi uyarınca sicil kaydının silindiği, görülmüştür.
+Taraflar arasındaki uyuşmazlık; “sicildeki kaydı 6102 sayılı TTK’nın geçici 7. maddesi gereğince silinen dava dışı ... ve Ticaret Limited Şirketi 'nin yeniden ihyası koşullarının bulunup bulunmadığı” konusundadır.
+Karaburun Asliye Hukuk Mahkemesi’nin ... Esas sayılı dava dosyası incelendiğinde; davacısının Karaburun Belediye Başkanlığı, davalısının ... ve Ticaret Limited Şirketi, olduğu, davanın elatmanın önlenmesi ve tazminat davası olduğu, bu davada mahkemenin 15/02/2024 tarihli duruşmasında davacı vekiline sicil gazetesi kayıtlarında belirtilen şirketi davaya dahil etmek üzere süre verildiği ve ayrıca dışı ... ve Ticaret Limited Şirketi’ni ihya etmek ve davaya dahil etmek üzere mahkemece 15/02/2024 tarihli yetki belgesinin düzenlendiği görülmüştür.
+6102 sayılı Türk Ticaret Kanunu'nun geçici 7/15. maddesinde; "Bu maddede düzenlenmeyen hususlarda ilgili kanun ve esas sözleşmelerde öngörülen usullere göre hareket edilir. Bu madde gereğince tasfiye edilmeksizin unvanı silinen şirket veya kooperatiflerin ortaya çıkabilecek malvarlığı, unvana ilişkin kaydın silindiği tarihten itibaren on yıl sonra Hazineye intikal eder. Hazine bu şirket ve kooperatiflerin borçlarından sorumlu tutulmaz. Tasfiye memurlarının sorumlulukları konusunda, özel kanunlardaki sorumluluğa ilişkin hükümler saklı kalmak kaydıyla bu Kanun veya Kooperatifler Kanunu hükümleri uygulanır. Ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir." düzenlemesine yer verilmiştir. TTK’nın geçici 7. maddesinin 15. fıkrası Anayasa Mahkemesinin 22/6/2023 tarihli, ...Esas ve ... Karar sayılı iptal kararı üzerine; “Bu maddede düzenlenmeyen hususlarda ilgili kanun ve esas sözleşmelerde öngörülen usullere göre hareket edilir. Bu madde gereğince tasfiye edilmeksizin unvanı silinen şirket veya kooperatiflerin ortaya çıkabilecek malvarlığı, unvana ilişkin kaydın silindiği tarihten itibaren on yıl sonra Hazineye intikal eder. Hazine bu şirket ve kooperatiflerin borçlarından sorumlu tutulmaz. Tasfiye memurlarının sorumlulukları konusunda, özel kanunlardaki sorumluluğa ilişkin hükümler saklı kalmak kaydıyla bu Kanun veya Kooperatifler Kanunu hükümleri uygulanır. Ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak (…)(1) mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir.” şeklini almıştır.
+6102 sayılı Türk Ticaret Kanunu'nun 547/2. maddesinde; "Mahkeme istemin yerinde olduğuna kanaat getirirse, şirketin ek tasfiye için yeniden tesciline karar verir ve bu işlemlerini yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir." düzenlemesine yer verilmiştir.
+6102 sayılı Türk Ticaret Kanunu'nun geçici 7/15. maddesinin son cümlesi uyarınca ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuki menfaatleri bulunan diğer kişi ve kuruluşlar haklı sebeplere dayanarak sicilden şirket veya kooperatifin ihyasını isteyebileceklerdir.
+Sunulan ve toplanan deliller ile tüm dosya içeriğine göre; davacının, Karaburun Asliye Hukuk Mahkemesi'nde açtığı ...Esas sayılı davada ihyası istenen şirketin dahili davalı sıfatıyla hasım olduğu; söz konusu davada taraf teşkili işlemlerinin yapılarak davanın sonuçlandırılması ve ek tasfiyenin yapılması gerektiğinden davacının... Sanayi ve Ticaret Limited Şirketi'nin ihyasını istemekte hukuki yararının ve haklı sebebinin bulunduğu; ticaret sicilinden terkin edilen tüzel kişiliğin ihyasının koşulları oluştuğunda her zaman dava edilebilmesinin mümkün bulunduğu, davalı İzmir Ticaret Sicil Müdürlüğü aleyhinde açılan davanın haklı olduğu sonuç ve kanaatine ulaşılmış, davanın kabulüne ilişkin aşağıdaki hüküm kurulmuştur.
+Ek tasfiye işlemlerini yapması için şirkete tasfiye memuru olarak eski müdürü ve ortağı ...’nın atanmasına karar verilmiştir.
+Davanın niteliği gereği davalı İzmir Ticaret Sicil Müdürlüğü “yasal hasım” konumunda olduğundan, aleyhine vekalet ücreti ve yargılama giderine karar verilmemiştir.
+HÜKÜM ; Yukarıda yazılı bulunan gerekçeye göre;
+1-Davanın KABULÜNE,
+İzmir Ticaret Sicil Müdürlüğü’nde “Karaburun- ...” sicil numarasında kayıtlı dava dışı ... İşletmecilik Sanayi ve Ticaret Limited Şirketi’nin "Karaburun Asliye Hukuk Mahkemesi’nin ... Esas sayılı dava dosyasında taraf teşkilinin sağlanması ve ek tasfiye işlemlerinin yapılması amacı ile sınırlı olmak üzere" İHYASINA,
+2-Ek tasfiye işlemlerini yapması için şirkete tasfiye memuru olarak şirketin eski müdürü ve ortağı ...’nın (T.C...) atanmasına,
+3-Tasfiye memuru için ücret takdirine yer olmadığına,
+4-Şirketin ihya edildiği ve tasfiye memuru atandığı hususunun Ticaret Sicil Müdürlüğü'ne bildirilmesine,
+5-Harçlar Kanunu'na göre alınması gereken harç peşin alındığından ayrıca harç alınmasına yer olmadığına,
+6-Davacı tarafça yapılan yargılama giderlerinin kendisi üzerinde bırakılmasına,
+7-Davacı tarafça yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde davacı tarafa iadesine,
+Dair; davacı vekilinin ve katılma isteğinde bulunan vekilinin yüzlerine karşı gerekçeli kararın tebliğinden itibaren iki haftalık süre içerisinde Bölge Adliye Mahkemeleri nezdinde istinaf yolu açık olmak üzere oy birliğiyle karar verildi. 07/06/2024
+Başkan ...
+¸E-imza
+Üye ...
+¸E-imza
+Üye ...
+¸E-imza
+Katip ...
+¸E-imza
