@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2023/2672 E. , 2024/6206 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/690 E., 2022/115 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Beraat, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kanun iadesi üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. GEREKÇE
+Sanığın ikâmetinde sahte içki imal ederek otel ve barlara satış yaptığı yönündeki istihbari bilgi üzerine usulüne uygun alınan arama ve el koyma kararı gereği sanığa ait ikâmette yapılan aramada, 2 adet 19 litrelik damacana içerisinde votka olduğu değerlendirilen sıvı madde, 2 adet ... marka 100 lük boş ... şişesi, 20 adet 19 litrelik boş damacana, dolumda kullanılan 1 adet huni ve 1 adet hortum, 1 adet terazi, 1 adet baskı aleti, 51 adet 50 gram ağırlığında puro tütünü ve 13 adet ... marka puro tütünü ele geçirilmesi şeklinde gerçekleşen olayda; arama yapıldığı sırada Cumhuriyet savcısının hazır bulunması gerektiği, Cumhuriyet savcısının hazır bulunmaması halinde ihtiyar heyetinden veya komşulardan iki kişinin hazır bulunması gerekirken 5271 sayılı Kanun'un 119 uncu maddesinin dördüncü fıkrasında belirtilen bu düzenlemeye aykırı olarak yapılan aramanın hukuka aykırı olduğu gerekçesiyle sanık hakkında beraat kararı verilmiş ise de, usulüne göre alınmış bir arama kararı bulunan somut olayda sanık tarafından arama işlemine ve arama yapılırken bir takım hakların ihlal edildiğine yönelik olarak herhangi bir yakınmanın bulunmadığı, Yargıtay Ceza Genel Kurulunun 26.06.2007 tarihli ve 2007/7-147 Esas, 2007/159 Karar sayılı kararında belirtildiği üzere; usulüne göre alınmış arama kararına istinaden, yapılan arama sonunda ele geçen delillerin, sırf arama sırasında bulunması gereken kişilerin orada bulundurulmaması suretiyle şekle aykırı hareket edildiğinden bahisle “hukuka aykırı olarak elde edilmiş delil” sayılmalarının ve mahkûmiyet hükmüne dayanak teşkil edememelerinin kabul edilemeyeceği gözetilerek yargılamaya devamla dosyada mevcut delillere göre sanığın hukukî durumunun değerlendirilmesi gerekirken, yazılı şekilde beraat kararı verilmesi, hukuka aykırı bulunmuştur.
+
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle katılan ... İdaresi vekilinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 07.06.2024 tarihinde karar verildi.
