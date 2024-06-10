@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2024/3983 E. , 2024/6086 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+DAVALILAR : Ankara İflas (21.İcra) Müdürlüğü, Müflis ESK İnşaat Mobilya Dekorasyon Sanayi Ve Ticaret Limited Şirketi
+İHBAR OLUNAN : Türkiye Sınırlı Sorumlu Yapı Koop. Merkez Birliği (...)
+İFLAS İDARE
+MEMURLARI : ..., ..., ...
+
+Yukarıda tarih venumarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki Müflis ESK İnşaat Mobilya DekorasyonSanayi Ve Ticaret Limited Şirketi İflas İdaresi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+02.03.2005 tarih ve 5311 sayılı Kanunun 26. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 365/1. maddesinde; “İstinaf yoluna başvurma, yasal süre geçtikten sonra yapılır veya istinaf yoluna başvurulmasına olanak bulunmayan bir karara veya vazgeçme nedeniyle itiraz veya şikâyetin reddine yahut süresi geçmiş bir şikâyete ilişkin olursa, Hukuk Usulü Muhakemeleri Kanununun ilgili hükümleri gereğince istem icra mahkemesince reddedilir” hükmü yer almaktadır. Aynı maddenin 3. fıkrasında ise; “Bölge adliye mahkemesi, birinci fıkra kapsamına girdiği hâlde reddine karar verilmemiş başvuruyu geri çevirmeyip doğrudan kesin karara bağlar” düzenlemesine yer verilmiştir.
+Somut olayda, temyizen incelenmesi istenen karar, iflas idaresinin işlemine (Ankara İli Etimesgut İlçesi Eryaman Mah. 46512 Ada 7 Parsel sayılı taşınmaz kaydında görünen iflas şerhinin kaldırılması talebinin reddine dair 22.08.2023 tarihli iflas idaresi işleminin iptali talebine) ilişkin olup, anılan kararın temyiz kabiliyeti bulunmamaktadır. (Dairemizin 2021/9877 Esas, 2021/9815 Karar no ve 08.11.2021 tarihli kararı, 2021/7611 Esas, 2021/10119 Karar nolu ve 15.11.2021 tarihli kararı, 2021/10986 Esas, 2021/10236 Karar nolu ve 16.11.2021 tarihli kararı, 2022/1122 Esas, 2022/880 Karar nolu ve 31.01.2022 tarihli kararı)
+Buna göre, Dairemizce incelenmesi istenen Bölge Adliye Mahkemesi kararı, İİK’nın 365/1-son maddesinde belirtildiği üzere KESİN nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nın 364. maddesi ve 6100 sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 10.06.2024 tarihinde oy birliğiyle karar verildi.
