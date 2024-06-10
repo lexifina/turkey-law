@@ -1,0 +1,37 @@
+12. Ceza Dairesi 2021/8074 E. , 2024/3068 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2019/2677 E., 2019/3163 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+DAVA TARİHİ: 04.05.2018
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ: Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; davacı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacının haksız gözaltı, tutuklama, arama ve el koyma nedeniyle 250.000,00 TL maddi, 4.600.000,00 TL manevi tazminatın gözaltı tarihinden yasal faiz talebinin kısmen kabulü ile 19.901,68 TL maddi, 40.000,00 TL manevi tazminatın gözaltı tarihinden yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin istinaf başvurularının maddi tazminatın fazla olduğundan 3.642,44 TL'ye indirilmesi, manevi tazminatın fazla olduğundan 25.000,00 TL'ye indirilmesi ve buna göre değişen vekalet ücretinin 3.437,28 TL olması gerektiğinden düzeltilerek esastan reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davacı vekilinin temyiz istemlerinin esastan reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz istemi; mahkemece eksik inceleme yapıldığını, müvekkilinin eksik yatan maaşlarının ödenmediğini, maddi tazminatın asgari ücret üzerinden hesap edilmemesi gerektiğini, lojmandan çıkarılma zararı, taşınma masrafı, el konulan silahının kendisine iade edilmediğinden bunun maddi zarar kapsamında ödenmesi gerektiğini, cezaevi masraflarının kendisine ödenmesi gerektiği, pasaportlarına el konulması nedeniyle oluşan zararının, bireysel emeklilik zararının ödenmesi gerektiğini, hükmedilen manevi tazminatın eksik olduğunu, belirtmiştir.
+
+III. DAVA KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan Gaziantep Cumhuriyet Başsavcılığının 2017/10319 Soruşturma, 2018/6423 Karar sayılı soruşturma dosyasında silahlı terör örgütüne üye olma, anayasal düzeni ortadan kaldırmaya teşebbüs etme ve T.C Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarından 17.07.2016 - 03.03.2017 tarihleri arasında 229 gün gözaltında ve tutuklu kaldığını, yapılan yargılama sonunda kovuşturmaya yer olmadığına karar verildiği, kararın 06.04.2018 kesinleştiği, kesinleşmiş kararın davacı asile tebliğ edilmediği, gözaltı ve tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, tevkif müzekkeresinin infaz gördüğünün bildirildiği, Diyarbakır Cumhuriyet Başsavcılığı İdari İşler Müdürlüğüne yazılan müzekkere cevabında davacının 14.07.2016 tarihinde kurumlarında Cumhuriyet Savcısı olarak göreve başladığı, 16.07.2016 tarihinde tutuklandığı, tutuklu olduğu süre boyunca maaşının 1/2'sinin ödendiği, 29.11.2016 tarihinde de meslekten ihraç edildiğinin ve eksik kısımların ihraçtan sonra da tarafına ödenmediğinin bildirildiği, davacının gözaltı ile meslekten ihraç edildiği tarihe kadar Cumhuriyet Savcısı olarak aldığı maaş üzerinden, ihraç ile tahliye tarihi arasındaki süre için ise sabit bir işte çalışmıyor hesabı ile asgari ücret üzerinden hesaplama yapılması gerektiği; ancak davacının ihraca kadar maaşının 1/2'lik kısmını aldığı, bu nedenle o dönem kalan 1/2'lik maaş ve 30.11.2016-03.03.2017 tarihli tahliye tarihi arasında asgari net ücret hesaplaması sonucu belirlenen oranda maddi; manevi tazminat miktarı yönünden de objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, toplumsal konumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklulukta geçirdiği süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak, zenginleşme sonucu doğurmayacak, adalet ve hakkaniyet ilkeleriyle bağdaşır bir şekilde manevi tazminata hükmedildiği, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+İlk Derece Mahkemesince kurulan hükme yönelik davalı vekilinin ve davacı vekilinin istinaf başvurularının, düzeltilerek esastan reddine karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+UYAP'tan yapılan kontrolde kamuda aktif çalışan olarak görünen davacının geriye dönük maaş alacaklarının idare tarafından kendisine ödenmesi gerektiği anlaşıldığından, davacının görevine iade edilip edilmediği araştırılarak iade edilmesi halinde maddi gelir kaybı bulunmadığından gelir kaybı maddi tazminat talebinin reddine karar verilmemesi, temyiz eden sıfatına göre bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin müvekkilinin eksik yatan maaşlarının ödenmesi gerektiğine, maddi tazminatın asgari ücret üzerinden hesap edilmemesi gerektiğine, lojmandan çıkarılma zararı, taşınma masrafı, cezaevi masraflarının kendisine ödenmesi gerektiğine, pasaportlarına el konulması nedeniyle oluşan zararının ve bireysel emeklilik zararının ödenmesi gerektiğine ve sair temyiz sebeplerinin reddine, ancak;
+
+1.Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+
+2.5271 Sayılı Kanunun 141/1-j maddesinde "Eşyasına veya diğer mal varlığı değerlerine, koşulları oluşmadığı halde el konulan veya korunması için gerekli tedbirler alınmayan ya da eşyası veya diğer mal varlığı değerleri amaç dışı kullanılan veya zamanında geri verilmeyen,...." kişilerin tazminat isteyebileceklerinin hüküm altına alındığı, bu düzenleme nazara alınarak davacının el konulan silahıyla ilgili nasıl bir işlem tesis edildiği araştırılıp, UYAP'tan yapılan SGK sorgulamasında davacının halen aktif çalışan olarak göründüğü de değerlendirildiğinde görevine iade edilip edilmediği, edilmiş ise; silahının söz konusu düzenleme kapsamında kendisine iade edilip edilmediği araştırılarak el koyma nedeniyle 5271 sayılı Kanunun 141/1-j maddesindeki tazminat koşullarının oluşup oluşmadığı hakkında herhangi bir değerlendirme yapılmadan eksik araştırmayla yazılı şekilde hüküm kurulması,
+
+Hukuka aykırı olup, açıklanan nedenlerle davacı vekilinin temyiz istemi yerinde görüldüğünden Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesinin kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/2-b maddesi uyarınca Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+10.06.2024 tarihinde karar verildi.
