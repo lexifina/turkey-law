@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2024/2374 E. , 2024/7346 K.
+
+"İçtihat Metni"K A N U N Y A R A R I N A B O Z M A
+
+Tehdit suçundan sanık ... hakkında basit yargılama usulü uygulanmak suretiyle yapılan yargılama sonunda, sanığın 5237 sayılı Türk Ceza Kanunu'nun 106/1-3. cümle, 62/1, 52/2 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 251/3. maddeleri gereğince 360,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair Konya 12. Asliye Ceza Mahkemesinin 12.06.2023 tarihli ve 2023/371 esas, 2023/434 sayılı kararına karşı sanık müdafii tarafından yapılan itiraz üzerine, duruşma açılmak suretiyle genel hükümlere göre yapılan yargılama sonunda, anılan suçtan sanığın 5237 sayılı Kanunu'nun 106/1-3. cümle, 62/1 ve 52/2. maddeleri uyarınca 500,00 Türk lirası adli para cezası ile cezalandırılmasına dair Konya 12. Asliye Ceza Mahkemesinin 24.10.2023 tarihli ve 2023/729 esas, 2023/774 sayılı kararına karşı, Adalet Bakanlığı'nın 18.03.2024 gün ve 94660652-105-42-31992- 2023-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığının 03.04.2024 gün ve 2024/34649 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre; sanığın mahkumiyetine yönelik Konya 12. Asliye Ceza Mahkemesinin 24.10.2023 tarihli ve 2023/729 esas, 2023/774 sayılı kararında, sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilmesine engel olacak nitelikte sabıka kaydının bulunmaması, suç nedeniyle mağdurda giderilmesi gereken maddî zarar bulunmaması ve sanığın hükmün açıklanmasının geri bırakılmasının uygulanmasını 24.10.2023 tarihinde alınan ifadesinde kabul etmesi karşısında, 5271 sayılı Kanun'un 231. maddesinin uygulanması için gerekli objektif şartların mevcut olduğu gözetilmeden subjektif şartlar tartışılmaksızın, hükmün açıklanmasının geri bırakılmasına dair bir değerlendirme yapılması gerekirken herhangi bir değerlendirme yapılmadan yazılı şekilde karar verilmesinde isabet görülmediğinden, anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı incelenen dosya kapsamına göre yerinde görüldüğünden KABULÜ ile, Konya 12. Asliye Ceza Mahkemesinin 24.10.2023 tarihli ve 2023/729 esas, 2023/774 sayılı kararının 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesinin 3. fıkrası uyarınca BOZULMASINA, aynı maddenin 4. fıkra (b) bendi uyarınca sonraki işlemlerin yerel mahkemece yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+10.06.2024 tarihinde oy birliğiyle karar verildi.
