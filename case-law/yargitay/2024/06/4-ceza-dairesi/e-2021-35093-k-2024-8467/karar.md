@@ -1,0 +1,33 @@
+4. Ceza Dairesi 2021/35093 E. , 2024/8467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1080 E., 2019/1321 K.
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. İlk Derece Mahkemesince sanık hakkında hakaret suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi ile 43, 62 ve 53 üncü maddeleri uyarınca 1 yıl 15 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanığın istinaf başvurusunun 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Tebliğname'de, sanığın temyiz talebinin gerekçe içermediği anlaşıldığından reddi düşüncesi belirtilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, uzlaşma müessesesinin ve lehine olan hükümlerin uygulanması talebine ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Katılan, mağdur ve şikayetçilerin İzmir Buca Cezaevi Jandarma Bölük Komutanlığı'nda görevli astsubay, er ve erbaşlar oldukları, olay tarihinde ceza infaz kurumundaki tutuklu ve hükümlüleri adliyeye getirdikleri, tutuklu ve hükümlülerin ring aracından indirilmesi sırasında sanığın elindeki kelepçeyi çıkarmış olarak araçtan indiği, bu durumun görülmesi üzerine kendisinin firar edeceği düşüncesiyle tutulduğu ve tekrar kelepçe takıldığı, nezarethaneye götürüldüğünde kelepçenin yine açılmış olduğunu gördükleri, yeniden kelepçe taktıkları, kelepçenin yine açılması üzerine sanığın üzerinde bir anahtar bulunduğu, kelepçeyi açtığını düşünerek katılan ve şikâyetçilerin sanığı aramak istedikleri, sanığın buna karşı koyduğu, sinkaflı sözlerle kamu görevlilerine hakaret ettiği, daha sonra erlere yönelik olarak da "A.... koyduklarım" sözleriyle hakaret eylemlerini sürdürdüğü İlk Derece Mahkemesince kabul edilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Sanığın "Sizin Allah'ınızı, kitabınızı sinkaf ederim" şeklindeki sözlerinin, 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasında düzenlenen kişinin mensup bulunduğu dine göre kutsal sayılan değerlere yönelik hakaret niteliğinde de olduğu gözetilerek sanık hakkında temel ceza tayin edilirken aynı fıkranın (a) ve (c) bentleri gereğince temel ceza tayin edilmesi gerektiğinin gözetilmeyerek yazılı şekilde uygulama yapılması aleyhe istinaf bulunmadığından; aynı Kanun'un 53 üncü maddesinin uygulanması sırasında Anayasa Mahkemesi'nin kararının yanlış yorumlanması ise infaz aşamasında gözetilebileceğinden eleştiri nedeni yapılmakla yetinilmiş, Mahkemenin kararında eleştiri nedenleri dışında usule ve esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığı, delillerde ve işlemlerde herhangi bir eksiklik olmadığı, ispat bakımından değerlendirmenin yerinde olduğu, eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu, cezanın Kanuni bağlamda uygulandığı anlaşıldığından, 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca istinaf başvurusunun esastan reddine karar verilmiştir.
+IV. GEREKÇE
+A. Tebliğnamedeki Düşünce Yönünden
+Bölge Adliye Mahkemesince verilen hüküm karar tarihinde kesin nitelikte olduğundan kanun yolu gösterilirken 5271 sayılı Kanun'un 294 ve 295 inci maddeleri uyarınca, sunulacak temyiz dilekçesinin temyiz sebeplerini içermesi gerektiğine dair ihtar bulunmadığı ve tebliğden itibaren yedi günlük süre içerisinde, yasal düzenlemeye uygun şekilde temyiz nedenlerini bildirir ek dilekçe verebileceği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususlarında usule uygun ihtar içeren gerekçeli kararın da sanığa tebliğ edilmediği anlaşılmakla, sanığın 28.06.2021 ve 08.03.2022 tarihli dilekçeleri ile hükmün neden dolayı bozulmasını istediğini belirttiği anlaşılmakla Tebliğname'deki ret düşüncesine iştirak edilmemiştir.
+B. Sanığın Temyiz Sebepleri Yönünden
+Sanığa isnat edilen 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendinde düzenlenen hakaret suçunun uzlaşma kapsamında olmadığı belirlenmiş ve Mahkemece aynı Kanun'un 50 ve 51 inci maddeleri ile 5271 sayılı Kanun'un 231 inci maddesinin beşinci fıkrasında düzenlenen hükümlerin uygulanmamasına ilişkin Mahkemenin takdir ve gerekçesinde bir hukuka aykırılık görülmeyerek sanığın temyiz sebeplerinin reddi gerekmiştir.
+C. 5271 Sayılı Kanun'un 289 uncu Maddesinde Sayılan Kesin Hukuka Aykırılık Halleri de Gözetilerek Maddi Ceza Hukukuna İlişkin Sair Sebepler Yönünden
+Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu, cezanın kanuni bağlamda uygulandığı belirlenerek yapılan incelemede hukuka aykırılık görülmemiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi'nin kararında sanık tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile maddi ceza hukukuna ilişkin sair nedenler yönünden yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca İzmir 35. Asliye Ceza Mahkemesi'ne, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 10. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+10.06.2024 tarihinde karar verildi.
