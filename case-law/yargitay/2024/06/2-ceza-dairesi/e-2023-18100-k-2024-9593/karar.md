@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/18100 E. , 2024/9593 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+KARAR : Temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Her ne kadar sanık temyiz dilekçesinde suç ayrımı yapmamışsa da Bölge Adliye Mahkemesi tarafından 11.10.2022 tarihli ve 2022/3425 E., 2022/2008 K. sayılı kararla hakkında mala zarar verme suçundan beraatine karar verildiği,dolayısıyla bu suça ilişkin temyizde hukuki yararının bulunmadığı, sanığın temyiz dilekçesinin beraat kararının gerekçesine de yönelik olmadığı belirlenerek hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarına ilişkin verilen temyiz isteminin reddine dair ek kararın temyizine ilişkin yapılan incelemede;
+Bölge Adliye Mahkemesi tarafından verilen 25.10.2022 tarihli ve 2022/3425 E., 2022/2008 K. sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 296/2. maddesi gereği temyiz isteminin süresinde olduğu, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Hükmolunan cezaların miktar ve türleri gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; temyiz isteminin reddine dair 25.10.2022 tarihli ek kararda bir isabetsizlik görülmediğinden sanığın temyiz isteminin, aynı Kanun'un 296/2. maddesi gereği, Tebliğname’ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İnegöl 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.06.2024 tarihinde oy birliğiyle karar verildi.
