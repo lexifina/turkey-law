@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2021/16005 E. , 2024/9739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Sanık hakkında tekerrüre esas alınan Sincan 3. Asliye Ceza Mahkemesinin 2011/357 Esas ve 2012/41 Karar sayılı ilâmında, birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilâmın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması bozmayı gerektirmiş, sanık müdafiinin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321. maddesi gereği Tebliğname’ye aykırı olarak BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi gereğince hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine ''Sincan 3. Asliye Ceza Mahkemesi'nin 2011/357 Esas ve 2012/41 Karar sayılı ilâmındaki, TCK'nın 125/1, 125/4, 125/3-a maddeleri gereğince verilen 1 yıl 2 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesine'' ibaresinin eklenmesi suretiyle hükmün, DÜZELTİLEREK ONANMASINA, 11.06.2024 tarihinde oy birliğiyle karar verildi.
