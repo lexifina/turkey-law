@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2022/9650 E. , 2024/7082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2011/55 Esas, 2013/5 Karar
+SUÇ : Suç işlemek amacıyla örgüt kurma, tefecilik
+HÜKÜM : Beraat, mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 09.07.2013 tarihli ve 2012/5-1339 Esas, 2013/347 sayılı Kararına göre, suç işlemek amacıyla örgüt kurma suçundan doğrudan zarar görmemesi nedeniyle davaya katılma ve temyize hakkı bulunmayan Hazinenin usulsüz olarak katılmasına karar verilmesi temyize hak vermeyeceğinden, vekilinin sanıklar ..., ..., ... ve ... hakkında bu suç yönünden verilen beraat hükümlerine yönelik temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'un 317. maddesi uyarınca REDDİNE, Tebliğname'de temyiz edenler arasında adlarına yer verilen sanıklardan ... ve ...'ün temyiz isteminin bulunmadığı gözetilerek incelemenin katılan Hazine vekilinin tüm sanıklar hakkında tefecilik suçundan kurulan beraat hükümlerine, sanık ... müdafiinin ise tefecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+1)Sanık ... hakkında tefecilik suçundan kurulan mahkumiyet ile sanıklar ..., ..., ..., ... ve ... hakkında tefecilik suçundan verilen beraat hükümlerinin incelenmesinde;
+Sanıkların üzerlerine atılı tefecilik suçunun suç tarihine nazaran lehe olan 7242 sayılı Kanun ile yapılan değişiklik öncesi 5237 sayılı Kanun'un 241/1. madde ve fıkrasında öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesine göre 8 yıllık olağan dava zamanaşımı süresine tabi olduğu, beraat eden sanıklar ..., ..., ..., ... ve ... bakımından zamanaşımını kesen son işlem olan 14.03.2012 tarihli sorgu ile; hakkında mahkumiyet hükmü kurulan sanık ... bakımından ise zamanaşımını kesen son işlem olan 16.01.2013 tarihli mahkumiyet hükmü ile inceleme günü arasında bu sürenin gerçekleştiği, zamanaşımını kesen başkaca bir sebebin de bulunmadığı anlaşıldığından hükümlerin 5237 sayılı Kanun'un 7/2 ile 5320 sayılı Kanun'un 8/1. maddeleri de gözetilmek suretiyle 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE,
+2)Sanık ... hakkında verilen hükmün incelenmesinde ise;
+Sanığın Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden temin olunan güncel nüfus kayıt örneğine göre hükümden sonra 22.02.2018 tarihinde vefat ettiğinin anlaşılması karşısında, bu durumun Mahkemece araştırılarak 5237 sayılı Kanun'un 64/1. maddesi uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA 11.06.2024 tarihinde oy birliğiyle karar verildi.
