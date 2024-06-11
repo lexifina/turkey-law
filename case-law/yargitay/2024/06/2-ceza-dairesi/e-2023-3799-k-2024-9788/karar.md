@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/3799 E. , 2024/9788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkûmiyet
+TEMYİZ EDENLER : Sanık, katılan vekili
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma sonrası kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan 5237 sayılı TCK'nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, suç tutanağı ile belirlenmiş veya belirlenecek olan vergili ve cezasız tutarı, ödemesi halinde hakkında kamu davası açılamayacağı hususu, ödeme süresi ve yeri soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan açılan kamu davasında; sanık zararı soruşturma aşamasında taksitlendirmiş ve ödemeye başlamışsa; ödeme iradesini ortaya koyduğu için tamamı soruşturmada ödenmemiş olsa bile yine düşme kararı verilmeli olduğu belirlenerek yapılan incelemede;
+Sanık tarafından, soruşturma aşamasında yasal ihtar olmaksızın taksitlendirilen kurum zararının bir kısmının ödendiğinin anlaşılması karşısında, 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma koşulu gerçekleşmediğinden, düşme kararı verilmesi gerekirken, yazılı şekilde mahkûmiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğü'ne yerel mahkemesince GÖNDERİLMESİNE, 11.06.2024 tarihinde oy birliğiyle karar verildi.
