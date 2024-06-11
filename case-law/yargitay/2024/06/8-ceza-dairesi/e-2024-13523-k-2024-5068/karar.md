@@ -1,0 +1,34 @@
+8. Ceza Dairesi 2024/13523 E. , 2024/5068 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/106 E., 2016/273 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilerek gereği düşünüldü:
+Sanık müdafii tarafından süresinde duruşma talebinde bulunmuş ise de; hükmolunan cezanın süresi itibariyle kabulünde kanuni olanak olmayan duruşma talebinin reddine karar verilerek duruşmasız olarak yapılan temyiz incelemesinde;
+
+I. HUKUKÎ SÜREÇ
+1. Adana Cumhuriyet Başsavcılığının 22.02.2016 tarihli iddianamesi ile sanık hakkında uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan cezalandırılması istemiyle dava açılmıştır.
+2. Adana 9. Ağır Ceza Mahkemesinin 21.06.2016 tarihli 2016/106 Esas 2016/273 Karar sayılı kararı ile sanığı eyleminin kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğu kabul edilerek bu suçtan 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafinin temyiz isteği, kararın hukuka, kanuna ve Avrupa İnsan Hakları Sözleşmesine aykırı olduğuna ilişkindir.
+
+III. OLAY VE OLGULAR
+Dava konusu olay, 11.02.2016 tarihinde sanığın ve temyiz dışı sanıklar R.S ile S.S'nin evlerinde uyuşturucu madde bulundurdukları ve bu maddeleri satacakları yönünde ihbar gelmesi üzerine, sanık ...'ın ve haklarında beraat kararı verilen temyiz dışı sanıkların evlerinde usulüne uygun olarak arama yapıldığı, arama sonucunda sanık ...'ın evinde eroin uyuşturucu maddesi bulunduğu, temyiz dışı sanıkların evlerinde suç veya suç unsuruna rastlanmadığı, bu suretle sanık ...'in atılı suçu işlediği iddiasına ilişkindir.
+
+IV. GEREKÇE
+Olayın intikal şekli ve zamanı, suça konu uyuşturucu maddelerin bulunma şekli, miktarı ve içeriği, sanık savunmaları ve tüm dava dosyası kapsamına göre, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;.
+1. 28.06.2014 tarihli ve 29044 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 68 inci maddesi ile 5237 sayılı Kanun'un 191 inci maddesi yeniden düzenlenmiş olup yedinci fıkrasında "Şüpheli erteleme süresi zarfında dördüncü fıkrada belirtilen yükümlülüklere aykırı davranmadığı ve yasakları ihlal etmediği takdirde, hakkında kovuşturmaya yer olmadığı kararı verilir." şeklinde ve aynı maddenin sekizinci fıkrasında "Bu Kanunun;
+a. 188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti,
+b. 190 ıncı maddesinde tanımlanan uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma, suçundan dolayı yapılan kovuşturma evresinde, suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir." şeklindeki düzenleme gereğince, "uyuşturucu madde ticareti yapma" suçundan açılmış olan kamu davasında, yapılan yargılama sonucunda suçun "kullanmak için uyuşturucu madde bulundurma" suçunu oluşturduğunun kabul edilmesi halinde, 5271 sayılı Kanun’un 231 inci maddesinin altıncı fıkrasında belirtilen şartlar aranmaksızın sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesinin kanuni bir zorunluluk olduğu ve dokuzuncu fıkrasında yer alan "Bu maddede aksine düzenleme bulunmayan hâllerde, 5271 sayılı Kanun'un kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümleri uygulanır" şeklindeki düzenlemeler birlikte dikkate alındığında;
+Sanık hakkında "uyuşturucu madde ticareti yapma" suçundan dolayı açılan davada, kovuşturma sonucunda sanığın sabit olan eyleminin "kullanmak için uyuşturucu madde bulundurma" suçunu oluşturduğunun anlaşılması durumunda, suç vasfındaki değişiklik nedeniyle Mahkemece 6545 sayılı Kanun'un 68 inci maddesi ile değişik 5237 sayılı Kanun'un 191 inci maddesinin sekizinci fıkrası uyarınca, "kullanmak için uyuşturucu madde bulundurma" suçundan hüküm kurulma aşamasına gelindiğinde; öncelikle, 6545 sayılı Kanun'un 68 inci maddesi ile değişik 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasının olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti gerektiğinden; sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı, bu suç tarihinden önce açılmış başka bir dava veya soruşturma olup olmadığının, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilmiş olan bir kamu davasının açılmasının ertelenmesi kararının denetim süresi içinde işleyip işlemediğinin ve önceki dava sonucunun araştırılması, gerektiğinde Denetimli Serbestlik Müdürlüğünden suç tarihinde 6545 sayılı Kanun'la değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci ve üçüncü fıkraları uyarınca kamu davasının açılmasının ertelenmesi kararı ile birlikte verilmiş ve infazda olan başka bir tedavi ve denetimli serbestlik tedbiri kararının bulunup bulunmadığı sorulup belirlenmelidir.
+Ulusal Yargı Ağı Projesi (UYAP) üzerinde yapılan araştırmada sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı, bu suç tarihinden önce açılmış başka bir dava veya soruşturma olmadığının ve sanığın bu suçu diğer davaya konu olan suç nedeniyle verilmiş olan bir kamu davasının açılmasının ertelenmesi kararının denetim süresi içinde işlemediğinin anlaşılması karşısında, değişen suç vasfı nedeniyle kullanmak için uyuşturucu madde bulundurma suçundan mahkûmiyetine karar verilen sanık hakkında, 5237 sayılı Kanun'un 191 inci maddesinin sekizinci fıkrası uyarınca zorunlu olarak hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğinin gözetilmemesi,
+2. Suça konu uyuşturucu maddelerin sanık ...'ın evinde 19.02.2016 tarihinde ele geçirildiğinin anlaşılması karşısında, gerekçeli karar başlığında suç tarihinin 19.02.2016 yerine 11.02.2016 olarak yazılması, hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Adana 9. Ağır Ceza Mahkemesinin, 21.06.2016 tarihli ve 2016/106 Esas, 2016/273 Karar sayılı kararına yönelik sanık müdafinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.06.2024 tarihinde karar verildi.
