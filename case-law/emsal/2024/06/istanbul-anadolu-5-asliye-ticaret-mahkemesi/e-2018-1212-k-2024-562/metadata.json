@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/1212",
+  "karar_no": "2024/562",
+  "decision_date": "2024-06-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1044135100",
+  "source_id": "1044135100",
+  "source_sha256": "0df0f11aee5f3a2558a279b520fd8ab5310f7165e1309786f0ec91547fc68ae8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1044135100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
