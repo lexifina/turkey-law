@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2021/15269 E. , 2024/9769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunun’un 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunun’un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın eylemine uyan 5237 sayılı TCK'nın 152/1-c. maddesindeki dikili ağaç, fidan veya bağ çubuğuna zarar verme suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasa'nın 66/1-e, 67/2. maddelerine göre hesaplanan 8 yıllık zamanaşımının, süreyi kesen son işlem olan sanığın sorgusunun yapıldığı 27.05.2015 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan ... vekili ve O yer Cumhuriyet savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 11.06.2024 gününde oy birliğiyle karar verildi.
