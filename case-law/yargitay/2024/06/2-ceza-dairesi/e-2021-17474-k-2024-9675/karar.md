@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/17474 E. , 2024/9675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Silahla tehdit, kasten yaralama, kamu malına zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEMYİZ EDENLER : O yer Cumhuriyet savcısı, sanıklar müdafileri, katılanlar ....ve ... vekili, katılan ... vekili
+TEBLİĞNAME GÖRÜŞÜ : Onama, düzeltilerek onama
+
+Katılan sıfatını alabilecek surette kamu malına zarar verme suçundan zarar görmüş bulunan İçişleri Bakanlığının duruşmadan usûlüne uygun haberdar edilmediği, gerekçeli kararın tebliği üzerine hükmü temyiz ederek davaya katılma iradesini açıkça ortaya koyduğu anlaşılmakla anılan kurumun 5271 sayılı Ceza Muhakemesi Kanunu'nun 237/2. madde ve fıkrası uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun’un 260/1. maddesi uyarınca temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanıkların silahla tehdit, kasten yaralama ve kamu malına zarar verme suçlarından eylemlerine uyan ve 5237 sayılı Kanun'un 106/2-a, c, 86/2,3-c, e ve 152/1-a maddelerinde düzenlenen cezanın üst sınırına göre aynı Kanun’un 66/1-e maddesinde belirtilen 8 yıllık dava zamanaşımının, silahla tehdit suçu yönünden zamanaşımı süresi kesen son işlem olan 14.01.2014 tarihli sorgu, kasten yaralama ve kamu malına zarar verme suçları yönünden ise mahkumiyet hükmünün verildiği 06.05.2014 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının, sanıklar müdafilerinin, katılanlar ... ve ... vekilinin ve katılan ... vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 11.06.2024 gününde oy birliğiyle karar verildi.
