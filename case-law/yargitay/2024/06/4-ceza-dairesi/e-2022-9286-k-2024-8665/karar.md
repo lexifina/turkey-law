@@ -1,0 +1,32 @@
+4. Ceza Dairesi 2022/9286 E. , 2024/8665 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/148 E., 2022/132 K.
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Konya 6. Asliye Ceza Mahkemesinin 29.04.2021 tarihli ve 2021/276 Esas, 2021/375 Karar sayılı kararıyla sanığın, denetim süresi içerisinde, suç tarihi 08.06.2015 olan yağma suçunu işlediğinden bahisle yapılan ihbar üzerine, açıklanması geri bırakılan hükmün aynen açıklanması suretiyle 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi ile dördüncü fıkrası, 43 ve 53 üncü maddeleri uyarınca 1 yıl 5 ay 15 gün hapis cezasıyla cezalandırılmasına ve hak yoksunluklarına,
+2. Konya Bölge Adliye Mahkemesi 6. Ceza Dairesinin 17.01.2022 tarih ve 2022/148 Esas, 2022/132 Karar sayılı kararıyla, sanık hakkında hakaret suçundan İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine,
+Karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri, sanığın atılı suçu işlemediğine, delillerin hatalı değerlendirildiğine, hapis cezası verilmesine, takdiri indirim yapılmamasına, hükmün açıklanmasının geri bırakılması ve erteleme hükümlerinin uygulanmamasına ve resen belirlenecek nedenlere ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Kavga ihbarı üzerine olay yerine giden polis memurlarına yönelik sanığın sinkaflı sözlerle hakaret ettiği, sanık savunması, mağdurların aşamalardaki beyanları, 19.10.2018 tarihli olay tutanağı, tanıklar S.Ç. ve M.Ç.'nin anlatımları ve tüm dosya kapsamıyla İlk Derece Mahkemesince kabul olunmuştur.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesince bir isabetsizlik görülmemiştir.
+IV. GEREKÇE
+Sanık savunması, mağdurların aşamalardaki beyanları, 19.10.2018 tarihli tutanak içeriği, tanıklar S.Ç. ve M.Ç.'nin anlatımları ve tüm dosya kapsamıyla, sanığın mahkûmiyetine dair Mahkemenin takdir ve gerekçesinde hukuka aykırılık bulunmayarak, sanık müdafiinin yerinde görülmeyen temyiz sebepleri reddedilmiştir.
+
+Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı;
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı belirlenmekle, 5271 sayılı Kanun'un 289 uncu maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek maddi ceza hukukuna ilişkin sair yönlerden yapılan incelemede hukuka aykırılık görülmemiştir.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile maddi ceza hukukuna ilişkin sair nedenler yönünden yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesi uyarınca Konya 6. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.06.2024 tarihinde karar verildi.
