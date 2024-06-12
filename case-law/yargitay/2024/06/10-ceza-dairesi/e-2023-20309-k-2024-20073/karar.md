@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2023/20309 E. , 2024/20073 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SAYISI : 2013/685 E., 2014/547 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+İstanbul (Kapatılan) 32. Sulh Ceza Mahkemesinin 30.04.2014 tarihli ve 2013/685 Esas, 2014/547 Karar sayılı kararının sanık tarafından eski hale getirme talebi ve temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanığın yokluğunda verilen mahkûmiyet hükmünün MERNİS adresinde doğrudan 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 21 inci maddesinin ikinci fıkrası uyarınca 29.05.2014 tarihinde muhtara teslim edildiği, süresi içerisinde temyiz edilmediğinden hükmün 06.06.2014 tarihinde kesinleştiği UYAP kayıtlarından yapılan araştırmada sanığın "15.08.2013 ile 07.08.2015" tarihleri arasında Çanakkale E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü bulunduğunun belirlendiği, cezaevinde bulunan sanığa yapılacak tebligatın, Tebligat Kanunu’nun 19 uncu maddesi uyarınca cezaevi yönetimi aracılığıyla doğrudan kendisine yapılması gerektiği ve bu nedenle de tebligatın usulsüz yapıldığı anlaşılmış ise de; Sanığın 21.12.2017 tarihli dilekçe ile 30.04.2014 tarihli mahkûmiyet kararına yönelik uyarlama ve uzlaşma talebinde bulunduğu, İstanbul (Kapatılan 32. Sulh Ceza Mahkemesinin 02.01.2018 tarihli ve 2013/685 Esas, 2014/547 Karar sayılı Ek Kararı ile talebin reddine karar verildiği; 02.01.2018 tarihli Ek Kararın 05.01.2018 tarihinde Ümraniye E Tipi Kapalı Ceza İnfaz Kurumunda bulunan sanığa usulüne uygun olarak tebliğ edildiği anlaşılarak ve 30.04.2014 tarihli karardan bu tarihte haberdar olduğu kabul edilerek yapılan incelemede;
+Karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra 12.01.2022 tarihinde temyiz ve eski hale getirme isteğinde bulunulduğu, hükmün, 1412 sayılı Kanun’un 305 inci maddesinin birinci fıkrası gereği re’sen temyize de tabi olmadığı anlaşılmakla, sanığın temyiz ve eski hale getirme isteğinin, 1412 sayılı Kanun’un 317 nci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,12.06.2024 tarihinde karar verildi.
