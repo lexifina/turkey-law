@@ -1,0 +1,43 @@
+Danıştay 13. Daire Başkanlığı 2023/279 E. , 2024/2739 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2023/279
+Karar No:2024/2739
+
+TEMYİZ EDEN (DAVACI) : … A.Ş.
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVALI) : … Kurumu (E-Tebligat)
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Dağıtıcı lisansı sahibi davacı şirkete ait tesiste 04/09/2012 tarihinde gerçekleştirilen denetimde, tesisten alınan LPG otogaz numunesinin ODTÜ PAL tarafından yapılan analiz sonucunda “Buharlaşma kalıntısı”, “su” ve “koku” parametreleri yönünden teknik düzenlemelere aykırı olduğunun tespit edildiğinden bahisle, 5307 sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanun’un 16. maddesinin ikinci fıkrasının (b) bendinin (4) numaralı alt bendi uyarınca 339.814,00-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen … tarih ve E:…, K:… sayılı kararda; Sıvılaştırılmış Petrol Gazları (LPG) Piyasasında Uygulanacak Teknik Düzenlemeler Hakkında Yönetmeliğin "Analizler, analiz raporları ve yetkili laboratuvarlar" başlıklı 6. maddesinde, numune alma konusunda akredite laboratuvarlarının yetkili olduğu, bu Yönetmeliğin 5307 sayılı Kanun dayanak alınarak hazırlandığı, fakat Kanun'un denetim ve bilgilerin toplanması başlıklı 12. maddesinde, numune alma konusunda Kurum personelinin yetkili olduğunun düzenlendiği, söz konusu Yönetmeliğin 6. maddesindeki düzenlemenin de daha sonra yapılan değişiklikle numune alma işleminin akredite laboratuvarınca yapılacağı şartının kaldırıldığı; öte yandan, denetimlerde uygulanacak usulleri düzenleyen Sıvılaştırılmış Petrol Gazları (LPG) Piyasasında Yapılacak Denetimler ile Ön Araştırma ve Soruşturmalarda Takip Edilecek Usul ve Esaslar Hakkında Yönetmeliğin "Denetim yapan kurum personelinin yetkileri" başlıklı 7. maddesinde, denetlemekle görevlendirildiği tesis ve işletmeler ile piyasa faaliyetine konu olan her türlü emtiayı incelemeye, bu emtiadan numune almaya Kurum personelinin yetkili olduğu belirtilerek Kanunla paralel şekilde düzenleme yapıldığı;
+Her iki Yönetmelikte ve Kanun'da aynı konuda farklı düzenlemelerin yer almasına dayalı olarak işlemin iptaline karar verilemeyeceği, yönetmeliklerin amacının ve dayanak aldıkları kanundaki düzenlemelerin dikkate alınarak yorumlanması gerektiği, Kurum tarafından yapılan denetimlerin, 5307 sayılı Kanun'un 12. maddesi ve Sıvılaştırılmış Petrol Gazları (LPG) Piyasasında Yapılacak Denetimler İle Ön Araştırma ve Soruşturmalarda Takip Edilecek Usul ve Esaslar Hakkında Yönetmelik hükümlerine göre yapıldığı, anılan mevzuatta numune alma işlemlerinin Kurum'un ya kendi personeli ya da hizmet alımı yoluyla başka kurum ve kuruluşlarının personeli eliyle gerçekleştirileceğinin düzenlendiği, bu düzenlemelere karşın Sıvılaştırılmış Petrol Gazları (LPG) Piyasasında Uygulanacak Teknik Kriterler Hakkında Yönetmelik'in 6. maddesinin, numune alma işlemlerinde Kurum personelinin yetkili olduğuna dair düzenlemelerin bertaraf edilerek numune alma işleminin sadece akredite laboratuvarı eliyle yapılması gerektiği şeklinde yorumlanamayacağı, aksine bu maddenin istisnai bir düzenleme olduğu, söz konusu düzenlemenin, ihtisas gümrüklerinden yurtiçine girişlerde yapılan numune alma işlemlerinde, yurt içi rafinerilerde üretilen LPG numunelerinin numune alma işlemlerinde, rafinerici lisansı sahiplerinin dağıtıcı şirketlere ikmal ettikleri LPG’nin, ilgili standartlara uygun olarak yaptıracağı numune alma işlemlerinde uygulanacağı; dağıtıcı lisansı sahiplerinin, bayilerine ve müşterilerine sevk ettikleri ürünün cinsini temsil edebilecek şekilde ve sırasıyla TS, EN veya ISO standartlarına uygun olarak alınacak numunelere, bu standartlarda belirtilen analizleri yapmak ya da yaptırmak, bu analizlere ilişkin raporları saklamak ve bu raporları talep edildiği takdirde bayilerine ve Kurum'a vermekle yükümlü olduğu, bu kapsamda akredite laboratuvarına numune aldırmakla yükümlü olanların piyasaya arz ettiği ürünlere ilişkin olarak bir ihbar, şikâyet olduğunda ya da Kurumca yapılacak denetim neticesinde rafinerilerden, tüm dolum ve depolama tesislerinden, otogaz istasyonlarından, dökme LPG kullanıcılarının tesislerinden ya da LPG tüplerinden ilgili standartlara uygun olarak numune alınmasına ve bu numunelerle ilgili standartlara uygun analizlerin yapılmasına Kurum tarafından karar verileceği ve Kurum tarafından karar verilmesine özgü olarak numune alma ve analiz işlemleri yapılacaksa yurt içi ve yurt dışı akreditasyon kuruluşlarınca akredite edilmiş laboratuvarlar tarafından yapılacağına dair düzenlemeler olduğu anlaşıldığından, somut olaya uygulanma kabiliyetinin bulunmadığı;
+Davacı şirkete ait numunenin buharlaşma kalıntısı, su, koku özelliği itibarıyla standartları sağlamadığı hususunun ODTÜ PAL raporu ile sabit olduğu, her ne kadar davacı şirket tarafından, kurum personellerinin numune alma konusunda yetkili olmadığı, analiz yapılan laboratuvarın akredite olmadığı, zamanaşımı oluştuğu ileri sürülmüş ise de, mevzuatta numune alma konusunda Kurum personelinin yetkilendirildiği, savunma dilekçesi ekinde yer alan bilgi ve belgelerin incelenmesi neticesinde numune alan personellerin bu konuda eğitim aldıkları ve numune almaya yetkilerinin bulunduğu, akrediteye ilişkin olarak yine savunma dilekçesi ekinde yer alan bilgi ve belgelerde ODTÜ PAL'ın akredite olduğu, diğer taraftan, davacı şirket tarafından, soruşturma yetkisinin zamanaşımına uğradığı ileri sürülmüşse de, Danıştay'ın bu konuya ilişkin yerleşik içtihadına göre, zamanaşımı süresi geçirilmeden verilmiş bir idarî yaptırımın, idarî yargı yerince aynı konuda yeniden işlem tesisini gerektirecek biçimde iptali üzerine verilen idarî yaptırımlarda, zamanaşımı süresinin işletilmesi mümkün olmadığının belirtildiği anlaşıldığından, anılan iddialara itibar edilmediği;
+Bu itibarla, davacı şirkete ait tesiste yapılan denetim sonucu alınan LPG numunesinin teknik düzenlemelere aykırı olduğu anlaşıldığından, dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
+Belirtilen gerekçelerle dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nce; istinaf başvurusuna konu İdare Mahkemesi kararının usul ve hukuka uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, Danıştay incelemesinden geçerek iptal edilen işlemle ilgili olarak tekrar soruşturma açılarak işlem tesis edilemeyeceği, soruşturma zamanaşımının dolduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+HUKUKİ DEĞERLENDİRME :
+Bölge idare mahkemesi kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Posta giderleri avansından artan tutarın davacıya iadesine,
+5. 2577 sayılı Kanun'un 50. maddesi uyarınca, bu kararın taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi ... İdari Dava Dairesi'ne gönderilmesini teminen dosyanın ... İdare Mahkemesi'ne gönderilmesine, 12/06/2024 tarihinde kesin olarak oybirliğiyle karar verildi.
