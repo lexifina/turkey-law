@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2024/6549 E. , 2024/10132 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/6549
+Karar No : 2024/10132
+
+Temyiz İsteminde Bulunan (Davacı): ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY'nin ilk olarak 26 Mayıs 2016 tarihli MGK kararında terör örgütü olarak kabul edildiği, bu tarihten önceki faaliyetlerden sorumlu tutulamayacağı, hakkında kesinleşmiş bir mahkumiyet kararının bulunmadığı, MİT tarafından istihbari çalışmalar çerçevesinde ele geçirilen ByLock'a ilişkin verilerin yasa dışı delil olduğu ve hiçbir yargılamada kullanılamayacağı, ByLock programını kullanmadığı, savunma hakkı tanınmadan ve disiplin soruşturması açılmadan tesis edilen kamu görevinden çıkarılmasına ilişkin işlemin hukuka aykırı olduğu, Bank Asya hesabında örgüt liderinin talimatı ile işlem yapmadığı, olağan bankacılık işlemleri yaptığı, yatırım amacıyla bankaya paraya yatırılması ve bu yatırımdan kar elde edilmesinin mülkiyet hakkı kapsamında kaldığı, ... kod adlı gizli tanıktan elde edilen fişleme bilgilerinin gerçeği yansıtmadığı, hukuka aykırı delil olduğundan hükme esas alınamayacağı, ... kod adlı gizli tanıktan elde edilen SD kartta yer alan fişleme listelerine dayanılarak karar verilemeyeceği, söz konusu listelerin doğruluğunun ve ne şekilde oluşturulduğunun belli olmadığı, kamu idareleri ile idare mahkemelerinin irtibat veya iltisak tespitinde bulunamayacağı, yasama ve yürütme organları tarafından yargı yetkisi kullanılmak suretiyle kendisinin suçlu ilan edildiği, irtibat veya iltisakına dair somut tespit bulunmadığı, FETÖ/PDY ile irtibatı ve iltisakına dair kişiselleştirme yapılmadığı, hakkında verilen mahkumiyet kararının dava konusu işleme dayanak gösterilemeyeceği, tavsiye niteliğinde olan ve sadece Bakanlar Kuruluna gönderilmek üzere kabul edilen MGK kararlarının kişileri bağlayıcı olmadığı, OHAL döneminde sadece OHAL'in gerektirdiği ölçüde ve OHAL'e neden olan konularla ve OHAL süresiyle sınırlı geçici tedbirlerin alınabileceği, kamu görevinden çıkarma işleminin ölçülü bir tedbir olmadığı, OHAL KHK'larının Resmi Gazetede yayımlandıkları gün TBMM'nin onayına sunulması ve en geç 30 gün içerisinde görüşülüp karara bağlanmasının zorunlu olduğu, bu usule uyulmadığı için dava konusu işlemin dayanaksız kaldığı, Devlete karşı olan sadakat yükümlülüğünü ihlal etmediği, Anayasa ve uluslararası sözleşmelerle güvence altına alınan temel hak ve hürriyetlerin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca daha önce adli yardım talebi kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 12/06/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
