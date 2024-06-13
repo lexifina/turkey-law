@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Ceza Dairesi",
+  "chamber_as_listed": "4. Ceza Dairesi",
+  "esas_no": "2021/34653",
+  "karar_no": "2024/8776",
+  "decision_date": "2024-06-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1066215800",
+  "source_id": "1066215800",
+  "source_sha256": "324b2ed5196a99dff18b30f3ba46432bc9ec03890e195c1a562beb7be7e8ee29",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1066215800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
