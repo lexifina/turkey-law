@@ -1,0 +1,26 @@
+12. Ceza Dairesi 2024/1028 E. , 2024/3237 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2023/1335 E., 2024/7 K.
+SUÇ : Trafik güvenliğini tehlikeye sokma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında Dairemizin bozma ilamı üzerine kurulan hükmün; sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde 1412 sayılı CMUK'un 317. maddesindeki temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemece sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, 5237 sayılı TCK'nın 179/3 maddesi göndermesiyle 179/2, 53, 58 maddeleri uyarınca 3 ay hapis cezası ile cezalandırılmasına karar verilmiş, ilgili kararın sanık tarafından temyizi üzerine Yargıtay 12. Ceza Dairesinin, 11.10.2022 tarihli ve 2020/7323 Esas, 2022/6440 Karar sayılı ilâmıyla, basit yargılama usulü yönünden yeniden değerlendirilmek üzere hükmün bozulmasına karar verilmiş, mahkemece 08.01.2024 tarihli 1 nolu celsede basit yargılama usul hükümlerinin uygulanmaması takdirine ilişkin sebepler açıklanarak, genel hükümlere göre yapılan yargılamada 5237 sayılı TCK'nın 179/3 maddesi delaletiyle 179/2, 62/1, 53/1-3, 58/6 maddeleri uyarınca 2 ay 15 gün hapis cezası ile cezalandırılmasına karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca onama kararı verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği, özel bir sebebe dayanmamaktadır.
+
+III. OLAY VE OLGULAR
+Yerel Mahkemece, dosyada mevcut belge ve bilgiler, soruşturma ve kovuşturma evrelerinde alınan beyanlarla birlikte dikkate alınarak yapılan değerlendirmede; 154 promil alkollü vaziyette araç kullanarak maddi hasarlı trafik kazasına sebebiyet vermek suretiyle trafik güvenliğini tehlikeye soktuğu tespit edilen sanık hakkında 5237 sayılı TCK'nın 179/3-2. maddesindeki trafik güvenliğini tehlikeye sokma suçundan mahkûmiyet kararı verilmiştir.
+
+IV. GEREKÇE ve KARAR
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, Edremit 1. Asliye Ceza Mahkemesinin kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+13.06.2024 tarihinde karar verildi.
