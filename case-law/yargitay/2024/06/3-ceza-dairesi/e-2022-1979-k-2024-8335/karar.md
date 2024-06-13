@@ -1,0 +1,47 @@
+3. Ceza Dairesi 2022/1979 E. , 2024/8335 K.
+
+"İçtihat Metni"
+
+SAYISI : 2019/1895 E., 2019/2158 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Van 2. Ağır Ceza Mahkemesinin, 17.05.2019 tarihli ve 2019/319 Esas, 2019/581 sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun (3713 sayılı Kanun) 3 üncü maddesi delaletiyle aynı yasanın 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun'un 62 nci maddesi, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları, 58 inci maddesinin dokuzuncu fıkrası ve 63 üncü maddesi uyarınca 6 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+2. Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 19.11.2019 tarihli ve 2019/1895 Esas, 2019/2158 sayılı kararı ile, sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık ve müdafiinin istinaf başvurularının esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 17.01.2022 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle;
+1. Kararın usul ve yasaya aykırı olduğuna;
+2. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine;
+3. ByLock'un hukuka aykırı delil niteliğinde olduğuna;
+4. Delil değerlendirmesinin hatalı yapıldığına;
+5. Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara,
+İlişkin olup, temyiz incelemesinin duruşmalı olarak yapılması talep edilmiştir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+A)Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16.MD-956 Esas ve 2017/370 sayılı Kararı ile onanarak kesinleşen Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 sayılı Kararı ve Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarih ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmalarında ByLock kullanıcısı olmadığını bildiren sanığın savunmalarının denetlenmesi bakımından ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, tanık sıfatıyla ifadelerine başvurulduktan sonra yargılamaya devamla bir hüküm kurulması gerektiğinin gözetilmesi lüzumu,
+B) Sanığın savunmalarında ByLock yükleyen ve sosyal medya paylaşımlarını yaptıran şahıslar olarak ... ve ...'ın isimlerini verdiği, dosyada şahıslar adına ByLock çıktığına dair ByLock Sorgu Sonucu raporlarının olduğu görülmekle ... ve ... adına düzenlenen ByLock tespit ve değerlendirme Tutanağının olup olmadığının sorulması, olduğu takdirde teminine çalışılması, tutanağın elde edilmesi durumunda ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak varsa sanık ile ilgili aşama beyanları dosyaya getirtilerek tanık sıfatıyla ifadelerine başvurulması ve şahıslar ... ve Eren Demirarslan'ın tanık sıfatıyla mahkeme huzurunda dinlendikten sonra sonucuna göre bir karar verilmesi gerekirken yetersiz belgelere dayanarak eksik araştırmayla yazılı şekilde hüküm kurulması,
+C)Ayrıntıları, Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadale bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu yasa dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır. TCK'nın 221 inci maddesinin 4 üncü fıkrasının 2 nci cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi, maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 Esas 2015/1292 Karar, 26.10.2015 tarih, 2015/1565 Esas 3464 sayılı kararları).
+TCK'nın 221 inci maddesinin 4 üncü fıkrasının 2 nci cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde, bu suçtan dolayı verilecek cezada 1/3'ten 3/4'e kadar bir indirim yapılacağı öngörülmektedir. Buna göre, belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında etkin pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Sanığın aşamalarda telefonuna ByLock yükleyen ve sosyal medya paylaşımlarını yaptıran şahıslara yönelik bilgi verdiğinin anlaşılması karşısında, mahkemece sanığa etkin pişmanlık hükümlerinin anlam ve sonuçları anlatılarak, yararlanmak istemesi halinde verdiği bilgilerin konum ve faaliyetleri ile uyumlu ve yeterli olup olmadığı, eldeki mevcut bilgiler ile örtüşüp örtüşmediği ilgili birimlerden de sorulup, bu bağlamda beyanlarının doğruluğunun denetlenmesi suretiyle hakkında TCK'nın 221/4-2 nci cümlesinin uygulanıp uygulanmayacağının karar yerinde tartışılması gerekirken, mahkemece bu hususta değerlendirme yapılmadan karar verilmesi,
+D) Sanık hakkında temyiz aşamasında dosyaya geldiği anlaşılan, sanık hakkında beyanlarda bulunan şüpheli ... G.'ye ait ifade tutanaklarının 5271 sayılı Kanun'un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunduktan ve diyecekleri sorulduktan ve tanık olarak dinlenilmesinden sonra karar verilmesinin gerekmesi,
+bozmayı gerektirmiştir.
+
+E) Kabul ve uygulamaya göre;
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 uncu maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+hukuka aykırı görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemleri yerinde görüldüğünden Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 19.11.2019 tarihli ve 2019/1895 Esas, 2019/2158 sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Van 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+13.06.2024 tarihinde karar verildi.
