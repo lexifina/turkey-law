@@ -1,0 +1,26 @@
+11. Ceza Dairesi 2024/1065 E. , 2024/8225 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1410 E., 2023/2242 K.
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Zamanaşımı nedeniyle düşme
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. İzmir 13. Asliye Ceza Mahkemesinin, 20.06.2023 tarihli ve 2021/111 Esas, 2023/572 Karar sayılı kararı ile sanık hakkında 2011 takvim yılında sahte fatura düzenleme suçundan beraat kararı verilmiştir.
+2. İzmir Bölge Adliye Mahkemesi 22. Ceza Dairesinin, 28.11.2023 tarihli ve 2023/1410 Esas, 2023/2242 Karar sayılı kararı ile sanık hakkında 2011 takvim yılında sahte fatura düzenlemek suçundan açılan kamu davasının 5237 sayılı Türk Ceza Kanunun 66 ncı maddesinin birinci fıkrasının (e) bendi, 67 nci maddesinin dördüncü fıkrası ve 5271 sayılı Ceza Muhakemesi Kanunun 223 üncü maddesinin sekizinci fıkrası uyarınca düşmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz isteği özetle; zamanaşımının gerçekleşmediğine ilişkindir.
+
+III. GEREKÇE
+Sanığa yüklenen 2011 takvim yılında sahte fatura düzenleme suçu için, 213 sayılı Kanun’un 359 uncu maddesinin (b) bendi uyarınca belirlenecek cezasının türü ve üst haddine göre, 5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 67 inci maddesinin dördüncü fıkrası gereği öngörülen 12 yıllık olağanüstü zamanaşımı süresinin, suç tarihinden hüküm tarihine kadar, gerçekleşmiş olduğu anlaşılmıştır.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İzmir Bölge Adliye Mahkemesi 22. Ceza Dairesinin, 28.11.2023 tarihli ve 2023/1410 Esas, 2023/2242 sayılı kararında katılan vekilince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İzmir 13. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+13.06.2024 tarihinde karar verildi.
