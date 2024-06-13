@@ -1,0 +1,25 @@
+T.C. İstanbul Anadolu 10. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/170
+KARAR NO : 2024/349
+
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 07/03/2024
+KARAR TARİHİ : 13/06/2024
+
+Mahkememize tevzi edilen dava dilekçesi mahkememiz esasının yukarıda belirtilen sırasına kaydedilip incelendi
+
+DAVA: Davacı vekili dava dilekçesinde özetle; fazlaya ilişkin her türlü dava ve talep haklarımız saklı kalmak koşuluyla; ------ İcra Dairesi'nin-----Sayılı icra dosyası ile başlatılan takibe davalının yapmış olduğu haksız ve hukuka aykırı itirazın iptaliyle takibin devamına, davalı işbu haksız ve kötü niyetli itirazı nedeniyle %20’den aşağı olmamak üzere icra inkâr tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine, usul ekonomisi gereğince dosyanın tensip kararı ile birlikte bilirkişi incelemesi yapılmasına , yargıla gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+
+CEVAP:
+------vekili dilekçesinde özetle ; davanın öncelikle müvekkili şirkete husumet yöneltilemeyeceğinden husumet nedeniyle reddine, mahkeme husumet yönünden aksi kanatte ise davanın usul ve esas yönünden tümüyle reddine, yargılama gideri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
+Davalı ---- - cevap dilekçesinde özetle; Dosyanın görevli mahkemede açılmadığını, zamanaşımı itirazlarının bulunduğu beyan ederek davanın tümüyle reddine karar verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava, hukuki niteliği itibari ile; trafik kazası nedeniyle oluşan hasar nedeniyle kiralanamamasından doğan kazanç bedeli istemine ilişkin olarak açılan tazminat davasıdır.Davacı şirkete ait----- plaka sayılı aracın 18/03/2022 tarihinde davalı ----- sevk ve idaresinde ki ------ plaka sayılı araç ile karıştığı trafik kazası neticesinde davacıya ait araçta oluşan hasar nedeniyle aracın kiralanamamasından kaynaklanan zararının meydana geldiğini ileri sürerek dava açmıştır. HMK’nun 115/1.maddesi uyarınca dava şartlarının bulunup bulunmadığı davanın her aşamasında resen araştırılır. HMK’nun 114/1-c maddesi uyarınca mahkemenin görevli olması dava şartı olarak düzenlenmiştir. 26/06/2012 tarihli 6335 sayılı Yasanın 2.maddesiyle değiştirilen TTK’nun 5.maddesinin 3.fıkrası uyarınca, ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer mahkemeler arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır. 6102 Sayılı TTK’nun 4. maddesine göre, bir davanın ticari dava sayılması için uyuşmazlık konusu işin taraflarının her ikisinin birden ticari işletmesiyle ilgili olması ya da tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesiyle ilgili olup olmamasına bakılmaksızın TTK veya diğer kanunlarda o davaya Asliye Ticaret Mahkemesi'nin bakacağı yönünde düzenleme bulunması gerekir.Somut olayda, davacı şirketin oto kiralama işi ile iştigal ettiği anlaşılmış ise de, davacı şirkete ait----- plakalı araç ile davalı ---- ait-----plakalı aracın sebebiyet verdiği trafik kazası sonucunda, davacıya ait araçta hasar meydana geldiğini belirterek kazanç kaybının davalılardan tahsilini talep etttiği, taraflar arasındaki uyuşmazlığın, araç kiralamadan veya ticari ilişkiden kaynaklanmadığı, davacının kiralamakta kullandığı araç ile davalıya ait aracın karıştığı maddi hasarlı trafik kazasından kaynaklandığı, bu haliyle uyuşmazlığın haksız fiile dayalı tazminat davası olduğu anlaşıldığından, davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiği anlaşılmakla mahkememizin görevsizliğine dair aşağıda ki şekilde karar verilmiştir.
+
+Hüküm; Ayrıntısı ve yasal gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin GÖREVSİZLİĞİ NEDENİYLE USULDEN REDDİNE, Mahkememizin GÖREVSİZLİĞİNE,
+2-HMK 20. Maddesi uyarınca kararın kesinleşme tarihinden, İstinaf yoluna başvurulması halinde bu başvurunun reddi kararının tebliğ tarihinden itibaren taraflardan birinin 2 hafta içerisinde mahkememize başvurması halinde dosyanın görevli ----Nöbetçi Asliye Hukuk Mahkemesine GÖNDERİLMESİNE, aksi taktirde mahkememizce Resen davanın açılmamış sayılmasına karar verileceğinin İHTARINA,
+3-HMK 331/2. Maddesi uyarınca yargılama giderleri hakkında görevli mahkemece KARAR VERİLMESİNE,
+4-Görevsizlik kararının kesinleşmesinden itibaren iki (2) hafta içerisinde dava dosyasının görevli mahkemeye gönderilmesi için taraflardan biri tarafından başvuruda bulunulmadığı takdirde, mahkememizce dosyanın re'sen ele alınarak, 6100 Sayılı HMK'nın 20/1. maddesi gereğince davanın AÇILMAMIŞ SAYILMASINA karar verilmesine, harç, yargılama gideri, vekalet ücreti, gider avansı vd hususların talep halinde, 6100 Sayılı HMK'nın 331/2. ve 331/2. maddesi gereğince mahkememizce hüküm altına ALINMASINA,Dair; gerekçeli mahkeme kararının taraflara tebliğinden itibaren 2 hafta içerisinde istinaf yolu açık olduğuna dair davacı vekilinin, davalı ----- vekili ve Davalı ---- yüzüne karşı diğer tarafların yokluğunda verilen karar açıkça okunup usulen anlatıldı.
