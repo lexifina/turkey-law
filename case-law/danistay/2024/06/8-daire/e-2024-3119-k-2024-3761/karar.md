@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2024/3119 E. , 2024/3761 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2024/3119
+Karar No : 2024/3761
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+... vekili Av. ... tarafından, Zonguldak Bülent Ecevit Üniversitesi ... Meslek Yüksek Okulu'nda okutman olarak görev yapmakta iken, 672 sayılı KHK ile 01/09/2016 tarihi itibarıyla kamu görevinden çıkarılan ve OHAL İşlemleri İnceleme Komisyonu'nun 05/01/2022 tarih ve ... sayılı Kararı üzerine görevine iade edilen davacının kamu görevinden çıkarıldığı sürelere ilişkin maaş harici parasal hakların (maaş faizi ve promosyon ödemesi) ödenmesi istemiyle yaptığı 21/04/2022 tarihli başvurunun reddine dair Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü Strateji Geliştirme Dairesi Başkanlığı'nın 01/06/2022 tarih ve ... sayılı işleminin iptali ile bu döneme ait ödenen maaşların yasal faizleri ile banka promosyonu ve 10.000,00.-TL manevi tazminatın ödenmesine karar verilmesi istemiyle Zonguldak Bülent Ecevit Üniversitesi'ne karşı açılan dava sonucunda; Zonguldak İdare Mahkemesi'nin 19/09/2022 gün ve E:2022/947, K:2022/806 sayılı yetki ret kararı ile Kocaeli 1. İdare Mahkemesi'nin 20/03/2024 gün ve E:2024/384, K:2024/397 sayılı kararı ile Ankara 6. İdare Mahkemesinin 14/05/2024 tarih ve E:2024/685, K:2024/675 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Kanunun 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 'Kamu görevlileri ile ilgili davalarda yetki' başlıklı 33. maddesinin 2. fıkrasında; "Kamu görevlilerinin görevlerine son verilmesi, emekli edilmeleri veya görevden uzaklaştırılmaları ile ilgili davalarda yetkili mahkeme, kamu görevlisinin son görev yaptığı yer idare mahkemesidir." hükmü yer almaktadır.
+Bu madde ile göreve son verme işleminde, kamu görevlisinin görevine son verildiği sırada bulunduğu yerin coğrafi alan itibariyle yetki alanında yer aldığı İdare Mahkemesine davanın açılması amaçlanmıştır.
+Bu durumda; davacının Zonguldak Bülent Ecevit Üniversitesi'nde görev yapmakta iken kamu görevinden ihraç edildiği ve uyuşmazlığın da bu işlemden doğan parasal hakların iadesi isteminden kaynaklandığı anlaşıldığından, yukarıda aktarılan yetki kuralı uyarınca davanın görüm ve çözümünde, davacının uyuşmazlığa konu olayda son görev yaptığı yerin idari yargı yetkisi yönünden bağlı bulunduğu Zonguldak İdare Mahkemesi'nin yetkili olduğu sonucuna varılmaktadır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Zonguldak İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Zonguldak İdare Mahkemesine gönderilmesine, kararın birer örneğinin Kocaeli 1. İdare Mahkemesi, Ankara 6. İdare Mahkemesi'ne ve taraflara bildirilmesine, 14/06/2024 tarihinde oybirliğiyle karar verildi.
