@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/29003 E. , 2024/10019 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SUÇ: Hırsızlık
+YOLUNA BAŞVURAN: Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 27.11.2023 tarihli ve KYB-2023/111036 sayılı kanun yararına bozma isteminin;
+"Dosya kapsamına göre, her ne kadar sanık hakkında; şahsi ve sosyal durumu, meydana gelen zararın ağırlığı dikkate alınarak takdiren ceza tayin edildiği belirtilerek, temel ceza olarak suç tarihi itibariyle sanığın eylemine uyan 5237 sayılı TCK'nın 142/1-b maddesindeki alt ve üst sınır içerisinde bulunan 5 yıl hapis cezası belirlenmiş ise de; uygulama maddesi olarak 5237 sayılı Türk Ceza Kanunu'nun 142/2-h maddesinin gösterildiği anlaşılmakla; 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 62. maddesi ile eklenen 5237 sayılı Kanun'un 142/2-h maddesinin, 24/04/2014 olan suç tarihi itibari ile yürürlükte olmadığı ve katılanın ikametine, kapı kilit göbeğini kırmak suretiyle girerek konuttan hırsızlık yapan sanık hakkında, 5237 sayılı Kanun'un 7/2. maddesi uyarınca ceza miktarı bakımından lehine olan ve eylemlerine uyan anılan Kanun'un 142/1-b maddesi uyarınca hüküm kurulması gerektiği gözetilmeden, suç tarihi itibariyle yürürlükte olmayan ve ceza miktarı bakımından sanık aleyhine olup 5237 sayılı Kanun'un 7/2. maddesi uyarınca uygulama olanağı bulunmayan 6545 sayılı Kanun ile 5237 sayılı Kanun'a eklenen 142/2-h maddesi uyarınca yazılı şekilde hüküm kurulmasında isabet görülmemiştir. ” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+6545 sayılı Kanun'un 104. maddesi uyarınca Kanun'un yayımı tarihinde yürürlüğe gireceğinin belirtildiği, 6545 sayılı Kanun'un 62. maddesi ile değişik 5237 sayılı Türk Ceza Kanunu'nun 142/2-h maddesinin 28.06.2014 tarihli Resmî Gazete'de yayınlanarak yürürlüğe girdiği ve suç tarihinin 24.04.2014 olduğunun anlaşılması karşısında; sanığın eyleminin suç tarihinde yürürlükte bulunan ve daha lehe olan aynı Kanun'un 142/1-b maddesine uyduğu ve 6545 sayılı Kanun ile yapılan değişiklikten önceki 5237 sayılı Kanun'un 142/1-b maddesi ile hüküm kurulması gerektiği gözetilmeden suç tarihinde yürürlükte olmayan ve sanığın aleyhine olan aynı Kanun'un 142/2-h maddesi ile hüküm kurulması sureti ile ile yazılı şekilde fazla ceza tayin edilmesi hukuka aykırı bulunmuştur.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, İzmir 37. Asliye Ceza Mahkemesinin 06.07.2021 tarihli ve 2020/160 Esas, 2021/586 Karar sayılı istinaf edilmeksizin kesinleşen kararının 5271 sayılı Ceza Muhakemesi Kanunu'nun 309/3. maddesi gereği KANUN YARARINA BOZULMASINA, aynı Kanun’un 309/4. maddesinin (b) bendi uyarınca sonraki işlemlerin Yerel Mahkemece yerine getirilmesine, 24.06.2024 tarihinde oy birliğiyle karar verildi.
