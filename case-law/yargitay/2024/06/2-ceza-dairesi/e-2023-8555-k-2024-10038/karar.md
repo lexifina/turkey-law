@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/8555 E. , 2024/10038 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Düşme
+TEBLİĞNAME GÖRÜŞÜ : Düşme
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemeleri Kanunu'nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310. maddesi uyarınca temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın savunmasının alındığı 15.12.2014 tarihinden hüküm tarihi olan 25.10.2022 tarihine kadar zamanaşımı süresinin dolmadığının anlaşılması karşısında yargılamaya davam edip duruşma açılarak hüküm kurulması gerekirken, iddianame tarihi olan 19.12.2012 tarihinden hüküm tarihi olan 25.10.2022 tarihine kadar zamanaşımının dolduğundan bahisle tensiben düşme kararı verilmesi, yasaya aykırı ise de; sanığın karşılıksız yararlanma suçundan eylemine uyan 5237 sayılı Türk Ceza Kanunu'nun 163/3. maddesinde öngörülen cezanın türü ve üst sınırına göre aynı Kanun'un 66/1-e maddesi uyarınca hesaplanan 8 yıllık zamanaşımının sanığın savunmasının alındığı 15.12.2014 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞMESİNE, 24.06.2024 tarihinde oy birliğiyle karar verildi.
