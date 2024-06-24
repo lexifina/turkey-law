@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2024/5692 E. , 2024/7285 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 15. Asliye Ceza Mahkemesiyle Sakarya 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Sakarya 7. Asliye Ceza Mahkemesinin 26.10.2023 tarihli kararı ile Küçükçekmece Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, Küçükçekmece 15. Asliye Ceza Mahkemesince 07.12.2023 tarihli yetkisizlik kararı verilmesi üzerine uyuşmazlığın doğduğu, Sakarya 7. Asliye Ceza Mahkemesinin 27.02.2024 tarih ve 2024/247 Esas, 2024/178 Karar ve Küçükçekmece 16. Asliye Ceza Mahkemesinin 05.04.2024 tarih ve 2024/472 Esas, 2024/411 Karar sayılı ikinci kez verilen yetkisizlik kararlarının yok hükmünde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 15. Asliye Ceza Mahkemesinin 07.12.2023 tarih ve 2023/890 Esas, 2023/770 Karar sayılı YETKİSİZLİK kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.06.2024 tarihinde karar verildi.
