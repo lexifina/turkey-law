@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "esas_no": "2023/2901",
+  "karar_no": "2024/1098",
+  "decision_date": "2024-06-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1046506800",
+  "source_id": "1046506800",
+  "source_sha256": "35d214637fa515c30152e49044050d67e2eab46321d3e14a9905e460b20153c4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1046506800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
