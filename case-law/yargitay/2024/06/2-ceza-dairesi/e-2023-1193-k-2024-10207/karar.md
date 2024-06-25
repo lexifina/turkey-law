@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2023/1193 E. , 2024/10207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Dairemizin 08.06.2021 tarihli bozma ilamından önce verilen ve yalnızca sanık tarafından temyiz edilen 07.12.2015 tarihli kararda; sanık hakkında hükmolunan sonuç cezaların ayrı ayrı iki kez 2 yıl 11 ay hapis cezası olduğu ve aleyhe temyiz bulunmaması nedeniyle bu miktarın 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanık lehine kazanılmış hak teşkil ettiği gözetilmeden fazla cezalara hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan ''sanık hakkında ayrı ayrı iki kez hükmolunan 3 yıl 9 ay hapis cezalarının, ayrı ayrı iki kez 2 yıl 11 ay hapis üzerinden infazına'' karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin Tebliğname'ye uygun olarak DÜZELTİLEREK ONANMASINA, 25.06.2024 tarihinde oy birliğiyle karar verildi.
