@@ -1,0 +1,22 @@
+10. Ceza Dairesi 2021/14238 E. , 2024/20698 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/670 E., 2021/682 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddiyle hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKİ SÜREÇ
+A. Antalya 1. Ağır Ceza Mahkemesinin, 26.01.2021 tarihli ve 2020/315 Esas, 2021/35 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, dördüncü fıkrasının (a) bendi, 62 nci maddesi, 52 nci maddesinin ikinci fıkrası, 53 üncü maddesinin birinci, ikinci fıkrası ile üçüncü fıkrasının ilk cümlesi ve 58 inci maddesi uyarınca 15 yıl hapis ve 30.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmiştir.
+B. Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin, yukarıda belirtilen kararı ile sanık hakkında İlk Derece Mahkemesince kurulan ve re'sen de istinafa tabi olan hükme yönelik sanık ve müdafiinin istinaf başvurularının 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle; 1. Suçun unsurlarının oluşmadığına, 2. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine, 3. Hükmün gerekçesiz olduğuna, 4. Tanıkların dinlenmemesi, yazı incelemesi yapılmaması, ele geçirilen eşya üzerinde detaylı parmak izi incelemesi yapılmaması, ele geçirilen telefonla ilgili detaylı inceleme yapılmamış olması sebepleriyle eksik inceleme yapıldığına, 5. Delillerin hukuka aykırı şekilde toplandığına ilişkindir.
+III. GEREKÇE
+02.04.2020 tarihinde temyize gelmeyen sanık ...'in evinde yapılan aramada ele geçirilen not defterinin üzerinde, sanık ...'in Huawei marka cep telefonunda "Abim Avukat" isimli kişinin mesajlaşma programı üzerinden gönderdiği mektupların asıllarının da araştırılarak, üzerlerinde ve yine sanık ...'in avukatı tarafından mahkemeye sunulan ve sanık ... tarafından ceza infaz kurumunda sanık ...'e verildiği iddia edilen pusulaların asıllarının araştırılarak üzerlerinde yazı ve imza incelemesi yapılmadan, sanık ...'e ait Huawei marka cep telefonunda iddia edilen krokinin bulunup bulunmadığı ve bulunduğu takdirde kim tarafından gönderildiği araştırılıp beyanları alınmadan, sanık ...'in cep telefonuna ait mesajlaşma programında tespit edilen mektupları gönderen kişi araştırılıp
+beyanları alınmadan, sanık ...'in avukatı tarafından dosyaya sunulan ses kayıtlarına dair sanık ...'in diyecekleri sorulmadan ve hükme esas alınıp alınmayacağı yönünden değerlendirme yapılmadan, eksik araştırma ile hüküm kurulması hukuka aykırı görülmüştür.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemleri yerinde görüldüğünden Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesi kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, bozma nedenine göre sanığın SALIVERİLMESİNE, başka bir suçtan hükümlü ya da tutuklu bulunmadığı takdirde salıverilmesinin sağlanması için ilgili Cumhuriyet Başsavcılığına yazı yazılmasına,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Antalya 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.06.2024 tarihinde karar verildi.
