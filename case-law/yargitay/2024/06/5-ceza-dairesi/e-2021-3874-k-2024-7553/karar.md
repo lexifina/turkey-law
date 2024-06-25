@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/3874 E. , 2024/7553 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/76 E., 2016/245 K.
+SUÇ : Zincirleme olarak rüşvet vermeye teşebbüs
+HÜKÜM : Hükmün açıklanması suretiyle atılı suçtan mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5271 sayılı Kanun'un 231. maddesinin on birinci fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde, mahkemenin hükmü açıklayacağı belirtilmiştir. Öte yandan, kararın kesinleşmesi yoklukta verilenlerin yöntemince tebliğinden, huzurda verilenlerin de usulünce tefhiminden itibaren yasada öngörülen sürede kanun yoluna başvurulmaması ya da başvurulup reddedilmesi durumunda mümkün olacaktır. Bu açıklamalar ışığında, açıklanması geri bırakılan hükmün açıklanması için öncelikle bu kararın kesinleşmesi gerekmektedir. Hükmün açıklanmasının geri bırakılması kararı kesinleşmemiş ise denetim süresi başlamayacak ve sanığın denetim süresi içinde suç işlediğinden de bahsedilemeyecektir.
+Sanık hakkında 02.03.2010 tarihinde işlediği iddia olunan rüşvet vermeye teşebbüs suçundan açılan kamu davasında Iğdır Ağır Ceza Mahkemesinin, 22.06.2010 tarihli ve 2010/69 Esas, 2010/133 sayılı hükmün açıklanmasının geri bırakılmasına dair kararının suçun zarar göreni olan hazineye tebliğ edilmeksizin 22.09.2010 tarihinde kesinleştirilmesini müteakip sanığın denetim süresi içinde kasten yeni bir suç işlediğine ilişkin ihbarda bulunulması üzerine 10.05.2016 tarihli hükmün kurulduğu, rüşvet vermeye teşebbüs suçunun zarar göreni olan ve davaya katılma hakkı bulunan hazinenin 5271 sayılı Kanun'un 231. maddesinin on ikinci fıkrası uyarınca Iğdır Ağır Ceza Mahkemesince verilen 22.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına dair karara itiraz hakkının bulunduğu ancak hazineye tebliğ edilmediğinden anılan kararın henüz kesinleşmediği, dolayısıyla denetim süresinin başlamadığı ve denetim süresi içinde kasıtlı bir suç işlendiğinden bahisle hükmün açıklanma koşullarının da bulunmadığı dikkate alınmadan ihbar üzerine sanık hakkında açıklanması geri bırakılan hükmün kesinleşmeden açıklanmasına karar verilerek yazılı şekilde hüküm tesisi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321 ve 326/son maddeleri uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA 25.06.2024 tarihinde oy birliğiyle karar verildi.
