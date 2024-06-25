@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2023/4286 E. , 2024/5353 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/2606 E., 2023/1398 K.
+SUÇLAR : Suç delillerini yok etme, gizleme veya değiştirme, 2313 sayılı Kanun'a aykırılık
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin, 07.07.2023 tarihli ve 2022/2606 Esas, 2023/1398 Karar sayılı kararının sanık ve müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde sanık hakkında hükmün açıklanmasının geri bırakılmasına dair bir hüküm verilmediği belirlenmekle gereği düşünüldü:
+Sanık hakkında, Elmalı Ağır Ceza Mahkemesinin, 07.10.2022 tarihli ve 2022/113 Esas, 2022/278 Karar sayılı kararı ile; suç delillerini yok etme, gizleme veya değiştirme suçundan, 5237 sayılı Türk Ceza Kanunu’nun 281 inci maddesinin birinci fıkrasının son cümlesi delaletiyle 5271 sayılı Kanun'un 223 üncü maddesinin dördüncü fıkrası (b) bendi uyarınca "ceza verilmesine yer olmadığına", esrar elde etmek amacıyla izinsiz hint keneviri ekmek suçundan 2313 sayılı Kanun'un beşinci fıkrası birinci cümlesi uyarınca sonuç ceza olarak kurulan “3 yıl 4 ay hapis ve 8.320,00 TL adli para cezasına" ilişkin hükümlerin konu cezanın türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile aynı maddenin ikinci fıkrasının (h) bendinde yer verilen; “Davanın düşmesine, ceza verilmesine yer olmadığına, güvenlik tedbirine ilişkin ilk derece mahkemesi kararları ile ilgili olarak bölge adliye mahkemesince verilen bu tür kararlar veya istinaf başvurusunun esastan reddine dair kararlar”ın temyiz incelemesine tabi olmadığına ilişkin düzenleme ve incelemeye konu suçların, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanık ve müdafinin temyiz istemlerinin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Elmalı Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.06.2024 tarihinde karar verildi.
