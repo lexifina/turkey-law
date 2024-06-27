@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "esas_no": "2019/434",
+  "karar_no": "2024/138",
+  "decision_date": "2024-06-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1044621300",
+  "source_id": "1044621300",
+  "source_sha256": "dd62c83773dd4cd607fcb9c19a112e756c64aa83ad52491c3a6e8f8d8babc693",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1044621300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
