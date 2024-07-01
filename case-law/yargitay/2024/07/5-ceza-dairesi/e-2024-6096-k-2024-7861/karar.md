@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2024/6096 E. , 2024/7861 K.
+
+"İçtihat Metni"
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 25. Asliye Ceza Mahkemesi ile Bergama 1.Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+İnceleme konusu olayda yetki ihtilafı meydana getiren, İzmir 25. Asliye Ceza Mahkemesince verilen kararın, 5235 sayılı Adlî Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanun'un 25. ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen Bölge Adliye Mahkemelerinin tüm yurtta göreve başlama tarihi olan 20.07.2016 tarihinden sonraya ait olmasına ve anılan Yasanın 37. maddesinin ikinci fıkrası gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında yargı çevresi içerisinde bulunan adlî yargı ilk derece ceza mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmenin de bulunmasına göre;
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan Bergama 1. Asliye Ceza Mahkemesiyle İzmir 25. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlıklarının çözüm yeri 5271 sayılı Ceza Muhakemesi Kanunu'nun 17. maddesi uyarınca ortak yüksek görevli İzmir Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin oy birliğiyle GÖREVSİZLİĞİNE,
+01.07.2024 tarihinde karar verildi.
