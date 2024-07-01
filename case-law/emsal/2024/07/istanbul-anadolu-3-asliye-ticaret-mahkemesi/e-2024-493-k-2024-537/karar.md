@@ -1,0 +1,18 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2024/493 Esas
+KARAR NO: 2024/537
+DAVA: Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan)
+DAVA TARİHİ: 28/06/2024
+KARAR TARİHİ: 01/07/2024
+
+Mahkememizde görülmekte olan Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; Davalı --------Şti ile yapılan sözleşme gereğince sipariş avansı olarak dava konusu çekin bu davalıya verildiği, ancak bu davalı tarafından verilen çek karşılığında herhangi bir mal teslimi yapılmadığından bahisle dava konusu çekin bedelsiz kaldığı açıklanan nedenlerle dava sonunda davaya konu 29.06.2024 tarihli 200.000,00-TL bedelli çek dolayısı ile, davacı müvekkilinin davalı tarafa borçlu olmadığının tespitine, davalı tarafın %20’den aşağı olmamak üzere tazminata mahkum edilmesine, davalı tarafın yargılama giderleri ve avukatlık ücreti ödemeye mahkum edilmesine karar verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava; hukuki niteliği itibariyle menfi tespit davasıdır.İcra İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 7445 sayılı Kanun'un 01/09/2023 tarihinde yürürlüğe giren 31 inci maddesi ile 03/01/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununun 5 inci maddesinden sonra gelmek üzere eklenen maddeye göre:MADDE 5/A- (1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat, itirazın iptali, menfi tespit ve istirdat davalarında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.6100 sayılı Hukuk Muhakemeleri Kanunu madde 114/1'de dava şartları ayrı ayrı sayılmış, 114/2'de de diğer kanunlarda yer alan dava şartlarına ilişkin hükümlerin saklı olduğu düzenlenmiştir. HMK. m. 115/1 gereğince dava şartları mahkeme tarafından yargılamanın her aşamasında re'sen gözetilir.Dava dilekçesi ekinde dava açılmadan önce arabulucuya başvurulduğuna dair bir belge sunulmamış olması nedeniyle, 01/07/2024 tarihli ara karar ile davacı vekiline, davadan önce arabuluculuğa başvurduğunu gösteren belgeler ile 6325 Sayılı Kanun m. 18/A uyarınca arabuluculuk faaliyeti sonucunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini sunması için 1 haftalık kesin süre verilmiş, aksi halde davanın dava şartı yokluğundan usulden reddedileceği ihtar edilmiştir. Davacı vekilince mahkememize sunmuş olduğu 01/07/2024 tarihli dilekçede zorunlu arabuluculuğa başvurulmadığını bildirilmiştir. 6102 Sayılı TTK.'nın 5/A maddesinin 1. fıkrası ile arabulucuya başvuru dava şartı olarak düzenlenmiştir ve uyuşmazlık, dava açılmadan önce arabulucuya başvurunun zorunlu olduğu dava türlerindendir. Dosya kapsamından arabulucuya başvuru yapılmadan dava açılmış olduğu anlaşıldığından, davanın TTK. m. 5/A, 6325 Sayılı Kanun m. 18/A, HMK. m. 114/2 ve 115/2 gereği dava şartı yokluğundan usulden reddine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın TTK. m. 5/A, 6325 Sayılı Kanun m. 18/A ve HMK. m 114/2, 115/2 uyarınca dava şartı yokluğu nedeniyle usulden REDDİNE,
+2-Alınması gereken 427,60-TL'nin harcın davacı tarafından peşin olarak yatırılan 3.415,50-TL harçtan mahsubu ile artan 2.987,90-TL harcın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+3-Yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, artan gider avansının istek halinde iadesine,
+Dair, dosya üzerinde yapılan inceleme sonucu kararın tebliği tarihinden itibaren iki hafta içinde --------- Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere karar verildi.01/07/2024
