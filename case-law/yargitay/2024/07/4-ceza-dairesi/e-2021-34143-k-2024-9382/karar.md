@@ -1,0 +1,27 @@
+4. Ceza Dairesi 2021/34143 E. , 2024/9382 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/712 E., 2018/682 K.
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir sebeplerin bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Bursa 14. Asliye Ceza Mahkemesinin 08.05.2014 tarih, 2012/1696 Esas, 2014/523 Karar sayılı kararı ile sanık hakkında hakaret suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125 inci maddesinin üçüncü fıkrasının (a) bendi, aynı maddenin dördüncü fıkrası adı geçen Kanun'un 43 üncü maddesinin ikinci fıkrası, 62 ve 53 üncü maddeleri uyarınca 1 yıl 2 ay 17 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve 5271 sayılı Kanun'un 231 inci maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiş, bu karar 03.09.2014 tarihinde kesinleşmiştir.
+2. Sanığın denetim süresi içerisinde 23.10.2014 tarihinde kasten yaralama suçunu işlediğinin ihbar edilmesi üzerine Bursa 14. Asliye Ceza Mahkemesinin 13.09.2017 tarih, 2017/224 Esas, 2017/649 Karar sayılı kararı ile sanık hakkında hükmün aynen açıklanmasına karar verilmiştir.
+
+3. Bursa 14. Asliye Ceza Mahkemesinin kararının sanık müdafii tarafından istinaf edilmesi üzerine Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesinin 01.11.2017 tarih, 2017/53 Esas, 2017/40 Karar sayılı kararı ile hükmün bozulmasına karar verilmiştir.
+4. Bozma üzerine Bursa 14. Asliye Ceza Mahkemesinin 09.01.2018 tarih, 2017/909 Esas, 2018/5 Karar sayılı kararı ile sanık hakkında hakaret suçundan 5237 sayılı Kanun'un 125 inci maddesinin üçüncü fıkrasının (a) bendi, adı geçen Kanun'un 43 üncü maddesinin ikinci fıkrası, 62 ve 52 nci maddeleri uyarınca 7.600,00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+5. Yukarıda tarih ve sayısı belirtilen incelemeye konu Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz isteği, sanığın atılı suçu işlemediğine, diğer sanıklarla birlikte değerlendirilmesinin hukuka aykırı olduğuna, şikâyetçi beyanları dışında delil olmadığına ilişkindir.
+III. GEREKÇE
+Sanık hakkında Bursa 14. Asliye Ceza Mahkemesinin 08.05.2014 tarih, 2012/1696 Esas, 2014/523 Karar sayılı hükmün açıklanmasının geri bırakılmasına ilişkin kararın sanığın yokluğunda verildiği, gerekçeli kararın sanığın bildirdiği adresine çıkarılan tebligatın iade edilmesi üzerine, Tebligat Kanunu'nun 21 inci maddesinin ikinci fıkrası yerine adı geçen Kanun'un 35 inci maddesi uyarınca yapılan tebligat işleminin usulsüz olduğu, bu nedenle hükmün açıklanmasının geri bırakılması kararının kesinleşmediği ve denetim süresinin de işlemeye başlamayacağının anlaşılması karşısında; Yargıtay Ceza Genel Kurulu’nun 04/10/2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında da açıklandığı üzere, hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı, denetim süresi başlamadığı için de, bu süre içerisinde kasıtlı suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanması koşullarının bulunmadığı cihetle, İlk Derece Mahkemesince verilen 13.09.2017 tarih, 2017/224 Esas, 2017/649 Karar sayılı hükmün açıklanmasına ilişkin karar ile istinaf incelemesi nedeniyle bozma sonrası verilen Bursa 14. Asliye Ceza Mahkemesinin 09.01.2018 tarih, 2017/909 Esas, 2018/5 Karar sayılı mahkumiyet kararlarının hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkumiyet kararlarının da dava zamanaşımını kesmeyeceği ve bu nedenle dava zamanaşımını kesen son işlemin, sanığın savunmasının olduğu anlaşıldığından, sanığın 12.04.2013 tarihli savunmasına göre, 5237 sayılı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendinde öngörülen 8 yıllık olağan dava zamanaşımının gerçekleştiği anlaşılmıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden Bursa Bölge Adliye Mahkemesinin kararının 5271 sayılı Kanun'un 302 nci maddesinin ikinci fıkrası gereği, BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322 nci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca Bursa 14. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.07.2024 tarihinde karar verildi.
