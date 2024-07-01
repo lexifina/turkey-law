@@ -1,0 +1,29 @@
+3. Ceza Dairesi 2024/5284 E. , 2024/8812 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından kesin olarak verilen kararın; 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 29. maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesine eklenen üçüncü fıkrasındaki düzenleme gereğince temyiz yolunun açılması üzerine; 5271 sayılı Kanunu’nun 286 ncı maddesinin üçüncü fıkrasının (a) bendinin on birinci alt bendi uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Erzurum 3. Ağır Ceza Mahkemesinin 12.04.2022 tarih ve 2021/55 Esas, 2022/86 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, suçundan 5237 sayılı Kanunun 221/2, 221/5, 5271 sayılı Kanunun 223/4-b maddeleri gereğince ceza verilmesine yer olmadığına ve bir yıl süreyle denetimli serbestlik tedbiri uygulanmasına, kararı verilmiştir.
+2. Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin 05.12.2022 tarih ve 2022/429 E, 2022/1023 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 11.03.2024 tarihli ve düzeltilerek onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık Müdafiinin Temyiz Sebepleri;
+Suçun unsurlarını oluşmadığına, sanığın terör örgütü ile bağının bulunmadığına ile hakkında beraat kararı verilmesi gerektiğine ve dilekçede belirtilen sair nedenlerle hükmün bozulmasına ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+Dosya içeriği ve delillere göre, 24.022021 günlü aynı gün sanığın kendi isteğiyle teslim olduğuna dair tutanak, sanık sıfatıyla alınan beyan, sorgu tutanakları ile aşamalarda değişiklik göstermeyen savunmalarına göre, hakkında adli soruşturma başladıktan hemen sonra sanığın hakkında soruşturma olduğunu öğrenmesi üzerine kendi isteği ile gönüllü olarak ikametgahında arama yapan kolluk görevlilerine kendiliğinden gelerek teslim olan ve şüpheli sıfatıyla; FETÖ/PDY silahlı terör örgütü üyeliği suçu kapsamında etkin pişmanlıkta bulunup ifade vererek örgütün yapısı ve faaliyeti çerçevesinde, örgütte kaldığı süre ve konumuna uygun bilgi veren sanık hakkında; başkaca bir suça iştirak etmediği, gönüllü olarak etkin pişmanlık gösterip silahlı terör örgütünden rızası ile ayrıldığı anlaşıldığından, kendiliğinden ve gönüllü olarak teslim olup örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ve örgüt üyeleri hakkında örgütteki konumuna uygun bilgi verip etkin pişmanlıktan yararlanmak isteyen sanık hakkında TCK'nın 221/2 maddesi ve CMK'nın 223/4-b maddesi gereğince silahlı terör örgütüne üye olma suçundan sanık hakkında ceza verilmesine yer olmadığına," karar verildiği anlaşılmıştır.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik bulunmadığı belirlenmiştir.
+IV. GEREKÇE
+Dosyaya yansıyan eylemleri ile sanığın FETÖ/PDY silahlı terör örgütünün hiyerarşik yapısına organik bağla katılıp süreklilik, çeşitlilik ve yoğunluluk arz eden faaliyetlerde bulunmak suretiyle anılan örgütün üyesi olduğuna ve silahlı terör örgütüne üye olma suçunu işlediğine dair kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre 24.02.2021 tarihinde kendiliğinden kolluğa gelerek ifadesinin alındığı belirtilen, aşamalarda örgüt hakkında faydalı ve samimi bilgiler veren sanık hakkında ceza verilmesine yer olmadığına dair hükümde hukuka aykırılık bulunmamıştır. Ancak;
+Yargıtay tarafından düzeltilmesi mümkün görülen, silahlı terör örgütüne üye olma suçundan kurulan hükümde kolluk birimine kendiliğinden giderek etkin pişmanlıkta bulunduğu kabul edilen sanık hakkında TCK 221/4-1 inci cümle maddesi ve CMK'nın 221/4-a Maddeleri gereğince etkin pişmanlık hükümlerinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin 05.12.2022 tarih ve 2022/429 Esas, 2022/1023 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303 üncü maddesinin birinci fıkrasının (c) bendi gereği hüküm fıkrasındaki "TCK 221/2 ve CMK'nın 223/4-b " ibaresinin çıkartılarak yerine "5237 sayılı TCK'nın 221/4-1.cümle ve CMK'nun 223/4-a" ibaresinin yazılması suretiyle Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Erzurum 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.07.2024 tarihinde karar verildi.
