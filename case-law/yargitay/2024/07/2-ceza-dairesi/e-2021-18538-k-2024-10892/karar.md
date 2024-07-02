@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/18538 E. , 2024/10892 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/2852 E., 2018/236 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Ret,temyiz isteminin esastan reddi ile hükmün onanması
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık ... hakkında iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+5271 sayılı Ceza Muhakemesi Kanunun’un 286/2-a maddesinde yer verilen;“İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, 5271 sayılı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık ... ve müdafiinin temyiz istemlerinin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak, REDDİNE,
+
+II-Sanık ... hakkında hırsızlık, iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından, sanık ... hakkında hırsızlık suçundan kurulan hükümlere yönelik temyiz istemlerine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık Yalçın Hancı ve müdafinin temyiz isteminin, sanık hakkında mahkumiyete yeterli delil bulunmadığına, tanıkların görgüye dayalı herhangi bir beyanlarının bulunmadığına beraat kararı verilmesi gerektiğine yönelik olduğu, sanık ... müdafiinin temyiz isteminin, hatalı inceleme ve hatalı değerlendirme ile karar verildiği, sanığın mahkumiyetine yeter kesin ve inandırıcı delil bulunmadığı, sanık ... müdafinin eksik inceleme ve araştırma ile karar verildiği, hükme esas teşkil eden delillerin duruşmada açıklanmadığı, somut ve kesin delil olmadan mahkûmiyet kararı verildiğine yönelik olduğu belirlenerek temyiz sebeplerine yönelik yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyet hükmüne yönelik istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanıklar müdafileri ve sanık ...'ın yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, dava dosyasının aynı Kanun'un 304/1. maddesi uyarınca Malatya 6. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.07.2024 tarihinde oy birliğiyle karar verildi.
