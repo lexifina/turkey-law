@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2024/112
+KARAR NO: 2024/1901
+KARAR TARİHİ: 02/07/2024
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 4.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ: 16/11/2023
+NUMARASI: 2023/138 2023/210
+DAVANIN KONUSU: Sözleşmeden kaynaklanan menfi tespit
+Taraflar arasındaki davada İstanbul 4.Fikri ve Sınai Haklar Hukuk Mahkemesi ile İstanbul 28. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+KARAR Dava, sözleşmeden kaynaklanan menfi tespit talebine ilişkindir İstanbul 28. Asliye Hukuk Mahkemesince,"...davaya konu uyuşmazlığın Fikir ve Sanat Eserleri Kanunu kapsamında mali haklardan kaynaklandığı sonuç ve kanaati hasıl olmakla ihtilafın esası hakkında karar verme görevinin fikri ve sınai haklar hukuk mahkemelerine ait olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 4.Fikri ve Sınai Haklar Hukuk Mahkemesince,"... uyuşmazlığın herhangi bir eser yönünden eser sahipliği, bağlantılı hak sahipliği veya bir esere ilişkin mali haklar yönünden yapılmış tasarruf işlemi iddiasına dayalı 5846 sayılı FSEK hükümlerinin uygulanabileceği bir uyuşmazlık olmadığı, somut uyumazlıkta genel hükümler kapsamında yargılamanın yapılması gerektiği, davaya bakmakla görevli mahkemenin Asliye Hukuk Mahkemesi olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. 5846 sayılı FSEK'nın 1 ve 1/A. maddelerinde amaç ve kapsamı düzenlenmiş olup, buna göre fikir ve sanat eserlerini meydana getiren eser sahiplerinin ürünleri üzerindeki manevi ve mali haklarını belirlemek, korumak, bu ürünlerden yararlanma şartlarını düzenlemek, öngörülen esas ve usullere aykırı yararlanma halinde yaptırımları tespit etmektir.Somut olayda; davacı vekili,davalı ile yakın arkadaşı olduğu, pop müziği tarzında müzikle uğraştığını, davalının müziğe merak sarması ile kendisinden yardım istediğini, davalının kendisine sponsor olacağını ve CD çıkaracağını söylediğini, aralarında 12/02/2007 tarihinde on yıllık bir sözleşme imzaladıklarını, CD çıktıktan sonra davalının kendisine bir şeyler imzalattığını, imzaladığı evraklara pek dikkat etmediğini, aralarında başkaca bir hizmet olmadığını sözleşmenin fiilen de bittiğini, davalının daha sonra aleyhinde İstanbul .... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibi başlattığını, icra takibini Anadolu'da turnede iken öğrendiğini, davalının sözlerini tutmadığı 12/02/2007 tarihli zamanlaşımına uğramış sözleşme ile yaptığı takibin geçersiz olduğunu, netice itibari ile davalının İstanbul ... İcra Müdürlüğünün ... E. Sayılı dosyasının takibin zamanlaşımı nedeniyle borçlu olmadığının tespiti ile alacağın reddini, tahsil edilen paranını işlemiş yasal faizi ile birlikte davalıdan alınarak tarafına verilmesini ve mahkeme masraflarının davalıya yükletilmesini talep etmiştir. Bu haliyle uyuşmazlık taraflar arasındaki sözleşmeye aykırılığa dayandığına göre, uyuşmazlıkta 556 sayılı KHK ve 5846 sayılı FSEK hükümlerinin uygulama yeri bulunmadığı anlaşılmakla uyuşmazlığın genel hükümleri uyarınca Asliye Hukuk Mahkemesinde görülüp çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 28.Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 02/07/2024 gününde oy birliğiyle karar verildi.
