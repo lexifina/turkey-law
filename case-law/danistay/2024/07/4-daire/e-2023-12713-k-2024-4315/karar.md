@@ -1,0 +1,1 @@
+{"data":null,"metadata":{"FMTY":"ERROR","FMC":"ADALET_RUNTIME_EXCEPTION","FMTE":"Runtime exception:null","FMU":"Runtime exception:null","FEC":"tr.gov.adalet.core.exception.AdaletRuntimeException","ESN":"danistay-karar-arama","PTID":"697a8f75769c3001","TID":"262af11525440cd5","SID":"69a308475bdbb7f7"}}
