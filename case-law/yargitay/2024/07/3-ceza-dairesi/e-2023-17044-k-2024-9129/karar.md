@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2023/17044 E. , 2024/9129 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+İTİRAZNAME GÖRÜŞÜ : Onama kararının kaldırılması ile hükmün bozulması
+İTİRAZA KONU KARAR : Onama
+İTİRAZ EDEN : Yargıtay Cumhuriyet Başsavcılığı
+
+Yargıtay 3. Ceza Dairesinin, 30.05.2023 tarihli ve 2021/17870 Esas, 2023/3533 sayılı Kararına karşı Yargıtay Cumhuriyet Başsavcılığının, 09.10.2023 tarihli ve KD - 2019/49269 sayılı itirazı üzerine yapılan inceleme neticesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 308 inci maddesinin birinci fıkrasında belirtilen kanunî süresinde yapılan aleyhe itiraz başvurusu üzerine dava dosyası, aynı Kanun’un 308 inci maddesinin ikinci fıkrası gereği Dairemize gönderilmekle, gereği düşünüldü:
+I. İTİRAZ SEBEPLERİ
+Sanığın terör örgütüne üye olma suçundan mahkûmiyetine karar verildiği, karara karşı yapılan istinaf başvurusunun esastan reddine karar verildiği, sanık müdafiinin bu hükme karşı, temyiz talebinde bulunduğu tespit edilmiştir.
+Yargıtay ilâm içeriğinden ise, sanık hakkında kurulan hükümde hukuka aykırılık bulunmadığından bahisle, sanık müdafiinin temyiz talebinin 5271 sayılı Kanun'un 298 inci maddesi gereğince reddedildiği görülmüştür.
+Yargıtay Cumhuriyet Başsavcılığı itiraznamesi, "Sanık müdafiin 22.05.2022 tarihli ek dilekçesinde sunduğu dilekçede ''sanığın kaldığı yurt müdürü ... vasıtasıyla ... ile tanıştığı, bu kişinin sanığın öğrencilerle ilgilenmesini istediğini, sanığın bu kişiden duyduğu isimlerin belirtildiği ve sanığın ...'ın yönlendirmesi ile bylock'u yüklediğini'' belirttiği , böylece somut verilerin yer aldığı dikkate alındığında sanık hakkında, örgütte kaldığı süre ve konumuna uygun bilgi verip vermediği, buna göre TCK’nın 221. maddesinin 4. fıkrasının 2. cümlesinde yazılı etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı hususunun tartışılıp sonucuna göre hüküm kurulması gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması nedeniyle verilen mahkumiyet kararının Yargıtay 3. Ceza Dairesinin 30.05.2023 tarihli ve 2021/17870 Esas, 2023/3533 sayılı Kararı ile onanmasına yönelik Yüksek Daire kararının usul ve yasaya aykırı olduğu değerlendirildiğinden" bahisle onama ilamının kaldırılmasına ve hükmün bozulmasına karar verilmesi talebine ilişkindir.
+II. GEREKÇE
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere etkin pişmanlık hükümlerinin amacının, bir yandan terör ve örgütlü suçlarla mücadale bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu yasa dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmak olduğu gözetilerek; sanık müdafiinin 22.05.2022 tarihli dilekçesi itibarıyla, sanığın etkin pişmanlık hükümlerinden faydalanmak istediğini belirtmesi karşısında, hükmün kesinleşmesine kadar etkin pişmanlıkta bulunma imkanı da gözetilerek öncelikle sanığın duruşmada hazır edilerek ayrıntılı bir şekilde beyanlarının alınması, daha sonra vermiş olduğu bilgilerin, sanığın örgüt içerisindeki kaldığı süre, örgütsel faaliyet ve konumuna uygun doğruluk ve faydalılık durumunun ilgili birimlerden sorulması ile sonucuna göre sanık hakkında, 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılarak bir karar verilmesi gerektiğinin gözetilmemesinde hukuki isabet bulunmadığından Yargıtay Cumhuriyet Başsavcılığı itirazının yerinde olduğu sonucuna varılmıştır.
+III. KARAR
+1.Gerekçe bölümünde belirtilen nedenle Yargıtay Cumhuriyet Başsavcılığı İTİRAZININ KABULÜNE,
+2. 5271 sayılı Kanun’un 308 inci maddesinin ikinci fıkrası gereği Dairemizin, 30.05.2023 tarihli, 2021/17870 Esas, 2023/3533 Karar sayılı, onama ilâmının KALDIRILMASINA,
+3. Sanık müdafiinin temyiz istemi yerinde görüldüğünden Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 25.03.2019 tarihli ve 2019/600 Esas, 2019/674 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Samsun 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+02.07.2024 tarihinde karar verildi.
