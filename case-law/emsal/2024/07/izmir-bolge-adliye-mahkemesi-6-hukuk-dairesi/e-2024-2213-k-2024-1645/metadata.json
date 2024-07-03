@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2024/2213",
+  "karar_no": "2024/1645",
+  "decision_date": "2024-07-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1045128700",
+  "source_id": "1045128700",
+  "source_sha256": "81ff16beb9685dd98c41e5f527031b6d1b4cf95258e1b877f47ea148ed1aa4c4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1045128700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
