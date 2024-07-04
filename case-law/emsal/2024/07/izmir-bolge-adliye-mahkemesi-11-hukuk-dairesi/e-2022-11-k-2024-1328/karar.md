@@ -1,0 +1,40 @@
+T.C.
+İZMİR
+BÖLGE ADLİYE MAHKEMESİ
+11. HUKUK DAİRESİ
+
+DOSYA NO : 2022/11
+KARAR NO : 2024/1328
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : İZMİR 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 30.09.2021
+NUMARASI : 2020/358 E. - 2021/742 K.
+DAVANIN KONUSU : Tazminat
+KARAR TARİHİ : 04.07.2024
+KARAR YAZIM TARİHİ : 04.07.2024
+
+İzmir 7.Asliye Ticaret Mahkemesinin 30.09.2021 tarih 2020/358 E. - 2021/742 K. sayılı kararın Dairemizce incelenmesi davalılar tarafından istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, üye ... tarafından düzenlenen rapor dinlenip ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendi.
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA : Davacı vekili, davacı tarafından kasko poliçesi ile sigortalı araç ile davalıların işleteni ve ZMM sigortacısı olduğu aracın karıştığı kaza neticesinde sigortalı aracın hasara uğradığını, kaza tespit tutanağı içeriğine göre kusurun davalıda olduğununu, hasar nedeniyle 23.494,88-TL'nin sigortalıya ödendiğini, aracın onarımını için ödenen miktarın davalı sürücünün kusuru oranında davalılardan tahsilinin gerektiğini, davalı sigorta şirketi tarafından yapılan ödemenin zararı karşılamadığını, belirterek; bakiye 14.818,79-TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+CEVAP : Davalı ... Sigorta A.Ş vekili, İstanbul Anadolu Mahkemeleri'nin yetkili olduğunu, sigortalı aracın kusuruna denk gelen 8.676,09-TL'nin davalı şirket tarafından davacıya ödendiğini, davalının sigortalısının kusurusu oranda poliçe limiti ile sınırlı olarak zarardan sorumlu tutulabileceğini, davalının temerrüte düşürülmediğini belirterek; davanın reddine karar verilmesini talep etmiştir.
+Davalı ... vekili, davalı ... Sigorta A.Ş. tarafından araç üzerinde ekspertiz yaptırıldığını, fren beyninin kazadan kaynaklı hasara uğramamış olabileceği değerlendirilerek 14.818,79-TL nin ödenmediğini, fren beynindeki arızanın frene kuvvetli basılması sonucunda oluştuğunu, bu zararın rücuya konu edilemeyeceğini belirterek; davanın reddine karar verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu, tanık beyanları ve tüm dosya kapsamına göre, davacı sigorta şirketi tarafından dava dışı sigortalısına 23.494,00-TL ödeme yapıldığı, bu ödemenin 8.676,09 TL'lik kısmının davalı ... Sigorta A.Ş tarafından davadan önce davacıya ödendiği, 14.818,79-TL tutarındaki sigorta ödemesine ilişkin alacağının ise ödenmediği, davacı tarafça dava dışı sigortalısına ödenen tutarın sigorta poliçesi teminatı kapsamında ve oluşan hasara uygun olduğu, sigortacının sigorta tazminatını ödediğinde hukuken sigortacının yerine geçeceği, sigortalının gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hakkın tazmin edilen bedel kadar sigortacıya intikal edeceği, belirtilerek; davanın kabulüne karar verilmiştir.
+Karara karşı davalılar tarafından istinaf yoluna başvurulmuştur.
+İSTİNAF NEDENLERİ : Davalı ... Sigorta A.Ş vekili, hükme esas alınan bilirkişi raporunun denetime elverişli olmadığını, maddi hasara ilişkin tazminat bedelinin fahiş olduğunu, fren beyninde hasar bulunmadığını, aracın arıza kaydı görüntüleri, hasarlı fotoğrafları ve kazanın oluş şekline göre kaza nedeniyle fren beynininde hasar oluşamayacağını, kazada hasar görmeyen fren beyni parçasının da hasar icmaline eklendiğini, bilirkişi raporları arasında çelişki bulunduğunu, çelişkinin giderilmesi gerektiğini, hükmedilen tazminata ödeme tarihinden avans faizi yürütüldüğünü, belirterek; kararın kaldırılmasını talep etmiştir.
+Davalı ..., hükme esas alınan bilirkişi raporunun denetime elverişli olmadığını, maddi hasara ilişkin tazminat bedelinin fahiş olduğunu, fren beyninde hasar bulunmadığını, fren beynininde bu kazada hasar oluşamayacağını, kazada hasar görmeyen fren beyni parçasının hasara eklendiğini, bilirkişi raporları arasında çelişki bulunduğunu, çelişkinin giderilmesi gerektiğini, belirterek; kararın kaldırılmasını talep etmiştir.
+Davalı ... vekili, fren beyninde hasar bulunmadığını, aracın arıza kaydı görüntüleri, hasarlı fotoğrafları ve kazanın oluş şekli açıklandığında fren beynininde bu kazada hasar oluşamayacağını, kazada hasar görmeyen fren beyni parçasının hasara eklendiğini, bilirkişi raporları arasında çelişki bulunduğunu, çelişkinin giderilmesi gerektiğini belirterek; kararın kaldırılmasını talep etmiştir.
+GEREKÇE : Dava, kasko sigorta poliçesi kapsamında sigortalıya ödenen tazminatın davalı üçüncü kişiden rücuen tahsil istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne, karar verilmiştir
+1. Dairemizce HMK'nın 355. maddesi uyarınca istinaf nedenleriyle ve resen kamu düzenine ilişkin sebeplerle sınırlı olarak istinaf incelemesi yapılmıştır.
+2. Toplanan tüm bu deliller ile hukuki ve maddi vakıalar karşısında; ilk derece mahkemesince hükme esas alınan bilirkişi raporunun hüküm kurmaya ve denetime elverişli olmasına, kusur ve hasarın benimsen ilke ve esaslar ile örtüşecek şekilde olayın oluş şekli ve dosya kapsamına uygun olarak tespit edilmesine, eksperler tarafından düzenlenen raporların delil niteliğinde olmasına, fren beyninde oluşan hasarın kazadan kaynaklı olduğu hususunda ekspertiz raporu ile ilk rapor arasında oluşan çelişkinin hükme esas alınan teknik bilirkişi raporu ile giderilmesine, ekspertiz raporu ile uyumlu şekilde fren beyninde oluşan hasarın kazadan kaynaklı olduğunun tespit edilmesine, davacının ödediği tazminatı halefiyet ilkesi ve kasko sigorta genel şartları gereğice gerçek zarar miktarı üzerinden kusur oranına isabet eden bedel nispetinde ve ödediği miktar ile sınırlı olmak üzere rücu edebilcek olmasına, araçtaki hasarın kaza ile uyumlu ve zararın gerçekçi olmasına, rücu alacaklısı olan davacı sigorta şirketinin dava konusu hasar nedeniyle üçüncü kişilere ödeme yaptığı tarih itibariyle rücu borçlusu olan davalıların temerrüte düşecek olmasına, dava sigorta sözleşmesinden kaynaklanıp davacı ile davalı sigorta şirketleri de tacir olduğundan temerrüt faizi olarak isteme uygun biçimde avans faizine hükmedilmesine, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde değildir.
+Bu durumda, istinaf kanun yoluna başvuranın dilekçesinde yer verdiği itirazların açıklanan gerekçe ışığında yerinde olmamasına, kararda kamu düzenine ilişkin bir aykırılık bulunmamasına, kararının usul ve esas yönünden hukuka uygun olmasına göre, duruşma açılmasına gerek görülmeyerek Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi gereğince istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle;
+1-Davalı ... Sigorta A.Ş. ile davalılar ... ...'ın istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE,
+2-Davalı ... Sigorta A.Ş. yönünden istinaf karar harcı olan 1.012,27-TL'den peşin alınan 254,00-TL'nin mahsubu ile bakiye 758,27-TL harcın bu davalıdan alınarak hazineye gelir kaydına,
+3-Davalı ... yönünden istinaf karar harcı olan 1.012,27-TL'den peşin alınan 253,10-TL'nin mahsubu ile bakiye 759,17-TL harcın bu davalıdan alınarak hazineye gelir kaydına,
+4-Davalı ... yönünden istinaf karar harcı olan 1.012,27-TL'den peşin alınan 253,06-TL'nin mahsubu ile bakiye 759,21-TL harcın bu davalıdan alınarak hazineye gelir kaydına,
+5-İstinaf başvurusu nedeniyle davalılar tarafından yapılan giderlerin kendi üzerlerinde bırakılmasına,
+Dosya üzerinden yapılan inceleme neticesinde, HMK'nın 362/1-a maddesi uyarınca miktar itibariyle kesin olmak üzere 04.07.2024 tarihinde oy birliğiyle karar verildi.
