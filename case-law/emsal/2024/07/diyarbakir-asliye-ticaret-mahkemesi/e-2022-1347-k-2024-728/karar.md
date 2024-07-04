@@ -1,0 +1,38 @@
+T.C.
+DİYARBAKIR
+ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+
+ESAS NO :
+KARAR NO :
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 23/05/2024
+KARAR TARİHİ : 04/07/2024
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı Mahkememize sunmuş olduğu dava dilekçesinde;
+.......bank ........ Şubesine ait, keşidecisi ......... Şirketi olan,....... keşide tarihli, Çek seri no:...... olan, ........... TL bedelli çekin iptal edilmesini istemiştir.
+DEĞERLENDİRME:
+Dava Kıymetli Evrak İptali istemine ilişkindir.
+Davacı vekili ........ tarihli dilekçe ile davadan feragat ettiğini bildirmiştir.
+HMK'nın 307. maddesinde feragat, davacının talep sonucundan kısmen vaya tamamen vazgeçmesi olarak tarif edilmiş, HMK.nun 311.maddesinde ise "feragat ve kabul kesin hüküm gibi hukuki sonuç doğurur." hükmüne yer verilmiştir.
+Dosyada mübrez vekaletnamenin incelenmesinden davacı vekilinin davadan feragate yetkisinin bulunduğu anlaşılmıştır.
+Bu nedenlerle; açılan davanın feragat nedeniyle reddine karar verilmesi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere,
+1-Feragat nedeniyle davanın REDDİNE,
+2-Feragat ilk celseden önce vuku bulduğundan, 427,60 TL maktu harcın 1/3 ü oranında hesaplanan 142,53 TL harcın peşin alınan 427,60 TL harçtan düşümü ile artan 285,07 TL harcın karar kesinleştiğinde ve istek halinde yatırana iadesine,
+3-Ödeme yasağının kaldırılmasına, bu hususla ilgili bankaya DERHAL müzekkere yazılmasına,
+4-Teminat bedelinin kararın kesinleşmesini takip eden 1 ay sonra iadesinin değerlendirilmeye alınmasına,
+5-Davacının yaptığı yargılama giderinin üzerinde bırakılmasına,
+Dair, dosya üzerinde yapılan inceleme sonunda, gerekçeli kararın tebliğinden itibaren 2 hafta içinde Diyarbakır Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere karar verildi
+
+Katip Hakim
