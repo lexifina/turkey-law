@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/19462 E. , 2024/10920 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/705 E., 2018/118 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, bozma
+
+Dosya incelenerek gereği düşünüldü:
+1. Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesinin 25.01.2018 tarihli ve 705-118 sayılı kararında yalnızca 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinde belirtilen 15 günlük temyiz süresine ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere 5271 sayılı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesi tarafından sanık ...'ya "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükmü gerekçeli olarak temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere dava dosyasının yeniden Dairemize gönderilmesi ile;
+2. Sanık ...'in 29.01.2018 tarihli dilekçesinde, gerekçeli kararın kendisine tebliğini istediği halde, Mahkemece sadece duruşma zabtının sanığa tebliğ edildiği, gerekçeli kararın ise sanık ...'e tebliğ edildiğine dair dosyada bir belgeye rastlanmadığından, gerekçeli kararın sanık ...'e usulüne uygun şekilde (sanığın cezaevinde olması hâlinde cezaevinde okunup anlatılarak bizzat tebliği, aksi hâlde sanığın kovuşturma aşamasında alınan ifadesinde bildirdiği son bilinen adresine MERNİS şerhi yazılmaksızın kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine MERNİS şerhli olarak tebliğ yapılmak suretiyle) tebliğ edilmesi ile tebliğ - tebellüğ evrakının ve verilmesi halinde gerekçeli temyiz dilekçesinin dava dosyasına eklenmesi ve ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.07.2024 tarihinde oy birliğiyle karar verildi.
