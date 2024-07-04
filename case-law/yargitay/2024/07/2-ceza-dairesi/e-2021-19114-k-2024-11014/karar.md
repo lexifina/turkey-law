@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/19114 E. , 2024/11014 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/81 E., 2018/1313 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk derece mahkemesinin mahkûmiyet kararının kaldırılarak kamu davasının şikâyetten vazgeçme nedeniyle düşürülmesine
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü:
+İlk derece mahkemesince sanık hakkında hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/2-d, 168/1. ve 62. maddesi uyarınca sanığın mahkûmiyetine karar verildiği, sanık ve O yer Cumhuriyet Savcısının istinaf talebi üzerine Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince, duruşma açılıp, ilk derece mahkemesinin hükmü kaldırılarak, sanık hakkında açılan kamu davasının, 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8 maddesi gereğince düşürülmesine karar verildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek Bölge Adliye Mahkemesi Savcısının temyiz isteminin, sanığın eyleminin haksız yere elde bulundurulan anahtar ile işlenmiş hırsızlık suçunu oluşturduğuna yönelik olduğu belirlenerek yapılan incelemede;
+Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince, sanığın eyleminin, 5237 sayılı TCK'nın 146/1.maddesi kapsamında kaldığına dair kabul ve gerekçesi yerinde görülmekle, tebliğnamedeki bozma düşüncesine iştirak edilmemiş, sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, davanın şikayetten vazgeçme nedeniyle düşürülmesine dair verilen karar hukuka uygun bulunduğundan, Bölge Adliye Mahkemesi Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan hükme yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Muş 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.07.2024 tarihinde oy birliğiyle karar verildi.
