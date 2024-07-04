@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2024/180 E. , 2024/5908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2012/123 E., 2013/227 K.
+SUÇ : Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma
+HÜKÜM : Eski hale getirme talebinin reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Eski hale getirme talebiyle birlikte temyiz isteminde de bulunulması halinde, inceleme mercii Yargıtay'ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olarak verilen Çubuk 1. Asliye Ceza Mahkemesinin 20.06.2023 tarihli ve 2012/123 Esas, 2013/227 Karar sayılı "sanık müdafiinin istinaf olarak değerlendirilen talebinin reddi" yönündeki ek karar kaldırılarak yapılan incelemede; Çubuk 1. Asliye Ceza Mahkemesinin, 24.04.2013 tarihli ve 2012/123 Esas 2013/227 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanığın yokluğunda verilen kararın mahkemede bildirdiği en son adresi ve aynı zamanda nüfus kayıt sisteminde kayıtlı olan adresine çıkarıldığı ve çarşıda olması sebebiyle 7201 sayılı Tebligat Kanunu'nun 21 inci maddesinin birinci fıkrası gereğince 20.05.2013 tarihinde mahalle muhtarına tebliğ edildiği, 2 nolu haber kağıdının kapıya yapıştırıldığı ve imzadan imtina eden komşusuna haber verilerek usulüne uygun şekilde tebliğ edildiği, tebligat tarihinde de cezaevinde bulunmadığı anlaşılmakla, sanık müdafiinin usûlüne uygun şekilde tebliğ edilen karara karşı, karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra 09.06.2023 tarihinde temyiz isteğinde bulunulduğu, hükmün, 1412 sayılı Kanun’un 305 inci maddesinin birinci fıkrası gereği re’sen temyize de tabi olmadığı anlaşılmakla, sanık müdafiinin eski hale getirme ve temyiz isteğinin, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 42 nci maddesinin birinci fıkrası, 1412 sayılı Ceza Muhakemeleri Kanunu'nun (1412 sayılı Kanun) 317 nci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle REDDİNE,
+Esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.07.2024 tarihinde karar verildi.
