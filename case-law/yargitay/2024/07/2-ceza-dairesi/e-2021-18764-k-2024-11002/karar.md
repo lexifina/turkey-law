@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/18764 E. , 2024/11002 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/80 E., 2018/674 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi ile hükmün onanması
+
+Dosya incelenerek gereği düşünüldü:
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, mağdurun şikâyetinden vazgeçtiğine, suçun uzlaşma kapsamında kaldığına, hükmün açıklanmasının geri bırakılması veya erteleme hükümlerinin uygulanması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanığın, şikâyetçiye ait aracın kilitli bagaj kapağına, olay yeri inceleme raporuna göre zarar vermeden, savunmasına göre yanında bulunan motosiklet anahtarı ile açarak suça konu malzemeleri çalması şeklindeki eyleminin, 5237 sayılı TCK'nın 142/2-d maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden, suç vasfının değerlendirilmesinde hataya düşülerek aynı Kanun'un 142/2-h maddesi gereğince uygulama yapılması, her iki fıkradaki ceza sürelerinin aynı olması nedeniyle sonuca etkili olmadığından bozma sebebi yapılmamıştır.
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan hükme yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Şanlıurfa 6. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.07.2024 tarihinde oy birliğiyle karar verildi.
