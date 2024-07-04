@@ -1,0 +1,27 @@
+T.C. BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/602 Esas
+KARAR NO : 2024/724
+
+DAVA : Tazminat (Haksız İhtiyati Hacizden Kaynaklanan)
+DAVA TARİHİ : 03/07/2024
+KARAR TARİHİ : 04/07/2024
+KARAR YAZIMTARİHİ : 04/07/2024
+
+Mahkememizde görülmekte olan Tazminat (Haksız İhtiyati Hacizden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkilin davalıdan alacağı tekstil ürünlerinin teminatını teşkil etmek üzere davalıya 50.000USD bedelli bonoyu imzalayıp teminat olarak verdiğini, davalının aradaki anlaşmaya aykırı olarak hiç mal teslim etmemesine rağmen teminat olarak elinde bulunan senede dayanarak müvekkil aleyhine haksız ve kötü niyetle yasal takip başlattığını, bu amaçla davalının Bakırköy ... Asliye Ticaret Mahkemesi'nin ... D.İş ve 2018/K. İle 04/10/2018 tarihinde ihtiyati haciz kararı aldığını, ihtiyati haciz kararının Bakırköy ... İcra Müdürlüğü'nün ... esas sayılı dosyası ile uygulandığını, müvekkile ait çok sayıda gayrimenkul ve aracını ihtiyaten haczettirdiğini, ayrıca müdürlüğün talimatıyla İstanbul ... İcra Müdürlüğü'nün .... T. Sayılı dosyası ile 08/10/2018 günü müvekkile ait iş yerlerine ve işlettiği otele ihtiyati hacze gelinerek müşterilerin önünde mal kaldırma tehdidinde bulunulması üzerine mal kaldırılmasını önlemek için komşusu döviz büfesinden dolar borçlandığını, dosya borcunu tüm ferileri ile birlikte 107.115,00TL olarak 08/10/2018 günü bütün itiraz ve dava hakları saklı kalmak üzere talimat dosyasına ödemek zorunda kaldığını, müvekkil tarafından davalı aleyhine Bakırköy ... Asliye Ticaret Mahkemesi'nin ... esas dosyası ile açtığı menfi tespit davasıyla borçlu bulunmadığını ve aleyhindeki icra takibinin iptaliyle birlikte tedbiren icra veznesine yatırdığı paranın alacaklıya ödenmemesine karar verilmesini talep ettiğini, Mahkemece icra veznesindeki paranın alacaklıya ödenmemesine tedbiren karar verilerek yapılan yargılama neticesinde davanın kabulü ile davacının senet ve icra takibinden dolayı borçlu bulunmadığının tespiti ile senet ve Bakırköy ... İcra Müdürlüğünün dosyasındaki takibin iptaline, İcra İflas Kanunu 72/5 maddesi gereğince dava konusu alacağın %20'si olan 15.057,13TL tazminatın davalıdan tahsili ile davacıya verilmesine 29/09/2020 tarihinde karar verildiğini, bu karara karşı davalının istinafa başvurduğunu, İstanbul BAM .... HD ... esas .... karar sayılı ilamı ile istinaf başvurusunu 09/02/2024 tarihinde esastan reddine karar verildiğini, böylece davalının takipte haksız ve kötü niyetli olduğunun yargı kararı ile sabit olduğunu ve kararın kesinleştiğini, müvekkilinin bu haksız ve kötü niyetli takip nedeniyle maddi ve manevi zarara uğradığını ve mal varlığında eksilme meydana geldiğini, bu nedenle uğranılan zararların giderilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava haksız haciz sebebiyle zarara uğradığı iddiası ile davacı tarafından açılan maddi-manevi tazminat davasıdır.
+Mahkemelerin görevi kanunla düzenlenir. Göreve ilişkin kurallar kamu düzenindendir. 6100 Sayılı HMK'nun 114/c maddesi gereğince mahkemelerin görevi dava şartı olup yasanın 115. maddesi gereğince mahkeme dava şartının bulunup bulunmadığını res'en araştırmakla yükümlüdür.
+HMK 399/2 maddesinde haksız ihtiyati tedbirden kaynaklanan tazminat davasının esas hakkındaki davanın karara bağlandığı mahkemede açılacağına dair göreve yönelik özel bir düzenlemenin bulunduğu, buna göre esas hakkındaki davanın karara bağlandığı mahkemenin Bakırköy .... Asliye Ticaret Mahkemesi olduğu, bu durumda göreve yönelik özel düzenlemenin yer aldığı anılan madde uyarınca uyuşmazlığın Bakırköy .... Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiği, göreve ilişkin usul kurallarının HMK'nun 114/1-c maddesi uyarınca dava şartı olduğu, dava şartlarının ise kamu düzeninden olup kamu düzenine ilişkin hususların da resen dikkate alınacak hususlardan olması sebebiyle HMK'nun 115/2. maddesi gereğince davanın, dava şartı yokluğundan usulden reddine dair karar verilmesi gerektiği sonucuna varılarak aşağıdaki gibi hüküm fıkrası oluşturulmuştur.
+HÜKÜM: Gerekçeleri yukarıda açıklandığı üzere;
+1-Mahkememizin görevli olmaması nedeniyle, HMK'nun 114/1-c ve 115/2 maddeleri gereğince davanın dava şartı yokluğundan USULDEN REDDİNE,
+2-HMK'nun 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli Bakırköy ... Asliye Ticaret Mahkemesine gönderilmesini talep etmelerinin gerektiğine, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğine,
+3-6100 sayılı HMK'nun 331/2 maddesi gereğince görevsizlik kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderlerine o mahkemenin hükmedeceğine; şayet görevsizlik kararından sonra davaya başka bir mahkemede devam edilmemiş ise talep üzerine mahkememizin dosya üzerinden bu durumun tespiti ile davacıyı yargılama giderlerini ödemeye mahkum edeceğine,
+Dair dosya üzerinde yapılan inceleme neticesinde tarafların yokluğunda kararın tebliğ tarihinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemelerinde İstinaf yasa yolu açık olmak üzere karar verildi.. 04/07/2024
+Katip ...
+¸e-imzalıdır
+Hakim ...
+¸e-imzalıdır
