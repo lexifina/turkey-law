@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2024/3396 E. , 2024/4223 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2024/3396
+Karar No : 2024/4223
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+Davacı ... vekili Av. ... tarafından, SRC-2 mesleki yeterlilik sertifikasında kendisine ait olmayan fotoğrafın kullandığından bahisle sınava kendisinin girmemiş olduğu değerlendirilerek SRC-2 Mesleki Yeterlilik Sertifikasının iptaline ilişkin işlem ile bu işleme bağlı olarak iki yıl süreyle tekrar anılan sınava girmesinin yasaklanmasına ilişkin 26/01/2024 tarihli Valilik işleminin ve bahse konu işlemlere dayanak teşkil eden Denizli Valiliği İl Milli Eğitim Müdürlüğü'nce tanzim edilen 04/04/2023 tarih ve ... sayılı Eğitim Müfettişi raporunun iptali istemiyle Milli Eğitim Bakanlığı ve Denizli Valiliği'ne karşı açılan dava sonucunda; Denizli 1. İdare Mahkemesinin 20/02/2024 gün ve E:2024/128, K:2024/257 sayılı yetki ret kararı ile Ankara 13. İdare Mahkemesinin 08/05/2024 gün ve E:2024/581, K:2024/864 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Kanunun 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 32. maddesinde, "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmü yer almaktadır.
+Millî Eğitim Bakanlığı Özel Ulaştırma Hizmetleri Mesleki Eğitim Ve Geliştirme Kursları Yönetmeliği'nin "Sertifikaların düzenlenmesi" başlıklı 27. maddesinin 3. fıkrasında " Sertifika bilgileri, imza ve fotoğraf mesleki yeterlilik belgesi düzenlenmesine esas olmak üzere elektronik sistemle Ulaştırma ve Altyapı Bakanlığına iletilir. Sertifikanın herhangi bir sebeple iptali, özel ulaştırma hizmetleri mesleki eğitim ve geliştirme kursunun doğrudan bağlı bulunduğu il millî eğitim müdürlüğü tarafından yapılarak iptale ilişkin bilgi elektronik sistemle Ulaştırma ve Altyapı Bakanlığına iletilir." hükmü yer almaktadır.
+Somut olayda; davacının SRC-2 sertifikasının iptal edilmesinin Denizli Valiliği İl Milli Eğitim Müdürlüğü'nün 26/01/2024 tarihli ve E.... sayılı Oluru ile uygun görüldüğü anlaşılmış olup; yukarıda yer verilen yetki kuralı uyarınca Denizli Valiliği İl Milli Eğitim Müdürlüğünce tesis edilen dava konusu işleme ilişkin uyuşmazlığın görüm ve çözümünde işlemi tesis eden Denizli Valiliği'nin bulunduğu Denizli İli'nin idari yargı yetkisi yönünden bağlı olduğu Denizli İdare Mahkemesi'nin yetkisinde bulunduğu sonucuna varılmıştır.
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Denizli İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Denizli 1. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Ankara 13. İdare Mahkemesi'ne ve taraflara bildirilmesine, 05/07/2024 tarihinde oy birliğiyle karar verildi.
