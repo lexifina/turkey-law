@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/855",
+  "karar_no": "2024/408",
+  "decision_date": "2024-07-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1044283500",
+  "source_id": "1044283500",
+  "source_sha256": "b00f80d354e05cc3e7d4604f9b703f5ee917207af12be3facd1d46e3bf337c1a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1044283500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
