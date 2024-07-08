@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2021/4626 E. , 2024/8091 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zincirleme biçimde nitelikli zimmet,
+kamu görevlisinin resmi belgede zincirleme sahteciliği
+HÜKÜM : Mahkumiyet
+TEBLİĞNAMEDE GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Zimmet suçundan kurulan hükümde zincirleme suç nedeniyle yapılan artırımda oranın 1/4 yerine 1/6 olarak gösterilmesi artırım miktarına göre yazım hatası kabul edilmiş, bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle zimmet suçunu işleyen sanık hakkında, aynı Kanun'un 53/5. maddesi uyarınca hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanması yerine infazda tereddüt oluşturacak şekilde süre belirtilmeksizin “takdiren yarısı oranında kullanmaktan yoksun bırakılmasına” karar verilmesi,
+Resmi belgede sahtecilik suçunu 5237 sayılı Kanun'un 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanık hakkında, aynı Kanun'un 53/5. maddesi uyarınca, ayrıca, cezasının infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmemesi,
+Kanuna aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi gereği BOZULMASINA, ancak bu aykırılıklar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322. maddesi uyarınca hüküm fıkrasının "1-b" bendinde yer alan 5237 sayılı Kanun'un 53/5. maddesinin uygulanmasına ilişkin kısmın "Sanığın yüklenen suçu 5237 sayılı Kanun'un 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği anlaşılmakla, ayrıca, cezasının infazından sonra işlemek üzere aynı Kanun'un 53/5. maddesi uyarınca takdiren 2 yıl 7 ay 8 gün süre ile bu hak ve yetkileri kullanmasının yasaklanmasına" şeklinde değiştirilmesi, "1-c" bendinin dördüncü paragrafından sonra gelmek üzere mahkemenin takdir ve uygulaması da nazara alınarak "Sanığın atılı suçu 5237 sayılı Kanun'un 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği anlaşılmakla, ayrıca, cezasının infazından sonra işlemek üzere aynı Kanun'un 53/5. maddesi uyarınca takdiren 1 yıl 6 ay 23 gün süre ile bu hak ve yetkileri kullanmasının yasaklanmasına," ibaresinin eklenmesi suretiyle eleştiri dışında sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA 08.07.2024 tarihinde oy birliğiyle karar verildi.
