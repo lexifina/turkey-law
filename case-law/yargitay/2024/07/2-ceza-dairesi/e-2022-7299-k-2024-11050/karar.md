@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2022/7299 E. , 2024/11050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2011/716 E., 2015/151 K.
+SUÇLAR : Görevi yaptırmamak için direnme, tehdit, kamu görevlisine hakaret, kamu malına zarar verme
+HÜKÜMLER : Beraat, mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama, bozma
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260. maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+1- Sanık hakkında görevi yaptırmamak için direnme, tehdit (katılan ...'ye yönelik), kamu malına zarar verme ve kamu görevlisine hakaret suçundan kurulan hükümlere yönelik katılan ... vekilinin temyiz istemlerinin incelenmesinde;
+Sanık hakkında görevi yaptırmamak için direnme, tehdit, kamu malına zarar verme ve kamu görevlisine hakaret suçlarından kurulan kararlara yönelik, katılan ...'in doğrudan zarar görmediği ve temyiz hakkı bulunmadığından 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 317. maddesi uyarınca katılan vekilinin temyiz isteminin REDDİNE,
+2- Sanık hakkında tehdit suçundan (katılan ...'e yönelik) kurulan hükme yönelik katılan ... vekilinin, kamu görevlisine hakaret ve kamu malına zarar verme suçları yönünden sanık müdafiinin, kamu malına zarar verme suçundan ise suçtan zarar gören kurum vekilinin temyiz istemlerinin incelenmesinde;
+Katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve duruşma gününden haberdar edilmeyen şikâyetçi kurumun 5271 sayılı CMK'nın 260/1. maddesi uyarınca hükmü temyiz hakkı bulunduğu ve şikâyetçi kurum vekilinin kararı temyiz ederek katılma iradesini ortaya koyduğu belirlenerek 5271 sayılı CMK'nın 237/2. maddesi uyarınca müşteki kurumun davaya katılmasına karar verilerek yapılan incelemede;
+Mahkemece eylemin kamu malına zarar verme suçu olarak kabul edilip hükmün de kamu malına zarar verme suçundan kurulduğu hâlde uygulama maddesinin 5237 sayılı TCK'nın 152/1-a maddesi yerine 152/1-c maddesi olarak gösterilmesi mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Sanığın eylemine uyan 5237 sayılı Kanun'un 106/1. maddesinde düzenlenen tehdit suçu için öngörülen cezanın üst sınırına göre aynı Kanun'un 66/1-e maddesi uyarınca hesaplanan 8 yıl zamanaşımı süresinin sanığın savunmasının alındığı 28.02.2012 tarihinden, kamu malına zarar verme ve kamu görevlisine hakaret suçundan ise karar tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan vekili, katılan kurum vekili ve sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, katılan sanık hakkında açılan kamu davalarının, 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 08.07.2024 tarihinde oy birliğiyle karar verildi.
