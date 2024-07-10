@@ -1,0 +1,32 @@
+Danıştay 6. Daire Başkanlığı 2024/5133 E. , 2024/4631 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2024/5133
+Karar No : 2024/4631
+
+TEMYİZ EDENLER:
+1- (DAVALI) ... Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. ...
+
+2- (DAVALI YANINDA MÜDAHİL) ... Beton Elemanları Sanayi Üretim Tic. AŞ
+VEKİLİ : Av. ...
+
+DAVALI YANINDA MÜDAHİL : ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN ÖZETİ: Ankara ili, Çankaya ilçesi, ... Mahallesi, ... sayılı parseli kapsayan alana yönelik Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliklerine yapılan itirazların reddine ilişkin Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun gerekçeli reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının, Danıştay Altıncı Dairesinin 27/12/2023 tarih ve E:2021/4677, K:2023/10058 sayılı, dava konusu 1/1.000 ölçekli uygulama imar planı notlarının genel hükümler başlıklı 9. maddesi ile özel hükümler başlıklı 2. maddesi yönünden bozulmasına, 1/1.000 ölçekli uygulama imar planının kalan kısımları yönünden onanmasına dair kararına uyularak kabulü, anılan mahkeme kararının 1/1.000 ölçekli uygulama imar planı notlarının genel hükümler başlıklı 9. maddesi ile özel hükümler başlıklı 2. maddesinin kademeli emsal uygulamasına ilişkin kısmının kaldırılması, esastan incelenen dava konusu işlemlerin bu kısımlarının iptali yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMANIN ÖZETİ : Temyiz edilen kararda bozma nedenlerinden hiçbirisi bulunmadığından, usul ve kanuna uygun olan kararın onanması gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ: 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesinde, "Temyiz incelemesi sonucunda verilen bozma kararı üzerine ilgili merci, dosyayı öncelikle inceler ve varsa gerekli tahkik işlemlerini tamamlayarak yeniden karar verir. Bölge idare mahkemesi, Danıştayca verilen bozma kararına uyabileceği gibi kararında ısrar da edebilir. Danıştayın bozma kararına uyulduğu takdirde, bu kararın temyiz incelemesi, bozma kararına uygunlukla sınırlı olarak yapılır." hükmüne yer verilmiştir.
+Bu durumda, Danıştay Altıncı Dairesinin 27/12/2023 tarih ve E:2021/4677, K:2023/1005 sayılı kararına uyularak davanın temyiz edilen kısımlarının iptali yolunda ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen temyize konu kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+1/1000 ölçekli uygulanan imar planı notlarının genel hükümlerinin 9.maddesi ile özel hükümlerinin 2. maddesindeki yalnızca kademeli emsal uygulamasına ilişkin kısımlarında hukuka uyarlık bulunmamaktadır. Dava konusu imar planlı ile konut alanlarında emsal 1.75, konut+ticaret alanlarında emsal 2.00 yapılaşma koşullarının belirlenmesinde ve uygulanmasında hukuka aykırılık bulunmamaktadır.
+Bölge İdare Mahkemesi İdari Dava Dairelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesinin 4. fıkrası uyarınca yapılan temyiz incelemesi sonucunda, temyiz isteminin reddi ile anılan kararın ONANMASINA, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine, 10/07/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
