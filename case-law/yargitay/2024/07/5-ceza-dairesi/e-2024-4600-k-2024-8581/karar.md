@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2024/4600 E. , 2024/8581 K.
+
+"İçtihat Metni"
+
+Hayasızca hareketlerde bulunma suçundan sanık ... hakkında yapılan yargılama sırasında; Samsun 4. Ağır Ceza Mahkemesiyle Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, sanık hakkında hayasızca hareketlerde bulunma suçundan açılan davada Samsun 11. Asliye Ceza Mahkemesinin 25.11.2021 tarihli ve 2021/1210 Esas, 2021/1644 sayılı Kararı ile atılı suçtan hükmün açıklanmasının geri bırakılmasına karar verildiği, denetim süresi içinde kasıtlı suç işlediğinden bahisle gelen ihbar üzerine Samsun 11. Asliye Ceza Mahkemesinin 10.02.2023 tarihli ve 2022/614 Esas, 2023/237 sayılı Kararı ile hükmün açıklanarak sanığın hayasızca hareketlerde bulunma suçundan mahkumiyetine karar verildiği, söz konusu kararın istinaf edilmesi üzerine Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesinin 12.01.2024 tarihli ve 2023/742 Esas, 2024/57 sayılı Kararı ile basit yargılama usulünün uygulandığı ve verilen kararın itiraz yasa yoluna tabi olduğu belirtilerek dosyanın incelenmeksizin mahal mahkemesine gönderilmesine karar verildiği, akabinde itiraz hususunu değerlendirmek üzere dosyanın gönderildiği Samsun 4. Ağır Ceza Mahkemesinin 04.03.2024 tarihli ve 2024/244 Değişik İş sayılı Kararı ile yasa yolunun istinaf olduğundan bahisle mahkumiyet kararını değerlendirme yetkisinin Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesinde olduğu gerekçesiyle karşı görevsizlik kararı verilerek dosyanın Dairemize gönderildiği anlaşılmakla;
+Sanık hakkında genel hükümlere göre yapılan yargılama neticesinde hüküm kurulmuş olması ve Samsun 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesinin 12.01.2024 tarihli ve 2023/742 Esas, 2024/57 sayılı GÖREVSİZLİK olarak kabul edilen incelenmeksizin mahal mahkemesine gönderilmesine ilişkin kararının oy birliğiyle KALDIRILMASINA,
+
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+10.07.2024 tarihinde karar verildi.
