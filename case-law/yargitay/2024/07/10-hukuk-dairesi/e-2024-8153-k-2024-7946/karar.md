@@ -1,0 +1,33 @@
+10. Hukuk Dairesi 2024/8153 E. , 2024/7946 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+EK KARAR TARİHİ : 23.05.2024
+KARAR : Ret
+İLK DERECE MAHKEMESİ : Ermenek Asliye Hukuk (İş) Mahkemesi
+SAYISI : 2021/113 E., 2023/702 K.
+
+Taraflar arasındaki rücuan tazminat davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
+
+Kararın davacı Kurum ve davalılardan Bakanlık vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvuruların esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalılardan Bakanlık vekili tarafından temyiz edilmiştir.
+
+Bölge Adliye Mahkemesince 23.05.2024 tarihli ek karar ile temyiz dilekçesinin kesinlik nedeniyle reddine karar verilmiştir.
+
+Ek karar davalı Bakanlık vekili tarafından temyiz edilmekle; süre, temyiz şartları ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi ... tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+Temyiz istemi, temyiz konusu miktar veya değerin kesinlik sınırının altında olduğu gerekçesiyle davalı Bakanlık vekilinin temyiz dilekçesinin reddine yönelik Bölge Adliye Mahkemesinin 23.05.2024 tarihli ek kararına ilişkindir.
+
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+
+Dosya içeriğine göre temyize konu edilen rücuan tazminat miktarı Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 378.290,00 TL’nin altında kalmaktadır.
+
+Temyiz dilekçesinin reddine ilişkin Bölge Adliye Mahkemesince verilen ek karar, yukarıda anılan Kanun hükümlerine uygun olduğundan söz konusu kararın onanması gerekir.
+
+KARAR
+Açıklanan sebeple;
+Bölge Adliye Mahkemesince verilen 23.05.2024 tarihli ek kararın ONANMASINA,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+10.07.2024 tarihinde oy birliğiyle karar verildi.
