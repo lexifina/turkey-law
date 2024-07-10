@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Hukuk Dairesi",
+  "chamber_as_listed": "4. Hukuk Dairesi",
+  "esas_no": "2024/6154",
+  "karar_no": "2024/7259",
+  "decision_date": "2024-07-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1110492000",
+  "source_id": "1110492000",
+  "source_sha256": "17fe6e6c3dc275f62e07fc15e7ac2792f1eca8f0c87e0cb2c67c96f79f7eece4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1110492000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
