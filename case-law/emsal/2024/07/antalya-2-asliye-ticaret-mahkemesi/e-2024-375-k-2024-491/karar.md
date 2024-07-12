@@ -1,0 +1,43 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/375 Esas
+KARAR NO : 2024/491
+
+DAVA : Ticari Şirket (Şirkete Özel Denetçi Tayin Edilmesi)
+DAVA TARİHİ : 24/05/2024
+KARAR TARİHİ : 12/07/2024
+
+Mahkememizde görülmekte olan Ticari Şirket (Şirkete Özel Denetçi Tayin Edilmesi) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin dava dilekçesinde özetle; davacının, davalı şirketin %20 oranında hissedarı olduğunu, müvekkilinin kendi imkanları ile davalı şirketin yasal mevzuata ve ticari teamüllere uygun şekilde yönetilmediğini tespit ettiğini, müvekkilinin pay sahipliği sıfatına istinaden ... Noterliğinden ... tarih ve ... yevmiye sayılı ihtarnameyi keşide ettiğini, ancak işbu ihtarnameye herhangi bir cevap verilmediğini, davalı şirketin ... yılı olağan genel kurul toplantısında bahse konunun gündeme alınmış olduğunu, ancak yapılan işlemlerin uygunluğuna dair tevsik edici belgenin gösterilmediğini, görüşmeler neticesinde TTK 438.maddesi hükümleri doğrultusunda şirkete özel denetçi atanması yönündeki davacının taleplerinin diğer pay sahipleri tarafından kabul edilmiş olduğunu ve neticeten oy birliği ile şirkete özel denetçi atanmasına karar verilmiş olduğunu, ... tarihinde kasko değeri ... TL olan şirket aktifine kayıtlı ... plakalı ... marka otomobilin ... TL bedeli ile şirket ortaklarından ...'un oğlu ...'a satılması işleminin, iktisadi, ekonomik ve teknik icaplara aykırı olup, olmadığı, şirketin zarara uğratılıp uğratılmadığı, şirket zarara uğratılmışsa Yönetim Kurulunun kusurunun bulunup bulunmadığı, ... tarihinde kasko değeri ... TL olan şirket aktifine kayıtlı ... plakalı ... markalı taşıt ... TL bedeli ile satış işleminin, iktisadi, ekonomik ve teknik icaplara aykırı olup olmadığı, şirketin zarara uğratılıp uğratılmadığı, şirket zarara ile satış işleminin, iktisadi, ekonomik ve teknik icaplara aykırı olup olmadığı, şirketin zarara uğratılıp uğratılmadığı, şirket zarara uğratılmışsa Yönetim Kurulunun kusurunun bulunup bulunmadığı, ... tarihinde kasko değeri ... TL olan şirket aktifine kayıtlı ... plakalı ... markalı taşıt ... TL bedeli ile satış işleminin iktisadi, ekonomik ve teknik icaplara aykırı olup olmadığı, şirketin zarara uğratılıp uğratılmadığı, şirket zarara ile satış işleminin, iktisadi, ekonomik ve teknik icaplara aykırı olup olmadığı, şirketin zarara uğratılıp uğratılmadığı, şirket zarara uğratılmışsa Yönetim Kurulunun kusurunun bulunup bulunmadığı, şirketin ... tarihli elektrik faturasından şirketin ... TL (...) elektrik tüketmesi işleminin imal edilerek satılan mamul miktarı ile uyumlu olup olmadığı, uyumlu değil ise nedenlerinin araştırılması, bu elektrik tüketiminin kayıt dışı satışlarından kaynaklanıp kaynaklanmadığı, şirket yönetim kurulu üyelerinin kayıt dışı satış yoluyla şirketi zarara uğratıp uğratmadıkları, şirkette fiilen çalışmayan ortakların eş ve çocuklarının şirkette 5510 sayılı Sosyal Güvenlik Kanunun 4/a maddesi kapsamında sigortalı gösterilip gösterilmediği, iş yerinde fiilen çalışmayan kişilerin SGK'ya sigortalı olarak bildirilip bildirilmediği, bunlara ödenen ücretlerin işin önemi ile uyumlu olup olmadığı, şirkete ait benzin istasyonundan şirket ortaklarının ve ailelerinin bila bedel akaryakıt alıp almadığı, şirketin mali durumu, şirketin kar edip etmediği, ortaklara kar payı dağıtılıp dağıtılmadığı, şirket malvarlıklarının ortakların kişisel çıkarları için kullanılıp kullanmadığı, şirket malvarlıklarının pay sahiplerinden ...’nun zarar edeceği şekilde kullanılıp kullanılmadığı, çalışma izni bulunmayan yabancı uyruklu kişilerin şirkette kayıt dışı istihdam edilip edilmediğinin araştırılarak özel denetim raporunun hazırlanması için eldeki davanın açılmamış olduğunu, davanın kabulü ile TTK 438 ve 440.maddesi uyarınca davalı şirkete özel denetçi atanmasını talep ve dava etmiştir.
+Davalı yana usulüne uygun tebligat yapıldığı, davaya cevapların sunulmadığı, davalı vekillerinin duruşmada davanın reddini savunduğu anlaşılmıştır.
+Mahkememizin ... tarihli tensip zaptının ... numaralı ara kararı ile;" İşbu tensip zaptının davacı yana tebliği ile şirket yetkililerinin duruşma gün ve saatinde hazır edilmesinin istenilmesine" karar verildiği, ... tarihli celsede ... hazır bulunmuş olup ...'un; "Davacı ...; şirketi üç kardeş olarak aile şirketi halinde kurduk, küçük kardeşim şirket yetkilisidir, şirketin kurulmasından itibaren kaçak işçi çalıştırıldığı, giriş çıkış kayıtlarının düzgün tutulmadığı ve birçok usulsüzlüklerin yapıldığını, araçlarının ve taşınmazlarının göstermelik tutarlarla yakınlarına ve 3.kişilere satıldığını öğrendim, bunları şirket kayıtlarından tespit etmek için şirkete özel denetçi atanması için genel kurulda talepte bulundum, iki defa ihtarname çektim, fakat buna rağmen halen kaçak işçi çalıştırmaya devam ediyorlar, davanın kabulünü talep ederim " şeklinde beyanda bulunduğu anlaşılmıştır.
+Davalı şirketin ... müdürlüğünden sicil dosyası, ... Kaymakamlığı Malmüdürlüğünden tüzel kişi kayıtları getirtilmiş olup incelenmesinde; şirket türünün anonim şirket olduğu, merkezin kuruluş tarihinin ... olduğu, ... sicil numarası ile ... Ticaret Sicil Müdürlüğüne kayıtlı olduğu, tescil tarihinin ... olduğu, şirketin ... tarihinde ... ticareti faaliyetinden dolayı işe başladığı ve halen faaliyetine devam ettiğinin bildirildiği anlaşılmıştır.
+... Kaymakamlığı Malmüdürlüğünden ... tarihli cevabi yazının incelenmesinde; ... vergi kimlik nolu ...'nin ... tarihli vadesi geçmiş ... TL vergi borcu bulunduğunun bildirildiği anlaşılmıştır.
+... Sosyal Güvenlik İl Müdürlüğünün ... tarihli cevabi yazısı ile davalı şirketin borçlarının bildirir iş yerine ait bilgi ve belgelerin gönderildiği anlaşılmıştır.
+TTK Madde 438- (1) Her pay sahibi, pay sahipliği haklarının kullanılabilmesi için gerekli olduğu takdirde ve bilgi alma veya inceleme hakkı daha önce kullanılmışsa, belirli olayların özel bir denetimle açıklığa kavuşturulmasını, gündemde yer almasa bile genel kuruldan isteyebilir. (2) Genel kurul istemi onaylarsa, şirket veya her bir pay sahibi otuz gün içinde, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden bir özel denetçi atanmasını isteyebilir.
+TTK Madde 440- (1) Mahkeme, şirketi ve istem sahiplerini dinledikten sonra kararını verir. (2) Mahkeme istemi yerinde görürse, istem çerçevesinde inceleme konusunu belirleyerek bir veya birden fazla bağımsız uzmanı görevlendirir. Mahkemenin kararı kesindir.
+Dava, TTK 438,440 maddeleri gereğince açılmış davalı şirkete belirli konuların araştırılmasına ilişkin özel denetçi atanması davasıdır.
+Mahkememizce yapılan yargılama, toplanan deliller, davalı şirketin sicil dosyası, genel kurul tutanakları birlikte değerlendirildiğinde; davacının, noterden çektiği ihtarname ile bilgi edinme hakkını kullandığı, ... tarihli genel kurulunda konunun gündeme alındığı, görüşmelerden sonuç alınamadığı ve oy birliği ile şirkete özel denetçi atanmasına karar verildiği, fakat karar gereğinin yerine getirilmediği anlaşılmakla davalı şirketin araç ve taşınmaz satışları, üretim kapasitesi ve elektrik tüketimi, şirket çalışanlarının SGK kayıtları, ortak ve ortakların akrabalarının şirket ile ticari ilişkileri ve akaryakıt alımları, şirketin kar-zarar ve ekonomik durumu ve ortakların mali durumlarını denetleyip açıklamak üzere mali müşavir ...'ın özel denetçi olarak atanmasına karar vermek gerektiği sonuç ve kanaatine varılmıştır.
+H Ü K Ü M : Neden ve kanıtları yukarıda açıklandığı üzere,
+Davanın kabulü ile; davalı şirketin araç ve taşınmaz satışları, üretim kapasitesi ve elektrik tüketimi, şirket çalışanlarının SGK kayıtları, ortak ve ortakların akrabalarının şirket ile ticari ilişkileri ve akaryakıt alımları, şirketin kar-zarar ve ekonomik durumu ve ortakların mali durumlarını denetleyip açıklamak üzere mali müşavir ...'ın özel denetçi olarak atanmasına,
+Özel denetçiye yapacağı iş ve harcayacağı emek ve mesaiye karşılık ... TL ücret takdirine,
+Alınması gerekli harç peşin olarak alınmış olduğundan yeniden harç alınmasına yer olmadığına,
+Davacı tarafça yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+Davacı tarafça yatırılan gider avansından arta kalanının karar kesinleştiğinde davacıya iade edilmesine,
+Davacı taraf kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT uyarınca maktu ... TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+Dair; taraf vekillerinin yüzüne karşı, tarafların HMK'nun 345 maddesi uyarınca gerekçeli kararın tebliğinden itibaren kesin olmak üzere oy birliği ile verilen karar açıkça okunup, usulünce anlatıldı.12/07/2024
+
+Başkan ...
+e-imzalıdır
+
+Üye ...
+e-imzalıdır
+
+Üye ...
+e-imzalıdır
+
+Katip ...
+e-imzalıdır
