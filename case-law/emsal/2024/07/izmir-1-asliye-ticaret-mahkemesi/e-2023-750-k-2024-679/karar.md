@@ -1,0 +1,34 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2023/750
+KARAR NO : 2024/679
+DAVA : İtirazın İptali
+DAVA TARİHİ : 02/04/2023
+KARAR TARİHİ : 12/07/2024
+Davacı tarafından davalı aleyhine açılan İtirazın İptali davasının mahkememizde yapılan açık yargılaması sonunda, tüm dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; Müvekkil şirket ile davalı arasındaki ticari ilişki gereği ticari defterlerinde de kayıtlı olan muhtelif tarih ve bedelli tarihlerden kaynaklanan faturalar ile sabit olan alacağı bulunduğunu, müvekkil bu ticari ilişkide üzerine düşen edimleri yerine getirmiş olup ekte sunulu faturalara rağmen borçlu ödemelerini eksik yaptığını, alacağın derhal ödenmesi için gönderilen faturalara rağmen davalı şirket tarafından müvekkil şirketin alacağının ödenmediği gibi faturalara itiraz da edilmediğini, bu nedenle iki tarafa borç yükleyen bu ticari ilişki gereği müvekkil şirket tarafından kendi edimi zamanında yerine getirilmiş olmasına rağmen davalı taraf bu edim karşılığını ifa etmediğinden davaya konu takip açılmış olup, takipte muaccel hale gelmiş olan alacağa haksız ve kötü niyetli olarak itiraz edildiğini, Ticaret Kanunu uyarınca konusu bir miktar paranın ödenmesi olan alacak ve tazminat taleplerine ilişkin olarak Ticari davalarda dava şartı olan arabuluculuk görüşmeleri yapılmış ve müzakereler sonucu davalı ile anlaşma sağlanamadığını, Davalı-borçlu borcu olduğunu bildiği halde, sadece icra takibini semeresiz bırakmak gayesiyle haksız ve kötü niyetli olarak icra takibine itirazda bulunarak takibin durdurulmasına sebep olduğunu beyan ederek davanın kabulüne karar verilmesini talep etmiştir.
+CEVAP :
+Davalı vekili cevap dilekçesinde özetle;... Ve Kimyasalları ...'ın ...nden anlaşma uyarınca 1000 adet teneke satın aldığını, Müvekkil 1/2/2023 tarihinde 43.500,00-TL ödeme yapmış, davalı tarafından ... numaralı ve 86.388,07-TL bedelli fatura düzenlendiğini, Davacı sipariş edilen ürünleri müvekkilin iş yerine getirerek teslim etmiş, akabinde kalan bakiyenin ödemesi için faturayı müvekkile ilettiğini, Teslim edilen ürünler incelediğinde; daha önce sipariş edilen ürünlerden farklı olduğunu, aynı kalite ve özelliklere sahip olmadığını, el yordamıyla bile eğilip bükülebilecek kadar ince malzemeden yapıldığı tespit edildiğini, Müvekkil, sipariş edilen ürünlerin daha önce alınan ürünler ile aynı kalitede olmadığını gösteren fotoğraf ve video kayıtlarını davacının yetkilisine Whatsapp aracılığıyla göndererek bildirim yükümlülüğünü yerine getirdiğini, Davacı yapılan bildirimle ilgili herhangi bir geri dönüş yapmamış aksine ödeme yapılması konusunda müvekkile ısrarcı olunduğunu, Aynı kalitede ürün gönderilmediği gibi bedelde de indirim yapılmamış, davaya konu fatura icra takibine konu edildiğini, Davacı ayıpsız bir ürün satmayı üstlenmesine karşın edimin gereği gibi yerine getirmeyerek müvekkilin zarara uğramasına ve işlerinin aksamasına yol açtığını beyan ederek davanın reddine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :
+Dava, itirazın iptali ile icra inkar tazminatı istemine ilişkindir.
+Metalurji Mühendisi...'nün 06/06/2024 Tarihli Bilirkişi Raporunda; ... Kimya tarafından ... KİMYADAN Temin edilen ve mevcut şartlarda boya sevk ve lojistiğinde kullanılan teneke boya ambalaj kutuları FİYAT TEKLİFİNDE Ürünün hammadde kalitesi, teknik özellikleri ve igili standart ve birim fiyatı ile teneke saçın kalınlık değerleri belirtilmiş ve kabul kriterleri olarak değerlendirildiği,... Kimya tarafından ... TENEKE LTD. ŞTİ. den Sipariş edilip sorunsuz kullanılan birinci parti teneke kutular ve problem yaşandığı ifade edilen ikinci parti teneke kutu alım satımında FİYAT TEKLİFİ sertifikası mevcut olmadığı, metal kutuların insan gücü ile test edilmesi ve böyle bir yöntemle ürünlerin red veya kabul onayı alması standart dışı olup geçerli bir yöntem olmadığı, metal kutu boya tenekesi saçlarının yukarıda belirtilen ilgili standart teknik özellikler fiziksel ve kimyasal değerleri kabul kriterleri olarak kabul edilebileceği, taraflar arasında bu değerlerin belirlendiği herhangi bir sertifika ve teknik şartname mevcut olmadığı, davalı tarafından Ayıplı mal olabileceği ifade edilen 1000 adetlik boya kutuları teknik inceleme ve Dava sonucu beklenmeden kendi bünyelerinde başka amaçlarla kullanıldığı için bu ürünlerin indirim oranı ve olası hurda maliyeti hesaplanamadığını,... Firması ürünleri ... FİRMASI Ürünlerine kıyasla birim fiyat ve hacim oranları anlamında daha verimli ve düşük maliyetli ürünler olduğu sonucu tespit edilmiştir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; davalı tarafın kendisine gönderilen ürünlerin ayıplı olduğunu iddia ettiği ancak ayıba ilişkin olarak teknik bir inceleme ve tespit yaptırmadığı gibi ayıp ihbar sürelerine de uygun surette davacı tarafa yönelik ayıp ihbarında bulunmadığı, keşif esnasında da davalı yetkilisi tarafından davacıdan alınan ürünlerin kullanıldığının beyan edildiği, bu hususun keşif ile birlikte hazırlanan bilirkişi raporu ile de tespit edildiği ve sabit olduğu, davalının savunmalarını ispat edemediği, gibi davacının iddialarını da çürütemediği, bu durumda davacı tarafın defter kayıtlarında yazılı olduğu miktar kadar alacaklı olduğunun sabit olduğu anlaşılmakla davanın kabulüne alacak miktarı likit olduğundan icra inkar tazminatına ilişkin olarak aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle:
+1)Davanın KABULÜNE,
+2)İzmir ...İcra Müdürlüğü'nün... Esas sayılı dosyasına yapılan itirazın iptali ile takibin 42.888,07 TL üzerinden DEVAMINA,
+3)Hüküm altına alınan alacak miktarı olan 42.888,07 TL'nin %20 si oranında icra inkar tazminatının davalıdan alınarak davacıya VERİLMESİNE,
+4)Alınması gerekli 2.929,68 TL karar ve ilam harcından davacı tarafça yatırılan 517,99 TL peşin harçtan mahsubu ile bakiye 2.411,69 TL harcın davalıdan alınarak HAZİNEYE İRAD KAYDINA,
+5)Davacı tarafça yatırılan 517,99 TL peşin harç, 269,85 TL başvurma harcı, 3.030,30 TL keşif harcı, 2.250,00 TL bilirkişi rapor ücreti, 2.576,00 TL keşif araç ücreti, 674,00 TL posta ve tebligat ücreti olmak üzere toplamda 9.318,14 TL yargılama giderinin davalıdan alınarak davacıya VERİLMESİNE,
+6)Davacı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T. Uyarınca 17.900,00 TL vekalet ücretinin davalıdan alınarak davacıya VERİLMESİNE,
+7)3.120,00 TL arabuluculuk ücretinin davalıdan alınarak HAZİNEYE İRAD KAYDINA,
+8)Karar kesinleştiğinde artan gider avansının yatırana İADESİNE,
+Dair, 6100 sayılı yasanın 343. ve 345. maddeleri uyarınca gerekçeli kararın tebliği tarihinden itibaren iki haftalık kesin süre içerisinde mahkememize yahut mahkememize gönderilmek üzere başka yer mahkemesine verilecek bir dilekçe ile istinaf yasa yolu açık olmak üzere davacı-davalı vekilinin yüzüne karşı, verilen karar açıkça okunup usulen anlatıldı.12/07/2024
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
