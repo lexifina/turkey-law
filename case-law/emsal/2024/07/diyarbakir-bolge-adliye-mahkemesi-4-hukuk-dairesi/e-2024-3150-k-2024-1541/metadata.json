@@ -1,0 +1,14 @@
+{
+  "court": "Diyarbakır Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Diyarbakır Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2024/3150",
+  "karar_no": "2024/1541",
+  "decision_date": "2024-07-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1046970700",
+  "source_id": "1046970700",
+  "source_sha256": "b7883b6e3516bb8663c8c25773f3a0a1d1f4c18414b780c5e5d6874e783fbb58",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1046970700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
