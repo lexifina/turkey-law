@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+43. HUKUK DAİRESİ
+DOSYA NO: 2023/399
+KARAR NO: 2024/1133
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 10. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 22/09/2022
+NUMARASI: 2020/552 Esas - 2022/547 Karar
+DAVA: İtirazın İptali (Ticari Satımdan Kaynaklanan)
+İSTİNAF KARAR TARİHİ: 17/07/2024
+Taraflar arasında görülen davada davacı vekilinin davadan feragate ilişkin dilekçesi üzerine dosya re'sen ele alınıp gereği konuşulup düşünüldü.
+GEREĞİ DÜŞÜNÜLDÜ: Davalılar vekilince karara karşı istinaf yoluna başvurduktan sonra dosya dairemizde ön inceleme safhasında bulunduğu sırada davacı vekili 21/02/2024 tarihli dilekçesiyle davadan feragat ettiğini bildirmiş ve davacı vekilinin vekaletnamesindeki yetki durumu incelendiğinde vekilin davadan feragata yetkili olduğu görülmüştür. Davadan feragat HMK.'nın 307. ve 309. maddeleri hükümleri gereğince uyuşmazlığı ve dolayısıyla davayı sona erdiren, davanın kabulünü gerektirmeyen ve kesin mahkeme hükmünün hukuksal sonuçlarını doğuran bir taraf işlemidir. HMK'nın 309. maddesi hükmüne uygun olarak, davacının davadan feragatinin mahkemece saptanması halinde feragat nedeniyle davanın reddine karar verilmesi gerekir. Davacı vekilinin vekaletnamesindeki yetki durumu incelendiğinde vekilin davadan feragata yetkili olduğu saptanmaktadır. Hüküm kesinleşinceye kadar davadan feragat mümkün bulunduğundan, İlk Derece Mahkemesi'nin kararı kaldırılarak, davanın feragat nedeniyle reddine ve davadan feragat beyanının ön inceleme duruşmasından sonra olduğu gözetilerek davalılar yararına karar tarihindeki Avukatlık Asgari Ücret Tarifesinin 6. maddesi gereğince, tarife hükümleri uyarınca belirlenen ücretin tamamı ile davalılar tarafından yapılan yargılama giderlerinin davacıdan alınarak davalılara verilmesi gerekmiş ve aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle:İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 2020/552 Esas - 2022/547 Karar sayılı ve 22/09/2022 tarihli ilamının HMK 307 vd. maddeleri uyarınca KALDIRILMASINA;1-Davanın feragat nedeniyle REDDİNE,2-Davacı tarafından başvuru sırasında peşin olarak yatırılan 845,43-TL harçtan alınması gerekli olan 427,60 TL harcın mahsubu ile fazla alınan 417,83TL harcın karar kesinleştiğinde talep halinde davacıya iadesine, 3-Davacı tarafından yapılan masrafların kendi üzerinde bırakılmasına,4-Davalılar yargılama sırasında kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunun A.A.Ü.T. 6. maddesi uyarınca 17.900,00-TL vekalet ücretinin davacıdan alınarak davalılara verilmesine,5-Karar kesinleştiğinde ve talep halinde kullanılmayan gider ve delil avansının HMK 333 maddesi gereğince yatıran tarafa iadesine6-Davadan feragat edildiğinden davalılar vekilinin istinaf başvurusunun incelenmesine yer olmadığına, 7-İstinaf aşamasındaki harç ve yargılama giderleri yönünden: a-Davalılar tarafından yatırılan istinaf peşin karar harçlarının talep halinde kendisine iadesine, c-İstinaf yoluna başvuran davalılar tarafından istinaf başvuru harcı 492,00TL, posta ve tebligat gideri 57-TL olmak üzere toplam 549,00TL yargılama giderinin davacıdan alınarak davalılara verilmesine, d-Taraflarca yatırılan istinaf gider avansından kullanılmayan kısmının; HMK.'nın 333. maddesi uyarınca ilk derece mahkemesince kendisine iadesine,Dosya üzerinde yapılan inceleme sonucunda HMK'nın 362(1)- a maddesi uyarınca KESİN olarak oy birliğiyle karar verildi.17/07/2024
