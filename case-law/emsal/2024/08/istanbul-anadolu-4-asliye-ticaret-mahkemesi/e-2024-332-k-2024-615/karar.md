@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/332 Esas
+KARAR NO: 2024/615
+DAVA: Zayi Belgesi Verilmesi
+DAVA TARİHİ: 10/05/2024
+KARAR TARİHİ: 20/08/2024
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; müvekkili şirketin tek sahibi ve %100 ortağı ------ tarihinde şirket merkezinin taşınma işlemi esnasında müvekkil şirkete ait genel kurul karar defterinin de içinde bulunduğu dosyaları tüm dikkatine rağmen kaybettiğini, anılan nedenle müvekkili şirkete ait genel kurul karar defterinin ZAYİ OLDUĞUNUN TESPİT VE KABULÜ ile bu hususta davacıya ZAYİ BELGESİ verilmesini talep ve dava etmiştir.
+
+DELİLLERİN İNCELENMESİ VE GEREKÇE; Dava, hukuki niteliği itibariyle; TTK. 82/7. maddesi gereğince zayi belgesi verilmesine ilişkindir.6102 sayılı Türk Ticaret Kanunu madde 82/7: "Bir tacirin saklamakla yükümlü olduğu defterler ve belgeler; yangın, su baskını veya yer sarsıntısı gibi bir afet veya hırsızlık sebebiyle ve kanuni saklama süresi içinde zıyaa uğrarsa tacir zıyaı öğrendiği tarihten itibaren onbeş gün içinde ticari işletmesinin bulunduğu yer yetkili mahkemesinden kendisine bir belge verilmesini isteyebilir. Bu dava hasımsız açılır. Mahkeme gerekli gördüğü delillerin toplanmasını da emredebilir." hükmü düzenlenmiştir.TTK'nın 82/7. maddesi gereğince "Tacir, ticari defterlerini, envanterleri, finansal tablo, bilanço ve faaliyet raporlarını, aldığı mektupları (bir ticari işe ait yazışmaları), gönderdiği mektup suretlerini, kayıtlara esas olan belgeleri, sınıflandırılmış şekilde saklamakla yükümlüdür." TTK'nın 82/3. maddesinde ise" Bilanço ve finansal tablolar hariç, sayılan bu belgelerin, --------- da uygun olmak şartı ile görüntü veya veri taşıyıcılarda saklanmasına da öngörülen koşullarla izin verilmiştir" denilmektedir. Aynı Kanun'un 64/2. maddesinde ise "Tacir, işletmesi ile ilgili olarak gönderilmiş olan her tür belgenin fotokopi, karbonlu kopya, mikrofiş, bilgisayar kaydı veya benzer şekilde bir kopyasını, yazılı, görsel veya elektronik ortamda saklamakla yükümlüdür." denilerek, böylece, söz konusu belgeleri, yazılı olarak saklama yanında, teknolojinin diğer imkânları ile saklama da kabul edilmiştir. Saklama süresi 10 yıl olup sürenin başlangıcı da kanunda belirtilmiştir (TTK m.82/5-6). Saklanması gereken defter ve belgeler, saklama süresi içinde, yangın, deprem, su baskını gibi bir afet veya hırsızlıktan dolayı zayi olursa, tacirin (ölmüşse mirasçılarının), durumu öğrendikten itibaren on beş gün içerisinde işletmenin olduğu yerdeki mahkemeye başvurarak zayi belgesi alması gerekir. Kanun’da “isteyebilirler” denmiş ise de bu bir zorunluluk niteliğindedir. Zayi belgesi için açılan dava, çekişmesiz yargı işidir Davacının TTK madde 82/7 hükmünden yararlanabilmesi için; bir taraftan defterlerin, fatura ve diğer belgelerin korunması amacı ile gereken dikkat ve özeni göstermiş bulunması, diğer taraftan da defterlerin, faturaların, belgelerin kayıp/çalınmış olmasının onun iradesi dışında elinde olmayan bir neden ile meydana gelmiş olması zorunludur.Davacının iddiası, yapılan tahkikat ve tüm dosya içeriği birlikte değerlendirildiğinde; davacı şirketin 2013 yılı noter onaylı Müdürler Kurulu Karar Defterinin zayi olduğunun tespitine dair aşağıdaki hüküm kurulmuştur.
+
+H Ü K Ü M : Yukarıda Açıklanan Nedenlerle;
+1-Davacı ---------------Defterinin ZAYİ OLDUĞUNUN TESPİTİNE,
+2-Fazlaya ilişkin talebin reddine,
+3-Yargılama giderinin davacı üzerinde bırakılmasına, kullanılmayan gider avansının davacıya iadesine,
+4-Harçlar Kanununa göre alınması gerekli harç ilgili tarafça peşin olarak yatırıldığından bu hususta yeniden harç alınmasına yer olmadığına,
+5-Arta kalan gider avansının karar kesinleştiğinde ilgilisine iadesine,
+Dair davacı vekilinin yüzüne karşı HMK 345/1.maddesi uyarıca tebliğ tarihinden itibaren 2 haftalık yasal süre içerisinde ---- Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 20/08/2024
