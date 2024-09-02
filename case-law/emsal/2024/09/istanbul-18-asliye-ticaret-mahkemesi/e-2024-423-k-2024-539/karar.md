@@ -1,0 +1,34 @@
+T.C.
+İSTANBUL
+18. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/423 Esas
+KARAR NO : 2024/539
+
+DAVA : Alacak (Taşınmaz Alım-Satımı Kaynaklı)
+DAVA TARİHİ : 19/04/2024
+KARAR TARİHİ : 02/09/2024
+
+Taraflar arasında görülen davanın mahkememizde yapılan açık yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA VE TALEP : Davacı vekili dava dilekçesinde özetle;Tarafların 21/04/2015 tarihine kadar İstanbul ili, ... İlçesi, ... Mah. ... Pafta ... Parsel de kain taşınmazın 1/2 hissedarları olduğunu, tarafların ayrılma kararı aldıklarını, otel olarak işletilen gayrimenkulün tamamını 2 milyon TL sayılması ve müvekkilini kendi hissesine 1 milyon TL verilmesinin karşılığında anlaşıldığını, davalının bu bedelin 800.000 TL sini ödediğini, kalan 200.000 TL için de senet vermiş ise de ödemediğini, davalının senedin üzerini çizerek kambiyo vasfını yitirtip adi bir belge dönüştürdüğünü, somut olayda gayrimenkul hisse devrinin senedin tanzim tarihi olan 21/04/2015 tarihinde yapıldığını, dava ve munzam zarara konu senet alacağı ödenmemesi üzerine... İcra Müdürlüğünün 2017/... E. Sayılı takip başlatıldığını, takip dosyasına itiraz edilmesi üzerine ... Asliye Hukuk Mahkemesinde 2017/... E. Sayılı dosya ile itirazın iptali davası açıldığını ve davanın kabulüne karar verildiğini, ... Mahkemesince de karşı tarafın yaptığı istinaf istemi reddedildiğini, kararın temyiz kesinlik sınırında olmadığından Temyiz'e gittiğinde Yargıtay tarafından görev yerinin Asliye Ticaret Mahkemesi olduğu gerekçesiyle kararın bozulduğunu, dosya şuanda İstanbul ... Asliye Ticaret Mahkemesinde 2024/... E. Sayılı dosya ile derdest olduğundan huzurdaki davanın bu dosya ile birleştirilmesine karar verilmesini talep etmiştir.
+Mahkememizce "...Her iki davanın tarafları ve taraf sıfatları aynı ve davamızın konusu ... Asliye Ticaret Mahkemesi'nin 2024/... Esas sayılı yargılama konusu alacağına ilişkin munzam zarar talebi olduğundan her iki dava arasında fiili ve hukuki bağlantı bulunduğu, dava dilekçesinde birleştirme talebinde bulunulmuş olması gözetilerek usul ve muhakeme ekonomisi gereği dosya üzerinde yapılan inceleme sonucu, dosyamızın ... Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyası ile birleştirilmesine, yargılamaya ... Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyasından devam edilmesine, mahkememiz yukarıda numaralı dosya esasının kapatılmasına, yargılama gideri ve vekalet ücreti konusunun esas dosyadan değerlendirilmesine..." şeklinde karar verilmiştir.
+Ancak mahkememizce verilen birleştirme kararı gereği dosya ... Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyasına gönderilmiş ise de aynı mahkemece verilen 2024/... E ve 2024/... K sayılı gönderme kararı ile dosya mahkememize iade edilmiştir. Gerekçe olarak her iki dava konusunun aynı olmadığı biri hakkında verilecek hükmün diğerinin sonucunu etkileyecek nitelikte olmadığı iddia edilmiştir. 6100 sayılı HMK'nın 166.maddesi: "(1) Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar" hükmü gereği her iki mahkeme aynı yargı çevresinde olduğundan mahkememizce verilen birleştirme kararı birleştirme kararının muhatabı olan diğer mahkeme olan ... Asliye Ticaret Mahkemesi'ni bağlamasına ve aynı yasa hüküm anılan mahkeme karar gerekçesinde yer almasana rağmen, dosyanın gönderme kararı ile iade edilmesi HMK 166/1 maddesine açıkça aykırı ve yasal dayanağı olmayan bir tasarruftur.
+Mahkememizce verilen birleştirme kararının HMK 166/1 maddesi gereği anılan mahkeme için bağlayıcı olduğu tartışmasız olmakla birlikte, her iki dava arasında hukuki bağlantı olduğu açıktır. Her iki davanın tarafları aynı olup, mahkememiz dosyasından ikame olunun davanın konusu; ... Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyasına konu alacak talebinde gerçek zararın faizle giderilemeyeceği iddiasıyla munzam zarar talebine ilişkindir. Bu nedenle anılan dosyadan red kararı verilmesi halinde dosyamız dava konusundan bahsedilemeyeceği kabul karar verilmesi halinde ise munzam zarar talep şartlarının inceleneceği ve sonuç itibariyle her iki davanın konusunun aynı olduğu açıktır. Kaldı ki HMK 122/2 maddesi gereği munzam zararın devam eden dosya yargılaması sırasında dahi talep edilmesi mümkündür.
+Anılan sebeplerle; her iki davanın tarafları ve taraf sıfatları aynı ve aralarında doğudan bağlantı olduğundan dosyamızın ... Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyası ile birleştirilmesine, yargılamaya ... Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyasından devam edilmesine, mahkememiz yukarıda numaralı dosya esasının kapatılmasına, yargılama gideri ve vekalet ücreti konusunun esas dosyadan değerlendirilmesine, birleştirme kararı HMK 166/1 maddesi 2.cümle gereği gereği 2024/... E. Sayılı dosyası ile birleşilen ... Asliye Ticaret Mahkemesi yönünden bağlayıcı olmasına rağmen usulsüz gönderme kararı ile dosya mahkememize iade edildiğinden muarazanın giderilerek dosyaya bakacak mahkemenin tespiti için dosyanın ... Mahkemesi ... Hukuk Dairesi'ne gönderilmesine kararın bir örneğinin bilgi için ...Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyasına gönderilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM
+1-Tarafları ve taraf sıfatları aynı dava konusu aynı hukuki sebepten kaynaklı olduğundan, her iki dava arasında hukuki ve fiili bağlantı bulunduğundan, dosyamızın dava tarihi dosyamızdan önce olan ... Asliye Ticaret Mahkemesi'nin 2024/... Esas sayılı dosyası ile birleştirilmesine,
+2-Yargılamanın birleşilen ... Asliye Ticaret Mahkemesi'nin 2024/... Esas sayılı dosyasından devamına,
+3-Yargılama giderleri hakkında birleşilen dosyadan karar verilmesine,
+4-Mahkememiz esasının bu şekilde kapatılmasına,
+5-Mahkememiz dosyasına yatırılan gider avansının dosya ile birlikte birleştirilen ... Asliye Ticaret Mahkemesi'nin 2024/... Esas Sayılı dosyasına aktarılmasına,
+6- Birleştirme kararı HMK 166/1 maddesi 2.cümle gereği 2024/... E. Sayılı dosyası ile birleşilen ... Asliye Ticaret Mahkemesi yönünden bağlayıcı olmasına rağmen usulsüz gönderme kararı ile, mahkememizce verilen 2024/... E. 2024/... K sayılı 28.05.2024 tarihli ilk birleştirme kararı ile dosyanın gönderildiği ... Asliye Ticaret Mahkemesi'nce verilen 19.07.2024 tarihli 2024/... E 2024/... K sayıl kararı ile dosya mahkememize iade edildiğinden; muarazanın giderilerek, merci tayini ( dosyaya bakacak mahkemenin tespiti) için dosyanın İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesi'ne gönderilmesine,
+7- Kararın bir örneğinin taraflara ve bilgi için ... Asliye Ticaret Mahkemesi'nin 2024/... E. Sayılı dosyasına gönderilmesine,
+dosya üzerinden yapılan inceleme sonucunda HMK 166/1 maddesi gereği kesin olaram karar verildi. 03.09.2024
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
