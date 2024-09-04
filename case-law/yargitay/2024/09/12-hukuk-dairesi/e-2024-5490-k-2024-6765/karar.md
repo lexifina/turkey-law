@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2024/5490 E. , 2024/6765 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Gebze 2. İcra Hukuk Mahkemesi'nin 20/12/2023 tarih ve 2023/504 E. 2023/701 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu, Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 16/05/2024 tarih ve 2024/113 E. 2024/692 K. sayılı istinaf başvurusunun kısmen kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı taraflarca temyiz yoluna başvurulduktan sonra, davacılar vekilinin 31/07/2024 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacılar vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 04.09.2024 gününde oybirliğiyle karar verildi.
