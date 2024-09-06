@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/71",
+  "karar_no": "2024/9",
+  "decision_date": "2024-09-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1067884700",
+  "source_id": "1067884700",
+  "source_sha256": "2c738a3afe45d327400d7f656f8a0d2aaf3a911b50e34f3b5e5f25b1c25c44e6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1067884700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
