@@ -1,0 +1,34 @@
+3. Ceza Dairesi 2022/4376 E. , 2024/9560 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. ... 23. Ağır Ceza Mahkemesi’nin 09.04.2019 Tarih, 2018/384 Esas 2019/160 sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun 5 nci maddesinin birinci fıkrası, 5237 sayılı Türk Ceza Kanunu’nun 62 nci maddesi ve 53 üncü maddesi uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. ... Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin 17.03.2020 Tarih ve 2019/1000 Esas 2020/439 sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+3.Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 22.01.2022 tarih ve onama görüşünü içerir Tebliğname ile Daireye tevdii olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle,
+1.Mahkumiyet hükmünün hukuka uygun gerekçe içermediğine,
+2.Savunma hakkının kısıtlandığına,
+3.ByLock'un delil niteliği olmadığına,
+Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+"... Valiliği İl Sivil Toplumla İlişkiler Müdürlüğünün yazıları, ...A.Ş. kayıtları, ByLock Kimlik Tespit ve Değerlendirme Tutanağı, ... Kaymakamlığı Tapu Müdürlüğünün cevabi yazısı ve tüm dosya kapsamından;
+Sanığın ... numaralı ADSL hattı üzerinden bylock programı yüklediği, söz konusu ADSL hattının sanığın eşi ...’e ait olduğu, sanığın 59769 ID numarası ile bylock’a bağlandığı, ByLock kullanıcı adının Tevhide09 ve bylock şifresinin Ts132* olduğu sübuta ermiştir.
+Sanık savunmasında özetle atılı suçları kabul etmemiş, bylock programını kullanmadığını ve örgütle bir ilişkisini olmadığını beyan etmiştir. Ancak dosya kapsamında mevcut ByLock Kimlik Tespit ve Değerlendirme Tutanağı ile ByLock ekli kişilerin arasında sanığın eşi ...’in de olması karşısında sanığın savunmaları inandırıcı bulunmamış, cezadan kurtulmaya yönelik beyanlar olarak değerlendirilmiş, sanığın münhasıran FETÖ mensuplarının kullandığı ByLock programını indirip kullanması karşısında sanık hakkında TCK 314/2 nci maddesi uyarınca hüküm tesisi yoluna gidilmiştir.
+Diğer yandan her ne kadar sanık hakkında örgüt liderinin talimatı doğrultusunda ...’ya para yatırdığı da iddia edilmişse de, sanık savunmasında eşi ile ortak mülkiyette bulunan taşınmazı sattıklarını ve bu parayı faizsiz bir finans kuruluşunda değerlendirmek amacıyla ...’ya yatırdıklarını beyan etmiştir. Sanığın hesap hareketlerinin incelenmesinde 2014 yılı Ekim ayından itibaren para miktarının yükselmeye başladığı, 2014 yılı 12 nci aydan itibaren de birkaç ay süreyle en üst seviyede seyrettiği görülmüştür. ... Kaymakamlığı Tapu Müdürlüğünün cevabi yazısında da sanığın ve eşinin 2014 yılı 12 nci ayda taşınmazlarını sattıkları anlaşılmıştır. ... Kaymakamlığı Tapu Müdürlüğünün cevabi yazısı ile hesaba para yatrılmasının örgüt liderinin çağrısından yaklaşık 10 sonra başlaması ve yine yaklaşık 1 yıl sonra en üst seviyeye çıkması karşısında sanığın bu parayı örgüt liderinin talimatı sonucu yatırıp yatırmadığı hususunda kuşku hasıl olmuş ve şüpheden sanık yararlanır ilkesi uyarınca sanık aleyhine yorumlanmamıştır. Bu nedenle sanık aleyhine sadece ByLock delilinin varlığı karşısında sanık hakkında TCK 314/2 nci maddesinde öngörülen cezanın alt sınırından uygulama yapılması yoluna gidilmiştir."
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından gerekçeli karardaki suç tarihinin yanlış yazılmasının mahallinde düzeltilebilir maddi hata görülmesi ve kararın ikinci fıkrasındaki "5 inci" ibaresi çıkartılarak yerine "5/1 inci" ibaresinin eklenmesi ile hükmün tekerrür uygulamasına dair bölümündeki “58/7 nci ve" ibaresinin çıkartılması suretiyle düzeltilmesi dışında başkaca bir isabetsizlik bulunmamıştır.
+IV. GEREKÇE
+Yargıtay Ceza Genel Kurulu'nun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 sayılı kararında; "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilmekle,
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, dosyada yer alan ByLock tespit ve değerlendirme tutanağına ekli tüm kişiler hakkında soruşturma ve kovuşturma bulunup bulunmadığının tespiti ile sanığa ilişkin anlatımları var ise dosyaya temini ve bu kişilerin tanık olarak dinlenmelerinin sağlanması suretiyle tüm delillerin birlikte değerlendirilmesi gerektiğinin gözetilmemesi, hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemleri yerinde görüldüğünden ... Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin 17.03.2020 Tarih ve 2019/1000 Esas 2020/439 sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının a bendi uyarınca uyarınca ... 23.Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.09.2024 tarihinde karar verildi.
