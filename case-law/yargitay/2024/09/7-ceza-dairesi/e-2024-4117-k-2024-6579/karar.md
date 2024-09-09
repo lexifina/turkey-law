@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2024/4117 E. , 2024/6579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+EK KARAR SAYISI : 2022/969 E., 2023/1772 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Temyiz talebinin reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yerel Mahkemece verilen 26.03.2024 tarihli ek kararının; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. TEMYİZ SEBEPLERİ
+Sanığın temyiz isteği; kararın usul ve kanuna aykırı olduğuna ilişkindir.
+
+II. GEREKÇE
+Sanığın yokluğunda verilip 06.02.2024 tarihinde usûlüne uygun şekilde tebliğ edilen karara karşı, 1412 sayılı Kanun’un 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra 26.02.2024 tarihinde temyiz isteğinde bulunulduğu, 1412 sayılı Kanun’un 315 inci maddesinin birinci fıkrasında yer verilen; “Temyiz isteği kanuni sürenin geçmesinden sonra yapılmış veya temyiz
+
+edilemeyecek bir hüküm temyiz edilmişse veya temyiz edenin buna hakkı yoksa, hükmü temyiz olunan mahkeme bir karar ile temyiz dilekçesini reddeder.” şeklindeki düzenleme birlikte değerlendirildiğinde, ek kararda herhangi bir hukuka aykırılık bulunmadığı anlaşıldığından, sanığın temyiz isteği yerinde görülmemiştir.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenle Konya 1. Asliye Ceza Mahkemesinin, 26.03.2024 tarihli ek kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle ek kararın, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA, 09.09.2024 tarihinde karar verildi.
