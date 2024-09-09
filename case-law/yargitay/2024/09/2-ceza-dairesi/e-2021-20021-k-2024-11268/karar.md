@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/20021 E. , 2024/11268 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1551 E., 2018/1768 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin cezasının indirilmesi gerektiğine ve uzlaşmak istediğine ve sanık müdafinin temyiz isteminin de sanığın atılı suçu işlemediğine, bilirkişinin zarar hesabı yapmadığı için cezanın daha yüksek hesaplandığına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık ve müdafiinin diğer temyiz sebepleri reddedilmiştir.
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan Bakırköy 23. Asliye Ceza Mahkemesinin 02.10.2014 tarihli ve 2013/336 E., 2014/359 K. sayılı ilamının suç tarihinden sonra 19.11.2014 tarihinde kesinleştiği ve sanığın başka da tekerrüre esas alınabilecek sabıkası olmadığı nazara alınmadan, sanık hakkında hükmolunan hapis cezasının TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirdiğinden, sanık ve müdafiinin yerinde görülen temyiz talepleri bu itibarla yerinde görülmüş olduğundan İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 10.07.2018 tarihli ve 2018/1551 E., 2018/1768 K. sayılı hükmünün 5271 sayılı CMK'nin 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303/1. maddesi gereğince, sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün çıkartılmasına karar verilmek suretiyle TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca Bakırköy 18. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.09.2024 tarihinde oy birliğiyle karar verildi.
