@@ -1,0 +1,27 @@
+3. Ceza Dairesi 2022/2149 E. , 2024/9544 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Konya 7. Ağır Ceza Mahkemesinin 11.06.2019 tarih 2017/16 Esas, 2019/170 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun 5 nci maddesinin birinci fıkrası, 5237 sayılı Türk Ceza Kanunu’nun 62 nci maddesi ve 53 üncü maddesi uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2.Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin 26.12.2019 tarih, 2019/1339 Esas, 2019/1668 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+3.Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 23.12.2021 tarih ve onama görüşünü içerir Tebliğname ile Daireye tevdii olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle,
+1.Sanığın örgüt üyesi olduğuna dair dosyaya yansıyan bir delil bulunmadığına,
+2.Sanığın savunması alınmaksızın hakkında işlem tesis edildiğine,
+Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+"Her ne kadar sanık üzerine atılı silahlı terör örgütü üyeliği suçlamasını kabul etmemiş ise de, sanığın uzun yıllardır kullandığı 0536 (...) (..) (..) numaralı hat üzerinden haklarında FETÖ/PDY soruşturması yapılan kişilerle sıklıkla görüşmesi, örgüt ile irtibatlı olduğu belirlenen Ufuk Din Mensupları Derneğinin kurucularından olup, derneğin yönetim kurulu asil üyesi olarak organlarında görev alması, dernek faaliyet ve organizasyonlarında aktif olarak görev icra etmesi, aleyhe tanık anlatımlarından anlaşıldığı üzere örgüt adına himmet, burs, adak ve kurban derisi toplayıp çevresindekileri Zaman gazetesi ve Sızıntı dergisine abone yapmaya çalışması, 17/25 Aralık süreci yaşanmasına rağmen örgüt ile bağını koparmayıp örgütten uzaklaşan arkadaşlarını tekrar örgüte kazandırmak için çaba sarfettiğinin anlaşılmas, FETÖ elebaşını övücü sözler söyleyip hükümet aleyhine konuşmalarda bulunması, sanığın eylemleri ile örgütün hiyerarşik yapısına dahil olup terör örgütüne organik bağ ile bağlı olduğunun belirlenmesi birlikte değerlendirildiğinde, sanık savunması kendisini suçtan kurtarmaya yönelik kabul edilmiş, savunmaya itibar olunmamış, sübut bulan silahlı terör örgütü üyeliği suçundan cezalandırılmasına ilişkin aşağıdaki hüküm kurulmuştur."
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 uncu maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6-7 inci maddesi gereğince tekerrür uygulanmasına karar verilmesi dışında başkaca bir isabetsizlik bulunmamıştır.
+IV. GEREKÇE
+ByLock kullanıcısı olmayan, kod adı kullanmayan, 2005 yılında açılmış ...hesabında herhangi bir hesap hareketi tespit edilemeyen sanığın, dosya kapsamında yer alan tanık beyanlarına göre örgütün nihai amacının kamuoyunca bilinebilir hale geldiği döneme kadar örgütsel içeriği kanıtlanamayan sohbet toplantılarına katılması dışında örgütün operasyonel eylemlerinden sonra örgütle organik ilişki içine girip süreklilik, çeşitlilik ve yoğunluk gösteren örgütsel eylem ve faaliyetlerde bulunduğuna ilişkin her türlü şüpheden uzak, kesin ve yeterli delil bulunmadığı, dosyaya yansıyan mevcut deliller göz önünde bulundurulduğunda sanığın eylemlerinin örgüte sempati düzeyinde olduğu gözetilmeden atılı silahlı terör örgütü üyeliği suçundan beraati yerine yerinde ve yeterli olmayan gerekçe ile yazılı şekilde mahkumiyetine karar verilmesi,
+hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin 26.12.2019 Tarih, 2019/1339 Esas, 2019/1668 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca uyarınca Konya 7. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.09.2024 tarihinde karar verildi.
