@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/15846 E. , 2024/9782 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2018/77 E., 2018/581 K.
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Kendisine uzlaştırma işlemlerini gerçekleştirmek üzere dosya tevdi edilen uzlaştırmacının öncelikle uzlaştırma teklifi yapılacak ilgililere telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle uzlaştırma teklifi yapmak üzere çağrı yapması, şayet belirtilen şekilde çağrı yapılamaz ise bu defa uzlaştırmacının ilgili savcılık nezdinde kurulmuş uzlaştırma bürosundan uzlaşma teklifi yapılmasını talep etmesi gerektiği, böyle bir taleple karşılaşan büronun da muhatabına ulaşamaması durumunda öncelikle muhatabın bilinen son adresine tebliğ yapması, tebligat yapılmadan iade edilmesi durumunda muhatabın MERNİS adresinin bulunmaması nedeniyle, adresin araştırması ile yeni adres tespitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği, nazara alındığında; somut olayda, uzlaştırmacı tarafından, katılana davet mektubu gönderildiği, dönüş olmadığı gibi aramadan da sonuç alınamaması sebebiyle uzlaşmanın sağlanamadığı belirtilmiş ise de, uzlaştırmacının uzlaşma teklif formunu PTT aracılığıyla iadeli taahhütlü olarak gönderdiği, yukarıda detaylıca açıklandığı üzere savcılık nezdinde kurulmuş uzlaştırma bürosu marifetiyle uzlaştırma teklifinin gönderilmesinin talep edilmesi ve büronun da açıklandığı şekilde tebliğ yapması gerektiği anlaşılmakla, katılan ve sanığa usulüne uygun uzlaşma teklifi yapılması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi ,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8 inci maddesinin birinci fıkrası uyarınca uygulanması gereken 1412 sayılı Kanun'un 321 inci maddesi uyarınca, diğer yönleri incelenmeyen hükmün BOZULMASINA, 10.09.2024 tarihinde oy birliğiyle karar verildi.
