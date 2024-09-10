@@ -1,0 +1,43 @@
+T.C. ANKARA 13. ASLİYE TİCARET MAHKEMESİ
+T.C.
+ANKARA
+13. ASLİYE TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA YARGILAMA YAPMAYA VE HÜKÜM VERMEYE YETKİLİ ANKARA 13. ASLİYE TİCARET MAHKEMESİ KARARIDIR
+
+ESAS NO : 2023/721 Esas
+KARAR NO : 2024/593
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ...
+VEKİLİ : Av. ... -...
+
+DAVALI : 1- ... - ...
+VEKİLİ : Av. ... - ....
+DAVALI : 2- ... (T.C....)
+...
+DAVA : Ticari Şirket (Tasfiyeye İlişkin)
+DAVA TARİHİ : 11/05/2022
+KARAR TARİHİ : 10/09/2024
+
+Davacı ... tarafından açılan iş bu davanın işlemden kaldırıldığı 25.04.2024 tarihinden itibaren üç aylık yasal süre içerisinde yenilenmediği anlaşıldığından dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+Davanın HMK 150/5 maddeleri uyarınca 10.09.2024 tarihi itibariyle açılmamış sayılmasına,
+Harçlar Kanunu uyarınca alınması gereken 427,60 TL harcın davacıdan alınarak hazineye gelir kaydına,
+Davalı ... kendisini vekil ile temsil ettirdiğinden AAÜT'nin 7/1 maddesi gereğince takdir ve tespit edilen 17.900,00 TL vekalet ücretinin davacıdan alınarak davalı ...'ne verilmesine,
+Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+Sarfedilmeyen gider avansının karar kesinleştiğinde taraflara iadesine,
+Dair gerekçeli kararın tebliğ tarihinden itibaren yasal 2 haftalık sürede mahkememize müracaat ile .... Bölge Adliye Mahkemesi nezdinde istinaf başvuru yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucu oy birliği ile karar verildi.
+Gerekçeli kararın yazıldığı tarih: 10.09.2024
+
+Başkan ...
+
+Üye ...
+
+Üye ...
+
+Katip ...
