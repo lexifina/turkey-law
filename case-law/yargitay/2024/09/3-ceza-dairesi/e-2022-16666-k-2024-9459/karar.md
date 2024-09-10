@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2022/16666 E. , 2024/9459 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanığın duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği ceza süresi yönünden yasal koşulları oluşmadığından reddine karar verilmekle, gereği düşünüldü:
+I. GEREKÇE
+Kovuşturma aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi 5271 sayılı Kanun'un 156 ncı maddesi uyarınca da hakkında re'sen bir müdafii görevlendirilmeyen sanığın, silahlı terör örgütü üyeliği suçundan yargılaması yapıldığı dikkate alındığında, 5271 sayılı Kanun'un 150 nci maddesinin ikinci ve üçüncü fıkraları uyarınca hakkında müdafi görevlendirilmesinin zorunlu olduğu, Anayasa'nın 36 ncı ve Avrupa İnsan Hakları Sözleşmesi'nin 6 ncı maddelerinde teminat altına alınan adil yargılanma ilkesine aykırı olacak ve savunma hakkının kısıtlanmasını doğuracak biçimde kovuşturmada müdafi hazır bulundurulmaksızın hakkında mahkumiyet hükmü kurulmak suretiyle 5271 sayılı Kanun'un 150 nci maddesinin 3 üncü fıkrası, 188 inci maddesinin birinci fıkrası 197 nci maddesinin birinci fıkrası ve 289 uncu maddesinin birinci fıkrasının (a) ve (e) bentlerine muhalefet edilmesi nedeniyle sair yönleri incelenmeyen hüküm öncelikle bu nedenle hukuka aykırı bulunmuştur.
+II. KARAR
+Başkaca yönleri incelenmeyen Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 20.10.2020 tarihli ve 2020/287 Esas, 2020/993 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Sanığın üzerine atılı suçun vasıf ve mahiyeti, adli kontrol hükümlerini ihlal ederek yasa dışı yollardan yurt dışına kaçarken yakalanmış olması ve adli kontrol hükümlerinin yetersiz kaldığı gözetilerek tahliye talebinin reddi ile TUTUKLULUK HALİNİN DEVAMINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrası uyarınca Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+10.09.2024 tarihinde karar verildi.
