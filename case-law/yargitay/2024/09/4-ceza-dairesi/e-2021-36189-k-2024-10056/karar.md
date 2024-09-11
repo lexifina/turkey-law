@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2021/36189 E. , 2024/10056 K.
+
+"İçtihat Metni"
+
+SAYISI : 2019/332 E., 2019/848 K.
+SUÇLAR : Hakaret, trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : İade
+
+Bölge Adliye Mahkemesince verilen kararın sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde, sanık hakkında hakaret ve trafik güvenliğini tehlikeye sokma suçlarından İlk Derece Mahkemesince mahkumiyet kararı verildiği, sanık istinafı üzerine Bölge Adliye Mahkemesi tarafından istinaf talebinin esastan reddine karar verilmesi sonrasında, sanığın 7188 sayılı Kanun kapsamında temyiz talebinde bulunduğu, bu talep hakkında karar verme yetkisinin 5271 sayılı Ceza Muhakemesi Kanunu'nun 296 ncı maddesi uyarınca hükmü temyiz olunan Bölge Adliye Mahkemesine ait olduğunun anlaşılması karşısında; Manisa 4. Asliye Ceza Mahkemesi'nin 13.11.2019 tarihli, 2017/200 Esas, 2017/552 Karar sayılı ek kararının hukuki değerden yoksun olduğu belirlenerek, gereği düşünüldü:
+5271 sayılı Kanun'un 286 ncı maddesinin ikinci fıkrasının (a) bendinde yer verilen "İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu trafik güvenliğini tehlikeye sokma suçunun, aynı Kanun'un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı, hakaret suçundan kurulan hükümde ise; 24.10.2019 tarihinde yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 29 uncu maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin üçüncü fıkrası ve aynı Kanun'un geçici 5 inci maddesinin (f) fıkrasına göre, 5271 sayılı Kanun'un 286 ncı maddesinin üçüncü fıkrasında yapılan düzenlemenin, 7188 sayılı Kanun'un yayımlandığı tarihten itibaren 15 gün içerisinde talep edilmesi koşuluyla anılan maddede belirtilen suçlarla ilgili olarak bölge adliye mahkemelerince verilmiş kesin nitelikteki kararlar hakkında uygulanacağının belirtilmesi karşısında, 15 günlük kanunî süre geçtikten sonra 11.11.2019 tarihinde temyiz isteminde bulunulduğu anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun'un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname'ye aykırı olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca Manisa 4. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+11.09.2024 tarihinde karar verildi.
