@@ -1,0 +1,36 @@
+T.C.
+İSTANBUL
+13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2022/887 Esas
+KARAR NO :2024/591
+
+DAVA:Tazminat (Rücuen Tazminat)
+DAVA TARİHİ:29/12/2022
+KARAR TARİHİ:11/09/2024
+
+Mahkememizde görülmekte olan Rücuen Tazminat davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davanın Kamu İhale Kanunu'nun ilgili hükümleri kapsamında ihale yoluyla hizmet alımları yapan ve ihale makamı sıfatını haiz bir kamu kurumu olan davacı şirket ... ile davalı şirket arasında muhtelif tarihlerde akdolunan hizmet alımına dair sözleşmeler uyarınca, sözleşme kapsamında çalışmış olan personellere ödenen işçilik alacaklarının/ tazminatlarının sözleşme ve yasal mevzuat gereği davalıdan rücuen tazmini amacıyla ikame edildiğini, ... tarafından ödenen işçilik alacaklarında / tazminatlarında davalı tarafın sorumluluğunda olan miktarlar kıdem tazminatı bordrolarında görülmekte olup, rücuen müvekkil şirkete ödenmesi lazım gelen miktarlar gösterildiği, davalı bünyesinde çalışan personele toplam ödenen tutarın 48.061,94 TL olduğunu,davacı ..., sermayesinin tamamı doğrudan ve dolaylı olarak İstanbul Büyükşehir Belediyesine ait olan ortaklıklardan olup, 4646 sayılı Doğalgaz Piyasası Kanunu ve Enerji Piyasası Düzenleme Kurumu’nun bu kanuna dayanarak yürürlüğe koyduğu mevzuata tabi olarak, İstanbul genelinde doğalgaz dağıtım hizmetini ifa ettiğini, Kamu İhale Kurumu'nun talimat ve uygulamaları doğrultusunda (doğrudan Kurum tarafından) düzenlendiğinden, bu durum ...’ın ihale makamı olması sonucunu doğurmakta, bir başka anlatımla, davacı şirketi hizmet alımı yaptığı firmalar bakımından asıl işveren statüsüne sokmadığını, sözleşmenin ilgili maddeleri ve Yargıtay Kararları incelendiğinde, işçilik alacaklarından ihaleyi alan yüklenici firmanın (davalı tarafın) sorumlu olduğu açıkça anlaşılmakta olup, davacı şirketin yapmış olduğu işçilik ödemeleri kapsamında davalı şirkete rücu etme hakkı bulunduğunu, bu nedenlerle şimdilik 1.000,00 TL'nin, ... tarafından gerçekleştirilen ödemelerin ödeme tarihlerinden itibaren işleyecek yasal faizleriyle birlikte davalıdan tahsiliyle davanın kabulüne karar verilmesini talep ve dava etmiştir.
+Davalıya usulüne uygun davetiye tebliğ edildiği, cevap dilekçesi sunulmadığı anlaşılmıştır.
+Dava, Taraflar arasında akdedilen hizmet alım sözleşmeleri kapsamında davacının dava dışı işçilere ödediği işçilik tazminatlarının davalı sorumluluğunda olan kısmının ödeme tarihinden itibaren yasal faizi ile birlikte davalıdan rücuen tahsili talebine ilişkindir.
+Dosya üzerinde bilirkişi incelemesi yaptırılmıştır. Bilirkişi 23/01/2024 tarihli raporunda özetle; davacının dava dışı işçilere ödediği kıdem tazminatı tutarları bakımından, davalıdan toplam 47.704,42 TL kıdem tazminatı tutarı rücu edebileceği hesaplandığı, faiz ve sair taleplerin mahkemenin takdirinde olmakla birlikte ödeme tarihlerinden itibaren faiz talep edilebileceği kabul edildiği takdirde, davacının davalıdan 47.704,42 TL kıdem tazminatı ve 2.565,41 TL dava tarihine kadar işlemiş faiz tutarı olmak üzere toplam 50.269,83 TL rücu edebileceği hesaplandığını bildirmiştir.
+Davacı vekili 13/02/2024 tarihli ıslah dilekçesinde; toplam 47.704,42-TL nin ödeme tarihinden itibarin işlemeye başlatılacak faizleri ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
+Tüm dosya kapsamı birlikte incelendiğinde ve değerlendirildiğinde;
+Dava, işçilik alacaklarının rücuen davalıdan tahsili talebine ilişkin olup, davalı CD sunmamış, rapor davalıya tebliğ edilmiş ve rapora itiraz dilekçesi de sunulmamış, davacı vekili rapora beyan dilekçesi adı altında raporun denetime açık olduğunu beyanla aynı dilekçede ıslah talebinde bulunmuş, davacı vekilinin rapora beyan dilekçesi ile sunduğu ıslah dilekçesi davalıya 35'e göre tebliğ edilmiş, davalı taraf ıslaha karşı da herhangi bir cevap sunmamıştır.
+Mahkememizce alınan bilirkişi raporunda da belirlendiği üzere, taraflar arasında akdedilen ... İhale kayıt numaralı Hizmet Alımlarına ait Sözleşmesine göre, 9. maddesinde sözleşmenin süresinin 02.03.2010 - 31.12.2010 tarihleri arasında 305 gün olduğu, 22.maddesinde personele ilişkin sorumlulukların düzenlendiği, dava dışı işçilerin davalı şirket nezdinde 01.03.2010 - 31.12.2010 tarihlerinde çalıştıkları ve çalışma sürelerine tekabül eden kıdem tazminatı tutarını taraflar arasındaki sözleşme, mevzuat ve içtihatlar kapsamında rücu edebileceği anlaşılmakla, yapılan hesaplama neticesinde, davacının dava dışı işçilere ödediği bedelin 47.704,42-TL tutarındaki kısmının rücuen tahsilini talep edebileceği belirlenmiş, ayrıca raporda ödeme tarihlerinden itibaren dava tarihine kadar işlemiş faiz tutarının hesaplaması da yapılmışsa da davacı vekili ıslah dilekçesinde talebini 47.704,42-TL'ye çıkararak 47.704,42-TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmiş, yapılan incelemede, davacının raporda belirlendiği üzere davalıdan talep edebileceği rücu alacağı tutarının 47.704,42-TL olduğu belirlenmişse de dava dilekçesi ekinde yer alan ve davacı tarafça sunulan tüm belgeler incelemesinde davacının dava dışı işçilere ödeme yaptıktan sonra ödemenin rücuen tahsili için davalıya başvuruda bulunduğuna dair ihtar veya benzeri herhangi bir belge sunulmadığından rücu alacağı yönünden davalının temerrütünün davanın açılmasıyla gerçekleştiği ve bu nedenle davacının ödeme tarihinden itibaren faiz işletilmesi talebinin yerinde olmadığı değerlendirildiğinden 47.704,42-TL rücu alacağının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline dair aşağıdaki şekilde karar vermek gerekmiştir.
+HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Davanın kabulüne,
+47.704,42-TL rücu alacağının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,
+2-Karar tarihi itibariyle alınması gereken 3.258,69 -TL harçtan peşin alınan 80,70 TL ile 798,00-TL ıslah harcının mahsubu ile bakiye 2.379,99 -TL harcın davalıdan tahsili ile Hazineye irat kaydına,
+6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-14 maddesi ile Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin 26. maddesine göre; Adalet Bakanlığı bütçesinden karşılanan 1.560,00-TL arabuluculuk ücretinin davalıdan tahsili ile hazineye gelir kaydına,
+3-Davacı tarafından yapılan 803,00 -TL tebligat/ posta gideri, 2.250,00-TL bilirkişi ücreti olmak üzere toplam 3.053,00-TL ile 80,70-TL başvurma harcı, 80,70 -TL peşin harç, 11,50 -TL vekalet harcı, 798,00-TL ıslah harcı olmak üzere toplam 4.023,90- TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+4-Kendini vekille temsil ettiren davacı lehine karar tarihinde yürürlükte bulunan AAÜT uyarınca hesaplanan 17.900,00 -TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+5-Yatırılan avanstan artan kısmın karar kesinleşiğinde yatırana/ vekiline iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalı ve vekilinin yokluğunda, gerekçeli kararın tebliğinden itibaren iki hafta içerisinde Mahkememize verilecek bir dilekçe ile veya başka bir yer Mahkemesi aracılığı ile gönderilecek bir dilekçe ile İstanbul Bölge Adliye Mahkemesi nezdinde İstinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 11/09/2024
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
