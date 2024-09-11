@@ -1,0 +1,25 @@
+5. Ceza Dairesi 2023/4971 E. , 2024/8954 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/402 Esas, 2022/366 Karar
+SUÇ : Zimmet
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hükmün temyizi üzerine yapılan ön incelemede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260/1. maddesine göre zimmet suçundan açılan kamu davasında katılan sıfatını alabilecek surette zarar görmüş olan ve katılma talebi karara bağlanmayan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından 7417 sayılı Devlet Memurları Kanunu ile Bazı kanunlarda ve 375 sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi karşısında, 3628 sayılı Kanun'un değişiklik öncesindeki 18/2. maddesi uyarınca başvuru tarihinde müdahil sıfatını kazandığı kabul edilmiştir.
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi ile 1136 sayılı Avukatlık Kanunu'nun 59. maddesinin 7249 sayılı Kanun'un 10. maddesiyle eklenen son fıkrasınca temyiz edilebilir olduğu, 5271 sayılı Kanun'un 260. maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hâk ve yetkilerinin bulunduğu, 291. maddesinin birinci fıkrası uyarınca temyiz istemlerinin süresinde olduğu, 294. maddesinin birinci fıkrasına istinaden temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298. maddesinin birinci fıkrası gereğince temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKİ SÜREÇ
+1)Konya 4. Ağır Ceza Mahkemesinin, 22.10.2021 tarihli ve 2019/590 Esas, 2021/369 sayılı Kararı ile sanığın zimmet suçundan, 5271 sayılı Kanun'un 223/2-c madde-fıkra ve bendi uyarınca beraatine hükmedilmiştir.
+2)Konya Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 04.02.2022 tarihli ve 2022/402 Esas, 2022/366 sayılı Kararı ile istinaf başvurusunun esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+1.Katılan Hazine vekilinin temyiz istemi; mevcut delillerin atılı suçlardan mahkûmiyet için yeterli olduğuna, kararın eksik araştırma ve inceleme sonucu verildiğine,
+2.Katılanlar ... ve ... vekilinin temyiz istemi ise; delillerin atılı suçlardan mahkûmiyet için yeterli olduğuna,
+İlişkindir.
+III. GEREKÇE
+Dairemizce de benimsenen Ceza Genel Kurulunun 17.06.2021 tarihli ve 2021/5-43 Esas, 2021/287 sayılı Kararında da açıklandığı üzere; sanık ile katılan arasındaki vekâlet ilişkisinde kamu otoritesi ve kamu gücünün kullanılmadığı, söz konusu paraların teslim edilmesinin sanığın avukat olmasının doğal sonucu değil katılan tarafından şahsına duyulan ... ilişkisi nedeniyle verilen ahzu kabz yetkisi kapsamında gerçekleştirildiği ve buna bağlı olarak da aralarındaki ilişkinin hizmet ilişkisi kapsamında kaldığı gözetildiğinde; Konya barosuna kayıtlı avukat olan sanığın, borçlu Güvence hesabı hakkında Konya 13. İcra Müdürlüğünün 2016/3908 sayılı dosyası üzerinden yürüttüğü takip sırasında, 15.05.2017 tarihli reddiyat makbuzu karşılığında icra dosyasından tahsil ettiği 324.825,24 Türk lirasından bilirkişi raporunca hesaplanan 122.003,67 TL masraf ve vekâlet ücreti alacağı ile 25.05.2017 tarihli ibraname ile katılanlara ödediği miktar olan 198.246,00 TL mahsup edildiğinde dahi geriye kalan 4.575,57 TL'yi müvekkillerine vermeyerek uhdesinde tutması şeklindeki eyleminin sübutu hâlinde 5237 sayılı Kanun'un 155/2. maddesinde tanımı yapılan hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağı ve 24.10.2019 tarihinde 30928 sayılı Resmî Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesi ile değişik 5271 sayılı Kanun'un 253/1-b maddesine eklenen alt bentler arasında yer alan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı Kanun'un 7/2. maddesinin ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek, 6763 sayılı Kanun'un 35. maddesi ile değişik 5271 sayılı Kanun'un 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra, sonucuna göre sanığın hukukî durumunun yeniden değerlendirilmesinde zorunluluk bulunması nedeniyle hukuka aykırılık görülmüştür.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle hükümde katılanlar vekilleri tarafından öne sürülen temyiz sebepleri yerinde görüldüğünden hükmün, 5271 sayılı Kanun'un 302/2. maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304/2-a maddesi uyarınca Konya 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+11.09.2024 tarihinde karar verildi.
