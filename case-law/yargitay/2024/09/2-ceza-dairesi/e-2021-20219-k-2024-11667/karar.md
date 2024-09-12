@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/20219 E. , 2024/11667 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/317 E., 2019/37 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf istemlerinin esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin; sanığın hırsızlık kastının olmadığına, sanık hakkında 5237 sayılı Kanun'un 141/1. maddesinin uygulanması gerektiğine, aynı Kanun'un 145. ve 168. maddelerinin uygulanması gerektiğine olaya ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Katılanların konakladığı otel odasında bir kısım eşyasının çalınması şeklinde gerçekleşen olayda, sanığın kamera görüntüsünden tespit edilip kendisine ulaşıldığında; suçunu ikrar edip çaldığı malzemelerin ikametinde olduğunu beyan etmesi üzerine yapılan aramada, çalınan eşyanın bir kısmı olan cep telefonları ve saatin bulunarak soruşturma aşamasında katılanlara iade edildiğinin anlaşılması karşısında; gerçekleşen kısmî iade nedeniyle katılanlardan kısmî iade hükümlerinin uygulanmasına rızalarının bulunup bulunmadığı sorularak sonucuna göre sanık hakkında 5237 sayılı TCK'nın 168/1-4. madde hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün öncelikle 5271 sayılı Kanun'un 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZUMASINA, aynı Kanun'un 304/2-a maddesi gereğince dosyanın ''Kocaeli 8. Asliye Ceza Mahkemesine, kararın bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine'' gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.09.2024 tarihinde oy birliğiyle karar verildi.
