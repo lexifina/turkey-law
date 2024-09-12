@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2021/36808 E. , 2024/10275 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/1697 E. 2017/2522 K.
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm kesin nitelikte olduğundan 5271 sayılı Ceza Muhakemesi Kanunu'nun 294 ve 295 inci maddeleri uyarınca sunulacak temyiz dilekçesinin temyiz sebeplerini içermesi gerektiğine dair ihtarın bulunmaması karşısında;
+Sanığa meşruhatlı tebligatla, yasal düzenlemeye uygun şekilde tebliğden itibaren yasal süre içerisinde temyiz nedenlerini bildirir ek dilekçe verebileceği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususunda ihtar yapılması gerektiği,
+Anlaşıldığından, dosyanın tebliğ işlemleri gerçekleştirildikten ve sanık tarafından verilmesi halinde gerekçeli temyiz dilekçesi eklendikten ve ek tebliğname düzenlendikten sonra Dairemize yollanılmak üzere, incelenmeksizin İstanbul Bölge Adliye Mahkemesi 23. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 12.09.2024 tarihinde karar verildi.
