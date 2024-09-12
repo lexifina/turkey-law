@@ -1,0 +1,32 @@
+11. Hukuk Dairesi 2023/3794 E. , 2024/6322 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+SAYISI : 2022/1647 Esas, 2023/694 Karar
+HÜKÜM : Esastan Ret
+İLK DERECE MAHKEMESİ : İstanbul 3. Asliye Ticaret Mahkemesi
+SAYISI : 2021/422 E. - 2022/278 K.
+
+KARAR
+I. DAVA
+Davacı vekili dava dilekçesinde, müvekkili şirket Beltur Büyük İstanbul Eğitim Turizm ve Sağlık Yatırımları İşletme ve Tic. A.Ş. sermayesinin % 99,75'i İstanbul Büyükşehir Belediyesi'ne ait 6102 Sayılı Türk Ticaret Kanunu hükümlerine tabi olarak kurulan bir belediye iştiraki olduğunu, Beltur, ...'ne 350074 sicil numarası ile kayıtlı bir ticaret şirketi olduğunu, müvekkili şirketin Olağanüstü Genel Kurul toplantısı 27.04.2021 tarihinde gerçekleştirildiğini, İstanbul Büyükşehir Belediyesi 2021 yılına ait Olağanüstü Genel Kurul Toplantısına Belediye Başkanı tarafından imzalanan temsilci belgesi ile katılım sağladığını, olağanüstü genel kurul kararının tescili talebi, öncelikle 24.05.2021 tarihinde eksiklikler bulunduğu bildirilerek iade edildiğini, eksik hususların tamamlanması akabinde ise bu defa tescil taleplerinin reddedildiğini, gerekçeli karar içeriğinde görüleceği üzere ..., T.C. Çevre ve Şehircilik Bakanlığı'nın 15.05.2019 tarihli genelgesini dayanak alarak, İstanbul Büyükşehir Belediye Başkanlığı temsilcisinin belirlenmesine ilişkin belediye meclisi kararının ibraz edilmemesi nedeniyle ret kararı verildiğini, ...'nün, mezkur genelgeye dayanarak yaptığı iade işlemi hukuka aykırılık içerdiğinin açık olduğunu belirterek ...'nün hukuka aykırılık taşıyan 16.06.2021 tarih ve 84329644/59757-sayılı “tescil talebinin reddi” işleminin iptaline, 27.04.2021 tarihli müvekkili şirket olağanüstü genel kurul kararının ticaret siciline tesciline ve tescilin Ticaret Sicil Gazetesinde ilanına, yargılama giderleri ve vekalet ücretinin karşı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde, dava konusu edilen işlemin reddinin özü itibariyle, 24.04.2019 tarih ve 43742444 sayılı T.C. Çevre ve Şehircilik Bakanlığı görüşü doğrultusunda hareket edilmesine ilişkin T.C. Ticaret Bakanlığı'nın 15.05.2019 tarihli talimat yazısına dayandığını, yani müvekkilinin iade işlemine ... teşkil eden işlem, idarenin düzenleyici mahiyetteki bir işlemi olduğunu, davanın özünü oluşturan, belediyelerin temsili hakkındaki anlaşmazlık, müvekkilinin anılan talimat gereğince işlem yapmasından kaynaklandığını, geçici tescil talebinin tedbir kararı mahiyetinde mahkemeden istenmesi, mevzuat gereğince mümkün olmadığını, davanın reddine, yargılama giderleri ve vekâlet ücretinin diğer tarafa yükletilmesine karar verilmesini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile,tescili istenen dava konusu şirket Olağan Genel Kurul toplantısında %99,75 oranında şirket hissedarı olan İstanbul Büyükşehir Belediyesi’ni temsil edecek kişinin belirlenmesi yetkisinin T.C. Çevre ve Şehircilik Bakanlığı’nın 15.05.2019 tarihli Genelge’sinde ifade edildiği gibi Belediye Meclis’ne ait olmadığı, bilakis 5393 sayılı Belediye Kanunu'nun (5393 sayılı Kanun) 38 inci maddesinin (p) bendinde açıkça Belediye Meclisi’ne görev ve yetki verilmeyen hallerde Belediye Başkanı’nın görevli ve yetkili olduğu ifade edildiğinden Büyükşehir Belediye Başkanı adına yetkilendirilen Genel Sekreterde olduğunun anlaşıldığı, 5393 sayılı Kanun'un 37 nci maddesine göre dava dışı İstanbul Büyükşehir Belediyesi’nin %99,75 oranındaki hisselerinin sahibi olduğu davacı şirketin yapılan olağan genel kurulunda davacı şirketi temsil edecek kişileri belirleme ve atama yetkisinin belediye başkanında olduğu, yasada Belediye Meclisi’ne açıkça verilmeyen bu yetkiyi Belediye Başkanının kullanacağının açık olduğu, bunun için Belediye Meclisi’nden ayrıca bir karar almasına gerek olmadığı, dolayısıyla davalı ...'nün dava konusu tescil ve ilan talebinin reddine ilişkin kararının yasal ve hukuksal dayanağının bulunmadığı, öte yandan normlar hiyerarşisi kavramı çerçevesinde uygulanacak normun Anayasa, Uluslararası Sözleşmeler, Kanunlar, Kanun Hükmünde Kararnameler, Tüzükler, Yönetmelikler, Yönergeler, Genelgeler ve Özelgeler sıralamasında önceki sıradaki normlara uygun olması gerektiği, 5393 sayılı Kanun'un 38 inci maddesinin (p) bendine göre Belediye Meclisi'ne yüklenmeyen bir görevin Belediye Başkanı'nın görev ve yükümlülüğünde olduğu, davalı ... tarafından davacı şirketin tescil talebi doğrultusunda işlem yapılması gerekirken, tescil talebinin reddine karar verilmesinin yerinde olmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili ve katılma yoluyla davacı vekili tarafından istinaf edilmiştir.
+
+IV. BÖLGE ADLİYE MAHKEMESİ KARARI
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, davacının dosyaya bu nitelikte bir yazılı ve kesin delil sunmadığı, bu nedenle ilk derece mahkemesince davanın reddine karar verilmiş olmasının usul ve yasaya uygun olduğu gerekçesiyle taraf vekillerinin istinaf başvurusunun esastan reddine karar verilmiş, karar davalı vekilince temyiz edilmiştir.
+
+V. TEMYİZ İNCELEMESİ
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Dava, olağanüstü genel kurul kararının ticaret siciline tesciline ve tescilin Ticaret Sicil Gazetesinde ilanı istemine ilişkindir.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri
+
+3. Değerlendirme
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun 6100 sayılı Kanun'un 353 üncü maddesinin birinci fıkrasının (b) bendinin (1) numaralı alt bendi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+
+VI. SONUÇ: Yukarda açıklanan nedenlerle, davalının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, aynı Kanun'un 372 nci maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 12.09.2024 tarihinde kesin olarak oybirliğiyle karar verildi.
