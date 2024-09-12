@@ -1,0 +1,45 @@
+3. Ceza Dairesi 2022/2330 E. , 2024/10789 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne yardım etme
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından kesin olarak verilen kararın; 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 29. maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesine eklenen üçüncü fıkrasındaki düzenleme gereğince temyiz yolunun açılması üzerine; 5271 sayılı Kanunu’nun 286 ncı maddesinin üçüncü fıkrasının (a) bendinin on birinci alt bendi uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. İzmir 15. Ağır Ceza Mahkemesinin 01.02.2018 tarihli ve 2017/246 Esas, 2018/40 sayılı Kararı ile sanık hakkında, silahlı terör örgütüne yardım etme suçundan 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin üçüncü fıkrası ve 220 inci maddesinin yedinci fıkrası delaletiyle 314 üncü maddesinin ikinci fıkrası, 220 inci maddesinin yedinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu’nun 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesi, 63 üncü maddesi ve 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları uyarınca mahkûmiyet kararı verilmiştir.
+2. İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 01.11.2018 tarihli ve 2018/1520 Esas, 2018/2244 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun düzeltilerek esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığı’nca tanzim olunan 07.01.2022 tarihli onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle;
+1.7188 sayılın Kanunun 29. maddesi gereği temyiz talebinin kabulünü,
+2.Sanığın eylemlerinin hata hükümleri kapsamında değerlendirilmesi gerektiği,
+3.Atılı suçun yasal unsurlarının oluşmadığı,
+4.Sanığın ... hesabı bulunmadığı,
+5.Sanığın ByLock kullanmadığına,
+6.Gazete ve dergi aboneliğinin delil sayılamayacağı,
+7.Dernek üyeliğinin örgütsel amaçlı olmadığı,
+8.Tanık beyanlarının suç isnadı içermediği,
+9.Temyiz dilekçesinde belirtilen diğer sebepler ve sair hususlara,
+İlişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin, silahlı terör örgütüne yardım etme suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda bir isabetsizlik görülmemekle, Bölge Adliye Mahkemesi tarafından istinaf başvurusunun düzeltilerek esastan reddi kararı verilmiştir.
+IV. GEREKÇE
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır. Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir.
+Silahlı örgüte üyelik suçunun oluşabilmesi için örgütle organik bağ kurulması ve kural olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylem ve faaliyetlerin bulunması aranmaktadır. Ancak niteliği, işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığı, örgütün amacı ve menfaatlerine katkısı itibariyle süreklilik, çeşitlilik ve yoğunluk özelliği olmasa da ancak örgüt üyeleri tarafından işlenebilen suçların faillerinin de örgüt üyesi olduğunun kabulü gerekir. Örgüte sadece sempati duymak ya da örgütün amaçlarını, değerlerini, ideolojisini benimsemek, buna ilişkin yayınları okumak, bulundurmak, örgüt liderine saygı duymak gibi eylemler örgüt üyeliği için yeterli değildir (Evik, Cürüm işlemek için örgütlenme, Syf 383 vd.).
+Örgüt üyesinin, örgüte bilerek ve isteyerek katılması, katıldığı örgütün niteliğini ve amaçlarını bilmesi, onun bir parçası olmayı istemesi, katılma iradesinin devamlılık arz etmesi gerekir. Örgüte üye olan kimse, bir örgüte girerken örgütün kanunun suç saydığı fiilleri işlemek amacıyla kurulan bir örgüt olduğunu bilerek üye olmak kastı ve iradesiyle hareket etmelidir. Suç işlemek amacıyla kurulmuş örgüte üye olmak suçu için de saikin ""suç işlemek amacı"" olması aranır (Toroslu özel kısım syf.263-266, ... Cürüm İşlemek İçin Örgüt syf.28, Özgenç Genel Hükümler syf.280).
+Suç örgütünün tanımlanıp yaptırıma bağlandığı 5237 sayılı TCK’nın 220. maddesinin 7. fıkrasında yardım fiiline yer verilmiştir. “Örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım eden kişinin, örgüt üyesi olarak” cezalandırılacağı belirtilmiş, anılan normun konuluş amacı, gerekçesinde; “örgüte hakim olan hiyerarşik ilişki içinde olmamakla beraber, örgütün amacına bilerek ve isteyerek hizmet eden kişi, örgüt üyesi olarak kabul edilerek cezalandırılır.” şeklinde açıklanmış, 765 sayılı TCK’nın sistematiğinden tamamen farklı bir anlayışla düzenlenen maddede yardım etme fiilleri de örgüt üyeliği kapsamında değerlendirilerek, bağımsız bir şekilde örgüte yardım suçuna yer verilmemiştir.
+Yardım fiilini işleyen failin örgütün hiyerarşik yapısına dahil olmaması, yardımda bulunduğu örgütün TCK’nın 314. maddesi kapsamında silahlı terör örgütü olduğunu bilmesi, yardımın örgütün amacına hizmet eder nitelikte bulunması yardım ettiği kişinin örgüt yöneticisi ya da üyesi olması gereklidir. Yardımdan fiilen yararlanmak zorunlu değildir. Örgütün istifadesine sunulmuş olması ve üzerinde tasarruf imkanının bulunması suçun tamamlanması için yeterlidir.
+Yardım fiilleri örgüte silah sağlama ve terörün finansmanı dışında tahdidi olarak sayılmamıştır. Her ne surette olursa olsun örgütün hareketlerini kolaylaştıran ve yaşantısını sürdürmeye yönelik eylemler yardım kapsamında görülebilir (Yargıtay Ceza Genel Kurulu 11.11.1991 tarih, Esas 9-242, Karar 305). Yardım teşkil eden hareketin başlı başına suç teşkil etmesi gerekmez. Yardım bir kez olabileceği gibi birden çok şekilde de gerçekleşebilir. Ancak yardım teşkil eden faaliyetlerde devamlılık, çeşitlilik veya yoğunluk var ise örgüt üyesi olarak da kabul edilebilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+1. Dosya arasında sanık hakkında beyanları bulunan gizli tanıklar Malazgirt ve Diriliş 'in ifade tutanaklarının CMK’nın 217. maddesi uyarınca duruşmada okunup tartışılması, ayrıca tanık sıfatıyla dinlenmelerinden sonra sanığın hukuki durumunun tayin ve taktiri gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2. Somut delillerle desteklenmeyen kolluk araştırma tutanağının ceza yargılamasında hükme esas alınamayacağı gözetilerek, sanığın örgüt faaliyetlerine katıldığı ve örgüte maddi destek sağladığı duyumları alındığına ilişkin kolluk araştırma tutanağının düzenleyen kolluk görevlilerinin tanık sıfatıyla dinlenmeleri ve tutanak içeriğinin araştırılmasından sonra sanığın hukuki durumunun tayin ve taktiri gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+3. Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, gerekçe içeriklerine göre sanığın örgütle iltisaklı derneklerde üye olması ve çocuklarının örgüte müzahir okullarda kaydının olmasının örgütsel faaliyet olarak kabul edilemeyeceği şeklinde yerinde olmayan gerekçe ile mahkumiyetine karar verilmesi,
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafinin temyiz istemi yerinde görüldüğünden İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 01.11.2018 tarihli ve 2018/1520 Esas, 2018/2244 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 5271 sayılı CMK'nın 307 nci maddesinin beşinci fıkrası uyarınca ceza süresi yönünden sanığın kazanılmış hakkının saklı tutulmasına,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca İzmir 15. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.09.2024 tarihinde karar verildi.
