@@ -1,0 +1,26 @@
+6. Hukuk Dairesi 2024/1348 E. , 2024/2678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2018/131 E., 2021/400 K.
+DAVACILAR : 1-...2- ... 3- ...
+4- ... vekili Avukat ...
+DAVALILAR : 1-... 2-Özgür Atermit Sanayi ve Ticaret A.Ş.
+vekili Avukat ... 3-... vekili Avukat
+... 4-... 5-...
+6-Matesa Tekstil Sanayi ve Ticaret A.Ş.vekili Avukat ...
+Doğan 7-...
+BİRLEŞEN DOSYA
+DAVACISI : ... vekili Avukat ...
+DAVALILARI : 1-... 2-Matesa Tekstil Sanayi ve Ticaret A.Ş.
+vekili Avukat ... ... 3-...
+vekili Avukat ... 4-Özgür Atermit Sanayi ve Ticaret
+A.Ş. vekili Avukat ... 5-...
+DAVA TARİHİ : 26.04.2012
+KARAR DÜZELTME İSTEYEN : Asıl ve Birleşen Davada Davalı Özgür Atermit Sanayi ve Ticaret
+A.Ş. vekili
+
+- K A R A R -
+
+Davacı vekilince açılan asıl ve birleşen davada tazminat davası sonucunda mahkemece davanın ..., ... ve ... aleyhine ikame edilen maddi tazminat taleplerinin reddine, diğer maddi tazminat taleplerinin kabulüne karar verilmiş olup, verilen kararın asıl ve birleşen davalarda davalılar ..., Matesa Tekstil Sanayi ve Ticaret A.Ş. ve Özgür Atermit Sanayi ve Ticaret A.Ş. vekillerince temyiz edilmesi üzerine Dairemizce 2023/3286 Esas, 2024/265 Karar sayılı ilamı ile yerel mahkeme kararının bozulmasına karar verilmiştir.
+Bu kez Dairemiz kararına karşı asıl ve birleşen davada davalı Özgür Atermit Sanayi ve Ticaret A.Ş. vekilince karar düzeltme talebinde bulunulmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’un 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, alınması gereken karar düzeltme harcı peşin olarak yatırıldığından asıl ve birleşen davada davalı Özgür Atermit Sanayi ve Ticaret A.Ş.'den yeniden harç alınmasına yer olmadığına, takdiren 2.320,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 12.09.2024 gününde oy birliğiyle karar verildi.
