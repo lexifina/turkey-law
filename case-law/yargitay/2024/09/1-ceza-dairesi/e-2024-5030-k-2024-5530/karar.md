@@ -1,0 +1,51 @@
+1. Ceza Dairesi 2024/5030 E. , 2024/5530 K.
+
+"İçtihat Metni"K A N U N Y A R A R I N A B O Z M A
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2023/3036 değişik iş
+İNCELEME KONUSU KARAR: İtirazın reddine
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Nitelikli yağma suçundan İstanbul 40. Ağır Ceza Mahkemesinin 22.06.2022 tarihli ve 2022/55 Esas, 2022/246 Karar sayılı kararıyla 2 yıl 1 ay hapis cezasına hükümlü ... hakkında İstanbul Cumhuriyet Başsavcılığı tarafından düzenlenen 11.05.2023 tarihli ve 2023/7-31381 ilamat sayılı müddetname kapsamında, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 105/A maddesi uyarınca koşullu salıverilme tarihi olan 20.03.2024 tarihine kadar olan sürenin denetimli serbestlik tedbiri uygulanarak infazına dair Bakırköy 1. İnfaz Hakimliğinin 16.05.2023 tarihli ve 2023/4237 Esas, 2023/4215 Karar sayılı kararını müteakip, hükümlünün yasal süre içerisinde denetimli serbestlik müdürlüğüne başvuruda bulunmadığı gerekçesiyle açık ceza infaz kurumuna iadesine ilişkin Bakırköy 4. İnfaz Hakimliğinin 28.09.2023 tarihli ve 2023/9000 Esas, 2023/9753 Karar sayılı kararına karşı yapılan itirazın reddine dair Bakırköy 1. Ağır Ceza Mahkemesinin 16.11.2023 tarihli ve 2023/3036 değişik iş sayılı kararı ile ilgili olarak;
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin birinci fıkrası uyarınca, 14.05.2024 tarihli ve 94660652-105-34-30730-2023-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 28.05.2024 tarihli ve 2024/56994 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü;
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 28.05.2024 tarihli ve 2024/56994 sayılı kanun yararına bozma isteminin;
+Bakırköy 4. İnfaz Hakimliğinin 28.09.2023 tarihli kararı ile, hükümlünün Covid izninde iken 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un geçici 10/1. maddesi uyarınca verilen süre kapsamında 15.08.2023 tarihine kadar infazın devam ettiği kuruma dönmediğinden bahisle açık ceza infaz kurumuna iadesine karar verilmiş ise de,
+İnfaz dosyası kapsamına göre, hükümlünün İstanbul 40. Ağır Ceza Mahkemesinin 22.06.2022 tarihli ve 2022/55 Esas, 2022/246 Karar sayılı kararı ile verilen 2 yıl 1 ay hapis cezasına ilişkin infazın yapıldığı esnada 5275 sayılı Kanun'un geçici madde 9/5. uyarınca Covid 19 izinlisi olarak 09.05.2023 tarihinde tahliye edilmesini müteakip, 7456 sayılı Kanun ile getirilen 5275 sayılı Kanun'un geçici madde 10. düzenlemesinden önce Bakırköy 1. İnfaz Hakimliğinin 16.05.2023 tarihli ve 2023/4237 Esas, 2023/4215 Karar sayılı kararı ile 5275 sayılı Kanun'un 105/A maddesi uyarınca cezanın denetimli serbestlik tedbiri uygulanarak infazına karar verildiği, anılan bu kararın ... Açık Ceza İnfaz Kurumu Müdürlüğünün 30.01.2024 tarihli ve 2024/17398 sayılı yazısından da anlaşılacağı üzere 09.05.2023 tarihinde Covid izinlisi olarak tahliye edilen hükümlüye tebliğ edilmediği,
+Adalet Bakanlığı Ceza ve Tevkif Evleri Genel Müdürlüğünce yapılan Covid-19 izninde bulunan hükümlülerle ilgili duyuruda, açık ceza infaz kurumuna dönmeyerek cezalarının infazına denetimli serbestlik tedbiri altında devam edecek hükümlülerin ceza infaz kurumuna başvuruda bulunmaması gerektiğinin ifade edildiği, diğer yandan 5275 sayılı Kanun'un geçici 10/4. maddesinde "105/A maddesi kapsamında denetimli serbestlik tedbiri uygulanmak suretiyle cezası infaz edilip geçici 9 uncu maddenin beşinci fıkrası uyarınca Covid-19 salgın hastalığı nedeniyle 31/7/2023 tarihi itibarıyla izinde bulunan hükümlüler, koşullu salıverilme tarihine kadar olan süreleri 105/A maddesinin beşinci fıkrasında belirtilen yükümlülüklere tabi olmadan geçirirler." yer alan şeklindeki düzenleme birlikte değerlendirildiğinde, 7456 sayılı Kanun ile getirilen 5275 sayılı Kanun'un geçici madde 10. düzenlemesinden önce hakkında 5275 sayılı Kanun'un 105/A maddesi uyarınca denetimli serbestlik tedbiri kararı verilmiş Covid izninde bulunan hükümlünün, Bakırköy 1. İnfaz Hakimliğinin 16.05.2023 tarihli tebliğ yapılmayan kararı da nazara alındığında ceza infaz kurumuna ve/veya denetimli serbestlik müdürlüğüne müracaat etmesini gerektirecek bir durumunun söz konusu olmadığından hükümlün açık ceza infaz kurumuna iade edilmesinin hukuka aykırı olduğu gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin, (1), (2) ve (3) üncü fıkraları;
+(1) Hâkim veya mahkeme tarafından verilen ve istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümde hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirir.
+(2) Yargıtay Cumhuriyet Başsavcısı, bu nedenleri aynen yazarak karar veya hükmün bozulması istemini içeren yazısını Yargıtayın ilgili ceza dairesine verir.
+(3) Yargıtayın ceza dairesi ileri sürülen nedenleri yerinde görürse, karar veya hükmü kanun yararına bozar.
+
+2. 7242 sayılı Kanun’un 53 üncü maddesi ile 5275 sayılı Kanun’a eklenen geçici 9 uncu maddesinin beşinci fıkrası;
+(5) Covid-19 salgın hastalığının ülkemizde görülmüş olması sebebiyle, açık ceza infaz kurumlarında bulunanlar ile kapalı ceza infaz kurumunda bulunup da açık ceza infaz kurumlarına ayrılmaya hak kazanan hükümlüler, 105/A maddesi kapsamında denetimli serbestlik tedbiri uygulanarak cezasının infazına karar verilen hükümlüler ve 106 ncı madde veya diğer kanunlar uyarınca denetimli serbestlik tedbirinden yararlanan hükümlüler, 31/5/2020 tarihine kadar izinli sayılır. Salgının devam etmesi hâlinde bu süre, Sağlık Bakanlığının önerisi üzerine Adalet Bakanlığı tarafından her defasında iki ayı geçmemek üzere ondokuz kez uzatılabilir. Bu fıkra uyarınca izinli sayılanlar hakkında 95 ve 97 nci madde hükümleri uygulanır.
+
+3. 7456 sayılı Kanun’un 15 inci maddesi ile 5275 sayılı Kanun’a eklenen geçici 10 uncu maddenin birinci, ikinci, üçüncü ve dördüncü fıkraları;
+(1) 31/7/2023 tarihi itibarıyla geçici 9 uncu maddenin beşinci fıkrası uyarınca Covid-19 salgın hastalığı nedeniyle izinde bulunan hükümlüler, izin bitimini takip eden onbeş gün içinde infaz işlemlerinin devam ettiği kurumlara dönmek zorundadır.
+(2) 31/7/2023 tarihi itibarıyla geçici 9 uncu maddenin beşinci fıkrası uyarınca Covid-19 salgın hastalığı nedeniyle izinde bulunan ve ilgili mevzuat uyarınca cezalarının denetimli serbestlik tedbiri uygulanmak suretiyle infazına beş yıl ve daha az süre kalan hükümlülerin talebi aranmaksızın, cezalarının koşullu salıverilme tarihine kadar olan kısmının denetimli serbestlik tedbiri uygulanmak suretiyle infazına infaz hakimi tarafından karar verilebilir.
+(3) Yukarıdaki fıkralar uyarınca, izinden dönecek hükümlüler ile hakkında denetimli serbestlik kararı verilecek hükümlülere ilişkin hususlar, Adalet Bakanlığının resmî internet sitesinde duyurulur.
+(4) 105/A maddesi kapsamında denetimli serbestlik tedbiri uygulanmak suretiyle cezası infaz edilip geçici 9 uncu maddenin beşinci fıkrası uyarınca Covid-19 salgın hastalığı nedeniyle 31/7/2023 tarihi itibarıyla izinde bulunan hükümlüler, koşullu salıverilme tarihine kadar olan süreleri 105/A maddesinin beşinci fıkrasında belirtilen yükümlülüklere tabi olmadan geçirirler.
+Şeklinde düzenlenmiştir.
+
+4. Hükümlünün, 2 yıl 1 ay hapis cezasının infazı amacıyla Cumhuriyet Savcılığınca düzenlenen 11.05.2023 tarihli ve 2023/7-31381 sayılı müddetnameye göre, hükümlünün 09.05.2023 tarihinde cezasını infaz etmek üzere açık ceza infaz kurumuna alındığı ve aynı gün 5275 sayılı Kanun'un Geçici 9 ncu maddesi gereğince Covid-19 iznine çıkarıldığı, şartla tahliye tarihi 20.03.2024 olan hükümlü hakkında izinde bulunduğu sırada İnfaz Hakimliğinin 16.05.2023 tarihli ve 2023/4237 Dosya, 2023/4215 Karar sayılı kararı ile 5275 sayılı Kanun'un 105/A maddesi uyarınca cezasının şartla tahliye tarihine kadar olan kısmının denetimli serbestlik tedbiri uygulanarak infazına karar verildiği anlaşılmaktadır.
+
+5. İnfaz Hakimliğince şartla tahliye tarihine kadar olan cezasının denetimli serbestlik tedbiri uygulanmak suretiyle infaz edilmesine karar verilen hükümlünün, 5275 sayılı Kanunu'nun geçici 10 uncu maddesinin üçüncü fıkrası uyarınca Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğünce 17.07.2023 tarihinde yapılan duyuruya rağmen yasal süresi içerisinde infaz işlemlerinin devam ettiği Denetimli Serbestlik Müdürlüğüne dönme zorunluluğu olduğunu ve dönmediği kabul edilerek hakkında verilen denetimli serbestlik kararının kaldırılarak açık ceza infaz kurumuna gönderilmesine karar verilmiştir.
+
+6. Hükümlünün yokluğunda verilen denetimli serbestlik kararından haberdar olup olmadığının belirlenebilmesi için önem arzetmesine rağmen ... Açık Ceza İnfaz Kurumu Müdürlüğü tarafından düzenlenen ve hükümlünün 16.05.2023 tarihinden 31.05.2023 tarihine kadar Bakırköy Denetimli Serbestlik Müdürlüğüne müracaat etmesi gerektiğine dair “16.05.2023 tarihli ve 2023/8076 sayılı Denetimli Serbestlik Şube Müdürlüğüne Nakil ve Tebliğ Tebellüğ Belgesinin” hükümlüye usulüne uygun olarak tebliğ edilip edilmediği, edildi ise hangi tarihte tebliğ edildiği, ayrıca hükümlünün UYAP sisteminde kayıtlı GSM numarasına cezasının infaz durumu ile ilgili SMS gönderilip gönderilmediği, gönderildi ise hangi tarihte gönderildiği araştırılmaksızın, eksik inceleme sonucu verilen karar hukuka aykırı olduğundan, bu karara karşı yapılan itirazın kabulü yerine reddine dair itiraz merciince verilen karar Kanun’a aykırı olup, kanun yararına bozma talebi açıklanan bu sebeple yerinde görülmüştür..
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. Bakırköy 1. Ağır Ceza Mahkemesince verilen 16.11.2023 tarihli ve 2023/3036 değişik iş sayılı kararın 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+13.09.2024 tarihinde karar verildi.
