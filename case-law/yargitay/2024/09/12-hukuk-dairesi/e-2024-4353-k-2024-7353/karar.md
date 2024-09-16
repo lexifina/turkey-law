@@ -1,0 +1,24 @@
+12. Hukuk Dairesi 2024/4353 E. , 2024/7353 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Davacı aleyhine taktir edilen para cezasına ilişkin re' sen yapılan değerlendirmede;
+İİK'nun ihalenin feshi şikayetine ilişkin usül ve esasları belirten 134. maddesine 24/11/2021 tarih ve 7343 sayılı Yasa' nın 27.maddesi ile eklenen fıkra ile;
+" İhalenin feshi talebi üzerine icra mahkemesi talep tarihinden itibaren yirmi gün içinde duruşma yapar ve taraflar gelmeseler bile icap eden kararı verir.
+Ancak ihalenin feshi talebinin usulden reddi gereken hâllerde duruşma yapılmadan da karar verilebilir. İcra mahkemesi;
+1. Satış isteyen alacaklı, borçlu, mahcuzun resmî sicilinde kayıtlı olan ilgililer ve sınırlı
+ayni hak sahipleri ile pey sürmek suretiyle ihaleye iştirak edenler dışında kalan kişilerce talep edilmesi nedeniyle,
+2. Satış isteyen alacaklı, borçlu, mahcuzun resmî sicilinde kayıtlı olan ilgililer ve sınırlı ayni hak sahipleri dışında kalan kişiler bakımından feragat nedeniyle,
+3. İşin esasına girerek,
+talebin reddine karar verirse ihalenin feshini talep edeni feshi istenen ihale bedelinin yüzde onuna kadar para cezasına mahkûm eder. " hükmü getirilmiştir.
+Düzenlemenin gerekçesi, ihalenin feshi talebi yukarıdaki sebeplerle reddedilen davacının ihale sürecini uzatma amacı ile hareket edip, etmediğine ve fesih iddiasının ağırlığına göre para cezasının taktir edilebilmesini sağlamaktır.
+Mahkeme, para cezasına hükmedecekse oranını davacının ihale sürecini uzatma amacı ile hareket edip, etmediğine ve fesih iddiasının ağırlığına göre ölçülü şekilde belirlemelidir.
+Para cezasının oranı, hem istinaf aşamasında, hemde temyiz aşamasında re'sen değerlendirilir.
+Para cezasının oranına ilişkin değişikliğin, ne zaman, ne şekilde uygulanacağına ilişkin olarak İİK'na 24/11/2021 tarih ve 7343 sayılı Yasa' nın 33. maddesi ile eklenen GEÇİCİ MADDE 18/4. maddesi;
+
+" 134 üncü maddede bu maddeyi ihdas eden Kanunla yapılan değişiklikler, bu maddenin yürürlüğe girdiği tarihte ilk derece mahkemeleri ve bölge adliye mahkemeleri ile Yargıtayda görülmekte olan ihalenin feshi talepleri hakkında uygulanmaz. Ancak, ihale bedelinin yüzde onuna kadar para cezasına mahkûmiyete ilişkin hüküm görülmekte olan ihalenin feshi talepleri hakkında da uygulanır. Temyiz kanun yolu incelemesi aşamasında bulunan dosyalar bakımından para cezasının oranına ilişkin olarak yapılan değişiklik tek başına bozma nedeni yapılamaz. Yargıtay değişikliği uygulamak suretiyle hükmü düzeltebilir. " hükmünü içermektedir.
+Bu yasal düzenlemeler ve lehe değişiklik dikkate alınarak ihalenin feshi talebinin esastan reddi nedeni ile şikayetçi aleyhine hükmedilen para cezasının oranı değerlendirildiğinde;
+Somut uyuşmazlıkta, şikayetçi/borçlu aleyhine ihale bedelinin %1'i oranında para cezasına hükmedilmiş ise de, 7343 sayılı Kanun'la değişik İİK'nun 134/5-3 maddesi gereğince fesih gerekçeleri ve fesih isteyenin sıfatı gözönünde bulundurulduğunda davanın ihale sürecini uzatmaya matuf olduğu görülmekle, Anayasa'nın 13.maddesinde düzenlenen ölçülülük ilkesi de nazara alınarak ihale bedelinin %1'i olarak belirlenen para cezasının %5 oranında belirlenmesinin hak, nesafet ve ölçülülük ilkelerine uygun olacağı anlaşıldığından, Bölge Adliye Mahkemesi kararının para cezası yönünden düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:
+Şikayetçi-borçlunun temyiz itirazlarının kısmen kabulü ile Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 14.03.2024 tarih ve 2024/177 E. - 2024/816 K. sayılı kararının hüküm fıkrasının para cezasına ilişkin 1 nolu maddesinin 2 nolu bendinde yer alan “% 1’i ” ibaresinin hüküm fıkrasından çıkarılarak yerine “ % 5’i ” ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca (ONANMASINA), karar düzeltilerek onandığından harç alınmasına yer olmadığına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 16.09.2024 gününde oy birliğiyle karar verildi.
