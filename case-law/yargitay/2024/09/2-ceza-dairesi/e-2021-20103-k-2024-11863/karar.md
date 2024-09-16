@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/20103 E. , 2024/11863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1182 E., 2018/1697 K.
+SUÇ : Hırsızlık
+HÜKÜMLER :İlk derece Mahkemesinin kararı kaldırılarak mahkûmiyet hükümleri kurulması
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, eylemin 5237 sayılı Türk Ceza Kanun'un 141/1. maddesi kapsamında olduğu, uzlaşma hükümlerinin uygulanması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanığın diğer temyiz sebepleri reddedilmiştir. Ancak;
+6545 sayılı Kanun'un 62. maddesi ile değişik 5237 sayılı Türk Ceza Kanun'un 142/2-h maddesinin 28.06.2014 tarihli Resmî Gazete'de yayımlanarak yürürlüğe girdiği ve suç tarihinin 22.01.2018 olduğunun anlaşılması karşısında; sanığın, dosya kapsamına ve olay yeri fotoğraflarına göre etrafı duvarla çevrili kapısı bulunan cami bahçesi içerisindeki şadırvana ait muslukların çalınması eylemlerinin suç tarihinde yürürlükte bulunan 5237 sayılı Kanun'un 142/2-h maddesine uyduğu ve 6545 sayılı Yasa ile yapılan değişiklikten sonra 5237 sayılı Kanun'un 142/2-h maddesi ile hükümler kurulması gerektiği gözetilmeden, aynı Kanun'un 142/1-a maddesi ile yazılı şekilde hükümler kurulması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5271 sayılı Ceza Muhakemesi Kanunu’nun 302/2. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümlerde 5271 sayılı Kanun'un 307/4. maddesinin gözetilmesine, dava dosyasının, aynı Kanun'un 304/2. maddesi uyarınca Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.09.2024 tarihinde oy birliğiyle karar verildi.
