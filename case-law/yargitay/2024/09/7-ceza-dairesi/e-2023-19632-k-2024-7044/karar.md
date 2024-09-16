@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2023/19632 E. , 2024/7044 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/254 E., 2021/631 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Beraat, müsadere
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Muratlı Asliye Ceza Mahkemesinin 28.09.2021 tarihli ve 2021/254 Esas, 2021/631 Karar sayılı kararının katılan ... İdaresi vekili tarafından istinaf edilmesi ve İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesinin 16.12.2022 tarihli ve 2022/750 Esas, 2022/4465 Karar sayılı iade kararı üzerine dosya Dairemize gönderilmekle yapılan ön inceleme neticesinde;
+
+Sanık hakkında ilk derece mahkemesince kurulan mahkûmiyet hükmüne karşı sanık ... o yer Cumhuriyet savcısı tarafından sanık lehine istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesi 04.03.2019 tarih 2018/2848 Esas, 2019/573 Karar sayılı ilamı ile sanık ... Cumhuriyet savcısının istinaf başvurularının süre yönünden reddine karar verildiği, bu kararın kesinleşmesi üzerine Yargıtay Cumhuriyet Başsavcılığı tarafından sanık hakkında 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18. maddesi yollamasıyla aynı Kanun'un 3/5 ve 3/10. maddeleri uyarınca uygulama yapılması gerektiğinin gözetilmemesi ve ele geçen kaçak eşyanın miktar itibarıyla kişisel kullanım sınırlarında olması sebebiyle beraat kararı verilmesi gerektiği gerekçeleri ile kanun yararına bozma talebinde bulunulduğu, Yargıtay 7. Ceza Dairesi 2021/420 Esas, 2021/700 Karar sayılı ilamı ile delillerin takdiri ile suçun sübut bulduğuna dair mahkemenin kabulüne yönelik kanun yararına bozma talebinin reddine, sanığın suç tarihinde yürürlükte bulunmayan kanun maddeleri uyarınca cezalandırılmasına yönelik talebin kabulüne karar verildiği anlaşılmıştır.
+
+Bölge Adliye Mahkemelerinin faaliyete geçmesinden önce veya sonra, dava konusu olayla ilgili olarak sanık hakkında "temyiz incelemesi" yapılmadığı, Yargıtay 7. Ceza Dairesi 2021/420 Esas, 2021/700 Karar sayılı ilamı ile ilk derece mahkemesince verilen mahkûmiyet kararının 5271 sayılı Kanun'un 309 uncu maddesi uyarınca kanun yararına bozulduğu belirlenmekle, 5235 sayılı Kanun'un 25 inci ve geçici 2 nci maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07.11.2015 tarihli ve 29525 sayılı Resmî Gazete'de yayımlanan karar uyarınca 20.07.2016 tarihinde göreve başlaması, ilk derece mahkemesi hükmünün de 28.09.2021 tarihinde verilmesi karşısında, anılan hüküm 5271 sayılı Kanun'un 272 nci ve devamı maddeleri uyarınca istinaf kanun yoluna tabi olduğundan, gerekli kararın yetkili ve görevli Bölge Adliye Mahkemesi Ceza Dairesince verilmesi için, dava dosyasının, Tebliğname’ye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE, 16.09.2024 tarihinde karar verildi.
