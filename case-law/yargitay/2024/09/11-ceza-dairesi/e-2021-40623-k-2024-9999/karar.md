@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/40623 E. , 2024/9999 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1176 E., 2020/1851 K.
+SUÇ : Bilişim sistemlerinin banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi
+
+İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesinin, 20.11.2020 tarihli ve 2019/1176 Esas, 2020/1851 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+Sanığın kanuni süresi içinde sunduğu temyiz dilekçesinde temyiz sebeplerine yer vermediği anlaşılmakla, Anayasa'nın 40/2 maddesi, 5271 sayılı CMK'nın 34/2, 231/2, 232/6 ve 291. maddeleri uyarınca karar ve hükümlerde, başvurulabilecek kanun yolu, süresi, sürenin ne zaman başlayacağı, mercii, başvuru şekli ve kanun yollarına başvurulmadığı takdirde hükmün kesinleşeceğinin tereddüde yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğunun belirtilmesi ve 5271 sayılı CMK'nın 294/1 maddesinde; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' aynı Kanun'un "Temyiz gerekçesi" başlığını taşıyan 295/1 maddesinde ise; "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir.'' şeklindeki düzenlemeler karşısında; sanık hakkında kurulan hükme ilişkin kısa kararda ve gerekçeli kararda, 5271 sayılı Kanun'un 295/1 maddesi uyarınca temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi gerektiği açıklamasına yer verilmediği gözetilerek sanığa, yukarıda açıklanan ilkeler doğrultusunda usulüne uygun şekilde ''5271 sayılı Kanun'un 295/1. maddesi uyarınca temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi halinde temyiz talebinin incelenebileceği, aksi halde sebep yokluğundan temyiz talebinin reddedileceği'' hususlarını içeren meşruhatlı tebligat ile gerekçeli kararın tebliğ edilmesi, temyiz nedenlerini bildirir ek dilekçe verilmesi halinde ise bu hususta ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 16.09.2024 tarihinde karar verildi.
