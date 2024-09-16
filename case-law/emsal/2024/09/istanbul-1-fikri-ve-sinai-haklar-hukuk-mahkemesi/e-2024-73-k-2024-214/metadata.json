@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2024/73",
+  "karar_no": "2024/214",
+  "decision_date": "2024-09-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1065680800",
+  "source_id": "1065680800",
+  "source_sha256": "8698b1c6b0d799181fe6a4d9ebb7b02ed9c2f5a52b641b8c16c0c1c5a8e305a3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1065680800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
