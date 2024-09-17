@@ -1,0 +1,24 @@
+3. Ceza Dairesi 2023/16826 E. , 2024/10091 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+İLK DERECE: Bakırköy 9. Ağır Ceza Mahkemesi
+
+SUÇLAR: Silahlı terör örgütüne üye olma, Resmi belgede sahtecilik
+HÜKÜM: 1-)Sanıklar ... ve ... hakkında silahlı terör örgütüne üye olma suçundan ayrı ayrı olmak üzere; TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53, 58/9, 63. maddeleri uyarınca verilen mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi,
+2-)Sanık ... hakkında silahlı terör örgütüne üye olma suçundan; TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+3-)Sanık ... hakkında resmi belgede sahtecilik suçundan; TCK'nın 204/1, 53, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi, 4-)Sanıklar ..., ..., ... ve ... hakkında silahlı terör örgütüne üye olma suçundan ayrı ayrı olmak üzere; CMK'nun 223/2-e maddesi uyarıca verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddi,
+TEMYİZ EDENLER : Sanıklar ..., ... ve ... müdafileri ile Bölge Adliye Mahkemesi Cumhuriyet Savcısı
+TEBLİĞNAME GÖRÜŞÜ : Ret, Onama, Bozma
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+I-)Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne ilişkin sanık müdafinin temyiz isteminin incelenmesinde;
+Anılan suçtan Bölge Adliye Mahkemesinin kararının, verilen cezanın tür ve süresine göre 5271 sayılı CMK'nın 286/2-a maddesi gereğince temyiz edilemez nitelikte olduğundan; ayrıca bu suçun 7188 sayılı Kanun kapsamında temyizi kabil suçlar arasında sayılmadığından anılan suçtan kurulan mahkumiyet hükmüne yönelik istinaf başvurusunun (kesin olarak) esastan reddine dair Bölge Adliye Mahkemesinin kararına karşı temyiz isteminin aynı Kanunun 298 inci maddesi gereğince REDDİNE,
+Temyiz taleplerinin başkaca reddi nedenleri bulunmadığından işin esasına geçildi;
+II)Sanıklar ... ve ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükümlerine ilişkin sanıklar müdafilerinin;
+Sanıklar ..., ..., ... ve ... hakkında silahlı terör örgütüne üye olma suçundan verilen beraat kararına ilişkin Bölge adliye mahkemesi Cumhuriyet Savcısının temyiz istemlerinin incelenmesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, sanıklar ... ve ... hakkında hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı; sanıklar ..., ..., ... ve ... hakkında yapılan yargılama sonunda yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğu anlaşılmakla; sanıklar ... ve ... müdafileri ile Bölge adliye mahkemesi Cumhuriyet savcısının temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden, CMK'nın 302/1 inci maddesi gereğince temyiz davasının esastan reddiyle mahkumiyet ve beraate ilişkin hükümlerin ayrı ayrı ONANMASINA,
+III)Sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne ilişkin sanık müdafi ve Bölge adliye mahkemesi Cumhuriyet Savcısının temyiz istemlerinin incelenmesinde;
+Sair temyiz istemlerinin reddine ancak;
+Anayasanın 138/1 inci maddesi hükmü, TCK'nın 61 inci maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1 inci maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen tehlike ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak makul bir cezaya hükmedilmesi gerekirken, temel cezanın belirlenmesinde alt sınırdan makul suretle ayrılmak yerine yanılgıya düşülerek yazılı şekilde eksik ceza tayin edilmesi,
+Kanuna aykırı, sanık müdafii ve Bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8 inci maddesiyle değişik 5271 sayılı Kanunun 304 üncü maddesi uyarınca dosyanın Bakırköy 9. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+17.09.2024 tarihinde oybirliği ile karar verildi.
