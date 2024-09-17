@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/35194 E. , 2024/10176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/445 E., 2016/161 K.
+SUÇ : Dolandırıcılık (Nitelikli)
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Bozma sonrası yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık hakkında; 5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (i) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeden, temel ceza olan hapis cezası ile birlikte adli gün para cezasının doğrudan para cezası olarak belirlenmesi yasaya aykırı ise de sanık hakkında 1412 sayılı CMUK'un 326/son maddesinin de uygulanması sebebiyle sonuç cezanın bu durumdan etkilenmemesi sebebiyle, bozma nedeni yapılmamış, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28/06/2014 tarihli Resmi Gazetede yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişiklik gözetilmeden, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi infaz aşamasında gözetilmesi mümkün görülmüş, ancak;
+5237 sayılı Kanun'da para cezalarının içtimasının düzenlenmediği gözetilmeden, sanığa verilen hürriyeti bağlayıcı cezadan çevrilme adli para cezası ile doğrudan verilen adli para cezalarının toplanmasına karar verilmesi,
+
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün beş ve altıncı fıkralarında yer alan "toplam 6.080,00 TL adli para cezası ile cezalandırılmasına" ve "6.080,00 TL" ibarelerinin çıkartılarak yerlerine "6.000,00 TL ve 80,00 TL adli para cezası ile cezalandırılmasına" ve "6.000,00 TL ve 80,00 TL" ibarelerinin eklenmesi suretiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 17.09.2024 tarihinde karar verildi.
