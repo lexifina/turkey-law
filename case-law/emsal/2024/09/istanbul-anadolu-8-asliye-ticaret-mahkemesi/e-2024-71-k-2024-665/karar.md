@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 8. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/71 Esas
+KARAR NO : 2024/665
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ: 26/01 2024
+
+KARAR TARİHİ: 17/09/2024
+
+İş bu davanın 13/06/2024 tarihinde işlemden kaldırıldığı anlaşılmakla, dosya ele alınıp, incelendi.
+
+GEREĞİ DÜŞÜNÜLDÜ: Dava hukuki niteliği itibariyle İtirazın İptali (Ticari Satımdan Kaynaklanan) davasıdır. Mahkememizde görülmekte olan davada dosyanın 13/06/2024 tarihinde işlemden kaldırıldığı görülmüştür.
+HMK. m. 150'de dava dosyasının işlemden kaldırıldığı tarihten itibaren 3 ay içinde yenilenmemesi halinde mahkemece re'sen davanın açılmamış sayılmasına karar verileceği düzenlenmiştir. Dava dosyasının işlemden kaldırıldığı 13/06/2024 tarihinden itibaren 3 aylık süre içinde yenilenmediği anlaşılmakla davanın açılmamış sayılmasına karar verilmiş, aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın H.M.K. 150.Madde hükmü gereğince AÇILMAMIŞ SAYILMASINA,
+2-Alınması gerekli harç tam alındığından ayrıca harç alınmasına yer olmadığına
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Davalı tarafından yapılan yargılama gideri bulunmadığından bu konuda karar verilmesine yer olmadığına,
+5-7155 sayılı Kanun ile 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na eklenen 18/A maddesinin 13.fıkrası ve yürürlükte bulunan Arabuluculuk Ücret Tarifesi uyarınca Hazine tarafından karşılanan 3.600,00-TL arabuluculuk ücretinin davacı taraftan tahsili ile hazine adına irad kaydına,
+6-Davacı tarafından yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde davacı tarafa iadesine dair,
+Kesin olmak üzere dosya üzerinde yapılan inceleme neticesinde oy birliği ile karar verildi. 17/09/2024
