@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/2660 E. , 2024/12190 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/692 E., 2021/1320 K.
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme, kamu malına zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I.Sanık Hakkında Görevi Yaptırmamak İçin Direnme ve Kamu Malına Zarar Verme Suçlarından Kurulan Hükümlerin Temyiz İncelemesi
+Sanık hakkında hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurularının esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II.Sanık Hakkında Hakaret Suçundan Kurulan Hükmün Temyiz İncelemesi
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin mahkûmiyete yeterli delil bulunmadığına, sanığın suç kastının olmadığına ve beraatinin gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hakaret suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesinin kararına yönelik temyiz isteminin esastan reddi ile hükmün tebliğnameye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca takdîren Denizli 8. Asliye Ceza Mahkemesine, kararın bir örneğinin de Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2024 tarihinde oy birliğiyle karar verildi.
