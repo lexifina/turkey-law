@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/19297 E. , 2024/12262 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/415 E. 2018/415 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 02.03.2018 tarihli ve 2018/415 Esas, 2018/415 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 293/2. maddesinde yer alan "Hüküm, temyiz eden Cumhuriyet Savcısına veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin Bölge Adliye Mahkemesince öğrenilmesinden itibaren gerekçe, yedi gün içinde tebliğ edilir."şeklindeki düzenleme karşısında; hüküm yokluğunda verilen sanığa ve yüzüne karşı verilen müdafine Bölge Adliye Mahkemesi gerekçeli kararının aynı Kanun'un 295/1. maddesi uyarınca"7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin" ihtaratı ile tebliğ edilmesi zorunluluğuna uyulmaması nedeniyle gerekçeli kararın sanığa ve müdafiine usulüne uygun şekilde tebliğ edilmesi, ayrıca temyiz incelemesine konu 02.03.2018 tarihli gerekçeli kararın, kamu davasına katılan sıfatı ile taraf olan ve hükmü temyize hak ve yetkisi bulunan ...'ya tebliğ edildiğine dair dava dosyasında herhangi bir tebligat evrakına rastlanılmadığından, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde katılana tebliği, tebliğ belgeleri ile birlikte verilmesi halinde temyiz dilekçeleri de eklendikten ve ek Tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2024 tarihinde oy birliğiyle karar verildi.
