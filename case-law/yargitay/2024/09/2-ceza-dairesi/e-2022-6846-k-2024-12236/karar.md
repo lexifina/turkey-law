@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/6846 E. , 2024/12236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/1858 E., 2022/410 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Katılanın cüzdanı içinde bulunan Akbank hesap kartı ile adı geçen bankadan 3.800,00 TL para çeken sanık hakkında banka veya kredi kartlarının kötüye kullanılması suçundan zamanaşımı süresi içinde dava açılması mümkün görülmüş; dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak,
+1. Katılanın soruşturma aşamasında, kolluktaki ifadesinde çantasını yanına koyduğunu beyan etmesi, kovuşturma aşamasında ise yolculuk esnasında çantasını muhafaza ettiği yere ilişkin herhangi bir beyanda bulunmadığının anlaşılması karşısında; katılana uçak yolculuğu sırasında içerisinden cüzdanı çalınan çantasının nerede bulunduğu, koluna takılı vaziyette ya da kucağında mı, yoksa yanına bırakılmış halde mi olduğu sorularak, sonucuna göre katılan ile aynı uçakta yolculuk yapan sanığın eyleminin 5237 sayılı TCK'nın 142/1-c maddesinde düzenlenen halkın yararlanmasına sunulmuş ulaşım aracı içinde hırsızlık suçunu mu, yoksa aynı Kanun'un 142/2-b maddesinde düzenlenen elde veya üstte taşınan eşyayı çekip almak suretiyle ya da özel beceriyle hırsızlık suçunu mu oluşturacağının belirlenmesinde zorunluluk bulunması,
+2. Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan İstanbul 18. Asliye Ceza Mahkemesinin 08.05.2007 tarihli ve 2007/21 Esas - 2007/122 Karar sayılı ilamında, birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2024 tarihinde oy birliğiyle karar verildi.
