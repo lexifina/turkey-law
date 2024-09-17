@@ -1,0 +1,28 @@
+8. Ceza Dairesi 2024/13894 E. , 2024/6699 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/225 E., 2016/934 K.
+SUÇ : Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260/1 maddesi gereği temyiz edenin, hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü.
+
+I. HUKUKÎ SÜREÇ
+A. Sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan dolayı başlatılan soruşturmada, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 6545 sayılı Kanun ile değişik 191 inci maddesinin ikinci fıkrası uyarınca Kuşadası Cumhuriyet Başsavcılığınca 26.08.2015 tarihli kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+B. Sanığın 27.08.2015 tarihli eylemi ihlal kabul edilerek ile Kuşadası Cumhuriyet Başsavcılığının, 29.02.2016 tarihli iddianamesi ile sanığın 5237 sayılı Kanunu’nun 191 inci maddesinin birinci fıkrası ile 53 üncü maddesi uyarınca cezalandırılması istemiyle kamu davası açılmıştır.
+C. Kuşadası 4. Asliye Ceza Mahkemesinin, 14.06.2016 tarihli ve 2016/225 Esas, 2016/934 Karar sayılı kararı ile sanık hakkında kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan, 5237 sayılı Kanun'un 191 inci maddesinin birinci fıkrası, 43 üncü, 62 nci, 51 inci maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hapis cezasının ertelenmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Cumhuriyet savcısının temyiz talebi; zincirleme suç hükümleri uygulanarak fazla ceza tayin edildiğine, kararın usul ve kanuna aykırı olduğuna ilişkindir.
+
+III. GEREKÇE
+A. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun’un 191 inci maddesinin birinci fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü anlaşılmıştır.
+B. 5237 sayılı Kanun’un 67 nci maddesinin ikinci fıkrasının (d) bendi uyarınca zamanaşımı süresini kesen son işlemin mahkûmiyet karar tarihi olan 14.06.2016 tarihi olduğu ve bu tarihten, temyiz incelemesi tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle Kuşadası 4. Asliye Ceza Mahkemesinin, 14.06.2016 tarihli ve 2016/225 Esas, 2016/934 Karar sayılı kararına yönelik Cumhuriyet savcısının temyiz talebi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 inci maddesinin birinci fıkrasının (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2024 tarihinde karar verildi.
