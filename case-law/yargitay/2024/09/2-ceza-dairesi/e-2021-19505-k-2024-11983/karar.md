@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/19505 E. , 2024/11983 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1758 E., 2018/2096 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İlk Derece Mahkemesinin kararının kaldırılarak sanıklar hakkında mahkûmiyet kararının verilmesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanıklar hakkında kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanıkların temyiz istemlerinin suça konu kabloların değerinin düşüklüğünün nazara alınmadan hüküm kurulmasına, hırsızlık kasıtlarının olmadığına ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin kararı kaldırılarak sanıkların 10 ay hapis cezasıyla mahkûmiyetine dair karar hukuka uygun bulunduğundan, sanıkların yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca Bucak 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2024 tarihinde oy birliğiyle karar verildi.
