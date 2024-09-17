@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2022/23819 E. , 2024/10089 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+
+Hüküm : 1-Sanıklar ... ve ... hakkında silahlı terörörgütüne üye olma suçundan ayrı ayrı olmak üzere; TCK'nın 314/2, 3713sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca verilenmahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi,
+2-Sanık ... hakkında silahlı terör örgütüne üye olma suçundan; CMK'nın 223/2-e maddesi uyarınca verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi,
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin başkaca reddi nedenleri bulunmadığından işin esasına geçildi;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, sanıklar ... ve ..., hakkında hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı; sanık ... hakkında yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğu anlaşılmakla; sanıklar ... ve ... müdafileri ile Bölge adliye cumhuriyet Savcısının temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden, CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle mahkumiyet ve beraate ilişkin hükümlerin ayrı ayrı ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Nevşehir 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Kayseri Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2024 tarihinde oybirliği ile karar verildi.
