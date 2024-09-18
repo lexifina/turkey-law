@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2021/35609 E. , 2024/10612 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1648 E., 2019/1536 K.
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesinin yukarıda tarih ve numarası belirtilen kararının sanık tarafından temyizi üzerine yapılan ön incelemede;
+Bölge Adliye Mahkemesince verilen hükümde 5271 sayılı Ceza Muhakemesi Kanunu'nun 294 ve 295. maddeleri uyarınca sunulacak temyiz dilekçesinin temyiz sebeplerini içermesi gerektiğine dair ihtarın bulunmaması ve sanığın 7188 sayılı Kanun kapsamında sunmuş olduğu temyiz dilekçesinde temyiz nedeni belirtmemesi karşısında, sanığa meşruhatlı tebligatla, tebliğden itibaren yasal düzenlemeye uygun şekilde temyiz nedenlerini bildirir ek dilekçe verebileceği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususunda ihtar yapılması gerektiği,
+Anlaşıldığından, dosyanın tebliğ işlemi gerçekleştirilerek sanık tarafından verilmesi halinde gerekçeli temyiz dilekçesi eklendikten ve ek Tebliğname düzenlendikten sonra Dairemize yollanmak üzere, incelenmeksizin Konya Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 18.09.2024 tarihinde karar verildi.
