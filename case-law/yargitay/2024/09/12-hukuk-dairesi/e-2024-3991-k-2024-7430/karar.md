@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2024/3991 E. , 2024/7430 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... ile Türkiye İş Bankası A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre ilgililerin yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 427,60'ar TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenlerden tahsiline, 18.09.2024 tarihinde oy birliğiyle karar verildi.
