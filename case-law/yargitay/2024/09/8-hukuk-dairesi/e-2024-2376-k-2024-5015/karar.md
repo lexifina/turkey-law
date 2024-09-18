@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2024/2376 E. , 2024/5015 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+
+Taraflar arasındaki 6292 Sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun (6292 Sayılı Kanun) gereğince yapılan satış sonucu oluşan tapu kaydının iptali ve tescil davasının yapılan yargılaması sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+Kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davacılar vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sonucunda Muğla ili Dalaman ilçesi ... Mahallesi çalışma alanında bulunan 92 ada 378 parsel sayılı 10109,06 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, "6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ... kullanımında bulunduğu" şerhi yazılarak nar bahçesi vasfıyla Hazine adına tespit ve tescil edilmiş; 05.07.2022 tarihinde 6292 sayılı Kanun gereğince yapılan satış işlemi ile ... adına kayden intikal etmiştir.
+Davacı ... ve ... vekili dava dilekçesinde; dava konusu 92 ada 378 parsel sayılı taşınmazın müvekkili olan davacıların fiili kullanımında bulunduğunu ileri sürerek, taşınmazın tapu kaydının iptali ile davacılar adına tescilini istemiştir.
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; "Dava konusu taşınmazın 6292 sayılı Kanun gereğince yapılan satış işlemi sonucu tapuya tescil işlemleri mevzuata uygun olup, tapu kaydının oluşumunda bir yolsuzluk bulunmadığı, taşınmazı satın alan adına tapuya tescil edilip mülkiyet belirlendikten sonra satış işlemi iptal edilmeden, tapu kaydının iptali ve tescil istemi ile açılan davanın dinlenme olanağı bulunmadığı" gerekçesiyle davanın reddine karar verilmiş; hükme karşı davacılar vekilinin istinaf başvurusu üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; İlk Derece Mahkemesi'nin gerekçesinde isabetsizlik bulunmadığı belirtilerek istinaf başvurusunun esastan reddine karar verilmiş; işbu karar davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, İlk Derece Mahkemesi ve Bölge Adliye Mahkemesi kararındaki gerekçeye, 6100 sayılı Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davacılar ... ve ... vekilinin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+SONUÇ: Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA,
+Davacılar tarafından yatırılan 427,60 TL peşin harcın onama harcına mahsubuna,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+18.09.2024 tarihinde oy birliğiyle karar verildi.
