@@ -1,0 +1,36 @@
+3. Ceza Dairesi 2024/2696 E. , 2024/9950 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Hatay 3. Ağır Ceza Mahkemesinin, 22.06.2021 tarihli ve 2020/122 Esas, 2021/252 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçundan 5237 sayılı Türk Ceza Kanunu’nun 220 nci maddesinin yedinci ve 314 üncü maddesinin üçüncü fıkraları delaletiyle aynı Kanun’un 314 üncü maddesinin ikinci fıkrası, 220 nci maddesinin yedinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu’nun 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un 62 nci maddesinin birinci fıkrası, 53 üncü maddesinin birinci fıkrası ve 63 üncü maddesi uyarınca mahkûmiyet kararı verilmiştir.
+2. Adana Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 24.11.2023 tarihli ve 2021/1452 Esas, 2023/1439 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 30.01.2024 tarihli ve bozma görüşünü içerir Tebliğname ile Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle;
+1. Atılı suçun unsurlarının oluşmadığına, sanık hakkında beraat kararı verilmesi gerektiğine,
+2. Sanığın örgüt talimatı ile ...’ya para yatırmadığına,
+3. Temyiz dilekçesinde belirtilen diğer sebepler ve sair hususlara,
+İlişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin, silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Ayrıntıları ve hukukî mahiyeti Yargıtay Ceza Genel Kurulunun, 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 Karar sayılı kararı ile onanarak kesinleşen, Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 Karar sayılı ilâmında açıklandığı üzere;
+Suç örgütünün tanımlanıp yaptırıma bağlandığı 5237 sayılı Kanun’un 220 nci maddesinin yedinci fıkrasında yardım fiiline yer verilmiştir. “Örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım eden kişinin, örgüt üyesi olarak” cezalandırılacağı belirtilmiş, anılan normun konuluş amacı, gerekçesinde; “örgüte hakim olan hiyerarşik ilişki içinde olmamakla beraber, örgütün amacına bilerek ve isteyerek hizmet eden kişi, örgüt üyesi olarak kabul edilerek cezalandırılır” şeklinde açıklanmış, 765 sayılı Kanun’un sistematiğinden tamamen farklı bir anlayışla düzenlenen maddede yardım etme fiilleri de örgüt üyeliği kapsamında değerlendirilerek, bağımsız bir şekilde örgüte yardım suçuna yer verilmemiştir.
+Yardım fiilini işleyen failin örgütün hiyerarşik yapısına dahil olmaması, yardımda bulunduğu örgütün 5237 sayılı Kanun’un 314 üncü maddesi kapsamında silahlı terör örgütü olduğunu bilmesi, yardımın örgütün amacına hizmet eder nitelikte bulunması, yardım ettiği kişinin örgüt yöneticisi ya da üyesi olması gereklidir. Yardımdan fiilen yararlanmak zorunlu değildir. Örgütün istifadesine sunulmuş olması ve üzerinde tasarruf imkanının bulunması suçun tamamlanması için yeterlidir.
+Yardım fiilleri örgüte silah sağlama ve terörün finansmanı dışında tahdidi olarak sayılmamıştır. Her ne surette olursa olsun örgütün hareketlerini kolaylaştıran ve yaşantısını sürdürmeye yönelik eylemler yardım kapsamında görülebilir. Yardım teşkil eden hareketin başlı başına suç teşkil etmesi gerekmez. Yardım bir kez olabileceği gibi birden çok şekilde de gerçekleşebilir. Ancak yardım teşkil eden faaliyetlerde devamlılık, çeşitlilik veya yoğunluk var ise örgüt üyesi olarak da kabul edilebilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonu’na devredilen ve 22.07.2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanunu’nun 107 nci maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı ...Bankası A.Ş.’de gerçekleştirilen rutin hesap hareketlerinin müsnet suç yönünden örgütsel faaliyet ya da örgüte yardım etme kapsamında değerlendirilemeyeceği, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olma suçu bakımından örgütsel faaliyet olarak kabul edilebileceği; sanığın ... nezdinde bulunan hesap kayıtları üzerinde yapılan incelemeye göre, savunması ve 18.09.2014 açılış tarihli hesabına para yatırma, katılım hesabı açma işlemlerinin hesabın kapatılış tarihi de dikkate alındığında savunmasının aksine örgüt liderinin talimatı ile örgütsel amaçla yapıldığına yönelik her türlü şüpheden uzak mahkûmiyetini gerektirir yeterli delil bulunmadığı anlaşılmakla; sanığın silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçundan beraati yerine delillerin takdirinde yanılgıya düşülerek yazılı şekilde mahkûmiyetine karar verilmesi,
+Hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden Adana Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 24.11.2023 tarihli ve 2021/1452 Esas, 2023/1439 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Bozma sebebi, mevcut delil durumu ve tutuklulukta geçirilen süre dikkate alındığında sanığın 5271 sayılı Kanun’un 109 uncu maddesinin üçüncü fıkrasının (a) bendi gereğince “yurt dışına çıkamamak” adli kontrol tedbiri uygulanmak suretiyle TAHLİYESİNE, başka suçtan tutuklu ya da hükümlü değil ise DERHAL SALIVERİLMESİ için ilgili yer Cumhuriyet başsavcılığına müzekkere yazılmasına,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Hatay 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+18.09.2024 tarihinde karar verildi.
