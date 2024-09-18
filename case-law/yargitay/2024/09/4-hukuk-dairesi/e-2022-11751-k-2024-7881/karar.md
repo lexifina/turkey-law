@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2022/11751 E. , 2024/7881 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/612 Değişik İş, 2022/612 Karar
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : 2022/İHK-30998
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2022/74243
+
+İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davacının Sigorta Tahkim Komisyonu nezdindeki 2021.E.23220 sayılı başvurusuna ilişkin dosyanın başvuruya esas maluliyet raporu da dahil tüm evraklarıyla birlikte incelenmesine gerek görülmüş olup anılan dosyaya ilişkin bilgi ve belgelerin eksiksiz bir şekilde dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
+Bu itibarla sözü geçen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın İtiraz Hakem Heyetine iletilmek üzere mahkemeye GERİ ÇEVRİLMESİNE,
+18.09.2024 tarihinde oy birliğiyle karar verildi.
