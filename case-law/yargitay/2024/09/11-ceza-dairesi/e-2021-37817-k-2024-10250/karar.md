@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/37817 E. , 2024/10250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Ceza Muhakemesinde Uzlaştırma Yönetmeliği ve 7201 sayılı Tebligat Kanunu hükümleri uyarınca kendisine uzlaştırma işlemlerini gerçekleştirmek üzere dosya tevdi edilen uzlaştırmacının öncelikle uzlaştırma teklifi yapılacak ilgililere telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle uzlaştırma teklifi yapmak üzere çağrı yapması, şayet belirtilen şekilde çağrı yapılamaz ise bu defa uzlaştırmacının ilgili savcılık nezdinde kurulmuş uzlaştırma bürosundan uzlaşma teklifi yapılmasını talep etmesi gerektiği, böyle bir taleple karşılaşan büronun da muhatabına ulaşamaması durumunda öncelikle muhatabın bilinen son adresine tebligat çıkartılması, tebligat yapılmadan iade edilmesi durumunda muhatabın Mernis adresinin tespit edilerek Mernis şerhi ile 7201 sayılı Kanun'un 21 inci maddesinin ikinci fıkrasına göre tebliğ edilmesi gerektiğinin anlaşılması karşısında; dosya kapsamında uzlaşmacı tarafından sanığın son bildirdiği adresi olan ... Mahallesi 408. Cadde, ... Apartmanı no 31/17 .../Ankara adresi yerine önce eski Mernis adresine tebliğ yapıldığı, tebliğin iadesi üzerine doğrudan güncel Mernis adresine numarası 12D olması gerekir iken 120 olarak hatalı yazmak suretiyle yapılan tebligatın da iade olduğu, sanığın cezaevi adresine yapılan tebliğe ise olumlu veya olumsuz cevap verilmediğinden uzlaşmanın sağlanamadığına dair rapor düzenlenmiş ise de, dosyada sanığa 02.09.2019 tarihinde tebliğ yapıldığı ve sanığın uzlaşmayı kabul ettiğine dair 03.09.2019 tarihli teklif formunu imzaladığı görüldüğünden usulüne aykırı olarak düzenlenen uzlaştırma raporu esas alınarak yargılamaya devamla mahkumiyet hükmü kurulması,
+
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8 inci maddesinin birinci fıkrası gereğince uygulanması gereken 1412 sayılı CMUK'nin 321 inci maddesi uyarınca başkaca yönleri incelenmeyen hükmün Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2024 tarihinde oy birliği ile karar verildi.
