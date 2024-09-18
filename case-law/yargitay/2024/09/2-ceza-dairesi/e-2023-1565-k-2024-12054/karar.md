@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/1565 E. , 2024/12054 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/893 E., 2016/521 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın yargılama konusu eylemine uyan 765 sayılı Türk Ceza Kanunu'nun 492/1-son, 522. maddelerinde belirtilen suç için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun'un 102/4, 104/2. maddeleri ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu'nun aynı suça uyan 142/1-b, 143, 66/1-d, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Kanun'un 7/2, 5252 sayılı Kanun'un 9/3. maddeleri ışığında, dava zamanaşımı bakımından 765 sayılı Kanun hükümlerinin sanık yararına olması ve aynı Kanun'un 102/4, 104/2. maddeleri uyarınca hesaplanan ve hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği 15.04.2009 tarihinde duran ancak deneme süresinde ikinci suçun işlendiği 20.01.2014 tarihinde tekrar işlemeye başlayan 7 yıl 6 aylık uzamış dava zamanaşımının, suçun işlendiği 03.01.2005 tarihinden itibaren inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2024 tarihinde oy birliğiyle karar verildi.
