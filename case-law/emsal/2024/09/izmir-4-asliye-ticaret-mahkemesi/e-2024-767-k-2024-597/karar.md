@@ -1,0 +1,29 @@
+T.C.
+İZMİR
+4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/767 Esas
+KARAR NO : 2024/597
+DAVA : Alacak (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 16/09/2024
+KARAR TARİHİ : 18/09/2024
+Yukarıda tarafları yazılı davanın mahkememizde yapılan yargılaması sonunda dava dosyası ve ekleri incelendi;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Sigortalı ...'a ait ... isimli teknenin akülerinde çıkan yangın bir yanık kokusu akabinde kokunun akü dairesinden geldiğinin anlaşıldığını, açıp baktıklarında akünün patladığını ve alev içinde olduğunun görüldüğünü, derhal yangın söndürücüler ile müdahale edildiğini ve tekneyi en yakında bulunan ... iskelesine yanaştırarak karadan da yangına müdahale edildiğini, daha sonra itfaiyeye gelerek soğutma çalışmasında bulunulduğunu, net zarar miktarı olan 23.778,39 USD davacı şirketin sigortalısına tazmin edildiğini, böylelikle 6102 sayılı TTK. madde 1472 uyarınca sigortalının "kanuni halefi olduğunu, davalıların açılan davadan TBK. madde 49 uyarınca kusursuz sorumlu olduğunu, davaya konu hadisenin teknesinde bulunan kuru akülerin lityum akülerle davalı ... adlı firmadan alınarak davalı firmanın verdiği talimatlar ile değiştirildiğini ve bu işlemin davalı ... isimli usta tarafından yapılarak ve sorunsuz çalışacağının bilgisinin verildiğini, davalıların kusurlu işlemleri nedeniyle dava konusu olayın meydana geldiğini, sorumluluklarının açıkça ortada olduğunu, dava şartı olan arabuluculuk hakkında taraflarınca dava konusu ihtilafa ilişkin olarak uyuşmazlık yoluna başvurulduğunu,... arabuluculuk numarası ile görülen arabuluculuk sürecinde anlaşma sağlanamamış olduğunu, davacı şirketin sigortacılık işi ile iştigal eden Türkiye'nin önde gelen sigorta şirketlerinden olduğunu, dava dışı ... Bakım Onarım Deniz Nakliyat Sanayi ve Ticaret Anonim Şirketi'ne ait emtianın taşıması sırasında doğabilecek rizikoları Yangın Sigorta Sözleşmesi ile teminat altına aldığını, açıklanan tüm bu nedenlerden dolayı ve Mahkemece re'sen nazara alınacak diğer nedenlerle toplam 6.705.567,04 TL maddi tazminat alacaklarının ödeme tarihinden itibaren avans faizi, mahkeme masrafları ve vekalet ücreti ile birlikte davalıdan ve davalıya ait araç gayrimenkul kayıtları üzerine üçüncü kişilere devir ve temlikinin önlenmesi amacıyla tebligat icra edilmeksizin ve teminatsız olarak HMK. madde 389 ve madde 392 uyarınca ihtiyati tedbir konulmasını dava ve talep etmiştir.
+GEREKÇE :
+Dava, Davacı sigortacının sigortalısına ödemiş olduğu tazminatın, halefiyet ilkelerine göre rücuen talep edildiği itirazın iptali davasıdır.
+Rücuya konu tazminat alacağı deniz taşımasından kaynaklanmaktadır.
+HMK.'nın 114/c. maddesinde mahkemenin görevi dava şartı olarak sayılmıştır.
+Yine HMK.'nın 115/1. maddesi uyarınca "Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır."
+Bu kapsamda dosya mahkememizin görevli olup olmadığı yönünden incelenmiş aşağıdaki hususlar tespit olunmuştur.
+Dava tarihinde yürürlükte bulunan 6102 Sayılı TTK.'nın 5. Maddesi: (1) Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalara bakmakla görevlidir.
+(2)Bir yerde asliye ticaret mahkemesi varsa, asliye hukuk mahkemesinin görevi içinde bulunan ve 4 üncü madde hükmünce ticari sayılan davalarla özel hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere asliye ticaret mahkemesinde bakılır. Bir yerde ticaret davalarına bakan birden çok asliye ticaret mahkemesi varsa, iş durumunun gerekli kıldığı yerlerde Hâkimler ve Savcılar Yüksek Kurulunca, asliye ticaret mahkemelerinden biri veya birkaçı münhasıran bu Kanundan ve diğer kanunlardan doğan deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilebilir." hükmünü taşımaktadır. Bu kapsamda İzmir ilinde ...Asliye Ticaret Mahkemesi deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilmiştir.
+Davacı sigortacının halef olduğu tazminat alacağı "deniz taşımacılığı" işinden kaynaklanmakta olup TTK.'nın 5. kitabı kapsamında kalmaktadır. TTK.'nın 5/2. maddesi gereğince deniz taşımacılığından kaynaklanan uyuşmazlığın HSYK tarafından 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesinin 2. bendi gereğince İzmir ... Asliye Ticaret Mahkemesinin Türk Ticaret Kanunu'ndan ve diğer kanunlardan doğan Deniz Ticareti'ne ve deniz sigortalarına ilişkin hukuk davalarına bakmak üzere münhasıran görevlendirilmesi nedeniyle anılan mahkemede davanın görülmesi gerektiğinden mahkememizin görevsizliğine ve dava dosyasının İzmir ... Asliye Ticaret Mahkemesi'ne gönderilmesine karar vermek gerekmiş, aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davacı tarafından açılan iş bu davada Mahkememizin görevli olmadığı, görevli mahkemenin İzmir ... Asliye Ticaret Mahkemesi (Deniz İhtisas Mahkemesi Sıfatı ile) olduğu anlaşılmakla, HMK.nun 115/2.maddesi uyarınca davanın usulden REDDİNE,
+2-Kararın kanun yoluna başvurulmadan kesinleşmesi halinde kesinleşme tarihinden itibaren iki hafta içinde, kanun yoluna başvurulursa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde gönderme talebinde bulunulduğu takdirde dava dosyasının görevli İzmir ... Asliye Ticaret Mahkemesi'ne (Deniz İhtisas Mahkemesi Sıfatı ile) GÖNDERİLMESİNE,
+3-HMK.'nın 331/2. maddesi uyarınca harç ve yargılama giderlerinin görevli mahkemece hüküm altına alınmasına,
+Dair, tarafların yokluğunda, gerekçeli kararın taraflar vekillerine tebliğinden itibaren 2 hafta içerisinde, mahkememize veya bulunduğu yerde varsa Asliye Ticaret Mahkemesi'ne, yoksa Asliye Hukuk Mahkemesine verilecek istinaf dilekçesi ile, İzmir Bölge Adliye Mahkemesi nezdinde, istinaf kanun yolu açık olmak üzere karar verildi. 18/09/2024
+Katip ...
+¸E-imza
+Hakim ...
+¸E-imza
