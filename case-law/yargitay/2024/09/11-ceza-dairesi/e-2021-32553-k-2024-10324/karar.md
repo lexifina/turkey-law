@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/32553 E. , 2024/10324 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/175 E., 2016/222 K.
+SUÇ : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+
+Sanık hakkında kurulan hükümde; 5237 sayılı Kanun'un 158 inci maddesinin birinci fıkrasının (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52 nci maddesi uyarınca, 20,00-100,00 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, aynı Kanun’un 322 nci maddesi gereği hüküm fıkrasından adli para cezasına ilişkin kısımların tamamen çıkarılarak yerine ''sanığın 5237 sayılı Kanun'un 158 inci maddesinin birinci fıkrasının (f) bendi ve son cümlesi gereğince 40 gün adli para cezası ile cezalandırılmasına, aynı Kanun'un 62 nci maddesinin birinci fıkrası uyarınca 1/6 oranında indirim yapılarak 33 gün adli para cezası ile cezalandırılmasına, aynı Kanun'un 52 nci maddesinin ikinci fıkrası gereğince günlüğü 20 TL'den hesap edilerek sonuç olarak 660,00 TL adli para cezası ile cezalandırılmasına, sanığın kazanılmış hakkı gözetilerek adli para cezasının ödenmemesi durumunda 5275 sayılı Kanun'un 106 ncı maddesinin üçüncü fıkrası gereği Mahkemece belirlenen 4 gün üzerinden hapse çevrilmesi hususunun infaz aşamasında gözetilmesine" ibarelerinin eklenmesi suretiyle hükmün, Tebliğname’ye aykırı olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 19.09.2024 tarihinde karar verildi.
