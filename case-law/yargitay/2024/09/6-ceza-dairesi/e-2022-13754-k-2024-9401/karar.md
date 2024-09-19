@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2022/13754 E. , 2024/9401 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/3101 E., 2022/1956 K.
+SUÇLAR : Nitelikli yağma, 6136 sayılı ateşli silahlar ve bıçaklar ile diğer aletler hakkındaki Yasaya muhalefet
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... Hakkında 6136 Sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkındaki Yasaya Muhalefet Suçundan Kurulan Hükme Yönelik Temyiz İsteminin İncelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ... müdafiinin temyiz isteminin 5271 sayılı Yasa'nın 298. maddesi uyarınca Tebliğnameye uygun olarak REDDİNE,
+II-Sanıklar Hakkında Nitelikli Yağma Suçundan Kurulan Hükme Yönelik Temyiz İsteminin İncelenmesine Gelince;
+5271 sayılı Yasa'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz sebebinin suçun yasal unsurlarının oluşmadığına, sanığın suçu işlediğine dair somut bir delil bulunmadığına, sanığın suça katılmadığına, delillerin takdirinde hataya düşüldüğüne, olayda kullanılan ve taraflarınca teslim edilen silahın katılana ait olup katılanın kendisini diğer sanık ile aralarındaki çekişme sırasında yanlışlıkla vurduğuna, sanık ... müdafiinin temyiz sebebinin sanığın olay yerine tesadüfen geldiğine, katılanın silahla diğer sanık ...'ya yönelik eylemini engellemek için olaya müdahil olduğuna, suç kastı ile hareket etmediğine ilişkin olduğu belirlenerek, anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanıklar hakkında nitelikli yağma suçundan kurulan mahkumiyet hükmünde herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada 5271 sayılı Kanun'un 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında nitelikli yağma suçundan kurulan hükümde ileri sürülen temyiz sebebi yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı Yasa'nın 302/1. maddesi uyarınca, sanık ... müdafiinin ve sanık ... müdafiinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ayrı ayrı ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 19.09.2024 tarihinde oybirliğiyle karar verildi.
