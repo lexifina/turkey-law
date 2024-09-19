@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2024/2462 E. , 2024/5082 K.
+
+"İçtihat Metni"MAHKEMESİ : Trabzon Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki uygulama kadastrosuna itiraz davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+Kararın davacı Hazine vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davacı Hazine vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+K A R A R
+Uygulama kadastrosu sırasında Giresun ili Merkez ilçesi ... Köyü çalışma alanında bulunan ve tapuda ... adına kayıtlı bulunan eski 992 parsel sayılı 1.980 metrekare yüzölçümündeki taşınmaz, 191 ada 104 parsel numarasıyla ve 2.268,53 metrekare yüzölçümlü olarak; eski 997 parsel sayılı 2.310 metrekare yüzölçümündeki taşınmaz, 191 ada 109 parsel numarasıyla ve 2.596,71 metrekare yüzölçümlü olarak tespit edilmiştir.
+Davacı Hazine vekili dava dilekçesinde, ... Deresi etrafındaki parsellerin daha önceden belirlenen sınırlarında değişiklikler olduğunu ve dere yatağının değişmesi sonucu yeni oluşan ihdas alanlarının dere yatağındaki sınır parsellerine eklendiğini ve eski parsel sınırlarının değişerek yeni parseller oluştuğunu, bu parsellerin yüzölçümlerinde dereden ihdas edilen alanlar nedeni ile taşınmazların yüzölçümünde artış olduğunu belirterek eski hale getirilmesini istemiştir.
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile " ... köyü 191 ada 104 parselin ve 191 ada 109 parselin yenileme sonrası oluşturulan kadastro haritasında dere yatağının sabit sınır olarak yönetmelikte tanımlanan şekli ile ölçüldüğünü, dava konusu parseldeki alan artışının dere yatağının eski paftasındaki ölçüsünün hatalı olmasından ve komşu parsellerde yapılan ölçü ve sınırlandırma hatasından ve kırık sayısının fazla olmasından kaynaklandığı belirtilerek davanın reddine" karar verilmiş; hükmün, davacı Hazine vekili tarafından istinaf edilmesi üzerine Trabzon Bölge Adliye Mahkemesi 3. Hukuk Dairesi tarafından istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 353/(1)-b.1 inci maddesi gereğince esastan reddine karar verilmiş; davacı vekili tarafından temyiz isteminde bulunulmuştur.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile İlk Derece Mahkemesi ve Bölge Adliye Mahkemesi kararlarındaki gerekçelere, 6100 sayılı Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri de bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davacı vekilinin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+S O N U Ç : Açıklanan sebeplerle;
+Davacı vekilinin temyiz itirazlarının reddi ile temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA,
+3402 sayılı Kanun'un 36/A maddesi gereğince harç alınmasına mahal olmadığına,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+19.09.2024 tarihinde oy birliğiyle karar verildi.
