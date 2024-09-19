@@ -1,0 +1,32 @@
+3. Ceza Dairesi 2024/2980 E. , 2024/10157 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Örgüte bilerek isteyerek yardım etme
+HÜKÜM : İlk Derece Mahkemesi kararının CMK'nın 280/1-a maddelerince kaldırlımasına, CMK'nın 223/2-e maddesi uyarınca beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.İzmir 20. Ağır Ceza Mahkemesinin 05.04.2022 tarih, 2021/319 Esas 2022/114 sayılı kararı ile sanığın TCK'nın 314/3 maddesi yollamasıyla 314/2, 220/7, 3713 sayılı Kanun'un 5/1, TCK'nın 62,
+53 maddeleri uyarınca sanık hakkında örgüte bilerek isteyerek yardım etmek suçundan mahkumiyet kararı verilmiştir.
+2. İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 01.12.2022 tarih ve2022/777 Esas, 2022/1906 sayılı kararı ile sanık müdafiinin istinaf başvurusunun kabulü ile duruşma açılmaksızın dosya üzerinden yapılan inceleme neticesinde, İlk Derece Mahkemesince kurulan mahkumiyet hükmünün 5271 sayılı Ceza Muhakemesi Kanunu’nun 223 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca beraati ile düzeltilerek esastan reddine karar verilmiştir.
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 21.01.2024 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Bölge adliye mahkemesi Cumhuriyet savcısının temyiz sebepleri özetle;
+1. Esastan ret kararı verilmesi gerekirken delillerin değerlendirilmesinde hataya düşülerek beraat kararı verilmesi,
+2. Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara, ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanık hakkında örgüte bilerek isteyerek yardım etmek suçundan mahkumiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+Dosya üzerinden yapılan inceleme neticesinde, İlk Derece Mahkemesince kurulan mahkumiyet hükmünün 5271 sayılı Ceza Muhakemesi Kanunu’nun 223 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca beraati ile düzeltilerek esastan reddine karar verilmiştir.
+IV. GEREKÇE
+5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi ve 303 üncü maddesinin birinci fıkrasının (a) bendinin; amaç, kapsam ve 303 üncü madde ile 05.08.2017 tarihli ve 30145 mükerrer sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanun'un 15 inci maddesiyle, 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi metninde yer alan "(c)" ibaresinin "(a), (c), (d)" şeklinde değiştirilmesine ilişkin 7035 sayılı Kanun'un gerekçelerine
+nazaran, ayrıntıları, Yüksek Yargıtay Ceza Genel Kurulunun, 15.06.2004 tarihli, 115-138 sayılı ve 17.05.2022 tarihli, 2020/(Kapatılan)14-248 Esas, 2022/359 Karar sayılı ve Yargıtay (Kapatılan) 16. Ceza Dairesinin 01.07.2020 tarih 2422-3204 sayılı ilamlarında açıklandığı üzere; temyiz olunan hükmün, maddî hukuk kurallarının veya yargılama hukukuna ilişkin kuralların uygulanmaması, eksik veya yanlış uygulanması hâlinde bir temyiz mercii olarak "hukuka aykırılık denetimi" yapan Yargıtayca "bozulmasının", İlk Derece Mahkemelerinin henüz kesinleşmemiş hükümlerini "hem maddi hem de hukuki yönden denetleyen" ve bu suretle gerekli gördüğü hususlarda öğrenme muhakemesi yapma imkanına sahip bir derece mahkemesi olarak Bölge Adliye Mahkemelerince ise "ıslah edilmesinin" kural olması itibariyle, Yargıtay'a nisbeten "hükmü ıslah" yönünden daha geniş bir takdir imkanına sahip olduğunda kuşku bulunmayan Bölge Adliye Mahkemelerinin, "dosyayı ve dosyayla birlikte sunulmuş olan delilleri inceledikten sonra", (5271 sayılı Kanun'un "Bölge Adliye Mahkemesinde inceleme ve kovuşturma" başlıklı 280 inci maddesinin birinci fıkrası ) "hükme esas kabul edilen maddî olaylara hukuk kurallarının uygulanmasında hata yapılması" hallerinde hukuka aykırılığın giderilmesi suretiyle hükmün ıslahı için, yeniden yargılama yapılması, yani maddi sorunun daha fazla aydınlatılması için bir araştırmanın gerekmesi ve bu hususta mahkemeye bırakılmış serbest değerlendirme yetkisinin bulunması söz konusu değil ise, bir başka anlatımla, İlk Derece Mahkemesince verilen mahkumiyet hükmünü maddi vakıanın sübutu yönünden isabetli bulmakla birlikte, sübutu kabul edilen maddi vakıaya bağlanan hukuki neticenin hatalı olduğunu düşünmekte ise incelenen hükmün bütününü kaldırmaksızın 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi kapsamında duruşma açmadan "sanığın beraatine" karar vermesinde usule aykırılık görülmemiştir.
+Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, Bölge Adliye Mahkemesinin kabulünde bir isabetsizlik bulunmadığı anlaşılan sanık hakkında;
+Yapılan yargılama sonunda yüklenen suçun maddi unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğu anlaşılmakla; Bölge adliye mahkemesi Cumhuriyet savcısının yukarıda ilgili bölümde ileri sürdüğü temyiz sebepleri ve sair hususlar yerinde görülmemekle, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 01.12.2022 tarih ve2022/777 Esas, 2022/1906 sayılı kararında Bölge adliye mahkemesi Cumhuriyet savcısınca öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İzmir 20. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+19.09.2024 tarihinde karar verildi.
