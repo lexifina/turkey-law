@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2024/6155 E. , 2024/7499 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kastamonu İcra Hukuk Mahkemesi'nin 25.04.2024 tarih ve 2024/141 E. 2024/241 K. sayılı kararına karşı davacılar tarafından istinaf yoluna başvurulduğu, Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nin 11.07.2024 tarih ve 2024/804 E. 2024/1078 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacılar vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 18.09.2024 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacılar vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 20.09.2024 gününde oybirliğiyle karar verildi.
