@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2023/1476 E. , 2024/5132 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki kullanım kadastro tespitine davasından dolayı yapılan yargılama sonunda verilen karar hakkında yapılan temyiz incelemesi sonunda Dairemizce Mahkeme kararının usule yönelik olarak bozulmasına karar verilmiştir.
+Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; istinaf talebinin esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davacı ... ve müşterekleri vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+K A R A R
+Kullanım kadastrosu sırasında, Antalya ili Konyaaltı ilçesi ... Mahallesi çalışma alanında bulunan 404 ada 1, 2, 4, 5, 6, 7, 8, 9 ve 10 parsel sırasıyla 299,39 m2, 225,75 m2, 338,29 m2, 426,71 m2, 400,20 m2, 273,72 m2, 339,34 m2, 391,06 m2 ve 234,73 m2 yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve sırasıyla ..., ..., ..., ..., ..., ..., ..., ... ve ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir.
+Davacı ... ve müşterekleri vekili dava dilekçesinde; Antalya ili Konyaaltı ilçesi ... Mahallesi çalışma alanında bulunan 404 ada 1, 2, 4, 5, 6, 7, 8, 9 ve 10 parsel taşınmazların müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak... mirasçıları adına veraset ilamındaki payları oranında kullanıcı şerhi verilmesini talep etmiştir.
+Mahkemece yapılan yargılama sonunda; taşınmazların tespit tarihi ve öncesinde ekonomik amaca uygun kullanım bulunan taşınmazlardan olmadığının belirlendiği, bir kısım ifadelerde dava konusu taşınmazların davacıların murisi... ve davalıların murisleri olan...'ın kardeşleri tarafından kullanıldığı belirtilse de bu kullanımın 1970 yılına kadar sürdüğü ve davalıların 1990 yılından sonra kullanılmaya başlanıldığı gerekçesiyle davanın reddine karar verilmiş; hükme karşı davacı ... ve müşterekleri vekili tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince Dairemizin usule ilişkin bozma kararına uyularak esastan reddine şeklinde hüküm kurulmuş olup, bu kez davacı ... ve müşterekleri vekili tarafından Bölge Adliye Mahkemesi kararı temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile Bölge Adliye Mahkemesi kararındaki gerekçeye, 6100 sayılı Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri de bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davacı ... ve müşterekleri vekili'nin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+SONUÇ: Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA,
+80,70 TL peşin harcın onama harcına mahsubu ile kalan 346,90 TL'nin temyiz edenden alınmasına,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+23.09.2024 tarihinde oy birliğiyle karar verildi.
