@@ -1,0 +1,33 @@
+3. Ceza Dairesi 2022/3493 E. , 2024/10511 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Kütahya 3. Ağır Ceza Mahkemesinin 04.04.2019 tarih 2018/158 Esas 2019/88 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun 5 nci maddesinin birinci fıkrası, 5237 sayılı Türk Ceza Kanunu’nun 62 nci maddesi ve 53 üncü maddesi uyarınca 6 yıl 9 ay 7 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesinin 17.01.2020 tarih, 2019/710 Esas 2020/80 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 07.01.2022 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle,
+1. Gerekçenin matbu olduğuna,
+2. Meslekten ihraç edilmeyen sanığın görevine iade için kesin hükmü beklediğine,
+3. Ardışık aramalarda arayanın saikinin bilinemeyeceğine,
+Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+"Tüm bu anlatımlar beraber değerlendirildiğinde; FETÖ/PDY silahlı terör örgütünde Askeri Yapılanmadan sorumlu üst imam pozisyonunda bulunan kişilerin, cep telefonu ile iletişimin örgüt tarafından yasaklanmış olması nedeniyle gizlilik kuralları çerçevesinde örgüt üyesi olan ve kendi sohbet gurubunda yer alan kendisine bağlı bir kısım TSK mensuplarını, örgütsel faaliyetlerinin yeri ve zamanını belirlemek amacıyla sabit hatlardan ya da ankesörlü telefonlardan kısa süreli ve ardışık olarak aradıklarının ve aralarında önceden belirledikleri şekilde kısa görüşmeler yaptıktan sonra örgütsel amaçlarla belirlenen adreslerde buluşarak örgütsel faaliyetler kapsamında yüz yüze görüştüklerinin belirlendiği, bu çerçevede yapılan araştırma ve tespitler neticesinde sanık ...'nin de Ankara ilinde örgüte ait evlerde kalarak örgütün yönlendirmesiyle askeri okul sınavlarına hazırlandığı ve bu şekilde Uzman Jandarma Okulunu kazanarak TSK'da göreve başladığı, sanığın Diyarbakır ilinde görev yaptığı sırada örgütte üst imam pozisyonunda bulunan kişiler tarafından ankesörlü telefonlarla periyodik ve ardışık olarak birçok kez arandığının belirlendiği ayrıca HTS analiz raporuna göre sanığın haklarında aynı suçtan yasal işlem yapılan kişilerle telefonla iletişim kurduğunun belirlenmesi karşısında; sanığın FETÖ/PDY silahlı terör örgütünün üyesi olma suçunu işlediği, örgütün emir ve talimatlarını hiyerarşik yapı içerisinde yerine getirdiği, bu talimatlar doğrultusunda faaliyette bulunduğu, sanığın eylemlerinin çeşitliliği ve yoğunluğu, üstten aldığı emirleri uygulama konusunda ortaya koyduğu tavırlar, bu emir ve talimatlar doğrultusunda faaliyette bulunması hususları beraber değerlendirildiğinde sanığın üzerine atılı suçu işlediği, bu hali ile üzerine atılı FETÖ/PDY silahlı terör örgütüne üye olma suçunun tüm unsurları ile oluştuğu sabit görülmüş ve sanığın ihraç olmadan önce Asker olarak görev yapmakta iken bu hali ile bir terör örgütüne üye olmasının yarattığı tehlike ve örgüte kazandırdığı avantaj, Askerlik mesleği nedeniyle bir terör örgütünün yaratacağı toplumsal tehlikeyi her hangi sıradan bir vatandaşa göre daha iyi bilebilecek bir konumda olmasına rağmen örgüte üye olması sanığın atılı suçtan alt sınırdan ayrılarak takdiren ve teşdiden cezalandırılmasına karar vermek gerekmiştir."
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin kararlarında bir isabetsizlik bulunmadığı anlaşılan sanık hakkında;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak eksiksiz yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafinin yukarıda ilgili bölümde ileri sürdükleri temyiz sebepleri ve sair hususlar yerinde görülmemekle, sanık hakkında kurulan hükümde hukuka aykırılık bulunmamıştır.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesinin 17.01.2020 tarih, 2019/710 Esas 2020/80 sayılı Kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Kütahya 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.09.2024 tarihinde karar verildi.
