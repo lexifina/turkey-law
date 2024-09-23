@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2024/2917 E. , 2024/7583 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Adana Bölge Adliye Mahkemesinin 23.10.2023 tarihli, 2021/3167 Esas, 2023/1913 Karar sayılı kararının davacı(borçlu) vekiline 06.11.2023 tarihinde tebliğ edilmesi üzerine davacı(borçlu) vekili tarafından kararın temyiz edildiği, Adana Bölge Adliye Mahkemesinin 22.12.2023 tarihli ek kararı ile daire kararının kesin olduğundan bahisle bu temyiz talebinin reddine karar verildiği, temyiz talebinin reddine ilişkin 22.12.2023 tarihli ek kararın davacı(borçlu) vekiline 11.02.2024 tarihinde tebliğ edildiği, 22.12.2023 tarihli ek kararın süresinde temyiz edildiğine dair temyiz dilekçesinin dosya içerisinde ve UYAP kayıtlarında bulunmamaktadır. Varsa ilgili temyiz dilekçesinin temyiz incelemesine esas olmak üzere gönderilmesi yoksa dosyanın Yargıtaya gönderilmemesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.09.2024 tarihinde oy birliğiyle karar verildi.
