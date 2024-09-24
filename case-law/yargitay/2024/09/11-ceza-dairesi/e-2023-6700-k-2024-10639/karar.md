@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2023/6700 E. , 2024/10639 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/90 E., 2015/409 K.
+SUÇLAR : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, düşme
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteklerinin süresinde olduğu temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+A. Nitelikli Dolandrıcılık Suçundan Kurulan Hükümler Yönünden
+1. Sanık hakkında 5237 sayılı Kanun'un 58 inci maddesinin uygulanmasına karar verilmişse de; sanığın adli sicil kaydında yer alan ve tekerrür hükümlerinin uygulanmasına esas kabul edilen ilamının elektrik hırsızlığı suçundan 5237 sayılı Kanun'un 142 nci maddesinin birinci fıkrasının f bendine göre hükmolunan hapis cezasına ilişkin olması ve 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanun'un 82 nci maddesi uyarınca yürürlükten kaldırılarak 5237 sayılı Kanun 163 üncü maddesinin üçüncü fıkrasında yeniden düzenlenmesi ve anılan Kanun'un geçici 2 nci maddesinin ikinci fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkûmiyeti bulunan kişinin anılan Kanun'un yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağının hükme bağlanmış olması karşısında, adli sicil kaydındaki ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonuca göre sanık hakkında 58 inci madde bakımından değerlendirme yapılması ve tekerrüre esas alınıp alınmayacağının ve 5237 sayılı Kanun'un 53 üncü maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+2. Yapılan yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık ve müdafiinin temyiz nedenleri yerinde görülmediğinden hükümlerin, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+B. Resmi Belgede Sahtecilik Suçundan Kurulan Hükümler Yönünden
+1. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun’un 204 üncü maddesinin birinci fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü anlaşılmış, zamanaşımı süresini kesen son işlemin 16.11.2015 mahkûmiyet tarihi olduğu ve bu tarihten, temyiz inceleme tarihine kadar, olağan zamanaşımı süresinin gerçekleştiği ve bu itibarla sanık ve müdafiinin temyiz istekleri yerinde görüldüğünden diğer yönleri incelemeyen hükümlerin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.09.2024 tarihinde karar verildi.
