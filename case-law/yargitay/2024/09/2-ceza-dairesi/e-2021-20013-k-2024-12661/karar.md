@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2021/20013 E. , 2024/12661 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1183 E., 2018/1108 K.
+SUÇ : Hırsızlık
+HÜKÜM : Ceza verilmesine yer olmadığına
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 31.05.2018 tarihli ve 2018/1183 Esas, 2018/1108 Karar sayılı kararının katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 31.05.2018 tarihli ve 2018/1183 Esas, 2018/1108 Karar sayılı kararında, Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere 5271 sayılı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesi tarafından sanığa ve katılan vekiline "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması; ayrıca sanığa bulunduğu cezaevinde, 13.06.2018 tarihinde gerekçeli karar tebliğ edilirken, karar içeriğinin okunup, anlatılmak suretiyle tebliğ edilmesinde yasal zorunluluk bulunduğu gözetilmeden, sanığın kararı okumak/almak suretiyle tebellüğ ettiği anlaşıldığından, tebliğ işleminin 5271 sayılı Kanun'un 35/3. maddesinde öngörülen usule uygun olmayıp geçersiz olması nedeniyle gerekçeli kararın usulüne uygun şekilde tebliğ edilmesi; süresi içerisinde hükmün gerekçeli olarak temyiz edilmesi halinde temyiz dilekçeleri ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.09.2024 tarihinde oy birliğiyle karar verildi.
