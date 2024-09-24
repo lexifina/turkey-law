@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/17878 E. , 2024/10596 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/175 E., 2015/37 K.
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın, katılan şirketten Finansal Kiralama Sözleşmesi ile 1 adet Mini Ekskavatör kiraladığı, sanığın kira borcunu ödememesi üzerine, katılan şirket tarafından sanığa 60 gün içerisinde borçlarını ödemesi, aksi takdirde finansal kiralama sözleşmesinin feshedileceği, sürenin sona ermesinden itibaren 3 gün içerisinde finansal kiralamaya konu aracın teslim edilmesi hususlarında gönderilen ihtarnamenin usulüne uygun bir şekilde tebliğ edilmesine rağmen, sanığın kiralananı katılan şirkete teslim etmediği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Mülga 3226 sayılı Finansal Kiralama Kanunu'ndaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın suça konu malı, ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin şikayete tabi olan ve 5237 sayılı Türk Ceza Kanunu'nun 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, suç tarihinin ihtarnamenin sanığa tebliğ edildiği 15/02/2013 tarihinden itibaren kendisine verilen 63 günlük sürenin sona erdiği 19/04/2013 tarihi olduğu ve katılan şirket vekilinin sanık hakkında 6 aylık yasal şikayet süresi geçtikten sonra 07/03/2014 tarihinde şikayetçi olduğu dikkate alındığında, 5237 sayılı TCK’ nın 73/1-2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince sanık hakkında güveni kötüye kullanma suçundan süresinde şikayette bulunulmaması nedeni ile düşme kararı verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8 inci maddesinin birinci fıkrası uyarınca uygulanması gereken 1412 sayılı Kanun'un 321 inci maddesi uyarınca, diğer yönleri incelenmeyen hükmün BOZULMASINA, 24.09.2024 tarihinde oy birliğiyle karar verildi.
