@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/20882 E. , 2024/10599 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/318 E., 2015/433 K.
+SUÇ Bilişim sisteminin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak; sanık hakkında kurulan mahkûmiyet hükmünde tekerrür uygulamasına esas alınan İstanbul 19. Ağır Ceza Mahkemesinin 2010/232 Esas ve 2011/252 Karar sayılı kararının 26.03.2018 tarihinde kesinleştiği cihetle tekerrüre esas alınamayacağının ve adli sicil kaydında tekerrüre esas alınabilecek başkaca mahkûmiyet hükmünün de bulunmadığının anlaşılması karşısında, tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından tekerrür hükümlerinin uygulanmasına ilişkin paragrafın tamamen çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.09.2024 tarihinde oy birliğiyle karar verildi.
