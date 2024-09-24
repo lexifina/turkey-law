@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2024/4473 E. , 2024/7597 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun duruşma yapılmadan verilecek kararları düzenleyen 353/1-a-6. bendinde; ilk derece mahkemesince, uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış veya değerlendirilmemiş olması ya da talebin önemli bir kısmı hakkında karar verilmemiş olması halinde, Bölge Adliye Mahkemesince, esası incelenmeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye veya kendi yargı çevresinde uygun göreceği başka bir yer mahkemesine ya da görevli ve yetkili mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar verileceği hükmüne yer verilmiştir.
+Somut olayda, İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi’nin 11/01/2024 tarih, 2023/2838 Esas ve 2024/85 Karar sayılı kararında; HMK’nın 353/1-a-6 bendi uyarınca, İstanbul Anadolu 13. İcra Ceza Mahkemesinin, 06/04/2023 gün ve 2016/384 Esas, 2023/59 Karar
+sayılı tazminat talebinin reddi kararının kaldırılarak, yeniden yargılama yapılıp hüküm kurulmak üzere “Dosyanın kararı veren mahkemeye gönderilmesine” şeklinde karar verildiği görülmektedir.
+Yargıtayca incelenmesi istenen Bölge Adliye Mahkemesi kararı, HMK’nın 353/1-a-6. maddesinde belirtildiği üzere kesin nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nun 364. maddesi ve 6100 sayılı HMK'nın 366.maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 24/09/2024 tarihinde oy birliğiyle karar verildi.
