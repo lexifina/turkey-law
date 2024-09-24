@@ -1,0 +1,29 @@
+T.C.
+İSTANBUL
+10. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2024/156 Esas
+KARAR NO:2024/657
+
+DAVA:Kıymetli Evrak İptali (Hisse Senedi İptali)
+DAVA TARİHİ:08/03/2024
+KARAR TARİHİ:24/09/2024
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Hisse Senedi İptali) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili mahkememize vermiş olduğu dava dilekçesi ile; davacıların müteveffa ...’ün yasal mirasçıları olduğu, davacıların murisi ... ile ... arasında akdedilen 02.11.2007 tarihli “Hisse Senedi Satış ve Devir Senedi" uyarınca ... tarafından maliki olduğu ...A.Ş.’ye ait 0,005 TL (5.000-Eski Türk Lirası) nominal değerdeki (B) grubu bir adet nama yazılı hissenin, davacılar murisi ...'e satılarak devir ve temlik edildiği, söz konusu satış ve devir işlemi neticesinde davacıların murisi ...’ün, ...A.Ş.’nin 1 adet nama yazılı hissesinin maliki olduğu, ancak davacıların murisi ...'ün maliki olduğu ...A.Ş.’ye ait ... numaralı ilmuhaber aslının, davacılar tarafınca yapılan uzun aramalara rağmen bulunamadığı, davacılar murisi ...'ün maliki olduğu ...A.Ş.’ye ait ... numaralı ilmuhaberin aslının zayi olması nedeniyle ...A.Ş.’ye başvurulacağı öne sürülerek davacılar murisi ...'ün maliki bulunduğu ...A.Ş.’ye ait ... numaralı ilmuhaberin zayi nedeniyle iptaline karar verilmesi talep ve dava etmiştir.
+DELİLLER ve GEREKÇE:
+Mali müşavir bilirkişi tarafından hazırlanan 29/06/2024 tarihli raporunda; ...A.Ş.’nin Ortaklar Pay Defteri incelenmiş olup .... Noterliğinin 30.04.2002 tarihli ve ... yevmiye numaralı kaydıyla tasdik edildiği görülmüştür. İncelenen Ortaklar Pay Defterinin 287. sayfasına ... paylarındaki değişimler kaydedilmiş olup 02.11.2007 tarihinde 5000 TL değerinde 1 adet hissenin ...’dan devir olarak ilk kaydın yapıldığı görülmektedir.15.06.2010 tarihli Genel Kurul kararıyla TL dönüşümü yapılarak beher hisse değerinin 0,005 TL olarak kaydedildiği görülmüştür. En son 09.10.2020 tarihli Genel Kurul Kararı ile yapılan sermaye artırımından gelen pay adedi ve pay bedeli ile beheri 0,01 TL olan 294 adet hisseye sahip olan ...’ün paylarının toplam bedelinin 2,94 TL olduğu görülmüştür. Dosyada bulunan bilgi ve belgelerin incelenmesi ile yukarıda yapılan tespitler ve yürürlükteki mevzuat hükümleri çerçevesinde yapılan değerlendirmeler sonucunda; en son 09.10.2020 tarihli Genel Kurul Kararı ile yapılan sermaye artırımından gelen pay adedi ve pay bedeli ile beheri 0,01 TL olan 294 adet hisseye sahip olan ...’ün paylarının toplam bedelinin 2,94 TL olduğu sonuç ve kanaatine varılmıştır.
+Alınan bilirkişi raporu, toplanan deliller ve tüm dosya kapsamından; davacı vekilinin mahkememize vermiş olduğu dava dilekçesi ile; davacıların müteveffa ...’ün yasal mirasçıları olduğu, davacıların murisi ... ile ... arasında akdedilen 02.11.2007 tarihli “Hisse Senedi Satış ve Devir Senedi" uyarınca ... tarafından maliki olduğu ...A.Ş.’ye ait 0,005 TL (5.000-Eski Türk Lirası) nominal değerdeki (B) grubu bir adet nama yazılı hissenin, davacılar murisi ...'e satılarak devir ve temlik edildiği, söz konusu satış ve devir işlemi neticesinde davacıların murisi ...’ün, ...A.Ş.’nin 1 adet nama yazılı hissesinin maliki olduğu, ancak davacıların murisi ...'ün maliki olduğu ...A.Ş.’ye ait ... numaralı ilmuhaber aslının, davacılar tarafınca yapılan uzun aramalara rağmen bulunamadığı, davacılar murisi ...'ün maliki olduğu ...A.Ş.’ye ait ... numaralı ilmuhaberin aslının zayi olması nedeniyle ...A.Ş.’ye başvurulacağı öne sürülerek davacılar murisi ...'ün maliki bulunduğu ...A.Ş.’ye ait ... numaralı ilmuhaberin zayi nedeniyle iptaline karar verilmesi talep ve dava ettiği, dosyamızdan alınan dosya kapsamına uygun denetime açık ve hükme elverişli bilirkişi raporunda özetle; ''... ...A.Ş.’nin Ortaklar Pay Defteri incelenmiş olup .... Noterliğinin 30.04.2002 tarihli ve ... yevmiye numaralı kaydıyla tasdik edildiği görülmüştür. İncelenen Ortaklar Pay Defterinin 287. sayfasına ... paylarındaki değişimler kaydedilmiş olup 02.11.2007 tarihinde 5000 TL değerinde 1 adet hissenin ...’dan devir olarak ilk kaydın yapıldığı görülmektedir.15.06.2010 tarihli Genel Kurul kararıyla TL dönüşümü yapılarak beher hisse değerinin 0,005 TL olarak kaydedildiği görülmüştür. En son 09.10.2020 tarihli Genel Kurul Kararı ile yapılan sermaye artırımından gelen pay adedi ve pay bedeli ile beheri 0,01 TL olan 294 adet hisseye sahip olan ...’ün paylarının toplam bedelinin 2,94 TL olduğu görülmüştür. Dosyada bulunan bilgi ve belgelerin incelenmesi ile yukarıda yapılan tespitler ve yürürlükteki mevzuat hükümleri çerçevesinde yapılan değerlendirmeler sonucunda; en son 09.10.2020 tarihli Genel Kurul Kararı ile yapılan sermaye artırımından gelen pay adedi ve pay bedeli ile beheri 0,01 TL olan 294 adet hisseye sahip olan ...’ün paylarının toplam bedelinin 2,94 TL olduğu..'' şeklinde rapor tanzim edildiği ve davacıların murisinin ...A.Ş.’nin Ortaklar Pay Defterinin 287. sayfasına ... paylarındaki değişimlerin kaydedildiği, 02.11.2007 tarihinde 5000 TL değerinde 1 adet hissenin ...’dan devir olarak ilk kaydın yapıldığı, ancak davacıların murisine ait ilmuhaberin zayi olduğu tespit edildiğinden davanın kabulüne, davacıların murisi ...'ün maliki olduğu ...A.Ş ye ait ... sayılı ilmuhaberin zayi olduğunun tespitine, ilgili ilmuhaberin iptaline karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenler ve dosya içeriğine göre;
+1-Davanın KABULÜNE, davacıların murisi ...'ün maliki olduğu ...A.Ş ye ait ... sayılı ilmuhaberin zayi olduğunun tespitine, ilgili ilmuhaberin iptaline,
+2-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+3-Yapılan masrafların davacı üzerinde bırakılmasına,
+4-Davacı tarafından yatırılan gider avansından kullanılmayan avansın talep halinde davacıya iadesine,
+Dair, davacı vekilinin yüzüne karşı konusu itibariyle kesin olmak üzere karar verildi. 24/09/2024
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
