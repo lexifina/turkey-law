@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/20291 E. , 2024/12796 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1595 E., 2018/2955 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, düzeltilerek istinaf başvurusunun esastan reddi, incelenmeksizin iade
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Dosya incelenerek gereği düşünüldü:
+1. Yokluğunda verilen kararın, temyize gelmeyen sanık ... müdafiine tebliğ edildiği, sanık müdafiinin temyiz isteminde bulunmadığı anlaşılmış ise de; Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı ilâmında da bahsedildiği üzere, 7201 sayılı Tebligat Kanunu'nun 11/1. maddesinin son cümlesi ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/2. maddesi gereğince sanığın yokluğunda verilen hükmün müdafiden başka sanığa da ayrıca tebliğ edilmesinin gerektiği, ancak sanık ...'ye kararın tebliğ edildiğine dair dava dosyasında herhangi bir tebligat belgesine rastlanılmadığından, 23.11.2018 tarihli gerekçeli kararın sanık ...'ye usûlüne uygun olarak (sanığın cezaevinde olması halinde cezaevinde bizzat kendisine okunup anlatılmak suretiyle tebliği, aksi halde sanığın ifadesinde bildirdiği son bilinen adresine MERNİS şerhi yazılmaksızın kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak ve "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295/1. maddesinde belirtilen sürede gerekçeli temyiz dilekçesinin sunulması, aksi takirde temyiz isteminin reddolunacağı" ihtarı da belirtilmek suretiyle) tebliğ edilerek, tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, yeniden Dairemize gönderilmesi ile;
+2. Sanık ... müdafiinin temyiz isteminin, konut dokunulmazlığının ihlâli suçundan verilen kararı da kapsadığı halde, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan Tebliğname’de, anılan husus yönünden herhangi bir görüş bildirilmediği anlaşılmakla, sanık ... hakkında konut dokunulmazlığının ihlâli suçundan verilen karara ilişkin sanık ... müdafiinin temyiz istemi yönünden ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2024 tarihinde oy birliğiyle karar verildi.
