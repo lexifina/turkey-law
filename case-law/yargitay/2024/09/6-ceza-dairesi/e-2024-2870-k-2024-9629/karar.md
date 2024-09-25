@@ -1,0 +1,21 @@
+6. Ceza Dairesi 2024/2870 E. , 2024/9629 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1230 E., 2020/527 K.
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması,
+
+İlk Derece Mahkemesince sanık ... hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın, sanık müdafiine 11.03.2020 tarihinde usûlüne uygun şekilde tebliğ edildiği, sanık müdafiinin bu karara karşı, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 291 inci maddesinin birinci fıkrasında belirlenen 15 günlük kanunî süre geçtikten sonra 02.04.2020 tarihinde temyiz isteminde bulunduğu ancak, Covid-19 salgını nedeniyle 7226 sayılı Kanun'un Geçici birinci maddesinin birinci fıkrası ve Yargı alanındaki hak kayıplarının önlenmesi amacıyla getirilen durma süresinin 15.06.2020 tarihine kadar uzatılmasına ilişkin 29.04.2020 tarihli ve 2480 sayılı Cumhurbaşkanlığı Kararı gereğince; 13.03.2020-15.06.2020 tarihleri arasında temyiz süresinin durduğu ve temyiz talebinin süresinde yapıldığı kabul edilerek yapılan incelemede;
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Kanun'un 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Yasa'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, sanık Abdullah Merhan müdafii dilekçesinde özetle; istinaf nedenlerinin usul ve yasaya uygun olarak incelenmediğini, 5271 sayılı Kanun'un 289 uncu maddesinde belirtilen hukuka aykırılık nedenleri dikkate alınarak hükmün bozulması gerektiğini ileri sürmüş, sanık ... müdafii dilekçesinde özetle; şikâyetçinin zararının tamamen giderildiğini, 150/1 inci maddenin uygulanması gerektiğini, yasanın aradığı boyutta cebir ve şiddet bulunmadığını, yine dolandırıcılık hükümlerinin uygulanması gerektiğini belirtmiş, anılan temyiz dilekçelerindeki belirtilen sebeplere yönelik yapılan incelemede;
+
+5237 sayılı Türk Ceza Kanunu'nun 61 inci maddesi uyarınca temel ceza belirlenirken, 149/1 inci maddesinin (a), (b), (c), (d) ve (h) olmak üzere beş ayrı bentini ihlâl eden sanıklar hakkında alt sınırdan daha fazla uzaklaşılması suretiyle temel cezaların tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Oluş ve dosya içeriğine göre, sanıklar hakkında nitelikli yağma suçundan kurulan hükümlerde eleştiri dışında herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+
+Ayrıca dosyada 5271 sayılı Kanun'un 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+
+Yapılan yargılamaya, dosya içeriğine göre, sanıklar ..., ... hakkında nitelikli yağma suçundan kurulan hükümlerde ileri sürülen temyiz sebepleri yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı Yasa'nın 302/1. maddesi uyarınca, sanıklar ..., ... müdafilerinin yerinde görülmeyen TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKÜMLERİN ayrı ayrı ONANMASINA, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 25.09.2024 gününde oy birliğiyle karar verildi.
