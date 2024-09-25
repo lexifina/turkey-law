@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesi",
+  "esas_no": "2022/413",
+  "karar_no": "2024/1347",
+  "decision_date": "2024-09-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1071744300",
+  "source_id": "1071744300",
+  "source_sha256": "8281e48ef09f725ad8ce59230c483fa242a04c92d9140ad9bb63e048db75e0c4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1071744300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
