@@ -1,0 +1,65 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2022/3570 E. , 2024/1785 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2022/3570
+Karar No : 2024/1785
+
+TEMYİZ EDENLER : 1-(DAVACI):... Büyükşehir Belediye Başkanlığı
+VEKİLİ: Av. ...
+2-(DAVALI):... Bakanlığı
+VEKİLİ: Av. ...
+
+İSTEMLERİN KONUSU : Danıştay Altıncı Dairesinin 01/11/2021 tarih ve E:2014/10352, K:2021/11916 sayılı kararının aleyhlerine olan kısımlarının temyizen incelenerek bozulması taraflarca karşılıklı olarak istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Çevre ve Şehircilik Bakanlık tarafından 23/06/2014 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı'nın iptali istenilmiştir.
+Daire kararının özeti: Danıştay Altıncı Dairesinin 01/11/2021 tarih ve E:2014/10352, K:2021/11916 sayılı kararıyla;
+Dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, davacının, dava konusu Plana yönelik dört ana başlık (A, B, C ve D) halinde ileri sürdüğü iddialarına karşılık, davalı idare tarafından aynı sıralama ile sunulan savunmalar ve bilirkişi raporundaki değerlendirmeler de aynı sıralama ile yapılmış olduğundan, Dairelerince, iddia, savunma, bilirkişi raporundaki tespitler ve rapora yapılan itirazlar çerçevesinde uyuşmazlığın aynı sıralamaya uygun olarak konular itibarıyla tek tek değerlendirildiği,
+Yerleşik İdare Hukuku ilkelerine göre; iptal davası açılabilmesi ve davanın görülebilmesi için davacının iptali istenilen işlem nedeniyle davanın açıldığı sırada menfaatinin ihlal edilmesi yeterli olup; alınacak yeni bir idari kararla, davacının iptali istenilen işlemle ilişkisini kesmek ya da yeni bir işlemle geriye dönük olarak işlemin hukuka uygunluğunu sağlamaya çalışmakla, hukuka aykırılığı ileri sürülen işlemin yargısal denetim dışında bırakılması sonucunun doğacağı, kaldı ki, idari işlemlerin tesis edildikleri tarih itibarıyla yargısal denetiminin yapılması gerektiği,
+Uyuşmazlıkta, dosya içeriğinden ve bilirkişi raporundaki tespitlerden, uyuşmazlık konusu alanlardan ve plan hükümlerinden bazılarının daha sonra kaldırıldığı ya da davacının dava açmakla elde etmek istediği amaca ulaştığının anlaşıldığı hallerde, bu durum dikkate alınarak karar verilecek olmakla beraber kısmi yapılan değişikliklerde, davacının dava açmaktaki amacının ortadan kalkmadığının tespit edildiği hallerde, planın güncel durumu da göz önünde bulundurularak idari işlemin tesis edildiği tarih itibarıyla yargısal denetim yapıldığı,
+A- Planın bütünününe yönelik iddialar,
+B- 72 madde halinde davaya konu Çevre Düzeni Planının çeşitli bölgelerine ilişkin getirilen kullanım kararlarına yönelik iddialar,
+C- Dava konusu Plan'ın plan notlarına ilişkin itirazlar,
+D- Dava konusu Plana içme suyu kaynak ve tesisleri ve çevre koruma ve baraj havzaları açısından yapılan itirazlar yönünden,
+Temyize konu Daire kararında belirtilen gerekçelerle, dava konusu B-6 ve B-36, B-66, B-71, B-72, C-13 C-2 ve C-3 sayılı itirazların iptaline,
+A (Genel itirazlar yönünden), B-5, B-7, B-10, B-11, B-14 (Evka Konutları dışında kalan alan yönünden),B-17, B-22, B-24, B-26, B-28, B-29, B-30, B-31 (Üniversite alanı dışında kalan kısım yönünden) B-32, B-33, B-37, B-39, B- 42, B-43, B-45, B-46, B-47, B-48, B-54, B-59 (Kentsel gelişme alanına ilişkin kısım yönünden), B-60, B- 62, B-63, B-64, B-65, B-68, B-69, sayılı itirazlar ile C-1, C-2, C-3, C-4,C-6, C-8, C-9, C-10, C-14 ve D-1, D-2, D-3, D-4, D-5, D-6, D-7 sayılı Plan hükümleri yönünden davanın reddine,
+B-1, B-2, B-3, B-4, B-8, B-9, B-12, B-13, B-14 (Evka Konutları yönünden) B-15, B-16, B-18, B-19, B-20, B-21, B-23, B-25, B-27,B-31. (Üniversite alanına ilişkin kısım yönünden), B-34, B-35, B-38, B-40, B-41, B-44, B-49, B-51, B-52, B-53, B-55, B-56, B-57, B-58, B-59 (Fuar alanına ilişkin kısım yönünden), B-61, B-67, B-70 sayılı itirazlar ile C-5, C-7, C-11, C-12 sayılı Plan hükümleri yönünden karar verilmesine yer olmadığına karar verilmiştir.
+
+TEMYİZ EDENLERİN İDDİALARI : Davacı tarafından, Daire kararının davanın reddine ilişkin kısmı ile dava hakkında karar verilmesine yer olmadığına karar verilen bazı itirazlar yönünden bozulması gerektiği ileri sürülmektedir.
+Davalı idare tarafından, Daire kararının iptale ilişkin kısmının bozulması gerektiği ileri sürülmektedir.
+
+DANIŞTAY TETKİK HÂKİMİ ... 'IN DÜŞÜNCESİ: 2577 sayılı Kanun'da "hukuki yarar" kavramına yer verilmemiş ise de, yerleşik idare hukuku ilkelerine göre; iptal davası açılabilmesi ve davanın görülebilmesi için davacının iptali istenilen işlem nedeniyle davanın açıldığı sırada menfaatinin ihlal edilmesi yeterli olup; alınacak yeni bir idari kararla, davacının iptali istenilen işlemle ilişkisini kesmek ya da yeni bir işlemle geriye dönük olarak işlemin hukuka uygunluğunu sağlamaya çalışmakla, hukuka aykırılığı ileri sürülen işlemin yargısal denetim dışında bırakılması sonucu doğacaktır.
+Kaldı ki, idari işlemlerin tesis edildikleri tarih itibarıyla yargısal denetiminin yapılması gerekmektedir.
+Bu çerçevede olayın değerlendirilmesinden; görülmekte olan davada iptali istenilen hususların bir çoğunun, 30/12/2014 ve 16/11/2015 tarihlerinde onaylanan planların iptali istemiyle açılan davalarda da dava konusu edildiği, ancak anılan planların iptali istemiyle sonradan açılan davalardan farklı olarak, sadece, 23/06/2014 tarihinde onaylanan ve işlem tarihi itibarıyla değerlendirilmesi gereken uyuşmazlık konusu çevre düzeni planında iptali istenilen hususlar olduğu gözetildiğinde, yargılamanın her aşamasında yargı yerince dikkate alınması gereken "hukuki yarar"ın varlığının taraflar açısından kabulü gerekmekte olup, hak arama özgürlüğünün kısıtlanmaması ve adil yargılanma hakkının ihlaline yol açılmaması gerektiği sonucuna varılmıştır.
+Bu itibarla; uyuşmalığın esasının incelenmesinin uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+İdari işlemler hakkında iptal davası açılabilmesi için öncelikle idari işlemin ilgilinin hukuki menfaatini ihlal etmesi koşulunun varlığı arandığı gibi, kanun yoluna başvurmada da hukuki yarar bulunması gerekmektedir. Başka bir deyişle, kanun yoluna başvuranın, aleyhine kanun yoluna başvurduğu kararın bozulması veya değiştirilmesinde korunmaya değer hukuki menfaatinin bulunması şarttır.
+Dosyanın incelenmesinden; dava konusu edilen 23/06/2014 tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı'na askı süresi içinde yapılan itirazların değerlendirilmesi sonucunda, anılan Plan'ın 30/12/2014 tarih ve 21137 sayılı Bakanlık oluru ile tümüyle yeniden onaylanarak kesinleştiği ve 23/06/2014 tarihli Plan'ın yürürlükte olmadığı, diğer yandan, 30/12/2014 tarihinde onaylanan Çevre Düzeni Planı'nın iptali istemiyle aynı davacı tarafından açılan davanın, Kurulumuzun E:2022/3283 sayılı dosyasında temyizen incelendiği göz önüne alındığında, taraflarca temyize konu edilen Daire kararının temyiz incelemesinde hukuki yarar bulunmamaktadır.
+Bu durumda; yürürlükte olan planın, 30/12/2014 tarihli olduğu ve davaya konu edilen bireysel bir işlemin de bulunmaması karşısında, dava konusu Çevre Düzeni Planı'nın hukuksal geçerliliğinin ve bu uyuşmazlığın esasının incelenmesinde hukuki yararın kalmadığı sonucuna varılmıştır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Tarafların temyiz istemlerinin reddine,
+2.Kesin olarak, 26/09/2024 tarihinde oyçokluğu ile karar verildi.
+
+KARŞI OY
+X- Dava, 23/06/2014 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı'nın iptali istemiyle açılmıştır.
+Dosyanın incelenmesinden, uyuşmazlık konusu Çevre Düzeni Planı'nın 08/07/2014-06/08/2014 tarihleri arasında askıya çıkarıldığı, askı süresi içinde yapılan itirazların değerlendirilmesi neticesinde, anılan Plan'ın 30/12/2014 tarihinde tümüyle yeniden onaylanması üzere, davacı Belediye tarafından, bu Plan'ın iptali istemiyle, Danıştay Altıncı Dairesinin E:2015/5095 (Kurulumuzun E:2022/3283 sayılı dosyası) sayılı dosyasında dava açıldığı, 30/12/2014 tarihinde onaylanan PLana, askı süresi içinde yapılan itirazların değerlendirilmesi sonucunda da, İzmir-Manisa Planlama Bölgesi 1/100.000 Ölçekli Çevre Düzeni Planı'nın J-17, J-18, K-17, K-18, K-20, L- 16, L-17, L-18, L-19, L-20 paftaları ve muhtelif plan hükümlerinde yapılan değişikliklerin 16/11/2015 tarihinde onaylandığı, bunun üzerine, yine davacı tarafından Danıştay Altıncı Dairesinin E:2016/1577 (Kurulumuzun E:2022/3124 sayılı dosyası) sayılı dosyasında, 2015 yılında onaylanan planın iptali istemiyle dava açıldığı anlaşılmıştır.
+Türkiye Cumhuriyeti Anayasası'nın "Anayasanın bağlayıcılığı ve üstünlüğü" başlıklı 11. maddesinde "Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır."; "Hak arama hürriyeti" başlıklı 36. maddesinde "Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir." hükümleri yer almaktadır.
+Avrupa İnsan Hakları Sözleşmesi'nin "Adil yargılanma hakkı" başlıklı 6. maddesinde "Herkes davasının, medeni hak ve yükümlülükleriyle ilgili uyuşmazlıklar ya da cezai alanda kendisine yöneltilen suçlamaların esası konusunda karar verecek olan, yasayla kurulmuş, bağımsız ve tarafsız bir mahkeme tarafından, kamuya açık olarak ve makul bir süre içinde görülmesini isteme hakkına sahiptir." denilmiştir.
+Yargıtay Hukuk Genel Kurulunun 01/10/2019 tarih ve E:2015/21-3366, K:2019/987 sayılı kararında, "...Medeni usul hukukunda hukuki yarar, mahkemeden hukuksal korunma istemi ile bir davanın açılabilmesi için davacının bu davayı açmakta (veya mahkemeden hukuksal korunma istemekte) bir çıkarının bulunmasıdır.
+Davacının dava açmakta hukuk kuralları tarafından haklı bulunan (korunan) bir yararı olmalı, hakkını elde edebilmesi için mahkeme kararına ihtiyacı bulunmalı ve davacı mahkemeyi gereksiz yere uğraştırmamalıdır (A., Ramazan; aktaran: Hanağası, Emel: Davada Menfaat, Ankara 2009, önsöz VII).
+Hukuk Genel Kurulu'nun 24.06.1992 gün ve 1992/1-347 E., 1992/396 K. ve 30.05.2001 gün ve 2001/14-443 E., 2001/458 K. sayılı kararlarında da belirtildiği üzere buna hukuki korunma (himaye) ihtiyacı da denir (Rechts-schutzbedürfnis). Mahkemelerden hukuki himaye istenmesinde, himayeye değer bir yarar olmalıdır.
+Öte yandan, bu hukuksal yararın, "hukuki ve meşru", "doğrudan ve kişisel", "doğmuş ve güncel" olması gerekir (Hanağası, Emel: Davada Menfaat, Ankara 2009, s.135). ...
+01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı Hukuk Muhakemeleri Kanunu'nda öğreti ve yargısal kararların bu uygulaması aynen benimsenerek, davacının, dava açmakta hukuki yararının bulunması “Dava Şartları” başlıklı 114. maddesinin 1. fıkrasının (h) bendinde açıkça dava şartları arasında sayılmıştır.
+Bir davada, hukuki yarar ilkesinin dava şartı olarak gözetilmesinin, yargılamanın amacına ve usul ekonomisi ilkesine uygun olarak yargılama yapılmasına yarar sağlayacağı, her türlü duraksamadan uzaktır.
+Bu ilkeden hareketle, dava şartı olarak hukuki yararın varlığının, mahkemece, taraflarca dava dosyasına sunulmuş deliller, olay veya olgular çerçevesinde, kural olarak davanın açıldığı tarihe göre, kendiliğinden ve yargılamanın her aşamasında gözetilmesi gerekir. Bu sayede, iç hukukumuzun bir parçası olan Avrupa İnsan Hakları Sözleşmesi (İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşme)'nin 6. maddesi ve 1982 Anayasası'nın 36. maddesinde düzenlenen "hak arama özgürlüğü” nün dürüstlük kuralına uygun kullanılması sağlanabilecek; bu durum, haksız davalar açmak suretiyle, dava hakkının kötüye kullanılmasına karşı bir güvence oluşturacaktır. ..." yönünde değerlendirmelerde bulunulmuştur.
+2577 sayılı Kanun'da "hukuki yarar" kavramına yer verilmemiş ise de, yerleşik idare hukuku ilkelerine göre; iptal davası açılabilmesi ve davanın görülebilmesi için davacının iptali istenilen işlem nedeniyle davanın açıldığı sırada menfaatinin ihlal edilmesi yeterli olup; alınacak yeni bir idari kararla, davacının iptali istenilen işlemle ilişkisini kesmek ya da yeni bir işlemle geriye dönük olarak işlemin hukuka uygunluğunu sağlamaya çalışmakla, hukuka aykırılığı ileri sürülen işlemin yargısal denetim dışında bırakılması sonucu doğacaktır.
+Kaldı ki, idari işlemlerin tesis edildikleri tarih itibarıyla yargısal denetiminin yapılması gerekmektedir.
+Bu çerçevede olayın değerlendirilmesinden; görülmekte olan davada ileri sürülen hususların bir çoğu, 30/12/2014 ve 16/11/2015 tarihlerinde onaylanan planların iptali istemiyle açılan davalarda da ileri sürülmüş ise de, bakılan davada, 30/12/2014 ve 16/11/2015 tarihli planların iptali istemiyle sonradan açılan davalardan farklı iddialara da yer verildiği hususu göz önüne alındığında, yargılamanın her aşamasında yargı yerince dikkate alınması gereken "hukuki yarar"ın varlığının taraflar açısından kabulü gerektiği sonucuna varıldığından, uyuşmalığın esasının incelenmesi gerektiği oyuyla, karara katılmıyoruz.
