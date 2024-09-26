@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2024/245 E. , 2024/10765 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/1054 E., 2023/554 K.
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bozma üzerine kurulan hükmün yapılan ön incelemesi neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+5275 sayılı Kanun’un 106 ncı maddesinin üçüncü fıkrasında 28.06.2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanun'un 81 inci maddesiyle yapılan değişiklik gözetilmeden, hükmolunan adlî para cezasının ödenmemesi hâlinde hapse çevrileceğine karar verilmiş ise de adlî para cezasının ödenmemesi halinde izlenecek yöntemin, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106 ncı maddesinin üçüncü fıkrasında belirtildiği, Yargıtay Ceza Genel Kurulunun, 23.01.2018 tarihli ve 2017/12-463 Esas, 2018/20 Karar sayılı kararı uyarınca da bu hususun infaz aşamasında dikkate alınabileceği anlaşılmıştır.
+
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık ve müdafiinin temyiz nedenleri yerinde görülmediğinden hükmün Tebliğnameye uygun olarak, oy birliğiyle ONANMASINA,26.09.2024 tarihinde karar verildi.
