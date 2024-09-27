@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+14. HUKUK DAİRESİ
+DOSYA NO:2023/733
+KARAR NO :2024/1341
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ:İSTANBUL ANADOLU 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ:26/10/2022
+NUMARASI:2019/441 E. - 2022/867 K.
+DAVANIN KONUSU:Şirket ortaklığından çıkma.Taraflar arasındaki davanın ilk derece mahkemesince yapılan yargılaması sonucunda davanın reddine dair verilen hükme karşı davacı vekilince yasal süre içinde istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyasında, davacı vekili tarafından davadan feragat edildiğine dair dilekçe verilmesi üzerine dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:Her ne kadar ilk derece mahkemesince esas hakkında verilen karara karşı davacı vekilince istinaf başvurusu yapılmış ise de davacı vekili 26.09.2024 tarihli dilekçesiyle davadan feragat ettiğini beyan etmiştir.Davacı vekilinin vekaletnamesinde davadan feragat yetkisinin bulunduğu, dilekçenin elektronik imzayla imzalandığı belirlenmiştir.HMK'nın 307. maddesi uyarınca feragat, davacının, talep konusundan kısmen veya tamemen vazgeçmesidir. Aynı Kanun'un 310. maddesi uyarınca feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. Bu nedenle, istinaf aşamasında da davadan feragat mümkündür. Bu gerekçelerle, ilk derece mahkemesinin istinaf incelemesine konu kararının kaldırılmasına ve davanın feragat nedeniyle reddine dair aşağıdaki hüküm verilmiştir.
+HÜKÜM:Yukarıda açıklanan gerekçelerle; İstinaf incelemesine konu İstanbul Anadolu 5. Asliye Ticaret Mahkemesinin 26.10.2022 tarihli 2019/441 Esas -2022/867 Karar sayılı kararının kaldırılmasına, davacı vekilinin davadan feragat dilekçesi doğrultusunda Dairemizce dava hakkında yeniden karar verilmesine, bu doğrultuda; 1-Davanın feragat nedeniyle reddine,2-Alınması gerekli 427,60 TL hartan, davacı tarafından peşin olarak yatırılan 44,40 TL'nin mahsubu ile bakiye 383,20 TL harcın davacıdan tahsili ile Hazineye gelir kaydına,3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,4-Davalı tarafından yapılmış olan 110,10 TL yargılama giderinin davacıdan alınıp davalıya verilmesine,5-Davalı taraf kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan AAÜT'deki esaslara göre belirlenen 17.900,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine, 6-Taraflarca yatırılan gider avansınlarından artan kısımlarının yatıran taraflara iadesine, 7-İstinaf aşamasındaki harç ve yargılama giderleri yönünden;a)Davacı tarafından yatırılan istinaf kanun yoluna başvuru harcının Hazineye gelir kaydına; davacı tarafından yatırılan istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince iadesine,b)Davacı tarafından yapılan kanun yolu giderlerinin kendi üzerinde bırakılmasına, 8-Gerekçeli kararın ilk derece mahkemesince taraf vekillerine tebliğine dair;HMK'nın 310 ve 311. maddeleri uyarınca, dosya üzerinde yapılan inceleme sonucunda, 27.09.2024 tarihinde, oybirliğiyle ve temyizi kabil olmak üzere karar verildi.
+KANUN YOLU:HMK'nın 361. maddesi uyarınca, iş bu gerekçeli kararın taraf vekillerine tebliğ tarihlerinden itibaren iki haftalık süreler içinde temyiz yolu açıktır. 27.09.2024
