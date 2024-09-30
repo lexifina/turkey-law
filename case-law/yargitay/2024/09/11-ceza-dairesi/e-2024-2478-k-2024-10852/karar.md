@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2024/2478 E. , 2024/10852 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/328 E., 2016/38 K.
+SUÇLAR : Dolandırıcılık, resmi belgede sahtecilik, bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçuna teşebbüs
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Kısmi onama, kısmi bozma
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. Katılan ...'ya Karşı Nitelikli Dolandırıcılığa Teşebbüs Suçu Yönünden
+Sanık hakkında hükmolunan adlî para cezasının ödenmemesi hâlinde hapse çevrileceğine karar verilmiş ise de adlî para cezasının ödenmemesi halinde izlenecek yöntemin, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106/3 maddesinde belirtildiği, Yargıtay Ceza Genel Kurulunun, 23.01.2018 tarihli ve 2017/12-463 Esas, 2018/20 Karar sayılı kararı uyarınca da bu hususun infaz aşamasında dikkate alınabileceği anlaşıldığından ve kasıtlı suçtan hapis cezasına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı Kanun'un 53. maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde, yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı Kanun'un 53/3 maddesinin birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen; “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin infaz aşamasında gözetilmesi mümkün görüldüğünden bu hususlar bozma nedeni yapılmamıştır.
+
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname'ye uygun olarak ONANMASINA,
+
+II. Resmi Belgede Sahtecilik ve Mağdur ...'a Karşı Dolandırıcılık Suçları Yönünden
+Yargılama konusu resmi belgede sahtecilik suçu için 5237 sayılı TCK’nın 204/1 maddesi ve mağdur ...'a karşı dolandırıcılık suçu için 5237 sayılı TCK’nın 157/1 maddesi uyarınca belirlenecek cezaların türleri ve üst hadlerine göre aynı Kanun’un 66/1-e maddesi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, 5237 sayılı TCK’nın 67/2-d maddesi uyarınca zamanaşımı süresini kesen son işlemin 01.03.2016 tarihli inceleme konusu mahkûmiyet hükümleri olduğu ve bu tarihten temyiz inceleme tarihine kadar her iki suç yönünden 8 yıllık olağan zamanaşımı sürelerinin gerçekleşmiş olduğu belirlenmekle hükümlerin, 1412 sayılı CMUK’un 321/1 maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1-1 maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davalarının 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8 maddesi gereği gerçekleşen zamanaşımı süreleri nedeniyle, Tebliğname’ye aykırı olarak DÜŞMESİNE,30.09.2024 tarihinde oy birliğiyle karar verildi.
