@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2022/2025 E. , 2024/13065 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1317 E., 2019/2136 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : İlk derece mahkemesi kararı kaldırılarak mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+1. Sanık hakkında hırsızlık suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 17.10.2019 tarihli ve 2019/1317 Esas, 2019/2136 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-b maddesi uyarınca ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+2. Sanık hakkında mala zarar verme suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince sanık hakkında mala zarar verme suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, eksik inceleme neticesinde karar verildiğine, tanıklarının dinlenmediğine ve savunma hakkının kısıtlandığına yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında mala zarar verme suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanığın mahkûmiyetine dair karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Ceza Muhakemesi Kanunu'nun 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik temyiz isteminin esastan reddi ile hükmün Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Antalya 18. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2024 tarihinde oy birliğiyle karar verildi.
