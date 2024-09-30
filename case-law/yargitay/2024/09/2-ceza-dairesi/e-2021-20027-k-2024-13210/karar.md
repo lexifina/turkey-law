@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/20027 E. , 2024/13210 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1635 E., 2018/2390 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin sanığın atılı suçu işlediğine yönelik somut delil bulunmadığına yönelik olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan Şanlıurfa 1. Asliye Ceza Mahkemesinin 28.05.2013 tarihli ve 2012/1348 E., 2013/694 K. sayılı ilamının suç tarihinden sonra 24.05.2017 tarihinde kesinleştiği ve sanığın başka da tekerrüre esas alınabilecek sabıkası olmadığı nazara alınmadan, sanık hakkında hükmolunan hapis cezasının TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 29.11.2018 tarihli ve 2018/1635 E., 2018/2390 K. sayılı hükmünün 5271 sayılı Kanun'un 302/2. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 303/1. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin paragrafın çıkartılmasına karar verilmek suretiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, diğer yönleri usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Şanlıurfa 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2024 tarihinde oy birliğiyle karar verildi.
