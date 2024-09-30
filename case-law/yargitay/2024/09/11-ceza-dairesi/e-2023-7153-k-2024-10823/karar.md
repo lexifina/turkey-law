@@ -1,0 +1,33 @@
+11. Ceza Dairesi 2023/7153 E. , 2024/10823 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/784 E., 2023/457 K.
+SUÇ : Mühür bozma
+KARAR : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+İzmir 15. Asliye Ceza Mahkemesinin, 24.05.2023 tarihli ve 2022/784 Esas, 2023/457 Karar sayılı kararı ile sanık hakkında mühür bozma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 203 üncü maddesinin birinci fıkrası, 52 nci ve 62 nci maddeleri uyarınca 3.000,00 TL adli para cezası ile cezalandırılmasına ilişkin hükme yönelik, Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 30.10.2023 tarihli ve 2023/18973 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 13.12.2023 tarihli ve KYB-2023/119443 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 13.12.2023 tarihli ve KYB-2023/119443 sayılı kanun yararına bozma isteminin;
+“Mühür bozma suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 203/1, 62 ve 52/2. maddeleri gereğince 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetim süresine tabi tutulmasına dair İzmir 15. Asliye Ceza Mahkemesinin 29/05/2012 tarihli ve 2012/747 esas, 2012/820 sayılı kararının 13/06/2012 tarihinde kesinleşmesini müteakip, sanığın denetim süresi içerisinde 13/01/2013 tarihinde işlediği kasıtlı suçtan mahkûm edildiğinin ihbar edilmesi üzerine, hakkındaki hükmün açıklanması ile 5237 sayılı Kanun’un 203/1, 62 ve 52. maddeleri uyarınca 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına ilişkin İzmir 15. Asliye Ceza Mahkemesinin 24/05/2023 tarihli ve 2022/784 esas, 2023/457 sayılı kararını kapsayan dosya incelendi.
+1- Sanığın eylemine uyan anılan suç için kanunda öngörülen cezasının türü ve üst sınırına göre 5237 sayılı Türk Ceza Kanunu’nun 66/1-e maddesi gereğince 8 yıl olağan zamanaşımı süresine tabi olduğu, suçun 27/12/201 tarihinde işlendiği, sanık hakkında verilen 29/05/2012 tarihli hükmün açıklanmasının geri bırakılması kararının 13/06/2012 tarihinde kesinleştiği, sanığın denetim süresi içerisinde 13/01/2013 tarihinde yeniden suç işlediği, 5271 sayılı Kanun'un 231/8-son cümlesi gereğince 13/06/2012 ile 13/01/2013 tarihleri arasında dava zamanaşımı süresinin 7 ay süre ile durduğu ve zamanaşımı süresinin sanığın sorgusunun yapıldığı tarihte son kez kesildiği nazara alındığında; sanığın sorgusunun yapıldığı 29/05/2012 tarihinden hükmün açıklandığı 24/05/2023 tarihine kadar geçen 10 yıl 11 ay 25 günlük süreden, zamanaşımının durduğu 7 aylık süre mahsup edildiğinde geriye kalan 10 yıl 4 ay 25 günlük sürede olağan dava zamanaşımı süresinin tamamlandığı gözetilmeden, zamanaşımı nedeniyle düşme kararı verilmesi gerekirken, yazılı şekilde karar verilmesinde,
+2-Kabule göre de, 02/08/2022 tarihli ve 31911 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 21/04/2022 tarihli ve 2020/87 esas, 2022/44 sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu'na 17/10/2019 tarihli ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan “…kovuşturma evresine geçilmiş, hükme bağlanmış…” ibaresinin “…seri muhakeme usulü…” yönünden Anayasa’ya aykırı olduğuna ve iptaline karar verildiği nazara alındığında,
+
+Somut dosya kapsamında, sanığın mahkumiyetine konu suçun, 5271 sayılı Kanunu'nun 250. maddesi gereğince seri muhakeme usulüne tabi olup karar tarihinden önce, Anayasa Mahkemesi'nin 21/04/2022 tarihli ve 2020/87 esas, 2022/44 sayılı kararının 02/08/2022 tarihli ve 31911 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girdiği ve bu durumda sanığın lehine olan seri yargılama usulünün uygulanması gerektiği cihetle, kamu davasının durmasına ve dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde,
+İsabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendinin; “Hükümlünün cezasının kaldırılmasını gerektiriyorsa cezanın kaldırılmasına, daha hafif bir cezanın verilmesini gerektiriyorsa bu hafif cezaya Yargıtay ceza dairesi doğrudan hükmeder.” şeklinde düzenlendiği belirlenmiştir.
+2. Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 203 üncü maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, 5271 sayılı Kanun'un 231 inci maddesinin sekizinci fıkrasının son cümlesi uyarınca İzmir 15. Asliye Ceza Mahkemesinin, 29.05.2012 tarihli ve 2012/747 Esas, 2012/820 Karar sayılı hükmün açıklanmasının geri bırakılmasına dair kararının kesinleştiği 13.06.2012 tarihi ile denetim süresi içerisinde işlenen kasıtlı suçun suç tarihi olan 13.01.2013 tarihi arasında zamanaşımının durduğu ve durma süresi de dikkate alındığında, 5237 sayılı Kanun’un 67 nci maddesinin ikinci fıkrasının (a) bendi uyarınca zamanaşımı süresini kesen son işlem olan sanığın sorgusunun yapıldığı 29.05.2012 tarihinden hüküm tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu anlaşılmıştır.
+3. 5237 sayılı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi ve 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası uyarınca kamu davasının düşmesine karar verilmesi gerekirken yargılamaya devamla mahkûmiyet hükmü kurulması Kanun’a aykırı olup kanun yararına bozma talebinde yer alan (1) numaralı düşünce yerinde görülmekle, 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca bahse konu hukuka aykırılık Yargıtay tarafından giderilmiş, bozmanın niteliğine göre (2) numaralı istem hakkında herhangi bir karar verilmemiştir.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. İzmir 15. Asliye Ceza Mahkemesinin, 24.05.2023 tarihli ve 2022/784 Esas, 2023/457 Karar sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+3. 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca bozma nedeni sanığın cezasının kaldırılmasını gerektirdiğinden, sanık hakkında açılan kamu davasının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2024 tarihinde karar verildi.
