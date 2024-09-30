@@ -1,0 +1,31 @@
+Danıştay 5. Daire Başkanlığı 2021/598 E. , 2024/13686 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/598
+Karar No : 2024/13686
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı): ... Üniversitesi Rektörülüğü / ...
+Vekilleri : Av. ..., Av. ...
+
+İstemin Özeti : Davacı tarafından, 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 4.maddesinin 1.fıkrasının (d) bendi uyarınca kamu görevinden çıkarılmasına ilişkin ... tarih ve... sayılı Üniversite Yönetim Kurulu kararının iptali ile söz konusu işlem nedeniyle yoksun kaldığı parasal haklarının dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davada dava konusu işlemin iptali ile işlem nedeniyle yoksun kalınan parasal hakların dava tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesine yolunda verilen ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun kabulü ile Mahkeme kararının kaldırılmasına ve davanın reddine ilişkin ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY ile bir irtibatının bulunmadığı, hakkında açılmış bir adli soruşturma olmamasına rağmen soyut ve farazi iddialarla kamu görevinden çıkarıldığı, Bank Asya'ya örgüt talimatıyla para yatırmadığı, hesabının talimat döneminden önce açıldığı ve bankanın TMSF'ye devrinden sonra da kullanılmaya devam edildiği, çocuğunun örgütle irtibatlı okula gönderilmesinin kendi kararı olmadığı, ataerkil bir ailede yaşadığından bu hususta eşinin karar verdiği, savunma hakkı tanınmadan tesis edilen işlem ile masumiyet karinesinin ve Anayasal güvence altındaki temel hak ve hürriyetlerinin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi: ...
+Düşüncesi: İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosyanın tekemmül ettiği anlaşıldığından, yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin ve davacının 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesinin ikinci fıkrası uyarınca duruşma istemi yerinde görülmeyerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Davacının Eşi İle İlgili Maddi ve Hukuki Süreç
+Davacının eşi İ.T' ın öğretmen olarak görev yapmakta iken, 672 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılmasına karar verildiği, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi istemiyle açılan davada,... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla davanın reddine karar verildiği, anılan karara karşı yapılan istinaf başvurusun reddine ilişkin ... Bölge İdare Mahkemesi ....İdare Dava Dairesinin... tarih ve E:..., K:... sayılı kararın ise Dairemizin 06/12/2022 tarih ve E:2022/9459, K:2022/9809 sayılı kararıyla onanarak kesinleştiği anlaşılmıştır.
+Öte yandan, davacının eşi İ.T. hakkında yürütülen ceza yargılaması neticesinde, ....Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında; "Sanığın (davacının eşinin) FETÖ/PDY Silahlı Terör Örgütü ile irtibatlı ve iltisaklı olan Çorum Eğitim Sevenler Derneği ve Aktif Eğitimciler Sendikası'na üye olduğu, ... FETÖ/PDY Terör Örgütüne müzahir basın yayın kuruluşlarının yönetici ve yazarlarının gözaltına alınması, uygulamalarını protesto amacıyla örgüte müzahir STK’ların öncülüğünde ülke genelinde Adliye Binaları önünde protesto eylemleri yapılması çağrısı sonrasında 15/12/2014 ve 16/12/2014 tarihinde ilimiz Adliye Sarayı önünde gerçekleştirilen basın açıklaması ve oturma eylemine çağrı üzerine katılarak destek verdiği, ... ayrıca BTK HTS ve HIS kayıtlarından anlaşılacağı üzere sanığın Bylock isimli programı yüklediği, kendisine ait ID ve kullanıcı adı oluşturduğu ve örgüt üyelerinin ekli bulunduğu, bu şekli ile sanığın Bylock kullanıcısı olduğu..." tespitlerine yer verilmek suretiyle silahlı terör örgütüne üye olma suçundan 6 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına karar verildiği ve anılan kararın temyizde onanmak suretiyle kesinleştiği görülmüştür.
+Bu durumda, FETÖ'nün yapısı ve işleyiş kuralları uyarınca evlilik ve aile yaşamına kadar yansıyan faaliyetlerde bulunduğu ve davacının aile birlikteliği içerisinde birlikte yaşadığı eşinin FETÖ silahlı terör örgütü içerisindeki konumu dikkate alındığında, davacının söz konusu örgütün faaliyetlerinden ve eşinin örgüt içerisindeki konumundan haberdar olmamasının hayatın olağan akışına uygun olmadığı gibi, davacının, eşinin söz konusu örgüt içerisindeki faaliyetlerine karşı çıktığı yönünde bir delil de bulunmadığı, bu durumun, bir kamu çalışanı olarak Devlet'e sadakat yükümlülüğü içinde kamu görevini icra etmesi gereken davacı açısından sadakat yükümlülüğünün yerine getirilmesinde şüphenin oluşmasına ve dolayısıyla FETÖ/PDY ile irtibat ve iltisakı bulunduğu kanaati oluşmasına neden olan bir delil niteliğinde olduğu sonucuna ulaşılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, kullanılmayan ... TL yürütmenin durdurulması harcının istemi halinde davacıya iadesine, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 30/09/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
