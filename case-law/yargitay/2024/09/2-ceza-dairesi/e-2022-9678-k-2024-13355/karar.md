@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/9678 E. , 2024/13355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/110 E., 2021/69 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Suça konu kömür çuvallarının satıldığı iş yerlerini sanığın göstererek iadesinin sağlanmadığı ve ayrıca yer göstermiş olsa bile Yargıtay Ceza Genel Kurulunun 26.03.2013 tarihli, 2012/6-1232 Esas, 2013/106 Karar sayılı kararında da belirtildiği üzere; 4721 sayılı Türk Medeni Kanunu'nun 763. maddesi uyarınca suça konu eşyayı üçüncü bir kişiye satmak suretiyle zilyetliği devreden sanığın artık eşya üzerinde tasarruf yetkisi kalmadığından, üzerinde tasarruf yetkisi bulunmayan suç konusu malları sattığı kişiyi bildirmesi sonucu satın alan kişiden alınmasının 5237 sayılı Türk Ceza Kanunu'nun 168. maddesi anlamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabulünün mümkün olmadığı, ancak sanığın çaldığı malı satması nedeniyle haksız biçimde sağladığı kazancı iade etmesi halinde 5237 sayılı Kanun'un 168. maddesi anlamında bir iade ve tazminden bahsetmenin mümkün olacağından dolayı Tebliğname'nin bozma isteyen düşünceye iştirak edilmemiştir.
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye kısmen uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2024 tarihinde oy birliğiyle karar verildi.
