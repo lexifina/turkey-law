@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2021/20133 E. , 2024/13367 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1223 E., 2019/2661 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk derece Mahkemesinin kararı kaldırılarak yeni hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, suça konu paranın hesaptan çekilmediğine, delil ve hükmün gerekçesinin yetersiz olduğuna, katılanın zararının bulunmadığına, lehe hükümlerin uygulanmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+5271 sayılı Kanun'un 196/2 maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir” şeklindeki düzenleme uyarınca, 5237 sayılı Kanun'un 142/2-e maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, sanığın yakalama kararı üzerine başka mahkeme tarafından sorguya çekilemeyeceği gözetilmeden savunma hakkı kısıtlanarak yargılamaya devamla, hırsızlık suçundan mahkûmiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5271 sayılı Kanun’un 302/2. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2024 tarihinde oy birliğiyle karar verildi.
