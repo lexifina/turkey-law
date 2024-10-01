@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/19700 E. , 2024/13314 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1171 E., 2018/1176 K.
+KATILANLAR : ..., ...
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafileri
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin '”Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır” ve aynı Kanun'un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir” şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin verilen kararın usul ve yasaya aykırı olduğuna, şüphenin sanık lehine uygulanması gerektiği ilkesinin göz ardı edildiğine, müvekkilinin hırsızlık suçunu işlediğine dair somut delil bulunmadığına, müvekkili aleyhine dosyadaki tek delilin diğer sanığın atfı cürüm niteliğindeki beyanları olduğuna, tanıkların da oyunun bir parçası olduklarına ve tanık beyanlarının da diğer sanık ...'ı kurtarmaya yönelik olduğuna; sanık ... müdafiinin temyiz isteminin müvekkili sanık hakkında verilen mahkûmiyet kararının hakkaniyete aykırı olduğuna, suça konu ecu beyninin tırdan ne zaman ve ne şekilde çalındığı araştırılmadan taraf beyanlarına itibar edilerek hüküm kurulduğuna, suça konu eşyanın sanık ... tarafından bulunduktan sonra sanık ... ile iletişime geçip satmak istediğini belirttiğine, satmaya gittikleri yerde çalıntı olabileceğini öğrenince sanık ...'ın bundan da vazgeçtiğine, sanık ...'ın aşamalarda suça konu beynin yanlış sökülmüş olduğunu ve bu haliyle işe yaramayacağını belirttiğine, bu işlerden anlayan biri olan sanığın bu nedenle de üzerine atılı eylemi gerçekleştirme ihtimalinin bulunmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanıklar müdafilerinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Mersin 6. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2024 tarihinde oy birliğiyle karar verildi.
