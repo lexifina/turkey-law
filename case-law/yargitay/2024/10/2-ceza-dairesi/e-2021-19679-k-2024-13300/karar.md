@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2021/19679 E. , 2024/13300 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/71 E., 2018/366 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin '”Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır” ve aynı Kanun'un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir” şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin verilen kararın usûl ve yasaya aykırı olduğuna, sanığın aldığı paranın 100,00 TL olduğuna ve bu paranın sanık tarafından iade edildiğine ve etkin pişmanlık hükümlerinin uygulanmasını talep ettiklerine, sanığın son derece pişman olduğuna, müştekinin şikâyetinden vazgeçtiğinin dikkate alınmasını talep ettiklerine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Mut Asliye Ceza Mahkemesinin, 17.11.2011 tarihli ve 2011/481 Esas, 2011/642 Karar sayılı ilâmında, sanık hakkında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilâmın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması;
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı Kanun'un 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine "Mut Asliye Ceza Mahkemesinin, 17.11.2011 tarihli ve 2011/481 Esas, 2011/642 Karar sayılı ilâmındaki konut dokunulmazlığının ihlâli suçundan verilen 1 yıl 3 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmek suretiyle 5271 sayılı Kanun'un 302/1. maddesi uyarınca usûl ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/2-a maddesi uyarınca Bodrum 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2024 tarihinde oy birliğiyle karar verildi.
