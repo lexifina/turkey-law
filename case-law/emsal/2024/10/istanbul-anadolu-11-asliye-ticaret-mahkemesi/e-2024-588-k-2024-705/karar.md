@@ -1,0 +1,25 @@
+T.C. İstanbul Anadolu 11. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO: 2024/588
+KARAR NO: 2024/705
+
+DAVA : KIYMETLİ EVRAK İPTALİ (ÇEK İPTALİ (HASIMSIZ)
+DAVA TARİHİ : 20/08/2024
+KARAR TARİHİ : 01/10/2024
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı sunmuş olduğu dava dilekçesinde özetle; ----Şubesinin keşidecisi ---- olan, ----Şubesinin 30.08.2024 vade tarihli, ----- çek seri numaralı ve 575.424,00 TL bedelli çekler hakkında yapılacak yargılama sonunda iptaline karar verilmesini talep ve dava etmiştir.
+
+İNCELEME VE GEREKÇE :
+Davacı 26/09/2024 tarihli dilekçe ile davadan feragat ettiğini bildirmiştir.
+Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir (HMK md. 307). Feragat, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. Feragatin hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. Feragat, kayıtsız ve şartsız olmalıdır. (HMK md. 309/1, 2, 4). Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir (HMK md. 310). Feragat, kesin hüküm gibi hukuki sonuç doğurur (HMK md. 311). Feragat beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir (HMK md. 312/1). Davacı vekilinin feragat beyanı sunduğu, feragatin davayı sona erdiren taraf usul işlemi olması ve feragat beyanından sonra yargılamaya devam edilmesi sözkonusu olamayacağından feragate göre aşağıdaki şekilde karar verilmiştir.
+
+HÜKÜM: Yukarıda Açıklanan Nedenlerle;
+1-Davanın Feragat Nedeniyle REDDİNE,
+2-Davadan feragatin ilk duruşmadan önce gerçekleştiği görülmekle karar ve ilam harcı olan 142,53-TL harcın peşin yatan 427,60 TL harçtan mahsubu ile bakiye 285,07-TL harcın kararın kesinleşmesini müteakip ve talep halinda davacıya iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+4-Kullanılmayan gider avansının kararın kesinleşmesini müteakip HMK madde 333/1 uyarınca yatırana iadesine,
+5-Mahkememizce davaya konu çeke ilişkin verilen ödemeden men kararının kaldırılmasına ve buna ilişkin ilgili bankaya müzekkere yazılmasına,
+Dair, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde ---- Bölge Adliye Mahkemesi’ne İstinaf Kanun yolu açık olmak üzere verilen karar açıkça okunup, usûlen anlatıldı.
