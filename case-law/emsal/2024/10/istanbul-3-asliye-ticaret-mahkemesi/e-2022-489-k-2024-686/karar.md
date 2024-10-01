@@ -1,0 +1,46 @@
+T.C.
+İSTANBUL
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2022/489 Esas
+KARAR NO : 2024/686
+
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 04/07/2022
+KARAR TARİHİ : 01/10/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılamaları sonunda;
+TALEP:
+Davacı vekilinin mahkememize vermiş olduğu dilekçesinde özetle: "Davacı firmanın davalıya ait işyerine 07.02.2019 tarihli fatura ile ürünü teslim ettiğini fatura bedeli olan 22.496,60 TL nin 19.968,02 TL kısmını ve 17.12.2019 tarihli fatura ile 40.016,00 TL ürünü teslim ettiğini bu faturanın tamamını ödemediğini, borcunu ödemekten kaçındığını iddia etmiştir. Bunun üzerine Davacı Davalı aleyhine ... 22.İcra Müdürlüğü” nün ... E sayılı Dosyası ile ilamsız takibe geçtiğini, Davalı tarafın bu takibe itiraz ettiğini, Bu nedenlerden dolayı huzurdaki davayı ikame ettiğini, yapılan icra takibin devamını, davalı aleyhine % 20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini ve yargılama giderleri ile vekalet ücretinin de davacı tarafa yükletilmesine karar verilmesini" talep ve dava etmiştir.
+SAVUNMA:
+Davalı vekilinin mahkememize vermiş olduğu dilekçesinde özetle:"Davalı vekilinin, davacı tarafa borcu olmadığını, Davacı tarafından dosyaya sunulan 40.016,60 TL faturada müvekkilinin imzasının olmadığı ve diğer 22.496.,60 TL lik faturada ise müvekkilinin ismi yazılarak sahte imza oluşturulduğu, yapılacak inceleme sonucunda söz konusu fatura üzerindeki imzanın sahte şekilde oluşturulduğu iddia edilerek davanın reddini, davacı adına %20 aşağı olmamak kaydı ile icra inkar tazminatına karar verilmesi ve yargılama giderleri ile vekalet ücretinin davacı üzerine bırakılmasını vekaleten" talep etmiştir.
+DELİLLER VE GEREKÇE:
+Dava, fatura alacağının ödenmemesi nedeniyle başlatılan icra takibine yapılan itirazın iptali davasıdır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 2. Maddesinde; "(1) Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.
+(2) Bu Kanunda ve diğer kanunlarda aksine düzenleme bulunmadıkça, asliye hukuk mahkemesi diğer dava ve işler bakımından da görevlidir." şeklinde düzenleme yapılmıştır.
+6102 sayılı Türk Ticaret Kanunu'nun 11/2. Maddesinde; "Ticari işletme ile esnaf işletmesi arasındaki sınır, Cumhurbaşkanı kararıyla belirlenir." şeklinde düzenleme yapılmıştır.
+6102 sayılı Türk Ticaret Kanunu'nun 12. Maddesinde; "(1) Bir ticari işletmeyi, kısmen de olsa, kendi adına işleten kişiye tacir denir.
+(2) Bir ticari işletmeyi kurup açtığını, sirküler, gazete, radyo, televizyon ve diğer ilan araçlarıyla halka bildirmiş veya işletmesini ticaret siciline tescil ettirerek durumu ilan etmiş olan kimse, fiilen işletmeye başlamamış olsa bile tacir sayılır.
+(3) Bir ticari işletme açmış gibi, ister kendi adına, ister adi bir şirket veya her ne suretle olursa olsun hukuken var sayılmayan diğer bir şirket adına ortak sıfatıyla işlemlerde bulunan kimse, iyiniyetli üçüncü kişilere karşı tacir gibi sorumlu olur" şeklinde düzenleme yapılmıştır.
+Yargıtay 11. Hukuk Dairesi'nin 2021/8370 E 2023/2122 K sayılı ilamında özetle; "Diğer taraftan 6102 sayılı Türk Ticaret Kanunu'nun 22 nci maddesi uyarınca dava tarihi itibariyle tacir sıfatını haiz davalı borçlu, fahiş olduğu iddiasıyla cezai şarttan indirim yapılmasını mahkemeden isteyemez ise de, kararlaştırılan cezai şartın tarafların ekonomik yönden yıkımına sebep olacak derecede fahiş olduğunun belirlenmesi halinde makul düzeyde indirim yapılabileceği TBK 26, 27 (E.BK 19, 20) maddeleri uyarınca Yargıtayca kabul edilmektedir." şeklinde karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin ... E ...K sayılı ilamında özetle; "İstinaf incelemesi bakımından çözümü gereken husus davalının işletmesinin hacim nedeniyle tacir sayılıp sayılmayacağı noktasındadır.
+VUK 177.1.madde de (2018 yılı itibariyle ) satın aldıkları malları olduğu gibi veya işledikten sonra satan ve yıllık alımlarının tutarı 190.000-TL veya satışlarının toplamı 260.000-TL yi aşanların 1.sınıf tacir sayılacağı düzenlenmiştir. Ticari ilişkinin başladığı ve devam ettiği 2013-2014 yıllarında bu miktarlar 2013 ve 2014 yılı için yıllık alımların 150.000-TL satımlar ise 200.000-TL dir. Davanın açıldığı 2015 yılında ise Maliye Bakanlığınca belirlenen asgari had alımda 160.000-TL satımda ise 220.000-TL dir.
+Vergi Dairesinden davalının yıllık gelir vergisi beyannameleri getirtilmiş olup incelendiğinde 2014 yılı alımları 52.210-TL satışları 84.872-TL olduğu ,2015 yılı dava tarihi itibariyle ise alımları 39.385-TL ,satışları ise ; 48.811 -TL dir.
+Esnaf ve sanatkâr ile tacir ve sanayicinin ayrımına ilişkin Bakanlar Kurulu kararı ile ; "5362 sayılı Esnaf ve Sanatkârlar Meslek Kuruluşları Kanununun 3 üncü maddesinin birinci fıkrasının (a) bendi ve 63 üncü maddesi ile 6762 sayılı Türk Ticaret Kanununun 12 nci ve 17 nci maddelerinin uygulaması bakımından; Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunun tespit edeceği ve Resmî Gazete’de yayımlanacak esnaf ve sanatkâr meslek kollarına dahil olup, ekonomik faaliyetini sermayesi ile birlikte bedeni çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabına göre deftere tabi olanlar ile vergiden muaf bulunanlardan 213 sayılı Vergi Usul Kanununun 177 nci maddesinin birinci fıkrasının (1) ve (3) numaralı bentlerinde yer alan nakdi limitlerin yarısını, (2) numaralı bendinde yazılı nakdi limitin tamamını aşmayanların esnaf ve sanatkâr sayılmaları ile esnaf ve sanatkâr siciline ve dolayısıyla esnaf ve sanatkarlar odalarına kaydedilmeleri," karara bağlanmıştır.
+Anlatılanlara göre davalının faaliyetinin VUK 177.madde 1 bent dahilinde olan restoran işletmesi olduğu ve işletme defteri tuttuğu , 2.sınıf tacir sayılabilmesi için yıllık alım ve satımlarının yukarıda yazılı miktarların yarısını aşması gerektiği, ; davalının ise bu tutarların yarısını aşan ölçüde olmadığı anlaşılmakla ;esnaf ölçülerinde olan davalının tacir bulunmaması nedeniyle asliye hukuk mahkemesinin görevli olduğuna ilişkin hükme yönelik olarak ileri sürülen istinaf nedenleri yerinde görülmediğinden davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir." şeklinde karar verilmiştir.
+Gelir İdaresi Başkanlığı'nın 17/01/2023 tarihli cevabi yazısına göre; davacının son olarak bilanço usulüne göre defter tuttuğu ancak 31/12/2020 tarihinde ticareti terk ettiği bildirilmiştir.
+... Ticaret Sicil Müdürlüğü'nün 02/01/2023 tarihli yazı cevabında ise davacının gerçek kişi ticari işletme kaydı bulunmadığı bildirilmiştir.
+Tüm dosya kapsamı bir bütün olarak incelendiğinde; yerleşik Yargıtay uygulamalarına göre her dava açıldığı tarihteki şartlar itibariyle değerlendirilir. Bilindiği üzere bir davanın Asliye Ticaret Mahkemesi'nde görülebilmesi için TTK'da düzenlenen mutlak ticari davalardan yahut her iki tarafın tacir olması hasebiyle nisbi ticari davalardan olması gerekmektedir. Taraflar arasındaki uyuşmazlık fatura alacağının ödenmemesi nedeniyle başlatılan icra takibine yapılan itirazın iptali davası olduğuna göre TTK'da düzenlenen mutlak ticari davalar kapsamında bulunmamaktadır. Bu kapsamda yukarıda alıntılanan emsal mahiyetteki Yargıtay ve Bölge Adliye Mahkemesi kararlarına göre de bir davanın nisbi ticari davalardan sayılabilmesi için her iki tarafın dava tarihi itibariyle tacir olması ve aralarındaki uyuşmazlığın ise ticari işleri ile ilgili olması gerekmektedir. Somut olayda celp edilen yazı cevaplarından da anlaşılacağı üzere davacının dava tarihi itibariyle ticareti terk kaydının bulunduğu ve gerçek kişi tacir kaydının bulunmadığı anlaşılmakla; dava ve takip tarihi itibariyle davacının tacir olmaması nedeniyle uyuşmazlığın esası hakkında değerlendirme yapma görevinin Asliye Hukuk Mahkemeleri'nde olduğu anlaşılmakla mahkememizin görevsizliğinde dair aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere :
+1-Mahkememizin GÖREVSİZLİĞİ sebebiyle davanın HMK 114/1-c ve 115/2 uyarınca USULDEN REDDİNE,
+*Görevli mahkemenin İstanbul Asliye Hukuk Mahkemeleri olduğunun TESPİTİNE,
+2-HMK 20. Madde uyarınca Mahkemece verilen kararın kesinleşmesi ve kararın kesinleşmesini müteakip 2 haftalık süre içerisinde talep edilmesi halinde dosyanın İSTANBUL NÖBETÇİ ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE,
+*Süresi içerisinde talep edilmemesi hâlinde davanın açılmamış sayılmasına karar verileceğinin ihtarına(ihtarat yapıldı)
+3-HMK 331/2 uyarınca yargılama giderleri ve vekalet ücretinin görevli mahkemece değerlendirilmesine, süresinde başvurusu yapılmaması halinde talep üzerine yargılama giderleri ve vekalet ücreti hakkında mahkememizce karar oluşturulmasına,
+Dair; taraf vekillerinin yüzüne karşı verilen gerekçeli kararın tebliğinden itibaren iki haftalık süre içinde mahkememize veya bulunulan yer asliye ticaret mahkemesine dilekçe ile başvurmak koşuluyla İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi. 08/10/2024
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
