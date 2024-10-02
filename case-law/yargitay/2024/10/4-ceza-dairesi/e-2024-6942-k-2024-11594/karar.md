@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2024/6942 E. , 2024/11594 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkeme kararı ile sanığın hakaret suçundan cezalandırılmasına 5271 sayılı Kanunu’nun 231. maddesi gereği hükmün açıklanmasının geri bırakılmasına, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle de kararın açıklanmasına karar verilmiştir.
+Adalet Bakanlığının, 5271 sayılı Kanun'un 309/11. maddesi uyarınca, 13.05.2024 tarih ve 94660652-105-35-1996-2024-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının 10.07.2024 tarihli ve KYB-2024/58125 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+"5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp hükmün açıklanmasına karar verildiğinde, aynı Kanun'un 231/11. maddesi hükmü uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması, ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumu değerlendirilerek, cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesi ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesi veya seçenek yaptırımlara çevrilmesine dair cezanın bireyselleştirilmesi hükümlerinin tatbik edilebileceği, bunun dışındaki hususlarda hükmün değiştirilemeyeceği gözetilmeden, denetim süresi içerisinde suç işlediği anlaşılan sanık hakkında hükmün aynen açıklanması ile yetinilmesi gerekirken, bu hususa riayet edilmeyerek 5237 sayılı Kanun'un 51. maddesinin uygulanması suretiyle sanık hakkında hapis cezasına hükmedilerek cezanın ertelenmesine karar verilmesinde isabet görülmemiştir." şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+Uyuşmazlık konusunda bir karar vermeden önce, kanun yararına bozma istemine konu edilen hükümde belirlenen yeni bir hukuka aykırılık durumunun incelenmesi gerekmektedir.
+Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, denetim süresi içerisinde kasıtlı bir suç işlenmesi nedeniyle açıklanmasına karar verilecek yeni hükmün, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekmektedir.
+Temyiz kanun yoluna tabi olup, kesinleşmesi halinde infaza verilecek hükmün, açıklanacak yeni hüküm olduğu, bu nedenle yargılama sonucunda ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçe ile hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, somut olayda hakaret suçu yönünden Aliağa Sulh Ceza Mahkemesinin 19.12.2013 tarihli ve 2013/754 esas, 2013/731 sayılı kararı ile açıklanan ilkelere uyulmadan, gerekçesiz karar verilerek, Anayasanın 141. ve 5271 sayılı Kanun’un 34, 223 ve 230. maddelerine aykırı davranılması hukuka aykırı bulunmuştur.
+III. KARAR
+1. Kanun yararına bozma istemi hakkında KARAR VERMEYE YER OLMADIĞINA,
+2. Hükümde saptanan yeni hukuka aykırılık nedeni açısından, kanun yararına bozma yoluna başvurulup başvurulmayacağının takdiri için,
+Dava dosyasının, Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+02.10.2024 tarihinde karar verildi.
