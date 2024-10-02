@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2022/5681 E. , 2024/11004 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu,sanığın yokluğunda verilen hükmün 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğ işleminin, daha önce adli mercilerce bu adrese usulüne uygun bir tebligat yapılmamış olması nedeniyle usulsüz olduğundan temyiz talebinin reddine dair ek kararların kaldırılması ile temyiz isteğinin öğrenme üzerine süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık hakkında tekerrüre esas alınan ilama konu basit hırsızlık suçunun uzlaşma kapsamına alınması karşısında, bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp sonucuna göre söz konusu ilam veya adli sicil kaydında yer alan diğer ilamlar esas alınarak sanık hakkında tekerrür hükümlerinin uygulanıp uygulanamayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün, oy birliğiyle ONANMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.10.2024 tarihinde karar verildi.
