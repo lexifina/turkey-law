@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2022/3128 E. , 2024/11636 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+HÜKÜM: İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Ret
+
+Bölge Adliye Mahkemesinin yukarıda tarih ve numarası belirtilen kararının sanık tarafından temyizi üzerine yapılan ön incelemede;
+Bölge Adliye Mahkemesince verilen hükümde kanun yolu gösterilirken 5271 sayılı Ceza Muhakemesi Kanunu'nun 294. maddesi uyarınca sunulacak temyiz dilekçesinin hükmün hukuki yönüne ilişkin temyiz sebeplerini içermesi gerektiğine dair ihtarın bulunmaması karşısında; sanığa meşruhatlı tebligatla, yasal düzenlemeye uygun şekilde temyiz nedenlerini bildirir ek dilekçe verebileceği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususunda ihtar yapılmasının gerektiği,
+Anlaşıldığından, dosyanın tebliğ işlemleri gerçekleştirildikten ve sanık tarafından verilmesi halinde gerekçeli temyiz dilekçesi eklendikten ve ek tebliğname düzenlendikten sonra Dairemize yollanılmak üzere, incelenmeksizin İzmir Bölge Adliye Mahkemesi 12. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+02.10.2024 tarihinde karar verildi.
