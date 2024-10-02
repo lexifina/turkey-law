@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2021/42541 E. , 2024/11682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde: sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu ve temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Bozma üzerine sanık hakkında hakaret suçundan, mahkûmiyet hükmü kurulmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle; kararın usûl ve yasaya aykırı olduğuna, sanığın atılı suçu işlemediğine ve cezalandırılması için somut bir delilin bulunmadığına, eksik inceleme yapıldığına, yetersiz gerekçeyle karar verildiğine ve resen belirlenecek nedenlere ilişkindir.
+III. GEREKÇE
+Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu ögelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu, Cezanın kanuni bağlamda uygulandığı,
+Anlaşıldığından, sair yönlerden yapılan incelemede hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararında, sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir isabetsizlik görülmediğinden temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+02.10.2024 tarihinde karar verildi.
