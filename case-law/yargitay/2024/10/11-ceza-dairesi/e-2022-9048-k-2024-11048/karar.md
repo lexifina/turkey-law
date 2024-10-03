@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/9048 E. , 2024/11048 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Sanık hakkında bozma üzerine kurulan hükmümlerin yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçu yönünden;
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla ve sanığın üzerine atılı resmi belgede sahtecilik suçu yönünden ise; Kanundaki cezasının türü ve üst sınırına göre 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının kesen son sebep olan sanığın sorgusunun yapıldığı 15.12.2011 tarihinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla, sanık müdafiinin ve katılanın temyiz nedenleri yerinde görülmediğinden hükümlerin ayrı ayrı ONANMASINA, 03.10.2024 tarihinde oy birliğiyle karar verildi.
