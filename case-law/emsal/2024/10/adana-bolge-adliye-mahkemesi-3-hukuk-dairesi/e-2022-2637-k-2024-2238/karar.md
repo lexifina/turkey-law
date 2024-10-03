@@ -1,0 +1,118 @@
+T.C. ADANA BAM 3. HUKUK DAİRESİ Esas-Karar No: 2022/2637 - 2024/2238
+T.C.
+ADANA
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+
+DOSYA NO : 2022/2637
+KARAR NO : 2024/2238
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+BAŞKAN :
+ÜYE :
+ÜYE :
+KATİP :
+
+İNCELENEN DOSYANIN
+MAHKEMESİ : .... Asliye Ticaret Mahkemesi
+NUMARASI : ... Esas, ... Karar
+
+Asıl dosya tarafları;
+DAVACI :
+VEKİLİ : Av.
+DAVALI : ... Sigorta Anonim Şirketi -
+VEKİLLERİ : Av.
+Birleşen .... Asliye
+Ticaret Mahkemesinin
+... esas ... karar
+sayılı dosyası tarafları;
+DAVACI : ... (T.C. )
+VEKİLİ : Av.
+DAVALI : ... Sigorta Anonim Şirketi
+VEKİLİ : Av.
+DAVA : Tazminat (Ölüm ve cismani zarar sebebiyle tazminat)
+KARAR TARİHİ : 03.10.2024
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 03.10.2024
+
+.... Asliye Ticaret Mahkemesinin 24.06.2022 tarih ve ... Esas, ... Karar sayılı kararı aleyhine, istinaf başvurusunda bulunulmuş ve Mahkemece dosya Dairemize gönderilmiş olmakla HMK 352. maddesi uyarınca dosya üzerinde yapılan inceleme sonunda;
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Tarafların iddia ve savunmalarının özeti:
+DAVA: Davacı vekili asıl davanın dava dilekçesinde özetle; 03.08.2016 tarihinde çift taraflı kaza meydana geldiği, ... plakalı araçta yolcu müvekkili davacı ...'in kazada yaralandığını, meydana gelen kazada ... plakalı araç sürücüsü dava dışı ...'un kusurlu olduğunun tespit edildiğini, kaza tarihinin 03.08.2016 olması nedeniyle; kaza nedeniyle oluşan sürekli iş gücü kaybı oranın, geçici iş göremezlik oranının ve geçici iş göremezlik süresi boyunca bakıma muhtaç olup olmadığı hususlarının 20 Şubat 2019 Tarihli Resmi Gazetede Yayımlanan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik Çerçevesinde tespit edilmesini, sürekli iş görmezlik tazminatının tahsilini talep ettiklerini, şimdilik 100,00 TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davacı vekili birleşen davanın dava dilekçesinde özetle; 03/08/2016 tarihinde meydana gelen trafik kazası nedeni ile müvekkilinin yaralandığını bu yaralanma nedeni ile şimdilik 100,00 TL kalıcı yaralanmaya ilişkin maddi tazminatı davalıdan tahsilini talep etmiş, bu kaza nedeni ile daha önce ... Asliye Ticaret Mahkemesinin ... Esasında dava açmış olduklarını, bu davanın henüz derdest olduğunu ve dosyanın ... Asliye Ticaret Mahkemesinin ... E sayılı dava dosyasının birleştirilmesine karar verilmesini talep ve dava etmiştir.
+ISLAH : Davacı vekili 08.06.2022 tarihli dilekçesi ile dava değerini asıl dosya yönünden 255.491,00 TL'ye, birleşen dosya yönünden ise 85.163,67 TL'ye olmak üzere toplam 340.654,67 TL'ye ıslah etmiştir.
+CEVAP: Asıl dosya davalısı ... Sigorta A.Ş (Yeni ünvan ... Sigorta A.Ş.) vekili cevap dilekçesinde özetle: dosyada kusur oranlarının tespiti için herhangi bir rapor alınmamış olduğundan en doğru ve geçerli tespitin yapılabilmesi için hem adli tıp trafik ihtisas dairesi’nden hem de karayolları genel müdürlüğü fen heyetinden seçilecek kusur konusunda uzman bilirkişi heyetinden rapor alınmasını talep ettiklerini, davacının bulunduğu araçta herhangi bir ivaz karşılığı olmaksızın bulunup bulunmadığının tespiti davalı şirketin sorumululuğu açısından büyük önem taşıdığını, bir başka deyişle somut olayda hatır taşıması mevcut olduğunun tespiti halinde, aleyhlerine hükmedilme ihtimali olan tazminat miktarında yerleşik içtihatlar gereği indirim yapılması gerekeceğini beyan ederek davanın reddini talep etmiştir.
+Birleşen dosya davalısı ... Sigorta vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, ... plakalı motosikletin davalı şirket tarafından ... numaralı poliçe ile sigortalandığını, davacı yanın söz konusu motosiklette yolcu konumunda iken mezkur kazanın meydana geldiğini, davacı yanın söz konusu zararın meydana gelmesinde ağır kusuru bulunduğunu beyan ederek davanın reddini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, asıl ve birleşen davanın kısmen kabulü ile, asıl dava yönünden; 163.514,24 TL sürekli iş göremezlik tazminatının 20/12/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Sigorta A.Ş.'den alınarak davacıya verilmesine, birleşen dava yönünden; 54.504,76 TL sürekli iş göremezlik tazminatının 21/12/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Sigorta A.ş.'den alınarak davacıya verilmesine karar verildiği görüldü.
+İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: Karara karşı asıl ve birleşen davalar davacı vekili verdiği istinaf dilekçesinde özetle; yerel mahkemenin haksız olarak müterafik kusur indirimi ve hatır taşıması indirimi yapmış olduğunu, hatır taşıması indirimini kabul etmemekle birlikte, hatır taşıması indiriminin de hatalı uygulanmış olduğunu beyan ederek asgari ücret ve fazlaya ilişkin hakları saklı kalmak kaydıyla kararın kaldırılması ile talepleri doğrultusunda karar verilmesini talep etmiştir.
+Karara karşı asıl dava davalı vekili verdiği istinaf dilekçesinde özetle; davacı tarafça müvekkili şirkete yapılan başvurunun eksik evrakla yapılmış ve usulüne uygun olmayan bir başvuru olduğunu, bu nedenle işin esasına girilmeden doğrudan usulden ret kararı verilmesi gerekirken müvekkili aleyhine tazminata hükmedilmesinin hatalı olduğunu, davacının yaralanma modeli dikkate alındığında dava konusu kaza öncesinde de işitme kısıtlılığı olabileceğinin akla geldiğini, bu nedenle kaza öncesine dair varsa işitme testleri ve e - devlet kayıtlarının gönderilmesi sonrasında evrakların Adli Tıp 3. İhtisas Kurulunca maluliyet tespiti yapılması gerektiğini bu nedenle dosyadaki hükme esas alınan iş göremezlik raporunun hatalı olduğunu, kaza sırasında davacının 18 yaşın altında olması ve aktif çalışma hayatı bulunmaması sebebiyle geçici iş göremezlik tazminatına hükmedilmiş olmasının hukuka aykırı olduğunu, kabul anlamına gelmemek kaydıyla geçici iş göremezlik talebinin teminat dışı olduğunu, SGK tarafından davacıya ödenen geçici iş göremezlik ödeneği ile maluliyet nedeni ve bağlanan gelirinin peşin sermaye değerinin sorulmasının gerektiğini, müvekkilinin sorumluluğunun sigortalısının kusuru oranında olduğunu, sigortalı araç sürücüsüne izafe edilen kusur oranını kabul etmediklerini, en doğru tespitin yapılabilmesi için hem adli tıp kurumu İstanbul Trafik İhtisas Dairesi’nden hem de Karayolları Genel Müdürlüğü fen heyetinden seçilecek kusur konusunda uzman bilirkişi heyetinden rapor alınmasının zorunluluk arz ettiğini, davaya konu kazanın hangi sebeple meydana geldiğinin araştırılması, Karayolları Genel Müdürlüğü’nün dava konusu kazanın meydana gelmesine etki edecek trafik işaret ve lambalarından, yolun yapısından ve trafik güvenliğini tehlikeye atacak derecede görüşü engelleyecek bir hususun bulunup bulunmadığının belirlenmesinin gerektiğini, kusur oranı belirlenirken bu hususlara ayrıntılı olarak değinilmemiş olduğunu beyan ederek kararın kaldırılması ile talepleri doğrultusunda karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, 6098 sayılı Türk Borçlar Kanunu'nun 49, 50, 54/1-3 ve 55. maddeleri kapsamında, trafik kazasına dayalı açılan, çalışma gücünün azalmasından veya yitirmesinden doğan (malüliyet) maddi tazminat davasıdır.
+İlk derece mahkemesince, asıl ve birleşen davaların kısmen kabulüne karar verilmiştir.
+Hükmü, asıl ve birleşen dosyalar davacı vekili ve asıl dosya davalı vekili istinaf etmiştir.
+Davalı ... Sigorta A.Ş. vekilinin dava açılmadan evvel, davalı şirketi 2918 sayılı KTK 97. md.si gereği usulüne uygun bir başvuruda bulunulmadığına ilişkin istinaf başvurusunun incelenmesinde;
+Davacıların dava dilekçesinin dilekçesi ekinde 12.12.2018 gününde, Kaza Tespit tutanağı, davacılara ait TC kimlik Numarası ve Kimlik fotokopisi, kaza yapan araca ait ekspertiz raporu, araçlara ait ruhsat bilgisi, kaza tarihini de kapsar şekilde davalı sigorta şirketi tarafından düzenlenen ZMMS poliçe örneği, nüfus kayıt örnekleri, hastane kayıtları ve başvuran davacının vekiline ait vekaletname ile gününde başvuru yapmış olduğu, bu başvuruya rağmen davalı sigorta şirketi tarafından herhangi bir ödeme yapılmadığı görülmüştür.
+Buna göre başvuran davacıların, dava açmadan evvel önce gerekli evraklar ile zararın karşılanması için 2918 sayılı KTK 97. md.si gereği usulüne uygun şekilde başvuru yaptığı bu başvurunun davalı sigorta şirketi tarafında kabul edildiği hatta davalı sigorta şirketi tarafından başvurulan evraklar üzerinde inceleme yapıldığı anlaşılmakla, davacıların başvuran tarafından usulüne uygun bir şekilde başvuru yapılmadığına ilişkin istinaf başvurusu kabul edilmemiştir.
+Davalı ... Sigorta A.Ş. vekilinin hükme esas alınan kusur raporuna ilişkin istinaf başvurusunun incelenmesinde;
+Somut olayda, dava dışı Sürücü ..., 03.08.2016 günü saat 22:00 sıralarında sevk ve idaresindeki ... plakalı motosiklet ile ... Mahallesi istikametinden ... Merkez istikametine çift yönlü ... Caddesini takiben seyir halindeyken geldiği olay mahalli kavşakta, karşı istikametten gelip ... Caddesine, sola dönüşle önüne geçen sürücü ... idaresindeki ... plakalı kamyonetin sağ yan arka kesimlerine çarpması sonucu, ... plakalı motosiklet yolcu konumunda olan davacının yaralanacak biçimde kaza meydana gelmiştir.
+Dosya kapsamındaki ifadeler, trafik kazası tespit tutanağı, ATK kusur bilirkişi raporları, araçların kaza esnasında darbeyi aldığı kesimleri ve tespit edilen diğer tüm veriler incelenip, mevcut verilere göre; dava dışı ... plakalı araç sürücü ..., sevk ve idaresindeki kamyonet ile gece vakti, meskun mahaldeki çift yönlü yolu takiben seyir halindeyken geldiği olay mahalli kavşakta, karşı istikametten gelen aracın hız ve mesafesine dikkat etmeden, kontrolsüzce sola dönüş yaptığı esnada aracının sağ yan arka kesimlerine, karşı istikametten gelen, önünü kapattığı ve ilk geçiş hakkını bırakmadığı sürücü ...’nın kullandığı motosikletin çarpmasıyla meydana gelen kazada %75 oranında kusurlu olduğu, dava dışı ... plakalı araç sürücü ..., sevk ve idaresindeki motosiklet ile gece vakti, meskun mahaldeki çift yönlü yolu takiben seyir halindeyken, hızını ve sürüşünü mahal ile far ışığı altındaki görüşüne göre ayarlamadan seyredip, hız azaltmadan yaklaştığı olay mahalli kavşakta, karşı istikametten gelip sola dönüşle önüne geçen sürücü ...’un kullandığı kamyonetin sağ yan arka kesimlerine çarpmasıyla meydana gelen kazada %25 kusurlu olduğu anlaşılmıştır. Bu nedenle davalı vekilinin istinaf başvurusu haksız bulunmuştur.
+
+Davalı ... Sigorta A.Ş. vekilinin hükme esas alınan maluliyet raporuna ilişkin istinaf başvurusunun incelenmesinde;
+Bilindiği üzere Yargıtayın yerleşik uygulamasına göre maluliyet oranları Adli tıp Kurumu 3. İhtisas dairesi ya da Üniversitelerin Adli Tıp Anabilim dalı başkanlığından oluşturulacak bilirkişi heyetinden kaza tarihi itibari ile yürürlükte olan mevzuat yönetmelik hükümlerine uygun olacak şekilde belirlenmesi gerekmektedir.
+Buna göre 01/06/2015 ile 20/02/2019 tarihleri arasındaki meydana gelen kazalar için 30/3/2013 tarihli ve 28603 sayılı Resmî Gazete’de yayımlanan "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" çerçevesinde düzenlenmiş düzenlenmiş sağlık kurulu raporu alınması gerekmektedir.
+Mahkemesinde hükme esas alınan 10.06.2021 tarihli ATK 2. ihtisas dairesi tarafından düzenlenen maluliyet raporunun, kaza tarihi olan 03.08.2016 tarihinde yürürlükte bulunan 30/3/2013 tarihli ve 28603 sayılı Resmî Gazete’de yayımlanan "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümlerine düzenlendiği ve kaza ile oluşan yaralanma arasında illiyet bağı kurulacak şekilde davacının iş bu kaza nedeni ile %12 oranında kalıcı bir maluliyetinin bulunduğu tespit edilmiştir. Bu nedenle davalı vekilinin bu yöndeki istinaf başvurusu haksız bulunmuştur.
+Davalı ... Sigorta A.Ş. vekilinin hükme esas alınan hesap raporuna ilişkin istinaf başvurusunun incelenmesinde;
+Yargıtay tarafından verilen emsal kararlarda mağdurların zararının ve zararın kapsamının belirlenmesinde TRH 2010 mortalite tablosunun uygulanması ve progresif rant yönteminin kullanılması içtihat edilmiştir.( Yargıtay 17.Hukuk Dairesinin 24.02.2021 tarih ve 2019/3292 Esas, 2021/1848 Karar Sayılı kararı, Yargıtay 17.Hukuk Dairesinin 14.01.2021 tarih ve 2020/2598 Esas, 2021/34 Karar Sayılı kararı, Yargıtay 17.Hukuk Dairesinin 22.12.2020 tarih ve 2019/5206 Esas, 2020/8874 Karar Sayılı kararı, Yargıtay 4. Hukuk Dairesinin 21/06/2021 gün ve 2021/ 2457 esas ve 2021 / 3304 karar sayılı kararı, Yargıtay 4. Hukuk Dairesi 2021/13625 esas ve 2022/8912 karar sayılı 16/06/2022 günlü kararı)
+İlk derece mahkemesi tarafından tarafından hükme esas alınan 20.05.2022 tarihi hesap bilirkişi raporu incelendiğinde bilirkişinin davacının zararın belirlenmesine ilişkin olarak “…TRH 2010 mortalite tablosunun uygulanması ve progresif rant yöntemi….” tespitlerile davacının kalıcı maluliyet zararı, asgari ücret üzerinden gelir elde ettiğinin kabulü ile belirlenmiştir. Şu durumda, yukarıda açıklanan yerleşik Yargıtay kararları ile mağdurların zararının ve zararın kapsamının belirlenmesinde TRH 2010 mortalite tablosu ve ayrıca progresif rant yönteminin uygulanması içtihad edildiğinden, hesaplama yöntemine ilişkin istinaf haklı görülmemiştir.
+
+Davalı ... Sigorta A.Ş. vekilinin SGK tarafından davacıya ödeme yapılıp yapılmadığının sorulmadığına ilişkin istinaf başvurusunun değerlendirilmesinde;
+Dosya içinde mevcut 07.10.2019 tarihli SGK ... İlçe Müdürlüğünün müzekkere cevabında, davacıya herhangi bir ödeme yapılmadığı anlaşılmakla, davalı vekilinin bu yöndeki istinaf başvurusu haksız bulunmuştur.
+Davalı ... Sigorta A.Ş. vekilinin hükmedilen geçici işgöremezlik tazminatına ilişkin istinaf başvurusunun incelenmesinde;
+Geçici iş göremezlik tazminatı; kaza geçiren kişinin tedavi gördüğü süre içinde iyileşinceye kadar çalışmaması ve bu nedenle iş ve kazanç kaybına uğramış bulunmazı durumudur. Zarar belirlenirken, davacının elde ettiği gelir üzerinden, yani bilinen gerçek gelir üzerinden, bu belirlenemiyorsa, genel aktif çalışmaya 18 yaşında başlayacağı kabul edilerek asgari ücret üzerinden hesaplama yapılarak geçici iş görmezlik tazminatının belirlenmesi gerekmektedir.
+Davalı vekili tarafından geçici iş görmezlik tazminatı yönünden yapılan incelemede; davacının 20.03.2000 doğumlu olup, kaza tarihi olan 03.08.2016 tarihi itibari ile 16 yaş 5 aylık olduğu anlaşılmaktadır. Davacının geçici iş görmezliği 10.06.2021 tarihli maluliyet raporuna göre 6 ay olarak belirlenmiş olup, bu sürenin sonunda halen davacının 18 yaşını doldurmamıştır. Buna göre Yargıtay 17. Hukuk Dairesinin yerleşik içtihatları ve Dairemizin bu içtihatlar ile uyumlu kararları gereğince yaşı küçük olan herhangi bir yerden geliri bulunmayan çocuklar lehine geçici iş göremezlik tazminatına karar verilemeyeceği anlaşılmıştır. Ancak davacı vekil gerek dava dilekçesi ve gerek ıslah dilekçesinde açıkça ve tereddüte yer vermeyecek biçimde geçici iş görmezlik talebinde bulunmadığı ve ilk derece mahkemesince de bu hususta bir hüküm kurulmadığı dikkate alındığında davalı vekilinin istinaf başvurusu haksız bulunmuştur.
+Davacı vekilinin hükme esas alınan müterafik kusur indirimine yönelik istinaf başvurusunun değerlendirilmesinde;
+Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan müterafik kusur 6098 sayılı TBK'nın md. 52. maddesinde (Borçlar Kanunu'nun 44.) düzenlenmiştir. Zarar görenin kusurunun, zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.
+Dosya kapsamında bulunan kolluk kuvvetlerince düzenlenmiş kaza tespit tutanağı incelendiğinde, motosiklette yolcu konumunda bulunan davacının kaza sırasında motosiklet seyahatı için gerekli ve zorunlu koruyucu tertibat olan kask kullanmadığı anlaşılmıştır. Davacının sürücünün maluliyeti kafa bölgesine aldığı darbeye bağlı olarak oluştuğu, davacının kask ve koruyucu ekipman takmadığını, bu neden yazalı şekilde hesaplanan tazminattan müterafik kusur indirimi yapılması yerinde görülmekle, davacı vekilinin istinaf başvurusu haksız bulunmuştur.
+Davacı vekilinin hatır taşıması indirimine yönelik istinaf başvurusunun değerlendirilmesinde;
+Hatır taşımaları bir menfaat karşılığı olmadığından, bu gibi taşımalarda 2918 sayılı KTK 87. maddesi uyarınca tazminattan uygun bir indirim yapılması benimsenmiştir. Öte yandan hatır taşıması indirimi davacının içinde (üzerinde) yolcu olarak bulunduğu araç işleteni (veva ZMMS) yönünden ve resen gözetilmeksizin davalının savunmasında bu hususu ileri sürmesi halinde uygulanması icap eder. (Yargıtay 17. Hd. 2016/14352 esas ve 2019/6316 karar sayılı ilamı)
+Davacının ... plakalı motosiklette yolcu olarak bulunduğu, motosiklette bulunan 3 kişini arkadaş oldukları kolluk beyanlarından anlaşılmış olup %20 oranında hatır taşıması indirimi yapılması yerinde görülmüştür.
+Ancak, davacının ... plakalı motosiklet yolcu konumunda olduğu ve ... plakalı arazın ZMMS policisinin birleşen dosya davalısı ... Sigorta A.Ş. tarafından düzenlendiği anlaşılmıştır. Bu durumda davacı yönünden hatır taşıması indirimi sadece birleşen dosya davalısı ... Sigorta A.Ş.'nin sorumlu olduğu tazminat miktarından yapılması gerekirken, asıl dosya davalı ... Sigorta A.Ş. sorumlu olduğu tazminat miktarı yönünden de indirim yapılması hatalı görülmekle, davacı vekilinin bu husustaki istinaf başvurusu haklı bulunmuştur.
+HMK'nın 355. maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;
+Yukarıda açıklanan ve benimsenen nedenlerle dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye göre, ilk derece mahkemesince yazılı şekilde karar verilmesi usul ve yasaya aykırı olduğundan, asıl ve birleşen dosyalar davacı vekili ve asıl dosya davalı vekilinin istinaf başvurusunun bu yönüyle kabulü ile, HMK 353/1-b-2. maddeleri gereği ilk derece mahkemesi kararının yeniden hüküm kurulmak üzere ortadan kaldırılmasına karar verilmesi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Asıl ve birleşen dosyalar davacı vekilinin istinaf başvurusunun kısmen KABULÜNE, asıl dosya davalı vekilinin istinaf başvurusunun REDDİ ile;
+6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca düzelterek yeniden esas hakkında karar verilmek üzere .... Asliye Ticaret Mahkemesinin 24.06.2022 tarih ve ... Esas, ... Karar sayılı kararının KALDIRILMASINA,
+Hukuk Muhakemeleri Kanunu'nun 353.maddesinin 1.fıkrası (b) bendinin 2.maddesi uyarınca düzelterek yeniden esas hakkında karar verilmesi gerektiği anlaşılmakla;
+2-Asıl davanın kısmen KABULÜ ile; 204.392,80 TL sürekli iş göremezlik tazminatının 20/12/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Sigorta A.Ş.'den alınarak davacıya VERİLMESİNE, fazlaya ilişkin kısmın REDDİNE,
+3-Birleşen davanın kısmen KABULÜ ile; 54.504,76 TL sürekli iş göremezlik tazminatının 21/12/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Sigorta A.Ş.'den alınarak davacıya VERİLMESİNE, fazlaya ilişkin kısmın REDDİNE,
+Harç yönünden:
+4-a-) Asıl dava yönünden; Harçlar Kanunu uyarınca alınması gereken 13.962,07 TL karar harcının peşin ve tamamlama harcı olarak alınan toplamda 1.207,91 TL harçtan mahsubu ile bakiye 12.754,16 TL'nin davalı ... Sigorta'dan tahsili ile hazineye irad kaydına,
+b-)İlk derece mahkemesince 24.06.2022 günlü karar ile davalıdan tahsiline karar verilen harcın davalıdan tahsil edilmemiş olması ve fakat harç tahsil müzekkeresi çıkartılmış olması halinde söz konusu harç tahsil müzekkeresinin tahsil edilmeksizin iadesinin ilk derece mahkemesince istenilmesine,
+c-)Harç tahsil edilmiş ise tahsil edilen miktarın Dairemizce tahsiline karar verilen bakiye harçtan mahsubu ile bakiyesinin tahsilinin istenmesine,
+5a-) Birleşen dava yönünden; Harçlar Kanunu uyarınca alınması gereken 3.723,22 TL nisbi karar ve ilam harcından peşin harç olarak alınan 59,30 TL harcın mahsubu ile bakiye 3.663,92 TL'nin davalı ... Sigorta'dan tahsili ile hazineye irad kaydına,
+b-) İlk derece mahkemesince 24.06.2022 günlü karar ile davalıdan tahsiline karar verilen harcın davalıdan tahsil edilmemiş olması ve fakat harç tahsil müzekkeresi çıkartılmış olması halinde söz konusu harç tahsil müzekkeresinin tahsil edilmeksizin iadesinin ilk derece mahkemesince istenilmesine,
+c-)Harç tahsil edilmiş ise tahsil edilen miktarın, dairemizce tahsiline karar verilen miktarla aynı olduğu gözetilerek harç tahsil müzekkeresi yazılmasına yer olmadığına,
+Yargılama giderleri yönünden:
+6-Davacı vekili tarafından yatırılan toplam 1.267,21 TL harcın davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+7-Davacı vekili tarafından sarf edilen toplam 2.599,85 TL yargılama giderinin takdiren davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+8-HMK'nın 333. maddesi uyarınca hükmün kesinleşmesinden sonra taraflarca yatırılan ve kullanılmayan gider avanslarının bulunması halinde ilgililerine iadesine,
+Vekalet ücreti yönünden:
+9-Asıl dava yönünden; davacı vekille temsil edildiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesi uyarınca davacı vekilinin sarf ettiği emek ve mesaisi dikkate alınarak 32.702,85 TL vekalet ücretinin davalı ... Sigorta'dan alınarak davacıya verilmesine,
+10-Birleşen dava yönünden; davacı vekille temsil edildiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesi uyarınca davacı vekilinin sarf ettiği emek ve mesaisi dikkate alınarak 7.885,62 TL vekalet ücreti takdiri ile davalı ... Sigorta'dan alınarak davacıya verilmesine,
+11-Asıl dava ve birleşen davalarda red edilen kısım yönünden; yasal düzenlemeler gereği, TBK'nun 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceğinden davalı vekili lehine müterafik kusur nedeniyle yapılan indirimden dolayı vekalet ücretine hükmedilmemiştir.
+İstinaf giderleri açısından;
+12-Davacı tarafından yatırılan istinaf karar harcının karar kesinleştiğinde ve talep halinde iadesine,
+13-Harçlar Kanunu uyarınca davalı ... Sigorta A.Ş.'den alınması gereken 11.169,66 TL harcın davalı tarafından peşin olarak yatırılan 2.802,00 TL harçtan mahsubu ile bakiye 8.367,66 TL harcın bu davalıdan tahsili ile Hazineye gelir kaydına,
+14-İstinaf aşamasında duruşma yapılmadığı için istinaf incelemesi için vekalet ücreti takdirine yer olmadığına,
+15-Davalı ... Sigorta A.Ş. tarafından yapılan 135,50 TL istinafa dosya gönderme ücretinin davalının üzerinde bırakılmasına,
+16-Kesin olan işbu kararın taraflara tebliği, avans iade, harç iade ve harç tahsil işlemlerinin HMK'nın 359/3. maddesi gereğince İlk Derece Mahkemesince yerine getirilmesine,
+17-Talep halinde inceleme konusu kararın icrasının geri bırakılması için İİK'nın 36/1 maddesi gereğince, varsa, istinaf eden tarafça yatırılan nakit teminatların veya sunulan banka teminat mektuplarının dosya kapsamı ve kararın niteliğine göre İİK'nın 36/5. fıkrası gereğince yatıran/ sunan tarafa iadesine,
+
+Dair, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362. maddesi gereğince; miktar veya değeri üç yüz yetmiş sekiz bin iki yüz doksan (378.290,00) Türk Lirasını geçmeyen davalara ilişkin kararlar hakkında temyiz yoluna başvurulamayacağından miktar itibari ile KESİN olmak üzere dosya üzerinde yapılan inceleme sonunda oy birliği ile karar verildi. 03.10.2024
+
+Başkan Üye Üye Katip
+
+İş bu karar 5070 Sayılı Yasa hükümlerine uygun olarak elektronik imza ile imzalanmıştır
