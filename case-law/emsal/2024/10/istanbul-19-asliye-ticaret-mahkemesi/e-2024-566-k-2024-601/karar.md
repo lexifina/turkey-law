@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+19. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/566 Esas
+KARAR NO : 2024/601
+DAVA : İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ : 02/10/2024
+KARAR TARİHİ : 07/10/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; müvekkili şirket tarafından davalı aleyhine .... İcra Dairesi 2024/... Esas sayılı dosyası ile ilamsız takiplerde haciz yolu ile icra takibi başlatıldığını, davalının itirazı üzerine söz konusu takip icra dairesince durdurulduğunu, davalının itirazları hukuki dayanaktan yoksun olduğunu, müvekkili şirket görevlilerince 25.04.2024 tarihinde davalının işletmesinde yapılan kontrollerde EPTHY madde 42/1(A) bendi uyarınca ilgili kullanım yerinde dağıtım sistemine müdahale edilerek abonelik olmaksızın yasal şekilde tesis edilmemiş sayaçtan kaçak elektrik kullandığı tespit edilerek ... seri numaralı kaçak elektrik tespit tutanağı düzenlendiğini ve bu tutanağa istinaden faturalar tahakkuk ettirildiğini, söz konusu fatura tutarları bakımından davalı/borçlu aleyhine icra takibi başlatılmış olsa da bu takip borçlunun itirazı üzerine durdurulduğunu, dava konusu alacağa ilişkin tüm bilgi ve belgeler ile davalının fatura ve kaçak elektrik borcuna istinaden tutulan tutanaklar fazlaya ilişkin delil sunma hakları saklı kalmak kaydıyla dava dilekçesi ekinde sunulduğunu, davalı borçlu tarafından tarafına karşı ikame edilen .... Asliye Ticaret Mahkemesi 2024/... Esas numaralı dosyası ile görülmekte olan Menfi Tespit davasında da tarafların ve dava konusu borcun ortak olması sebebiyle HMK m.166 uyarınca iş bu davası ile söz konusu menfi tespit davasının birleştirilmesine karar verilmesini talep ettiğini, bir alacağın tahsili için icra işlemlerine başlanmış ya da başlamadan önce borç için bir tür teminat oluşturulmak amacıyla kanunun alacaklıya takibin en başında, borçluya ait bir kısım mal varlıklarına icra hukuku anlamında el koyma imkanı sağlayan bir hak olduğunu, bu hakkın alacaklıya sağlanabilmesi için gerekli şartlar borcun para borcu niteliğinde olması, vadesi gelmiş olması, rehinle temin edilmemiş olması ve mahkemenin uygun göreceği teminat karşılığının ödenmiş olması yeterli olduğunu, somut olayda ihtiyati haciz şartlarını taşıdığının kabulü ile borçlunun mallarını kaçırma ihtimali, alacağının sürüncemede kalmaması ve açılan icra takibinin sonuçsuz kalmaması açısından borçlunun menkul, gayrimenkul ve üçüncü şahıslardaki hak ve alacakları üzerine İİK’ da ihtiyati haciz için aranan koşulların sağlandığını, ihtiyati haciz kararı verilmesinin talep etme zorunluluğunun doğduğunu, tarafların ve dava konusu borcun ortak olması sebebiyle .... Asliye Ticaret Mahkemesi 2024/... Esas sayılı dosyasında görülmekte olan ve davalı borçlu tarafından müvekkili şirkete karşı ikame edilen menfi tespit davası ile birleştirilmesine karar verilmesine,
+davaya konu icra dosyası üzerinden davalı/borçlunun hak ve alacaklarının ivedilikle ihtiyaten haczi talebinin kabulüne karar verilmesini,
+davanın kabulü ile .... İcra Dairesi 2024/... Esas sayılı dosyasına yapılan itirazın iptaline karar verilmesini, takibin takip talebindeki şartlarla devamına karar verilmesini,
+davalı yanın %20’den aşağı olamamak kaydı ile icra inkâr tazminatına mahkum edilmesine karar verilmesini, yargılama gideri ve vekalet ücretinin davalı yana tahmiline karar verilmesini talep etmiştir.
+GEREKÇE:
+Dava; kaçak elektrik tutanağı nedeniyle düzenlenen fatura alacağının tahsili amacıyla başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
+Davacı vekili dava dilekçesini birleştirme talepli olarak açtığı, mahkememiz dosyası ile .... Asliye Ticaret Mahkemesinin 2024/... Esas sayılı dosyası ile birleştirilmesini talep ettiği görüldü.
+HMK'nun davaların birleştirilmesi başlıklı 166. maddesi "(1)Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar. (2)Davalar, ayrı yargı çevrelerinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış ise bağlantı sebebiyle birleştirme ikinci davanın açıldığı mahkemeden talep edilebilir. Birinci davanın açıldığı mahkeme, talebin kabulü ile davaların birleştirilmesine ilişkin kararın kesinleşmesinden itibaren, bununla bağlıdır. (3)Birleştirme kararı, derhâl ilk davanın açıldığı mahkemeye bildirilir. (4)Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda, bağlantı var sayılır. (5)İstinaf incelemesi ayrı dairelerde yapılması gereken davaların da bu madde hükmüne göre birleştirilmesine karar verilebilir. Bu hâlde istinaf incelemesi, birleştirilen davalarda uyuşmazlığı doğuran asıl hukuki ilişkiye ait kararı inceleyen bölge adliye mahkemesi dairesinde yapılır." hükmü amirdir.
+Mahkememizce .... Asliye Ticaret Mahkemesinin 2024/... Esas sayılı dosyasının bir örneği UYAP sistemi üzerinden celp edilmiş olup, dosyanın tetkikinden; davacı ... A.Ş. tarafından davalılar ... ic. Ltd. Şti, ... ... aleyhine, davalılar tarafından haksız yere tahakkuk ettirilen kaçak elektrik borcu nedeniyle düzenlenen fatura yönünden başlatılan itirazın iptali davası olduğu, davanın 17/05/2024 tarihinde açıldığı, .... Asliye Ticaret Mahkemesinin 2024/... Esas sayılı dosyası ile mahkememiz dosyası taraflarının aynı olduğu ve aralarında bağlantı olduğu, uyuşmazlığın aynı kaçak elektrik kullanım tutanağı, aynı elektrik faturasından kaynaklandığı, usul ekonomisi açısından dosyaların birlikte yargılamasının yürütülüp karara bağlanması gerektiği, yine dosyalar arasındaki hukuki ve fiili irtibat bulunduğu anlaşıldığından, dava dosyamızın HMK'nun 166.maddesi gereğince .... Asliye Ticaret Mahkemesinin 2024/... Esas sayılı dosyası ile birleştirilmesine, esasın bu şekilde kapatılmasına, yargılamanın .... Asliye Ticaret Mahkemesinin 2024/... Esas sayılı dosyası üzerinden devamına, yargılama gideri ve harçların birleşen dosyada esas hüküm ile birlikte karara bağlanmasına karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda izah edilen gerekçeye istinaden;
+1-Mahkememizin 2024/... Esas sayılı dosyası ile .... Asliye Ticaret Mahkemesinin 2024/... Esas sayılı dosyasının HMK'nun 166. ve devamı maddeleri uyarınca BİRLEŞTİRİLMESİNE,
+-Esasın bu şekilde kapatılmasına,
+2-Yargılamanın .... Asliye Ticaret Mahkemesinin 2024/... Esas sayılı dosyası üzerinden devamına,
+3-DAVACI VEKİLİNİN İHTİYATİ HACİZ TALEBİNİN BİRLEŞEN DOSYADA DEĞERLENDİRİLMESİNE,
+
+4-Yargılama gideri ve harçların birleşen dosyada esas hüküm ile birlikte karara bağlanmasına,
+Dair, dosya üzerinde yapılan inceleme neticesinde tarafların yokluğunda nihai kararla birlikte ... Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi. 07/10/2024
+
+Katip ...
+¸
+
+Hakim ...
+¸
