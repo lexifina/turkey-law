@@ -1,0 +1,34 @@
+3. Ceza Dairesi 2022/4764 E. , 2024/11834 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1628 E., 2019/1879 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.Amasya 2. Ağır Ceza Mahkemesinin 11.07.2019 gün ve 2019/120 Esas, 2019/125 sayılı Kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun 5 nci maddesinin birinci fıkrası, 5237 sayılı Türk Ceza Kanunu’nun 62 nci maddesi ve 53 üncü maddesi uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2.Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesinin 16.12.2019 gün ve 2019/1628 Esas, 2019/1879 sayılı Kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3.Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan, 10.01.2022 tarih ve onama görüşünü içerir Tebliğname ile Daireye tevdii olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özetle,
+1.Sanık savunmalarının dikkate alınmadığına,
+2.Tanık beyanlarının hayatın olağan akışına uygun olmadığına,
+3.Hükme esas alınan bir kısım tanıkların kovuşturma aşamasında bahislerinin geçmediğine,
+Temyiz dilekçesinde belirtilen sair temyiz sebepleri ve sair hususlara ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+"Yukarıda izah edilen sebepler bir bütün halinde değerlendirildiğinde, FETÖ/PDY yapılanmasına ait KHK ile kapatılan, örgütsel sohbetler düzenlenen öğrenci yurdunda yöneticilik yapması nedeniyle SGK kaydı tespit edilen sanığın, üniversite yıllarından itibaren örgütün evlerinde kaldığı, FETÖ/PDY örgüt mensuplarının sohbet adı altında örgütün sözde lideri Fethullah Gülen'in kitaplarının okutulduğu ve videolarının izlenildiği toplantılara katıldığı, asker eşlerine yönelik (astsubay ...’in eşi ...’in sohbet ortamlarında ... ile beraber bulunduğuna yönelik beyanları) sohbetler düzenlediği, FETÖ/PDY bünyesinde rütbeli, mezun ve çalışan ablaların örgütsel toplantılar için gittikleri tespit edilen ... THERMAL HOTEL'de konakladığı, bu konaklamaların tanık beyanlarıyla ve polnet kayıtları ile sabit olması ve tanık beyanlarıyla örgütsel gezi olarak nitelendirilmesi, sanığın eşi hakkında FETÖ/PDY askeri mahrem imam yapılanmasına ilişkin yürütülen soruşturma kapsamında ifadesine başvurulduktan sonra hakkında adli kontrol kararı verildiği, akabinde sanığın eşinin yasal olmayan yollarla yurt dışına kaçtığı, sanığın da emniyet ve mahkeme aşamasında pasaport çıkarmak için başvurduğu, eşinin nerede olduğunu bilmediği, kendisine Umre’ye gitmek niyetiyle başvuruyu yaptığı, bu anlatımların mahkemece makul olarak karşılanamadığı, sanığın örgütsel iltisakının niteliği ve zaman aralığı dikkate alındığında, hakkındaki iddialara ilişkin sorulan sorularla ilgili sınırlı anlatımlarda bulunduğu, haklarında soruşturma yürütülen kişiler dışında etkin pişmanlık kapsamında değerlendirilebilecek somut bilgiler vermekten kaçındığı, örgüt içerisinde sohbet ablalığı yaptığı anlatımlarını tamamen reddettiği, yalnızca öğrencilik hayatında ve yurtta çalıştığı dönem boyunca örgüt içerisinde yapılan sohbetlere nadiren dinleyici olarak katıldığı beyanlarına tanık anlatımları sebebiyle itibar edilememesi, 15 Temmuz 2016 darbe teşebbüsünden sonra hakkında soruşturma yürütülen şahısların örgütün askeri mahrem yapılanmasına ilişkin bilgi vermelerine engel olmak için delilleri karartmaya ve gizlemeye yönelik telkinlerinin bulunduğuna yönelik ifadeleri, bu ifadelere rağmen sanığın tanık ...'i tanımadığı söylemleri, tanık beyanlarına göre sohbet hocalığı ve sohbet ablalığı yapmış olması, örgütün ablalarının düzenlediği gezilere katılmış olması ve tüm dosya kapsamı birlikte değerlendirildiğinde örgütsel eylemlerin bir bütün olarak süreklilik, yoğunluk ve çeşitlilik arz edecek mahiyeti itibariyle örgütün organik yapısı içerisinde faaliyet gösterdiğini ortaya koyduğundan eylemlerinin kül halinde silahlı terör örgütü üyesi olma suçunun yasal unsurlarını oluşturacağı kanaatine varılarak sanık hakkında TCK'nın 314/2 nci maddesi gereğince 5 yıl hapis cezasına hükmetmek gerekmiş, TMK'nın 5/1 inci maddesi gereğince bu ceza üzerinden yarı oranında artırım yapılarak sonuç cezadan sanığın duruşmada gösterdiği iyi hal neticesinde 1/6 oranında indirime gidilmesi cihetiyle aşağıdaki şekilde hüküm kurmak gerekmiştir."
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik bulunmamıştır.
+IV. GEREKÇE
+Dosya kapsamına göre,
+Beyanları Hükme esas alınan ancak mahkemece dinlenmeyen tanıklar ..., ..., ... ve ...'ın duruşmada okunmasıyla yetinilen ifadelerinin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, bu kişilerin duruşmada tanık olarak dinlenmeleri ve sanığın sohbet hocalığı yaptığına dair beyanlarının hangi tarihlere ilişkin olduğunun sorulmasından sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması, hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemleri yerinde görüldüğünden Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesinin 16.12.2019 gün ve 2019/1628 Esas, 2019/1879 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının a bendi uyarınca uyarınca Amasya 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+07.10.2024 tarihinde karar verildi.
