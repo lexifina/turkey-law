@@ -1,0 +1,24 @@
+3. Ceza Dairesi 2022/33748 E. , 2024/11501 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1244 E., 2021/8 K.
+İLK DERECE MAHKEMESİ : Bursa 8. Ağır Ceza Mahkemesinin 21.02.2019 tarih ve 2016/25 Esas 2019/82 sayılı Kararı
+SUÇ : Silahlı terör örgütüne üye olma, Silahlı terör örgütüne yardım etme
+HÜKÜM : 1-Sanıklar ..., ... ve ... hakkında TCK'nın 314/2 ve 3713 sayılı Kanun'un 5/1 maddeleri ile TCK'nın 62/1, 53/1-2-3, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet
+kararlarına ilişkin istinaf başvurularının esastan reddi
+2-Sanıklar ..., ..., ..., ... ve ... hakkında TCK'nın 220/7-1. cümlesi yollamasıyla TCK'nın 314/2, 220/7-2 nci cümlesi ve 3713 sayılı Kanun'un 5/1 maddeleri ile TCK'nın 62/1, 53/1-2-3 ve 63 maddeleri uyarınca verilen mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanıklar ... ve ... ile sanıklar müdafileri
+TEBLİĞNAME GÖRÜŞÜ : Onama, düzeltilerek Onama
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Hükmolunan cezaların süresine göre şartları bulunmadığından sanık ... ile sanıklar ... ve ... müdafilerinin duruşmalı inceleme istemlerinin CMK'nın 299 uncu maddesi uyarınca REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanıklar ..., ... ve ... yönünden;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 sayılı Kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 sayılı Kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte,
+Sanıkların örgütün kamuoyunca da bilinen operasyonel eylemlerinden sonraki tarihte hiyerarşik yapısına organik bağ ile katılıp örgütsel nitelikte eylem ve faaliyetlerinin bulunup bulunmadığının tespiti ile savunmalarının denetlenmesi bakımından; sanık ... ...'a ait ayrıntılı Bylock Tespit ve Değerlendirme tutanağının ilgili birimlerden istenilerek, sanıkların hepsine ait ByLock tespit ve değerlendirme tutanaklarında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahısların haklarında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak varsa sanıklarla ile ilgili aşama beyanları dosyaya getirtilip, bu ifade sahipleri ile ayrıca beyanları hükümden sonra gelen sanık ... hakkında ..., sanık ... hakkında ... Akkaş'ın tanık sıfatıyla duruşmada veya SEGBİS kullanılmak suretiyle dinlenilmelerinden sonra sanıkların hukuki durumlarının takdir ve tayininde zorunluluk bulunması gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Sanıklar ..., ..., ..., ... ve ... yönünden;
+Bank Asyadaki hesap kayıtları üzerinde yapılan incelemeye göre; örgütün hiyerarşik yapısına dahil olduklarına dair herhangi bir bağlantı tespit edilemeyen sanıkların aşamalardaki savunmalarının aksine örgüt liderinin talimatı ile ve bu kast altında örgütle iltisaklı bankaya destek amaçlı para yatırdığına ilişkin kesin ve inandırıcı delil bulunmaması karşısında, mevcut şüphenin sanık lehine değerlendirilmesi gerektiği gözetilmeden atılı suçtan sanıkların beraati yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Kabul ve uygulamaya göre; sanıklar hakkında "silahlı terör örgütüne yardım etme" suçundan temel ceza tayin edilirken atıf maddesi olarak 5237 sayılı Kanun'un 314 üncü maddesinin üçüncü fıkrasının gösterilmemesi,
+Kanuna aykırı, sanıklar ... ve ... ile sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükümlerin CMK'nın 302/2 nci maddesi uyarınca BOZULMASINA, sanık ...'ın tutuklulukta geçirdiği süre, bozma nedeni, kaçacağına dair somut olguların bulunması ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8 inci maddesiyle değişik 5271 sayılı Kanun'un 304/2-a maddesi uyarınca dosyanın Bursa 8. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+07.10.2024 tarihinde oy birliğiyle karar verildi.
