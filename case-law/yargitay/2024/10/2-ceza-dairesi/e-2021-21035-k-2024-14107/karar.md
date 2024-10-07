@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/21035 E. , 2024/14107 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, mala zarar verme, işyeri dokunulmazlığının ihlali
+HÜKÜM : İlk derecenin Mahkemesi kararı kaldırılarak mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, "mahkumiyete yeterli kesin delil bulunmadığı, bu nedenle sanık hakkında beraat kararı verilmesi gerektiğine" yönelik olduğu belirlenerek yapılan incelemede;
+Diğer temyiz nedenlerinin reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Silifke 2.Asliye Ceza Mahkemesinin 2012/718 Eesas, 2012/693 Karar sayılı ilâmının, kasten yaralama suçundan doğrudan verilen 3.000 TL adlî para cezası olup kesin nitelikte olduğundan tekerrüre esas alınamayacağı ve sanığın adli sicil kaydında tekerrüre esas başka ilâmının da olmaması nedeniyle, mükerrirlere özgü infaz rejiminin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında tekerrür hükümlerinin uygulandığı paragrafın hükümden çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Silifke 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 07.10.2024 tarihinde oy birliğiyle karar verildi.
