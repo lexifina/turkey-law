@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2024/6318 E. , 2024/8137 K.
+
+"İçtihat Metni"MAHKEMESİ : Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesince verilen 27/02/2024 tarih ve 2023/105 Esas, 2024/343 Karar nolu kararının davalılar tarafından adli yardım talepli olarak temyiz edilmesi üzerine, Yargıtay 11. Hukuk Dairesinin 29/04/2024 tarih ve 2024/2497 E.-2024/3313 K. sayılı kararıyla adli yardım talebinin reddine karar verildiği, kararın itirazen incelenmesinin davalılar tarafından istenilmesi üzerine dosyanın HMK’nın 337. maddesi uyarınca Dairemize gönderildiği anlaşılmıştır.
+1- Davalı ... Nakliyat...Ltd.Şti. itirazlarının incelenmesinde;
+Adli yardım 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334 ve devamı maddelerinde düzenlenmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334/1. maddesi hükmünce gerçek kişilerin adli yardımdan istifade etmesi mümkün olup, 334/2. maddesinde öngörülen kamuya yararlı dernek ve vakıflar dışındaki tüzel kişilerin kural olarak adli yardımdan yararlandırılması mümkün değildir. (Yargıtay Hukuk Genel Kurulu 2020/14-349 Esas, 2020/754 Karar no ve 13/10/2020 tarihli kararı)
+Somut olay incelendiğinde; adli yardım isteminde bulunan davalı şirket ticaret şirketi olup 6100 sayılı HMK'nın 334/2. maddesinde adli yardımdan yararlanabilecek tüzel kişilerden olmadığından Yargıtay 11. Hukuk Dairesi'nin adli yardım talebinin reddine ilişkin kararı yasaya uygun olup itirazının reddine kesin olarak karar vermek gerekmiştir.
+2) Davalı ...’nın itirazlarının incelenmesinde ise;
+Sosyal hukuk devletinin bir gereği olarak kabul edilmiş olan adli yardım, ekonomik bakımdan yetersiz olan kimselere, yargı organları önünde haklarını arayabilmeleri veya savunma yapabilmeleri için parasal kolaylıklar sağlanması anlamına gelir. Bu anlamdaki kolaylıklar yargılama giderlerinden muafiyet ve ücretsiz hukuki yardım sağlanması yoluyla gerçekleştirilebilir (Pekcanıtez H./ Özekes M./ Akkan M./ Taş Korkmaz H.: Pekcanıtez Usul Medeni Usul Hukuku, Cilt III, İstanbul 2017, s. 2410-2411).
+Anılan maddelere göre adli yardımın şartları “ödeme gücünden yoksun olma” ve “talebin açıkça dayanaktan yoksun olmaması”dır. Adli yardım isteğinde bulunan kimsenin, kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin gereken yargılama giderlerini kısmen veya tamamen ödeme gücünden yoksun olması gerekir (m. 334/1). Adli yardım talebinde bulunan kimsenin yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri de mahkemeye ibraz etmesi gerekir (m. 336/2).
+Adli yardım talebinde bulunanın ödeme gücünden yoksun olup olmadığı bu belgeler incelenerek belirlenecektir.
+Somut olayda adli yardım talebine ilişkin temyiz dilekçesi ekinde herhangi bir belge sunulmadığı görülmektedir.
+Açıklanan nedenle Yargıtay 11. Hukuk Dairesi'nin adli yardım talebinin reddine ilişkin kararı yasaya uygun olduğundan, davalı ...’nın yerinde bulunmayan itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalılarının yerinde görülmeyen itirazlarının ayrı ayrı HMK’nun 337/2. maddesi gereğince REDDİNE, 07.10.2024 gününde oybirliği ile kesin olarak karar verildi.
