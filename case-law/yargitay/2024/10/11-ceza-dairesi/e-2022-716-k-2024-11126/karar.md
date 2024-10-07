@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2022/716 E. , 2024/11126 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı Ceza Muhakemesi Kanununun 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği, uzlaşmanın edimli olarak sağlandığı ancak edimin yerine getirilmediği belirlenerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık hakkında verilen ilk mahkûmiyet kararında hükmedilen adli para cezasının "birer ay arayla takdiren 24 eşit taksit halinde" ödenmesine karar verildiği, bu kararın sadece sanık tarafından temyiz yoluna başvurulması üzerine bozulduğunun anlaşılması karşısında, bozma sonrası verilen incelemeye konu kararda sanık hakkında verilen adli para cezasının "birer aylık sürelerle 12 eşit taksitte tahsiline" karar verilerek, sanığın kazanılmış hakkının ihlal edilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan "12 eşit taksitte" ibaresinin çıkartılarak yerine "24 eşit taksitte" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.10.2024 tarihinde oy birliğiyle karar verildi.
