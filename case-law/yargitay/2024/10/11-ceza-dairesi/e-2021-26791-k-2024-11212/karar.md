@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/26791 E. , 2024/11212 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık ...'in üzerine atılı bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçu yönünden, yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık ... tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı; sanık ...'in üzerine atılı bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçu yönünden ise yüklenen suçun sanık ... tarafından işlendiğinin sabit olmadığı mahkemece kabul ve takdir kılınmış olmakla, Cumhuriyet savcısı ve sanık ... müdafiinin temyiz nedenleri yerinde görülmediğinden mahkûmiyet ve beraate ilişkin hükümlerin ONANMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.10.2024 tarihinde oy birliğiyle karar verildi.
