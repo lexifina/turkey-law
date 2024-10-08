@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2023/38 E. , 2024/13989 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2022/310 E., 2022/565 K.
+ŞİKÂYETÇİ : Nurcan Ulusan
+SUÇ : Konut dokunulmazlığının ihlâli
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma sonrası kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, kısa kararın açıklandığı 28.06.2022 tarihli duruşmaya, Bolu T Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan hükümlü bulunan sanığın SEGBİS yoluyla hazır edilmiş ve hüküm sanığın yüzüne karşı verilmiş ise de, yasa yolu bildiriminde 5271 sayılı CMK'nın 263. maddesine göre bulunduğu cezaevi aracılığıyla kararı temyiz edebileceğinin belirtilmemesi suretiyle yanıltıldığından, kendisine 21.07.2022 tarihinde tebliğ edilen gerekçeli karara karşı sanığın 08.07.2022 tarihli temyiz isteminin süresinde olduğu aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+20.12.2018 tarihinde sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın 28.12.2018 tarihinde kesinleştiği, denetim süresi içinde 03.07.2020 tarihinde kasten yeni bir suç işlemesi nedeniyle sanığın yargılanarak mahkûmiyetine karar verildiği ve mahkûmiyet kararının kesinleştiği belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+02.07.2018 tarihli Yargıtay 2. Ceza Dairesinin bozma ilamı öncesi, 17.12.2013 tarihli kararda sanığın sonuç ceza olarak 10 ay hapis cezası ile cezalandırılıp, bu cezanın 5237 sayılı TCK'nın 51. maddesi gereğince ertelendiği gözetilmeden, bozma kararından sonra hükmün açıklanmasının geri bırakılmasına karar verilen ancak denetim süresi içinde kasıtlı suç işlemesi sebebiyle hakkındaki hüküm açıklanan sanık hakkında 1412 sayılı CMUK'nın 326/son maddesine aykırı şekilde erteleme hükümleri uygulanmayarak kazanılmış hak kuralının ihlâl edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından "1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 10 ay hapis cezasının, TCK'nın 51. maddesi gereğince ertelenmesine, sanığın TCK'nın 51/3. maddesi uyarınca sanığın 1 yıl süre ile denetim süresine tabi tutulmasına karar verilmesi" cümlesinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.10.2024 tarihinde oy birliğiyle karar verildi.
