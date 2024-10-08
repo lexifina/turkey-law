@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "İdare Dava Daireleri Kurulu",
+  "chamber_as_listed": "İdare Dava Daireleri Kurulu",
+  "esas_no": "2024/114",
+  "karar_no": "2024/1976",
+  "decision_date": "2024-10-08",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1117705000",
+  "source_id": "1117705000",
+  "source_sha256": "3d6df356d2e0f57e6816f6a6c5a56c25372d9ba2037e30a93ee832aabc06ab8f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1117705000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
