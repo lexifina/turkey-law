@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/13469 E. , 2024/13994 K.
+
+"İçtihat Metni" B O Z M A Ü Z E R İ N E
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/494 E., 2022/603 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma sonrası kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre sanığın diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında daha ağır cezayı içeren İzmir 25. Asliye Ceza Mahkemesi'nin 28.04.2015 kesinleşme tarihli ve 2015/122 Esas, 2015/240 Karar sayılı ilamına konu 5237 sayılı TCK’nın 191/1 maddesinde düzenlenen suçtan verilen 10 ay hapis cezasının tekerrüre esas alınması gerekirken, İzmir 39. Asliye Ceza Mahkemesince verilmiş, 02.02.2015 kesinleşme tarihli, 2014/183 Esas, 2015/28 Karar sayılı kararındaki TCK'nın 179/2. maddesi düzenlenen suçtan verilen hapisten çevrili 500,00 TL adli para cezasının mükerrerliğe esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine, ''İzmir 25. Asliye Ceza Mahkemesi'nin 28.04.2015 kesinleşme tarihli ve 2015/122 Esas, 2015/240 Karar sayılı ilamına konu TCK’nın 191/1 maddesinde düzenlenen suçtan verilen 10 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2.maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin, İzmir 39. Asliye Ceza Mahkemesinin 02.02.2015 kesinleşme tarihli, 2014/183 Esas, 2015/28 Karar sayılı ilamındaki 5237 sayılı TCK’nın 179/2. maddesi uyarınca verilmiş 500,00 TL adli para cezası esas alınarak belirlenmesine” karar verilmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.10.2022 tarihinde oy birliğiyle karar verildi.
