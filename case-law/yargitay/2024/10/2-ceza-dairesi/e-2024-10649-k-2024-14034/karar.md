@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2024/10649 E. , 2024/14034 K.
+
+"İçtihat Metni"T U T U K L U
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/2381 E., 2024/1374 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ:Ret, onama
+
+Sanık müdafii duruşmalı inceleme talebinde bulunmuş ise de; hükmolunan ceza miktarı yönünden 5271 sayılı Kanun'un 299. maddesi gereği duruşma talebinin reddine karar verilerek yapılan incelemede;
+I) Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+
+II) Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık müdafiinin temyiz isteminin, gerekçesiz olarak sanık hakkında mahkûmiyet kararı verildiğine, sanığın suçu işlediğine dair delil bulunmadığına, kamera görüntüleri ile ilgili eksik araştırma yapıldığına, sanık hakkında hüküm kurulurken alt sınırdan uzaklaşılmasının ve takdiri indirim maddesinin uygulanmamasının usul ve yasaya aykırı olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Konya 5. Asliye Ceza Mahkemesinin, 21.01.2014 tarihli ve 2013/657 Esas, 2014/58 Karar sayılı ilâmında birden fazla suçtan verilmiş aynı miktarda cezalar olduğu gözetilerek, bu cezalardan yalnızca birinin tekerrüre esas alınması gerektiği gözetilmeden, 3 yıl hapis cezasının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı Kanun'un 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine ''Konya 5. Asliye Ceza Mahkemesinin, 21.01.2014 tarihli ve 2013/657 Esas, 2014/58 Karar sayılı ilâmındaki katılan Mehmet Alparslan'a yönelik hırsızlık suçundan verilen 3 yıl hapis cezasının tekerrüre esas alınarak sanık hakkında ikinci kez mükerrirlere özgü infaz rejiminin uygulanmasına'' ibaresinin eklenmesine karar verilmek suretiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Kayseri 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.10.2024 tarihinde oy birliğiyle karar verildi.
