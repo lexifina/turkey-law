@@ -1,0 +1,23 @@
+6. Ceza Dairesi 2023/20745 E. , 2024/10321 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2018/721 E., 2023/429 K.
+SUÇ : Senedin yağması
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+21.09.2023 tarihinde 32316 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi’nin 14 üncü maddesinde düzenlendiği şekliyle 04.12.2004 tarihli ve 5271 sayılı Kanun'un gereğince görevlendirilen vekile bu tarife uyarınca vekalet ücreti ödenip ödenmeyeceğine yönelik istemle ilgili olarak Avukatlık Kanunu’nun ‘‘Avukatlık ücret tarifesinin hazırlanması’’ başlıklı 168 inci maddesi, 5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un ‘‘müdafii ve vekil ücreti’’ başlıklı 13 üncü maddesi ve ilgili mevzuat birlikte değerlendirildiğinde şu sonuca varılmaktadır.
+Avukatlık Kanunu’nun 168 inci maddesinin verdiği yetkiye göre Avukatlık Ücret Tarifesi serbest avukatlık sırasında yargı yerlerindeki işlemlerle diğer işlemlerden alınacak asgari ücreti belirleyen tavsiye niteliğindeki idari bir işlemdir. Ceza ve güvenlik tedbirleri ile ceza usül kuralları anayasa ile teminat altına alınmış hak ve özgürlüklere müdahale teşkil ettiğinden ancak kanunlarla düzenlenebilirler. İdare bu hak ve özgürlüklere müdahale teşkil edecek hususlarda kanuna dayanmayan hiçbir düzenlemede bulunamaz. Baro tarafından görevlendirilmek suretiyle müdafilik ve vekillik ceza usül mevzuatımızda yer alan bir müessese olup Avukatlık Kanunu’nun 168 inci maddesinin düzenleme ya da müdahale yetkisi verdiği serbest avukatlığa ilişkin bir müessese değildir. 5271 sayılı Kanun’un 150/1,3, 4. ve 333 üncü maddeleri ile 5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 13 üncü ve 14 üncü maddelerinin verdiği yetkiye göre Adalet Bakanlığının düzenleme yapabilmesine yönetmelik çıkarabilmesine müsaade edilmiştir.
+
+1412 sayılı Kanun gereğince, soruşturma ve kovuşturma makamlarının istemi üzerine Baro tarafından görevlendirilen müdafi ve vekile, görevin ifasından ... masraflar hariç avukatlık ücret tarifesinden ayrık olarak Türkiye Barolar Birliğinin görüşü alınarak Maliye ve Adalet bakanlığı tarafından birlikte tespit edilip Adalet bakanlığı bütçesinden ödenecektir.
+
+Sonuç olarak baroca görevlendirilen müdafii ve vekillerin ücretlerini belirleme hak ve yetkisi Avukatlık Kanunu’nun 168. maddesinin idareye verdiği yetkiye dayanılarak düzenlenecek bir husus olmayıp 2023-2024 yılı Avukatlık Asgari Ücret Tarifesindeki baroca atanan müdafii ve vekillerin ücretlerine müdahale teşkil eden düzenlemenin yasal dayanağı bulunmamaktadır. Ayrıca yargılama giderleri kapsamında bulunan son tarifeye göre belirlenen bu vekalet ücreti sanığın beraati halinde hazineye, sanığın mahkumiyeti veya hükmün açıklamasının geri bırakılması kararı verilmesi halinde ise katılan lehine sanığa yasal dayanağı olmayan bir vekalet ücretinin yükletilmesine neden olacaktır. Bu hususun kanuni zemini bulunmadığından idarenin işlemi ile de yani Adalet Bakanlığı genelgesi ile de düzeltilmesi mümkün değildir.
+
+Açıklanan nedenlerle 5271 sayılı Kanun gereğince, soruşturma ve kovuşturma aşamasında görevlendirilen müdafilere 21.09.2023 tarihinde 32316 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi’nin 14 üncü maddesinde düzenlendiği şekliyle vekalet ücreti takdir edilmesi mümkün bulunmadığından Mahkemece kurulan hükümde bir isabetsizlik görülmeyip sanık ... müdafii ve sanık ... müdafiinin bu husustaki temyiz istemleri yerinde kabul edilmemiştir.
+
+Yapılan yargılamaya ve dosya içeriğine göre, Bursa 3. Ağır Ceza Mahkemesinin, 17.10.2023 tarihli ve 2018/721 Esas, 2023/429 Karar sayılı kararında öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık ... müdafii ve sanık ... müdafiinin temyiz sebeplerinin reddiyle hükümlerin, Tebliğname’ye aykırı olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+08.10.2024 tarihinde karar verildi.
