@@ -1,0 +1,29 @@
+10. Ceza Dairesi 2022/12780 E. , 2024/23726 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM: İstinaf başvurusunun esastan reddi
+
+Sanık hakkında kurulan hükmün, yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+Sanık müdafiinin duruşmalı inceleme talebinin, 5271 sayılı CMK'nın 299/1. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+
+A. Denizli 5. Ağır Ceza Mahkemesince, sanığın uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verilmiştir.
+B. Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin yukarıda belirtilen kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
+
+Sanık ve müdafiinin temyiz sebepleri özetle;
+1. Suçun işlenmediğine, beraat kararı verilmesi gerektiğine,
+2. Şüpheden sanığın yararlanması gerektiğine,
+3. Delillerin hatalı değerlendirildiğine,
+4. Mahkûmiyete yeterli kesin bir delil bulunmadığına,
+İlişkindir.
+
+Tekerrüre esas alınan hükümlü veya tutuklunun kaçması suçuna ilişkin olarak, hükümden sonra 24.10.2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanun'u ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 24 üncü maddesiyle değişik 5271 sayılı Kanun'un 251 inci maddesinde basit yargılama usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun'a 7188 sayılı Kanun'la eklenen geçici 5 inci maddesinin birinci fıkrasının (d) bendinde yer alan "hükme bağlanmış" ibaresinin, Anayasa Mahkemesi'nin 14.01.2021 tarihli ve 2020/81 Esas, 2021/4 Karar sayılı ilamıyla "basit yargılama usulü" yönünden Anayasa'nın 38 inci maddesine aykırı görülerek iptaline karar verilmesi karşısında, temyiz incelemesi yapılan ve 5271 sayılı Kanun'un 251 inci maddesinin birinci fıkrası kapsamına giren suçlar yönünden; Anayasa'nın 38 inci maddesi ile 5237 sayılı Kanun'un 7 nci maddesi ve 5271 sayılı Kanun'un
+
+251 inci ve devamı maddeleri gereğince bu suçlar bakımından yeniden değerlendirme yapılması zorunluluğu, infaz aşamasında gözetilmesi mümkün görülmüştür.
+İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin suçun vasfı ile sübutuna ve delillerin değerlendirilmesine ilişkin takdirinde bir isabetsizlik bulunmadığı anlaşılmakla sanık ve müdafiinin temyiz sebepleri yerinde görülmemiş, hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usul ve yasaya uygun bulunarak hükümde hukuka aykırılık tespit edilmemiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle, Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesi kararında sanık ve müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; aynı Kanun'un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Denizli 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 5 . Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.10.2024 tarihinde karar verildi.
