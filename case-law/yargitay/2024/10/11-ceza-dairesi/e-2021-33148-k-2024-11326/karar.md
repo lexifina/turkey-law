@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/33148 E. , 2024/11326 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 tarih ve 2013/8-151/304 sayılı kararında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği; sanığın sabıka kaydında yer alan ve daha ağır cezayı içeren Kadıköy 2. Ağır Ceza Mahkemesinin 2008/17 Esas ve 2008/58 Karar sayılı mahkumiyet ilamının tekerrüre esas alınması, gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nin 58. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine " Kadıköy 2. Ağır Ceza Mahkemesinin 2008/17 Esas ve 2008/58 Karar sayılı mahkûmiyet hükmü tekerrür oluşturduğundan, TCK'nin 58/6-7. maddeleri uyarınca verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetim serbestlik tedbirinin uygulanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, aleyhe temyiz bulunmadığından, 1412 sayılı CMUK'nin 326/son ve 5275 sayılı Kanun'un 108/2. maddeleri gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olamayacağı hususunun infaz aşamasında gözetilmesine, 09.10.2024 tarihinde oy birliğiyle karar verildi.
