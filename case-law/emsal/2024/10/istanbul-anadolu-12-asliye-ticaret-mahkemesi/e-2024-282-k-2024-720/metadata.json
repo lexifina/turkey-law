@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 12. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 12. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/282",
+  "karar_no": "2024/720",
+  "decision_date": "2024-10-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1077790100",
+  "source_id": "1077790100",
+  "source_sha256": "480afdba74bb3eea3edb62c03951c26f0e8f4b44d37471b71c998f3146e5636e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1077790100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
