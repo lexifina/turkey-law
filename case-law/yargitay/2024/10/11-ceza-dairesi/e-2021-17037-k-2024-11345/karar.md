@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/17037 E. , 2024/11345 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1.Sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğinin iddia ve kabul olunması, sanığın savunmasında suçsuz olduğunu, ancak katılanın mağdur olmaması için 199,00 TL parayı hesabına yatırdığını, bu şekilde zararı giderdiğini, ödeme yaptığına dair makbuzu mahkemeye gönderilmek üzere Gebze İstasyon Polis Merkezine verdiğini ifade etmesi karşısında, katılanın beyanı alınarak sanık hakkında 5237 sayılı TCK'nın 168. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı hususunun karar yerinde tartışılması gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+2.Sanık hakkında kasıtlı suçtan hapis cezasına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı Kanun'un 53 üncü maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde, yürürlüğe giren 7242 sayılı Kanun’un 10 uncu maddesi ile 5237 sayılı Kanun'un 53 üncü maddesinin üçüncü fıkrasının birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin yeniden değerlendirilmesinde zorunluluk bulunması,Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.10.2024 tarihinde karar verildi.
