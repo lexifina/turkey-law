@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2022/14824 E. , 2024/23763 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM: Hükmün eleştirilerek istinaf başvurusunun esastan reddi
+
+Sanık hakkında kurulan hükmün, yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmiştir.
+Sanık müdafilerinin duruşmalı inceleme taleplerinin, 5271 sayılı CMK'nın 299/1. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+
+A. Kayseri 1. Ağır Ceza Mahkemesince, sanığın uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verilmiştir.
+B. Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesinin yukarıda belirtilen kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hüküm eleştirilerek, hükme yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
+
+Sanık ve müdafilerinin temyiz sebepleri özetle; delil değerlendirmesinin hatalı yapıldığına ilişkindir.
+
+İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin suçun vasfı ile sübutuna ve delillerin değerlendirilmesine ilişkin takdirlerinde ve Bölge Adliye Mahkemesinin eleştirisinde bir isabetsizlik bulunmadığı anlaşılmakla sanık ve müdafilerinin temyiz sebepleri yerinde görülmemiş; hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usul ve yasaya uygun bulunarak, hükümlerde hukuka aykırılık tespit edilmemiştir.
+
+Gerekçe bölümünde açıklanan nedenle, Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesi kararında sanık ve müdafilerince öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; aynı Kanun'un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme taleplerinin REDDİNE,
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Kayseri 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.10.2024 tarihinde karar verildi.
