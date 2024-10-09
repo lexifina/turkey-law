@@ -1,0 +1,24 @@
+2. Ceza Dairesi 2024/6411 E. , 2024/14163 K.
+
+"İçtihat Metni"K A N U N Y A R A R I N A B O Z M A
+MAHKEMESİ :Sulh Ceza Hakimliği
+SAYISI : 2023/4905 D. İş
+ŞİKÂYETÇİ : Şaziye Çöplü
+ŞÜPHELİLER : ..., ...
+SUÇ : Hırsızlık
+İNCELEME KONUSU
+KARAR : İtirazın reddi
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 04.04.2023 tarihli ve KYB-2024/39026 sayılı kanun yararına bozma isteminin;
+
+"5271 sayılı Ceza Muhakemesi Kanunu’nun 160. maddesi uyarınca, Cumhuriyet savcısının, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hâli öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlaması gerektiği, aynı Kanun’un 170/2. maddesi gereğince yapacağı değerlendirme sonucunda, toplanan delillerin suçun işlendiği hususunda yeterli şüphe oluşturduğu kanısına ulaştığında iddianame düzenleyerek kamu davası açacağı, aksi halde ise anılan Kanun’un 172. maddesi gereği kovuşturma yapılmasına yer olmadığına dair karar vereceği, buna karşın ortada yasaya uygun bir soruşturmanın bulunmadığı durumda, anılan Kanun’un 173/3. maddesindeki koşullar oluşmadığından, itirazı inceleyen merciin Cumhuriyet savcısının soruşturma yapmasını sağlamak maksadıyla soruşturmanın genişletilmesine karar verebileceği yönündeki açıklamalar karşısında,
+Somut dosyada, müşteki Şaziye Çöplü'nün şikayetinde kendisine ait kahvehane ve malzemelerini aralarında ortaklık ilişkisi olan şüpheliler tarafından çalındığını belirtmesi üzerine başlatılan soruşturmada müştekinin soyut beyanları dışında kamu davası açılması için yeterli şüphenin bulunmadığından bahisle kovuşturmaya yer olmadığına dair karar verilmiş ise de; müştekinin şikâyet dilekçesinde belirttiği tanıkla...... ve...'ın tanık olarak beyanlarının alınması, kolluk tarafından olay yerine ait görgü tespit tutanağı düzenlemesi, olay yerinde kamera kaydı araştırması yapılması ve neticesine göre şüphelilerin hukuki durumlarının tayin ve takdiri gerekirken, eksik soruşturmaya ve değerlendirmeye dayalı olarak verilen kovuşturmaya yer olmadığına dair karara yönelik itiraz hakkında belirtilen gerekçelerle soruşturmanın genişletilmesi yerine, yazılı şekilde itirazın reddine karar verilmesinde isabet görülmemiştir.” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+1.5271 sayılı Ceza Muhakemesi Kanunu’nun 160. maddesi uyarınca, Cumhuriyet savcısının, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hâli öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlaması gerektiği, aynı Kanun’un 170/2. maddesi gereğince yapacağı değerlendirme sonucunda, toplanan delillerin suçun işlendiği hususunda yeterli şüphe oluşturduğu kanısına ulaştığında iddianame düzenleyerek kamu davası açacağı, aksi halde ise anılan Kanun’un 172. maddesi gereği kovuşturma yapılmasına yer olmadığına dair karar vereceği, buna karşın ortada yasaya uygun bir soruşturmanın bulunmadığı durumda, anılan Kanun’un 173/3. maddesindeki koşullar oluşmadığından, itirazı inceleyen merciin Cumhuriyet savcısının soruşturma yapmasını sağlamak maksadıyla soruşturmanın genişletilmesine karar verebileceği yönündeki açıklamalar karşısında,
+2. Somut dosyada, şikâyetçi Şaziye Çöplü'nün şikayetinde kendisine ait kahvehane ve malzemelerini aralarında ortaklık ilişkisi olan şüpheliler tarafından çalındığını belirtmesi üzerine başlatılan soruşturmada şikâyetçinin soyut beyanları dışında kamu davası açılması için yeterli şüphenin bulunmadığından bahisle kovuşturmaya yer olmadığına dair karar verilmiş ise de; şikâyetçinin şikayet dilekçesinde belirttiği tanıkla...... ve...'ın tanık olarak beyanlarının alınması, kolluk tarafından olay yerine ait görgü tespit tutanağı düzenlemesi, olay yerinde kamera kaydı araştırması yapılması ve neticesine göre şüphelilerin hukuki durumlarının tayin ve takdiri gerekirken, eksik soruşturmaya ve değerlendirmeye dayalı olarak verilen kovuşturmaya yer olmadığına dair karara yönelik itiraz hakkında belirtilen gerekçelerle soruşturmanın genişletilmesi yerine, yazılı şekilde itirazın reddine karar verilmesi, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, İzmir 4. Sulh Ceza Hakimliğinin, 14.06.2023 tarihli ve 2023/4905 Değişik İş sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği KANUN YARARINA BOZULMASINA, 5271 sayılı Kanun’un 309/4. maddesinin (a) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, itiraz merciine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.10.2024 tarihinde oy birliğiyle karar verildi.
