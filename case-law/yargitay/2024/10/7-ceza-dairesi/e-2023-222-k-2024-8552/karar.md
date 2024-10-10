@@ -1,0 +1,57 @@
+7. Ceza Dairesi 2023/222 E. , 2024/8552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/1364 E., 2020/397 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, eşya müsaderesi, nakil aracının iadesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. TEMYİZ SEBEPLERİ
+Katılan ... İdaresi vekilinin temyiz nedenleri; suçta kullanılan nakil aracının iadesine karar verilmesine ve re’sen dikkate alınacak nedenlerle hükmün bozulması talebine ilişkindir.
+
+II. GEREKÇE
+Olay tutanağı ve dosya kapsamına göre, uygulama noktasında durdurulan sanığın sevk ve idaresindeki araca dışarıdan bakıldığında arka koltuklarında akbar marka kaçak çayların görülmesi üzerine, kolluk görevlilerince 5 kilogramlık 41 kutuda toplam 205 kilogram gümrük kaçağı çay ele geçirilmiştir.
+
+Sanık hakkında 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3 üncü maddesinin onsekizinci fıkrası uyarınca cezalandırılması istemi ile kamu davası açılmıştır.
+
+Dosya kapsamındaki bilirkişi raporuna göre; suça konu çayların yabancı menşeili ve kaçak olduğu saptanmıştır.
+
+Sanık savunmasında, suça konu çayları satmak amacıyla aldığını ifade ederek atılı suçu ikrar etmiş, bozma ilamı sonrasında gümrüklenmiş değerin iki katı tutarını ve gümrük vergilerini ödeyemeyeceğini, lehine hükümlerin uygulanmasını istediğini ifade etmiştir.
+
+Suç tarihinde suça konu eşyanın gümrüklenmiş değerinin Dairemizin yerleşik içtihatları doğrultusunda "pek hafif değer" aralığında olduğu anlaşılmıştır.
+
+A. Suçta Kullanılan Nakil Aracının İadesi Hükmüne Yönelik Temyiz İstemi Yönünden
+Ele geçen eşyanın miktarı itibarıyla suçta kullanılan nakil aracına ilişkin 5607 sayılı Kanun'un 13 üncü maddesinin birinci fıkrası ve 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 54 üncü maddesinin birinci fıkrasında sayılan koşulların oluşmadığı anlaşılmakla, Mahkeme tarafından nakil aracının müsaderesine yer olmadığına karar verilmesinde herhangi bir hukuka aykırılık bulunmamıştır.
+
+B. Sanık Hakkındaki Mahkûmiyet Hükmüne Yönelik Temyiz İstemi Yönünden
+Suç tarihinde sanıkta ele geçirilen gümrük kaçağı çayların ticari miktar ve mahiyette olduğu, sanığın ikrara yönelik savunması ve tüm dosya kapsamı birlikte değerlendirildiğinde, sanığın atılı suçu işlediği sabit kabul edilip hakkında 5607 sayılı Kanun'a muhalefet suçundan mahkûmiyet hükmü kurulmasında hukuka aykırılık bulunmamıştır.
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşıldığından, katılan ... İdaresi vekilinin aşağıda yer alan hukuka aykırılıklar dışındaki temyiz sebepleri yerinde görülmemiştir.
+1. Suç tarihinde yürürlükte bulunan 6545 sayılı Kanun ile değiştirilmeden önceki 5607 sayılı Kanun'un 3 üncü maddesinin beşinci fıkrasında düzenlenen suçun üst sınırının iki yıl olduğu gözetilerek;
+17.10.2019 tarih ve 7188 sayılı Kanun'un 24 üncü maddesi ile yeniden düzenlenen 5271 sayılı Kanun’un 251 inci maddesinin birinci fıkrasına göre, “Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.” şeklindeki hükme, 7188 sayılı Kanun'un 31 inci maddesinde yer alan geçici 5 inci maddesinin birinci fıkrasının (d) bendi ile “01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz.” şeklinde sınırlama getirilmiş ise de, Anayasa Mahkemesi'nin, 19.08.2020 tarih ve 31218 sayılı Resmi Gazete’de yayımlanan, 25.06.2020 tarihli, 2020/16 Esas ve 2020/33 Karar sayılı iptal kararı ile “...kovuşturma evresine geçilmiş...” ibaresine ilişkin esas incelemenin aynı bentte yer alan “...basit yargılama usulü...” yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verildiği, böylece “kovuşturma evresine geçilmiş basit yargılama usulü uygulanabilecek dosyalar yönünden iptal kararı” verildiği anlaşılmakla; her ne kadar Anayasa
+
+Mahkemesi kararları geriye yürümez ise de, 5271 sayılı Kanun’da yapılan değişikliklerin derhal uygulanması ilkesi geçerli olmakla birlikte, iptal kararının sonuçları itibariyle maddi ceza hukukuna ilişkin olduğu, zira 5271 sayılı Kanun’un 251 inci maddesinin üçüncü fıkrasında “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir” şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olduğundan 5237 sayılı Kanun'un 7 nci ve 5271 sayılı Kanun’un 251 inci maddeleri uyarınca sanığın eyleminin “Basit Yargılama Usulü” yönünden değerlendirilmesinde zorunluluk bulunması,
+
+2. 5607 sayılı Kanun'un 5 inci maddesinin ikinci fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Kanun'un 62 nci maddesi ile 5607 sayılı Kanun'un 5 inci maddesinin ikinci fıkrasında yapılan değişiklik gereği kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği ve 5607 sayılı Kanun'un 5 inci maddesinin ikinci fıkrasının son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda ihtarat yapılmayan sanığa gümrüklenmiş değerin iki katı tutarını ödemesi halinde indirim oranının 1/2 olarak bildirilmesi gerekirken, 1/3 olarak bildirilmesi suretiyle sanığın yanıltılması ve hakkında etkin pişmanlık hükümlerinin uygulanmaması,
+
+3. Mahkemece alınan savunmasında lehe hükümlerin uygulanmasını talep eden sanık hakkında tayin edilen kısa süreli hapis cezasının 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 50 nci maddesinde düzenlenen seçenek yaptırımlarından birine çevrilip çevrilmeyeceğinin karar yerinde tartışılmaması,
+
+Hukuka aykırı bulunmuştur.
+
+III. KARAR
+A. Suçta Kullanılan Nakil Aracının İadesi Hükmüne Yönelik Temyiz İstemi Yönünden
+Gerekçe bölümünde (A) bendinde açıklanan nedenle, nakil aracının müsaderesine yer olmadığına ilişkin karar yönünden herhangi bir hukuka aykırılık görülmediğinden katılan ... İdaresi vekilinin temyiz itirazlarının reddiyle hükmün nakil aracının müsaderesine yer olmadığına ilişkin bölümünün, Tebliğname’ye aykırı olarak, oy çokluğuyla ONANMASINA,
+
+B. Katılan ... İdaresi Vekilinin Sanık Hakkındaki Mahkûmiyet Hükmüne Yönelik Temyiz İstemi Yönünden
+Gerekçe bölümünde (B) bendinde açıklanan nedenlerle sanık hakkında kurulan mahkûmiyet hükmü yönünden katılan ... İdaresi vekilinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, 10.10.2024 tarihinde karar verildi.
+
+KISMİ KARŞI DÜŞÜNCE
+
+Sanık ... hakkında, 5607 sayılı Yasaya aykırılık suçundan kurulan hükmün katılan idare vekili tarafından temyizi üzerine, sayın çoğunluğun hükmün müsadereye ilişkin fıkrasının onanmasına dair kararı yerinde değildir. Şöyle ki;
+
+Yerel Mahkemenin 08.10.2020 tarih ve 2020/397 sayılı kararıyla sanığın 5607 sayılı Yasaya aykırılık suçundan mahkumiyetine, suçta kullanılan aracın iadesine karar verilmiştir. Temyiz incelemesi yapan Dairemiz, hükmün suçta kullanılan aracın iadesine ilişkin fıkrasının onanmasına, mahkumiyete ilişkin kısmının ise bozulmasına karar vermiştir.
+
+Esas hükümle birlikte Yargıtay’ın temyiz incelemesine tabi tutulan müsadere kararının, aynı davanın konusunu oluşturan suça doğrudan bağlı olduğu hallerde suça ilişkin mahkumiyet hükmü bozulduğunda, bu hükme bağlı olarak verilen müsadereye ilişkin hüküm fıkrasının onanması ya da düzeltilerek onanması mümkün değildir. Nitekim doktrindeki görüşler ile Yargıtay Ceza Genel Kurulu kararları da bu yöndedir. Hükmün bozulması durumunda hüküm tümüyle ortadan kalkar, kısmi kesinleşme olmaz. (Nurullah Kunter, Temyiz Kanunyolunda Reform, Cumhuriyetin Ellinci Yılında Ceza Adalet Reformunun İlkeleri Sempozyumu Kanun Yolları, İstanbul 1973, s 97; Feridun Yenisey, Ayşe Nuhoğlu, Ceza Muhakemesi Hukuku, Seçkin, 5. Baskı, Ankara, Ekim 2017, s. 963; Veli Özer Özbek, M. Nihat Kanbur, Koray Doğan, Pınar Bacaksız, İlker Tepe, Ceza Muhakemesi Hukuku, Seçkin, Ankara 2011, s. 733). Bir karar bozulmakla tümüyle ortadan kalkmış ve hukuki gerekliliğini yitirmiş olacağından mahkeme bozmaya uyarsa yeni bir hüküm kurmak zorundadır. (Yargıtay Ceza Genel Kurulu, 14.11.1994 tarih ve 1994/5-262/280 E-K; 26.12.1994, 1994/1-350/375 E-K). Yukarda anlatılan doktrindeki görüşler ve Ceza Genel Kurulu kararlarına göre, özetle, bir karar hangi nedenle ve ne yönde bozulursa bozulsun tümüyle ortana kalkacak ve hukuki sonuç doğurma özelliğini kaybedecektir. Yine; Yargıtay Ceza Genel Kurulunun 11.07.2014 tarih ve 2014/66-365 E-K sayılı ilamı ile birçok ilamında, Dairemiz ile diğer Ceza Dairelerinin ilamlarında belirtildiği gibi müsadere kararı bir güvenlik tedbiri olmakla birlikte hükmün bir parçasını oluşturmaktadır. Müsadere kararı esas hükme konu suç ile doğrudan ilişkili ise, yani incelemeye konu dosyada olduğu gibi suçta kullanılan aracın müsaderesi işlenen suça bağlı olarak talep edilmişse, mahkemenin kurmuş olduğu hüküm bir bütün olup, bozma kararı verilmesi halinde hüküm tüm sonuçları ile ortadan kalkacak, yerel mahkeme ya da istinaf ceza dairesince bozma sonrası yapılacak yargılamada müsadere ile ilgili yeniden değerlendirme yapılarak bu konuda da karar verilecektir. Müsadere kararı esas hükme konu suç ile doğrudan ilişkili ise ancak asıl suç ve hükümle birlikte sonuç doğurabilir. Bu halde sadece müsaderenin infazı mümkün değildir. Hükmün bölünmek suretiyle, asıl suç ve hükümle birlikte sonuç doğuran müsadere ile ilgili fıkranın onanması, hükmün diğer kısımlarının
+
+bozulması halinde yerel mahkeme ya da istinaf ceza dairesi kararının ceza ve güvenlik tedbiri olarak birbirinden ayrıştırılması sonucunu doğuracaktır. Bunların yanı sıra 5237 sayılı Türk Ceza Yasası’nın 54/3. maddesinde belirtildiği gibi müsadere kararının verilip verilmeyeceği mahkemenin takdirine bırakılan hallerde ki, dosyamızdaki müsadere hususu hakimin takdirinde olup, takdir yetkisinin ve mahkemenin direnme hakkının elinden alınması sonucuna neden olacaktır. Bunun tek istisnası müsadere kararı esas hükme konu suç ile doğrudan ilişkili olmayıp müsadere konusu eşyanın üretimi, bulundurulması, kullanılması, taşınması, alım ve satımının suç oluşturmasıdır. Tüm bu anlatılanlar dikkate alındığında hükmün suçta kullanılan aracın iadesine ilişkin kısmının onanmasına dair sayın çoğunluğun kararına katılmıyorum. 10.10.2024
