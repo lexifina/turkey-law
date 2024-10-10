@@ -1,0 +1,58 @@
+Danıştay 12. Daire Başkanlığı 2022/3782 E. , 2024/4027 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/3782
+Karar No : 2024/4027
+
+TEMYİZ İSTEMİNDE
+BULUNAN TARAFLAR :
+1- DAVACI : ...
+
+2- DAVALI : ... Genel Müdürlüğü
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Samsun ili, Alaçam İlçe Emniyet Müdürlüğünde ... olarak görev yapmakta iken, 3201 sayılı Emniyet Teşkilat Kanunu'nun Geçici 27. maddesi uyarınca re'sen emekli edilmesine ilişkin işlemin yargı kararıyla iptal edilmesi üzerine emeklilik durumu yeniden değerlendirilen davacının, tekrar 2015 yılı itibarıyla emekliye sevk edilmesine ilişkin Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulunun ... tarih ve ... sayılı kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının re'sen emekli edilmesine yönelik alınan ... sayılı Yüksek Değerlendirme Kurulu kararının iptali istemiyle açılan davada, karar düzeltme aşamasında verilen Danıştay Beşinci Dairesinin 08/07/2020 tarih ve E:2017/15726 K:2020/3420 sayılı kararı doğrultusunda, davalı idarece değerlendirmeye tabi tutulan personellerin geçmiş hizmetleri, haklarındaki soruşturma ve cezalar, performans puanları, temsil ve yöneticilik yetenekleri, özgüveni, verimlilik ve benzeri özellikleri yönünden eşit, objektif ve istikrarlı bir uygulama yapılarak değerlendirme yapılması gerekmekte iken, davalı idarece yapılan değerlendirmede, belirtilen kriterlerin dikkate alınmadığı, savunma dilekçesinde işlemin kamu yararı ve hizmet gereği tesis edildiğinin belirtildiği, ancak davacı ile beraber değerlendirmeye tabi tutulan personeller yönünden hangi ayırt edici objektif kriterlerin kullanıldığı ve kullanılan krtiterlerin gerekçelerinin neler olduğunun açıklanmadığı anlaşıldığından, davacının 2015 yılı itibariyle re'sen emekliliğe sevk edilmesine yönelik olarak alınan ... tarih ve ... sayılı Yüksek Değerlendirme Kurulu kararında hukuka ve mevzuata uyarlık bulunmadığı, öte yandan, davalı idarece, davacının resen emekliye sevk edilip edilmeyeceği konusunda kararda yer verilen gerekçeler dikkate alınarak yeniden bir değerlendirme yapılacağından, verilen kararın davacının doğrudan görevine başlatılması sonucunu doğurmayacağının açık olduğu gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve taraflarca ileri sürülen iddiaların söz konusu kararın kaldırılmasını gerektirecek nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurularının reddine karar verilmiştir.
+
+TARAFLARIN İDDİALARININ ÖZETİ :
+1- Davacı tarafından, hakkında tesis edilen işlemin hukuka aykırı olduğu ve hakkında göreve başlaması sonucunu doğuracak şekilde karar verilmesi gerektiği ileri sürülmektedir.
+2- Davalı idare tarafından, dava konusu işlemin hukuka uygun olduğu ileri sürülmektedir.
+
+TARAFLARIN SAVUNMALARININ ÖZETİ :
+1- Davacı tarafından; davalı idarenin temyiz isteminin reddi gerektiği savunulmuştur.
+2- Davalı idare tarafından; davacının temyiz isteminin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz istemlerinin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Tarafların temyiz istemlerinin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunanlar üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, kesin olarak, 10/10/2024 tarihinde, oyçokluğuyla karar verildi.
+
+KARŞI OY (X):
+Türkiye Cumhuriyeti Anayasası'nın 2. maddesinde Türkiye Cumhuriyeti, bir hukuk devleti olarak nitelendirilmiştir. Hukuk devleti, eylem ve işlemleri hukuka uygun, insan haklarına dayanan, bu hak ve özgürlükleri koruyup güçlendiren, her alanda adaletli bir hukuk düzeni kurup bunu geliştirerek sürdüren, Anayasa 'ya aykırı durum ve tutumlardan kaçınan, hukuku tüm devlet organlarına egemen kılan, Anayasa ve hukukun üstün kurallarıyla kendini bağlı sayıp yargı denetimine açık olan devlettir.
+Yine Anayasanın 138. maddesinin son fıkrasında "Yasama ve Yürütme organları ile idare, mahkeme kararlarına uymak zorundadır; bu organlar ve idare, mahkeme kararlarını hiç bir suretle değiştiremez ve bunların yerine getirilmesini geciktiremez." yolunda açık, kesin ve buyurucu bir kurala yer verilmektedir.
+3201 sayılı Emniyet Teşkilat Kanunu'nun (04/04/2015 tarih ve 29316 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6638 sayılı Kanun'un 32. maddesiyle eklenen) Geçici 27. maddesinde, "01/01/2015 tarihi itibarıyla, Birinci Sınıf Emniyet Müdürü rütbesini ihraz edenlerden Emniyet Genel Müdür Yardımcısı, Teftiş Kurulu Başkanı, Polis Akademisi Başkanı, Özel Güvenlik Denetleme Başkanı, Birinci Hukuk Müşaviri, Daire Başkanı, İl Emniyet Müdürü, Emniyet Müşaviri, Polis Moral Eğitim Merkezi Müdürü, Akademi Başkan Yardımcısı, Polis Amirleri Eğitimi Merkezi Müdürü, Teftiş Kurulu Başkan Yardımcısı, Teftiş Kurulu Grup Amiri, Polis Meslek Yüksek Okulu Müdürü, Polis Meslek Eğitim Merkezi Müdürü ve Polis Eğitim Merkezi Müdürü kadrolarında bulunanlar dışında kalanlar ile 01/01/2015 tarihi itibarıyla İkinci, Üçüncü ve Dördüncü Sınıf Emniyet Müdürü rütbesini ihraz edenlerden emeklilik veya yaşlılık aylığı bağlanabilmesi için gerekli şartları haiz olanlar; bu maddenin yürürlüğe girdiği tarihten itibaren altı ay içinde Yüksek Değerlendirme Kurulunun teklifi ve İçişleri Bakanının onayı ile resen emekliye sevk edilebilir. Bu şekilde emekliye sevk edilenler hakkında da 55 inci maddenin yirmi birinci fıkrası hükümleri uygulanır." hükmü yer almaktadır.
+Dosyanın incelenmesinden; Samsun ili, Alaçam İlçe Emniyet Müdürlüğünde 4. sınıf emniyet müdürü olarak görev yapmakta iken, 3201 sayılı Emniyet Teşkilat Kanunu'nun Geçici 27. maddesi uyarınca re'sen emekli edilmesine ilişkin işlemin yargı kararıyla iptal edilmesi üzerine emeklilik durumu yeniden değerlendirilen davacının, tekrar 2015 yılı itibarıyla emekliye sevk edilmesine ilişkin Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulunun ... tarih ve ... sayılı kararının iptali istemiyle temyizen incelenen davanın açıldığı anlaşılmaktadır.
+Davacının, ilk re'sen emekliliğe sevk işlemine ilişkin yapılan yargılamada ... İdare Mahkemesince verilen iptal kararının, gerekçesi değiştirilerek onanmasına dair Danıştay Beşinci Daire kararında yer alan, davacının re'sen emekliliğe sevk edilmesine dair işlemin hukuka aykırı olduğuna ilişkin gerekçede; "Kararın; davacının doğrudan görevine başlatılması sonucunu doğurmayıp, re'sen emekliye sevk edilip edilmeyeceği konusunda idare tarafından yeniden bir değerlendirme yapılacağı" hususunun vurgulanmış olmasında hukuki isabetsizlik bulunmamakta ise de; temyizen incelenmekte olan işbu ikinci davanın, anılan Daire kararı gerekleri gözetilmeksizin işlem tesis edilmesi sebebiyle açıldığı göz önünde bulundurulduğunda, davalı idarenin, Danıştay Beşinci Daire kararının gerekçesine uygun davranmamasının hukuki sonuçlarına katlanması, hukuk devleti ilkesinin zorunlu bir sonucu olarak ortaya çıkmaktadır.
+Danıştay Beşinci Dairesince, ilk davada verilen karar ile idarenin eşit, objektif ve istikrarlı uygulama yapmadığı ortaya konulmuş iken; İdare Mahkemesince bu kez davacı hakkında tekrar tesis edilen dava konusu re'sen emekliye sevk işleminin de iptali yolunda verilen kararda, davalı idarece davacının durumu ile ilgili olarak "yeniden değerlendirme yapılacağının" kabulü; verilen iptal kararının davacı yönünden doğurduğu hukuki sonucun etkisiz kalmasına yol açacağı gibi; yargı kararının gereklerini yerine getirmediği tartışmasız olan idareye, bu tutumunu sürdürme olanağı da tanıyacaktır.
+Nitekim, konuya ilişkin olarak Dairemizde mevcut emsal nitelikteki dosyalarda; idarenin, sadece ikinci kez re'sen emekliye sevk işleminden kaynaklanan uyuşmazlıklarda değil, daha sonra tesis edilen yeni re'sen emekliye sevk işlemi ile ilgili davalarda da aynı tutumu sergilediği görülmektedir.
+Böyle bir durumun, sözü edilen Geçici 27. madde hükmü uyarınca tesis edilen re'sen emekliye sevk işlemleri ile ilgili yargılamaları kısır döngüye sokacağı; verilen yargı kararlarının idare tarafından gereği gibi uygulanması noktasında zafiyete sebep olacağı açıktır.
+İdarenin, "kararı şeklen uygulamaktan" öteye gitmeyen bu ısrarlı tutumunun, hukuk devleti ilkesi ile de bağdaşmadığını ayrıca vurgulamak gerekir.
+Yukarıda değinilen tüm hukuki ve fiili durum karşısında; İdare Mahkemesi kararında yer verilen ve Bölge İdare Mahkemesince de, davacının istinaf başvurusu reddedilmek suretiyle aynen kabul edilmiş olan, "davalı idarece, davacının resen emekliye sevk edilip edilmeyeceği konusunda yeniden bir değerlendirme yapılacağından, kararın, davacının doğrudan görevine başlatılması sonucunu doğurmayacağı" şeklindeki gerekçede hukuki isabet bulunmadığından; davacının temyiz isteminin kabulüyle, temyize konu kararın, "anılan gerekçesi" yönünden bozulması gerektiği görüşüyle, Daire kararının, davacının temyiz isteminin reddine ilişkin kısmına katılmıyoruz.
