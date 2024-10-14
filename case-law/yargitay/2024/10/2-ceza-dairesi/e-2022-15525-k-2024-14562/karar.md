@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/15525 E. , 2024/14562 K.
+
+"İçtihat Metni" B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Ceza Dairesi
+SAYISI :2021/134 E. 2021/701 K.
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Bölge Adliye Mahkemesince kurulan hükme yönelik temyiz incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz isteminin, temel ceza belirlenirken en üst hadden uygulanması gerektiğine, şartları oluşmamasına rağmen takdiri indirim uygulanmasının usûl ve yasaya aykırı olduğuna, zincirleme suç hükümlerinin uygulanması gerektiğine, sanık müdafiinin temyiz isteminin ayrıca mala zarar verme suçundan hüküm kurulmasının hukuka aykırı olduğuna, ceza miktarı yönünden teşdit uygulanmasının hakkaniyete aykırı olduğuna, beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında mala zarar verme suçundan kurulan mahkûmiyet kararında herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık hakkında verilen karar hukuka uygun bulunduğundan, katılan vekili ve sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Ceza Muhakemesi Kanunu'nun 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Alanya 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.10.2024 tarihinde oy birliğiyle karar verildi.
