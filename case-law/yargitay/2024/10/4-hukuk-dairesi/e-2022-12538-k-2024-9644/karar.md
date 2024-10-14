@@ -1,0 +1,26 @@
+4. Hukuk Dairesi 2022/12538 E. , 2024/9644 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/635 E., 2022/774 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 26.09.2019 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı araç ile başka bir aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 4.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL geçici bakıcı gideri tazminatı olmak üzere toplam 5.000,00 TL tazminatın davalıya başvuru tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini toplam 309.873,97 TL'ye yükseltmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davalının tahkimden önce davacıya tazminat ödediğini, davalının sorumluluğunun sona erdiğini, davacının bakiye tazminat talebinin reddi gerektiğini, maluliyet raporunun hatalı olduğunu, hatır taşıması ve müterafik kusur indirimi yapılması, kusur raporu alınması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; başvurunun kabulü ile 290.825,10 TL sürekli iş göremezlik tazminatı, 12.986,17 TL geçici iş göremezlik tazminatı ve 6.062,70 TL geçici bakıcı gideri tazminatı olmak üzere toplam 309.873,97 TL tazminatın 21.08.2020 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, davacı lehine 30.141,18 TL tam nispi vekalet ücretine hükmedilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davalı vekilinin vekalet ücretine ilişkin itirazının kabulüne, diğer itirazlarının reddine, Uyuşmazlık Hakem Heyeti kararının hüküm kısmının vekalet ücretine ilişkin bendinin düzeltilmesine, davacı lehine 6.028,23 TL (1/5 oranında) nispi vekalet ücretine hükmedilmesine, hükmün kalan kısmının aynen infazına karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; başvurunun dava şartı eksikliği nedeniyle usulden reddi gerektiğini, maluliyet raporunun hatalı olduğunu, 5271 sayılı CMK’nın 253 üncü maddesi kapsamında uzlaşmanın olup olmadığının tespit edilmesi, tazminat hesabının TRH 2010 Yaşam Tablosu ve % 1,8 teknik faize göre yapılması, davacının ev hanımı olması sebebiyle asgari geçim indirimi dahil edilmemiş asgari ücrete göre hesaplama yapılması gerektiğini, davalının geçici iş göremezlik tazminatı, geçici bakıcı gideri tazminatı ve tedavi giderinden poliçe teminatı kapsamında sorumlu olmadığını, davacının devlet memuru olup olmadığı ve SGK tarafından davacıya geçici iş göremezlik ödemesi yapılıp yapılmadığı araştırılmadan hüküm kurulmasının hatalı olduğunu, SGK tarafından davacıya yapılan rücuya tabi bir ödeme varsa tazminattan mahsup edilmesi, bakıcı giderinden hakkaniyet indirimi yapılması, hatır taşıması indirimi yapılması, davacı lehine (1/5) oranında nispi vekalet ücretine hükmedilmesi gerektiğini belirtmiştir.
+B. Gerekçe
+Uyuşmazlık, davalı ... tarafından ZMSS poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacı yolcunun sürekli ve geçici iş göremezlik tazminatı ile geçici bakıcı gideri tazminatı talebine ilişkindir.
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, başvurunun usulüne uygun olduğu, maluliyet raporunun mevzuata uygun düzenlendiği, tazminat hesabının doğru olduğu, davalının poliçe teminatı kapsamında geçici iş göremezlik tazminatı ile geçici bakıcı gideri tazminatından sorumlu olduğu, davaya konu kazanın iş kazası niteliğinde olmadığı, bakıcı giderinden indirim yapılamayacağı, taşımanın hatır için yapıldığının anlaşıldığı, ancak hesaplanan tazminat üzerinden % 20 oranında hatır taşıması indirimi yapılması halinde bile bakiye poliçe teminat limitinin üzerinde bir değerin bulunmasına göre hatır taşıması indirimi yapılmasının sonuca etkili olmayacağı, hükmedilen vekalet ücretinin doğru olduğunun anlaşılmasına göre, usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+Aşağıda yazılı temyiz giderinin temyiz eden davalıya yükletilmesine
+Dosyanın mahkemeye gönderilmesine,14.10.2024 tarihinde oy birliğiyle karar verildi.
