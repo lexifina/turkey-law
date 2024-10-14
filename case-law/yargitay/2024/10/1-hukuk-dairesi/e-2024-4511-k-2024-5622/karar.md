@@ -1,0 +1,22 @@
+1. Hukuk Dairesi 2024/4511 E. , 2024/5622 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2022/616 E., 2023/364 K.
+
+Taraflar arasında birleştirilerek görülen tapu iptali ve tescil, olmazsa tazminat davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece kararın bozulmasına karar verilmiştir.
+
+Mahkemece, bozmaya uyularak yapılan yargılama sonucunda asıl davada tazminat isteğinin kabulüne, birleştirilen davanın reddine karar verilmiştir.
+
+Karar, asıl ve birleştirilen davada davacı mirasçıları vekili tarafından duruşma istekli, asıl davada davalı ... mirasçıları vekili ve asıl davada davalılar ... ve ... vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 02.07.2024 Salı günü duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
+
+Belli edilen günde, temyiz eden davacı ... v.d. vekilleri Avukat ..., Avukat ..., davalı ... v.d. vekili Avukat ... Kakıl ile temyiz edilen davalı ... vekili Avukat ... geldiler, diğer davalılar gelmedi. Gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. Temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede;
+
+Temyiz incelemesine esas olmak üzere; Ankara Cumhuriyet Başsavcılığının 2024/148200 sayılı soruşturma dosyasının yetkisizlikle Giresun Cumhuriyet Başsavcılığına gönderilmesine karar verildiği anlaşılmakla, Giresun Cumhuriyet Başsavcılığının 2024/7319 sayılı soruşturma dosyasının sonuçlanıp kesinleşmesinin beklenilmesi, kesinleştikten sonra ilgili merciinden temini ile evrakına eklenmesi ve temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekmektedir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Giresun 2. Asliye Hukuk Mahkemesine GERİ ÇEVRİLMESİNE,
+
+14.10.2024 tarihinde oy birliğiyle karar verildi.
