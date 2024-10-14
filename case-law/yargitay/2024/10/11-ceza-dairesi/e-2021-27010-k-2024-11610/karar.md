@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/27010 E. , 2024/11610 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2018/39 E. 2018/377 K.
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Uzlaştırma işlemi sırasında, katılanın edim talebinde bulunması ve sanığın da edimi ileri tarihte taksitler halinde yerine getirme talepleri üzerine mahkeme tarafından edim yerine getirilene kadar hükmün açıklanmasının geri bırakılmasına karar verildiği, ancak taahhüt edilen ödemenin gerçekleşmediğinin katılanın ibraz ettiği dilekçe doğrultusunda Mahkeme tarafından tespiti üzerine duruşma açılmaksızın evrak üzerinden ek karar ile hükmün açıklanmasına karar verilmesi nazara alındığında; 5271 sayılı Kanun'un 254 üncü maddesinin ikinci fıkrasında yer alan, “Uzlaşma gerçekleştiği takdirde, mahkeme, uzlaşma sonucunda sanığın edimini def’aten yerine getirmesi halinde, davanın düşmesine karar verir. Edimin yerine getirilmesinin ileri tarihe bırakılması, takside bağlanması veya süreklilik arzetmesi halinde; sanık hakkında, 231 inci maddedeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilir. Geri bırakma süresince zamanaşımı işlemez. Hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, uzlaşmanın gereklerinin yerine getirilmemesi halinde, mahkeme tarafından, 231 inci maddenin onbirinci fıkrasındaki şartlar aranmaksızın, hüküm açıklanır.” şeklindeki düzenlemeden de anlaşılacağı üzere, uzlaşmanın gereklerini yerine getirilmemesi halinde mahkeme tarafından sanık hakkındaki hükmün açıklanmasının geri bırakılması kararının açıklanmasında, anılan Kanun’un 231 inci maddesinin on birinci fıkrasındaki şartların aranmayacağı, bununla birlikte anılan fıkranın maddesinin ikinci cümlesinde yer alan, “Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir.” şeklindeki düzenlemenin mahkemesince gözetilmesi gerektiği, bu nedenle mahkemenin duruşma açarak sanığın hukuki durumunun değerlendirilmesi gerekirken, savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar vermesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 14.10.2024 tarihinde oy birliğiyle karar verildi.
