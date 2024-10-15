@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2024/3325 E. , 2024/8552 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili tarafından çeke dayalı kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlu adına çıkartılan örnek 10 ödeme emrinin 05.07.2014 tarihinde iade edildiği ve 31.10.2022 tarihinde ise icra mahkemesine başvurarak itirazlarını bildirdiği anlaşılmıştır. Alacaklının takibe devam iradesi göstermesi halinde borçluya ödeme emrinin tebliğ edilmemesi şikayet ve itirazda bulunmasına engel teşkil etmeyeceğinden ve somut olayda alacaklı borçluya ait hak ve alacaklar üzerine haciz talebinde bulunmakla takibe devam iradesini ortaya koymuştur. Kaldı ki borçlunun itiraz talebinden kısa süre sonra ödeme emrinin borçluya tebliğ edildiği görülmüştür.
+O halde mahkemece, itirazın esası incelenerek oluşacak sonucuna göre bir karar verilmesi gerekirken borçluya ödeme emri tebliğ edilmeden itiraz hakkı doğmayacağı gerekçesi ile istemin reddi isabetsizdir.
+SONUÇ:
+Borçlunun temyiz itirazının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, İzmir Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin istinaf talebinin esastan reddine ilişkin 19.02.2024 tarih ve 2023/700 E. - 2024/440 K. sayılı kararının KALDIRILMASINA,
+İzmir 12.İcra Hukuk Mahkemesi’nin 17.01.2023 tarih ve 2022/719 E. - 2023/97 K. sayılı kararının BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 15.10.2024 gününde oy birliğiyle karar verildi.
