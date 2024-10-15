@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2021/258",
+  "karar_no": "2024/238",
+  "decision_date": "2024-10-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1086483300",
+  "source_id": "1086483300",
+  "source_sha256": "3537e0285d94142cf51e9e28e406974091dd523e432eb81799ee50eb584b4ba5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1086483300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
