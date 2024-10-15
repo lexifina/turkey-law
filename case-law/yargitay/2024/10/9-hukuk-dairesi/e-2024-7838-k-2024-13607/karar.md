@@ -1,0 +1,72 @@
+9. Hukuk Dairesi 2024/7838 E. , 2024/13607 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+KARAR : İstinaf başvurularının kabulü ile davanın reddi
+İLK DERECE MAHKEMESİ : Ankara 14. İş Mahkemesi
+
+Taraflar arasındaki alacak davasından dolayı yapılan ilk yargılama sonunda İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiş, kararın davalılar vekillerince istinaf edilmesi üzerine Bölge Adliye Mahkemesince İlk Derece Mahkemesi kararının ortadan kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+Bölge Adliye Mahkemesinin ortadan kaldırma kararı üzerine yeniden yargılama yapan İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiştir.
+Kararın davalılar vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü.
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin Ocak 2010-Aralık 2014 tarihleri arasında davalı Şirketlerin yurt dışında bulunan şantiyelerinde şantiye şefi olarak çalıştığını, iş sözleşmesinin haksız ve bildirimsiz olarak işveren tarafından feshedildiğini, işçilik alacaklarının ödenmediğini ileri sürerek kıdem ve ihbar tazminatları, yıllık izin ücreti, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalılar vekili cevap dilekçelerinde; davacının müvekkili Şirkette çalışmadığını, zamanaşımı def'i ve husumet itirazında bulunduklarını, davacının dava konusu ettiği alacak kalemlerinin çalıştığı ülke mevzuatına göre değerlendirilmesi gerektiğini savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; Bölge Adliye Mahkemesinin kaldırma kararı sonrasında yapılan yargılama sonunda davacının iş sözleşmesinin haklı neden olmadan işverence feshedildiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalılar vekilleri istinaf başvurusunda bulunmuşlardır.
+
+B. İstinaf Sebepleri
+Davalılar vekilleri; davacının alacaklarının Rusya Federasyonu İş Kanunu, Türkmenistan İş Kanunu ve Azerbaycan İş Kanunu hükümlerine göre zamanaşımına uğradığını, davacının hesaplamalara temel alınan ücretinin gerçeği yansıtmadığını, belirli süreli iş sözleşmesi ile çalışan davacının kıdem ve ihbar tazminatına hak kazanamadığını, davacının yıllık izinlerini kullandığını, kullanmadığı izinlerinin ise kendisine ödendiğini belirterek İlk Derece Mahkemesi kararının ortadan kaldırılmasına karar verilmesi istemi ile istinaf yoluna başvurmuştur.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; İlk Derece Mahkemesinin kararına karşı sadece davalılar tarafından istinaf başvurusunda bulunulması nedeniyle davada reddedilen fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil alacakları yönünden inceleme yapılmasının mümkün olmadığı, yine davacı istinafı olmadığından feshe bağlı alacaklara yönelik olarak en son çalışılan ülkenin Rusya olması sebebiyle Rus hukukuna göre hüküm kurulmuş olması üzerinde durulmadığı, başka bir ifadeyle her ne kadar davacının Türkmenistan ve Azerbaycan'da da çalışmaları bulunmakta ise de, davacı istinafının bulunmadığı da gözetilerek sadece Rus hukuku esas alınarak değerlendirilmelerin yapıldığı; somut uyuşmazlıkta iş sözleşmesinin 19.05.2014 tarihinde sona erdiği, davanın ise 26.12.2017 tarihinde açıldığı, dolayısıyla Rusya Federasyonu İş Kanunu'nun 392 nci maddesine göre dava tarihi itibarıyla bireysel iş uyuşmazlığının çözümü için mahkemeye başvurma süresi olan 3 aylık sürenin dolduğu, İlk Derece Mahkemesince Rusya hukukuna tâbi çalışma dönemine ilişkin alacak talepleri yönünden hak düşürücü sürenin geçmesi nedeniyle taleplerin reddine karar verilmesi gerekirken yazılı şekilde kabulüne karar verilmesinin hatalı olduğu, bu nedenle hak düşürücü sürenin geçmesi sebebiyle davanın reddine karar verilmesi gerektiği gerekçeleriyle davalılar vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davacı vekili; uyuşmazlığa Türk hukukunun uygulanması gerektiğini, mutad işyerinin Rusya olarak belirlenmesinin hatalı olduğunu, davacının sadece Rusya'da çalışmadığını, Türkmenistan ve Azerbaycan'da da çalışmasının bulunduğunu, tüm ülkelerde yer alan şirketler arasında organik bağ bulunduğunu ve asıl işverenin ... Holding olup bu Şirketin de yasal adresinin Türkiye'de olduğunu, bu durumda somut olayda Rus hukukunun uygulanmasının mümkün olmadığını belirterek Bölge Adliye Mahkemesi kararının bozulması istemi ile temyiz yoluna başvurmuştur.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık; iş sözleşmesine uygulanacak hukuk, zamanaşımı def'i ile davanın süresinde açılıp açılmadığı noktalarında toplanmaktadır.
+
+2. İlgili Hukuk
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 371 inci maddesi.
+
+2. 6100 sayılı Kanun'un "Hükmün kapsamı" kenar başlıklı 297 nci maddesinin ikinci fıkrası şöyledir:
+"...
+(2) Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir."
+3. 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (5718 sayılı Kanun) 27 nci maddesi şöyledir :
+" (1) İş sözleşmeleri, işçinin mutad işyeri hukukunun emredici hükümleri uyarınca sahip olacağı asgarî koruma saklı kalmak kaydıyla, tarafların seçtikleri hukuka tâbidir.
+(2) Tarafların hukuk seçimi yapmamış olmaları hâlinde iş sözleşmesine, işçinin işini mutad olarak yaptığı işyeri hukuku uygulanır. İşçinin işini geçici olarak başka bir ülkede yapması hâlinde, bu işyeri mutad işyeri sayılmaz.
+(3) İşçinin işini belirli bir ülkede mutad olarak yapmayıp devamlı olarak birden fazla ülkede yapması hâlinde iş sözleşmesi, işverenin esas işyerinin bulunduğu ülke hukukuna tâbidir.
+(4) Ancak hâlin bütün şartlarına göre iş sözleşmesiyle daha sıkı ilişkili bir hukukun bulunması hâlinde sözleşmeye ikinci ve üçüncü fıkra hükümleri yerine bu hukuk uygulanabilir."
+
+4. 5718 sayılı Kanun'un 2, 5, 8, 24, 40 ve 44 üncü maddeleri.
+
+5. Rusya Federasyonu İş Kanunu'nun iş sözleşmesinin son bulduğu tarihte yürürlükte bulunan 392 nci maddesi şu şekildedir:
+“Çalışan, hakkının ihlal edildiğini öğrendiği veya öğrenmesi gerektiği günden itibaren üç ay içinde bireysel iş uyuşmazlığının çözümü için mahkemeye başvurma hakkına sahiptir.
+İşveren, çalışanın işletmeye verdiği zararın tazminine ilişkin uyuşmazlıklarda, zararın tespit edildiği tarihten itibaren bir yıl içinde mahkemeye gitme hakkına sahiptir.
+Bu maddede belirtilen sürelerin geçerli bir nedenle kaçırılması durumunda, bu süreler mahkeme tarafından tekrar başlatılabilir.”
+3. Değerlendirme
+1. Maddi hukukun bir müessesesi olan zamanaşımı, hukuki işlem ve ilişkinin esasına uygulanan hukuka tâbidir (..., Milletlerarası Özel Hukuk, Ankara, 2022, s.315; ...., Türk Milletlerarası Özel Hukuku, Ankara, 2021, s.127). Buna göre Rusya Federasyonu İş Kanunu'nun bu konudaki hükümlerinin uyuşmazlıkta uygulanması, 5718 sayılı Kanun'un 2 ve 8 inci maddelerinin bir gereğidir.
+
+2. İlâmın İlgili Hukuk kısmının (5) numaralı paragrafında yer verilen Rusya Federasyonu İş Kanunu'nun mahkemeye başvurma sürelerinin düzenlendiği 392 nci maddesinde belirtilen sürelerin, Dairemizce daha önce bazı kararlarda hak düşürücü süre olduğu belirtilmişse de yeniden yapılan değerlendirmede bu sürelerin zamanaşımı süresi niteliğinde olduğu sonucuna varılmıştır.
+Somut uyuşmazlıkta Bölge Adliye Mahkemesince, söz konusu sürelerin hak düşürücü süre olarak nitelendirilmesi hatalıdır.
+Ayrıca 6100 sayılı Kanun'un 297 nci maddesinin ikinci fıkrasına göre hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin karar verilmesi gerekirken, Bölge Adliye Mahkemesince hüküm yerinde davanın "hak düşürücü süre nedeniyle reddine" karar verildiğinin yazılması da hatalı olmuştur.
+3. Bu açıklamalara göre somut olay değerlendirilecek olursa; dava tarihi itibarıyla zamanaşımı süresinin dolduğu ve davalılardan Renaissance ... tarafından da usulüne uygun şekilde zamanaşımı def'inde bulunulduğu anlaşılmaktadır. Bu nedenle, anılan davalı yönünden davanın reddine karar verilmesinde bir isabetsizlik bulunmamakta ise de diğer davalılar ..., Holding AŞ ve .... İnşaat Sanayi ve Ticaret AŞ vekillerinin zamanaşımı savunmasını içeren cevap dilekçeleri yasal süre içinde sunulmamıştır. Bu durumda anılan davalılar yönünden davaya karşı yapılan zamanaşımı def'i dikkate alınarak hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan, Bölge Adliye Mahkemesi kararının BOZULMASINA,
+Peşin alınan temyiz karar harcının istek hâlinde ilgiliye iadesine,
+Dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+15.10.2024 tarihinde oy birliğiyle karar verildi.
