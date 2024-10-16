@@ -1,0 +1,30 @@
+T.C.
+İZMİR
+6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/863 Esas
+KARAR NO : 2024/748
+DAVA : Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan)
+DAVA TARİHİ : 17/07/2024
+KARAR TARİHİ : 16/10/2024
+Mahkememizde görülen Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesi ile özetle; müvekkili şirket ile dava dışı ...Soğutma Sistemleri-... arasında 29.12.2023 tarihinde imzalanan "Isı Pompası ve Multi Klima Sözleşmesi" kapsamında müvekkilini, toplamda 2.956.000 TL bedelli çek ve 67.500 TL nakit havale ödemesi yaptığını, ancak dava dışı şirketin taahhüt edilen işleri yapmadığını, çeklerin bedelsiz kaldığını ve hizmet alınamadığını, daha sonra dava dışı şirketin çekleri davalı ...Faktoring A.Ş.'ye ciro ile temlik ettiğini, müvekkili şirketin, çeklerin bedelsiz olduğunu davalıya bildirdiğini, ancak davalının, kötü niyetle çekleri teslim alarak ihtiyati haciz kararı aldığını bildirerek, müvekkilin davalıya herhangi bir borcunun olmadığının tespitine, dava konusu ... nolu 10 Mayıs 2024 vadeli 328.000-TL bedelli, ... nolu 21 Mayıs 2024 vadeli 328.000-TL bedelli ve ... nolu 30 Mayıs 2024 vadeli 328.000-TL bedelli çeklerin bedelsiz olduğunun tespiti ile iptaline, davalı şirket tarafından 0002702 nolu 30 Mayıs 2024 vadeli 328.000-TL bedelli çek hakkında müvekkili şirket aleyhine ihtiyati haciz kararı alınması ihtimaline binaen söz konusu çek hakkında ihtiyati tedbir kararı verilmesini talep ve dava etmiştir.
+Davalı vekili İzmir ... Asliye Ticaret Mahkemesine vermiş olduğu cevap dilekçesi ile özetle; davacı ile dava dışı şirket arasında İstanbul Tahkim Merkezi (...)... numaralı dosyası ile ticari ilişki ve bu ilişki içerisinde düzenlenen çeklere istinaden çek bedellerine ilişkin ödemelerin iadesine dair dava görülmekle davacının işbu dosyadaki menfi tespit talebinin mükerrer nitelikte olduğunu, davacının ... başvurusunun lehe sonuçlanması halinde Tahkim tarafından verilecek hükme göre dava dışı diğer borçlu şirketin, davacının sözleşme kapsamında ödeme yaptığı bedelleri davacıya iade edecek olması sebebiyle reddine karar verilmesi gerektiğini, davacının işbu davadaki iddialarının asıl muhatabının dava dışı şirket olması nedeniyle davacı ve dava dışı şirket arasında görülen müvekkilinin taraf olmadığı ... başvurunun neticesinin huzurda görülen davaya sirayet edici etkisi gözetilerek bekletici mesele yapılmasını, davacının işbu davasında yalnızca yetkili hamile husumet yöneltildiğini, ancak davacı konu davasında ciro silsilesinde yer alan lehtara karşı da işbu davada husumet yöneltmesi gerektiğini, dava şartı eksikliğinin tamamlanması için davacı yana süre verilerek eksikliğin tamamlanmasını aksi halde davanın usulden reddedilmesi gerektiğini bildirerek, davanın usulden aksi halde esastan reddine karar verilmesini talep ve beyan etmiştir.
+İzmir ... Asliye Ticaret Mahkemesinin 13/09/2024 tarih ... esas-... karar sayılı kararı ile "...Taraflar arasındaki uyuşmazlık "faktoring" ilişkisinden kaynaklanmakta olup, söz konusu hukuk davalarına bakmaya, HSYK tarafından finans mahkemesi sıfatıyla 6102 sayılı Türk Ticaret Kanununun 5 inci maddesinin 2 nci bendi gereğince İzmir .... Asliye Ticaret Mahkemesinin münhasıran görevlendirilmesi nedeniyle anılan mahkemede davanın görülmesi gerektiğinden, mahkememizin görevsizliğine ve dava dosyasının İzmir ...Asliye Ticaret Mahkemesi'ne gönderilmesine..." karar verildiği ve mahkememizin ...esasına kaydı yapılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE & NETİCE VE KANAAT:
+Dava; bedelsizlik iddiasıyla açılan çeke dayalı menfi tespit( borçlu olmadığının tespiti) istemine ilişkindir.
+Tüm dosya birlikte incelenmekle; davacı, dava dışı...-... ile aralarında Isı Pompası ve ... Klima Sözleşmesi akdedildiğini, sözleşme kapsamında çek ve nakit ödemeler yapıldığını ancak bunların bir kısmının avans olarak ödendiğini, sözleşmede ... tarafından üstlenilen taahhüt edilen işin yapılmadığını buna dair Kuşadası Sulh Hukuk Mahkemesinin ... D. İş sayılı dosyası ile delil tespiti yapıldığını, ayrıca bu eksik/ ayıplı işler nedeniyle ... ile arasında tahkim başvurusunda bulunulduğunu; bunun İstanbul Tahkim Merkezi (...) ... numaralı dosyasıyla derdest olduğunu belirterek avans çekleri nedeniyle müvekkile borçlu olmadığının tespitine karar verilmesini talep ettiği anlaşılmışsa da,
+Hadisede faktoring ilişkisinin dava dışı ... Mühendislik-... tarafı ile ... Faktoring arasında olduğu, davacı ... MÜHENDİSLİK İNŞAAT PETROL SANAYİ VE TİCARET ANONİM ŞİRKETİ ile davalı...Faktoring arasında faktoring sözleşmesi bulunmayıp açılan davanın genel hükümlere göre açılmış bir menfi tespit davası olması nazara alınarak
+Hadisenin kül halinde bankacılık mevzuatından kaynaklanmayan genel hükümlere göre açılan menfi tespit davası olduğundan Mahkememizin görevsiz olduğu nazara alınarak mahkememizin görevsizliğine, işbölümü anlamında görev uyuşmazlığı hasıl olmakla dosyanın İzmir BAM ...hukuk dairelerine tevdine karar verilmiştir.
+HÜKÜM : Yukarıda yazılı bulunan gerekçeye göre;
+1- Davanın göreve ilişkin dava şartı bulunmadığından HMKnın 114/1-c ve 115/2 maddeleri gereğince usulden REDDİNE,
+2-Mahkememizin GÖREVSİZLİĞİNE,
+3-Mahkememiz ile evveliyatta karar veren İzmir ....Asliye Ticaret Mahkemesi arasında görev uyuşmazlığı hasıl olmakla dosyanın İZMİR BAM ... HUKUK DAİRELERİNE TEVDİNE,
+4-Dosyanın görevli mahkemeye gönderilmesi halinde harç ve yargılama giderlerine görevli mahkemece hükmedilmesine,
+5-Dosyanın görevli mahkemeye gönderilmemesi halinde, 3b hükmüne göre karar verildiğinde talep halinde yargılama giderlerine mahkememizce hükmedilmesine,
+6-Sair hususların görevli mahkemede değerlendirilmesine,
+Dair; gerekçeli kararın tebliğinden itibaren 6100 s. HMK'nın 341. v.d.maddeleri gereğince (2) hafta içerisinde,İzmir Bölge Adliye Mahkemesi Hukuk Dairesi Başkanlığına sunulmak üzere Mahkememize verilecek dilekçe ile istinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.16/10/2024
+Katip ...
+¸e-imza
+Hakim ...
+¸e-imza
