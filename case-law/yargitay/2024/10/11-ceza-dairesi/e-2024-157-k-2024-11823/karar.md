@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2024/157 E. , 2024/11823 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+
+Antalya Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 09.02.2023 tarihli ve 2022/1544 Esas, 2023/345 Karar sayılı kararının suçtan zarar gören vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Suçtan zarar gören vekili ...'un hükümden sonra verdiği 18.04.2024 tarihli dilekçesiyle sanık hakkındaki şikayetinden vazgeçtiğini beyan ettiğinden, 5271 sayılı Ceza Muhakemesi Kanunu’nun 243. maddesi gereğince şikayetten vazgeçme halinde katılma kararının hükümsüz kalacağı ve kararı temyiz etme hak ve yetkisinin sona ereceği, yargılama konusu resmî belgede sahtecilik suçu yönünden mağdurun suçtan zarar gören sıfatının, 5271 sayılı Kanun’un 237/1. maddesi uyarınca mezkûr suçtan açılan kamu davasına katılma hakkının ve aynı Kanun’un 260/1. maddesi gereği bu suçtan kurulan hükmü temyize hak ve yetkisinin bulunmadığı anlaşılmakla, suçtan zarar gören vekilinin temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye aykırı olarak, oy birliğiyle REDDİNE, Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Antalya 25. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.10.2024 tarihinde oy birliğiyle karar verildi.
