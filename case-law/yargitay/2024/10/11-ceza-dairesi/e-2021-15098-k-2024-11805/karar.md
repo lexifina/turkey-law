@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/15098 E. , 2024/11805 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir oldukları,
+5271 sayılı Ceza Muhakemesi Kanunu'nun kanun yollarına başvurma başlıklı 260/1. maddesindeki “hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli ve bu kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır” hükmü karşısında; 7201 sayılı Tebligat Kanunu’nun 11. maddesi uyarınca vekille takip edilen davalarda vekile tebligat yapılması zorunlu olup, katılan sıfatını alabilecek surette suçtan zarar görmüş olmasına rağmen iddianame ve duruşma günü usûlen tebliğ edilmediği için davaya katılma talebinde bulunamayan şikâyetçi şirketin yokluğunda verilen hükmü temyize hak ve yetkisinin bulunduğu, hükmü temyiz eden şikayetçi şirket vekilinin temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. Sanıklar hakkında resmi belgede sahtecilik suçundan kurulan beraat hükümlerine yönelik temyiz isteminin incelenmesinde
+Sanıklara yüklenen “resmi belgede sahtecilik" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıkların sorgularının yapıldığı 19.09.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla şikayetçi vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+II. Sanıklar hakkında nitelikli dolandırıcılık suçundan kurulan beraat hükümlerine yönelik temyiz isteminin incelenmesinde
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca vekille takip edilen işlerde tebligatın vekile yapılmasının zorunlu olduğu, kovuşturmanın her aşamasında müdahale yoluyla kamu davasına katılma hakkı bulunan şikayetçi şirketin vekili olduğu halde vekile duruşma günü usulen bildirilip, şikayet ve delillerini bildirip şirketin davaya katılma olanağı sağlanmadan hüküm kurulması suretiyle 5271 sayılı CMK’nin 234/1-b maddesine aykırı davranılması,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca oy birliğiyle BOZULMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+16.10.2024 tarihinde karar verildi.
