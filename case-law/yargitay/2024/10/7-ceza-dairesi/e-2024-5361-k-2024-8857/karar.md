@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2024/5361 E. , 2024/8857 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/1738 E., 2023/861 K.
+SUÇ : 4733 sayılı Tütün, Tütün Mamulleri ve Alkol Piyasasının
+Düzenlenmesine Dair Kanun'a muhalefet
+HÜKÜMLER : Mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yerel Mahkemece verilen kararın sanık ... müdafii ve sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+1. Birleşen Eskişehir 1. Asliye Ceza Mahkemesinin 2020/1193 Esas sayılı dosyasına ilişkin dosya arasında bulunan onaylı evrakların incelenmesinde, Eskişehir Cumhuriyet Başsavcılığının 2014/5961 sayılı iddianamesine göre, sanık ...'in de aralarında bulunduğu bazı sanıklar hakkında yapılan istihbari çalışmalarda, kaçak sigara sattıklarının tespiti üzerine iletişimin dinlenmesi ve teknik takip tedbirinin uygulandığı, iddianamede OLAY 21 olarak adlandırılan 30.10.2012 tarihli olay ve OLAY 23 olarak adlandırılan 10.11.2012 tarihli olay nedeniyle kaçak sigara alım satımına ilişkin görüşmelerinin olduğu belirtilmiş ise de, her iki olay nedeniyle alınan dinleme kararları, görüşme kayıtları, arama tutanakları ve arama kararlarının dosya içerisinde bulunan onaylı evraklar arasında bulunmadığı anlaşılmakla, söz konusu belgelerin aslı veya onaylı suretlerinin sanık ... yönünden tefrik edilen Eskişehir 1. Asliye Ceza Mahkemesinin 2013/279 Esas sayılı dosyası ile birleştirilmesine karar verilen aynı mahkemenin 2014/839 Esas sayılı dosyasından celp edilerek denetime olanak verecek şekilde dosya arasına alınması,
+
+2. Gerekçeli karar başlığında suç tarihleri arasında 17.09.2012 ve 03.10.2012 tarihlerinin de bulunması ve hükmün gerekçe bölümünde sanık ...'nin 17.09.2012 tarihli eylem ve 03.10.2012 tarihli eylemler nedeniyle de cezalandırıldığının belirtilmesine rağmen dosya içerisinde söz konusu eylemlere ilişkin dosyaların bulunmadığı, Yargıtay Cumhuriyet Başsavcılığının 25.03.2024 tarihli eksik belge talepli yazısı sonrasında gönderilen onaylı belgeler arasında da bulunmadıkları anlaşılmakla, daha önce Dairemizin 02.12.2015 tarihli ve 2015/9279 Esas, 2015/22697 Karar sayılı ilamı ve Dairemizin 14.03.2019 tarihli ve 2016/11867 Esas, 2019/27834 Karar sayılı ilamlarıyla zincirleme suç hükümlerinin değerlendirilmesi için bozulmasına karar verilen 17.09.2012 ve 03.10.2012 suç tarihli eylemlerle ilgili dosyaların akıbetinin araştırılarak, temyize konu dosya ile birleştirilmeleri hususunda karar verilip verilmediği, birleştirme kararı verilmiş ise soruşturma aşamasından başlayarak aslı veya onaylı suretlerinin temini, birleştirme kararı verilmemiş ise verilen nihai kararların dosya arasına alınması suretiyle dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle, 16.10.2024 tarihinde karar verildi.
