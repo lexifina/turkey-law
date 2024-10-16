@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2021/38655 E. , 2024/12675 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR: Hakaret, görevi yaptırmamak için direnme
+HÜKÜMLER: İstinaf başvurusunun esastan reddi, istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesinin yukarıda tarih ve numarası belirtilen kararının sanık tarafından temyizi üzerine yapılan ön incelemede;
+Bölge Adliye Mahkemesince verilen hükümler kanun yolu gösterilirken 5271 sayılı Ceza Muhakemesi Kanunu'nun 294. ve 295. maddeleri uyarınca sunulacak temyiz dilekçesinin hükümlerin hukuki yönüne ilişkin temyiz sebeplerini içermesi gerektiğine dair ihtarın bulunmaması karşısında; sanığa meşruhatlı tebligatla, yasal düzenlemeye uygun şekilde temyiz nedenlerini bildirir ek dilekçe verebileceği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususunda ihtar yapılmasının gerektiği,
+Anlaşıldığından, dosyanın tebliğ işlemleri gerçekleştirildikten ve sanık tarafından verilmesi halinde gerekçeli temyiz dilekçesi eklendikten ve ek tebliğname düzenlendikten sonra Dairemize yollanılmak üzere, incelenmeksizin İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+16.10.2024 tarihinde karar verildi.
