@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/9149 E. , 2024/11812 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafiinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Yargıtay Ceza Genel Kurulunun 22.04.2014 tarihli 2013/11-397 Esas ve 2014/202 Karar sayılı kararında da belirtildiği üzere, 5237 sayılı Kanun'un “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “belgede sahtecilik” suçunun hukuki konusunun kamu güveni olduğu, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişinin de haksızlığa uğrayıp, suçtan zarar görmesi halinde dahi, suçun mağdurunun toplumu oluşturan bireylerin tamamının, diğer bir ifadeyle kamunun olduğuna dair kabulünün etkilenmeyeceği, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağının kabulü gerekeceği, somut olayda sanığın 12.06.2015, 15.06.2015, 22.06.2015, 24.06.2015, 07.07.2015 ve 20.07.2015 tarihlerinde suçtan zarar görenler adına sahte nüfus cüzdanları düzenlemekten ibaret eyleminin aynı suç işleme kararıyla farklı tarihlerde birden fazla sahte belge düzenlemesi nedeniyle zincirleme şekilde işlenmiş tek bir resmi belgede sahtecilik suçunu oluşturduğu gözetilmeden, beş ayrı mahkumiyet hükmü kurulması suretiyle fazla tayini,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin oy birliğiyle BOZULMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.10.2024 tarihinde karar verildi.
