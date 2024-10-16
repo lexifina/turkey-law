@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2022/902 E. , 2024/11744 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, katılanı cep telefonundan arayarak "pkk üzerinden para çekmiş ve senin adına kimlik çıkarmış, senin üzerinde para varsa bize yatır, daha sonra sana parayı iade edeceğiz, bu devlet işi" diyerek para istediği, katılanın da altın bozdurarak telefonda kendisine söylenen ve sanığa ait olan hesaba 8.020,00 TL parayı yatırdığı, sanığın parayı çektiği ve bu şekilde dolandırıcılık suçunu işlediği iddia olunan olayda;
+Sanığın aşamalarda suçlamaları kabul etmeyerek yanına gelen bir şahsın kimliğini evde unuttuğunu kendisine gelecek olan parayı çekip çekemeyeceğini sorduğunu, kendisinin de yardımcı olmak için kabul ettiğini belirtmiş olduğu katılanın alınan beyanın da da 18.09.2013 tarihinde kendisini [TELEFON] numaralı telefon hattından arayan şahsın yönlendirmesi ile söz konusu parayı sanığın kimlik bilgilerine yatırdığını belirtmiş olduğu anlaşılmakla, katılanın olay tarihinde arayan söz konusu [TELEFON] numaralı hattın fiili kullanıcısının tespit edilmemiş olması karşısında maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkartılması açısından; öncelikle, katılanı arayan [TELEFON] numaralı hattın suç tarihi ve bir hafta öncesindeki arama-aranma hts dökümlerinin çıkartılarak ilgili numaranın olay tarihi ve hemen öncesinde fiili kullanıcısı veya kullanıcılarının tespit edilmesi ile bu şahıslar ile sanık ...’un irtibatının olup olmadığının belirlenerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA,16.10.2024 tarihinde oy birliğiyle karar verildi.
