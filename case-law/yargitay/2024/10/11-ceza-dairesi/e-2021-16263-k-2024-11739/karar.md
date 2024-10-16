@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/16263 E. , 2024/11739 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Yargıtay Ceza Genel Kurulunun 2007/10-108 esas, 2007/152 karar sayılı ilâmında da belirtildiği üzere, kanun koyucunun ayrıca adlî para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adlî para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, alt sınırdan uzaklaşmanın gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği hâlde, sanık hakkında 5237 sayılı Kanun’un 158/1-f. maddesi uyarınca hüküm kurulurken, hapis cezasının alt sınırı olan 3 yıl hapis cezası belirlenmesine rağmen menfaat miktarının 43.000,00 TL olduğu gözetilerek adlî para cezasının menfaat miktarının iki katı olması ve günlüğü taktiren 40 TL olarak belirlenmesi nedeniyle ve alt sınır olan 2.150 gün yerine, 2.300 gün olarak belirlenmek suretiyle fazla adli para cezası tayini,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesinde verilen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla “2.300 gün”, “1.150 gün”, “958 gün” ve “38.320,00 TL” adli para cezası terimlerinin çıkarılarak yerine, sırasıyla “2.150 gün”, “1.075 gün”, “895 gün” ve “35.800,00 TL” adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16.10.2024 tarihinde oy birliğiyle karar verildi.
