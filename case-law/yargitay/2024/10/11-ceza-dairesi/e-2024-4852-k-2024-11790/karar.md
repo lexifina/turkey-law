@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2024/4852 E. , 2024/11790 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Bozma öncesi yapılan yargılamada sanık hakkında defter, kayıt ve belge gizleme suçundan sanığın beraatine karar verildiğinden zamanaşımı süresini kesen son sebebin 25.09.2014 sorgu tarihi olduğu halde gerekçede kesen en son nedenin sanık hakkında 21.05.2015 tarihinde verilen mahkumiyet kararı olduğu belirtilmiş ise de hüküm fıkrası doğru olduğundan bu husus hukuka sonuca etkili görülmemiş, Tebliğnamedeki düzelterek onama görüşüne iştirak edilmemiştir.
+Sanığın yargılama konusu 2011 takvim yılında sahte fatura kullanma ve defter, kayıt ve belge gizleme eylemleri için, 213 sayılı Vergi Usul Kanunu'nun 359/b ve 359/a-2. maddeleri uyarınca belirlenecek cezaların türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesinde öngörülen 8 yıllık olağan zamanaşımı süresinin, 2011 takvim yılında sahte fatura kullanma eylemi için kesen son sebep olan sanık hakkında mahkûmiyet hükmünün kurulduğu 21.05.2015 tarihinden ve defter, kayıt ve belge gizleme eylemi için kesen son sebep olan sanığın sorgusunun yapıldığı 25.09.2014 tarihinden karar tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davalarının düşmesine karar verilmesi gerektiği eleştiri nedeni dışında Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname’ye kısmen uygun olarak, oy birliğiyle ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.10.2024 tarihinde karar verildi.
