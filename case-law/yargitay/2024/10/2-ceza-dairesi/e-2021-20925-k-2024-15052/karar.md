@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2021/20925 E. , 2024/15052 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2018/3109 E., 2019/806 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : İlk derece mahkemesi kararları kaldırılarak yeni hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk derece mahkemesince sanık hakkında hırsızlık suçundan 5237 sayılı Kanun'un 142/2-h , 143, 168/2 ve 62. maddeleri uyarınca iki kez 3 yıl 1 ay 15 gün hapis cezasına hükmedildiği, sanık müdafinin istinaf talebi üzerine Adana Bölge Adliye Mahkemesi 8. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılarak sanığın hırsızlık suçundan 5237 sayılı Kanun'un 142/2-d, 143, 43/1, 168/2 ve 62. maddeleri uyarınca 3 yıl 10 ay 25 gün hapis cezası ile cezalandırılmasına karar verildiği ve sanık hakkında hırsızlık suçundan kurulan hükmün temyizi kabil olduğu anlaşılmakla;
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık ... müdafinin temyiz isteminin, mahkûmiyet kararının eksik inceleme sonucu verildiğine, şüpheden sanık yararlanır ilkesinin gözetilmediğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin mahkûmiyet kararı kaldırılarak sanığın mahkûmiyetine dair karar hukuka uygun bulunduğundan, sanık müdafinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Silifke 3. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2024 tarihinde oy birliğiyle karar verildi.
