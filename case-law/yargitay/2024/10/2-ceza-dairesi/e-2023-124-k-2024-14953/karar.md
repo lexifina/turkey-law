@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2023/124 E. , 2024/14953 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2021/303 E., 2022/691 K.
+SUÇ : Hırsızlık
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Düzeltilerek Onama
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. Sanık ... Hakkında Kurulan Hükmün Temyiz İncelemesi Neticesinde;
+Sanığın, Ulusal Yargı Ağı Bilişim Sistemi’nden alınan nüfus kayıt örneğine göre karar tarihinden sonra, 12.06.2023 tarihinde öldüğü anlaşılmakla, 5237 sayılı Türk Ceza Kanunu'nun 64/1 ve 5271 sayılı Ceza Muhakemesi Usulü Kanunu'nun 223/8. maddeleri uyarınca hakkında açılan kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun’un 223/8. maddesi gereği gerçekleşen ölüm nedeniyle DÜŞÜRÜLMESİNE,
+II. Sanık ... Hakkında Kurulan Hükmün Temyiz İncelemesi Neticesinde;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- Hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/2-h, 143, 62. maddelerine göre belirlenen 7 yıl 6 ay hapis cezasının, kazanılmış hak gözetilip sonuç olarak 5 yıl hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, yazılı şekilde 5 yıl hapis cezası tayin edilmesi,
+2- Sanık hakkında verilen hükümde, 5271 sayılı CMK'nın 324. maddesinin 2. ve 3. fıkralarında yargılama giderlerinin neleri kapsayacağının, kimin tarafından belirleneceğinin, kime ve nasıl yükletileceğinin düzenlendiği, buna göre iştirak hâlinde her bir sanığın sebebiyet verdiği yargılama giderlerinin ayrı ayrı, ortak yargılama giderlerinden ise paylarına düşen oranda sorumlu tutulmaları gerekirken yargılama giderlerinin eşit oranda alınmasına hükmedilmesi suretiyle 5271 sayılı CMK'nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, ancak, bu aykırılıkların aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, “5237 sayılı Kanun'un 142/2-h, 143, 62. maddelerine göre belirlenen 7 yıl 6 ay hapis cezasının, 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak gözetilerek, 5 yıl hapis cezası üzerinden infazının yapılmasına” karar verilmek ve hüküm fıkrasından yargılama giderlerine ilişkin bölüm çıkarılarak "sanıkların sebebiyet verdiği yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise paylarına düşen oranda sorumlu tutulmaları suretiyle yargılama giderlerinin tahsiline, sanıkların payına düşen miktar, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan daha az olması halinde Devlet Hazinesi üzerinde bırakılmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2024 tarihinde oy birliğiyle karar verildi.
