@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2021/20379 E. , 2024/15185 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2018/3044 E., 2019/158 K.
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : İlk derece mahkemesi kararı kaldırılarak yeniden hüküm kurulmasına
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin, müvekkil şirket zararını sanığın tamamen gidermemiş olmasının somut olayda sanığın pişmanlık göstermediğini açıkça ortaya koymakta olduğunu, müvekkil kurumun rızası olmadan hem de tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edildiği açık olduğundan karşılıksız yararlanma suçunun unsurlarının oluştuğu, usûlsüz elektrik kullanımının değil kaçak kullanım olduğunun ortada olduğu, sanık hakkında en üst sınırdan mahkûmiyet kararı verilmesi gerekirken müvekkil kurumun zararının tam karşılanmamış olması dikkate alınmayarak beraat kararı verilmiş olmasının haksız ve hukuka aykırı olduğuna yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında karşılıksız yararlanma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla Bölge Adliye Mahkemesi'nce verilen karar hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca İstanbul 54. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2024 tarihinde oy birliğiyle karar verildi.
