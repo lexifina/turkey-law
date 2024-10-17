@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2024/3541 E. , 2024/11890 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Bozma üzerine yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Dairemizin25.10.2022 tarihli ve 2021/2977 Esas, 2022/2977 Karar sayılı bozma ilamında da belirtildiği üzere, Anayasa Mahkemesi'nin, 02.08.2022 tarihli ve 31911 sayılı Resmi Gazete'de yayımlanan 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 sayılı Kararı ile; 5271 sayılı Kanun'a 17.10.2019 tarihli ve 7188 sayılı Kanun'un 31 inci maddesiyle eklenen geçici 5 inci maddesinin (d) bendinde yer alan ''...kovuşturma evresine geçilmiş, hükme bağlanmış...'' ibaresinin ''... seri muhakeme usulü...'' yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verilmiş olması ve yargılama konusu mühür bozma suçunun seri yargılama usulüne tabi olması karşısında, sanık hakkında, 5271 sayılı Kanun'un 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi açısından, yerel mahkemece dosyanın Cumhuriyet Başsavcılığına tevdi edilmesinde zorunluluk bulunduğu gözetilmeksizin dosya üzerinden hüküm kurmak suretiyle savunma hakkının kısıtlanmış olması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2024 tarihinde karar verildi.
