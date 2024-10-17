@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2024/10950 E. , 2024/15043 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2016/332 E., 2016/407 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında kurulan hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260. maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I-Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik yapılan isteminin incelenmesinde;
+Sanığın eylemine uyan 5237 sayılı Kanun'un 116/1. maddesinde düzenlenen konut dokunulmazlığının ihlâli suçu için öngörülen cezanın üst sınırına göre aynı Kanun’un 66/1-e maddesi uyarınca hesaplanan 8 yıllık asli zamanaşımının, 5237 sayılı Kanun’un 67/2-d maddesi uyarınca zamanaşımını kesen son işlem olan 23.06.2016 günlü mahkûmiyet tarihinden inceleme tarihine kadar gerçekleşmiş bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanığın tekerrüre esas alınan Batman 1. Asliye Ceza Mahkemesinin 26.10.2010 tarihli ve 2010/1182 Esas 2010/1398 Karar sayılı, 08.01.2011 tarihinde kesinleşen ilâmında iki ayrı suçtan hükümlülük kararı bulunması karşısında; 5275 sayılı Kanun'un 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, ilâmın tamamının tekerrüre esas alınması ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, aynı Kanun’un 322. maddesi uyarınca sanık hakkında tekerrür hükümlerinin uygulanmasıyla ilgili olan hüküm fıkrasının çıkartılarak, yerine " Sanığın adli sicil kaydına esas alınan Batman 1. Asliye Ceza Mahkemesinin 26.10.2010 tarih ve 2010/1182 Esas 2010/1398 Karar sayılı ilâmında 5237 saylı TCK'nın 142/1-b maddesindeki hırsızlık suçu nedeniyle hükmolunan 2 yıl hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınarak, sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestik tedbirinin uygulanmasına" ibaresinin eklenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2024 tarihinde oy birliğiyle karar verildi.
