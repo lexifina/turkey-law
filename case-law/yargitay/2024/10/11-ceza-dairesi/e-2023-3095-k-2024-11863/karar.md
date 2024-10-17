@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2023/3095 E. , 2024/11863 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı;
+Sanık hakkında 5809 sayılı Elektronik Haberleşme Kanunu'na (5809 sayılı Kanun) muhalefet suçundan sonuç olarak hükmolunan 1000 TL adlî para cezasına ilişkin mahkûmiyet hükmünün tür ve miktarı itibarıyla 6217 sayılı Kanun'un 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 2. maddesi uyarınca kesin nitelikte olduğu tespit edilmekle, gereği düşünüldü:
+1-5809 sayılı Kanun'a Muhalefet Suçundan Kurulan Hüküm Yönünden;
+6217 sayılı Kanun'un 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 2. maddesi uyarınca, sanık hakkında doğrudan hükmedilen 1000 TL adli para cezasına ilişkin hüküm kesin nitelikte olduğundan, sanığın temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi göndermesiyle 1412 sayılı CMUK'nin 317. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+2.Nitelikli Dolandırıcılık Suçundan Kurulan Hüküm Yönünden;
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+3.Dolandırıcılık Suçundan Kurulan Hükümler Yönünden;
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, uzlaşmada duran süre de göz önünde alınarak yapılan incelemede;
+Sanığa yüklenen “dolandırıcılık” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen olağanüstü zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2024 tarihinde karar verildi.
