@@ -1,0 +1,72 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2024/914 E. , 2024/2411 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2024/914
+Karar No : 2024/2411
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALILAR) : 1- ...
+VEKİLİ: Hukuk ve Mevzuat Genel Müdürü ...
+2- ... Bakanlığı
+VEKİLİ: Huk. Müş. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Tokat Vali Yardımcısı olarak görev yapmakta olan davacı tarafından; 3 sayılı Cumhurbaşkanlığı Kararnamesi'nin 2 ve 3. maddeleri uyarınca Konya İl Hukuk Müşavirliğine atanmasına ilişkin 12/08/2022 tarih ve 31921 sayılı Resmi Gazete'de yayımlanan 11/08/2022 tarih ve 2022/392 sayılı Cumhurbaşkanlığı Kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; 16/07/1986 tarih ve 19166 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Mülki İdare Amirleri Atama, Değerlendirme ve Yerdeğiştirme Yönetmeliği düzenlemelerine göre, meslek mensuplarının grup hizmetinde geçecek toplam hizmet süresinin 25; Eşdeğer Görev Cetvelinin (I) numaralı grup hizmetinde geçecek hizmet süresinin 5 yıl olduğu, bu süreyi tamamlamış olanlardan üstün başarılı olanların, hizmet gerekleri ve ihtiyaçlar gözetilerek, yine (I) grup hizmetinde yer alan eşdeğer bir göreve atamasının yapılabileceği, bununla birlikte, bu süreler de dahil olmak üzere tüm hizmet gruplarında geçecek hizmet süresini tamamlayan meslek mensuplarının, eşdeğer görev, sınıf ve coğrafi bölge esasına bakılmaksızın uygun görülen yer ve görevlere atanması hususunda idareye takdir yetkisi tanındığı, öte yandan, bulunduğu grupta iki yıllık görev süresini tamamlayanların, aynı grup içinde, hizmet gereklerine bağlı olarak, eşdeğer veya aynı göreve, yer değiştirme suretiyle atanabileceği, bu durumda, 25 yıl, 10 ay, 11 gün süreyle meslek mensubu olarak görev yapan, dolayısıyla diğer hizmet grupları ile birlikte (I) numaralı grup hizmet süresini de tamamlayan ve bulunduğu (I) numaralı grupta 2 yıl, 10 gün süreyle Tokat Vali Yardımcısı olarak görev yaptığı anlaşılan davacının, eşdeğer görev olan "hukuk müşaviri" kadrosuna, hizmet gerekleri gözetilmek suretiyle takdir yetkisi kapsamında atanmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararıyla; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+Daire kararının özeti: Danıştay İkinci Dairesinin 14/12/2023 tarih ve E:2023/2425, K:2023/6014 sayılı kararıyla;
+Hakkında idari işlem tesis edilenlerce hukuka aykırılık iddialarının etkin bir biçimde ileri sürülebilmesi ve yargı mercii tarafından idari işlemin hukuki denetiminin gerçekleştirilebilmesi için idarece, tesis edilen işlemin maddi ve hukuki sebeplerinin açıkça ortaya konulması gerektiği,
+Davacının vali yardımcılığı görevinden, mevzuatta görev tanımı belirtilmemiş olan il hukuk müşavirliği kadrosuna atanmasını gerektirecek somut bir tespitin davalı idareler tarafından sunulamaması karşısında, kamu yararı ve hizmet gereklerine aykırı olarak tesis edilen dava konusu işlemde hukuka uyarlık, davanın reddine dair İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolunda verilen ... Bölge İdare Mahkemesi ... İdari Dava Dairesi kararında ise hukuki isabet görülmediği gerekçesiyle ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının bozulmasına karar verilmiştir.
+Bölge İdare Mahkemesi ısrar kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararıyla; istinaf başvurusunun reddi yolundaki ilk kararda ısrar edilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, dava konusu atama işlemine herhangi bir objektif ve/veya somut sebep gösterilmediği; atamasının yapıldığı Konya Valiliğinde hizmetine ihtiyaç bulunmadığı; il hukuk müşavirliği kadrosunun, haklarında "makul şüphe" bulunan kariyer personelin, icrai görevlerden uzaklaştırılmalarını temin amacıyla oluşturulduğu ve görev tanımının bulunmadığı; vali yardımcılığı ile il hukuk müşavirliğinin eşdeğer görev olarak sayılmış olmasının, bunların kadro açısından eşit olduğu anlamına gelmediği, hukuk müşaviri olarak atanmasını gerektirecek herhangi bir başarısızlığı olmadığı, hakkında adli veya idari incelemenin, araştırma, soruşturma veya kovuşturmanın bulunmadığı, il valisi veya mülkiye müfettişlerince yapılmış bir teklif bulunmadığı, atamanın rütbe tenzili ve itibar suikasti niteliğinde olduğu iddialarıyla ısrar kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMALARI : Davalı idareler tarafından, ısrar kararının hukuka ve usule uygun bulunduğu, davacı tarafından temyiz dilekçesinde ileri sürülen sebeplerin kararın bozulmasını gerektirecek nitelikte olmadığı, istemin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ ...'NUN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi ısrar kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Mersin Valiliği Kaymakam adayı olarak göreve başlayan ve muhtelif il ve ilçelerde kaymakam, genel sekreter, hukuk müşaviri ve vali yardımcısı olarak görev yapan davacı, son olarak 12/08/2020 tarihinde başladığı Tokat Vali Yardımcılığı görevini yürütmekte iken, 12/08/2022 tarih ve 31921 sayılı Resmi Gazete'de yayımlanan Cumhurbaşkanlığının ... tarih ve ... sayılı işlemi ile bu görevinden alınarak Konya Valiliği Hukuk Müşavirliğine atanmıştır. Bunun üzerine temyizen incelenen dava açılmıştır.
+
+İLGİLİ MEVZUAT :
+Anayasa'nın 2. maddesinde belirtilen Türkiye Cumhuriyeti Devletinin temel niteliklerinden olan "hukuk devleti" ilkesi, vatandaşlarına hukuk güvenliğini sağlayan, idarenin hukuka bağlılığını amaç edinen, buna karşılık kamu gücünün sınırsız, ölçüsüz ve keyfi kullanılmasını önleyen en önemli unsurlardan biridir.
+Üst Kademe Kamu Yöneticileri ile Kamu Kurum ve Kuruluşlarında Atama Usûllerine Dair 3 sayılı Cumhurbaşkanlığı Kararnamesi'nin "Atama usulü" başlıklı 2. maddesinde; "(1) Anayasanın 104 üncü maddesine göre yürütme yetkisinin sahibi olan Cumhurbaşkanı, atamaya yetkili amirlere ait yetkileri haizdir.
+(2) Bu Cumhurbaşkanlığı Kararnamesine ekli (I) sayılı cetvelde yer alan kadro, pozisyon ve görevlere Cumhurbaşkanı kararıyla, (II) sayılı cetvelde yer alan kadro, pozisyon ve görevlere Cumhurbaşkanı onayı ile atama yapılır. Bu cetvellerde sayılmayan kadro, pozisyon ve görevlere, ilgili Cumhurbaşkanı yardımcısı, bakan veya atamaya yetkili amirler tarafından atama yapılır. Cumhurbaşkanı yardımcısı ve bakan bu yetkisini alt kademedeki yöneticilere devredebilir." hükmü yer almaktadır.
+2577 sayılı İdari Yargılama Usûlü Kanunu'nun 2. maddesinin 1. fıkrasının (a) bendinde; idari işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için menfaatleri ihlal edilenler tarafından açılan davalar "iptal davası" olarak tanımlanmıştır.
+16/07/1986 tarih ve 19166 sayılı Resmi Gazete'de yayımlan Mülki İdare Amirleri Atama, Değerlendirme ve Yerdeğiştirme Yönetmeliği
+'nin "Eşdeğer Görevler" başlıklı 11. maddesinde; "Meslek mensuplarının ifa ettikleri görevlerden denk olanlar bir grupta toplanarak; beş "Grup Hizmeti" teşkil edilmiş ve gruplara giren görevler (Ek-IV) deki eşdeğer görev cetvelinde gösterilmiştir.
+Her grup hizmeti için tespit edilen en az hizmet süresi; o grup içindeki görevlerden birisinde geçirilebileceği gibi birden çok görevlerde de geçirilebilir.",
+"Hukuk İşleri Müdürlüğüne Atanma" başlıklı 20. maddesinde;
+Meslek mensupları, istek, sağlık nedenleri veya hizmet gerekleri dikkate alınarak 6 ıncı sınıf ilçe hizmeti şartı aranmaksızın hukuk işleri müdürlüğüne atanabilirler.
+İstek ve sağlık nedenleri dışında meslek mensuplarının hukuk işleri müdürlüğüne atanabilmesi için; son iki yıla ait mülki idare amiri değerlendirme raporlarından kaymakamlıkta veya vali yardımcılığında başarılı olamadıklarının anlaşılması veya İl Valisinin veya Mülkiye Müfettişinin bu yönde gerekçeli teklifinin bulunması şarttır.
+Hukuk işleri müdürleri Vali veya mülkiye müfettişlerinin teklifleri ve Bakanlığın kabulü üzerine tekrar kaymakamlık veya vali yardımcılığına atanabilirler. İstek ve sağlık nedeniyle hukuk işleri müdürlüğüne atananlar için yukarıdaki fıkra hükmü uygulanmaz.",
+"Aynı Grup İçinde Yerdeğiştirmeler" başlıklı 22. maddesinde; "Aynı grup hizmeti içinde yerdeğiştirmeler aşağıdaki şekilde yapılır. (...) B. İki yıldan sonra
+Bulunulan görevde yapılan hizmetin iki yılı aşmış olması halinde meslek mensubunun isteği ve Bakanlığın uygun görmesi veya hizmet gerekleri ve Bakanlıkça duyulan ihtiyaç üzerine; o grup hizmetindeki aynı veya eşdeğer görevlere yerdeğiştirme suretiyle atama yapılabilir." düzenlemeleri yer almaktadır.
+Anılan Yönetmelik'in eki Ek-IV sayılı "Eşdeğer Görev Cetveli"nde, I. Grup hizmetin 5 yıl olduğu, bu grup hizmetinde yer alan görevlerden I. Sınıf İlçe Kaymakamlığı ile I. ve II. Sınıf İl Vali Yardımcılığının, Hudut Mülki İdare Amirliğinin; I. ve II. Sınıf İl Hukuk İşleri Müdürlüğünün, İl Hukuk Müşavirliğinin, Genel Müdür Yardımcılığı, Hukuk Müşavirliği ve Daire Başkanlığının eşdeğer görevler olduğu kurala bağlanmıştır.
+
+HUKUKİ DEĞERLENDİRME:
+Mülki İdare Amirleri Atama, Değerlendirme ve Yerdeğiştirme Yönetmeliği
+'nin yukarıda yer verilen düzenlemeleri incelendiğinde, mülki idare amirlerinin göreve başlamalarından itibaren nerede ve hangi süreyle görev yapacaklarına, bulunduğu yerde görev süresini tamamlayanların hangi grup hizmetine atanacağına, atamalarda hangi sıranın takip edileceğine, grup hizmetlerinde geçecek sürelere, bu sürelerin hangi durumlarda ve ne kadar süreyle kısaltılabileceğine ilişkin ayrıntılı düzenlemelere yer verilmiştir.
+Anılan Yönetmelik'in 11. ve 22. maddeleri uyarınca, mülki idare amirlerinin grup hizmetlerini, aynı grup hizmeti içindeki birden çok görevde geçirebilecekleri, bulunduğu görevde iki yıldan fazla görev yapan mülki idare amirlerinin hizmet gerekleri ve Bakanlığın ihtiyacı üzerine bulunduğu grup hizmetindeki aynı veya eşdeğer görevlere yer değiştirme suretiyle atanması hususunda idareye takdir yetkisi tanındığı görülmektedir.
+Yönetmelik'in 20. maddesinde ise; mülki idare amirlerinin istek, sağlık nedenleri veya hizmet gerekleri dikkate alınarak hukuk işleri müdürlüğüne atanabilecekleri ancak istek ve sağlık nedenleri dışında mülki idare amirlerinin hukuk işleri müdürlüğüne atanabilmelerinin; son iki yıla ait mülki idare amiri değerlendirme raporlarından kaymakamlıkta veya vali yardımcılığında başarılı olamadıklarının anlaşılması veya İl Valisinin veya Mülkiye Müfettişinin bu yönde gerekçeli teklifinin bulunması şartlarına bağlandığı görülmektedir.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesi uyarınca, bir idari işlem, dava konusu edilmesi halinde diğer unsurları yanında sebep unsuru yönünden de yargı merciince hukuka uygunluk denetimine tabi tutulacak olup, sebep unsuru, idareyi işlem tesis etmeye sevk eden maddi veya hukuki durumlardır. İdare hukukunda sebepsiz idari işlemin olamayacağı, idarenin tüm işlemlerinin, idari faaliyetlerin nihai amacı olan kamu yararını gerçekleştirmeye yönelen bir sebebe dayanması gerektiği, bu anlamda, hakkında idari işlem tesis edilenlerce hukuka aykırılık iddialarının etkin bir biçimde ileri sürülebilmesi ve yargı mercii tarafından idari işlemin hukuki denetiminin gerçekleştirilebilmesi için idarece, tesis edilen işlemin maddi ve hukuki sebeplerinin ortaya konulması gerektiği açıktır.
+Kamu görevlilerinin grup hizmetindeki aynı veya eşdeğer görevlere yer değiştirme suretiyle atanması hususunda idareye tanınan takdir yetkisinin kullanımının, mutlak ve sınırsız olmayıp kamu yararı ve hizmet gerekleriyle sınırlı olduğu ve bu açıdan yargı denetimine tabi bulunduğu İdare Hukukunun bilinen ilkelerindendir.
+Yukarıda yer verilen Yönetmelik'in 20. maddesinde; mülki idare amirlerinin hukuk işleri müdürlüğüne atanmalarının düzenlediği ve bu göreve istek ve sağlık nedenleri dışında atanabilmelerinin kaymakamlıkta veya vali yardımcılığında başarılı olmama veya İl Valisinin veya Mülkiye Müfettişinin bu yönde gerekçeli teklifinin olması şartlarına bağlandığı halde, eşdeğer görev olarak kabul edilen davacının atandığı il hukuk müşavirliği kadrosunun mevzuatta tanımının yapılmadığı, davacının iddiasının ise; il hukuk müşavirliği kadrosunun, haklarında "makul şüphe" bulunan kariyer personelinin icrai görevlerden uzaklaştırılmalarını temin amacıyla oluşturulduğu ve görev tanımının bulunmadığı olduğu, bu iddiaya karşı idarenin savunmalarında herhangi bir değerlendirme yapılmadığı, ayrıca davacının kaymakamlıkta veya vali yardımcılığında başarılı olamadığına ya da İl Valisinin veya Mülkiye Müfettişinin davacının il hukuk müşavirliğine atanması yönünde gerekçeli teklifinin bulunduğuna ilişkin bilgi ve belge sunulmadığı anlaşılmaktadır.
+Bu durumda, davalı idare tarafından hem dava konusu işlemde, hem de dava konusu uyuşmazlıkta verilen savunmalar ile temyize cevap dilekçesinde dava konusu işlemin tesis edilmesine yönelik haklı bir sebep ortaya konulamadığından, salt takdir yetkisine dayalı olarak tesis edilen işlemde hukuka uyarlık görülmemiştir.
+Bu itibarla, davanın reddi yolundaki İdare Mahkemesi kararına karşı davacının istinaf başvurusunun reddi yolundaki temyize konu ısrar kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Davacının temyiz isteminin kabulüne;
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu ısrar kararının BOZULMASINA,
+3.Yeniden bir karar verilmek üzere dosyanın ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 17/10/2024 tarihinde, kesin olarak oybirliği ile karar verildi.
