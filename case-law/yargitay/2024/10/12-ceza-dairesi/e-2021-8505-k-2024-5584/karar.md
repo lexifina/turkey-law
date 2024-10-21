@@ -1,0 +1,31 @@
+12. Ceza Dairesi 2021/8505 E. , 2024/5584 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1686 E., 2019/1100 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Davalı vekilinin temyiz istemi yönünden; Bölge Adliye Mahkemesi tarafından verilen hükmün, 6100 sayılı HMK'nın 24.11.2016 tarihli ve 6763 sayılı Kanun’un 42. maddesi ile değişik 362/1-a maddesi uyarınca kesin olduğu belirlenmiştir.
+
+Davacı vekilinin temyiz istemi yönünden; İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı nedeniyle 30.000,00 TL maddi, 100.000,00 TL manevi tazminatın gözaltı tarihinden yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile 640,44 TL maddi, 1.500,00 TL manevi tazminatın gözaltı tarihinden yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının maddi tazminatın fazla olduğundan 563,76 TL olması gerektiği, manevi tazminatın fazla olduğundan 600,00 TL olması gerektiğinden düzeltilerek esastan reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin ve davacı vekilinin temyiz isteminin reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz istemi; davacının haksız yargılama nedeniyle güvenlik kartının iptal edildiğini, davacının işten çıkarıldığını, ve daha sonra iş bulamadığından bu zamana kadarki çalışamama zararının ödenmesi gerektiğini, hükmedilen maddi ve manevi tazminatın eksik olduğunu, Davalı vekilinin temyiz istemi; davanın reddi gerektiğini, kararın bozulması gerektiğini, belirtmiştir.
+
+III. DAVANIN KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan İzmir Cumhuriyet Başsavcılığının 2017/104218 Soruşturma – 2017/12442 Karar sayılı dava dosyasında silahlı terör örgütüne üye olma suçundan yargılandığı, 01.11.2016 – 14.11.2016 tarihleri arasında toplam 14 gün gözaltında kaldığı, yapılan yargılama sonunda kovuşturmaya yer olmadığına karar verildiği, kararın itiraz edilmeksizin30.03.2017 tarihinde kesinleştiği, kesinleşmiş kararın davacı asile tebliğ yapılmadığını, davanın 5271 sayılı Kanunun 142/1. Maddesinde belirlenen süre içerisinde yetkili ve görevli mahkemede açıldığı, davacının mükerrer tazminat davasının olmadığı, davacının 23.11.2016 tarihinde iş akdinin haksız ve bildirimsiz şekilde İş Kanunun 25/II maddesi gereğince fesih edildiğini, davacının İzmir 11.İş mahkemesinde 08.02.2018 tarihli 2016/768 E. 2018/38K. sayılı alacak davası açtığı ve söz konusu davanın gerekçeli kararında görüleceği üzere kıdem tazminatının, ihbar tazminatının ve ücret alacağının ödenmesi yönünde karar verildiği ve dosyanın istinaf incelemesinde olduğu görülmüş olup, davacının hem İzmir 11. İş mahkemesinden kıdem tazminatı, ihbar tazminatı ve ücret alacağını talep ettiği hem de mahkememizden böyle bir talepte bulunduğu anlaşıldığından, davacının bu yöndeki taleplerinin reddine karar verildiği, kişinin ekonomik ve sosyal durumu ile üzerine atılı suçun niteliği, haksız gözaltı ve tutuklama işleminin cereyan tarzı, gözaltında ve tutuklu kaldığı süre nazara alınarak zenginleşme sonucu doğurmayacak şekilde, hak ve nesafet kurallarına uygun makul ve makbul bir miktar olarak tayin ve tespiti ile manevi tazminatın kısmen kabulüne karar verildiği ve kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+İlk Derece Mahkemesince kurulan hükme yönelik davalı vekilinin ve davacı vekilinin istinaf başvurularının, düzeltilerek esastan reddine karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+A. Davalı Vekilinin Temyiz İstemi Yönünden;
+Karar tarihi itibariyle temyiz kesinlik sınırının 58.800,00 TL olduğu ve silahlı terör örgütüne üye olma suçundan 01.11.2016 – 14.11.2016 tarihleri arasında toplam 14 gün gözaltında kalan davacının 30.000,00 TL maddi, 100.000,00 TL manevi tazminat talebinin kısmen kabulü ile 640,44 TL maddi, 1.500,00 TL manevi tazminata hükmedilmesi üzerine Bölge Adliye Mahkemesince yapılan istinaf incelemesi sonucunda 563,76 TL maddi, 600,00 TL manevi tazminata hükmedilerek düzeltilerek istinaf başvurusunun esastan reddine kararı verilmesi nedeniyle kabul edilen toplam 1.163,76 TL tazminata ilişkin hükmün davalı açısından kesin olduğu görülmekle; davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın 24.11.2016 tarih ve 6763 sayılı Kanun'un 42. maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve kabul edilen tazminat miktarına göre hükmün kesin olması nedeniyle, davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince isteme aykırı olarak REDDİNE;
+
+B. Davacı Vekilinin Temyiz İstemi Yönünden;
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşılmakla, İzmir Bölge Adliye Mahkemesi 19. Ceza Dairesinin kararında davacı vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca İzmir 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.10.2024 tarihinde karar verildi.
