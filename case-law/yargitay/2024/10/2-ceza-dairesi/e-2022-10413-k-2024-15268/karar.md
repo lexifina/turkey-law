@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/10413 E. , 2024/15268 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1383 E., 2020/1344 K.
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Beraat kararı verilmek suretiyle düzeltilerek istinaf isteminin esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteminin sanığın atılı suçtan fikri içtima kuralları gereğince mahkûm olması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında yerel mahkemece kamu malına zarar verme suçundan kurulan mahkûmiyet hükmüne karşı yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince mahkûmiyet hükmü bozularak duruşma açılmaksızın 5271 sayılı CMK’nın 280/1-a maddesi delaletiyle aynı Kanun’un 303/1-a maddesi uyarınca beraat kararı verilmiş ise de; sanık hakkındaki mahkûmiyet hükmü bakımından 5271 sayılı CMK’nın 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda sanığın beraatine karar verilmesi,
+Bozmayı gerektirmiş, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz istemi bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle 5271 sayılı Kanun'un 302/2. maddesi gereği Tebliğname’ye aykırı olarak BOZULMASINA, aynı Kanun'un 304/2-b maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın takdiren Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine GÖNDERİLMEK, üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.10.2024 tarihinde oy birliğiyle karar verildi.
