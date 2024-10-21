@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2024/3481 E. , 2024/11947 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+5271 sayılı CMK'nin kanun yollarına başvurma başlıklı 260/1. maddesindeki “hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli sanık ve bu Kanun'a göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır” hükmü karşısında, sanığa yüklenen suçtan doğrudan zarar gören ve kamu davasına katılma hakkı bulunan şikâyetçi kurumun 5271 sayılı Kanun'un 237/2. maddesi gereğince katılan, vekilinin de katılan vekili olarak davaya kabulüne karar verilerek yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, katılan vekilinin temyiz isteminin süresinden sonra olduğu cihetle reddi gerektiği, sanığın temyiz isteminin ise süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A.Katılan vekilinin temyizinin incelenmesinde;
+Katılanın yokluğunda verilip usulüne uygun olarak 02.01.2024 tarihinde tebliğ olunan hükmün, katılan vekili tarafından 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 310. maddesinde öngörülen bir haftalık yasal süreden sonra 17.01.2024 tarihli dilekçe ile temyiz edildiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle REDDİNE,
+B.Sanığın temyizinin incelenmesinde
+Sanığa yüklenen mühür bozma suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık hakkında bozma öncesindeki mahkûmiyet hükmünün kurulduğu 01.10.2015 tarihinden hüküm tarihine kadar gerçekleştiği ve kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+21.10.2024 tarihinde karar verildi.
