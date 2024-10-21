@@ -1,0 +1,44 @@
+3. Ceza Dairesi 2022/5086 E. , 2024/12036 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/177 E., 2019/1499 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+TEMYİZ EDENLER : Sanık müdafii
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükmüne yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen mahkumiyet hükmünün; 5271 sayılı Cezayönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen ; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun’un) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Malatya 2. Ağır Ceza Mahkemesinin, 20.11.2018 tarihli ve 2017/159 Esas., 2018/764 sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu'nun (3713 sayılı Kanun) 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrası ve aynı maddenin beşinci fıkrası, 62 nci maddesinin birinci fıkrası, 58 inci maddesinin dokuzuncu fıkrası delaletiyle aynı maddenin altıncı fıkrası, 53 üncü maddesi ve 63 üncü maddesinin birinci fıkrası uyarınca 3 yıl 6 ay hapis cezası ile cezalandırılmasına, etkin pişmanlık hükümleri kapsamında 1 yıl denetim süresi belirlenmesine, hak yoksunluklarına, cezanın mükerrirlere özgü infaz rejimine göre infazına ve mahsubuna karar verilmiştir.
+2. Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 01.11.2019 tarihli ve 2019/177 Esas ve 2019/1499 sayılı kararıyla sanık hakkında silahlı terör örgütüne üye olma suçundan İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafinin ve o yer Cumhuriyet savcısının istinaf başvurularının, cezanın mükerrirlere özgü infaz rejimine göre infazına karar verilirken, 5237 sayılı Kanun'un 58 inci maddesinin dokuzuncu fıkrasının uygulama fıkrası olarak gösterilmesi ve aynı maddenin altıncı fıkrasının hükümden çıkartılması yönünden, 5271 sayılı Kanun'un aynı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi ve 303 üncü maddesi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+3. Dava dosyası, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 19.12.2021 tarihli ve temyiz isteminin esastan reddi ile hükmün onanması görüşünü içerir Tebliğname ile Daireye tevdi olunmuştur.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi özet olarak;
+1. Usul ve kanuna aykırı karar verildiğine,
+2. Yapının 15 Temmuz darbe girişimi ile örgüt sayılması gerektiğine, iddia olunan eylem tarihleri itibariyle yargı kararı ile belirlenmiş terör örgütünün bulunmadığına, bu tarihten önceki eylemlerin suç sayılmaması gerektiğine,
+3. Sanığın yalnızca ailesinin geçimini temin amacıyla örgütle iltisaklı Kurumlarda çalıştığına,
+4. Tanık ... M.’nin beyanlarından da anlaşılacağı üzere sanığın 2015 yılında örgütle irtibatını kestiğine,
+5. Bank Asya hesap hareketlerinin rutin bankacılık işlemi olduğuna, talimatla hareket etmediğine,
+6. Sanığın ByLock uygulamasını hangi şahsın kendisinin telefonuna yüklediğine dair samimi anlatımlarda bulunduğuna,
+7. Eksik inceleme ile karar verildiğine,
+8. Sanığın savunmaları karşısında, 5237 sayılı Kanun’un 221 inci maddesinin dördüncü fıkrası kapsamında etkin pişmanlık indiriminin üst oranda uygulanması gerektiğine,
+9. Temyiz dilekçesinde belirtilen sair hususlara ve sair sebeplere ilişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eyleminin silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından düzeltme sebebi dışında bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Sanık müdafiinin yerinde görülmeyen sair temyiz taleplerinin reddine, ancak;
+1. Anayasa'nın 138 inci maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun’un 61 inci maddesinin birinci fıkrasında düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanunun 3 üncü maddesinin birinci fıkrası uyarınca; orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak işlenen fiilin ağırlığıyla orantılı olacak şekilde hakkaniyete uygun bir cezaya hükmedilmesi gerekirken, teşdidin derecesinde hataya düşülerek yazılı şekilde fazla ceza tayin edilmesi,
+2. Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu kanun dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır. 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 Esas 2015/1292 Karar 26.10.2015 tarih, 2015/1565-3464 K.).5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi ve faydalılığı gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında, somut olay değerlendirildiğinde;
+Silahlı terör örgütüne üye olduğu ve 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanığın incelenen dosya kapsamı ve delillere göre, aşamalarda örgütte kaldığı süre ve konum itibarıyla, örgütün yapısı, örgütsel faaliyetleri ve örgüt mensupları ile ilgili verdikleri bilgilerin elverişlilik derecesi ve faydalılığı gözetilerek, 5237 sayılı Kanun'un 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Kanun 5 inci maddesinin birinci fıkrası uyarınca verilen cezada üçte birden dörtte üçe kadar indirim öngören 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi gereğince adalet ve hakkaniyete uygun, üst hadden indirim yapılması gerekirken fazla cezaya hükmedilmesi,
+3. Kabule ve uygulamaya göre de,
+Sanığın hakkında soruşturma başlatılıp yakalandıktan sonra etkin pişmanlık beyanlarını sunduğu göz önüne alınarak, etkin pişmanlık hükümleri gereği ceza indirilirken uygulama maddesinin 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi yerine "TCK 221/4 maddesi" olarak gösterilmesi, hukuka aykırı bulunmuştur.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 01.11.2019 tarihli ve 2019/177 Esas, 2019/1499 sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Malatya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+21.10.2024 tarihinde karar verildi.
