@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2024/11665 E. , 2024/15385 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2019/1267 E., 2019/1501 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Mala zarar verme
+HÜKÜMLER: İlk derece mahkemesince verilen düşme kararları kaldırılarak
+sanıkların mahkûmiyeti
+TEBLİĞNAME GÖRÜŞÜ: Temyiz isteminin reddi, temyiz isteminin esastan reddi
+
+I - Sanık ... hakkında verilen karara yönelik temyiz isteminin incelenmesinde,
+Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 04.09.2019 tarihli ve 2019/1267 Esas, 2019/1501 Karar sayılı kararının, sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 10.10.2019 tarihli ve 2019/9.MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanığın SEGBİS vasıtasıyla yüzüne karşı verilen karara karşı, 5271 sayılı CMK'nın 291/1. maddesinde belirlenen kanunî süre içerisinde 17.09.2019 tarihli, temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu; ancak aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II - Sanık ... hakkında verilen karara yönelik temyiz isteminin incelenmesinde,
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, üzerine atılı suçlamayı kabul etmediğine, olayla ilgilenen Konuralp Jandarmasında komutan ile husumetinin bulunması nedeniyle bu suçlamalara maruz kaldığına, Yerel Mahkeme Hâkiminin tarafına söz hakkı tanınmadığına ve kendini savunamadığına, geçmişteki yaşantısının, hatalarının yargılanmakta bulunduğu dava için kriter teşkil etmemesi gerektiğine, her olayın kendi şartları içerisinde değerlendirilmesi gerektiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanığın eylemine uyan 5237 sayılı TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu için öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e, 67/4. maddelerine göre hesaplanan 12 yıllık zamanaşımı süresinin, suç tarihi olan 23.08.2011 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı CMK’nın 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanun’un 303. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK’nın 303/1-a ve 223/8. maddeleri gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Düzce 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2024 tarihinde oy birliğiyle karar verildi.
