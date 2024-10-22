@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2021/26540 E. , 2024/12090 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanıkların üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34 üncü maddesi ile değişik 5271 sayılı Ceza Muhakamesi Kanunu'nun (5271 sayılı Kanun) 253 ve 254 üncü maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+A. Sanık ... hakkında kurulan hüküm yönünden,
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, Cumhuriyet savcısı, katılan vekili ve sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+5271 sayılı Kanun'un 253 üncü maddesinin yirmi ikinci fıkrası ve bu maddeye göre çıkarılan Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 38 inci maddesindeki “Uzlaştırmacı ücreti ve diğer uzlaştırma giderleri yargılama giderlerinden sayılır, ilgili ödenekten karşılanır. Uzlaşmanın gerçekleşmesi durumunda, bu ücret ve giderler Devlet Hazinesi üzerinde bırakılır. Uzlaşmanın gerçekleşmemesi hâlinde uzlaştırmacı ücreti ve diğer uzlaştırma giderleri hakkında Kanunun yargılama giderlerine ilişkin hükümleri uygulanır." hükmü uyarınca, 17.07.2013 tarihli hükmün sanık tarafından temyiz edilmesi ve sanık lehine bozulması nedeniyle, lehe bozma sonrası uzlaştırma gideri dışındaki diğer yargılama giderlerinin sanığa yükletilemeyeceğinin gözetilmemesi ,
+Yasaya aykırı, Cumhuriyet savcısı, katılan vekili ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan , hükümden yargılama giderlerine ilişkin bölüm çıkarılarak yerine,"Bozma öncesi sanığın sorumlu olduğu yargılama giderleri ile bozma kararı sonrası yapılan uzlaştırma giderinin sanıktan tahsiline, bozma sonrası yapılan uzlaştırma gideri dışındaki yargılama giderlerinin hazine üzerinde bırakılmasına " , diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+
+B. Sanık ... hakkında kurulan hüküm yönünden,
+Sanığın, uzaktan akrabası olan sanık ... ile iştirak halinde katılan adına terör örgütü tarafından suç işlendiğine inandırıp sanık ...'nin ismine aynı gün iki kere toplam 120.000TL havale göndermesini sağlayıp menfaat temin ettiği, paraları sanık ...'nin çektiği ve sanık ... üzerine suç isnadı yapma nedeni bulunmayan sanık ...'nin beyanlarına göre paraları sanık ...'e verdiği, sanık ...'in diğer sanık ... ile birlikte atılı suçu işlediği tüm dosya kapsamından anlaşılmasına karşın sanığın mahkûmiyeti yerine beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 22.10.2024 tarihinde oy birliğiyle karar verildi.
