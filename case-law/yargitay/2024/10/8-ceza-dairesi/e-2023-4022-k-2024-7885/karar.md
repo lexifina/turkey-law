@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2023/4022 E. , 2024/7885 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/4016 E., 2023/1809 K.
+SUÇLAR : Başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretme, satma vb., ve sahte oluşturulan veya üzerinde sahtecilik yapılan bir banka veya kredi kartını kullanmak suretiyle
+kendisine veya başkasına yarar sağlama
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+5271 sayılı Kanun'un 286 ncı maddesinin ikinci fıkrasının (a) bendinde; "İlk Derece Mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararları"nın temyiz incelemesine tabi olmadığı belirtilmiş ise de; ilk derece mahkemesi tarafından aynı dosyada yargılanan temyiz dışı sanık ... hakkında, sahte oluşturulan veya üzerinde sahtecilik yapılan bir banka veya kredi kartını kullanmak suretiyle kendisine veya başkasına yarar sağlama suçundan 7 yıl 6 ay hapis ve 3000 TL adli para cezası, başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretme, satma suçundan ise 6 yıl 3 ay hapis ve 3000 TL adli para cezası ile cezalandırılmasına, hükmolunan sonuç cezalardan, İzmir 36. Asliye Ceza Mahkemesi'nin 2016/667 Esas, 2017/338 Karar sayılı dosyasından almış olduğu kesinleşen 3 yıl 1ay 15 gün hapis ve 2900 TL adli para cezasının mahsubuna karar verildiği, bu karara ilişkin yapılan istinaf başvuruları üzerine Bölge Adliye Mahkemesi tarafından, cezaların mahsubundan sonra belirlenen ceza miktarı dikkate alınmak suretiyle kesin olarak esastan ret kararı verilerek, kanun yoluna başvuru konusunda hukuki yanıltma yapıldığı ve dosya içerisinde Bölge Adliye Mahkemesi kararının sanık ...'a tebliğ edildiğine dair herhangi bir belge bulunmadığı anlaşılmakla;
+7201 sayılı Tebligat Kanunu'nun 10. maddesi hükümleri dikkate alınmak suretiyle, Bölge Adliye Mahkemesi kararının, Dairemiz tevdi kararı ile birlikte sanığa tebliği ve hükmün temyiz edilmesi durumunda bu hususta ek Tebliğname düzenlenmesinden sonra dosyanın iadesinin temini amacıyla mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2024 tarihinde karar verildi.
