@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2023/4892 E. , 2024/12139 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI: 2014/365 E., 2015/207 K.
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerini bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A. Sanık ... Hakkında Bilişim Sistemlerinin, Banka veya Kredi Kurumlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçundan Kurulan Mahkumiyet Hükmü Yönünden
+5271 sayılı Kanun'un 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip yüklenen suçun vasfı ve sübutu yönünden vicdani kanıya ulaşan Mahkemenin kabulünde hukuka aykırılık bulunmamış tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden Tebliğnameye aykırı olarak oy birliğiyle hükmün ONANMASINA,
+B. Resmi Belgede Sahtecilik Suçundan Kurulan Hükümler Yönünden
+Sanıkların yargılama konusu eylemi için, 5237 sayılı Kanun'un 204/1 maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre, aynı Kanun'un 66/1-e maddesi uyarınca 8 yıllık olağan dava zamanaşımının öngörüldüğü , aynı Kanun'un 67/2-d maddesi uyarınca zamanaşımı süresini kesen son işlemin suçun iştirak halinde işlendiğinin iddia olunması nedeniyle sanık ... hakkında mahkumiyet hükmünün kurulduğu 29.06.2015 tarihi olduğu ve bu tarihten temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla, sank ... ve Cumhuriyet savcısının temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8 inci maddesinin birinci fıkrası gereğince uygulanması gereken 1412 sayılı Kanun'un 321 inci maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322 nci maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca DÜŞMESİNE,
+C. Sanık ... Hakkında Bilişim Sistemlerinin, Banka veya Kredi Kurumlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçundan Kurulan Beraat Hükmü Yönünden
+Katılan ...'in suça konu unsurları tam olan 12.800 TL bedelli çeki Mehmet Yetgin'e satmış olduğu tekstil ürünleri karşılığında Mehmet Yetgin'den aldığı, çekin bankaya ibrazında tamamen sahte olduğunun tespit edildiği iddia olunan olayda; çekin ön yüzündeki el yazılarının sanık ...'a ait olduğuna ilişkin bilirkişi raporu, sanık ...'ın suçtan kurtulmaya yönelik, herhangi bir delile dayanmayan soyut savunmaları, katılan beyanları ve tüm dosya kapsamı birlikte değenlendirildiğinde, sanığın üzerine atılı suçtan mahkumiyeti yerine, yetersiz ve yasal olmayan gerekçe ile sanık hakkında beraat hükmü verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden , 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 22.10.2024 tarihinde oy birliğiyle karar verildi.
