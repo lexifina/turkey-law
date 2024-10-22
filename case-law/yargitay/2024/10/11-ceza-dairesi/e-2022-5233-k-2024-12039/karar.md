@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2022/5233 E. , 2024/12039 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; hükümlü hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz isteklerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Hükümlü hakkında Mahkemece ilk hükmün 17.10.2007 tarihinde verildiği ve 11.12.2007 tarihinde kesinleştiği, uyarlama talebi üzerine 5728 sayılı Kanun ile değişik 231. maddesine göre hükmün açıklanmasının geri bırakılmasına karar verildiği, denetim süresinde işlediği suç nedeniyle de temyize konu hükmün açıklanmasına dair kararın verildiği anlaşılmakla; 5728 sayılı Kanun'un geçici 1/3. maddesinde yer alan "Bu Kanun'un yürürlüğe girdiği tarihten önce kesin hükümle sonuçlanmış olan davalarda lehe hükmün belirlenmesi ve uygulanması amacıyla yapılan yargılama bakımından dava zamanaşımı hükümleri uygulanmaz" hükmüne göre de dava zamanaşımının söz konusu olmadığı ve daha önceden katılan lehine vekalet ücretine hükmedildiğinden yeniden vekalet ücretine hükmedilemeyeceği belirlenerek yapılan incelemede;
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin hükümlü tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, katılan vekili ve hükümlü müdafiinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2024 tarihinde karar verildi.
