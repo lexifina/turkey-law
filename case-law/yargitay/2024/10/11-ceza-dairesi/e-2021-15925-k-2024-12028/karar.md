@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/15925 E. , 2024/12028 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, sanık ...'in temyiz isteğinin süresinde olduğu, 7035 sayılı Kanun ile değişik 5271 sayılı CMK'nin 291. maddesinin 1. fıkrasının Bölge Adliye Mahkemelerinden verilen kararlara ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin CMUK'nin 310. maddesine göre 1 hafta olduğu, ancak verilen hükümde temyiz süresi 15 gün olarak gösterilmek suretiyle sanık ...'ın yanıltılmış olduğu anlaşılmış ise de sanık müdafiinin 15 günlük süreden de sonra temyiz isteminde bulunduğu, sanık ...'in temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A. Sanık ... Hakkında Kurulan Hüküm Yönünden
+Daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin CMUK'nin 310. maddesine göre 1 hafta olduğu, ancak verilen hükümde temyiz süresi 15 gün olarak gösterilmek suretiyle sanık ...'ın yanıltılmış ise de; sanığın yüzüne karşı kesilen hükmün, sanık müdafii tarafından 15 günlük süreden sonra 28.01.2019 tarihli dilekçe ile temyiz edildiği anlaşıldığından; temyiz isteminin 1412 sayılı CMUK’nin 317. maddesi uyarınca Tebliğnameye uygun olarak oy birliğiyle REDDİNE,
+B. Sanık ... Hakkında Kurulan Hüküm Yönünden
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun(5271 sayılı Kanun) 253 ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Bozma üzerine yapılan yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafiinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2024 tarihinde karar verildi.
