@@ -1,0 +1,70 @@
+4. Hukuk Dairesi 2022/11564 E. , 2024/10086 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/720 D.İş-2022/721
+HÜKÜM/KARAR : Davanın Kabulü/Davalının İtirazının Kısmen Kabulü
+SAYISI : K-2022/108452
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda, Uyuşmazlık Hakem Heyetince davanın kabulüne karar verilmiştir.
+
+Karara davalı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyetince davalının itirazının kısmen kabulüne karar verilmiştir.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu bisiklet sürücüsü olan davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.000,00 TL sürekli iş göremezlik tazminatı ve 1.000,00 TL geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek temerrüt faizi ile tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle sürekli iş göremezlik tazminatı yönünden taleplerini 149.028,64 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; sunulan maluliyet raporunun hatalı olduğunu, yapılan ödeme ile sorumluluklarının sona erdiğini, sigorta şirketinin geçici iş göremezlik ve geçici bakıcı gideri tazminatından sorumlu olmadığını, kusur oranının bilirkişi tarafından belirlenmesi gerektiğini, müterafik kusur nedeniyle indirim yapılmasını, avans faiz isteminin yerinde olmadığını, başvuran lehine 1/5 oranında vekalet ücretine hükmedilmesi gerektiğini belirterek davanın reddini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; dosya kapsamı ve alınan bilirkişi raporlarına dayanılarak, davacının talebinin kabulü 1.000,00 TL geçici iş göremezlik tazminatı ve 149.028,64 TL sürekli iş göremezlik tazminatı olmak üzere toplam 150.028,64 TL tazminatın 17.01.2022 tarihinden itibaren işletilecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
+
+IV. İTİRAZ
+A. İtiraz Yoluna Başvuranlar
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili itiraz etmiştir.
+
+B. İtiraz Sebepleri
+Davalı itiraz dilekçesinde; başvuran tarafından sunulan maluliyet raporunun kanuna ve yönetmeliğe uygun düzenlenmediğinden başvurunun usulden reddi gerektiğini, hükme esas alınan raporda çözger yönetmeliğindeki atıf sebebiyle yönetmeliği engel oranları alan kılavuzuna göre raporun düzenlendiğinin belirtildiğini oysaki kaza 12.07.2019 tarihinde meydana gelmiş olduğundan kaza tarihi itibariyle yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre raporun düzenlenmesi gerektiğini, hesaplamanın TRH 2010 Yaşam Tablosu ve %1,8 teknik faize göre yapılması gerektiğini, bakıcı giderinin sağlık gideri teminatı olduğunu ve SGK’nın sorumluluğunda bulunduğunu, başvuranın müterafik kusurundan dolayı tazminat tutarından indirim yapılması gerektiğini, anne babası olmadan trafiğe açık karayolunda oyun oynadığını, ailesi ise bu esnada evde bulunduğunu, bu durumda çocuğun ebeveynlerinin sorumluluğunun mevcut olduğunu, ıslaha konu edilen rakam için ancak ıslah tarihinden itibaren yasal faiz isteyebileceğini, avukatlık ücretinin 1/5 oranında olması gerektiğini belirterek karara itiraz etmiştir.
+
+C. Gerekçe ve Sonuç
+İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davalı vekilinin ıslah edilen miktar için ıslah tarihinden itibaren yasal faiz işletilmesine yönelik itirazı yönünden, Sigorta Tahkim Komisyonuna 11.02.2022 tarihinde başvurulduğu, sigorta şirketine ise 17.01.2022 tarihinde başvurulduğu, 28/01/2022 tarihinden itibaren faiz işletilmesi gerektiğinden bu konudaki itirazın kısmen kabulüne karar verilmesi gerektiği, avukatlık ücretine yönelik itiraz yönünden ise Uyuşmazlık Hakem Heyetince başvuran lehine tam avukatlık ücretine hükmedilmesinin doğru olmadığı, tarifeye göre hesaplanan avukatlık ücretinin maktu ücretin altına düşmemek üzere 1/5 oranına indirilerek kararın düzeltilmesine karar verildiği gerekçeleriyle; "1. Uyuşmazlık Hakem Heyetinin 13.05.2022 gün ve 2022.E.48124 Esas, 2022/108452 Karar sayılı kararının 1. Maddesindeki “17.01.2022” tarihinin “28/01/2022” olarak düzeltilmesine,
+
+2. Kararın 3. Maddesindeki “18.202,72 TL” rakamının “5.100,-TL” olarak düzeltilmesine,
+3. Kararın bu şekilde düzletilerek icrasına," karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+İtiraz Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; maluliyet oranının yönetmeliğe uygun olmadığından başvurunun usulden reddi gerektiğini, tazminat hesabının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz esas alınarak yapılmasını, sigorta şirketinin geçici bakıcı gideri tazminatından sorumlu olmadığını, müterafik kusur indirimi yapılması gerektiğini, ıslaha konu edilen rakam için ancak ıslah tarihinden itibaren yasal faiz istenebileceğini belirterek İtiraz Hakem Heyeti kararının bozulmasına karar verilmesini istemiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik ve geçici iş göremezlik tazminatı talebine ilişkindir.
+
+2. İlgili Hukuk
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, 2918 sayılı Karayolları Trafik Kanunu'nun 85, 89, 90 ve 91 inci maddeleri, Avukatlık Asgari Ücret Tarifesi'nin 17 nci maddesi, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları.
+
+3. Değerlendirme
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, tazminatı Dairemizin yerleşik uygulamalarına uygun biçimde ve usulünce hesap eden aktüer raporunun karara esas alınmış olmasına, uzman doktor bilirkişi heyetinin düzenlediği raporla saptanan iyileşme süresine ilişkin geçici iş göremezlik zararının trafik sigortasının teminatı kapsamında olmasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+
+2.Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamı, maluliyetin varlığı ve oranının doğru biçimde belirlenmesi gereklidir. Bu belirlemenin ise, haksız fiilin gerçekleştiği tarihte yürürlükte olan yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda; kaza neticesinde davacının maruz kaldığı yaralanmaya ilişkin olarak Kahramanmaraş Sütçü İmam Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi Adli Tıp Ana Bilim Dalı tarafından düzenlenen 07.01.2022 tarihli raporda, davacının kaza nedeniyle oluşan maluliyetinin Çocuklar için Özel Gereksinim Değerlendirmesi Hakkında Yönetmelik 5. Bölüm 14. Maddesi Atıflar hükmü gereğince trafik kazası sonrası yaralanan çocuklar hakkında 30.03.2013 gün ve 28603 sayılı Resmi Gazetede yayınlanan Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre %40 olduğu rapor edilmiştir. Hakem Heyetince işbu raporda belirlenen maluliyet oranına göre yapılan hesaba itibar edilerek karar verilmiştir.
+Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şarları A.2 maddesinin (i) fıkrasında "Kurul Raporu: Usulüne uygun olarak tanzim edilen, 20.02.2019 tarihli ve 30692 sayılı Resmî Gazete’de yayımlanan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik ve Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmeliğe göre düzenlenen, sakatlık oranını, geçici iş göremezlik süresini ve bakıcı ihtiyacını gösterir kurul raporunu ifade eder" hükmü yer almakta ise de Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmelik incelendiğinde Yönetmeliğin amacının terör, kaza ve yaralanmaya bağlı olarak çocuklar ile ilgili özel gereksinim alanlarının belirlenmesine yönelik raporun hazırlanmasına ilişkin usul ve esasları belirlemek olduğu anlaşılmaktadır. Yönetmeliğin 4. maddesinin (n) fıkrasında ise “Özel Gereksinim”in çocuğun toplumsal yaşama eşit katılabilmesi için bedensel ya da gelişimsel işlev kısıtlılığı olmayan bireylerden farklı sağlık, eğitim, rehabilitasyon, cihaz, ortez, protez, çevresel düzenlemeler ve diğer sosyal ve ekonomik haklara ve hizmetlere gereksiniminin olmasını ifade ettiği belirtilmiştir.
+Aynı Yönetmelik'in 8. maddesinin (f) fıkrasında açıkça raporda engel oranının yazılmayacağının ifade edilmesi ile EK 2 ve EK.3 de bulunan Çocuklar İçin Özel Gereksinim Raporu (ÇÖZGER) Mevzuatla Uyum Arandığında Kullanılacak Tablo incelendiğinde engel oranı olarak %20 nin altındaki oranların gösterilmediği, Yönetmeliğin amacının engellilik oranları arasında çocukların özel gereksiniminin olup olmadığı ile ilgili olduğu, oysa TBK 54. maddesi gereği kişinin bedensel zararının belirlenmesi için “Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar” ile sürekli iş gücü kaybı oranının belirlenerek buna bağlı olarak bedensel zararların tespit edilmesi gerektiği, çocukların trafik kazası sonucu sürekli sakatlık oranlarının tespitinde Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmeliğin uygulanma imkanın olmadığı ve Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik ve eklerinin uygulanması gerektiği anlaşılmaktadır.
+Her ne kadar dosya içindeki bilirkişi raporunda, Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmelik'in 14. maddesinde Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik'e atıf yaptığı gerekçesi ile çocuğun sürekli iş göremezlik oranının Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik'e göre belirlendiği belirtilmiş ise de bu Yönetmelik Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik'in 18. maddesi ile 20.02.2019 tarihinde yürürlükten kaldırıldığı için bu tarihten sonraki kazalarda bu Yönetmeliğin uygulanma imkanı kalmamıştır. Bu nedenle Erikinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik ve eklerine göre maluliyet oranının belirlenerek karar verilmesi gerekirken yanlış yönetmelik esas alınarak hazırlanan rapora göre hüküm kurulması doğru olmamıştır.
+Açıklanan hukuki ve maddi olgular karşısında; davacının yeniden muayenesi de yapılarak kaza nedeniyle maluliyeti oluşup oluşmadığı ve varsa maluliyet oranının, Erişkinleri İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri ile eklerine göre belirlenmesi için, en yakın üniversite hastanesinin adli tıp anabilim dalı başkanlığından rapor alınıp oluşacak sonuca göre (maluliyet oranı bakımından davalı lehine oluşan usuli kazanılmış haklar dikkate alınarak) karar verilmesi gerekirken, eksik incelemeyle karar verilmesi bozmayı gerektirmiştir.
+
+3. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 266 ve devamı maddeleri gereğince, çözümü özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar verilir.
+Dosyanın incelenmesinde; dosya içerisinde bulunan ve ceza soruşturması sırasında alınan asıl ve ek kusur bilirkişi raporu ile davacının Karayolları Trafik Kanunu'nun 68/1c maddesi gereği tali, davalıya sigortalı araç sürücüsünün ise KTK 54/b ve 84/1-e maddeleri gereği asli kusurlu olduğunun belirlendiği, Kurtalan Asliye Ceza Mahkemesince 2021/270 Esasa sayılı dosyada yapılan yargılamada bu rapor karara esas alınarak ve davacının tali, davalı sürücüsünün asli kusurlu olduğu kabulü ile cezalandırmaya dair hükmün açıklanmasının geri bırakılmasına karar verildiği; Sigorta Tahkim Komisyonunca adli trafik bilirkişi ... tarafından düzenlenen 27.04.2022 tarihli asıl ve ek kusur bilirkişi raporunda ise, ... tarafından sigortalı araç sürücüsü ...’in “kazanın oluşumun 2918 Sayılı Karayolları Trafik Kanunu’nun “Hızın gerekli şartlara uygunluğunu sağlamak” başlıklı 52/1-b maddesini ihlali gereği tali kusurlu olduğu, kusur sorumluluk oranın (%25) olduğu, bisiklet sürücüsü ...’ın kazadan kaçınabilme ve de kazayı öngörebilme/önleyebilme durumunun oldukça fazla oranda var olduğu, kazaya tespit edilemeyen sürücünün nizama aykırı şekliyle araç kullanımın sebep olduğu, 46/2/b-c maddesi ile 56/1-a, 84/1-f maddesi gereğince kazanın meydana gelmesinde asli kusurlu olduğu, kazanın oluşumunda kusur sorumluluk oranının (%75) oranında olduğu yönünde görüş bildirildiği ve bu rapora itibar olunarak hüküm kurulduğu anlaşılmaktadır. Yargılama makamlarınca çelişkili raporlardan birine neden itibar edildiği, diğer raporun neden tercih edilmediği gerekçelendirilmeli veya her iki rapor arasındaki çelişkiyi gideren üçüncü bir rapor alınmalıdır.
+Şu durumda İtiraz Hakem Heyetince, dosyada mevcut her iki rapordaki tespitler de irdelenmek suretiyle kusura ilişkin çelişkiyi giderecek yeni bir rapor alınması ve oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı olduğu şekilde hüküm kurulması doğru görülmemiştir.
+
+VI. KARAR
+1. Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davalı vekilinin diğer temyiz itirazlarının reddine,
+
+2. Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+
+İstek hâlinde peşin alınan temyiz harcının davalıya iadesine,
+
+Dosyanın mahkemeye gönderilmesine,23.10.2024 tarihinde oy birliğiyle karar verildi.
