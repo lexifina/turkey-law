@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2021/39124 E. , 2024/13292 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ: Hakaret
+HÜKÜM: İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü;
+I. HUKUKÎ SÜREÇ
+1. İlk Derece Mahkemesince sanığın hakaret suçundan mahkumiyetine karar verilmiştir.
+2. İzmir Bölge Adliye Mahkemesi 25. Ceza Dairesinin yukarıda esas ve karar numarası belirtilen kararıyla, istinaf başvurusunun esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyizinin; kararın hukuka aykırı olduğu, polis tutanağında belirtilen olayın hayatın olağan akışına aykırı olduğu, polisin sebepsiz yere şiddet uyguladığı, sanığın bu konuda şikayetçi olmasından sonra polislerce gerçek dışı tutanağın düzenlendiği, deliller toplanmadan değerlendirme yapıldığı, eksik incelemeyle karar verildiği, bu nedenlerle ve re'sen tespit edilecek sebeplerle hükmün bozulması talebine yönelik olduğu belirlenmiştir.
+III. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre yapılan incelemede başkaca nedenler de yerinde görülmemiştir.
+Ancak;
+Cumhurbaşkanına hakaret ile kamu görevlisine görevinden dolayı hakaret suçunun işlenmesi halinde 5237 sayılı Kanun'un 299 uncu ve 125 inci maddeleri ihlal edilmesine karşın, eylemin tek olması nedeniyle, 5237 sayılı Kanun'un 44. maddesi gereğince daha ağır hüküm içeren 5237 sayılı Kanun'un 299. maddesi uyarınca hüküm kurulmasının gerekmesi ve dosya kapsamından 04.09.2018 tarihli kolluk ihbar tutanağında aynı olay nedeniyle sanık hakkında Cumhurbaşkanına hakaret suçundan 2018/929 suç numaralı dosya kaydı açılarak ayrı işlem yapıldığının belirtilmiş olması, Mahkemece dinlenilen şikayetçilerin aşamalardaki anlatımlarında sanığın aynı zamanca Cumhurbaşkanına hakaret ettiğini söylemeleri karşısında, bahse konu dava dosyasının akıbeti araştırılarak mümkün olması halinde birleştirilmesi, aksi halde usulüne uygun şekilde dava dosyasının incelenmesi ve tüm kanıtların birlikte değerlendirilerek, Cumhurbaşkanına hakaret suçundan verilen cezada fikri içtima ve mahsup hükümleri de nazara alınıp sanığın hukuki durumunun tayin edilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm verilmesi nedeniyle hüküm hukuka aykırı bulunmuş ve açıklanan nedenlerle Tebliğnamedeki görüşe iştirak edilmemiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, sanık müdafiinin temyiz istemi yerinde görüldüğünden Bölge Adliye Mahkemesi Ceza Dairesi kararının, 5271 sayılı Kanun'un 302/2. maddesi gereği, Tebliğnameye aykırı olarak, oy birliğiyle BOZULMASINA, yeniden hüküm kurulurken 5271 sayılı Kanun'un 307 nci maddesinin beşinci fıkrası uyarınca cezayı aleyhe değiştirme yasağının dikkate alınmasına,
+Dava dosyasının, 5271 sayılı Kanun'un 304/2-(a) maddesi uyarınca İzmir 7. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 25. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.10.2024 tarihinde karar verildi.
