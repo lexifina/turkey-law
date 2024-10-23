@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/15611 E. , 2024/12272 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Suç tarihinin, katılanın beyanı doğrultusunda menfaatin tamamının elde edildiği 24.04.2013 tarihi olduğu ve sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafiinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık hakkında bozma öncesi Mersin 6.Asliye Ceza Mahkemesinin 19.06.2014 tarihli ve 2014/32 Esas 2014/457 Karar sayılı kararında sanık hakkında adli para cezasının 1.200 TL olarak belirlendiği ve 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 326/son maddesi uyarınca bozmadan önce verilen hükmün yalnızca sanık lehine temyiz edilmiş olması nedeniyle bu hususun kazanılmış hak teşkil ettiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nin 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına, adli para cezasının uygulanmasına ilişkin “10.000 TL adli para cezası ile cezalandırılmasına” ilişkin (d) bendinden sonra gelmek üzere "CMUK 326/son maddesi gereğince sonuç cezanın 3 YIL HAPİS ve 1200 TL ADLİ PARA CEZASI olarak infaz edilmesine" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün Tebliğnameye uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde karar verildi.
