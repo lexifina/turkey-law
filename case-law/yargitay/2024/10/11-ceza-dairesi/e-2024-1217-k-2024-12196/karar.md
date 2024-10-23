@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2024/1217 E. , 2024/12196 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. Sanıklar Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Mahkumiyet Hükümleri Yönünden
+Sanıklar hakkında nitelikli dolandırıcılık suçundan temel ceza tayin edilirken adli para cezasına hükmedilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların eleştirilen husus dışında kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık ... müdafii ve sanık ...'nin temyiz nedenleri yerinde görülmediğinden hükümlerin, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+II. Sanıklar Hakkında Resmi Belgede Sahtecilik Suçundan Kurulan Mahkumiyet Hükümleri Yönünden
+Sanıklara yüklenen resmi belgede sahtecilik suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıklar hakkında mahkûmiyet hükmünün kurulduğu 23.11.2015 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık ... müdafii ve sanık ...'nin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde karar verildi.
