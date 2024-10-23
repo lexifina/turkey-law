@@ -1,0 +1,34 @@
+T.C.
+İSTANBUL
+9. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO:2024/5 Esas
+KARAR NO :2024/620
+
+DAVA:İtirazın İptali
+DAVA TARİHİ:03/01/2024
+KARAR TARİHİ:23/10/2024
+
+Mahkememizde görülmekte olan davanın yapılan açık yargılamasının sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP: Davacı vekili mahkememize verdiği dava dilekçesinde özetle; müvekkili şirketinin ... ve ... işletme hakkı sahibi olduğunu, işletme hakkı müvekkil şirketinde bulunan köprü ve otoyollardan geçişler 6001 Sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanunun 30/5 maddesi kapsamında ücretlendirilmekte ve aynı düzenleme kapsamında ücret ödemeksizin yapılan geçişlerde; 15 günlük sürede geçiş ücretinin ödemesini yapmayan araç maliklerine, geçiş ücretinin dört katı tutarında ceza uygulaması yapıldığını, davalının ... plaka sayılı aracıyla 03.04.2023 ile 17.05.2023 tarihleri arasında ücret ödemeksizin, işletme hakkı müvekkili şirketinde olan ... ve bağlı otoyolundan ihlali geçişler yaptığını, geçiş ücretleri ve bu ücretlere ait 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un m.30/5 hükmünün getirdiği yasal cezanın ödenmemesi üzerine .... İcra Dairesi - ... Esas numarası yazılı icra takip dosyası üzerinden icra takibine girişildiğini, ödeme emrinin davalıya tebliğ edildiğini, davalının borca itiraz edip takibi durdurduğunu, icra dosyasında haksız bir şekilde takibe itiraz ederek takibin durmasına sebep olmasından davacı yararına İİK' nın 67/2 maddesi uyarınca %20'den az olmamak kaidesiyle icra inkâr tazminatına hükmedilmesi gerektiğini belirterek talep ve dava etmiştir.
+CEVAP: Davalı taraf davaya cevap vermemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Eldeki dava, ihlalli geçiş ücretinden kaynaklanan alacağın tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir.
+Bilirkişi tarafından düzenlenen 14/06/2024 tarihli bilirkişi raporuna göre; Karayollarına ait tüm otoyollarda ve 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollarda 6001 sayılı Karayolları Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun ve yönetmeliklerde belirtilen şekilde geçiş ücreti ve cezasının tahsil edildiği, 6001 sayılı kanunda geçiş yapan araçlara geçiş sırasında mesaj veya uyarı verme gibi bir mecburiyetin bulunmadığını, ücretli otoyolları kullanan sürücü veya firmaların geçiş sırasında geçiş ücretini ödeyecek mevcut yöntemlerden birini kullanmaları gerekmekte olduğunu, davaya konu otoyol işletmecisinin sorumlu olduğu yol güzergahında OGS/HGS sistemleri, geçiş sırasında nakit ödeme veya geçişlerini takip eden 15 gün içinde ödeme gibi alternatiflerin mevcut olduğunu, geçiş sırasında OGS/HGS etiketiniz yok veya yeterli bakiyesi mevcut değil ise bariyerlerin genellikle açılmadığını, bariyerleri geçebilmeniz için ya nakit ödeme yöntemi ya da görevli personelin size vereceği ve 15 gün içinde belirtilen bankalara ödeme yapmanız ya da OGS/HGS bakiyenizi yeterli hale getirmeniz gerektiği bilgisinden sonra bariyerlerin görevli tarafından açıldığı bir sistem kullanıldığını, bu sebeple bu aşamaları geçmeden gişelerden geçilemeyeceğini, 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edileceğini, davacı tarafından, dava dosyasına sunulmuş olan ihlâlli geçiş listesi ile dava dosyasına sunulmuş olan ihlâlli geçiş görüntüleri bire bir kıyaslanarak 6 adet geçişe ait tüm geçiş görüntülerinin dava dosyasına sunulduğunun tespit edildiğini, davaya konu ... plaka sayılı aracın ücret ödenmeksizin geçişler yaptığı iddia edilen 03.04.2023 ile 17.05.2023 tarihleri arasında davalı ... adına kayıtlı olduğunu, ... plaka sayılı araç için bildirilen 6 adet geçişin “ihlâlli geçiş” olduğunu, ... plaka sayılı araca ait 6 adetlik “ihlâlli” geçiş için: 215,00 TL geçiş ücreti + 23,91 TL İşlemiş Faiz + 4,30 TL İşlemiş Faiz KDV’si olmak üzere Genel Toplamın: 243,21 TL olduğunu, yapılan tespitler sonucunda davacının alacaklı olduğu tutarın: 243,21 TL olarak hesap edilmiş olmakla birlikte; dava dosyasında harca esas değerin 236,92 TL olarak talep edilmesi nedeniyle taktirin Mahkemeye sunulduğunu belirtmiştir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde, davacının davalıya karşı işletme hakkı kendisinde olan köprü ve otoyollardan ihlalli geçiş yaptığı iddiasıyla icra takibi yaptığı, takibe itiraz edilmesi üzerine eldeki davanın açıldığı, geçiş yapılan tarihlerde geçiş bedelinin alınamadığı ve 15 günlük süre içerisinde takibe konu ihlalli geçiş ücretlerinin ödendiğine ilişkin davalı yanca dosyaya belge sunulmadığı gözetilerek davacının geçiş ücreti ve cezasına ilişkin talebi yerinde bulunmuş, TBK madde 117 uyarınca davacının borç ihtarında bulunduğuna dair herhangi bir bildirim veya ihtarname bulunmadığından takip öncesi işlemiş faiz ve vergisine ilişkin talebinin yerinde olmadığı değerlendirilmekle davanın kısmen kabulüne karar verilmiş, alacağın likit olduğu gözetilerek davacı lehine kabul edilen tutar üzerinden icra inkar tazminatına hükmedilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+KARAR : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın kısmen kabulü ile davalının .... İcra Müdürlüğünün ... Esas sayılı takip dosyasına yaptığı itirazın kısmen iptali ile takibin 215 TL asıl alacak (geçiş ücreti + para cezası ) ve asıl alacağa takip talebinden itibaren işleyecek avans faizi ile birlikte (talebi geçmemek şartıyla) devamına fazlaya ilişkin talebin reddine,
+2-Kabul edilen alacağın %20’si oranında 43 TL icra inkar tazminatına davalıdan alınarak davacıya verilmesine,
+3-Alınması gereken 427,60 TL harç peşin alındığından başkaca harç alınmasına yer olmadığına,
+4-Davacı tarafından yatırılan 427,60 TL başvurma harcı ve 427,60 TL peşin harcın toplamı olan 855,20 TL'nin davalıdan alınarak davacıya verilmesine,
+5-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 215 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+6-Davacı tarafından yapılan 4.075,25 TL yargılama giderlerinin davanın kabul ve ret oranına göre hesaplanan 3.698,20 TL'sinin davalıdan alınarak davacıya verilmesine,
+7-6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A-(11)-(13) maddesi ve Arabuluculuk Kanunu Yönetmeliği tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 3.120 TL arabuluculuk ücretinin kabul ve ret oranına göre 2.831,33 TL'sinin davalıdan, geriye kalan 288,67 TL.nin davacıdan tahsili ile hazineye irat kaydına,
+8-Artan avansın ilgilisine iadesine,
+Davacı vekilinin yüzüne karşı; miktar itibariyle kesin olmak üzere karar verildi. 23/10/2024
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
