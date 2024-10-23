@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2023/3189 E. , 2024/12243 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+1.Sanık hakkında 2011 ve 2012 takvim yıllarında sahte fatura kullanma suçundan açılan kamu davasında; sanığın savunmasında yüklenen suçla alakasının olmadığını beyan etmesi, suça konu faturaların sahte olduklarına ilişkin delillerin getirtilip incelenmemesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a.Faturaları düzenleyen mükellefler hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+b.Aynı mükellefler hakkında ilgili takvim yılında sahte fatura düzenleme suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c.Faturaları düzenleyen şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak 5271 sayılı CMK'nın 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdikleri, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+d.Suça konu faturaların kullanıldığı ilgili dönem beyannamelerinin kim tarafından verildiğinin araştırılması, bu kişinin muhasebeci veya mali müşavir olduğunun anlaşılması hâlinde açık kimlik ve adres bilgilerinin tespiti ile, CMK’nın 46/1-c. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi, kendisine, sanığı tanıyıp tanımadığı, davaya konu işletmenin faaliyeti ile kimin ilgilendiği, beyannameleri kimin talimatı ile düzenlediğinin sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+2. Kabule göre de; suça konu faturaların kullanıldığı KDV beyannamelerinin ait olduğu dönemlere göre, suç tarihleri "25.03.2011 - 25.01.2013" olduğu hâlde, gerekçeli karar başlığında suç tarihinin "2013" şeklinde eksik gösterilmesi,Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde karar verildi.
