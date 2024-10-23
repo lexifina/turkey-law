@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2023/5334 E. , 2024/12209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/263 E., 2023/402 K.
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 02.08.2011 tarihinden, denetim süresi içinde ikinci suçun işlendiği 30.10.2015
+tarihine kadar dava zamanaşımının durduğu ve olağanüstü zamanaşımı süresinin hüküm tarihi itibarıyla henüz dolmadığı gözetilmeden kamu davasının zamanaşımı nedeniyle düşmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak sanığın yargılama konusu defter, kayıt ve belgeleri gizleme eylemi için, suç tarihinde yürürlükte bulunan ve lehe olan 213 sayılı Vergi Usul Kanunu'nun 359/b maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesi gereği öngörülen 8 yıllık olağan zamanaşımı süresinin son kesen işlem olan 04.05.2016 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından, yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde karar verildi.
