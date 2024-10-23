@@ -1,0 +1,45 @@
+Danıştay 12. Daire Başkanlığı 2024/1930 E. , 2024/4542 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2024/1930
+Karar No : 2024/4542
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: ... İl Emniyet Müdürlüğünde 3. sınıf emniyet müdürü olarak görev yapmakta iken, 3201 sayılı Emniyet Teşkilat Kanunu'nun Geçici 27. maddesi uyarınca re'sen emekli edilmesine ilişkin işlemin yargı kararıyla iptal edilmesi üzerine emeklilik durumu yeniden değerlendirilen davacının, tekrar 2015 yılı itibarıyla emekliye sevk edilmesine ilişkin Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulunun... tarih ve ... sayılı kararının iptali ile işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle ödenmesine karar verilmesi istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:... K:... sayılı kararıyla; davacının, 3201 sayılı Emniyet Teşkilatı Kanunu'nun geçici 27. maddesi uyarınca re'sen emekliye sevk edilmesine ilişkin Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulu'nun ... tarih ve ... sayılı kararının, " ...görevine devam ettirilen personelin, kimi zaman sicil not ortalaması yüksek olmasına rağmen ödül ve takdirnameler, eğitim ve öğrenimle kazanılan bilgi, beceri bakımından re'sen emekli edilen personelin gerisinde kaldığı, bir personelin görevine devam edebilmesi için önünde engel olan bir fiilin diğer bir personel açısından engel olarak görülmediği; dolayısıyla, davalı idarece yapılan değerlendirmede dikkate alındığı belirtilen; personelin geçmiş hizmetleri, haklarındaki soruşturma ve cezalar, performans puanları, temsil ve yöneticilik yetenekleri, özgüveni, verimlilik ve benzeri özellikleri yönünden eşit, objektif ve istikrarlı bir uygulamanın söz konusu olmadığı, bunlardan birine öncelik verilmiş ise bunun gerekçelerinin açıklanmadığı, bu haliyle davalı idarece, re'sen emekliye sevk edilecek personelin seçiminde kullanıldığı belirtilen ölçütlerin uygulanmasında eşit, objektif ve istikrarlı şekilde işlem tesis edildiğinin ortaya konulamadığı anlaşıldığından, dava konusu işlemde hukuka uyarlık bulunmadığı'' gerekçesi ile ... İdare Mahkemesi'nin...tarih ve E:...K:... sayılı kararıyla iptal edildiği, bahse konu emekliye sevk işleminin yargı kararında belirlenen kriterler göz önünde bulundurularak yeniden değerlendirilmesi gerektiği halde, maddi ve hukuki koşullara göre uygulanabilir nitelikte olan bir yargı kararını aynen ve gecikmeksizin uygulamaktan başka bir seçeneği bulunmayan davalı idarenin, ortaya çıkan yeni ve hukuken kabul edilebilir bir sebep olmaksızın ve re'sen emekliye sevk edilecek (emekliliğin devamına karar verilecek) personelin seçiminde yargı kararında belirtilen ölçütlerin uygulanmasında eşit, objektif ve istikrarlı şekilde işlem tesis edildiğinin somut bilgi ve belgelerle ortaya konulmaksızın, söz konusu yargı kararını etkisiz kılacak şekilde işlem tesisi ile davacının 2015 yılı itibariyle emekliye sevk edilmesine (re'sen emeklilik durumunun devamına) ilişkin karar verildiğinden, davaya konu Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulu kararının davacıya yönelik kısmında hukuka uygunluk bulunmadığı; davacının re'sen emekliye sevk işleminden kaynaklı yoksun kalınan parasal haklarının yasal faiziyle tazmini talebi yönünden ise; uyuşmazlıkta; işbu davanın, ... .... İdare Mahkemesi'nin ... tarih ve E:... K:... sayılı kararının gerekleri gözetilmeksizin işlem tesis edilmesi sebebiyle açıldığı göz önünde bulundurulduğunda, parasal hak talebinin tekrardan reddine karar verilmesinin hukuk devleti ve temel hukuk ilkeleriyle bağdaşmayacağı, bu şekilde verilecek kararın, Mahkeme kararının gereği gibi uygulanması noktasında zaafiyetlere sebep olabileceği ve biçimsel uygulama yapılmasının ilanihaye önünü açabileceği, bu itibarla, parasal hak talebinin kabulüne karar vermek gerektiği gerekçesiyle dava konusu işlemin iptaline ve işlem nedeniyle yoksun kaldığı parasal haklarının, dava tarihi olan 04/07/2022 tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesine karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını gerektirecek nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Emniyet teşkilatındaki personellerin rütbe terfi ve emekliye sevk işlemlerinin 3201 sayılı Kanun'un 55. maddesi uyarınca yürütüldüğü, söz konusu maddede her rütbe için azami amir sayısı oranlarının belirlendiği, 3201 sayılı Kanun'a eklenen Geçici 27. maddede de amir sınıfındaki personellerin Kanun'da belirtilen oranlara çekilmesi amacıyla geniş bir takdir hakkı tanıdığı, 01/01/2015 tarihi itibariyle re'sen emeklilik koşullarını taşıyan davacının da arasında bulunduğu bir kısım personelin emeklilik durumunun ... sayılı Yüksek Değerlendirme Kurulunca değerlendirildiği ve davacının re'sen emekliliğine karar verildiği, bu işlemin yargı kararıyla iptal edilmesi üzerine, davacının durumunun yeniden değerlendirildiği ve takdir hakkı çerçevesinde dava konusu karar ile resen emekliliğinin devamına karar verildiği, işlemin mevzuata ve hukuka uygun olduğu belirtilerek, Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Temyiz isteminin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ:...
+DÜŞÜNCESİ : Temyize konu Bölge İdare Mahkemesi kararının dava konusu işlemin iptaline ilişkin kısmının onanmasına; işlem nedeniyle davacının yoksun kaldığı parasal haklarının dava tarihinden itibaren işletilecek yasal faziyle birlikte ödenmesine iişkin kısım yönünden bozulmasına karar verilmesi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge İdare Mahkemeleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkün olup, temyize konu Bölge İdare Mahkemesi kararının, dava konusu işlemin iptaline ilişkin kısmında 49. maddede belirtilen bozma nedenlerinden hiçbirisi bulunmadığından, kararın bu kısmına yönelik temyiz istemi yerinde görülmemiştir.
+Kararın, dava konusu işlem nedeniyle yoksun kaldığı parasal haklarının, dava tarihi olan 04/07/2022 tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine ilişkin kısmı incelendiğinde;
+Davalı idarece, davacının re'sen emekliye sevk edilip edilmeyeceği konusunda Mahkeme kararında belirtilen gerekçeler dikkate alınarak yeniden bir değerlendirme yapılacağından, doğrudan görevine başlatılması söz konusu olmayan davacının, bu aşamada parasal hak kaybının varlığından söz edilemeyeceği anlaşıldığından, davacının yoksun kaldığı parasal haklarının ödenmesi istemi yönünden karar verilmesine yer olmadığına karar verilmesi gerekirken, davacının dava konusu işlem nedeniyle yoksun kaldığı haklarının, dava tarihi olan 04/07/2022 tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesi yönünde hüküm kurulmasında hukuka uygunluk bulunmamaktadır.
+
+KARAR SONUCU :
+1. Davalı idarenin temyiz isteminin kısmen reddi ile dava konusu işlemin yukarıda özetlenen gerekçeyle iptali, dava konusu işlem nedeniyle yoksun kaldığı parasal haklarının, dava tarihi olan 04/07/2022 tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesi yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddine ilişkin temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, dava konusu işlemin iptaline ilişkin kısmının ONANMASINA,
+2. Davalı idarenin temyiz isteminin kısmen kabulü ile temyize konu Bölge İdare Mahkemesi kararının, davacının, dava konusu işlem nedeniyle yoksun kaldığı parasal haklarının, dava tarihi olan 04/07/2022 tarihinden itibaren işletilecek yasal faiziyle birlikte, davacıya ödenmesine ilişkin kısmının BOZULMASINA,
+3. Dosyanın, bozulan kısım yönünden yeniden bir karar verilmek üzere ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, kesin olarak, 23/10/2024 tarihinde, oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 1. fıkrasında sayılan nedenlerden hiçbirisi bulunmadığından, hukuk ve usule uygun olan temyize konu Bölge İdare Mahkemesi kararının onanması gerektiği görüşüyle, Daire kararının bozmaya ilişkin kısmına katılmıyorum.
