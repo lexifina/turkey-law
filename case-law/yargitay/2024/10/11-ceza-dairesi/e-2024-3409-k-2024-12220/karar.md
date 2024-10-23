@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2024/3409 E. , 2024/12220 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/258 E., 2016/114 K.
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. Sanık Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Mahkumiyet Hükümleri Yönünden
+Sanık hakkında hükmolunan adlî para cezalarının ödenmemesi hâlinde hapse çevrileceğine karar verilmiş ise de adlî para cezasının ödenmemesi halinde izlenecek yöntemin, 5275 sayılı Kanun'un 106 ncı maddesinin üçüncü fıkrasında belirtildiği ve bu hususun, Yargıtay Ceza Genel Kurulunun 23.01.2018 tarihli ve 2017/12-463 Esas, 2018/20 Karar sayılı kararı uyarınca infaz aşamasında dikkate alınabileceği anlaşıldığından bozma nedeni yapılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suçların vasıflarının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükümlerin, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+II. Sanık Hakkında Resmi Belgede Sahtecilik, Basit Dolandırıcılık, Başkasına Ait Kimlik veya Kimlik Bilgilerini Kullanma Suçundan Kurulan Mahkumiyet Hükümleri Yönünden
+Sanığa yüklenen resmi belgede sahtecilik, basit dolandırıcılık, başkasına ait kimlik veya kimlik bilgilerini kullanma suçlarının Kanundaki cezalarının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağanüstü dava zamanaşımının, kesen son sebep olan sanık hakkında mahkûmiyet hükümlerinin kurulduğu 07.04.2016 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.10.2024 tarihinde karar verildi.
