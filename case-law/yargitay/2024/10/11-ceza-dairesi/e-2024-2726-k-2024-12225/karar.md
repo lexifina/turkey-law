@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2024/2726 E. , 2024/12225 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 253/1. maddesi ve Ceza Muhakemesinde Uzlaştırma Yönetmeliği'nin 34. maddesi gereğince "şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu" tarihten "uzlaştırma girişiminin sonuçsuz kaldığı" tarihe kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığın, yargılama konusu eylemi için, 5237 sayılı Kanun'un 157/1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66/1-e ve 67/4. maddeleri gereği öngörülen 12 yıllık olağanüstü zamanaşımı süresinin suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde karar verildi.
