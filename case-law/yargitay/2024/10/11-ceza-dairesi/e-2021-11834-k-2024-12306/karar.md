@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/11834 E. , 2024/12306 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık ... hakkında kurulan bozmaya konu 11.12.2014 tarihli mahkûmiyet hükmünün, 5237 sayılı TCK'nin 67/2-d maddesi gereğince iştirak halinde birlikte suç işledikleri iddia olunan ve hakkında beraat hükmü kurulan sanık ... hakkındaki dava zamanaşımını kestiği belirlenerek yapılan incelemede;
+Sanıkların yargılama konusu "defter, kayıt ve belgeleri gizleme " eylemleri için, suç tarihinde yürürlükte bulunan ve lehe olan 213 sayılı Vergi Usul Kanunu'nun 359/a-2 madde ve fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre, 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık ... hakkında mahkûmiyet hükmünün kurulduğu 11.12.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca oy birliğiyle DÜŞMESİNE,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde karar verildi.
