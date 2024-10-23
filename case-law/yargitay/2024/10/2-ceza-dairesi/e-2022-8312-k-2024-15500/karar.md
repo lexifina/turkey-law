@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/8312 E. , 2024/15500 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2018/464 E., 2021/141 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Düz. onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Yargıtay (Kapatılan) 17. Ceza Dairesinin 19.06.2018 tarihli bozma ilâmından önce verilen ve yalnızca sanık tarafından temyiz edilen Mahkemenin 06.11.2014 tarihli kararında sanık hakkında sonuç ceza olarak hükmolunan 6 ay hapis ve 100,00 TL adlî para cezasının 1412 sayılı Kanun'un 326/son maddesi uyarınca sanık lehine infaz bakımından kazanılmış hak teşkil ettiği gözetilmeden, bozma üzerine 02.03.2021 tarihli kararda, hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/1-b, 62. maddeleri uyarınca hükmolunan 1 yıl 8 ay hapis ile konut dokunulmazlığının ihlâli suçundan aynı Kanun'un 116/1, 62. maddeleri uyarınca hükmolunan 5 ay hapis cezalarının, bozma öncesi sonuç ceza olarak belirlenen 6 ay hapis ve 100,00 TL adlî para cezaları üzerinden infazının yapılmasına karar verilmesi gerektiğinin gözetilmemesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümleri bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, “sanık hakkında hırsızlık suçundan hükmolunan 1 yıl 8 ay hapis ile konut dokunulmazlığının ihlâli suçundan hükmolunan 5 ay hapis cezalarının, 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak gözetilerek, 6 ay hapis ve 100,00 TL adlî para cezaları üzerinden infazının yapılmasına'' karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, dava dosyasının mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde oy birliğiyle karar verildi.
