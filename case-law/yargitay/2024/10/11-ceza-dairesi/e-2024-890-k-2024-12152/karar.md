@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2024/890 E. , 2024/12152 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın adli sicil kaydında yer alan tekerrüre esas ilamın 4733 sayılı Kanun'a muhalefet suçundan verildiği anlaşılmış olup, hükümden önce 15.04.2020 tarihinde Resmi Gazete'de Yayımlanarak Yürürlüğe giren 7242 sayılı Kanun'un 61 inci maddesi ile 5607 sayılı Kanun'a getirilen düzenlemelerin sanık lehine hükümler içermesi ve etkin pişmanlık uygulamasının olanaklı hale gelmesi karşısında, sanık hakkında tekerrüre esas alınan ilam ile ilgili öncelikle uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonuca göre, söz konusu ilamın veya adli sicil kaydındaki diğer ilamların tekerrüre esas alınıp alınmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2024 tarihinde oy birliğiyle karar verildi.
