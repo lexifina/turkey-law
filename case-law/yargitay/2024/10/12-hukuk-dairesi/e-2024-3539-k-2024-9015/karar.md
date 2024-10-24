@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2024/3539 E. , 2024/9015 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+MAHKEMESİ : İstanbul 18. İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesinin 2. fıkrasında; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz başvurusunda bulunulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 26/09/2004 tarih ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı düzenlemesine yer verilmiş olup, Bölge Adliye Mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra anılan mahkemelerce verilen kararların temyizi üzerine Yargıtayca tesis edilen kararlar hakkında Hukuk Muhakemeleri Kanununda karar düzeltme yoluna başvurulabileceğine dair bir düzenleme bulunmamaktadır.
+Somut olayda; İstanbul 18. İcra Hukuk Mahkemesi'nin 06.10.2022 tarih ve 2022/212 E. - 2022/783 K. sayılı kararına karşı davalı vekili tarafından istinaf talebinde bulunulduğu, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 15.02.2023 tarih ve 2022/4433 E. - 2023/615 K. sayılı kararı ile; istinaf başvurusunun esastan reddine karar verildiği, bu karara karşı davalı vekili tarafından temyiz yoluna başvurulması üzerine, Dairemizin 16.01.2024 tarih ve 2023/3194 E.- 2024/356 K. sayılı ilâmı ile Bölge Adliye Mahkemesi kararının kaldırılarak İlk Derece Mahkemesi kararının bozulduğu anlaşılmaktadır.
+Davacı vekili tarafından Dairemiz kararının tebliği üzerine, maddi hata nedeniyle Dairemiz kararının düzeltilmesi talebinde bulunulmuş ise de, dilekçenin içeriğinin incelenmesinde dosyanın esasına ilişkin beyanlara yer verildiği görülmüştür.
+Yukarıda da açıklandığı üzere, Bölge Adliye Mahkemesi kararlarının temyizi üzerine Yargıtayca verilen kararlar aleyhine karar düzeltme yoluna gidilmesi mümkün olmadığından, bu yöndeki dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle karar düzeltmeye ilişkin dilekçenin REDDİNE, 24.10.2024 gününde oy birliğiyle karar verildi.
