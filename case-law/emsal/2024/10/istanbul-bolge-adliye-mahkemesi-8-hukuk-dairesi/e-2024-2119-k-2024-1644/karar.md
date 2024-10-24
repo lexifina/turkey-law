@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL BAM
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F M A H K E M E S İ K A R A R I
+DOSYA NO: 2024/2119
+KARAR NO: 2024/1644
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 17/07/2024
+NUMARASI: 2024/481 Esas - 2024/673 Karar
+DAVANIN KONUSU: Menfi Tespit
+İSTİNAF KARAR TARİHİ: 24/10/2024
+Yukarıda bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı istinaf yasa yoluna başvurulması üzerine; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesindeki düzenleme gereğince, istinaf edenin sıfatına, istinaf nedenlerine ve kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde;
+K A R A R İddianın ileri sürülüş biçimine ve dava dilekçesinde dayanılan kanun hükmüne (İİK.m.89'a dayanılmıştır) göre görülmekte olan dava; İİK'nın 89/3.maddesi kapsamında borçlu olmadığının tespiti istemine ilişkin menfi tespit davası olup, ilk derece mahkemesince; arabuluculuk dava koşulu nedeniyle davanın usulden reddine karar verilmiş, davacı vekili tarafından; kararın usul ve yasaya aykırı olduğu belirtilerek, istinaf yasa yoluna başvurulmuştur. Kamu düzenine ilişkin bulunması nedeniyle (resen) davaya bakma hususunda mahkemenin görevli olup olmadığının değerlendirilmesi gerekmektedir. Dava dilekçesi içeriğine göre icra takibinde, davacıya İİK'nın 89. maddesine dayalı ihbarnameler gönderilmiş, 3.haciz ihbarnamesini müteakip davacı tarafından; borcunun bulunmadığı iddiasıyla eldeki dava açılmış olup, davacı ile takip alacaklısı ve takip borçlusu arasında doğrudan bir ticari ilişki bulunmamaktadır. Bu anlamda uyuşmazlık ticari bir uyuşmazlık değil takip hukukundan kaynaklanmakta olup, İİK'nın 89.maddesindeki haciz ihbarnamesi üzerine açılan menfi tespit davalarında görevli mahkeme genel mahkeme olan Asliye Hukuk Mahkemesidir. Ayrıca temel ilişkinin ticari nitelikte bulunmasının veya borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının görevin belirlenmesinde, bir etkisi bulunmamaktadır (-bkz..Yargıtay 19. Hukuk Dairesi'nin 12.04.2016 gün 2016/3568 E., 2016/6425 K. sayılı 26/02/2016 tarih ve 2015/15365 E., 2016/3253 K. Sayılı kararı-) Hal böyle olunca da, ilk derece mahkemesinin görevsizlik kararı verilmesi gerekirken, yargılamaya devamla istinaf incelemesine konu kararın verilmesi doğru olmamıştır.
+GEREĞİ DÜŞÜNÜLDÜ /Gerekçe uyarınca; 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun kabulü ile kararın HMK'nın 353/1-a/3.maddesi hükmü gereğince kaldırılmasına, 2/HMK'nın 353/1-a maddesi hükmü gereğince dosyanın görevli İstanbul Anadolu Nöbetçi Asliye Hukuk Mahkemesi'ne, kararın bir örneğinin ise bilgi için kararı veren İstanbul Anadolu 7.Asliye Ticaret mahkemesi'ne gönderilmesine,3/İstinaf karar ve ilam harcının talebi halinde davacıya iadesine, 4/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 5/İstinaf aşamasındaki diğer giderlerin ise müteakip yapılacak yargılama neticesinde verilecek karar ile değerlendirilmesine, Dosya üzerinde yapılan inceleme sonucunda ve HMK'nın 353/1-a maddesi gereğince, kesin olarak oy birliğiyle karar verildi.24/10/2024
