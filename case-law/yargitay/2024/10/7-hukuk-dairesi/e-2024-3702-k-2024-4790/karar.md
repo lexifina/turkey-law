@@ -1,0 +1,28 @@
+7. Hukuk Dairesi 2024/3702 E. , 2024/4790 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+SAYISI : 2024/120 E., 2024/915 K.
+DAVALILAR : ... vd. vekili Avukat ... vd.
+DAVA TARİHİ : 18.08.2016
+KARAR : Davanın kısmen kabulüne
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 23. Asliye Hukuk Mahkemesi
+SAYISI : 2016/360 E., 2018/413 K.
+
+2797 sayılı Yargıtay Kanununun 40 ıncı ve Yargıtay İç Yönetmeliğinin 18 inci maddeleri uyarınca yapılan ön incelemede; Bölge Adliye Mahkemesi kararının, davalı ...'a tebliğine dair belgenin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda yer almadığı belirlenmiştir.
+
+Bu itibarla kararın;
+1. Bu itibarla Bölge Adliye Mahkemesi kararının yukarıda adı yazılı davalıya tebliğ edilip edilmediği araştırılarak,
+a) Tebliğ edilmiş ise tebliğ belgesinin eklenmesi,
+
+b) Tebliğ belgesi yok ise dayanak kayıtlar getirtilerek tebliğ tarihinin saptanması,
+
+2. Karar tebliğ edilmemiş ise tebliğ edilerek,
+a) Temyiz süresinin beklenmesi,
+
+b) Kararın süresinde temyiz edilmesi hâlinde ise 6100 sayılı Hukuk Muhakemeleri Kanununun 366 ncı maddesi atfıyla aynı Kanunun 344 üncü maddesinde belirtilen usuli işlemlerin yapılması ve temyiz dilekçesinin karşı tarafa tebliğ edilmesi suretiyle belirtilen usuli işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+
+24.10.2024 tarihinde oy birliğiyle karar verildi.
