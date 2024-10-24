@@ -1,0 +1,30 @@
+11. Hukuk Dairesi 2024/2392 E. , 2024/7587 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2019/89 Esas, 2023/837 Karar
+HÜKÜM : Ret-karar verilmesine yer olmadığı
+
+İlk Derece Mahkemesince bozmaya uyularak verilen karar davacı vekili tarafından temyiz edilmekle; temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+KARAR
+
+I. DAVA
+Birleşen İstanbul 19. Asliye Ticaret Mahkemesi 2012/297 E. sayılı dosyasında davacı vekili, müvekkiline ait HES Projesinin davalı şirket tarafından üçüncü şahıs zararlarına karşılık Üçüncü Şahıs Mali Mesuliyet sigorta poliçesi ve komşularda meydana gelecek risklere karşı Yangın Sigorta Poliçesi ile sigortalandığını, 06.08.2011 tarihinde iletim tünellerinde oluşan kırıktan serbest kalan basınçlı ve çok yüksek debili su nedeniyle çevrede bulunan üçüncü şahıslara ait arazi, toprak ve duvarların zarar gördüğünü, müvekkilinin üçüncü kişilere ve onlar yararına ödemeler yaptığını, davalının ise yalnızca Yangın Sigorta Poliçesine dayalı olarak hatır ödemesi adı altında 300.000,00 TL ödediğini, yapılan ödemeye istinaden alınan ibranamenin muzayaka halinde alındığını ileri sürerek şimdilik 722.780,00 TL tazminat tutarının 31.12.2011 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
+
+II. CEVAP
+Davalı vekili birleşme sonrasındaki celse beyanında; sigorta poliçesinde "inşaat ve montaj işlerinden kaynaklı hasarlar" açıkça teminat dışında bırakıldığını, meydana gelen hasarın imalat hatasından kaynaklanması nedeniyle teminat dışında olduğunu, davacının basiretli tacir gibi davranarak imzaladığı ibranamenin sorumluluğunu üstlenmesi gerektiğini savunarak davanın reddini istemiştir.
+
+III.MAHKEME KARARI
+Mahkemece bozma ilamına uyularak olayda komşu arazilerin uğradığı zararın asıl sebebinin hidroelektrik santralin ayıplı inşası olduğu, söz konusu zararların sadece Yangın Üçüncü Şahıs Mali Mesuliyet Sigortası değil, aynı zamanda Makine Kırılması Sigortası ve Üçüncü Şahıs Mali Mesuliyet Sigortası poliçeleri bakımından da talep edildiği, komşu arazilerin uğradığı zararlara ilişkin olarak üçüncü şahıs mali mesuliyet sigortası poliçesi bakımından Üçüncü Şahıs Mali Mesuliyet Sigortası Genel Şartları’nın 3 üncü maddesi uyarınca, “Sigortalı veya müstahdemleri veyahut sigortalı hesabına hareket eden kimseler tarafından imal veya teslim edilen veya işlenen şeylerde veya bu şeylerle fonksiyonel rabıtası olan teknik cihaz veya tesislerde, işin veya teslimatın kusurlu ve ayıplı olması dolayısı ile husule gelen zarar ve ziyandan doğan talepler teminat kapsamı dışındadır" düzenlemesi bulunmakta olup zararın asıl sebebinin hidroelektrik santralin ayıplı inşası olduğu, sigortacının üçüncü şahıs mali mesuliyet sigortası poliçesi çerçevesinde de bir ödeme yükümlülüğünün bulunmadığı, kaldı ki ayıbın eser sözleşmesinin karşı tarafı olan ... İnşaatın ayıplı ifasına dayandığı, “Sulh-İbraname ve Feragat” başlıklı belgenin içeriğinden her ne kadar davaya konu diğer sigorta poliçeleri kapsamında hak kazanılacak sigorta tazminatı talep haklarından da feragat edildiği belirtilmiş ise de dava konusu diğer sigorta poliçeleri çerçevesinde sigortacının herhangi bir ödeme yükümlülüğünün bulunmadığı, komşuların uğradıkları zararların Üçüncü Şahıs Mali Mesuliyet Sigortası ve dava konusu diğer sigorta poliçeleri bakımından teminat kapsamı dışında olduğundan aşırı yararlanma halinin tespitinde esas alınacak olan yangın mali mesuliyet sigorta poliçesi kapsamında yapılan ödemenin bir hatır ödemesi kapsamında olduğu, aşırı yararlanmadan söz edebilmek için edimler arasında %50 ve daha fazla fark bulunması kabul edilmiş olup, sahipleri lehine delil niteliğindeki davacı şirket defterlerinde dava dışı 3. Kişilere yapılan ödemelerin toplam tutarının 201.500,00 TL olduğu, davacının dava dışı ... firmasına üçüncü şahıs duvarlarının yeniden yaptırılması işi karşılığında KDV dâhil 821.280,00 TL ödeme yaptığı, davacı şirketin 2012 yılı mali verilerine göre özvarlığı 6.275.971,82 TL olup borca batık olmadığı, yine 2011 yılında zarar etmesine karşılık 2012 yılında 5.166.432,47 TL’lik artışla 464.561,67 TL’lik dönem karı elde ettiği, su taşkını sonrasında, üçüncü şahıslara yapıldığı iddia olunan ağaç bedeli ödemeleri ile yine üçüncü şahıslara ait taş duvarların yapılmasına ilişkin masrafların üçüncü şahıs mali mesuliyet sigortası kapsamında olduğu, yapılan 300.000,00 TL’lik ödemenin salt üçüncü kişilerin zararına yönelik olarak kabul edilmesi durumunda gerçek zarar ile aşırı bir nispetsizliğin gerçekleştiği, ancak davacının ödemenin yapıldığı tarihteki mali durumunun davacının üçüncü şahısların taleplerini “Sulh - Feragat ve İbraname” başlıklı belgeye istinaden sigortacının yapmayı taahhüt ettiği ödeme olmaksızın gideremeyecek durumda olmadığı, dolayısıyla aşırı yararlanmanın gerçekleşmediği gerekçesiyle birleşen 19. Asliye Ticaret Mahkemesine ait 2012/297 E. sayılı dosyası ile açılan davanın reddine, asıl ve birleşen diğer dava dosyası bozma kapsamı dışında tutulduğundan karar verilmesine yer olmadığına karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+
+IV. TEMYİZ İNCELEMESİ
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Dava ve birleşen davalar; taraflar arasında düzenlendiği çekişmesiz olan sigortası poliçelerine dayalı maddi tazminatın tahsili istemine ilişkindir.
+
+2. İlgili Hukuk
+818 sayılı Borçlar Kanunu'nun 21 nci maddesi.
+
+3. Değerlendirme
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde görülmemiştir.
+
+V.SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA, dosyanın Mahkemesine gönderilmesine, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 24.10.2024 tarihinde oy birliğiyle karar verildi.
