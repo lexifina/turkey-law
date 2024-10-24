@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/25863 E. , 2024/12411 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Kdz. Ereğli 2. Asliye Ceza Mahkemesinin 26.05.2016 tarihli ve 2014/830 Esas, 2016/524 Karar sayılı ilamı ile sanık hakkında dolandırıcılık suçundan 2 yıl hapis ve 20.000,00 TL adli para cezası ile cezalandırılmasına karar verildiği, ilamın sanık tarafından temyiz edildiği ve Yargıtay'a gönderildiği, Yargıtay (Kapatılan) 15. Ceza Dairesinin 17.10.2017 tarihli ve 2017/25199 Esas, 2017/20454 Karar sayılı ilamı ile temyiz isteminin süresinde olmadığından bahisle reddine karar verildiği ve hükmün kesinleştiği, kesinleşen hükmün infazı devam ederken, Kdz. Ereğli Cumhuriyet Başsavcılığının 09.11.2017 tarih ve 2017/1690 Cbs İlam sayılı yazıları üzerine, infazın durdurulmasına ve dosyanın uzlaştırma işlemleri için uzlaştırma bürosuna gönderilmesine karar verildiği, 28.02.2018 tarihli ek kararla edimli bir şekilde uzlaşmanın sağlandığından bahisle sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildiği ve bu kararın 22.03.2018 tarihinde kesinleştiği, sanığın uzlaştırma şartına uymadığının katılan tarafından bildirilmesi üzerine duruşma hükmün açıklanmasına karar verilerek hüküm kurulduğu, kesinleşen hükmün infazı aşamasında uzlaşma kapsamına alındığı belirtilip uyarlama yargılaması talebi üzerine duruşma açılarak yeniden yapılan yargılama neticesinde uzlaşılamaması sebebiyle verilen kararların, 5275 sayılı Kanun’un 98 ve 101/3. maddesi uyarınca itiraz yasa yoluna tâbi olup temyizi mümkün kararlardan olmadığı anlaşıldığından, dosyanın mahalline İADESİNE24.10.2024 tarihinde oy birliğiyle karar verildi.
