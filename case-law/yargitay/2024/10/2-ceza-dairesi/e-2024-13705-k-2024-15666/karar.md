@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2024/13705 E. , 2024/15666 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2018/2234 E., 2019/1624 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜM : Hükümlerin kaldırılarak yeni hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ: Ret, bozma
+
+I- Sanık Mahsun Akkaya hakkında kurulan hükümlere yönelik sanığın temyiz isteminin incelenmesinde;
+Sanık ...'nın 18.07.2019 tarihli karara yönelik, 5271 sayılı Ceza Muhakemesi Kanunu'nun 291/1. maddesinde belirlenen kanunî süre içerisinde temyiz isteminde bulunduğu; Yargıtay 2. Ceza Dairesinin 08.02.2024 tarihli ilamı üzerine, sanığa 04.07.2024 tarihinde 5271 sayılı Kanun'un 295/1. maddesi uyarınca tebliğ tarihinden itibaren 7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin ihtaratlı tebligatın yapıldığı, ancak sanığın aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname'ye uygun olarak, REDDİNE,
+II- Sanık ... hakkında kurulan hükümlere yönelik sanığın temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin verilen cezanın fazla olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK’nın 142. maddesinde 6545 sayılı Kanun’un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen TCK’nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezaların alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli ve 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK’nın 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması, müdafii huzurunda savunmasının alınması ve müdafiinin karar duruşmasında hazır bulunması, temyiz kapsamında olan konut dokunulmazlığının ihlâli suçunun da savunmanın bölünmezliği ilkesi gereğince bu kapsamda değerlendirilmesi gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-h maddelerine aykırı davranılması suretiyle savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.10.2024 tarihinde oy birliğiyle karar verildi.
