@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2021/15991 E. , 2024/12473 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. Nitelikli Dolandırıcılık Suçundan Kurulan Hükme Yönelik Temyiz Talepleri Yönünden
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+II. Resmi Belgede Sahtecilik Suçundan Kurulan Hükme Yönelik Temyiz Talepleri Yönünden;
+Sanığa yüklenen “resmi belgede sahtecilik” suçunun 5237 sayılı Kanun'un 204. maddesinin birinci fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre, aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan ve 67 nci maddesinin dördüncü fıkrası gereği 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü, suç tarihinden temyiz inceleme tarihine kadar 12 yıllık olağanüstü zamanaşımı sürenin gerçekleştiği ve bu itibarla sanık müdafinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 24.10.2024 tarihinde oy birliğiyle karar verildi.
