@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2024/6941 E. , 2024/9111 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 01.02.2023 tarih ve 2022/1510 E.-2023/241 K. sayılı kararının kaldırılarak, Bursa 9. İcra Hukuk Mahkemesinin 30.03.2022 tarih ve 2021/425 E.-2022/175 K. sayılı kararının bozulmasına dair Dairemizin 09.01.2024 tarihli kararı doğrultusunda yukarıda tarih ve numarası yazılı İlk Derece Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+2004 sayılı İcra ve İflas Kanunu'nun 364/1. maddesine göre Bölge Adliye Mahkemesi Hukuk Dairesince verilen ve miktar ve değeri elli sekiz bin sekiz yüz Türk Lirası’nı geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı, 01.01.2024 tarihinden itibaren üç yüz yetmiş sekiz bin iki yüz doksan Türk Lirası olarak uygulanmaktadır.
+Bununla birlikte, 2004 sayılı İcra ve İflas Kanunun ek madde 1/2. fıkrasına göre, 363 ve 364 üncü maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır.
+Temyiz, (-takip tarihi olan 09.04.2021 tarihindeki Merkez Bankası USD efektif satış kuru dikkate alınarak hesaplanan-Türk Lirası karşılığı 207.396,08 TL olan) 25.400 USD asıl alacağın tahsili amacıyla başlatılan örnek 7 takibin; takip talebinde yabancı para alacağının Türk Lirası karşılığının gösterilmediği gerekçesiyle iptali kararına ilişkindir.
+Somut olayda, İlk Derece Mahkemesinin karar tarihine göre uyuşmazlık (temyiz) konusu değerin, yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından, anılan İlk Derece Mahkemesi kararının temyiz kabiliyeti yoktur.
+5311 sayılı Kanunla değişik İİK'nın 364/1-2. maddeleri ve 6100 sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 25.10.2024 tarihinde oy birliğiyle karar verildi.
