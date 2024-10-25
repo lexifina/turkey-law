@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2024/12076 E. , 2024/16287 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/12076
+Karar No : 2024/16287
+
+Temyiz İsteminde Bulunan (Davacı):...
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : Davacı tarafından, 375 sayılı Kanun Hükmünde Kararname'nin Geçici 35. maddesinin B fıkrası uyarınca kamu görevinden çıkarılmasına ilişkin ...tarih ve... sayılı işlemin iptali ile bu işlem nedeniyle yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin Erzurum Bölge İdare Mahkemesi...İdare Dava Dairesinin... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY silahlı terör örgütü ile herhangi bir bağı ve ilişkisi bulunmadığı, savunma hakkı tanınmadan tesis edilen işlemin hukuka aykırı olduğu, hakkında beraat kararı verildiği, bu kararın lehine değerlendirilmesi gerektiği, FETÖ/PDY terör örgütü ile irtibatlı ya da iltisaklı olduğuna ilişkin hiçbir kriterin şahsında gerçekleşmediği, ceza yargılamasında dinlenen tanıkla arasında husumet bulunduğu, tanığın kendini kurtarmak amacıyla çelişkili ifadeler verdiği, M.R.K. isimli şahıslarla görüşmelerinin sadece görevle alakalı olduğu, hayatın olağan akışına uygun olarak yapılan aramaların aleyhe delil olarak kullanılmasının kamu görevinden çıkarılmasına dayanak yapılmasının hukuka aykırı olduğu, M.R.K. isimli şahsın kendisine iftira attığı, adil yargılanma hakkının ihlal edildiği, Devlete karşı sadakat yükümlülüğüne aykırı hareket ettiğine dair hiçbir somut delilin bulunmadığı iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "Adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek işin gereği görüşüldü:
+
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirisine uymamaktadır.
+Öte yandan, her ne kadar İdare Mahkemesi kararında davacı hakkında FETÖ/PDY silahlı terör örgütüne üye olmak suçundan ceza soruşturmasının devam ettiği belirtilmiş ise de, devam eden ceza soruşturmasının davacı aleyhine bir durum olarak değerlendirilmesinin masumiyet karinesi gereğince mümkün olmadığı, UYAP kayıtları incelendiğinde, söz konusu kararın ...Ağır Ceza Mahkemesinin ... tarih ve E:..., K:...sayılı kararı ile davacının üzerine atılı suçu işlediğini gösteren cezalandırılmasına yeterli, kesin ve inandırıcı delil bulunmadığı gerekçesiyle Ceza Muhakemeleri Kanununun 223/2-e maddesi uyarınca beraat kararı verildiği, anılan kararın istinaf incelemesi sonucunda kesinleştiği görülmüştür. Bununla birlikte olağanüstü hal kanun hükmünde kararnamesi uyarınca bir kamu görevlisi hakkında terör örgütüne üyelik ve mensubiyeti olmasa da bu terör örgütü ile iltisaklı ve irtibatlı olması nedeniyle kamu görevinden çıkarılmasına yönelik olağanüstü idari tedbirin uygulanabilmesi karşısında, anılan kamu görevlisi hakkında ''silahlı terör örgütüne üye olmak'' suçundan açılan ceza davasında beraat kararı verilmiş olmasının, ilgili hakkında anılan olağanüstü tedbirin hukuka uygunluğu yönünden yürütülen yargılama faaliyeti için bağlayıcılığı bulunmamaktadır.
+Bununla birlikte, davacı hakkında yürütülen ceza yargılaması neticesinde, ...Ağır Ceza Mahkemesinin ... tarih ve E:..., K:...sayılı kararında yer alan; "...veri inceleme raporunda sanık hakkında 'Geçmişte FETÖ sohbetlerine dahil olan ancak güncel olarak irtibat kurulamayan kişilerden tekrar kazanılmaya üçüncü derece yakın kişi' kişileri ifade eden 'CC' kodlaması yapılmış..." şeklindeki tespitin, bakılmakta olan dava dosyasındaki bilgi, belge ve tespitlerle birlikte değerlendirilmesinden, davacının FETÖ/PDY terör örgütü ile iltisaklı ve irtibatlı olduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 25/10/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
