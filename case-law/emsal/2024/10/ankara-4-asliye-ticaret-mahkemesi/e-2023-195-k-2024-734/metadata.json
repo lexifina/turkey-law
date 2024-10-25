@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/195",
+  "karar_no": "2024/734",
+  "decision_date": "2024-10-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1121123500",
+  "source_id": "1121123500",
+  "source_sha256": "63b1e13e8dea11fa434b67f664cdc705b78e1df4255b6851b2ee5c333acb9365",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1121123500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
