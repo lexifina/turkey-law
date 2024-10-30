@@ -1,0 +1,19 @@
+Ceza Daireleri Başkanlar Kurulu 2024/20 E. , 2024/40 K.
+
+"İçtihat Metni"
+2024/Bşk-20 2024/40 2016/78191
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Görevsizlik Kararı Veren
+Yargıtay Daireleri : 6 ve 8. Ceza
+Mahkemesi :Asliye Ceza
+Sayısı : 122-438
+
+Nitelikli hırsızlık, banka veya kredi kartlarının kötüye kullanılması, silahla tehdit ve hakaret suçlarından sanık hakkında Karşıyaka 3. Asliye Ceza Mahkemesince verilen 30.09.2015 tarihli ve 122-438 sayılı sanığın hırsızlık, banka veya kredi kartlarının kötüye kullanılması suçlarından mahkûmiyetine, diğer suçlardan ise beraatine dair hükümlerin, katılan tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 6. Ceza Dairesince 24.10.2023 tarih ve 3507-13687 sayı ile tevdii kararı verildiği,
+Bu karar doğrultusunda düzenlenen Yargıtay Cumhuriyet Başsavcılığının 04.12.2023 tarihli ek tebliğnamesi üzerine Yargıtay 6. Ceza Dairesinin 06.02.2024 tarihli, 20715-1438 sayılı ve Yargıtay 8. Ceza Dairesinin 27.03.2024 tarihli, 15516-2824 sayılı kararları ile oluşan iş bölümü nedeniyle görev uyuşmazlığının 2797 sayılı Yargıtay Kanunu'nun 17/3. maddesi gereğince kesin olarak karara bağlanması için dava dosyası Ceza Daireleri Başkanlar Kurulu huzuruna gönderilmiş olmakla; iddianame, gerekçeli karar ve Dairelerin görevsizlik gerekçeleri okunarak,
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca hazırlanıp 28.01.2020 tarihinde yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 23.01.2020 tarihli ve 2020/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının ikinci maddesinde; "Bu iş bölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu iş bölümüne göre görevli bulunan ceza dairesi tarafından yapılır." denildikten sonra, dördüncü maddesinde; "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hâllerde ise temyiz incelemesi, işi daire dışına en son gönderen dairece yapılır.'" beşinci maddesinde; "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları tekrar Yargıtaya gelmesi hâlinde mecut hâlleriyle ilgili daire/dairelere gönderilir ve bu dairece sonuçlandırılır. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtaya gelmesi hâlinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/ daireler tarafından yapılır." hükmüne yer verilmiştir.
+2020/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olacaktır.
+İncelemeye konu dosyada, temyiz talebinin önce Yargıtay 6. Ceza Dairesince incelenerek 24.10.2023 tarih ve 3507-13687 sayı ile ek tebliğname düzenlenmek üzere tevdi kararı verildiği anlaşıldığından, tevdi kararı doğrultusunda yapılacak yeniden inceleme görevi de 23.01.2020 tarihli ve 2020/1 sayılı iş bölümü uyarınca Yargıtay 6. Ceza Dairesince yapılması gerekmektedir.
+Bu itibarla, Yargıtay 8. Ceza Dairesinin görevsizlik kararı isabetli olduğundan, Yargıtay 6. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan Daireye gönderilmesine karar verilmelidir.
+SONUÇ: Açıklanan nedenlerle,
+Yargıtay 6. Ceza Dairesinin 06.02.2024 tarihli ve 20715-1438 sayılı görevsizlik kararı kaldırılarak dosyanın anılan Daireye GÖNDERİLMESİNE, 30.10.2024 tarihinde kesin olarak oy birliğiyle karar verildi.
