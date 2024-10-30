@@ -1,0 +1,22 @@
+2. Ceza Dairesi 2024/10995 E. , 2024/15832 K.
+
+"İçtihat Metni"K A N U N Y A R A R I N A B O Z M A
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/421 E., 2014/342 K.
+ŞİKÂYETÇİ : ...
+HÜKÜMLÜ : ...
+SUÇ : Hırsızlık
+İNCELEME KONUSU
+KARAR : Karar verilmesine yer olmadığına
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ: İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 18.07.2024 tarihli ve KYB-2024/66044 sayılı kanun yararına bozma isteminin;
+"Memnu hakların iadesine ilişkin karara dayanak teşkil eden 5352 sayılı Adlî Sicil Kanunu 13/A maddesinde yer alan, '' 5237 sayılı Türk Ceza Kanunu dışındaki kanunların belli bir suçtan dolayı veya belli bir cezaya mahkûmiyete bağladığı hak yoksunluklarının giderilebilmesi için, yasaklanmış hakların geri verilmesi yoluna gidilebilir. Bunun için; Türk Ceza Kanununun 53 üncü maddesinin beşinci ve altıncı fıkraları saklı kalmak kaydıyla, a) Mahkûm olunan cezanın infazının tamamlandığı tarihten itibaren üç yıllık bir sürenin geçmiş olması, b) Kişinin bu süre zarfında yeni bir suç işlememiş olması ve hayatını iyi halli olarak sürdürdüğü hususunda mahkemede bir kanaat oluşması gerekir.'' şeklindeki düzenleme dikkate alındığında, memnu hakların iadesi kararı verilebilmesi için infazın tamamlandığı tarihten itibaren üç yıllık sürenin geçmiş olmasının gerekmesi karşısında, hükümlünün mahkûm olduğu 5.320,00 Türk lirası adlî para cezasının 24.07.2018 tarihinde infaz edildiği ve 24.07.2021 tarihinde bu sürenin tamamlanmış olduğu da nazara alınarak, sanık hakkındaki mahkûmiyet kararında herhangi bir hak yoksunluğu yer almasa da, sanığın mahkûmiyetin doğal neticesi olarak yasaklanan hakların geri verilmesi talebinde bulunulabileceği ve hakkındaki adlî sicil arşiv kaydının bulunmasının yasaklanmış hak kavramına dâhil olduğu, mahkemesince yapılacak değerlendirmede sanığın daha sonra yeni bir suç işleyip işlemediği incelenerek, hayatını iyi hâlli olarak sürdürdüğü hususunda kanaate ulaşılması durumunda yasaklanmış hakların geri verilmesi yoluna gidilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir.” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+Memnu hakların iadesine ilişkin karara dayanak teşkil eden 5352 sayılı Adlî Sicil Kanunu 13/A maddesinde yer alan, ''5237 sayılı Türk Ceza Kanunu dışındaki kanunların belli bir suçtan dolayı veya belli bir cezaya mahkûmiyete bağladığı hak yoksunluklarının giderilebilmesi için, yasaklanmış hakların geri verilmesi yoluna gidilebilir. Bunun için; Türk Ceza Kanununun 53 üncü maddesinin beşinci ve altıncı fıkraları saklı kalmak kaydıyla, a) Mahkûm olunan cezanın infazının tamamlandığı tarihten itibaren üç yıllık bir sürenin geçmiş olması, b) Kişinin bu süre zarfında yeni bir suç işlememiş olması ve hayatını iyi halli olarak sürdürdüğü hususunda mahkemede bir kanaat oluşması gerekir.'' şeklindeki düzenleme dikkate alındığında, memnu hakların iadesi kararı verilebilmesi için infazın tamamlandığı tarihten itibaren üç yıllık sürenin geçmiş olmasının gerekmesi karşısında, hükümlünün mahkûm olduğu 5.320,00 Türk lirası adlî para cezasının 24.07.2018 tarihinde infaz edildiği ve 24.07.2021 tarihinde bu sürenin tamamlanmış olduğu da nazara alınarak, hükümlü hakkındaki mahkûmiyet kararında herhangi bir hak yoksunluğu yer almasa da, hükümlünün mahkûmiyetin doğal neticesi olarak yasaklanan hakların geri verilmesi talebinde bulunulabileceği ve hakkındaki adlî sicil arşiv kaydının bulunmasının yasaklanmış hak kavramına dahil olduğu, mahkemesince yapılacak değerlendirmede hükümlünün daha sonra yeni bir suç işleyip işlemediği incelenerek, hayatını iyi hâlli olarak sürdürdüğü hususunda kanaate ulaşılması durumunda yasaklanmış hakların geri verilmesi yoluna gidilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, Çorlu 3. Asliye Ceza Mahkemesinin, 25.07.2023 tarihli ve 2013/421 Esas, 2014/342 Karar sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği KANUN YARARINA BOZULMASINA, 5271 sayılı Kanun’un 309/4. maddesinin (a) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.10.2024 tarihinde oy birliğiyle karar verildi.
