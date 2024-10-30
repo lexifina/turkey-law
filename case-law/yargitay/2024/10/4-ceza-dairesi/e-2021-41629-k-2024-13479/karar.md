@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2021/41629 E. , 2024/13479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Yapılan ön inceleme neticesinde; sanık hakkında verilen hükümlerin temyiz edilebilir olduğu, temyiz edenin temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde yapıldığı, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I.GEREKÇE
+Sanığın yargılama konusu tehdit ve hakaret eylemleri için 5237 sayılı Kanun'un 106/1-2. cümle ve 125/1. maddeleri uyarınca belirlenecek cezaların türü ve üst sınırına göre aynı Kanun'un 66/1-e ve 67/4. maddeleri gereği 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü,
+5237 sayılı Kanun'un 66/1-e ve 67/4. maddeleri uyarınca, suç tarihi ve uzlaşma nedeniyle duran süre dikkate alındığında, suçların tabi bulunduğu 12 yıllık olağanüstü dava zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKÜMLERİN, 1412 sayılı Kanun'un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davalarının 5271 sayılı Kanun'un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.10.2024 tarihinde karar verildi.
