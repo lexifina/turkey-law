@@ -1,0 +1,27 @@
+4. Ceza Dairesi 2021/39594 E. , 2024/13522 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde, sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir sebeplerin bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Korgan Asliye Ceza Mahkemesinin kararı ile sanık hakkında hakaret suçundan beraat kararı verilmiştir.
+2.Yukarıda tarih ve sayısı belirtilen incelemeye konu Samsun Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik Bölge Adliye Mahkemesi Cumhuriyet savcısının aleyhe istinaf başvurusunun, 5271 sayılı Kanun'un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteği, sanığın söylediği sözlerin Yargıtay içtihatlarına göre muhatabın onur, şeref ve saygınlığını rencide edici nitelikte olduğu ve dolayısıyla hakaret suçunun unsurları itibariyle oluştuğu gözetilmeden yazılı şekilde karar verilmesinin usul ve yasaya aykırı olduğuna ilişkindir.
+III. GEREKÇE
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir.
+Yargılamaya konu somut olayda; sanığın mağdura hitaben söylediği kabul edilen sözlerin, muhatabın onur, şeref ve saygınlığını rencide edici nitelikte olduğu ve dolayısıyla hakaret suçunun unsurları itibariyle oluştuğu gözetilmeden, beraat kararı verilmesi hukuka aykırı görülmüştür. Tebliğname'de yer alan görüşe bu sebeple iştirak edilmemiştir.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz istemi yerinde görüldüğünden Samsun Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararının 5271 sayılı Kanun'un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname'ye aykırı olarak, oy çokluğuyla BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca Korgan Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.10.2024 tarihinde karar verildi.
+KARŞI OY
+Sayın çoğunluk ile aramızdaki uyuşmazlık sanığın sarf ettiği sözlerin hakaret suçunu oluşturup oluşturmadığına ilişkindir.
+Ceza Genel Kurulunun 14.10.2008 gün ve 170-220 sayılı kararında da belirtildiği üzere; hakaret fiilinin cezalandırılmasıyla korunan hukuki değer,kişilerin şeref, haysiyet ve namusu, toplum içindeki itibarı, diğer fertler nezdindeki saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleştirilmesi gerekmektedir. Somut bir fiil ya da olgu isnat etmek veya sövmek şeklindeki seçimlik hareketlerden biri ile gerçekleştirilen eylem, bireyin onur, şeref ve saygınlığını rencide edebilecek nitelikte ise hakaret suçu oluşacaktır.
+Bir hareketin tahkir edici olup olmadığı, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşlara yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir.
+
+Dairemizin (Kapatılan 18. Ceza Dairesi) 12.12.2016 tarih, 2016/16989 Esas, 2016/18968 sayılı kararında sanığın sarf etmiş olduğu “it ürür kervan yürür” sözünün hakaret suçunu oluşturmayacağı belirtilmiştir.
+Somut olayımızda, sanığın oğlunun okuldan uzaklaştırılması üzerine müdür yardımcısı olan mağdur ... telefon ile aradığı ve konuşma sırasında mağdura hitaben “hocam ben size bir şey söylim köpek köpeği ısırmaz siz nasıl görevinize sadıksanız aynen……… birbirinizin savunmacılığını yapıyorsunuz hocam yapıyorsunuz ama” dediği sabittir. Sanığın sarf ettiği söz atasözü olup, sanık burada okul müdürü hakkında yapacağı şikayetin etkin bir şekilde soruşturulmayacağı inancını kaba ve kırıcı bir şekilde ifade etmiştir. Sanığın sarf ettiği sözler yapacağı şikayetin sonuçsuz kalacağına ilişkin bir değer yargısıdır. Sanığın bu değer yargısının dışında mağdurun onur ve saygınlığını incitecek bir sövme veya somut fiil isnadı yoktur. Suçun maddi unsuru oluşmamıştır. AİHM nin bir çok kararında vurgulandığı üzere değer yargısına müdahale sözleşmenin 10. maddesinde güvence altına alınan ifade özgürlüğüne müdahaledir. Sanığın mağdura sarf etmiş olduğu atasözünün, şikayetinin sonuçsuz kalacağına ilişkin kaba bir ifade olduğu ve değer yargısını dile getirmesi nedeniyle hakaret suçunun oluşmadığı ve bu nedenle Bölge Adliye Mahkemesi kararının onanması kanaatinde olduğumdan sayın çoğunluğun suçun sabit olduğuna yönelik bozma kararına katılmıyorum. 30.10.2024
