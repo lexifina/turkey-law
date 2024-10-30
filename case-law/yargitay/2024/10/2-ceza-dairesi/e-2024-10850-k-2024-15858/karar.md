@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2024/10850 E. , 2024/15858 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/3132 E., 2024/159 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, lehe hükümlerin uygulanması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+5275 sayılı Kanun’un 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, hırsızlık suçundan kurulan hükümde sanığa ait tekerrüre esas alınan Ödemiş Ağır Ceza Mahkemesinin 27.02.2018 tarihli ve 2017/215 E., 2018/67 K. sayılı ilâmı ile verilen 1 yıl 8 ay hapis cezası ile mahkûmiyetine ilişkin ilâmında TCK'nın 58. maddesinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına mahkemesince karar verilmeyeceği, bu hususun 5275 sayılı Kanun'un 108/4. maddesi uyarınca infaz hakiminin görevi kapsamında infaz aşamasında değerlendirilebileceği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin 15.01.2024 tarihli ve 2023/3132 E., 2024/159 K. sayılı istinaf başvurusunun esastan reddine yönelik hükmünün 5271 sayılı CMK'nın 302/2-4. madde ve fıkrası gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 303/1. maddesine göre düzeltilmesi mümkün olduğundan, Tire Asliye Ceza Mahkemesinin 01.03.2023 tarihli ve 2022/641 E., 2023/238 K. sayılı kararının TCK’nın 58. maddesinin uygulanmasına ilişkin kısmından “cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ilişkin kısmın çıkartılmasına karar verilmek suretiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dosyanın aynı Kanun'un 304/1. maddesi uyarınca Tire 1. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.10.2024 tarihinde oy birliğiyle karar verildi.
