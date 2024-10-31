@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2021/19752 E. , 2024/12562 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/185 E., 2015/66 K.
+SUÇLAR : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma, düşme
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. Resmi Belgede Sahtecilik Suçundan Kurulan Hükümlere Yönelik Temyiz Talepleri Yönünden;
+Sanıklara yüklenen “resmi belgede sahtecilik” suçunun 5237 sayılı Kanun'un 204. maddesinin birinci fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre, aynı Kanun'un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan ve 67 nci maddesinin dördüncü fıkrası gereği 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü, suç tarihinden temyiz inceleme tarihine kadar 12 yıllık olağanüstü zamanaşımı sürenin gerçekleştiği ve bu itibarla Cumhuriyet savcısının temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğname'ye uygun olarak DÜŞMESİNE,
+II. Nitelikli Dolandırıcılık Suçundan Kurulan Hükümlere Yönelik Temyiz Talepleri Yönünden
+Öz Kale Gıda Sanayi ve Ticaret Anonim Şirketi adına temsil ve ilzamına yetkili olan sanıklar tarafından şikâyetçi kurum Asya Katılım Bankası A.Ş.den kullanılan kredilere teminat olmak üzere, katılan ...'nin yetkilisi olduğu Deren Gıda Madencilik Sanayi Ticaret Limited Şirketine ait "8820050" numaralı, 20.08.2006 keşide tarihli, 57.836,49 TL değerindeki çeki sahte imza ile düzenleyerek ciro yaptıktan sonra 21.08.2006 tarihi itibariyle kredi kullandıkları şikâyetçi kurum Asya Katılım Bankasına verdikleri, sanıkların kovuşturma aşamasında suça konu çekin hangi amaçla verildiğine ilişkin çelişkili beyanda bulundukları, 27.03.2012 tarihli şikâyetçi kurum Asya Katılım Bankasının cevabında, yapılan araştırmada sanıkların temsil ve ilzamına yetkili oldukları Öz Kale Gıda Sanayi ve Ticaret A.Ş.'nin 45633-69 numaralı hesabına alacak kaydedilmek üzere bankaya ibraz edilen 8820050 seri numaralı çekin 21.08.2006 tarihinde takas sistemi aracılığıyla Koç Bank A.Ş.'ye ibraz edildiği, keşideci tarafından verilmiş ödemeden men talimatı bulunduğundan dolayı tahsilatın yapılamadığının bildirildiği gözetilerek, bankadan suça konu çekin hangi tarihte, hangi miktarda kullanılan krediye ilişkin alındığı, çekin kredi kullanımı sırasında mı yoksa kredi kullandırıldıktan sonra mı verildiği, banka kayıtlarına hangi tarihte geçtiğinin tespit edilmesi, alacağın devredildiği Vera Varlık A.Ş.'ye etkin pişmanlık hükümleri gereğince sanıklar tarafından herhangi bir ödeme yapılıp yapılmadığının araştırılarak sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, yazılı şekilde beraatlerine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin Tebliğname'ye uygun olarak BOZULMASINA, 31.10.2024 tarihinde oy birliğiyle karar verildi.
