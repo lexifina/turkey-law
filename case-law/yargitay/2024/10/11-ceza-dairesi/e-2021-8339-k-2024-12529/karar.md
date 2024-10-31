@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/8339 E. , 2024/12529 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ:Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 225 inci maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Marmaris Cumhuriyet Başsavcılığının 14.01.2016 tarihli iddianamesi ile sanık hakkında, iş yerinin ruhsatsız olmasından dolayı katılan kurum tarafından 22.01.2015 tarihinde konulan mührün 01.10.2015 tarihinde bozularak faaliyete devam ettiği iddiasıyla mühür bozma suçundan kamu davası açıldığı gözetilmeden, iddianame dışına çıkılarak dava konusu edilmeyen aynı iş yerine ait mührün 18.05.2015-01.10.2015 tarihleri arasında bozulması eyleminden beraat hükmü kurulması, hukuka aykırı ise de, zamanaşımının olumsuz muhakeme şartı olarak kovuşturmaya engel olduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen mühür bozma suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 02.02.2016 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca, Tebliğnameye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2024 tarihinde karar verildi.
