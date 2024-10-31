@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/1410 E. , 2024/16041 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2019/1498 E., 2019/1581 K.
+SUÇLAR : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, arazinin kendisine ait olduğuna, hukuk davalarının devam ettiğine, suç işlemediğine, katılan vekilinin temyiz isteminin, taraflarına vekalet ücreti verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Aşkale Cumhuriyet Başsavcılığı tarafından sanık hakkında TCK'nun 152/1-a-c, 43/1, 53, 58. maddeleri uyarınca kamu malına zarar verme suçundan cezalandırılması talebi ile 14/11/2014 tarihli iddianamenin düzenlendiği, sanık hakkında TCK'nun 142/1-a. maddesinde düzenlenen hırsızlık suçundan cezalandırılması için kamu davası açılmadığı, iddianame içeriğinde bu suçun anlatılmadığı, ayrıntıları Ceza Genel Kurulunun 06/05/2014 tarih, 2012/6-1486 Esas ve 2014/238 Karar sayılı kararında belirtildiği üzere 5271 sayılı Ceza Muhakemesi Kanunu’nun 225/1. maddesinde yer alan, "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki düzenlemeye göre, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı Kanun'un 142/1-a. maddesinde hırsızlık suçundan birleştirme talepli kamu davası açılması sağlanıp, bu dosya ile birleştirildikten sonra hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ile katılan vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının aynı Kanun’un 304/2. maddesi uyarınca Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2024 tarihinde oy birliğiyle karar verildi.
