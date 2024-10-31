@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2022/2859 E. , 2024/16082 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2016/716 E., 2021/1119 K.
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Bozmadan önce katılan vekilinin aleyhe temyiz talebi bulunduğu anlaşılmakla tebliğnamede bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+6352 sayılı Kanun'un yürürlüğe girdiği 05.07.2012 tarihi sonrasında işlenen karşılıksız yararlanma suçlarında 5237 sayılı Türk Ceza Kanunu'nun 163/3. ve 168/5. maddelerine göre soruşturma aşamasında Cumhuriyet Başsavcılığınca katılan kurumun vergili ve cezasız gerçek zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilip usûlüne uygun süre verilmek suretiyle “bilirkişinin hesapladığı kurumun vergili ve cezasız gerçek zararını soruşturma tamamlanmadan önce tamamen tazmin etmesi durumunda hakkında kamu davası açılmayacağına” dair bildirimde bulunulması gerektiği ve bildirim sonrası verilen sürede kurumun gerçek zararı soruşturma tamamlanmadan önce tamamen tazmin edilmesi hâlinde bu bir dava şartı olduğundan 5237 sayılı Kanun'un 168/5. maddesine göre kamu davasının açılamayacağı ve eğer soruşturma aşamasında bu ihtar işlemi yapılmamış olmasına rağmen sanık tarafından kovuşturma aşamasında katılan kurumun zararının tamamen karşılanması hâlinde bu ödemenin soruşturma aşamasında yapılmış gibi kabul edilerek sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi uyarınca kovuşturma şartı gerçekleşmediğinden düşme kararı verilmesi gerekeceği, ayrıca sanığın 5237 sayılı Kanun'un 168. maddesinin 5. fıkrası hükmünden kaç kez yararlandığının denetimi açısından verilecek kararın 6352 sayılı Kanun’un 103. maddesi ile 5352 sayılı Adlî Sicil Kanunu’nun 6. maddesine eklenen 2. fıkra uyarınca adli sicilde bunlara mahsus sisteme kaydının sağlanması gerekeceği dikkate alınarak temyiz incelemesi yapılan somut olayda bilirkişi tarafından hesaplanan katılan kurum zararının yukarıda belirtilen usule göre sanığa ihtar ve tebliğ edilmediğinin anlaşılması karşısında; sanığa usûlüne uygun bildirimde bulunulması ve sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik inceleme ile mahkûmiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle Tebliğname'ye kısmen isteme uygun olarak BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+31.10.2024 tarihinde oy birliğiyle karar verildi.
