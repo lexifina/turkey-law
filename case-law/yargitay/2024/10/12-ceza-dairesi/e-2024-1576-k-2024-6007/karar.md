@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2024/1576 E. , 2024/6007 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+EK KARAR SAYISI : 2023/1398 E., 2023/1617 K.
+SUÇ : Trafik güvenliğini tehlikeye sokma
+KARAR : İstinaf başvurusunun esastan reddine dair karara karşı yapılan temyiz talebinin reddine dair ek karar
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi ile ek kararın onanması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin Niksar Asliye Ceza Mahkemesinin 23.09.2022 tarihli, 2023/268 esas, 2023/554 karar sayılı hükmüne yönelik istinaf başvurusunun esastan reddine dair karara karşı yapılan temyiz talebinin reddine dair 09.11.2023 tarihli Samsun Bölge Adliye Mahkemesi 3.Ceza Dairesi ek kararı, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+
+Yapılan yargılama sonucunda, ilk derece mahkemesince, sanığın trafik güvenliğini tehlikeye sokma suçu yönünden TCK'nın 179/3 maddesi yollamasıyla 179/2, 62/1, 53, 58/6-7 maddeleri gereğince 20 ay hapis cezası mahkumiyetine ilişkin hükme yönelik, İzmir Bölge Adliye Mahkemesi 14.Ceza Dairesi tarafından yapılan istinaf başvurularının esastan reddine karar verilmiş olup, CMK'nın 286/2-a madde, fıkra ve bendi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması ve trafik güvenliğini tehlikeye sokma suçundan kurulan mahkumiyet hükmünün 24/10/2019 tarihli ve 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 29. maddesi ile CMK’nın 286. maddesine eklenen 3. fıkra kapsamında yer almadığının anlaşılması karşısında, suçun niteliği, hükmedilen cezanın türü ve miktarı itibariyle, istinaf başvurusunun esastan reddine dair kararın kesin olması nedeniyle sanık müdafiinin temyiz isteminin reddine ilişkin Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesinin 09.11.2023 tarihli ek kararında herhangi bir isabetsizlik görülmediğinden, Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından CMK'nın 296/1. maddesi gereğince verilen sanık yönünden temyiz isteminin reddine dair 09.11.2023 tarihli, 2023/1398 E., 2023/1617 K. sayılı ek karara yönelik sanık müdafiinin CMK'nın 296/2. maddesi gereğince yaptığı temyiz istemininin, CMK'nın 298/1. maddesi gereğince isteme uygun olarak ESASTAN REDDİNE;
+
+Dosyanın gereği için Niksar Asliye Ceza Mahkemesine; kararın bir örneğinin de Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 31.10.2024 tarihinde oybirliğiyle karar verildi.
