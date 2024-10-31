@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2023/5990 E. , 2024/16093 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2021/438 E., 2021/617 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarîyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Yargıtay Ceza Genel Kurulunun 18.02.2014 tarihli ve 2013/13-274 Esas, 2014/78 Karar sayılı kararında ayrıntılı olarak açıklandığı üzere; ceza muhakemesi hukukumuzda mahkemelerce bir yargılama faaliyetinin yapılabilmesi ve hüküm kurulabilmesi için, yargılamaya konu edilecek eylemle ilgili, usulüne uygun olarak açılmış bir ceza davası bulunması gerekmektedir. 5271 sayılı Ceza Muhakemesi Kanunu'nun 170/1. maddesi uyarınca ceza davası, dava açan belge niteliğindeki icra ceza mahkemesine verilen şikâyet dilekçesi, son soruşturmanın açılması kararı gibi istisnaî hükümler dışında, kural olarak Cumhuriyet savcısı tarafından düzenlenecek bir iddianame ile açılır. Belirtilen Kanun'un 170. maddesinin 4. fıkrasında da; “iddianamede, yüklenen suçu oluşturan olaylar, mevcut delillerle ilişkilendirilerek açıklanır” düzenlemesine yer verilmiştir.
+Aynı Kanun'un 225. maddesi uyarınca da; “Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir. Mahkeme, fiilin nitelendirilmesinde iddia ve savunmalarla bağlı değildir”. Bu düzenleme gereğince hangi fail ve fiili hakkında dava açılmış ise, ancak o fail ve fiili hakkında yargılama yapılarak hüküm verilebilecektir. Temyize konu yargılamayı başlatan 03.08.2015 tarihli ve 2015/5471 Esas sayılı iddianame içeriğinde aynı gün içerisinde gerçekleştiği anlaşılan başka bir olayın anlatıldığı somut olayda, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen gece vakti bina içinde muhafaza altına alınmış olan eşya hakkında hırsızlığa teşebbüs ve gece vakti iş yeri dokunulmazlığının ihlâline teşebbüs suçlarından birleştirme talepli kamu davası açılması sağlanıp, bu dosya ile birleştirildikten sonra sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin ve O yer Cumhuriyet savcısının temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2024 tarihinde oy birliğiyle karar verildi.
