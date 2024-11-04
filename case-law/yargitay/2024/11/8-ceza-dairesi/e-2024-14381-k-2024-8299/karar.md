@@ -1,0 +1,26 @@
+8. Ceza Dairesi 2024/14381 E. , 2024/8299 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/35 Esas, 2016/2 Karar
+SUÇ : Kullanmak için uyuşturucu madde bulundurmak
+KARAR : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+İzmir 43. Asliye Ceza Mahkemesinin 07.01.2016 tarihli ve 2016/35 Esas, 2016/2 Karar sayılı kararı ile, hükümlü hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 5560 sayılı Kanun'la değişik 191 inci maddesinin birinci fıkrası ve 62 nci maddesi uyarınca 10 ay hapis cezası ile cezalandırılmasına karar verildiği, hükmün temyiz edilmeksizin 23.02.2016 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 30.03.2023 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 17.05.2023 tarihli ve KYB-2023/40882 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 17.05.2023 tarihli ve KYB-2023/40882 sayılı kanun yararına bozma isteminin;
+“Dosya kapsamına göre,
+1. Hakkında daha önce hükmün açıklanmasının geri bırakılmasına karar verilen sanığın denetim süresi içinde işlediği suçtan dolayı mahkûm olması üzerine dosyayı ele alan mahkemece duruşma açılıp, sanığa 5271 sayılı Kanun'un 195/1. maddesine göre, yokluğunda karar verilebileceği ihtarını içeren usulüne uygun meşruhatlı davetiye çıkarılarak duruşmaya çağrılması ve sanığın savunması alınarak aynı Kanun'un 231/11. maddesine uygun olarak hükmün açıklanması gerekirken, sanık hakkındaki hükmün açıklanmasına yönelik yargılama sırasında sanığın usulüne uygun şekilde tebliğ edilen davetiye ile duruşmaya davet edilerek savunması alınmaksızın, savunma hakkı kısıtlanmak suretiyle hükmün açıklanmasına karar verilmesinde,
+2. Sanık hakkında verilen mahkûmiyet kararında, Avrupa İnsan Hakları Sözleşmesi'nin 6/1, 2709 sayılı Türkiye Cumhuriyeti Anayasası’nın 141/3, 5271 sayılı Ceza Muhakemesi Kanunu’nun 34/1 ve 230/1-c maddeleri uyarınca mahkeme kararlarının denetimine olanak verecek biçimde açık ve gerekçeli olması, gerekçede iddia ve savunmada ileri sürülen görüşlerin açık olarak belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden, Anayasa ve 5271 sayılı Kanun'un amir hükümlerine aykırı şekilde gerekçesiz karar verilmesinde,
+3. 5271 sayılı Kanun'un 231. maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp hükmün açıklanmasına karar verildiğinde, aynı Kanun'un 231/11. maddesi hükmü uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması, ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumu değerlendirilerek, cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesi ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesi veya seçenek yaptırımlara çevrilmesine dair cezanın bireyselleştirilmesi hükümlerinin tatbik edilebileceği, bunun dışındaki hususlarda hükmün değiştirilemeyeceği gözetilmeden, denetim süresi içerisinde suç işlediği anlaşılan sanık hakkında hükmün aynen açıklanması ile yetinilmesi gerekirken, bu hususa riayet edilmeyerek 5237 sayılı Kanun'un 51. maddesinin uygulanması suretiyle sanık hakkında hükmedilen hapis cezasının ertelenmesine karar verilmesinde,”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+A. Sanığın kanun yararına bozma istemine konu 30.11.2011 tarihli kullanmak için uyuşturucu madde bulundurma suçunu, aynı suçtan yargılama yapılan ve İzmir 1. Çocuk Mahkemesinin 15.12.2010 tarihli, 2010/500 Esas ve 2010/877 Karar sayılı kararı ile hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında gerçekleştirdiği, hükümden önce 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanunun 68 inci maddesi ile değiştirilen 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca ikinci suç nedeniyle soruşturma ve kovuşturma yapılamayacağından sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”, karar verilmesinde zorunluluk bulunduğu gözetilmeden yazılı şekilde karar verildiği anlaşılmıştır.
+
+B. İnceleme konusu hüküm hakkında belirlenen husus yönünden de kanun yararına bozma isteminde bulunulup bulunulmayacağına ilişkin Adalet Bakanlığından görüş istenilmesine karar vermek gerekmiştir.
+
+III. KARAR
+Gerekçe bölümünde tespit edilen husus yönünden kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dava dosyasının, Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2024 tarihinde karar verildi.
