@@ -1,0 +1,42 @@
+T.C.
+İSTANBUL
+19. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/726 Esas
+KARAR NO : 2024/656
+DAVA : Alacak (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 27/11/2023
+KARAR TARİHİ : 04/11/2024
+
+Mahkememizde görülmekte olan Alacak (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı arasındaki sözleşmeden kaynaklanan 85.593,00 TL alacağının tahsili için .... İcra Müdürlüğünün 2023/... esas sayılı dosyası ile tarafınca ilamsız icra takibi başlatıldığını, ancak davalı tarafından borca ve ferilerine itiraz edildiğini, akabinde ticari uyuşmazlıklarda dava şartı olması sebebiyle tarafınca arabuluculuğa başvurulduğunu, davalının icra dosyası nezdinde ki tüm itirazlarının haksız ve dayanıksız olduğunu, davalıların davacı müvekkiline borçlu olduğunu ve ödeme yapılmadığı hususu BA - BS kayıtları incelendiğinde açıkça ortaya çıkacağını, söz konusu alacağın müvekkili şirketin ticari defter ve kayıtlarında da sabit olduğunu, müvekkili şirketin geniş üye ağına sahip birçok firmaya yemek servisi sağlayan bir şirket olup bu kapsamda müvekkili şirket ile davalı arasında 31/08/2021 tarihli müşteri sözleşmesi imzaladığını, sözleşmeye göre davalı tarafından ödenmesi gereken bedellerin aylık kesilen faturaya istinaden 15 gün içinde havale / EFT ile davacıya ödeneceğinin kararlaştırıldığını, ancak kararlaştırılan miktarın davacı müvekkiline bugüne dek ödenmediğini, icra takibine haksız ve kötü niyetli itirazda bulunan borçlunun icra inkar tazminatına mahkum edilmesi gerektiğini bildirip, açıklanan nedenlerle haksız ve dayanaksız itirazın iptali ile takibe kötü niyetle itiraz eden davalı borçlunun alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ettiğini, .... İcra Müdürlüğünün 2023/... esas sayılı dosyasına yapılan itirazın iptali ile takibin devamına karar verilmesini ve takibe kötü niyetle itiraz eden davalı borçlunun takip tutarının %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.
+CEVAP:
+Davalıya usulüne uygun tebligat çıkartılmış, ancak davaya herhangi bir cevap dilekçesi sunmamıştır.
+DELİLLER:
+.... İcra Müdürlüğüne müzekkere yazılarak, 2023/... esas sayılı dosyasının gönderilmesi istenilmiş ve UYAP kaydı dosyamız arasına alınmıştır.
+14/07/2024 tarihinde Mali Müşavir vasıtasıyla rapor aldırılmış ve dosyamız arasına alınmıştır.
+GEREKÇE:
+Dava, taraflar arasındaki 31/08/2021 tarihli sözleşme uyarınca alacağın tahsili için başlatılan icra takibinde itirazın iptali istemine ilişkindir.
+İcra İflas Kanunu’nun 67. maddesine göre takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkûm edilir.
+İtirazın iptali davalarında dava konusu farklı sebeplere dayanabileceği için görev ve yetki hususu, dava konusunun niteliğine göre HMK ve özel kanunlar çerçevesinde gözetilmesi gerekir.
+İtirazın iptali davaları, icra takibine bağlı davalar olup, takibe dayanak belgelere bağlı olarak yargılama yapılır. Yargıtay HGK’nun 11/02/2020 tarih, 2017/19-2076 E. ve 2020/117 K. sayılı ilamında belirtildiği üzere itirazın iptali davaları icra takibine bağlı davalardır. Alacağın varlığının genel hükümlere göre ispatlanması imkânı, takip talebinde yer alan borç sebebinden ve takip dayanağından uzaklaşmak anlamında düşünülmemelidir. Burada sadece icra mahkemesinin dar yetkisi nedeniyle inceleyemediği delillerin genel mahkemede serbestçe ancak borca bağlı olarak ileri sürülmesi olanağının varlığı söz konusu olmaktadır. Bu sebeple itirazın iptali davalarında alacaklı, takipte dayanmadığı belgeler dışındaki başka belgelere dayanamaz. Bu davaların konusu, icra takibine konu alacağın varlığıdır. Bu yönüyle itirazın iptali davalarının alacak davalarından farklı bir yönü bulunmamaktadır.
+Davacı alacaklı yararına icra inkar tazminatına hükmedilebilmesi için davalı borçlunun itirazında haksız olması ve alacağın likit olması gerekir. Alacağın likit olmasından kasıt, alacağın belirlenebilir olmasıdır. İstanbul BAM 12. HD’nin 2024/633 Esas ve 2024/610 Karar sayılı ilamında bir alacağın likit olmasında ‘ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi’ ölçütünün uygulanması gerektiği vurgulanmıştır. Bunun yanında davalı borçlu yararına icra inkâr tazminatına hükmedilebilmesi için alacaklının takibinde haksız olması ve kötü niyetli olması gerekir.
+Dava konusu takip dosyasının incelenmesinde; takibin usul ve yasaya uygun olduğu, davalı borçlunun itirazının ve açılan işbu davanın süresinde olduğu görülmüştür. Taraflar arasındaki hukuki ilişki 31/08/2021 tarihli sözleşmeye dayanmaktadır. Bu sözleşmeye göre davacı alacaklı, davalıya yemek servisi hizmeti vermeyi yüklenirken, davalı taraf da hizmet karşılığı para ödemeyi yüklenmiştir. Sözleşmeye göre ifanın başlangıç tarihi 11/10/2021’dir. Taraflar arasındaki sürekli edimler içeren bu sözleşme uyarınca aralarında açık hesap ilişkisi başladığı ticari defter kayıtlarından anlaşılmıştır.
+Davalı borçlu taraf, usulüne uygun olarak yapılan tebligata rağmen cevap dilekçesi sunmamıştır. Mahkememizce ticari defter ve kayıtların incelenmesine ilişkin kurulan ara karar ve ihtarın da usulüne uygun olarak tebliğ edilmesine rağmen, inceleme günü ticari defter ve kayıtlar ibraz edilmemiştir. Davalı vekili incelemeden sonra, dosyadan yeni haberdar olduklarından bahisle yeni bir inceleme günü belirlenmesini talep etmiş ise de, bu talep geçerli bir mazerete dayanmaması, sonradan ticari kayıtların ibrazına davacı tarafın muvafakat etmemesi ve vekilin dosyadan geç haberdar olmasında usulüne uygun olarak tebliğ işlemlerini yapan mahkememizin değil, kendi müvekkilinin sorumluluğunun bulunması sebebiyle reddedilmiştir. Açıklanan sebeplerle davalı borçlu taraf, ticari defter ve kayıtlarını ibrazdan kaçınmış sayılmıştır.
+Davacı tarafın usulüne uygun olarak tutulan ticari defter ve kayıtlarının incelenmesinde; davalı taraftan 82.593,00 TL alacaklı olduğu tespit edilmiştir. Ticari defter kayıtlarının, tarafların BA-BS formları ile uyumlu olduğu da görülmüştür. Açıklanan sebeplerle davacının takip talebindeki alacağını ispat ettiği, davalı borçlunun takip dosyasındaki itirazının yerinde olmadığı kanaatiyle davanın kabulüne karar verilmiştir. Alacağın sözleşme ve faturaya dayandığı gözetilerek likit olduğu anlaşıldığından %20 oranında icra inkâr tazminatına hükmedilmiştir.
+HÜKÜM: Yukarıda izah edilen gerekçeye istinaden;
+1-Davanın kabulüne,
+-.... İcra Müdürlüğü’nün 2023/... Esas sayılı takip dosyasında davalı borçlunun yaptığı itirazın iptaline; takibin 82.593,00 TL asıl alacak üzerinden asıl alacağa takip tarihinden itibaren işleyecek ticari avans faizi ile birlikte devamına,
+2-16.518,60 TL icra inkâr tazminatının davalıdan alınarak, davacıya verilmesine,
+3-Harçlar kanunu gereğince dava değeri üzerinden alınması gereken toplam 5.641,93-TL harçtan daha önceden ödenen toplam 1.410,49-TL harç düşüldükten sonra eksik kalan 4.231,44-TL harcın davalıdan alınarak hazineye irad kaydına,
+4-Davacı tarafından yapılan; 269,85-TL Başvuru Harcı, 1.410,49-TL Peşin/nisbi Harcı, 7.500,00-TL Bilirkişi ücreti, 80,00-TL Tebligat, Posta ve diğer masraflar, olmak üzere toplam 9.260,34TL'nin davalıdan alınarak, davacıya verilmesine,
+5-Davacı kendisini vekil ile temsil ettirdiginden A.A.Ü.T (madde-13 İkinci Kısım İkinci Bülüm) göre hesaplanan 30.000,00-TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+6-Zorunlu arabuluculuk başvurusu nedeniyle devletçe karşılanacak 3.120,00 TL arabuluculuk ücretinin davalıdan tahsili ile hazineye irat kaydına,
+7-Fazla yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, kararın tebliğinden itibaren 2 haftalık süre içerisinde istinaf yolu (... Mahkemesine başvuru yolu) açık olmak üzere oy birliği ile verilen karar açıkça okunup usulen anlatıldı. 04/11/2024
+
+Katip ...
+
+Hakim ...
+¸
