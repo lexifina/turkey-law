@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2023/3250 E. , 2024/12630 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1. Sanığa yüklenen mühür bozma suçundan dolayı kurulan hükümden önce, 02.08.2022 tarihli ve 31911 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin, 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile 5271 sayılı CMK'ya 17.10.2019 tarihli ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5-d maddesinde yer alan "kovuşturma evresine geçilmiş, hükme bağlanmış" ibaresinin seri muhakeme usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukukî durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2. Mahkemenin 17.04.2014 tarihli ve 2014/4 Esas, 2014/255 Karar sayılı hükmün açıklanmasının geri bırakılmasına dair kararının açıklanması suretiyle mahkumiyet hükmü kurulduğu hâlde hüküm fıkrasında Yargıtay bozma ilâmına konu olan kararın künyesine yer verilerek "Sanık hakkında Mahkememizin 3. Asliye Ceza Mahkemesinin 2011/60 Esas 2011/240 Karar sayılı ilamı ile kurulan hükümde hükmün açıklanmasının geri bırakılmasına ve 5271 sayılı CMK'nın 231/8 maddesi uyarınca 5 yıllık süre ile denetim süresine tabi tutulmasına karar verildiği, ...." şeklinde ibareye yer verilmek suretiyle infazda tereddüte neden olacak biçimde hükmün açıklanmasına dayanak olarak hatalı hükmün gösterilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükmün, Tebliğname'ye uygun olarak oy birliğiyle BOZULMASINA, 04.11.2024 tarihinde karar verildi.
