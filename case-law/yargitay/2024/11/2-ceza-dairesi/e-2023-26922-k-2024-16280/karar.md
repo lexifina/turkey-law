@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2023/26922 E. , 2024/16280 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+EK KARAR TARİHİ : 13.09.2023
+SAYISI : 2023/858 E., 2023/1738 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli ve mala zarar verme
+KARAR : Temyiz isteminin reddine
+TEBLİĞNAME GÖRÜŞÜ: Ek kararın onanması
+
+Bölge Adliye Mahkemesi tarafından verilen 13.09.2023 tarihli ve 2023/858 Esas, 2023/1738 Karar sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 296/2. maddesi gereği temyiz isteminin süresinde olduğu, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Hırsızlık ve mala zarar verme suçları açısından, 5271 sayılı Kanun’un 286/2-a maddesinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme, konut dokunulmazlığının ihlâli suçu açısından ise beraat kararınına ilişkin hükmün gerekçesine yönelik bir temyiz talebinin bulunmaması nedeniyle aynı Kanun’un 286/3. maddesinde belirtilen suçlar ve aynı Kanun’un 296/1. maddesinin ilgili bölümünde yer alan; “... temyiz edilemeyecek bir hüküm temyiz edilmiş ise …, hükmü temyiz olunan bölge adliye veya ilk derece mahkemesi bir karar ile temyiz istemini reddeder.” şeklindeki hüküm uyarınca; Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 13.09.2023 tarihli ve 2023/858 Esas, 2023/1738 Karar sayılı ek kararında hukuka aykırılık görülmediğinden sanığın temyiz isteminin, aynı Kanun’un 296/2. maddesi gereği, Tebliğname'ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca Yalvaç Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2024 tarihinde oy birliğiyle karar verildi.
+
+E
