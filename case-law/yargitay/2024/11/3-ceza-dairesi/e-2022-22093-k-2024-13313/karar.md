@@ -1,0 +1,37 @@
+3. Ceza Dairesi 2022/22093 E. , 2024/13313 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1915 E., 2020/1090 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.İstanbul 32. Ağır Ceza Mahkemesinin 24.09.2019 tarihli, 2018/137 Esas, 2019/302 sayılı kararı ile sanık hakkında silahlı terör örgütüne üye olma suçundan 5237 sayılı Türk Ceza Kanunu’nun 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Terörle Mücadele Kanunu’nun 5 inci maddesinin birinci fıkrası, 5237 sayılı Kanun’un, 62 nci maddesi, 53 üncü maddesinin birinci, ikinci ve üçüncü fıkraları, 58 inci maddesinin dokuzuncu fıkrası ve 63 üncü maddesi uyarınca mahkûmiyetine karar verilmiştir.
+2. İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 29.09.2020 tarihli, 2019/1915 Esas, 2020/1090 sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
+3. Dava dosyası Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan 08.04.2022 tarihli ve onama görüşünü içerir Tebliğname ile Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle;
+1. Sanığa isnat edilen suçun maddi ve manevi unsurlarının oluşmadığına,
+2. Sanığın eylemlerinin sempati düzeyini geçmediğine,
+3. Dijital inceleme verilerinin sanık dışındaki aile bireylerine ait olduğuna,
+4. Mahkeme hükmünün gerekçeden yoksun olduğuna,
+5. Eksik incelemeye dayanılarak hatalı hüküm kurulduğuna,
+6. Temyiz dilekçelerinde belirtilen diğer temyiz sebepleri ve sair hususlara,
+İlişkindir.
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre;
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanığın eylemlerinin silahlı terör örgütüne üye olma suçunu oluşturduğunun kabulü ile sanık hakkında mahkûmiyet kararı verilmiştir.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince kabul edilen olay ve olgularda, Bölge Adliye Mahkemesi tarafından bir isabetsizlik görülmediği anlaşılmıştır.
+IV. GEREKÇE
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, temyiz dilekçesinde ileri sürülen savunmaların özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla, sanık müdafinin temyiz dilekçesinde ileri sürdüğü sair temyiz isteminin reddine;
+Ancak,
+Sanık müdafinini temyiz kanun yolu aşamasında gönderdiği 29.01.2024 tarihli etkin pişmanlık dilekçesinde; sanığın bir kısım bilgiler de vermek suretiyle etkin pişmanlık hükümlerinden faydalanmak istediğini belirtmesi nedeniyle, duruşmada hazır edilerek etraflıca beyanlarının alınıp, gerekirse kollukta teşhis işlemi de yaptırılmak suretiyle verdiği bilgilerin örgütte geçirdiği süre, konum ve faaliyetleri itibariyle yeterli ve faydalı olup olmadığı değerlendirilip, eldeki mevcut bilgiler ile örtüşüp örtüşmediği de ilgili birimlerden sorularak sonucuna göre, hakkında 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinde yazılı etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiştir.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 29.09.2020 tarihli ve 2019/1915 Esas, 2020/1090 sayılı Kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca İstanbul 32. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,04.11.2024 tarihinde karar verildi.
