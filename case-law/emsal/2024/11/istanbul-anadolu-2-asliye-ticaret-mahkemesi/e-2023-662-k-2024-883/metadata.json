@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2023/662",
+  "karar_no": "2024/883",
+  "decision_date": "2024-11-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1116600200",
+  "source_id": "1116600200",
+  "source_sha256": "63bd20ff722734d04ded826c4fbfd6aebe79c8d7fcee7ebbde18d9b5d6db867a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1116600200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
