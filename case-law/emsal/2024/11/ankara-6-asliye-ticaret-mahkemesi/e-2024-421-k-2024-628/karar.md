@@ -1,0 +1,26 @@
+T.C. ...6. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2024/421 Esas - 2024/628
+T.C.
+ANKARA TÜRK MİLLETİ ADINA
+6.ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO : 2024/421 Esas
+KARAR NO : 2024/628
+
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 13/06/2024
+KARAR TARİHİ : 05/11/2024
+KARAR YAZIM TARİHİ : 26/11/2024
+
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; 15.05.2016 tarihinde, sigortalı araç sürücüsü.... .... .... Anonim Şirketi'nden karşılanması amacıyla doğrudan doğruya davalı ...Sigorta Anonim Şirketi'ne 07.05.2024 tarihinde yazılı başvuruda bulunulduğunu, ödeme yapılabilmesi için tüm evrakların davalı şirkete teslim edildiğini, davalı sigorta şirketine, 15 gün içerisinde cevap verilmediği takdirde dava yoluna başvurulacağı başvuru dilekçesinde ihtar olunduğunu, davalı sigorta şirketine yapılan yazılı başvuruya davalı sigorta şirketi tarafından taleplerini karşılayacak cevap verilmediğini, tarafınca müvekkili adına Zorunlu Arabuluculuk başvurusu yapıldığını ancak herhangi bir anlaşmaya varılamadığını, bu nedenle işbu davayı açtıklarını, davacıya ödenmesi gereken işgücü kaybından doğan 100.00-TL daimi maluliyet (sakatlık) tazminatı ve 100,00-TL geçici maluliyet tazminatı ve 10,00-TL bakıcı gideri tazminatı olmak üzere toplam 210,00-TL tazminatın belirsiz alacak davası ile davalı sigorta şirketinin temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, yargılama giderlerinin ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davacı vekilinin 31/10/2024 tarihli beyan dilekçesinde özetle; " Mahkemeniz nezdinde değerlendirilmesine ilişkin olarak, davalı ... Sigorta Anonim Şirketi aleyhine ikame ettiğimiz davamızdan ve dava konusu tüm haklarımızdan (Sigortalıya ve sigortalı araç sürücüsüne karşı manevi tazminat taleplerimiz saklı kalmak kaydı ile), fazlaya ilişkin dava ve talep haklarımızdan [adı geçen davalı ve fer’i müdahilin sigortacıları, reasürörleri, halefleri veya vekilleri dahil] ve bunların faiz, masraf ve ücreti vekalet dahil tüm ferilerinden, kayıtsız, şartsız ve gayrikabili rücu olarak, herhangi bir şarta bağlı olmaksızın, müvekkil ile mutabık kaldığımız üzere, müvekkil ve şahsım adına tamamen feragat ettiğimizi beyan ederiz, .... Davalı ... Sigorta Anonim Şirketi aleyhine açılan davanın Hukuk Muhakemeleri Kanunu’nun feragat hükümleri nedeniyle reddine, davanın reddine karar verilmesi halinde temyiz hakkımızı kullanmayacağımızın ve bu hakkımızdan da feragat ettiğimizin kararda belirtilmesine karar verilmesini..." hususlarını belirtmiştir.
+Davacı vekilinin anılı beyanı 6100 Sayılı HMK'nın 307. Maddesi anlamında feragat beyanıdır.
+Feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir.(HMK 307.md) Feragat, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. Feragatın hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. Feragat, kayıtsız ve şartsız olmalıdır. (HMK 309.md) Feragat, kesin hüküm gibi hukuki sonuç doğurur.(HMK 311.md) Feragat beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir. Feragat, talep sonucunun sadece bir kısmına ilişkin ise yargılama giderlerine mahkûmiyet, ona göre belirlenir.(HMK 312.md) Vekilin davadan feragat edebilmesi için vekâletnamede buna ilişkin özel yetki bulunması gerekir.(HMK 74/1.md) Dâvadan feragat veya dâvayı kabul veya sulh muhakemenin ilk celsesinde vuku bulursa, karar ve ilâm harcının üçte biri, daha sonra olursa üçte ikisi alınır.(Harçlar Kanunu 22/1.md) Anlaşmazlık, feragat nedeniyle ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur.(AAÜT 6.md) Feragat edilmiş olmasından dolayı davalı tarafın yargılama gideri ve vekâlet ücreti yönünden genel kurallardan farklı uygulamayı gerektiren davacı lehine bir beyanı olduğu takdirde bu beyana göre işlem yapılmalıdır.
+Tüm dosya kapsamı ve feragat beyanı yukarıda belirtilen kurallar ile birlikte değerlendirildiğinde davanın feragat nedeniyle reddine dair aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçelerle
+1-Davanın feragat nedeniyle REDDİNE,
+2-Davadan feragatın ilk celseden sonra vuku bulmuş olması nedeniyle Harçlar Kanunu'nun 22. Maddesi uyarınca 2/3 oranında harç alınması gerektiğinden, alınması gereken 285,07-TL karar ve ilam harcının, peşin harç olarak yatırılan 427,60-TL'den mahsubu ile fazla 142,53-TL harcın karar kesinleştiğinde ve talep halinde yatıran tarafa iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 13. fıkrası uyarınca Adalet Bakanlığı bütçesinden ödenen 3.600-TL arabuluculuk ücretinin davacıdan alınarak Hazineye gelir kaydına,
+5-Gider avansından sarf edilmeyen miktarın 6100 Sayılı HMK'nın 333. Maddesi uyarınca karar kesinleştiğinde iadesine,
+Dair, tarafların yokulğunda kararın tebliğden itibaren 2 hafta içerisinde ...Bölge Adliye Mahkemeleri'nde İstinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 05/11/2024
