@@ -1,0 +1,15 @@
+Danıştay 8. Daire Başkanlığı 2024/5857 E. , 2024/5636 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2024/5857
+Karar No : 2024/5636
+
+TEMYİZ EDİLMEMİŞ SAYILMASINA
+
+Davacı ... tarafından, Adana Barosuna kayıtlı Av. ... ve Av. ... ile Osmaniye Barosuna kayıtlı Av....'a ilişkin 26/07/2021 tarihli şikayeti hakkında kısmen iddianın doğrulanamadığı kısmen de eylemin muahezeyi gerektirmediğinden bahisle soruşturma izni verilmemesine dair Bakanlık Olur'unun bildirilmesine ilişkin ...tarih ve ... sayılı Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü işleminin iptali istemiyle Adalet Bakanlığı'na karşı açılan davada, ... Bölge İdare Mahkemesi... İdari Dava Dairesi'nin ... gün ve E:..., K:... sayılı karara karşı yapılan temyiz istemi üzerine Dairemizce verilen ... tarih ve E:..., K:... sayılı kesin kararın kaldırılması istemiyle verilen dilekçe incelenerek işin gereği görüşüldü;
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 'Temyiz dilekçesi' başlıklı 48. maddesinin 6. fıkrasında; "Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödenmemiş olması halinde kararı veren merci tarafından verilecek yedi günlük süre içerisinde tamamlanması, aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, ilgili merci, kararın temyiz edilmemiş sayılmasına karar verir. Temyizin kanuni süre geçtikten sonra yapılması veya kesin bir karar hakkında olması halinde de kararı veren merci, temyiz isteminin reddine karar verir. İlgili merciin bu kararları ile bu maddenin 2 nci fıkrasında belirtilen temyiz isteminde bulunulmamış sayılmasına ilişkin kararlarına karşı, tebliğ tarihini izleyen günden itibaren yedi gün içinde temyiz yoluna başvurulabilir." hükmü, 7. fıkrasında; "Temyiz dilekçesi verilirken gerekli harç ve giderlerin ödenmemiş olduğu, dilekçenin 3 üncü madde esaslarına göre düzenlenmediği, temyizin kanuni süre içinde yapılmadığı veya kesin bir karar hakkında olduğunun anlaşıldığı hâllerde, 2 ve 6 ncı fıkralarda sözü edilen kararlar, dosyanın gönderildiği Danıştayın ilgili dairesi ve kurulunca, kesin olarak verilir." hükmüne yer verilmiştir.
+Dava dosyasının incelenmesinden; davacı tarafından temyiz dilekçesi verilirken temyiz başvuru harcı, karar harcı ve posta giderinin yatırılmadığı, bunun üzerine ... İdare Mahkemesi'nin ... tarihli yazısı ile ...-TL temyiz başvuru harcı, ...-TL temyiz karar harcı ve ... TL posta giderinin yatırılmasının istenildiği ve yatırılmadığı takdirde temyiz isteminden vazgeçilmiş sayılacağının davacıya bildirildiği fakat davacı tarafından söz konusu eksikliğin giderilmediği anlaşılmaktadır.
+Bu durumda, verilen süre içinde harç ve posta gideri eksikliği tamamlanmadığından, 2577 sayılı Kanun'un 48. maddesinin 6. fıkrası ve 7. fıkrası uyarınca kararın temyiz edilmemiş sayılmasına karar verilmesi gerektiği sonucuna ulaşılmaktadır.
+Açıklanan nedenlerle, 2577 sayılı Kanun'un 48. maddesinin 6. fıkrası ve 7. fıkrası uyarınca, kararın TEMYİZ EDİLMEMİŞ SAYILMASINA, kesin olarak, 05/11/2024 tarihinde oybirliğiyle karar verildi.
