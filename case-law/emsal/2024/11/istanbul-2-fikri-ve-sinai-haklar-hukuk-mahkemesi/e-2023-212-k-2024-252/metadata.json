@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2023/212",
+  "karar_no": "2024/252",
+  "decision_date": "2024-11-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1086621400",
+  "source_id": "1086621400",
+  "source_sha256": "a275ea8d54666fd723ea820a648ca83fe58a239e9b5401048146d072cf0e8ac4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1086621400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
