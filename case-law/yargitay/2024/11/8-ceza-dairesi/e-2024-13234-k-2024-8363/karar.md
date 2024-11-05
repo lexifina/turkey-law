@@ -1,0 +1,34 @@
+8. Ceza Dairesi 2024/13234 E. , 2024/8363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1215 E., 2021/1391 K.
+SUÇ : Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak veya kullanmak
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Antalya Cumhuriyet Başsavcılığının 24.01.2019 tarihli iddianamesiyle sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak veya kullanmak suçundan cezalandırılması istemiyle dava açılmıştır.
+2.Antalya 15. Asliye Ceza Mahkemesinin, 17.01.2020 tarihli kararı ile sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan etkin pişmanlık hükümleri uygulanmak suretiyle, 1 yıl 3 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+3.Antalya 15. Asliye Ceza Mahkemesinin, 17.01.2020 tarihli kararı hakkında Cumhuriyet savcısı tarafından istinaf başvurusunda bulunulması üzerine, Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin, duruşma açılarak verilen, 08.09.2021 tarihli kararı ile İlk Derece Mahkemesince kurulan hüküm kaldırılarak, etkin pişmanlık hükümleri uygulanmaksızın sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafinin temyiz isteği, etkin pişmanlık hükümlerinin uygulanması gerektiğine ve alt sınırdan uzaklaşılarak hapis cezasına karar verilmesinin usul ve yasaya aykırı olduğuna ilişkindir.
+
+III. OLAY VE OLGULAR
+Temyizin kapsamına göre, dava konusu olay, Antalya Şehirlerarası Otobüs Terminalinde rutin devriye görevlerini yapan kolluk görevlilerinin durumundan şüphelendikleri sanığı durdurup üzerinde suç unsuru olup olmadığını sordukları, bunun üzerine sanığın cebinden suça konu uyuşturucu maddeyi kolluk görevlilerine teslim ettiği, uyuşturucu madde hakkında ekspertiz raporu alındığı, bu şekilde sanığın kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak veya kullanmak suçunu işlediği iddiasına ilişkindir.
+A. İlk Derece Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık hakkında etkin pişmanlık hükümleri uygulanarak mahkumiyet kararı verildiği anlaşılmıştır.
+B. Bölge Adliye Mahkemesinin Kabulü
+İlk Derece Mahkemesince sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan kurulan mahkumiyet kararı, Bölge Adliye Mahkemesi tarafından kaldırılarak, "ilk derece mahkemesince yapılan yargılamada sanıkta ele geçirilen uyuşturucu madde miktar ve önemine göre sanık hakkında ... cezanın alt sınırdan uzaklaşılmak suretiyle tespit edilmesi gerektiği gözetilmeyerek TCK'nın 3/1 maddesinde düzenlenen orantılılık ilkesine aykırı hareket edilmesi ve ayrıca şüphe sebebiyle durdurulan sanığın görevlilerce yapılacak kaba üst aramasında ele geçmesi mümkün olan uyuşturucu maddeyi görevlilere teslim etmesinin etkin pişmanlık olarak değerlendirilmeyeceği" belirtilip, sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan etkin pişmanlık hükümleri uygulanmaksızın mahkumiyet kararı verildiği anlaşılmıştır.
+
+IV. GEREKÇE
+A-İddianame içeriğinde, sanık hakkında daha önce aynı suçtan dolayı Konya Cumhuriyet Başsavcılığınca açılan kamu davasının açılmasının ertelenmesi kararının ihlal edilmesi nedeniyle sanık hakkında kamu davası açıldığından bahisle, temyiz inceleme konusu eylemleri nedeniyle doğrudan kamu davası açıldığının belirtildiği ancak; daha önce verilen kamu davasının açılmasının ertelenmesi kararının içeriği, tebliğ evrakları, kesinleşme tarihi ya da ihlal eylemine ilişkin herhangi bir bilgiye yer verilmediği, bu evrakın incelenen dosya arasında bulunmadığı ya da kamu davasının ertelenmesi kararına ilişkin Bölge Adliye Mahkemesi tarafından düzenlenmiş bir inceleme tutanağının da dosya arasında yer almadığı anlaşılmakla,
+
+Sanık hakkında daha önce, aynı nitelikteki başka bir suç nedeniyle 6545 sayılı Kanunla değişik 5237 sayılı Kanun'un 191 inci maddesinin ikinci fıkrası uyarınca verilmiş "kamu davasının açılmasının ertelenmesi" kararının ihlali üzerine açılan kamu davasında verilen hükmün, 5237 sayılı Kanun'un 191 inci maddesinin altıncı fıkrası kapsamında doğrudan dava açma koşulunun oluşup oluşmadığı yönünden yapılacak değerlendirmede inceleme konusu dava dosyasında verilecek kararı da etkileyeceğinin gözetilmesi gerektiği, Dairemizin 27.03.2024 tarihli ve 2024/12622 Esas, 2024/2780 Karar sayılı kararında da açıklandığı üzere, Yargıtay'ın yerleşik içtihatlarına göre kamu davasının açılmasının ertelenmesi kararı usulüne uygun kesinleşene kadar kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan işlenen tüm suçların tek suç olup ancak alt sınırdan uzaklaşma gerekçesi olabileceği, sanık hakkında daha önceden verilmiş kamu davasının açılmasının ertelenmesi kararı/kararlarına ilişkin dosyanın/dosyaların aslı veya onaylı örneğinin getirtilip denetime imkan verecek şekilde dosya içine konulup, incelenen 09.01.2019 tarihli eylemi yönünden 5237 sayılı Kanun’un 191 inci maddesinin altıncı fıkrası gereği doğrudan dava açma koşulunun bulunup bulunmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+B-28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68 inci maddesi ile değiştirilen 5237 sayılı Kanun'un 191 inci maddesinin beşinci fıkrasının temyiz inceleme konusu olay bakımından tatbik kabiliyeti bulunup bulunmadığı araştırılmaksızın eksik inceleme ile yazılı şekilde hüküm kurulması, hukuka aykırı bulunmuştur.
+
+V. KARAR
+Gerekçe bölümünde açıklanan nedenle, sanık müdafinin temyiz isteği yerinde görüldüğünden Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 08.09.2021 tarihli ve 2020/1215 Esas, 2021/1391 Karar sayılı kararının 5271 sayılı Ceza Muhakemesi Kanunu'nun 302 nci maddesinin dördüncü fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca takdîren Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.11.2024 tarihinde karar verildi.
