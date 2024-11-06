@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2023/3253 E. , 2024/12961 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık hakkında 2011 takvim yılında sahte fatura düzenleme suçundan açılan kamu davasında; sanığın yargılama konusu eylemi için, suç tarihinde yürürlükte bulunan ve lehe olan 213 sayılı Kanun'un 359/b. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre 5237 sayılı TCK'nın 66/1-e maddesi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, zamanaşımı süresini kesen son işlemin 21.10.2014 tarihli mahkûmiyet kararı olduğu ve bu tarihten, hüküm tarihine kadar, 8 yıllık olağan zamanaşımı süresi gerçekleşmiş ise de, katılan kurumun 14.06.2022 tarihli yazısıyla, sanık hakkında sahte fatura düzenleme suçundan mütalaa verilmeyeceğinin bildirilmesi nedeniyle, dava şartının gerçekleşmediği ve düşme hükmünün sonucu itibarıyla doğru olduğunun anlaşılması karşısında, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname’ye aykırı olarak, oy birliğiyle ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde karar verildi.
