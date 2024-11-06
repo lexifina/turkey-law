@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2023/5352 E. , 2024/12914 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Kemalpaşa Cumhuriyet Başsavcılığının 26.12.2012 tarihli ve 2012/1541 Esas sayılı iddianamesi ile sanık hakkında defter, kayıt ve belgeleri gizleme suçundan da kamu davası açıldığı ve bu suçla ilgili olarak hüküm kurulmadığı anlaşılmakla; mahallinde hüküm kurulması mümkün görülmüştür.
+Sanık hakkında defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydetmek suçundan açılan kamu davasında; sanığın yargılama konusu eylemi için, 213 sayılı Kanun'un 359/a-1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre 5237 sayılı TCK'nın 66/1-e maddesi gereği öngörülen 8 yıllık olağan zamanaşımı süresinin, kesen son sebep olan sanık hakkında bozma öncesi mahkûmiyet hükmünün kurulduğu 26.03.2014 tarihinden, inceleme konusu hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devam beraat hükmü kurulması,
+Yasaya aykırı, bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğnameye uygun olarak oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde karar verildi.
