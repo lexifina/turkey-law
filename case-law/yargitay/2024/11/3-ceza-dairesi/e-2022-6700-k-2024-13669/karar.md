@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/6700 E. , 2024/13669 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/174 E., 2020/8 K.
+İLK DERECE MAHKEMESİ : Ankara 22. Ağır Ceza Mahkemesi
+SAYISI : 2018/71E., 2018/199 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 3713 sayılı Kanun’un 7/1 maddesi delaletiyle 5237 sayılı TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, 5237 sayılı TCK’nın 221/4, 62/1, 53/1-2-3, 58/6-9 ve 63. maddeleri uyarınca mahkûmiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. İlk Derece yargılaması aşamasında Seydişehir T Tipi Kapalı Ceza İnfaz Kurumu’nda tutuklu olarak bulunan sanık hakkında sanık müdafiinin 16.04.2018 tarihli dilekçesi ile sanığın duruşmaya bizzat katılmak istediğini ifade etmesi karşısında, hükümden önce 25.08.2017 tarihinde yayımlanarak yürürlüğe giren 694 sayılı KHK’nın 147. maddesiyle değişik 5271 sayılı CMK’nın 196/4. maddesinde öngörülen zorunluluk halinin ne olduğu belirtilmeden sanığın yargılamanın hiçbir aşamasında mahkeme salonunda hazır bulundurulmaksızın SEGBİS yöntemiyle savunması alınıp 5271 sayılı CMK’nın 289/1-h maddesi kapsamında aynı Kanun’un 196/4. maddesine muhalefet edilerek savunma hakkının kısıtlanması,
+2. Temyiz kanun yolu aşamasında dosya içerisine geldiği anlaşılan ve sanığın ByLock kullanıcısı olduğunu bildiren (...) ve (...) User ID numaralı ayrıntılı ByLock tespit ve değerlendirme tutanakları ile istinaf kanun yolu aşamasında dosya içerisine geldiği anlaşılan başka dosya şüphelileri ... ve ... ’ın ifade ve teşhis tutanaklarının 5271 sayılı CMK’nın 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunarak, diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması gerektiğinin gözetilmesi lüzumu,
+3. Kabul ve uygulamaya göre de;
+a) Anayasa'nın 138/1. maddesi, 5237 sayılı TCK’nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak işlenen fiilin ağırlığıyla orantılı olacak şekilde hakkaniyete uygun bir cezaya hükmedilmesi gerekirken temel cezanın tayininde yanılgıya düşülmek suretiyle fazla ceza tayin edilmesi,
+b) Silahlı terör örgütüne üye olduğu ve 5237 sayılı TCK’nın 221/4. maddesinin ikinci cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanık hakkında incelenen dosya kapsamı, deliller ve mahkeme kabulüne göre, yargılama aşamasında örgütte kaldığı süre ve konumu itibarıyla, örgütün yapısı, faaliyetleri ve diğer örgüt mensupları ile ilgili verdiği bilgilerin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere faydalılık derecesi ve yargılama sürecinde etkin pişmanlıkta bulunulan aşama gözetildiğinde, uygulanan kanun maddesinin amaç ve gerekçesi ile orantılılık ilkesi çerçevesinde belirlenen ceza üzerinden dosya kapsamına ve hakkaniyete uygun üst sınırdan indirim yapılması gerekirken indirimin derecesinde yanılgıya düşülerek yazılı şekilde fazla ceza tayini,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304/1. maddesi uyarınca Ankara 22. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde oy birliğiyle karar verildi.
