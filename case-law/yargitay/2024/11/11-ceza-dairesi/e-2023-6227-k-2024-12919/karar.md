@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2023/6227 E. , 2024/12919 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık hakkında 2012 ve 2013 takvim yıllarında sahte fatura düzenleme suçlarından açılan kamu davasında; sanığın yargılama konusu eylemleri için, suç tarihlerinde yürürlükte bulunan ve lehe olan 213 sayılı Kanun'un 359/b. maddesi uyarınca belirlenecek cezaların türü ve üst haddine göre 5237 sayılı TCK'nın 66/1-e maddesi gereği öngörülen 8 yıllık olağan zamanaşımı süresinin, kesen son sebep olan sanık hakkında bozma öncesi mahkûmiyet hükmünün kurulduğu 01.04.2015 tarihinden, inceleme konusu hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devam mahkûmiyet hükmü kurulması,
+Yasaya aykırı, bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağan dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğnameye uygun olarak oy birliğiyle DÜŞMESİNE, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde karar verildi.
