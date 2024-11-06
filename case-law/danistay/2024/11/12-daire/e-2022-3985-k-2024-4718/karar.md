@@ -1,0 +1,45 @@
+Danıştay 12. Daire Başkanlığı 2022/3985 E. , 2024/4718 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/3985
+Karar No : 2024/4718
+
+TEMYİZ EDEN (DAVALI) : ... Belediye Başkanlığı - ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Ankara ili, Kahramankazan Belediye Başkanlığında 5393 sayılı Belediye Kanunu'nun 49. maddesinin üçüncü fıkrası uyarınca sözleşmeli personel statüsünde şehir plancısı olarak görev yapan davacının, hizmetinin gerektirdiği pozisyona ihtiyaç kalmaması nedeniyle sözleşmesinin yenilenmemesine ilişkin ... tarih ve ... sayılı işlemin iptali ile yoksun kaldığı parasal haklarının en erken dava tarihi olmak üzere her bir aya ait parasal hakka müstahak olduğu tarihten itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; sözleşmeli çalışma ilişkisi kurulması amacının idareye personel seçiminde esneklik sağlanması olduğu, idareye kendi personelini seçmesi ve sözleşme süresinin bitiminde yenilenmesi hususlarında takdir yetkisi tanındığı, idarenin bu yetkiyi kadro ve ihtiyaç durumu ile personele ilişkin özel durumları değerlendirerek kullanılabileceği, dava konusu olayda davacının hizmetinin gerektirdiği pozisyona ihtiyaç kalmadığı ve ihtiyacın hasıl olduğu projelerinin de tamamlandığı gibi, davacının sözleşmesinin bitiminden sonra yerine personel alınmadığının belirtildiği, ayrıca davacı ile aynı kapsamda hizmetine ihtiyaç bulunmayan kişilerin de sözleşmesinin yenilenmediği, bunun yanında idarenin yeni dönem için yeniden sözleşme imzalamaya yargı kararı ile zorlanamayacağı hususları birlikte değerlendirildiğinde, sözleşmeli personel çalıştırma ve bu kapsamda akdedilen sözleşmenin yenilenip yenilenmemesi konusunda takdir yetkisi bulunan davalı idare tarafından, söz konusu takdir yetkisinin davacı ile akdedilen hizmet sözleşmesinin yenilenmemesi yönünde kullanılmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; uyuşmazlıkta, davalı idarece; davacının görev yaptığı dönemde yürütülen projelerin ihale yoluyla hizmetin satın alındığı, bu proje kapsamında iş ve işlemlerin yüklenici firma tarafından yürütüldüğü, bu projeler dışında Belediyece yürütülen büyük çapta bir plan ya da proje bulunmadığı öne sürülmekte ise de, yürütülen söz konusu projeler kapsamında şehir plancısına ihtiyacın bulunduğunun açık olduğu, 657 sayılı Devlet Memurları Kanunu'nda sözleşmeli personelin kamu görevlisi olarak kabul edildiği, 2018 yılından itibaren kamu hizmetini ifa eden davacının bu hizmetin devam edeceği yolunda haklı beklentisinin oluştuğu, yaşam planlamalarının bu beklentiye dayandırılmasına karşın, davalı idarece davacının hizmetine ihtiyaç kalmadığı ileri sürülmüş ise de, bu hususun somut olarak ortaya konulamadığı, buna ilişkin olarak davalı idarece hukuken kabul edilebilir, somut bilgi ve belgenin dosyaya sunulamadığı gibi, davacı hakkında görev yaptığı süre içinde verilen görevleri yerine getirmediği ya da görevinde başarısız olduğu yönünde bir tespitin de bulunmadığı, ayrıca davacının herhangi bir disiplinsizliği yahut hakkında açılmış bir soruşturmanın bulunmadığı hususları göz önüne alındığında, davacının sözleşmesinin yenilenmemesine ilişkin dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle davacının istinaf başvurusunun kabulüne, İdare Mahkemesi kararının kaldırılmasına, dava konusu işlemin iptaline, yoksun kaldığı parasal haklarının dava tarihi olan 08/02/2021 tarihinden başlamak üzere her bir aya ait parasal hakka müstehak olduğu tarihten itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı ile akdedilen sözleşmenin, 31/12/2020 tarihinden sonra kendiliğinden sona erdiği, Belediyenin; davacının uzmanlığını gerektirecek alanda devam eden ya da sözleşmeli personel çalıştırılması öngörülen süre içinde yapılması planlanan bir projesinin olmadığı, dava konusu işlemin sözleşmenin feshi değil, yenilenmemesi olduğu, davacının hizmetinin gerektirdiği pozisyona ihtiyaç kalmadığı ve sözleşmesinin bitiminden sonra yerine personel alınmadığının da somut olarak ispatlandığı, yargı kararı ile personel istihdamına zorlanıldığı, takdir yetkisinin yasalara ve usulüne uygun şekilde kullanıldığı, idarenin yeni dönem için sözleşme imzalamaya zorlanamayacağı belirtilerek, temyize konu kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Sözleşmeli personelin, sözleşmeleri belirli bir süre ile sınırlı olsa da, hizmetlerine ihtiyaç devam ettiği sürece sözleşmelerinin yenilenmekte olduğu dikkate alındığında, beklentilerinin haklı beklenti niteliğinde olduğu, Belediyede halen (1) şehir plancısı personelin bulunduğu, ilçenin nüfus ve mahalle sayısı göz önüne alındığında, hizmetin yürütümünde aksamaların olabileceği, dava sürecinde yeni personel alımının olduğu, görevinde yetersiz ve başarısız olduğu veya görevini kamu yararı ve hizmet gerekleri açısından gereği gibi yerine getirmediği yolunda herhangi bir somut durumun bulunmadığı belirtilerek, temyiz isteminin reddi gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının gerekçesi düzeltilerek onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+Öte yandan, 2577 sayılı İdari Yargılama Usulü Kanunu'nun, 6545 sayılı Kanun'un 22. maddesiyle değişik "Temyiz incelemesi üzerine verilecek kararlar" başlıklı 49. maddesinin birinci fıkrasının (a) bendinde; temyiz incelemesi sonunda Danıştayın, kararı hukuka uygun bulursa onayacağı, kararın sonucu hukuka uygun olmakla birlikte gösterilen gerekçeyi doğru bulmaz veya eksik bulursa, kararı, gerekçesini değiştirerek onayacağı hükmüne yer verilmiştir.
+Haklı beklenti kavramı, yargı kararları ve öğretide, idarenin uzun süren bir uygulamasına güvenerek, bireylerin çıkarlarına ya da lehlerine olan bir sonuca ulaşabileceklerini ümit etmeleri olarak tanımlanmakla birlikte; bunun, mevcut hukuki durumun mutlak dokunulmazlığı şeklinde değerlendirilemeyeceği de açıktır.
+Bu durumda; Bölge İdare Mahkemesi kararının gerekçesinde, "2018 yılından itibaren kamu hizmetini ifa eden davacının bu hizmetin devam edeceği yolunda haklı beklentisinin oluştuğu, yaşam planlamalarının bu beklentiye dayandırıldığı'' hususlarına yer verilmesinde hukuki isabet bulunmamakta ise de bu husus, karardaki diğer gerekçenin hukuka uygun bulunması karşısında, davanın reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun kabulü, İdare Mahkemesi kararının kaldırılması, dava konusu işlemin iptali, yoksun kaldığı parasal haklarının dava tarihi olan 08/02/2021 tarihinden başlamak üzere her bir aya ait parasal hakka müstehak olduğu tarihten itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesi yolundaki Bölge İdare Mahkemesi kararının bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2.Davanın reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, İdare Mahkemesi kararının kaldırılması, dava konusu işlemin iptali, yoksun kaldığı parasal haklarının dava tarihi olan 08/02/2021 tarihinden başlamak üzere her bir aya ait parasal hakka müstehak olduğu tarihten itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, gerekçesi yukarıda belirtilen şekilde düzeltilerek ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Kullanılmayan ...-TL yürütmeyi durdurma harcının davalı idareye iadesine,
+5. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, kesin olarak, 06/11/2024 tarihinde oybirliğiyle karar verildi.
