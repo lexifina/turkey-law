@@ -1,0 +1,14 @@
+Danıştay 4. Daire Başkanlığı 2024/3311 E. , 2024/6162 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2024/3311
+Karar No : 2024/6162
+
+GÖNDERME KARARI
+Antalya İli, Manavgat İlçesi, ... mevkiinde bulunan ..., ... ve ... nolu parsellerin bulunduğu bölgedeki kıyı kesimine ait, Antalya Valiliği Kıyı Kenar Çizgisi Tespit Komisyonu tarafından 18/11/2014 tarihinde yeniden tespit edilen kıyı kenar çizgisinin ve bu tespitin onaylanmasına ilişkin ... günlü, ... sayılı Çevre ve Şehircilik Bakanlığı işleminin, belirlenen bu kıyı kenar çizgisinin 1/1000 ölçekli, ...-D......-...-...-... nolu harita paftasına aktarılması işleminin ve bu işlemlere karşı 11/02/2015 tarihinde yapılan itirazın reddine ilişkin ... günlü, ... sayılı işlemin iptali istemiyle açılan davada yapılan yargılamalar sonucunda ... İdare Mahkemesince davanın reddi yolunda verilen kararın Dairemizin 29/02/2024 tarih, E:2024/196, K:2024/1412 sayılı kararıyla onandığı, davacı tarafından ... tarihli davadan feragat dilekçesinin dosyaya sunulduğu ve ...tarihli dilekçeyle de kararın düzeltilmesinin istenilmesi üzerine oluşturulan dosya incelenerek gereği görüşüldü:
+2577 sayılı İdarî Yargılama Usulü Kanununda feragat konusu özel olarak düzenlenmemiş, 2577 sayılı Kanunun 31. maddesi ile göndermede bulunulan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu, 04/02/2011 tarih ve 27836 sayılı Resmi Gazete'de yayımlanarak 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 450. maddesi ile yürürlükten kaldırılmış, anılan Kanunun 447. maddesinin 2. fıkrasında ise, mevzuatta, yürürlükten kaldırılan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan göndermelerin, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılacağı hükme bağlanmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanununun 307. maddesinde, feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesi olarak tanımlanmış; 309. maddesinde, feragat beyanının dilekçe ile veya yargılama sırasında sözlü olarak yapılacağı belirtilmiş olup 28/07/2020 tarihinde yürürlüğe giren 7251 sayılı Kanunun 29. maddesi ile Hukuk Muhakemeleri Kanununun 310. maddesine eklenen 3. fıkrada, ‘‘Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir" hükmü yer almıştır.
+Dosyanın incelenmesinden; davacı vekili tarafından sunulmuş olan 04/03/2024 tarihli dilekçeyle davadan feragat edildiği anlaşılmaktadır.
+Açıklanan nedenlerle, 6100 sayılı Hukuk Muhakemeleri Kanununun 310. maddesinin 3. fıkrası uyarınca, davacı vekili tarafından sunulan davadan feragat beyanı hakkında Mahkemesince ek karar verilmek üzere dosyanın ... İdare Mahkemesine gönderilmesine, 06/11/2024 tarihinde oybirliğiyle karar verildi.
