@@ -1,0 +1,55 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ 23. HUKUK DAİRESİ
+T.C.
+A N K A R A
+B Ö L G E A D L İ Y E M A H K E M E S İ
+23. H U K U K D A İ R E S İ
+(İ S T İ N A F B A Ş V U R U S U N U N
+E S A S T A N R E D D İ)
+ESAS NO : 2021/945
+KARAR NO : 2024/1408
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+İNCELENEN KARARIN:
+MAHKEMESİ : Ankara Batı Asliye Ticaret Mahkemesi
+TARİHİ : 01.04.2021
+ESAS-KARAR NUMARASI : 2019/55E., 2021/207K.
+DAVACI
+VEKİLİ
+DAVALI :
+Davalı vekili tarafından, yukarıda belirtilen karara karşı istinaf yasa yoluna başvurulması üzerine, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK m.) 352. maddesi uyarınca, yapılan ön inceleme sonucu, eksiklik bulunmadığı anlaşıldığından inceleme aşamasına geçildi. İncelemenin dosya üzerinde yapılmasına karar verildikten sonra, dosya incelendi.
+GEREĞİ GÖRÜŞÜLDÜ :
+İDDİA VE SAVUNMALARIN ÖZETİ :
+Davacı vekili, davalı ...'in davacı kooperatifin üyesi olduğunu, kooperatif üyesi olarak üzerine düşen ödeme yükümlülüklerini tüm uyarılara ve ihtarlara rağmen yerine getirmediğinden, davalı aleyhine Ankara Batı İcra Müdürlüğünün 2018/3344 sayılı dosyası ile icra takibi başlatıldığını, yapılan icra takibinde borcun kaynağının detaylı olarak gösterildiğini, faiz dökümünün ayrıntılı olarak yapıldığını, başlatılan icra takibine davalının 01.02.2018 tarihinde itiraz ettiğini, Ankara Batı İcra Müdürlüğü tarafından takibin durdurulmasına karar verildiğini, borçlu hakkında başlatılan ilamsız takipte 66.235,74 TL nin tahsilinin talep edildiğini, icra takibine davalı tarafından haksız ve sebepsiz olarak itiraz edildiğini ileri sürerek, itirazın iptali ile takibin, fer’ileri ile 66.235,74 TL üzerinden devamını talep ve dava etmiştir.
+Davalı, banka bloğu olarak adlandırılan ve kendisine tapu verilmeyen üyelerin tamamının esasen daire maliyet ödeme borcunun henüz olmadığını, kooperatifte, OYAK kredisi kullanarak üye olanlar, peşin ödeme yapıp indirim uygulamasından yararlanan üyeler, kooperatife üyelik giriş bedeli, sonrasında talep edilen çevre, şerefiye, tapu-iskan ve diğer ek ödemeleri istenen sürede ödemeyi kabulle inşaat yapım seviyesinin % 70 seviyesine geldiğinde banka konut kredisi kullanarak 110.000,00 TL ana parayı ödemeyi kabul edenler olmak üzere üç grupta üyelik kabulü yapıldığını, banka kredisi çekecek üyelere ayrılan bloğun kredi çekilebilir seviyeye ulaşmaması ve dairelere ait kat irtifakı tapularının teslim edilmemesi nedeniyle, konut kredisi kullanamadıklarından ana parayı ödeyemediklerini, banka kredisi çekerek kooperatife ödeme yapmayı taahhüt eden üyelere bu kredi çekebilme imkanı sağlayacak konut teslimleri yapılamadığı ve bundan kaynaklanan durumun bugüne kadar kooperatifin resmi web sitesinde duyurulara konu olduğunu, yönetimce kat irtifakı tapusu teslim edilmeyen üyelerin bu sıkıntılarının giderilebilmesi ve kredi çekebilmelerinin önünün açılabilmesi maksadıyla çaba sarf edildiğinin defaten ilan edildiğini, müvekkilinin iyi niyeti ile ödemeler yapmış olmasının borçlu olduğu veya borcu kabul ettiği anlamına da gelmeyeceğini, davacının asıl alacağı olmadığından, faiz talebinin de kabul edilebilir olmadığını, üyelerin henüz borcu olmayan rakamı erken ödemesinin kendisi aleyhine bir sonuç doğurmayacağını, müvekkilinin bir süre daire maliyet bedelini ödememesinin yasal ve haklı olduğunu, çünkü kooperatifin bu bedeli ödeyen üyelere bağımsız bölüm verdiğini, onların da bunu teminat göstererek kredi çektiğini ve ödeme yaptığını, banka bloğu üyelerini kapsar şekilde 05.04.2014 tarihli genel kurul gündeminin 13. maddesinde, gecikme faizinin daire maliyetlerine uygulanmaması konusunda karar alındığını, bir yıl sonra 25.04.2015 günlü genel kurulda geçmişe yönelik faiz uygulama kararı ile kaldırılmaya çalışılmış ise de, bu karara karşı açtıkları davada, mahkemenin 2015/340 E. sayılı dosyasında iptaline karar verildiğini, istinaf mahkemesince de onandığını, müvekkiline kredi çekebilmesi için tapu devri yapmayan davacının, bu aşamada müvekkilinden daire maliyet bedelini ve buna dair ferileri istemesinin hukuken doğru olmadığını, alacağın zamanaşımına uğradığını savunarak, davanın reddini talep etmiştir.
+İLK DERECE MAHKEMESİ KARAR ÖZETİ :
+İlk derece mahkemesince "...Tüm dosya kapsamı, kayıt ve belgeler ile usul ve yasaya uygun olarak alınan denetlenebilir bilirkişi raporu birlikte değerlendirilerek;
+Kooperatifler Yasası gereği tüm kooperatif ortaklarının kooperatifin amacının gerçekleşmesi için gereken aidat ve genel gider paylarını ödemek zorundadırlar. Bu nedenle yapı kooperatifi örnek ana sözleşmesinin 23/6. maddesi ile ortaklardan tahsil edilecek taksit miktar ve ödeme şartları ile gecikme halinde uygulanacak esasların tespit edilmesi, genel kurulun yetkisi dahilinde olmakla, kararların tebliği gerekmeksizin ortakları bağlayıcı olduğu açıktır.
+"Ortaklar arasındaki hak ve yükümlülükler açısından eşitliğin sağlanması için ödemelerini zamanında yapmayan ortaktan gecikme faizi tahsili yapılması gerekmektedir. Genel kurulun borcunu ödemeyen ortaklar için uygulanmasına karar verdiği faiz sözleşme ile öngörülen temerrüt faizi niteliğindedir. Kooperatifler Kanununda ödemelerini geciktiren ortaklara gecikme faizi uygulanacağına dair hüküm bulunmamaktadır. Ancak ana sözleşmeyle veya genel kurulca belirlenen oranda gecikme faizi alınması Kooperatifler Kanunu'nun 23. Maddesinin bir gereğidir.
+Kooperatif genel kurullarında belirlenen aidat, aylık ödenmesi gereken ve kesin vadeye bağlı bir alacaktır. Bu nedenle ortağın temerrütü için ayrıca ihtara gerek yoktur. Aidatın ödenmesi gereken tarihten itibaren kooperatifin faiz talep etme hakka vardır.
+Ana sözleşmeye konulacak veya genel kurulca kararlaştırılacak gecikme faizi oranı, TBK'nın 88. ve 120. maddelerine aykırı olmamalıdır." (Mahmut Coşkun, Kooperatifler Hukuku, Eylül 2019, s.481)
+Taraf vekillerince bilirkişi raporuna itiraz edilmesi üzerine, taraf vekillerinin itirazları ile Mahkememizin 2015/340 esas sayılı ilamı değerlendirilmek suretiyle aldırılan bilirkişi ek raporu ile birlikte yapılan değerlendirmede Davacının inşaatın belirli seviyesine gelmesi halinde normal konut kredisi kullanmak isteyen ya da OYAK konut kredisi kullanacak ortakların kredi limitlerinin kooperatif hesabına aktarıldığı tarihlerdeki kredi dilimleri kadar bir bedeli bir ay içinde kooperatife ödeyecek ortak grubundan olduğu anlaşılmıştır. Alınan ve iptal edilen faiz kararları ile birlikte uyuşmazlık tespit edildiğinde genel kurulda gecikme faizi alınmasına karar verildiği takdirde bu karar, daha sonraki genel kurulda veya kurullarda aksi yönde bir karar alıncaya kadar geçerliliğini sürdürmektedir. Yani faiz kararı alındığı tarihten itibaren uygulanabilecektir. Davacı kooperatifin 02.07.2009 ve 16.06.2012 günü yapılan genel kurulu kararları gereği daire maliyetlerine faiz uygulanmaması yönündeki kararın alındığı 05.04.2014 tarihli genel kurula kadar gecikme faizi hesaplaması yapılmış; yeni bir gecikme faiz kararı alınıp da bu kararın mahkemece iptal edilmesi sebebiyle 25.04.2015 tarihli genel kuruldan yeniden faiz kararının alındığı 14.05.2016 tarihli genel kurula kadar daire maliyetleri için faiz hesaplanmamış; 14.05.2016 tarihli genel kuruldan, bu ve takiben 27.05.2017 ve 29.04.2018 günü yapılan genel kurullarda alınan faiz kararları gereği icra takibinde talep edilen tarihe kadar ise yeniden faiz hesabı yapılmıştır. Bu kapsamda daire maliyet bedellerinden kaynaklı olarak borcun tahakkuk ettirildiği 10.01.2012 tarihinden ödeme tarihlerine göre talep edebileceği işlemiş daire maliyetlerinden kaynaklı faiz miktarı 34.880,02 TL olduğu, Şerefiye taksitlerinin geç ödenmesinden kaynaklı 32,98TL faiz borcu, Çevre bedeli taksitlerinin geç ödenmesinden kaynaklı olarak 20,00TL, Tapu ve iskan taksitlerinin geç ödenmesinden kaynaklı 2.332,00TL, Genel Kurul kararları gereği ödenmesi gerekip de geç ödenen ek/ara ödemelerden kaynaklı 2.615,00TL faiz borcu olmak üzere toplamda 39.880,00 TL davacı kooperatifin faiz alacağının bulunduğu..." gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
+Davalı vekili istinaf dilekçesinde özetle: cevap dilekçesindeki savunma ve açıklamalarını tekrar ederek, mahkemece geçmişte uygulanmayan faiz istisnasını ortadan kaldıracak nitelikte karar verildiğini, hükme esas alınan bilirkişi raporunda 25.04.2015 tarihinden öncesine ilişkin olarak da faiz hesabı yapıldığını, 05.04.2014 tarihli genel kurul ile öncesinde Banka Bloğu olarak adlandırılan ve kendilerine tapu verilmeyen müvekkilinin de aralarında bulunduğu üyelerin daire maliyet bedeli ödeme borcunun henüz olmadığını, bilirkişinin alternatif hesaplamaları arasında yerel mahkemece usul ve yasaya aykırı olarak temerrüt gerçekleşmeden faiz hesabı yapılarak belirlenen bedele hükmedildiğini beyan ederek ilk derece mahkemesi kararının kaldırılmasına ve davanın reddine karar verilmesini istemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ,
+HUKUKİ SEBEP VE GEREKÇE :
+Dava, davalı ortağın parasal yükümlülüklerinin tahsili için başlatılan icra takibine yönelik itirazın iptali istemine ilişkindir.
+Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenlere, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, delillerin tartışılması sonucu maddi olay ve hukuki değerlendirmede usul ve yasaya aykırı bir yön bulunmamasına, HMK m. 355/1 gereği incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, re'sen gözetilmesi gereken, kamu düzenine herhangi bir aykırılığın da bulunmamasına, kararın usul ve esas yönünden hukuka uygun olduğunun anlaşılmasına göre; davalı vekilinin istinaf itirazları yerinde görülmediğinden HMK m. 353/1,b,1 gereğince istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
+HÜKÜM :
+Gerekçesi yukarıda açıklandığı üzere:
+1-Ankara Batı Asliye Ticaret Mahkemesi'nin 2019/55E., 2021/207K. sayılı dava dosyasında verdiği 01/04/2021 tarihli kararına yönelik davalı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
+2-Harçlar Kanunu gereğince alınması gereken 2.724,20 TL'den peşin olarak alınan (59,30+462,39=) 521,69 TL'nin mahsubuyla kalan 2.202,51 TL.'nin davalıdan alınarak Hazine'ye gelir kaydına,
+3-Davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin üzerinde bırakılmasına, kullanılmayan avansın karar kesinleştiğinde gideri içerisinden karşılanarak iadesine.
+4-HMK m. 359/4 gereğince kararın tebliği, harç tahsil müzekkeresi yazılması ve gider avansı iadesi işlemleri ile m. 302/5 gereğince kesinleşme kaydı ve kesinleşme kaydı yapılan kararların yerine getirilmesi için gerekli bildirimlerin İlk Derece Mahkemesi tarafından yapılmasına.
+23.10.2024 tarihinde, dosya üzerinde yapılan inceleme sonucunda,
+HMK m. 362/1,a gereğince miktar veya değeri üç yüz yetmiş sekiz bin iki yüz doksan (378.290,-) Türk Lirası'nı geçmeyen davalara ilişkin kararlar hakkında temyiz yoluna başvurulamayacağından miktar itibari ile KESİN olmak üzere, OYBİRLİĞİYLE karar verildi.
+GEREKÇELİ KARAR YAZIM TARİHİ : 23.10.2024
+
+Başkan ... Üye ... Üye ... Katip ...
+e-imzalıdır e-imzalıdır e-imzalıdır e-imzalıdır
