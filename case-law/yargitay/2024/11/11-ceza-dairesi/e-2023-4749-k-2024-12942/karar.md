@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2023/4749 E. , 2024/12942 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir oldukları, sanığın hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+A. Kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçundan kurulan mahkûmiyet hükmü yönünden
+Sanığın yargılama konusu eylemi için, 5237 sayılı TCK'nın 136/1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66/1-e maddesi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, zamanaşımı süresini kesen son işlemin 04.06.2015 tarihli mahkûmiyet kararı olduğu ve bu tarihten, temyiz incelemesi tarihine kadar, 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu anlaşılmakla ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereği gerçekleşen olağan zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+B. Bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçundan kurulan mahkûmiyet hükümleri yönünden
+Yargıtay Ceza Genel Kurulunun 15.11.2018 tarihli ve 2018/339 Esas, 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka suçtan hükümlü olarak bulunan ve asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın, hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu nazara alındığında; hüküm tarihinde Nazilli E Tipi Kapalı Ceza İnfaz Kurumunda başka suçta hükümlü olarak bulunan ve duruşmadan bağışık tutulma talebi olmayan sanığın, hükmün tefhim olunduğu oturuma getirtilmeden veya SEGBİS yolu ile katılımı sağlanmadan yokluğunda mahkûmiyet kararı verilmesi suretiyle, 5271 sayılı Kanun'un 193 ve196. maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin, 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde oy birliğiyle karar verildi.
