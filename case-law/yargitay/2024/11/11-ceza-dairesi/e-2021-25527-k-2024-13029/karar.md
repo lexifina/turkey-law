@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2021/25527 E. , 2024/13029 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Dolandırıcılık, tehdit, hakaret
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+1.Sanık ... hakkında dolandırıcılık suçundan kurulan hüküm yönünden
+Gerekçeli karar başlığında suç tarihi 20.11.2012 olarak yazılmış ise de, dosya kapsamına göre dolandırıcılık suçu yönünden suç tarihinin 14.11.2012 olduğu anlaşıldığından bu hususun mahallinde düzeltilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, katılan ve sanığın temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+2.Sanık ... hakkında dolandırıcılık suçundan kurulan hüküm yönünden
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre karar tarihinden sonra 04.04.2024 tarihinde öldüğü anlaşılmakla, kamu davasının TCK'nin 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu, bu itibarla katılanın temyiz nedenleri yerinde görüldüğünden hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının CMK'nin 222/8. maddesi uyarınca ölüm nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+3.Sanık ... hakkında tehdit ve hakaret suçlarından kurulan hükümler yönünden
+a)Sanığın eylemine uyan tehdit ve hakaret suçlarında; hükümlerden sonra 16/03/2021 tarih ve 31425 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14/01/2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17/10/2019 tarihli 7188 sayılı Kanun‘un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin “basit yargılama usulü” yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması, bozmayı gerektirmiş
+b) Tehdit ve hakaret suçlarında suç tarihleri 23.11.2012 olduğu halde gerekçeli karar başlığında 20.11.2012 olarak yanlış belirtilmesi,
+Yasaya aykırı katılan ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca Tebliğnameye aykırı olarak oy birliğiyle BOZULMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde karar verildi.
