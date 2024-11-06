@@ -1,0 +1,15 @@
+Danıştay 5. Daire Başkanlığı 2024/16800 E. , 2024/17094 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/16800
+Karar No : 2024/17094
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Kara Kuvvetleri Komutanlığında Astsubay olarak görev yapmakta iken emekli olan davacı ... vekili Av. ... tarafından, müvekkilinin, 375 sayılı KHK'nın Geçici 35/D-1 maddesi uyarınca rütbesinin geri alınmasına ilişkin işlemin iptali ile bu işlem nedeniyle yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle Milli Savunma Bakanlığına karşı açılan davada, İstanbul 7. İdare Mahkemesi ve Ankara 10. İdare Mahkemesi arasında çıkan yetki uyuşmazlığı 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin 1. fıkrasının (b) bendi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunun ''Askerî hizmete ilişkin idari işlem ve eylemlerden doğan uyuşmazlıklara dair hükümler" başlıklı 20/C maddesinin 1. fıkrasında; bu maddenin; Millî Savunma Bakanlığı kadrolarında çalışan kamu görevlileri ile 25/6/2019 tarihli ve 7179 sayılı Askeralma Kanunu kapsamında askerlik hizmetini yerine getiren yedek subaylar ve yedek astsubaylar ile erbaş ve erleri ilgilendiren ve askerî hizmete ilişkin idari işlem ve eylemlerden doğan uyuşmazlıklar hakkında uygulanacağı; (Ek cümle: 30/06/2022-7415/8 md.) Bu uyuşmazlıkların çözümünde ilgilinin görev yaptığı yerin idari yargı yetkisi yönünden bağlı olduğu bölge idare mahkemesinin bulunduğu yerdeki idare mahkemesinin yetkili olduğu hükmüne yer verilmiştir.
+Askeri hizmete ilişkin idari işlemler; asker kişinin askeri yeterlik ve yetenekleri, tutum ve davranışları, askeri geçmişi, asker kişi olmaktan kaynaklanan hak ve ödevleri, askerlik hizmetinin amacı, askeri görev yerlerinin özellikleri, askeri kural ve gerekler gözönünde tutularak tesis edilen işlemlerdir.
+Buna göre, dava açma tarihi itibarıyla davacı asker kişi statüsünde değil ise de, uyuşmazlığın, davacının asker kişi olarak kamu görevi yaptığı sırada iktisap ettiği rütbenin geri alınmasına ilişkin işlemden kaynaklandığı ve askeri hizmete ilişkin olduğu görülmekle; Milli Savunma Bakanlığı kadro ve kuruluşlarında görev yapan personelin askeri hizmete ilişkin işlem ve eylemlerinden doğan uyuşmazlıklar hakkında verilen kararlar arasında uygulama birliğinin sağlanması amacıyla, 2577 sayılı İdari Yargılama Usulü Kanunu'nda anılan yönde bir düzenlemeye gidilmiş olması karşısında, uyuşmazlığın bu Kanun'un 20/C. maddesi kapsamında bulunduğu, maddede belirtilen "ilgilinin görev yaptığı yer" ibaresinden ise "son görev yapılan yerin" anlaşılması gerektiği dikkate alındığında, uyuşmazlığın görüm ve çözümünde, davacının asker kişi olarak son görev yaptığı İstanbul ilinin idari yargı yetkisi yönünden bağlı olduğu Bölge İdare Mahkemesinin bulunduğu yer olan İstanbul İdare Mahkemesinin yetkili olduğu sonucuna varılmıştır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen İstanbul İdare 7. Mahkemesine gönderilmesine, kararın Ankara 10. İdare Mahkemesine ve taraflara bildirilmesine, 06/11/2024 tarihinde oybirliğiyle karar verildi.
