@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/898 Esas
+KARAR NO: 2024/867
+DAVA: Zayi Belgesi Verilmesi
+DAVA TARİHİ: 23/11/2023
+KARAR TARİHİ: 06/11/2024
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA, SAVUNMA ve DOSYA KAPSAMI:Davacı dava dilekçesinde özetle; Kendisine ait --------- Mahallesi, ---------- Sokak, ---------- Apt. No:--------- ---------- adresindeki "-------- Şirketi" isimli, -------- ticaret sicili numarası ile ticaret işletmesine ait karar defteri ve ortaklar pay defterinin 17/11/2023 tarihinde yeni büro adresine yaptırdığı eşya ve dosya kolilerinin taşınması sırasında kaybolduğunu, ticari faaliyetlerine devam edebilmesi için kaybolan defterlerin zayi olduğuna dair karar verilmesini talep ve dava etmiştir.
+
+İNCELEME ve GEREKÇE :Dava, TTK'nın 82/7. Maddesi gereğince zayi belgesi verilmesi talebine ilişkindir. Dava, davacı şirketin karar deftere ve ortaklar pay defterinin kaybolmasına ilişkin olarak zayi olduğunun tespitine karar verilmesini talep etmiştir.Bilindiği gibi TTK. m. 82/7'de:"Bir tacirin saklamakla yükümlü olduğu defterler ve belgeler; yangın, su baskını veya yer sarsıntısı gibi bir afet veya hırsızlık sebebiyle ve kanuni saklama süresi içinde zıyaa uğrarsa tacir zıyaı öğrendiği tarihten itibaren onbeş gün içinde ticari işletmesinin bulunduğu yer yetkili mahkemesinden kendisine bir belge verilmesini isteyebilir." zayi belgesi verilme şartları düzenlenmiştir. TTK. m.82/7'de hangi hallerde zayi belgesi verilebileceği ve süresi belirtilmiş olup, davacının zayi belgesi talep edebilemesi için davayı zıyaı öğrendiği tarihten 30(otuz) gün içinde açması ve zayi olan belgenin korunması için gerekli dikkat ve özeni göstermiş olması, belgenin onun iradesi dışında ve elinde olmayan bir nedenle zayi olmuş olması gerekmektedir. Davacının yerleşim yerinin mahkememiz yargı çevresi içerisinde bulunduğu, mahkememizin yetkili olduğu anlaşılmıştır.Davanın, TTK. 82/7. maddesinde öngörülen yasal hak düşürücü süre içinde açıldığı belirlenmiş ve işin esası incelenmiştir.---------- Ticaret Sicili Müdürlüğü'ne müzekkere ile ...' nin zayii olduğu ileri sürülen ortaklar pay defterine ilişkin defterin açılış onayını gösteren suret olup olmadığı, pay defteri oluşturulduğunu gösteren herhangi bir kayıt olup olmadığı varsa bu kayıtların veya pay defterinin onaylandığı ilgili noterliğin tarih ve yevmiye numarasının gönderilmesi istenilmiş, verilen cevapta yazımızda belirtilen pay defterinin söz konusu şirket bünyesinde bulunduğu, bu hususla ilgili kendileri tarafından yapılacak bir işlem bulunmadığı belirtilmiştir.---------- Ticaret Sicili Müdürlüğünce 17/07/2024 tarihinde verilen yazı cevabında ise 7099 sayılı "Yatırım Ortamının İyileştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun" uyarınca limited ve anonim şirketler ile kooperatiflerin kuruluş defter tasdiklerinin 12/03/2018 tarihinden itibaren ticaret sicil müdürlüklerince yapıldığı, anonim şirketler, limited şirketler ile kooperatiflerin kuruluşundan sonraki ticaret defterlerinin tasdiklerinin ise noterler tarafından yapıldığı belirtilmiş ve şirkete ait ticaret defterlerini gösteren mersis çıktıları yazı ekinde sunulmuştur. Tüm dosya kapsamında yapılan incelemelerde mevcudiyeti ispatlanan bu defterin zayi olduğuna vicdani kanaat getirilmiş, aşağıdaki şekilde kabul hükmü kurulmuştur.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile davacının 2022 yılı karar defteri ile 2022 yılı pay defterinin ZAYİİ olduğunun TESPİTİNE;
+2-Alınması gerekli harç peşin olarak alındığından başkaca harç alınmasına yer olmadığına,
+3-Davacı tarafından yapılan yargılama giderinin kendi üzerinde bırakılmasına,
+4-Kullanılmayan gider avansının karar kesinleştikten sonra talep halinde yatırana iadesine,
+Gerekçeli kararın taraf vekillerine tebliğinden itibaren 2 haftalık süre içinde İstinaf Kanun yolu açık olmak üzere davacı vekilinin yüzüne karşı oy birliği ile verilen karar açıkça okundu, usulen anlatıldı. 06/11/2024
