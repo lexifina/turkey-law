@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2023/2853 E. , 2024/12917 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+
+120 Nolu Olağanüstü Hal Kapsamında Yargı Alanında Alınan Tedbirlere İlişkin Cumhurbaşkanlığı Kararnamesi ile Hakimler ve Savcılar Kurulunun 12.02.2023 tarihli Deprem Kapsamında Alınan Tedbirler konulu yazılarına göre, deprem bölgelerinde bulunan vatandaşlar açısından 06.04.2023 tarihine kadar (bu tarih dahil) sürelerin durmuş olması ve katılanlar vekilinin Hatay Barosu'na kayıtlı olması nazara alındığında, katılanlar vekilinin temyiz talebinin süresinde olduğunun kabulü ile temyiz isteminin reddine dair 17.03.2023 tarihli ek karar kaldırılarak 14.02.2023 tarihli düşme hükmüne yönelik yapılan incelemede:
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın yargılama konusu eylemi için, 5237 sayılı TCK'nın 204/1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66/1-e ve 67/4. maddeleri gereği öngörülen 12 yıllık olağanüstü zamanaşımı süresinin, suç tarihinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılanlar vekilinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde karar verildi.
