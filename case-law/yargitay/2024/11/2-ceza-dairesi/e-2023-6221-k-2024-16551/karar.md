@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/6221 E. , 2024/16551 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2021/390 E., 2021/493 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın adlî sicil kaydında yer alan ve tekerrüre esas alınan Nizip 2. Asliye Ceza Mahkemesinin 29.07.2010 tarihli, 2007/94 Esas, 2010/697 Karar sayılı ilâmına konu basit hırsızlık suçundan aldığı mahkûmiyet hükmü tekerrüre esas alınarak, sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 58. maddesi uygulanmış ise de; 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34.maddesi ile değişik 5271 sayılı Kanun'un 253.maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan 5237 sayılı Kanun'un 141/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alındığında, tekerrüre esas alınan bu ilâm sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/1-e, 143, 62. maddelerine göre belirlenen 3 yıl 9 ay hapis cezasının, kazanılmış hak gözetilip sonuç olarak 2 yıl 6 ay hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, yazılı şekilde 2 yıl 6 ay hapis cezası tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak, bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, “5237 sayılı Kanun'un 142/1-e, 143, 62. maddelerine göre belirlenen 3 yıl 9 ay hapis cezasının, 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak gözetilerek, 2 yıl 6 ay hapis cezası üzerinden infazının yapılmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2024 tarihinde oy birliğiyle karar verildi.
