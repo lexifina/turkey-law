@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/8315 E. , 2024/16741 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2020/151 E., 2022/586 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260. maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- Sanık hakkında kurulan hükümde tekerrüre esas alınan Osmaniye 4. Asliye Ceza Mahkemesinin 09.12.2013 tarihli, 2013/162 Esas ve 2013/204 Karar sayılı ilâmı ile ilgili olarak sanık hakkında infazın durdurulması ve temyiz talebinin kabulüne karar verilmesi üzerine, Yargıtay 17. Ceza Dairesinin 30.11.2017 tarihli ilâmıyla hükmün bozulmasına karar verilmesi sonrası mahkemece sanığın atılı suçtan beraatine karar verildiği ve sanığın suç tarihi itibari ile de adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkûmiyet kaydının bulunmadığının anlaşılması karşısında; sanık hakkında TCK’nın 58. maddesinde yer alan tekerrür hükümlerinin uygulanamayacağının anlaşılması,
+2- Şikâyetçinin zararının bulunmaması ve sanığın suç tarihinde engel sabıka kaydının bulunmaması karşısında sanık hakkında CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen sanığın “kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanık hakkında CMK'nın 231. maddesinin uygulanıp uygulanmayacağı hususunun karar yerinde tartışılmaması ile sanığın "lehe olan yasa maddelerinin uygulanmasına” ilişkin isteminin, sanık hakkında hükmolunan kısa süreli hapis cezasının seçenek yaptırımlara çevrilmesine dair 5237 sayılı TCK'nın 50. maddesinin ve cezanın ertelenmesine dair aynı Kanun'un 51. maddesinin de uygulanmasını kapsadığı hâlde, sanık hakkında hükmolunan kısa süreli hapis cezasının hapis cezası dışındaki seçenek yaptırımlara çevrilmesi ve ertelenmesi hususunda olumlu veya olumsuz bir karar verilmemesi,
+3- Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükümde her ne kadar sonraki uygulamalar nedeniyle sonuç ceza doğru ise de; 5237 sayılı TCK'nın 116/1. maddesi gereği hükmolunan 6 ay hapis cezası üzerinden aynı Kanun'un 119/1-c maddesi gereği bir kat artırım yapılması sırasında 12 ay yerine 1 yıl hapis cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.11.2024 tarihinde oy birliğiyle karar verildi.
