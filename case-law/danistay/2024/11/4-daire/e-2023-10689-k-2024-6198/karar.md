@@ -1,0 +1,45 @@
+Danıştay 4. Daire Başkanlığı 2023/10689 E. , 2024/6198 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2023/10689
+Karar No : 2024/6198
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Genel Müdürlüğü
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Arazi Toplulaştırma ve Tarla İçi Geliştirme Hizmetleri Projesi kapsamında Mardin İli, Savur İlçesi, Soylu Köyünde yapılan toplulaştırma işleminin ... ve ... parsel sayılı taşınmazlara ilişkin kısmının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlıkta; gerek davalı idare tarafından savunma dilekçesi ve ara karar cevabi yazıları ekinde yer alan bilgi ve belgelerden gerekse de yapılan keşif sonucunda hazırlanan bilirkişi raporunun incelenmesinden, dava konusu toplulaştırma işlemi neticesinde davacıya ... ada-... parsel, ... ada-... parsel ve ... ada-... parsel sayılı taşınmazların tahsis edildiği görülmekte ise de dava dilekçesinin konu ve istem sonucu kısımlarında yalnızca ... ada-... parsel ve ... ada-... parsel sayılı taşınmazlar yönünden iptali hususunun belirtildiği, dava dilekçesinin açıklamalar bölümünde de ... ada-... parsel sayılı taşınmaza yönelik bir istemde bulunulmadığı gözetildiğinde dava konusu işlemin hukuki denetiminin ... ada-... parsel ve ... ada-... parsel sayılı taşınmazlara özgülenmek suretiyle yapılması gerektiği, bu durumda, yeni tahsis edilen yerlerin toprak verimliliği ve tarıma uygunluğu açısından önceki taşınmazlarına nazaran geride kalmadığı, bu hususların benzer olduğu, davacının dağınık ve çok sayıda hissesinin bulunduğu taşınmazlara -fiili durum imkan verdiği ölçüde- yakın yerlerden, hatta kendi hisseli olduğu parsellerden tahsis yapıldığı hususları dikkate alındığında, dava konusu arazi toplulaştırma işleminin, 3083 sayılı Kanunun amacına ve mevzuatla belirlenen usule uygun olarak, kamu yararı gereğince tesis edildiği ve dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; istinaf başvurusuna konu İdare Mahkemesi kararının usul ve hukuka uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Arazinin müşterek olmadığı, toplulaştırmaya ihtiyaç yokken tam tersine parçalama ve bölünme yapıldığı, yeni parsellerin kıraç, tepe, dağlık alan olduğu, bilirkişi raporundaki tespitlerin gerçek dışı ve hatalı olduğu, ayrıca yeni tahsis edilen parseller içinde başkalarına ait yapıların bulunduğu belirtilerek kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+3083 sayılı Sulama Alanlarında Arazi Düzenlenmesine Dair Tarım Reformu Kanunu'nun, işlem tarihinde yürürlükte olan haliyle 1. maddesinde, bu Kanunun amacının, sulama alanları ile Bakanlar Kurulunca gerekli görülen alanlarda; toprağın verimli şekilde işletilmesini, işletilmesinin korunmasını, birim alandan azami ekonomik verimin alınmasını, tarım üretiminin sürekli olarak artırılmasını, değerlendirilmesini ve buralarda istihdam imkanlarının artırılmasını, ekonomik üretime imkan vermeyecek şekilde parçalanan tarım topraklarının gerektiğinde ve imkanlar ölçüsünde genişletilmesi suretiyle de toplulaştırılmasını, tarım arazisinin ailenin geçimini sağlamaya ve aile iş gücünü değerlendirmeye yeterli olmayacak derecede parçalanmasının ve küçülmesinin önlenmesini ... sağlamak olduğu hüküm altına alınmıştır.
+Sulama Alanlarında Arazi Düzenlenmesine Dair Tarım Reformu Kanunu Uygulama Yönetmeliğinin, işlem tarihinde yürürlükte olan "Toplulaştırma" başlıklı 20. maddesinde, toplulaştırmanın, uygulama alanında ekonomik üretime imkan vermeyecek şekilde parçalı ve hisseli arazinin birleştirilmesi ve bu amaçla kamulaştırma, az topraklı veya topraksız çiftçinin topraklandırılması, sahibine bırakılacak arazinin belirlenmesi, köy gelişme ve yeni köy yerleşme alanlarına yer ayrılması gibi arazi düzenlemesine dair diğer hususları kapsayacağı; "Talimat Hazırlanması" başlıklı 71. maddesinde, Genel Müdürlüğün bu Yönetmeliğin uygulamasını sağlamak, kolaylaştırmak, tamamlamak ya da açıklamak maksadıyla talimat çıkarmaya yetkili olduğu düzenlenmiştir.
+Tarım Reformu Genel Müdürlüğü tarafından Haziran 2010'da çıkarılan "Arazi Toplulaştırması Teknik Talimatı"nın 3. maddesinde, "sabit tesis", ev, ahır, samanlık, ağıl, ambar, kuyu vb. yapılarla bağ, bahçe ve ağaçlık arazi olarak tanımlanmış, "Yeni Parsel Planlarının Hazırlanması" başlıklı 19. maddesinde yer alan "Yeni Parselasyon Planlamasında Dikkat Edilecek Hususlar" başlıklı bölümde, maliklere mümkün olduğu ölçüde eski arazisine eşdeğer ve tek parselde arazi verilmeye çalışılması, maliklerin istekleri dikkate alınarak arazisinin yoğun olduğu bölgede veya en büyük parselinin etrafında toplanarak arazi verilmeye çalışılması, umumi yola (asfalt, şose) bitişik olan parsellerin yine imkanlar ölçüsünde aynı yerde verilmesi, toplulaştırma alanındaki işletme yapı ve tesisleri ile bağ, bahçe vb. sabit tesislerin imkan ölçüsünde maliklerine verilmesi, birden fazla sabit tesisi bulunan maliklerin bu arazi parçalarından mümkün olduğu kadar birinin etrafında tercih vermek zorunda olması, her parselin yol ve sudan faydalanacak şekilde planlanması, küçük işletmelere ait parsellerin, yol ve sudan faydalanabilmesi için, gerektiğinde hisselendirilmesi, parsel şeklinin zorunlu durumlar dışında dikdörtgen olmasına ve en/boy oranının 1/3 - 1/7 arasında bulunmasına dikkat edilmesi, toplulaştırma yapılan köyler arasında sınır düzeltmesinin 3083 sayılı Kanunun 14. maddesine göre ve değer eşitliği sağlanarak yapılması, değişiklik yapıldığında köy sınırlarının yol, kanal gibi sabit sınırlara dayandırılmasına çalışılması, ancak zorunlu hallerde parsel sınırının köy sınırı olarak değerlendirilmesi, işletmeyi oluşturan maliklere ait arazinin bir arada değerlendirilebilmesi, maliklerin istekleri halinde tek parselde payları oranında adlarına hisseli olarak tescil edilmesi, parsel yerleştirilmesinde hısım ve hasım ilişkilerine dikkat edilmesi, arazi maliklerinden birden fazla ve komşu köylerde arazisi bulunanların arazilerinin ikamet ettikleri köyün sınırına yakın olacak şekilde planlanmaya çalışılması, blokların düzgün şekilli olmayan kısımlarına büyük parsellerin yerleştirilmeye çalışılması, düşük dereceli arazinin mümkün olduğu ölçüde eski sahiplerine bırakılması veya kendi aralarında toplulaştırılması, verasete iştiraklerden aynı maliklere ait olan arazinin bir işletme olarak değerlendirilmesi, davalı arazinin her birinin ayrı bir işletme olarak değerlendirilmesi, hisse uyuşmazlıkları giderilemeyen parsellerin her birinin ayrı bir işletme olarak değerlendirilerek eski maliklerine aynı hisselerle tescil ettirilmesi, bu araziden malik ve hisse oranları aynı olanların bir arada toplulaştırılabilmesi, Talimatın 9. maddesi kapsamında yer alan tesislerin bulunduğu parsellerin, planlamada öncelikle bulunduğu yerde bırakılmaya çalışılması hususlarına dikkat edilmesi gerektiği kurallarına yer verilmiştir.
+Uyuşmazlıkta, davacıya toplulaştırma işlemi sonucunda yeni verilen ... ada ... parselin davacının eski hisseli olduğu ... nolu parselden, ... ada ... parselin bir kısmının davacının eski hisseli olduğu ... ve ... nolu parsellerden, kalan kısmın hisseli olmadığı ..., ..., ... ve ... nolu parsellerden verildiğinin görüldüğü, bu durumda davacıya eski yerinden tahsis yapılması mümkün iken herhangi bir teknik, fiili ve hukuki zorunluluk olmaksızın bu olanağın değerlendirilmediği ve bu yönüyle uyuşmazlık konusu arazi toplulaştırma işleminin toplulaştırmanın amaç ve ilkelerine aykırı olduğu anlaşıldığından, dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın İdare Dava Dairesine gönderilmesine, 07/11/2024 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X) KARŞI OY :
+Temyize konu Bölge İdare Mahkemesi kararında 2577 sayılı Kanun'un 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, davacının temyiz isteminin reddi ile Bölge İdare Mahkemesi kararının onanması gerektiği görüşü ile karara katılmıyoruz.
