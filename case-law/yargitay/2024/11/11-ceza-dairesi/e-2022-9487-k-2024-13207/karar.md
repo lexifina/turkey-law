@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2022/9487 E. , 2024/13207 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/43 E., 2022/193 K.
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar verinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+1- 1136 sayılı Kanun’un 168. maddesi ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, sanığın mahkûmiyetine karar verildiği halde kendisini vekil ile temsil ettiren katılan lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+2- Yargıtay (Kapatılan) 15. Ceza Dairesinin 17.05.2021 tarihli ve 2021/3968 Esas, 2021/5082 Karar sayılı bozma ilamına konu İstanbul 37. Asliye Ceza Mahkemesinin 06.04.2016 tarihli ve 2016/22 Esas, 2016/141 Karar sayılı mahkûmiyet hükmüne karşı sanığın temyizi olup, aleyhe temyiz istemi bulunmadığı halde bozma sonrası yapılan yargılamada İstanbul 20. Ağır Ceza Mahkemesi tarafından sanık hakkında 1 yıl 11 ay 10 gün hapis ve 2.000 TL adli para cezasına, hapis cezasının ertelenmesine hükmedilmesi suretiyle 1412 sayılı CMUK'nin 326/son maddesine aykırı davranılması,
+Yasaya aykırı; katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan yargılama giderlerine ilişkin paragrafa; “Katılan kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14. maddesinin birinci fıkrası uyarınca 10.250,00 TL maktu vekâlet ücretinin sanıktan tahsili ile katılana verilmesine,” ibaresinin eklenmesi, ayrıca hüküm fıkrasına "5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 326/son maddesi uyarınca sonuç ceza miktarı itibarıyla sanığın kazanılmış hakkı gözetilerek 1 yıl hapis ve 100,00 TL adli para cezası ile cezalandırılmasına, hapis cezasının ertelenmesine, 3 yıl denetim süresi olarak belirlenmesine" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün, Tebliğname’ye kısmen uygun olarak DÜZELTİLEREK ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.11.2024 tarihinde oy birliğiyle karar verildi.
