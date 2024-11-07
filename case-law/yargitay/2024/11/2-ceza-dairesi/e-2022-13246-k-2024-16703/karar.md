@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/13246 E. , 2024/16703 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2019/859 E. 2021/921 K.
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : İlk Derece Mahkemesi kararı kaldırılarak yeniden hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz talebinin mahkemenin maddi delilleri resen değerlendirme mecburiyetinin olduğu, bilirkişiye müracaat edilerek kaçak elektrik kullanılıp kullanılmadığını sormanın usulsüz olduğu, tutanakta fotoğraflama veya video çekimi yapılmadığı, doğal gaz aboneliği nedeniyle elektrik harcamalarının azalacağının açık olduğu, bölge adliye mahkemesi kararının gerekçeden yoksun olduğu, suçun maddi unsurlarının oluşmadığı, her türlü şüpheden ari kesin ve inandırıcı delillere ulaşılmadığına yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında karşılıksız yararlanma suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla Bölge Adliye Mahkemesince verilen karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazının reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Batman 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gazintep Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.11.2024 tarihinde oy birliğiyle karar verildi.
