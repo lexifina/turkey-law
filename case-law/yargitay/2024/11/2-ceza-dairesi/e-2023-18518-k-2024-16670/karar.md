@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/18518 E. , 2024/16670 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2022/1894 E., 2022/1859 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince sanıklar hakkında kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, aynı Kanun'un 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz isteklerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı, yapılan ön inceleme neticesinde tespit edilmiştir.
+
+5271 sayılı Kanun’un 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hâllerin sınırlı olarak sayıldığı, dosya içeriğine göre, Aydın 8. Asliye Ceza Mahkemesinin, 13.10.2020 tarihli ve 2020/88 Esas, 2020/116 Karar sayılı dosyasında verilen mahkûmiyet hükümlerine yönelik yapılan istinaf incelemesi neticesinde, İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 12.10.2021 tarihli ve 2021/2620 Esas, 2021/2462 Karar sayılı kararı ile sanıkların savunmasının zorunlu müdafii eşliğinde alınmadan hüküm kurulması ve teşebbüs hükümlerinin uygulanması nedenleriyle hükümlerin bozulmasına karar verildiği, ancak verilen bu bozma kararının 5271 sayılı Kanun’un 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği, Bölge Adliye Mahkemesi Ceza Dairesinin davanın yeniden görülmesine karar verilerek yapılacak duruşma sonucunda hukuka aykırılığın giderilmesi yerine dosya üzerinden yapılan inceleme neticesinde bozma kararı vermesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağının bulunmadığı gözetilerek; Aydın 8. Asliye Ceza Mahkemesinin, 24.02.2022 tarihli ve 2021/573 Esas, 2022/107 Karar sayılı kararı ile İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 12.10.2021 tarihli ve 2021/2620 Esas, 2021/2462 Karar sayılı kararının hukukî değerden yoksun ve yok hükmünde olduğu, 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hükümlerin bozulmasına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz nedenleri bu sebeple yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.11.2024 tarihinde oy birliğiyle karar verildi.
