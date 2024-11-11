@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/82",
+  "karar_no": "2024/647",
+  "decision_date": "2024-11-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1161011900",
+  "source_id": "1161011900",
+  "source_sha256": "618720d5496a81f0a62f0aa92adfeca1c335cba8f040845b692a0e98a53572f4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1161011900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
