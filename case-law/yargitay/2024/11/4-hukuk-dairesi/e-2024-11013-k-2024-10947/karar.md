@@ -1,0 +1,24 @@
+4. Hukuk Dairesi 2024/11013 E. , 2024/10947 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/292 E., 2024/292 K.
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda Uyuşmazlık Hakem Heyetince davanın kabulüne karar verilmiştir.
+
+Karara davalı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyetince itirazın reddine karar verilmiştir. Kararın davalı vekili tarafından temyizi üzerine Dairece kararın bozulmasına karar verilmiştir.
+
+Bozmaya uyularak yapılan yargılama sonucunda İtiraz Hakem Heyetince kararın kaldırılmasına yeniden hüküm tesisine davanın kısmen kabulüne karar verilmiştir. İşbu karar davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+28.02.2023 tarihli ve 31118 sayılı Resmi Gazete'de yayımlanan Sigortacılık Kanunu'nun 30 uncu Maddesinin On İkinci ve On Beşinci Fıkralarında Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ gereğince, tebliğin yürürlüğe girdiği 28.02.2023 tarihinden itibaren verilen itiraz hakem heyeti kararları bakımından geçerli olmak üzere; tebliğin 2/2. maddesi “Sigorta Tahkim Komisyonuna yapılan iki yüz otuz sekiz bin yedi yüz otuz Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen hakem kararları için temyize gidilebilir.” şeklinde düzenlenmiştir.
+
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun'un 366 ncı maddesi atfıyla aynı Kanun'un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+
+Dosya içeriğine göre Sigorta Tahkim Komisyonuna yapılan başvuruda, davalı aleyhine hüküm altına alınan ve temyize konu edilen toplam miktar 92.995,60 TL olup, İtiraz Hakem Heyetinin karar tarihi 15.03.2024 itibari ile kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
+
+KARAR
+Açıklanan sebeple;
+Davalı vekilinin temyiz dilekçesinin miktardan REDDİNE,
+
+Peşin alınan temyiz karar harcının istek halinde davalıya iadesine,
+
+Dosyanın mahkemesine gönderilmesine,12.11.2024gününde oy birliğiyle karar verildi.
