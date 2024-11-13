@@ -1,0 +1,14 @@
+Danıştay 5. Daire Başkanlığı 2024/3487 E. , 2024/18201 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2024/3487
+Karar No : 2024/18201
+
+TEMYİZ İSTEMİNDE BULUNULMAMIŞ SAYILMASI KARARI
+
+İçişleri Bakanlığı bünyesinde görev yapmakta iken 672 sayılı Kanun Hükmünde Kararnamenin eki listede isminin yer alması nedeniyle hiçbir işleme gerek kalmaksızın kamu görevinden çıkarılan davacı tarafından, kamu görevine iade edilmesi talebiyle Olağanüstü Hal İşlemleri İnceleme Komisyonu'na yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı kararın iptali ile işlem nedeniyle yoksun kalındığı iddia olunan özlük haklarının iadesine karar verilmesi istemiyle İçişleri Bakanlığına karşı açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun gerekçe eklenmek suretiyle reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulmasının istenilmesi üzerine dosya incelendi, gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Temyiz dilekçesi" başlıklı 48. maddesinin 2. fıkrasında; temyiz dilekçelerinin 3. madde esaslarına göre düzenlenmesinin gerekli olduğu; düzenlenmemiş ise eksikliklerin onbeş gün içinde tamamlatılması hususunun, kararı veren Danıştay veya bölge idare mahkemesince ilgiliye tebliğ olunacağı bu sürede eksiklikler tamamlanmazsa temyiz isteminde bulunulmamış sayılmasına Danıştay veya bölge idare mahkemesince karar verileceği kurala bağlanmıştır.
+Dosyanın incelenmesinden; Dairemizin 16/05/2024 tarih ve E:2024/3487 sayılı kararıyla, davacı tarafından verilen ve 20 sayfadan oluşan temyiz dilekçesinin, 1.,2.,19., ve 20. sayfalarının dışında kalan sayfalarının dosyada bulunmadığı, UYAP üzerinden yapılan incelemede de dilekçenin diğer sayfalarının taranmamış olduğu, birbirini takip eden sayfalarda yer alan cümleler arasında da anlam bütünlüğünün bulunmadığı gerekçesiyle 2577 sayılı Kanun'un 3. maddesine uygun düzenlenmediğinden bahisle reddine karar verildiği, bu kararın davacıya 15/09/2024 tarihinde tebliğ edildiği ancak temyiz dilekçesinin 01/10/2024 tarihinde dolan süresi içerisinde usulüne uygun olarak yenilenmediği anlaşılmaktadır.
+Bu durumda; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 48/2. maddesi uyarınca, ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararına karşı temyiz isteminde bulunulmamış sayılmasına, temyiz aşamasındaki yargılama giderlerinin davacı üzerinde bırakılmasına, adli yardım talebinin kabul edilmesi nedeniyle tahsili ertelenen ve aşağıda dökümü yapılan ...-TL temyiz başvuru ve karar harcı ile kullanılacak posta giderinin davacıdan tahsili için Mahkemesince merciine müzekkere yazılmasına, 13/11/2024 tarihinde oybirliğiyle karar verildi.
