@@ -1,0 +1,27 @@
+8. Ceza Dairesi 2023/2377 E. , 2024/8667 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/661 Değişik İş
+SUÇ : 6136 sayılı Kanun'a aykırılık
+KARAR : İtirazın kabulü kararı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Pendik (Kapatılan) 2. Asliye Ceza Mahkemesinin 20.02.2007 tarihli ve 2006/263 Esas, 2007/46 Karar sayılı kararı ile 6136 sayılı Kanun’a aykırılık suçundan hükümlü ...'un, 6136 sayılı Kanun'un 13 üncü maddesinin birinci fıkrası gereğince 2 yıl hapis ve 900,00 Türk lirası adli para cezası ile cezalandırılmasına karar verilmiş, bu karar Yargıtay 8. Ceza Dairesinin 15.05.2008 tarihli ve 2007/8633 Esas, 2008/5705 Karar sayılı ilamı ile düzelterek onanmasına karar verilerek kesinleşmiştir.Hükümlü tarafından yapılan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) geçici 5 inci maddesinin (d) bendinde yer alan "kovuşturma evresine geçilmiş, hükme bağlanmamış" ibaresinin aynı bentte yer alan seri muhakeme usulü yönünden Anayasa'ya aykırı olduğundan bahisle iptaline dair Anayasa Mahkemesinin 21.04.2022 tarihli ve 2020/87 esas, 2022/44 karar sayılı kararı üzerine oluşan yeni duruma göre lehe olan hükümlerin uygulanması ve infazın durdurulmasına yönelik talep, İstanbul Anadolu 4. Asliye Ceza Mahkemesinin 29.08.2022 tarihli ve 2006/263 Esas, 2007/46 Karar sayılı ek kararı ile reddedilmiştir. Hükümlü tarafından yapılan itiraz başvurusunun İstanbul Anadolu 7. Ağır Ceza Mahkemesinin 04.10.2022 tarihli ve 2022/661 Değişik iş sayılı kararı ile kabulü ile anılan kararın kaldırılmasına kesin olarak karar verilmiştir.
+Adalet Bakanlığının, 5271 sayılı Kanun'un 309 uncu maddesinin birinci fıkrası uyarınca, 12.05.2023 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 04.07.2023 tarihli ve KYB- 2023/59390 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma isteminin;
+“... sanığın mahkûmiyetine konu suçun, 5271 sayılı Kanun'un 250. maddesi gereğince seri muhakeme usulüne tabi olduğu, kararın 20/02/2007 tarihinde verildiği ve 15/05/2008 tarihinde Yargıtay incelemesinden geçerek kesinleştiği, Anayasa Mahkemesinin 21/04/2022 tarihli kararında kesinleşmiş hükümlere ilişkin her hangi bir iptal kararının bulunmadığı, kesinleşmiş kararlara ilişkin düzenlemenin halen yürürlükte olduğu, kaldı ki Anayasa Mahkemesi'nin 21/04/2022 tarihli ve 2020/87 esas, 2022/44 sayılı kararının 02/08/2022 tarihli ve 31911 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girdiği, 1982 Anayasasının 153/5. maddesine göre, Anayasa Mahkemesi iptal kararlarının geriye yürümeyeceği gözetilmeden, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. 5271 sayılı Kanun'un seri muhakeme usulü başlıklı 250 nci maddesinin birinci fıkrası; "(1) Soruşturma evresi sonunda aşağıdaki suçlarla ilgili olarak kamu davasının açılmasının ertelenmesine karar verilmediği takdirde seri muhakeme usulü uygulanır: ..." (1-b) 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanunun 13 üncü maddesinin birinci, üçüncü ve beşinci fıkraları ile 15 inci maddesinin birinci, ikinci ve üçüncü fıkralarında belirtilen suçlar.
+" şeklinde düzenlenmiştir.
+2. 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un (7188 sayılı Kanun) 31 inci maddesi ile 5271 sayılı Kanun'a eklenen geçici 5 inci maddenin (d) bendinde; "d) 1/1/2020 tarihi itibarıyla kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz." hükmünün yer aldığı anlaşılmıştır.
+3. 02.08.2022 tarihli ve 31911 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile 5271 sayılı Kanun'a 17.10.2019 tarihli ve 7188 sayılı Kanun’un 31 inci maddesiyle eklenen geçici 5 inci maddesinin (d) bendinde yer alan “kovuşturma evresine geçilmiş, hükme bağlanmış” ibaresinin seri muhakeme usulü yönünden Anayasa’ya aykırı bulunarak iptal edildiği belirlenmiştir.
+4. Bu kapsamda inceleme konusu dava dosyası değerlendirildiğinde; hükümlünün üzerine atılı 6136 sayılı Kanun'a aykırılık suçunun 5271 sayılı Kanun'un 250 nci maddesi gereğince seri muhakeme usulüne tabi olduğu, bununla birlikte mahkûmiyetine ilişkin Pendik (kapatılan) 2. Asliye Ceza Mahkemesinin, 20.02.2007 tarihli kararının, Anayasa Mahkemesi'nin yukarıda belirtilen iptal kararından önce verildiği ve 15.05.2008 tarihinde kesinleştiği, iptal kararının kesinleşmiş dosyaları kapsamadığı, iptal kararının yürürlük tarihinden önce kesinleşmiş dosyalar hakkında seri muhakeme usulünün uygulanamayacağı gözetilmeden, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesi Kanun'a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. İstanbul Anadolu 7. Ağır Ceza Mahkemesinin 04.10.2022 tarihli ve 2022/661 Değişik İş sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.11.2024 tarihinde karar verildi.
