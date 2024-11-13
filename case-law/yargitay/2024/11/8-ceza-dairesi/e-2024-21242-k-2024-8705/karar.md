@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2024/21242 E. , 2024/8705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/322 E., 2024/195 K.
+SUÇ : Bilişim sistemlerinin kullanılması suretiyle hırsızlık
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu bu suçun dairenin temyiz inceleme görevine giren bir suç ile birlikte gelmesi durumunda söz konusu olacağı, yerel mahkemece 05.07.2012 tarihinde kurulan beraat hükmüne yönelik temyiz talebinde Dairemizin 21.04.2014 tarihli kararıyla görevsizliğine karar verilerek dosyanın Yargıtay 13. Ceza Dairesine gönderilmesine karar verildiği,
+Hükmün Yargıtay 13. Ceza Dairesince 21.04.2015 tarihinde esastan incelenip bozma kararı verildiği, bozma sonrasında verilen beraat hükmüne konu ... için dava açan belgedeki kanunî nitelendirmeye ve uygulanan kanun maddesi ile Yargıtay Birinci Başkanlık Kurulu'nun 18.01.2024 tarih ve 2024/1 sayılı iş bölümüne ilişkin ortak hükümlerin 3. fıkrasındaki ''Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına en son gönderen dairece yapılır." hükmü uyarınca temyiz başvurusunun incelenmesine ilişkin göreve ve yetkinin, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 23.01.2024 tarihli ve 32438 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 18.01.2024 tarihli ve 2024/1 sayılı kararının Ceza Daireleri İş Bölümüne ilişkin ortak hükümlerinin 3. 4 ve 5 inci fıkraları uyarınca, temyiz inceleme görevi Yargıtay Yüksek (2.) Ceza Dairesi'ne ait olmakla Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, 13.11.2024 tarihinde oy birliğiyle karar verildi.
