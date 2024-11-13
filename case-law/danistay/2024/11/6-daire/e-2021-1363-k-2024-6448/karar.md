@@ -1,0 +1,33 @@
+Danıştay 6. Daire Başkanlığı 2021/1363 E. , 2024/6448 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2021/1363
+Karar No : 2024/6448
+
+TEMYİZ EDEN (DAVALI) : ... Belediye Başkanlığı/...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN ÖZETİ: Aksaray İli, Ortaköy İlçesi, ... Mahallesi ... ada, ... parsel (yeni ... ada ... parsel) sayılı taşınmazı kapsayan alanda, Ortaköy Belediye Encümeninin ... tarih ve ... sayılı kararı ile kabul edilen parselasyon işleminin iptali istemiyle açılan davada, anılan işlemin iptali istemiyle daha önce açılan davalarda ... İdare Mahkemesinin... tarihli ve E:..., K:... sayılı, E:..., K:...sayılı kararları ile mahallinde yapılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporlarında, davaya konu imar uygulama işleminin bütün halinde değerlendirildiği ve mevzuata uygun olmadığı noktasında görüş bildirildiği ve anılan rapordaki tespitler dikkate alınarak dava konusu işlemin iptaline karar verildiği söz konusu kararların temyiz incelemesi sonucu onandığı, usul ekonomisi gereği dava konusu uyuşmazlığın çözümünde yukarıda belirtilen dosyalardaki bilirkişi raporları esas alınarak; imar uygulaması yapılırken düzenleme sınırının imar adaları içerisinden geçirildiği, oluşturulan bir kısım parsellerin düzenleme ortaklık payından karşılanması gereken alanlar olduğu, ihdas parselleri dikkate alınarak düzenleme ortaklık payının düşürülmediği ve kamu ortaklık payı hesaplanmadığı anlaşıldığından işlemin hukuka ve mevzuata uygun olmadığı gerekçesiyle dava konusu işlemin iptali yolunda verilen ... İdare Mahkemesinin... tarih ve E:... K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+SAVUNMANIN ÖZETİ: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ...'İN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi İdari Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Bölge İdare Mahkemesi İdari Dava Dairelerince verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen... tarihli, E:... K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA, 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine 13/11/2024 tarihinde oyçokluğuyla kesin olarak karar verildi.
+
+(X) KARŞI OY :
+Dava, davacının maliki olduğu Aksaray İli, Ortaköy İlçesi, ... Mahallesi, eski ... ada, ... nolu parsel (yeni ... ada ... parsel) sayılı taşınmazı kapsayan alanda, Ortaköy Belediye Encümeninin ... tarih ve ... sayılı kararı ile kabul edilen parselasyon işleminin iptali istemiyle açılmıştır.
+2577 sayılı İdari Yargılama Usulü Kanununun “Dava Açma Süresi” başlıklı 7. maddesinde, dava açma süresinin özel kanunlarında ayrı süre gösterilmeyen hallerde Danıştay’da ve İdare Mahkemelerinde altmış (60) gün olduğu; ilanı gereken düzenleyici işlemlerde dava süresinin, ilan tarihini izleyen günden itibaren başlayacağı, ancak bu işlemlerin uygulanması üzerine ilgililerin düzenleyici işlem veya uygulanan işlem yahut her ikisi aleyhine birden dava açabileceği kurala bağlanmıştır.
+Özel kanun olan 3194 sayılı İmar Yasasının 19. maddesinde; "İmar planlarına göre parselasyon planları yapılıp, belediye ve mücavir alan içinde belediye encümeni, dışında ise il idare kurulunun onayından sonra yürürlüğe girer. Bu planlar bir (1) ay müddetle ilgili idarede asılır. Ayrıca mutat vasıtalarla duyurulur. Bu sürenin sonunda kesinleşir. Tashih edilecek planlar hakkında da bu hüküm uygulanır. Kesinleşen parselasyon planları tescil edilmek üzere tapu dairesine gönderilir. Bu daireler ilgililerin muvafakatı aranmaksızın, sicilleri planlara göre re'sen tanzim ve tesis ederler." hükmüne yer verilmiştir.
+Parselasyon işleminin subjektif ve kişisel nitelikte bir idari işlem olması nedeniyle, bu işleme karşı dava açma süresinin başlaması için ilgililere yazılı bildirim yapılması gerekmekte olup, iptali istenen işlemin ilgilisine ayrıca tebliğ edilmemiş olduğu hallerde, dava açma süresinin belirlenmesinde işlemin öğrenilme tarihi esas alınmaktadır.
+Dosyanın incelenmesinden; davacının maliki olduğu Aksaray İli, Ortaköy İlçesi, ... Mahallesi ... ada, ... parsel (yeni ... ada ... parsel) sayılı taşınmazı kapsayan alanda Ortaköy Belediye Encümeninin ... tarih ve ... sayılı kararı ile kabul edilen parselasyon işleminin 12.02.2010-19.03.2010 tarihleri arasında askıda ilan edildiği, davacıya parselasyon işlemine dair tebligat yapılmadığı, parselasyon sonucu oluşan imar parsellerinin 09.06.2010 tarihinde tapuya tescil edildiği, davacı tarafından anılan parselasyon işleminin içeriğinin haricen öğrenilmesi üzerine 27.06.2018 tarihinde idareye başvuruda bulunularak dava konusu alanda yapılan parselasyon işlemine dair bilgi ve belgelerin istenildiği, söz konusu başvuruya cevaben Ortaköy Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarih ve ... sayılı yazısı ile dava konusu taşınmaza ilişkin parselasyon işleminin tarih ve sayısının belirtildiği ve bu yazı üzerine davacı tarafından tapunun veriliş tarihinde parselasyon işleminin detayının bilinmediği, anılan yazı üzerine parselasyondan haberdar olunduğu belirtilerek 17.08.2018 tarihinde bakılan davanın açıldığı anlaşılmıştır.
+Uyuşmazlıkta, dava dilekçesinde davacı vekili tarafından dava konusu taşınmaza ilişkin tapuların alındığı ancak tapulardan imar uygulamasının anlaşılamadığının iddia edildiği görülmekte olup; bu durumda, tapuların tebliğ edildiği tarihin, dava konusu imar uygulaması üzerine oluşan yeni tapu bilgileri ile emlak vergisi ödenip ödenmediği husularının araştırılması suretiyle anılan parselasyon işleminin ilk olarak hangi tarihte öğrenildiğinin ortaya konulması ve yapılan araştırma sonucuna göre yeniden bir karar verilmesi gerekmektedir.
+Bu itibarla; dava konusu işlemin iptali yolunda verilen Mahkeme Kararına karşı yapılan istinaf başvurusunun reddine dair Bölge İdare Mahkemesi İdari Dava Dairesi kararında isabet bulunmadığından bozulması gerektiği oyuyla aksi yöndeki Dairemiz kararına katılmıyorum.
