@@ -1,0 +1,26 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/236
+KARAR NO : 2024/833
+
+DAVA : Alacak (Komisyonculuk Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 29/03/2024
+KARAR TARİHİ : 14/11/2024
+
+Mahkememizde görülmekte olan Alacak (Komisyonculuk Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; taraflar arasında 23/03/2020 tarihli aracılık sözleşmesi imzalandığını, söz konusu sözleşme ile davalı ile ----- ve bağlı olduğu ortaklıklar veya bağlı olarak ortak şirketleri arasında ticari ilişkinin kurulması ve davalı şirketin üretmiş olduğu peynirli su böreği, ıspanaklı su böreği başka börek çeşitleri veya başka ürünleri ve tarafların ileride anlaşacağı başkaca ürünlerin ----- veya bağlı ortak şirketleri tarafından satın alınmasının sağlanmasına yönelik müvekkilinin simsarlık faaliyetinde bulunmasının kararlaştırıldığını, taraflar arasındaki sözleşmenin geçerli bir şekilde akdedildiğini, davalı şirketin müvekkilinin faaliyetleri sayesinde çok ciddi paralar kazandığını, davalının sözleşmede belirtilen üçüncü kişi şirketlere yaptığı her börek vs gıda satışından sonra müvekkiline simsarlık ücreti ödemesi gerekmesine rağmen müvekkilinin ücretlerinin ödenmediğini bildirdiğinden bahisle 150.000,00 TL simsarlık ücretinin her bir simsarlık ücretinin muaccel olduğu tarihten itibaren aylık %2 oranından az olmamak üzere ticari avans faizi ile birlikte davalıdan alınarak müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
+
+İNCELEME ve GEREKÇE:
+Dava, komisyonculuk sözleşmesinden kaynaklanan alacak davasıdır.
+TTK' nun 5(1) maddesi uyarınca ticari davalara bakma görevi Asliye ticaret mahkemesine aittir. 6102 sayılı Türk Ticaret Kanununun 4. maddesine göre bir davanın ticari dava sayılması için; uyuşmazlık konusu işin taraflarının her ikisinin birden tacir ve her iki tarafın ticari işletmesi ile ilgili olması yada tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesi ile ilgili olup olmamasına bakılmaksızın, TTK da veya diğer kanunlarda o davaya Asliye Ticaret Mahkemesinin bakacağı yönünde bir düzenleme bulunması gerekmektedir .Mahkememizce, davanın niteliği itibariyle mutlak ticari dava olmadığı ve nispi ticari dava yönünden değerlendirme yapılması için davacı yan ilgili vergi dairesi ve Ticaret Sicil Müdürlüğüne davacının ticaret sicil kaydının bulunup bulunmadığı ve hangi sıfatla gelir vergisi yükümlüsü olduğu ve ----- Esnaf ve Sanatkarlar Odasından, esnaf kaydının bulunup bulunmadığı konularında müzekkere yazılarak , müzekkere cevapları dosya içine alınmıştır.Müzekkere cevapları uyarınca davacının ticaret sicil kaydın da ve vergi kaydında tacir kaydının bulunmadığı bildirilmiştir.
+Davaya konu uyuşmazlığın TTK'da düzenlenen mutlak ticari dava anlamında bir uyuşmazlık niteliğinde olmadığı gibi, davacının gerçek kişi tacir sıfatının bulunmadığı, davacının tacir sayılacak bir vergi kayıtlarının bulunmadığı, bu haliyle nispi ticari dava ölçüleri yönünden de ilgili şartların oluşmadığı, davanın Asliye Ticaret Mahkemesinde görülmesi mümkün olmayıp 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 2/2 maddesi gereğince görüm ve çözüm yerinin Asliye Hukuk Mahkemesi olduğu kanaatine varılmıştır.Yukarıda anlatılan nedenlerle TTK'nun 4(1) maddesindeki düzenleme nedeniyle somut davada Asliye Hukuk Mahkemesinin görevli olması nedeniyle mahkememizin görevsiz olup davaya bakmanın mümkün olmadığı, görevin dava şartlarından olduğu ve HMK nun 115(1) maddesi uyarınca davanın her aşamasında resen gözetilmesi gerektiği dikkate alınarak mahkememizin görevsizliği nedeniyle davanın dava şartı yokluğu yönünden usulden reddine, görevli Asliye Hukuk mahkemesine gönderilmesine karar vermek gerekmiştir.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin GÖREVSİZLİĞİNE, bu nedenle 6100 sayılı HMK'nın 115/2. Maddesi uyarınca dava şartı noksanlığından davanın usulden REDDİNE,
+2-Taraflardan birinin, karar süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmesi halinde dosyanın görevli ----- Asliye Hukuk Mahkemesi'ne gönderilmesine,
+3-Yasal süre içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesi talep edilmediği takdirde, Mahkememize davanın açılmamış sayılmasına karar verileceğinin iş bu kararın tebliği ile İHTARINA,
+4-Dava dosyasının talep üzerine gönderilmesi halinde yargılama giderlerine görevli mahkemece hükmedilmesine,
+5- Sair hususların gerekçeli kararda hüküm altına alınmasına,
+Dair, davacı vekilinin ve davalı vekilinin yüzüne karşı gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile ----- Bölge Adliye Mahkemesi'ne istinaf yolunun açık olduğu, istinaf dilekçesinde istinaf edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde kararın istinaf edilmemesi halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle açık duruşmada verilen karar açıkça okunup usulen anlatıldı.
