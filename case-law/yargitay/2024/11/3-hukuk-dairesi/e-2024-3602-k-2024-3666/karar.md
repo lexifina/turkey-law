@@ -1,0 +1,28 @@
+3. Hukuk Dairesi 2024/3602 E. , 2024/3666 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+SAYISI : 2023/1259 E., 2024/1396 K.
+İLK DERECE MAHKEMESİ : Bursa 1. Sulh Hukuk Mahkemesi
+SAYISI : 2022/2040 E., 2023/374 K.
+
+Taraflar arasındaki kiralanan taşınmazın tahliyesi davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+
+Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+
+Kira ilişkisinden doğan ve miktar veya değeri kesinlik sınırını geçmeyen alacak davalarına ilişkin nihai kararlar ile kira ilişkisinden doğan ve üç aylık kira tutarı kesinlik sınırını geçmeyen diğer davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+
+Dosya içeriğine göre, temyize konu edilen davada üç aylık kira tutarı toplamı 180.900,00 TL olup, Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 378.290,00 TL’nin altında kalmaktadır.
+
+KARAR
+
+Açıklanan sebeplerle;
+
+Davacı vekilinin temyiz dilekçesinin miktar itibariyle REDDİNE,
+
+Peşin alınan temyiz harcının istek hâlinde ilgiliye iadesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+18.11.2024 tarihinde oy birliğiyle karar verildi.
