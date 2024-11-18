@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2021/10081 E. , 2024/18410 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/10081
+Karar No : 2024/18410
+
+Temyiz İsteminde Bulunan (Davacı): ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : Davacının 375 sayılı Kanun Hükmünde Kararname'nin Geçici 35. maddesi uyarınca kamu görevinden çıkartılmasına ilişkin Milli Savunma Bakanlığı'nın ... tarih ve ... sayılı Bakan olurunun iptali ile bu işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Usulüne uygun disiplin soruşturması yapılmadan ve savunma hakkı tanınmadan tesis edilen kamu görevinden çıkarılmasına ilişkin işlemin hukuka aykırı olduğu, hakkında FETÖ ile iltisakına dair somut bir delil ve gerekçenin sunulamadığı, etkin pişmanlık hükümlerinden yararlanmak amacıyla aleyhinde ifade veren tanıkların beyanlarının hükme esas alınamayacağı, hts/ardışık arama iddiasının tutarsız olduğu ve gerçeği yansıtmadığı, Avrupa İnsan Hakları Mahkemesince verilen Yüksel Yalçınkaya/Türkiye kararının emsal nitelikte bir karar olduğu ve anılan karar çerçevesinde dava konusu işlemin iptaline karar verilmesi gerektiği, Anayasa Mahkemesi, Danıştay ile Yargıtay kararlarının emsal nitelikteki kararlarına aykırı hareket edildiği, hakkında kesinleşmiş bir mahkumiyet kararının bulunmadığı, masumiyet karinesi, suç ve cezaların kanuniliği, geçmişe yürümezliği ile Anayasa ve Avrupa İnsan Hakları Sözleşmesi ile güvence altına alınan bir çok temel hakkının ihlal edildiği iddia edilmektedir.
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+Danıştay Tetkik Hakimi : ...
+Düşüncesi: İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesinin atıfta bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca davacının adli yardım istemi kabul edilerek, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Öte yandan, UYAP kayıtlarının incelenmesinden, davacı hakkında silahlı terör örgütüne üye olma suçundan yapılan yargılama sonucunda ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla davacının 6 yıl 3 ay hapis cezasıyla cezalandırılmasına karar verildiği ve Dairemizin karar verdiği tarih itibarıyla UYAP ortamında yapılan inceleme sonucunda anılan mahkumiyet kararının kesinleşmediği anlaşılmış olup, davacının mahkumiyet kararı kesinleşmemiş olduğundan, yargılama süreci devam eden ceza davasının davacı aleyhine bir durum olarak değerlendirilmesi masumiyet karinesi gereğince mümkün değildir. Bununla birlikte dava dosyasında yer alan davacı hakkındaki tespitler değerlendirildiğinde ise davacının FETÖ/PDY ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Diğer taraftan, davacı tarafından temyiz aşamasında verilen ek beyan dilekçesinde yargılama giderlerinden tamamen muaf tutulmasına karar verilmesi talebinde bulunulduğu ve bu talebin dayanağı olan düzenlemenin 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesinin atıfta bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Adli yardımla ertelenen yargılama giderlerinin tahsili" başlıklı 339. maddesinin 2. fıkrasında yer alan ''Adli yardım kararından dolayı Devletçe ödenen veya muaf tutulan yargılama giderlerinin tahsilinin, adli yardımdan yararlananın mağduriyetine neden olacağı mahkemece açıkça anlaşılırsa, mahkeme, hükümde tamamen veya kısmen ödemeden muaf tutulmasına karar verebilir." kuralı olduğu görülmüş ise de, anılan fıkrada yer alan koşulların davacı yönünden gerçekleşmediği sonucuna ulaşıldığından, davacının yargılama giderlerinden tamamen muaf tutulması istemi kabul edilmemiştir.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, davacının adli yardım istemi kabul edildiğinden, adli yardım kararından dolayı tahsili ertelenmiş olan temyiz aşamasındaki yargılama giderlerinin davacıdan tahsili için Mahkemesince müzekkere yazılması gerekmekte ise de, davacı tarafından temyiz aşamasına ait yargılama giderlerinin yatırıldığı anlaşıldığından temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 18/11/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
