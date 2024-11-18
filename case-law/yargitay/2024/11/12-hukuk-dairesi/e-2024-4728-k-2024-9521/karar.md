@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2024/4728 E. , 2024/9521 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Somut olayda, davacının icra mahkemesine başvurduğu, İskenderun İcra Hukuk Mahkemesinin 17.01.2022 tarih ve 2021/282 E.-2022/6 K. sayılı kararı ile davanın reddine karar verildiği, davacı tarafından, davanın reddine dair İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurduğu, Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 19.04.2024 tarih ve 2022/1851 E.-2024/897 K. sayılı kararı ile istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve yeniden esas hakkında hüküm verildiği anlaşılmaktadır.
+Takip dayanağı ilamın Adana Bölge İdare Mahkemesi 2. İdari Dava Dairesinin 01.06.2023 tarih ve 2023/316 E.-2023/834 K. sayılı kesin kararıyla görevsizlikle adli yargıya gönderilmesi kararına istinaden, takibe konu asıl ilam ortadan kalkmış olmakla takibin iptali gerekmekte iken yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ:
+Yukarıda yazılı nedenlerle, temyiz olunan Adana Adliye Mahkemesi 10. Hukuk Dairesinin 19.04.2024 tarih ve 2022/1851 E.-2024/897 K. sayılı kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, dosyanın Bölge Adliye Mahkemesine gönderilmesine, 18.11.2024 tarihinde oy birliğiyle karar verildi.
