@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2023/24419 E. , 2024/14747 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2021/494 E., 2023/182 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : CMK'nın 223/2-e maddesi gereğince beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince bozma üzerine verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" belirlenerek Dairemizce bozma kararı verildiği, mahkemece bozma gereği 25.07.2022 tarihli Ankesör/Büfe sorgu raporunun dosyaya getirtildiği, bu raporda sanığın "3. Grup Ardışık" olarak adlandırılan grupta yer aldığı, sanıkla birlikte Hava Kuvvetleri Komutanlığında Üsteğmen olan
+..., Hava Kuvvetleri Komutanlığında Üsteğmen olan ... ve Hava Kuvvetleri Komutanlığında Binbaşı olan ... isimli asker şahısların birlikte yer aldıkları, ... hakkında İstanbul 26. Ağır Ceza Mahkemesinde 2020/333 E., 2022/82 K. sayılı dosyada yapılan yargılamada, tanık ...'ın ..., ... ve ... ile birlikte aynı grupta örgütsel toplantıları katıldığına dair beyanının bulunduğu, ardışık aranan diğer şahıslar ... ve ...'ün ise yapılan yargılamaları sonucu Anayasa'yı İhlal suçundan haklarında mahkumiyet kararı verildiği gözetildiğinde, sanığın kendisi ile benzer rütbede bulunan şahıslarla ardışık arandığı, ayrıca Hava Kuvvetleri Komutanlığına bağlı olarak subay olduktan sonra sohbet toplantılarına katıldığına dair tanık beyanı bulunduğu anlaşılmakla, suçun sübutu açısından belirleyici nitelikte olan belirtilen deliller dosyaya getirtilerek, sanık ve müdafiinin CMK'nın 217. maddesi uyarınca savunmaları alındıktan sonra tüm dosya kapsamı değerlendirilerek hüküm kurulması gerekirken sanık hakkında yetersiz araştırma ve eksik inceleme ile beraat kararı verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İstanbul 30. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.11.2024 tarihinde oy birliğiyle karar verildi.
