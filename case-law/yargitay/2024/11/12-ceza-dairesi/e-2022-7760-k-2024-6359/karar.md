@@ -1,0 +1,23 @@
+12. Ceza Dairesi 2022/7760 E. , 2024/6359 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/358 E., 2022/417 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Kısmen kabul
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Davacı hakkında Dairemizce verilen bozma ilamı üzerine İlk Derece Mahkemesi tarafından verilen kararın; davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı ve tutukluluk nedeniyle 1.588.120,92 TL maddi ve 3.000.000,00 TL manevi tazminatın gözaltına alınma tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile maddi tazminat talebinin reddine, 400.000,00 TL manevi tazminatın gözaltına alınma tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince 2.500,00 TL maddi takdir edilmesi, manevi tazminatın 90.000,00 TL’ye indirilmesi suretiyle davacı vekilinin ve davalı vekilinin istinaf başvurularının düzeltilerek esastan reddine ilişkin karara yönelik davacı vekili ve davalı vekilinin temyiz isteklerine dayalı olarak yapılan inceleme sonucunda Dairemizce verilen 08.06.2020 tarihli bozma kararı üzerine, dosyanın gönderildiği İlk Derece Mahkemesince davanın kısmen kabulü ile maddi tazminat talebinin reddi ve 260.000,00 TL manevi tazminatın 19.04.2014 tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, 5271 sayılı CMK'nın 307/3. maddesi uyarınca doğrudan temyiz merciine gönderilmiş, davacı vekili ve davalı vekilinin temyiz isteklerine dayalı olarak yapılan inceleme sonucunda Dairemizce verilen 07.02.2022 tarihli bozma kararı üzerine dosyanın gönderildiği İlk Derece Mahkemesince davanın kısmen kabulü ile maddi tazminat talebinin reddi ve 250.000,00 TL manevi tazminatın gözaltına alınma tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin temyiz isteminin reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davalı vekilinin temyiz sebepleri; tazminat şartlarının oluşmadığına, hükmedilen tazminat miktarının fazla olduğuna, reddedilen miktar üzerinden karşı vekalet ücreti ödenmesi gerektiğine, davacı lehine hükmedilen vekalet ücretinin usul ve yasaya aykırı olduğuna ilişkindir.
+
+III. DAVANIN KONUSU
+İlk Derece Mahkemesince Dairemizce verilen bozma ilamı üzerine yapılan yargılama sonunda, tazminat talebinin dayanağı olan İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 2014/155 Esas – 2015/359 Karar sayılı ceza dosyası kapsamında, davacının terör örgütü üyeliği ve 6136 sayılı Kanuna muhalefet suçlarından 18.07.2009 – 25.01.2012 tarihleri arasında 921 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 19.11.2015 tarihinde kesinleştiği,, kesinleşen beraat hükmünün davacı asile tebliğ edilmediği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı, tutukluluk süresinin infaz gördüğü ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşılmakla, İstanbul Anadolu 7. Ağır Ceza Mahkemesinin kararında davalı vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/4. maddesi uyarınca İstanbul Anadolu 7. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.11.2024 tarihinde karar verildi.
