@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2024/4761 E. , 2024/11961 K.
+
+"İçtihat Metni"Silahla tehdit suçundan sanık ...'nin, 5237 sayılı Türk Ceza Kanunun 106/2-a ve 62/1. maddeleri uyarınca 1 yıl 9 ay hapis cezası ile cezalandırılmasına dair Ağrı 4. Asliye Ceza Mahkemesinin 06.12.2019 tarihli ve 2019/283 esas, 2019/567 sayılı kararına karşı, Adalet Bakanlığı'nın 12.08.2024 gün ve 94660652-105-04-3325-2024-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığının 17.09.2024 gün ve 2024/89049 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+Dosya kapsamına göre, sanık hakkında 5237 sayılı Kanun’un 106/2-a maddesi uyarınca tayin olunan 2 yıl 1 ay hapis cezasından, aynı Kanun'un 62/1. maddesi uyarınca 1/6 oranında indirim yapılması neticesinde, 1 yıl 8 ay 25 gün hapis cezası yerine, 1 yıl 9 ay hapis cezasına hükmedilmek suretiyle fazla ceza tayininde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Dosya kapsamına göre, sanık hakkında 5237 sayılı Kanun’un 106/2-a maddesi uyarınca tayin olunan 2 yıl 1 ay hapis cezasından, aynı Kanun'un 62/1. maddesi uyarınca 1/6 oranında indirim yapılması neticesinde, 1 yıl 8 ay 25 gün hapis cezası yerine, 1 yıl 9 ay hapis cezasına hükmedilmek suretiyle fazla ceza tayin edilmesi nedeniyle kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya içeriğine göre yerinde görülmüş olduğundan KABULÜ ile silahla tehdit suçundan sanık ... hakkında Ağrı 4. Asliye Ceza Mahkemesinin 06.12.2019 tarihli ve 2019/283 esas, 2019/567 karar sayılı hükmün 5271 sayılı Kanun’un 309. maddesi uyarınca BOZULMASINA, bozma uygulamaya yönelik olduğundan aynı maddenin 4. fıkrasının (d) bendi gereğince, sanık ... hakkında silahla tehdit suçu ile ilgili hüküm fıkrasının 5237 sayılı Kanun’un 62. maddesinin uygulanmasına ilişkin kısımda yer alan “1 yıl 9 ay 20 gün” ibaresinin çıkarılarak yerine “1 yıl 8 ay 25 gün” ibaresinin eklenmesi ve sanık ... hakkında silahla tehdit suçundan sonuç cezanın 1 yıl 8 ay 25 gün hapis cezası olarak belirlenmesine, karardaki diğer hususların aynen yerinde bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 18.11.2024 tarihinde oy birliğiyle karar verildi.
