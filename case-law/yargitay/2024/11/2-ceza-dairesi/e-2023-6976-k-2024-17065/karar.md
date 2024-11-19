@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/6976 E. , 2024/17065 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2015/161 E., 2016/528 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+29.03.2016 tarihli duruşmada suçtan zarar gören ...'nın davaya katılmasına karar verildiği halde gerekçeli karar başlığında taraf sıfatının katılan yerine müşteki olarak gösterilmesi, mahallinde düzeltilebilir yazım hatası olarak kabul edilmiş; sanık hakkında hırsızlık suçundan hüküm kurulurken suç tarihi itibarıyla 5237 sayılı TCK'nın 143. maddesi uyarınca temel cezadan 1/2 oranında artırım yapılması gerekirken hatalı şekilde 1/12 oranında artırım yapılmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış; sanık hakkında, adlî sicil kaydında yer alan Körfez 2. Asliye Ceza Mahkemesinin 21.05.2013 tarihli ve 2013/26 Esas, 2013/272 Karar sayılı ilâmına konu 5237 sayılı TCK’nın 141/1. maddesinde düzenlenen hırsızlık suçuna ilişkin mahkûmiyet hükmü tekerrüre esas alınarak, aynı Kanun'un 58. maddesi uygulanmış ise de; 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34.maddesi ile değişik 5271 sayılı CMK'nın 253.maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, tekerrüre esas alınan ilama konu 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; tekerrüre esas alınan bu ilâm sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.11.2024 tarihinde oy birliğiyle karar verildi.
