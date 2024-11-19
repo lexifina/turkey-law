@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/670",
+  "karar_no": "2024/656",
+  "decision_date": "2024-11-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1097994600",
+  "source_id": "1097994600",
+  "source_sha256": "3f607f5b7d98675cee8fc26d77dc10bb3ef510e839f7779c26d50a59620d57d6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1097994600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
