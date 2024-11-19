@@ -1,0 +1,55 @@
+Danıştay 5. Daire Başkanlığı 2022/9166 E. , 2024/18665 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2022/9166
+Karar No : 2024/18665
+
+TEMYİZ EDEN (DAVACI) : ...
+
+KARŞI TARAF (DAVALI) : ... Bakanlığı / ...
+VEKİLİ : Huk. Müş. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: 672 sayılı Kanun Hükmünde Kararname ile kamu görevinden çıkarılan davacı tarafından, OHAL İşlemleri İnceleme Komisyonuna yapılan başvurunun reddine dair ... tarih ve ... sayılı işlemin iptali ile işlem nedeniyle mahrum kalınan tüm parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istenilmektedir.
+
+İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin... tarih ve E:... K:... sayılı kararında; Davacının Bank Asya'daki hesabına 21/02/2014, 30/05/2014, 15/09/2014, 31/12/2014, 06/03/2015 tarihlerinde para yatırdığı, FETÖ/PDY'ye aidiyeti, iltisakı veya irtibatı olduğu gerekçesiyle kapatılan Kimse Yok Mu Derneği'ne sms ile para gönderdiği, örgüte aidiyeti, iltisakı veya irtibatı olduğu gerekçesiyle TMSF'ye devredilen Cihan Medya Dağıtım A.Ş.'ye ödeme bilgisinin bulunduğu hususları birlikte değerlendirildiğinde, davacının FETÖ/PDY ile iltisak ve irtibatı olduğu ve dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: Davalı idare tarafından istinaf kanun yoluna başvurulması üzerine ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin...... tarih ve E:..., K:... sayılı kararıyla; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu, kararın kaldırılmasını gerektirecek bir neden bulunmadığı belirtilerek, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Bank Asya'da faizsiz bankacılık olduğu için 04/02/2008 tarihinde hesap açtırdığı, 2013 yılından itibaren hacca başvurduğuna dair başvuru formunu dilekçeye eklediği, 31/12/2013 tarihi itibariyle hesabında 7.728,58-TL bulunduğu, bu tarihten sonra hac parasını biriktirmek için para girişleri olduğu gibi ihtiyacı sebebiyle para çıkışları da bulunduğu, bankanın TMSF'ye devir sonrasında da parasını çekmediği ve 2016 yılı Şubat ayına kadar kaldığı, yasal olarak faaliyet gösteren derneğe yardım amaçlı SMS gönderdiği, Cihan Medya A.Ş.'ye olan ödemenin Zaman Gazetesi aboneliğinden kaynaklı olup 2014 yılı Eylül ayında iptal ettirmek istediği fakat ödemeyi kredi kartı ile on iki taksit olarak ödediğinden iptal işlemi yapılamadığı, dava konusu işlemin hukuka aykırı olduğu iddia edilmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının eksik inceleme nedeniyle bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+
+MADDİ OLAY ve İLGİLİ MEVZUAT:
+Türkiye'de 15 Temmuz 2016 gecesi, kendilerini “Yurtta Sulh Konseyi” olarak isimlendiren bir grup Türk Silahlı Kuvvetleri (TSK) mensubu tarafından, demokratik biçimde halk tarafından göreve getirilen Türkiye Büyük Millet Meclisini (TBMM), Türkiye Cumhuriyeti Hükûmetini ve Cumhurbaşkanı'nı devirmek ve anayasal düzeni ortadan kaldırmak amacıyla darbe teşebbüsünde bulunulmuş, bu teşebbüs Türk Milleti tarafından akamete uğratılmıştır.
+Anayasa'nın olay tarihinde yürürlükte bulunan 118. maddesinin üçüncü fıkrası uyarınca Milli Güvenlik Kurulu (MGK) tarafından 20/07/2016 tarihli toplantıda yapılan değerlendirmede, darbe teşebbüsünün TSK içindeki Fetullahçı Terör Örgütü (FETÖ) mensupları tarafından başlatıldığı, bu örgütün kuruluş aşamasından itibaren etkisi altına aldığı eğitim kuruluşları, sivil toplum kuruluşları, medya kuruluşları, ticari kuruluşlar ve kamu görevlileri aracılığıyla Milleti ve Devleti kontrol altında tutmayı amaçladığı belirtilmiştir.
+MGK'nın anılan toplantısında "demokrasinin, hukuk devleti ilkesinin, vatandaşların hak ve özgürlüklerinin korunmasına yönelik tedbirlerin etkin bir şekilde uygulanabilmesi amacıyla" Hükûmete olağanüstü hâl ilan edilmesi tavsiyesinde bulunulması hususu kararlaştırılmıştır. Cumhurbaşkanı başkanlığında toplanan Bakanlar Kurulu 20/07/2016 tarihinde, ülke genelinde 21/07/2016 Perşembe günü saat 01.00'den itibaren geçerli olmak üzere doksan gün süreyle olağanüstü hâl ilan edilmesine karar vermiştir. Anılan karar 21/07/2016 tarih ve 29777 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmiş ve aynı gün TBMM tarafından onaylanmıştır.
+01/09/2016 tarih ve 29818 (Mükerrer) sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 672 sayılı Olağanüstü Hal Kapsamında Kamu Personeline İlişkin Alınan Tedbirlere Dair Kanun Hükmünde Kararname'nin ''Kamu personeline ilişkin tedbirler'' başlıklı 2. maddesinde, ''(1) Terör örgütlerine veya Milli Güvenlik Kurulunca Devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara üyeliği, mensubiyeti (Anayasa Mahkemesi'nin 22/09/2021 tarih ve E:2018/75, K:2021/61 sayılı kararıyla 7080 sayılı Olağanüstü Hal Kapsamında Kamu Personeline İlişkin Alınan Tedbirlere Dair Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun'un 2. maddesinin 1. fıkrasının birinci cümlesinde yer alan "...üyeliği, mensubiyeti veya..." ibaresinin iptaline karar verilmiştir.) veya iltisakı yahut bunlarla irtibatı olan; a) Ekli (1) sayılı listede yer alan kişiler kamu görevinden, ... başka hiçbir işleme gerek kalmaksızın çıkarılmıştır. Bu kişilere ayrıca herhangi bir tebligat yapılmaz. Haklarında ayrıca özel kanun hükümlerine göre işlem tesis edilir.'' hükmüne yer verilmiştir.
+Davacı, davalı idare bünyesinde başmüfettiş olarak görev yapmakta iken, Resmi Gazete'de yayımlanarak yürürlüğe giren 672 sayılı Kanun Hükmünde Kararname eki listesinde ismine yer verilmek suretiyle kamu görevinden çıkarılmış, kamu görevine iade edilmesi talebiyle Olağanüstü Hal İşlemleri İnceleme Komisyonu'na yaptığı başvuru, 05/09/2018 tarih ve 2018/32228 sayılı işlem ile reddedilmiştir.
+Bunun üzerine, anılan işlemin iptali ile işlem nedeniyle mahrum kalınan tüm parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle temyizen incelenen dava açılmıştır.
+
+HUKUKİ DEĞERLENDİRME:
+672 sayılı Kanun Hükmünde Kararname uyarınca terör örgütlerine veya MGK'ca Devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara iltisakı yahut bunlarla irtibatı olduğu değerlendirilen kamu görevlilerinin, “meslekten veya kamu görevinden çıkarılmasına" ilişkin kararlar, adli suç veya disiplin suçu işlenmesi karşılığında uygulanan yaptırımlardan farklı olarak terör örgütleri ile millî güvenliğe karşı faaliyette bulunduğu kabul edilen yapıların kamu kurum ve kuruluşlarındaki varlığını ortadan kaldırmayı amaçlayan “olağanüstü tedbir" niteliğindedir.
+AİHM "demokratik bir devletin, memurlarından Anayasal prensiplere sadakat göstermesini isteme hakkı bulunduğunu" belirtmektedir (Sidabras ve Džiautas/Litvanya, B. No: 55480/00 ve 59330/00, 27/07/2004, § 52; Volkmer/Almanya (k.k.), B. No: 39799/98, 22/11/2001; Petersen/Almanya, B. No: 39793/98, 22/11/2001). AİHM'e göre "kamu çalışanlarının devlete sadık kalmaları genel yararı korumakla ve güvence altına almakla yükümlü devlet otoriteleri ile çalışmalarının doğasında bulunan bir şarttır." (Sidabras ve Džiautas/Litvanya, B. No: 55480/00 ve 59330/00, 27/07/2004, § 57; Žičkus/Litvanya, B. No: 26652/02, 07/04/2009, § 28).
+Terör örgütleri ile millî güvenliğe karşı faaliyette bulunduğu kabul edilen yapılara iltisak veya bunlarla irtibat, kamu görevlilerinin devlete sadakat yükümlülüğünü yitirildiğini ortaya koyan ve bahse konu olağanüstü tedbirin uygulanmasını gerektiren hâllerdir.
+Anayasa Mahkemesi 14/11/2019 tarih ve E:2018/89, K:2019/84 sayılı kararında iltisaklı kavramını ''kavuşan, bitişen, birleşen'', irtibatlı kavramını ise ''bağlantılı'' olarak tanımlamıştır. Bu kavramlar ile kişilerin cezai sorumluluğunu gerektiren örgüte üyelik ve mensubiyet kavramlarına nazaran terör örgütleri ile daha az yoğun ve atipik bir bağlantının vurgulandığı açıktır. Bu kapsamda kişilerin terör örgütleri ile irtibat ve iltisaklarının ortaya konulabilmesi için, örgütün amaçlarının gerçekleştirilmesi ya da örgütten yarar sağlamak maksadıyla gerek örgütten gelen talimatlar doğrultusunda gerekse inisiyatif alarak bulundukları hal ve hareketler neticesinde örgüte veya kendilerine yarar sağladıkları ya da örgüt ile amaç birliği veya sosyal birliktelik görünümü içinde oldukları yönünde kanaat oluşması yeterli olacaktır.
+Dosyanın incelenmesinden; İdare Mahkemesinin ... tarih ve... esas sayılı ara kararıyla, davacı hakkında İçişleri Bakanlığı Sivil Toplumla İlişkiler Genel Müdürlüğünden sendika, dernek, federasyon, konfederasyon gibi sivil toplum kuruluşlarına üyeliğinin bulunup bulunmadığının sorulmasına ve üyeliği var ise hangi sendika, dernek, federasyon, konfederasyon gibi sivil toplum kuruluşlarına hangi tarihler arasında üyeliği bulunduğu ve varsa yürüttüğü göreve ilişkin bilgi ve belgenin gönderilmesinin istenildiği, ... tarih ve ... sayılı gelen cevabi yazıda; kapatılan Madenciler Dayanışma Derneği'nde üyeliği bulunduğu ve denetim kurulunda asil üye ve başkan olarak görev yaptığı anlaşılmıştır.
+Bu nedenle, söz konusu tespit ile varsa diğer tespitler temin edilerek ve adil yargılanma hakkının temini bakımından davacıya tebliğ edilerek karşı beyanlarının da alınmasından sonra davacının terör örgütlerine veya Milli Güvenlik Kurulunca Devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara iltisakı yahut irtibatının bulunup bulunmadığının değerlendirilmesi gerekmektedir.
+Bu itibarla, eksik incelemeyle davanın reddi yönünde verilen İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki Bölge İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun’un 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne;
+2. Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçeyle BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın ... Bölge İdare Mahkemesi .... İdare Dava Dairesine gönderilmesine, 19/11/2024 tarihinde oybirliğiyle kesin olarak karar verildi.
