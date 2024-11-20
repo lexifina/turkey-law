@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2022/597 E. , 2024/14864 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde sanık hakkında; hakaret suçundan verilen hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde yapıldığı, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince sanık hakkında hakaret suçundan verilen mahkumiyet hükmüne yönelik sanığın istinaf başvurusunun Bölge Adliye Mahkemesi Ceza Dairesince esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz istemi; atılı suçu işlediğine dair her türlü şüpheden uzak, somut yeterli delil bulunmadığından ''şüpheden sanık yararlanır'' ilkesi gereğince beraat hükmü kurulması gerektiğine ilişkindir.
+III. GEREKÇE
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, toplanıp karar yerinde gösterilen delillere ve incelenen dava dosyası içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1.Türkiye Cumhuriyeti Anayasası'nın 141. maddesi, 5271 sayılı Kanun'un 34/1. maddesi ile 230. maddesi ve 1412 sayılı Kanun'un 308/7. maddesi uyarınca mahkeme kararlarının, Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay'ın bu işlevini yerine getirmesi için gerekçe bölümünde, iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiillerinin ve bunların nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerekmesine karşın somut olayda, sanığın aşamalarda suçlamayı kabul etmemesi, dinlenen tanıkların hakaret iddiasının doğrulayan anlatımlarda bulunmamaları karşısında, hangi delillere hangi gerekçeyle üstünlük tanındığı, sanık savunmasına ve tanıkların anlatımlarına neden itibar edilmediği denetime olanak verecek şekilde açıklanmadan gerekçesiz hüküm kurulması,
+2. 5237 sayılı Kanun'da hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü hallerde, aynı Kanun'un 61. maddesinde öngörülen ölçütlere göre somut olay irdelenip, anılan Kanun'un 3. maddesindeki fiille orantılı ceza verilmesi ilkesi de gözetilerek, öncelikle seçenekli yaptırımlardan hangisinin seçildiğinin gösterilmesi, sonrasında da alt ve üst sınırlar arasında temel cezanın belirlenmesi gerekirken, mükerrir olmayan sanık hakkında, seçimlik ceza öngören hakaret suçunda yeterli gerekçe gösterilmeden ve sanığın hürriyeti bağlayıcı bir ceza ile cezalandırılmasının hangi sebeple somut olayın koşullarında zorlayıcı bir ihtiyaçtan kaynaklandığı açıklanmadan, orantılılık ilkesine aykırı şekilde hapis cezasının tercih edilmesi,
+3. 5237 sayılı Kanun'un 125/4. maddesinde ağırlaştırıcı neden olarak öngörülen aleniyetin gerçekleşmesi için olay yerinde başkalarının bulunması yeterli olmayıp, hakaretin belirlenemeyen sayıda kişi tarafından görülme, duyulma ve algılayabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesinin gerekmesi karşısında; olay tutanağı içeriğinden ve katılanların aşamalardaki anlatımlarından sanığın, ekip otosu içerisinde hakaret eylemini gerçekleştirdiğinin anlaşılması karşısında, aleniyet öğesinin ne şekilde oluştuğu açıklanıp tartışılmadan yetersiz gerekçeyle anılan Kanun maddesinin uygulanması,
+4. Kabule göre de; 5237 sayılı Kanun'un 51. maddesinin uygulanmasına engel teşkil eden sabıkası bulunmayan ve ''Sanığın geçmişi, cezanın geleceği üzerindeki olası etkileri, sanığın duruşmadaki hal ve davranışları, duruşma tutanaklarına yansıyan olumsuz bir hareketinin bulunmaması yargılama sürecindeki saygılı tutum ve davranışları'' şeklindeki gerekçeyle takdiri indirim uygulanan sanık hakkında, ''şartları oluşmadığından'' şeklindeki soyut ve yerinde olmayan gerekçeyle anılan Kanun maddesinin uygulanmaması hukuka aykırı görülmüştür.
+V. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde görüldüğünden, Bölge Adliye Mahkemesi Ceza Dairesi kararının, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi uyarınca Suşehri Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.11.2024 tarihinde karar verildi.
