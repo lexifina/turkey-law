@@ -1,0 +1,58 @@
+6. Ceza Dairesi 2024/5094 E. , 2024/12178 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/2278 E., 2024/3262 K.
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+
+02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 36. maddesiyle, 5271 sayılı Kanun'un 307. maddesinin üçüncü fıkrasının ikinci cümlesi değiştirilerek;
+
+“Direnme kararları, kararına direnden daireye gönderilir. Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kurulu'na gönderir”... şeklindeki düzenleme karşısında, yerel mahkemece verilen direnme kararı üzerine dosya dairemize gönderilmekle yapılan incelemede;
+
+İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 03.12.2020 tarihli ve 2020/1087 Esas, 2020/788 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine, Dairemizin 22.05.2024 tarihli ve 2022/8823 Esas, 2024/6488 Karar sayılı ilâmı ile,
+
+"...Sanığın, telefonu faydalanmak maksadı ile aldığı hususu sabit olmadığından, unsurları yönünden oluşmayan nitelikli yağma suçundan beraatine karar verilmesi gerektiğinin gözetilmemesi,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA,
+"karar verildiği ancak İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 11.09.2024 tarihli 2004/2278 Esas ve 2024/3262 Karar sayılı Kararıyla bozma ilâmına direnilmesine karar verildiği anlaşılmıştır.
+
+Yağma suçunun gerçekleşmesi için bilerek ve isteyerek başkasına ait taşınır malın Türk Ceza Kanunu'nun 148. maddesinde sayılan değerlere yönelen, cebir veya tehditle alınması şeklindeki genel kastın yanında ayrıca "faydalanmak amacıyla" yani "saik" veya diğer bir deyimle "özel kast" ile alınmasınında istenmesi gerekir. Yağmanın kanuni tanımında, kanun metninde manevi unsur olarak faydalanma maksadına yer verilmemekle birlikte suçla korunan hukuki değerden ve suçun ratio legis’inden hareket edildiğinde, yağma suçunda malın faydalanma maksadıyla alınması gerektiği ortaya çıkmaktadır. Ayrıca mala zarar verme gibi diğer suçlarda ayrım bakımından da bu maksadın aranması gerekir. Diğer taraftan hırsızlık suçu yağmanın bir unsuru olduğuna göre hırsızlık suçunun haksızlık unsurlarını yağma bakımından da gerçekleşmesi gerekir. Ceza Genel Kurulunun 05.02.2013 gün ve 2012/6-1290 E, 2013/35 K; 12.02.2013 tarih ve 2012/6–1143 E, 2013/47 K; 05.07.2013 gün ve 1548-346 E-K sayılı; 25.02.2014 gün ve 678-98 E-K sayılı; 20.05.2014 gün ve 617-271 E-K sayılı; 18.11.2014 gün ve 810-501 E-K sayılı; 29.03.2016 tarih ve 2015/13-280 E, 2016/147 K; 26.01.2016 tarihli, 2015/6-709 E, 2016/33 K sayılı, kararları da aynı yöndedir ve özetle yağmada "faydalanma kastının" bir unsur olarak aranması gerektiği sonucuna ulaşmıştır.
+
+Hırsızlık suçu açısından aranan faydalanmak maksadının burada da bulunması gerekir. Hırsızlık suçundan farklı olarak, kast aynı zamanda cebir veya tehdit kullanmaya da yönelik olmalıdır.
+
+Yargıtayın yerleşik içtihatlarıda bu yöndedir. Mesela 765 sayılı Türk Ceza Kanunu'nun döneminde 6. Ceza Dairesinin 1982/923 E. 1982/8767 K. sayılı ilamlarında; “...yağma suçunun oluşması için failin zorla aldığı malı sahiplenme veya ondan yararlanma iradesini taşıması gerekir...” şeklinde açıkça göstermiştir.
+
+Ceza Genel Kurulu'nun (CGK) 1999/7 E.,1999/20 K. sayılı ilamında özetle; menkul malın faydalanmak kastı ile cebir, şiddet kullanılıp alınmasıyla bu suç oluşur denmiştir.
+
+CGK 26.11.2002 tarih ve 2002/271 E., 2002/404 K. sayılı ilamlarında yağma suçunun unsurlarını malın “taşınır mal olması”, “mal sahibinin rızasının bulunmaması (cebir, tehdit)”, “malın alınması “ve “faydalanma kastının varlığını" yağma suçunun ögeleri olarak belirtmiştir.
+
+CGK 2015/709 E. 2016/33;... Yağma; başkasının zilyetliğindeki taşınabilir malın, zilyedin rızası olmadan faydalanmak amacıyla cebir veya tehdit kullanmak suretiyle alınması olduğundan “zor yoluyla hırsızlık”, bir kişiye karşı kullanılan icbar araçlarıyla haksız bir menfaat elde etmek şeklinde de tanımlanmıştır..."
+
+Mesela; Dairemizin 2015/1001 E., 2015/40834 K. sayılı kararında, sanık M.'nin işvereni olduğu katılan M. ve onun kardeşi katılan K.'ye, daha önceki bir tarihte 250,00 TL borç para verdiğinin sabit olduğu, ancak belli bir vadeye bağlanmayan borcunu da ödemeyen katılan M.'nin, çevreye olan borçları hususunda doğruyu söylememesi nedeniyle sanık ile arasının açıldığı, olay günü de bir mazeret göstermeden işyerine gelmeyen katılana kendi cep telefonundan ulaşamayan sanık M.'nin, önce katılan K. ile buluştuğu, K.'nin de ağabeyi olan M.'nin evde olabileceğini söylemesi üzerine birlikte katılanların evlerine doğru yürüdükleri sırada, K.'nin cep telefonundan gizlice mesaj çekip katılan M.'yi uyardığını gören sanık M.'nin, katılan K.'nin elinden telefonu çekip aldığı, katılan telefonunu geri istemesine karşın vermediği, sanığın kendi numarasını görüp açmayan M.'yi kardeşi K.'nin telefonundan arayıp ona ulaşmak istediği, K.'e ait olan telefonla arayan sanığın katılan M.'ye ulaştığı, daha sonra şikayet üzerine yakalanan sanığın telefonu çalışanları aracılığıyla kolluk kuvvetlerine teslim ettiği olayda, olay anındaki tüm koşullar ile sanığın sarf ettiği sözcükler ve/veya hareketler bir bütün olarak değerlendirildiğinde, suç tarihinden önce ekonomik olarak geliri bulunan ve sabıkasız olan sanığın yanında ücretli çalıştırdığı katılan M.'nin kardeşi olan mağduru hiçbir şey söylemeden mesaj çekmesini engellemek ve katılan M.'ye ulaşmak için elindeki telefonu çekip almak eylemlerinin, yağma kastı ile yapıldığını gösteren deliller karar yerinde açıklanıp tartışılmadan, suçun hukuki vasfında yanılgı ile yerinde ve yeterli olmayan gerekçeyle yazılı şekilde uygulama yapılması..." nedeniyle bozulmasına karar verilmiş, aynı doğrultuda CGK 2015/6-709 E, 2016/33 K sayılı kararında ise ".... Sanık Y.A. hakkında yağma ve silahla tehdit suçundan açılan kamu davasının yapılan yargılaması sonucunda silahla tehdit suçundan yağma suçunun unsuru olduğu gerekçesiyle hüküm kurulmasına yer olmadığına, yağma suçundan ise 5237 sayılı TCK'nun 149/1-a-d, 168/1-3, 62. ve 53. maddeleri uyarınca 4 yıl 4 ay 15 gün hapis cezasıyla cezalandırılmasına ve hak yoksunluğuna ilişkin, D. Ağır Ceza Mahkemesince verilen.... hükmün Cumhuriyet savcısı ve sanık müdafii tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 6. Ceza Dairesince ... onanmasına karar verilmiş,
+
+Yargıtay Cumhuriyet Başsavcılığı ise ...Sanığın telefonunun arama listelerini kontrol ederek mağdurenin telefonda görüştüğü numaraları tespit etmek amacıyla aldığı sabittir. Olayın bu oluş şekline, taraflar arasındaki ilişkiye göre, telefonu satmak ya da kullanmak maksadıyla aldığını kabul etmek mümkün değildir. Dolayısıyla yağma suçunun manevi unsuru oluşmamıştır Sanığın eylemini mevcut haliyle konut dokunulmazlığını ihlal, silahla tehdit ve silahla kasten yaralama suçu olarak değerlendirilmesi yerine yağma suçundan verilen mahkûmiyet hükmü usul ve yasaya aykırıdır" görüşüyle itiraz kanun yoluna başvurmuştur.
+
+19.02.2010 günü mağdurenin evine giden sanığın, mağdurenin kapıyı açması üzerine içeriye girdiği, mağdureye “evde kim var lan orospu, öldüreceğim seni” dedikten sonra silahını çıkarıp mağdureye doğrulttuğu, silahın kabzasıyla vurduğu, mağdurenin elinde bulunan cep telefonunu alarak açmaya çalıştığı sırada mağdurenin evden kaçarak olayı polise bildirdiği
+
+GSM şirketleriyle yapılan yazışmalardan, mağdureye ait telefonun olay tarihinden mağdureye iade edildiği tarihe kadar kullanılmadığının anlaşıldığı
+
+Yağma; başkasının zilyetliğindeki taşınabilir malın, zilyedin rızası olmadan faydalanmak amacıyla cebir veya tehdit kullanmak suretiyle alınması olduğundan “zor yoluyla hırsızlık”, bir kişiye karşı kullanılan icbar araçlarıyla haksız bir menfaat elde etmek şeklinde de tanımlanmıştır.
+
+765 sayılı TCK’nda “gasp” olarak adlandırılan yağma, esasında cebir veya tehdit kullanmak suretiyle yapılan hırsızlıktan ibarettir. Hırsızlık ile yağma suçları aynı ortak unsurlara sahip olup, ayrıldıkları tek nokta ya da başka bir deyişle yağmanın, hırsızlığa oranla sahip olduğu ilave unsur, malı almak için cebir veya tehdit kullanılmasıdır...
+
+Sanığın olay tarihinde, iki yıldır birlikte olduğu mağdurenin başka bir kişiyle ilişkisi olduğunu düşünerek evine gidip yanında bulunan silahı mağdureye doğrultarak tehdit ettiği, silahın kabzasıyla mağdureye vurduğu, mağdurenin elinde bulunan telefonu arama kayıtlarına bakmak amacıyla zorla aldıktan yaklaşık 20 gün sonra iade ettiği olayda, olay yerine gelen sanığın mağdureye “evde kim var orospu” demesi, telefonu arama kayıtlarına bakmak için alması, kullanmadan mağdureye iade etmesi gözetildiğinde, ekonomik durumu iyi olan ve yaklaşık bir yıldır mağdureyle birlikte olan sanığın, mağdurenin başka bir kişiyle ilişkisi olup olmadığını öğrenmek için telefonunu aldığı anlaşılmakta olup sanığın faydalanmak amacıyla telefonu aldığı sabit olmadığından, üzerine atılı yağma suçunun unsurları itibarıyla oluşmadığı, ancak sanığın mağdura karşı gerçekleştirdiği eylemlerin silahla tehdit ve kasten yaralama suçlarını oluşturabileceğinin kabulü gerekmektedir.... Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE... Yargıtay 6. Ceza Dairesinin... onama kararının KALDIRILMASINA... D....Ağır Ceza Mahkemesinin ... hükmünün, sanığa atılı eylemin nitelendirilmesinde hataya düşülmesi isabetsizliğinden ....BOZULMASINA...” şeklinde karar vermiştir.
+
+Bu açıklamalardan sonra somut olay ve fiil, yağma suçunun manevi unsuru yönünden değerlendirildiğinde;
+
+Katılanların beyanları ve sanığın savunması doğrultusunda evdeki tartışma esnasında eşinin sanığa evden gitmesini söylediği ancak sanığın konuşarak sorunlarını halledebileceği konusunda ısrar ettiği sırada mağdurun telefonu göstererek jandarmayı arayacağını söylemesi üzerine sanığın savunmasında "Eşimle daha önce birçok defa evde tartışma yaşamıştık, bu tartışmalarda eşim sürekli olarak jandarmayı ve ailesini arayarak beni şikayet ediyordu, olay günü bu tartıştığımızda da yine jandarmayı arayacağını söyleyince ben aramasını engellemek için elindeki telefonu aldım," şeklindeki savunması da dikkate alındığında, eşinin elinde tuttuğu telefonu kolluk kuvvetlerini aramasına engel olmak amacıyla aldığının anlaşıldığı, olayın ardından şehir dışına çıkarak yaklaşık 1 ay sonra geldiğinde mağdura ait telefonu kendi rızası ile tam ve eksiksiz bir şekilde mağdura ulaştırdığı ve mağdurun da şikayetini geri aldığı anlaşılmakla,
+
+Dairemiz, somut olayda, mağdurun cep telefonunu polisi aramasına engel olmak amacıyla cebren alması fiilinde, sanığın, Kanun'un kabul ettiği anlamda yarar sağlama maksadıyla hareket etmediği, bu nedenle müsnet suçun manevi unsurunun oluşmadığı anlaşılmakla,
+
+Açıklanan nedenlerle;
+
+Sanığın, telefonu faydalanmak maksadı ile aldığı hususu sabit olmadığından, unsurları yönünden oluşmayan nitelikli yağma suçundan beraatine karar verilmesi gerektiğinin gözetilmediğinden,
+
+Dairemizin 22.05.2024 tarihli ve 2022/8823 Esas, 2024/6488 Karar sayılı bozma kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle, Dairemizin anılan kararına karşı İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 11.09.2024 Tarihli 2004/2278 Esas ve 2024/3262 Karar sayılı direnme kararının REDDİ ile anılan direnme kararını incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 20.11.2024 tarihinde oy birliği ile karar verildi.
