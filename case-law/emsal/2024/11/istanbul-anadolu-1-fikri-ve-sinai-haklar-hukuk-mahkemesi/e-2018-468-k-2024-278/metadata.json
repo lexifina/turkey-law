@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 1. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 1. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "esas_no": "2018/468",
+  "karar_no": "2024/278",
+  "decision_date": "2024-11-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1087395600",
+  "source_id": "1087395600",
+  "source_sha256": "a5a979a20cd07a1e664e01b728f4a1b2ec48fc4937b5669c66fb27ba60764216",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1087395600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
