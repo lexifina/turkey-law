@@ -1,0 +1,42 @@
+Danıştay 12. Daire Başkanlığı 2023/5581 E. , 2024/5029 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/5581
+Karar No : 2024/5029
+
+TEMYİZ EDEN (DAVALI) : ... Başkanlığı
+VEKİLİ : Hukuk Müşaviri ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: TBMM Başkanlığında sözleşmeli yardımcı personel olarak görev yapan davacının, güvenlik soruşturması ve arşiv araştırmasının olumsuz sonuçlandığından bahisle, atanma şartını taşımadığı gerekçesiyle hizmet sözleşmesinin fesih edilmesine ilişkin TBMM Başkanlığı'nın ... tarih ve ... işlemin iptali istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince, Danıştay Onikinci Dairesinin 28/12/2022 tarih ve E:2020/1316; K:2022/7063 sayılı bozma kararına uyularak; dava konusu işlemin dayanağını oluşturan yasa kuralı Anayasa Mahkemesince iptal edildiğinden, Anayasa Mahkemesi kararının geriye yürümesi ve söz konusu karardan önce yürürlükte olan Anayasa'ya aykırı kurala göre tesis edilen işlemlere karşı açılan ve halen görülmekte olan davaların Anayasa Mahkemesi kararından ne şekilde etkileneceği hususunun öncelikle açıklığa kavuşturulması gerektiği, Anayasa'nın 153. maddesinin üçüncü fıkrasında, "Kanun, Cumhurbaşkanlığı kararnamesi veya Türkiye Büyük Millet Meclisi İçtüzüğü ya da bunların hükümleri, iptal kararlarının Resmi Gazete'de yayımlandığı tarihte yürürlükten kalkar. Gereken hallerde Anayasa Mahkemesi iptal hükmünün yürürlüğe gireceği tarihi ayrıca kararlaştırabilir. Bu tarih, Resmi Gazete'de yayımlandığı günden başlayarak bir yılı geçemez"; beşinci fıkrasında, "İptal kararları geriye yürümez"; altıncı fıkrasında ise, "Anayasa Mahkemesi Kararları Resmi Gazete'de hemen yayımlanır ve yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar." kurallarının yer aldığı, Anayasa Mahkemesince bir kanunun veya kanun hükmünde kararnamenin tümünün ya da belirli hükümlerinin Anayasa'ya aykırı bulunarak iptal edilmiş olduğu bilindiği halde eldeki davaların Anayasa'ya aykırılığı saptanmış olan kurallara göre görüşülüp çözümlenmesi, Anayasa'nın üstünlüğü prensibine ve hukuk devleti ilkesine aykırı düşeceği için uygun görülemeyeceği, aksine durum ise, Anayasa'nın 153. maddesinde yer alan Anayasa Mahkemesi kararlarının bağlayıcı olduğu yönündeki hükme aykırılık oluşturduğu, açık metinlerine yer verilen ve Anayasa'da düzenlenmiş olan kurallar ile Anayasa Mahkemesi kararlarında belirtilen hukuksal durumun doğal sonucu olarak, bir kanun ya da kanun hükmünde kararnamenin uygulanması nedeniyle dava açmak durumunda kalan ve Anayasa'nın 153. maddesi uyarınca itiraz yoluyla Anayasa Mahkemesine başvurma hakkına sahip olan kişilerin de, kendi hak ve menfaatlerini ihlal eden kuralın iptal davası veya itiraz yoluyla daha önce yapılan başvuru sonucunda Anayasa Mahkemesince iptal edilmiş olmasının hukuki sonuçlarından yararlanmaları gerektiğinin açık olduğu, Avrupa İnsan Hakları Mahkemesinin de, devletlerin milli güvenliğin korunması amacını gerçekleştirmede sahip oldukları takdir yetkisinin geniş olduğunu kabul ettiği, AİHM, Sözleşme'ye taraf devletin milli güvenliği korumak için yetkili ulusal makamlarına ilk olarak kişiler hakkında bilgi toplama ve halka açık olmayan siciller tutma, ikinci olarak milli güvenlik bakımından önemli kadrolarda çalışmak isteyen adayların bu işe uygunluğunu takdir ederken bu bilgiyi kullanma yetkisi veren kurallara sahip olmaları gerektiğinde kuşku bulunmadığınının belirtildiği (Leander/İsveç, SB.No: 9248/81, 26/3/1987), Anayasa Mahkemesinin kararına ve AİHM içtihatlarına göre; kamu görevine atanmadan önce kişilerin güvenlik soruşturması ve arşiv araştırmasının yapılmasını öngören kural getirilmesi kanun koyucunun takdir yetkisinde olduğu, ancak, bu alanda düzenleme getiren kurallarda, kamu makamlarına hangi koşullarda ve hangi sınırlar içinde tedbir uygulama ve özel hayatın gizliliğine yönelik müdahalelerde bulunma yetkisi verildiğinin açıkça gösterilmesi ve olası kötüye kullanmalara (keyfiliğe) izin verilmeyecek şekilde yeterli güvencelerin sağlanmasının gerektiği, bu duruma göre, kamu kurum ve kuruluşlarında istihdam edilecek personel hakkında güvenlik soruşturmasının hiç bir şekilde yapılmayacağını değil; aksine, güvenlik soruşturması veya arşiv araştırmasına dair detayların kanunda gösterilmesi, kişisel verilerin güvenliğine ve özel hayatın gizliliğine ilişkin güvenceleri sağlayan kuralların kanunda yer alması koşuluyla güvenlik soruşturmasının veya arşiv araştırmasının yapılabileceğini ortaya koyduğu, uyuşmazlıkta, dava konusu işlemin dayanağını oluşturan güvenlik soruşturması ve arşiv araştırması sonucunda elde edilen ve davalı idarece kullanılan davacıya ait kişisel veri niteliğindeki bilgilere, güvenlik soruşturması yapmakla görevli birimler tarafından ulaşılabileceğine ve bu kapsamdaki bilgileri alabileceğine dair yapılan kanuni düzenlemenin (4045 sayılı Kanun'un birinci maddesine eklenen ikinci fıkrası) Anayasa Mahkemesinin kararıyla iptal edildiği ve bu kararın da Resmi Gazete'de yayımlandığı 28/04/2020 tarihinde yürürlüğe girdiği anlaşıldığından; Anayasa'nın 153. maddesinde yer alan, Anayasa Mahkemesi kararlarının bağlayıcı olduğuna dair hüküm ile Danıştayın yerleşmiş içtihatlarıyla istikrarlı bir şekilde belirtildiği üzere, Anayasa'ya aykırı bulunarak iptal edilmiş olduğu bilindiği halde görülmekte olan davaların Anayasa'ya aykırılığı saptanmış hükümler dikkate alınarak çözümlenmesinin, Anayasa'nın üstünlüğü ve hukuk devleti ilkesine aykırı olacağı hususu göz önünde bulundurulduğunda, Anayasa'ya aykırılığı nedeniyle iptal edilmiş olan Kanun hükmüne göre elde edilen kişisel verilere dayanılarak güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığından bahisle davacı hakkında tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı, öte yandan, Anayasa Mahkemesinin yukarıda anılan iptal kararı üzerine, 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu 17/04/2021 tarih ve 31457 sayılı Resmi Gazete'de yayımlanarak ve aynı tarihte yürürlüğe konulduğu; buna göre, 17/04/2021 tarihinde 7315 sayılı Kanun'un Kanun'un 13. maddesinin sekizinci fıkrası ile 4045 sayılı Kanun'un yürürlükten kaldırıldığı ve 14. maddesiyle, 4045 sayılı Kanun'a yapılan atıfların bu Kanun'a yapılmış sayılacağı düzenlemesine yer verilmiş olduğu hususları gözetildiğinde; davalı idarece, 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu'nda öngörülen temel ilkelere, usul ve esaslara uygun olarak, davacı hakkında yeniden bir değerlendirme yapılabileceği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALAR : Anayasa Mahkemesi'nin iptal kararlarının geriye yürümeyeceği, işlemin yapılış tarihi itibarıyla hukuka ve mevzuata uygun olduğu ve mahkeme kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ: Temyiz isteminin reddi ile usul ve yasaya uygun olan Mahkeme kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 6545 sayılı Kanun ile değişik 50. maddesinin dördüncü fıkrasında, Danıştayın bozma kararına uyulduğu takdirde, bu kararın temyiz incelemesinin bozma kararına uygunlukla sınırlı olarak yapılacağı hükmüne yer verilmiştir.
+Temyizen incelenen kararda, İdare Mahkemesince bozma kararında belirtilen esaslara uyulduğu anlaşılmış olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesinin temyize konu ... tarih ve E:..., K:... sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Dosyanın anılan Mahkemeye gönderilmesine,
+5. 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin birinci fıkrası uyarınca bu kararın tebliğ tarihin izleyen günden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 20/11/2024 tarihinde oybirliğiyle karar verildi.
