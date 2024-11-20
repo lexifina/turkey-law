@@ -1,0 +1,21 @@
+2. Ceza Dairesi 2024/1686 E. , 2024/17223 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+EK KARAR TARİHİ : 21.12.2023
+SAYISI : 2023/3031 E., 2023/4168 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER: İstinaf başvurularının esastan reddi, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ: Ret, onama
+
+1- Sanık ... hakkında hırsızlık suçundan temyiz isteminin reddine dair 21.12.2023 tarihli ek karara yönelik isteminin incelenmesinde;
+Sanık hakkında hırsızlık suçundan hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 21.12.2023 tarihli ek kararında hukuka aykırılık görülmediğinden sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 296/2. maddesi gereği Tebliğname'ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA,
+2- Sanık ... hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık ve müdafiinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+
+3- Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ...'nun temyiz isteminin, “kendisine iftira atıldığına'' müdafiinin ise ''kararın gerekçesiz olduğuna, mahkumiyete yeter delil bulunmadığına, beraat kararı verilmesi gerektiğine,” ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık ve müdafiinin diğer temyiz sebepleri reddedilmiştir. Ancak;
+İkinci kez mükerrer olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına mahkemesince karar verilemeyeceği, bu hususun 5275 sayılı Kanun'un 108/4. maddesi uyarınca infaz hakiminin görevi kapsamında infaz aşamasında değerlendirilebileceği gözetilmeden yazılı şeklide karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedeni yerinde görüldüğünden Bölge Adliye Mahkemesi kararının 5271 sayılı Kanun’un 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303. maddesi gereği sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin kısmından denetimli serbestlik tedbirinin uygulanmasına ilişkin bölüm çıkarılmak suretiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca usul ve yasaya uygun olan Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesi kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca Sivas 5. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.11.2024 tarihinde oy birliğiyle karar verildi.
