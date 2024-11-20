@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2024/2228 E. , 2024/13536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/1043 E., 2023/559 K.
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 07.11.2015 tarihli ve 29525 sayılı Resmî Gazete'de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığı, bu tarihten sonra verilen kararların istinaf kanun yoluna tabi olduğu, incelemeye konu dosyada, sanık hakkında İlk Derece Mahkemesince ilk kez kurulan 07.11.2017 tarihli beraat hükmü ile bu hükme yönelik istinaf başvurusuna ilişkin Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesinin 23.06.2021 tarihli mahkûmiyet kararının daha önce Yargıtay incelemesinden geçmediği, 6723 sayılı Kanun’un 33. maddesi ile değiştirilen 5320 sayılı Kanun'un 8/1. maddesinin uygulanma koşullarının bulunmadığı, Yargıtay Cumhuriyet Başsavcılığının, lehe yasanın değerlendirilmesi yönünden dava dosyasının mahkemesine iadesine dair 13.05.2022 tarihli kararı ve sonrasında Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesinin 27.09.2022 tarihli bozma kararı üzerine, İlk Derece Mahkemesince yapılan yargılama sonucunda kurulan 02.10.2023 tarihli mahkûmiyet hükmünün, 5271 sayılı CMK'nın 272 ve devamı maddeleri uyarınca istinaf kanun yoluna tabi olduğu, kanun yolunun re’sen dikkate alınacağı anlaşılmakla, Bölge Adliye Mahkemesince inceleme yapılmak üzere dava dosyasının, Tebliğnameye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE, Esası incelenmeyen dava dosyasının, Mahkemesince yetkili ve görevli Bölge Adliye Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.11.2024 tarihinde karar verildi.
