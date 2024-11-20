@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2024/6642 E. , 2024/9610 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı ile davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre ilgililerin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, temyiz eden davacıdan alınması gereken 427,60 TL maktu temyiz karar harcı yerine 6.557,00-TL temyiz harcı alındığından fazlaya ilişkin 6.129,40 TL harcın istek halinde davacıya iadesine, temyiz eden davalıdan alınması gereken 26.224,40 TL onama harcı için peşin alınan 6.556,00 TL harcın mahsubu ile kalan 19.668,40 TL eksik harcın davalı ...Ş.'den tahsiline, 20.11.2024 tarihinde oy birliğiyle karar verildi.
