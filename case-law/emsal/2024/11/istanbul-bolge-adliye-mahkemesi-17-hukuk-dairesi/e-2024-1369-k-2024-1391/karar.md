@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO:2024/1369 Esas
+KARAR NO:2024/1391
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ:İSTANBUL 11. ASLİYE TİCARET MAHKEMESİ
+TARİHİ:02/02/2023
+NUMARASI:2022/876 Esas, 2023/71 Karar
+DAVANIN KONUSU:İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ:21/11/2024
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesi ile davalıya ait ... plakalı aracı müvekkilinin kendi işletiminde olan yoldan ücret ödemeksizin 10/11/2020 tarihinde geçiş yaptığını, ücretini ödemediğini, alacağın tahsili amacıyla davalı aleyhine başlatılan icra takibine yapılan itirazın iptali ile takibin devamına ve davalının icra inkar tazminatına hükmedilmesini talep ve dava etmiştir. Davalı vekili cevap dilekçesinde, öncelikle davaya yetki yönünden itiraz ettiklerini, müvekkilinin böyle bir geçiş yapmadığını, davanın reddini, davacının kötüniyet tazminatına mahkum edilmesini, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
+İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince, davacı taraf vekili 01/02/2023 tarihli dilekçesi ile davadan feragat ettiğini beyan etmiş, HMK'nın 307. maddesi gereğince davanın feragat nedeniyle reddine karar karar verilmiştir.Verilen karar, davalı vekili tarafından yasal süresi içerisinde istinaf edilmiştir.Dava, itirazın iptali davasıdır.İtirazın iptali davası ilamsız icra takibine itiraz üzerine duran takibin devamını sağlamaya yönelik açılan bir davadır. Bu nedenle hangi takibe yönelik açılmış ise o takipte belirtilen alacakla ilgili yargılama yapılarak hüküm kurulması gerekir. Diğer bir ifade ile itirazın iptali davası takibe bağlı bir davadır. Takipte belirtilen miktardan fazlasına karar verilemez.Davacı tarafından, 813,78 TL alacağının tahsili amacıyla davalı aleyhine icra takibi başlatılmış, davalının itirazı üzerine icra takibinin durmasına karar verilmiştir. Yargılama neticesinde, davanın feragat nedeniyle reddine karar verilmiştir. İş bu karar davalı vekili tarafından istinaf edilmiştir. Kararın verildiği tarih olan 2023 tarihi itibariyle kesinlik sınırı nazara alındığından ilk derece mahkemesi kararı, kararı istinaf eden davalı yönünden kesin niteliktedir.HMK'nın 341/2 maddesi gereğince miktar veya değeri 3.000,00 TL'yi geçmeyen mal varlığı davalarına ilişkin kararlar kesindir. Bu miktar, yeniden değerleme oranı ile hüküm tarihi olan 2023 yılı itibariyle 17.830,00 TL'ye ulaşmıştır.HMK'nın 346. maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi bu konuda olumlu yada olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1. maddesi gereğince istinaf mahkemesince de karar verilmesi mümkündür. Bu yasal düzenlemeler karşısında, kanun yoluna başvurusu konu edilen kararın, karar tarihi itibariyle kesin nitelikte olması nedeniyle istinafı kabil bir karar bulunmadığından davalı vekilinin istinaf başvurusunun reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin istinaf kanun yoluna başvuru talebinin, 6100 sayılı Hukuk Muhakemeleri Kanunun 341/2 ve 352/1-b bentleri gereğince miktar yönünden REDDİNE,2-İstinaf harçları peşin alındığından yeniden harç alınmasına yer olmadığına, 3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,Dosya üzerinden yapılan ön inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 352 ve 362/1a Maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.21/11/2024
