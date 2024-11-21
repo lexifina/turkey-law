@@ -1,0 +1,14 @@
+9. Hukuk Dairesi 2024/13292 E. , 2024/15034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+MAHKEMESİ : Osmancık 2. Asliye Hukuk Mahkemesi
+
+2797 sayılı Yargıtay Kanunu'nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, Yargıtay 6. Hukuk Dairesinin bozma ilâmı sonrası verilen sıra cetvelinin iptali talepli davada verilen karara ilişkin bulunduğu anlaşılmıştır.
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 18.01.2024 tarihli ve 2024/1 sayılı kararı uyarınca dosyayı inceleme görevi Yargıtay 6. Hukuk Dairesine ait olduğundan, 2797 sayılı Kanun’un 60 ıncı maddesinin üçüncü fıkrası uyarınca gerekli inceleme yapılmak üzere dosyanın ilgili daireye gönderilmesine karar vermek gerekir.
+
+KARAR
+Açıklanan sebeple;
+Dosyanın YARGITAY 6. HUKUK DAİRESİNE GÖNDERİLMESİNE,
+
+21.11.2024 tarihinde oy birliğiyle karar verildi.
