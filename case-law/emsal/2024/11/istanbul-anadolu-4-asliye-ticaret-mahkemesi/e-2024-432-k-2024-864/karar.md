@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2024/432 Esas
+KARAR NO: 2024/864
+DAVA: Alacak (Satım Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 24/06/2024
+KARAR TARİHİ: 21/11/2024
+
+Mahkememizde görülmekte olan Alacak (Satım Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:İddia: Davacı ile davalılardan ---------- Mağazacılık arasında; ---------- Mağazacacılık ın bayii, ----------- da marka sahibi olduğu ---------- marka mobilyaların satışı konusunda sözleşme imzalandığı, ve davacı tarafından sözleşme bedeli derhal ödendiği, sözleşmeye göre teslim süresi 29/02/2024 tarihi olmasına rağmen ürünler davacıya teslim edilmediği, davalı ile yapılan şifahi görüşmeler de netice vermediği, arabuluculuk prosedürü ikmal edildiği, neticenin değişmediği, davalılar arasında bayiilik ilişkisi olduğu davacıya karşı her iki davalı da sorumlu olduğu, davacının alacağının temini bakımından iş bu dava açılmak zorunda kaldığı, davacının davanın kabulüne, takibin devamına, %20 den aşağı olmamak kaydı ile hesaplanacak inkar tazminatı ile tüm yargılama giderleri ile vekalet ücretinin davalılara tahmiline karar verilmesini vekaleten arz ve talep ettiği anlaşılmıştır.
+
+SAVUNMA: Davacı tarafından Dava Dilekçesi'nde ileri sürülen iddia ve talepler hukuki dayanaktan yoksun olup davalı aleyhine ikame edilen işbu davanın reddi gerektiğini, 80 yılı aşkın süredir mobilya sektöründe hizmet veren davalı Şirket, her daim tüketici memnuniyetini benimsemiş ve sorunların giderilmesi adına tüketicilerle yakından ilgilendiğini, davacı tarafın dava dilekçesinde de beyan ettiği üzere Davacı taraf söz konusu ürünleri davalı Şirket'ten değil davalı Şirket Bayi'si olan ----------- Şirketi'den aldığını, davalı Şirket söz konusu ürünlerin yalnızca imalatçası konumunda bulunduğunu, söz konusu nedenden ötürü davalı Şirket'in davacı tarafla arasında herhangi bir satış sözleşmesi mevcut olmadığı, herhangi bir satış ilişkisi de olmadığı, Davacı taraf söz konusu taleplerini satış sözleşmesinin tarafı olan firmaya yöneltmesi gerektiğini, taleplerini üretici konumunda bulunan davalı Şirket'te yöneltmesi ve davalı Şirket'in müteselsil sorumlu olduğu iddiası usul ve yasaya aykırılık teşkil ettiğini, davalı tarafından dosyaya herhangi bir delil ve belge sunulmamış olup açılan işbu davanın reddi gerektiğini, talep ve dava ettiği anlaşılmaktadır.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava itirazın iptali talebine ilişkindir.--------- İcra Dairesinin---------- Esas sayılı icra dosya evrakları ile davacı ve davalı şirketin 2023 yılı BA/BS formları celp edilmiştir. Davacı ile davalılardan ---------- arasında; --------- bayii, ------------ da marka sahibi olduğu ----------- marka mobilyaların satışı konusunda sözleşme imzalandığı, ve davacı tarafından sözleşme bedeli derhal ödendiği, sözleşmeye göre teslim süresi 29/02/2024 tarihi olmasına rağmen ürünlerin davacıya teslim edilmediğinden bahisle, ödenen paranın tahsili talebiyle icra takibi yapılmış ve davalıların itirazı neticesinde iş bu dava açılımştır. Davacı vekilince dava konusu ürünlerin davalılar tarafından 18.08.2024 tarihinde müvekkile teslim edildiği, bu nedenle davanın konusuz kaldığına ilişkin beyan dilekçesi sunulmuştur. Davacı vekilince davalı taraf dava açılmasına sebebiyet verdiğinden dava masrafları ve vekalet ücreti yönünden karar verilmesi talep edilmiştir. Davacı vekilinin beyanı doğrultusunda konusuz kalan davanın esası hakkında Karar Verilmesine Yer Olmadığına dair aşağıdaki hüküm kurulmuş olup dava ön inceleme duruşmasından önce konusuz kaldığından vekalet ücretinin yarısına hükmedilmiştir.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Konusuz kalan davanın esası hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Harçlar Yasasına göre alınması gereken 427,60 TL karar ve ilam harcının başlangıçta alınan 2.777,67 TL peşin harçtan mahsubu ile bakiye kalan 2.350,07 TL’nin karar kesinleştiğinde talep halinde davacı tarafa iadesine,
+3-Yargılama sırasında davacı tarafın yapmış olduğu masrafların kendi üzerinde bırakılmasına,
+4-Yargılama sırasında davalı tarafın yapmış olduğu masraf bulunmadığından bu hususta karar verilmesine yer olmadığına,
+5-Yargılama sırasında davalı taraf kendini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince hesaplanan 15.000,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+6-Suç üstü ödeneğinden karşılanan 3.800,00 TL arabuluculuk giderinin davalıdan alınarak hazineye irat kaydına,
+7-Gider avansı tarifesi 5. Maddesi uyarınca artan gider avansının karar kesinleştiğinde resen iadesine,
+Dair Gerekçeli kararın taraflara tebliğinden itibaren 2 haftalık süre içinde istinaf kanun yolu açık olmak üzere davacı vekilinin yüzüne karşı davalı tarafın yokluğunda verilen karar açıkça okundu, usulen anlatıldı.21/11/2024
