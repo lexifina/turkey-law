@@ -1,0 +1,31 @@
+T.C.İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2021/122 Esas
+KARAR NO:2024/865
+DAVA: İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 24/02/2021
+KARAR TARİHİ: 21/11/2024
+
+----- maddesine göre ------ adına yargılama yetkisini kullanan bağımsız ----- Asliye Ticaret Mahkemesince, tarafça açılan dava üzerine yapılan yargılama nihayetinde;
+
+GEREĞİ DÜŞÜNÜLDÜ:
+I.DAVA:Davacı vekili; müvekkil ile davalı şirket arasında araçların bakımı onarımı ve tamiri ile ilgili ticari iş ilişkisi kurulduğu bu ticari ilişki kapsamında ---- tutarlı fatura, ----- tutarlı faturalardan cari hesaptan kaynaklı alacak tahsil edilemeyince,-----Sayılı dosyası ile takip yapıldığı, borçlu tarafın takibe itiraz ederek, durmasına neden olduğunu, borçlunun itirazının iptali ile icranın devamına %20'sinden aşağı olmamak üzere icra inkar tazminatına hüküm edilmesine, yargılama giderleri ile avukatlık davalıya yükletilmesine karar karar verilmesini talep etmiştir.
+
+ll. CEVAP: Davalı vekili; haksız ve mesnetsiz olan işbu davanın usulden veya esastan tümüyle reddine karar verilmesini, davacı haksız ve kötü niyetli olduğundan, dava konusu alacağın %20’sinden aşağı olmamak üzere, davacı aleyhine kötü niyet tazminatına hükmedilmesini, yargılama harç ve giderleri ile vekalet ücretinin davacı tarafa yüklenmesini talep etmiştir.
+
+lll.İNCELEME ve GEREKÇE:Dava, alacağın ödenmemesi nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+-------- sayılı dosyasının tetkikinde; Davacı alacaklı tarafından, davalı borçluya yönelik 9.554,48 TL alacağın tahsili için takip yapıldığı, borçlu tarafın süresi içinde borca itiraz ettiği tespit edilmiştir.İİK madde 67 gereğince, itirazın iptali davasının itirazın tebliğinden itibaren, 1 yıl içinde açılması gerekir. Hak düşürücü süreler, dava şartı olup taraflar ileri sürmese de mahkemece resen gözetilir. Somut olayda borçlu yanın süresi içinde ibraz ettiği dilekçe ile borca itiraz ettiği, ancak dilekçe ekinde tebligat masrafı verilmediğinden dilekçenin alacaklıya tebliğ edilmediği, bu nedenle itirazın iptali davası yönünden hak düşürücü sürenin henüz başlamadığı, dolayısıyla davanın yasal süre içinde açıldığı anlaşılmıştır.Uyuşmazlık, davacının davalıdan cari hesap alacağı bulunup bulunmadığı hususundadır. Davacı taraflar arasındaki ticari ilişki nedeniyle cari hesap alacakları olduğunu iddia etmiş, davalı ise borcun bulunmadığını savunmuştur. TTK 82.maddesi gereğince, kural olarak ticari defterler tacirler arasında çıkan uyuşmazlıklarda delil olarak kabul olunur ----HMK madde 222/3'e göre de usulüne uygun olarak tutulan ticari defter kayıtları sahibi ve halefleri lehine delil olarak kabul edilir.Bu açıklamalar dairesinde, tarafların ticari defterlerinde bilirkişice yapılan incelemede, tarafların defterlerini usulüne uygun tuttukları, davacının düzenlediği faturaların davalının defterlerine bir kısmının işlendiği, buna göre takip tarihi itibariyle davalının ticari defterlere göre davacı şirkete 3.851,30 TL borçlu olduğunun tespit edildiği, bu haliyle davacının davalıdan 3.851,30 TL alacağı bulunduğu anlaşılmakla, bu alacağa yönelik yapılan takibe itirazın iptaline karar verilmişitir.İcra İnkar Tazminatı Yönünden Yapılan Değerlendirmede;İİK’nın 67. maddesinin 2.fıkrası hükmünce, icra-inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması ve alacağın likit ve belli olması gerekir. Daha geniş bir açıklama ile borçlu tarafından alacağın gerçek miktarı belli, sabit ve belirlenmek için bütün unsurlar bilinmesi mümkün nitelikle olması yeterlidir. Borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise, alacağın likit ve muayyen olduğunun kabulü zorunludur. Öte yandan, alacağın muhakkak bir belgeye bağlı olması da şart değildir. -----Bu kapsamda, alacağın likit olması ve diğer icra inkar tazminatına hükmedilebilme şartlarının olayda gerçekleşmesi nedeniyle, hükmolunan asıl alacağın %20’si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+
+IV.HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+Davanın KISMEN KABULÜNE;
+1-Davalının ------------ Esas sayılı dosyasında vaki itirazının KISMEN İPTALİ ile,
+2-Takibin 3.851,30 TL asıl alacak, üzerinden DEVAMINA, fazlaya ilişkin istemin REDDİNE,
+3-Alacağın %20 sine tekabül eden icra inkar tazminatın davalıdan alınarak davacıya verilmesine,
+4-Alınması gereken 427,60 TL harçtan peşin alınan 115,40 TL harcın mahsubu ile bakiye 312,20 TL karar harcının davalıdan tahsili ile hazineye irat kaydına,
+5-Davacı davada kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine uyarınca davanın kabul edilen miktarı üzerinden 3.851,30 TL vekâlet ücretinin davalıdan tahsili ile davacıya verilmesine,
+6-Davalı davada kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine uyarınca davanın reddedilen miktarı üzerinden hesaplanan 5.703,18 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine,
+7-Davacı tarafından yatırılan 174,70 TL harcın davalıdan tahsili ile davacıya verilmesine,
+8-Davacı tarafından yatırılan 3.628,30 TL yargılama giderinden davanın red ve kabul oranına göre hesaplanan 1.462,53 TL'sinin davalıdan tahsili ile davacıya verilmesine, bakiyesinin davacı üzerinde bırakılmasına,
+9-Davalı tarafından yapılan 350,00 TL yargılama giderinden davanın red ve kabul oranına göre hesaplanan 208,92 TL 'sinin davacıdan tahsili ile davalıya verilmesine, bakiyesinin davalı üzerinde bırakılmasına,
+10-Taraflarca yatırılan gider avansından artan kısmın HMK. 333.maddesi gereğince karar kesinleştikten sonra yatırana iadesine,
+11-Arabuluculuk aşamasında yapılan ve Hazine tarafından karşılanan 1.320,00 TL arabuluculuk ücretinin davanın red (%59,69) ve kabul (%40,31) oranına göre hesaplanan 532,08TL'sinin 6831 sayılı Kanuna göre davanın açılmasına sebebiyet veren davalıdan tahsili, 787,92TL'sinin davacıdan tahsili ile hazineye gelir kaydına, buna ilişkin harç tahsil müzekkeresi yazılmasına,
+Dair; davacı ve davalı vekilinin yüzüne karşı, miktar yönünden kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı.21/11/2024
