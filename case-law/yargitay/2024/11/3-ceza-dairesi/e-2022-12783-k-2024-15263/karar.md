@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2022/12783 E. , 2024/15263 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1647 E., 2020/882 K.
+İLK DERECEMAHKEMESİ : Manisa 2. Ağır Ceza Mahkemesinin 19.11.2018 tarih ve 2017/682 E., 2018/710 K.
+SUÇ : Silahlı terör örgütüne yardım etme
+HÜKÜM : İlk Derece Mahkemesi kararı kaldırılarak;TCK'nın 314/3 ve 220/7 maddeleri delaletiyle 314/2, 220/7, TMK'nın 5/1, TCK'nın 62, 53 ve 63 maddeleri uyarınca duruşma açılarak mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince duruşma açılarak verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A.Temyiz kanun yolu aşamasında dosya içerisine geldiği anlaşılan veri analiz raporuna göre örgüt içerisinde “Fetö mensubu olup her şeyiyle teslim olan ancak yöneticilik vasıfları olmayan polis memuru” yani “SAY” olarak nitelendirilen sanığın zümre başkanı ve öğretmeni konumundaki şahıslara dair bilgiler içermesi karşısında, sanığın zümre başkanı olarak gösterilen "..." ve öğretmeni olarak gösterilen "..." isimli kişilerin açık kimlik bilgilerinin tespiti ile haklarında FETÖ/PDY silahlı terör örgütü üyeliğinden soruşturma yürütülüp yürütülmediğinin araştırılıp, soruşturma yürütüldüğünün tespit edilmesi durumunda söz konusu dosyaların getirtilip incelenmesi ve beyanlarının okunması, sanık hakkındaki “Veri İnceleme Raporuna” dayanak delilin elde edilişi ile ilgili tanık ...’un daha önce hakim huzurunda alınmış ifade tutanağı, CMK’nın 134 üncü maddesine göre alınan mahkeme kararı ve varsa ayrıntılı analiz raporunun Ankara Cumhuriyet Başsavcılığından getirtilmesi, ayrıca UYAP veri havuzundan araştırma yapılarak sanık hakkında herhangi bir tanık veya itirafçı beyanı olup olmadığının saptanması, bulunması halinde tüm bilgi ve belgelerin onaylı örneklerinin dosya içerisine getirilip CMK’nın 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunması, gerekmesi halinde ilgili şahısların tanık olarak dinlenmelerinin sağlanması suretiyle sanığın hukuki durumunun buna göre takdir ve tayini gerekirken eksik araştırma ve yetersiz belgelere dayanılarak yazılı şekilde karar verilmesi,
+B.Kabul ve uygulamaya göre de;
+Örgütün hiyerarşik yapısına dahil olduğuna dair herhangi bir bağlantı tespit edilemeyen sanığın, aşamalardaki savunmalarının aksine örgüt liderinin talimatı doğrultusunda terör örgütüne yardım etmek kastı ile örgütle iltisaklı bankaya para yatırdığına ve bankacılık işlemleri yaptığına dair kesin ve inandırıcı delil bulunmaması karşısında, mevcut şüphenin sanık lehine değerlendirilmesi gerektiği gözetilmeden atılı suçtan sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, ceza süresi yönünden CMK'nın 307/5 inci maddesi uyarınca sanığın kazanılmış hakkının korunmasına, Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin uyarınca Manisa 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2024 tarihinde karar verildi.
