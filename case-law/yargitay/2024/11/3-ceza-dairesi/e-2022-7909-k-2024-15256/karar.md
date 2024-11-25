@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/7909 E. , 2024/15256 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/372 E., 2020/60 K.
+İLK DERECE
+MAHKEMESİ :Yozgat 2. Ağır Ceza Mahkemesinin 07.11.2019 tarihli ve 2019/235 - 2019/87 sayılı kararı
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, TMK'nın 5/1, TCK'nın 62, 53, 58/9 ve 63 maddeleri uyarınca kurulan mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1 inci maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A.Oluş, iddia, mahkeme kabulü, sanık savunması ve tüm dosya kapsamına göre;
+Komiser olarak görev yapan ve ... isimli gizli tanıktan ele geçirilen CD kartta; ''FETÖ mensubiyeti olan, sadakati ve bağlılığı olan ancak bazı konuları sorgulayan veya zaafı olan kişileri” ifade eden "B4" olarak kodlandığı anlaşılan sanığın, FETÖ/PDY silahlı terör örgütünün hiyerarşik yapısına dahil olup olmadığının tespiti ve örgütün görünen yüzü ortaya çıktıktan sonra da örgütsel bağının devam edip etmediğinin belirlenmesi bakımından; görev yapmış olduğu yerlerde sanık hakkında etkin pişmanlık kapsamında ifade ve teşhis işleminde bulunup bulunulmadığının, sanığın başkasına adına oluşturulan operasyonel hat kullanıp kullanmadığının, operasyonel hat kullandığının belirlenmesi halinde bu hat ile örgütsel iletişim ağı Bylocka dahil olup olmadığının ilgili birimlerden sorularak tespit edilmesi, veri inceleme raporuna dayanak delilin elde edilişine ilişkin "gizli tanık ..."un daha önce hakim huzurunda verdiği ifadeye dair tutanaklar ve CMK'nın 134 üncü maddesine göre alınan mahkeme kararı ve veri inceleme raporunun temin edilmesi, yine karardan sonra dosyaya gönderilen ve sanık hakkında beyanları bulunan N. D. Ve A.K.'nin doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı CMK’nın 180/1-2-5 maddesi gereğince SEGBİS kullanılmak ya da anılan Kanunun 181/1 maddesinde öngörülen usule riayet edilmek suretiyle istinabe yoluyla dinlenilmesi, ayrıca UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak sanıklar hakkında herhangi bir beyan bulunup bulunmadığı tespit edilip var ise bu beyanlarla birlikte CMK’nın 217 nci maddesi uyarınca sanık ve müdafiine okunarak ve gerektiğinde bu şahısların duruşmada usulüne uygun olarak tanık sıfatıyla dinlenmesi, örgütün görünen yüzünün ortaya çıkmasından sonra başkaca bir eyleminin tespit edilememesi halinde dosya kapsamına yansıyan eylemlerinin silahlı terör örgütüne sempati düzeyinde kaldığı gözetilerek beraatine karar verilmesi gerekirken eksik araştırma ve delillerin değerlendirilmesinde düşülen yanılgı sonucu yazılı şekilde mahkumiyetine karar verilmesi,
+B. Sanığın çocuğunu örgütle iltisaklı dershaneye göndermesi ile örgüte müzahir gazeteye abone olmasının ve Bank Asya'da BES hesabı bulunmasının müsnet suç yönünden örgütsel faaliyet ve delil olarak kabul edilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrası uyarınca Yozgat 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2024 tarihinde karar verildi.
