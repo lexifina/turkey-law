@@ -1,0 +1,31 @@
+12. Ceza Dairesi 2024/299 E. , 2024/6709 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2023/381 E., 2023/406 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Davanın kısmen kabulü
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dairemizce verilen bozma kararı üzerine İlk Derece Mahkemesi tarafından verilen kararın; davacı vekili ve davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı ve tutukluluk nedeniyle 10.000,00 TL maddi ve 250.000,00 TL manevi tazminatın tutuklama tarihinden işleyecek yasal faizi ile ödenmesine, ıslah ile maddi tazminatın 11.699,04 TL'ye yükseltilmesi ilişkin talebinin kısmen kabulü ile 11.699,04 TL maddi, 27.000,00 TL manevi tazminata tutuklama tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının esastan reddine ilişkin kararın, davacı vekili tarafından temyizi üzerine Dairemizin 15.05.2023 tarihli kararıyla bozulması üzerine, İlk Derece Mahkemesince bozma ilamına uyulmasına karar verilerek davacı hakkında davanın kısmen kabulü ile 11.699,04 TL maddi, 90.000,00 TL manevi tazminatın tutuklama tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin temyiz isteminin esastan reddini, davacı vekilinin temyiz isteminin kabulü ile hükmün bozulmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz istemi; müvekkilinin tutuklanması nedeniyle bir çok zarara uğradığını, hükmedilen tazminatın eksik olduğunu, davalı vekilinin temyiz istemi; davacının tazminat yasal şartlarını taşımadığından davanın reddi gerektiğini, faiz uygulanmasının hatalı olduğunu, hükmedilen maddi ve manevi tazminatın fazla olduğunu, davalı lehine vekalet ücretine hükmedilmesi gerektiğini, belirtmiştir.
+
+III. DAVA KONUSU
+İlk derece Mahkemesince; davacının tazminat talebinin dayanağı ola İzmir 11. Ağır Ceza Mahkemesinin 2014/102 Esas – 2017/210 Karar sayılı dava dosyasında suç işlemek amacıyla örgüt kurma, rüşvet almak vermek ve ihaleye fesat karıştırma suçlarından yargılandığı, 01.04.2011 – 29.08.2012 tarihleri arasında 516 gün gözaltı ve tutuklu kaldığı, yapılan yargılama sonunda 25.05.2017 tarihinde beraatine hükmedildiği, beraat hükmünün suç işlemek amacıyla örgüt kurma suçundan 11.05.2018 tarihinde, rüşvet ve ihaleye fesat karıştırma suçundan ise 23.03.2018 tarihinde kesinleştiği ve davanın 5271 sayılı Kanunun 142 /1. Maddesinde belirlenen süre içerisinde yetkili ve görevli mahkemede açıldığı ve kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne ilişkin kararın Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının esastan reddine ilişkin kararın, davacı vekili tarafından temyizi üzerine Dairemizin 15.05.2023 tarihli kararıyla;
+
+"...Davacının dava dilekçesinde 10.000,00 TL maddi tazminat talebinde bulunulmuş ise de, sonradan "ıslah" suretiyle bu hususta sözlü veya yazılı talepte bulunulması mümkün bulunduğundan ve davacı vekili tarafından 08.09.2020 tarihli dilekçesi ile maddi tazminat talebinin 11.699,04 TL olarak ıslah ettiği anlaşılmakla, dava dilekçesinin ıslah edilmiş olması nedeniyle, mahkemece ıslah talebi doğrultusunda davacı lehine maddi tazminata hükmedildiği, 6100 sayılı Hukuk Muhakemeleri Kanununun 177 inci maddesinin 2 inci fıkrasında "Islah, sözlü veya yazılı olarak yapılabilir. Karşı taraf duruşmada hazır değilse veya ıslah talebi duruşma dışında yapılıyorsa, bu yazılı talep veya tutanak örneği, haber vermek amacıyla karşı tarafa bildirilir." şeklindeki emredici hüküm karşısında, ıslah talebine ilişkin talebin davalı tarafa tebliğ edilmesi gerektiği gözetilmeden ıslah talebinin usule aykırı şekilde kabul edilmesi, temyiz eden sıfatına göre bozma nedeni yapılmamıştır.
+
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan “11.458,35’’ TL yerine, bu miktarın üstünde kalacak şekilde “11.699,04’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması temyiz edenin sıfatına göre bozma nedeni yapılmamıştır...
+
+...Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması, hukuka aykırı bulunmuş ve tebliğ namede onama isteyen görüşe iştirak edilmemiştir...."
+
+Nedeniyle bozulmasına karar verilmesine üzerine ilk derece mahkemesince, Dairemizce verilen bozma ilâmı üzerine davacı hakkında davanın kısmen kabulü ile 11.699,04 TL maddi, 90.000,00 TL manevi tazminatın tutuklama tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Bozma ilamına uyularak yapılan yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşıldığından, davacı vekilinin ve davalı vekilinin yukarıda ilgili bölümde ileri sürdüğü tüm temyiz sebeplerinin reddi ile hükmün, Tebliğname’ye aykırı olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/4. maddesi uyarınca İzmir 8. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2024 tarihinde karar verildi.
