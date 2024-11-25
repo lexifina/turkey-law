@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/23796 E. , 2024/17569 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2020/2740 E., 2021/1835 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Ret
+
+İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 15.11.2021 tarihli ve 2020/2740 Esas, 2021/1835 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanığın 17.02.2022 tarihli dilekçesi ile hırsızlık suçundan hükmedilen hapis cezasına yönelik temyiz başvurusu ile birlikte eski hale getirme isteminde de bulunduğu belirlenerek yapılan incelemede;
+Her ne kadar 7201 sayılı Tebligat Kanunu’nun 11. maddesi uyarınca vekil vasıtası ile takip edilen işlerde tebligatın vekile yapılması gerektiği belirtilmiş ise de Yargıtay Ceza Genel Kurulunun 24.02.2022 tarih, 2019/573 Esas, 2022/119 Karar sayılı ilamında da bahsedildiği üzere; 7201 sayılı Kanun’un 11. maddesinde yapılan değişikliğe ilişkin (...Ancak, 5271 sayılı Ceza Muhakemesi Kanunu'nun, kararların sanıklara tebliğ edilmelerine ilişkin hükümleri saklıdır) gerekçede ortaya konan sakıncalı hâlin gerçekleşmiş olması nedeniyle, hakkında mahkûmiyet hükmü kurulan sanığın yokluğunda verilen kararın usulüne uygun şekilde sanığa tebliğ edilmesi gerekli olduğu, sanığın ilk olarak 03.02.2022 tarihli dilekçe ile herhangi bir temyiz isteminde bulunmadan uzlaşma hükümlerinin uygulanmamasını talep ettiği, dolayısıyla yokluğunda verilen karardan en geç bu tarihte haberdar olan sanığın, kararı 5271 sayılı Ceza Muhakemesi Kanunu’nun 291/1. maddesinde belirlenen 15 günlük kanunî süre içinde, 17.02.2022 tarihinde temyiz ettiği belirlenerek yapılan incelemede;
+İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 15.11.2021 tarihli ve 2020/2740 Esas, 2021/1835 Karar sayılı kararında yalnızca 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinde belirtilen 15 günlük temyiz süresine ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere 5271 sayılı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesi tarafından sanığa "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükmü gerekçeli olarak temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2024 tarihinde oy birliğiyle karar verildi.
