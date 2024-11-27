@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2024/11430 E. , 2024/17801 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/2900 E., 2024/1143 K.
+SUÇTAN ZARAR GÖREN : ....
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : İlk Derece Mahkemesinin mahkumiyet kararı kaldırılıp sanığın
+beraatine karar verilmek suretiyle düzeltilerek istinaf başvurusunun
+esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan 5 ay hapis ve 80,00 TL adlî para cezası verildiği, sanığın istinaf talebi üzerine Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesince ilk derece mahkemesi kararı kaldırılarak sanığın atılı suçtan beraatine hükmedildiği anlaşılmakla, hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, Cumhuriyet savcısının temyiz isteminin, sanığın dosyadaki deliller itibarıyla suçu işlemesi nedeniyle hakkında mahkûmiyet kararı verilmesi ve duruşma açılmasının gerekmesine ilişkin olduğu belirlenerek yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun, 05.07.2022 tarihli ve 2021/9-359 Esas, 2022/528 Karar sayılı ilâmı uyarınca; Bölge Adliye Mahkemesinin, ilk derece mahkemesinin maddi olayın gerçekleşme biçimine ilişkin kabulünü değiştirmemesi, dosyaya yeni bir delil ikame etme yoluna gitmemesi, ilk derece mahkemesinin dosyada mevcut delilleri takdir etmek suretiyle ulaştığı sonucu isabetli bulmayarak aynı delilleri yeniden değerlendirip farklı bir sonuca ulaşması, 7035 sayılı Kanun'un gerekçesinde de belirtildiği üzere değişiklikle amaçlanan hususlardan birinin Bölge Adliye Mahkemelerinin daha etkin ve verimli bir şekilde çalışmalarının sağlanması olması hususları birlikte gözetildiğinde; Bölge Adliye Mahkemesinin duruşma açmaksızın dosya üzerinden yaptığı inceleme neticesinde ilk derece mahkemesince mahkûmiyetine hükmedilen sanık hakkında verilen kararı beraata çevirebileceği anlaşılmakla yapılan incelemede;
+Sanık hakkında atılı suçtan kurulan hükümde herhangi bir isabetsizlik bulunmadığı ve hukuka uygun olduğu kabul edildiğinden, Bölge Adliye Mahkemesi Cumhuriyet savcısının yerinde görülmeyen temyiz nedenlerinin reddiyle, TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Sinop 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.11.2024 tarihinde oy birliğiyle karar verildi.
