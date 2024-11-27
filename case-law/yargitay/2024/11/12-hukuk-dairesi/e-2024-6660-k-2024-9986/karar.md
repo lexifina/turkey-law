@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2024/6660 E. , 2024/9986 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul 11. İcra Hukuk Mahkemesi'nin 26/05/2022 tarih ve 2021/92 E. 2022/751 K. sayılı kararına karşı taraflarca istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 04/07/2024 tarih ve 2024/1356 E. 2024/2363 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı taraflarca temyiz yoluna başvurulduktan sonra, davacılar tarafından sunulan 16/11/2024 tarihli dilekçe ile davadan feragat edildiği anlaşıldığından, davadan feragat hakkında (davacılardan şirketin temsil durumu da değerlendirilmek suretiyle) ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacıların davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 27.11.2024 gününde oybirliğiyle karar verildi.
