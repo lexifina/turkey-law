@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2020/12487 E. , 2024/6819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Taksirle yaralama, tehdit, kasten yaralama
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, Düzeltilerek Onama
+
+I. Katılan sanık ... hakkında katılan sanık ...'e karşı kasten yaralama suçundan açılan davada ve katılan sanık ... hakkında katılan sanık ... ile katılanlar ... ve ...'e karşı tehdit suçundan açılan davada verilen mahkumiyet kararlarına yönelik temyiz taleplerinin incelenmesi ile;
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL. dahil) adli para cezalarına ilişkin mahkûmiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkûmiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL. dahil) para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğu, bu kapsamda, mahkeme tarafından 23/02/2016 tarihinde verilen, sanıklar hakkında 3.000 TL'nin altındaki adli para cezalarından ibaret mahkûmiyet hükümlerine karşı, suç niteliğine ilişkin de herhangi bir temyiz istemi bulunmadığından, temyiz taleplerinin, tebliğnameye uygun olarak REDDİNE,
+
+II.Katılan sanık ... hakkında taksirle yaralama suçundan açılan davada verilen mahkumiyet kararına yönelik temyiz taleplerinin incelenmesi ile;
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hükmün, katılan sanıklar tarafından temyizi üzerine yapılan ön inceleme neticesinde 1412 sayılı CMUK'un 317. maddesindeki temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle işin esasına geçildi, gereği düşünüldü:
+
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 5237 sayılı Türk Ceza Kanunu'nun 89/4. maddesinde yaptırıma bağlanmış olup, anılan suç, 5237 sayılı TCK'nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, zamanaşımını kesen en son işlem 23/02/2016 tarihli mahkûmiyet kararı olup, anılan tarihten itibaren 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen 8 yılık zamanaşımı süresi inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de, 5271 sayılı CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, hükmün, gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanun'un 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanık hakkındaki kamu davasının DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.11.2024 tarihinde karar verildi.
