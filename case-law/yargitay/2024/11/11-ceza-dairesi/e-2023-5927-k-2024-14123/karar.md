@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2023/5927 E. , 2024/14123 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/440 E., 2023/391 K.
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+1. 2006, 2007, 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından kurulan hükümler yönünden
+Sanığın yargılama konusu 2006, 2007, 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme eylemleri için, suç tarihlerinde yürürlükte bulunan ve lehe olan, 213 sayılı Vergi Usul Kanunu'nun 359/b maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre, 5237 sayılı Türk Ceza Kanunu'nun 66/1-e ve 67/4. maddeleri gereği öngörülen 12 yıllık olağanüstü dava zamanaşımı süresinin, suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davalarının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak oy birliğiyle ONANMASINA,
+2. 2011 takvim yılında sahte fatura düzenleme suçundan kurulan hüküm yönünden
+Dava zamanaşımını kesen son sebebin bozmaya konu 04.02.2016 mahkûmiyet hükmü olduğu ve olağan dava zamanaşımnın hüküm tarihine kadar gerçekleşmediği gözetilmeden, sanığın sorgusu esas alınmak suretiyle olağan dava zamanaşımı nedeniyle düşme kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; sanığa yüklenen suçun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2011 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK’nin 322. maddesindeki yetkiye dayanılarak, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak oy birliğiyle DÜŞMESİNE,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.11.2024 tarihinde karar verildi.
