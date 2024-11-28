@@ -1,0 +1,31 @@
+4. Hukuk Dairesi 2022/14351 E. , 2024/11767 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/716 Değişik İş - 2022/716 Karar
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : İHK-2022/39189
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2022/115991
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalı ... nezdinde Karayolları Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan araç ile davacı motosiklet sürücüsü arasında meydana gelen çift taraflı trafik kazası neticesinde davacının yaralandığını ve malul kaldığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107. maddesi uyarınca 5.001,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi birlikte davalıdan tahsiline karar verilmesini istemiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; dosyaya sunulan maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümlerine göre düzenlenmediğini, davalı şirketin ancak sigortalı araç sürücüsünün kusur oranı ve poliçe limiti oranında sorumlu olduğunu, tazminat hesabının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz yöntemi esas alınarak yapılması gerektiğini ve davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi'nde belirlenen vekalet ücretinin 1/5'i kadar olması gerektiğini belirterek davanın reddini istemiştir.
+III.UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; dosyaya başvuru aşamasında sunulan raporun iyileşme süresi geçmeden hazırlandığı, kaza tarihinde yürürlükte olan yönetmelik hükümlerine uygun olmadığı, bu nedenle davalı ... şirketine usulüne uygun yapılmış bir başvurudan bahsedilemeyeceği gerekçesiyle davanın, dava şartı noksanlığı sebebiyle usulden reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına süresi içinde davacı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; kaza tarihinde yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri uyarınca alt ektremiteye bağlı bedensel zararlarda kesin maluliyet oranının tespiti için 12 ay bekleme süresi bulunduğu, başvuru aşamasında dosyaya sunulan ve Dokuz Eylül Üniversitesi Tıp Fakültesi Araştırma ve Uygulama Hastanesi Adli Tıp Anabilim Dalı tarafından düzenlenen maluliyet raporunun bu süre geçmeden 19.11.2021 tarihinde hazırlandığı, itiraz tarihi itibariyle bu sürenin geçtiği, bu nedenle davacı tarafa verilen kesin süre sonunda Dokuz Eylül Üniversitesi Tıp Fakültesi Araştırma ve Uygulama Hastanesi Adli Tıp Anabilim Dalı tarafından düzenlenen 20.07.2022 tarihli maluliyet raporunun dosyaya sunulduğu ve davacının % 12 oranında malul kaldığının belirlendiği, böylelikle usulüne uygun raporun dosya içerisine alındığı, taraflarının kusur oranlarının tespiti için adli trafik bilirkişiden alınan kusur raporunda davacı motosiklet sürücüsünün % 75, sigortalı araç sürücüsünün ise % 25 oranında kusurlu olduğunun tespit edildiği, aktüer bilirkişi raporunda, davacının % 12 oranında maluliyet oranı, davalıya sigortalı araç sürücüsünün % 25 oranında kusuru, TRH 2010 Yaşam Tablosu ve progresif rant yöntemi ile davacının isteyebileceği tazminat tutarının 98.398,27 TL olarak belirlendiği ve aktüer bilirkişi raporunun denetime ve hüküm kurmaya elverişli olduğu gerekçesiyle davacı vekilinin itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına ve yeniden hüküm tesis edilerek taleple bağlılık ilkesi gereği davanın kabulü ile 5.001,00 TL sürekli iş göremezlik tazminatının 13.07.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+V.TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Davalı vekili temyiz dilekçesinde; davalı ... şirketine usulüne uygun başvuru yapılmadığından davanın, dava şartı noksanlığı sebebiyle usulden reddine karar verilmesi gerektiğini, hükme esas alınan raporun iyileşme süresi tamamlanmadan düzenlendiğini, tazminat tutarının TRH 2010 Yaşam Tablosu ve % 1,8 teknik faiz yöntemi esas alınarak belirlenmesi gerektiğini, davacının müterafik kusuru nedeniyle indirim uygulanması gerektiğini ve davacı lehine takdir edilen vekalet ücretinin hatalı olduğunu ileri sürerek usul ve yasaya aykırı İtiraz Hakem Heyeti kararının bozulmasını istemiştir.
+B. Gerekçe
+Uyuşmazlık, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (KZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik tazminatı talebine ilişkindir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ve özellikle, davacı tarafından yapılan başvurunun usul ve yasaya uygun olmasına, davacının maluliyet oranının kaza tarihinde yürürlükte olan yönetmelik hükümlerine uygun biçimde belirleyen 20.07.2022 tarihli uzman heyet raporunun karara esas alınmış olmasına, tazminatı Dairemizin yerleşik uygulamalarına uygun biçimde ve usulünce hesap eden aktüer raporunun karara esas alınmış olmasına, davacının müterafik kusurlu sayılmasını gerektirir somut neden bulunmadığı gözetildiğinde bu nedenle tazminattan indirim yapılmayışında usulsüzlük görülmemesine, İtiraz Hakem Heyetince karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'ne uygun biçimde davacı için vekalet ücretinin hüküm altına alınmış olmasına ve kararda belirtilen gerekçelere göre, karar usul ve yasaya uygun olup davalı vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+
+Aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine,
+Dosyanın mahkemeye gönderilmesine,
+28.11.2024 tarihinde oy birliğiyle karar verildi.
