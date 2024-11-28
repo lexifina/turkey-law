@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2024/12269 E. , 2024/18026 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+EK KARAR TARİHİ : 06.06.2024
+SAYISI : 2023/3840 E., 2024/1682 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER: İstinaf başvurusunun esastan reddi, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ: Ek kararın onanması, onama
+
+I-İş Yeri Dokunulmazlığının İhlâli Suçundan Kurulan Hüküm Yönünden
+Bölge Adliye Mahkemesi tarafından verilen 06.06.2024 tarihli ve 2022/1980 Esas, 2022/2964 Karar sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun’un 286/2-a. maddesinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile aynı Kanun’un 286/3. maddesinde belirtilen suçlar ve aynı Kanun’un 296/1. maddesinin ilgili bölümünde yer alan; “... temyiz edilemeyecek bir hüküm temyiz edilmiş ise …, hükmü temyiz olunan bölge adliye veya ilk derece mahkemesi bir karar ile temyiz istemini reddeder.” şeklindeki hüküm uyarınca; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 06.06.2024 tarihli ve 2022/1980 Esas, 2022/2964 Karar sayılı ek kararında hukuka aykırılık görülmediğinden sanık müdafiinin temyiz isteminin, aynı Kanun’un 296/2. maddesi gereği, Tebliğname'ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA,
+II. Hırsızlık Suçundan Kurulan Hüküm Yönünden
+İlk derece mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddi gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilerek gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanık müdafinin temyizinin kurulan mahkûmiyet hükmünün kanuna aykırı olduğuna, sanık hakkında beraat kararı verilmesi gerektiğine, sanığın temyizinin ise cezanın usul ve yasaya aykırı olduğuna yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık ve müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usûl ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Silivri 7. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.11.2024 tarihinde oy birliğiyle karar verildi.
