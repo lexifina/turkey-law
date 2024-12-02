@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2024/2567 E. , 2024/16191 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2023/269 Esas, 2023/343 Karar
+SUÇ : Terör örgütü propagandası yapmak
+HÜKÜM : CMK'nın 223/2-a maddesi uyarınca beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Yargıtay 3. Ceza Dairesinin 23.05.2023 tarihli, 2021/10313 Esas ve 2023/3599 Karar sayılı bozma kararı üzerine İlk Derece Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bozmaya uyularak yapılan yargılama sonunda yüklenen suçun unsurlarının oluşmadığına dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; İlk Derece Mahkemesi Cumhuriyet savcısının temyiz isteminde ileri sürdüğü
+
+nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükmün ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Kocaeli 4. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2024 tarihinde oy çokluğu ile karar verildi.
+KARŞI OY:
+Sanığın eylemi darbe teşebbüsünün ertesi günü sosyal medya hesabından yaptığı paylaşımlardan ibarettir. Suçun sübutuna yönelik itirazları da reddeden çoğunluk görüşü ile uyuşmazlık, bu eylemin ve buna bağlı olarak bozma kararımızın gerekçesinde işaret edilen hususlara ilişkindir.
+Bozma ilamında da belirtildiği üzere 15 Temmuz 2016 günü, Türkiye Cumhuriyeti Devletinin Anayasal düzeninin değiştirilmesi amacıyla, Türk Silahlı Kuvvetlerine sızmış FETÖ/PDY silahlı terör örgütü mensubu olan ve/veya bu örgütsel faaliyeti destekleyen 8.000'in üzerinde askerî personel tarafından savaş uçakları dâhil 35 uçağın, 3 geminin, 37 helikopterin, 74'ü tank olmak üzere 246 zırhlı aracın ve 4.000'e yakın hafif silahın kullanılarak; Cumhurbaşkanına suikasta teşebbüs edildiği, TBMM ve Cumhurbaşkanlığı Külliyesi başta olmak üzere birçok stratejik merkezin bombalandığı, Başbakanın konvoyuna silahlı saldırının gerçekleştirildiği, kalkışmaya karşı koyan güvenlik görevlileri ile sokaklara çıkan sivillere devletin silahlı kuvvetlerine ait bu uçak, helikopter, tank ve silahlarla saldırılarak 4'ü asker, 63'ü polis ve 183'ü sivil olmak üzere toplam 250 'den fazla kişinin şehit edildiği, 23'ü asker, 154'ü polis ve 2.558'i sivil olmak üzere toplam 2.735 kişinin yaralandığı kalkışmanın ve ikinci bir kalkışma tehlikesinin halen daha devam ettiği süreçte, sanığın sosyal medya hesabı üzerinden, "Dün geceki en büyük darbe ...'ye, ...'ye yapılmadı, en büyük darbe boğazı kesilen Türk askerlerinin onurlarına yapıldı", "Kendi askerine nefret kusan kendi askerini boğazlayan ve bunları alkışlayan bir toplum hiçbir zaman iflah olmaz", "Gözaltılar sadece askerle kalmadı...Polis...Yargı mensupları...Ne yazık ki parti liderleri bile senaryoya inanmış durumda...Çünkü dokunulmaz zannettikleri meclis binası bile bombalanarak herkes inandırıldı...", "İkinci ve üçüncü ordu komutanları gözaltına alınmış...Eğer senaryo değil de gerçek darbe olsaydı polisin gücü bastırmaya yeter miydi...", "Gezi parkındaki silahsız halkı haftalarca bastıramayıp teslim olan AKP, tanklı tüfekli darbeci askerleri 1 gecede bastırdı. Hadi inanalım." şeklindeki yapmış olduğu paylaşımların darbe tehlikesinin henüz devam etmesi nedeniyle kamu düzeni açısından açık ve yakın bir tehlike ortaya çıkarması nedeniyle TCK'nın 215 inci maddesinde düzenlenen "suçu övme" suçunu oluşturduğunun sübut bulması nedeniyle, atılı suçun unsurlarının oluşmadığından bahisle sanığın CMK 223/2-a maddesi uyarınca beraatine yönelik hüküm bozulmalıdır.
+Bu gerekçelerle sayın çoğunluğun onama kararına iştirak edilememiştir. 02.12.2024
