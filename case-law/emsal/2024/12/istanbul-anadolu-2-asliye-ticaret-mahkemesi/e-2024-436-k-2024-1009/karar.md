@@ -1,0 +1,29 @@
+T.C. İstanbul Anadolu 2. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2024/436 Esas
+KARAR NO:2024/1009
+DAVA: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 24/06/2024
+KARAR TARİHİ: 03/12/2024
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+Davacı vekili dava dilekçesinde özetle; davalı şirketin ---- plakalı araçlarıyla -----tarihleri arasında geçiş ücretlerini ödemeksizin üç defa ihlalli geçiş yaptığını, bu ihlali geçişlere ait ödemelerin 15 günlük sürede de ödenmediğini, bu nedenle başlatılan takibe itiraz edildiğini, itirazın haksız olduğunu belirterek davanın kabulü ile itirazın iptaline ve takibin devamına karar verilmesini talep etmiştir. Davalı ------- dava dilekçesi ve ekleri 27/07/2024 tarihinde tebliğ edildiği, davalı tarafından yasal süresi içinde cevap dilekçesi sunulmadığından HMK md. 128 uyarınca, dava dilekçesindeki vakıaların inkar edildiği kabul edilmiştir.
+Hukuki Nitelendirme, Delillerin Değerlendirilmesi ve Netice
+Dava, taraflar arasındaki ticari ilişki kapsamında düzenlenen faturalardan kaynaklı alacağın tahsili amacıyla başlatılan takibe itiraz üzerine açılan itirazın iptali davasıdır.
+İtirazın iptali davası, takip borçlusunun ödeme emrine süresi içinde itiraz etmesi halinde, takibin devamını sağlamak amacıyla, takip alacaklısı tarafından 2004 sayılı Yasanın 67 nci maddesine göre, itirazın kendisine tebliğinden itibaren bir yıl içinde açılan ve genel hükümler çerçevesinde incelenen bir eda davasıdır.Borçlunun itirazı, icra dairesi tarafından alacaklıya tebliğ edilmiş olmadıkça bir yıllık süre işlemeye başlamaz; yüksek mahkeme kararlarına göre alacaklı, itirazın kendisine tebliğinden önce de itirazın iptali davası açabilir -----Alacaklı bir yıllık süresi içinde itirazın iptali davası açmaması halinde takip düşer ise de alacağı zamanaşımına uğramadığı sürece genel hükümlere göre alacağını dava edebilir.İspat yükünün -kural olarak- davacıda olduğu itirazın iptali davasında, alacaklı (normal bir alacak davasında olduğu gibi) alacağının varlığını usul muhakemesinde caiz olan her türlü delil ile ispat edebilir. Davanın reddi halinde, itiraz ile duran takip iptal edilmiş sayılır ve ilam kesin hüküm teşkil ettiğinden takip alacaklısı tarafından konusu aynı olan bir dava tekrar ikame edilemez. Ayrıca borçlunun talep etmesi halinde, mahkeme, alacaklının kötüniyetle icra takibinde bulunduğu kanısına varırsa alacaklıyı yüze yirmiden aşağı olmamak üzere kötüniyet tazminatına mahkum eder (67/II). Kötüniyet olgusunu ispat yükü, tazminat talep eden davalı borçludadır. Tazminatın, asıl alacak üzerinden hesaplanması gerekir.
+Davanın kabulü halinde, itiraz üzerine duran takibe devam edilir; (varsa) ihtiyati haciz, kesin hacze dönüşür. Ayrıca, alacaklı tarafça talep edilmesi halinde, takip konusu alacağın belirlenebilir (likit) olduğu durumlarda davalı (takip borçlusu) alacak miktarının asgari yüzde yirmisi oranında inkar tazminatına mahkum edilir. Yüksek mahkemenin yerleşik uygulamasına göre hüküm altına alınacak inkâr tazminatının asıl alacak üzerinden hesaplanması gerekir-------esas sayılı dosyasının tetkikinde; davacı tarafından davalı aleyhine, asıl alacak ve faiz olmak üzere toplam 795,00 TL alacağın davalıdan tahili için ilamsız icra takibi başlatıldığı, ödeme emrinin davalıya 27/07/2024 tarihinde tebliğ edildiği, davalının 19/06/2023 tarihinde borca itiraz dilekçesi sunulduğu, itiraz dilekçesinin davacı yana tebliğ edilmediği, davanın yasal bir yıllık süresi içerisinde açıldığı görülmüştür.
+Mahkememizce tensiple birlikte, dava/takip konusu icra dosyası dosyamız arasına alınmış, davacı tarafından taraflar arasında bulunan sözleşme, takip konusu faturalar ve ilgili kayıtların sunulması istenilmiştir.Ön inceleme duruşmasında, uyuşmazlığın, davalı şirkete ait aracın, davacının işletme hakkının bulunduğu otoyolu kullanıp kullanmadığı, kullandı ise hizmet ücretini ödeyip ödemediği, ödemediyse davacı tarafça yapılan takibe itirazının haklı olup olmadığı belirlenmiş, aynı celse karar aşamasına geçilip davanın kabulüne karar verilmiştir. Dosya kapsamında; davacı yanın sunduğu delillerden, davalı şirkete ait her iki aracın davacının işletme hakkını elinde bulundurduğu karayolunu kullandığı, geçişlerin ihlalli olduğu ve sürelerinde ödenmedikleri, ilgili ödeme emrinde bu geçişlerin ve araç plakalarının belirtildiği; ----- sistemlerinden kaynaklanan aksama yahut sorunların davacı şirkete izafe edilemeyeceği, tutarların ödendiğine dair davalı tarafça herhangi bir savunmanın ileri sürülmediği anlaşıldığından davanın kabulüne karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
+
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+Davanın KABULÜ ile
+Davalının -------sayılı takip dosyasına yaptığı itirazın iptali ile takibin devamına, alacak tutarı likit olduğundan asıl alacağın %20 si olan 159,00.-TL inkar tazminatının davalıdan alınarak davacıya verilmesine,
+2-HARÇLAR
+Harç peşin alınmış olduğundan başkaca harç alınmasına yer olmadığına,
+3-VEKALET ÜCRETİ
+Avukatlık asgari ücret tarifesine göre davacı vekili için takdir olunan 795,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+4-ARABULUCULUK ÜCRETİ
+Davadan önce gidilen arabuluculukta devletçe karşılanan 3.120,00 TL arabuluculuk ücretinin davalıdan tahsili ile hazineye irat kaydına, bu nedenle bu miktar yönünden de harç gibi tahsil müzekkeresi hazırlanmasına,
+5-YARGILAMA GİDERLERİ
+a-Davacı tarafından harç olarak yatırılan 855,2 TL'nin davalıdan alınarak davacıya verilmesine,
+b-Davacı tarafından sarf edilen 45,00 TL Posta ücreti olmak üzere toplam yargılama gideri olan 45,00 TL'nin davalıdan alınarak davacıya verilmesine,
+c-Bakiye gider avansının karar kesinleştiğinde yatırana iadesine,
+Dair, taraf vekillerinin yüzüne karşı miktar itibari ile kesin olmak üzere verilen karar açıkça okundu 03/12/2024
