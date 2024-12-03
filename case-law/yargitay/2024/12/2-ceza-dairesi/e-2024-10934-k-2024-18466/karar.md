@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2024/10934 E. , 2024/18466 K.
+
+"İçtihat Metni"
+Ek Tebliğname: 2 - 2024/74368
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1633 E., 2018/2010 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEMYİZ EDENLER : Sanıklar, sanık ... müdafii
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+I- Sanık ... hakkında kurulan hükme yönelik sanık müdafiinin temyiz isteminin incelenmesinde
+Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 06.11.2018 tarihli ve 2018/1633 Esas, 2018/2010 Karar sayılı kararının sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' şeklinde düzenlendiği de gözetilerek, karar sonrasında vekâletname ile atanan sanık müdafiinin süre tutum dilekçesi vererek gerekçeli kararın tebliğini takiben temyiz gerekçelerini sunacağını bildirmesi, gerekçeli kararın usulünce tebliğini takiben ise herhangi bir dilekçe vermemesi sebebiyle, hırsızlık suçundan verilen karar temyiz edilirken herhangi bir gerekçe gösterilmediğinden sanık müdafiinin temyiz istemlerinin 5271 sayılı Kanun'un 298. maddesi uyarınca REDDİNE,
+II- Sanıklar hakkında kurulan hükümlere yönelik sanıkların temyiz istemlerinin incelenmesinde
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık ...'in temyiz isteminin, tarafına müdafi atanmaması nedeniyle savunma hakkının kısıtlandığına, sanık ...'ın temyiz isteminin suç işleme kastının bulunmadığına, diğer sanığa sadece taşımada yardım ettiğine ilişkin olduğu belirlenerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde, 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanıklara yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanıklara atanan zorunlu müdafiinin huzurunda savunmasının alınması ve karar duruşmasında müdafiinin hazır bulundurulması gerektiği gözetilmeden, yargılamaya devam edilip hüküm kurularak aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle sanıkların savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan sebeple Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının 5271 sayılı Kanun'un 304/2-a. maddesi uyarınca bozma nedeni de dikkate alınarak gereği için Şanlıurfa 2. Asliye Ceza Mahkemesine kararın bir örneğinin de Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2024 tarihinde oy birliğiyle karar verildi.
