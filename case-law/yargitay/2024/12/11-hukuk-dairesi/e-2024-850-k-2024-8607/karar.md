@@ -1,0 +1,37 @@
+11. Hukuk Dairesi 2024/850 E. , 2024/8607 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+SAYISI : 2021/1725 Esas, 2023/1368 Karar
+HÜKÜM : Esastan ret
+İLK DERECE MAHKEMESİ : Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesi
+SAYISI : 2020/27 E., 2021/217 K.
+
+Bölge Adliye Mahkemesi kararı, Yargıtayca duruşma istemli olarak davacı vekili tarafından temyiz edilmekle; temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne, dava, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin ikinci fıkrası gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddine karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+KARAR
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkili şirketin ambalaj, koli ve mukavva sektöründe Türkiye’nin önde gelen firmalarından biri olduğunu, müvekkili firmanın çanta tipi kutu için 29.05.2012 başvuru tarihli 2012 03721 tescil numaralı tasarımını tescil ettirdiğini ve tasarım korumasının halen devam ettiğini, davalı şirketin dava konusu tasarım başvurusunun tescil edilebilirlik şartlarını taşımadığını, müvekkilinin davaya mesnet tasarım tescili karşısında yeni ve ayırt edici olmadığını, dava konusu tasarım başvurusunun kötü niyetli olduğunu, davalının işbu davaya konu tasarım başvurusundan önce müvekkili tasarımının birebir kopyası niteliğindeki 2019 03375 sayılı tasarım başvurusunda bulunduğunu, YİDK kararının iptali talebiyle Ankara 2. Fikri ve Sınai Haklar Hukuk Mahkemesinin 2020/23 E. sayılı dosyasının açıldığını, davalının kötü niyetle aynı ürüne aynı görsellere ilişkin birebir aynı tasarım için tekrar 2019/03604 sayılı başvuruyu yaptığını, bahsi geçen dosya ile iş bu davanın konusu olan tasarımın birebir aynı olduğundan, davaların bağlantılı olması nedeniyle her iki dosyanın birleştirilerek görülmesini talep ettiklerini, müvekkili tasarımı ile davalı tasarımının materyali, geometrik şekli, rengi, kulp şekli ve kulbun konumlandırılması, tasarımın yüzey ve yan yüzey formları, kıvrımları ve genel görünümlerinin aynı olduğunu, bilgilenmiş kullanıcı tarafından bile birbirinden ayırt edilebilmesinin mümkün olmadığını ileri sürerek YİDK kararının iptali ile tescil edilmesi halinde 2019/03604 sayılı tasarımın hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep etmiştir.
+
+II. CEVAP
+1.Davalı Türk Patent ve Marka Kurumu vekili cevap dilekçesinde; müvekkili Kurum YİDK’nın diğer davalıya ait ve davaya konu 2019 03604/1 sıra numaralı tekli tasarımın genel izlenimi ile davacı tarafından itiraza mesnet gösterilen 2012 03721/1 sıra numaralı tasarımın bilgilenmiş kullanıcı nezdinde genel izlenim itibariyle farklı olduğunu, dolayısıyla başvurunun itiraza mesnet tasarıma nazaran yeni ve ayırt edici olduğunu ve bu nedenle diğer davalının tasarımının tescil işlemlerinin devamı gerektiğine karar verdiğini, YİDK kararının usul ve yasaya uygun olduğunu savunarak davanın reddine karar verilmesini istemiştir.
+
+2.Davalı Şirket vekili cevap dilekçesinde; dava konusu kargo kutusunun genel hatlarıyla düşünüldüğünde, Avrupa Oluklu Mukavva Üreticileri Derneği ...’nun belirlemiş olduğu ve tüm üreticilerin kullanımına açık olan fefco759 kodlu ürün olduğunu, davacı şirketin bu ürüne yalnızca hiçbir yaratıcılık gerektirmeyen bir kulp ekleyerek endüstriyel tasarım patenti aldığını, müvekkili şirketin iş bu kargo kutusunu endüstriyel tasarım çalışmaları ile geliştirdiğini, kutunun her üç kenarından çıkan kilitlerin karşı kenarların içine girmek suretiyle kargo kutusunun taşıma esnasında açılmasını engelleyerek sağlamlığının arttırıldığını, kilitlerin karşı kenar içine yerleştirildikten sonra kutunun tek tarafından çıkarılan kulp ile kutunun diğer tarafına açılan boşluktan bu kulpun geçirilerek kilit sisteminin oluşturulduğunu savunarak davanın reddine karar verilmesini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesince, iddia, savunma ve tüm dosya kapsamına göre, dava konusu tasarım ürünlerinin seçenek özgürlüğü bağlamında içerdikleri teknik zorunluluklar da dikkate alındığında, davalı tasarımı ve mesnet tasarımı arasındaki benzerlik ve farklılıkların, davalı tasarımının yeni ve bilgilenmiş kullanıcı gözünde ayırt edicilik niteliğini sağlayan, bilgilenmiş kullanıcı nezdinde, genel izlenim itibariyle, bu tasarımın itiraza mesnet 2019 03375-1 sayılı tasarımdan farklı bir tasarım olduğu, dava konusu tasarımın mutlak anlamda yeniliğini öldüren önceki tarihli herhangi bir tasarım görseline rastlanmadığı, bu nedenle dava konusu tasarımın mutlak anlamda yeni olduğunun belirlendiği, davaya konu tasarımın kötüniyetle başvuruya konu olduğunun söylenemeyeceği, zira karşılaştırılan tasarımların bilgilenmiş kullanıcı nezdinde karışıklık oluşturmayacağının tespit edildiği, davalının önceki tarihli 2012 06039 sayılı çoklu tasarımının, davacının redde mesnet tasarımı nedeniyle iptal edilmesinin iş bu dava konusu tasarım başvurusu bakımından davalı şirketin kötüniyetli olduğu yönünde yorumlanamayacağı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekilince istinaf edilmiştir.
+
+IV. BÖLGE ADLİYE MAHKEMESİ KARARI
+Bölge Adliye Mahkemesince, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, mahkemece alınan bilirkişi raporlarında, davalının dava konusu edilen tasarımının davacının itirazına mesnet tasarımı karşısında yeni ve bilgilenmiş kullanıcı gözünde ayırt edicilik niteliğini sağlayan farklı bir tasarım olduğu, diğer yandan dava konusu tasarımın mutlak anlamda yeniliğini kaldıran önceki tarihli herhangi bir tasarım görseline rastlanmadığının belirlendiği, bu itibarla da dava konusu tasarımın mutlak anlamda yeni olduğu, davaya konu tasarım başvurusunun kötüniyetle yapılmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş, karar davacı vekilince temyiz edilmiştir.
+V. TEMYİZ İNCELEMESİ
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Dava, endüstriyel tasarımla ilgili Kurum kararının iptali ve tasarımın hükümsüzlüğü istemine ilişkindir.
+
+2. İlgili Hukuk
+1.6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri.
+
+2. 6769 sayılı Sınai Mülkiyet Kanunu'nun 56 ncı maddesi.
+
+3. Değerlendirme
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun 6100 sayılı Kanun'un 353 üncü maddesinin birinci fıkrasının (b) bendinin (1) numaralı alt bendi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+
+VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, aynı Kanun'un 372 nci maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine,
+03.12.2024 tarihinde kesin olarak oybirliğiyle karar verildi.
