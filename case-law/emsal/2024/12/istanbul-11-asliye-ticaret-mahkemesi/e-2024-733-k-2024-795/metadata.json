@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/733",
+  "karar_no": "2024/795",
+  "decision_date": "2024-12-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1089886100",
+  "source_id": "1089886100",
+  "source_sha256": "0eec128f846bbec79596db648eb47cbf8246a070fb0f9787119b6cd453c8b34e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1089886100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
