@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2024/6578 E. , 2024/17027 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/126 E., 2023/284 K.
+İLK DERECE MAHKEMESİ : Tokat 2. Ağır Ceza Mahkemesi
+SAYISI : 2022/240 E., 2022/288 K.
+SUÇ : Örgüte bilerek isteyerek yardım etme
+HÜKÜM : 5271 sayılı CMK'nın 223/2-(e) maddesi uyarınca İlk Derece Mahkemesince verilen beraat kararına ilişkin istinaf başvurularının CMK madde 280/1-(a) uyarınca esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına dair gerekçenin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; Bölge adliye mahkemesi Cumhuriyet savcısının temyiz isteminde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükmün, tebliğnameye aykırı olarak, ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Tokat 2. Ağır Ceza Mahkemesine, Yargıtay
+ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.12.2024 tarihinde oy birliğiyle karar verildi.
