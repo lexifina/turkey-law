@@ -1,0 +1,34 @@
+4. Hukuk Dairesi 2024/11055 E. , 2024/12422 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/376-2022/381
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 27.11.2020 tarihinde karıştığı trafik kazası sonucu motosiklet sürücüsü konumundaki müvekkilinin yaralandığını ve sürekli iş göremezliğe uğradığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 4.500,00 TL sürekli iş göremezlik tazminatı, 250,00 TL geçici iş göremezlik tazminatı ile 250,00 TL geçici bakıcı giderinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 25.03.2022 tarihli bedel artırım dilekçesiyle dava değerini, 104.318,71 TL sürekli iş göremezlik tazminatı, 8.191,83 TL geçici iş göremezlik tazminatı ve 5.213,26 TL geçici bakıcı gideri olmak üzere toplam 117.723,80 TL'ye yükseltmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davaya konu talebin zamanaşımına uğradığını, maluliyet raporunun hatalı olduğunu, davacının müterafik kusurunun bulunduğunu, avans faizi talebinin haksız olduğunu ve davacı lehine 1/5 oranında vekalet ücretine hükmedilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davacı tarafından başvuru aşamasında sunulan raporun kaza tarihinden yaklaşık 7 ay sonra düzenlendiği, sunulan maluliyet raporunun mevzuata uygun olmadığı gerekçesiyle davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davacı tarafından sunulan maluliyet raporunun kaza tarihinde yürürlükte bulunan mevzuata uygun şekilde düzenlendiği, aktüer raporunun denetime elverişli bulunduğu gerekçesiyle davanın kabulü ile 104.318,71 TL sürekli iş göremezlik tazminatı ve 8.191,83 TL geçici iş göremezlik tazminatı ile 5.213,26 TL geçici bakıcı gideri olmak üzere toplam 117.723,80 TL tazminatın 26.07.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; maluliyet raporunun hatalı olduğunu, kusuru kabul etmediklerini, davacının müterafik kusurunun bulunduğunu, geçici iş göremezlik tazminatı ile geçici bakıcı giderinin teminat kapsamı dışında kaldığını, TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz yöntemine göre hesaplama yapılması ve davacı lehine 1/5 oranında vekalet ücretine hükmedilmesi gerektiğini beyan etmektedir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik tazminatı ve geçici iş göremezlik tazminatı ile geçici bakıcı gideri talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 05.07.2021 tarihli raporun mevzuata uygun olmasına, hükme esas alınan kusur raporu ile aktüer raporunun denetime elverişli bulunmasına göre davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2.6098 sayılı Türk Borçlar Kanunu’nun (TBK) 52. maddesi uyarınca zarar gören, zararı doğuran fiile razı olmuş veya zararın doğmasında ya da artmasında etkili olmuş yahut tazminat yükümlüsünün durumunu ağırlaştırmış (müterafik kusur hâli söz konusu) ise hâkim, tazminatı indirebilir veya tamamen kaldırabilir. Müterafik kusura ilişkin savunma bir def’i olmadığından bu yönde bir savunma olmasa da resen dikkate alınması gerekir.
+2918 sayılı Karayolları Trafik Kanunu’nun 78. ve Karayolları Trafik Yönetmeliği’nin 150. maddesi ve eki Cetvel uyarınca; motorlu bisiklet ve motosikletlerde sürücülerin koruma başlığı ve koruma gözlüğü, yolcuların ise koruma başlığı (kask) takması zorunludur.
+Davacının motosiklet sürücüsü olmasına rağmen koruma başlığı (kask) takmaması nedeniyle zararın oluşumunda veya artmasında katkısının bulunduğu, dolayısıyla müterafik kusur indirimi yapılması gerektiğine dair davalının savunması İtiraz Hakem Heyetince kabul edilmemiştir.
+Somut olayda; motosiklette sürücü olan davacının davaya konu trafik kazası üzerine yüz kemik kırıkları nedeni ile maluliyetinin oluştuğu anlaşılmakla, davacının yaralandığı bölgenin yüz ve kafa bölgesi olduğu dosya kapsamında bulunan tedavi evrakları ve maluliyet raporu ile sabittir.
+
+Buna göre; motosiklette sürücü olan davacının yüz ve kafa bölgesinden darbe aldığı ve meydana gelen trafik kazasında koruyucu başlık (kask) takmaması nedeniyle zararın artmasında katkısının bulunduğu gözetilerek Türk Borçlar Kanunu’nun 52 nci maddesi gereğince Dairemizin yerleşik uygulamasına göre %20 oranında müterafik kusur indirimi yapılmak suretiyle davalının sorumlu olduğu tazminat miktarının belirlenmesi gerekirken yazılı şekilde hüküm tesisi doğru görülmemiştir.
+3.5684 sayılı Kanun'un 30 uncu maddesinin (17) numaralı fıkrası, Sigortacılıkta Tahkime İlişkin Yönetmelik’in 16/13 üncü ve AAÜT’nin 17/2 nci maddeleri bir bütün olarak yorumlandığında tarafların avukat ile temsil edildiği hâllerde, taraflar aleyhine hükmedilecek vekâlet ücretinin, her iki taraf için de AAÜT’de yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biri olarak hükmolunması gerektiği anlaşılmaktadır.
+Bu itibarla; İtiraz Hakem Heyetince davacı lehine hükmedilecek vekâlet ücretine ilişkin olarak anılan mevzuat uyarınca maktu vekâlet ücretinin altında kalmamak kaydıyla asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin 1/5’i oranında vekâlet ücreti yerine nispi ve tam vekalet ücretine karar verilmesi bozmayı gerektirmiştir.
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2.Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,05.12.2024 tarihinde oy birliğiyle karar verildi.
