@@ -1,0 +1,35 @@
+10. Ceza Dairesi 2024/7782 E. , 2024/25704 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ağır Ceza Mahkemesi
+SUÇ: Uyuşturucu madde ticareti yapma
+HÜKÜM: Mahkumiyet
+
+Sanık hakkında kurulan hükmün, yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+
+Dairemizin bozma kararı üzerine, İstanbul 41. Ağır Ceza Mahkemesinin yukarıda belirtilen kararı ile sanığın uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+
+Sanık müdafiinin temyiz sebepleri;
+
+1. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine,
+
+2. Eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturacağına,
+
+3. Sanık hakkında etkin pişmanlık hükmü uyarınca indirim oranının hatalı şekilde düşük belirlendiğine,
+
+İlişkindir.
+
+III. GEREKÇE
+
+Bozmaya uyulduğu, İlk Derece Mahkemesinin suçun vasfı ile sübutuna ve sanık hakkında etkin pişmanlık hükmündeki indirim oranına ilişkin takdirinde bir isabetsizlik bulunmadığı anlaşılmakla, sanık müdafiinin temyiz sebepleri yerinde görülmemiş, hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usul ve yasaya uygun bulunarak, hükümde hukuka aykırılık tespit edilmemiştir.
+
+IV. KARAR
+
+Gerekçe bölümünde açıklanan nedenlerle, İstanbul 41. Ağır Ceza Mahkemesi kararında sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; aynı Kanun'un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca İstanbul 41. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+05.12.2024 tarihinde karar verildi.
