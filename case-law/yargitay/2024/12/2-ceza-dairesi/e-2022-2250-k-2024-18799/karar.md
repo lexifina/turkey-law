@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2022/2250 E. , 2024/18799 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2018/3581 E., 2019/1952 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜM : İstinaf başvurularının esastan reddine
+TEBLİĞNAME GÖRÜŞÜ: Ret, onama, bozma
+
+I. Sanıklar hakkında iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik sanıkların temyiz istemlerinin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanıkların temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II. Sanıklar hakkında hırsızlık suçundan kurulan hükümlere yönelik sanıklar ve sanık ... müdafiinin temyiz istemlerinin incelenmesinde;
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık ... ve müdafiinin temyiz isteminin, Yasin ile husumetli olduklarına ve sanığa iftira atıldığına, suç işlediğine dair somut delilin olmadığına, kamera kaydından tespitin ve yeteri kadar araştırmanın yapılmadığına, sanık ...'un temyiz isteminin ise, olay ile ilgisinin olmadığına, tek hatasının davet üzerine araca binmek olduğuna, mağdur olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+A. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+B. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik;
+
+5237 sayılı TCK’nın 142. maddesinde 6545 sayılı Kanun’un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen TCK’nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezaların alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli ve 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK’nın 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması, müdafii huzurunda savunmasının alınması ve zorunlu müdafiin karar duruşmasında hazır bulunması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-h maddelerine aykırı davranılması suretiyle savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, 5271 sayılı CMK’nın 304/2-a maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın Kocaeli 3. Asliye Ceza Mahkemesine, kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmesine, 05.12.2024 tarihinde oy birliğiyle karar verildi.
