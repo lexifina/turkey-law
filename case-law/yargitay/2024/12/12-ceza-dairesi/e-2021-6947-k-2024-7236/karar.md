@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2021/6947 E. , 2024/7236 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/4532 E., 2019/1362 K.
+SUÇ : 2863 sayılı Kanuna aykırılık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Antalya Bölge Adliye Mahkemesi (10). Ceza Dairesinin, 16.05.2019 tarihli ve 2018/4532 Esas, 2019/1362 Karar sayılı kararının, sanık ... katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+Katılan vekilinin yüzüne karşı verilip 16.05.2019 tarihinde tefhim edilen kararı, 5271 sayılı CMK'nın 291/1. maddesinde belirlenen 15 günlük kanunî sürede 20.05.2019 tarihli temyiz nedeni içermeyen süre tutum dilekçesi ile temyiz ettiği, katılan vekiline gerekçeli kararın 10.06.2019 tarihinde tebliğ edildiği, sanığa gerekçeli kararın 01.06.2019 tarihinde tebliğ edilmesi üzerine, sanığın 12.06.2019 tarihli temyiz nedeni içermeyen dilekçe ile temyiz ettiği, yapılan tebligatlarda, 5271 sayılı CMK'nın 295/1. maddesi uyarınca temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren 7 günlük ek süre içerisinde temyiz nedenlerini bildirir ek dilekçe sunabileceğinin, bu süre içerisinde yasal düzenlemeye uygun şekilde temyiz sebebi bildirmemesi hâlinde sebep yokluğundan temyiz talebinin reddedileceğinin ihtar edilmediği anlaşıldığından, söz konusu eksikliğin giderilmesi için Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 25.10.2023 tarihli ve 2023/6-93 Esas, 2023/549 Karar sayılı kararına göre katılanlar vekiline ve sanığa yapılacak meşruhatlı tebligatla 5271 sayılı CMK'nın 295/1. maddesi uyarınca tebliğden itibaren 7 günlük ek süre içerisinde yasal düzenlemeye uygun şekilde temyiz sebebi bildirilmesi gerektiği, aksi hâlde sebep yokluğundan temyiz talebinin reddedilebileceği ihtarı ile usûlüne uygun şekilde gerekçeli kararın tebliği ile tebliğ - tebellüğ evrakının ve verilmesi durumunda gerekçeli temyiz dilekçesinin dava dosyasına eklenmesi, verilmemesi durumunda mevcut hâliyle süre tutum dilekçesine dayalı olarak inceleme yapılması amacıyla dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 05.12.2024 tarihinde karar verildi.
