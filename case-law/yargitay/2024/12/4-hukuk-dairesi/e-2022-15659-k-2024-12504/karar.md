@@ -1,0 +1,32 @@
+4. Hukuk Dairesi 2022/15659 E. , 2024/12504 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/882 E., 2022/884 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; 22.04.2019 tarihinde davacının sevk ve idaresindeki motosiklet ile davalı ... tarafından zorunlu mali mesuliyet sigortası yapılan aracın karıştığı çift taraflı trafik kazasında, davacının yaralandığını ve malul kaldığını, davalı ... şirketine başvuru yapıldığını ancak olumlu yanıt alınamadığını iddia ederek, açtığı belirsiz alacak davasında, fazlaya ilişkin hakları saklı kalmak kaydı ile 4.900,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri olmak üzere toplam 5.000,00 TL maddi tazminatın başvuru tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, sürekli iş göremezlik tazminatı talebini 49.294,00 TL'ye, geçici bakıcı gideri talebini 1.919,00 TL'ye artırmıştır.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; maluliyet oranının Adli Tıp Kurumu (ATK) 3. İhtisas Dairesi tarafından belirlenmesi gerektiğini, sigorta şirketinin sigortalı araç sürücüsünün kusuru oranında tazminattan sorumlu olduğunu, kusur incelemesi yaptırılması gerektiğini, olay sebebi ile elde edilen kazanımların tazminat hesabından düşülmesi gerektiğini, aktüer sıfatına sahip bilirkişi tarafından TRH-2010 Yaşam Tablosu ve % 1,65 teknik faiz ile hesap yapılması gerektiğini, Anayasa Mahkemesinin 17.07.2020 tarihli iptal kararının somut uyuşmazlıkta uygulanamayacağını, emniyet kemeri takılı olup olmadığı belirsiz olduğundan müterafik kusur indirimi yapılması gerektiğini, sigorta şirketinin faizden sorumluluğu bulunmadığını, aleyhe hüküm kurulacak olması halinde davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi' ne (AAÜT) göre belirlenen rakamın 1/5' i oranında olması gerektiğini savunarak davanın reddini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; tarafların iddia ve savunmaları, sunulan delillere ve benimsenen bilirkişi raporuna göre davanın kısmen kabulüne, 49.294,00 TL sürekli iş göremezlik tazminatı, 1.919,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 51.213,00 TL tazminatın 23.03.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; %20 müterafik kusur indirimi yapılması gerektine yönelik itirazların yerinde olduğu gerekçesi ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, davanın kısmen kabulüne, 40.970,40 TL'nin 22.03.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; eksik evrak ile sigorta şirketine başvuru yapıldığından talebin dava şartı yokluğundan reddi gerektiğini, progresif rant yöntemi ile hesabın hatalı olduğunu, Anayasa Mahkemesinin 17.07.2020 tarihli iptal kararının somut uyuşmazlıkta uygulanamayacağını, hesaplamanın TRH-2010 Yaşam Tablosu ve %1,8 teknik faiz ile yapılması gerektiğini, maluliyet raporunun hatalı olduğunu, ATK' dan rapor alınması gerektiğini, geçici bakıcı giderinin sigorta şirketinin sorumluluğunda bulunmadığını, kusur oranını kabul etmediklerini, yeniden rapor alınmadan karar verilmesinin hatalı olduğunu belirterek kararın bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Zorunlu Mali Sorumluluk Sigorta (ZMSS) poliçesi düzenlenen aracın karıştığı trafik kazası sonucu yaralanan ve malul kalan davacı sürücünün sürekli iş göremezlik tazminatı ve geçici bakıcı gideri talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, maluliyet raporunun kaza tarihi itibariyle geçerli maluliyet yönetmeliğine uygun hazırlanmış olmasına, hesaplama yönteminde hata bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 266 ve devamı maddeleri gereğince, çözümü özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar verilir.
+Dosyanın incelenmesinde; kaza sonrasında düzenlenen ve dosya içerisinde bulunan kaza tespit tutanağıyla; sigortalı araç sürücüsü kusursuz, davacı motosiklet sürücüsünün ise kusurlu olduğunun tespit edildiği, başka hakem yargılamasında alınan ve hükme dayanak yapılan bilirkişi raporunda ise; davacı sürücünün %25 oranında tali kusurlu olduğunun, diğer araç sürücüsünün ise %75 oranında asli kusurlu olduğunun tespit edildiği, Uyuşmazlık Hakem Heyetince bilirkişi raporundaki değerlendirmeye göre karar verildiği, İtiraz Hakem Heyetinin kusur incelemesi yaptırılmasına ilişkin itirazların reddine karar verdiği anlaşılmaktadır.
+İtiraz Hakem Heyetince kusur raporuna itibar olunarak hüküm kurulduğu anlaşılmaktadır. Yargılama makamlarınca raporlara neden itibar edildiği, kaza tespit tutanağının neden tercih edilmediği gerekçelendirilmeli veya kaza tespit tutanağı ve kusur raporu arasındaki çelişkiyi gideren ikinci bir rapor alınmalıdır.
+Şu durumda İtiraz Hakem Heyetince, dosyada mevcut kaza tespit tutanağı ve kusur raporundaki tespitler de irdelenmek suretiyle kusura ilişkin çelişkiyi giderecek yeni bir rapor alınması ve oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı olduğu şekilde hüküm kurulması doğru görülmemiştir.
+
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2-Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+
+Dosyanın mahkemeye gönderilmesine,09.12.2024 tarihinde oy birliğiyle karar verildi.
