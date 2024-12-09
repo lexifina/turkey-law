@@ -1,0 +1,28 @@
+11. Hukuk Dairesi 2024/4519 E. , 2024/8814 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/473 D.İş, 2024/482 Karar
+KARAR : Sigorta Tahkim Komisyon Kararının Saklanması
+İTİRAZ HAKEM HEYETİ
+SAYISI : 2024/İHK-14679
+KARAR : Başvuru konusu talebin kabulü
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince itirazın kısmen kabulüne karar verilmiştir.
+
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen kararı davalı vekili tarafından temyiz edilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+
+5684 sayılı Sigortacılık Kanunu'nun 30 uncu maddesinin onikinci fıkrası gereğince "...Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir..." 28.02.2023 tarihli ve 32118 sayılı Resmî Gazetede yayımlanan Sigortacılık Kanunu'nun 30 uncu Maddesinin On İkinci ve On Beşinci Fıkralarında Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğin 2 nci maddesi gereğince kesinlik sınırı 238.730,00 TL’dir.
+
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+
+Dosya içeriğine göre davalı yönünden kabul edilen ve temyize konu edilen toplam miktar 50.000,00 TL olup, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin karar tarihi itibari ile kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
+
+KARAR
+Açıklanan sebeple;
+Davalı vekilinin temyiz dilekçesinin miktardan REDDİNE,
+
+Peşin alınan temyiz karar harcının istek hâlinde ilgiliye iadesine,
+
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+
+09.12.2024 tarihinde oy birliğiyle karar verildi.
