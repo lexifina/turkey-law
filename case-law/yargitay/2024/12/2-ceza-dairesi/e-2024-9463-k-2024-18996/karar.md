@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/9463 E. , 2024/18996 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2023/3691 E., 2024/1047 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER: İlk derece mahkemesi kararı kaldırılarak beraat
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince sanık hakkında kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, beraat eden sanık lehine vekalet ücretine hükmedilmesi gerektiğine yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Dosya içeriğine göre ilk derece mahkemesince mala zarar verme suçundan kesin olarak adli para cezasına hükmedildiği ve bu hükme yönelik istinaf başvurunun reddine karar verildiği; Yargıtay Ceza Genel Kurulunun 14.03.2019 tarih ve 2019/4-6 Esas, 2019/214 Karar sayılı kararı ile Avukatlık Asgari Ücret Tarifesi’nin vekalet ücretinin tayininde davacı ve sanıkların adedini ya da bir sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip olunan dava dosyalarının sayısını esas ve ilke olarak alması, taraflara yükletilecek avukatlık ücretinin her dava dosyası için ayrı ayrı tayinini öngörmesi, ayrı ayrı dava açılmadıkça vekalet ücretinin de ayrı ayrı belirlenmesinin ve sanıklara sunulan avukatlık hizmetinin bölünmesinin mümkün bulunmamasının öngörülmesi karşısında belirtilen ilke ve kabuller nazara alındığında vekâlet ücretine hükmolunmayacağı belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesi kararı kaldırılarak sanığın beraatine dair verilen karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik temyiz isteminin esastan reddi ile hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Alanya 4. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.12.2024 tarihinde oy birliğiyle karar verildi.
