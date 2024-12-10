@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 20. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 20. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/514",
+  "karar_no": "2024/796",
+  "decision_date": "2024-12-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1093665400",
+  "source_id": "1093665400",
+  "source_sha256": "3c48ad6c15c7458a5cbd17b18e42f853d838708fbdebebfdb7de43158cd518aa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1093665400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
