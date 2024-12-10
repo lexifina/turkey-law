@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2024/17103 E. , 2024/17604 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/859 E., 2024/1107 K.
+İLK DERECE MAHKEMESİ : İstanbul 28. Ağır Ceza Mahkemesi
+SAYISI : 2023/112 E., 2024/117 K.
+SUÇ : Silahlı terör örgütüne üye olma 05.05.2023 (sanık ... yönünden)
+HÜKÜM :Sanıklar hakkında TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre,
+I-) Sanık ... hakkında kurulan hükme yönelik temyiz istemlerinin incelemesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün tebliğnameye uygun olarak ONANMASINA,
+II-) Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelemesinde;
+Oluş, iddia ve tüm dosya kapsamına göre; sanığın aşamalardaki savunmalarında ByLock kullanmadığını beyan etmesi, sanığın kullanımında olduğu kabul edilen "..." User İD numaralı ByLock tespit ve değerlendirme tutanağı içeriğine göre de sadece sanığın eşi ...' e ait olduğu tespit edilen "80379" İD numarasının ekli olması nazara alınarak;
+Sanığın savunmasının denetlenmesi, örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından, sanığın bildirdiği cep telefonu haricinde operasyonel hat kullanıp kullanmadığının ve başka hatlar üzerinden ByLock kullanıcısı olup olmadığının tespiti açısından çeşitli kurum ve kuruluşlara (hesabının bulunduğu bankalar, internet, elektrik, su, doğalgaz abonelikleri bulunan kurum ve kuruluşlara, ÖSYM vb) bildirdiği telefon hatları üzerinden araştırma yapılarak bu telefon hatlarına ilişkin ByLock kaydı bulunup bulunmadığının tespit edilmesi, var ise ayrıntılı ByLock tespit ve değerlendirme tutanağının dosyaya celp edilmesi, UYAP örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut ifade olup olmadığı araştırılıp bulunması halinde beyan ve ifadelerin onaylı örneklerinin dosya arasına getirtilmesi ile tüm bilgi ve belgelerin ilk derece yargılaması sonrasında gelen, sanıktan ele geçen dijital materyallere ilişkin imaj alma ve içerik çıkarma raporu ile birlikte duruşmada okunup tartışılması, tespiti halinde sanıkla ilgili beyan sahiplerinin tanık sıfatıyla, doğrudan aleni duruşmada sanıkların huzurunda veya 5271 sayılı CMK’nın 180/1-2-5 inci maddesi gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181/1 inci maddesinde öngörülen usule riayet edilmek suretiyle istinabe yoluyla dinlenmelerinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükümlerin 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İstanbul 28. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.12.2024 tarihinde oy birliğiyle karar verildi.
