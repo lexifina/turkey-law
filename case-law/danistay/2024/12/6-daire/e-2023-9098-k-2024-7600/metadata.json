@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "6. Daire",
+  "chamber_as_listed": "6. Daire",
+  "esas_no": "2023/9098",
+  "karar_no": "2024/7600",
+  "decision_date": "2024-12-11",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1190449400",
+  "source_id": "1190449400",
+  "source_sha256": "3f03e4a5be03ba2a742cfde4f9cfb93f97c0597d892d503e0c46321bd2cf1b6b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1190449400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
