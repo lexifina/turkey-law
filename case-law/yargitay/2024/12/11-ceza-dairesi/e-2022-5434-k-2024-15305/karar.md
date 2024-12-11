@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2022/5434 E. , 2024/15305 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/434 E. 2021/702 K.
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+1. Sanık ... Hakkında Hizmet Nedeniyle Güveni Kötüye Kullanma Suçundan Kurulan Hüküm Yönünden
+Sanığın üzerine atılı "hizmet nedeniyle güveni kötüye kullanma" suçunun 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı Kanun'un 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, katılan vekili ve sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+2. Sanık ... Hakkında Suç Eşyasının Satın Alınması veya Kabul Edilmesi Suçundan Kurulan Hüküm Yönünden
+5271 sayılı Kanun'un 253/21 ve Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 34. maddeleri gereğince "şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu" tarihten "uzlaşmanın sağlanamadığına ilişkin raporun uzlaştırma bürosuna verildiği" tarihe kadar zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+Her ne kadar gerekçeli kararda suç tarihi, katılan vekilinin suç duyurusunda bulunduğu 10.01.2013 tarihi olarak belirtilmiş ise de; katılanın 2010 yılında bankadan kredi çekerek aldığı 15 kg altını sanık ...'e ... Dövüz Bürosu'na götürmesi için verdiğini beyan etmesi karşısında suç tarihinin en aleyhe kabulle 31.12.2010 tarihi olduğu belirlenerek yapılan incelemede;
+Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 165. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66/1-e ve 67/4. maddeleri gereği öngörülen 12 yıllık olağanüstü zamanaşımı süresinin suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekili ve sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak oy birliğiyle DÜŞMESİNE,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.12.2024 tarihinde karar verildi.
