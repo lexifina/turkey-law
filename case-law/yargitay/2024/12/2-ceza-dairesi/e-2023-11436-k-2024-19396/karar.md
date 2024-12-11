@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/11436 E. , 2024/19396 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2022/658 E., 2022/1096 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanığın ait adli sicil kaydında yer alan ve tekerrür esas alınan Ankara 9. Asliye Ceza Mahkemesince verilmiş 28.11.2013 karar tarihli, 2013/369 Esas, 2013/675 Karar sayılı ilamı uyarınca verilen 9 ay hapis cezasının 5237 sayılı Türk Ceza Kanunu'nun 157/1. maddesi uyarınca verilmiş olduğu, bahse konu suçun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesi uyarınca uzlaştırma kapsamına alındığı, bu kapsamda UYAP kayıtlarından yapılan incelemede, tekerrüre esas alınan ilam ile ilgili Ankara 9. Asliye Ceza Mahkemesinin 09.05.2022 tarihli ek kararı ile uzlaşmanın sağlandığından bahisle sanık hakkında düşme kararı verildiği, dolayısıyla bu ilamın tekerrüre esas alınamayacağı ancak sanığa ait adli sicil kaydındaki 5237 sayılı Kanun'un 141/1 ve 143. maddeleri uyarınca verilmiş 1 yıl 3 ay hapis cezasını içeren Ankara 38. Asliye Ceza Mahkemesinin 01.10.2015 tarih ve 2015/198 Esas, 2015/654 Karar sayılı ilamın tekerrüre esas olduğu ve bu mahkumiyet hükmünün tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine "... Ankara 38. Asliye Ceza Mahkemesinin 01.10.2015 tarih ve 2015/198 Esas, 2015/654 Karar sayılı ilamının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi'' ibaresinin eklenmesine, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Ankara 9. Asliye Ceza Mahkemesince verilmiş 28.11.2013 karar tarihli, 2013/369 Esas, 2013/675 Karar sayılı kararına konu 9 ay hapis cezası esas alınarak belirlenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.12.2024 tarihinde oy birliğiyle karar verildi.
+
+#########
