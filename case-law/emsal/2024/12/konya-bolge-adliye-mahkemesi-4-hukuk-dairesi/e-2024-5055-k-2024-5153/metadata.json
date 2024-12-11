@@ -1,0 +1,14 @@
+{
+  "court": "Konya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Konya Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2024/5055",
+  "karar_no": "2024/5153",
+  "decision_date": "2024-12-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1097533300",
+  "source_id": "1097533300",
+  "source_sha256": "6864da7bfc2e9efd0f43aac94bd15eab01cdd23e34e58ae259f80db7c4cbbbf3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1097533300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
