@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2023/4330 E. , 2024/15356 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI : 2022/393 Esas, 2023/81 Karar
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanık hakkında tekerrüre esas alınan 5237 sayılı Kanun'un 157/1. maddesinde düzenlenen dolandırıcılık suçunun, 6763 sayılı Kanun ile 5271 sayılı Kanun'un 253. maddesinde yapılan değişiklikle uzlaşma kapsamına alınmış olması nedeniyle, uzlaştırma işleminin yerine getirilip getirilmediği araştırılarak, sonucuna göre söz konusu ilamın esas alınarak tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+İstanbul Anadolu 9. Asliye Ceza Mahkemesinin 08/12/2015 tarih, 2015/280 Esas ve 2015/619 Karar sayılı ilk hükmüne yönelik, PTT A.Ş 'nin suçtan doğrudan zarar görmediği ve davaya katılma ve hükmü temyiz hakkının bulunmadığı değerlendirilerek temyiz talebinin reddine karar verildiği anlaşılmakla, aleyhe temyiz bulunmadığından, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 326/son maddesi uyarınca sanığın ceza miktarı itibarıyla kazanılmış hakkı bulunduğu gözetilmeden fazla ceza tayini,Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının ilgili kısmına "5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 326/son maddesi uyarınca sanığın kazanılmış hakkı gözetilerek sonuç ceza miktarı itibarıyla 1 yıl 6 ay hapis 2.000 TL adli para cezası ile cezalandırılmasına," cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün Tebliğname' ye kısmen uygun olarak oy birliğiyle DÜZELTİLEREK ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.12.2024 tarihinde karar verildi.
