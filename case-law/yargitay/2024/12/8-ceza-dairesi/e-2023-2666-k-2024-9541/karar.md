@@ -1,0 +1,24 @@
+8. Ceza Dairesi 2023/2666 E. , 2024/9541 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI :2023/5 Değişik İş
+SUÇ :6136 sayılı Kanun'a aykırılık
+KARAR :İtirazın kabulü
+TEBLİĞNAME GÖRÜŞÜ :İlgili Kararın Kanun Yararına Bozulması
+
+6136 sayılı Kanun'a muhalefet suçundan hükümlü ...'nin, 6136 sayılı Kanun'un 13 üncü maddesinin birinci fıkrası ve 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 52 nci maddesinin ikinci fıkrası gereğince 1 yıl hapis ve 600,00 Türk lirası adli para cezası ile cezalandırılmasına dair Batman 1. Ağır Ceza Mahkemesinin 28.12.2021 tarihli ve 2020/298 Esas, 2021/894 Karar sayılı kararının Diyarbakır Bölge Adliye Mahkemesi 6. Ceza Dairesinin 06.04.2022 tarihli ve 2022/223 Esas, 2022/681 Karar sayılı kararı ile istinaf başvurusunun esastan reddine karar verilerek kesinleşmesini müteakip, Batman Cumhuriyet Başsavcılığının 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) geçici 5 inci maddesinin (d) bendinde yer alan "kovuşturma evresine geçilmiş, hükme bağlanmamış" ibaresinin aynı bentte yer alan seri muhakeme usulü yönünden Anayasa'ya aykırı olduğundan bahisle iptaline dair Anayasa Mahkemesinin 21.04.2022 tarihli ve 2020/787 Esas, 2022/44 Karar sayılı kararı üzerine oluşan yeni duruma göre lehe olan hükümlerin uygulanması ve infazın durdurulmasına yönelik talebinin kabulü ile infazın durdurulmasına ve dosyanın seri muhakeme usulünün uygulanması amacıyla soruşturma Cumhuriyet Başsavcılığına gönderilmesine ilişkin Batman 1. Ağır Ceza Mahkemesinin 08.08.2022 tarihli ve 2020/298 Esas, 2021/894 sayılı ek kararını takiben, Anayasa Mahkemesi iptal kararlarının geriye yürümeyeceği ve seri muhakeme usulünün uygulanmasına imkanı bulunmadığından bahisle kovuşturmaya yer olmadığına dair Batman Cumhuriyet Başsavcılığının 01.12.2022 tarihli ve 2022/21150 soruşturma, 2022/12561 sayılı kararı sonrasında, infazın aynen devamına ilişkin Batman 1. Ağır Ceza Mahkemesinin 23.12.2022 tarihli ve 2020/298 Esas ve 2021/894 Karar sayılı ek kararına karşı yapılan itirazın kabulü ile itiraza konu ek kararın kaldırılmasına dair mercii Batman 2. Ağır Ceza Mahkemesinin 06.01.2023 tarihli ve 2023/5 değişik iş sayılı kararının karar tarihi itibariyle kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı Kanun'un 309 uncu maddesinin birinci fıkrası uyarınca, 13.05.2023 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığı'nın 12.07.2023 tarihli ve KYB-2023/65332 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma isteminin;
+" ....sanığın mahkumiyetine konu suçun, 5271 sayılı Kanun'un 250. maddesi gereğince seri muhakeme usulüne tabi olduğu, Batman 1. Ağır Ceza Mahkemesinin 28/12/2021 tarihli kararının 06/04/2022 tarihinde kesinleştiği, Anayasa Mahkemesi'nin 21/04/2022 tarihli ve 2020/87 esas, 2022/44 sayılı kararının 02/08/2022 tarihli ve 31911 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girdiği, Türkiye Cumhuriyeti Anayasası'nın 153/5. maddesine göre Anayasa Mahkemesi iptal kararlarının geriye yürümeyeceği, anılan kararın kovuşturma evresinin ise iptal kararı yürürlüğe girmeden sona erdiği ve iptal kararının yürürlüğe girmesinden önce mahkemesince karar verilip kesinleştirildiği anlaşılmakla, yürürlük tarihinden önce hükme bağlanmış kararlar hakkında uyarlama yargılaması yapılamayacağı gözetilmeden, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmemiştir."
+şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+İnceleme konusu hükümde, hükümlünün mahkumiyetine konu suçun, 5271 sayılı Kanunu'nun 250 nci maddesi gereğince seri muhakeme usulüne tâbi olduğu, ancak kararın 28.12.2021 tarihinde verildiği ve 06.04.2022 tarihinde kesinleştiği, Anayasa Mahkemesinin 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararının 02.08.2022 tarihli ve 31911 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girdiği dikkate alındığında, kovuşturma evresinin iptal kararı yürürlüğe girmeden sona erdiği ve iptal kararının yürürlüğe girmesinden önce mahkemesince karar verilip kesinleştirildiği anlaşılmakla, yürürlük tarihinden önce hükme bağlanmış kararlar hakkında yeniden uyarlama yargılaması yapılamayacağı gözetildiğinde, itirazın reddi yerine kabulüne karar verilmesi hukuka aykırı olup kanun yararına bozma talebi yerinde görülmüştür
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Batman 2.Ağır Ceza Mahkemesinin 06.01.2023 tarihli ve 2023/5 değişik iş sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (b) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.12.2024 tarihinde karar verildi.
