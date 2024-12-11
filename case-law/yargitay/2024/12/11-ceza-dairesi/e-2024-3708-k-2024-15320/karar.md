@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2024/3708 E. , 2024/15320 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi İstanbul
+SAYISI : 2022/428 E. 2024/35 K.
+SUÇLAR : Sahte fatura düzenleme, defter, kayıt ve belgeleri gizleme
+HÜKÜMLER : Mahkumiyet, düşme
+TEMYİZ EDENLER : Katılan vekili, sanık
+TEBLİĞNAME GÖRÜŞÜ : Onama, düşme
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Hüküm fıkrasının "B1" bendinde "2012 ve 2013 takvim yılları" yerine maddi hata sonucu "2014 ve 2015 takvim yılları" yazıldığı anlaşılmış olup, bu maddi hatanın mahallinde düzeltilmesi mümkün görülmüştür.
+Her ne kadar sanık hakkında 2011 takvim yılında sahte fatura düzenleme suçu yönünden olağanüstü zamanaşımının gerçekleştiğinden bahisle düşme kararı verilmiş ise de; sanık hakkında 2012 ve 2013 takvim yıllarında sahte fatura düzenleme suçundan da kamu davası açıldığı, 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 7394 sayılı Kanun’un 4. maddesiyle 213 sayılı Kanun'un 359. maddesine eklenen “Bu maddede düzenlenen suçların birden fazla takvim yılı veya vergilendirme dönemi içinde aynı suç işleme kararının icrası kapsamında işlenmesi halinde, Türk Ceza Kanununun 43 üncü maddesi uygulanır.” fıkrası ve 5237 sayılı Kanun'un 66/6. maddesinde yer alan “Zamanaşımı, ... zincirleme suçlarda son suçun işlendiği günden, ... itibaren işlemeye başlar” hükümleri birlikte değerlendirildiğinde, dosya kapsamında toplanan delillere göre, sanığın farklı yıllardaki eylemleri arasında hukuki veya fiili kesintinin bulunmaması nedeniyle eylemlerin farklı yıllar içinde aynı suç işleme kararının icrası kapsamında zincirleme şekilde gerçekleştirildiğinin anlaşılması karşısında, 2011 takvim yılı yönünden de suç tarihinin, 2013 yılında düzenlenen son fatura tarihi itibarıyla en aleyhe kabulle 31.12.2013 olduğu ve hüküm tarihi itibarıyla olağanüstü zamanaşımı süresinin gerçekleşmediği gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı ise de;
+Sanığın yargılama konusu defter, kayıt ve belgeleri gizleme ile 2011, 2012 ve 2013 takvim yıllarında sahte fatura düzenleme eylemleri için, 213 sayılı Vergi Usul Kanunu'nun 359/a ve 359/b maddeleri uyarınca belirlenecek cezaların türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımının, kesen son sebep olan sanık hakkında mahkumiyet hükümlerinin kurulduğu 17.04.2015 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devam edilerek hüküm kurulması,
+Yasaya aykırı, katılan vekili ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince Tebliğname'ye kısmen uygun olarak oy birliğiyle DÜŞMESİNE,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.12.2024 tarihinde karar verildi.
