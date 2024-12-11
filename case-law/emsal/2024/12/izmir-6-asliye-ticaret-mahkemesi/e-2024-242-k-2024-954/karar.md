@@ -1,0 +1,30 @@
+T.C.
+İZMİR
+6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/242 Esas
+KARAR NO : 2024/954
+DAVA : Tazminat (Rücuen Tazminat)
+DAVA TARİHİ: 08/09/2022
+KARAR TARİHİ: 11/12/2024
+Mahkememizde görülen Tazminat davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesiyle; İzmir ... Sulh Hukuk Mahkemesi'nin 06.03.2018 tarihli ... Esas ... Karar sayılı kararı ile ...'nin 13.02.2007 tarihinde ölümü ile mirasının 1 pay kabul edilerek Hazine'ye aidiyetine karar verildiğini, murisin malvarlığı araştırmasında ... Bankası ... Şubesinden gelen yazıda murise ait mevduat hesabındaki 355.669,83 TL'nin İzmir ... Sulh Hukuk Mahkemesi'nin 28.03.2014 tarihli ... Esas ... Karar sayılı kararına göre murisin mirasçısı olan ...'a 25.04.2014 tarihinde ödenerek hesabın kapatıldığının bildirildiğini, mirasçılık belgesi incelendiğinde sahteliğinin gözle görülecek kadar net olduğunu, gerek yazı karakterleri gerekse mühür kısmının küçüklüğü ile sahteliğin ilk bakışta anlaşıldığını, murise ait parayı sahte mirasçılık belgesine dayanarak ödeyen davalı bankanın özen yükümlüğünü yerine getirmeyerek davacı Hazine'nin zararına sebebiyet verdiğini beyan ederek davanın kabulü ile fazlaya ilişkin hakları saklı kalması kaydıyla 355.669,83 TL'nin 25.04.2014 tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini, yargılama giderleri ve vekalet ücretinin davalı üzerine bırakılmasını talep etmiştir.
+Davalı vekili cevap dilekçesiyle; talep edilen ana paranın Hazinenin arabuluculuk yoluna başvurduğu tarih olan 29.08.2022 tarihinden itibaren işleyen yasal faizi ile birlikte 10.10.2022 tarihinde ödendiğini, davanın konusuz kaldığını, ancak, dava dilekçesinde ödeme itibaren işleyecek avans faizi ile birlikte tahsilinin talep edildiğini, Türk Ticaret Kanunu'nun 8/1. maddesine göre ticari işlerde faiz oranının serbestçe belirlenebileceğini, bununla birlikte aynı Kanunun 9. maddesine göre ticari işler açısından kanuni faiz, ana para ve temerrüt faizi konularında ilgili mevzuat hükümlerinin uygulandığını, ticari işlerde uygulanacak kanuni faiz ve temerrüt faizinin 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunda düzenlendiğini ve miktarı sözleşme ile tespit edilmemişse faiz oranının yıllık %9 olarak belirlendiğini, avans faizi talebinde bulunulmasının hukuka aykırı olduğunu, yasal faizi ile birlikte ana para borcu ödendiğinden davanın konusuz kaldığını, bu yönde karar verilmesini, bakiye faiz alacağı talebi yönünden davanın reddine karar verilmesini, yargılama gideri ve vekalet ücretinin davacı üzerine bırakılmasını talep etmiştir.
+Dava İzmir ... Asliye Ticaret Mahkemesi'nde açılmış, Mahkemenin ... Esas ... Karar sayılı kararı ile görevsizlik nedeniyle davanın usulden reddine karar verilmiş, İzmir Bölge Adliye Mahkemesi ... Hukuk Dairesi'nin ... Esas ... Karar sayılı ilamı ile görevli mahkemenin Asliye Ticaret Mahkemeleri olduğu gerekçesiyle kararın kaldırılmasına karar verilmesi üzerine yapılan yargılamada İzmir ... Asliye Ticaret Mahkemesi'nin ... Esas ... Karar sayılı gönderme kararı ile dosya Mahkememize gönderilmiş, dosyanın yukarıda yazılı esas sırasına kaydı yapılarak yargılamaya devam edilmiştir.
+İzmir Cumhuriyet Başsavcılığı'nın ... sayılı soruşturma dosyası, İzmir ... Sulh Hukuk Mahkemesi'nin ... Esas dosyası celbedilmiş, bilirkişi raporu alınmıştır.
+Dava; davalı bankanın özen yükümlüğünü yerine getirmeyerek davacı Hazine zararına sebebiyet verdiği iddiasına dayalı 355.669,83 TL'nin tahsili istemine ilişkindir.
+Dava tarihinden sonra 10.10.2022 tarihinde davalı banka tarafından davacı Hazineye 359.090,11 TL ödeme yapıldığı, davanın dava konusu alacak yönünden konusu kaldığı, davalı vekili tarafından 355.669,83 TL alacağın arabuluculuğa başvuru tarihi olan 29.08.2022 tarihinden itibaren işleyen yasal faizi ile birlikte ödendiğinin beyan edildiği, dava dilekçesinde alacağın dava dışı ...'a ödeme tarihi olan 25.04.2014 tarihinden itibaren avans faizi ile birlikte tahsilinin talep edildiği, davalının dava tarihinden önce temerrüte düşürülmediği, bu nedenle dava tarihinden itibaren yasal faiz işletilmesi gerektiği, 08.09.2022 tarihinden ödeme tarihi olan 10.10.2022 tarihine kadar işlemiş faiz alacağının 2.845,36 TL olduğu (32 gün, %9) davalı tarafından alacak ve ödeme tarihine kadar işlemiş faiz alacağının ödendiği, davanın konusuz kaldığı anlaşılmakla esas hakkında karar verilmesine yer olmadığına karar vermek gerekmiş, davalı tarafından dava tarihinden sonra ödeme yapıldığından arabuluculuk ücreti yargılama giderlerinden sayılarak davaya sebebiyet veren davalıdan tahsiline karar verilerek (İzmir Bölge Adliye Mahkemesi ... Hukuk Dairesi'nin 08.09.2023 tarihli, Dosya No : ... Karar No : ... sayılı ilamı) aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:
+Dava konusuz kaldığından esas hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+Alınması gereken 427,60 TL başvurma harcı ve 427,60 TL ilam harcı olmak üzere toplam 855,20 TL harcın davalıdan tahsili ile Hazineye irat kaydına,
+Davacı tarafından davada sarf edilen 43,00 TL posta ücreti, 97,00 TL tebligat gideri, 2.700,00 TL bilirkişi ücreti olmak üzere toplam 2.840,00 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT'ye göre hesaplanan 30.000,00 TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+
+Zorunlu arabuluculuk kapsamında suçüstü ödeneğinden ödenen 1.560,00 TL arabuluculuk giderinin davalıdan tahsili ile Hazineye irat kaydına,
+Bakiye avans hakkında HMK'nın 333. maddesine göre işlem yapılmasına,
+Dair, taraf vekillerinin yüzüne karşı, (davalı vekili e-duruşma) kararın tebliğinden itibaren 2 hafta içerisinde, mahkememize veya bulunduğu yerde varsa Asliye Ticaret Mahkemesi'ne, yoksa Asliye Hukuk Mahkemesine verilecek istinaf dilekçesi ile, İzmir Bölge Adliye Mahkemesi nezdinde, istinaf kanun yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı. 11/12/2024
+Katip ...
+e-imzalı
+Hakim ...
+e-imzalı
