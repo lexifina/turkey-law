@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2024/16238 E. , 2024/19477 K.
+
+"İçtihat Metni"TUTUKLU
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/2539 E., 2024/1838 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Ret, ret, onama
+I) Sanık ... hakkında kurulan hükümlerin temyiz incelemesinde;
+Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 10.09.2024 tarihli ve 2024/2539 Esas, 2024/1838 Karar sayılı kararının sanık müdafîî tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık müdafiinin, kanunî süresi içinde sunduğu 22.10.2024 tarihli temyiz dilekçesi sunduğu, öncesinde sanığın 17.10.2024 tarihli dilekçesi ile temyiz isteminden vazgeçtiğini, "cezasının onaylanmasını" talep ettiğinin anlaşılması karşısında, sanığın bu isteminin temyizden vazgeçme iradesi taşıdığı kabul edildiğinden, bu aşamada yetkisi bulunmayan müdafiinin temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 5271 sayılı Kanun'un 298/1. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II) Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, 5271 sayılı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık müdafiinin temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak, REDDİNE,
+
+III)Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, diğer sanığın atfı cürüm niteliğindeki beyanları dışında mahkûmiyete yeterli delil bulunmadığına, etkin pişmanlık hükümlerinin uygulanmadığına, 5237 sayılı Kanun'un 39. maddesi uyarınca hüküm kurulması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, düzeltilerek istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Şanlıurfa 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.12.2024 tarihinde oy birliğiyle karar verildi.
