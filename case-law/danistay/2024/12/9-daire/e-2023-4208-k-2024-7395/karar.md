@@ -1,0 +1,51 @@
+Danıştay 9. Daire Başkanlığı 2023/4208 E. , 2024/7395 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2023/4208
+Karar No : 2024/7395
+
+TEMYİZ EDEN (DAVALI) : ... Defterdarlığı-...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı adına, ... Petrol İnşaat Temizlik Gıda Sanayi ve Ticaret Limited Şirketinin vergi borçları nedeniyle kanuni temsilci sıfatıyla adına düzenlenen ... tarih ve ... sayılı ödeme emrinin iptali istemine ilişkindir.
+İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının kanuni temsilcilik görevinin sona ermesinden sonra asıl borçlu şirket adına 7256 sayılı Kanun uyarınca gerçekleştirilen yapılandırma nedeniyle şirkete ait vergi borcunun nitelik değiştirip yeni bir borç haline geldiği ve yapılandırılan vergi borcuna ilişkin yeni bir hukuki durumun ortaya çıktığı sonucuna ulaşıldığından, borcun yapılandırıldığı dönemde şirketle herhangi bir hukuki ilişkisi kalmayan davacının kanuni temsilci sıfatıyla sorumlu tutulamayacağı gerekçesiyle davanın kabulüne, ödeme emrinin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi Kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 35. ve mükerrer 35. maddeleri uyarınca düzenlenen dava konusu ödeme emrinde hukuka aykırılık bulunmadığı iddiasıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ: Temyiz isteminin kabulü ile usul ve yasaya aykırı olan kararın bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY:
+Davacı adına, ... Petrol İnşaat Temizlik Gıda Sanayi ve Ticaret Limited Şirketinin vergi borçları nedeniyle kanuni temsilci sıfatıyla adına düzenlenen ... tarih ve ... sayılı ödeme emrinin iptali istenilmektedir.
+
+İLGİLİ MEVZUAT:
+213 sayılı Vergi Usul Kanunu'nun 10. maddesinde, tüzel kişilerle küçüklerin ve kısıtlıların, vakıflar ve cemaatler gibi tüzel kişiliği olmayan teşekküllerin mükellef veya vergi sorumlusu olmaları halinde bunlara düşen ödevlerin kanuni temsilcileri tarafından yerine getirileceği, yukarıda yazılı olanların bu ödevleri yerine getirmemeleri yüzünden mükellef veya vergi sorumlularının varlığından tamamen veya kısmen alınamayan vergi ve buna bağlı alacakların, kanuni ödevleri yerine getirmeyenlerin varlıklarından alınacağı belirtilmiştir.
+17/11/2020 tarih ve 31307 sayılı Resmi Gazete'de yayımlanan 7256 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun'un 3. maddesinin, 6. fıkrasında, bu Kanuna göre ödenmesi gereken taksitlerin ilk ikisinin süresinde ve tam ödenmesi koşuluyla, kalan taksitlerden; bir takvim yılında iki veya daha az taksitin, süresinde ödenmemesi veya eksik ödenmesi hâlinde, ödenmeyen veya eksik ödenen taksit tutarlarının son taksiti (peşin ödeme seçeneğinin tercih edilmesi hâlinde ilk taksiti) izleyen ayın sonuna kadar, gecikilen her ay ve kesri için 6183 sayılı Kanunun 51 inci maddesine göre belirlenen gecikme zammı oranında hesaplanacak geç ödeme zammı ile birlikte ödenmesi şartıyla bu Kanun hükümlerinden yararlanılacağı, ilk iki taksitin süresinde tam ödenmemesi ya da süresinde ödenmeyen veya eksik ödenen diğer taksitlerin belirtilen şekilde de ödenmemesi veya bir takvim yılında ikiden fazla taksitin süresinde ödenmemesi veya eksik ödenmesi hâlinde bu Kanun hükümlerinden yararlanma hakkının kaybedileceği, 8. fıkrasında, bu Kanun kapsamına giren alacakların altıncı fıkrada belirtilen şekilde tamamen ödenmemiş olması hâlinde borçluların, ödedikleri tutarlar kadar bu Kanun hükümlerinden yararlanacakları, Kanun kapsamında yapılandırıldığı hâlde bu Kanunda öngörülen süre ve şekilde ödenmeyen alacakların yapılandırma öncesi türü ve vadesi dikkate alınarak takip işlemlerinin ilgili mevzuat kapsamında yapılacağı ve bu Kanunun yayımı tarihinden önce başlamış olan takip işlemlerinin geçerliliğini koruyarak kaldığı yerden devam edeceği hükme bağlanmıştır.
+Bazı Alacakların Yeniden Yapılandırılmasına İlişkin 7256 Sayılı Kanun Genel Tebliği'nin (Seri No:1) “II- Alacakların Yapılandırılmasına İlişkin Açıklamalar” başlıklı kısmının "D- Taksitlerin Süresinde Ödenmemesi Halinde Yapılacak İşlemler” başlıklı bölümünün “4- İhlal Hâlinde Alacakların Takibi” başlıklı alt bölümünde, "7256 sayılı Kanunun 3 üncü maddesinin sekizinci fıkrasında “(8) Bu Kanun kapsamına giren alacakların altıncı fıkrada belirtilen şekilde tamamen ödenmemiş olması hâlinde borçlular, ödedikleri tutarlar kadar bu Kanun hükümlerinden yararlanırlar. Kanım kapsamında yapılandırıldığı hâlde bu Kanunda öngörülen süre ve şekilde ödenmeyen alacakların yapılandırma öncesi türü ve vadesi dikkate alınarak takip işlemleri ilgili mevzuat kapsamında yapılır ve bu Kanunun yayımı tarihinden önce başlamış olan takip işlemleri geçerliliğini koruyarak kaldığı yerden devam eder.” hükmü yer almaktadır. Bu hükme göre, Kanun kapsamında yapılandırıldığı halde Kanunda öngörülen süre ve şekilde ödenmeyen alacakların, yapılandırma öncesi türü ve vadesi dikkate alınarak takip işlemleri ilgili mevzuat kapsamında yapılacak ve bu Kanunun yayımı tarihinden önce başlamış olan takip işlemleri geçerliliğini koruyarak kaldığı yerden devam edecektir. Dolayısıyla, alacakların Kanun hükümlerinden yararlanmak suretiyle yapılandırılması bu alacakların niteliğini değiştirmediğinden, Kanunda öngörülen süre ve şekilde ödenmeyen alacakların yapılandırma öncesi türü ve vadesi dikkate alınarak, daha önce yapılan takip işlemleri yenilenmeksizin, bu işlemlere kaldığı yerden devam edilecektir. Diğer taraftan, alacağın ödenmesinden sorumlu olan diğer kişiler (213 ve 6183 sayılı Kanunlar ile diğer kanunlarda yer alan sorumluluk düzenlemeleri nedeniyle mirasçılar, kefiller, şirket ortakları ve kanuni temsilciler gibi amme borçlusu sayılan kişiler) hakkında yapılan takip işlemlerine de Kanunun 3 üncü maddesinin sekizinci fıkrasına göre kaldığı yerden devam edilmesi gerekmektedir." hükümlerine yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Önceki yapılandırma kanunlarından farklı olarak 7256 sayılı Kanun ve sonrasında yayımlanan 7326, 7440 sayılı Kanunlarla, kanun kapsamında yapılandırıldığı hâlde bu kanunda öngörülen süre ve şekilde ödenmeyen alacakların yapılandırma öncesi türü ve vadesi dikkate alınarak takip işlemlerinin ilgili mevzuat kapsamında yapılacağı ve kanunun yayımı tarihinden önce başlamış olan takip işlemlerinin geçerliliğini koruyarak kaldığı yerden devam edeceği yönünde hüküm getirildiği, bu hüküm dikkate alındığında 7256, 7326 ve 7440 sayılı Yasalar uyarınca yapılandırılıp koşulları ihlal edilen kamu alacaklarının yeniden takibi sırasında yapılandırma öncesi yapılan işlemlerin geçerliliğini koruduğu ve takibin, hangi aşamada kaldıysa o aşamadan devam edeceği hususunun açıkça belirtildiği görülmüştür.
+Yukarıda yer verilen mevzuatın birlikte değerlendirilmesinden, asıl borçlu şirket tarafından 7256, 7326 ve 7440 sayılı Kanunlar'dan yararlanılarak borçların yapılandırılması daha sonra yükümlülüklerin yerine getirilmemesi nedeniyle hakkın kaybedilmesi ve bunun sonucunda yapılandırmanın iptali durumunda borcun yapılandırma öncesi türü ve vadesi dikkate alınarak takibe devam edileceği, daha önceden yapılan takip işlemlerinin kaldığı yerden devam edeceği, başka bir anlatımla yapılandırmanın borcun takibinde gelinen aşamayı değiştirmeyeceği, bu nedenle de asıl borçlu şirket adına 6183 sayılı Kanun kapsamındaki alacakların yapılandırılması halinde yeniden ödeme emri düzenlenmesine gerek olmadığı gibi kanuni temsilcinin veya şirket ortağının sorumluluğunun da kaldığı yerden devam edeceği açıktır. Dolayısıyla, yapılandırma şartlarının ihlali nedeniyle tecilin iptal edilmesi durumunda borcun usulüne uygun kesinleşip kesinleşmediği, şirketten tahsil imkanını bulunup bulunmadığı yine borcun zamanaşımına uğrayıp uğramadığı ve kanuni temsilci sıfatıyla yapılan takiplerde kanuni temsilcinin sorumluluğunun bulunup bulunmadığı hususlarında değerlendirme yapılması gerekmektedir.
+Dosyanın incelenmesinden; asıl borçlu şirketin vergi borçlarının, davacının kanuni temsilcilikten ayrıldığı 18/01/2019 tarihinden sonra, 7256 sayılı Kanun kapsamında yapılandırıldığı, yapılandırılan borçlar ilişkin ödeme yapılmadığından tecil dosyasının iptal edildiği, asıl borçlu şirketten tahsil edilemeyeceği anlaşılan bu borçların tahsili amacıyla şirketin 28/10/2015 - 18/01/2019
+tarihleri arasında kanuni temsilcisi olan davacı adına düzenlenen dava konusu ödeme emrinin iptali istemiyle bakılan davanın açıldığı anlaşılmıştır.
+Vergi Mahkemesince, ödeme emri içeriği borçların 7256 sayılı Kanun kapsamında yapılandırıldığı esnada şirketin kanuni temsilcisi olmayan davacının anılan borçlardan sorumlu tutulması mümkün olmadığından davacı adına tanzim edilen dava konusu ödeme emrinde hukuka uyarlık bulunmadığı gerekçesiyle verilen kabul kararına yönelik davalı idare istinaf istemi Bölge İdare Mahkemesi tarafından reddedilmişse de; yapılandırma şartlarının ihlali nedeniyle tecil dosyasının iptali üzerine, 7256 sayılı Kanun'un yayımı öncesinde başlamış olan takip işlemleri geçerliliğini koruyarak kaldığı yerden devam edeceğinden Bölge İdare Mahkemesince yukarıda belirtilen hususlar yönünden inceleme yapılarak karar verilmesi gerekmektedir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davalının temyiz isteminin kabulüne,
+2. ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın ... Bölge İdare Mahkemesi ... Vergi Dava Dairesine gönderilmesine, 11/12/2024 tarihinde kesin olarak oybirliğiyle karar verildi.
