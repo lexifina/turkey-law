@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/2893 E. , 2024/17916 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/734 E., 2019/813 K.
+İLK DERECE MAHKEMESİ : Konya 8. Ağır Ceza Mahkemesi
+SAYISI : 2017/287 E.,2019/111K.
+SUÇ : Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+HÜKÜM : TCK’nın 314/3 ve 220/7. maddeleri delaletiyle TCK’nın 314/2, 220/7, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Bölge Adliye Mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete’de yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1.Silahlı terör örgütüne yardım etme suçundan yargılanan sanığın, kovuşturma aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK'nın 156. maddesi uyarınca da re'sen müdafi görevlendirilmediği, sanığa isnat edilen suçun niteliği dikkate alındığında, Anayasanın 36 ve Avrupa İnsan Hakları Sözleşmesinin 6. maddelerinde teminat altına alınan adil yargılanma ilkesinin zorunlu sonucu olarak CMK'nın 150. maddesinin 2 ve 3. fıkraları uyarınca müdafi görevlendirilmesi gerektiği gözetilmeden, savunma hakkının kısıtlanmasını netice verecek biçimde müdafi hazır bulundurulmaksızın hüküm kurulmak suretiyle CMK'nın 150/3, 188/1, 197/1 ve 289/1-a-e maddelerine muhalefet edilmesi,
+2.Bölge Adliye Mahkemesi kararından sonra dosya içerisine geldiği görülen ByLock tespit ve değerlendirme tutanağının 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunması ile ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişi olarak gözüken ... T. hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip tanık olarak dinlenilmesi ayrıca UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak, sanık hakkında herhangi bir şüpheli beyanı bulunup bulunmadığı araştırılarak varsa aşama beyanları dosyaya getirtilip tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini lüzumu,
+3. Kabul ve uygulamaya göre de;
+Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etmek suçunda suç tarihinin yardım oluşturan en son eylem tarihi olan "10.11.2014" yerine; gerekçeli karar başlıklarında "26.07.2017" olarak yazılması, silahlı terör örgütüne üye olma suçundan verilen cezanın 3713 sayılı Kanun’un 5 inci maddesi ile artırılması sırasında artırım oranının doğru uygulanmasına karşın uygulanan kanun maddesinin aynı Kanun’un 5 inci maddesinin birinci fıkrası olarak gösterilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık ve eşinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, CMK 307/5 inci maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Konya 8. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.12.2024 tarihinde oy birliğiyle karar verildi.
