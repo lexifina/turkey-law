@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 3. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 3. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2022/190",
+  "karar_no": "2024/232",
+  "decision_date": "2024-12-12",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1130726500",
+  "source_id": "1130726500",
+  "source_sha256": "d75b3c1a7cab53440c6139c33b4822e16f9b47912f666f4b8a15155db9a4323b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1130726500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
