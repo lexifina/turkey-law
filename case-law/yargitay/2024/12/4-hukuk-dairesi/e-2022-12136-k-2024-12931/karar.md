@@ -1,0 +1,29 @@
+4. Hukuk Dairesi 2022/12136 E. , 2024/12931 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/650 Değişik İş, 2022/649 Karar
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 16.05.2020 tarihinde yaya olan müvekkiline çarpması neticesinde müvekkilinin yaralandığını ve %10 oranında maluliyetinin oluştuğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.700,00 TL sürekli iş göremezlik, 1.700,00 TL geçici iş göremezlik tazminatı ile 1.700,00 TL geçici bakıcı gideri olmak üzere 5.100,00 TL maddi tazminatın kaza tarihinden işleyecek yasal faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiş; bedel arttırım dilekçesi ile talebini toplam 137.966,89 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; 2918 sayılı Karayolları Trafik Kanunu'nun 97 nci maddesi gereğince Sigorta Tahkim Komisyonuna başvuru şartının gerçekleşmediğini, başvuruya eklenen maluliyet raporunu kabul etmediklerini, hesaplamanın TRH 2010 Yaşam Tablosu ve %1,8 teknik faize göre yapılması gerektiğini, tarafların kusur oranlarının uzman bilirkişi tarafından belirlenmesi gerektiğini, kaza tarihinden itibaren faiz istemini kabul etmediklerini ve vekalet ücretine 1/5 oranında hükmedilmesi gerektiğini belirterek davanın reddini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; maluliyet raporunun olay tarihindeki yönetmeliğe uygun olduğu, tazminata ilişkin alınan bilirkişi raporunun gerekçeli ve denetime elverişli olduğu, bu nedenlerle davacının sürekli iş göremezlik ve geçici iş göremezlik tazminatı ile bakıcı giderinden oluşan tazminat isteminin kabulüne karar verilmesi gerektiği gerekçeleriyle başvurunun kabulü ile 137.966,89 TL tazminatın 05.11.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; maluliyet raporunun davacının muayenesi yapılarak ve tüm tıbbi evrakları ile klinik seyri değerlendirilerek olay tarihinde yürürlükte olan yönetmelik hükümlerine göre düzenlendiği, kusur dağılımının yerinde olduğu gerekçesi ile davalı vekilinin vekalet ücreti dışındaki itirazlarının reddine, vekalet ücreti yönünden Uyuşmazlık Hakem Heyeti kararının düzeltilmesine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; başvurunun usulüne uygun olmadığını, maluliyet raporunun hatalı olduğunu, 18 aylık iyileşme süresi tamamlanmadan düzenlendiğini, kusur dağılımını kabul etmediklerini, kazaya ilişkin davacının müterafik kusurunun bulunup bulunmadığının araştırılması gerektiğini, faiz türü ve başlangıcının hatalı olduğunu, davacı lehine 1/5 oranında vekalet ücretine hükmedilmesi gerektiğini belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalı ... tarafından ZMSS poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacı yayanın uğradığı sürekli iş göremezlik, geçici iş göremezlik tazminatı ve bakıcı gideri talebine ilişkindir.
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+
+2. Olay tarihi itibariyle yürürlükte olan 5510 sayılı Kanun’un 21 inci maddesinin dördüncü fıkrasında, “İş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısı, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücu edilir.” düzenlemesine yer verilmiştir.
+Dosya kapsamında mevcut ifade ve beyanlardan; davacının, Milas Belediye Başkanlığı'nın görevlendirmesi ile çalışırken dava konusu kazanın meydana geldiği anlaşılmıştır. Dolayısıyla dava konusu olay aynı zamanda iş kazası niteliğindedir.
+Şu durumda, davaya konu kazada davacının yaralanması nedeniyle iş kazasına dayalı herhangi bir inceleme yapılıp yapılmadığı, olayın iş kazası olarak kabul edilmiş olması hâlinde davacıya ödeme yapılıp yapılmadığı, yapılan ödemenin miktarı ve niteliği (iş kazası sigorta kolundan olup olmadığı) ile ilk peşin sermaye değeri tutarının ne olduğu, rücuya tabi olup olmadığı hususlarının SGK’dan sorulması, dayanak ödeme belgelerinin temin edilmesi, rücuya tabi ödeme bulunması hâlinde ilk peşin sermaye değeri tutarlarının indirilmesiyle tazminatın hesaplanması için ek rapor alınması ve oluşacak sonucuna göre karar verilmesi gerekirken eksik incelemeyle karar verilmesi doğru değildir. Kararın açıklanan nedenle bozulması gerekmiştir.
+VI. KARAR
+1. Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2. Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,12.12.2024 tarihinde oy birliğiyle karar verildi.
