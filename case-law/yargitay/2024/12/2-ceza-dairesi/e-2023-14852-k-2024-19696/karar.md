@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/14852 E. , 2024/19696 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2021/1164 E., 2023/376 K.
+SUÇ : Kamu malına zarar verme
+HÜKÜM : İlk derece mahkemesince verilen hükümler kaldırılarak davanın düşmesine karar verilmek suretiyle düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince kamu malına zarar verme suçundan sanık ... hakkında beraat, sanık ... hakkında ise mahkûmiyet kararları verildiği, katılan vekilinin istinaf talebi üzerine Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince ilk derece mahkemesi kararı kaldırılarak sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle düşmesine karar verildiği anlaşılmakla, hükümlerin 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin, düşme kararı verilmesinin hukuka aykırı olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla düzeltilerek başvurusunun düzeltilerek esastan reddine dair karar hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Doğubayazıt 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.12.2024 tarihinde oy birliğiyle karar verildi.
