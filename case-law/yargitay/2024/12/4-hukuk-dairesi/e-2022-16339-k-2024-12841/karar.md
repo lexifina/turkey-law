@@ -1,0 +1,26 @@
+4. Hukuk Dairesi 2022/16339 E. , 2024/12841 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/849 Değişik İş, 2022/932 Karar
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalı ... nezdinde Karayolları Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı tek taraflı trafik kazası sonucu sigortalı araçta yolcu olan destek ... 'ın vefat ettiğini ve davacı babanın oğlunun desteğinden yoksun kaldığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107. maddesi uyarınca miktar belirlendiğinde artırılmak üzere hesaplanacak tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında talebini 148.831,98 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davalı şirkete eksik evrakla başvuru yapıldığından başvurunun usulden reddine karar verilmesi gerektiğini, davalının ancak sigortalı araç sürücüsünün kusur oranı ve poliçe limiti oranında sorumlu olduğunu, destek polis memuru olup görev başında vefat etmesi sebebiyle desteğin mirasçılarına ödeme yapıldığını, tazminat hesabı yapılırken ödemenin tenzil edilmesi gerektiğini, tazminat hesabı yapılırken desteğin diğer destek olduğu kişilerin de destek paylarının ayrılması gerektiğini, avans faizi talebinin yerinde olmadığını ve davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi'nde belirlenen vekalet ücretinin 1/5'i kadar olması gerektiğini belirterek davanın reddini istemiştir.
+III.UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; kaza tespit tutanağında dava konusu tek taraflı meydana gelen kazanın sigortalı araç sürücüsünün kusuru ile meydana geldiğinin tespit edildiği, aktüer bilirkişi raporunda, davalıya sigortalı araç sürücüsünün %100 oranında kusuru, TRH 2010 Yaşam Tablosu ve progresif rant yöntemi ile davacıya ödenmesi gereken destek tazminatı tutarının 230.687,34 TL olarak hesaplandığı, desteğin polis memuru olması sebebiyle 2330 sayılı yasa gereğince davacıya yapılan ödemenin mahsubu ile bakiye tazminat tutarının 148.831,98 TL olarak hesaplandığı ve aktüer bilirkişi raporunun denetime ve hüküm kurmaya elverişli olduğu gerekçesiyle davanın kabulü ile 148.831,98 TL destekten yoksun kalma tazminatının 11.10.2021 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; dosyada mevcut aktüer bilirkişi raporu ve hesaplamaların mevzuat ve içtihatlara uygun olduğu, Uyuşmazlık Hakem Heyeti kararında davacı lehine maktu vekalet ücretinin altında kalmamak kaydı ile Avukatlık Asgari Ücret Tarifesi'nde belirlenen vekalet ücretinin 1/5'i kadar vekalet ücreti takdir edilmesi gerekirken davacı lehine tam vekalet ücretine hükmedilmesinin usul ve yasaya aykırı olduğu gerekçesiyle davalı vekilinin itirazının vekalet ücreti yönünden kısmen kabulü ile Uyuşmazlık Hakem Heyeti kararının vekalet ücreti yönünden düzeltilmesine karar verilmiş, davalı vekilinin diğer itirazları ise reddedilmiştir.
+
+V.TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Davalı vekili temyiz dilekçesinde; davalı şirkete eksik evrakla yapılan başvurunun usul ve yasaya uygun olmadığını, aktüer bilirkişi raporunda yapılan hesaplamanın hatalı olduğunu ve tazminat tutarının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz yöntemi esas alınarak belirlenmesi gerektiğini ileri sürerek İtiraz Hakem Heyeti kararının bozulmasını istemiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu ölüm nedeniyle ölenin desteğinden yoksun kalan davacının destekten yoksun kalma tazminatı talebine ilişkindir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile özellikle, davalı ... şirketine 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesi uyarınca usul ve yasaya uygun başvuru yapılmış olmasına, tazminatı Dairemizin yerleşik uygulamalarına uygun biçimde ve usulünce hesap eden aktüer raporunun karara esas alınmış olmasına ve kararda belirtilen gerekçelere göre, karar usul ve yasaya uygun olup davalı vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+Aşağıda yazılı temyiz harcının davalıya yükletilmesine,
+Dosyanın mahkemeye gönderilmesine,12.12.2024 tarihinde oy birliğiyle karar verildi.
