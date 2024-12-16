@@ -1,0 +1,20 @@
+6. Ceza Dairesi 2024/3641 E. , 2024/13391 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/426 E., 2024/191 K.
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu kararlarında istikrarla vurgulandığı üzere;
+"Amacı, somut olayda maddi gerçeğe ulaşarak adaleti sağlamak, suçu işlediği sabit olan faili cezalandırmak, kamu düzeninin bozulmasını önlemek ve bozulan kamu düzenini yeniden tesis etmek olan ceza muhakemesinin en önemli ve evrensel nitelikteki ilkelerinden biri de, öğreti ve uygulamada "suçsuzluk" ya da "masumiyet karinesi" olarak adlandırılan kuralın bir uzantısı olan ve Latincede "in dubio pro reo" olarak ifade edilen "şüpheden sanık yararlanır" ilkesidir. Bu ilkenin özü, ceza davasında sanığın mahkûmiyetine karar verilebilmesi bakımından göz önünde bulundurulması gereken herhangi bir soruna ilişkin şüphenin, mutlaka sanık yararına değerlendirilmesidir. Oldukça geniş bir uygulama alanı bulunan bu kural dava konusu suçun işlenip işlenmediği, işlenmişse sanık tarafından işlenip işlenmediği veya gerçekleştirilme biçimi konusunda bir şüphe belirmesi halinde de geçerlidir. Sanığın bir suçtan cezalandırılmasına karar verilebilmesinin temel şartı, suçun hiçbir şüpheye mahal bırakmayacak kesinlikle ispat edilebilmesidir. Gerçekleşme şekli şüpheli veya tam olarak aydınlatılamamış olaylar ve iddialar sanığın aleyhine yorumlanarak mahkumiyet hükmü kurulamaz. Ceza mahkûmiyeti; herhangi bir ihtimale değil, kesin ve açık bir ispata dayanmalıdır. Bu ispat, toplanan delillerin bir kısmına dayanılıp diğer kısmı göz ardı edilerek ulaşılan kanaate değil, kesin ve açık bir ispata dayanmalı ve hiçbir şüphe veya başka türlü oluşa imkân vermeyecek açıklıkta olmalıdır. Yüksek de olsa bir ihtimale dayanılarak sanığı cezalandırmak, ceza muhakemesinin en önemli amacı olan gerçeğe ulaşmadan hüküm vermek anlamına gelecektir."
+
+Ceza yargılaması sonucunda mahkûmiyet kararının verilebilmesi için suç oluşturan fiilin sanık tarafından işlendiğinin hiçbir kuşkuya yer bırakmayacak, herkesi inandıracak şekilde kanıtlanması ve şüphenin masumiyet karinesinin gereği olarak sanık lehine değerlendirilmesi gerektiği (Türkiye Cumhuriyeti Anayasası 38/4. maddesi, İnsan Hakları Avrupa Sözleşmesi 6/2. maddesi, İnsan Hakları Evrensel Beyannamesi 11. maddesi) de nazara alınarak, şikayetçinin sanığı tanımadığını, sanığın zaman zaman zorla evine geldiğini, olay günü saat 02.30 sıralarında sanığın evine geldiğini, evden gitmesini istediğini, gitmeyi kabul etmediğini, aralarında tartışma çıktığını, sanığın kendisini darp ettiğini "seni öldürürüm ve ben bu evden gitmeyeceğim,oruspu seni sinkaf ederim" dediğini 225 TL ile markasını bilmediği elektirik süpürgesini alarak gittiğini" beyanla şikayetçi olduğu, sanığın savunmalarında üzerine atılı yağma suçuna ilişkin suçlamayı ısrarla kabul etmediği, "şikayetçinin hayat kadını daha doğrusu travesti olduğunu, kendisinin çağırması üzerine evine gittiğini" şeklinde beyanda bulunduğu, şikayetçi ile sanık arasında husumet olduğu anlaşılmakla, sanığın üzerine atılı suçu işlediğine ilişkin şikayetçinin soyut beyanı dışında, hükümlülüğüne yeterli hukuka uygun, her türlü şüpheden uzak, somut, kesin ve inandırıcı bir delil elde edilemediğinden, şüpheden sanık yararlanır ilkesi de nazara alınarak, sanığın nitelikli yağma suçundan beraati yerine yazılı şekilde mahkûmiyet kararı verilmesi,
+
+Bozmayı gerektirmiş, sanık müdafiinin ve katılan vekilinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Ankara 6. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+16.12.2024 tarihinde oy birliğiyle karar verildi.
