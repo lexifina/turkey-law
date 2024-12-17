@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/9746 E. , 2024/20154 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2019/127 E., 2021/588 K.
+SUÇLAR : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle ve O yer Cumhuriyet savcısının sanık ... hakkında hırsızlık suçundan kurulan beraat hükmünü temyiz ettiği belirlenmekle gereği düşünüldü:
+I-Sanık ... hakkında hırsızlık suçundan kurulan hüküm yönünden temyiz isteminin incelenmesinde;
+Sanığın yargılama konusu eylemlerine uyan 5237 sayılı TCK'nın 142/1-b. maddesinde düzenlenen hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasa'nın 66/1-e, 67/4. maddelerine göre hesaplanan 12 yıllık zamanaşımı süresinin, suç tarihi olan 31.08.2011 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan vekili ve O yer Cumhuriyet savcısının temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II-Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hüküm yönünden temyiz isteminin incelenmesinde;
+Sanığın yargılama konusu eylemine uyan 5237 sayılı TCK'nın 165/1. maddesindeki suç eşyasının satın alınması veya kabul edilmesi suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun'un 66/1-e, 66/4. maddelerine göre hesaplanan 8 yıllık zamanaşımının, en son kesen işlem olan 10.04.2013 sorgu tarihinden karar tarihine kadar geçtiği gözetilemeden kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.12.2024 tarihinde oy birliğiyle karar verildi.
