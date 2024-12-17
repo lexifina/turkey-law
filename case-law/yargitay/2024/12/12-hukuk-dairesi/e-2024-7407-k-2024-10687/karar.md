@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2024/7407 E. , 2024/10687 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi/borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi borçlunun ihalenin feshi istemiyle icra mahkemesine başvurduğu, İlk Derece Mahkemesince, işin esasına girilmek suretiyle şikayetin reddine karar verilmesine rağmen, şikayetçinin hukuki yarar yokluğu gerekçesiyle aleyhine para cezasına hükmedilmediği; kararın şikayetçi tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince ihalenin feshi sebepleri incelenerek ve yine kamu düzenine ilişkin olarak da esastan inceleme yapılarak istinaf başvurusunun esastan reddine karar verildiği görülmektedir.
+Temyiz itirazları yerinde değil ise de;
+7343 sayılı İcra ve İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun’un 33. maddesi ile İİK’na eklenen geçici 18. maddenin son fıkrası gereğince uygulanması gereken aynı Kanun’la değişik İİK’nın 134. maddesinin 5. fıkrasının 3. bendi uyarınca; icra mahkemesi işin esasına girerek talebin reddine karar verirse ihalenin feshini talep edeni feshi istenen ihale bedelinin yüzde onuna kadar para cezasına mahkum eder. Yasanın bu hükmü, emredici nitelikte bir düzenleme olup kamu düzenine ilişkin bulunduğundan mahkemece re’sen uygulanmalıdır. Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 Esas sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma yasağı ilkesi nazara alınamaz.
+Somut olayda; İlk Derece Mahkemesinin, fesih sebepleri hakkında inceleme yaparak ileri sürülen fesih nedenlerinin yerinde olmadığına dair değerlendirmesinde ve şikayetin reddine karar verilmesinde isabetsizlik bulunmamakta ise de işin esasına girilmesine rağmen şikayetçi aleyhine para cezasına hükmedilmemesi isabetsiz olup, kararın, para cezasına hasren ve re'sen bozulması gerekmiştir.
+SONUÇ :
+Yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 12.09.2024 tarih ve 2023/2222 E.- 2024/2022 K. sayılı kararının KALDIRILMASINA,
+Bursa 1. İcra Hukuk Mahkemesinin 15.06.2023 tarih ve 2023/235 E. - 2023/492 K. ESAS NO : 2024/7407
+
+sayılı kararının para cezasına hasren resen BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 17.12.2024 tarihinde oy birliğiyle karar verildi.
