@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2024/6864 E. , 2024/11824 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/333 E., 2024/340 K.
+SUÇLAR : 4733 sayılı Tütün, Tütün Mamulleri ve Alkol Piyasasının Düzenlenmesine Dair Kanun'a muhalefet, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na mauhalefet
+HÜKÜMLER : Mahkûmiyet, kaçak eşyaların müsaderesi, ... plakalı nakil aracının müsaderesi, .....ve .... plaka sayılı nakil araçlarının iadesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yayladağı Asliye Ceza Mahkemesinin, 24.04.2024 tarihli ve 2020/333 Esas, 2024/340 Karar sayılı kararının, katılan ... İdaresi vekili, sanıklar ... (1988) ve ... (1985) müdafii, sanık ... müdafii, sanık ..., sanık ..., sanık ... ve sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+a)Temyiz incelemesine konu dosyada, Yargıtay (Kapılatan) 18. Ceza Dairesi tarafından verilen 29.06.2020 tarihli bozma ilâmı öncesine ait evrakların yer almadığı, dosyada mevcut evrakların bozma sonrası yapılan yargılamaya ilişkin olduğu, Ulusal Yargı Ağı Bilişim Sisteminde (UYAP) yapılan kontrolde, dosyanın daha evvel Yargıtay (Kapatılan) 18. Ceza Dairesine temyiz incelemesi için gönderildiğinde ''10 dosya'' olarak gelmiş olduğu halde, hali hazırda tek dosyadan ibaret olduğu anlaşılmakla, belirtilen eksik evrak ve dosyaların mahallinde özenle araştırılması, bulunamaması halinde bu durumun tutanak ile belgelendirilerek, temyiz incelemesi yapılabilmesi bakımından anılan eksik evrak ve dosyaların ihya edilerek eksiksiz olarak dosyaya konulmasından sonra iade edilmesi,
+
+b)Sanıklar hakkında suç tarihinden sonra yürürlüğe giren ve lehe olan 6545 ve 7242 sayılı Kanunlarla değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu hükümlerine göre uygulama yapılmış olsa da; sanıkların davaya konu bir kısım eylemlerinin suç tarihleri, suçun işleniş biçimi ve ele geçen eşyaların niteliği itibarıyla 5752 sayılı Kanun ile değişik 4733 sayılı Tütün, Tütün Mamulleri ve Alkol Piyasasının Düzenlenmesine Dair Kanun kapsamında kaldığı, bu suçtan zarar görenin de Tarım ve Orman Bakanlığı olduğu cihetle, temyiz incelemesine konu gerekçeli kararın, katılan Tarım ve Orman Bakanlığına tebliğ edildiğine dair dava dosyasında herhangi bir tebligat mazbatasına rastlanılmadığı gözetilerek, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usulüne uygun şekilde katılan Tarım ve Orman Bakanlığına tebliği ile tebliğ-tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 17.12.2024 tarihinde karar verildi.
