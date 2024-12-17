@@ -1,0 +1,53 @@
+Danıştay 6. Daire Başkanlığı 2021/602 E. , 2024/7750 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2021/602
+Karar No : 2024/7750
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av....
+KARŞI TARAF (DAVALILAR) : 1- ... Makina İhtisas Organize Sanayi Bölgesi
+VEKİLİ : Av. ...
+2- ... Valiliği İl Özel İdaresi
+VEKİLİ : Av. ...
+3-...Bakanlığı/ANKARA
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Yalova ili, Çiftlikköy ilçesi, ... Köyü, ... ada, ... parsel sayılı taşınmazın organize sanayi bölgesi alanına alınmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2018 tarihli kararı ile onaylanan Yalova ili 1/50.000 ölçekli Çevre Düzeni Planının davacının taşınmazına ilişkin kısmının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ...tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgelerin incelenmesinden, ilgili kamu kurumlarının olumlu görüşlerinin alınması ve gerekli incelemelerin yapılması suretiyle belirlenen Yalova İmes Makine İhtisas Organize Sanayi Bölgesi sınırlarının kesinleştirilmesine yönelik işlem ile dayanak teşkil eden işlemlere karşı herhangi bir davanın açılmamış olması karşısında, sınırları kesinleşen organize sanayi bölgesinin sadece plana işlenmesine yönelik tesis edilen dava konusu işlemde mevzuata aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi İdari Dava Dairesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve istinaf dilekçelerinde ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanununun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMALARI: Temyiz edilen kararda bozma nedenlerinden hiçbirisi bulunmadığından, usul ve kanuna uygun olan kararın onanması gerektiği savunulmaktadır.
+
+DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY : Bilim, Sanayi ve Teknoloji Bakanlığı Sanayi Bölgeleri Genel Müdürlüğünün ... tarih ve ... sayılı yazısı ile sınırları kesinleştiği bildirilen Yalova İmes Makine İhtisas Organize Sanayi Bölgesi sınırları içerisinde kalan davacıya ait Yalova ili, Çiftlikköy ilçesi, ... Köyü, ... ada, ... parsel sayılı taşınmazın tarım alanından organize sanayi bölgesi alanına alınmasına dair Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2018 tarihli kararı ile onaylanan Yalova ili 1/50.000 ölçekli Çevre Düzeni Planının davacının taşınmazına ilişkin kısmının iptali istemiyle bakılan davanın açıldığı anlaşılmıştır.
+
+İLGİLİ MEVZUAT:
+2872 sayılı Çevre Kanununun 9. maddesinin birinci fıkrasının (b) bendinde, "Ülke fizikî mekânında, sürdürülebilir kalkınma ilkesi doğrultusunda, koruma-kullanma dengesi gözetilerek kentsel ve kırsal nüfusun barınma, çalışma, dinlenme, ulaşım gibi ihtiyaçların karşılanması sonucu oluşabilecek çevre kirliliğini önlemek amacıyla nazım ve uygulama imar plânlarına esas teşkil etmek üzere bölge ve havza bazında 1/50.000-1/100.000 ölçekli çevre düzeni plânları Bakanlıkça yapılır, yaptırılır ve onaylanır. Bölge ve havza bazında çevre düzeni plânlarının yapılmasına ilişkin usûl ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir." hükmüne yer verilmiştir.
+1 sayılı Cumhurbaşkanlığı Kararnamesinin 102 maddesinin 1. fıkrasının a bendinde," Yerleşme, yapılaşma ve arazi kullanımına yön veren, her tür ve ölçekte fiziki planlara ve uygulamalara esas teşkil eden üst ölçekli mekânsal strateji planlarını ve çevre düzeni planlarını ilgili kurum ve kuruluşlarla işbirliği yaparak hazırlamak, hazırlatmak, onaylamak ve uygulamanın bu stratejilere göre yürütülmesini sağlamak", c) bendinde "Havza ve bölge bazındaki çevre düzeni planları da dâhil her tür ve ölçekteki çevre düzeni planlarının ve imar planlarının yapılmasına ilişkin usul ve esasları belirlemek, havza veya bölge bazında çevre düzeni planlarını yapmak, yaptırmak, onaylamak ve bu planların uygulanmasını ve denetlenmesini sağlamak," ç) bendinde " Sektörel planların havza veya bölge düzeyindeki mekânsal strateji planlarına ve çevre düzeni planlarına uyumlu hazırlanmasını sağlamak," Çevre ve Şehircilik Bakanlığı Mekânsal Planlama Genel Müdürlüğünün görevleri arasında sayılmıştır.
+Çevre ve Şehircilik Bakanlığınca çıkarılan 14.06.2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren Mekansal Planlar Yapım Yönetmeliğinin 4.maddesinin 1.fıkrasının (c) bendinde, "Çevre düzeni planı: Varsa mekânsal strateji planlarının hedef ve strateji kararlarına uygun olarak orman, akarsu, göl ve tarım arazileri gibi temel coğrafi verilerin gösterildiği, kentsel ve kırsal yerleşim, gelişme alanları, sanayi, tarım, turizm, ulaşım, enerji gibi sektörlere ilişkin genel arazi kullanım kararlarını belirleyen, yerleşme ve sektörler arasında ilişkiler ile koruma-kullanma dengesini sağlayan 1/50.000 veya 1/100.000 ölçekteki haritalar üzerinde ölçeğine uygun gösterim kullanılarak bölge, havza veya il düzeyinde hazırlanabilen, plan notları ve raporuyla bir bütün olarak yapılan planı ifade eder." kuralı yer almaktadır.
+
+Yönetmeliğin "Planlama alanı" başlıklı 18.maddesinde, "Çevre düzeni planı; coğrafi, sosyal, ekonomik, idari, mekânsal ve fonksiyonel nitelikleri açısından benzerlik gösteren bölge, havza veya en az bir il düzeyinde yapılır." kuralına, "Plan ilke ve esasları" başlıklı 19. maddesinin 1.fıkrasında ise, "Çevre düzeni planları hazırlanırken; a) Varsa mekânsal strateji planlarına uygunluğun sağlanması, b) Yeni gelişmeler ve bölgesel dinamiklerin dikkate alınması, c) İlgili kamu kurum ve kuruluşlarının mekânsal kararları etkileyecek nitelikteki bölge planı, strateji planı ve belgesi, sektörel yatırım kararlarının dikkate alınarak değerlendirilmesi, ç) Sürdürülebilir kalkınma amacına uygun olarak ekolojik ve ekonomik kararların bir arada değerlendirilmesi, d) Tarihi, kültürel yapı ile orman alanları, tarım arazileri, su kaynakları ve kıyı gibi doğal yapı ve peyzajın korunması ve geliştirilmesi, e) Doğal yapının, ekolojik dengenin ve ekosistemin sürekliliğinin korunması amacıyla arazi kullanım bütünlüğünün sağlanması, f) Ulaşım ağının arazi kullanım kararlarıyla birlikte ele alınması suretiyle imar planlarında güzergahı netleştirilecek yolların güzergah ve yönünün genel olarak belirlenmesi, g) Çevre sorunlarına neden olan kaynaklara yönelik önleyici strateji ve politikaların belirlenerek arazi kullanım kararlarının oluşturulması, ğ) İmar planlarına esas olacak şematik ve grafik dil kullanılarak arazi kullanım kararları ile koruma ve gelişmenin sağlanması, h) Afet tehlikelerine ilişkin mevcut raporlar ve jeolojik etütler dikkate alınarak afet risklerini azaltıcı önerilerin dikkate alınması esastır." kuralına yer verilmiştir.
+Yönetmeliğin "Revizyon ve değişiklikler" başlıklı 20. maddesinin 1. fıkrasında, "Çevre düzeni planının ihtiyaca cevap vermediği hallerde veya planın vizyonu, amacı, hedefleri, stratejileri, ilke ve politikaları açısından plan ana kararlarını, sürekliliğini, bütünlüğünü etkilemesi halinde çevre düzeni planı bütününde revizyon yapılır. Çevre düzeni planı revizyonu; a) Nüfusun yerleşim ihtiyaçlarının karşılanamaması, b) Planın temel strateji ve politikalarını değiştirecek bölgesel ölçekli yatırımların ortaya çıkması, c) Yeni verilere bağlı olarak, sonradan ortaya çıkabilecek ve bölgesel etkiye yol açabilecek arazi kullanım taleplerinin oluşması, ç) Yeni gelişmeler ve bölgesel dinamiklerde değişiklik olması, durumunda yapılır." düzenlemesine, 2. fıkrasında da, "Çevre düzeni planı ana kararlarını, sürekliliğini, bütünlüğü bozmayacak nitelikte, plan değişikliği yapılabilir. Çevre düzeni planı değişikliklerinde; a) Kamu yatırımlarına, b) Çevrenin korunmasına, c) Çevre kirliliğinin önlenmesine, ç) Planın uygulanmasında karşılaşılan güçlükler ve maddi hataların giderilmesine, d) Değişen verilere bağlı olarak planın güncellenmesine, dair yeterli, geçerli ve gerekçeleri açık olan, altyapı etkilerini değerlendiren raporu içeren teklif ve talepler; idarece planın temel hedef, ilke, strateji ve politikaları kapsamında teknik ve yasal çerçevede değerlendirmeye alınarak sonuçlandırılır." düzenlemesine yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+UYAP ortamında yapılan incelemeden, davacının maliki olduğu taşınmazın Yalova İMES Makina İhtisas Organize Sanayi Bölgesi sınırları içerisinde kaldığından bahisle kamulaştırılmasına ilişkin kamu yararı kararı alındığı, alınan kamu yararı kararının Bilim, Sanayi ve Teknoloji Bakanlığının ... tarihli, ... sayılı kararı ile uygun bulunması üzerine söz konusu taşınmazın kamulaştırılmasına karar verildiği, davacının maliki olduğu taşınmaza ilişkin alınan kamu yararı kararının ve anılan kararın uygun bulunmasına ilişkin Bilim, Sanayi ve Teknoloji Bakanlığının ... tarih ve ... sayılı kararının ve söz konusu taşınmazın kamulaştırılmasına ilişkin kararın iptali istemiyle açılan davada, davanın reddi yolundaki ...İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararına karşı yapılan istinaf başvurusunun ... Bölge İdare Mahkemesi...İdari Dava Dairesinin... tarih E:... K:...sayılı kararı ile kesin olarak reddedildiği görülmüştür.
+Bu durum da davacıya ait uyuşmazlık konusu taşınmaz kamulaştırıldığından bu durum dikkate alınarak yeniden bir karar verilmesi gerekmektedir.
+Bu itibarla, davanın reddi yolunda İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddine ilişkin temyize konu Bölge İdare Mahkemesi kararında isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanunun 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 17/12/2024 tarihinde kesin olarak oybirliğiyle karar verildi.
