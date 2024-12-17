@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2024/1836 E. , 2024/10658 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Artırmadan çekilme
+HÜKÜM : Hükmün Açıklanmasının Geri Bırakılması, Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararların niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+1-Sanık ... hakkında kurulan hükme yönelik yapılan temyiz istemlerinin incelenmesinde,
+Sanık ... hakkında 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 231. maddesinin beşinci fıkrası uyarınca verilen hükmün açıklanmasının geri bırakılması kararının; Yargıtay Ceza Genel Kurulunun, 03.02.2009 tarihli ve 2008/11-250 Esas, 2009/13 Karar sayılı kararı ile 5271 sayılı Kanun’un 231. maddesinin onikinci fıkrası gereği itiraz yoluna tabi olduğu, temyizinin mümkün olmadığı ve aynı Kanun’un 264. maddesinin birinci fıkrasında yer verilen; “Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz.” şeklindeki düzenleme dikkate alınarak kanun yolu incelemesinin itiraz merciince yapılması gerektiği ve o yer Cumhuriyet Savcısı ile sanık ... vekilinin temyiz istemlerinin de itiraz mahiyetinde Zonguldak 2. Ağır Ceza Mahkemesince değerlendirildiği anlaşılmakla, dosyanın,Tebliğname’ye uygun olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+2-Sanıklar Sayime Akay ve ... hakkında kurulan hükümlere yönelik yapılan temyiz isteminin incelenmesinde ise,
+Suç tarihi itibariyle sanıklara isnat edilen suçun gerektirdiği cezanın türü ve üst sınırına göre davanın 5237 sayılı TCK’nın 66/1-e ve 67. maddelerinde öngörülen 8 yıllık olağan zamanaşımı süresine tabi bulunması, zamanaşımının kesildiği sanıklardan ... hakkında verilen 18/12/2015 tarihli mahkumiyet kararı ile inceleme tarihi arasında zamanaşımını kesen herhangi bir hüküm ve işlem bulunmaması nedeniyle, 5237 sayılı TCK’nın 66/1-e maddesinde öngörülen zamanaşımı süresinin 18/12/2023 tarihinde gerçekleşmiş olduğunun anlaşılması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, CMUK’nın 322. maddesinin verdiği yetkiyle 5271 sayılı CMK’nın 223/8 maddesi uyarınca gerçekleşen zamanaşımı nedeniyle sanıklar hakkındaki davaların ayrı ayrı DÜŞÜRÜLMESİNE, 17.12.2024 tarihinde oy birliğiyle karar verildi.
