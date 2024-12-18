@@ -1,0 +1,30 @@
+4. Hukuk Dairesi 2022/16072 E. , 2024/13239 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/496-2022/496
+
+İtiraz Hakem Heyeti kararı davalı .... vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda davalı vekilinin temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 01.05.2019 tarihinde meydana gelen ve davalı ... şirketince Zorunlu Mali Mesuliyet Sigortası ile sigortalı araç ile davacının sevk ve idaresindeki aracın karıştığı trafik kazası neticesinde davacının yaralanarak malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiş, ıslah ile talebini 66.007,00 TL olarak belirlemiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; dosyaya sunulan maluliyet raporunun yönetmelik hükümlerine uygun düzenlenmediğini, tazminattan müterafik kusur indirimi yapılması gerektiğini, davacı lehine hükmedilen vekalet ücretinin 1/5 oranında olması gerektiğini belirterek davanın reddini savunmuştur.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davanın davalı ... yönünden pasif husumet yokluğu nedeniyle reddine, davalı .... yönünden başvurunun kabulü ile 66.007,00 TL sürekli iş göremezlik tazminatının 28.09.2021 tarihinden itibaren yasal faizi ile birlikte davalı ...den tahsil edilerek başvuru sahibine ödenmesine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davalı ...vekilinin Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararına yaptığı itirazın reddine karar verilmiştir.
+V. TEMYİZ
+A.Temyiz Sebepleri
+Davalı ... vekili temyiz dilekçesinde; davacı tarafça Sigorta Tahkim Komisyonuna müracaat öncesinde geçerli bir başvuru yapılmadığını, dosyaya sunulan maluliyet raporunun kaza tarihinde geçerli olan yönetmelik hükümlerine uygun şekilde düzenlenmediğini, kazanın davacının %100 kusuru ile meydana geldiğini, aktüer raporunda yapılan hesaplamanın fahiş olduğunu, başvuran lehine takdir olunan vekâlet ücretinin 1/5 olması gerektiğini belirtmiştir.
+B.Gerekçe
+1.Türk Hukukunda kişilerin hak arama özgürlüklerini kullanmaları herhangi bir sınırlandırmaya tâbi tutulmamıştır. Ancak bazı istisnai durumlarda dava açan veya takip hakkını kullananın önceden belirlenen bazı özel yükümlülükleri yerine getirmesi şart koşulabilir. Bu istisnai şartlardan biri de teminat gösterme yükümlülüğüdür.
+5718 sayılı MÖHUK madde 48/1'e göre; “Türk mahkemesinde dava açan, davaya katılan veya icra takibinde bulunan yabancı gerçek ve tüzel kişiler, yargılama ve takip giderleriyle karşı tarafın zarar ve ziyanını karşılamak üzere mahkemenin belirleyeceği teminatı göstermek zorundadır”. MÖHUK’ta teminat gösterme yükümlülüğü konusunda “yabancılık” ölçütü esas alınmıştır. Buna karşın davalının veya kendisine karşı takibe girişilen karşı tarafın vatandaşlığı, bu madde kapsamında da bir öneme sahip değildir. Bu maddeye göre hakim tarafından verilen kesin süre içinde teminat gösterilmezse, dava, dava şartı eksikliğinden HMK'nun 114/1-ğ maddesi uyarınca reddedilir. MÖHUK madde 48/2’de ise; “Mahkeme, dava açanı, davaya katılanı veya icra takibi yapanı karşılıklılık esasına göre teminattan muaf tutar” hükmü yer almaktadır.
+Buna göre Türk hâkimi, yabancı davacının, davaya katılanın veya icra takibinde bulunanın vatandaşı olduğu ülke ile Türkiye arasında karşılıklılık (mütekabiliyet) var ise, bu kişiyi teminattan muaf tutacaktır. Karşılıklılık, iki devlet arasında imzalanan (iki taraflı) anlaşma veya iki devletin de taraf olduğu uluslararası (çok taraflı) anlaşma ile sağlanabileceği gibi, kanuni veya fiili karşılıklılık şeklinde de sağlanabilir. Az yukarıda belirtilen anlaşmalardan biri de 1954 tarihli Hukuk Usulüne Dair Lahey Sözleşmesi olup, Sözleşmenin 17. maddesinde; âkit devletlerden birinde ikamet eden ve diğer bir devletin mahkemeleri huzurunda davacı veya müdahil olarak bulunan âkit bir devletin vatandaşlarından yabancı olmaları sebebi ile herhangi bir teminat istenemeyeceği düzenlenmiştir.
+Somut olayda, davacı Suriye uyruklu olup, hakem heyetince şikayetçinin teminat muafiyetinin bulunup bulunmadığı hususunda, hükme dayanak oluşturacak nitelikte bir araştırma yapılmadığı anlaşılmaktadır.
+5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 48/2. maddesinde dava açanın karşılıklılık esasına göre teminattan muaf tutulabileceği düzenlendiğinden öngörülen teminat hususu Mahkemece re'sen gözetilmelidir.
+Bu sebeple; İtiraz Hakem Heyetince öncelikle davacının teminattan muaf olup olmadığı hususunun Adalet Bakanlığı Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğünden sorularak, alınacak yazı cevabına göre, davacının teminat göstermesi gerektiği sonucuna varılırsa teminatın yatırılması için davacıya kesin süre verilmesi, bu sürede belirtilen teminatın yatırılmaması halinde istemin usulden reddine, yatırılması halinde ise dava şartı eksikliği süresinde giderilmiş olacağından işin esasına girilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi doğru olmamış, hükmün bu yönden bozulmasına karar vermek gerekmiştir.
+2-Bozma neden ve şekline göre davalı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+2.Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına,
+Peşin alınan temyiz harcının istek halinde davalı ... AŞ'ye iadesine,
+Dosyanın mahkemeye gönderilmesine,18.12.2024 tarihinde oy birliğiyle karar verildi.
