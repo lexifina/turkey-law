@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+4. HUKUK DAİRESİ
+DOSYA NO:2023/2613
+KARAR NO:2024/4546
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ:İSTANBUL 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ:29/03/2022
+NUMARASI:2020/246 Esas - 2022/257 Karar
+DAVANIN KONUSU:İtirazın İptali (Ticari Nitelikteki Haksız Fiilden Kaynaklanan (2918 S.K.Hariç))
+İSTİNAF KARAR TARİHİ:18/12/2024
+Yukarıda yazılı ilk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulmuş olmakla HMK' nın 353. maddesi gereğince dosya incelendi,
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde; Davalı tarafından yapılan çalışma esnasında gereken dikkat ve özenin gösterilmemiş olması sebebiyle müvekkili şirketin enerji dağıtım alt yapısına dahil olan kablo ve tesisata hasar verildiğinin tespit edildiğini, ilamsız takip yapıldığını davalının borca haksız olarak itiraz ederek takibi durdurduğunu, davalının ... sayılı dosyasına yapmış olduğu itirazın iptaline ve takibin devamına, davalının %20’sinden az olmamak kaydıyla icra inkar tazminatı ödemeye mahkum edilmesine karar verilmesi talep etmiştir. Davalı vekili cevap dilekçesinde; Davanın reddini savunmuştur.İlk Derece Mahkemesince; "Davanın reddine," karar verilmiştir.Verilen karara karşı davacı vekilince istinaf yasa yoluna başvurulmuştur. Davacı vekili istinaf dilekçesinde; Dosya kapsamına göre davanın tam kabul edilmesi gerektiğini ileri sürmüştür.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; Haksız eylem sebebine dayalı alacak için başlatılın takibe yönelik itirazın iptali davasıdır.Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, ilk derece mahkemesi kararında davanın esasıyla ilgili tarafların gösterdiği hükme etki edecek tüm delillerin toplandığı, kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, haksız eylemin davalı tarafından gerçekleştirildiği iddiasının usulüne uygun bir biçimde ispat edilemediği, kararın usul ve yasaya uygun olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 4. Asliye Ticaret Mahkemesi'nin 2020/246 Esas 2022/257 Karar sayılı 29/03/2022 günlü kararına yönelik davacı vekili tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE, 2- 492 Sayılı Harçlar Kanunu gereğince alınması gereken 427,60 TL maktu istinaf karar ve ilam harcının, peşin yatırılan 179,90 TL'nin mahsubuyla bakiye 247,70 TL harcın davacıdan tahsiliyle Hazineye gelir kaydedilmesine, 3- İstinafa başvuran tarafça istinaf aşamasında yapılan yargılama giderlerinin üzerinde bırakılmasına,4- İncelemenin duruşmasız olarak yapılması sebebiyle avukatlık ücreti tayinine yer olmadığına,5- 6100 Sayılı HMK'nın 333. maddesi gereğince var ise kalan gider avansının karar kesinleştiğinde taraflara iadesine,6- Karar tebliği, harç tahsil müzekkeresi düzenlenmesi, harç ve avans iadesi işlemlerinin İlk Derece Mahkemesince yerine getirilmesine, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince, dosya üzerinde yapılan inceleme sonucunda ve 6100 Sayılı HMK'nın 362/1-a. maddesi gereğince, miktar itibariyle kesin olmak üzere oy birliğiyle karar verildi. 18/12/2024
