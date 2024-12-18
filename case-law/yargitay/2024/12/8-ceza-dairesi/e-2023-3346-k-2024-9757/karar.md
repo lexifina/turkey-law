@@ -1,0 +1,29 @@
+8. Ceza Dairesi 2023/3346 E. , 2024/9757 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/1042 Değişik İş
+SUÇ : 6136 sayılı Kanun'a aykırılık
+KARAR : İtirazın kabulü
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Gebze 4. Asliye Ceza Mahkemesinin, 20.04.2015 tarihli ve 2014/152 Esas, 2015/555 Karar sayılı kararıyla hükümlü hakkında 6136 sayılı Kanun'a aykırılık suçundan aynı Kanun'un 13/1. maddesi uyarınca 1 yıl hapis ve 600,00 TL adli para cezası ile cezalandırılmasına ilişkin hükmün, temyiz edilmesi üzerine 09.06.2021 tarihinde kesinleştiği anlaşılmıştır.
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) geçici 5. maddesinin (d) bendinde yer alan "kovuşturma evresine geçilmiş, hükme bağlanmamış" ibaresinin aynı bentte yer alan seri muhakeme usulü yönünden Anayasa'ya aykırı olduğundan bahisle iptaline dair Anayasa Mahkemesinin 21.04.2022 tarihli ve 2020/787 Esas, 2022/44 sayılı Kararı üzerine oluşan yeni duruma göre; hükümlü ... yönünden lehe olan hükümlerin uygulanması talebinin reddine ve infazın devamına ilişkin Gebze 4. Asliye Ceza Mahkemesinin 02.11.2022 tarihli ek kararına yapılan itirazın Gebze 3. Ağır Ceza Mahkemesinin 08.12.2022 tarihli ve 2022/1042 Değişik İş sayılı kararıyla kabulüne karar verilmiştir.
+Adalet Bakanlığının, 5271 sayılı Kanun'un 309/1. maddesi uyarınca, 11.07.2023 tarihli ve 2023/5976 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 04.09.2023 tarihli ve KYB-2023/84154 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+A. Kanun Yararına Bozma İstemi
+Yargıtay Cumhuriyet Başsavcılığının, 04.09.2023 tarihli ve KYB-2023/84154 sayılı kanun yararına bozma isteminin;
+"Anayasa Mahkemesinin 21/04/2022 tarihli ve 2020/87 esas, 2022/44 sayılı kararı ile geçici 5. maddenin d bendinde yer alan "... kovuşturma evresine geçilmiş, hükme bağlanmış ..."” ibaresinin aynı bentte yer alan “…seri muhakeme usulü…” yönünden Anayasa’ya aykırı olduğuna ve iptaline karar verildiği hususları birlikte değerlendirildiğinde,
+Somut dosya kapsamında, sanığın mahkûmiyetine konu suçun, 5271 sayılı Kanunu'nun 250. maddesi gereğince seri muhakeme usulüne tabi olduğu, kararın 20/04/2015 tarihinde verildiği ve 09/06/2021 tarihinde kesinleştiği, Anayasa Mahkemesi'nin 21/04/2022 tarihli ve 2020/87 esas, 2022/44 sayılı kararının 02/08/2022 tarihli ve 31911 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girdiği, 1982 Anayasasının 153/5. maddesine göre, Anayasa Mahkemesi iptal kararlarının geriye yürümeyeceği, anılan kararın kovuşturma evresinin ise iptal kararı yürürlüğe girmeden sona erdiği ve iptal kararının yürürlüğe girmesinden önce mahkemesince karar verilip kesinleştirildiği anlaşılmakla, yürürlük tarihinden önce hükme bağlanmış kararlar hakkında yeniden uyarlama yargılaması yapılamayacağı cihetle, itirazın reddi yerine, kabulüne karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+B. Değerlendirme ve Gerekçe
+1. Seri muhakeme usulü, 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24. maddesiyle 5271 sayılı Kanun'un 250. maddesi yeniden düzenlenerek ceza muhakemesi sistemimize girmiştir. Yine aynı Kanun'un 31. maddesiyle 5271 sayılı Kanun'a eklenen Geçici Madde 5/1-d de“1/1/2020 tarihi itibarıyla kovuşturma evresine geçilmiş, hükmü bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü … uygulanmaz.” hükmüne yer verilmiştir.
+2. 02.08.2022 tarihli ve 31911 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararı ile 5271 sayılı Kanun'a 17.10.2019 tarihli ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “kovuşturma evresine geçilmiş, hükme bağlanmış” ibaresinin seri muhakeme usulü yönünden Anayasa’ya aykırı bulunarak iptal edildiği belirlenmiştir.
+3. Anayasa Mahkemesinin, 21.04.2022 tarihli ve 2020/87 Esas, 2022/44 Karar sayılı kararıyla 5271 sayılı Kanun'un geçici 5/1-d maddesinde yer alan 01.01.2020 tarihinde kovuşturma evresine geçilmiş, hükme bağlanmış dosyalarda seri muhakeme usulünün uygulanmayacağına dair hüküm iptal edilmiş ve 01.01.2020 tarihinden itibaren uygulanmaya başlanılmıştır.
+4. İnceleme konusu dava dosyası değerlendirildiğinde, hükümlünün üzerine atılı 6136 sayılı Kanun'a aykırılık suçunun 5271 sayılı Kanun'un 250. maddesi gereğince seri muhakeme usulüne tabi olduğu, bununla birlikte hükümlünün mahkûmiyetine ilişkin Gebze 4. Asliye Ceza Mahkemesinin, 20.04.2015 tarihli ve 2014/152 Esas, 2015/555 Karar sayılı kararının, Anayasa Mahkemesinin yukarıda belirtilen iptal kararının yürürlüğe girmesinden önce verildiği ve 09.06.2021 tarihinde kesinleştiği, Türkiye Cumhuriyeti Anayasasının "Anayasa Mahkemesinin kararları" başlıklı 153 üncü maddesinin beşinci fıkrasında yer alan "İptal kararları geriye yürümez." şeklindeki düzenleme de dikkate alındığında
+
+Anayasa Mahkemesinin iptal kararının geriye yürümeyeceği, bununla birlikte iptal kararının kesinleşmiş dosyaları kapsamadığı, anılan kararın iptal kararı yürürlüğe girmeden önce kesinleştiği, yürürlük tarihinden önce kesinleşmiş kararlar hakkında seri muhakeme usulünün uygulanamayacağı gözetilmeden itirazın reddi yerine Mahkemesince kabulüne karar verilmesi Kanun'a aykırı olup, kanun yararına bozma talebi yerinde görülmüştür.
+
+II. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Gebze 3. Ağır Ceza Mahkemesinin, 08.12.2022 tarihli ve 2022/1042 Değişik İş sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (b) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.12.2024 tarihinde karar verildi.
