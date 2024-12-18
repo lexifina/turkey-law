@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2023/5640 E. , 2024/19037 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+İLK DERECE MAHKEMESİ : Zonguldak 2. Ağır Ceza Mahkemesinin 10.12.2019 tarihli ve 2018/84 - 2019/431 sayılı kararı
+SUÇ : Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme,
+Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme, silahlı terör örgütüne üye olma, Terörizmin Finansmanının Önlenmesi Hakkındaki Kanun'a muhalefet
+HÜKÜM : Sanık hakkında CMK’nın 223/2-b,e maddesi gereğince kurulan beraat hükümlerine ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+
+1-) Katılan T.C. ... vekilinin Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme ve silahlı terör örgütüne üye olma suçlarından; katılan TBMM Başkanlığı vekilinin Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, silahlı terör örgütüne üye olma ve Terörizmin Finansmanının Önlenmesi Hakkındaki Kanun'a muhalefet suçlarından verilen beraat hükümlerine ilişkin temyiz istemlerinin incelenmesinde;
+Katılan T.C. ... vekilinin sanığa yüklenen Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme ve silahlı terör örgütüne üye olma suçlarından; katılan TBMM Başkanlığı vekilinin sanığa yüklenen Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, silahlı terör örgütüne üye olma ve Terörizmin Finansmanının Önlenmesi Hakkındaki Kanun'a muhalefet suçlarından niteliği itibariyle doğrudan zarar görmedikleri ve bu nedenle de davaya katılma hakları bulunmadığı ve bu kapsamda davaya katılmalarına ilişkin karar hukukî değerden yoksun olup, hükmü temyiz yetkisi vermeyeceğinden, temyiz istemlerinin 5271 sayılı CMK’nın 298/1 inci maddesi uyarınca REDDİNE,
+2-) Katılan T.C. ... vekilinin Anayasal düzeni ortadan kaldırmaya teşebbüs etme ve Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarından; katılan TBMM Başkanlığı vekilinin Anayasal düzeni ortadan kaldırmaya teşebbüs etme ve Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme suçlarından verilen beraat hükümlerine ilişkin temyiz istemlerinin incelenmesinde;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Katılan T.C. Başkanlığı vekilinin temyiz dilekçesinde TCK'nın 310. maddesinde düzenlenen suçtan verilen beraat hükmüne ilişkin temyiz talebinde bulunduğu görülmüşse de anılan suçtan açılmış bir dava ve verilen hüküm bulunmadığı anlaşılmakla katılan vekilinin temyiz isteminin TCK'nın 312. maddesinde düzenlenen suça ilişkin olduğu anlaşılmıştı.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlenmediğinin sabit olduğuna dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; katılanlar T.C. ... vekili ve TBMM Başkanlığı vekilinin temyiz istemlerinde ileri sürdükleri nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme ve Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme suçlarından verilen beraate ilişkin hükümlerin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304. maddesi uyarınca
+
+dosyanın Zonguldak 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.12.2024 tarihinde oy birliğiyle karar verildi.
