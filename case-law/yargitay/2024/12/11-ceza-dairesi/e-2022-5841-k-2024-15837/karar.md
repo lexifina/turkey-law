@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2022/5841 E. , 2024/15837 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2021/335 E. 2022/66 K.
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanıkların üzerine atılı "dolandırıcılık" suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+1.Sanık ... yönünden yapılan incelemede;
+Sanık hakkında 30 gün adli para cezasına hükmolunup, günlüğü 20,00 TL den paraya çevrildiğinde 600,00 TL adli para cezasına hükmedilmesi gerektiği halde hesaplama hatası yapılarak 500,00 TL adli para cezasına hükmedilerek eksik ceza tayin edilmiş ise de, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, eleştiri dışında cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğnameye uygun olarak oybirliğiyle ONANMASINA,
+2. Sanık ... yönünden yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 15.11.2018 tarihli ve 2018/339 Esas, 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu belirtildiğinden; UYAP sisteminden yapılan sorgulamaya göre sanık ...'ın hüküm tarihinde yargı çevresi dışında Samsun T Tipi Kapalı Ceza İnfaz Kurumunda bulunduğu, müdafisinin de kısa kararın okunduğu duruşmada mazeret bildirip katılmadığı ve mahkemece mazeretin reddine karar verildiğinin anlaşılması karşısında; savunmasında duruşmalardan vareste tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, kısa kararın okunduğu oturumda hazır edilmeksizin ya da ses ve görüntü bilişim sistemi (SEGBİS) aracılığı ile savunması alınmaksızın hükümlülüğüne karar verilmesi suretiyle 5271 sayılı Kanun'un 196 ncı maddesine aykırı olarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün, Tebliğnameye aykırı olarak, oybirliğiyle BOZULMASINADava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.12.2024 tarihinde karar verildi.
