@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2022/14800 E. , 2024/17241 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mâhkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde, temyiz isteminin reddini gerektirir bir durumun bulunmadığı, karar başlığında suç tarihinin 13.12.2011 yerine 25.09.2011 olarak belirtilmesinin mahallinde düzeltilebileceği belirlenmekle gereği düşünüldü:
+Sanığın yargılama konusu eylemi için 5237 sayılı Kanun'un 125/1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66/1-e ve 67/4. maddeleri gereği 12 yıllık olağanüstü dava zamanaşımının öngörüldüğü anlaşılmış, iddiaya konu suçun işlendiği 13.12.2011 tarihinden itibaren 12 yıllık olağanüstü dava zamanaşımının gerçekleşmiş olduğu belirlenmiştir.
+Açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun'un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, tebliğnameye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+18.12.2024 tarihinde karar verildi.
