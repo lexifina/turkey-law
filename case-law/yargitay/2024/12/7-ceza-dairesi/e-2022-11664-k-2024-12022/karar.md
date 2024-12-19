@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2022/11664 E. , 2024/12022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/893 E., 2021/1149 K.
+SUÇ : 5015 sayılı Petrol Piyasası Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, eşya müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Sanık hakkında 7242 sayılı Kanun gereği dosyanın iadesi üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Sanığın yargılama konusu eylemi için belirlenecek cezanın türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 66/1-e bendi gereği 8 yıllık olağan, 67/4. maddesi gereğince 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü, hükmün açıklanmasının geri bırakılmasına ilişkin 03.03.2014 tarihli hükme yönelik sanığın itiraz hakkının bulunduğu, söz konusu gıyabi kararın sanığa en son bildirdiği adreste tebliğe çıkıp, adresin kapalı olması nedeniyle 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 21/1. maddesi uyarınca tebliği yerine, tebligatın yapıldığı tarihte MERNİS adresi olmadığı ve tebligat üzerinde MERNİS şerhi de bulunmadığı halde 7201 sayılı Kanun'un 21/2. maddesine göre yapılan tebligatın usulüne uygun olmadığı, gıyabi karar sanığa tebliğ edilmediği için hükmün açıklanmasının geri bırakılması kararının henüz kesinleşmediği ve sanık hakkındaki denetim süresinin de başlamadığı, dolayısıyla sanığın 05.11.2014 tarihinde işlediği suç nedeniyle verilen mahkûmiyet kararının kesinleşmesi üzerine yapılan bildirim sonucunda sanık hakkında açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden yazılı şekilde hüküm tesisi kanuna aykırı ise de; 5237 sayılı Kanun’un 66/1-e bendi, 67/2-a bendi gereği zamanaşımını kesen en son sebep olan 14.01.2014 tarihli savunmadan itibaren temyiz inceleme tarihine kadar, 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir.
+
+Açıklanan nedenlerle sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1. maddesinin (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak oy birliğiyle DÜŞMESİNE, davaya konu kaçak akaryakıtın 5607 Kaçakçılıkla Mücadele Kanunu'nun 13/1. maddesinin yollamasıyla 5237 sayılı Kanun'un 54/4. maddesi uyarınca MÜSADERESİNE, 19.12.2024 tarihinde karar verildi.
