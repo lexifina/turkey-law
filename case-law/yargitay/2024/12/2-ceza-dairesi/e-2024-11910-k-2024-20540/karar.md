@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/11910 E. , 2024/20540 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/1472 E., 2024/1496 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 24.05.2024 tarihli ve 2024/1472 Esas, 2024/1496 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hallerin sınırlı olarak sayıldığı, dosya içeriğine göre, Bursa 25. Asliye Ceza Mahkemesinin, 08.07.2021 tarihli ve 2021/458 Esas, 2021/559 Karar sayılı dosyasında verilen mahkûmiyet hükmüne yönelik istinaf istemi üzerine yapılan inceleme neticesinde, Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 06.10.2022 tarihli ve 2021/3060 Esas, 2022/1982 Karar sayılı kararı ile, eylemin teşebbüs aşamasında kalıp kalmadığının tespiti açısından, olaya müdahale eden bekçiler de hazır edilerek keşif yapılıp, bu hususun tartışılması gerekirken eksik araştırma ile karar verildiğinden bahisle hükmün bozulmasına karar verildiği, ancak bozma kararında belirtilen hukuka aykırılıkların aynı Kanun’un 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği anlaşılmakla, buna göre Bölge Adliye Mahkemesi Ceza Dairesince davanın yeniden görülmesine karar verilerek yapılacak duruşma sonucunda hukuka aykırılığın giderilmesi yerine, dosya üzerinden yapılan inceleme neticesinde bozma kararı verilmesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağının bulunmadığı gözetilerek; Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 06.10.2022 tarihli ve 2021/3060 Esas, 2022/1982 Karar sayılı kararı ile bozma üzerine Bursa 25. Asliye Ceza Mahkemesinin, 27.02.2024 tarihli ve 2022/756 Esas, 2024/145 Karar sayılı kararının hukukî değerden yoksun ve yok hükmünde olduğu belirlenerek yapılan incelemede;
+5271 sayılı Kanun'un 280/1-g maddesi uyarınca davanın yeniden görülmesine karar verilerek, duruşma açılıp, taraflar çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre hukuka aykırılığın Bölge Adliye Mahkemesince giderilmesi sonucunda yeniden hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı Tebliğname'ye aykırı olarak 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2024 tarihinde oy birliğiyle karar verildi.
