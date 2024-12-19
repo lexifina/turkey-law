@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2023/25436 E. , 2024/20538 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2019/155 E., 2022/577 K.
+SUÇ : Hırsızlık
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Düşürülmesi
+
+I-Sanık ... hakkında kurulan hükme yönelik sanık müdafiinin temyiz isteminin incelenmesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun “Adlî tatil” başlıklı 331. maddesinde ceza mahkemelerinde her yıl 20 Temmuzdan 31 Ağustosa kadar çalışmaya ara verileceği, adli tatile rastlayan sürelerin işlemeyeceği, bu sürelerin adlî tatilin bittiği günden itibaren üç gün uzatılmış sayılacağının belirtilmiş olması ve sanığın yokluğunda verilen hükümde temyiz süresinin CMUK’nun 310/1. maddesi uyarınca bir hafta olduğu gözetilmeksizin hatalı şekilde 15 gün olarak belirtilmek suretiyle yasa yoluna başvuru süresi konusunda yanıltma yapılmış ise de; sanığa 03.08.2023 tarihinde tebliğ edilen hükmü sanık müdafinin 18.09.2023 tarihinde, 1412 sayılı Kanun'un 310/1-2. maddesinde öngörülen bir haftalık yasal ve yanıltıldığı 15 günlük süreden de sonra temyiz ettiği anlaşıldığından sanık müdafinin temyiz isteminin REDDİNE,
+
+II-Sanıklar ... ve ... hakkında kurulan hükümlere yönelik sanıkların temyiz istemlerinin incelenmesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun “Adlî tatil” başlıklı 331. maddesinde ceza mahkemelerinde her yıl 20 Temmuzdan 31 Ağustosa kadar çalışmaya ara verileceği, adli tatile rastlayan sürelerin işlemeyeceği, bu sürelerin adlî tatilin bittiği günden itibaren üç gün uzatılmış sayılacağının belirtilmiş olması ve sanıkların yokluklarında verilen hükümde temyiz süresinin CMUK’nun 310/1. maddesi uyarınca bir hafta olduğu gözetilmeksizin hatalı şekilde 15 gün olarak belirtilmek suretiyle yasa yoluna başvuru süresi konusunda yanıltma yapıldığı da dikkate alınarak sanıkların temyiz istemlerinin süresinde olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260. maddesinin birinci fıkrası gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Katılanın ikâmetinin önüne park ettiği aracının çalınması şeklinde gerçekleşen eylemin 5237 sayılı TCK’nın 142/1-b maddesinde düzenlenen hırsızlık suçunu oluşturduğu belirlenerek yapılan incelemede;
+Sanıkların eylemlerine uyan 5237 sayılı Türk Ceza Kanunu'nun 142/1-b maddesinde düzenlenen hırsızlık suçu için öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e maddesi uyarınca hesaplanan 8 yıllık dava zamanaşımının, sanık ...'nın savunmasının alındığı 27.06.2012 tarihinden aynı Kanun'un 67/2-d maddesi uyarınca zamanaşımını kesen son işlem olan mahkûmiyet tarihine kadar gerçekleşmiş olduğu gözetilmeden, davanın zamanaşımı nedeniyle düşmesi kararı yerine yazılı şekilde mahkûmiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2024 tarihinde oy birliğiyle karar verildi.
