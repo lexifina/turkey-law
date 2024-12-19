@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/12547 E. , 2024/20737 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/1652 E., 2024/1797 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebebine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun’un 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hâllerin sınırlı olarak sayıldığı, dosya içeriğine göre, Eskişehir 8. Asliye Ceza Mahkemesinin, 20.12.2022 tarihli ve 2022/638 Esas, 2022/1841 Karar sayılı dosyasında verilen mahkûmiyet hükmüne yönelik duruşma açılmaksızın yapılan istinaf incelemesi neticesinde, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 28.11.2023 tarihli ve 2023/618 Esas, 2023/4000 Karar sayılı kararı ile sanık hakkında kurulan hükmün, TCK'nın 168. maddesinin uygulanma şartlarının değerlendirilmesi gerektiğinden bahisle bozulmasına karar verildiği; ancak bu bozma kararının aynı Kanun’un 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği, Bölge Adliye Mahkemesi Ceza Dairesinin duruşma açarak karar vermek yerine dosya üzerinden yapılan inceleme neticesinde bozma kararı vermesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağı bulunmadığı gözetilerek; Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 28.11.2023 tarihli ve 2023/618 Esas, 2023/4000 Karar sayılı bozma kararı ile bozma kararı üzerine verilen Eskişehir 8. Asliye Ceza Mahkemesinin 27.02.2024 tarihli ve 2024/112 Esas, 2024/279 Karar sayılı kararının hukukî değerden yoksun ve yok hükmünde olduğu, 5271 sayılı Kanun’un 280/1-g. maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hükmün bozulmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı Kanun'un 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesine, kararın bir örneğinin de Eskişehir 8. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2024 tarihinde oy birliğiyle karar verildi.
