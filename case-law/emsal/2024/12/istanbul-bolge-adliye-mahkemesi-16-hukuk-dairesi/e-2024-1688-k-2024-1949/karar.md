@@ -1,0 +1,19 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO: 2024/1688 Esas
+KARAR NO: 2024/1949
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+NUMARASI: 2024/758 Değişik İş E, 01/10/2024 tarihli karar
+DAVANIN KONUSU: İhtiyati Haciz (Finans)
+KARAR TARİHİ: 19/12/2024
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. Maddesi gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+GEREĞİ DÜŞÜNÜLDÜ: İhtiyati haciz isteyen vekili dilekçesi ile; Müvekkilinin ... T.A.Ş'ye ait Z1029523 sri nolu 129.500TL bedelli çeki ibraz ettiğini ancak karşılıksız çıktığını, alacağın rehinle teminat altına alınmadığını, 119.500TL yönünden Alacağını alabilmesi için borçluların taşınır ve taşınmaz malları ile 3. kişilerdeki hak ve alacaklarının ihtiyaten haczini istemiştir.
+İLK DERECE MAHKEMESİNİN KARARI: "...Somut olayda, ihtiyati hacze dayanak gösterilen çeke ait ödeme araçları tevdii bordrosu sunulmadığı, sunulan belgelere göre yaklaşık ispatın mevcut olmadığı anlaşıldığından İhtiyati haciz talebinin reddine," Şeklinde karar verilmiştir.
+İSTİNAF İSTEMİ: İhtiyati haciz talep eden vekili istinaf isteminde; talebe konu çeke ait ödeme araçları tevdii bordrosuna ibrazına dair yerel mahkemenin bir talepte bulunmadığını, muhtıra ibrazı halinde sunulması mümkünken talebin yetersiz gerekçe ile reddedildiğini, Müvekkili şirketin ... SANAYİ DIŞ TİCARET LİMİTED ŞİRKETİ İle 29.01.2024 tarih ve ... no.lu faktoring sözleşmesi imzalamış olup; yine anılan faktoring sözleşmesi ve ekleri çerçevesinde ... SANAYİ DIŞ TİCARET LİMİTED ŞİRKETİ daha önce doğmuş veya sözleşme süresi içerisinde doğacak hak ve alacaklarını müvekkili şirkete temlik etmiş, karşılığında da müvekkil şirket tarafından, firmaya faktoringin finansman hizmeti sunulmuş olduğunu, karşı taraf ... SANAYİ DIŞ TİCARET LİMİTED ŞİRKETİ 06.06.2024 tarihli ve 130.168,80 TL bedelli faturadan doğan alacakları ve bu alacağın ödeme aracı olan ... T.A.Ş ait 27.08.2024 tarihli ve 129,500,00 TL bedelli ... no.lu iki adet çekini usulüne uygun olarak müvekkili şirkete devir ve temlik ettiğini, evrakalrın dosyaya sunulduğunu, müvekkili şirketin alacağını tahsil edemediğinin şirket kayırları ile sabit olduğunu, tüm işlemlerin usul ve yönetmeliklere uygun olduğunu, talepte bulunulan çeklerin ek teminat olmadığını, müvekkiline fakotring finansmanı karşılığında temlik edilmiş alacak niteliğinde olduğunu belirterek kararın kaldırılmasını, ihtiyati haciz isteminin kabulüne karar verilmesini talep etmiştir.
+GEREKÇE Dairemiz önüne gelen uyuşmazlık; ihtiyati haciz isteminin reddi kararının kaldırılması istemine ilişkinidir. Somut uyuşmazlıkta; talep eden tarafça sunulan belgeler, faktoring sözleşmesi, e-fatura ve çek dikkate alındığında ihtiyati haciz isteminin kabulüne karar verilmesi gerekirken reddi yerinde görülmemiş, ihtiyati haciz talep eden vekilinin istinaf isteminin kabulü ile kararın kaldırılmasına karar vermek gerekmiştir.
+HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-İhtiyati haciz isteyen vekilinin istinaf isteminin KABULÜNE, 2-Bakırköy 6.Asliye Ticaret Mahkemesi'nin 2024/758 D.iş E, 2024/739 D.iş Karar sayılı, 01.10.2024 Tarihli kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA, -Dosyanın ilk derece mahkemesine gönderilmesine, 3-İstinaf talebi kabul edildiğinden, istinaf peşin harcının talebi halinde istinafa başvuran faktoring şirketine iadesine, 4-İstinaf aşamasında faktoring şirketi tarafından yapılan yargılama gideri olan 1,169,40TL istinaf yoluna başvurma harcının karşı taraflardan alınarak faktoring şirketine verilmesine, 5-İstinaf incelemesi duruşmasız yapıldığından avukatlık ücreti takdirine yer olmadığına, Dair, dosya üzerinden yapılan inceleme sonunda, HMK'nun 353/1-a-6 maddesi uyarınca oy birliğiyle kesin olarak karar verildi.19/12/2024
