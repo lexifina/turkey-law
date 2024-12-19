@@ -1,0 +1,17 @@
+T.C. İstanbul Anadolu 8. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/544 Esas
+KARAR NO: 2024/1054
+DAVA: Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 26/07/2024
+KARAR TARİHİ: 19/12/2024
+
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:Davacı vekili dava dilekçesinde özetle; 01/11/2022 tarihinde yaya konumunda bulunan -----sürücüsü ve plakası tespit edilemeyen bir aracın çarpması neticesinde trafik kazası meydana geldiğini, bu kaza sebebiyle müvekkilinin yaralandığını, ---- kapsamında tanınmayan bilinmeyen araçlar ---- sorumluluğunda olduğunu, müvekkili tarafından davalıya başvuru yapılmış olup davalı sigorta şirketi tarafından herhangi bir ödeme yapılmadığını, müvekkilinin söz konusu trafik kazası nedeniyle, ------- tarihinde alınan maluliyet raporuna göre %8 oranında malul kaldığını, müvekkilinin haksız olarak mağdur edilmeye devam edildiğini ve bu mağduriyetinin ve maluliyet zararının giderilmesi için sigorta şirketinden -- alacağı olan maluliyet tazminat miktarının bilirkişi marifeti ile hesaplanarak müvekkiline ödenmesi gerektiğini belirterek, Sürekli iş göremezlik, Sürekli Bakıcı gideri ve Tedavi gideri tazminatının kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya ödenmesini talep ve dava etmiştir. Tetkik edilen dosya kapsamı bütün olarak değerledirildiğinde;Dava, tarfik kazası nedeniyle maddi tazminat talebine ilişkindir. 6100 sayılı HMK'nın 6.maddesi gereğince genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.6100 sayılı HMK'nın 16. maddesinde "Haksız fiilden doğan davalarda haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." düzenlemesini benimsemiştir. Bir davada birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden herhangi birinde dava açmak hususunda seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede dava açarsa, ancak o zaman seçme hakkı davalı tarafa geçer. Haksız fiil niteliğindeki trafik kazası nedeniyle zarar gördüğünü iddia eden davacının; dosyadaki bilgi ve belgelere göre yerleşim yerinin ve trafik kazasının meydana geldiği yerin -------- olduğu, davalının adresinin --------- olduğu anlaşılmıştır.Bu durumda; HMK'nın 16.maddesi gereğince davanın yetkisiz mahkemede açıldığı, davalı vekilinin süresinde sunmuş olduğu cevap dilekçesinde yetki itirazında bulunduğu ve yetkili mahkemeyi gösterdiği anlaşılmakla mahkememizin yetkisizliğine dair aşağıdaki şekilde karar vermek gerekmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+Davanın HMK'nın 114/1-ç maddesi uyarınca mahkememizin yetkisizliği nedeniyle dava şartı yokluğundan usulden reddine, mahkememizin YETKİSİZLİĞİNE,
+2-HMK 20/1 maddesi gereği kararın kesinleşmesinden itibaren 2 hafta içinde talep halinde dosyanın yetkili ve görevli ---------NÖBETÇİ ASLİYE TİCARET MAHKEMESİ'ne gönderilmesine, aksi halde davanın açılmamış sayılmasına re'sen karar verilmesine,
+3-HMK'nun 331/2 maddesi uyarınca yargılama gideri ve harcın yetkili mahkemede değerlendirilmesine,
+HMK 345. Maddesi hükmü uyarınca kararın tebliğinden itibaren 2 haftalık süre içinde İSTİNAF yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.19/12/2024
