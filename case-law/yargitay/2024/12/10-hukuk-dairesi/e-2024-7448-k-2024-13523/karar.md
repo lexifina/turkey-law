@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2024/7448 E. , 2024/13523 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+SAYISI : 2022/3268 E., 2023/375 K.
+KARAR : Esastan Ret
+İLK DERECE MAHKEMESİ : Adana 1. İş Mahkemesi
+SAYISI : 2021/32 E., 2022/354 K.
+
+Taraflar arasındaki tespit istemli davadan dolayı yapılan yargılama sonunda İlk Derece Mahkemesince yapılan yargılama neticesinde davanın kısmen kabulüne karar verilmiştir.
+
+Kararın davalı Kurum vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
+
+İlk Derece Mahkemesi kararı davalı Kurum vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda; temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlenildikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davalı şirketin ticaret sicil kayıtlarının ilgili Ticaret Sicil Müdürlüğünden celbi gerekmektedir.
+Bu itibarla sözü geçen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+19.12.2024 tarihinde oy birliğiyle karar verildi.
