@@ -1,0 +1,44 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KONYA
+. ASLİYE TİCARET MAHKEMESİ "TÜRK MİLLETİ ADINA"
+GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVALI :
+VEKİLİ :
+DAVA : Tazminat
+DAVA TARİHİ :
+KARAR TARİHİ :
+KARARIN
+YAZILDIĞI TARİH :
+
+Mahkememizde görülmekte olan Tazminat (Rücuen Tazminat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özet olarak; Dava dışı ...'un geçirdiği meslek hastalığı nedeniyle müvekkil şirketin sigorta şirketine karşı tazminat talebiyle Konya . İş Mahkemesine dava açıldığını, ve dava dosyasından karar verildiğinı, ...'un alınan karara istinaden alacağını tahsil etmek için Ankara . Genel İcra Dairesinde işlem başlattığını, mahkeme kararının istinaf sürecinden geçerek kesinleştiğini, müvekkil şirketin icra dosyasındaki tüm borcunu ödediğini, ancak sigorta şirketinin müvekkiline ödeme yapmadığını, müvekkili şirketin işveren mali sorumluluk sigortasının söz konusu davalı sigorta şirket tarafından yapıldığını ve sigorta poliçesine göre şirketin tazminat ödemesinden poliçe limiti kadar sorumlu olduğunu, mahkeme kararında ...’a sürekli iş göremezlik nedeniyle toplam 302.190,23 TL maddi tazminat, 30.000 TL manevi tazminat ve bazı harçların ödenmesi yönünde hüküm verildiğini, sigorta şirketinin bu tazminatların ödenmesinde poliçe limiti kadar sorumlu olduğunu, müvekkili şirketin sigorta şirketinin sorumlu olduğu miktarı almak için yazılı olarak başvuruda bulunduğunu ancak anlaşma sağlanamadığını, ayrıca dava açmadan önce de taraflar arasında zorunlu arabuluculuk süreci başlatıldığını, fakat bu süreçte de anlaşma sağlanamadığını, bu nedenle davanın kabulüne karar verilmesini, fazlaya ilişkin haklarının saklı kalması kaydı ile müvekkili şirket tarafından Ankara . İcra Müdürlüğü ... E. sayılı dosyasına yapılan ödemenin şimdilik 10,00 TL olan kısmının, ödeme tarihinden itibaren işletilecek ticari faizi ile birlikte davalı sigorta şirketinden poliçe limiti kadar rücuen tazminini, yargılama giderleri ile ücreti vekaletin davalı sigorta şirketine tahmiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özet olarak; davanın yetkisiz mahkemede açıldığını, davanın sigorta poliçesi kapsamında iş kazası ve meslek hastalığı taleplerini içerdiğini, ancak, poliçeye "meslek hastalığı teminatı" eklenmediği için bu taleplerin teminat dışında kaldığını, ayrıca, dava konusu talebin zamanaşımına uğradığını, ilgili hukuk maddeleri gereğince, alacaklarının 2 yıl içinde talep edilmesi gerektiğini, davacı belirsiz alacak davası açmışsa da, alacak miktarını zaten belirttiği için hukuki yarar taşımadığını, müvekkiline önceden herhangi bir başvuru yapılmadığı için temerrüte düşmediğini, bu nedenle davacı tarafından talep edilen faiz ve diğer ek masraflardan sorumlu olmadığını, ticari faiz talebinin de kabul edilemeyeceğini, çünkü bu talebin sadece ticari nitelikteki işler için geçerli olduğunu, davaya konu olan meslek hastalığından kaynaklanan tazminat taleplerinin ticari bir nitelik taşımadığını, ayrıca, poliçe kapsamında yapılan ödemeler nedeniyle teminat limitinin azaldığını ve başka sigorta poliçeleri varsa, bu durumun da dikkate alınması gerektiğini, müvekkil şirketin sorumluluğunun olmadığını ve aşırı hasar taleplerini kabul etmediğini, sigorta poliçesi kapsamında yalnızca sigortalının kusuru oranında sorumlu olabileceğini, davanın yetkisiz mahkemede açılmış olması ve belirsiz alacak davası olarak açılmasında hukuki yararın bulunmaması sebebiyle davanın usulden reddini, davaya konu taleplere ilişkin poliçe limit bulunmaması ve talebin zamanaşımına uğraması nedeniyle davanın reddini, teminat limitinin eksildiğinin dikkate alınmasını, tüm dava masrafları, avans/reeskont faiz ve sair fer'i taleplerinin reddini, ücreti vekaletin ve masrafların davacı tarafa tahmiline karar verilmesini talep etmiştir.
+Ankara . İcra Dairesinin ... Esas sayılı dosyasından İnfaz tarihli dosya hesabı ve ödemelere ilişkin tahsilat makbuzları, Konya . İş Mahkemesinin ... Esas sayılı dosyası içerisinde bulunan dava dışı ...'a ait hastane kayıtları ve tedavi evrakları, dava dışı ...'a ait SGK tarafından gönderilen belgeler, Selçuklu İlçe Emniyet Müdürlüğü tarafından yapılan SED araştırmasına ilişkin evraklar dosyamız arasına alınmıştır.
+Davacı vekilinin 12/11/2024 tarihli ıslah dilekçesi ile; sürekli iş göremezlikten kaynaklanan ve icra dosyasına ödenmiş olan 50.000,00 TL maddi tazminat ile bu tazminata birleşen dava tarihi olan 11.03.2021 tarihinden itibaren ödeme tarihine kadar işlemiş olan 14.239,00 TL yasal faizin toplamı olan 64.239,00 TL'nin ödeme tarihi olan 09.05.2024 tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini, davalı sigorta şirketinin sorumlu olduğu ve İcra dosyasına ödenmiş olan 3.415,49 TL harç, 543,00 TL yargılama gideri olmak üzere toplam 3.958,49 TL'nin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini, davalı sigorta şirketinin sorumlu olduğu ve icra dosyasına ödenmiş olan 14.801,66 TL vekalet ücretinin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, rücuen alacak isteminden ibarettir.
+Davalı tarafın zamanaşımı itirazı yönünden yapılan değerlendirmede, davalının sorumluluklarının işveren mali mesuliyet sigorta poliçesine dayalı olduğu, 6102 sayılı TTK'nın 1482. maddesi uyarınca zamanaşımı süresinin on yıl olduğu, dava tarihi itibariyle kaza tarihinden itibaren işleyen 10 yıllık sürenin dolmadığı sonucuna varıldığından zamanaşımı itirazları reddedilmiştir.
+Davalının verilen tazminatın poliçe kapsamında olmadığı hususuna ilişkin itirazı yönünden yapılan incelemede; Konya . İş Mahkemesi tarafından verilen kararda davacı ve davalının müştereken ve müteselsilen sorumlu olmasına karar verilmiş ve verilen kararın Konya Bölge Adliye Mahkemesi . Hukuk Dairesinin ... E. ... K. Sayılı ilamı ile incelenmesi neticesinde ''Yine davaya konu işveren mali sorumluluk sigorta poliçesi ve eklerinde bedeni zararlarda şahıs başına azami limit 50.000,00TL olarak belirtilmiş olup davacının mesleki hastalığı nedeni ile meydana gelen bedeni zararının teminat kapsamında olmadığına ilişkin herhangi bir ibare mevcut değildir. Buna göre davalı sigorta vekilinin meslek hastalığının teminat dışı olduğuna yönelik istinafı yerinde bulunmamıştır'' gerekçesi ile davalı tarafın istinaf talepleri red edilmiş ve yeniden hüküm kurularak kesinleşmiştir. Bu durumda davalının verilen tazminatın poliçe kapsamında olmadığı hususuna ilişkin itirazı, BAM tarafından değerlendirilip karara bağlandığından ve husus kesinleştiğinden yerinde görülmemiştir. Taraflar arasında yapılan İşveren Mali Sorumluluk Sigorta Poliçesi ile ödemek zorunda olduğu bedelin , davalı tarafından ödeme yapılması gerekirken, davacı tarafından ödeme yapıldığı anlaşıldığından davalının poliçe limiti ile sınırlı olarak sorumlu olduğu hususu da dikkate alındığında davacının davasının kabulüne karar vermek gerekmiş ve aşağıdaki gibi hüküm tesis edilmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davacının Davasının Kabulü İle;
+-50.000,00 TL sürekli iş göremezlikten kaynaklanan ve icra dosyasına ödenmiş olan maddi tazminat, bu tazminata ödenen 14.239,00 TL yasal faiz, 3.958,49 TL yargılama gideri ve 14.801,66 TL vekalet ücreti olmak üzere toplam 82.998,66 TL'nin temerrüt tarihi olan 10.06.2024 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya verilmesine,
+2-Alınması gereken 5.669,63 TL harçtan, peşin ve ıslahla birlikte alınan 1.847,60 TL harcın mahsubu ile bakiye 3.822,03 TL eksik harcın davalıdan alınarak HAZİNEYE İRAT KAYDINA,
+3-Arabuluculuk görüşmelerinden dolayı Hazine tarafından (suçüstü ödeneğinden) yapılan 3.600 TL. yargılama giderinin davalıdan alınarak Hazine'ye gelir kaydına, bu amaçla 492 s. Harçlar Kanunu'nun 28/a maddesi gereğince harç tahsil müzekkeresi yazılmasına,
+4-Davacı tarafından yapılan 1.847,60 TL harç giderinin davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından yapılan 427,60 TL harç gideri ve 52,00 TL yargılama gideri olmak üzere toplam 479,60 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+6-Davacı taraf kendini vekille temsil ettiğinden, A.A.Ü.T. uyarınca, tayin ve taktir olunan 30.000 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-Davacı tarafından yatırılan gider avansından arta kalan kısmının 6100 sayılı HMK 333.maddesi uyarınca karar kesinleştiğinde davacıya iadesine,
+Dair ; davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren 6100 s. HMK'nın 345. maddesi gereğince ( 2 ) hafta içerisinde, ilgili BAM Hukuk Dairesi Başkanlığına sunulmak üzere Mahkememize verilecek dilekçe ile istinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.19/12/2024
+
+Katip Hakim
+e-imzalıdır e-imzalıdır
