@@ -1,0 +1,35 @@
+4. Hukuk Dairesi 2022/16735 E. , 2024/13326 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/882 - 2022/882
+
+İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazası sonucu sigortalı araçta yolcu olarak bulunan davacının yaralandığını, maluliyetinin oluştuğunu, belirsiz alacak davası açtıklarını belirterek 40.000,00 TL sürekli iş göremezlik tazminatı ile 1.000,00 TL rapor ücretinin temerrüt tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; maluliyet raporunun usule uygun olmadığını, davanın usulden reddi gerektiğini, hatır taşıması ve müterafik kusur indirimi yapılması gerektiğini ileri sürerek davanın reddine karar verilmesini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; sunulan maluliyet raporunun Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmeliğe uygun olmadığı, maluliyet durumunun pelvis kemiği kırığı/iskial bursit nedeniyle olduğu ve bunun alt ekstremite grubuna dahil olduğu, bu neden ile iyileşme süresi dolmadan raporun düzenlendiği gerekçesiyle usule uygun olmayan maluliyet raporu ile başvuru yapıldığından davanın usulden reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; itirazın reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; usulden ret kararının hatalı olduğunu, hakem heyetlerinin uzmanlığı olmadığı alanda tıbbi değerlendirme yapmalarının hatalı olduğunu, maluliyet raporunun tedavi süreci sonunda kazadan 9 ay sonra iyileşme payı esas alınarak düzenlendiğini, kişinin yaşamını etkileyen bulguların kalmış olduğunun raporda açıkça belli olduğunu beyanla kararın bozulmasını talep etmiştir.
+B. Gerekçe
+Uyuşmazlık, davalı ... tarafından ZMSS poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacı yolcunun sürekli iş göremezlik tazminatı ve adli rapor gideri talebine ilişkindir.
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 ilâ 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ilâ 01.06.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 ilâ 20.02.2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik ve 20.02.2019 tarihinden sonra ise Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik yürürlükte olduğundan kaza tarihinde geçerli mevzuat uyarınca sağlık kurulu raporu düzenlenmelidir.
+Somut olayda davacının maluliyet oranının belirlenmesi açısından düzenlenen ve Uyuşmazlık Hakem Heyetiyle, İtiraz Hakem Heyetince usulüne uygun olmadığı değerlendirilen Karadeniz Teknik Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 13.12.2021 tarihli raporunda, “Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik” hükümlerine göre başvuru sahibinin " el bileğindeki kırık ve omurga kırığı- kas iskelet sisteminden (omurgaya ait sorunlar) kaynaklanan " arazları sebebiyle maluliyetinin % 6 olduğu tespit edilmiştir.
+Uyuşmazlık Hakem Heyetince başvuruda sunulan maluliyet raporu omurga sorunları için belirlenen 1 yıllık iyileşme süresi dolmadan, 9 ay sonra düzenlenmiş olduğundan dava şartının sağlanmamış olduğu gerekçesiyle davanın usulden reddine karar verilmiştir. Davacı vekilince karara itiraz edilmiş, İtiraz Hakem Heyetince, Uyuşmazlık Hakem Heyetinin usulden ret kararı yerinde görülerek davacı vekilinin itirazının reddine karar verilmiştir.
+Davaya konu kazanın meydana geldiği 04.04.2021 tarihinde Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik yürürlükte olup bu Yönetmelik’in ekinde yer alan Erişkinler İçin Engelli Sağlık Kurulu Raporları Engel Oranları Alan Kılavuzunun Omurgaya Ait Sorunlarda Engellilik bölümünün 1-1.1 Yaralanma Modeli Veya Tanı İlişkili Değerlendirme kısmında, “Travma durumlarında ilk tercih edilecek yöntemdir. Eğer bir yaralanma yok ise, bu yöntem yetersiz kalıyor ise veya yaralanma aynı omurga bölgesinde birden fazla segmenti etkiliyor ise eklem hareket genişliği modeli kullanılır. Yaralanma modeli nörolojik kayıp varlığına, kırık, dislokasyon ve hareket segmenti bütünlüğüne dayanır. Birden fazla omurga bölgesi etkilenmiş ise her biri ayrı ayrı değerlendirilir, kişinin engel oranını hesaplamak için Balthazard Hesaplama Tablosundan yararlanılır (Ek.3). Yaralanma bulgularına kortikospinal yol bulguları da eşlik ediyor ise spinal kord lezyonları ile ilgili tablolar kullanılır (Bölüm 4). Bu değerlendirme için engel kalıcı ve stabil olmalı, son 12 ayda değişiklik olmamalıdır.” düzenlemesine yer verilmiştir.
+Şu halde; tarafların onayı halinde yargılama süresinin uzatılması mümkün olup, İtiraz Hakem Heyeti karar tarihi itibari ile 12 aylık sürenin de dolmuş olduğu dikkate alınarak Erişkinler İçin Engellilik Değerlendirilmesi Hakkında Yönetmelik eki cetvellerine göre denetime ve karar vermeye elverişli olacak şekilde davacının maluliyet derecesi ve oranının belirlenmesi amacıyla yeni bir rapor alınıp hasıl olacak sonuca göre karar verilmek üzere kararın bozulmasına karar vermek gerekmiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davacıya iadesine,
+Dosyanın mahkemeye gönderilmesine,19.12.2024 tarihinde Üye ...'ın karşı oyu ve oy çokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum.
