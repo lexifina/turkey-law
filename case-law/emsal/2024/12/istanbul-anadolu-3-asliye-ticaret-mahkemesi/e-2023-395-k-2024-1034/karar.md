@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2023/395 Esas
+KARAR NO: 2024/1034
+DAVA: Tazminat (Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ: 26/05/2023
+KARAR TARİHİ: 19/12/2024
+
+Mahkememizde görülmekte olan Tazminat (Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; 31/03/2021 tarihinde sürücü --------- sevk ve idaresindeki ----------- plaka sayılı araç seyir halinde iken sürücü -------- sevk ve idaresindeki ----------- plaka sayılı araç ile çarpışması neticesinde trafik kazası meydana geldiğini, kaza nedeniyle araçta yolcu konumunda bulunan müvekkilim --------- yaralandığını, --------- plaka sayılı araç sürücüsü ---------- 2918 sayılı K.T.K.‘nın ilgili maddesini ihlal ettiğinden kusurlu olduğunu, Zorunlu Mali Mesuliyet Sigorta Poliçesi kapsamında --------- plaka sayılı araç ---------Ş'nin sorumluluğunda olduğunu, müvekkili tarafından davalıya başvuru yapılmış olup davalı sigorta şirketi tarafından herhangi bir ödeme yapılmadığını, açıklanan nedenlerden olayı, davanın kabulüne karar verilerek yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ettiği görülmüştür.Davalı vekili cevap dilekçesinde özetle; Davadan önce müvekkili şirket aleyhine ----------- esas sayılı dosyası ile dava açıldığını, işbu başvuru reddedilmiş ve verilen karar kesinleştiğini, kesin hüküm sebebiyle huzurdaki davanın reddini talep ettiklerini, davacı tarafınca müvekkili şirkete başvuruda zorunlu belgelerin sunulmaması sebebiyle davanın usulden reddi gerektiğini, dava konusu kazada davacının yolcu olarak bulunduğu ---------- plakalı araca karşı sigortalım araç sürücüsünün kusuru bulunmadığını, huzurdaki davanın bu sebeple reddi gerekmektiğini, işbu durum olayın oluş şekli ve kaza tespit tutanağı incelendiğinde açıkça anlaşıldığını, maluliyet oranının tespiti açısından adli tıp kurumundan rapor alınması gerektiğini, açıklanan nedenlerden dolayı davanın reddine karar verilerek yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ettiği görülmüştür.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava hukuki niteliği itibariyle; tazminat davasıdır. Mahkememizde görülmekte olan davada, 19/09/2024 tarihli 3. celsede HMK 150 maddesi gereğince dosyanın işlemden kaldırıldığı, süresi içerisinde davacı vekilinin 23/09/2024 tarihli dilekçesi ile yenileme talebinde bulunduğu, yenileme talebi doğrultusunda mahkememizce 16/10/2024 tarihli yenileme tensip tutanağı hazırlanarak taraflara duruşma davetiyesi ile birlikte yenileme tensip tutanağının tebliğ edildiği, ancak duruşma davetiyesi tebliğine rağmen bir sonraki celse davacı vekilinin duruşma salonunda hazır bulunmadığı, herhangi bir mazeret dilekçesi de sunmadığı anlaşılmıştır. HMK'nın 320/4 maddesine göre basit yargılama usulüne tabi davalarda, işlemden kaldırılmasına karar verilmiş olan dosya, yenilenmesinden sonra takipsiz bırakılırsa, dava açılmamış sayılır. Eldeki davanın basit yargılama usulünde yürütüldüğü, daha önce davanın 19/09/2024 tarihli celsede işlemden kaldırıldığı ve daha sonra yenilendiği, haberdar olduğu halde davacı vekilinin 19/12/2024 tarihli celseye katılmaması ve mazeret sunmaması üzerine bir kere yenilemeden sonra dava 2. kez takipsiz bırakılamayacağından HMK 320/4 maddesi gereği davanın açılmamış sayılmasına karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın AÇILMAMIŞ SAYILMASINA,
+2-Alınması gerekli 427,60 TL harcın peşin alınan 179,90 TL harçtan mahsubu ile bakiye 247,70 TL 'nin davacıdan alınarak hazineye irad kaydına,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Karar kesinleştiğinde ve talep halinde kalan gider avansı ile birlikte yatırılan teminatın davacıya iadesine,
+5- Davalı kendisini vekil ile temsil ettiğinden AAÜT gereğince 2.000,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+6- ATK ücreti olan 5.850,00 TL 'den davacı tarafından yatırılan 3.185,00 TL'nin mahsubu ile bakiye 2.665,00 TL 'nin davacıdan alınarak hazineye irad kaydına,
+7-6325 Sayılı Kanun'un 18-A/13. bendi uyarınca ----------- tarafından karşılanan 3.120,00 TL zorunlu arabuluculuk ücretinin davacıdan alınarak Hazineye gelir olarak kaydedilmesine,
+Dair, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İSTİNAF yolu açık olmak üzere, verilen açıkça okundu, usulen anlatıldı.19/12/2024
