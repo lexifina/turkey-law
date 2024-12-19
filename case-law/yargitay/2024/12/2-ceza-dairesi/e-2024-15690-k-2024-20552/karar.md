@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/15690 E. , 2024/20552 K.
+
+"İçtihat Metni"T U T U K L U
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/2281 E., 2024/1815 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 12.07.2024 tarihli ve 2024/228 Esas, 2024/1815 Karar sayılı kararının sanık ve müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hallerin sınırlı olarak sayıldığı, dosya içeriğine göre, Gazipaşa Asliye Ceza Mahkemesinin, 23.05.2023 tarihli ve 2023/535 Esas, 2023/780 Karar sayılı dosyasında verilen mahkûmiyet hükmüne yönelik istinaf istemi üzerine yapılan inceleme neticesinde, Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 26.12.2023 tarihli ve 2023/2650 Esas, 2023/3480 Karar sayılı kararı ile, 'müştekiden sanıklar hakkında kısmi iade sebebiyle etkin pişmanlık hükümlerinin uygulanmasına muvafakat edip etmediği sorulmak suretiyle karar verilmesi gerektiği' gerekçesiyle bozulmasına karar verildiği, ancak bozma kararında belirtilen hukuka aykırılıkların aynı Kanun’un 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği ve sayılan hukuka aykırılığın bu bent kapsamına girmediği anlaşılmakla, buna göre Bölge Adliye Mahkemesi Ceza Dairesince davanın yeniden görülmesine karar verilerek yapılacak duruşma sonucunda hukuka aykırılığın giderilmesi yerine, dosya üzerinden yapılan inceleme neticesinde bozma kararı verilmesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağının bulunmadığı gözetilerek; Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 26.12.2023 tarihli ve 2023/2650 Esas, 20231/3480 Karar sayılı kararı ile bozma üzerine Gazipaşa Asliye Ceza Mahkemesinin, 30.04.2024 tarihli ve 2024/253 Esas, 2024/561 Karar sayılı kararının hukukî değerden yoksun ve yok hükmünde olduğu belirlenerek yapılan incelemede;
+5271 sayılı Kanun'un 280/1-g maddesi uyarınca davanın yeniden görülmesine karar verilerek, duruşma açılıp, taraflar çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre hukuka aykırılığın Bölge Adliye Mahkemesince giderilmesi sonucunda yeniden hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı Tebliğname'ye aykırı olarak 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2024 tarihinde oy birliğiyle karar verildi.
