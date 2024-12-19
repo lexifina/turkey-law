@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/12540 E. , 2024/20735 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/1242 E., 2024/1506 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER: Mahkûmiyet
+
+TEBLİĞNAME GÖRÜŞÜ: Ret, onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanunu’nun 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hâllerin sınırlı olarak sayıldığı, dosya içeriğine göre, Çanakkale 5. Asliye Ceza Mahkemesinin, 02.03.2022 tarihli ve 2021/534 Esas, 2022/100 Karar sayılı dosyasında verilen mahkûmiyet hükmüne yönelik duruşma açılmaksızın yapılan istinaf incelemesi neticesinde, Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin 23.06.2023 tarihli ve 2022/1927 Esas, 2023/1728 Karar sayılı kararı ile sanık hakkında kurulan hükmün, sanık hakkında TCK'nın 168. maddesinin uygulanma şartlarının değerlendirilmesi gerektiğinden bahisle bozulmasına karar verildiği; ancak bu bozma kararının aynı Kanun’un 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği, Bölge Adliye Mahkemesi Ceza Dairesinin duruşma açarak karar vermek yerine dosya üzerinden yapılan inceleme neticesinde bozma kararı vermesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağı bulunmadığı gözetilerek; Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin 23.06.2023 tarihli ve 2022/1927 Esas, 2023/1728 Karar sayılı bozma kararı ile bozma kararı üzerine verilen Çanakkale 5. Asliye Ceza Mahkemesinin 06.03.2024 tarihli ve 2023/397 Esas, 2024/3439 Karar sayılı kararının hukukî değerden yoksun ve yok hükmünde olduğu, 5271 sayılı Kanun’un 280/1-g. maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hükümlerin bozulmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı Kanun'un 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine, kararın bir örneğinin de Çanakkale 5. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2024 tarihinde oy birliğiyle karar verildi.
