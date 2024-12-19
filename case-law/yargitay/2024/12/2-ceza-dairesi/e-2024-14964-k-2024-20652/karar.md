@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2024/14964 E. , 2024/20652 K.
+
+"İçtihat Metni" T U T U K L U
+D U R U Ş M A T A L E P L İ
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/2929 E., 2024/1983 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜMLER: Düzeltilerek istinaf başvurusunun esastan reddine, temyiz isteminin reddine
+TEBLİĞNAME GÖRÜŞÜ: Ek karar onama, düzeltilerek onama
+
+I. Şikâyetçi vekilinin, sanık ... hakkında verilen ek karara yönelik temyiz isteminin incelenmesinde;
+Temyiz isteminin reddine dair 12.09.2024 tarihli ve 2024/2929 Esas, 2024/1983 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz nedenlerin reddiyle, temyiz isteminin reddine dair ek kararın Tebliğname'ye uygun olarak ONANMASINA,
+B. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık müdafinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94. maddesiyle değişik 5271 sayılı Kanun’un 299/1. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, dosyada sanığın suçu işlediğine dair somut delil bulunmadığına, mağdurun aracında yüklü miktarda para bulunmasının hayatın olağan akışına aykırı olduğuna, bilirkişi raporundaki görüntülerin incelenmesi sonucu sanığın tespit ve teşhisinin sağlanmadığına, HTS kayıtlarından sanığın olay yerine uzak bir yerde olduğunun tespit edildiğine, şüpheden sanık yararlanır ilkesinin uygulanmadığına, sanığın beraatine karar verilmesi gerektiğine ilişkin olduğu; sanığın temyiz isteminin ise, duruşmalara SEGBİS yoluyla katıldığından söz hakkı verilmediğine, bilirkişi raporu ile HTS kayıtlarının değerlendirilmediğine, kolluk güçlerinin zorla diğer sanık ...’a kendi aleyhine ifade verdirdiklerine, ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+5275 sayılı Kanun’un 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, ikinci kez mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ile müdafiinin temyiz istemleri bu itibarla yerinde görüldüğünden hükmün, 5271 sayılı Kanun’un 302/2. maddesi gereği Tebliğname'ye uygun olarak BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen anılan hukuka aykırılığın aynı Kanun'un 303/1. maddesi gereğince düzeltilmesi mümkün olduğundan; TCK’nın 58. maddesinin uygulanmasına ilişkin bölümden “cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ilişkin kısmın çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Adana 22. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2024 tarihinde oy birliğiyle karar verildi.
