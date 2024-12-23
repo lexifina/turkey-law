@@ -1,0 +1,44 @@
+10. Ceza Dairesi 2023/15910 E. , 2024/26340 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜ : ...
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+
+Muş 3. Asliye Ceza Mahkemesinin yukarıda belirtilen kararı ile hükümlü hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı TCK'nın 191/1, 43/1 ve 62/1.maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına karar verildiği, hükmün, istinaf edilmeksizin 16.07.2021 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+
+Adalet Bakanlığının, 5271 sayılı CMK'nın 309/1. maddesi uyarınca, 14.07.2023 tarihli ve 2023/5756 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 06.09.2023 tarihli ve KYB-2023/89688 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+Yargıtay Cumhuriyet Başsavcılığının 06.09.2023 tarihli ve KYB-2023/89688 sayılı kanun yararına bozma isteminin;
+
+"Dosya kapsamına göre, benzer bir konuya ilişkin olarak Yargıtay 10. Ceza Dairesinin 23.12.2019 tarihli ve 2019/5427 esas, 2019/8638 karar sayılı ve aynı Dairenin 05.10.2020 tarihli ve 2020/3684 esas, 2020/4900 karar sayılı ilâmlarında da değinildiği üzere, şüpheli hakkında verilen "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların, şüpheliye tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı, somut olayda, şüpheli hakkında verilen kamu davasının açılmasının ertelenmesine ve 1 yıl süre ile tedavi ve denetimli serbestlik tedbiri uygulanmasına dair karar her ne kadar 19.01.2020 tarihinde tebliğ edilmiş ise de, söz konusu karara karşı itiraz yoluna başvuru süresinin 15 gün yerine 7 gün olarak belirtilmek suretiyle şüphelinin yanıltıldığı, usulüne uygun bir yasa yolu bildirimi yapılmaması nedeniyle kamu davasının açılmasının ertelenmesine dair kararın kesinleşmemesi nedeniyle kovuşturma şartının gerçekleşmediği cihetle, durma kararı verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmemiştir."
+
+Şeklindeki gerekçeye dayandığı anlaşılmıştır
+
+A. Şüpheli hakkında, 27.12.2019 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma suçundan yapılan soruşturma sonunda, Muş Cumhuriyet Başsavcılığının 07.01.2020 tarihli ve 2019/8710 Soruşturma, 2020/17 Karar sayılı kararı ile, 5237 sayılı TCK'nın 191/2. maddesi uyarınca beş yıl süre ile kamu davasının açılmasının ertelenmesine, aynı Kanun'un 191/3. maddesi uyarınca bir yıl süre ile denetimli serbestlik tedbiri uygulanmasına ve denetimli serbestlik süresi içinde tedaviye tabi tutulmasına, erteleme süresi içerisinde kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi ya da tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması durumunda hakkında kamu davası açılacağının ihtarına karar verildiği, kararda itiraz kanun yoluna başvuru süresinin "7 gün" olarak gösterildiği, kararın, 19.01.2020 tarihinde şüpheliye usulüne uygun şekilde tebliğ edilerek tedbirin infazı için Muş Denetimli Serbestlik Müdürlüğüne gönderildiği,
+
+B. Şüphelinin yükümlülüklerine uygun davranmamakta ısrar etmesi nedeniyle erteleme kararının kaldırılarak Muş Cumhuriyet Başsavcılığının 11.12.2020 tarihli ve 2019/8710 Soruşturma, 2020/2318 Esas, 2020/1597 sayılı iddianamesi ile Muş 3. Asliye Ceza Mahkemesine kamu davası açıldığı, 2021/47 Esasa kaydedildiği,
+
+C. Yine şüpheli hakkında, 05.12.2020 tarihli aynı nitelikteki suç nedeniyle yapılan soruşturma sonunda, Muş Cumhuriyet Başsavcılığının 28.01.2021 tarihli ve 2020/7412 Soruşturma, 2021/192 Esas, 2021/157 sayılı iddianamesi ile birleştirme talepli açılan kamu davasının, Muş 3.Asliye Ceza Mahkemesinin 23.02.2021 tarihli ve 2021/169 Esas, 2021/264 Karar sayılı birleştirme kararı ile, 2021/47 Esas sayılı dava ile birleştirilmesine karar verildiği,
+
+D. Yapılan yargılama sonucunda, Muş 3. Asliye Ceza Mahkemesinin kanun yararına bozma istemine konu 30.03.2021 tarihli ve 2021/47 Esas, 2021/445 Karar sayılı kararı ile, sanığın 5237 sayılı TCK'nın 191/1, 43/1 ve 62/1. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına karar verildiği, hükmün, istinaf edilmeksizin kesinleştiği,
+
+Anlaşılmıştır.
+
+E. Dosya kapsamına göre;
+
+28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'la değişik 5237 sayılı TCK'nın 191. maddesi uyarınca verilen kamu davasının açılmasının ertelenmesi kararı ile bu karara bağlı olarak verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların itiraz yolu açık olmak üzere verilmesi ve şüpheliye tebliğ edilmesi gerektiği, şüpheliye, hakkında verilen karara karşı itiraz hakkı tanınmadan ve kendisine tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı gibi beş yıllık erteleme süresinin de işlemeye başlamayacağı, şüpheli hakkında Muş Cumhuriyet Başsavcılığınca verilen kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin karar şüpheliye tebliğ edilmiş ise de, kararda, karara karşı itiraz kanun yoluna başvuru süresinin, 5271 sayılı CMK'nın 173/1. maddesinin karar tarihinde yürürlükte olan haline göre "15 gün" yerine "7 gün" olarak belirtilmek suretiyle şüphelinin yanıltıldığı, Anayasanın Temel Hak ve Hürriyetlerin Korunması başlıklı 40. maddesindeki düzenleme ile 5237 sayılı TCK'nın 191/2 ve 5271 sayılı CMK'nın 171, 172 ve 173. maddeleri uyarınca, başvurulacak kanun yolunun, merciinin, başvuru şekli, süresi ve bu sürenin başlangıcının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerekmekte olup; "kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte
+
+verilen "denetimli serbestlik tedbiri uygulanmasına" ilişkin kararda kanun yolu başvuru süresinin şüpheliyi yanıltacak biçimde "7 gün" olarak gösterildiği, bu nedenle kararın usulüne uygun şekilde kesinleştiğinden söz edilemeyeceği, usulsüz olarak verilen kamu davasının açılmasının ertelenmesi kararı ile denetimli serbestlik tedbirinin infazına başlanamayacağı gibi, beş yıllık erteleme süresinin de işlemeye başlamayacağı, Mahkemesince, kovuşturma şartı gerçekleşmediğinden 5271 sayılı CMK'nın 223/8. maddesinin ikinci cümlesi uyarınca "durma" kararı verilerek, şüpheli hakkında kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin kararın, karara karşı, tebliğ tarihinden itibaren 5271 sayılı CMK'nın 173.maddesinin 7499 sayılı Kanun ile değişik haline göre "iki hafta" içinde ilgili sulh ceza hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte usulüne uygun bir şekilde tebliğ edilmesinin sağlanması ve usulüne uygun şekilde kesinleştirilmesini takiben geçerli tebligat işlemleri yapılarak erteleme ve denetimli serbestlik kararının infazının sonucunun beklenilmesi gerektiği gözetilmeden mahkûmiyet kararı verilmesi, Kanun’a aykırı olup kanun yararına bozma istemi yerindedir.
+
+Ancak;
+
+Dosya arasında bulunan, Muş 3. Asliye Ceza Mahkemesinin 2022/25 Esas ve 2022/315 Karar sayılı dosyasının incelenmesinde;
+
+Sanık hakkında 20.02.2021, 06.08.2021, 30.08.2021, 29.10.2021 ve 09.12.2021 tarihli aynı nitelikteki eylemleri nedeniyle, 5237 sayılı TCK'nın 191/6. maddesi uyarınca doğrudan açılan kamu davalarının birleştirilmesinden sonra yapılan yargılama sonucunda, Muş 3. Asliye Ceza Mahkemesinin 02.03.2022 tarihli ve 2022/25 Esas, 2022/315 Karar sayılı kararı ile sanığın mahkûmiyetine karar verildiği ve hükmün istinaf edilmeksizin kesinleştiği, dayanak dosyada verilen kamu davasının açılmasının ertelenmesi kararının yukarıda açıklanan nedenlerle usulsüz olduğu ve Muş 3. Asliye Ceza Mahkemesinin 30.03.2021 tarihli ve 2021/47 Esas, 2021/445 Karar sayılı kararının kanun yararına bozulması gerektiği gözetildiğinde, Muş 3. Asliye Ceza Mahkemesinin 02.03.2022 tarihli ve 2022/25 Esas, 2022/315 Karar sayılı kararının hukuki dayanaktan yoksun hale geleceği, doğrudan kamu davası açılmasının mümkün olmayacağı, bu kararın da kanun yararına bozulması gerektiği, her iki kararın bozulmasından sonra sanığın tüm eylemleri için ortak bir kamu davasının açılmasının ertelenmesi kararı verilmesi gerektiği anlaşıldığından;
+
+Muş 3. Asliye Ceza Mahkemesinin 02.03.2022 tarihli ve 2022/25 Esas, 2022/315 Karar sayılı kararına karşı da kanun yararına bozma isteminde bulunulup bulunulmayacağına ilişkin Adalet Bakanlığından görüş istenilmesine karar vermek gerekmiştir.
+
+Gerekçe bölümünde belirtilen nedenlerle, Muş 3. Asliye Ceza Mahkemesinin 02.03.2022 tarihli ve 2022/25 Esas, 2022/315 Karar sayılı kararına karşı da kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dava dosyasının, Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+23.12.2024 tarihinde karar verildi.
