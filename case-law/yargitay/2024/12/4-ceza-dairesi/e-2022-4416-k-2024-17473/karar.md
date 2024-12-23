@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2022/4416 E. , 2024/17473 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SUÇ: Hakaret
+HÜKÜM: İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde yapıldığı, temyiz dilekçesinde temyiz sebeplerine yer verildiği ve temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Sanık hakkında hakaret suçundan, İlk Derece Mahkemesince kurulan mahkumiyet hükmüne yönelik istinaf başvurusu, Bölge Adliye Mahkemesince esastan reddedilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri özetle; hükmün aynen açıklanmasına karar verildiği halde daha fazla ceza tayin edildiğine, gerekçe belirtilmeksizin alt sınırdan uzaklaşıldığına, ödeme gücü bulunmadığına ve resen belirlenecek nedenlere ilişkindir.
+III. GEREKÇE
+Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu ögelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşılmış, sanık hakkında kurulan hükümde Yargıtay tarafından düzeltilmesi mümkün görülen "Hükmün açıklanmasının geri bırakılması, mahkumiyet kararı olmadığı gibi, davayı esastan sonuçlandıran bir hüküm de değildir. Ceza Genel Kurulu’nun 19.02.2008 gün ve 346-25 sayılı kararında belirtildiği gibi, bu karar “koşullu bir düşme kararı” niteliğinde olup, CMK’nın 231. maddesinin 10 ve 11. fıkraları uyarınca, denetim süresi içinde kasten yeni bir suçun işlenmemesi ve yükümlülüklere uygun davranılması halinde, kamu davası aynı Yasanın 223. maddesi uyarınca düşürülecek, aksi halde ise açıklanması geri bırakılan hüküm açıklanacaktır. CMK’nın 325. maddesindeki hükmün açıklanmasının geri bırakılması halinde vekalet ücretini de kapsayan yargılama giderlerinin sanığa yükleneceğine ilişkin kural, istisnai bir düzenlemedir. Hükmün açıklanmasının geri bırakılmasına karar verilirken, yasa gereği vekalet ücretine hükmedilmiş ve Avukatlık Asgari Ücret Tarifesi değiştikten sonra hükmün açıklanması gerekmişse, bu tarihte yürürlükte bulunan tarifedeki miktardan, ilk kararla verilen miktar mahsup edildikten sonra aradaki farka hükmedilecektir. Aksi halde sanığa, bir davada iki kez vekalet ücreti yüklenmiş olunacaktır. Somut olayda; açıklanan hükümde, kendisini vekil ile temsil ettiren katılan lehine, karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'ne göre belirlenecek maktu vekalet ücretinden, 28/12/2017 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararla verilen vekalet ücretinin mahsup edilmesi sonucunda, sanık aleyhine ek vekalet ücretine hükmedilmesi gerekirken mükerrer şekilde vekalet ücretine hükmedilmesi" hususu dışında hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemi yerinde görüldüğünden Bölge Adliye Mahkemesi Ceza Dairesi kararının 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303/1-h maddesi gereği, hükmün 9. fıkrasının çıkarılıp yerine "Karar tarihinde yürürlükte olan 2021 yılı Avukatlık Asgari Ücret Tarifesi'ne göre 4.080,00 TL maktu vekalet ücretinden, Of Asliye Ceza Mahkemesi'nin 28.12.2017 tarihli ve 2017/311 Esas sayılı kararında hükmedilen 1.980,00 TL maktu vekalet ücretinin mahsup edilmesi sonucunda, 2.100,00 TL maktu vekalet ücretinin sanıktan alınarak katılana verilmesine” ibaresinin eklenmesi suretiyle, Tebliğname'ye kısmen uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304. maddesi uyarınca Of Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Trabzon Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.12.2024 tarihinde karar verildi.
