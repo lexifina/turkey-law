@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2023/6175 E. , 2024/19192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1067 E., 2022/1554 K.
+İLK DERECE MAHKEMESİ :Ankara 29. Ağır Ceza Mahkemesinin 13.07.2021 tarih ve 2018/1360 E. - 2021/194 K.
+SUÇ : Nitelikli dolandırıcılık, Silahlı terör örgütüne üye olma
+HÜKÜM :Atılı suçlardan; CMK'nın 223/2-e maddesi uyarınca verilen beraat hükümlerine yönelik istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü:
+A. Katılan ... vekili ile Bölge adliye mahkemesi Cumhuriyet savcısının nitelikli dolandırıcılık suçundan verilen beraat hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Sanığın kamu görevinden ihraç edildiği tarih gözetilerek;
+Müsnet suç için 5237 sayılı TCK’nın 158/1-e, 2 maddelerinde öngörülen cezanın miktar ve türü gözetildiğinde 5271 sayılı CMK'nın 286/2-g maddesi uyarınca 10 yıl veya daha az hapis cezasına veya adli para cezasını gerektiren suçlarla ilgili İlk Derece Mahkemesince verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararları kesin olup, temyizi mümkün bulunmadığından katılan vekili ile Bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemlerinin CMK'nın 298. maddesi uyarınca REDDİNE,
+
+B. Bölge Adliye Mahkemesi Cumhuriyet savcısının silahlı terör örgütüne üye olma suçundan verilen beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 sayılı Kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 sayılı Kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock programını örgütsel amaçla kullanmadığını bildiren sanığın savunmasının denetlenmesi bakımından ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporu getirtilip, tespit ve değerlendirme tutanağının bulunması halinde ekleyen ve eklenen ve irtibatlı bulunduğu kişilerin tespiti ile iş bu şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, tanık sıfatıyla ifadelerine başvurulması, ayrıca UYAP veri havuzundan araştırma yapılarak sanık hakkında herhangi bir tanık veya itirafçı beyanı olup olmadığının saptanması, bulunması halinde tüm bilgi ve belgelerin onaylı örneklerinin dosya içerisine getirilip CMK’nın 217 nci maddesi uyarınca duruşmada sanık ... müdafiine okunması, gerekmesi halinde ilgili şahısların tanık olarak dinlenmelerinin sağlanması suretiyle sanığın hukuki durumunun buna göre takdir ve tayini gerekirken eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, Bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Ankara 29. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.12.2024 tarihinde oy birliğiyle karar verildi.
