@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2022/14158 E. , 2024/19768 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+İLK DERECE MAHKEMESİ : Düzce 1. Ağır Ceza Mahkemesi
+SUÇ : Silahlı terör örgütüne yardım etme
+HÜKÜM : Sanığın beraatine ilişkin İlk Derece Mahkemesinin kararının CMK'nın 280/2 . maddesi uyarınca kaldırılarak; sanığın TCK’nın 314/3 ve 220/7 maddeleri delaletiyle 314/2, 220/7-2, 3713 sayılı Kanun'un 5/1, TCK’nın 62, 53, 63. maddeleri uyarınca mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Ceza süresi yönünden yasal şartları oluşmadığından; sanık müdafiinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Örgütün hiyerarşik yapısına dahil olduğuna dair herhangi bir bağlantı tespit edilemeyen sanığın, aşamalardaki savunmalarının aksine örgüt liderinin talimatı doğrultusunda terör örgütüne yardım etmek kastı ile örgütle iltisaklı bankaya para yatırdığına ve bankacılık işlemleri yaptığına dair kesin ve inandırıcı delil bulunmaması karşısında, mevcut şüphenin sanık lehine değerlendirilmesi gerektiği gözetilmeden atılı suçtan sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304. maddesi uyarınca dosyanın Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.12.2024 tarihinde üye ...'in karşı oyu ve oy çokluğuyla karar verildi.
+KARŞI OY :
+Sayın çoğunluğun “örgütün hiyerarşik yapısına dahil olduğuna dair herhangi bir bağlantı tespit edilemeyen sanığın, aşamalardaki savunmalarının aksine örgüte bilerek ve isteyerek yardım ettiğine dair kesin ve inandırıcı delil bulunmaması karşısında, mevcut şüphenin sanık lehine değerlendirilmesi gerektiği gözetilmeden atılı suçtan sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi” gerekçesine tarafımızdan iştirak edilmemiştir.
+İncelenen dosya kapsamından;
+Düzce Cumhuriyet Başsavcılığının 10.01.2018 tarih ve 2018/145 Esas sayılı iddianamesiyle sanık hakkında “silahlı terör örgütüne üye olma” suçunu işlediğinden bahisle cezalandırılması istemiyle kamu davası açıldığı, kamu davasının yapılan yargılaması sonucunda Düzce 1. Ağır Ceza Mahkemesinin 12.02.2019 tarih ve 2018/31 E. - 2019/68 K. sayılı ilamıyla sanık hakkında “silahlı terör örgütüne üye olma” suçundan beraatine karar verildiği, bu karara karşı süresi içinde istinaf kanun yoluna başvurulması üzerine Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesinin 08.09.2020 tarih ve 2019/796 E. - 2020/657 K. sayılı kararıyla sanığın eylemlerinin “örgüte üye olmamakla birlikte bilerek ve isteyerek yardım etme” suçunu oluşturacağından bahisle mahkumiyetine karar verildiği sanık müdafiinin yasal süresi içerisinde anılan kararı temyiz ettiği anlaşılmaktadır.
+Somut uyuşmazlığı oluşturan tartışmanın konusunu; “sanığın dosya kapsamına yansıyan eyleminin FETÖ/PDY silahlı terör örgütüne yardım suçunu oluşturup oluşturmayacağı" hususu oluşturmaktadır.
+Somut olay irdelendiğinde;
+Oluş, mahkeme kabulü, sanık savunması ve tüm dosya kapsamı birlikte değerlendirildiğinde, FETÖ/PDY silahlı terör örgütünün hiyerarşik yapısına dahil olduğuna yönelik tam olarak şüpheleri ortadan kaldıracak kanaat edinilemeyen ancak SGK kayıtları ve sendika üyeliğinden FETÖ/PDY silahlı terör örgütü ile sempati düzeyinde bağlantısı olan sanığın, "örgüt liderinin talimatına uyar şekilde, örgütsel amaçla örgütle iltisaklı Asya Katılım Bankasına (Bank Asya) para yatırma ve örgüt içi tayin şeklindeki eylemlerinin bugüne kadar Yargıtay 16. Ceza Dairesi (Kapatılan) ve 3. Ceza Dairesinin istikrarlı ve süreklilik gösteren kararlarından da görüleceği üzere "örgüte yardım suçunu" oluşturacağından sayın çoğunluğun “beraate yönelik” bozma düşüncesine iştirak edilmemiştir.
