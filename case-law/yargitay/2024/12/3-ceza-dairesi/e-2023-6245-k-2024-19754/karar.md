@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2023/6245 E. , 2024/19754 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+İLK DERECE : Tunceli 1. Ağır Ceza Mahkemesi
+SUÇLAR : Devletin birliğini ve ülke bütünlüğünü bozma, Nitelikli kasten insan öldürmeye teşebbüs etme, Nitelikli yağmaTehlikeli maddelerin izinsiz olarak bulundurma veya el değiştirme
+HÜKÜM : 1-Devletin birliğini ve ülke bütünlüğü bozma suçundan; TCK’nın 302/1, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/9, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+2-Müştekiler ... ve ...'a yönelik nitelikli kasten insan öldürmeye teşebbüs etme suçundan; TCK'nın 37/1ve 302/2. maddeleri delaletiyle TCK'nın 82/1-a,c,g, 3713 sayılı Kanun'un 5/1, TCK'nın 35/2, 62, 58/9, 53, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+3-Müştekiler ..., ..., ..., ... yönelik nitelikli yağma suçundan 4 kez; TCK'nın 149/1-a-c-d-f-g, 3713 sayılı Kanun'un5/1, TCK'nın 62, 58/9, 53, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun
+4-Tehlikeli maddelerin izinsiz olarak bulundurma veya el değiştirme suçundan; TCK'nın 174/1, 3713 sayılı Kanun'un 5/2, TCK'nın 62, 52, 58/9,53, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Sanık müdafinin duruşmalı inceleme talebinin CMK'nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sonunda toplanan deliller karar yerinde incelenip sanıkların üyesi bulundukları silahlı terör örgütünün Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden şekilde kamu görevlilerine ve vatandaşlara yönelik yönelik bombalı saldırı ve yağma eylemi gerçekleştirdiği, sübutu kabul olunan eylemlerinin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ve ülke genelindeki organik bütünlüğüne göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, devletin birliğini ve ülke bütünlüğünü bozma, nitelikli kasten insan öldürmeye teşebbüs etme, nitelikli yağma, tehlikeli maddelerin izinsiz olarak bulundurma veya el değiştirme suçlarının sübutu kabul edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosya kapsamına göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle mahkumiyete ilişkin hükümlerin ayrı ayrı tebliğnameye uygun olarak ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304. maddesi uyarınca dosyanın Tunceli 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.12.2024 tarihinde oy birliği ile karar verildi.
