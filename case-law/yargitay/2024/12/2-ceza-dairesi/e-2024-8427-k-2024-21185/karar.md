@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/8427 E. , 2024/21185 K.
+
+"İçtihat Metni" B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2023/112 E., 2023/301 K.
+ŞİKÂYETÇİ : ...
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Ret
+
+Kısa kararın açıklandığı 11.04.2023 tarihli duruşmada,...Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan hükümlü bulunan sanık SEGBİS ile hazır edilmiş ve hüküm sanığın yüzüne karşı verilmiş ise de, yasa yolu bildiriminde 5271 sayılı Kanun'un 263. maddesine göre bulunduğu cezaevi aracılığıyla kararı temyiz edebileceği belirtilmeyerek yanıltıldığı, aynı zamanda temyiz başvuru süresinin 18.04.2023 tarihinde sona ereceği belirtilmek suretiyle gerekçeli kararın 14.04.2023 tarihinde tebliğ edildiği hâlde yine 5271 sayılı Kanun'un 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin de belirtilmemesi nedeniyle, sanığın kararın tebliği üzerine 27.03.2024 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanık hakkında bozma üzerine kurulan hükmün karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin yukarıda belirtilen gerekçeyle süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 231/8. maddesinde, hükmün açıklanmasının geri bırakılması hâlinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi hâlinde Mahkemece hükmün açıklanacağı düzenlenmiş olup duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı nazara alındığında, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 08.03.2017 tarihi itibarıyla duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 21.09.2020 günü yeniden işlemeye başladığı ve buna göre zamanaşımının durduğu sürenin 3 yıl 6 ay 13 gün olduğu belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye aykırı olarak ONANMASINA, dava dosyasının mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.12.2024 tarihinde oy birliğiyle karar verildi.
