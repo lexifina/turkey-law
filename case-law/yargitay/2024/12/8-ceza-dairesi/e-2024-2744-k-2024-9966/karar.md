@@ -1,0 +1,38 @@
+8. Ceza Dairesi 2024/2744 E. , 2024/9966 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/178 E., 2023/249 K.
+SUÇ : Uyuşturucu madde ticareti
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle,
+
+I. HUKUKÎ SÜREÇ
+A. İlk Derece
+Alanya 1. Ağır Ceza Mahkemesinin, 24.11.2022 tarihli ve 2022/44 Esas, 2022/356 Karar sayılı kararı ile, sanıklar hakkında uyuşturucu madde ticareti suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 188/3- 4a, 62, 52, 53, 63 ve 54. maddeleri uyarınca ayrı ayrı 12 yıl 6 ay hapis ve 25.000,00 TL adli para cezası ile cezalandırılmalarına, hak yoksunluklarına ve sanık ... hakkında hakkında 5237 sayılı Kanun'un 58. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+B. İstinaf
+Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin, 14.02.2023 tarihli ve 2023/178 Esas, 2023/249 Karar sayılı kararı ile sanık ... hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafinin istinaf başvurusunun 5271 sayılı Kanun’un 280 maddesi uyarınca esastan reddine, sanık ... hakkında, İlk Derece Mahkemesince kurulan hükme yönelik Cumhuriyet savcısının istinaf başvurusunun kabulü ile, duruşmalı yapılan inceleme neticesinde, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 280/2. maddesi uyarınca İlk Derece Mahkemesi kararı kaldırılarak, uyuşturucu madde ticareti suçundan sanığın 5237 sayılı Kanun’un 188/3- 4a, 43/1, 62, 52, 53, 63 ve 54. maddeleri uyarınca 15 yıl 7 ay 15 gün hapis ve 25.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+1. Sanık ... müdafinin temyiz istemi;
+Somut delil bulunmadığına, beraat kararı verilmesi gerektiğine ilişkindir.
+2. Sanık ... müdafinin temyiz istemi;
+Somut delil bulunmadığına,
+etkin pişmanlık ve lehe hükümlerinin uygulanması gerektiğine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Sanık ... yönünden mahkeme tarafından hükme esas alınan her iki ... arasında hukuki kesinti bulunmadığı anlaşılmakta ise de; sanığın her olay sonrası ifadesinin alınması, ilk ... sonrası adli kontrol ile serbest bırakılmasının ardından yeniden suç işlemesi nedeniyle iki fiil arasında fiili kesintinin gerçekleşmiş olması, sanığın iki eyleminin aynı suç işleme kararının icrası kapsamında değerlendirilemeyeceği, bu bağlamda sanığın eylemlerinin ayrı ayrı suçları oluşturduğu ve zincirleme suç hükümlerinin uygulanma şartlarının bulunmadığı, her iki suça konu eylemlere ilişkin olay tutanakları ve iddianame içeriğindeki anlatım dikkate alınarak her bir eylemden dolayı ayrı ayrı cezalandırılması yerine 5237 sayılı Kanun'un 43. maddesi uyarınca zincirleme şekilde cezalandırılmak suretiyle eksik ceza tayin edilmesi karşı temyiz olmadığından, bu husus bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanaatin dava dosyası içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, hükme esas alınan arama ve el koyma tutanakları, teşhis tutanakları, uzmanlık raporları, dijital veri inceleme raporu, haklarında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yürütülen ve mahkemece tanık olarak dinlenen kullanıcı beyanları uyarınca eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç vasfının doğru biçimde belirlendiği, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği, dava dosyası kapsamıyla örtüşen gerekçelerle sanık ... hakkında etkin pişmanlık hükümlerinin uygulanmamasının isabetli olduğu anlaşıldığından, sanıklar müdafilerinin temyiz istemleri yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda hukuka aykırılık bulunmamıştır.
+
+V. KARAR
+Gerekçe bölümününde açıklanan nedenlerle, Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesinin, 14.02.2023 tarihli ve 2023/178 Esas, 2023/249 Karar sayılı kararında sanıklar müdafileri tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanun’un 302/1. maddesi uyarınca, Tebliğname’ye uygun olarak, gerekçedeki eleştiriye yönelik olarak oy çokluğu ile TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanıklar hakkındaki salıverilme talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Alanya 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.12.2024 tarihinde karar verildi.
+
+KARŞI DÜŞÜNCE
+
+Zincirleme suçun oluşumu için işlenen suçlar arasında ne kadar zaman geçmesi gerektiği konusunda genel ve mutlak bir kural koymak mümkün olmadığından, hangi süre içerisinde işlenirse işlensin, işlenen suç başlangıçtaki genel niyete veya suç işleme konusunda tek karara dayanıyor ise zincirleme suç hükümleri uygulanacak, ancak işlenen suç failin yeni bir suç işleme kararına dayanıyorsa artık zincirleme suç söz konusu olmayacaktır. Zaman aralığının kısa olması ise kural olarak suç işleme kararında bir değişiklik olmadığına karine teşkil etmektedir.
+21.10.2021 tarihli eylemde sanık ...'in aracında ele geçirilen maddeleri ticari amaçla bulundurmak suretiyle, 84 gün geçtikten sonra da 15.01.2022 tarihinde kullanıcı ...'e satmak suretiyle yakın tarihlerde uyuşturucu madde ticareti suçunu işlediği iddia ve kabul edilen olayda aradan geçen kısa zaman aralığı ve ele geçen maddelerin niteliğinin aynı olması hususları birlikte dikkate alındığında sanığın suç işleme kararının yenilendiğine dair aleyhine yeterli somut delil bulunmadığı, yakalama, ifade alma, sorguya sevk, ev araması gibi adli işlemlerinin sanığın kararında bir değişiklik yapması gerektiği düşüncesinin varsayımsal bir düşünce olduğu, nitekim sanığın adli kontrol kararı ile serbest bırakılmasından sonra da ikinci eyleminin gerçekleştirdiği nazara alındığında sanığın suç işleme kararında bir değişiklik olmadığının anlaşıldığı failin iç dünyasını ilgilendiren suç işleme kararının her olayın özelliğine göre suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluşum ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler değerlendirilerek belirlenmesi gerektiği, aksi halde her adli işlemin fiili kesinti olarak kabul edilmesi halinde sanığın çok ağır cezalar ile karşılaşılabileceği, bu durumun ceza adaletini öngören TCK'nın 3. maddesi ve TCK'nın
+43 üncü maddesinin düzenleniş amacına aykırılık oluşturacağı Yargıtay'ın yerleşik kararlarınında bu yönde olduğu ceza hukukundaki cezalandırmanın amacının cezanın caydırıcı olması ile ıslah edici olması amacına dönük olduğu aşırı ve kanun koyucunun amacını aşan cezaların bu dengenin bozulmasına ve suç işleyen kişinin tekrar topluma kazandırılması amacına aykırılık oluşturacağı ve sanıkların tamamen toplum dışına itilmesine sebebiyet vereceği düşüncesi ile karardaki eleştiri düşüncesine iştirak edilmemiştir. 24.12.2024
