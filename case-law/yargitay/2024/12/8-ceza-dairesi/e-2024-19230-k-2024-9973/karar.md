@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2024/19230 E. , 2024/9973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/1141 E., 2023/929 K.
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Gaziantep 4. Asliye Ceza Mahkemesinin, 01.12.2023 tarihli ve 2022/1141 Esas, 2023/929 Karar sayılı kararının katılan vekili tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10 uncu maddesinin ikinci fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak, en son adrese yapılan tebligatın, bila tebliğ iade edilmesi halinde, iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres esas alınarak, 7201 sayılı Kanun'un 21 inci maddesinin birinci fıkrasına göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21 inci maddesinin ikinci fıkrası uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerektiği, dosya kapsamına göre sanığın yüzüne karşı verilen kararın, sanığın yakalama emri ile alınan son ifadesinde bildirdiği adres yerine, daha önce beyan ettiği ve o adreste oturmadığı tespit edilen adresine çıkarıldığı, tebligatın iade dönmesi üzerine MERNİS adresine çıkarıldığı anlaşıldığından tebligat işlemlerinin usulsüz olduğu anlaşılmakla; gerekçeli kararın usulüne uygun olarak sanığın beyan ettiği en son adrese tebliğ edilerek, tebligat belgesi ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle, 24.12.2024 tarihinde karar verildi.
