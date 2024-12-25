@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2023/27133 E. , 2024/21313 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2013/49 E., 2013/280 K.
+ŞİKÂYETÇİ : ...
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER: Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ: Ret, düşürülmesi
+
+Sanığın 28.08.2023 tarihli dilekçesindeki anlatımından temyiz başvurusu ile birlikte eski hâle getirme isteminde de bulunduğunun anlaşılmasına, eski hâle getirme isteği hakkındaki karar verme yetkisinin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 42/1. maddesi uyarınca Yargıtayın ilgili dairesine ait olduğu, hüküm tarihinde cezaevinde bulunan sanığa yokluğunda verilen gerekçeli karar tebliğ edilirken, tebliğ edilen karar içeriğinin okunup, anlatılmak suretiyle tebliğ edilmesinde yasal zorunluluk bulunduğu, ancak cezaevi idaresince sanık hakkında düzenlenen tebligat belgesi içeriğine göre gerekçeli kararın sanığa okumak/almak suretiyle tebliğ edildiği, bu işlemlerin 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/3. maddesinde öngörülen usûle uygun olmayıp geçersiz olduğu anlaşılmakla; İstanbul 36. Asliye Ceza Mahkemesi'nin 28.05.2013 tarih, 2013/49 Esas ve 2013/280 Karar sayılı karara ilişkin öğrenme üzerine sanık tarafından yapılan 28.08.2023 tarihli temyiz ve eski hale getirme talebinin yerinde olduğu kabul edilerek yapılan incelemede;
+
+I)Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Mala zarar verme suçundan doğrudan hükmolunan adlî para cezasının miktar ve türüne göre; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dâhil adlî para cezasına mahkûmiyet hükümlerinin temyizi mümkün olmadığından, sanığın temyiz isteminin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 317. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II)Sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin incelenmesinde;
+Sanık hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 maddesi gereği yukarıda açıklanan gerekçeyle temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği yukarıda açıklanan gerekçe ile temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Sanığın eylemlerine uyan 5237 sayılı Kanun'un 142/1-b, 116/1, 119/1-c maddelerinde tanımlanan suçlar için öngörülen cezaların türü ve üst sınırlarına göre, aynı Kanun’un 66/1-e. maddesine göre hesaplanan 8 yıllık dava zamanaşımının, 28.05.2013 olan mahkûmiyet karar tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görüldüğünden, hükümlerin açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun’un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında hırsızlık ve konut dokunulmazlığının ihlâli suçlarından açılan kamu davalarının 5271 sayılı CMK’nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.12.2024 tarihinde oy birliğiyle karar verildi.
