@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2024/7504 E. , 2024/10860 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 18.07.2023 tarih ve 2022/1057 E.-2023/1684 K. sayılı kararının bozulmasına dair Dairemizin 09.05.2024 tarihli kararı doğrultusunda yukarıda tarih ve numarası yazılı bölge adliye mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+2004 sayılı İcra ve İflas Kanunu'nun 364/1. maddesine göre Bölge Adliye Mahkemesi Hukuk Dairesince verilen ve miktar ve değeri elli sekiz bin sekiz yüz Türk Lirası’nı geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı, 01.01.2024 tarihinden itibaren üç yüz yetmiş sekiz bin iki yüz doksan Türk Lirası olarak uygulanmaktadır.
+Bununla birlikte, işbu temyize konu bölge adliye mahkemesi karar tarihi itibariyle yürürlükte bulunan 2004 sayılı İcra ve İflas Kanunun ek madde 1/2. fıkrasına göre, 363 ve 364 üncü maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır.
+Temyiz, (-takip tarihi olan 17.09.2019 tarihindeki Merkez Bankası EURO efektif satış kuru dikkate alınarak hesaplanan-Türk Lirası karşılığı 295.502,63 TL olan) 46.722 EURO asıl alacağın tahsili amacıyla başlatılan örnek 10 takibin; alacaklının takip hakkı bulunmadığı gerekçesiyle iptali kararına ilişkindir.
+Somut olayda, Bölge Adliye Mahkemesinin karar tarihine göre temyiz konusu değerin, yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından, anılan Bölge Adliye Mahkemesi kararının temyiz kabiliyeti yoktur.
+İİK'nın 364/1-2. maddeleri ve 6100 sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 25.12.2024 tarihinde oy birliğiyle karar verildi.
