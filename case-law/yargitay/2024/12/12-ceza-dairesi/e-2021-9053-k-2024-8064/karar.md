@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2021/9053 E. , 2024/8064 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/100 E., 2019/2776 K.
+SUÇLAR : Hakaret, tehdit, görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal
+HÜKÜMLER : İstinaf başvurusunun esastan reddi kararları, mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Kısmî temyiz isteminin reddi, kısmî temyiz isteminin esastan reddi ile hükmün onanması
+
+Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesinin, 16.10.2019 tarihli ve 2019/100 Esas, 2019/2776 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+Sanığın yüzüne karşı verilip 16.10.2019 tarihinde tefhim edilen kararı, 5271 sayılı CMK'nın 291/1. maddesinde belirlenen 15 günlük kanunî sürede 25.10.2019 tarihli temyiz nedeni içermeyen dilekçesi ile temyiz ettiği, ancak kararda, 5271 sayılı CMK'nın 295/1. maddesi uyarınca temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren 7 günlük ek süre içerisinde temyiz nedenlerini bildirir ek dilekçe sunabileceğinin, bu süre içerisinde yasal düzenlemeye uygun şekilde temyiz sebebi bildirmemesi hâlinde sebep yokluğundan temyiz talebinin reddedileceğinin ihtar edilmediği anlaşıldığından, söz konusu eksikliğin giderilmesi için Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 25.10.2023 tarihli ve 2023/6-93 Esas, 2023/549 Karar sayılı kararına göre sanığa yapılacak meşruhatlı tebligatla 5271 sayılı CMK'nın 295/1. maddesi uyarınca tebliğden itibaren 7 günlük ek süre içerisinde yasal düzenlemeye uygun şekilde temyiz sebebi bildirilmesi gerektiği, aksi hâlde sebep yokluğundan temyiz talebinin reddedilebileceği ihtarı ile usûlüne uygun şekilde gerekçeli kararın tebliği ile tebliğ - tebellüğ evrakının ve verilmesi durumunda gerekçeli temyiz dilekçesinin dava dosyasına eklenmesi,
+
+Ayrıca, temyiz incelemesine konu gerekçeli kararın, kamu davasına katılan sıfatı ile taraf olan ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçundan kurulan hükmü / kararı temyize hak ve yetkisi bulunan katılan ...'ya tebliğ edildiğine dair dava dosyasında herhangi bir tebligat mazbatasına rastlanılmadığı, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle usûlüne uygun şekilde katılan ...'ya tebliği ile tebliğ - tebellüğ evrakının ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçundan kurulan hükmü / kararı temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesi,
+
+Açıklanan eksiklikler tamamlandıktan sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle, 25.12.2024 tarihinde karar verildi.
