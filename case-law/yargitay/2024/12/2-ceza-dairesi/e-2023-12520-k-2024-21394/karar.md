@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/12520 E. , 2024/21394 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/387 E., 2016/652 K.
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama, düzeltilerek onama
+
+Katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve 5271 sayılı CMK'nun 260/1. madde ve fıkrası uyarınca hükmü temyize hakkı bulunduğu belirlenen Adalet Bakanlığı’nın kovuşturma aşamasından haberdar edilmediği, 6. Ceza Dairesinin 18.10.2022 tarihli gönderme kararı akabinde gerekçeli karar tebliği sonrası, temyiz talebini içeren dilekçeyi göndererek katılma iradesini ortaya koyması nedeniyle CMK'nın 237/2. maddesi gereğince suçtan zarar gören olarak Adalet Bakanlığı’nın davaya katılmasına ve kararı temyiz eden vekilin katılan vekili olarak kabul edilmesine karar verilerek ve katılan kurum vekilinin hükmü, katılan lehine vekâlet ücretine hükmedilmemesi nedeniyle temyiz ettiği belirlenerek yapılan incelemede;
+Bozma üzerine kurulan hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edelerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Sanığın başka suçtan hükümlü olarak bulunduğu İzmir 1 No.lu F Tipi Yüksek Güvenlikli Ceza İnfaz Kurumunun duvarını delmek suretiyle, duvara zarar vermesi şeklindeki eylemine uyan, 5237 sayılı TCK’nın 152/1-a maddelerinde tanımlanan suç için öngörülen cezanın üst sınırına göre aynı Kanun’un 66/1-e maddesi uyarınca hesaplanan 8 yıllık zamanaşımının, 22.06.2016 olan mahkûmiyet tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan vekili ile sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle Tebliğname'ye aykırı olarak DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.12.2024 tarihinde oy birliğiyle karar verildi.
