@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Kayseri Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2024/470",
+  "karar_no": "2024/1393",
+  "decision_date": "2024-12-25",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1102188500",
+  "source_id": "1102188500",
+  "source_sha256": "d024f3c4c9f7651ebdc55f8ac6b8845ced2530c1a5be9dc43dfc00e867e59ea9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1102188500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
