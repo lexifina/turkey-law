@@ -1,0 +1,58 @@
+Danıştay 2. Daire Başkanlığı 2024/4157 E. , 2024/6374 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2024/4157
+Karar No : 2024/6374
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı
+VEKİLİ : Hukuk Müşaviri ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLLERİ : Av. ...
+
+İSTEMİN KONUSU: ... Bölge İdare Mahkemesi ...... İdari Dava Dairesince verilen ... günlü, E:..., K:... sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava Konusu İstem : ... ... Eğitim Merkez Komutanlığında astsubay adayı olarak eğitim gören davacı, hakkında yapılan güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığından bahisle ilişiğinin kesilmesine ilişkin işlemin iptali ile yoksun kaldığı parasal hakların tazmini istemiyle dava açmıştır.
+
+İlk Derece Mahkemesi kararının özeti : ... İdare Mahkemesinin... günlü, E:... K:... sayılı kararıyla; Anayasa'ya aykırılığı nedeniyle iptal edilen 4045 sayılı Kanun'un 1. maddesinin 2. fıkrasına dayanılarak tesis edilen dava konusu işlemde hukuka uyarlık görülmediği; öte yandan, işbu kararın hiç bir işleme gerek kalmadan doğrudan davacının atanması sonucunu doğurmayacağı, ancak, Anayasa Mahkemesinin anılan iptal kararının, bu karardan önce yürürlükte olan ve Anayasa'ya aykırı bulunarak iptal edilen yasal düzenleme uyarınca yapılan güvenlik soruşturması işlemlerini de geçersiz kılacağı; bu itibarla Anayasa Mahkemesinin anılan kararı ve gerekçesi dikkate alınarak getirilecek yeni yasal düzenlemeler uyarınca davacının durumunun makul bir süre içinde yeniden değerlendirileceğinin açık olduğu; dava konusu işlemin iptali yönündeki mahkeme kararı davacının doğrudan atanması sonucu doğurmaması ve Anayasa Mahkemesi kararının yayımlanmasının öncesinde dava konusu işlemin esas yönüyle hukuka aykırılığını tespit eden ve davacının atanması sonucu doğurabilecek kesinleşmiş bir yargı kararının da bulunmaması gerekçesiyle dava konusu işlemin iptaline, davacının parasal hak talebi yönünden karar verilmesine yer olmadığına karar verilmiştir.
+... Bölge İdare Mahkemesi .... İdari Dava Dairesinin... günlü, E:..., K:... sayılı kararıyla; Anayasa'ya aykırılığı nedeniyle iptal edilmiş olan Kanun hükmüne göre elde edilen kişisel verilere dayanılarak güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığından bahisle davacı hakkında tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı kanaatine varılmakla, işlemin iptali yolundaki İdare Mahkemesi kararının sonucu itibarıyla yerinde görüldüğü; davalı idarece, 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu'nda öngörülen temel ilkelere, usul ve esaslara uygun olarak davacı hakkında yeniden bir değerlendirme yapılabileceğinin açık olduğu, bu aşamada davacının ilgili statüye geçirilmemesi üzerine yoksun kaldığı bir parasal/özlük haktan söz edilmesinin mümkün olmaması karşısında, davacının parasal/özlük hak talebinin ise (bu aşamada) reddi gerektiği gerekçesiyle davalı idarece yapılan istinaf başvurusunun; işlemin iptali yönünden gerekçeli olarak reddine, Mahkeme kararının parasal haklara ilişkin kısmı yönünden kabulü ile kararın kaldırılarak bu kısım yönünden davanın reddine karar verilmiştir.
+Söz konusu karar, Danıştay İkinci Dairesinin 15/05/2024 günlü, E:2023/5045, K:2024/2925 sayılı kararıyla; dava konusu işlem tarihinde güvenlik soruşturması ve arşiv araştırmasının, 4045 sayılı Kanun hükümleri uyarınca yapılmakta olduğu, anılan Kanun'un 1. maddesinin Anayasa Mahkemesi kararı ile iptal edilmesi ve 4045 sayılı Kanun uyarınca yapılan işlemlere yönelik bireysel başvurularda verilen ihlal kararları dikkate alınarak, kanun koyucu tarafından, 7315 sayılı Kanun'un yürürlüğe konulduğu ve 4045 sayılı Kanun'un yürürlükten kaldırıldığı;
+7315 sayılı Kanun'la, Anayasa Mahkemesi kararları doğrultusunda, güvenlik soruşturması ve/veya arşiv araştırmasının yapılmasına ve elde edilecek verilerin kullanılmasına ilişkin temel ilkelerin belirlendiği; kimler hakkında yapılacağının, araştırma konusu edilecek bilgi ve belgelerin neler olduğunun, bu bilgilerin ne şekilde kullanılacağının, hangi mercilerce soruşturma ve araştırma yapılacağının, bu kapsamda Değerlendirme Komisyonunun oluşumunun ve çalışma usul, esaslarının, kişisel veri güvenliği ile kişisel verilerin saklanma ve silinme sürelerinin düzenlendiği;
+Bu itibarla Anayasa Mahkemesi kararlarındaki kanuni düzeyde eksik düzenleme bulunduğu yolundaki gerekçeler göz önüne alınmak suretiyle kanun koyucu tarafından 7315 sayılı Kanun'la yeni yasal düzenleme yapılmak suretiyle bu konudaki eksiklikler giderildiğinden; somut olayda, kişisel verilerin güvenliğinin sağlanması ve özel hayatın gizliliğinin korunması amacına yönelik olarak 7315 sayılı Kanun ile getirilen çerçevede değerlendirme yapılması gerektiği;
+Bu durumda, işin esasına girilerek dava konusu işlemin 7315 sayılı Kanun'a uygunluğu yönünden bir değerlendirme yapılması suretiyle karar verilmesi gerekirken, dava konusu işlemin iptaline, parasal hakların tazmini istemi hakkında karar verilmesine yer olmadığına karar veren İdare Mahkemesi kararına yönelik istinaf isteminin, "işlemin yasal dayanaktan yoksun hale geldiği" gerekçesiyle işlemin iptali yönünden gerekçeli reddine, parasal haklara ilişkin kısım yönünden kabulü ile bu kısım yönünden davanın reddine ilişkin Bölge İdare Mahkemesi kararında hukuki isabet bulunmadığı
+Öte yandan; Bölge İdare Mahkemesince, bozma kararı uyarınca, dava konusu işleme yönelik yeniden yargılama yapılacağından, bu işleme bağlı parasal hakların, yasal faiziyle birlikte ödenmesi istemi yönünden de yeniden bir karar verilmesi gerektiği gerekçesiyle bozulmuştur.
+
+Bölge İdare Mahkemesi Kararının Özeti : ... Bölge İdare Mahkemesi ... İdari Dava Dairesince, bozma kararına uyularak yeniden yapılan inceleme sonucu verilen temyize konu kararla;... Eğitim Merkez Komutanlığında astsubay adayı olarak eğitim gören davacının, hakkında yapılan güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığından bahisle ilişiğinin kesildiği ;
+Bu durumda, dava dosyasında mevcut olan tüm bilgi ve belgeler ile değişen mevzuat hükümleri birlikte değerlendirildiğinde, davacının kendisine dair olmayan, kardeşi ile ilgili istihbari bilgilerin davacı aleyhine değerlendirilemeyecek olması ve davacı hakkında da başkaca hukuken geçerli kabul edilebilecek herhangi bir olumsuz tespit bulunmaması karşısında davacının, güvenlik soruşturması ve arşiv araştırmasının olumsuz olarak değerlendirilemeyeceği kanaatine varıldığından dava konusu işlemde hukuka uyarlık görülmediği;
+Öte yandan, Anayasa'nın 125. maddesi hükmü uyarınca idarenin işlem veya eylemleri nedeniyle meydana gelen zararları tazmin sorumluluğu bulunmakta olup, bu haliyle dava konusu işlemde hukuka ve mevzuata uygunluk bulunmadığından, davacıyla aynı dönemde temin edilip devamında nasbı yapılan emsali personelin tüm özlük ve parasal hakları hesaplanarak bu dönemlerde davacıya yapılan ödemelerin (aynı dönemde başka yerde çalışıp elde ettiği geliri varsa bu gelir mahsup edilerek) göz önünde bulundurması suretiyle işlem nedeniyle yoksun kaldığı ve tazmini gereken tüm parasal ve özlük haklarının davalı idarece davacıya ödenmesi ve iadesi gerektiği gerekçesiyle davalı idare vekili tarafından yapılan istinaf başvurusunun dava konusu işlemin iptaline ilişkin kısmı yönünden yukarıda açıklanan gerekçeyle reddine, davacı vekili tarafından yapılan başvurusunun kabulü ile başvuruya konu Mahkeme kararının (parasal/özlük hak istemi yönünden) verilen karar verilmesine yer olmadığına ilişkin kısmının kaldırılmasına; bu talep yönünden davanın kabulüne, bu işlem nedeniyle yoksun kaldığı özlük ve mali haklarının davalı idarece davacıya ödenmesine ve iadesine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davalı idare tarafından, idari işlemlerin hukuki denetimlerinin, tesis edildikleri dönemde yürürlükte bulunan mevzuat hükümleri çerçevesinde gerçekleştirilmesi gerektiği; davacının, mevzuatta yer alan şartları taşımaması sebebiyle güvenlik soruşturmasının olumsuz sonuçlandırıldığı; kamu yararı gözetilerek tesis edilen işlemde hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN CEVABI : Temyiz isteminin reddi gerektiği yolundadır..
+
+DANIŞTAY TETKİK HAKİMİ: ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının aynen onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İkinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosyanın tekemmül ettiği görüldüğünden, davalı idarenin yürütmenin durdurulması istemi hakkında karar verilmeksizin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY:
+Davacı tarafından, ... Eğitim Merkez Komutanlığında astsubay adayı olarak eğitim almaktayken, hakkında yapılan güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığından bahisle ilişiğinin kesilmesine ilişkin işlemin iptali ile yoksun kaldığı parasal hakların tazmini istemiyle temyizen incelenmekte olan davanın açıldığı anlaşılmaktadır.
+
+HUKUKİ DEĞERLENDİRME:
+A) Bölge İdare Mahkemesi kararının, dava konusu işlemin iptaline yönelik yapılan istinaf başvurusunun gerekçeli olarak reddine dair kısmının incelenmesi:
+Bölge İdare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+B) Bölge İdare Mahkemesi kararının, işlem nedeniyle yoksun kaldığı özlük ve mali haklarının, yasal faiziyle birlikte davalı idarece davacıya ödenmesine ilişkin kısmının incelenmesi:
+Bölge İdare Mahkemesi kararının, dava konusu işlemin iptaline ilişkin kısmının onanmasına dair Daire kararının, davacının doğrudan öğrenciliğe iadesi sonucunu doğurmadığı, davacının diğer şartları taşıyıp taşımadığı hususunun, davalı idarece ayrıca incelenebileceği dikkate alındığında, davacının parasal ve özlük haklarına ilişkin olarak bu aşamada karar verilemeyeceği sonucuna ulaşıldığından, Mahkeme kararının parasal hakların ödenmesine karar verilmesi istemi hakkında karar verilmesine yer olmadığına ilişkin kısmına yönelik istinaf başvurusunun kabulüne, başvuruya konu Mahkeme kararının kaldırılmasına, dava konusu işlem nedeniyle yoksun kaldığı özlük ve mali haklarının, yasal faiziyle birlikte davalı idarece davacıya ödenmesine dair Bölge İdare Mahkemesi kararında hukuki isabet görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. DAVALI İDARENİN TEMYİZ İSTEMİNİN KISMEN REDDİ ile ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... günlü, E:..., K:... sayılı kararın dava konusu işlemin iptaline ilişkin kısmının ONANMASINA,
+2. DAVALI İDARENİN TEMYİZ İSTEMİNİN KISMEN KABULÜ ile anılan kararın, işlem nedeniyle yoksun kaldığı özlük ve mali haklarının, yasal faiziyle birlikte davalı idarece davacıya ödenmesine ilişkin kısmının, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 6545 sayılı Kanun'la değişik 50. maddesinin 2. fıkrası gereğince ve yukarıda belirtilen hususlar da gözetilerek bozulan kısım yönünden yeniden bir karar verilmek üzere dosyanın, kararı veren ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'na 6545 sayılı Kanun'un 27. maddesi ile eklenen Geçici 8. maddesi uyarınca karar düzeltme yolu kapalı olmak üzere 25/12/2024 tarihinde oybirliğiyle karar verildi.
