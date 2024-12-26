@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/12985 E. , 2024/21559 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/318 E., 2024/2325 K.
+SUÇTAN ZARAR GÖREN: Birleşik Mağazalar A. Ş.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEMYİZ EDENLER : Sanık ve müdafii
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince sanık hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, aynı Kanun'un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+
+5271 sayılı Kanunu’nun 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hâllerin sınırlı olarak sayıldığı, dosya içeriğine göre, Bakırköy 25. Asliye Ceza Mahkemesinin, 21.10.2022 tarihli ve 2022/149 Esas 2022/734 Karar sayılı dosyasında verilen mahkûmiyet hükmüne yönelik yapılan istinaf incelemesi neticesinde, İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 03.07.2023 tarihli ve 2022/3825 Esas 2023/2362 Karar sayılı kararı ile hırsızlık suçu yönünden sanığın savunmasının zorunlu müdafii eşliğinde alınmadan hüküm kurulması, zararı gidermesi için sanığa makul bir süre verilmemesi ve taraf teşkili nedeniyle hükmün bozulmasına karar verildiği, ancak verilen bu bozma kararının 5271 sayılı Kanunu’nun 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği, Bölge Adliye Mahkemesi Ceza Dairesinin davanın yeniden görülmesine karar verilerek yapılacak duruşma sonucunda hukuka aykırılığın giderilmesi yerine dosya üzerinden yapılan inceleme neticesinde bozma kararı vermesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağının bulunmadığı gözetilerek; Bakırköy 25. Asliye Ceza Mahkemesinin,16.11.2023 tarihli ve 2023/490 Esas 2023/628 Karar sayılı kararı ile İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 09.07.2024 tarihli ve 2024/318 Esas, 2024/2325 Karar sayılı kararının hukukî değerden yoksun ve yok hükmünde olduğu, 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hükümlerin bozulmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu sebeple yerinde görüldüğünden diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.12.2024 tarihinde oy birliğiyle karar verildi.
