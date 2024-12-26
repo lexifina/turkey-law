@@ -1,0 +1,20 @@
+Danıştay 4. Daire Başkanlığı 2024/3990 E. , 2024/7919 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2024/3990
+Karar No : 2024/7919
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+... Atık Yönetim Anonim Şirketi vekili Av. ... tarafından, 11/05/2020 tarihli Çevre İzin ve Lisans Belgesinin iptaline ilişkin ÇED İzin ve Denetim Genel Müdürlüğünün ... tarih ve ... sayılı işleminin iptali istemiyle ... Bakanlığına karşı açılan davada; Kocaeli 2. İdare Mahkemesinin; uyuşmazlığın çözümünde, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesi uyarınca, dava konusu işlemi tesis eden davalı idarenin bulunduğu yerdeki Ankara İdare Mahkemesinin yetkili olduğuna ilişkin 08/10/2024 tarih, E:2024/1348, K:2024/1129 sayılı kararı üzerine; Ankara 2. İdare Mahkemesinin; 2577 sayılı Kanun'un 34. maddesi uyarınca Balıkesir İdare Mahkemesinin yetkili olduğu hususundaki 28/10/2024 tarih, E:2024/1772, K:2024/1610 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığı nedeniyle dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun "İdari davalarda genel yetki" başlıklı 32. maddesinin birinci fıkrasında "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir."; aynı Kanunun "Taşınmaz mallara ilişkin davalarda yetki" başlıklı 34. maddesinin birinci fıkrasında ise, "İmar, kamulaştırma, yıkım, işgal, tahsis, ruhsat ve iskan gibi taşınmaz mallarla ilgili mevzuatın uygulanmasında veya bunlara bağlı her türlü haklara veya kamu mallarına ilişkin idari davalarda yetkili mahkeme taşınmaz malların bulunduğu yer idare mahkemesidir." hükümlerine yer verilmiştir.
+Anılan Kanunun "Görevsizlik ve yetkisizlik hallerinde yapılacak işlem" başlıklı 43. maddesinde ise, "1. İdare ve vergi mahkemeleri, idari yargının görev alanına giren bir davada görevsizlik veya yetkisizlik sebebiyle davanın reddine karar verirlerse dosyayı Danıştaya veya görevli ve yetkili idare veya vergi mahkemesine gönderirler.
+a) Görevsizlik sebebiyle gönderilen dosyalarda Danıştay, davayı görevi içinde görmezse dosyanın yetkili ve görevli mahkemeye gönderilmesine karar verir.
+b) Görevsizlik veya yetkisizlik sebebiyle dosyanın gönderildiği mahkeme kendisini görevsiz veya yetkisiz gördüğu takdirde, söz konusu mahkeme ile ilk görevsizlik veya yetkisizlik kararını veren mahkeme aynı bölge idare mahkemesinin yargı çevresinde ise, uyuşmazlık bölge idare mahkemesince, aksi halde Danıştayca çözümlenir.
+2. Görev ve yetki uyuşmazlıklarında Danıştay ve bölge idare mahkemesince verilen kararlar ilgili mahkemelere bildirilir ve bu husus taraflara tebliğ olunur.
+3. Danıştay ve bölge idare mahkemesince görev ve yetki uyuşmazlıkları ile ilgili olarak verilen kararlar kesindir.
+4. Bu madde hükümleri gereğince verilen kararlar ile görevli ve yetkili kılınan mahkemeye yeniden dava açılması halinde harç alınmaz." hükmü yer almaktadır.
+Dosyanın incelenmesinden; Kocaeli İli, Başiskele İlçesi, ... Mahallesi, ... Caddesi, No:... adresinde faaliyet gösteren tesis için düzenlenmiş olan Çevre İzin ve Lisans Belgesinin iptaline ilişkin ... tarih ve ... sayılı Çevre, Şehircilik ve İklim Değişikliği Bakanlığı işleminin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+Uyuşmazlığın; Kocaeli İlinde bulunan tesise ait Çevre İzin ve Lisans Belgesinin iptaline ilişkin işlemden kaynaklandığı, anılan işlemin iptali istemiyle açılan davanın, taşınmaz mallarla ilgili mevzuatın uygulanmasında veya bunlara bağlı her türlü haklara ilişkin olduğu sonucuna ulaşılmaktadır.
+Açıklanan nedenlerle, dava konusu uyuşmazlığın görüm ve çözümünde Kocaeli İdare Mahkemesinin yetkili olduğuna, dava dosyasının anılan Mahkemeye gönderilmesine, kararın Ankara 2. İdare Mahkemesine ve taraflara bildirilmesine 26/12/2024 tarihinde oybirliğiyle karar verildi.
