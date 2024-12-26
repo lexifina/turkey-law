@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2024/13970 E. , 2024/20443 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI :2024/176 E., 2024/210 K.
+İLK DERECE MAHKEMESİ :Aksaray 2. Ağır Ceza Mahkemesi
+SAYISI :2023/465 E., 2023/512 K.
+SUÇ :Cumhurbaşkanına hakaret, Atatürk'ün hatırasına alenen hakaret, terör örgütü propagandası yapmak
+HÜKÜM :Cumhurbaşkanına hakaret suçundan 5237 sayılı TCK'nın 299/1, 299/2, 43/1, 53/1-2-3. maddeleri uyarınca, Atatürk'ün hatırasına alenen hakaret suçundan 5816 sayılı Kanun'un 1/1, 2/1, 5237 sayılı TCK'nın 43/1, 53/1-2-3. maddeleri uyarınca mahkumiyet kararına yönelik CMK' nın Kanun'un 298 nci maddesi uyarınca reddine, terör örgütü propagandası yapmak suçundan 5271 sayılı CMK'nın 223/2-a maddesi gereğince beraat karına yönelik esastan reddine karar verilmiştir.
+TEBLİĞNAME GÖRÜŞÜ :Onama
+
+A.Cumhurbaşkanına hakaret, Atatürk'ün hatırasına alenen hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz başvurusu yönünden yapılan incelemede;
+Bölge Adliye Mahkemesinin 21.02.2024 tarihli istinaf başvurusunun esastan reddine ilişkin kararının 05.03.2024 tarihinde usulüne uygun olarak sanığa tebliğ edildiği, sanık müdafinin 15.05.2024 tarihli dilekçesi ile 5271 sayılı CMK'nın 291. maddesinde öngörülen yasal süre geçtikten sonra temyiz isteminde bulunduğu anlaşılmakla Bölge Adliye Mahkemesinin temyizin süresinde olmadığı gerekçesiyle temyiz isteminin anılan Kanun'un 298 nci maddesi uyarınca reddine dair usul ve yasaya uygun ek kararının oy birliğiyle ONANMASINA,
+B. Terör örgütü propagandası yapmak suçundan kurulan beraat hükmüne yönelik temyiz başvurusu yönünden yapılan incelemede;
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz istemlerinin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle,
+Sanığın kullandığı kabul edilen sosyal medya hesabına ilişkin açık kaynak araştırma tutanağına göre söz konusu hesaptan yapıldığı tespit edilen 29.05.2022 ve 30.05.2022 tarihli paylaşımlarının terör örgütünün cebir, şiddet ve tehdit içeren yöntemlerini öven, meşru gösteren ya da bu yöntemlere başvurulmasını teşvik eden nitelikte olduğunun anlaşılması karşısında sanığa yüklenen terör örgütü propagandası yapmak suçunun yasal unsurlarının oluştuğu, bu nedenle sanığın mahkumiyetine karar verilmesi gerekirken yazılı şekilde beraatine karar verilmesi, bozmayı gerektirmiş, Konya Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün CMK'nın 302/2. maddesi uyarınca oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Aksaray 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.12.2024 tarihinde oy birliğiyle karar verildi.
