@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/16128 E. , 2024/21802 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/190 E., 2024/2231 K.
+KATILANLAR :..., Tcdd Genel Müdürlüğü
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ:Ret
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir oldukları, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+
+5271 sayılı Kanun’un 280/1-e-f maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hallerin sınırlı olarak sayıldığı, dosya içeriğine göre, Yerköy Asliye Ceza Mahkemesinin, 02.05.2023 tarihli ve 2022/403 Esas, 2023/403 Karar sayılı dosyasında verilen hükme yönelik yapılan istinaf incelemesi neticesinde, Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 06.06.2023 tarihli ve 2023/2377 Esas, 2023/2231 Karar sayılı kararı ile duruşma açılmaksızın hükmün bozulmasına karar verildiği, ancak verilen bu bozma kararında belirtilen nedenlerin aynı Kanun’un 280/1-e-f maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği,Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin,06.06.2023 tarihli ve 2023/2377 Esas, 2023/2231 Karar sayılı bozma kararı ile bu bozma kararı üzerine Yerköy Asliye Ceza Mahkemesince verilen 05.12.2023 tarihli ve 2023/656 Esas, 2023/896 Karar sayılı mahkûmiyet kararının hukukî değerden yoksun ve yok hükmünde olduğu, bu durumda temyizen incelenen kararın,Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 20.09.2024 tarihli ve 2024/190 Esas, 2024/2231 Karar sayılı istinaf başvurusunun esastan reddi kararı olması gerektiği belirlenerek yapılan incelemede;
+5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda, hükmün kurulmasına esas alınan belgelerin duruşmada okunmadığı ve taraflara tartıştırılmadığı anlaşılmakla,başkaca yönleri incelenmeyen Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 20.09.2024 tarihli ve 2024/190 Esas, 2024/2231 Karar sayılı kararının açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.12.2024 tarihinde oy birliğiyle karar verildi.
