@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/981",
+  "karar_no": "2024/912",
+  "decision_date": "2024-12-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1099484900",
+  "source_id": "1099484900",
+  "source_sha256": "ff2dd5e34145be5e20b746b094dd3966522f6d8ea71a34f4b4ac16eb3e4dce34",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1099484900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
