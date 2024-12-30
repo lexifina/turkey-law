@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2024/14241 E. , 2024/21958 K.
+
+"İçtihat Metni"BOZMA ÜZERİNE
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/598 E., 2024/759 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama, düşme
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. Sanık Hakkında Mala Zarar Verme Suçundan Kurulan Hüküm Yönünden;
+Sanığın, katılanın iş yerinin kapısına zarar vermesi şeklindeki eylemine uyan 5237 sayılı Türk Ceza Kanunu'nun 151/1. maddesinde tanımlanan mala zarar verme suçu için öngörülen cezanın üst sınırına göre aynı Kanun'un 66/1-e maddesi uyarınca hesaplanan 8 yıllık olağan zamanaşımının, 11.09.2014 olan suç tarihi ile 30.03.2023 olan iddianamenin düzenlendiği tarih arasında gerçekleştiği gözetilmeden, sanık hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde mahkûmiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II. Sanık Hakkında Hırsızlık Suçundan Kurulan Hüküm Yönünden;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında, bozma öncesi kararda 5237 sayılı Türk Ceza Kanunu'nun 58. maddesi uygulanıp, ikinci kez mükerrirlere özgü infaz rejimine göre cezanın infaz edilmesine karar verilmemesi ve aleyhe temyiz bulunmaması nedeniyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 326/son maddesi uyarınca cezanın aleyhe değiştirilmemesi kuralına aykırı olarak bozma sonrası kararda ikinci kez mükerrirlere özgü infaz rejimine göre cezanın infaz edilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından "...5275 sayılı Kanun'un 108/2.m.si uyarınca ikinci defa tekerrür hükümlerinin uygulanması ve sanığın koşullu salıverilmemesine.." ilişkin bölümün çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.12.2024 tarihinde oy birliğiyle karar verildi.
