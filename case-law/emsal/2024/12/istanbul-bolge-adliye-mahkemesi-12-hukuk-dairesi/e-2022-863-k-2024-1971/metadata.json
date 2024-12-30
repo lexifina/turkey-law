@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "esas_no": "2022/863",
+  "karar_no": "2024/1971",
+  "decision_date": "2024-12-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1103253500",
+  "source_id": "1103253500",
+  "source_sha256": "853c27a0ef494eb9b15fc69cee46bb689706c463c8e9f5d151c8ce58530c38a2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1103253500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
