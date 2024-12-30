@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "esas_no": "2024/354",
+  "karar_no": "2024/623",
+  "decision_date": "2024-12-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1109549400",
+  "source_id": "1109549400",
+  "source_sha256": "fc5ae8fd93ef17b4ba1d2bc4a8d706c37255bf82aade908fbf5b8fe4c69dc105",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1109549400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
