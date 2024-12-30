@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2024/857
+KARAR NO: 2024/1008
+DAVA: Tespit
+DAVA TARİHİ: 21/11/2024
+
+Mahkememizde görülmekte olan Tespit davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; Davalı ----------Ş. tarafından ------------ numaralı zorunlu mali mesuliyet poliçesi ile sigortalı ------------- plakalı aracın, 08.12.2023 tarihinde müvekkiline ait -------------- plakalı araca çarparak hasarlanmasına sebep olduğunu, bahse konu hasarın tazmini amacıyla --------- başvuru numarasıyla yapılan başvuruda Uyuşmazlık Hakemince verilen 13.07.2024 – ------------ sayılı kararda, bilirkişi raporunda hasar miktarının 48.868,92-TL olduğu belirtilmiş ve bu tutar üzerinden hüküm kurulmuş olduğunu, müvekkilinin, aracın kazalarını öğrenmek için Tramer sistemine mesaj göndermiş, gelen mesaj içeriğine göre aracın 08.12.2023 tarihinde geçirmiş olduğu kaza nedeniyle 48.868,92-TL olan hasar bedelinin Sigorta Bilgi ve Gözetim Merkezi’ne(TRAMER) 76.314,52-TL olarak işlenmiş olduğunu öğrenmiş olduğunu, sigorta şirketinin gerçekleşen kazaya ilişkin olarak Sigorta Bilgi ve Gözetim Merkezine (TRAMER)'e 08.12.2023 tarihinde gerçekleşen kaza sebebiyle oluşan hasar bedelini doğru bildirmeyip Sigorta Bilgi ve Gözetim Merkezi Yönetmeliğinin 23. Maddesini ihlal ederek müvekkiline ait aracın değer kaybına sebep olmuş ve bu nedenle müvekkilinin mağdur olmuş olduğunu beyan ederek HMK 106/1. madde gereğince tespit davasının kabulü ile; 08.12.2023 tarihinde gerçekleşmiş olan kaza sebebiyle müvekkiline ait ------------- plakalı araçta oluşan ve davalı tarafça TRAMER'e hatalı olarak bildirilen hasar kaydının 48.868,92-TL olduğunun tespitine, karar kesinleştiğinde, kaydın düzeltilmesi amacıyla karardan bir örneğin Sigorta Bilgi ve Gözetim Merkezi'ne (TRAMER'e) gönderilmesine, yargılama harç ve giderleri ile vekalet ücretinin davalı üzerinde bırakılmasına, karar verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE :6100 sayılı Hukuk Muhakemeleri Kanunu’nun 307. maddesi uyarınca “(1) Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir.”6100 sayılı Hukuk Muhakemeleri Kanunu’nun 309/1-2 ve 4. maddeleri uyarınca “(1) Feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. (2) Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. (…) (4) Feragat ve kabul, kayıtsız ve şartsız olmalıdır.”6100 sayılı Hukuk Muhakemeleri Kanunu’nun 312. maddesi uyarınca “(1) Feragat veya kabul beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir.”
+492 sayılı Harçlar Kanunu’nun 22. maddesi uyarınca “(1) Davadan feragat veya davayı kabul veya sulh, muhakemenin ilk celsesinde vuku bulursa, karar ve ilam harcının üçte biri, daha sonra olursa üçte ikisi alınır.”HMK'nin 310. Maddesine göre feragat hüküm kesinleşinceye kadar her zaman yapılabilir. Feragat bildirimi de HMK’nin 154. maddesi hükmüne uygun olarak mahkemece tespit olunmuştur.Davacı vekili 27/12/2024 tarihinde sunduğu feragat dilekçesi ile mahkememizde açılmış olan davadan feragat ettiklerini beyan etmiş, yapılan incelemede davacı vekilinin vekaletnamesinde, davadan feragate ilişkin özel yetkisinin olduğu anlaşılmış olup feragat sebebiyle davanın feragat nedeniyle reddine karar verilmiş ve aşağıdaki hüküm kurulmuştur.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın FERAGAT NEDENİYLE REDDİNE,
+2-Harçlar Kanunu uyarınca alınması gereken 427,60 TL harcın dava açılırken peşin olarak yatırılan 427,60-TL harçtan mahsubu ile başkaca harç alınmasına yer olmadığına,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Davalı vekili lehine vekalet ücreti takdirine yer olmadığına,
+5-Artan gider avansının HMK'nun 333. maddesi uyarınca hükmün kesinleşmesinden sonra resen ilgilisine iadesine,
+Dair, Gerekçeli kararın taraf vekillerine tebliğinden itibaren 2 haftalık süre içinde istinaf kanun yolu açık olmak üzere taraf vekillerinin yüzüne karşı verilen karar açıkça okundu, usulen anlatıldı. 03/01/2025
