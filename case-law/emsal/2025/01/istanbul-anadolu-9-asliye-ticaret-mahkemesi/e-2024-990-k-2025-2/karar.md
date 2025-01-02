@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2024/990 Esas
+KARAR NO: 2025/2
+DAVA: Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ: 18/12/2024
+KARAR TARİHİ: 02/01/2025
+
+DAVA:Davacı vekili mahkememize sunduğu 18/12/2024 tevzi tarihli ve aynı tarihte harçlandırdığı dava dilekçesinde özetle; --------- Bankası ---------- şubesine ait keşidecisi ----------Şt, ----------çek seri numaralı ve 21/12/2024 keşide tarihli 1.000.000,00-TL meblağlı, 1 adet çeki, hamil olarak elinde bulundurmaktayken, şirket içi transfer esnasında ortadan kaybolduğunu, çekin ortadan kaybolma sebebi ve sürecinin henüz müvekkili şirketçe anlaşılamaması sebebiyle savcılık şikayetinde bulunulmadığını, çekin kaybı nedeniyle davacı müvekkili çek sahibinden olan alacağının tahsil edemediğini, bu nedenle söz konusu çekin TTK hükümlerine göre kaybı nedeniyle iptali nedeniyle müracaat etmek gerektiğini, ödemeden men yasağı yönünde ihtiyati tedbir kararı verilmesine, devamla söz konusu çekin zayi nedeniyle iptaline karar verilmesini talep ve dava etmiştir.
+
+DELİLLER :-------- Bankası 30/12/2024 tarihli müzekkere cevabı,
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava; zayi nedeni ile çek iptali istemine ilişkindir.Davacı vekili 30/12/2024 tarihli dilekçesi ile davadan feragat edildiğini, feragat nedeni ile davanın reddine karar verilmesini talep etmiştir.Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir (HMK m.307). Feragat, dilekçeyle veya yargılama sırasında sözlü olarak yapılabileceği gibi, hüküm ifade edebilmesi de karşı tarafın ve mahkemenin muvafakatine bağlı değildir, ancak feragat kayıtsız ve şartsız olmalıdır(HMK m.309). Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir(HMK m.310) ve kesin hüküm gibi hukuki sonuç doğurur(HMK m.311).Vekilin davadan feragat etmesi halinde, bu konuda vekaletnamesinde özel yetki bulunmalıdır(HMK m.74). Feragat beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir(HMK m.312).
+Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan deliller, feragat, iddia ve beyanlar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; talep eden taraf 16/12/2024 tarihli dilekçe ile kayıtsız ve şartsız olarak yargılama sırasında davasından feragat ettiğini bildirdiğinden, feragat beyanının yasal şartları taşıdığı, talep eden vekilinin vekaletnamesinde feragat özel yetkisi de bulunduğu, HMK m.312 maddesi gereğince yargılama giderleri davacı üzerinde bırakılmasına, ön inceleme duruşmasından önce feragat edilmesine nedeniyle Harçlar Kanunu 22. maddesi gereğince alınması gereken harcın 1/3'ne hükmedilerek davanın usulüne uygun feragat nedeniyle reddine dair aşağıdaki şekilde hüküm tesis edilmiştir.
+
+HÜKÜM: Ayrıntısı ve gerekçesi yukarıda belirtildiği gibi;
+1-Davanın usulüne uygun FERAGAT NEDENİYLE REDDİNE,
+2-Harçlar Kanunu 22. maddesi gereğince alınması gereken harcın 1/3'ü olan 142,54 TL harcın davacı tarafça yatırılan peşin harçtan mahsubu ile bakiye 285,06 TL harcın karar kesinleştiğinde ve talep halinde davacıya iadesine ,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Mahkememizin 19/12/2024 tarihli tensip tutanağı ile verilen ödemeden men yasağına ilişkin tedbir kararının karar kesinleştiğinde kaldırılmasına bu hususta ilgili banka şubesine müzekkere yazılmasına,
+5-Dosyaya yatırılan teminatın karar kesinleştiğinde ve talep halinde iadesine,
+6-Artan gider avansının karar kesinleştiğinde HMK Gider Avansı Tarifesinin 5. maddesi uyarınca resen ilgili tarafa iadesine,
+Dair, talep edenin yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içinde Mahkememize veya Mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile ---------- Bölge Adliye Mahkemesi'ne istinaf yasa yolunun açık olduğu, istinaf dilekçesinde istinaf yoluna başvuru konusu edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, istinaf yoluna başvurulmasının İİK'nın 36. maddesi saklı kalmak kaydıyla kararın icrasını durdurmayacağı, süresi içerisinde karara karşı istinaf yoluna başvurulmaması halinde hükmün kesin hüküm ve kesin delil oluşturacağı açıklanmak suretiyle dosya üzerinden karar verildi.02/01/2025
