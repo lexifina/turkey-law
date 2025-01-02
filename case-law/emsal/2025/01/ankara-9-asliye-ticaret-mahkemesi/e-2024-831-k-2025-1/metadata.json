@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 9. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 9. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/831",
+  "karar_no": "2025/1",
+  "decision_date": "2025-01-02",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1186581300",
+  "source_id": "1186581300",
+  "source_sha256": "af4d2b1882749b7ad8a76562fb86d6a74a32bb32e22fc1beac599c75fccd85e2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1186581300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
