@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2024/21302 E. , 2025/1 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 6136 sayılı Kanun'a aykırılık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz ret
+
+İstanbul Bölge Adliye Mahkemesi 26. Ceza Dairesinin, 30.11.2023 tarihli ve 2023/90 E. sayılı kararının sanık tarafından temyizi üzerine gereği düşünüldü:
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 10.10.2019 tarihli ve 2019/9.MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanığın yokluğunda verilen ve 12.01.2024 tarihinde usûlüne uygun şekilde tebliğ edilen karara karşı, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 291/1. maddesinde belirlenen kanuni süre içerisinde, 26.01.2024 tarihli, temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu; ancak aynı Kanun’un 295/1. maddesinde öngörülen kanuni süre içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca Tebliğname’ye uygun olarak oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Bakırköy 45. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 26. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.01.2025 tarihinde karar verildi.
