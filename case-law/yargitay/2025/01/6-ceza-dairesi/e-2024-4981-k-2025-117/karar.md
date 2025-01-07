@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2024/4981 E. , 2025/117 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'nın, basit yargılama usulü uygulanmak suretiyle yapılan yargılama sonunda, 5237 sayılı Türk Ceza Kanunu'nun 106/1-3.cümle, 62/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 251/3. maddeleri uyarınca 18 gün hapis cezası ile cezalandırılmasına ilişkin Bursa 32. Asliye Ceza Mahkemesinin 13/12/2023 tarihli ve 2023/452 esas, 2023/951 sayılı kararına karşı, Adalet Bakanlığı'nın 19.09.2024 gün ve 94660652-105-16-6529-2024-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 04.10.2024 gün ve 2024/98381 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+5237 sayılı Türk Ceza Kanunu'nun 50/3. maddesinde yer alan, "Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir." şeklindeki düzenleme gereğince, suç tarihinden önce hapis cezasına mahkûm edilmediği anlaşılan sanık hakkında tayin olunan 18 gün hapis cezasının aynı maddenin 1. fıkrasındaki seçenek yaptırımlardan birine çevrilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya içeriğine göre daha önce hapis cezasına mahkum edilmemiş olan sanık hakkında hükmolunan 18 gün hapis cezasının, anılan maddenin 1. fıkrası bentlerindeki seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesi nedeniyle kanun yararına bozma istemi yerinde görülmüş olduğundan KABULÜ ile tehdit suçundan sanık ... hakkında Bursa 32. Asliye Ceza Mahkemesinin 13.12.2023 tarihli ve 2023/452 esas, 2023/951 karar sayılı kararı verilen hükmün 5271 sayılı Kanun'un 309. maddesi gereğince BOZULMASINA, aynı maddenin 4. fıkra (b) bendi uyarınca sonraki işlemlerin yerel mahkemece yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 07/01/2025 tarihinde oy birliğiyle karar verildi.
