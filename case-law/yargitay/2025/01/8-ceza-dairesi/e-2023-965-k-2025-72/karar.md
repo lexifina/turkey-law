@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2023/965 E. , 2025/72 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, kasten yaralama (ölüme sebebiyet verecek şekilde kasten yaralama
+HÜKÜMLER : Mahkumiyet, istinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Cumhuriyet savcısı, katılanlar vekili, sanık ... müdafii, sanık ... müdafii
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince ölüme sebebiyet verecek şekilde kasten yaralama suçundan dönüşen kasten basit yaralama suçundan verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; Yargıtay Ceza Genel Kurulunun, 10.03.2009 tarihli ve 2009/2-43 Esas, 2009/56 Karar sayılı kararında belirtildiği üzere suç vasfına yönelik aleyhe temyiz edildiğinden temyiz edilebilir olduğu belirlenerek yapılan incelemede;
+Temyiz incelemesine konu eylemler için Mahkeme kararındaki kanunî nitelendirmeye ve uygulanan Kanun maddelerine göre; sanık ... ve sanık ... hakkında ölüme sebebiyet verecek şekilde kasten yaralama suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun'un) 87/4. maddesi gereğince açılan dava sonunda ilk derece mahkemesince kasten yaralama suçundan verilen hükme yönelik Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından verilen istinaf başvurusunun esastan reddine dair karara karşı katılan vekilinin ve Cumhuriyet savcısının suç vasfına yönelik temyiz başvurusunda bulunduğunun anlaşılması karşısında, temyiz başvurusunun incelenmesine ilişkin görev ve yetkinin, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 27.01.2023 tarihli ve 32086 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 07.01.2023 tarihli ve 2023/1 Kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 5 ve 7 nci fıkraları uyarınca, temyiz inceleme görevi Yargıtay Yüksek (1.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, oy birliğiyle, 07.01.2025 tarihinde karar verildi.
