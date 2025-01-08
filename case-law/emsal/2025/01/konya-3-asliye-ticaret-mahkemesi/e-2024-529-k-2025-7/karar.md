@@ -1,0 +1,38 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KONYA
+. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVALI : HASIMSIZ
+DAVA : Kıymetli Evrak İptali (Zayi Nedeniyle)
+DAVA TARİHİ :
+KARAR TARİHİ :
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+KARARIN MAHİYETİ : KABUL
+
+Mahkememizde görülmekte bulunan " Kıymetli evrak iptali " davasının yapılan açık yargılamasının sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Düzenleyen: ... , Lehtarı; ... , Düzenleme tarihi: 28/05/2024, Vade Tarihi: 05/09/2024, Miktarı (bedeli): 40.000,00 TL bedelli olan 1 adet bononun iptaline karar verilmesini talep ve dava etmiştir.
+Mahkememizce gerekli 1. 2. ve 3. ilanların yaptırıldığı görülmüştür.
+Dava “zayi nedeniyle bono iptali” davasıdır.
+İncelenen dosya kapsamı ve toplanan deliller bir bütün halinde değerlendirildiğinde;
+Somut olayda; 6102 s. TTK.nın 818/1-s, 757/1, 761/1, 762/1 ve 764/1. maddeleri gereğince yapılan yargılama sonunda, yukarıda nitelikleri yazılı bononun, davacı hamilin elinde iken kaybolduğu ve ilanlarda öngörülen süre içerisinde bononun herhangi bir kimse tarafından ibraz edilmediği ve bononun kimde olduğunun da belirlenemediği anlaşılmış ve oluşan vicdani kanaate göre aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: GEREKÇESİ YUKARIDA AÇIKLANDIĞI ÜZERE
+Davacının davasının KABULÜ İLE;
+1-Düzenleyen: ... , Lehtarı; ... , Düzenleme tarihi: 28/05/2024, Vade Tarihi: 05/09/2024, Miktarı (bedeli): 40.000,00 TL bedelli olan 1 adet bononun ZAYİ NEDENİYLE İPTALİNE,
+2-Harçlar kanunu gereğince alınması gerekli 615,40TL karar ve ilam harcından peşin alınan 427,60TL harcın mahsubu ile eksik 187,80TL harcın davacıdan tahsili ile hazineye irat KAYDINA,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Davacı tarafından yatırılan gider avansının artan kısmının istek halinde davacıya iadesine, karar kesinleşinceye kadar iade alınmaz ise gider avansının 6100 s. HMK.nun 333. maddesine göre karar kesinleştiğinde re'sen davacıya İADESİNE,
+Dair, davacı vekilinin yüzüne karşı, bağımsız ve tarafsız Konya 3. Asliye Ticaret Mahkemesi tarafından KESİN olmak üzere karar verildi.08/01/2025
+
+Katip Hakim
