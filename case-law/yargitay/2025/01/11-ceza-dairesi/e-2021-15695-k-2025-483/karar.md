@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/15695 E. , 2025/483 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Ceza Mahkemesi
+SAYISI : 2013/332 E., 2014/386 K.
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+
+1001 ... İnşaat ve Tekstil Ltd. Şti.'nin ortağı ve yetkili temsilcisi olan sanığın, 28.03.2011 tarihinde şirketi eşine devredip şirket müdürlüğünden istifa ettikten sonra bu durum Ticaret Sicil Gazetesi'nde ilan edildiği halde, katılan ... 'dan 17.05.2011 tarihinde tarla niteliğindeki gayrimenkulü satın aldığı, bunun karşılığında önce 250.000 TL bedelli çeki verdiği, daha sonra katılanların talebi ile bu çeki geri aldığı ve bu çekin yerine toplam 250.000 TL tutarında olan 3 adet 60.000 TL, 1 adet 70.000 TL.'lik Kuveyttürk bankasına ait suça konu şirket çeklerini verdiği, sanığın bu çekleri de gününde ödeyemeyeceğini söyleyip bu çekleri de katılanlardan aldıktan sonra yine devrettiği şirkete ait olan 5 adet 50.000 TL.'lik çekleri katılanlara vermek suretiyle nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; her ne kadar Mahkemece, sanık tarafından katılanlara son olarak verilen 5 adet 50.000 TL.'lik suça konu çeklerdeki yazı ve imzaların sanığın eli ürünü olmadığı, sanığın, çeklerle ilgisinin bulunmadığına ilişik savunması, suça konu çeklerin katılanlara önceden verilen borca ilişkin olarak verildiği gerekçeleriyle sanığın beraatine karar verilmiş ise de; katılanlar ... ve ...'in beyanları ve tanıklar ... ve ...'un yeminli anlatımları, 28.03.2011 tarihli Ticaret Sicil Gazetesi ilanı, 17.05.2011 tarihli gayrimenkul satış sözleşmesi, suça konu çeklerle ilgili olarak düzenlenen 20.08.2014 tarihli bilirkişi raporuna göre, 5237 sayılı TCK'nın 158/1.f-son maddesinde düzenlenen ''banka veya diğer kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık'' suçunun sübut bulunduğu ve sanığın atılı suçtan mahkumiyetine karar verilmesi gerekirken, yasal ve yerinde olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+
+Yasaya aykırı, katılanlar vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 09.01.2025 tarihinde karar verildi.
