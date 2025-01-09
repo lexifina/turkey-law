@@ -1,0 +1,26 @@
+11. Ceza Dairesi 2022/7758 E. , 2025/531 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1069 E., 2019/1637 K.
+SUÇ : Mühür Bozma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz talebinin esastan reddi
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286. maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260. maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291. maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294. maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298. maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.İzmir 28.Asliye Ceza Mahkemesinin 28.02.2019 tarihli ve 2017/1035 Esas, 2019/414 Karar sayılı kararı ile sanık hakkında mühür bozma suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 203. maddesinin birinci fıkrası, 62 ve 53. maddeleri uyarınca uyarınca 5 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2.İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 03.07.2019 tarihli ve 2019/1069 Esas, 2019/1637 Karar sayılı kararı ile; İlk Derece Mahkemesince kurulan hükme yönelik sanık ... 'in istinaf başvurusunun kabulü ile duruşma açılmaksızın yapılan inceleme neticesinde 5271 sayılı Kanun'un 280. maddesinin birinci fıkrasının (a) bendi yollamasıyla aynı Kanun'un 303. maddesinin birinci fıkrası uyarınca mahkûmiyet hükmünün kaldırılarak sanık hakkında 5271 sayılı Kanun'un 223. maddesinin ikinci fıkrasının (e) bendi gereğince beraat kararı verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz isteği; sanığın cezalandırılması gerektiğine ve verilen beraat hükmünün usul ve yasaya aykırı olduğuna ilişkindir.
+
+III. GEREKÇE
+Sanık hakkında, İlk Derece Mahkemesince dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik istinaf başvurusu üzerine, Bölge Adliye Mahkemesince duruşma açılmaksızın 5271 sayılı Kanun'un 280/1-a maddesi delâletiyle aynı Kanun'un 303/1-a maddesi uyarınca beraat kararı verilmiş ise de; mevcut delillerin yeniden değerlendirilmesi suretiyle yeni bir hüküm kurulup İlk Derece Mahkemesinin olaya ilişkin kabulünden farklı olarak beraat kararı verilmesinin, 5271 sayılı Kanun'un 303/1-a maddesi kapsamına girmediği ve bu hususa ilişkin değerlendirmenin aynı Kanun'un 280/1-g maddesine göre duruşma açılarak ve taraf da çağrılarak delillerin değerlendirilmesi sonucunda anılan kanun maddesinin ikinci fıkrasına göre yeniden hüküm kurulması suretiyle yapılabileceği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda sanığın beraatine karar verilmesi, hukuka aykırı bulunmuştur.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle hükmün, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304/2-b maddesi uyarınca takdiren İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+09.01.2025 tarihinde oy birilğiyle karar verildi.
