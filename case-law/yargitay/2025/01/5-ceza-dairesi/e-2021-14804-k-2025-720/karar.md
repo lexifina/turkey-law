@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/14804 E. , 2025/720 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+KATILANLAR : ..., Hazine
+SUÇ : Zimmet
+HÜKÜM : Hükmün düzeltilerek istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hükmün temyizi üzerine yapılan ön inceleme neticesinde;
+Katılan ...'ın Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden temin olunan güncel nüfus kayıt örneğine göre hükümden sonra 29.08.2023 tarihinde öldüğünün anlaşılması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 243. maddesine göre katılan ölürse katılma hükümsüz kalacağından, katılanın haklarını takip etmek üzere davaya katılmak isteyip istemediklerinin tespiti için mirasçılarına usulüne uygun olarak gerekçeli kararın tebliğ edilerek tebellüğ belgelerinin, hükmü temyiz etmeleri durumunda dilekçelerinin ve Yargıtay C.Başsavcılığı tarafından düzenlenecek ek tebliğnamenin eklenmesinden sonra iade edilmesinin temini için esası incelenmeyen dosyanın İzmir Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 13.01.2025 tarihinde karar verildi.
