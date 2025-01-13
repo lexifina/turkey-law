@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2025/36 Esas
+KARAR NO: 2025/17
+DAVA: Alacak (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 17/08/2021
+KARAR TARİHİ: 13/01/2025
+
+Mahkememizde görülmekte olan Alacak (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA, SAVUNMA ve DOSYA KAPSAMI:Davacı vekili dava dilekçesinde özetle; Müvekkili 18.05.2007-27.05.2016 tarihleri arasında en son brüt 3.969,69 TL ücretle davalı işverenlikte yönetmen unvanı ile çalıştığını, davalı yan tarafından iş akdine haksız ve nedensiz olarak son verildiğini, feshin geçersizliğinin tespitine ilişkin açılan davanın kabulle sonuçlanıp İstinaf incelemesinden geçerek kesinleştiğini, kesinleşen karar uyarınca işe başlatılması gereken müvekkilinin yasal 30 günlük süre içerisinde işe başlatılmadığını, işe başlatmama nedeni ile boşta geçen süre ve işe başlatmama tazminatına hak kazandıklarını, işe iade davasının yürütümü esnasında davalı işverenliğin 16.11.2017 tarihi itibari ile iflasına karar verildiğini, müvekkilinin iflas idaresince işe başlatılmadığını, müvekkilinin alacaklarının masa borcu olarak kabul edilerek toplamda 62.392,84 TL boşta geçen süre ve işe başlatmama tazminatı ödemesinde bulunulduğunu, bu ödemenin eksiklik içerdiğini, alacakların Müvekkili işe başlatılmama tarihi olan 20.08.2018 tarihindeki ücret esas alınarak hesaplanması gerekeceğini beyanla; 50,00 TL. fark kıdem tazminatı, alacağının faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.Davalı vekili dava dilekçesinde özetle; Davalının -------- kararı uyarınca --------- devredildiğini ve bankacılık faaliyet izninin kaldırıldığını, iflas kararı kesinleşmiş olmakla tasfiye ile sınırlı olmak üzere tüzel ki ni ve faaliyetini sürdürdüğünü, davacıya tüm işçilik alacakları ve alacaklarına İlişkin faizlerini eksiksiz ve tam olarak ödendiğini, hiçbir alacağının bulunmadığını, talebe konu alacaklardan iş güvencesi tazminatına ilişkin olarak 19.848,45 TL brüt, 19.697,80 TL net, boşta geçen süreye ilişkin olarak 22.573,20 TL brüt, 17.474,55 TL net, kıdem tazminatı farkına ilişkin olarak 13.925,27 TL brüt, 13.819,58 TL net ödeme yapıldığını, bu ödemelerin davacı tarafından da kabul edilmiş olması nedeniyle taraflar arasında bu hususta uyuşmazlık bulunmadığını, müflis banka tasfiye halinde olduğundan davacının mevduat faizi talep edemeyeceğini, müflis bankanın yargı harçlarından muaf kurum olması nedeni ile bu hususun re'sen gözetilmesi gerekeceğini beyanla haksız ve yasal dayanaktan yoksun davanın reddine karar verilmesi gerektiğini savunmuştur.
+
+İNCELEME ve GEREKÇE :Dava; müflise karşı, iflas tarihinden önce doğmuş, iflas tarihinden sonra talep edilen tazminat olup, hukuki nitelendirme itibariyle bir kayıt kabul davasıdır.
+Kayıt kabul davasında, İİK'nın 235. maddesi gereğince, yetkili ve görevli mahkeme iflasa karar verilen yerdeki ticaret mahkemesidir. Davalı müflis banka,--------- sayılı dosyada 16/11/2017 tarihli kararla iflas etmiş; bu karar İstinaf ve Yargıtay denetiminden geçerek 27/01/2020 tarihinde kesinleşmiş olup; iflas tasfiyesi ---------- İflas Müdürlüğü'nün ---------- iflas sayılı dosyasında sürmektedir.Mahkememizce yapılan yargılama sonucunda; kesin yetki kuralının dava şartı olduğu eldeki davada, hukuki mahiyeti itibariyle kayıt kabul davası niteliğinde olup, dosyanın görevli ve yetkili olan----------- nolu Asliye Ticaret Mahkemelerine tevzi edilmek üzere, davanın usulden reddine karar verilerek aşağıdaki hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın ...nun 114/1-ç, 115/2 maddeleri uyarınca, kesin yetki dava şartı yokluğundan usulden REDDİNE;
+2-Karar kesinleştiğinde dosyanın ---------- nolu Asliye Ticaret Mahkemelerine tevzi edilmek üzere ---------- Tevzi Bürosuna gönderilmesine,
+3-Harç, vekalet ve masrafların yetkili mahkemede nazara alınmasına,
+4-Süresinde dosyanın gönderilmesi talebinde bulunulmaması halinde, HMK 20 ve 331/2. madde uyarınca dosya resen ele alınarak karar oluşturulmasına,
+Gerekçeli kararın taraf vekillerine tebliğinden itibaren 2 haftalık süre içinde İstinaf Kanun yolu açık olmak üzere tarafların yokluğunda verilen karar açıkça okundu, usulen anlatıldı. 13/01/2025
