@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/15206 E. , 2025/100 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2017/777 E., 2023/26 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Zamanaşımı nedeniyle düşme
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın gündüz vakti sayılan saat 17.00 sıralarında daha önceden tanıştığı katılan ... ile buluştuğu, katılanın bir iş yerine girerken içinde para ve kimlik fotokopisi bulunan çantayı sanığa verdiği ve sonrasında sanığın çanta ile olay yerinden ayrıldığı olayda, sanığın hırsızlık suçundan eylemine uyan ve 5237 sayılı Türk Ceza Kanunu'nun 141/1. maddesinde öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e maddesinde öngörülen 8 yıllık olağan (aslî) dava zamanaşımı süresinin 26.09.2013 olan ilk mahkûmiyet tarihinden 19.01.2023 olan ikinci mahkûmiyet tarihine kadar dolduğu gözetilmeden, sanık hakkındaki hırsızlık suçundan açılan kamu davasının zamanaşımı nedeniyle düşürülmesi yerine, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında hırsızlık suçundan açılan kamu davasının 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle Tebliğname'ye uygun olarak DÜŞMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.01.2025 tarihinde oy birliğiyle karar verildi.
