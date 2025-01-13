@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2024/8126 E. , 2025/84 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı İlk Derce Mahkemesince verilen kararın dosyası dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Ankara 3. İcra Hukuk Mahkemesinin 03.02.2022 tarih ve 2022/55 E.-2022/150 K. sayılı kararına karşı davacı/alacaklı tarafından istinaf talebinde bulunulduğu, Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 06.07.2023 tarih ve 2022/610 E.-2023/1167 K. sayılı kararı ile; istinaf başvurusunun esastan reddine karar verildiği, bu karara karşı davacı/alacaklı tarafından temyiz yoluna başvurulması üzerine, Dairemizin 24.04.2024 tarih ve 2023/7071 E.-2024/3865 K. sayılı ilâmı ile Bölge Adliye Mahkemesi kararının onandığı, davacı tarafından onama kararının tebliği üzerine onama kararının düzeltilmesi talebinde bulunulduğu, Dairemizin 24.05.2024 tarihli ve 2024/3835 Esas-2024/5354 Karar sayılı kararı ile karar düzeltmeye ilişkin dilekçenin reddine, davacının disiplin para cezası ile cezalandırılmasına karar verildiği anlaşılmaktadır.
+Her ne kadar davacı tarafından ibraz edilen 13.06.2024 tarihli dilekçede, Dairemizin son kararına neden olan 13.05.2024 tarihli dilekçesiyle karar düzeltme isteminde bulunulmadığı, maddi ve teknik hatanın düzeltilmesi isteminde bulunulduğu belirtilmiş ise de; dilekçenin içeriğinin incelenmesinde dosyanın esasına ilişkin beyanlara yer verildiği ve Bölge Adliye Mahkemesi kararlarının temyizi üzerine Yargıtayca verilen kararlar hakkında karar düzeltme yoluna gidilmesi mümkün olmadığı gözetilerek, dilekçenin reddine hükmedilmiş ve davacı hakkında disiplin para cezası takdir edilmiştir.
+Açıklanan sebeple, Dairemizin kararında maddi hata bulunmadığından bu yöndeki dilekçenin de reddine karar vermek gerekmiştir.
+SONUÇ:
+Yukarıda yazılı nedenlerle 13.06.2024 tarihli dilekçenin REDDİNE, 13.01.2025 tarihinde oy birliğiyle karar verildi.
