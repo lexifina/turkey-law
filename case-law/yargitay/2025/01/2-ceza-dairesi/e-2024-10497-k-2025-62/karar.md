@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2024/10497 E. , 2025/62 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/3949 E., 2024/1009 K.
+SUÇ : Dikili ağaç fidan veya bağ çubuğuna zarar verme
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+İlk Derece Mahkemesince sanıklar hakkında kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanıklar müdafiinin temyiz isteminin, beraat eden sanıklar lehine eksik vekalet ücretine hükmedildiğine yönelik olduğu belirlenerek yapılan incelemede;
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14. maddesinin 4. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına Hazine aleyhine maktu vekalet ücreti olan 17.900,00 TL. yerine 5.100,00 TL. vekalet ücretine tayin olunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, sanıklar hakkında kurulan hüküm fıkrasından "9.200,00 TL'nin hazineden alınarak sanıklara verilmesine" ibaresinin çıkartılarak yerine “17.900,00 TL'nin hazineden alınarak sanıklara verilmesine” ibaresinin eklenmesine karar verilmek suretiyle sair yönleri usul ve yasaya uygun olan Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE hükümlerin DÜZELTİLEREK ONANMASINA, dava dosyasının aynı Kanun'un 304/1. maddesi uyarınca dosyanın Sinop 2. Asliye Ceza Mahkemesine, kararın bir örneğinin de Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine GÖNDERİLMEK üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.01.2025 tarihinde oy birliğiyle karar verildi.
