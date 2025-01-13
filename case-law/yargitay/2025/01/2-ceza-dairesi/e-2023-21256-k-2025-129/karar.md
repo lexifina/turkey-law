@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/21256 E. , 2025/129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/12 E., 2023/359 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun'un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin sanık tarafından çalınan eşyalar katılanlara teslim edilmesine ve sanığın talebine rağmen TCK'nın 168. maddesinin uygulanmadığına yönelik olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+Bozma ilâmı öncesi yapılan yargılamada sanığın işlediği hırsızlık suçundan neticeten 5 yıl 15 ay hapis cezası ile cezalandırıldığı ve anılan hükmün yalnızca sanık ve müdafii tarafından temyiz edildiği, sanık hakkında tayin olunan cezanın 5237 sayılı Kanun'un 307/5. maddesi uyarınca kazanılmış hak gereği 5 yıl 15 ay hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken 5 yıl 15 ay hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 303. maddesi gereği düzeltilmesi mümkün olduğundan sanığın 5 yıl 15 ay hapis cezası ile cezalandırılmasına ilişkin kısmın hükümden çıkartılarak ''5237 sayılı Kanun'un 307/5. maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan cezanın 5 yıl 15 ay hapis cezası üzerinden infazına'' ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükme yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının aynı Kanun'un 304/4. maddesi uyarınca Aksaray 4. Asliye Ceza Mahkemesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.01.2025 tarihinde oy birliğiyle karar verildi.
