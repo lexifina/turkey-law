@@ -1,0 +1,22 @@
+3. Ceza Dairesi 2022/28747 E. , 2025/1304 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1673 E., 2021/337 K.
+İLK DERECE MAHKEMESİ : Ankara 28. Ağır Ceza Mahkemesi
+SAYISI : 2018/292 E., 2019/248 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53,
+58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Ayrıntıları ve hukuki mahiyeti Yargıtay (kapatılan) 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 Esas, 2019/6842 Karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek;
+Kullanımında bulunan GSM hattına ilişkin HTS dökümlerine göre birçok kez arandı kaydı bulunan sanığın HTS kayıtları üzerinde yaptırılacak bilirkişi incelemesi sonucunda "gerçekleştirilen arama sayısı, aramaların ardışık ya da periyodik olup olmadığı, aramaların gerçekleştirildiği saatler, konuşma süreleri, sanığın farklı ankesörlü telefonlardan aranıp aranmadığı, ardışık aramaya dahil olan şahısların aynı kuvvete mensup ve aynı rütbede olup olmadıkları, aramaları gizlemek için herhangi bir şifreleme yönteminin kullanılıp kullanılmadığı" hususlarını gösterir bir analiz inceleme ve tespit raporunun düzenlettirilmesi, ayrıca sanığın görev yaptığı yerlerin tespiti ile ilgili yerlere yazı yazılmak suretiyle, görev yaptıkları yerler itibariyle haklarında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının saptanması, varsa buna ilişkin bilgi ve belgelerin getirtilmesi yine sanık ile birlikte ardışık arandığı tespit edilen diğer şahıslar var ise bu şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilerek gerekirse tanık olarak dinlenmelerinin sağlanması,
+2-Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan talimat ile dinlenen tanık L. ... ve T. ... ile soruşturma beyanı okunan S. ... isimli şahısların doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3-d ve Anayasa'nın 36 ncı maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması, sanıkların örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanının alınması gerektiği gözetilmeden; ifade metinlerinin okunması ile yetinilerek 5271 sayılı Kanun'un 181 inci maddesinin birinci fıkrası ve 210 uncu maddelerine muhalefet edilmesi ve hükümden sonra dosyaya beyanı gelen tanık M. Akkoç ile C. Dekmirci isimli şahısların sanık aleyhine beyan içeren etkin pişmanlık ifadelerinin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup gerektiğinde duruşmada usulüne uygun olarak tanık sıfatıyla dinlenmesinden sonra karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 28. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.01.2025 tarihinde oy birliğiyle karar verildi.
