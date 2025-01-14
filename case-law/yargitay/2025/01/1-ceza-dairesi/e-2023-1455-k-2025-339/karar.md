@@ -1,0 +1,25 @@
+1. Ceza Dairesi 2023/1455 E. , 2025/339 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1224 E., 2022/319 K.
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. ve 286/2-b maddeleri uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Niğde 2. Ağır Ceza Mahkemesinin, 25.03.2021 tarihli ve 2020/255 Esas, 2021/106 Karar sayılı kararı ile; sanıklar hakkında kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86/1, 86/3-e, 87/1-d, 87/1-son, 29/1, 62/1, 53/1. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılmalarına ve hak yoksunluklarına karar verilmiştir.
+2. Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 16.02.2022 tarihli ve 2021/1224 Esas, 2022/319 Karar sayılı kararı ile sanıklar hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik katılan vekili ve sanıklar müdafiilerinin istinaf başvurularının kabulüne karar verilerek 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280/2. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılması ile; sanıklar hakkında kasten öldürmeye teşebbüs suçundan, 5237 sayılı Kanun'un 81/1, 35/2, 62/1, 53/1. maddeleri uyarınca 9 yıl 2 ay hapis cezası ile cezalandırılmalarına ve hak yoksunluklarına karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+1. Sanık ... müdafiilerinin temyiz sebepleri özetle; kararın usul ve yasaya aykırı olduğuna, sanığın öldürme kastı olmadığına, suç vasfının kasten yaralama olduğuna, haksız tahrik bulunduğuna, beraat kararı verilmesi gerektiğine ilişkindir.
+2. Sanık ... müdafiilerinin temyiz sebepleri özetle; sanığın suça iştirak iradesi olmadığına, suç vasfının kasten yaralama olduğuna, haksız tahrik indiriminin uygulanması, beraat kararı verilmesi gerektiğine ilişkindir.
+
+III. GEREKÇE
+1. Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, suçun kanuni tanımındaki fiili gerçekleştiren sanıkların fail olarak kabulünde isabetsizlik bulunmadığı, alınan raporların yeterli ve hüküm kurmaya elverişli olduğu, sanık ... yönünden haksız tahrik hükmünün uygulanma koşullarının oluşmadığı, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmasına karar verildiği anlaşıldığından, sanık ... müdafiileri ve sanık ... müdafiilerinin temyiz sebeplerinin incelenmesinde hükümlerde bozma nedenleri dışında hukuka aykırılık bulunmamıştır.
+2. Dosya kapsamında göre; sanıklar ile katılan arasında öldürmeyi gerektirir husumet olmaması, sanıkların hareketli kavga ortamında özellikle katılanın hayati organlarının bulunduğu bölgeyi hedef alarak vurduklarına dair delil bulunmaması, katılana isabet eden darbelerden yalnızca bir tanesinin hayati tehlikeye neden olması, diğer yaralanmaların basit tıbbi müdahale ile giderilebilir nitelikte olmaları, ciddi bir engel olmamasına rağmen kendiliğinden eylemlerine son vermeleri hususları birlikte değerlendirildiğinde, suç vasfının kasten yaralama olduğu, kasten yaralama suçundan sonuca etkili şekilde alt sınırdan uzaklaşılarak bir ceza tayini gerektiği gözetilmeksizin yazılı şekilde suçun nitelendirilmesinde yanılgıya düşülerek kasten öldürmeye teşebbüs suçundan cezalandırılmalarına karar verilmesi hukuka aykırı bulunmuştur.
+3. Kabule göre de; katılanın sanık ...'a ilk önce kendisinin vurduğuna ilişkin beyanları da dikkate alındığında, sanık ...'ın katılanın kendisine vurmasından sonra kavgaya karıştığı ve bu itibarla sanık ... hakkında haksız tahrik hükümlerinin uygulanması gerektiğinin gözetilmemesi hukuka aykırı bulunmuştur.
+
+IV. KARAR
+Gerekçe bölümünde (2 ve 3) numaralı paragraflarında açıklanan nedenlerle sanık ... müdafiileri ile sanık ... müdafiilerinin temyiz istemleri yerinde görüldüğünden, Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 16.02.2022 tarihli ve 2021/1224 Esas, 2022/319 Karar sayılı kararının suç vasfı ve haksız tahrik indirimi yönünden 5271 sayılı Kanun’un 302/2. maddesi uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, Dava dosyasının, 5271 sayılı Kanun’un 304/2-b maddesi uyarınca Kayseri Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.01.2025 tarihinde karar verildi.
