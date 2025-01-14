@@ -1,0 +1,30 @@
+7. Ceza Dairesi 2023/13168 E. , 2025/528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/193 E., 2021/966 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜMLER : Mahkûmiyet, müsadere, nakil aracının iadesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. Katılan ... İdaresi Vekilinin, Nakil Aracının İadesine Yönelik Temyiz İsteminin İncelenmesinde
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, katılan ... İdaresi vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden, katılan ... İdaresi vekilinin temyiz sebeplerinin reddiyle nakil aracının iadesine ilişkin hükmün Tebliğname’ye uygun olarak, oy çokluğuyla ONANMASINA,
+
+II. Katılan ... İdaresi Vekilinin, Mahkûmiyet Hükümlerine Yönelik Temyiz İsteminin İncelenmesinde
+Olayın oluş biçimi, sanıkların aşamalardaki savunmaları, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanıklar tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+Sanıklara 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 5/2. maddesi uyarınca gümrüklenmiş değerin iki katını hüküm verilinceye kadar ödemeleri halinde soruşturma aşamasında ihtar yapılmadığı gözetilerek cezada 1/2 oranında indirim yapılacağının bildirilmesi gerekirken cezalarında 1/3 oranında indirim yapılacağının bildirilmesi suretiyle sanıkların yanıltılması ve ödemediklerinden bahisle haklarında etkin pişmanlık hükümlerinin uygulanmaması hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, katılan ... İdaresi vekilinin temyiz istemi yerinde görüldüğünden hükümlerin, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 14.01.2025 tarihinde karar verildi.
+
+KISMİ KARŞI DÜŞÜNCE
+
+Sanıklar ... ve ... hakkında, 5607 sayılı Yasaya aykırılık suçundan kurulan hükümlerin katılan idare vekili tarafından temyizi üzerine, sayın çoğunluğun hükmün müsadereye ilişkin fıkrasının onanmasına dair kararı yerinde değildir. Şöyle ki;
+
+Yerel Mahkemenin 09.12.2021 tarih ve 2021/966 sayılı kararıyla sanıkların 5607 sayılı Yasaya aykırılık suçundan mahkûmiyetine, suçta kullanılan aracın müsadere talebinin reddine karar verilmiştir. Temyiz incelemesi yapan Dairemiz, hükmün suçta kullanılan aracın müsadere talebinin reddine ilişkin fıkrasının onanmasına, mahkûmiyete ilişkin kısmının ise bozulmasına karar vermiştir.
+
+Esas hükümle birlikte Yargıtay’ın temyiz incelemesine tabi tutulan müsadere kararının, aynı davanın konusunu oluşturan suça doğrudan bağlı olduğu hallerde suça ilişkin mahkûmiyet hükmü bozulduğunda, bu hükme bağlı olarak verilen müsadereye ilişkin hüküm fıkrasının onanması ya da düzeltilerek onanması mümkün değildir. Nitekim doktrindeki görüşler ile Yargıtay Ceza Genel Kurulu kararları da bu yöndedir. Hükmün bozulması durumunda hüküm tümüyle ortadan kalkar, kısmi kesinleşme olmaz. (... Kunter, Temyiz Kanunyolunda Reform, Cumhuriyetin Ellinci Yılında Ceza Adalet Reformunun İlkeleri Sempozyumu Kanun Yolları, İstanbul 1973, s 97; Feridun Yenisey, ... Nuhoğlu,
+
+Ceza Muhakemesi Hukuku, Seçkin, 5. Baskı, Ankara, Ekim 2017, s. 963; ... ... Özbek, M. ... Kanbur, Koray ..., ... Bacaksız, İlker Tepe, Ceza Muhakemesi Hukuku, Seçkin, Ankara 2011, s. 733). Bir karar bozulmakla tümüyle ortadan kalkmış ve hukuki gerekliliğini yitirmiş olacağından mahkeme bozmaya uyarsa yeni bir hüküm kurmak zorundadır. (Yargıtay Ceza Genel Kurulu, 14.11.1994 tarih ve 1994/5-262/280 E-K; 26.12.1994, 1994/1-350/375 E-K). Yukarda anlatılan doktrindeki görüşler ve Ceza Genel Kurulu kararlarına göre, özetle, bir karar hangi nedenle ve ne yönde bozulursa bozulsun tümüyle ortana kalkacak ve hukuki sonuç doğurma özelliğini kaybedecektir. Yine; Yargıtay Ceza Genel Kurulunun 11.07.2014 tarih ve 2014/66-365 E-K sayılı ilamı ile birçok ilamında, Dairemiz ile diğer Ceza Dairelerinin ilamlarında belirtildiği gibi müsadere kararı bir güvenlik tedbiri olmakla birlikte hükmün bir parçasını oluşturmaktadır. Müsadere kararı esas hükme konu suç ile doğrudan ilişkili ise, yani incelemeye konu dosyada olduğu gibi suçta kullanılan aracın müsaderesi işlenen suça bağlı olarak talep edilmişse, mahkemenin kurmuş olduğu hüküm bir bütün olup, bozma kararı verilmesi halinde hüküm tüm sonuçları ile ortadan kalkacak, yerel mahkeme ya da istinaf ceza dairesince bozma sonrası yapılacak yargılamada müsadere ile ilgili yeniden değerlendirme yapılarak bu konuda da karar verilecektir. Müsadere kararı esas hükme konu suç ile doğrudan ilişkili ise ancak asıl suç ve hükümle birlikte sonuç doğurabilir. Bu halde sadece müsaderenin infazı mümkün değildir. Hükmün bölünmek suretiyle, asıl suç ve hükümle birlikte sonuç doğuran müsadere ile ilgili fıkranın onanması, hükmün diğer kısımlarının bozulması halinde yerel mahkeme ya da istinaf ceza dairesi kararının ceza ve güvenlik tedbiri olarak birbirinden ayrıştırılması sonucunu doğuracaktır. Bunların yanı sıra 5237 sayılı Türk Ceza Yasası’nın 54/3. maddesinde belirtildiği gibi müsadere kararının verilip verilmeyeceği mahkemenin takdirine bırakılan hallerde ki, dosyamızdaki müsadere hususu hakimin takdirinde olup, takdir yetkisinin ve mahkemenin direnme hakkının elinden alınması sonucuna neden olacaktır. Bunun tek istisnası müsadere kararı esas hükme konu suç ile doğrudan ilişkili olmayıp müsadere konusu eşyanın üretimi, bulundurulması, kullanılması, taşınması, alım ve satımının suç oluşturmasıdır. Tüm bu anlatılanlar dikkate alındığında hükmün suçta kullanılan aracın müsadere talebinin reddine ilişkin kısmının onanmasına dair sayın çoğunluğun kararına katılmıyorum. 14.01.2025
