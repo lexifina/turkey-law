@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Gaziantep Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2023/1164",
+  "karar_no": "2025/49",
+  "decision_date": "2025-01-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1121390100",
+  "source_id": "1121390100",
+  "source_sha256": "1e4dc8ee68e2cfbf0b4504f8d9c155cbd45a4d16a9821f89de1dda78bc295a96",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1121390100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
