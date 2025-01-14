@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2024/594 Esas
+KARAR NO: 2025/14
+DAVA: İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ: 19/08/2024
+KARAR TARİHİ: 14/01/2025
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+İDDİA: Davacı vekili dava dilekçesinde özetle: davalının ----------İcra Müdürlüğünün ------------ esas sayılı dosyasındaki borcuna itiraz ettiğini, itirazın hukuka aykırı ve mesnetsiz olduğunu, icra dosyasının dayanağı muavin defterinden de anlaşılacağı üzere muhtelif tar8ihlerde ve muhtelif bedellerle borçlu şirkete hizmet karşılığı fatura kesildiğini, takibe konu kesilen faturaların bedellerinin davalı borçlu şirket tarafından ödenmediğini, bu sebeple davalı hakkında şirket yetkilisi olarak takip başlatıldığını, davalının itiraz dilekçesinde herhangi bir ticari ilişkisinin olmadığını beyan etmesine rağmen yetkilisi bulunduğu şirket hakkında -----------İcra Müdürlüğünün ------------ esas sayılı dosyası ile sözleşmeye dayalı icra takibi başlatması haksız ve kötü niyetli olduğunun göstergesi olduğunu, arabuluculuk yoluna gidildiğini ancak anlaşmanın sağlanamadığını iddia ederek; icra dosyasına yapılan itirazın iptalini, takibin devamını, %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini, yargılama gideri ve vekalet ücretinin davalıdan tahsilini talep ve dava etmiştir.
+
+SAVUNMA:Dava dilekçesi ve tensip zaptının davalı tarafa tebliğ edildiği, davalı tarafından cevap dilekçesi sunulmadığı görüldü.
+
+HUKUKİ DEĞERLENDİRME VE GEREKÇE:Dava, açık hesap ilişkisinden kaynaklanan alacağın tahsili için başlatılan ----------- İcra Dairesi'nin ---------- Esas sayılı takibine vaki davalı itirazının iptali davasıdır. 14/01/2025 tarihli celsede her ne kadar UYAP sistemine ---------- ve ----------- Şirketi davacı olarak eklenmiş ise de, dava dilekçesi incelendiğinde davacının yalnızca ---------- Şirketi olduğu anlaşıldığından,---------- davacı kaydının UYAP'tan silinmesine karar verilmiştir.---------- İcra Dairesi'nin ------------ Esas sayılı takibi incelendiğinde takip talebinin ve ödeme emrinin aşağıdaki gibi olduğu görülmüştür:Ortaya konulan belgelerden görüleceği üzere takip alacaklısının ---------- olduğu, davacı ---------- Şirketi'nin takip alacaklısı olmadığı görülmüştür. Takip dayanağı belgelerin incelenmesinde açık hesap ilişkisi ve faturaların davacı ----------- Şirketi ve davalı şirket arasında olduğu, takip alacaklısı dava dışı--------- ile davalı şirket arasında açık hesap ve fatura ilişkisi bulunmadığı görülmüştür. Mahkememizce yapılan değerlendirmede, davanın açık hesap ilişkisinden kaynaklanan alacağın tahsili için başlatılan ----------- İcra Dairesi'nin ------------ Esas sayılı takibine vaki davalı itirazının iptali davası olduğu, yukarıda da ortaya konulduğu üzere takibin davalı aleyhine dava dışı ----------- tarafından başlatıldığı, itirazın iptali davasının ise ----------- Şirketi tarafından açıldığı, yine takip dayanağı belgeler incelendiğinde açık hesap ve fatura ilişkisinin davacı şirket ile davalı şirket arasında olduğu, dava dışı takip alacaklısı ----------- bu ilişkiye taraf olmadığı, bu sebeple dava dışı takip alacaklısı ------------ icra takibi başlatmakta aktif husumeti olmadığı, gibi takip alacaklısının dava dışı ------------ olması nedeniyle davacı ----------- Şirketi'nin de eldeki itirazın iptali davasını açmakta aktif husumetinin bulunmadığı, bu sebeple geçerli (mesmu) bir icra takibi bulunmadığından davanın reddine karar verilmesi gerektiği kanaatine varılmış, tüm bu gerekçelerle aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM: Gerekçesi açıklandığı üzere,
+1-Davanın, mesmu icra takibi bulunmaması nedeniyle REDDİNE,
+2-Harçlar Kanunu uyarınca alınması gereken 615,40 TL karar ve ilam harcının dava açılırken peşin olarak alınan 1.408,04 TL harçtan mahsubu ile bakiye 792,64 TL’nin hükmün kesinleşmesinden sonra resen davacıya iadesine,
+3-Davacı tarafça yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Davalı tarafından yapılan vekalet harcına ilişkin 60,80 TL yargılama giderinin davacıdan alınarak davalıya verilmesine,
+5-Artan gider avansının HMK'nun 333. maddesi uyarınca hükmün kesinleşmesinden sonra resen ilgilisine iadesine,
+6-Davalı yapılan yargılamada kendisini vekille temsil ettirdiğinden reddedilen dava değeri (116.583,61 TL) üzerinden karar tarihinde yürürlükte bulunan AAÜT 7/2 uyarınca hesaplanan 18.653,37 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+7-6325 sayılı Yasa uyarınca genel bütçeden sarf edilen 3.600,00 TL arabuluculuk ücretinin davacıdan alınarak Hazineye gelir kaydına,
+Dair, davacı şirket yetkilisi ve davalı vekilinin yüzüne karşı kararın tebliğinden itibaren iki hafta içinde mahkememize verilecek veya mahkememize gönderilmek üzere başka yer mahkemesine sunulacak dilekçe ile---------- Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere karar verildi. 14/01/2025
