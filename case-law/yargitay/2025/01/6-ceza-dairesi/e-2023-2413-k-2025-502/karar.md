@@ -1,0 +1,31 @@
+6. Ceza Dairesi 2023/2413 E. , 2025/502 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/2230 E., 2022/2862 K.
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece
+Ankara 37. Ağır Ceza Mahkemesinin, 27.10.2021 tarihli ve 2021/109 Esas, 2021/397 Karar sayılı kararı ile sanık hakkında nitelikli yağma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 149/1-d-h, 150/2, 53, 58, 63. maddeleri uyarınca 5 yıl 3 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına, mahsuba ve cezanın ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+B. İstinaf
+Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin, 27.10.2021 tarihli ve 2021/109 Esas, 2021/397 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik sanık müdafiinin istinaf başvurusunun 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 280/1-a. maddesi uyarınca esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanığın Müdafiinin Temyiz İstemi
+Sanığın beraat etmesi gerektiğine, suçun maddi ve manevi unsurlarının oluşmadığına, sanığın sözlerinin tehdit olarak nitelendirilmesinin mümkün olmadığına, sanığın evde oluşan zararı tazmin ettiğine , mağdurun şikâyetine vazgeçtiğine ilişkindir.
+
+B. Değerlendirme ve Gerekçe
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, 5237 sayılı Kanun'un cezanın belirlenmesi başlıklı 61/1. maddesinde belirtilen kriterler ile aynı Kanun'un 3/1. maddesinde ifade edilen cezada orantılılık ilkesi nazara alındığında temel cezanın alt sınırdan uzaklaşılarak belirlenmesinin isabetli olduğu anlaşıldığından, sanık müdafiinin temyiz istemi yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda hukuka aykırılık bulunmamıştır.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenle, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin kararında, sanık müdafii tarafından öne sürülen temyiz sebepleri ve re'sen incelenmesi gereken konular yönünden 5271 sayılı Kanun’un 288 inci ve 289 uncu maddeleri kapsamında yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1.maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ankara 37. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+14.01.2025 tarihinde karar verildi.
