@@ -1,0 +1,33 @@
+9. Hukuk Dairesi 2024/14766 E. , 2025/398 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2024/226 E., 2024/342 K.
+
+İlk Derece Mahkemesince bozmaya uyularak verilen karar; davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin davalı Bakanlığa bağlı işyerinde çalıştığını, sendika üyesi olduğunu, davacının ticaret meslek lisesi mezunu olduğunu, işe alındığı tarihte yürürlükte bulunan toplu iş sözleşmesi hükümleri uyarınca deneme süresi sonunda kesin kabul esnasında davacının 2 (iki) üst dereceye intibak ettirilmesi gerektiğini; ancak davalı Kurum tarafından ticaret meslek liselerinin lise muadili teknik öğrenim veren okul olmadığı gerekçesiyle kesin kabul sırasında 2 (iki) derece yerine 1 (bir) derece verildiğini, bu nedenle ücret alacaklarının da eksik ödendiğini ileri sürerek davacının kesin kabul esnasında 2 (iki) üst dereceye intibakının yapılması gerektiğinin tespiti ile fark ücret, fark akdi ikramiye ve fark ilave tediye alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; alacakların zamanaşımına uğradığını, davacının işe alındığı tarihte işyerine ibraz ettiği diploma gereği alındığı iş ve meslek kolu ile herhangi bir ilişkisi bulunmadığından deneme süresinde bir kademe artırıldığını, müvekkili ile Millî Eğitim Bakanlığı arasında yapılan koordineye göre 6764 sayılı Millî Eğitim Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun (6764 sayılı Kanun) ile 3795 sayılı Bazı Lise, Okul ve Fakülte Mezunlarına Unvan Verilmesi Hakkında Kanun'un (3795 sayılı Kanun) 3. maddesinde yapılan değişiklik ile 09.12.2016 tarihinden önce meslek lisesi mezunu olarak işe başlatılan işçilerin, lise muadili teknik öğrenim veren okul mezunu olarak sayılamayacağını ve bu nedenle de toplu iş sözleşmeleri gereğince deneme süresi sonucunda verilen ilave bir üst ücret derecesine hak kazanmalarına imkân bulunmadığını savunarak davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 23.05.2023 tarihli kararı ile davacının ticaret meslek lisesi mezunu olduğu, davalı Kuruma bağlı işyerinde işe alındığı ve 3 aylık deneme süresinden sonra 1 (bir) üst derece ile kesin kabulünün yapıldığı, taraflar arasındaki uyuşmazlığın işyerinde yürürlükte bulunan toplu iş sözleşmesi hükümleri gereğince davacının kesin kabulü esnasında 2 (iki) üst dereceye intibakının yapılıp yapılmayacağı yönünde olduğu, dosya kapsamındaki bilgi ve belgelerden ticaret meslek liselerinin, lise muadili teknik öğrenim veren okul statüsünde olduğu gerekçesiyle davacının işe kesin kabulü esnasında 2 (iki) üst dereceye intibakının yapılması gerektiğinin tespiti ile fark alacaklarının kabulüne karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin 23.05.2023 tarihli kararına karşı süresi içinde davalı vekili tarafından istinaf başvurusunda bulunulması üzerine, Ankara Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 12.10.2023 tarihli kararı ile; davacının mezun olduğu okulun lise muadili teknik öğrenim veren okul olduğu ve davacının 2 (iki) derece almaya hak kazandığı, davanın kısmi dava olarak açıldığı, ileri sürülen zamanaşımı def'inin değerlendirildiği, alacaklara işletilen faiz türü ve başlangıç tarihlerinin isabetli olduğu gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+Bölge Adliye Mahkemesinin 12.10.2023 tarihli kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine Dairece, davalının sair temyiz itirazlarının reddine karar verilerek, 6764 sayılı Kanun ile 3795 sayılı Kanun'un 3. maddesinde değişiklik yapılan tarih olan 09.12.2016 tarihinden itibaren (bu tarihten önce veya sonra ticaret meslek liselerinden mezun olunmasına bakılmaksızın) ticaret meslek lisesi mezunlarının, teknik öğrenim veren okul mezunu sayılması gerektiği ve toplu iş sözleşmesi hükmüne göre kesin kabul esnasında ayrıca bir üst derece daha almaya hak kazandıkları kabul edilerek 09.12.2016 tarihinden itibaren davacının derece ve kademesinin yeniden belirlenmesi ve sonucuna göre fark ücret alacaklarının hesaplanması gerektiği gerekçesiyle Bölge Adliye Mahkemesi kararının ortadan kaldırılmasına ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; bozmaya uyulduğu açıklanarak alınan ek bilirkişi raporu doğrultusunda davacının derece ve kademesi yeniden tespit edilmek suretiyle hesaplanan fark alacaklar hüküm altına alınarak davanın kısmen kabulüne karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde;
+1. Davacının 09.12.2016 tarihinden önce mezun olması sebebiyle teknik öğrenim veren okul mezunu olarak kabul edilemeyeceğini,
+2. Bozma sonrası alınan ek bilirkişi raporunda yer alan hesaplamalara ve belirlenen temerrüt tarihlerine yapılan itirazlarının dikkate alınmadığını, dava ve ıslah tarihlerinden itibaren faize hükmedilmesi gerektiğini ileri sürmüştür.
+B. Değerlendirme ve Gerekçe
+Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık; davacının, mezun olduğu ticaret meslek lisesinin lise muadili teknik öğrenim veren okul olup olmamasına göre kesin kabul esnasında 2 (iki) derece almaya ve buna bağlı olarak dava konusu fark ücret alacaklarına hak kazanıp kazanmadığı hususlarına ilişkindir.
+
+Temyiz olunan nihai kararların bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen İlk Derece Mahkemesi kararının bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VII. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+Davalı Millî Savunma Bakanlığı harçtan muaf olduğundan harç alınmasına yer olmadığına,
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+14.01.2025 tarihinde oy birliğiyle karar verildi.
