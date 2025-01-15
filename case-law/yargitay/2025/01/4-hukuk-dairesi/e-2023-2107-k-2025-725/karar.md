@@ -1,0 +1,39 @@
+4. Hukuk Dairesi 2023/2107 E. , 2025/725 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/17 E., 2023/26 K.
+SAYISI : İHK-2022/68309
+SAYISI : K-2022/246446
+
+İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 11.03.2019 tarihinde davacının sevk ve idaresindeki araç ile davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazası sonucu davacının yaralandığını ve malul kaldığını, davalı ... şirketine yapılan başvuruya olumlu yanıt verilmediğini iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydı ile 4.900,00 TL sürekli iş göremezlik tazminatı, 50,00 TL geçici iş göremezlik tazminatı, 50,00 TL geçici bakıcı giderinin işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, sürekli iş göremezlik tazminatı talebini 123.840,99 TL' ye, geçici iş göremezlik tazminatı talebini 353,50 TL' ye, geçici bakıcı gideri talebini 50,50 TL' ye artırmıştır.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; talebin zamanaşımına uğradığını, ceza soruşturması sırasında uzlaşma sağlandığını, 5271 sayılı Ceza Muhakemesi Kanununun 253 üncü maddesinin ondokuzuncu fıkrası uyarınca davanın feragat nedeniyle reddine karar verilmesi gerektiğini, maluliyet raporunda maluliyet oranının yüksek belirlendiğini, raporun Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun düzenlenmediğini, kusur oranının belirlenmesi gerektiğini, müterafik kusur indirimi yapılması gerektiğini, iş kazası kriterleri yönünden kazanın değerlendirilmesi gerektiğini, aleyhe hüküm kurulacak olması halinde davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi' ne (AAÜT) göre belirlenen rakamın 1/5' i oranında olması gerektiğini savunarak davanın reddini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; tarafların iddia ve savunmaları, sunulan delillere ve benimsenen bilirkişi raporlarına göre davanın kabulüne, 123.840,99 TL sürekli iş göremezlik tazminatı, 353,50 TL geçici iş göremezlik tazminatı, 50,50 TL geçici bakıcı gideri olmak üzere toplam 124.244,99 TL tazminatın 04.04.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili tarafından itiraz başvurusunda bulunulması üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; taraflar arasında soruşturma evresinde uzlaşma sağlandığından davanın 5271 sayılı Kanunun 253 üncü maddesinin ondokuzuncu fıkrası uyarınca reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; uzlaşma olduğu gerekçesi ile davanın reddinin yerinde olmadığını, uzlaşma tarihinde maluliyet oranının bilinmediğini, doğmamış haktan peşinen vazgeçmenin hukuken mümkün olmadığını, 2918 sayılı Karayolları Trafik Kanunu 111 inci madde gereğince de anlaşmanın iptali gerektiğini, uzlaşma bir bedel karşılığı yapılmış ise bu bedelin düşülerek hesaplanan tazminata hükmedilmesi gerektiğini, vekalet ücretinin de AAÜT'ye göre belirlenen rakamın tamamı olması gerektiğini belirterek kararın bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) yapılan aracın karıştığı trafik kazası sonucu yaralanan ve malul kalan sürücünün sürekli iş göremezlik ve geçici iş göremezlik tazminatı ile geçici bakıcı gideri talebine ilişkindir.
+Davacı vekili, davalıya sigortalı araç sürücüsü ile sürücü olan davacının yaptıkları kaza neticesinde davacının yaralanıp malul kaldığını ileri sürerek sürekli iş göremezlik tazminatı, geçici iş göremezlik tazminatı, geçici bakıcı gideri isteminde bulunmuştur. Uyuşmazlık Hakem Heyeti talebi kabul etmiş, ancak davalının itirazı üzerine İtiraz Hakem Heyeti, dava konusu eylem nedeniyle yürütülen ceza soruşturmasında tarafların uzlaştığından bahisle davacının başvurusunun reddine karar vermiştir.
+CMK'nın 253/19. maddesi uyarınca uzlaşmanın sağlanması hâlinde soruşturma konusu suç nedeniyle tazminat davası açılamayacağına dair kural, Anayasa Mahkemesinin 26.07.2023 tarihli ve 2023/43-141 E-K. sayılı kararıyla iptal edilmiştir. Kararın gerekçesinde Mahkeme, şu tespitlere yer vermiştir: "Suç teşkil eden fiil nedeniyle uğranılan zararın uzlaşma süreci içinde bilinmesinin her durumda mümkün olmayacağı, özellikle maluliyet oranı gibi teknik bazı verilere ihtiyaç duyulan hâllerde uzlaşma süreci içinde zararın sağlıklı şekilde belirlenebilmesinin güçleşeceği açıktır. Başka bir ifadeyle taraflara uzlaşmanın sağlanmasının sonuçları hakkında bilgi verilmesi öngörülmüş ise de teknik birtakım verilerle ve ayrıntılı hesaplamalarla ortaya konulabilecek zararın uzlaşma görüşmeleri esnasında belirlenmesi mümkün olmayabilir. Buna göre ilgililerin uzlaşmanın sağlanması durumunda edimi aşan ve tazminat davasına konu edilemeyecek zarara ilişkin her durumda eksiksiz ve doğru bilgiye sahip olabilecekleri söylenemez."
+Anayasa Mahkemesinin iptal kararı üzerine 14.11.2024 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7531 sayılı Kanun'un 16. maddesiyle CMK'nın 253. maddesinin 19. fıkrasının beşinci cümlesinin başına “Uzlaşmanın sağlanması halinde, uzlaşma anında tespit edilemeyen veya uzlaşmadan sonra ortaya çıkan zararlar hariç, soruşturma konusu suç nedeniyle tazminat davası açılamaz;" ibaresi eklenmiştir.
+Anayasa Mahkemesinin iptal kararı ile anılan yasal düzenleme birlikte değerlendirildiğinde bahse konu hukuki süreç sonrasında uzlaşma hâlinde tazminat davası açılamayacağına ilişkin Dairemizin yerleşik uygulamasından dönülmesi zorunluluğu doğmuştur.
+Gerek Anayasa Mahkemesinin iptal kararının gerekçesi, gerekse yeni yasal düzenleme ile getirilen istisna hükmü uyarınca somut olaydaki gibi bedensel zararlar söz konusu olduğunda maluliyet raporu ve aktüer hesabı incelemesi gibi teknik bazı verilere ihtiyaç duyulacağından, dava konusu eylemle ilgili olayın hemen akabinde ve soruşturmanın başında işletilen uzlaşma süreci içinde zararın sağlıklı şekilde belirlenebilmesi her zaman mümkün olamayacaktır. Bu aşamada, teknik birtakım verilerle ve ayrıntılı hesaplamalarla ortaya konulabilecek zararın uzlaşma anında tespit edilmesi mümkün olmadığından bu konuda araştırma yapılarak bir sonuca varılması gerekmektedir.
+Bu itibarla İtiraz Hakem Heyetince;
+a) Uzlaşma sürecinde zararın kesin olarak belirlenip belirlenmediği veya uzlaşmadan sonra ortaya çıkan bir zarar olup olmadığı belirlenmeli,
+b) Zararın kesin olarak belirlenmesinden sonra uzlaşma yapılmış veya uzlaşmadan sonra ortaya çıkan bir zarar yoksa CMK'nın 253/19. maddesi gereğince davanın reddine karar verilmeli,
+c) Zararın kesin olarak belirlenmesi mümkün değil veya uzlaşmadan sonra ortaya çıkan bir zarar söz konusu ise davanın esası incelenmeli,
+d) Davanın esasının incelenmesi durumunda uzlaşmanın edimli olup olmadığının belirlenerek uzlaşma sürecinde ödenen edimin hangi zarar kalemine ilişkin olduğu da belirlenerek o zarar kalemine ilişkin hesaplanacak tazminattan güncellenerek mahsup edilerek bir karar verilmelidir.
+Yukarıda açıklanan nedenlerle taraflar arasında uzlaşma sağlandığı gerekçesi ile davanın reddi doğru olmayıp bozmayı gerektirmiştir.
+VI. KARAR
+Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davacıya iadesine,
+
+Dosyanın mahkemeye gönderilmesine,
+15.01.2025 tarihinde oy birliğiyle karar verildi.
