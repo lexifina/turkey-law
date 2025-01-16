@@ -1,0 +1,7 @@
+1. Hukuk Dairesi 2025/62 E. , 2025/6 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2021/87 E., 2022/63 K.
+Taraflar arasındaki tapu iptali ve tescili davasından dolayı yapılan yargılama sonunda, Mahkemenin 24.05.2016 tarihli ve 2014/81 Esas, 2016/62 Karar sayılı kararıyla davanın kısmen kabulüne karar verilmiş; temyiz üzerine hüküm, Yargıtay (Kapatılan) 16. Hukuk Dairesinin 04.06.2021 tarihli ve 2021/504 Esas, 2021/4882 Karar sayılı kararıyla bozulmuştur.
+Bozma üzerine Mahkemenin 01.07.2022 tarihli ve 2021/87 Esas, 2022/63 Karar sayılı kararıyla davanın kısmen kabulüne karar verilmiş; temyiz üzerine Dairemizin 28.03.2024 tarihli ve 2022/7453 Esas, 2024/2586 Karar sayılı kararıyla, gerekçeli kararın davalılardan ...’a usulüne uygun olarak tebliğ edilmesi için dosyanın Mahkemesine geri çevrilmesine karar verilmiş, geri çevirme kararının yerine getirilmesi üzerine Dairemizce yapılan inceleme sonunda, Dairemizin 11.09.2024 tarihli ve 2024/3486 Esas, 2024/4762 Karar sayılı kararıyla, hükmün bozulmasına karar verilmiştir.
+Mahkemece, Dairemizin 28.03.2024 tarihli ve 2022/7453 Esas, 2024/2586 Karar sayılı geri çevirme kararı sonrası temyiz incelemesi yapıldığı ve hükmün bozulduğu farkedilmeksizin, “noksan ikmali” sebebiyle dosya gönderme formu düzenlenerek dosyanın sehven tekrar temyiz incelemesi yapılmak üzere Dairemize gönderildiği anlaşılmakla bu aşamada yapılacak işlem bulunmadığından dosyanın Mahkemesine TETKİKSİZ İADESİNE, 16.01.2025 tarihinde oy birliğiyle karar verildi.
