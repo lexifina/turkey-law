@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2024/12345 E. , 2025/631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/69 E., 2016/197 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkûmiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ : Düşme,onama
+
+I.Sanıklar hakkında kurulan hükümlere yönelik şikâyetçiler ... ve ... vekilinin temyiz isteminin incelenmesinde;
+Sanıklara yüklenen suçun niteliği itibarıyla suçtan doğrudan zarar görmeyen ... ve Sivas Milli Eğitim Müdürlüğünün davaya katılma hakkı bulunmadığı gibi temyiz hakları da bulunmadığından; ... ve ... vekilinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK'nun 317. maddesi gereğince REDDİNE,
+II.Sanıklar hakkında kamu malına zarar verme suçundan kurulan hükümlere yönelik suçtan zarar gören kurum vekili ve sanıkların temyiz istemlerinin incelenmesinde;
+Katılan sıfatını alabilecek surette kamu malına zarar verme suçundan zarar görmüş bulunan Milli Eğitim Bakanlığı'nın duruşmadan usulüne uygun haberdar edilmediği, gerekçeli kararın tebliği üzerine hükmü temyiz ederek katılma iradesini açıkça ortaya koyduğu anlaşılmakla, suçtan zarar gören kurumun 5271 sayılı CMK’nın 237/2. madde ve fıkrası uyarınca kamu davasına katılmasına karar verilerek yapılan incelemede;
+Sanıkların köy okulu lojmanının kapı, pencere, tesisat gibi eşyalarını sökerek zarar vermeleri şeklindeki eylemlerinin TCK’nın 152/1-a maddesinde öngörülen kamu malına zarar verme suçunu oluşturduğu, bu suç için öngörülen cezaların üst sınırlarına göre 5237 sayılı Kanun’un 66/1-e maddesinde belirtilen 8 yıllık olağan dava zamanaşımının, zamanaşımını kesen son işlem olan 22.06.2016 tarihli mahkûmiyet karar tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan vekilinin ve sanıkların temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+III.Sanıklar hakkında hırsızlık suçundan kurulan hükümlere yönelik suçtan zarar gören kurum vekilinin temyiz isteminin incelenmesinde;
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 maddesi uyarınca temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Duruşmadan usulüne uygun haberdar edilmeyen suçtan zarar gören Milli Eğitim Bakanlığının gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından, suçtan zarar gören kurumun 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Suçtan zarar gören kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanıkların hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK’nın 233 ve 234. maddelerine aykırı davranılması,
+Bozmayı gerektirmiş, suçtan zarar gören kurum vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.01.2025 tarihinde oy birliğiyle karar verildi.
