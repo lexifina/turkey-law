@@ -1,0 +1,31 @@
+1. Ceza Dairesi 2023/4502 E. , 2025/423 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/601 E., 2023/659 K.
+
+1.Sanık ... hakkında mağdur ...'ye karşı kasten yaralama suçu yönünden yapılan incelemede ;
+İlk Derece Mahkemesince sanık hakkında kasten yaralama suçundan hükmolunan cezanın tür ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ile bu suça yönelik temyizin niteliği dikkate alındığında, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/2-h maddesi uyarınca hükmün temyizinin mümkün olmadığı belirlenmiştir.
+2.Sanıklar ... ve ... hakkında maktul ...'e karşı kasten öldürme suçu yönünden yapılan incelemede;
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi Esas No: 2023/4502 gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Antalya 5. Ağır Ceza Mahkemesinin, 22.11.2022 tarihli ve 2022/172 Esas, 2022/411 Karar sayılı kararı ile; sanıklar ... ve ... hakkında maktul ...'e karşı kasten öldürme suçundan, ayrı ayrı 5237 sayılı Türk Ceza Kanunu'nun 37/1, 81/1, 53, 58. maddeleri uyarınca müebbet hapis cezası ile cezalandırılmalarına, hak yoksunluklarına ve cezalarının mükerrirlere özgü infaz rejimine göre çektirilmesine, karar verilmiştir.
+2. Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 24.02.2023 tarihli ve 2023/601 Esas, 2023/659 Karar sayılı kararı ile sanıklar hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik katılan ... vekili, sanıklar ... ve ... müdafilerinin istinaf başvurularının 5271 sayılı Kanun’un 280/1-a maddesi uyarınca esastan reddine, karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+1.Katılan ... vekilinin temyiz sebepleri özetle; sanıkların eylemlerini tasarlayarak işlediklerinden nitelikli kasten öldürme suçundan cezalandırılmaları gerektiğine, ilişkindir.
+2.Sanık ... müdafiinin temyiz sebepleri özetle; sağın öldürme kastının olmadığına, haksız tahrikin varlığına, sanığın atılı suçları işlediğine dair kesin ve somut delil olmadığına, sanığın beraatine karar verilmesi gerektiğine, ilişkindir.
+3.Sanık ... müdafiinin temyiz sebepleri özetle; sanığın atılı suçu işlediğine dair kesin ve somut delil olmadığına, takdiri indirim hükümlerinin uygulanması gerektiğine, sanığın beraatine karar verilmesi gerektiğine, ilişkindir.
+
+III. GEREKÇE
+1.Dosya kapsamına göre; sanık ... hakkında maktul ...'e karşı kasten öldürme suçundan kurulan hükümde, sanık ... hakkında ikinci kez mükerrerliğe karar verildiğinden, sanığın adli sicil kaydındaki daha ağır cezayı içeren hükümlülüğün tekerrüre esas alınmasına yönelen tebliğnamedeki düzelterek onama düşüncesine iştirak edilmemiştir.
+2.Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, dosyada mevcut delillerin isabetli şekilde değerlendirildiği, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, dosya kapsamında eksik incelemenin söz konusu olmadığı, suç vasfının belirlenmesinde bir isabetsizlik bulunmadığı, sanıkların öldürme kararını ne zaman aldığının ve belli bir hazırlıkla eylemlerini gerçekleştirdikleri kesin olarak saptanamadığı, oluşan şüpheli durumun sanıklar aleyhine yorumlanamayacağı, bu itibarla tasarlamanın koşullarının bulunmadığı, maktulden sanıklara yönelen haksız söz veya davranış bulunmadığı, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmamasına karar verildiği anlaşıldığından, ileri sürülen temyiz sebeplerinin incelenmesinde hükümlerde hukuka aykırılık bulunmamıştır.
+
+IV. KARAR
+1.Sanık ... Hakkında Mağdur ...'ye Yönelik Kasten Yaralama Suçundan Verilen Hüküm Yönünden
+İlk Derece Mahkemesince sanık hakkında kasten yaralama suçundan, 5271 sayılı Kanun’un 223/8. maddesi uyarınca verilen “davanın düşmesi”ne ilişkin kararın türü ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliği karşısında; 5271 sayılı Kanun’un 286/2-h maddesinde yer verilen; “Davanın düşmesine, ceza verilmesine yer olmadığına, güvenlik tedbirine ilişkin ilk derece mahkemesi kararları ile ilgili olarak bölge adliye mahkemesince verilen bu tür kararlar veya istinaf başvurusunun esastan reddine dair kararlar”ın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık ... müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, oy birliğiyle REDDİNE,
+2.Sanıklar ... ve ... Hakkında Maktul ...'e Karşı Kasten Öldürme Suçundan Kurulan Hükümler Yönünden
+Gerekçe bölümünde açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 24.02.2023 tarihli ve 2023/601 Esas, 2023/659 Karar sayılı kararında katılan ... vekili, sanıklar ... ve ... müdafilerince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+Hükmolunan ceza miktarı ve tutuklulukta geçirilen süreler dikkate alınarak sanık ... müdafiinin tahliye talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Antalya 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.01.2025 tarihinde karar verildi.
