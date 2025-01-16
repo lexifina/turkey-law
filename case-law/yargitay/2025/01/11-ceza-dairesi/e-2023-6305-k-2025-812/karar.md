@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2023/6305 E. , 2025/812 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/139 E., 2023/268 K.
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Düşme
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 253/21. maddesi ve Ceza Muhakemesinde Uzlaştırma Yönetmeliği'nin 34. maddesi gereğince şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu tarihten, uzlaştırma girişiminin sonuçsuz kaldığı tarihe kadar dava zamanaşımının durduğu ve uzlaşmanın sağlanamadığı gözetilerek yapılan incelemede;
+
+A.Sanıklar ... ve ... Yönünden Kurulan Hükümler Açısından
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçların sanıklar tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+B.Sanık ... Yönünden Kurulan Hüküm Açısından
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 26.07.2023 tarihinde öldüğü anlaşılmakla, kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu, bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden hükmün/hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının ölüm nedeniyle 5271 sayılı CMK'nın 222/8. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+16.01.2025 tarihinde karar verildi.
