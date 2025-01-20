@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL BAM
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F M A H K E M E S İ K A R A R I
+DOSYA NO:2025/112
+KARAR NO:2025/99
+İNCELENEN KARARIN
+MAHKEMESİ:İSTANBUL ANADOLU 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ:16/10/2024
+NUMARASI:2023/274 Esas - 2024/762 Karar
+DAVANIN KONUSU:Trafik Kazasından Kaynaklanan Tazminat
+İSTİNAF KARAR TARİHİ:20/01/2025
+Yukarıda bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı istinaf yasa yoluna başvurulması üzerine yapılan ön inceleme sonucunda;
+K A R A R:Taraflar arasındaki trafik kazasından kaynaklanan tazminat istemli davanın ilk derece mahkemesi tarafından yapılan yargılaması sonucunda verilen karara karşı davacılar vekili, davalı ... Şirketi vekili, davalı Türkiye (...) Sigorta A.Ş vekili, davalı ... vekili, davalı ... vekili ve katılma yoluyla Tuzla Belediye Başkanlığı vekili tarafından istinaf yasa yoluna başvurulmuştur.Dosya içerisindeki bilgi ve belgelere göre; davacılar vekili tarafından verilen istinaf başvuru dilekçesinin davalı ...a A.Ş.'ye ve davalı Tuzla Belediye Başkanlığı tarafından verilen katılma yoluyla istinaf başvuru dilekçesinin davacılara tebliğ edildiğine dair dosyada ve Uyap kayıtlarında herhangi bir tebligat kaydı ve belgesine rastlanılmamıştır.HMK'nın 347. maddesinde "(1)İstinaf dilekçesi, kararı veren mahkemece karşı tarafa tebliğ olunur. (2)Karşı taraf, tebliğinden itibaren iki hafta içinde cevap dilekçesini kararı veren mahkemeye veya bu mahkemeye gönderilmek üzere başka bir yer mahkemesine verebilir. (3)Kararı veren mahkeme, dilekçeler verildikten veya bunun için belli süreler geçtikten sonra, dosyayı dizi listesine bağlı olarak ilgili bölge adliye mahkemesine gönderir" düzenlemesine yer verilmiştir.Yasal düzenleme karşısında istinaf dilekçesinin, kararı veren mahkemece yukarıda adı geçen davalı sigorta şirketine ve davacılara tebliğ edilmesi zorunludur. Hal böyle olunca, davacılar vekili tarafından verilen istinaf başvuru dilekçesinin davalı ... A.Ş.'ye ve davalı Tuzla Belediye Başkanlığı tarafından verilen katılma yoluyla istinaf başvuru dilekçesinin davacılara tebliğ edildiğine dair varsa tebligat bilgi ve belgelerinin dosyaya eklenmesi, bilgi ve belge yok ise HMK'nın 347.maddesi gereğince davacılar vekili tarafından verilen istinaf başvuru dilekçesinin davalı ... A.Ş.'ye ve davalı Tuzla Belediye Başkanlığı tarafından verilen katılma yoluyla istinaf başvuru dilekçesinin davacılara tebliğ edilmesi, istinafa cevap süresinin beklenerek cevap verilmesi halinde cevap dilekçelerinin, verilmemesi halinde ise tebligata ilişkin bilgi ve belgelerin dava dosyasına eklenerek Dairemize gönderilmesi gerekmektedir.Bu nedenlerle, az yukarıda belirtilen hususlara ilişkin gerekli işlemlerin yapılması, sonucun beklenilerek değerlendirilmesi gerektiğinden, açıklanan noksanlıkların giderilmesini müteakip dosyanın istinaf incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesi gerektiği sonuç ve kanaatine varılmıştır.
+GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca;Dosyanın, yukarıda gösterilen biçimde işlem yapılmak üzere mahkemesine GERİ ÇEVRİLMESİNE,HMK'nın 352.maddesi hükmü uyarınca, dosya üzerinde yapılan inceleme sonucunda ve kesin olmak üzere, oy birliğiyle karar verildi. 20/01/2025
