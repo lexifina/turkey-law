@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/8766 E. , 2025/770 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/136 E., 2022/468 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun'un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Sanık hakkında 5237 Sayılı Kanun'un 143. maddesi gereğince suçun gece sayılan zaman diliminde işlendiğinden bahisle cezada arttırım yoluna gidilmesinde gerekçeli kararda suçun işlendiği zaman aralığı, güneşin doğuş saati belirlenerek delillerin birlikte değerlendirilmesi hususlarının ayrıntılı olarak belirtilmemesi sonuca etkili olmadığından bozma sebebi yapılmamış, dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında hırsızlık suçundan hüküm kurulurken 5237 sayılı Kanun'un 142/2-h, 143/1, 62. maddelerine göre belirlenen 6 yıl 10 ay 15 gün hapis cezasının, kazanılmış hak gözetilip sonuç olarak 8 ay 10 gün hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, sanığın hakkında 8 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmesi suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından ".. 8 ay 10 gün hapis cezası ile cezalandırılmasına" ibaresi çıkarılarak yerine ".. sanığın cezasının 8 ay 10 gün hapis cezası üzerinden infazına" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2025 tarihinde oy birliğiyle karar verildi.
