@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/15317 E. , 2025/768 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/1034 E., 2023/52 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1.maddesi gereği temyiz isteklerinin süresinde olduğu, 294/1.maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Sanık ve müdafiinin diğer temyiz nedenleri reddilmiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve hükme esas alınan tekerrüre esas alınan Gaziantep 16. Asliye Ceza Mahkemesinin, 15.11.2010 tarihinde kesinleşen, 12.07.2014 tarihinde yerine getirilen 2009/93 Esas ve 2010/381 Karar sayılı ilamında birden fazla mahkumiyet hükmü bulunduğu anlaşılmakla; 5275 sayılı Kanun'un 108/2. maddesi dikkate alınarak, en ağır cezaya ilişkin hükümlülüğün mükerrirliğe esas alınması gerektiğinin gözetilmeden ilanın tümünün esas alınması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden ve aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan sanık hakkında tekerrür hükümlerinin uygulanmasıyla ilgili olan bölümün çıkartılarak, yerine “Gaziantep 16. Asliye Ceza Mahkemesinin, 15.11.2010 tarihinde kesinleşen, 12.07.2014 tarihinde yerine getirilen 2009/93 Esas ve 2010/381 Karar sayılı ilamında resmi belgede sahtecilik suçundan verilen 3 yıl hapis cezası tekerrüre esas alınarak sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlelerinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükme yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, aynı Kanun'un 304/4. maddesi uyarınca Gaziantep 5. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2025 tarihinde oy birliğiyle karar verildi.
