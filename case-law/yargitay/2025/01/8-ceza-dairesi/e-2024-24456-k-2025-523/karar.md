@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2024/24456 E. , 2025/523 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Kanuna aykırılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Hükümlünün yokluğunda verilen hükmün hükümlünün MERNİS adresinde doğrudan 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 21/2. maddesi uyarınca tebliğ edildiği anlaşılmış olup; aynı Kanun'un 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, aynı Kanun'un 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata aynı Kanun'un 23. maddesinin bir ila sekizinci fıkraları ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik'in 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, 7201 sayılı Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin yapılan tebliğin usulsüz olduğu anlaşılmakta ise de;
+
+Hükümlünün 17.04.2024 tarihli yargılamanın yenilenmesi talebinin 29.04.2024 tarihli ek kararla reddedildiği, hükümlünün ek karara karşı yaptığı itirazın ise 10.05.2024 tarihli kararla reddedildiği ve 17.05.2024 tarihinde hükümlüye tebliğ edildiği anlaşılmakla,
+Usulüne uygun olarak tebliğ edilen hükmü, 1412 sayılı Kanun'un 310/1. maddesinde belirtilen bir haftalık yasal süreden sonra 24.06.2024 tarihinde temyiz eden hükümlünün eski hale getirme ve temyiz isteminin 1412 sayılı Kanun'un 317. maddesi gereği Tebliğnameye uygun olarak, oy birliğiyle REDDİNE,
+Esası incelenmeyen dava dosyasının, mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2025 tarihinde karar verildi.
