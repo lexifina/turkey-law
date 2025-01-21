@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/16771 E. , 2025/849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/62 E., 2023/804 K.
+SUÇ : Mala zarar verme
+İNCELEME KONUSU KARAR : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 29/11/2024 tarihli ve KYB-2024/110252 sayılı kanun yararına bozma isteminin;
+" Benzer bir olay sebebiyle Yargıtay 6. Ceza Dairesinin 30/05/2022 tarihli ve 2021/12918 esas, 2022/8052 karar sayılı ilamında yer alan "..sanıkların aracın direksiyon muhafaza kısmını ve kablo uçlarını kırıp düz kontak yaparak aracı çalıştırıp çaldıkları araca zarar verilmesi biçimindeki eylemde hırsızlık suçunun konusu olan eşyalar ile mala zarar verme suçunun konusunun aynı olması ve korunan hukuki yararın tek olması karşısında; ayrıca mala zarar verme suçunun oluşmayacağı gözetilmeden sanığın ... mala zarar verme suçundan da cezalandırılmasına karar verilmesi,...Bozmayı gerektirmiş" şeklindeki açıklamalar nazara alındığında, sanığın müştekiye ait ... plakalı motosikleti düz kontak yapmak suretiyle çalması şeklinde gerçekleşen somut olayda, motosiklete düz kontak yapıldığından elektrik aksamında zarar meydana geldiğinden bahisle Mahkemesince hırsızlık suçunun yanı sıra ayrıca mala zarar verme suçundan da mahkumiyet kararı verildiği anlaşılmakta ise de, hırsızlık suçunun aracın mülkiyetine yönelik olduğu, hırsızlık suçunun konusu ile mala zarar verme suçunun konusunun aynı olduğu ve korunan hukuki yararın tek olduğu cihetle, sanığın eyleminin bir bütün olarak hırsızlık suçu kapsamında kalacağı ve ayrıca mala zarar verme suçunu oluşturmayacağı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesinde isabet görülmemiştir. ” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+Hükümlü hakkında, şikâyetçiye ait motosikleti çalarken düz kontak yapmaya çalıştığı esnada motosikletin elektrik aksamında zarar meydana gelmesi nedeniyle hırsızlık ve mala zarar verme suçlarından mahkûmiyetine karar verilmiş ise de; hırsızlık suçunun konusu ile mala zarar verme suçunun konusunun aynı olması ve korunan hukuki yararın tek olması karşısında; ayrıca mala zarar verme suçunun oluşmayacağı, eylemin bir bütün olarak hırsızlık suçunu oluşturacağı gözetilmeden hükümlünün ayrıca mala zarar verme suçundan da cezalandırılmasına karar verilmesi, Kanun'a aykırı olup kanun yararına bozma talebi yerinde görülmekle, 5271 sayılı Kanun'un 309/4-d maddesi uyarınca bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, İzmir 46. Asliye Ceza Mahkemesinin 10.10.2023 tarihli ve 2022/62 Esas, 2023/804 Karar sayılı kararının 5271 sayılı Ceza Muhakemesi Kanunu’nun 309/3. maddesi gereği, KANUN YARARINA BOZULMASINA, 5271 sayılı Kanun’un 309/4. maddesinin (d) bendinin verdiği yetkiyle, hükümlünün unsurları oluşmayan mala zarar verme suçundan BERAATİNE, tayin olunan cezanın çektirilmemesine, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.01.2025 tarihinde oy birliğiyle karar verildi.
