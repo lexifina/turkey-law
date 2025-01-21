@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2024/20040 E. , 2025/600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Temyiz incelemesine konu eylem bakımından Mardin 1. Asliye Ceza Mahkemesinin, 07.10.2015 tarihli, 2015/171 Esas ve 2015/430 Karar sayılı kararı ile atılı suçtan mahkumiyet kararı verildiği, hükmün temyiz edilmesi üzerine, Yargıtay 10. Ceza Dairesinin 02.06.2022 tarihli, 2019/8950 Esas, 2022/7228 Karar sayılı ilamı incelenip bozulmasına karar verildiği, bozma kararından sonra, Mardin 1. Asliye Ceza Mahkemesinin, 17.02.2023 tarihli, 2022/1180 Esas, 2023/219 Karar sayılı kararı ile atılı suçtan yeniden mahkumiyet kararı verildiği, hükmün temyiz edilmesi üzerine, Yargıtay 10. Ceza Dairesinin 05.12.2023 tarihli, 2023/12284 Esas, 2023/10522 Karar sayılı ilamı incelenip bozulmasına karar verildiği, temyiz incelemesine konu kararın söz konusu bozma ilamı üzerine verildiği anlaşılmakla; 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 23.01.2024 tarihli ve 32438 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 18.01.2024 tarihli ve 2024/1 sayılı iş bölümü kararının 4 üncü fıkrası uyarınca "daha önce başka Dairelerde görülmekte olup da Dairesi değiştirilen dava dosyaların tekrar Yargıtaya gelmesi hâlinde mevcut hâlleriyle ilgili Daireye/Dairelere gönderilir ve
+bu Dairece sonuçlandırılır" hükmü gereği, kurulan hükme yönelik temyiz başvurusunun incelenmesine ilişkin görev ve yetkinin Yüksek Yargıtay (10.) Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, oy birliğiyle, 21.01.2025 tarihinde karar verildi.
