@@ -1,0 +1,18 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO:2024/488 Esas
+KARAR NO:2025/22
+DAVA: Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ: 09/07/2024
+KARAR TARİHİ: 21/01/2025
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı dava dilekçesinde özetle; keşidecisi ------- bedelli çekin kaybedildiğini; bu nedenle, dava konusu senedin zayi nedeniyle iptaline karar verilmesini talep ve dava etmiştir.Dava, TTK.nun 818/1-s, 757-765. madde hükümlerine göre zayi nedeniyle kıymetli evrak iptali isteğine ilişkindir.TTK.757-765.maddelerinde yer alan yasal düzenlemeye, yerleşik uygulamaya ve ilmi açıklamalara göre zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca hamile aittir. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibine iptal kararı alarak, hakkını senetsiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.(TTK.652.m.)Talep TTK.760-762.maddeleri uyarınca ilan edilmiş, çek mahkememize ve ilgili bankaya ibraz edilmemiştir. Tüm dosya kapsamına göre, dava konusu çekin davacı yedinde iken zayii olduğu sonucuna varıldığından davanın kabulüne dair aşağıdaki şekilde karar verilmiştir.
+
+KARAR: Yukarıda açıklanan nedenlerle;
+1-Davacı tarafından hasımsız olarak açılan zayi nedeniyle senet iptali davasının KABULÜ ile; keşidecisi ------------- bedelli çekin ZAYİ NEDENİYLE İPTALİNE,
+2-TTK 757. maddeye göre konulan ödeme yasağının karar kesinleşinceye kadar devamına,
+3-Alınması gereken 615,40 TL maktu karar ve ilam harcının, peşin alınan 427,60 TL harçtan mahsubu ile 187,80 TL harcın davacıdan tahsili ile hazineye irat kaydına,
+4-Davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+5-Davacı tarafından yatırılan gider avansından artan kısmın HMK. 333.maddesi gereğince karar kesinleştikten sonra yatırana iadesine,
+Gerekçeli mahkeme kararının taraflara tebliğinden itibaren (2) hafta içerisinde istinaf yolu açık olduğuna dair davacı vekilinin yüzüne karşı verilen karar açıkça okunup usulen anlatıldı.21/01/2025
