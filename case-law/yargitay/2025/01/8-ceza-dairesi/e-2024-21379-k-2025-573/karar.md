@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2024/21379 E. , 2025/573 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Parada sahtecilik
+HÜKÜMLER : Temyiz talebinin reddi, istinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanık ... müdafii, Bölge Adliye Mahkemesi Cumhuriyet savcısı
+TEBLİĞNAME GÖRÜŞÜ : Onama, Ret
+
+Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 28.02.2024 gün ve 2023/1301 Esas, 2024/673 Karar sayılı kararının, Cumhuriyet savcısı tarafından temyizi üzerine ve Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 29.04.2024 gün ve 2023/1301 Esas, 2024/673 Karar sayılı ek kararının sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+I.Sanık ... müdafinin temyiz talebinin incelenmesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/2-a maddesinde yer verilen “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile 5271 sayılı Kanun’un 286/3. maddesinde belirtilen suçlar ve aynı Kanun’un 296/1. maddesinin ilgili bölümünde yer alan; “ … temyiz edilemeyecek bir hüküm temyiz edilmiş … ise … hükmü temyiz olunan bölge adliye veya ilk derece mahkemesi bir karar ile temyiz istemini reddeder.” şeklindeki hüküm birlikte değerlendirildiğinde, Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 29.04.2024 gün ve 2023/1301 Esas, 2024/673 Karar sayılı ek kararında hukuka aykırılık görülmediğinden, sanık müdafinin temyiz isteminin, 5271 sayılı Kanun’un 296/2. maddesi uyarınca Tebliğname’ye uygun olarak oy birliğiyle REDDİ İLE EK KARARIN ONANMASINA,
+II- Bölge Adliye Mahkemesi Cumhuriyet Savcısının sanıklar ... ve ... hakkında İlk derece mahkemesince verilen beraat kararına karşı yapılan istinaf talebinin esastan reddine dair karara yönelik temyiz talebinin incelemesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/2-g maddesinde yer verilen “On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca Tebliğname’ye uygun olarak oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. Maddesi uyarınca Denizli 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.01.2025 tarihinde karar verildi.
