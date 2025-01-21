@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/20181 E. , 2025/1069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/490 E. 2015/303 K.
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü;
+
+Sanığın, olay tarihinde katılanların sahibi olduğu ... Turizm İnş. Nak. San. Ltd. Şti'ne ait ... isimli firmada muhasebeci olarak çalıştığı, firmanın işlerini takip etmesi amacıyla şirket adına bankalardan havale alma gönderme ve diğer tüm resmi işlemler için Kayseri 4. Noterliğince düzenlenen 17.12.2012 tarihli vekaletname ile sanığa yetki verildiği, sanığın, katılanlarının bilgileri ve rızaları olmaksızın şirketin Yapı Kredi Bankası hesabından, kendi adına kayıtlı Garanti Bankası hesabına para havale ederek, yine şirket adına gsm firmalarından IPHONE 5 tabir edilen cep telefonunu satın alarak ve yapmış olduğu özel harcamaları şirket hesabına yapmış gibi göstererek, şirket hesabından ödeme yapmak suretiyle toplamda 127.000,00 Türk lirası civarında usulsüz harcama yaptığı ve katılanlara ait firmayı zarara uğrattığı iddia olunan olayda; sanığın soruşturma aşamasındaki, "Şirketi herhangi bir zarara uğratmadım sadece eşimle bir gün Avanosta bulunan bir otelde kaldık ve burdaki masrafları şirket adına fatura ettirdim bu parayı şirkete ödemeye razıyım." şeklindeki ifadesi ve "...Ben sadece bir gün Avanosta yine şirket işleri için gittim yanımda eşimde vardı orada bir otelde bir gece kaldık, şirket adına fatura kestirdik bu faturayı da ödemeye razıyım" şeklindeki savunması karşısında, bu haliyle sanığın atılı suçu işlediğinin sabit olduğu gözetilmeden 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen ve 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma kapsamında kalan hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyeti yerine yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün Tebliğname'ye aykırı olarak BOZULMASINA, 21.01.2025 tarihinde oybirliğiyle karar verildi.
