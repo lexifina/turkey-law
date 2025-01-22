@@ -1,0 +1,32 @@
+3. Ceza Dairesi 2022/33686 E. , 2025/2053 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1725 E., 2021/264 K.
+İLK DERECE MAHKEMESİ : Zonguldak 2. Ağır Ceza Mahkemesi
+SAYISI : 2019/17 E., 2019/198 K.
+KATILANLAR : Türkiye Cumhuriyeti Cumhurbaşkanlığı
+...
+SUÇ :Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme, silahlı terör örgütüne üye olma
+HÜKÜMLER :Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme suçlarından ayrı ayrı 5271 sayılı CMK’nın 223/2-e maddesi uyarınca, silahlı terör örgütüne üye olmak suçundan TCK'nın 314/2, 3713 sayılı Kanun'un 5/1, TCK'nın 221/4, 62, 53, 58/9, 63 ve 221/5 maddeleri uyarınca ilk derece mahkemesince verilen kararlara ilişkin istinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanık müdafi, ... vekili, Türkiye Cumhuriyeti Cumhurbaşkanlığı vekili
+TEBLİĞNAME GÖRÜŞÜ : Onama, ret
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatları, başvuruların süreleri, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Katılan ... vekilinin temyiz dilekçesinde Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme ve Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme suçlarına ilişkin temyiz isteminin bulunmadığı anlaşılmakla tebliğnamede onama ve ret isteyen görüşler hakkında hüküm kurulmamıştır.
+Katılan ... vekilinin silahlı terör örgütüne üye olma suçuna ilişkin, katılan ... Cumhuriyeti Cumhurbaşkanlığı vekilinin Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme suçuna ilişkin temyiz taleplerinin CMK'nın 298/1 maddesi gereğince REDDİNE,
+Ret kapsamı dışında kalan suç ve temyiz talepleri ile ilgili olarak temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Katılan ... Cumhuriyeti Cumhurbaşkanlığı vekilinin Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarından kurulan beraat hükümlerine ilişkin temyiz istemi yönünden;
+Yapılan yargılama sonunda yüklenen suçların sanık tarafından işlendiğinin sabit olmadığına dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; Türkiye Cumhuriyeti Cumhurbaşkanlığı vekilinin temyiz isteminde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükümlerin tebliğnameye uygun olarak ayrı ayrı ONANMASINA,
+Sanık müdafinin silahlı terör örgütüne üye olma suçuna ilişkin temyiz istemi yönünden;
+1. Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı Kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu kanun dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır.
+5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 Esas 2015/1292 Karar 26.10.2015 tarih, 2015/1565-3464 K.).
+5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Silahlı terör örgütüne üye olduğu ve 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanığın incelenen dosya kapsamı ve delillere göre, yakalandıktan sonra savcılık ve kovuşturma aşamalarındaki beyanlarında örgütte kaldığı süre ve konum itibarıyla, örgütün yapısı, örgütsel faaliyetleri ve örgüt mensupları ile ilgili verdiği bilgilerin faydalılık derecesi gözetilerek, belirlenen cezada 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi gereğince adalet ve hakkaniyete uygun oranda indirim yapılması gerekirken, yeterli ve yerinde olmayan gerekçe ile fazla ceza tayin edilmesi,
+2. Kabul ve uygulamaya göre de;
+Etkin pişmanlık hükümleri gereği ceza indirilirken sanığın hakkında soruşturma başlatılıp yakalandıktan sonra etkin pişmanlık beyanlarını sunduğu göz önüne alınarak, uygulama maddesinin 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi yerine "TCK'nın 221/4 maddesi" olarak gösterilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Zonguldak 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2025 tarihinde oy birliğiyle karar verildi.
