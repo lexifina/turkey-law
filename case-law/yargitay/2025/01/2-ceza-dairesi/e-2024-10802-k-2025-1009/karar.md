@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2024/10802 E. , 2025/1009 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/494 E., 2016/1251 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Kurulan hükümlerin, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I. Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik yapılan incelemede;
+Hırsızlık suçunun da konusunu oluşturan suça konu araca sanığın zarar verdiği şeklinde isnat edilen eylemine uyan 5237 sayılı TCK'nın 151/1 maddesinde düzenlenen suç için öngörülen cezanın üst sınırına göre aynı Kanun’un 66/1-e maddesinde öngörülen 8 yıllık zamanaşımının 09.06.2016 olan sorgu tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle Tebliğname'ye aykırı olarak DÜŞÜRÜLMESİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan incelemede;
+Katılanın sokak üzerine kilitleyerek park ettiği (içerisinde laptop ve tamir aletleri bulunan) kamyonetinin gündüz vakti çalınması şeklinde gerçekleşen olayda, aracın 04.10.2015 tarihinde, kapı kilit kısımlarının ve kapılarının zarar görmüş vaziyette, tamponunun, koltuklarının ve aynasının hasarlı şekilde, sol aynası ve oto teybi, sileceği olmaksızın yol kenarında, direksiyon kutusu kırık ve kablolar dışarıda sarkık, düz kontak yapılmış vaziyette kolluk tarafından bulunduğu, aracın ön göğüs kısmında "arızalıdır" yazılı karton parçasındaki parmak izinden sanığa ulaşıldığı, sanığın 23.12.2015 tarihinde yakalandığında, taşıdığı çuval içerisinde 9 adet araç aküsü ve üzerinde keski pensesi bulunduğu, katılanın ifadesinde "aracını, içerisindeki laptop ve aletler olmaksızın, aküsüz hâlde teslim aldığını" ifade ettiği, sanığın ise aşamalarda " arabayı yol kenarında terk edilmiş hâlde görünce araçta kalmaya başladığını, kartona 'arızalıdır' diye yazıp, ön konsola astığını, suçsuz olduğunu" savunduğunun anlaşılması karşısında sanığın hırsızlık suçundan mahkumiyeti yerine, suçtan kurtulmaya yönelik savunmasına itibar edilerek, yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2025 tarihinde oy birliğiyle karar verildi.
