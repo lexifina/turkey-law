@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2024/16897 E. , 2025/940 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/1424 E., 2024/1863 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında bozma öncesi kurulan hükümde 07.04.2014 yerine getirme tarihli Bursa 4. Sulh Ceza Mahkemesinin 2007/667 Esas ve 2008/1108 Karar sayılı 5237 sayılı Kanun'un 297/2. maddesi uyarınca verilmiş 5 ay hapis cezasından ibaret mahkûmiyet kararının tekerrüre esas olduğu kabul edilerek tekerrür hükümlerinin uygulandığı ve anılan hükme yönelik aleyhe bir temyiz istemi bulunmadığı hâlde, bozmadan sonra yapılan yargılama sonucunda Bursa 1. Ağır Ceza Mahkemesinin 15.02.1999 kesinleşme, 26.07.2016 yerine getirme tarihli, 765 sayılı Kanun'un 448. maddesi uyarınca verilmiş 13 yıl 6 ay 2 gün hapis cezası yönünden tekerrür hükümlerinin uygulanması suretiyle 1412 sayılı Kanun'un 326/son maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak, bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan hükme "aleyhe temyiz bulunmaması nedeniyle 1412 sayılı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin, 07.04.2014 yerine getirme tarihli Bursa 4. Sulh Ceza Mahkemesinin 2007/667 Esas ve 2008/1108 Karar sayılı 5237 sayılı Kanun'un 297/2 maddesi uyarınca verilmiş 5 ay hapis cezası esas alınarak belirlenmesine" ibaresi eklenmek suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2025 tarihinde oy birliğiyle karar verildi.
