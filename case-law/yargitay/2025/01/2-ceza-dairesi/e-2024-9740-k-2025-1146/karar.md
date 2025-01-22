@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2024/9740 E. , 2025/1146 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/275 E., 2016/217 K.
+SUÇLAR : Kamu görevlisine görevinden dolayı hakaret, kamu malına zarar verme, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma ve yasa yollarına başvurma hakkı bulunan ve kararı temyiz eden suçtan zarar gören kurumun "kamu malına zarar verme suçu yönünden 5271 sayılı Ceza Muhakemesi Kanunu'nun 237/2. maddesi uyarınca davaya katılan olarak kabulüne" karar verilerek yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+1- Sanıklar hakkında görevi yaptırmamak için direnme suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Sanıkların silahla birden fazla kişi ile birlikte görevi yaptırmamak için direnme suçunu işlediklerinin kabul edilmesi karşısında, sanıklar hakkında 5237 sayılı Kanun'un 265/1, 265/3. maddeleri gereğince hükmedilen cezanın aynı Kanun'un 265/4. maddesi gereğince artırılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA,
+2- Sanıklar hakkında kamu görevlisine görevinden dolayı hakaret suçundan kurulan hükümlere ve sanık ... hakkında kamu malına zarar verme suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde ise;
+Sanıkların, görevli kolluk birimlerine hakaret etmesi ve sanık ...'nın ekip otosuna zarar vermesi şeklindeki eylemlerine uyan 5237 sayılı TCK'nın 125/1-3a ve 152/1-a maddelerinde tanımlanan kamu görevlisine görevinden dolayı hakaret ve mala zarar verme suçları için öngörülen cezaların türü ve üst sınırına göre aynı Kanun'un 66/1-e ve 66/4. maddeleri gereği hesaplanan 8 yıllık olağan zamanaşımının, süreyi kesen son işlem olan mahkumiyet kararından inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin ve katılan kurum vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle Tebliğname'ye değişik gerekçeyle uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2025 tarihinde oy birliğiyle karar verildi.
