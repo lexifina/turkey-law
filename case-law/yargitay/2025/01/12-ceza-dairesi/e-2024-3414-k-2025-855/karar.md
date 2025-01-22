@@ -1,0 +1,27 @@
+12. Ceza Dairesi 2024/3414 E. , 2025/855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/294 E., 2016/13 K.
+SUÇ : Taksirle öldürme
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde 1412 sayılı CMUK'un 317. maddesindeki temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Yerel Mahkemece sanık hakkında taksirle öldürme suçundan, 5237 sayılı TCK'nın 85/1, 62, 50/4, 50/1-a, 52/2-4, 53/6 maddeleri uyarınca 15.100,00 TL adli para cezası ile cezalandırılmasına, sürücü belgesinin 6 ay süre ile geri alınmasına karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca onama kararı verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafinin temyiz sebepleri; kazanın bankette değil yolun sağ şeridi içinde olduğuna, sanığın kusursuz olduğuna, eksik incelemeye, çelişkilerin giderilmediğine, sanığın yayaya bankette çarpmadığına, mahkemenin bu kabulünün hatalı olduğuna, sürücü belgesinin geri alınmasına, Ankara atk raporunun çelişkileri gidermediği halde bu raporun esas alınmasına, bir üst kuruldan rapor alınması gerektiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+Yerel Mahkemece, dosyada mevcut belge ve bilgiler, soruşturma ve kovuşturma evrelerinde alınan beyanlarla birlikte dikkate alınarak yapılan değerlendirmede; 04.08.2014 tarihinde, saat 20 :10 sıralarında sanık sürücünün idaresindeki otomobil ile yerleşim yeri dışında, alacakaranlık vakti bölünmüş yolda Sandıklı istikametinden Afyonkarahisar istikametine seyir halinde iken olay mahalline geldiğinde yaya ...' çarpması sonucu, yayanın ölümü ile neticelenen olayda, sanık savunmasında yayanın Akharım kavşağında yolun sağ tarafında banket kısmında beklerken karşıya geçmeye çalıştığını sağ şeride girdiğini, sola direksiyonu kırmasına rağmen yayaya çarpmaktan kendini kurtaramadığını, yayayı gördüğünde kendisini uyarmak için selektör yaptığını, yayanın elindeki şeyle uğraştığını,100-110 km hız ile bu esnada iki şeridin ortasında ilerlediğini,emniyet şeridine girmediğini,kazanın meydana gelmesinde herhangi bir kusurunun olmadığını beyan ettiği, sanığın aracında bulunan ve keşifte tanık olarak ifadesine başvurulan ..., yayayı 200 metre öncesinden fark ettiklerini, yayanın10-15 metre kala halen banket çizgisinin gerisinde olduğunu,tam olarak aynı hizaya geldiklerinde koşarak aracın sağ yan tarafına çarptığını, sanığın direksiyonu sola kırdığını, yayanın sağ şeridin içinde olduğunu beyan ettiği; keşif sırasında dinlenen diğer tanık ...'in ise yayayı karşılamak için aracıyla yolda beklediğini, yayanın araçtan indiğini ve banket çizgisinin 60 cm gerisinde beklediğini,durur vaziyette beklerken sanık tarafından çarpıldığını, yayanın uçtuğunu beyan ettiği, her iki tanığın da birbirinden farklı beyanlarda bulunduğu anlaşılmakla, dosyada çözülmesi gerekenin mağdur yayanın kaza sırasında nerede bulunduğu ve çarpışmanın yolun neresinde meydana geldiği hususu olduğu, kaza yerine iki kez keşfe gidildiği, dosyada bulunan üç trafik bilirkişi raporunun birbiriyle çelişmesi nedeniyle dosyanın İstanbul Adli Tıp Kurumuna gönderildiği, İstanbul Adli Tıp Kurumunun iki aşamalı rapor ibraz etmesi üzerine, kusur durumunun tespiti için Ankara Adli Tıp Kurumuna dosyanın gönderildiği, Ankara Adli Tıp Kurumunun son raporuna göre; çarpışmanın taşıt yolu içerisinde vukuu bulmadığı, bankette vukuu bulduğu,yayanın gelen araca karşı kontrol edip yol dışına çıkma gibi bir imkanı olmasına rağmen çarpıldığına göre koruma tedbiri almadığı hususu dikkate alınarak sürücüye asli kusur atfeden değerlendirmeye katılınmış, yayanın da korunma tedbiri almadığından tali kusurlu sayılmasının uygun olacağı sonucuna varılmış, yayaya asli kusur veya kusur atfetmeyen değerlendirmelere iştirak edilmediği belirtilerek sanık ...'a asli kusur, mağdur yaya ...'e tali kusur atfedildiği, bilirkişi raporları arasındaki çelişkiyi gideren son bilirkişi raporu olan Ankara Adli Tıp Kurumunun raporuna itibar edilerek ...'ın asli kusurlu,mağdur yaya ...'in tali kusurlu olduğu kabul edilerek sanığın TCK'nın 85/1. maddesi uyarınca mahkumiyetine karar verilmiştir.
+
+IV. GEREKÇE ve KARAR
+Sanık ...'a, TCK'nın 85/1. maddesi uyarınca verilen 2 yıl 6 ay ... hapis cezasından TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılırken, 2 yıl 1 ay hapis cezası yerine 1 yıl 13 ay hapis cezası verilerek, sonuçta 15.200,00TL adli para cezası yerine 15.100,00 TL adli para cezası ile eksik ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, Sinanpaşa Asliye Ceza Mahkemesinin kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık müdafinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+22.01.2025 tarihinde karar verildi.
