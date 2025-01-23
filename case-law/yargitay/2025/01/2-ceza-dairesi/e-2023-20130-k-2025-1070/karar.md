@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/20130 E. , 2025/1070 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1373 E., 2022/1156 K.
+SUÇLAR : Mala zarar verme, hakaret, iş ve çalışma hürriyetinin ihlâli
+HÜKÜMLER :İstinaf başvurusunun esastan reddine, düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ek kararın onanması
+
+Bölge Adliye Mahkemesi tarafından verilen 03.08.2022 tarihli ve 2022/1373 Esas, 2022/1156 Karar sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 296/2. madddesi gereği temyiz isteminin süresinde olduğu, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesinde yer verilen; İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının, aynı Kanun'un 286/2-g maddesi uyarınca; on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararlarının ve aynı Kanun'un 286/2-h maddesinde belirtilen; davanın düşmesine, ceza verilmesine yer olmadığına, güvenlik tedbirine ilişkin ilk derece mahkemesi kararları ile ilgili olarak bölge adliye mahkemesince verilen bu tür kararlar veya istinaf başvurusunun esastan reddine dair kararların temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçların, 5271 sayılı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, katılan sanıklar müdafiiinin temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak, REDDİ İLE EK KARARIN ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2025 tarihinde oy birliğiyle karar verildi.
