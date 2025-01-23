@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/2567 E. , 2025/1237 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/289 E., 2021/1229 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, dolandırıcılık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. uyarınca temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun'un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Katılanlar ..., ... ve ... ile şikâyetçi ...'nün evlerine, gündüz sayılan saatlerde giden sanıkların, belediyeden yardım getirdiklerini söyleyerek bir süre konuştukları, katılanlara ve şikâyetçiye farkettirmeden evlerine girip para ve altın çalmaları şeklinde gerçekleşen eylemlerine uyan, TCK’nun 142/1-b, 116/1,119/1-c ve 157/1. maddelerinde tanımlanan hırsızlık, konut dokunulmazlığının ihlâli ve dolandırıcılık suçları için öngörülen cezaların üst sınırına göre, aynı Kanun'un 66/1-e, 66/4 ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımının, suç tarihleri olan 01.01.2013 (...'ye yönelik eylem), 31.01.2012 (...'e yönelik eylem) , 11.12.2012 (...'na yönelik eylem) tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... müdafii, sanık ... ve ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2025 tarihinde oy birliğiyle karar verildi.
