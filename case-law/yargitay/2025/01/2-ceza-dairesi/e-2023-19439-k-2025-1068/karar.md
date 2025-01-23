@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/19439 E. , 2025/1068 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/74 E., 2019/50 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Sanık müdafiinin 21.02.2023 tarihli dilekçesindeki anlatımından temyiz talebi ile birlikte eski hâle getirme isteminde bulunduğu ve eski hâle getirme isteği hakkındaki karar verme yetkisinin, 5271 sayılı Ceza Muhakemesi Kanunu’nun 42/1. maddesi uyarınca Yargıtayın ilgili dairesine ait olduğu, karar tarihinde cezaevinde bulunup duruşmada hazır edilen sanığın yüzüne karşı verilen 06.02.2019 tarihli kararda, sanığa yapılan yasa yolu bildiriminde 5271 sayılı CMK'nın 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmemesi nedeniyle, sanık müdafiinin eski hâle getirme ve temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanık hakkında bozma üzerine kurulan hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260. maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği yukarıda açıklanan gerekçeyle temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Hırsızlık suçundan 5237 sayılı TCK'nın 142/1-a, 143/1. 35 ve 62. maddelerine göre belirlenen 5 ay 12 gün hapis cezasının, kazanılmış hak gözetilip sonuç olarak 5 ay hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, 5 ay hapis cezası ile cezalandırılmasına şeklinde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince istem gibi BOZULMASINA, ancak, bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, “5237 sayılı TCK'nın 142/1-a, 143/1. 35 ve 62. maddelerine göre belirlenen 5 ay 12 gün hapis cezasının, CMUK'nın 326/son maddesi uyarınca kazanılmış hak gözetilerek, 5 ay hapis cezası üzerinden infazının yapılmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2025 tarihinde oy birliğiyle karar verildi.
