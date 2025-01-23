@@ -1,0 +1,28 @@
+3. Ceza Dairesi 2021/19120 E. , 2025/2229 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/698 E., 2019/469 K.
+İLK DERECE MAHKEMESİ : Samsun 4. Ağır Ceza Mahkemesi
+SAYISI : 2017/212 E., 2018/441 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 1.Sanık ... yönünden; İlk derece mahkemesince verilen kararın kaldırılarak TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca mahkumiyetine dair
+2.Sanık ... yönünden; TCK'nın 314/2, 3713 sayılı Kanun’un
+5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca mahkumiyetine
+dair istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama - Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Ceza Genel Kurulu'nun 2020/14-115 Esas-2021/412 sayılı Kararında belirtildiği üzere; sanıklar ve müdafiinin yüzüne karşı tefhim olunan hükümde 5271 sayılı CMK’nın 295 inci maddesinin birinci fıkrası uyarınca temyiz nedenlerini bildirir ek dilekçenin temyiz başvurusu için belirlenen sürenin bitmesinden veya tebliğden itibaren (7) gün içerisinde verilmesi gerektiğine değinilmediği gibi bu hususun meşruhatlı tebligat ile de belirtilmediği anlaşıldığından, sanıklar müdafiinin, temyiz başvurusu için belirlenen sürenin bitmesinden ve gerekçeli kararın tebliğinden itibaren yedi gün geçtikten sonra ancak 15 gün içinde sunduğu temyiz nedenlerini bildirir ek dilekçenin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanıklar müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1 inci maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I.Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz taleplerinin incelenmesinde;
+ByLock'un suçun sübutu açısından belirleyici delil olması karşısında; ByLock kullanıcısı olmadığını bildiren sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından dosya içerisinde bulunan ByLock tespit ve değerlendirme tutanağına göre; ekleyen, eklenen ve aynı grupta yer alan kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örnekleri getirtilerek incelenmesi ve ekli kişilerin tanık olarak ifadelerine başvurulması, ayrıca UYAP'ta oluşturulan örgütlü suçlar bilgi bankası üzerinden sanıkla ilgili beyan bulunup bulunmadığı sorgulanıp, bulunması halinde onaylı suretlerinin getirtilerek CMK’nın 217 nci maddesi uyarınca duruşmada okunması, adı geçen şahısların tanık sıfatıyla usulüne uygun olarak dinlenmesinden sonra tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+II.Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz taleplerinin incelenmesinde;
+1. Sanığın ByLock iletişim sistemi kullanıcısı olduğunun belirtilmesi karşısında; Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı Kararı ile onanarak kesinleşen, Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 sayılı Kararında; "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği gözetilmekle, ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi, ByLock tespit ve değerlendirme tutanağında roster kayıtlarında ismi geçen şahısların kimlik bilgilerinin tespitine çalışılarak, bu suçtan sanık olup olmadıklarının, dosya sanığı ile ilgili beyanlarda bulunup bulunmadıklarının araştırılması ve var ise dosyalarının celp edilip incelenmesi ile tanık olarak duruşmaya çağrılıp dinlenilmeleri sağlanarak 5271 sayılı Kanun’un 217 nci maddesi uyarınca sanık ve müdafiine diyeceklerinin sorulduktan sonra sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+2.Temyiz aşamasında dosyaya gelen ve sanık hakkında örgütsel faaliyete ilişkin beyanda bulunan H.Y.'nin beyanları ile UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak herhangi bir tanık beyanı bulunup bulunmadığı araştırılıp varsa ifade ve beyanların dosya arasına alınarak tespiti ile 5271 sayılı Kanun'un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunup gerekirse anılan şahısların tanık sıfatıyla anlatımlarına başvurulduktan sonra bir karar verilmesi lüzumu,
+Kanuna aykırı, sanıklar müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Samsun Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2025 tarihinde oy birliğiyle karar verildi.
