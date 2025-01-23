@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2024/8041 E. , 2025/515 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın temyizen tetkiki davacılardan ... ile davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+2004 sayılı İcra ve İflas Kanunu'nun 364/2. maddesine göre, Bölge Adliye Mahkemesinin hukuk dairelerince verilen kararına karşı, kararın tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabilir; temyiz yoluna başvurma ve incelemesi, Hukuk Muhakemeleri Kanununa göre yapılır.
+2004 sayılı İcra ve İflas Kanunu'nun 364/2. maddesinin atfıyla uygulanması gereken 6100 sayılı HMK’nin temyize ilişkin 366. maddesine göre; kıyas yoluyla uygulanacak olan istinafa ilişkin aynı Kanunun 343/3. maddesi gereğince, istinaf yoluna başvurma tarihi konusunda, yine aynı Kanunun 118. maddesi hükmü uygulanır. Aynı Kanunun 118/1. maddesine göre ise; dava, dava dilekçesinin kaydedildiği tarihte açılmış sayılacağından, temyiz dilekçesinin kaydedildiği tarihte de temyiz yoluna başvurulmuş sayılır.
+Somut olayda, Bölge Adliye Mahkemesi kararı temyiz edenlerden davacı ...’a 05/10/2024 tarihinde, davalı ...’a ise 08/10/2024 tarihinde tebliğ edildiği halde, temyiz dilekçeleri belirli süre geçirildikten sonra, adı geçen davacı tarafından 31/10/2024 tarihinde, davalı ... tarafından ise 30/10/2024 tarihinde verilip kaydettirilmiştir.
+2004 sayılı İcra ve İflas Kanunu'nun 364/2 maddesi ve 6100 Sayılı HMK'nin 366.maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru taleplerinin SÜRE AŞIMINDAN REDDİNE, 23.01.2025 gününde oybirliğiyle karar verildi.
