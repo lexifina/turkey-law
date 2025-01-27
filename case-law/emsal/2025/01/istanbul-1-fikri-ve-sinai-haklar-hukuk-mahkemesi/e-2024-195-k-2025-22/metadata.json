@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2024/195",
+  "karar_no": "2025/22",
+  "decision_date": "2025-01-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1109120100",
+  "source_id": "1109120100",
+  "source_sha256": "ffd45bc58ec1cac33dd4e02f72028b103ecb0c9023a06ed0d0bfa395926976bb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1109120100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
