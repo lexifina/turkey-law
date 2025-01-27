@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2025/42 Esas
+KARAR NO: 2025/75
+DAVA: Sıra Cetveline İtiraz (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235))
+DAVA TARİHİ: 17/08/2021
+KARAR TARİHİ: 27/01/2025
+
+Mahkememizde görülmekte olan Sıra Cetveline İtiraz (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235)) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA, SAVUNMA ve DOSYA KAPSAMI:Davacı vekili dava dilekçesinde özetle; Müvekkilinin 04.03.2010-25.01.2016 tarihleri arasında en son brüt 5.306,86 TL ücretle davalı işverenlikte yönetmen olarak çalıştığını, davalı yan tarafından iş akdine haksız ve nedensiz olarak son verildiğini, feshin geçersizliğinin tespitine ilişkin açılan davanın kabulle sonuçlanıp istinaf incelemesinden geçerek kesinleştiğini, kesinleşen karar uyarınca işe başlatılması gereken müvekkilinin yasal 30 günlük süre içerisinde işe başlatılmadığını, işe başlatmama nedeni ile boşta geçen süre ve işe başlatmama tazminatına hak kazandıklarını, işe iade davasının yürütümü esnasında davalı işverenliğin 16.11.2017 tarihi itibari ile iflasına karar verildiğini, müvekkilinin iflas idaresince işe başlatılmadığını, müvekkilinin alacaklarının masa borcu olarak kabul edilerek toplamda 72.931,20 TL boşta geçen süre ve işe başlatmama tazminatı ödemesinde bulunulduğunu, bu ödemenin eksiklik içerdiğini, alacakların müvekkili işçinin işe başlatılmama tarihi olan 24.11.2018 tarihindeki ücret esas alınarak hesaplanması gerekeceğini beyanla; 50,00 TL. fark kıdem tazminatı,50,00 TL. fark ücretli izin alacağı ki toplam 100,00 TL’nin faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili dava dilekçesinde özetle; Davalının --------- kararı uyarınca ----------- devredildiğini ve bankacılık faaliyet izninin kaldırıldığını, iflas kararı kesinleşmiş olmakla tasfiye ile sınırlı olmak üzere tüzel kişiliğinin devam ettiğini ve faaliyetini sürdürdüğünü, davacıya tüm işçilik alacakları ve alacaklarına ilişkin faizlerini eksiksiz ve tam olarak ödendiğini, hiçbir alacağının bulunmadığını, talebe konu alacaklardan iş güvencesi tazminatına ilişkin olarak 26.534,30 TL brüt, 26.332,90 TL net, boşta geçen süreye ilişkin olarak 28.755,36 TL brüt, 22.448,65 TL net, kıdem tazminatı farkına ilişkin olarak 9.720,14 TL brüt, 9.646,36 TL net, yıllık izin alacağına karşılık 3.537,91 TL brüt, 2.658,16 TL net ödeme yapıldığını, bu ödemelerin davacı tarafından da kabul edilmiş olması nedeniyle taraflar arasında bu hususta uyuşmazlık bulunmadığını, müflis banka tasfiye halinde olduğundan davacının mevduat faizi talep edemeyeceğini, müflis bankanın yargı harçlarından muaf kurum olması nedeni ile bu hususun re’sen gözetilmesi gerekeceğini beyanla haksız ve yasal dayanaktan yoksun davanın reddine karar verilmesi gerektiğini savunmuştur.
+
+İNCELEME ve GEREKÇE :Dava; müflise karşı, iflas tarihinden önce doğmuş, iflas tarihinden sonra talep edilen tazminat olup, hukuki nitelendirme itibariyle bir kayıt kabul davasıdır.
+Kayıt kabul davasında, İİK'nın 235. maddesi gereğince, yetkili ve görevli mahkeme iflasa karar verilen yerdeki ticaret mahkemesidir. Davalı müflis banka, --------- sayılı dosyada 16/11/2017 tarihli kararla iflas etmiş; bu karar İstinaf ve Yargıtay denetiminden geçerek 27/01/2020 tarihinde kesinleşmiş olup; iflas tasfiyesi --------- İflas Müdürlüğü'nün --------- iflas sayılı dosyasında sürmektedir.Mahkememizce yapılan yargılama sonucunda; kesin yetki kuralının dava şartı olduğu eldeki davada, hukuki mahiyeti itibariyle kayıt kabul davası niteliğinde olup, dosyanın görevli ve yetkili olan ----------- nolu Asliye Ticaret Mahkemelerine tevzi edilmek üzere, davanın usulden reddine karar verilerek aşağıdaki hüküm kurulmuştur.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın ...nun 114/1-ç, 115/2 maddeleri uyarınca, kesin yetki dava şartı yokluğundan usulden REDDİNE;
+2-Karar kesinleştiğinde dosyanın----------- nolu Asliye Ticaret Mahkemelerine tevzi edilmek üzere ------------ Tevzi Bürosuna gönderilmesine,
+3-Harç, vekalet ve masrafların yetkili mahkemede nazara alınmasına,
+4-Süresinde dosyanın gönderilmesi talebinde bulunulmaması halinde, HMK 20 ve 331/2. madde uyarınca dosya resen ele alınarak karar oluşturulmasına,
+Gerekçeli kararın taraf vekillerine tebliğinden itibaren 2 haftalık süre içinde İstinaf Kanun yolu açık olmak üzere tarafların yokluğunda verilen karar açıkça okundu, usulen anlatıldı.27/01/2025
