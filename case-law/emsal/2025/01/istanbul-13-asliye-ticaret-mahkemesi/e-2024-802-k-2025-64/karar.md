@@ -1,0 +1,39 @@
+T.C.
+İSTANBUL
+13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2024/802 Esas
+KARAR NO :2025/64
+
+DAVA:İstirdat (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ:30/12/2024
+KARAR TARİHİ:28/01/2025
+
+Mahkememizde görülmekte olan İstirdat (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; ... Bankası ... Şubesine ait keşidecisi ... Mad. İth. İhr. San. Ve Tic. Ltd. Şti. Olan, vade tarihi 05.10.2024, ... seri numaralı 1.200.000,00-TL bedelli çekin müvekkilinin iş yerinden zayi olduğunu, zayi olan çekle ilgili çekin vadesi geldiğinde çekini bulamamış ve keşideci haberdar edildiğini, söz konusu çekin müvekkilinin rızası dışında elinden çıkması sebebiyle ödeme yasağı talepli olarak .... Asliye Ticaret Mahkemesi’nin ... Esas sayılı dosyası ile çek iptali davası açtığını, mahkemece ödeme yasağı kararı verildiğini ve bu kararın bankaya bildirildiğini banka tarafından mahkemeye verilen cevapta dava konusu çekin davalı tarafından bankaya ibraz edildiğinin bildirildiğini, davalı tarafından çek ile ilgili olarak icra takibinde bulunulması ve bu kişi tarafından çek bedelinin tahsili durumunda müvekkilinin telafisi mümkün olmayan zararı sözkonusu olacağından, bu zarara sebebiyet vermemek açısından davanın devamı süresince icra takibinin tedbiren durdurulması ile dosyaya yatıcak paraların alacaklıya ödenmemesi yönünde tedbir kararı verilmesini, sözkonusu çekin müvekkilinin rızası hilafına elinden çıkması ve çeki elinde bulunduran şahısların haklı hamil olmaması sebebiyle mahkememizden çekin iptaline karar verilmesini talep zorunluluğu hasıl olduğunu, izah olunan sebeplerle; dava konusu çekin istirdadı ile müvekkilinin haklı hamil sıfatıyla alacaklı olduğunun tespitine, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
+GEREKÇE:
+Kamuoyunun 7. Yargı Paketi olarak adlandırdığı “1136 sayılı Avukatlık Kanunu’nun 3 (üç) maddesinde değişiklik içeren 7445 sayılı İcra ve İflas Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun 05.04.2023 tarih ve 32154 sayılı Resmî Gazete’de yayımlanmıştır.
+Yapılan değişikliklerle beraber ticari davalar ve iş sözleşmesinden kaynaklanan uyuşmazlıklar bakımından, itirazın iptali, menfi tespit ve istirdat davalarının zorunlu arabuluculuk kapsamında olduğu düzenlenmiştir.
+31. Madde uyarınca; 6102 sayılı Kanunun 5/A maddesinin birinci fıkrasında yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir.
+43. Madde uyarınca; Bu Kanunun;
+a) 31 inci, 34 üncü, 36 ncı, 37 nci, 38 inci ve 41 inci maddeleri 1/9/2023 tarihinde,
+b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer." şeklinde düzenlenmiştir.
+"6102 sayılı Kanunun 5/A maddesinin birinci fıkrası ile 7036 sayılı Kanunun 3. üncü maddesinin birinci fıkrasına eklenen menfi tespit ve istirdat davaları hakkındaki hüküm, 01/09/2023 tarihinde ve sonrasında açılacak davalar hakkında uygulanır." hükmü uyarınca eldeki menfi tespit davası 30/12/2024 tarihinde açıldığından işbu davanın da zorunlu arabuluculuk kapsamında olduğu anlaşılmıştır.
+Mahkememizin 08/01/2025 tarihli ara kararı ile ; davacı vekiline arabuluculuk son tutanağının aslını veya arabulucu tarafından onaylanmış suretini dosyaya sunmadığı anlaşılmış olup, davacı vekiline arabuluculuk son tutanağı aslını veya arabulucu tarafından onaylanmış suretini dosyaya sunması için bir haftalık kesin süre verilmesine, verilen kesin süre içerisinde gereğinin yerine getirilmemesi halinde 6325 sayılı yasanın 18/A maddesinin 2. fıkrası gereğince dava şartı yokluğundan davanın usulden reddine karar verileceğinin ihtar edildiği ,ara kararın davacı vekiline e-tebligat ile 13/01/2025 tarihinde tebliğ edildiği, verilen kesin süre içerisinde davacı tarafından arabuluculuk son tutanağının aslı veya onaylı suretinin sunulmadığı, davacı tarafça dava açılmadan evvel arabuluculuğa başvurulmadığı ve zorunlu dava şartının yerine getirilmediği görülmüştür.
+İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi 20.06.2019 tarih, 2019/1038 Es. ve 2019/869 K. sayılı ilamında; "...TTK 5/A maddesi 1. fıkrasında arabulucuya başvurulmasının dava şartı olarak düzenlendiği, davanın arabulucuya başvurulmadan açıldığı ve arabulucuya başvuru şartı mahiyeti gereği sonradan tamamlanamayan özel dava şartlarından olduğu anlaşılmakla, mahkemece verilen dava şartı yokluğu nedeniyle usulden red kararı usul ve yasaya uygun olmakla ... " yönünde karar vermiştir.
+6325 sayılı yasanın 18/A Maddesi- (Ek:6/12/2018-7155/23 md.)
+''(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.
+(2) ...Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir.'' hükmünü içermekte olup 6325 sayılı yasanın 18/A maddesinin 2. fıkrası gereğince dava şartı yokluğundan davanın usulden reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
+HÜKÜM:
+1-)Mahkememize açılan işbu davanın başlangıçta arabuluculuğa başvurulmadığından TTK 5/A-(1) ve 6325 sayılı ''Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'' nun 18/A(2) maddeleri uyarınca HMK 114(2) ve 115(2) maddesi gereği dava şartı yokluğundan usulden REDDİNE,
+2-)Harçlar Yasası uyarınca alınması gerekli maktu 615,40-TL red karar ve ilam harcından başlangıçta peşin alınan 427,60-TL harcın mahsubu ile bakiye 187,80-TL harcın davacıdan tahsili ile hazineye gelir kaydına,
+3-)Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-)Davacının gider avansından artan bakiyesinin karar kesinleştiğinde re'sen davacıya/vekiline iadesine,
+Dair, tarafların yokluğunda; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 345. Maddesi uyarınca gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde mahkememize sunulacak yahut mahkememize gönderilmek üzere bir başka mahkemeye verilecek bir dilekçe ile İstanbul Bölge Adliye Mahkemesinde istinaf yasa yolu açık olmak üzere, dosya üzerinden karar verildi. 28/01/2025
+
+Katip ...
+(E-İmzalı)
+
+Hakim ...
+(E-İmzalı)
