@@ -1,0 +1,16 @@
+Danıştay 8. Daire Başkanlığı 2025/401 E. , 2025/183 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2025/401
+Karar No : 2025/183
+
+TEMYİZ İSTEMİ İNCELENMEKSİZİN RET KARARI
+
+Davacı ... vekili Av. ... tarafından, Ankara Barosuna kayıtlı avukat olarak görev yapan davacı hakkında 'Silahlı Terör Örgütüne Üye Olma' suçundan cezalandırılması istemiyle ... Ağır Ceza Mahkemesinin ... esasına kayden açılan kamu davasında, Mahkemenin ... tarihli ve... sayılı kararı ile 1 yıl 6 ay 22 gün hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın itiraz edilmeden 31/12/2020 günü kesinleştiğinden bahisle Ankara Barosu Disiplin Kurulu Başkanlığı'nın ... karar tarihli ve E:... K:... sayılı kararı ile verilen ve Türkiye Barolar Birliği Disiplin Kurulu Başkanlığı'nın... tarih E:..., K:... sayılı kararı ile onanan, 1 yıl 6 ay 22 gün işten çıkarma cezası ile cezalandırılmasına ilişkin işlemin iptali istemiyle Ankara 1 Nolu Baro Başkanlığı, Türkiye Barolar Birliği Başkanlığı ile Adalet Bakanlığı'na karşı açılan davada; ... Bölge İdare Mahkemesi .... İdari Dava Dairesince verilen ... gün ve E:..., K... sayılı kararın temyizen incelenerek bozulması istemiyle yapılan başvuru incelendi.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "İstinaf" başlıklı 45. maddesinin 6. bendinde; Bölge idare mahkemelerinin 46. maddeye göre temyize açık olmayan kararlarının kesin olduğu belirtilmiş, 46. maddesinde Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemesinin madde hükmünde sayılan davalar hakkında verdikleri kararların, başka kanunlarda aksine hüküm bulunsa dahi Danıştay'da kararın tebliğinden itibaren otuz gün içinde temyiz edilebileceği, 48. maddesinin 6. ve 7. fıkralarında ise; temyizin kesin bir karar hakkında olduğunun anlaşılması durumunda, temyiz isteminin reddine karar verileceği kurala bağlanmıştır.
+1136 sayılı Avukatlık Kanunu'nun "Disiplin cezaları" başlıklı 135. maddesinin 1. fıkrasının 4. bendinde, İşten çıkarma, avukatın veya avukatlık ortaklığının üç aydan az ve üç yıldan fazla olmamak üzere meslekî faaliyetlerinin yasaklanması; 5. bendinde, meslekten çıkarma, avukatlık ruhsatnamesinin geri alınarak avukatın adının baro levhasından silinmesi ve avukatlık unvanının kaldırılması olarak tanımlanmıştır.
+Uyuşmazlıkta, "1 yıl 6 ay 22 gün süre ile işten çıkarma" cezasının iptali istemiyle açılan davanın, 2577 sayılı Kanunun temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin 1. fıkrasının (d) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği, öte yandan, avukatlık mesleği ticari faaliyet olarak değerlendirilemeyeceğinden 2577 sayılı Kanunun 46. maddesinin 1. fıkrasının (e) bendi kapsamında da bulunmadığı anlaşılmaktadır.
+Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
+Açıklanan nedenlerle, TEMYİZ İSTEMİNİN İNCELENMEKSİZİN REDDİNE, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, kesin olarak, 29/01/2025 gününde oybirliğiyle karar verildi.
