@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2025/392 E. , 2025/211 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2025/392
+Karar No : 2025/211
+
+TEMYİZ İSTEMİ İNCELENMEKSİZİN RET KARARI
+Davacı ... vekili Av. ... tarafından, Serbest Muhasebeci Mali Müşavir olarak görev yapan davacı hakkında İstanbul Serbest Muhasebeci Mali Müşavirler Odası Disiplin Kurulu tarafından verilen "12 ay geçici olarak mesleki faaliyetten alıkoyma" cezasına yapılan itirazın reddine ilişkin... tarih ve... sayılı Türkiye Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliği Disiplin Kurulu kararı ile bu kararın onaylanmasına ilişkin Maliye Bakanlığı'nın 22/09/2022 tarihli işleminin iptali istemiyle Hazine ve Maliye Bakanlığı, Türkiye Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliği ile İstanbul Serbest Muhasebeci Mali Müşavirler Odası Başkanlığı'na karşı açılan davada; ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ...gün ve E:..., K:... sayılı kararın temyizen incelenerek bozulması istemiyle yapılan başvuru incelendi.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "İstinaf" başlıklı 45. maddesinin 6. bendinde; Bölge idare mahkemelerinin 46. maddeye göre temyize açık olmayan kararlarının kesin olduğu belirtilmiş, 46. maddesinde Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemesinin madde hükmünde sayılan davalar hakkında verdikleri kararların, başka kanunlarda aksine hüküm bulunsa dahi Danıştay'da kararın tebliğinden itibaren otuz gün içinde temyiz edilebileceği, 48. maddesinin 6. ve 7. fıkralarında ise; temyizin kesin bir karar hakkında olduğunun anlaşılması durumunda, temyiz isteminin reddine karar verileceği kurala bağlanmıştır.
+Uyuşmazlıkta, davacının "12 ay geçici olarak mesleki faaliyetten alıkoyma" cezası ile cezalandırılmasına ilişkin disiplin cezasının iptali istemiyle açılan davanın, 2577 sayılı Kanunun temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin 1. fıkrasının (d) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği; öte yandan, serbest muhasebecilik mesleği ticari faaliyet olarak da değerlendirilemeyeceğinden, bakılan davanın, 2577 sayılı Kanunun 46. maddesinin 1. fıkrasının (e) bendi kapsamında da bulunmadığı anlaşılmaktadır.
+Bu durumda, temyiz istemine esas teşkil eden kararın, Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunu'nun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından, temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
+Açıklanan nedenlerle, TEMYİZ İSTEMİNİN İNCELENMEKSİZİN REDDİNE, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, yürütmenin durdurulması istemi hakkında karar verilmediğinden ...TL harcın istemi hâlinde davacıya iadesine, kesin olarak, 29/01/2025 gününde oybirliğiyle karar verildi.
