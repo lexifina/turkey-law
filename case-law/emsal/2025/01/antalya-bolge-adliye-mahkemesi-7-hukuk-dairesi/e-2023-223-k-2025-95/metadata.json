@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2023/223",
+  "karar_no": "2025/95",
+  "decision_date": "2025-01-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1113160300",
+  "source_id": "1113160300",
+  "source_sha256": "e6b57bed5a6c882e6127de77628ea110b6c1af9cd3d7522e024c279f0c9f7112",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1113160300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
