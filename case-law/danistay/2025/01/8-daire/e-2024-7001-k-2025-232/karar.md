@@ -1,0 +1,16 @@
+Danıştay 8. Daire Başkanlığı 2024/7001 E. , 2025/232 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2024/7001
+Karar No : 2025/232
+
+TEMYİZ İSTEMİ İNCELENMEKSİZİN RET KARARI
+
+Davacı ... vekili Av. ... tarafından, davacı adına davalı idareye ... tarih ve ... sayılı makbuzla ödenen inşaat ruhsat harcı, ruhsatla ilgili ücretler, sığınak ücreti, itfaiye ücreti, makine elektrik yapı kullanma izin ücreti olmak üzere toplam 483.547,94-TL tutarındaki ödemenin müteahhitle yapılan sözleşmenin Mahkeme kararı ile feshedildiği gerekçesiyle kendilerine iadesi istemiyle yapılan başvurunun reddine dair ... sayılı işleminin iptali istemiyle Çekmeköy Belediye Başkanlığı'na karşı açılan davada; ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... gün ve E:..., K:... sayılı kararın temyizen incelenerek bozulması istemiyle yapılan başvuru incelendi.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "İstinaf" başlıklı 45. maddesinde, "1) İdare ve vergi mahkemelerinin kararlarına karşı, başka kanunlarda aksine hüküm bulunsa dahi, mahkemenin bulunduğu yargı çevresindeki bölge idare mahkemesine, kararın tebliğinden itibaren otuz gün içinde istinaf yoluna başvurulabilir...3) Bölge idare mahkemesi, yaptığı inceleme sonunda ilk derece mahkemesi kararını hukuka uygun bulursa istinaf başvurusunun reddine karar verir. Karardaki maddi yanlışlıkların düzeltilmesi mümkün ise gerekli düzeltmeyi yaparak aynı kararı verir...6) Bölge idare mahkemelerinin 46. maddeye göre temyize açık olmayan kararları kesindir." hükmüne yer verilmiştir.
+Aynı Kanunun 'Temyiz' başlıklı 46. maddesinin 1. fıkrasının (b) bendinde, konusu yüzbin Türk Lirasını aşan vergi davaları, tam yargı davaları ve idari işlemler hakkında açılan davalar hakkında verilen kararların temyiz edilebileceği hükme bağlanmış olup, aynı Kanun'un ek 1. maddesinde yer alan düzenleme uyarınca, bu Kanunda öngörülen parasal sınırlar, her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların, o yıl için 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulandığından, temyizen incelenerek bozulması istenilen Bölge İdare Mahkemesi kararının verildiği 2024 yılı için temyiz sınırı 920.000-TL olarak belirlenmiş bulunmaktadır.
+Uyuşmazlıkta; davacı tarafından, davalı idareye ... tarih ve ... sayılı makbuzla ödenen inşaat ruhsat harcı, ruhsatla ilgili ücretler, sığınak ücreti, itfaiye ücreti, makine elektrik yapı kullanma izin ücreti olmak üzere toplam 483.547,94-TL tutarındaki ödemenin iadesi istemiyle yapılan başvurunun reddine dair ... sayılı işlemin iptali istemiyle açılan davanın, 2577 sayılı Kanun'un 46. maddesinin 1. fıkrasının (b) bendi hükmü kapsamında, Bölge İdare Mahkemesi kararı tarihinde güncel temyiz parasal sınırın altında kaldığı anlaşılmaktadır.
+Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından, temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
+Açıklanan nedenlerle, TEMYİZ İSTEMİNİN İNCELENMEKSİZİN REDDİNE, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, kesin olarak, 30/01/2025 gününde oybirliğiyle karar verildi.
