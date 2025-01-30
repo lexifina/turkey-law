@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+44. HUKUK DAİRESİ
+DOSYA NO: 2024/1866
+KARAR NO: 2025/173
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 2. Asliye Ticaret Mahkemesi
+TARİHİ: 19/09/2024
+NUMARASI: 2022/921 E. - 2024/694 K.
+DAVANIN KONUSU: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+İSTİNAF KARAR TARİHİ: 30/01/2025
+Yukarıda yazılı ilk derece mahkemesi kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+G E R E Ğ İ D Ü Ş Ü N Ü L D Ü: İstinaf başvurusuna konu itirazın iptali davasında, İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 19/09/2024 tarihli 2022/921 Esas-2024/694 Karar sayılı kararıyla; " davanın kısmen kabulüne, kısmen reddine, İstanbul Anadolu ... İcra Müdürlüğü'nün... Esas sayılı dosyasına davalı mirasçılar tarafından yapılan itirazın iptali ile takibin 20.000-TL asıl alacak üzerinden devamına, fazlaya ilişkin talebin reddine, Asıl alacağa takip tarihinden itibaren yasal faiz işletilmesine, Alacak likit olmakla asıl alacağın %20'si oranında hesap edilen 4.000-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine " karar verilmiştir. Mahkeme kararına karşı davalılar vekili tarafından istinaf başvurusunda bulunulmuştur.Dava değerinin 32.483,94 TL olduğu, mahkemece davanın 20.000,00 TL'lık kısmının kabulüne, 12.483,94 TL'lık kısmının ise reddine karar verildiği anlaşılmıştır. 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 341/2 maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanun'un 41. Maddesiyle HMK'ya eklenen Ek-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında 2024 yılı için 28.250,00 TL olduğundan, dava değerinin istinafa başvuru edilen kabul edilen kısmının kesinlik sınırının altında kaldığı anlaşılmıştır. İstinafa konu edilen miktarın 20.000,00 TL olması nedeniyle 19/09/2024 tarihli mahkeme kararı kesin niteliktedir. Kesin olan kararların istinaf istemleri hakkında mahkemece bir karar verilebileceği gibi HMK'nun 352.maddesi uyarınca Bölge Adliye Mahkemesi tarafından da istinaf isteminin reddine karar verilebileceğinden, davalılar vekilinin istinaf başvurusunun usulden reddine karar vermek gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar vekilinin ilk derece mahkemesi kararına karşı istinaf başvurusunun 6100 sayılı HMK'nun 341/4. maddesi delaletiyle 6100 Sayılı HMK'nun 352/1/b. maddesi gereğince USULDEN REDDİNE, 2- İstinaf talebinin esası incelenmediğinden davalılar tarafından peşin olarak yatırılan istinaf karar ve ilam harcının talebi halinde kendisine iadesine,3- 6100 Sayılı HMK' nun 326/1 maddesi gereğince davalılar tarafından yapılan istinaf yargılama giderlerinin kendi üzerinde BIRAKILMASINA, 4- 6100 Sayılı HMK'nun 330. maddesi gereğince inceleme duruşmasız yapıldığından vekalet ücreti tayinine YER OLMADIĞINA, 5- 6100 Sayılı HMK' nun 333. maddesi gereğince peşin alınan ve harcanmayan gider avansının İlk Derece Mahkemesince İADESİNE, 6- 6100 sayılı HMK'nın 7035 sayılı yasanın 30. maddesiyle değişik 359/3 maddesi gereğince kararın kesin olması nedeniyle ilk derece mahkemesince taraf vekillerine TEBLİĞİNE, Dair, 6100 Sayılı HMK'nun 352/1-b. maddesi gereğince dosya üzerinde yapılan ön inceleme sonucunda, 6100 Sayılı HMK'nun 362/1-a. maddesi gereğince kesin olmak üzere oy birliğiyle karar verildi.30/01/2025
