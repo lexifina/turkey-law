@@ -1,0 +1,42 @@
+4. Hukuk Dairesi 2023/4909 E. , 2025/1360 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/171-2023/174
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : 2023/İHK-11662
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2022/313753
+
+İtiraz Hakem Heyeti kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; zorunlu trafik sigortası bulunmayan traktörün 10.11.2014 tarihinde karıştığı çift taraflı trafik kazası sonucu otomobil sürücüsü olan müvekkilinin yaralandığını ve sürekli iş göremezliğe uğradığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 8.100,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 17.02.2023 tarihli bedel artırım dilekçesi ile dava değerini 268.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davanın usulden reddi gerektiğini, maluliyet raporunun hatalı olduğunu, kusuru kabul etmediklerini, ceza dosyası kapsamında uzlaşma sağlanıp sağlanmadığının araştırılması gerektiğini, TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz yöntemine göre hesaplama yapılması ve davacı lehine 1/5 oranında vekalet ücretine hükmedilmesi gerektiğini, avans faizi talebinin haksız olduğunu belirterek davanın reddine karar verilmesini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; ceza dosyası kapsamında davacı taraf ile zorunlu trafik sigortası bulunmayan araç sürücüsü arasında uzlaşma sağlandığı, bu nedenle davalının sorumluluğunun bulunmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile uzlaşma nedeniyle davanın usulden reddine dair kararın yerinde olmadığı, davacının tazminat hakkından feragat ettiği kabulünün hatalı bulunduğu, davacının %8,1 oranındaki maluliyeti ve davalının %100 kusuru üzerinden TRH 2010 Yaşam Tablosu ve progresif rant yöntemine göre usulünce hesaplama yapıldığı gerekçesiyle davacının itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, davanın kabulü ile 268.000,00 TL sürekli iş göremezlik tazminatının 01.04.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; davacı lehine tam nispi vekalet ücretine hükmedilmesi gerektiğini beyan etmektedir.
+Davalı vekili temyiz dilekçesinde; uzlaşma nedeniyle davanın reddine karar verilmesi gerektiğini, maluliyet raporunun hatalı olduğunu, kusuru kabul etmediklerini, hükme esas alınan aktüer raporunun denetime elverişli olmadığını, hesaplama yönteminin hatalı olduğunu, faiz belirlemesinin doğru bulunmadığını beyan etmektedir.
+
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, zorunlu trafik sigortası bulunmayan aracın karıştığı trafik kazası sonucu yaralanan davacı sürücünün sürekli iş göremezlik tazminatı talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, tazminat hesaplama yönteminin doğru olmasına, faiz belirlemesinin isabetli bulunmasına göre davacı vekilinin tüm, davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2. Davalı vekilinin diğer temyiz itirazlarına gelince:
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+Somut olayda; Adnan Menderes Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca düzenlenen 04.07.2022 tarihli raporda, davacının trafik kazası sonrası yaralanması sonucu sol kol kırığı ve vücudunda oluşan kalıcı yara izlerine (skar) bağlı sürekli iş göremezlik oranı %8,1 olarak hesaplanmıştır. İtiraz Hakem Heyeti tarafından söz konusu raporun geçerli olduğu kabul edilerek tazminata karar verilmiştir. Söz konusu maluliyet raporunun; kaza tarihinde yürürlükte olan Maluliyet Tespiti İşlemleri Yönetmeliği hükümlerine göre düzenlenmiş olmasına rağmen, raporu hazırlayan heyette ortopedi uzmanı ve plastik cerrahi uzmanının bulunmadığı, maluliyetin tayini konusunun teknik ve uzmanlık gerektirdiği ve heyet teşekkülü yetersiz olan maluliyet raporunun esas alınarak sonuca gidilmesinin isabetli olmadığı anlaşılmaktadır.
+Bu durumda İtiraz Hakem Heyetince; davacıda oluşan arazlar dikkate alınarak kazaya ilişkin tüm tedavi evrakı eklenip (eksik varsa temini ile) dosyada bulunan sağlık kurulu raporu da irdelenmek ve davacı bizzat muayene edilmek suretiyle kaza tarihinde yürürlükte bulunan Maluliyet Tespiti İşlemleri Yönetmeliği hükümlerine uygun olarak ve içerisinde ortopedi uzmanı ve plastik cerrahi uzmanının da bulunduğu, davacının yerleşim yerine en yakın üniversite hastanesinin adli tıp anabilim dalı bölümünden, davacıda oluşan yara nedbesinin (skar) keloid veya hipertrofik skar niteliğinde olup olmadığı hususlarına da dikkat edilerek davacının kaza nedeniyle uğradığı çalışma gücü kaybı bulunup bulunmadığı ve varsa oranı konusunda ayrıntılı, gerekçeli ve denetime elverişli, kaza ile illiyet bağı kuran ve arazın süreklilik arz edip etmediği hususlarını kapsar şekilde rapor alınarak (usuli kazanılmış haklar gözetilmek suretiyle) sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup kararın bozulması gerekmiştir.
+3.6100 sayılı Hukuk Muhakemeleri Kanunu’nun 266. ve devamı maddeleri gereğince, çözümü özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar verilir.
+Dosyadaki bilgi ve belgeler incelendiğinde; meydana gelen 10.11.2014 tarihli kaza nedeniyle kolluk görevlileri tarafından kaza tespit tutanağının düzenlendiği, buna göre davacı sürücünün kusurunun bulunmadığının, zorunlu trafik sigortası bulunmayan araç sürücüsünün ise manevra kurallarını ihlal etmesi nedeniyle kusurlu olduğunun tespit edildiği, Uyuşmazlık Hakem Heyetince kusur raporu alınmadan davalı taraf araç sürücüsünün %100 oranında kusurlu olduğu kabulüne göre tazminata karar verildiği, davalı tarafın itirazlarının İtiraz Hakem Heyetince reddedildiği anlaşılmaktadır.
+Olayın meydana geliş şekli, kaza tespit tutanağındaki kusur tayini ile bağlı kalınarak başkaca kusur araştırması yapılmaması, hakemce kusur bilirkişi raporu alınmaması gibi hususlar değerlendirildiğinde, kusur oranlarına ilişkin yapılan araştırma yeterli görülmemiş olup eksik inceleme ile hüküm kurulamaz.
+Şu durumda İtiraz Hakem Heyetince; dava konusu trafik kazasına ilişkin ceza soruşturma dosyası da dosya arasına alınarak tüm deliller değerlendirilmek suretiyle tarafların olaydaki kusur oranlarının tespiti için üç kişilik uzman bilirkişi heyetinden oluşabilecek çelişkiyi de giderecek mahiyette, oluşa uygun, denetime elverişli, ayrıntılı ve gerekçeli rapor alınıp sonucuna göre karar verilmesi gerekirken eksik inceleme ve araştırma sonucu hüküm kurulmuş olması doğru değildir.
+
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2.Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Aşağıda yazılı temyiz harcının temyiz eden davacıya yükletilmesine,
+Peşin alınan temyiz harcının istek halinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+30.01.2025 tarihinde oy birliğiyle karar verildi.
