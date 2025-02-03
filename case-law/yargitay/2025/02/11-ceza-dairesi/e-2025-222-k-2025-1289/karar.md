@@ -1,0 +1,58 @@
+11. Ceza Dairesi 2025/222 E. , 2025/1289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2008/413 E., 2012/1 K
+SUÇ : Dolandırıcılık
+İNCELEME KONUSU
+KARAR : İnfazın aynen devamına dair ek karar
+KANUN YARARINA
+BOZMA YOLUNA
+BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+İstanbul 50. Asliye Ceza Mahkemesinin, 12.06.2017 tarihli ve 2008/413 Esas, 2012/1 Karar sayılı ek kararının itiraz edilmeksizin kesinleştiği belirlenmiştir.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 309/1. madddesi uyarınca, 28.12.2024 tarihli ve 2024/4677 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 14.01.2025 tarihli ve KYB-2025/3232 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+A. Kanun Yararına Bozma İstemi
+Yargıtay Cumhuriyet Başsavcılığının, 14.01.2025 tarihli ve KYB-2025/3232 sayılı kanun yararına bozma isteminin;
+" 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı Kanun’un 253. maddesinin 6. fıkrasında yer alan, "Resmî mercilere beyan edilmiş olup da soruşturma dosyasında yer alan adreste bulunmama veya yurt dışında olma ya da başka bir nedenle mağdura, suçtan zarar görene, şüpheliye veya bunların kanunî temsilcisine ulaşılamaması halinde, uzlaştırma yoluna gidilmeksizin soruşturma sonuçlandırılır." şeklindeki,
+5271 sayılı Kanun’un 253. maddesinin 4. fıkrasında yer alan, '' Soruşturma konusu suçun uzlaşmaya tâbi olması ve kamu davası açılması için yeterli şüphenin bulunması hâlinde, dosya uzlaştırma bürosuna gönderilir. Büro tarafından görevlendirilen uzlaştırmacı, şüpheli ile mağdur veya suçtan zarar görene uzlaşma teklifinde bulunur. Şüphelinin, mağdurun veya suçtan zarar görenin reşit olmaması halinde, uzlaşma teklifi kanunî temsilcilerine yapılır. Uzlaştırmacı, uzlaşma teklifini açıklamalı tebligat veya istinabe yoluyla da yapabilir. Şüpheli, mağdur veya suçtan zarar gören, kendisine uzlaşma teklifinde bulunulduktan itibaren üç gün içinde kararını bildirmediği takdirde, teklifi reddetmiş sayılır.'' şeklindeki,
+Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 7/12. maddesinde yer alan, "Resmî mercilere beyan edilmiş olup da soruşturma veya kovuşturma dosyasında yer alan adreste bulunmama veya yurt dışında olma ya da başka bir nedenle mağdura, suçtan zarar görene, şüpheliye, sanığa veya kanunî temsilcisine ulaşılamaması hâlinde soruşturma veya kovuşturma konusu suçla ilgili uzlaştırma yoluna gidilmez." şeklindeki,
+Aynı Yönetmeliğin 29/7. maddesinde yer alan, "Uzlaşma teklifinde bulunmak için çağrı; telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle de yapılabilir. Ancak, bu
+
+çağrı uzlaşma teklifi anlamına gelmez." şeklindeki,
+Anılan Yönetmeliğin 29/6. maddesinde yer alan, "uzlaştırmacının uzlaşma teklifinde bulunacağı şüpheli, sanık, katılan, mağdur veya suçtan zarar gören ya da kanunî temsilcilerine iletişim araçlarıyla ulaşılamaması hâlinde açıklamalı uzlaşma teklifi büro aracılığıyla yapılır." şeklindeki,
+Bahsi geçen Yönetmeliğin 29/5. maddesinde yer alan, "Uzlaştırmacı, uzlaşma teklifini büro aracılığıyla açıklamalı tebligat, istinabe veya Ses ve Görüntü Bilişim Sistemi (SEGBİS) yoluyla da yapabilir." şeklindeki,
+7201 sayılı Tebligat Kanunu'nun 10/1. maddesinde yer alan, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır." şeklindeki,
+Aynı Kanun'un 21/1-2. maddesinde yer alan, "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır. Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." şeklindeki düzenlemeler hep birlikte değerlendirildiğinde;
+Somut olayda, uzlaştırmacı tarafından sanığa telefon ile ulaşılamaması üzerine uzlaştırma bürosu tarafından sanığın en son adresine gönderilen ve uzlaştırma teklifini içeren tebligatın bila tebliğ iade edildiğinden bahisle uzlaşma sağlanamadığına ilişkin rapor düzenlenmiş ise de; öncelikle sanığın 21/02/2010 tarihinde mahkeme huzurunda beyan etmiş olduğu bilinen son adresine kendisine uzlaştırma teklifinde bulunulduktan itibaren üç gün içinde kararını bildirmediği takdirde teklifi reddetmiş sayılacağını içeren ihtarlı tebligat yapılması gerektiği, bu tebligatın bila tebliğ dönmesi durumunda mernis adresi bulunup bulunmadığı sorularak mernis şerhi düşülerek 7201 sayılı Kanun'un 21/2. maddesi gereğince tebliğ edilmesi gerektiği gözetilmeden, sanık adına başkaca bir adrese gönderilen tebligatın bila tebliğ iade gelmesi üzerine uzlaşma sağlanamadığı şeklinde düzenlenen raporun usulünce tanzim edilmediği ve suçun asıl mağduru Mehmet Faruk
+
+Hıdır'a hiç uzlaşma teklifinde bulunulmaması nedeniyle de raporun usulünce tanzim edilmediği gözetilmeden, yazılı şekilde uzlaşma sağlanamadığından bahisle infazın aynen devamına karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+B. Değerlendirme ve Gerekçe
+1. 5237 sayılı Kanun’un 157. maddesinde düzenlenen dolandırıcılık suçunun, 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesine göre uzlaşma kapsamına alındığı belirlenmiştir.
+2. Karar tarihinde yürürlükte bulunan 5271 sayılı Kanun’un "Mahkeme tarafından uzlaştırma" başlıklı 254. maddesi;
+"(1) Kamu davası açıldıktan sonra kovuşturma konusu suçun uzlaşma kapsamında olduğunun anlaşılması halinde, kovuşturma dosyası, uzlaştırma işlemlerinin 253 üncü maddede belirtilen esas ve usûle göre yerine getirilmesi için uzlaştırma bürosuna gönderilir.
+(2) Uzlaşma gerçekleştiği takdirde, mahkeme, uzlaşma sonucunda sanığın edimini def’aten yerine getirmesi halinde, davanın düşmesine karar verir. Edimin yerine getirilmesinin ileri tarihe bırakılması, takside bağlanması veya süreklilik arzetmesi halinde; sanık hakkında, 231 inci maddedeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilir. Geri bırakma süresince zamanaşımı işlemez. Hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, uzlaşmanın gereklerinin yerine getirilmemesi halinde, mahkeme tarafından, 231 inci maddenin onbirinci fıkrasındaki şartlar aranmaksızın, hüküm açıklanır."
+Şeklindedir.
+3. Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 29/6. maddesinde; "Uzlaştırmacının uzlaşma teklifinde bulunacağı şüpheli, sanık, katılan, mağdur veya suçtan zarar gören ya da kanunî temsilcilerine iletişim araçlarıyla ulaşılamaması hâlinde açıklamalı uzlaşma teklifi büro aracılığıyla yapılır. Bu işlem uzlaştırmacının, büroya başvurarak teklif formunu vermesi üzerine gerçekleştirilir.
+" denilmektedir.
+4. 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 10. maddesinin birinci ve ikinci fıkraları; "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. (Ek fıkra: 11/1/2011-6099/3 md.) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." ve aynı Kanun'un 21/2. maddesinde; (Ek fıkra:
+
+11/1/2011-6099/5 md.) Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." şeklinde düzenlenmiştir.
+5. Ceza Muhakemesinde Uzlaştırma Yönetmeliği ve 7201 sayılı Kanun hükümleri uyarınca, kendisine uzlaştırma işlemlerini gerçekleştirmek üzere dosya tevdi edilen uzlaştırmacının öncelikle uzlaşma teklifi yapılacak ilgililere telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle uzlaşma teklifi yapmak üzere çağrı yapması, şayet belirtilen şekilde çağrı yapılamaz ise bu defa uzlaştırmacının ilgili savcılık nezdinde kurulmuş uzlaştırma bürosundan uzlaşma teklifi yapılmasını talep etmesinin gerektiği; böyle bir taleple karşılaşan büronun da öncelikle muhatabın bilinen son adresine tebligat çıkartması, tebligatın iade edilmesi durumunda da muhatabın MERNİS adresi tespit edilerek MERNİS şerhi ile 7201 sayılı Kanun'un 21/2. maddesine göre tebligat yapılması, MERNİS adresinin bulunmaması halinde ise kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan Kanun'un 35. maddesine göre tebliğ işlemi yapılması gerekmektedir.
+6. Bu kapsamda inceleme konusu dava dosyası değerlendirildiğinde; 29.05.2017 tarihli uzlaştırma raporuna göre, telefonla irtibat kurulan şikâyetçi ...'in uzlaşma teklifini kabul ettiğini bildirmesine karşın, hükümlü yönünden uzlaştırma bürosu tarafından öncelikle hükümlünün bilinen son adresine tebligat çıkartılması, tebligatın iade edilmesi durumunda da MERNİS adresine 7201 sayılı Kanun'un 21/2. maddesine göre tebliğ işlemi yapılması ve birden fazla mağdurun bulunduğu hallerde tüm mağdurlara usulüne uygun olarak uzlaşma teklifinde bulunulması gerektiği gözetilmeden, hükümlüye telefonla ulaşılamaması üzerine bilinen en son adresi olan sorguda bildirdiği adresinden farklı bir adrese çıkartılan tebligatın iade edilmesi, bununla birlikte atılı suçtan zarar gören ve Mardin 1. Asliye Ceza Mahkemesinde 20.03.2008 tarihinde talimat yoluyla alınan beyanında hükümlüden şikâyetçi olduğunu bildirip katılma talebinde bulunmayan ...'a uzlaştırma teklifinde bulunulmaması gerekçeleriyle uzlaştırma işleminin usulsüz olduğu, bu itibarla dosyanın yeniden uzlaştırma bürosuna gönderilmesinden sonra sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi Kanun'a aykırı olup, kanun yararına bozma talebi yerinde görülmüştür.
+
+II. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. İstanbul 50. Asliye Ceza Mahkemesinin, 12.06.2017 tarihli ve 2008/413 Esas, 2012/1 Karar sayılı ek kararının, 5271 sayılı Kanun’un 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+3. Hükümlü hakkındaki İNFAZIN DURDURULMASINA, başka suçtan tutuklu ya da hükümlü değilse derhal TAHLİYESİNE,
+
+5271 sayılı Kanun’un 309/4-a. maddesi uyarınca gerekli işlemlerin yapılması için dava dosyasının, mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+03.02.2025 tarihinde karar verildi.
