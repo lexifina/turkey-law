@@ -1,0 +1,28 @@
+4. Hukuk Dairesi 2023/3661 E. , 2025/1525 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/122 E., 2023/122 K.
+SAYISI : 2023/İHK-7539
+SAYISI : K-2023/1906
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usûl eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalının ZMSS poliçesi ile sigortaladığı aracın, müvekkilinin sevk ve idaresindeki motosiklete 03.05.2021 tarihinde çarpması sonucunda yaralamalı iki taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, davalı tarafa başvuru yapılsa da ödeme yapılmadığını beyanla fazlaya ilişkin hakları saklı kalması kaydıyla 4.400,00 TL sürekli iş göremezlik tazminatı ve 600,00 TL rapor ücreti olmak üzere toplam 5.000,00 TL'nin sigorta şirketine yapılan başvuru tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsilini talep etmiş; ıslah dilekçesiyle talebini 238.371,88 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı tarafça cevap dilekçesi ibraz edilmemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararıyla; davanın kabulü ile 238.371,88 TL tazminatın 17.06.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine ve davacı vekil ile temsil olunduğundan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 9.200,00 TL vekalet ücretinin davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararıyla; hükme esas alınan maluliyet raporunun karar tarihindeki yönetmelik hükümlerine göre hazırlanmış olmasına, tazminat hesabının Yargıtay içtihatlarına uygun olarak TRH 2010 Yaşam Tablosunun ve progresif rant yönteminin kullanılması suretiyle yapılmasına, kusur takdirinin kazanın oluş şekline uygun olmasına göre itirazların reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; davacının sunmuş olduğu maluliyet raporunun hükme esas alınamayacağını, sunulan maluliyet raporunun kaza tarihindeki yönetmelik hükümlerine göre alınmadığını, müvekkilince alınan uzman mütalaası ile hükme esas alınan maluliyet raporu arasında çelişki bulunduğunu, maluliyet oranının tespiti için Adli Tıp Kurumundan rapor alınması gerektiğini, davacının dava konu kaza nedeniyle elde etmiş olduğu gelirin bulunması halinde elde edilen bu gelirlerin hesaplanan tazminattan mahsup edilmesi gerektiğini, nitekim dava konusu olayın aynı zamanda iş kazası niteliğinde olduğunu, tazminat hesabında TRH 2010 Yaşam Tablosu ile %1,8 teknik faiz yönteminin kullanılması suretiyle ve asgari ücret üzerinden hesaplama yapılması gerektiğini, müvekkili aleyhine geçici iş göremezlik tazminatına, bakıcı giderine hükmedilmesinin hukuka aykırı olduğunu, müvekkilinin sigortalı aracın sürücüsünün kusuru oranında sorumlu olduğunu ve kusur durumunun tespiti için bilirkişi raporu alınması gerektiğini, sigortalı araç sürücüsünün kazanın gerçekleşmesine ilişkin olarak kastının mevcut olması halinde müvekkilinin sorumluluğunun bulunmadığını, davacı yararına hükmedilen vekalet ücretinin Avukatlık Asgari Ücret Tarifesine göre hesaplanan miktarın 1/5'i oranında olması gerektiğini belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalı ... tarafından ZMSS poliçesi ile teminat altına alınan aracın, davacının sevk ve idaresindeki motosiklete çarpması sonucu meydana gelen iki taraflı trafik kazası sonucunda davacının yaralanıp malul kalması nedeniyle uğradığı sürekli iş göremezlik tazminatı ve bakıcı gideri tazminatı istemine ilişkindir.
+1-Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına, maluliyet raporunun kaza tarihindeki yönetmelik hükümlerine göre hazırlanmış olmasına, TRH 2010 Yaşam Tablosunun ve progresif rant hesap yönteminin kullanılması suretiyle hesap yapılan bilirkişi raporunun hükme esas alınmasında isabetsizlik olmamasına, kazanın meydana geliş şekli itibariyle kusur takdirinin oluşa uygun olmasına ve kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2-Davacının polis memuru olduğu ve trafik kazasının görevi sırasında gerçekleştiği dosya kapsamından anlaşılmaktadır. İtiraz Hakem Heyetince, uyuşmazlık konusu kaza nedeniyle davacıya 2330 sayılı Yasa kapsamında nakdi tazminat ödenip ödenmediği hususunda herhangi bir araştırma yapılmadan hüküm kurulmuştur. Bu durumda İtiraz Hakem Heyetince, 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun dahilinde davacıya bir ödeme yapılıp yapılmadığı, ödeme yapılmışsa ödenen bedelin neye ilişkin olduğu (maddi-manevi tazminat miktarlarının ayrı ayrı belirtilmesi) araştırılarak sonucuna göre karar verilmesi gerekirken eksik araştırma sonucu karar verilmiş olması doğru görülmemiş ve kararın açıklanan nedenle bozulması gerekmiştir.
+
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2.Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA, Peşin alınan temyiz harcının istek hâlinde davalıya iadesine, Dosyanın mahkemeye gönderilmesine, 03.02.2025 tarihinde oy birliğiyle karar verildi.
