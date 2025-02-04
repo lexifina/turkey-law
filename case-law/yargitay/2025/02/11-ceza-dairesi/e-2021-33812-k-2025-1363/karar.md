@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2021/33812 E. , 2025/1363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2012/238 E., 2016/31 K.
+SUÇLAR : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, özel belgede sahtecilik
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A. Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan kurulan hükümler yönünden;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, öne sürülen diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Mahkemece hükmün gerekçesinde sanıklara yüklenen suçun yasal unsurlarının oluşmadığı kabul edilmesine rağmen, CMK’nin 223/2-a maddesi yerine, aynı Kanun’un 223/2-b maddesi uyarınca beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarındaki “223/2-b” ibaresinin çıkartılarak yerine “223/2-a” ibaresi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+B. Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında özel belgede sahtecilik suçundan kurulan beraat, sanıklar ... ve ... hakkında özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından kurulan beraat hükümleri yönünden;
+Sanıklar ..., ..., ..., .., ..., ..., ..., ..., ..., ..., ..., ..., ...'a yüklenen özel belgede sahtecilik suçunun 5237 sayılı TCK'nın 207/1. maddesindeki cezasının türü ve üst haddine göre, aynı Kanun'un 66/1-e ve 67/2-a maddeleri gereği öngörülen 8 yıllık olağan dava zamanaşımının, kesen son sebep olan sanıkların sorgularının yapıldığı tarihlerden temyiz inceleme tarihine kadar gerçekleşmiş olduğu, sanık ...'in UYAP aracılığıyla MERNİS üzerinden temin edilen nüfus kaydına göre hükümden sonra 02.09.2021 tarihinde sanık ...'in ise 03.12.2022 tarihinde öldüğü anlaşılmakla ve bu itibarla Cumhuriyet savcısı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında özel belgede sahtecilik suçundan açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca gerçekleşen olağan dava zamanaşımı nedeniyle, sanıklar ... ve ... hakkında özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca ölüm nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.02.2025 tarihinde karar verildi.
