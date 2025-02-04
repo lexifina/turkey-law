@@ -1,0 +1,29 @@
+Danıştay 5. Daire Başkanlığı 2023/2136 E. , 2025/526 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/2136
+Karar No : 2025/526
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : 677 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali ile bu işlem nedeniyle yoksun kaldığı özlük haklarının iadesine, parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Hakkında yürütülen ceza yargılaması neticesinde etkin pişmanlık hükümleri kapsamında hükmün açıklanmasının geri bırakılmasına (HAGB) karar verildiği, hakkında verilen hükmün açıklanmasının geri bırakılması kararının herhangi bir hukuki sonuç doğurmayacağı, Mahkemenin ret kararında FETÖ/PDY terör örgütünün hangi eylemlerine iştirak ettiğinin açıklanmadığı, 17/25 Aralık sürecinden sonra bağlantısını kopardığı, suç ve cezaların şahsiliği ilkesinin ihlal edildiği, irtibat ve iltisak kavramlarının muğlak terimler olduğu, ele geçirilen SD kart içerisindeki kodlama bilgilerinin hukuka aykırı şekilde elde edildiği ve aleyhine delil olarak kullanılamayacağı, ByLock programının yalnızca örgüt tarafından kullanıldığını bilmediği, telefonuna indirip kısa süre kullandıktan sonra programı sildiği, ByLock'u kullandığını gösteren USER ID tespiti yapılamadığı, ByLock mesaj içeriklerinin tespit edilmesi ve örgütsel amaçla kullanılıp kullanılmadığının tespit edilmesi gerektiği, ByLock'a ait verilerin MİT tarafından istihbari çalışmalar çerçevesinde ele geçirildiği, bu sebeple adli ve idari bir davada delil olarak kullanılamayacağı, bildiklerini samimi şekilde anlattığı, Devlet'e olan sadakat yükümlülüğüne aykırı hareket ettiğine dair hiçbir somut delilin bulunmadığı, FETÖ/PDY'nin 26 Mayıs 2016 tarihinde terör örgütü olarak ilan edildiği, bu tarihten önceki fiillerin örgütsel faaliyet olarak kabul edilemeyeceği, savunma hakkı tanınmadığı, masumiyet karinesinin, suç ve cezaların kanuniliği ve geriye yürümezliği ilkelerinin ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının gerekçe eklenmek suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Bununla birlikte, hakkında yürütülen ceza yargılaması sonucunda ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile FETÖ/PDY silahlı terör örgütüne üye olma suçunu işlediği sabit görülerek hapis cezası ile cezalandırılmasına karar verilen davacının, etkin pişmanlık hükümlerinin uygulanması suretiyle cezasından indirim yapıldığı ve hükmün açıklanmasının geri bırakılmasına karar verildiği görülmüştür. Masumiyet karinesi ilkesi gereği hükmün açıklanmasının geri bırakılması kararının, ilgilisi lehine veya aleyhine bir sonuç doğurmayacağı açık olmakla birlikte, ceza mahkemesi kararından bağımsız olarak, ceza yargılaması sırasında elde edilen delillerin, ilgililerin FETÖ/PDY silahlı terör örgütü ile iltisak veya irtibat düzeyinde bir ilişkisinin olup olmadığının belirlenmesi noktasında ayrıca değerlendirilmesi gerektiği açıktır.
+Bu açıdan, davacı hakkında yürütülen ceza yargılaması neticesinde verilen ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararında; "...sanık soruşturma ve kovuşturma aşamasında alınan ifadelerinde etkin pişmanlık hükümlerinden yararlanmak istediğini beyan ederek özetle; 2013 yılında Merzifon POMEM okuluna gittiğini, burada okurken örgütle tanıştığını, bu kapsamda örgütsel sohbet ve toplantılara gittiğini, bu süreçte ... isimli şahsın kendisine ByLock programını yüklemesini söylediğini, bu şekilde programı kullanmış olduğu ...... numaralı hattı üzerinden telefonuna yüklediğini, zaman zaman bu kişinin kendisine bu program üzerinden dini içerikli mesajlar gönderdiğini, ancak bir süre sonra örgütle bağlantısını kopardığını savunduğu ve bu kapsamda teşhisler yaptığı..." tespitleri, bakılmakta olan dava dosyasında yer alan diğer tespitler ile birlikte değerlendirildiğinde, etkin pişmanlıktan faydalanan davacının FETÖ ile iltisak ve irtibat düzeyindeki ilişkisinin kendi samimi ikrarı ile ortaya konulduğu anlaşılmaktadır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 04/02/2025 tarihinde oybirliğiyle kesin olarak karar verildi.
