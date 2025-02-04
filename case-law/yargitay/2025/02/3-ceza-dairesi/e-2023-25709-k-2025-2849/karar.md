@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2023/25709 E. , 2025/2849 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/226 E., 2022/1413 K.
+İLK DERECE MAHKEMESİ : İzmir 15. Ağır Ceza Mahkemesi
+SAYISI : 2021/77 E., 2021/611 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM :5271 sayılı CMK’nın 223/2-e maddesi uyarınca İlk Derece Mahkemesince verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, gerekçe içeriğine göre yapılan incelemede;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; Bölge adliye mahkemesi Cumhuriyet savcısı ile sanık müdafince temyiz isteminde ileri sürdükleri nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1 inci maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükmün ONANMASINA,
+Dava dosyasının 5271 sayılı CMK’nın 304 üncü maddesi uyarınca İzmir 15. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.02.2025 tarihinde karar verildi.
