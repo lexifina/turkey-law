@@ -1,0 +1,55 @@
+T.C. ANKARA 10. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2022/124 Esas - 2025/52
+
+T.C.
+ANKARA
+10. ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : 2022/124 Esas
+KARAR NO : 2025/52
+
+DAVA : Tazminat (Rücuen Tazminat)
+DAVA TARİHİ : 22/02/2022
+KARAR TARİHİ : 04/02/2025
+KARAR YAZIM TARİHİ : 12/02/2025
+
+Mahkememize açılan Tazminat davasının yapılan açık yargılaması sonunda;
+DAVA:
+Davacı vekili, dava dilekçesinde özetle, ...'ın müvekkili Kuruma ve ...Kurumsal Hiz. İnş. Otom. San. ve Tic. Ltd. Şti. Alehine...34. İş Mahkemesi 2017/166 Esas sayılı dosyası ile dava açtığını, davanın sonuçlanması ile...18. İcra Müdürlüğü'nün 2018/12539 sayılı icra takip dosyasına 113.089,08 TL ödeme yaptıklarını, ödenen bu tutardan dava dışı işçiyi çalıştırmaları sebebi ile gerek yanlar arasındaki sözleşmeler gerekse de yasal mevzuat hükümleri gereğince davalıların sorumlu olduklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL'nin ödeme tarihi olan 15.03.2021 tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep ve dava etmiştir
+CEVAP :
+Davalı ...Medya Yap. Eğt. Ve Yay. Hiz. Ltd. Şti. vekili 07.04.2022 tarihli cevap dilekçesinde özetle; yetki itirazında bulunduklarını, dava dışı işçi ...'ın müvekkili şirketten tüm alacaklarını aldığını, ödenmeyen bir alacağın bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Diğer davaların cevap dilekçelerine dosya içeriğinde rastlanılmamıştır.
+DELİLLER :
+Ankara 34. İş Mahkemesinin 2017/166 Esas sayılı dosyası istenilerek incelenmiş ve sureti dosyaya kazandırılmıştır.
+Ankara 18. İcra Dairesinin 2018/12539 esas sayılı takip dosyası istenilerek incelenmiş ve sureti dosyaya kazandırılmıştır.
+Ankara SGK Müdürlüğünden dava dışı işçi ...'ın SGK hizmet döküm belgelerinin ve iş yeri unvan listesi istenilerek dosyaya kazandırılmıştır.
+Tüm dosya kapsamı ve ön inceleme duruşmasında belirlenen uyuşmazlık konuları hakkında nitelikli hesap uzmanı bilirkişisinden alınan 30/07/2022 tarihli bilirkişi raporunda özetle, dava dışı işçiye ait iş yeri unvan listesinin, Ankara 34. İş Mahkemesi'nin 2017/166 Esas sayılı dosyasının, Ankara 18. İcra Müdürlüğü'nün 2018/12539 sayılı dosyasının celbinin gerektiğini yönünde görüş ve kanaatini bildirmiştir.
+Bilirkişi ek raporunda belirtilen eksik hususlar ikmal edilerek dosya ek rapor düzenlenmek üzere önceki bilirkişiye tevdi edilerek alınan 28/08/023 tarihli bilirkişi ek raporunda özetle; davacının rücu isteminin haklı ve kabul edilebilir olduğu kanaatine varılması halinde davalıların sorumluluk tutarları;
+¸
+olarak hesaplanmakla hukuki takdir ve değerlendirme mahkemeye ait olduğu yönünde görüş ve kanaatini bildirmiştir.
+Mahkemenin 22.10.2024 tarihli duruşmasında davacı vekiline ödemeye ilişkin tüm belgeleri sunması için süre verilmiş olup sunulan belgelerde 109.932,15 TL ve 3.156,93 TL ödeme belgesi olduğu, bilirkişi tarafından hazırlanan raporda ise icra dosyalarına ödenen tutarın 119.304,05 TL üzerinden hesaplama yapıldığı anlaşılmakla davacının ödediği tutar gözetilerek yeniden hesaplama yapılması için önceki bilirkişiye tevdine karar verilerek, alınan 11/11/2024 tarihli bilirkişi ek raporunda özetle; ek rapor sonrası sunulan ödeme belgeleri ile ödenen tutarın 113.089,08 TL olarak kabulü halinde davalıların sorumluluk tutarları;
+¸
+Olarak tespit edilmekle hukuki takdir ve değerlendirme Mahkemeye ait olduğu yönünde görüş ve kanaatini bildirmiştir.
+DELİL DEĞERLENDİRME VE HUKUKİ GEREKÇE:
+Dava, Hizmet sözleşmesinden kaynaklanan rücuen alacak davasıdır.
+Uyuşmazlık davacının hizmet sözleşmesi kapsamında dava dışı işçi ... için yapılan kıdem tazminatı , ihbar tazminatı, fazla mesai ücreti alacağı, yıllık izin ücreti alacağı , UGBT Ücret alacağı ,hafta tatil ücreti alacağı ve ferilerine ilişkin ödeme için davalılara rücu hakkının olup olmadığı, yapılan ödemenin yerinde olup olmadığı, ve davalılara rücu edeceği miktarın ne kadar olduğu noktasında toplanmaktadır.
+Davacı dava dışı işçiye mahkeme kararına istinaden ödenen tazminatı ve ferilerinin rücusunu talep etmektedir.
+Davacı işveren 4857 sayılı iş kanunun 2 maddesi gereği dava dışı işçiye karşı tazminatlardan müteselsilen sorumlu olup ödeme yapmış ise de; Davacının davalılara rücu hakkının olup olmadığı değerlendirilmesinde taraflar arasındaki hizmet alım sözleşmesi hükümlerinin değerlendirilmesi gerekmektedir. Taraflar arasında düzenlenen sözleşmeler ve eki şartnamelerde davacının işveren olarak işçilik alacaklarından sorumlu olduğuna dair açık bir hüküm olmadığı anlaşılmıştır
+Yargıtay 23. Hukuk dairesinin (2019/2339 esas 2021/225 karar) içtihadında; taraflar arasında yapılan hizmet alım sözleşmelerinde işverenin işçilik alacaklarından sorumlu olacağına dair sözleşmede açık bir hüküm bulunmaması halinde işverenin işçiyi çalıştıran yüklenicilerden ödediği bedeli ve ferilerinin tamamını talep etme hakkı bulunduğuna dair kararları bulunmaktadır.
+Dosya kapsamında bulunan hizmet alım sözleşmeleri, ödeme belgeleri, bilirkişi raporu, yargı içtihatları değerlendirildiğinde; Davacının hizmet alım sözleşmeleri gereği ödediği işçilik tazminat alacaklarının tamamını davalıdan rücu edebileceği, davacının dava dışı işçi için ödediği kıdem tazminatı ve ferilerinden davalı şirketlerin kendi ihale dönemleri ile orantılı olarak sorumlu olacakları, ihbar tazminatından son işverenin sorumlu olacağı, fazla mesai ücreti alacağı ve ferilerinden dava dışı işçinin çalıştığı dönem açısından sorumlu olacakları, yıllık izin ücreti alacağından ise yargıtay içtihatlarına göre son işverenin sorumlu olacağı, dosya kapsamında alınan 11/11/2024 tarihli 2 ek bilirkişi raporuna göre dava dışı işçinin davalı şirketlerde çalıştığı sürelerin tespit edildiği, her bir şirketin ayrı ayrı sorumlu olduğu dönem belirlenmiştir. 11/11/2024 tarihli bilirkişi raporu denetime elverişli bulunmakla hükme esas alınmış olup davacı da bilirkişi raporunda belirlenen oranlar üzerinden alacağını tahsilini talep etmekle, aşağıdaki şekilde ödeme tarihinden itibaren avans faizine hükmedilmiştir.
+HÜKÜM :
+Yukarıda açıklanan nedenlere, kararın dayandığı yasal ve hukuksal gerekçeye, dosyadaki kanıtlara göre;
+Davanın KABULÜNE;
+1.a-17.563,24 TL'nin ödeme tarihi olan 15/03/2021 tarihinden itibaren işleyecek avans faizi ile davalı ...Tanıtım Ve Güvenlik Sistemleri Sanayi ve Dış Ticaret Limited Şirketi'nden alınarak davacıya ödenmesine,
+1.b-32.127,93 TL'nin ödeme tarihi olan 15/03/2021 tarihinden itibaren işleyecek avans faizi ile davalı ...Medya Yapım Eğitim ve Yayıncılık Hizmetleri Limited Şirketi'nden alınarak davacıya ödenmesine,
+1.c-29.402,67 TL'nin ödeme tarihi olan 15/03/2021 tarihinden itibaren işleyecek avans faizi ile davalı 5M Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Anonim Şirketi'nden alınarak davacıya ödenmesine,
+1.d-4.970,23 TL'nin ödeme tarihi olan 15/03/2021 tarihinden itibaren işleyecek avans faizi ile davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Anonim Şirketi'nden alınarak davacıya ödenmesine,
+1.e-29.025,00 TL'nin ödeme tarihi olan 15/03/2021 tarihinden itibaren işleyecek avans faizi ile davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi'nden tahsili ile davacıya ödenmesine,
+2.-492 Sayılı Harçlar Kanunu gereğince, alınması gereken 7.725,11 TL nispi karar ve ilam harcından peşin alınan 170,78 TL ile 1.761,00 TL ıslah harcı olmak üzere toplam 1.931,78 TL harcın mahsubu ile noksan olan 5.793,33 TL'nin davalılardan tahsili ile hazineye irad kaydına, (davalı ...Tanıtım ve Güvenlik Sistemleri Sanayi ve Dış Ticaret Limited Şirketi'nin 900,29 TL'den, davalı ...Medya Yapım Eğitim ve Yayıncılık Hizmetleri Limited Şirketi'nin 1.645,31 TL'den, davalı...Kurumsal Hizmetler İnşaat Otomotiv Sanayi Ve Ticaret Anonim Şirketi'nin 1.505,68 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Anonim Şirketi'nin 254,90 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi'nin 1.487,15 TL'den sorumlu tutulmalarına)
+3.-Avukatlık Asgari Ücret Tarifesi uyarınca, davacı yararına hesaplanan 30.000,00 TL vekalet ücretinin davalılardan alınarak, kendisini vekil ile temsil ettiren davacıya verilmesine, (davalı ...Tanıtım ve Güvenlik Sistemleri Sanayi ve Dış Ticaret Limited Şirketi'nin 4.662,00 TL'den, davalı ...Medya Yapım Eğitim ve Yayıncılık Hizmetleri Limited Şirketi'nin 8.520,00 TL'den, davalı...Kurumsal Hizmetler İnşaat Otomotiv Sanayi Ve Ticaret Anonim Şirketi'nin 7.797,00 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Anonim Şirketi'nin 1.320,00 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi'nin 7.701,00 TL'den sorumlu tutulmalarına)
+4.-Arabuluculuk aşamasında harcanan 1.640,00 TL giderin davalılardan tahsili ile hazineye gelir kaydına, (davalı ...Tanıtım ve Güvenlik Sistemleri Sanayi ve Dış Ticaret Limited Şirketi'nin 254,86 TL'den, davalı ...Medya Yapım Eğitim ve Yayıncılık Hizmetleri Limited Şirketi'nin 465,76 TL'den, davalı...Kurumsal Hizmetler İnşaat Otomotiv Sanayi Ve Ticaret Anonim Şirketi'nin 426,24 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Anonim Şirketi'nin 72,17 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi'nin 420,99 TL'den sorumlu tutulmalarına)
+5.-Davacı tarafça yatırılan 80,70 TL başvurma harcı, 170,78 TL peşin harç ile 1.761,00 TL ıslah harcı olmak üzere toplamı 2.012,48 TL'nin davalılardan tahsili ile davacıya ödenmesine, (davalı ...Tanıtım ve Güvenlik Sistemleri Sanayi ve Dış Ticaret Limited Şirketi'nin 312,74 TL'den, davalı ...Medya Yapım Eğitim ve Yayıncılık Hizmetleri Limited Şirketi'nin 571,54 TL'den, davalı...Kurumsal Hizmetler İnşaat Otomotiv Sanayi Ve Ticaret Anonim Şirketi'nin 523,05 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Anonim Şirketi'nin 88,55 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi'nin 516,60 TL'den sorumlu tutulmalarına)
+6.-Davacı tarafından yapılan 5.543,50 TL tebligat/posta/müzekkere masrafı ve bilirkişi ücreti yargılama giderinin davalılardan alınarak davacıya verilmesine, (davalı ...Tanıtım ve Güvenlik Sistemleri Sanayi ve Dış Ticaret Limited Şirketi'nin 861,46 TL'den, davalı ...Medya Yapım Eğitim ve Yayıncılık Hizmetleri Limited Şirketi'nin 1.574,35 TL'den, davalı...Kurumsal Hizmetler İnşaat Otomotiv Sanayi Ve Ticaret Anonim Şirketi'nin 1.440,75 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Anonim Şirketi'nin 243,92 TL'den, davalı ...Kurumsal Hizmetler İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi'nin 1.423,01 TL'den sorumlu tutulmalarına)
+7.-Taraflarca yatırılan gider ve delil avansının kullanılmayan kısmının karar kesinleştiğinde ve talep halinde taraflara iadesine,
+Dair, davacı vekilinin, davalı ...Medya vekilinin yüzüne karşı, diğer davalıların yokluğunda, dava değeri istinaf kesinlik sınırı altında kaldığından kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı. 04/02/2025
+
+*Bu belge 5070 sayılı Yasa hükümlerine göre elektronik olarak imzalanmıştır.
