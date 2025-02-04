@@ -1,0 +1,48 @@
+1. Hukuk Dairesi 2023/2614 E. , 2025/337 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+SAYISI : 2020/1701 E., 2023/561 K.
+İLK DERECE MAHKEMESİ : Bursa 2. Asliye Hukuk Mahkemesi
+SAYISI : 2019/262 E., 2020/109 K.
+
+Bölge Adliye Mahkemesi kararı, davacı vekili tarafından duruşma istekli olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 04.02.2025 Salı günü duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
+
+Belli edilen günde, temyiz eden davacı ... vekili Avukat ... ... ile temyiz edilen davalılar ... vd. vekili Avukat ... ... geldiler. Gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. Temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı; davalı kardeşi ...'ın 6.000 m2'lik yerde 2000 m2'lik miras hakkının olduğunu söyleyerek kendisini (davacıyı) ikna edip tapuda kayıtlı 2/12 hissesinin kendisine satılmasını istediğini, satış tapuda gerçekleştikten sonra dava konusu ... Mahallesi 132 ada 75 parselin gerçek alanın 6.000 m2 değil de 39.438,20 m2 olduğunu öğrenince kandırıldığını ve yanıltıldığını anladığını, ayrıca ...'ın satış bedelini ödemediğini, daha sonra aldığı bu 2/12 hisseyi oğlu ...'a sattığını ileri sürerek satışa konu 2/12 hissenin davalı ... tapusundan iptali ile adına tesciline, olmadığı takdirde hisseye isabet eden bedelin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline karar verilmesini istemiştir.
+
+II. CEVAP
+Davalılar; davanın hak düşürücü süre içerisinde açılmadığını, davacı ...'ın 132 ada 75 parsel sayılı taşınmazın satış bedelini almış olduğunun tapu kayıtları ile sabit olduğunu, davacı her ne kadar dava dilekçesinde taşınmazın toplam alanının 39.438,20 metrekare olduğunu bilmediğini ileri sürmekte ise de Bursa Kadastro Mahkemesinin 1999/116 Esas, 2000/81 Karar sayılı mahkeme dosyası içeriğine göre; davacının gerek metrekareyi gerek kendisine ne kadar alanın düştüğünü bildiğini, taşınmazın ...'dan diğer davalı ...'a satış işleminde kanunen bir engel bulunmadığını belirterek davanın reddini savunmuşlardır.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla
+; davacı taraf her ne kadar ağabeyi olan davalı ...'ın dava konusu taşınmazın 2013 yılında 6.000 m² olduğunu ve kendisine 2.000 m² düştüğünü, bu kısmın kendisine satılması talebini kabul ettiğini, 06.12.2013 tarihinde satış işleminin gerçekleştiğini, ancak 15.05.2019 tarihinde taşınmazın aslında 39.438 m² olduğunu öğrendiğini, kendisinin taşınmazın yüz ölçümü konusunda hataya düştüğünü, aldatıldığını, davalı ...'ın daha sonra taşınmazı oğlu olan diğer davalı olan ...'ya devrettiğini, ...'nın da babasının iş ve işlemlerinden haberdar olduğunu, amacın devir işleminde çıkacak hile ve hatanın ortaya çıkmasının engellenmesi olduğunu, iradesinin fesada uğratıldığını iddia etmiş ise de dava konusu taşınmazın resmi şekilde tapuda devredildiği, satış akdinde taşınmazın yüz ölçümünün yazıldığı, davacının okur-yazar olduğu, devrin 2013 yılında gerçekleştiği, dinlenen davacı tanıklarından ...'ın beyanından da anlaşılacağı üzere davacı her ne kadar taşınmazın gerçek yüz ölçümünü 2019 yılında öğrendiğini beyan etmiş ise de satış tarihinden 2-3 yıl sonrasında davacının tanığa ağabeyinin kendisini kandırdığını, 20 dönüm olan yeri 6 dönüm zannettiğini beyan ettiği, davacının satış tarihinden 6 yıl sonra taşınmazın gerçek yüz ölçümünün 39.438 m² olduğunu öğrendiği iddiasının yerinde olmadığı, satıştan 2-3 yıl sonra 2015-2016 yıllarında davacının iradesinin fesada uğratıldığı hususunu öğrendiği, davanın 1 yıllık hak düşürücü sürede açılmadığı, bununla birlikte davanın süresinde açıldığı kabul edilse bile dava konusu taşınmazın yüz ölçümünün satış senedinde yazıldığı, davacının okur yazar olduğu, kaldı ki taşınmaza ilişkin Bursa Kadastro Mahkemesinin 1999/116 Esas, 2000/81 Karar sayılı ilamında taşınmazın yüz ölçümü ve niteliklerinin belirtildiği, verilen bu kararın davacı ...'in yüzüne karşı verildiği, davacının kendisine yüz ölçümünün hatalı söylenerek iradesinin fesada uğratıldığı hususunu ispat edemediği gerekçesiyle davanın reddine karar verilmiştir.
+
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili tarafından istinaf başvurusunda bulunulması üzerine, Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; somut olayda, satış tarihinin 06.12.2013, dava tarihinin 09.07.2019 olduğu, davacı tanıkları ... ve ...'ın beyanları ile satıştan 3 yıl sonra davacının, kardeşi olan davalı tarafından kandırıldığını, küçük tarlayı sattığını sandığını söylediğini belirtmeleri karşısında bir yıllık hak düşürücü sürenin dolduğunun anlaşıldığı, hak düşürücü süre yönünden kamu düzenine ilişkin olması sebebiyle re'sen dikkate alma zorunluluğu bulunduğu, bu durumda yemin teklif edilemeyeceği gözetilerek istinaf başvurusunun HMK'nın 353/1-b-1. maddesi gereğince esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesi ile; müvekkilinin dava konusu taşınmazın bulunduğu ... mevkiinde dava dışı 6.415, 82 metrekare büyüklüğünde bir taşınmazı daha bulunduğunu, müvekkilinin ağabeyi davalı ...'ın, ... mevkiinde toplam yüz ölçümü yaklaşık 6.000,00 metrekare olan taşınmaz üzerindeki müvekkiline intikal eden yaklaşık 2.000,00 metrekare büyüklüğünde payı satın almak istediğini söyleyerek iş bu payı kendine satması konusunda ikna ettiğini, bunun üzerine tapu işlemlerinin davalı ... tarafından hazırlandığını, müvekkilinin sadece resmi usulü gerçekleştirmek için çağrı üzerine yapılan işlemi davalı ağabeyine güvenerek henüz bedel de almaksızın imzaladığını, satış işleminden sonra, mezkûr taşınmazın bulunduğu köyden uzakta şehir hayatı sürmekte olan müvekkilinin, anılan köydeki kişilerden iş bu taşınmazın büyüklüğünün yaklaşık 40.000,00 metrekare olduğuna ilişkin duyumlar aldığını, bunun üzerine ağabeyine duyduğu saygı ve ... ile iş bu duyumlar bütününde gerçeği öğrenmek amacıyla Osmangazi Tapu Müdürlüğüne yapmış olduğu 15.05.2019 tarihli 33111 numaralı başvuru ile taşınmazın yüz ölçümünün gerçekte 39.438,20 metrekare olduğunu öğrendiğini, tanıklar ..., ..., ..., ... beyanları ile davacının uzun yıllardır köye gelmediğinin anlaşıldığını, satış bedelinin ödenmediğini, davalının tapuda gösterilen satış bedelini ödedim şeklinde beyanda bulunduğunu, sonrasında hiç bir bedel almadan diğer davalı oğluna devrettiğini, davanın yasal süre içinde açıldığını, davacının tapudan gelen yazı cevabı üzerine hatayı öğrendiğini, terditli tazminat talepleri yönünden bir karar verilmediğini belirterek kararın bozulmasını talep etmiştir.
+
+B. Değerlendirme ve Gerekçe
+Dava, aldatma (hile) hukuki nedenine dayalı tapu iptali ve tescil, olmadığı takdirde bedel istemine ilişkindir.
+
+Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+Dosya içeriğinden ve toplanan delillerden; davacının kayden maliki olduğu 132 ada 75 parsel sayılı 39.438,20 metrekare yüz ölçümlü, tarla vasıflı taşınmazdaki 11/60 payını 06.12.2013 tarihli satış işlemi ile davalı kardeşi ...'a temlik ettiği, davalı ... tarafından ise adına kayıtlı diğer payları ile tevhit edilerek toplam 11/20 payın 27.12.2017 tarihinde satış yolu ile oğlu olan diğer davalı ...'ya devredildiği, davacının, davalı kardeşi ... tarafından çekişmeli taşınmazın 6.000 m2 olduğunu ve 2.000 metrekaresinin kendisine devredilmesini istediğini söyleyerek ve aldatma suretiyle iradesini fesada uğratarak dava konusu taşınmazın devrini sağladığını ileri sürerek eldeki temyize konu davayı 09.07.2019 tarihinde açtığı anlaşılmaktadır.
+
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup özellikle Bölge Adliye Mahkemesi kararının gerekçe kısmında yer alan ve eldeki dava ile alakası olmayan; "Dosya içerisindeki bilgi ve belgeler ile toplanan delillerden; dava konusu Bursa ili, Osmangazi ilçesi, ... Mah. 132 ada 75 parsel sayılı taşınmazın 11/60 payı davacı adına kayıtlı iken 06.12.2013 gün ve 9872 yevmiye sayılı işlemle, 70.000,00 TL bedel karşılığında dava dışı İsa Kayaalp'e satılarak temlik edildiği, dava dışı İsa Kayaalp'in de 24.10.2018 gün ve 9912 yevmiye sayılı işlemle 72.000,00 TL karşılığında davalı tüzel kişiliğe satılarak temlik edildiği görülmüştür." şeklindeki çekişmeli taşınmazın dava dışı İsa Kayaalp'e devrine ve devamına ilişkin kısmın maddi hatadan kaynaklandığı, gerekçenin devam eden kısmında dava konusu taşınmazla ilgili açıklamalara yer verildiği anlaşılmakla davacı vekili tarafından temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davacı vekilinin temyiz itirazlarının reddi ile temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 370/1 hükmü uyarınca ONANMASINA,
+
+Aşağıda yazılı 435,50 TL bakiye onama harcının temyiz eden davacıdan alınmasına,
+
+03.10.2024 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi uyarınca gelen temyiz edilen davalılar vekili için 28.000,00 TL duruşma vekalet ücretinin davacıdan alınmasına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+04.02.2025 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
