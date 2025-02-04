@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2024/21099 E. , 2025/809 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1860 E., 2024/1787 K.
+SUÇ : Uyuşturucu veya uyarıcı madde ticareti
+HÜKÜM : Hükmün düzeltilerek istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 22.04.2024 tarihli kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde:
+Temyiz incelemesine konu gerekçeli kararın, sanık ve müdafiinin yokluğunda verilip yalnızca sanık müdafiine 08.05.2024 tarihinde tebliğ edildiği anlaşılmakla; gerekçeli kararın hükmü temyize hak ve yetkisi bulunan sanık ...'a tebliğ edildiğine dair belgeye, UYAP kayıtlarında ve dava dosyasında yapılan incelemede rastlanılmadığı, ayrıntıları, Yargıtay Ceza Genel Kurulunun, 29.03.2023 tarihli ve 2022/6-599 Esas, 2023/192 Karar sayılı kararında açıklandığı üzere; müdafiinin süresi içinde temyiz kanun yoluna başvurmaması nedeniyle oluşan hukuki sonuçlardan, kendisine yapılan tebligata kadar hakkındaki mahkûmiyet hükümlerinden haberdar olmayan sanıkları sorumlu tutmanın, hak arama hürriyeti ve adil yargılanma ilkesi çerçevesinde etkin bir şekilde temyiz kanun yoluna başvurma hakkı ile bağdaşmayacağı hususu dikkate alındığında; sanık ve müdafiinin yokluğunda verilen 22.04.2024 tarihli mahkûmiyet hükmünün, kamu davasının asli bir süjesi ve tarafı, diğer bir ifadeyle cezanın sorumlusu olan sanığa, ayrıca tebliğ edilmesi gerektiği, bu itibarla, inceleme konusu gerekçeli kararın adı geçen sanığa tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde sanığa da tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, oy birliğiyle 04.02.2025 tarihinde karar verildi.
