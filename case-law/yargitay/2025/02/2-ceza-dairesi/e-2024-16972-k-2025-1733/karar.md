@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/16972 E. , 2025/1733 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/3338 E., 2024/1864K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEMYİZ EDENLER : Sanık müdafii
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, sanığın savunmalarının hüküm verilirken dikkate alınmadığına, sanık hakkında mahkemece verilen mahkûmiyet kararının haksız ve hukuka aykırı olduğuna, ilk derece mahkemesince kurulan mahkûmiyet hükmünün somut gerçeklikten uzak, hiçbir kesin delile dayanmayan bir hüküm mahiyetinde olduğuna, sanığın her ne kadar motosikleti almış olduğunu ifade etmiş ise de amacının motosikleti satıp kâr elde etmek olmadığına, sadece kullanmak amacıyla motosikleti aldığına, hırsızlık suçuna ilişkin olarak bir kastı bulunmadığına, suçun TCK'nın 146. maddesinde düzenlenen kullanma hırsızlığını oluşturduğuna, sanığın isnat edilen suçu işlediğine ve mahkûmiyete yeter herhangi bir delil bulunmadığından sanık hakkında beraat kararı verilmesi gerekirken aleyhine olacak şekilde yetersiz gerekçelerle mahkûmiyet hükmü kurulduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında şikâyetçiye yönelik eylemi sebebiyle hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Kızıltepe 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.02.2025 tarihinde oy birliğiyle karar verildi.
