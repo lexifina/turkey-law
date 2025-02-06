@@ -1,0 +1,16 @@
+9. Hukuk Dairesi 2024/14929 E. , 2025/1160 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2021/536 E., 2024/327 K.
+
+Taraflar arasında İlk Derece Mahkemesinde görülen ve istinaf incelemesinden geçen alacak davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda Dairece, İstanbul Bölge Adliye Mahkemesi 25. Hukuk Dairesi kararının kaldırılmasına ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
+İlk Derece Mahkemesi kararı davalılardan ... İnş. ... Tur. Otomotiv Paz. San. Tic. Ltd. Şti. vekili tarafından temyiz edilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 341/2 hükmü uyarınca, ilk derece mahkemeleri tarafından verilen ve miktar veya değeri 28.250,00 Türk lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-(b) hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Dosya içeriğine göre Dairenin bozma kararından sonra İlk Derece Mahkemesince, 6100 sayılı Kanun’un 373/4 hükmü uyarınca bozmaya uyularak verilen kararda davalı aleyhine hüküm altına alınan ve temyize konu edilen toplam miktar 12.823,94 TL olup belirtilen miktar, İlk Derece Mahkemesinin karar tarihi itibarıyla kesinlik sınırı olan 28.250,00 TL’nin altında kalmaktadır.
+KARAR
+Açıklanan sebeple,
+Davalı ... İnşaat ... Turz. Otom. Paz. Tic. Ltd. Şti. vekilinin temyiz dilekçesinin miktardan REDDİNE,
+Peşin alınan temyiz karar harcının istek hâlinde ilgiliye iadesine,
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+06.02.2025 tarihinde oy birliğiyle karar verildi.
