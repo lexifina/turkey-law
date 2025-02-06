@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2022/11043 E. , 2025/3214 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2240 E., 2020/558 K.
+İLK DERECE MAHKEMESİ : Ankara 13. Ağır Ceza Mahkemesi
+SAYISI : 2018/71 E., 2018/272 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1.Yapılan UYAP kontrolünde; Ankara 16. Ağır Ceza Mahkemesinin 2018/251 Esas, sayılı dosyası ile silahlı terör örgütüne üye olma suçundan .... hakkında yargılama yapıldığı ve ardışık arandığı tespit edilen sanığın tanık olarak dinlenildiği görülmekle, mahkemesinden sanığın ardışık arandığını gösteren HTS analiz raporları ile sanık ile birlikte ardışık olarak arandığı belirtilen ....nin tüm aşama ifadelerinin mahkemesinden getirtilmesi yine sanık hakkında Türkiye geneli HTS/BÜFE analiz raporları da temin edilerek başkaca asker şahıslarla ardışık olarak arandığı tespit edildiği takdirde, sanıkla birlikte aranan haklarında soruşturma ve kovuşturma bulunan şahısların tüm aşama ifadelerinin getirtilerek gerektiğinde bu kişilerin tanık sıfatıyla dinlenilmelerinden sonra tüm bu bilgi ve belgelerin CMK'nın 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunup değerlendirildikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma neticesinde yazılı şekilde hüküm kurulması,
+2.Sanığın mahkumiyetine esas alınan, suçun sübutu/vasfının tayini ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan tanık ... .'nin doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı CMK’nın 180/1-2-5 maddesi gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181/1 inci maddesinde öngörülen usule riayet edilmek suretiyle istinabe yoluyla dinlenilmeleri, ayrıca UYAP veri havuzundan araştırma yapılarak sanık hakkında herhangi bir tanık veya itirafçı beyanı olup olmadığının saptanması, bulunması halinde tüm bilgi ve belgelerin onaylı örneklerinin dosya içerisine getirilmesi, istinaf kanun yolu aşamasında dosyaya geldiği anlaşılan Ankara Cumhuriyet Başsavcılığının 2019/202711 soruşturma sayılı kovuşturmaya yer olmadığına dair kararı ile Kahramanmaraş İl Jandarma Komutanlığınca yapılan idari soruşturma dosyası evraklarının CMK’nın 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunması, gerekmesi halinde ilgili şahısların tanık olarak dinlenmelerinin sağlanması suretiyle sanığın hukuki durumunun buna göre takdir ve tayini gerekirken eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğname’ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 13. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.02.2025 tarihinde oy birliğiyle karar verildi.
