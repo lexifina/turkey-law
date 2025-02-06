@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "esas_no": "2024/2323",
+  "karar_no": "2025/167",
+  "decision_date": "2025-02-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1114819700",
+  "source_id": "1114819700",
+  "source_sha256": "c0ea25af14883c409a22bf7bb9294f903278f521eff0dda2c52ff62056d0ff42",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1114819700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
