@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2024/8356 E. , 2025/859 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 14.09.2022 tarih ve 2021/865 E.- 2022/2126 K. sayılı kararının kaldırılmasına, Adana 6. İcra Hukuk Mahkemesinin 18.11.2020 tarih ve 2019/606 E. - 2020/576 K. sayılı kararının bozulmasına dair Dairemizin 10/05/2023 tarihli doğrultusunda yukarıda tarih ve numarası yazılı ilk derece mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalılardan ... Teks. Tic. ve Paz. Ltd. Şti. tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2004 sayılı İcra ve İflas Kanunu'nun 364/1. maddesine göre Bölge Adliye Mahkemesi Hukuk Dairesince verilen ve miktar ve değeri elli sekiz bin sekiz yüz Türk Lirası’nı geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı, 01/01/2024 tarihinden itibaren üç yüz yetmiş sekiz bin iki yüz doksan Türk Lirası olarak uygulanmaktadır.
+Bununla birlikte, işbu temyize konu İlk Derece Mahkemesi karar tarihi itibariyle yürürlükte bulunan 2004 sayılı İcra ve İflas Kanunun ek madde 1/2. fıkrasına göre, 363 ve 364 üncü maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır.
+Uyuşmazlık, istihkak iddiasına/davasına ilişkin olup temyiz kesinlik sınırının tespiti bakımından istihkak iddiasına/davasına konu mahcuzun değeri (120.000,00-TL.) esas alınmaktadır.
+Somut olayda, İlk Derece Mahkemesinin karar tarihine göre uyuşmazlık konusu değerin, yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından, anılan İlk Derece Mahkemesi kararının temyiz kabiliyeti yoktur.
+5311 sayılı Kanunla değişik İİK.nin 364/1-2. maddeleri ve 6100 sayılı HMK'nin 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 07/02/2025 gününde oybirliğiyle karar verildi.
