@@ -1,0 +1,57 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ BAM 20. HUKUK DAİRESİ
+Esas-Karar No: 2022/2186 - 2025/270
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+20. HUKUK DAİRESİ
+
+ESAS NO : 2022/2186
+KARAR NO : 2025/270
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA 5. FİKRİ VE SINAÎ HAKLAR HUKUK
+MAHKEMESİ
+TARİHİ : 29/06/2022
+NUMARASI : 2021/233 E. - 2022/191 K.
+
+DAVACI :
+VEKİLİ :
+DAVALI :
+
+DAVANIN KONUSU :YİDK Kararının İptali, Marka Hükümsüzlüğü
+
+Taraflar arasında görülen davada Ankara 5. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 29/06/2022 tarih ve 2021/233 E. - 2022/191 K. sayılı kararın Dairemizce incelenmesi davacı tarafından istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+
+TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ : Davacı vekili, müvekkilinin uzun yıllardır yayıncılık ve eğitim sektöründe Türkiye çapında faaliyet gösteren, uzman öğretmenler tarafından kurulmuş ve işletilen bir kurum olduğunu, "...” markasını gerek yayıncılık, gerekse eğitim ve öğretim hizmetleri alanında kullanarak bu sektörlerde tanınan bir marka haline getirdiğini, davalı gerçek kişinin "... ..." ibareli başvurusuna yaptıkları itirazlarının dava konusu YİDK kararı ile nihai olarak reddedildiğini oysa dava konusu başvurunun "..." ibaresi nedeniyle müvekkilinin "..." ibareli markalarının serisi olarak algılanacağını, ayrıca müvekkilinin "..." ibaresinden oluşan 2014/06248 sayılı markasının da bulunduğunu, dava konusu başvurunun müvekkilinin markalarının tanınmışlığından haksız yarar sağlayacağını, davalı gerçek kişinin dava konusu ibareyi kullanımlarda "..." ibaresini ön plana çıkardığını ve başvurudaki diğer ibareleri kullanmadığını, bu hususun davalının kötü niyetinin açık bir tezahürü olduğunu ileri sürerek, TÜRKPATENT YİDK'ın 25.08.2021 tarihli ve 2021-M-6670 sayılı kararının iptali ile dava konusu başvurunun tescili halinde hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep etmiştir.
+
+Davalı ... vekili, müvekkili Kurum kararının usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
+Diğer davalı vekili, müvekkilinin 2017 yılında "... ..." ismiyle bir youtube kanalı ve facebook öğretmen grubu açtığını, akabinde dava konusu marka tescil başvurusunda bulunduğunu, müvekkiline ait marka ile davacıya ait markalar arasında iltibas tehlikesi oluşturacak derecede bir benzerlik bulunmadığını, nitekim müvekkili yayınlarında "..." şeklinde sunum yapıldığını savunarak davanın reddini istemiş, 20/03/2022 tarihli ıslah dilekçesi ile; davacıya ait "..." markasının SMK m.25/7 ve m.19/2 hükümleri uyarınca kullanılmadığına ilişkin def'i ileri sürmüştür.
+
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacının "..." ibareli markları ile dava konusu başvuru arasında SMK'nın 6/1 maddesi anlamına benzerlik bulunmadığı, davacının dava konusu başvuruya itirazında ileri sürmediği ancak dava dilekçesinde dayandığı 2014/06248 sayılı ve "..." ibareli markanın ise tescilli olduğu 16 ve 41.sınıftaki mal ve hizmetlerde kullanıldığının ispatlanamadığı, davacı yan, dava dışı 3.kişiden üzerinde "..." ibaresi mevcut okul giysilerini satın alarak öğrencilerine dağıttığı, davacının ister ücretsiz olsun, isterse ücreti mukabilinde olsun, öğrencilerine üzerinde "..." ibaresi yazan okul giysilerini dağıtmasının, 16 ve 41.sınıfta yer alan mal veya hizmetlerin sağlanması olarak nitelenemeyeceği, başka bir deyişle okul giysilerinin öğrencilere tedariki eyleminin, 16 ve 41.sınıfta yer alan mal veya hizmet sunumu olarak değerlendirilemeyeceği, bu nedenle, davacı yanın 2014/06248 sayılı "..." ibareli markasını, dava tarihinden önceki son 5 yıl içinde tescilli olduğu mal ve hizmetler üzerinde ciddi surette kullandığı iddiasını ispatlayamadığı kanaatine varıldığından, söz konusu marka; 6769 sayılı SMK m.25/7 hükmü uyarınca SMK m.6/1 hükmü bağlamında dava konusu markanın hükümsüzlüğüne mesnet olamayacağı, diğer taraftan "Şekil+..." markasının “eğitim ve öğretim hizmetleri” ve “basılı yayınlar ve yayıncılık hizmetleri”nde davacının uzun yıllara sari tanıtım faaliyetleri ile istikrarlı bir şekilde Türkiye genelinde kullanıldığı ve tanıtıldığı, bu markanın bahsi geçen hizmetlerde ve ürünlerde iyi bilindiği ve tanınmışlığa ulaştığı ancak dava konusu başvuru ile davacının "..." ibareli markaları arasına benzerlik bulunmadığından, SMK'nın 6/5 maddesi koşullarının da oluşmadığı, davacı yanın, davalı şahsın fiili olarak markasal kullanımlarında "..." ibaresini ön plana çıkardığını ileri sürerek davalı şahsın marka tescil başvurusunda kötü niyetli olduğunu ileri sürdüğü, bilirkişi raporunda da tespit edildiği üzere, davalı şahsa ait facebook ve youtube hesaplarında "..." ibaresinin markasal olarak ön planda olacak şekilde kullanımının bulunduğu tespit edilse de, söz konusu vakıanın, davaya konu marka başvurusu bakımından davalı şahsın tescil isteminde kötü niyetli olduğu anlamına gelmeyeceği, zira, somut olayda çözümlenmesi gereken hususun, davaya konu 2019/124116 sayılı "... ..." markasının tescil başvurusu esnasında davalı şahsın kötü niyetli olup olmadığı hususuna ilişkin olduğu, davalı şahsın fiili markasal kullanımının, davaya konu marka tescil başvurusunun genel görünümünden farklılaştığı, bu durumun davacı yana ait tescilli markalarına yanaşarak onun marka haklarına tecavüz teşkil eder mahiyette olduğu değerlendirilebilirse de, bu hususun eldeki davanın konusunu oluşturmadığı, davalı şahsın fiili markasal kullanımının tescil başvurusuna konu ettiği marka başvurusundan farklılaşmasının, tescil başvurusuna konu marka başvurusunun kötü niyetli olduğu sonucuna yol açmayacağı, zira, davalı şahsın fiili olarak koruma kapsamı dışında kalan bir işareti kullanmasının yaptırımının, kanun koyucu tarafından 6769 sayılı SMK m.29 vd. hükümlerinde marka hakkına tecavüz hükümleri ile düzenlendiği ve davacının, kanun koyucunun tecavüz eylemine yönelik ihdas ettiği kanuni düzenlemelerden yararlanarak davalı şahıs aleyhine hukuki takibat yapabileceği, dava konusu marka başvurusu bakımından, davalı şahsın kötü niyetli olduğuna hükmedebilmek için, davalı şahsın, davaya konu marka tescil başvurusunda bulunurken, spekülasyon, engelleme, şantaj, tuzak vb. gibi dürüst ticari uygulamalar ile bağdaşmayan bir kasıtla hareket etmesinin gerektiğinin dış aleme yansımış nesnel ve tutarlı vakıalardan anlaşılması gerektiği, ancak somut olayda, davalı şahsın dürüst ticari uygulamalar ile bağdaşmayan kötü niyetli bir kasıtla hareket ettiğini gösterir somut ve nesnel başkaca bir delil bulunmaması nedeniyle davalı şahsın kötü niyetli olduğu iddiasının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davacı vekili, müvekkilinin 2014/06248 sayılı ve "..." ibareli markasını tescilli olduğu 16 ve 41 sınıflarda kullanılmadığı yönündeki kabulün hatalı olduğunu, zira sunulan delillerden de anlaşılacağı üzere müvekkil şirketin "..." logolu kıyafetlerini 41. sınıfa uygun olarak eğitim faaliyeti vermiş olduğu kurumlarda spor karşılaştırmalarında kullandığını, birden farklı birçok kurumda da "..." markasını teşhir ettiğini, bununla birlikte delil olarak sunulan kıyafet kataloğunun da, 16. sınıfta geçen basılı yayın, katalog kategorisine girdiğini, mahkemece bu hususta sundukları delillerinin detaylı bir şekilde incelenmediği ve değerlendirilmediğini, davacı müvekkilin tekstil kullanımları, eğitim faaliyetlerini belirtmek amacıyla öğrencileri tarafından spor müzakereleri vb. durumlarda yine eğitim amacına yönelik kullanıldığını, söz konusu ürünlerin, öğrencilerin kuruma olan aidiyetini belirtmek amacı ile yalnızca eğitim ve öğretim hizmetinden yararlanan öğrenciler tarafından kullanıldığını, tekstil kullanımı ile herhangi bir kar amacı güdülmemekte olup, tüm bu kullanımların eğitim ve öğretim hizmetlerinin gerektirdiği ölçüde gerçekleştirildiğini,dava konusu başvuru ile müvekkilinin "..." ibareli marka ve logosu arasında iltibas bulunduğunu, diğer taraftan mahkemece davalının "..." ibaresini ön plana çıkaracak şekilde kullandığını tespit etmiş olduğunu belirtmesine rağmen, davanın reddine karar vermesinin, gerekçeli kararın çelişkili olduğunu açıkça gösterdiğini, davalı tarafın haksız olarak "..." ibareli marka kullanımlarındaki saikinin, davacı müvekkilin tanınmış markası ile olan bağından fayda sağlamak olup, işbu fiili kullanımlarını tamamıyla kötü niyetli olarak ticari ve ekonomik fayda sağlama amacıyla gerçekleştirdiğini ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını ve davanın kabulüne karar verilmesini istemiştir.
+
+GEREKÇE : Dava, YİDK karar iptali ve marka hükümsüzlüğü istemlerine ilişkindir.
+İnceleme, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davacının itirazına mesnet "..." ibareli markaları ile dava konusu "... ..." ibareli başvuru arasında SMK'nın 6/1 maddesi anlamında benzerlik bulunmadığı, sadece bir ibarenin başka bir ibarenin sessiz harflerinden oluşmasının, o ibarenin dğer ibare ile benzer sayılması için yeterli olmadığı, Yargıtay 11. HD.'nin "..." ibaresi ile "..." ibaresini benzer bulmayan 21.05.2013 tarih ve 2012/13203 E- 2013/10449 K. sayılı kararının da bu yönde olduğu, diğer taraftan davacının başvuruya itiraz aşamasında ileri sürmemekle birlikte dava dilekçesinde dayandığı 2014/06248 sayılı ve "..." ibareli markasına karşı davalı başvuru sahibinin kullanmama def'inde bulunduğu, davacının bahsi geçen markasını tescilli bulunduğu 16 ve 41 sınıf mal ve hizmetlerde kullandığını ispatlayamadığı, davacı tarafça bu kapsamda sunulan delillerin markanın 16 ve 41 sınıf ve mal hizmetlerde kullanımını ispata elverişli bulunmadığı, bu nedenle davacının 2014/06248 sayılı markasının iltibas değerlendirmesinde dikkate alınamayacağı, davacının "..." ibareli markaları ile dava konusu başvuru arasında benzerlik bulunmadığından davacının bu markalarının tanınmış olmasının sonuca etkili bulunmadığı, ayrıca davalının filli kullanımları işbu davanın konusu olmadığı gibi dava konusu başvurunun kötü niyetli bulunduğunun da ispatlanamadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun esas yönünden reddine dair hüküm kurmak gerekmiştir.
+
+HÜKÜM : Gerekçesi yukarıda belirtildiği üzere;
+1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE,
+2-Harçlar Kanunu uyarınca alınması gereken 615,40-TL maktu istinaf karar ve ilam harcından, davacı tarafından istinaf başvurusunda yatırılan 80,70-TL istinaf karar ve ilam harcının mahsubu ile bakiye 534,70-TL'nin davacıdan tahsili ile Hazineye irat kaydına,
+3-İstinaf aşamasında davacı tarafından yapılan yargılama giderlerinin davacı uhdesinde bırakılmasına,
+4-İstinaf aşamasında duruşma açılmadığından taraflar lehine vekalet ücreti takdirine yer olmadığına,
+Dair, dosya üzerinde yapılan inceleme sonucunda oy birliği ile 07/02/2025 tarihinde HMK 361. maddesi uyarınca kararın tebliğinden itibaren iki hafta içerisinde Yargıtay temyiz yolu açık olmak üzere karar verildi.
+
+GEREKÇELİ KARARIN YAZILDIĞI TARİH : 04/03/2025
+
+Başkan
+
+Üye
+
+Üye
+
+Katip
+
+Bu belge 5070 sayılı Yasa hükümlerine göre elektronik olarak imzalanmıştır.
