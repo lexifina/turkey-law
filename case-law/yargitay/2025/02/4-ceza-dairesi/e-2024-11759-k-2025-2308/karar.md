@@ -1,0 +1,37 @@
+4. Ceza Dairesi 2024/11759 E. , 2025/2308 K.
+
+"İçtihat Metni"
+
+SAYISI : 2022/275 Esas, 2023/485 Karar
+SUÇ : Hakaret
+İNCELEME KONUSU
+KARAR :Hükmün açıklanmasının geri bırakılması
+KANUN YARARINA
+BOZMA YOLUNA
+BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Yukarıda tarih ve sayısı belirtilen incelemeye konu Yerel Mahkeme kararı ile sanık hakkında hakaret suçundan hükmün açıklanmasının geri bırakılması kararı verilmiştir.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309 uncu maddesinin birinci fıkrası uyarınca, 18.10.2024 tarihli ve 94660652-105-07-8732-2024-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 21.11.2024 tarihli ve KYB-2024/110243 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 21.11.2024 tarihli ve KYB-2024/110243 sayılı kanun yararına bozma isteminin;
+"Yargıtay Ceza Genel Kurulunun 10/04/2018 tarihli ve 2014/15-487 esas, 2018/151 sayılı kararında belirtildiği üzere, temyiz ve istinaf kanun yollarından geçmeksizin kesinleşen hükmün açıklanmasının geri bırakılmasına ilişkin kararların ülke sathında uygulama birliğine ulaşmak ve ciddi boyutlara ulaşan hukuka aykırılıkların toplum ve birey açısından hukuk yararına giderilmesi amacıyla olağanüstü bir kanun yolu olan kanun yararına bozma konusu yapılabileceği gözetilerek yapılan incelemede;
+5237 sayılı Kanun'un 125. maddesinde yer alan "(1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden (...)46 veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.", 3-c maddesinde yer alan (3) Hakaret suçunun;...c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, işlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz." şeklindeki,
+Aynı Kanun'un 131. maddesinde yer alan, "Kamu görevlisine karşı görevinden dolayı işlenen hariç; hakaret suçunun soruşturulması ve kovuşturulması, mağdurun şikayetine bağlıdır." şeklindeki, Anılan Kanun'un 73/1. maddesinde yer alan, "Soruşturulması ve kovuşturulması şikayete bağlı olan suç hakkında yetkili kimse altı ay içinde şikayette bulunmadığı takdirde soruşturma ve kovuşturma yapılamaz." şeklindeki ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesinde yer alan, "Türk Ceza Kanununda öngörülen düşme sebeplerinin varlığı ya da soruşturma veya kovuşturma şartının gerçekleşmeyeceğinin anlaşılması hallerinde, davanın düşmesine karar verilir. Ancak, soruşturmanın veya kovuşturmanın yapılması şarta bağlı tutulmuş olup da şartın henüz gerçekleşmediği anlaşılırsa; gerçekleşmesini beklemek üzere, durma kararı verilir. Bu karara itiraz edilebilir" şeklindeki düzenlemeler nazara alındığında,
+Somut olayda, 5237 sayılı Kanun'un 125/3-c maddesinde düzenlenen hakaret suçunun soruşturma ve kovuşturmasının şikayete bağlı olduğu, müşteki ...'ün 05/07/2023 tarihli 5. celsede sanık hakkında şikayetçi olmadığını belirtmesi ve sanığın da şikayetten vazgeçmeyi kabul etmediğine dair bir beyanının bulunmadığının anlaşılması karşısında, şikayetten vazgeçme nedeniyle sanık hakkında açılan kamu davasının 5237 sayılı Kanun'un 73/4 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereğince düşürülmesine karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir." şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+5237 sayılı Kanun'un 131 inci maddesinin birinci fıkrasında “Kamu görevlisine karşı görevinden dolayı işlenen hariç; hakaret suçunun soruşturulması ve kovuşturulması, mağdurun şikâyetine bağlıdır." hükmüne yer verildiği,
+Aynı Kanun'un 73 üncü maddesinin dördüncü fıkrasında ise, “Kovuşturma yapılabilmesi şikayete bağlı suçlarda kanunda aksi yazılı olmadıkça suçtan zarar gören kişinin vazgeçmesi davayı düşürür." hükümleri düzenlenmiştir.
+5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrasında da, “Türk Ceza Kanununda öngörülen düşme sebeplerinin varlığı yada soruşturma yada kovuşturma şartının gerçekleşmeyeceğinin anlaşılması hallerinde, davanın düşmesine karar verilir." hükmü yer almaktadır.
+İncelenen somut olayda;
+Her ne kadar hükmün açıklanmasının geri bırakılması kararı açıklandığında, olağan yasa yoluyla denetime tabi olacak ise de, 18/06/2014 tarihli, 6545 sayılı Kanun ile CMK'nın 231/8. maddesinde yapılan değişiklik sonrası sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilmesinin yeniden hükmün açıklanmasının geri bırakılması kararı verilmesine engel teşkil etmesi karşısında, Yargıtay Ceza Genel Kurulunun 10/04/2018 tarih, 2014/15-587 esasa, 2018/151 sayılı kararında da belirtildiği üzere açık hukuka aykırılık içeren hallerin kanun yararına bozma yoluyla da denetlenmesinin AİHS'nin 6. maddesiyle güvence altına alınan adil yargılama ilkesinin de gereği olarak kanun yararına bozma konusu yapılabileceği Dairemizce kabul edilerek yapılan incelemede,
+Mağdurun 05.07.2023 tarihli duruşmada şikayetinden vazgeçtiği, sanığa ise şikayetten vazgeçmeyi kabul edip etmediği sorulmadan 5237 sayılı Kanun'un 125/3-c maddesi uyarınca sanık hakkında mahkumiyet hükmü kurulduğu anlaşılmıştır.
+Dairemizce de benimsenen, Yargıtay Ceza Genel Kurulunun 15.10.2020 tarih ve 2018/18-589 Esas, 2020/421 Karar sayılı ilamında belirtildiği üzere, 5237 sayılı Kanun'un 73 üncü maddesinin altıncı fıkrasına göre kanunda aksi yazılı olmadıkça şikâyetten vazgeçmenin bunu kabul etmeyen sanığı etkilemeyeceğinin düzenlenmiş olması ve anılan Kanun hükmünün amacının yargılama sonucunda beraat etme ihtimali bulunan sanık hakkında yargılamaya devam olunarak suçun sabit olmaması hâlinde sanığın beraatine, sabit olduğunun anlaşılması durumunda ise cezalandırma zorunluluğu ortadan kalktığı için davanın düşmesine karar verilmesini gerektirmesi karşısında, her ne kadar sanığın şikayetten vazgeçmeyi kabul edip etmediğine ilişkin bir beyanı yok ise de yargılama sonucu sanığın atılı suçu işlediğinin sabit olması nedeniyle mahkumiyetine karar verildiği ve bu kararın kesinleşerek kanun yararına bozma talebiyle incelendiği dolayısıyla beraat etme ihtimalinin bulunmadığı, ancak 5237 sayılı Kanun'un 73 üncü maddesinin dördüncü fıkrası ve 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkraları uyarınca, kovuşturma şartının ortadan kalkması ve bir düşme sebebi bulunduğundan davanın düşmesine karar verilmesi gerektiği kabul edilmelidir.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Yerel Mahkeme kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3. 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca karardaki hukuka aykırılık, hükmün Yargıtay tarafından düzeltilmesini gerektirmekle;
+"Sanık hakkında hakaret suçundan açılan kamu davasının, 5237 sayılı Kanun'un 73 üncü maddesinin dördüncü ve 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkraları gereğince DÜŞMESİNE,
+Sanık hakkında hakaret suçundan açılan kamu davasının düşmesi nedeniyle bu suç için yapılan yargılama giderinin Hazine üzerinde bırakılmasına,"
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+10.02.2025 tarihinde karar verildi.
