@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2022/16392 E. , 2025/1876 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Ceza Hâkimliği
+SAYISI : 2021/2870 D.İş
+
+Kabahatli hakkında, 5326 sayılı Kanun'a muhalefet kabahatinden 427,00 TL idari para cezası uygulandığı, kabahatli tarafından bu karara karşı başvuruda bulunulduğu, Alaşehir Sulh Ceza Hâkimliğinin 25.11.2021 tarihli ve 2021/2870 D.İş sayılı kararı ile başvurunun reddine karar verildiği belirlenmiştir.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309/1. maddesi uyarınca, 24.10.2022 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 09.12.2022 tarihli ve KYB - 2022/136573 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 09.12.2022 tarihli ve KYB - 2022/136573 sayılı kanun yararına bozma isteminin; “ Yargıtay 19. Ceza Dairesinin 25/01/2021 tarihli ve 2021/628 esas, 2021/466 karar sayılı ilamında da belirtildiği üzere, 1593 sayılı Kanun'un, salgın hastalıklarla mücadele ve genel sağlığın korunması amacıyla çıkarılması nedeniyle, Covid 19 pandemisi kapsamında alınan tedbirlerde öncelikle uygulanması gereken özel norm niteliğinde olduğu, dolayısıyla salgını önlemeye yönelik olarak meclis
+tarafından alınan tedbirlerin 1593 sayılı Kanunun 282. maddesinin ikinci kısmında yer alan “zorunluluk”
+kavramı içerisinde değerlendirilmesi ve bu kararlara aykırı hareket edenlerin de zorunluklara uymadıkları gerekçesiyle bu madde kapsamında yaptırımlara tabi tutulmaları gerektiği nazara alındığında,
+Dosya kapsamına göre, Alaşehir İlçe Umumi Hıfzıssıhha Kurulunun 31/08/2021 tarihli ve 45 sayılı kararı gereğince, aşı sürecini tamamlamamış olan öğretmenlerin haftada iki kez Pcr testi taraması yaptırmaları gerekmesine rağmen anılan yasağı ihlal ettiği tespit edilen kabahatli hakkında 1593 sayılı Kanun'un 282. maddesi uyarınca idari yaptırım kararı düzenlenmesi gerekirken, 5326 sayılı Kanun'un 32. maddesi kapsamında yaptırım uygulandığı gözetilmeden, başvurunun bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir. ” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+Her ne kadar kabahatli hakkında COVID-19 pandemisi kapsamında alınan tedbirlere riayet etmemesi nedeniyle 1593 sayılı Kanun'a muhalefet kabahatinden uygulanan idari para cezasına karşı başvurusuna yönelik verilen kararın kanun yararına bozulması talep edilmiş ise de; 09.11.2022 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7420 sayılı Kanun'un Geçici 4. maddesi ile "24/4/1930 tarihli ve 1593 sayılı Umumi Hıfzıssıhha Kanunu ile 30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanunu kapsamında COVID-19 salgın hastalığının ülkemizde yayılmasını önlemek amacıyla 11/3/2020 tarihinden itibaren bu maddenin yürürlüğe girdiği tarihe kadar verilen ve bu Kanunun yayımlandığı tarih itibarıyla ilgilisine tebliğ edilmemiş olan idari para cezaları tebliğ edilmez, tebliğ edilmiş olanların tahsilinden vazgeçilir. Bu maddenin yürürlük tarihinden önce işlenen söz konusu kabahatler için idari para cezası verilmez, tahsil edilmiş olan idari para cezaları iade edilmez." şeklinde düzenleme getirildiği, bilahare Anayasa Mahkemesinin 05.04.2023 tarihli ve 2023/44 Esas, 2023/71 Karar sayılı kararı ile son cümledeki "... tahsil edilmiş olan idari para cezaları iade edilmez.." ibaresinin iptal edilmesi üzerine, bu kez 15.07.2023 tarihinde yayımlanarak yürürlüğe giren 7456 sayılı Kanun'un 24. maddesi ile 7420 sayılı Kanun'un Geçici 4. maddesine "Bu maddenin yürürlüğe girdiği tarihten önce tahsil edilen idari para cezaları, 31/12/2024 tarihine kadar tahsilatı yapan idari birime yapılacak başvuru üzerine Hazine ve Maliye Bakanlığınca belirlenecek usul ve esaslara göre iade edilir." şeklinde bir fıkra eklendiği, bu düzenlemeler ile COVID-19 pandemisi kapsamında alınan tebirlere riayet etmemek fiilleri ile ilgili olarak 5326 ve 1593 sayılı Kanun'lar uyarınca idari para cezası verilmemesinin, verilen idari para cezalarının ilgilisine tebliğ edilmemesinin, tebliğ edilmiş olanların tahsilinden vazgeçilmesinin, tahsil edilenlerin ise ilgilinin başvurusu halinde iade edilmesinin öngörüldüğü cihetle, kanun yararına bozma müessesinin ülke sathında uygulama birliğini sağlamak ve farklı uygulamalar sebebiyle oluşabilecek kayıpların önlenmesi açısından kabul edilmiş bir olağanüstü kanun yolu olduğu da gözetildiğinde, isteme konu kararın kanun yararına bozulmasında bir hukuki fayda kalmadığı anlaşılmıştır.
+
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının, kanun yararına bozma istemi doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görülmediğinden 5271 sayılı Kanun’un 309. maddesindeki koşulları taşımayan KANUN YARARINA BOZMA İSTEMİNİN oy birliğiyle REDDİNE,
+
+Dava dosyasının, Mahkemesine sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.02.2025 tarihinde karar verildi.
