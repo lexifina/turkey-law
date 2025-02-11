@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/10931 E. , 2025/2174 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/386 E., 2016/163 K.
+
+Dosya incelenerek gereği düşünüldü:
+I. Suçtan zarar gören ... vekilinin, sanıklar hakkında görevi yaptırmamak için direnme ve hakaret suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesi;
+Suçtan zarar gören İçişleri Bakanlığının atılı suçlar bakımından doğrudan zarar görmediğinin anlaşılması karşısında, temyize hak ve yetkisi olmayan suçtan zarar gören kurum vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Suçtan zarar gören ... vekilinin sanıklar hakkında kamu malına zarar verme suçundan kurulan hükümlere yönelik temyiz istemi ile sanık ...'in hakkında kamu malına zarar verme, hakaret ve görevi yaptırmamak için direnme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesi;
+Katılan sıfatını alabilecek surette kamu malına zarar verme suçundan zarar görmüş bulunan İçişleri Bakanlığının duruşmadan usûlüne uygun haberdar edilmediği, gerekçeli kararın tebliği üzerine hükümleri temyiz ederek katılma iradelerini açıkça ortaya koydukları anlaşılmakla, suçtan zarar gören kurumun 5271 sayılı Kanun'un 237/2. madde ve fıkrası uyarınca kamu davasına katılmasına karar verilerek yapılan incelemede;
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanıklara isnat olunan eylemlere uyan ve 5237 sayılı Kanun'un 152/1-a, 265/1 ve 125/1-3-a maddelerinde tanımlanan kamu malına zarar verme, görevi yaptırmamak için direnme ve hakaret suçları için öngörülen cezaların üst sınırına göre aynı Kanun’un 66/1-e ve 66/4. maddelerinde öngörülen 8 yıllık asli (olağan) dava zamanaşımının, 24.02.2016 olan karar tarihi ile inceleme tarihi arasında geçmiş bulunması,
+Bozmayı gerektirmiş, katılan ... Vekilinin ve sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.02.2025 tarihinde oy birliğiyle karar verildi.
