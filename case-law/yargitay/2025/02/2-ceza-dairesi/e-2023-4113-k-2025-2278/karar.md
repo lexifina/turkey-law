@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/4113 E. , 2025/2278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/492 E., 2022/234 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+SUÇLARIN TARİHİ: 28.06.2014
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+05.08.2017 tarihli ve 30145 Mükerrer sayılı Resmi Gazete’de yayımlanan 7035 sayılı Bölge Adliye ve Bölge İdare Mahkemelerinin İşleyişinde Ortaya Çıkan Sorunların Giderilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 21. maddesiyle; 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinde düzenlenen 7 günlük temyiz süresi, 15 güne çıkarılmıştır. Dolayısıyla; 5271 sayılı Kanun'un temyiz hükümlerine tabi olan kararların temyiz süresi 15 gün olup, 05.08.2017 tarihli yasal değişikliğin yapıldığı tarihte ve sonrasında verilecek kararlar hakkında uygulanacaktır. Fakat 20 Temmuz 2016 tarihinden önce verilen kararlar ve bu kararlarla ilgili Yargıtayın bozma kararları sonrasında yapılan yargılamaya göre verilecek yeni kararlar, 1412 sayılı mülga Ceza Muhakemeleri Usulü Kanunu'nda yer alan temyiz hükümlerine tabidir. 20 Temmuz 2016 tarihinden önce yerel mahkeme tarafından karar verilip de Yargıtayca yapılan temyiz incelemesinde bozulan bir karar sonrasında verilen yeni karara karşı da eski kanun yolu usulü ve süresi olan 7 gün tatbik edilecektir. Mahkemece kısa karar ve gerekçeli kararda temyiz süresi 15 gün olarak belirtilerek sanıklar müdafii yanıltıldığından temyizin süresinde olduğu kabul edilmekle yapılan incelemede;
+Suç tarihinin karar başlığında 28.06.2014 yerine 27.06.2014 olarak gösterilmesi suretiyle yapılan maddi hatanın mahallinde düzeltilmesi olanaklı kabul edilmiştir.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, uyulan bozmaya, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.02.2025 tarihinde oy birliğiyle karar verildi.
