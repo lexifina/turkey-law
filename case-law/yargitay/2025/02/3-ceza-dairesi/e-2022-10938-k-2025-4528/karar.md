@@ -1,0 +1,29 @@
+3. Ceza Dairesi 2022/10938 E. , 2025/4528 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/117 E., 2020/859 K.
+İLK DERECE MAHKEMESİ : Ankara 13. Ağır Ceza Mahkemesi
+SAYISI : 2018/265 E., 2018/542 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun'un 5/1, TCK’nın 62/1, 53/1-2-3, 58/9 maddeleri yollamasıyla 58 ve 63. maddeleri uyarınca kurulan mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedeni bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Oluş, iddia, mahkeme kabulü ve tüm dosya kapsamına göre;
+
+1- Hüküm verildikten sonra dosyaya geldiği anlaşılan ... ait ifade ve teşhis tutanaklarının 5271 sayılı Kanun'un 217 nci maddesi uyarınca sanık ve müdafiine duruşmada okunup, ilgili şahsın tanık sıfatıyla dinlenilerek diyeceklerinin sorulması ve tartışılması lüzumu,
+2- İlk Derece Mahkemesince sanık hakkında temel ceza tayin edilirken alt sınırdan uzaklaşılmasına rağmen, kısa kararda “temel cezanın alt sınırdan belirlenmesi suretiyle” ifadelerine yer verilerek hükmün esasını oluşturan kısa karar ile gerekçe arasında çelişki oluşturulmak suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+3- Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu yasa dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (221/2 m.), hakkında soruşturma başladıktan sonra, gönüllü olarak teslim olup, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi (221/4 m. ilk cümle), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması halinde, sanık yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (221/3 m.), sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+TCK’nın 221/4. fıkrasının 2. cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 E. 2015/1292 K. 26.10.2015 tarih, 2015/1565-3464 K.).
+TCK’nın 221/4. fıkrasının 2. cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezadan 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında etkin pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında, somut olay değerlendirildiğinde;
+Kovuşturma aşamasında verdiği beyanlarında etkin pişmanlık hükümleri kapsamında hiyerarşik yapısına dahil olduğu örgütün faaliyetleri ve diğer örgüt mensupları hakkında bir takım bilgi veren, yine müdafi tarafından sunulan temyiz dilekçesinde de pişmanlık iradesinin devam ettiği anlaşılan
+
+sanığın öncelikle duruşmada hazır edilip, etkin pişmanlık kurumunun önem ve şartları da hatırlatılarak ayrıntılı beyanlarının alınması, gerektiğinde usulüne uygun teşhis işleminin yaptırılması, verdiği bilgilerin örgüt içerisindeki kaldığı süre, örgütsel faaliyet ve konumuna uygun faydalı bilgiler olup olmadığı mevcut bilgiler ile örtüşüp örtüşmediği ilgili birimlerden sorulup değerlendirilerek sonucuna göre hakkında 5237 sayılı TCK'nın 221. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+4- Kabul ve uygulamaya göre;
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken, anılan madenin atıf maddesi olarak kabulü ile TCK’nın 58 maddesi gereğince tekerrür uygulanmasına karar verilmesi
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan, belirtilen sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca Tebliğname'ye uygun olarak BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304. maddesi uyarınca dosyanın Ankara 13. Ağır Ceza Mahkemesine, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.02.2025 tarihinde oy birliğiyle karar verildi.
