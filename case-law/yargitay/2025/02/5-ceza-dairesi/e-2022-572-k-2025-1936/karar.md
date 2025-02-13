@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2022/572 E. , 2025/1936 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAMEDE GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5271 sayılı Kanun'un 260/1. maddesine göre ihaleye fesat karıştırma suçundan katılan sıfatını alabilecek surette zarar görmüş olan İçişleri Bakanlığının kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi ile usul hükümlerinin derhal uygulanacağı hususu karşısında, 7417 sayılı Kanun'un 40. maddesiyle değişik 3628 sayılı Kanun'un 18/2. maddesi hükmü uyarınca başvuru tarihinde müdahil sıfatını kazandığı kabul edilmiştir.
+Sanıklar ..., ..., ... ve ... yönünden yapılan incelemede; Enerji ve Tabii Kaynaklar Bakanlığınca Şereflikoçhisar Belediyesinin işletme ruhsat teminat bedelinin irat kaydedilmesinin fesat karıştırıldığı iddia ve kabul olunan ihale sebebiyle ortaya çıkmış bir zarar olarak değerlendirilemeyeceği, dosya kapsamından da başkaca zarar tespit edilemediği gözetildiğinde, sanıklara isnat edilen ihaleye fesat karıştırma eylemlerinin sübutu halinde 6459 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı Kanun'un 235/3-b madde-fıkra ve bendindeki suçu oluşturacağı ve bu suçun kanunda öngörülen cezasının üst haddine göre aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık ilaveli dava zamanaşımı süresine tabi olduğu, 31.08.2006 olan suç tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından ayrıca Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 sayılı Kararı gereğince; UYAP sisteminden temin edilen nüfus kayıt örneğine göre sanık ...'ın 08.03.2014 tarihinde hükümden önce öldüğünün tespit edilmiş olması karşısında sanık hakkında açılan kamu davasının 5237 sayılı Kanun'un 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması nedeniyle hükümlerin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321/1. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1, 5237 sayıl Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı ve ölüm nedeniyle ayrı ayrı DÜŞMESİNE 13.02.2025 tarihinde oy birliğiyle karar verildi.
