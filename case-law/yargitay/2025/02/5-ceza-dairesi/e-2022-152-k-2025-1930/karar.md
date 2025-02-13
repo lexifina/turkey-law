@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2022/152 E. , 2025/1930 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2011/212 Esas, 2012/675 Karar
+SUÇ : Sanık ... hakkında görevi kötüye kullanma, tüm sanıklar hakkında edimin ifasına fesat karıştırma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+5271 sayılı Kanun'un 260/1. maddesine göre edimin ifasına fesat karıştırma suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde müdahil sıfatını kazandığına, Hazinenin, sanık ...'ya isnat edilen icrai davranışla görevi kötüye kullanma suçundan doğrudan zarar görmediği, bu itibarla bahse konu suçtan verilen hükmü temyiz hakkının bulunmadığı nazara alınarak, vekilinin bu suçtan kurulan hükme yönelik temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 317. maddesi uyarınca REDDİNE, başvurularının kapsamına göre incelemenin; katılan ... vekilinin tüm suçlardan, katılan Hazine vekilinin edimin ifasına fesat karıştırma suçundan kurulan beraat hükümlerine, sanıklar ..., ... ve ... müdafiinin ise vekalet ücretine hasren vaki temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık ... hakkında görevi kötüye kullanma suçundan kamu davası açıldığı, keza tüm sanıklara isnat edilen ve edimin ifasına fesat karıştırma olarak nitelenen eylemlerin de sübutu halinde icrai davranışla görevi kötüye kullanma suçunu oluşturacağı ve bu suçun 5237 sayılı Kanun'un 257. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesine göre 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 22.06.2011 tarihli sorgular ile inceleme günü arasında bu sürenin gerçekleştiği, zamanaşımını kesen başkaca bir sebebin de bulunmadığı anlaşıldığından hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanıklar haklarında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 13.02.2025 tarihinde oy birliğiyle karar verildi.
