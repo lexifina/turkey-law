@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2023/24736 E. , 2025/2555 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/765 E., 2023/1553 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEMYİZ EDENLER : Sanık müdafii
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanunu’nun 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hâllerin sınırlı olarak sayıldığı, dosya içeriğine göre, Gaziosmanpaşa 20. Asliye Ceza Mahkemesinin, 17.12.2020 tarihli ve 2019/53 Esas, 2020/1085 Karar sayılı dosyasında verilen mahkûmiyet hükmüne yönelik yapılan istinaf incelemesi neticesinde, İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin 28.03.2022 tarihli ve 2021/1708 Esas, 2022/811 Karar sayılı kararı ile sanık hakkında kurulan hükmün, sanığa yüklenen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması nedeniyle sanığa zorunlu müdafii atanması gerektiğinin gözetilmemesi nedenleriyle bozulmasına karar verildiği, ancak verilen bu bozma kararının 5271 sayılı Kanunu’nun 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği, Bölge Adliye Mahkemesi Ceza Dairesinin davanın yeniden görülmesine karar verilerek yapılacak duruşma sonucunda hukuka aykırılığın giderilmesi yerine dosya üzerinden yapılan inceleme neticesinde bozma kararı vermesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağının bulunmadığı gözetilerek; İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin 28.03.2022 tarihli ve 2021/1708 Esas, 2022/811 Karar sayılı bozma kararı ile bozma kararı üzerine verilen Gaziosmanpaşa 20. Asliye Ceza Mahkemesinin 21.12.2022 tarihli ve 2022/722 Esas, 2022/623 Karar sayılı kararının hukukî değerden yoksun ve yok hükmünde olduğu, 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hükmün bozulmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 5271 sayılı Kanun'un 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesine, kararın bir örneğinin de Gaziosmanpaşa 20. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.02.2025 tarihinde oy birliğiyle karar verildi.
