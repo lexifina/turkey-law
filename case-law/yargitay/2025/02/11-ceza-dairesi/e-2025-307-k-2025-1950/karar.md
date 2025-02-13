@@ -1,0 +1,23 @@
+11. Ceza Dairesi 2025/307 E. , 2025/1950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Hükmün açıklanmasının geri bırakılması
+İTİRAZ EDEN : Yargıtay Cumhuriyet Başsavcılığı
+İTİRAZ TARİHİ VE SAYISI : 24.01.2025 ve 11-2024/99623
+İTİRAZ EDİLEN KARAR : Yargıtay 11. Ceza Dairesinin 17.12.2024 tarihli, 2024/5583 Esas ve 2024/15735 Karar sayılı kararı
+
+Yargıtay 11. Ceza Dairesinin 17.12.2024 tarihli, 2024/5583 Esas ve 2024/15735 Karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının, 24.01.2025 tarihli ve 11 -2024/99623 sayılı itirazı üzerine yapılan inceleme neticesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 308 inci maddesinin birinci fıkrasında belirtilen kanunî süresinde yapılan lehe itiraz başvurusu üzerine dava dosyası, aynı Kanun’un 308 inci maddesinin ikinci fıkrası gereği Dairemize gönderilmekle, gereği düşünüldü:
+
+I. İTİRAZ SEBEPLERİ
+Temyize konu kararın verildiği 04.06.2024 tarihi itibariyle 7499 sayılı Yasa ile değişik CMK'nın 231/12.maddesinin yürürlükte olup hükmün açıklanmasının geri bırakılmasına dair kararların itiraz yasa yoluna tabi olmadığı, 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'un 8.maddesindeki "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklindeki düzenleme uyarınca sanık hakkındaki hükmün daha önce Yargıtay temyiz incelemesinden geçmesi nedeniyle, hükmün açıklanmasının geri bırakılmasına dair kararlar yönünden yasa yolunun temyiz olduğu ve esasa ilişkin inceleme yapılması gerektiği hâlde hükmün istinaf yasa yoluna tabi olduğu gerekçesiyle incelenmeksizin iadesine karar verilmesi hukuka aykırılık oluşturmaktadır.
+
+II. GEREKÇE
+12.03.2024 tarihli Resmi Gazetede yayımlanarak 01.06.2024 tarihinde yürürlüğe giren, 7499 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 15 inci maddesi ile, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231 inci maddesinin on ikinci fıkrasında yapılan değişiklikle "272 nci maddenin üçüncü fıkrası hükümleri saklı kalmak üzere, hükmün açıklanmasının geri bırakılması kararına karşı istinaf yoluna başvurulabilir. Bölge adliye mahkemesi tarafından verilen kararlar hakkında 286 ncı madde hükümleri uygulanır. 272 nci maddenin üçüncü fıkrası hükümleri saklı kalmak üzere, hükmün açıklanmasının geri bırakılması kararının ilk derece mahkemesi sıfatıyla bölge adliye mahkemesi veya Yargıtay tarafından verilmesi hâlinde temyiz yoluna gidilebilir. İstinaf ve temyiz yolunda karar ve hüküm, usul ve esasa ilişkin hukuka aykırılıklar yönünden incelenir." şeklinde düzenleme yapılarak, ilk derece Mahkemelerince verilen hükmün açıklanmasının geri bırakılmasına dair kararların istinaf yasa yoluna tabi tutulduğu belirtilmiştir.
+
+Usûl hükümleri yönünden derhal uygulanma ilkesi geçerli olup, usul kanunlarının zaman bakımından uygulanmasında asıl olan, aksi kanunda açıkça düzenlenmiş bulunmadıkça "hemen ve derhal uygulanma" ilkesidir. Anılan ilke uyarınca usul işlemleri yapıldıkları sırada yürürlükte olan muhakeme kanunu hükümlerine tâbi olacaktır. Usul Kanunlarında yapılan değişiklikler, yasa yürürlüğe girdikten sonra yapılacak işlemler hakkında uygulanacak olup maddi ceza hukuku kurallarının aksine geçmişe yürümezler. Usul hükümlerindeki bu açık düzenleme karşısında, ilk derece mahkemesince verilen hükmün açıklanmasının geri bırakılması kararına karşı istinaf yasa yoluna gidilebileceği, ilk defa istinaf mahkemelerince verilen hükmün açıklanmasının geri bırakılmasına dair kararlara karşı ise temyiz yasa yoluna başvurulabileceği anlaşılmakla; Yargıtay Cumhuriyet Başsavcılığı itirazının yerinde olmadığı sonucuna varılmıştır.
+
+III. KARAR
+1. Gerekçe bölümünde belirtilen nedenle Yargıtay Cumhuriyet Başsavcılığı İTİRAZININ oy birliğiyle REDDİNE,
+2. 5271 sayılı Kanun’un 308 inci maddesinin üçüncü fıkrası uyarınca Yargıtay 11. Ceza Dairesinin, 17.12.2024 tarihli ve 2024/5583 Esas, 2024/15735 Karar sayılı incelenmeksizin iade kararı ile ilgili itirazı incelemek üzere dava dosyasının, Yargıtay Ceza Genel Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.02.2025 tarihinde karar verildi.
