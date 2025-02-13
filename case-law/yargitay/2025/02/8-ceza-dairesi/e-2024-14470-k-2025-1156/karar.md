@@ -1,0 +1,29 @@
+8. Ceza Dairesi 2024/14470 E. , 2025/1156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/962 E. 2017/193 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+KARAR : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Eskişehir Cumhuriyet Başsavcılığının 09.12.2016 tarihli iddianamesi ile hükümlü hakkında 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 191/1, 4-a, 54. maddeleri uyarınca açılan dava ile yapılan yargılama neticesinde Eskişehir 1. Asliye Ceza Mahkemesinin 16.03.2017 tarihli, 2016/962 Esas,
+2017/193 Karar sayılı kararı ile hükümlü hakkında, 5237 sayılı Kanun'un 191/1, 62/1 ve 51. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılması kararın ertelenmesine karar verildiği, 25.04.2017 tarihinde kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309/1. maddesi uyarınca, 09.05.2023 tarihli ve 2022/20901 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 15.06.2023 tarihli ve KYB-2023/55770 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+" Somut olayda, şüpheli hakkında verilen "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların, şüpheliye tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı, şüpheli hakkında Eskişehir Cumhuriyet Başsavcılığınca verilen 08/12/2015 tarihli kamu davasının açılmasının ertelenmesine ve 1 yıl süre ile tedavi ve denetimli serbestlik tedbiri uygulanmasına dair karar her ne kadar şüpheliye 22/12/2015 tarihinde tebliğ edilmiş ise de, şüpheliye anılan karara karşı itiraz kanun yoluna başvuru hakkı tanınmadığı, bu nedenle yapılan tebligatın geçerli olmadığı cihetle, kovuşturma şartı gerçekleşmediğinden kamu davasının durması yerine yazılı şekilde sanığın mahkumiyetine karar verilmesinde isabet görülmemiştir. "
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. DEĞERLENDİRME VE GEREKÇE
+A. Hükümlü hakkında, 08.10.2015 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma suçundan yapılan soruşturma sonunda, Eskişehir Cumhuriyet Başsavcılığının 08.12.2015 tarihli ve 2015/38749 Soruşturma, 2015/691 Karar sayılı kararı ile 5237 sayılı Kanun'un 191/2. maddesi uyarınca beş yıl süre ile kamu davasının açılmasının ertelenmesine, aynı Kanun'un 191/3. maddesi uyarınca bir yıl süre ile denetimli serbestlik tedbiri uygulanmasına karar verildiği, kararda itiraz kanun yolunun gösterilmediği, kararın usulüne uygun şekilde tebliğ edildiği ve infazı için İzmir Denetimli Serbestlik Müdürlüğüne gönderildiği,
+B. Hükümlünün yükümlülüklerine uygun davranmamakta ısrar etmesi nedeniyle erteleme kararının kaldırılarak Eskişehir Cumhuriyet Başsavcılığının 09.12.2016 tarihli ve 2015/38749 Soruşturma, 2016/11814 Esas, 2016/9851 Karar sayılı iddianamesi ile Eskişehir 1. Asliye Ceza Mahkemesine kamu davası açıldığı,
+C. Eskişehir 1. Asliye Ceza Mahkemesinin kanun yararına bozma istemine konu 16.03.2017 tarihli ve 2016/962 Esas, 2017/193 Karar sayılı kararı ile hükümlünün, 5237 sayılı Kanun'un 191/1, 62 ve 51. maddeleri uyarınca erteli 2 yıl 6 ay hapis cezası ile cezalandırılmasına karar verildiği, hükmün istinaf başvurusu yapılmaksızın 25.04.2017 tarihinde kesinleştiği anlaşılmıştır.
+D. 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 5237 sayılı Kanun'un 191. maddesinde, kamu davasının açılmasının ertelenmesi kararı ve bu kararla birlikte verilebilecek olan tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların itiraz yolu açık olmak üzere verilmesi ve şüpheliye tebliğ edilmesi gerektiği, şüpheliye, hakkında verilen karara karşı itiraz hakkı tanınmadan ve kendisine tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı gibi beş yıllık erteleme süresinin de işlemeye başlamayacağı, şüpheli hakkında Eskişehir Cumhuriyet Başsavcılığınca verilen 08.12.2015 tarihli kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin karar şüpheliye yapılan tebliğ de usulsüz olduğu gibi kararda itiraz kanun yolunun gösterilmediği, sanığa anılan karara karşı itiraz kanun yoluna başvuru hakkı tanınmadığı, bu nedenle kararın kesinleşmediği, kararın kesinleşmemesi nedeniyle infaz işlemlerine başlanamayacağı, müdürlükçe yapılan işlemlerin hukuki sonuç doğurmayacağı gibi beş
+
+yıllık erteleme süresinin de işlemeye başlamayacağı anlaşıldığından; Mahkemesince, kovuşturma şartı gerçekleşmediğinden 5271 sayılı Kanun'un 223/8. maddesinin ikinci cümlesi uyarınca "durma" kararı verilerek, şüpheli hakkında kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin kararın, karara karşı tebliğ tarihinden itibaren 5271 sayılı Kanun'un 173. maddesinin 7499 sayılı Kanun'un 37. maddesi ile değişik haline göre "iki hafta" içinde ilgili Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte usulüne uygun bir şekilde tebliğ edilmesinin sağlanması ve usulüne uygun şekilde kesinleştirilmesini takiben geçerli tebligat işlemleri yapılarak erteleme ve denetimli serbestlik kararının infazının sonucunun beklenilmesi gerektiği gözetilmeden mahkûmiyet kararı verilmesi, Kanun'a aykırı olup kanun yararına bozma istemi yerinde görülmüştür.
+
+III. KARAR
+A. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+B. Eskişehir 1. Asliye Ceza Mahkemesinin 16.03.2017 tarihli ve 2016/962 Esas, 2017/193 Karar sayılı kararının 5271 sayılı Kanun'un 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 sayılı Kanun'un 309/4-b maddesi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.02.2025 tarihinde karar verildi.
