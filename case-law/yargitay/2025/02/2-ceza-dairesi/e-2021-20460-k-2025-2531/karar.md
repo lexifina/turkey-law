@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2021/20460 E. , 2025/2531 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2934 E., 2019/293 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık ve konut dokunulmazlığının ihlâli suçlarından kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek Bölge Adliye Mahkemesi Cumhuriyet savcısı temyiz isteminin özetle; Erhan Günerhan isimli tanığın, şikâyetçiye ait evden elde edilen kamera görüntülerindeki kişinin sanık ... olduğunu kesin olarak teşhis etmesine rağmen hiçbir aşamada dinlenmediğine, PTS kayıtlarından sanığın olay günü Antalya'da olmadığı ifadesinin çürütülmesine rağmen sanık beyanına üstünlük verildiğine ve kamera görüntülerine ilişkin bilirkişi raporu alınmadan hüküm kurulduğuna ve eksik incelemeye dayalı kararın bozulmasına yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında yerel mahkemece hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan mahkumiyet hükümlerine karşı yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince mahkumiyet hükümlerinin kaldırılarak duruşma açılmaksızın CMK'nın 280/1-a maddesi delaletiyle aynı Kanunun 303/1-a maddesi uyarınca beraat kararı verilmiş ise de; sanık hakkındaki mahkûmiyet hükümleri bakımından ise CMK'nın 280/1-g maddesi uyarınca duruşma açılarak ve taraflar ve tanıklar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda sanığın beraatine karar verilmesi,
+Bozmayı gerektirmiş, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere dosyanın Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmesine, 13.02.2025 tarihinde oy birliğiyle karar verildi.
