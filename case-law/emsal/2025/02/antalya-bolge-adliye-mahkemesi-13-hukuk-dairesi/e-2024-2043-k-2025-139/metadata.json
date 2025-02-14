@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "esas_no": "2024/2043",
+  "karar_no": "2025/139",
+  "decision_date": "2025-02-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1116183200",
+  "source_id": "1116183200",
+  "source_sha256": "6bd25a2d8548b6edb0f5e3bf0bb87c90242861ea996eb4a547969cd2fd3e1f77",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1116183200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
