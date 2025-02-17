@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2025/186 E. , 2025/1212 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin şikayetçi/borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi borçlunun 07.12.2023 tarihli ihalenin feshi istemiyle icra hukuk mahkemesine başvurduğu, mahkemece davanın reddine karar verildiği, kararın şikayetçi borçlu tarafından istinafı üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği anlaşılmıştır.
+Şikayetçi borçlunun sair temyiz itirazları yerinde değil ise de;
+7343 sayılı kanun ile değişik İİK'nın 134. maddesinin 5. fıkrasının 3. bendi uyarınca; icra mahkemesi işin esasına girerek talebin reddine karar verirse ihalenin feshini talep edeni feshi istenen ihale bedelinin yüzde onuna kadar para cezasına mahkum eder.
+Yasanın para cezasına ilişkin bu hükmü emredici nitelikte olup, kamu düzenine ilişkin bulunduğundan re’sen uygulanmalıdır. Hukuk Genel Kurulunun 06.10.2004 tarih ve 2004/1-433 Esas sayılı kararında da benimsendiği üzere; kamu düzenine aykırılıkta aleyhe bozma ilkesi nazara alınamaz.
+Somut olayda; İlk Derece Mahkemesince işin esasına girilmek suretiyle ihalenin feshi sebeplerinin incelenmesi ve şikayetin esastan reddine hükmedilmesi yerinde ise de; istemin reddine karar verilmesine rağmen, temyiz eden şikayetçi borçlu aleyhine para cezasına hükmedilmemesi isabetsiz olup, kararın para cezasına hasren ve re'sen bozulması gerekmiştir.
+SONUÇ:
+Şikayet eden/borçlunun temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nin 24.10.2024 T. ve 2024/1102 E., 2024/1483 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca KALDIRILMASINA ve Eskişehir 4. İcra Hukuk Mahkemesinin 30/04/2024 T. ve 2023/553 E., 2024/205 K. sayılı kararının BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 17.02.2025 tarihinde oy birliğiyle karar verildi.
