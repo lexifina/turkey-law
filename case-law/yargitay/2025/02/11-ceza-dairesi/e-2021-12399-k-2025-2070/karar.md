@@ -1,0 +1,23 @@
+11. Ceza Dairesi 2021/12399 E. , 2025/2070 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/1718 E., 2018/188 K.
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Esastan ret
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Eskişehir 10. Asliye Ceza Mahkemesinin, 09.03.2017 tarihli ve 2016/821 Esas, 2017/252 Karar sayılı kararı ile sanık hakkında defter, kayıt ve belgeleri gizleme suçundan, 15 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2. Ankara Bölge Adliye Mahkemesi 11. Ceza Dairesinin, 19.02.2018 tarihli ve 2017/1758 Esas, 2018/188 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik istinaf başvurusunun kabulü ile duruşma açılmaksızın yapılan inceleme neticesinde 5271 sayılı Kanun’un 280. maddesinin ikinci fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanık hakkında defter, kayıt ve belgeleri gizleme suçundan, 5271 sayılı Kanun’un 223 üncü maddesinin ikinci fıkrasının (c) bendi uyarınca beraat kararı verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz isteği; kanun ve hukuka aykırı beraat kararının bozulmasına ilişkindir.
+
+III. GEREKÇE
+Sanık hakkında, İlk Derece Mahkemesince defter, kayıt ve belgeleri gizleme suçundan kurulan mahkumiyet hükmüne yönelik istinaf başvurusu üzerine, Bölge Adliye Mahkemesince duruşma açılmaksızın 5271 sayılı Kanun'un 280/1-a. maddesi delâletiyle aynı Kanun’un 303/1-a. maddesi uyarınca beraat kararı verilmiş ise de; mevcut delillerin yeniden değerlendirilmesi suretiyle yeni bir hüküm kurulup İlk Derece Mahkemesinin olaya ilişkin kabulünden farklı olarak beraat kararı verilmesinin, 5271 sayılı Kanun'un 303/1-a. maddesi kapsamına girmediği ve bu hususa ilişkin değerlendirmenin aynı Kanun'un 280/1-g. maddesine göre duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin ikinci fıkrasına göre yeniden hüküm kurulması suretiyle yapılabileceği gözetilmeden, duruşma açılmaksızın dosya üzerinden yapılan inceleme sonucunda sanığın beraatine karar verilmesi, hukuka aykırı bulunmuştur.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle başkaca yönleri incelenmeyen hükmün, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/2-b maddesi uyarınca Ankara Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.02.2025 tarihinde karar verildi.
