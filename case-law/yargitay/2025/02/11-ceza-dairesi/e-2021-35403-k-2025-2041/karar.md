@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2021/35403 E. , 2025/2041 K.
+
+"İçtihat Metni" MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2009/173 E. 2016/148 K.
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık,resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama, düşme
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu , temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı; yasal koşulları bulunmadığından katılan vekilinin duruşmalı inceleme talebinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği düşünüldü:
+A. Sanıklar ..., ... Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Mahkumiyet; sanıklar ..., ..., ... ve ... Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Beraat Hükümlerine Yönelik Temyiz İstemleri Yönünden
+Sanıklar ..., ... hakkında yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı; sanıklar ..., ..., ... ve ... hakkında yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun beraat kararı verilen sanıklar tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, katılan kurum vekilinin ve sanıklar müdafilerinin temyiz nedenleri yerinde görülmediğinden; hükümlerin Tebliğname'ye uygun olarak oy birliği ile ONANMASINA,
+B. Sanıklar ..., ... Hakkında Resmi Belgede Sahtecilik Suçundan Kurulan Mahkumiyet; sanıklar ..., ..., ... ve ... Hakkında Resmi Belgede Sahtecilik Suçundan Kurulan Beraat Hükümlerine Yönelik Temyiz İstemleri Yönünden
+Sanıkların yargılama konusu eylemlerine uyan “resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının suç tarihinden; temyiz incelemesi tarihine kadar gerçekleştiği ve bu itibarla katılan kurum vekili ve sanıklar müdafilerinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının 5271 sayılı CMK’nin 223/8. maddesi uyarınca gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+18.02.2025 tarihinde karar verildi.
