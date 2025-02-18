@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2024/7785 E. , 2025/1329 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1- Borçlu ...’ın temyiz itirazlarının incelenmesinde;
+5311 sayılı Kanun ile değişik 2004 sayılı İİK’nın 364. maddesinin 2. cümlesi göndermesi ile uygulanması gereken 6100 sayılı HMK'nun 361. maddesi uyarınca; kural olarak istinaf yoluna başvurmayan taraf temyiz yoluna başvuramaz. Ancak hukuki yararının bulunması halinde temyiz yoluna başvurabilecektir. Bir başka deyişle, diğer tarafın istinaf başvurusu üzerine, Bölge Adliye Mahkemesi tarafından aleyhine hüküm kurulması halinde temyiz yoluna başvurabilecektir.
+Somut olayda, İlk Derece Mahkemesi kararı borçlu ... vekiline 19.06.2024 tarihinde tebliğ edildiği halde adı geçen borçlu tarafından istinaf yoluna başvurulmamıştır. Bu durumda İlk Derece Mahkemesi kararı borçlu ... yönünden kesinleşmiştir.
+O halde, alacaklı ... Varlık Yönetim A.Ş.’nin istinaf başvurusuna ilişkin olarak Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin verdiği karara karşı, aleyhine hüküm de kurulmadığı gözetildiğinde istinaf yoluna başvurmayan borçlu ... tarafından temyiz yoluna başvurulamayacağının kabulü gerektiğinden temyiz dilekçesinin REDDİNE,
+2- Alacaklı ... Varlık Yönetim A.Ş.’nin temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 615,40 TL temyiz harcından evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 18.02.2025 tarihinde oy birliğiyle karar verildi.
