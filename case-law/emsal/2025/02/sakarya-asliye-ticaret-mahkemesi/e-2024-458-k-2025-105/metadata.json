@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Sakarya Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/458",
+  "karar_no": "2025/105",
+  "decision_date": "2025-02-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1118834900",
+  "source_id": "1118834900",
+  "source_sha256": "adfe66ec321a22622fc7344440a217cc2f39cef3fe2b6d46012425ff1bba0cec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1118834900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
