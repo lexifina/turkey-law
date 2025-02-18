@@ -1,0 +1,14 @@
+Danıştay 10. Daire Başkanlığı 2025/769 E. , 2025/632 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2025/769
+Karar No : 2025/632
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davacı ... vekili Av. ... tarafından, müvekkiline ait ... plakalı araç ile Hakkari Dağ ve Komando Tugay Komutanlığına ait ... plakalı askeri aracın çarpışması sonucu meydana gelen maddi zararların tazmini için Bilgi Edinme Kanunu Kapsamında davalı idareye ait ... plakalı aracın sigorta bilgilerinin verilmesi istemiyle 16/10/2024 tarihinde Hakkari-Otluca Dağ ve Komando Tugay Komutanlığına yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle Milli Savunma Bakanlığına karşı açılan davada, Van 5. İdare Mahkemesince verilen, uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna ilişkin 03/01/2025 tarih ve E:2024/1765, K:2025/2 sayılı karar ile Ankara 8. İdare Mahkemesinin uyuşmazlığın görüm ve çözümünde Van İdare Mahkemesinin yetkili olduğuna ilişkin 24/01/2025 tarih ve E:2025/81, K:2025/80 sayılı kararı üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı Kanun'un 43. maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinin birinci fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesi olduğu kurala bağlanmıştır.
+Dava dosyasının incelenmesinden; davacıya ait araç ile Hakkari Dağ ve Komando Tugay Komutanlığına ait askeri aracın çarpışması sonucu meydana gelen maddi hasarlı trafik kazası nedeniyle uğranıldığı ileri sürülen maddi zararların tazmini için Bilgi Edinme Kanunu kapsamında davalı idareye ait aracın sigorta bilgilerinin verilmesi istemiyle 16/10/2024 tarihinde Hakkari-Otluca Dağ ve Komando Tugay Komutanlığına başvurulduğu ve bu başvurunun zımnen reddedilmesi üzerine bakılan davanın açıldığı görülmekte olup, Van 5. İdare Mahkemesince verilen ara kararlara cevaben dosyaya sunulan yazılarda da Kara Kuvvetleri Komutanlığına davacı tarafından Bilgi Edinme Kanunu kapsamında yapılmış herhangi bir başvurunun da olmadığının belirtildiği dikkate alındığında, uyuşmazlığın görüm ve çözümünde 2577 sayılı Kanun'un 32. maddesinin birinci fıkrası kapsamındaki genel yetki kuralı uyarınca, dava konusu işlemi tesis eden idarî merci olan Hakkari Otluca Dağ ve Komando Tugay Komutanlığının bulunduğu yer olan Hakkari ilinin idari yargı yetkisi yönünden bağlı olduğu Van İdare Mahkemesinin yetkili olduğu sonucuna varılmaktadır.
+Açıklanan nedenlerle, davanın görüm ve çözümünde Van İdare Mahkemesinin yetkili olduğuna, dosyanın Van 5. İdare Mahkemesine gönderilmesine, kararın Ankara 8. İdare Mahkemesine ve taraflara bildirilmesine, 18/02/2025 tarihinde oy birliğiyle kesin olarak karar verildi.
