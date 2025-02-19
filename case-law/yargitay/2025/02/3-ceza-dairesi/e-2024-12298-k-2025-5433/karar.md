@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2024/12298 E. , 2025/5433 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1491 E., 2022/1383 K.
+İLK DERECE MAHKEMESİ : Diyarbakır 4. Ağır Ceza Mahkemesi
+SAYISI : 2022/238 E., 2022/268 K.
+SUÇ : Terör örgütü propagandası yapmak
+HÜKÜM : Sanığın; 3713 sayılı Kanun’un 7/2-1. cümle, 7/2-2. cümle, TCK’nın 62 ve 53 maddeleri uyarınca mahkumiyetine yönelik istinaf başvurusunun esastan reddi Diyarbakır Bölge Adliye Mahkemesi 2. Ceza Dairesi'nin temyiz isteminin reddine dair ek kararı
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Sanık hakkında Diyarbakır 4. Ağır Ceza Mahkemesi'nin 04.10.2022 tarihli ve 2022/238 Esas, 2022/268 sayılı Kararı ile terör örgütü propagandası yapmak suçundan mahkumiyet hükmü kurulduğu, sanığın istinaf kanun yoluna başvurması neticesinde Diyarbakır Bölge Adliye Mahkemesi 2. Ceza Dairesinin 28.12.2022 tarihli ve 2022/1491 Esas, 2022/1383 sayılı Kararı ile istinaf başvurusunun esastan reddine karar verildiği ve kararın 03.01.2023 tarihinde sanığa tebliğ edildiği, sanık tarafından 04.01.2023 tarihli dilekçesi ile temyiz kanun yoluna başvurulduğu; ancak dilekçeye istinaden herhangi bir işlem yapılmadığı, sanığın temyiz sürecinin işletilmesi ile eski hale getirme talepli 30.03.2023 tarihli dilekçesi akabinde Diyarbakır Bölge Adliye Mahkemesi 2. Ceza Dairesinin 25.04.2023 tarihli ek kararı ile temyiz isteminin reddine karar verildiği, ek kararın 03.05.2023 tarihinde sanığa tebliğ edildiği, sanığın 04.05.2023 tarihli dilekçesi ile ek karara karşı temyiz kanun yoluna başvurduğu; ancak herhangi bir işlem yapılmadığı, akabinde sanığın 28.02.2024 tarihli dilekçesine istinaden Diyarbakır 4. Ağır Ceza Mahkemesi'nin 06.02.2024 tarihli ek kararı ile karar verilmesine yer olmadığı kararı ile sanığın temyiz talebi hakkında karar verilmesi amacıyla dosyanın ilgili Yargıtay Ceza Dairesine gönderilmesine karar verildiği nazara alındığında;
+Sanık tarafından verilen temyiz dilekçelerinin süresinde olduğu gözetilerek Diyarbakır Bölge Adliye Mahkemesi 2. Ceza Dairesi'nin 25.04.2023 tarihli temyiz isteminin reddine ilişkin EK KARARININ KALDIRILMASI ile yapılan incelemede;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanığın temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Diyarbakır 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Diyarbakır Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.02.2025 tarihinde oy birliğiyle karar verildi.
