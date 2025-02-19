@@ -1,0 +1,26 @@
+8. Ceza Dairesi 2023/5212 E. , 2025/1323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/941 Esas, 2021/500 Karar
+SUÇ : 6136 sayılı Kanun'a aykırılık
+KARAR : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Kartal 5. Asliye Ceza Mahkemesinin, 10.11.2009 tarihli kararı ile hükümlü hakkında 6136 sayılı Kanun'a aykırılık suçundan aynı Kanun'un 13/1. maddesi, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 62. maddesi uyarınca 10 ay hapis ve 375,00 TL adli para cezası ile cezalandırılmasına ve 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın 12.01.2010 tarihinde kesinleştiği anlaşılmıştır. Hükümlü hakkında verilen 10.11.2009 tarihli karar, beş yıllık denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle, İstanbul Anadolu 27. Asliye Ceza Mahkemesinin 08.04.2021 tarihli kararıyla açıklanarak hükümlünün, 6136 sayılı Kanun'un 13/1.maddesi, 5237 sayılı Kanun'un 62.maddesi uyarınca 10 ay hapis ve 375,00 TL adli para cezası ile cezalandırılmasına karar verildiği ve anılan kararın temyiz edilmeksizin 11.05.2021 tarihinde kesinleştiği belirlenmiştir.
+Adalet Bakanlığının, 5271 sayılı Kanun'un 309/1. maddesi uyarınca, 10.11.2023 tarihli ve 2023/22127 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 13.12.2023 tarihli ve KYB-2023/121263 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 13.12.2023 tarihli ve KYB-2023/121263 sayılı kanun yararına bozma isteminin;
+"Dosya kapsamına göre, sanığın eylemine uyan 6136 sayılı Kanun'a muhalefet suçu için kanunda öngörülen cezanın türü ve üst sınırına göre 5237 sayılı Türk Ceza Kanunu’nun 66/1-e ve 67/4. maddeleri gereğince 8 yıllık olağan, 12 yıllık olağanüstü zamanaşımı süresine tabi olduğu, suç tarihinin 15/01/2006 olduğu, 13/04/2006 tarihinde sanığın savunmasının alındığı ve sanık hakkında verilen 10/11/2009 tarihli hükmün açıklanmasının geri bırakılması kararının 12/01/2010 tarihinde kesinleştiği, sanığın denetim süresi içerisinde 26/07/2014 tarihinde yeniden suç işlediği, 5271 sayılı Kanun'un 231/8-son cümlesi gereğince 10/11/2009 ile 26/07/2014 tarihleri arasında 4 yıl 8 ay 16 gün dava zamanaşımı süresinin duracağı, denetim süresinde işlenen suçun tarihi olan 26/07/2014 tarihinden itibaren zamanaşımının yeniden işlemeye başlayacağı, sanığın savunmasının alındığı tarih ile hükmün açıklandığı tarih arasında zamanaşımını kesen başkaca bir sebep bulunmadığı ve sanığın savunmasının alındığı 13/04/2006 tarihinden itibaren, hükmün açıklandığı 08/04/2021 tarihine kadar geçen süreden zamanaşımının durduğu 4 yıl 8 ay 16 günlük süre düşüldüğünde olağan dava zamanaşımı süresinin dolduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. DEĞERLENDİRME VE GEREKÇE
+1. 5271 sayılı Kanun’un 309/4-d maddesi; “Hükümlünün cezasının kaldırılmasını gerektiriyorsa cezanın kaldırılmasına, daha hafif bir cezanın verilmesini gerektiriyorsa bu hafif cezaya Yargıtay ceza dairesi doğrudan hükmeder.” şeklinde düzenlendiği belirlenmiştir.
+2. 5271 sayılı Kanun’un 231/8. maddesinde, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve aynı maddenin on birinci fıkrasında, denetim süresi içinde kasten yeni suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, ... zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 12.01.2010 tarihi itibarıyla ... zamanaşımının sonraki mahkûmiyete konu suçun işlendiği 26.07.2014 tarihinde yeniden işlemeye başladığı belirlenerek inceleme yapılmıştır.
+3. Hükümlüye yüklenen suçun kanun maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı Kanun'un 66/1-e maddesi uyarınca belirlenen 8 yıllık olağan dava zamanaşımı süresinin, hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki 4 yıl 6 ay 14 günlük durma süresi de belirtilen olağan zamanaşımı süresine eklendikten sonra zamanaşımını kesen son işlem tarihi olan 13.04.2006 tarihli sorgusundan 08.04.2021 günlü mahkumiyet tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması, Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmekle, 5271 sayılı Kanun’un 309/4-d maddesi uyarınca bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. İstanbul Anadolu 27. Asliye Ceza Mahkemesinin, 08.04.2021 tarihli ve 2020/941 Esas, 2021/500 Karar sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3. 5271 sayılı Kanun’un 309/4-d maddesi uyarınca bozma nedeninin hükümlünün cezasının kaldırılmasını gerektirdiğinden, hükümlü hakkında mahkemece hükmedilen bu CEZANIN KALDIRILMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.02.2025 tarihinde karar verildi.
