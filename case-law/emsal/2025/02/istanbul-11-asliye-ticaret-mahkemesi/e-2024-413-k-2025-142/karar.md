@@ -1,0 +1,39 @@
+T.C.
+İSTANBUL
+11. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2024/413 Esas
+KARAR NO:2025/142
+
+DAVA:Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ:13/09/2018
+KARAR TARİHİ:19/02/2025
+
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; olay günü olan 30/06/2018 tarihinde sürücü ...'un sevk ve idaresindeki ... plakalı aracı ile ... istikametinden ... istikametine doğru seyrettiği esnada yol çalışması sebebiyle gerekli trafik işaretlerine uymayarak yanlış yola girmesi neticesinde aracının direksiyon hakimiyetini kaybederek bariyerlere çarpması sonucunda tek taraflı yaralanmalı trafik kazası meydana geldiğini, müvekkilinin bu kazada yolcu konumunda olduğunu, kaza tespit tutanağında ... plaka sayılı araç sürücüsü ...'un 2918 sayılı kanunun 47/1-c maddesinde yazılı bulunan kuralı ihlal ettiğini ve kazanın meydana gelmesinde tamamen kusurlu olduğunu, müvekkili ...'a ise herhangi bir kusur isnat edilmediğini, müvekkilinin söz konusu kaza dolayısıyla yaralandığını ve ... Devlet Hastanesi'nde tedavi altına alındığını, kazaya sebebiyet veren ... plakalı aracın kaza tarihini kapsayacak şekilde davalı ... Sigorta Anonim Şirketi (... Sigorta Anonim Şirketi) nezdinde ZMMS poliçesi ile sigortalı bulunduğunu, müvekkilinin kaza nedeniyle uğradığı iş gücü kaybından doğan sürekli iş göremezlik ve geçici iş göremezlik tazminatları için huzurdaki davanın açılması zaruretinin doğduğunu belirterek, fazlaya ilişkin talep ve dava haklarını saklı tutarak şimdilik 3.500,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 3.600,00 TL maddi tazminatın davalı sigorta şirketine başvuru tarihi olan 17/08/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden tahsiline, yargılama giderleri ile vekalet ücretinin ise davalı karşı yana yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili ise cevap dilekçesinde özetle; meydana gelen kaza sebebiyle müvekkili şirkete başvuruda bulunulduğu belirtilmekte ise de sunulan belgelerin gerekli koşulları taşımadığını, bu nedenle davacının talebinin değerlendirilmesinin ve dosyasının sonuçlandırılmasının 17/08/2018 tarihinde şirketlerine ibraz edilen belgelerle mümkün olmadığını, geçerli bir başvuru olmadığından davanın öncelikle dava şartları yokluğu nedeniyle usulden reddinin gerektiğini, esasa ilişkin olarak ise dava konusu kazada yaralandığı belirtilen davacının daimi sakatlığa maruz kalıp kalmadığının, kalmış ise derecesinin, müvekkili şirkete sigortalı olan aracın kusur oranının ve davacının gerçek zararının ancak yargılama ve uzman bilirkişilerce yapılacak hesaplama neticesinde tespit edilebileceğini, davacının yolcu olması sebebi ile gerçekleşen tek taraflı kazadaki müterafik kusurunun araştırılmasının ve hatır taşımasının da değerlendirilmesi gerektiğini, geçici iş göremezliğe ilişkin tazminatlardan Sosyal Güvenlik Kurumu'nun sorumlu tutulabilmekte olduğunu, öte yandan müvekkili şirketçe geçici iş göremezliğe ilişkin tazminat tutarlarının doğrudan sorumlu tutulamayacağını, bu nedenle davacı yanın işbu taleplerinin reddinin gerektiğini, dava konusu kaza sonucu daimi sakatlığa uğradığı belirtilen davacıya bu kaza sebebiyle SGK tarafından herhangi bir ödeme yapılıp yapılmadığının, maaş bağlanıp bağlanmadığının araştırılmasının da gerektiğini beyanla öncelikle davanın dava şartları yokluğundan usulden reddine, faiz talebinin reddine, davanın her halükarda reddine, dava harç ve masrafları ile vekalet ücretinin davacı yana yüklenmesine karar verilmesini talep etmiştir.
+GEREKÇE:
+Dava; 30/06/2018 tarihinde dava dışı ...'un kullandığı ... plakalı araçta davacının yolcu olarak bulunduğu sırada meydana gelen yaralanmalı trafik kazası nedeniyle davacının uğradığı daimi ve geçici iş göremezlik nedeniyle maruz kaldığı zararların tazminine ilişkin maddi tazminat davasıdır.
+Mahkememizin 2018/... Esas sayılı dosyasından verilen 23/06/202 tarihli 2021/... Karar sayılı kararının; İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 2022/80 Esas ve 2024/913 Karar sayılı ilamı ile tazminat hesaplarında bakiye ömrün belirlenmesinde TRH 2010 tablosunun uygulanmasının ve bilinmeyen (işleyecek) devre bakımından "progresif rant" formülü kullanılarak tazminatın hesaplanmasının gerektiği gerekçesiyle kaldırılmasına karar verilmiş olup, bu doğrultuda devam eden yargılamada;
+Olay; 30/06/2018 tarihinde davacının yolcu olarak bulunduğu ... plakalı aracın bariyerlere çarpması neticesinde davacının yaralanmasıdır.
+Kusur; dava konusu olay ... plakalı araç sürücüsünün sola dönüşün yasak olduğu yerde sola dönmeye çalıştığı, yola gereken dikkat ve özeni göstermediği, buna karşın davacının olayın meydana gelmesinde herhangi bir kusurunun bulunmadığı anlaşılmakla dava dışı sürücünün olayda %100 oranında kusurlu olduğu anlaşılmıştır.
+Maluliyet; istinaf ilamı uyarınca alınan, olay tarihinde geçerli olan yönetmelik hükümlerine göre düzenlenen 06/09/2024 tarihli ATK raporuna göre davacının sürekli iş göremezlik oranının %1 ve geçici iş göremezlik süresinin 6 ay olduğu anlaşılmıştır.
+Zarar; miktarının tespiti özel ve teknik bilgi gerektirdiğinden bilirkişi raporu alınmıştır. İstinaf ilamı doğrultusunda TRH-2010 Yaşam Tablosunu esas alan, progresif rant yöntemine göre ve AGİ'siz asgari ücret üzerinden hesap yapan gerekçeli ve denetime elverişli 01/01/2025 tarihli bilirkişi raporu benimsenmiş, bununla beraber mahkememizin 23/06/2021 tarih ve 2018/825 Esas-2021/512 Karar sayılı hükmünün yalnızca davalı tarafından istinafa taşındığı, bu hükümde geçici iş göremezlik tazminatının 6.612,20 TL olarak belirlendiği, istinaf ilamından sonra alınan bilirkişi raporunda geçici iş göremezlik tazminatının 8.705,46 TL olduğu ifade edilmiş ise de; önceki hükümdeki miktarın davalının lehine usuli kazanılmış hak teşkil ettiği nazara alınarak aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM: Gerekçede açıklandığı üzere;
+Davanın KISMEN KABULÜ ile;
+1-9.679,77-TL sürekli iş göremezlik tazminatı ve 6.612,20-TL geçici iş göremezlik tazminatı olmak üzere toplam 16.291,97 TL maddi tazminatın temerrüt tarihi olan 29/08/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya dair istemin reddine,
+2--Alınması gerekli 1.112,90 TL karar ve ilam harcından peşin yatırılan 35,90 TL harcın ve 330,00 TL tamamlama harcının mahsubu ile geriye kalan 747,00 TL eksik harcın davalıdan alınıp Maliyeye gelir kaydına,
+3-Davacı tarafından yatırılan 35,90 TL peşin harç ve 330,00 TL tamamlama harcı toplamı 365,9 TL harcın davalıdan alınıp davacıya verilmesine,
+4-Davacı taraf vekille temsil olunduğundan, Avukatlık Asgari Ücret Tarifesi uyarınca hesap ve takdir olunan 16.291,97 TL vekalet ücretinin davalıdan alınıp davacıya verilmesine,
+5-Davacı tarafından yapılan 8.194,22 TL ( 35,90 TL başvuru harcı, 5,20 TL vekalet harcı, 7.800,00 TL bilirkişi ücreti ve 353,12 TL posta masrafı ) yargılama giderinin kabul ve red oranına göre 1.345,47 TL'sinin davalıdan alınıp davacıya verilmesine, geriye kalanın davacı üzerinde bırakılmasına,
+6-Davalı vekille temsil olunduğundan, Avukatlık Asgari Ücret Tarifesi uyarınca hesap ve takdir olunan 16.291,97 TL vekalet ücretinin davacıdan alınıp davalıya verilmesine,
+7-Davalı tarafından yapılan 150,00 TL yargılama giderinin kabul ve red oranına göre 125,37 TL'sinin davacıdan alınıp davalıya verilmesine, geriye kalanın davalı üzerinde bırakılmasına,
+8-Taraflarca yatırılan gider avansından geriye kalan kısmın karar kesinleştikten sonra ilgilisine iadesine,
+Dair, gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda verilen karar açıkça okunup, usulen anlatıldı. 19/02/2025
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
