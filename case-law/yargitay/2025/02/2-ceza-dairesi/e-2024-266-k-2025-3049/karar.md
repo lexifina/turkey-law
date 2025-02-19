@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/266 E. , 2025/3049 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/620 E., 2023/670 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması hâlinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi hâlinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 05.07.2019 tarihi itibarıyla duran zamanaşımının 21.09.2023 tarihinde kesinleşen sonraki mahkûmiyete konu suçun işlendiği 11.11.2022 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Bozma öncesi yapılan yargılamada, sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükümde, 5237 sayılı Türk Ceza Kanunu'nun 165/1. maddesinden sonuç olarak 10 ay hapis cezasından çevrilen 6.000 TL ve 2.000 TL doğrudan adlî para cezasına hükmedildiği ve anılan hükmün aleyhine bir temyiz istemi bulunmadığı, sanık hakkında bozmadan sonra suç vasfındaki değişiklikle 5237 sayılı Kanun'un 142/1-b,168/2 ve 62. maddelerinden tayin olunan 10 ay hapis cezasının 1412 sayılı CMUK'un 326/son maddesi uyarınca kazanılmış hak gereği sonuç olarak 10 ay hapis cezasından çevrilen 6.000 TL ve doğrudan verilen 2.000 TL adlî para cezası üzerinden infazının yapılmasına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasına "1412 sayılı CMUK'un 326/son maddesi uyarınca kazanılmış hak nedeniyle sanığın cezasının 10 ay hapis cezasından çevrilen 6.000TL ve doğrudan verilen 2.000TL adlî para cezası üzerinden infazına" ibaresi eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.02.2025 tarihinde oy birliğiyle karar verildi.
