@@ -1,0 +1,21 @@
+2. Ceza Dairesi 2023/14807 E. , 2025/2879 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1632 E., 2022/652 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+SUÇLARIN TARİHİ : 17.07.2018
+HÜKÜMLER : Yeni hüküm kurularak beraat kararı verilmesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+I. Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükmün yapılan incelemesinde;
+İlk derece mahkemesince hükmolunan kararın türü gözetildiğinde 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-d. maddesi uyarınca, "ilk defa bölge adliye mahkemesince verilen ve aynı Kanun’un 272/3. maddesi kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü Bölge Adliye Mahkemesi kararları"nın temyizi mümkün olmadığından, Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye aykırı olarak REDDİNE,
+II. Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin yapılan incelemesinde:
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz isteminin duruşma açılması gerektiği ve sanığın mahkûmiyetine karar verilmesine yönelik olduğu tespit edilerek yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun, 05.07.2022 tarihli ve 2021/9-359 Esas, 2022/528 Karar sayılı ilamı uyarınca; Bölge Adliye Mahkemesinin, ilk derece mahkemesinin maddi olayın gerçekleşme biçimine ilişkin kabulünü değiştirmemesi, dosyaya yeni bir delil ikame etme yoluna gitmemesi, ilk derece mahkemesinin dosyada mevcut delilleri takdir etmek suretiyle ulaştığı sonucu isabetli bulmayarak aynı delilleri yeniden değerlendirip farklı bir sonuca ulaşması, 7035 sayılı Kanun'un gerekçesinde de belirtildiği üzere değişiklikle amaçlanan hususlardan birinin Bölge Adliye Mahkemelerinin daha etkin ve verimli bir şekilde çalışmalarının sağlanması olması hususları birlikte gözetildiğinde; Bölge Adliye Mahkemesinin duruşma açmaksızın dosya üzerinden yaptığı inceleme neticesinde ilk derece mahkemesince mahkûmiyetine hükmedilen sanığın eylemlerini beraata çevirebileceği anlaşılmakla yapılan incelemede;
+Sanık hakkında atılı suçlardan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı ve hukuka uygun olduğu kabul edildiğinden, Bölge Adliye Mahkemesi Cumhuriyet savcısının yerinde görülmeyen temyiz nedenlerinin reddiyle, TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca Gaziantep 27. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.02.2025 tarihinde oy çokluğuyla karar verildi.
+
+KARŞI OY
+Sanığın ayakkabı izinin 12.07.2018 tarihinde ... Mahallesi'nde bir başka hırsızlık olayında da tespit edilmesine rağmen ilgili dosyanın ve ilgili ayakkabı izine ilişkin delil belge ve evrakların bu dosyaya getirtilip incelenmemesi,
+Suç tarihine ilişkin sanığın arayan aranan numaralar ve sinyal bilgilerinin araştırılmamaşı olması,
+Sanığın, suç tarihinde ... ... isimli kişinin bağ evine kapı taktığı iddiasının araştırılmamış olması nedeniyle eksik araştırma bozması yapılması gerektiği görüşü ile Sayın Çoğunluk görüşüne katılmıyorum.
