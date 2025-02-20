@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2021/35513 E. , 2025/2218 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2011/26 E., 2016/117 K.
+SUÇLAR : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma, düşme, onama
+
+Yapılan ön inceleme neticesinde;sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+Gerekçeli karar başlığında 2006 şeklinde gösterilen suç tarihinin, eylemin gerçekleştirildiği son tarih olan 30.10.2006 tarihi olduğu belirlenerek yapılan incelemede;
+
+A. Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... , ..., ..., ..., ... ve ... hakkında Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık Suçundan Kurulan Hükümlere Yönelik Katılan Kurum Vekilinin Temyizi Yönünden;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun yasal unsurları itibarıyla oluşmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan kurum vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+B. Sanıklar ..., ..., ..., ..., ..., ..., ... hakkında Resmi Belgede Sahtecilik ve Nitelikli Dolandırıcılık, Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., Sevgi Yaltır, ..., ..., ..., ... ve ... hakkında Resmi Belgede Sahtecilik Suçundan ve Sanık ..., ... ve ... hakkında Resmi Belgenin Düzenlenmesinde Yalan Beyan Suçundan Kurulan Hükümlere Yönelik Katılan Kurum Vekilinin Temyizi Yönünden;
+
+Dava karara bağlanıp, işten el çekildikten sonra, kısa karar ve gerekçeli kararda sanık ...'ın vefat etmiş olması nedeniyle hakkında verilen beraat kararının ortadan kaldırılarak, açılan kamu davasının TCK 64/1. ve CMK 223/8. maddeleri gereğince düşmesine dair ek kararın yok hükmünde olduğu belirlenerek yapılan incelemede;
+
+Sanık ...'ın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre sanığın hükümden önce 16.06.2015 tarihinde öldüğü anlaşılmakla, hakkında açılan kamu davalarının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilmesi gerektiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması yasaya aykırı bulunmakla, ayrıca sanıklar ..., ..., ..., ..., ..., ...'un UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kayıtlarına göre hükümden sonra sırasıyla 09.05.2020, 27.11.2020, 23.12.2020, 09.01.2021, 21.07.2022, 22.11.2024 tarihinde öldüğü anlaşılmakla, kamu davalarının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu, ayrıca diğer sanıklara yüklenen "resmi belgede sahtecilik ve resmi belgenin düzenlenmesinde yalan beyan" suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 30.10.2006 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan kurum vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı ve ölüm nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye kısmen uygun olarak, oy birliğiyle DÜŞMESİNE, 20.02.2025 tarihinde karar verildi.
