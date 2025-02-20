@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/1553 E. , 2025/2997 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/3373 E., 2019/1707 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk derece mahkemesinin kararı kaldırılarak yeni hüküm tesisi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/2-b, 35, 62. maddeleri uyarınca 1 yıl 15 gün hapis cezası verildiği, sanık ve o yer Cumhuriyet savcısının istinaf talebi üzerine İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesince İlk Derece Mahkemesi 7. Ceza Dairesince duruşma açılarak yapılan yargılama sonuncunda kararı kaldırılıp, sanık hakkında hırsızlık suçundan 5237 sayılı Kanun'un 142/2-h, 62/1. maddeleri uyarınca 4 yıl 2 ay hapis cezasına hükmedildiği anlaşılmakla, 5271 sayılı Ceza Muhakemeleri Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, suçu işlemediğine, üzerinde yakalanan cep telefonunun Fatih isimli arkadaşı tarafından kendisine emaneten verildiğine, hırsızlık konusu olduğunu bilmediğine, tesadüfen suçun işlendiği yerde bulunduğuna, beraatine karar verilmesini talep ettiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesi kararı kaldırılarak verilen karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İstanbul 28. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.02.2025 tarihinde oy birliğiyle karar verildi.
