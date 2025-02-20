@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2022/4835 E. , 2025/2142 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/213 Esas, 2015/55 Karar
+SUÇ : Zimmet, özel belgede sahtecilik
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Düşürülme, onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Milli Eğitim Bakanlığının kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından 7417 sayılı Devlet Memurları Kanunu ile Bazı Kanunlarda ve 375 sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi ile usul hükümlerinin derhal uygulanacağı hususu karşısında, 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu'nun 7417 sayılı Kanun'un 40. maddesiyle değişik 18/2. maddesi gereğince Milli Eğitim Bakanlığının başvuru tarihinde müdahil sıfatını kazandığı, diğer taraftan Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun, 14.02.2017 tarihli, 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hâli" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hâkkı vermeyeceği, bu nedenle sanık hakkında özel belgede sahtecilik suçundan açılan kamu davasına 5271 sayılı Kanun'un 237. maddesine göre suçtan doğrudan zarar görmeyen Hazine ve Milli Eğitim Bakanlığının katılma ve hükmü temyiz hakkı bulunmadığı, Hazine yönünden usulsüz olarak verilen katılma kararının da temyiz hakkı vermeyeceği anlaşılmakla, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi uyarınca Hazine ve ... vekillerinin temyiz istemlerinin sahtecilik suçu açısından ayrı ayrı REDDİNE, incelemenin sanık hakkında zimmet suçundan verilen beraat hükmüne yönelik katılanlar vekillerinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanık hakkında zimmet suçundan verilen beraat hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılanlar vekillerinin temyiz itirazlarının reddiyle hükmün ONANMASINA 20.02.2025 tarihinde oy birliğiyle karar verildi.
