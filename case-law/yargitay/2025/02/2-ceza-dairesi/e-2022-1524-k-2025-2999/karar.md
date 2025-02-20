@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2022/1524 E. , 2025/2999 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1103 E., 2019/1697 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk derece mahkemesi kararının kaldırılarak yeni hüküm tesisi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanığın duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94. maddesiyle değişik 5271 sayılı Kanun’un 299/1. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+İlk Derece Mahkemesince sanık hakkında başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan 5237 sayılı Türk Ceza Kanunu'nun 245/1, 62. maddeleri uyarınca 2 yıl 6 ay hapis ve 80,00 TL adlî para cezası verildiği, sanığın istinaf talebi üzerine Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesince duruşma açılarak yapılan yargılama sonucunda İlk Derece Mahkemesi kararı kaldırılıp, sanık hakkında hırsızlık suçundan 5237 sayılı Kanun'un 142/2-e, 62/1. maddeleri uyarınca 5 yıl hapis cezasına hükmedildiği anlaşılmakla, kararın 5271 sayılı Ceza Muhakemeleri Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, katılanı arayan kişinin sahte olarak düzenlenen numaralarla arayacak kadar usta biri olduğuna, böyle birinin kendi hesabına havale yapmasının hayatın akışına aykırı olduğuna, burada kendisinin de mağdur olduğuna, çektiği parayı arkadaşına verdiğine, yapılan eylemin haksızlık oluşturduğunu idrak edemediğinden içine düştüğü hatanın kusurunu ortadan kaldırdığına, ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesi kararı kaldırılarak verilen karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Antalya 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.02.2025 tarihinde oy birliğiyle karar verildi.
