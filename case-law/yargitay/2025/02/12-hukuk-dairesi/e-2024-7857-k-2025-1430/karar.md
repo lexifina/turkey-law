@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2024/7857 E. , 2025/1430 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Davacılar vekili Av. ... tarafından dava dilekçesi ekinde sunulan Büyükçekmece 2. Noterliği’nin 13.05.2015 tarihli vekaletnamede davacı ...’ün isminin yer aldığı, diğer davacı ... adına verilen bir vekaletname bulunmadığı anlaşılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun “Vekâletnamesiz dava açılması ve işlem yapılması” başlıklı 77. maddesinin birinci fıkrasında; “Vekâletnamesinin aslını veya onaylı örneğini vermeyen avukat, dava açamaz ve yargılamayla ilgili hiçbir işlem yapamaz. Şu kadar ki, gecikmesinde zarar doğabilecek hâllerde mahkeme, vereceği kesin süre içinde vekâletnamesini getirmek koşuluyla avukatın dava açmasına veya usul işlemlerini yapmasına izin verebilir. Bu süre içinde vekâletname verilmez veya asıl taraf yapılan işlemleri kabul ettiğini dilekçeyle mahkemeye bildirmez ise dava açılmamış veya gerçekleştirilen işlemler yapılmamış sayılır” hükmüne yer verilmiştir.
+Davacı ... tarafından Av. ...’e verilmiş vekaletname olup olmadığı sorularak ve varsa vekaletnamenin eklenmesi, verilmiş bir vekaletname bulunmaması halinde Bölge Adliye Mahkemesi kararının davacı asil ...’ya tebliği ile temyiz süresi beklenerek Dairemize iadesi için dosyanın İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesine GERİ ÇEVRİLMESİNE, 20.02.2025 tarihinde oy birliği ile karar verilmiştir.
