@@ -1,0 +1,30 @@
+4. Hukuk Dairesi 2023/3010 E. , 2025/2878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/1075 Değişik İş - 2022/1075 Karar
+SAYISI : İHK-2022/52870
+SAYISI : K-2022/247124
+
+İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalı tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan araç ile davacı motosiklet sürücüsü arasında meydana gelen çift taraflı trafik kazası sonucunda davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 40.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; yargılama sırasında ıslah dilekçesi ile talebini 398.187,22 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davalı şirkete 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesi uyraınca usulüne uygun maluliyet raporu ile başvuru yapılmadığından davanın dava şartı noksanlığı sebebiyle usulden reddine karar verilmesi gerektiğini, davalı şirketin sigortalı araç sürücüsünün kusuru oranında sorumlu olduğunu, Adli Tıp Kurumu'ndan kusur raporu alınması gerektiğini, tazminat tutarının TRH 2010 Yaşam Tablosu ve % 1,8 teknik faiz esas alınarak belirlenmesi gerektiğini, avans faizi talebinin yerinde olmadığını ve davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi'nde belirlenen vekalet ücretinin 1/5'i kadar olması gerektiğini belirterek davanın reddini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kısmen kabulü ile 283.341,84 TL sürekli iş göremezlik tazminatının 25.01.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacı vekili tarafından dosyaya sunulan ve ... Eğitim ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 23.08.2022 tarihli maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümlerine uygun olarak hazırlanmadığı, bu nedenle davalı ... şirketine usulüne uygun başvuru yapıldığından bahsedilemeyeceği gerekçesiyle davalı vekilinin itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına ve yeniden hüküm tesis edilerek dava şartı noksanlığı sebebiyle davanın usulden reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; dosyaya sunulan maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümlerine uygun olarak hazırlandığını ve bu rapor esas alınarak davacının sürekli iş göremezlik zararının belirlenmesi gerekirken davanın usulden reddine karar verilmesinin usul ve yasaya aykırı olduğunu ileri sürerek İtiraz Hakem Heyeti kararının bozulmasına karar verilmesini istemiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik tazminatı talebine ilişkindir.
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından geçici iş göremezlik süresi ile sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 ilâ 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ilâ 01.06.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 ilâ 20.02.2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik ve 20.02.2019 tarihinden sonra ise Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik yürürlükte olduğundan kaza tarihinde geçerli mevzuat uyarınca sağlık kurulu raporu düzenlenmelidir. Eldeki davada kaza, 04.07.2021 tarihinde meydana gelmiştir.
+Somut olayda; kaza neticesinde davacının maruz kaldığı yaralanmaya ilişkin olarak ... Eğitim ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 23.08.2022 tarihli raporda; davacının tıbbi evraklarının tetkiki ve yapılan muayenesine göre; Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri uyarınca maluliyet oranının % 19.6 olarak belirlendiği, anılan bu raporda kaza tarihi itibariyle yürürlükte bulunan mevzuata uygun olarak maluliyet değerlendirmesinin yapıldığı, maluliyet oranı tespitine ilişkin bu raporun, hükme esas alınmaya elverişli olduğu anlaşılmaktadır.
+Şu durumda; yukarıda yapılan açıklamalar dikkate alındığında, İtiraz Hakem Heyeti tarafından, dosyaya sunulan davacıya ait maluliyet raporunun kaza tarihi itibariyle yürürlükte bulunan yönetmelik hükümlerine uygun olarak hazırlanmadığı gerekçesiyle başvurunun usulden reddine karar verilmiş olması doğru olmamış, işin esasına girilmeksizin eksik inceleme ile karar verilmiş olması nedeniyle kararın bozulması gerekmiştir.
+VI. KARAR
+Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan harcın istek halinde davacıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+20.02.2025 tarihinde oy birliğiyle karar verildi.
