@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Ceza Dairesi",
+  "chamber_as_listed": "7. Ceza Dairesi",
+  "esas_no": "2021/3361",
+  "karar_no": "2025/2674",
+  "decision_date": "2025-02-20",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1136182700",
+  "source_id": "1136182700",
+  "source_sha256": "1bc6739f8f413fa5daa171cd294359073b11ede833f99b79b89b213238ab75e7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1136182700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
