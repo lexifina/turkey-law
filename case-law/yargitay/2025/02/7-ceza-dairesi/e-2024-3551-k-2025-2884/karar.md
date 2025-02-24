@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2024/3551 E. , 2025/2884 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Hâkimliği
+SAYISI : 2023/1951 D.İş
+KABAHATLİ : Vernel Kozmetik Sanayi ve Ticaret A.Ş.
+KABAHAT : 1567 sayılı Kanun'a muhalefet
+
+Kabahatli hakkında, 1567 sayılı Kanun'a muhalefet kabahatinden, 40.460,52 TL idari para cezası uygulanmasına karar verildiği, kabahatli tarafından bu karara karşı başvuruda bulunulduğu, Manisa 1. Sulh Ceza Hâkimliğinin 18.04.2023 tarihli ve 2023/740 D.İş sayılı kararı ile başvurunun reddine karar verildiği, kabahatlinin bu karara itirazı üzerine de Manisa 2. Sulh Ceza Hâkimliğinin 08.06.2023 tarihli ve 2023/1951 D.İş sayılı kararıyla itirazın reddine karar verildiği belirlenmiştir.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309/1. maddesi uyarınca, 17.04.2024 tarihli evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 10.05.2024 tarihli ve KYB - 2024/48872 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 10.05.2024 tarihli ve KYB - 2024/48872 sayılı kanun yararına bozma isteminin; “Dosya kapsamına göre, 23/10/2021 tarihli ve 21350300EX165952 sayılı gümrük beyannamesi ile Irak ülkesine yapmış olduğu ihracata dair 85.194,40 Amerikan doları tutarındaki bedeli fiili ihraç tarihinden (27/10/2021) itibaren 180 gün içinde yurda getirmediği ve bahse konu ihracat hesabının kapatılması için Manisa Vergi Dairesi Başkanlığının 13/05/2022 tarihli ve 59074 sayılı yazısıyla 90 gün süreli ihtarname gönderilmesine rağmen ihracat hesabının kapatılmadığı gerekçesiyle idarî para cezası uygulanmış ise de,
+
+1567 sayılı Kanun'un 3/3. maddesinde "Her türlü mal, kıymet, hizmet ve sermaye ithal ve ihraç edenler veya bu işlere aracılık edenlerden bu işlemlerinden doğan alacaklarını 1 inci maddeye göre alınan kararlardaki hükümlere göre ve bu kararlarda tayin edilen süreler içinde yurda getirmeyenler, yurda getirmekle yükümlü oldukları kıymetlerin rayiç bedelinin yüzde beşi kadar idarî para cezasıyla cezalandırılırlar. İdarî para cezasına ilişkin karar kesinleşinceye kadar alacaklarını yurda getirenlere, birinci fıkra hükmüne göre idarî para cezası verilir. Ancak, verilecek idarî para cezası yurda getirilmesi gereken paranın yüzde ikibuçuğundan fazla olamaz." şeklinde yer alan düzenleme nazara alındığında,
+
+Dosya kapsamında mevcut bulunan, kabahatli tarafından dosyaya sunulan, Halkbank tarafından düzenlenen 14/12/2022 tarihli ve 00047522 sayılı ihracat kabul belgesinde 70.195,00 Amerikan doları tutarın idari para cezası kesinleşmeden önce 13/12/2022 tarihinde yurda getirildiğinin belirtilmesi karşısında, anılan belge aslının ilgili kurumdan teminin sağlanmasını takiben anılan düzenleme gereğince 90 günlük süreden sonra karar kesinleşinceye kadar getirilen 70.195,00 Amerikan doları yönünden rayiç bedel karşılığı üzerinden % 2,5 oranından fazla olamayacak şekilde idari para cezası uygulanması gerekeceği, bakiye kalan ve sunulan ihracat kabul belgesine göre yurda getirilmeyen 9.999,40 Amerikan doları yönünden ise rayiç bedel karşılığı üzerinden % 5 oranından fazla olamayacak şekilde idari para cezası uygulanması gerekeceği cihetle, eksik araştırma yapıldığı gözetilmeden beyannamede belirtilen ihracat bedelinin tamamı üzerinden %5 oranında uygulanan idari yaptırım kararına yönelik itirazın anılan nedenle kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. Kanun yararına bozma ihbarnamesindeki yurda getirilmeyen kısma yönelik istem yönünden;
+Her ne kadar kanun yararına bozma ihbarnamesinde kabahatlinin yurda getirmediği 9.999,40 USD yönünden %5 oranından fazla olmayacak şekilde idari para cezası uygulanması gerektiği yönünde görüş bildirilmiş ise de, ihracat bedelleri hakkındaki Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Karara İlişkin 2018-32/48 sayılı Tebliğ'in 10/1. maddesindeki "Her bir gümrük beyannamesi itibarıyla; a) 30.000 ABD dolarına kadar noksanlığı olan ihracat hesapları doğrudan bankalarca ödeme şekline ve toplam beyanname tutarına olan oranına bakılmaksızın,... terkin edilmek suretiyle kapatılır." şeklindeki düzenleme dikkate alındığında, ihracat bedeli kabul belgesine göre kabahatli tarafından yurda getirilmeyen 14.999,40 USD'nin anılan düzenleme uyarınca terkin sınırında kaldığı ve bu miktar üzerinden idari para cezası uygulanamayacağı hususunda kanun yararına bozma isteminde bulunulup bulunulmayacağına ilişkin Adalet Bakanlığından görüş istenilmesine karar vermek gerekmiştir.
+
+III. KARAR
+Gerekçe bölümünde tespit edilen husus yönünden kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dava dosyasının, Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 24.02.2025 tarihinde karar verildi.
