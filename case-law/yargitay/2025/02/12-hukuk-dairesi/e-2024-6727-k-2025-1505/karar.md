@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2024/6727 E. , 2025/1505 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı 3. kişi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Davacı 3. kişinin mahcuzların kıymet taktirine itirazı yönünden yapılan temyiz incelemesinde;
+02.03.2005 tarih ve 5311 sayılı Kanunun 26. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 365/1. maddesinde; “İstinaf yoluna başvurma, yasal süre geçtikten sonra yapılır veya istinaf yoluna başvurulmasına olanak bulunmayan bir karara veya vazgeçme nedeniyle itiraz veya şikâyetin reddine yahut süresi geçmiş bir şikâyete ilişkin olursa, Hukuk Usulü Muhakemeleri Kanununun ilgili hükümleri gereğince istem icra mahkemesince reddedilir” hükmü yer almaktadır. Aynı maddenin 3. fıkrasında ise; “Bölge Adliye Mahkemesi, birinci fıkra kapsamına girdiği hâlde reddine karar verilmemiş başvuruyu geri çevirmeyip doğrudan kesin karara bağlar” düzenlemesine yer verilmiştir.
+Somut olayda, temyizen incelenmesi istenen karar, haczedilen menkullerin kıymetine ilişkin itiraz olup, anılan kararın temyiz kabiliyeti bulunmamaktadır.
+Buna göre, Dairemizce incelenmesi istenen Bölge Adliye Mahkemesi kararı, İİK’nın 365/1-son maddesinde belirtildiği üzere KESİN nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nın 364. maddesi ve 6100 sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin (REDDİNE),
+2-Davacı 3. kişinin sair temyiz itiraz sebepleri yönünden yapılan temyiz incelemesinde;
+2.3.2005 tarihli ve 5311 sayılı Kanunun 25. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 364/1. maddesine göre Bölge Adliye Mahkemesi Hukuk Dairesince verilen ve miktar ve değeri Onbin Türk Lirası’nı geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı, 01.01.2023 tarihinden itibaren iki yüz otuz sekiz bin yedi yüz otuz Türk Lirası'na, 01.01.2024 tarihinden itibaren de üç yüz yetmiş sekiz bin iki yüz doksan Türk Lirası'na çıkarılmıştır.
+Somut olayda, Bölge Adliye Mahkemesinin karar tarihine göre uyuşmazlık konusu toplam değer 298.690,40 TL olup, yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından, anılan Bölge Adliye Mahkemesi kararının temyiz kabiliyeti yoktur.
+
+5311 sayılı Kanunla değişik İİK’nın 364/1-2. maddeleri ve 6100 sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca davacı 3. kişinin temyiz başvuru talebinin (REDDİNE), 24.02.2025 gününde oy birliğiyle karar verildi.
