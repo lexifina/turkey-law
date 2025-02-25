@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2025/112 E. , 2025/3380 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/2519 E., 2024/3045 K
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Düzeltilerek İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, düzeltilerek onama
+
+I. Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik yapılan temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ''ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları''nın temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan temyiz isteminin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin suça konu malın değerininin tartışılmadığına, bu açıdan bakıldığında eksik inceleme ile karar verildiğine, sanığın beraatine karar verilmesi gerektiğine ilişkin olduğu belirlenerek, anılan sebeplere yönelik yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+5275 sayılı Kanun’un 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, hırsızlık suçundan kurulan hükümde sanığa ait tekerrüre esas alınan İzmir 22. Asliye Ceza Mahkemesinin 31.05.2017 tarihli ve 2017/93 Esas, 2017/411 Karar sayılı ilâmı ile verilen mahkûmiyete ilişkin ilâmında 5237 sayılı Türk Ceza Kanunu'nun 58. maddesinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin 03.09.2024 tarihli ve 2024/2519 Esas, 2024/3045 Karar sayılı istinaf başvurusunun düzeltilerek esastan reddine yönelik hükmünün 5271 sayılı Kanun'un 302/2-4. madde ve fıkrası gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 303/1. maddesine göre düzeltilmesi mümkün olduğundan, İzmir 11. Asliye Ceza Mahkemesinin 06.06.2024 tarihli ve 2024/504 Esas, 2024/966 Karar sayılı kararının 5237 sayılı Kanun'un 58. maddesinin uygulanmasına ilişkin kısmından “...ve cezanın infazından sonra denetimli serbestlik tedbirinin UYGULANMASINA,” ilişkin kısmın çıkartılmasına karar verilmek suretiyle, diğer yönleri usûl ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİ ile hükmün ONANMASINA, dosyanın 5271 sayılı Kanun'un 304/1. maddesi gereğince İzmir 11. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2025 tarihinde oy birliğiyle karar verildi.
