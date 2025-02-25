@@ -1,0 +1,21 @@
+11. Hukuk Dairesi 2025/925 E. , 2025/1239 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2019/178 Esas, 2022/155 Karar
+HÜKÜM : Kısmen kabul
+
+Taraflar arasındaki itirazın iptali davasından dolayı yapılan yargılama sonunda, Mahkemece verilen kararı onayan Dairenin 17.09.2024 tarih ve 2023/3495 E., 2024/6454 K. sayılı kararı aleyhine davalı vekili tarafından karar düzeltme isteminde bulunulmuş olmakla, yapılan ön inceleme sonucunda gereği düşünüldü:
+
+1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/3-1 hükmü gereğince "Miktar veya değeri 6.000 (Altıbin) Türk Lirasından az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin kararlar" hakkında karar düzeltilmesi yoluna gidilemez. 01.01.2024 tarihinden itibaren karar düzeltme sınırı 126.584,00 TL’ye yükseltilmiştir.
+
+Dosya içeriğine göre hüküm altına alınan ve karar düzeltme istemine konu edilen toplam miktar 41.798,12 euro (dava tarihindeki değeri 122.050,16 TL) olup Dairemizin karar tarihi itibari ile kesinlik sınırı olan 126.584,00 TL’nin altında kalmaktadır.
+
+KARAR
+Açıklanan sebeple;
+Davalı vekilinin karar düzeltme dilekçesinin miktardan REDDİNE,
+
+Peşin alınan karar düzeltme harcının istek halinde ilgiliye iadesine,
+
+Dosyanın Mahkemesine gönderilmesine,
+
+25.02.2025 tarihinde oy birliğiyle karar verildi.
