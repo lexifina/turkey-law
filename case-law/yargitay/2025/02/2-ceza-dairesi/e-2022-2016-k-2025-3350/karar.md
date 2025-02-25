@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2022/2016 E. , 2025/3350 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1293 E., 2019/1653 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I.Sanık Hakkında İş Yeri Dokunulmazlığının İhlâli Suçundan Kurulan Hükme Yönelik Temyiz İncelemesi
+Sanık hakkında hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, ''ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları''nın temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II.Sanık Hakkında Hırsızlık Suçundan Kurulan Hükme Yönelik Temyiz İncelemesi
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin sanığın samimi ikrarda bulunduğuna ve lehe hükümlerin uygulanmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu’nun 142. maddesinde 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanığa zorunlu müdafi atanması, müdafii huzurunda savunmasının alınması ve hükmün müdafi huzurunda açıklanması gerektiği gözetilmeden, sanık müdafiinin hazır bulunmadığı celsede hüküm açıklanarak aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı Kanun'un 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın Gebze 9. Asliye Ceza Mahkemesine, kararın bir örneğinin de Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2025 tarihinde oy birliğiyle karar verildi.
