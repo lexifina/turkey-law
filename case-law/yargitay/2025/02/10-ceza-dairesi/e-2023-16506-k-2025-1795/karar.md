@@ -1,0 +1,36 @@
+10. Ceza Dairesi 2023/16506 E. , 2025/1795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/132 E., 2021/735 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+İNCELEME KONUSU KARAR: Mahkûmiyet
+KANUN YARARINA BOZMA YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Beypazarı Asliye Ceza Mahkemesinin yukarıda belirtilen kararı ile hükümlü hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı TCK'nın 191/1. ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verildiği, hükmün, 17.01.2023 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı CMK'nın 309/1. maddesi uyarınca, 16.08.2023 tarihli ve 2023/12379 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 22.09.2023 tarihli ve KYB-2023/93195 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 22.09.2023 tarihli ve KYB-2023/93195 sayılı kanun yararına bozma isteminin;
+“1- Dosya dışı şüpheliler ... ve...haklarında uyuşturucu madde ticareti yaptıkları yönünde soruşturma yürütüldüğü, sanığın ise anılan şüphelilerden uyuşturucu madde temin ettiği bilgisinin kolluk tarafından alınmasını takiben inceleme konusu 10.05.2017 tarihli eylem hakkında yapılan soruşturma sonucunda, Beypazarı Cumhuriyet Başsavcılığınca 08.08.2017 tarihli kamu davasının açılmasının ertelenmesine ilişkin kararın verildiğinin anlaşılması karşısında, sanığın yargılamaya konu 10.05.2017 tarihli eylemde üzerinde uyuşturucu veya uyarıcı madde bulunmaması, sanığın uyuşturucu veya uyarıcı madde kullanmadığını beyan ederek suçu inkar etmesi, alınan kan idrar raporunda da, sanığın uyuşturucu madde kullanımının negatif olduğu nazara alındığında, sanık hakkında beraat kararı yerine yazılı şekilde mahkûmiyet kararı verilmesinde,
+Kabule göre de,
+2- Benzer bir konuya ilişkin olarak Yargıtay 10. Ceza Dairesinin 23.12.2019 tarihli ve 2019/5427 esas, 2019/8638 karar sayılı ve aynı Dairenin 05.10.2020 tarihli ve 2020/3684 esas, 2020/4900 karar sayılı ilâmlarında da değinildiği üzere, şüpheli hakkında verilen "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların, şüpheliye tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı, somut olayda, Beypazarı Cumhuriyet Başsavcılığınca verilen 08.08.2017 tarihli kamu davasının açılmasının ertelenmesine dair karara karşı itiraz yoluna başvuru süresinin 15 gün yerine 7 gün olarak belirtilmek suretiyle şüphelinin yanıltıldığı, usulüne uygun bir yasa yolu bildirimi yapılmaması nedeniyle kamu davasının açılmasının ertelenmesine dair kararın kesinleşmemesi nedeniyle kovuşturma şartının gerçekleşmediği cihetle, durma kararı verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde,
+İsabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+A. Şüpheli hakkında, 10.05.2017 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma
+suçundan yapılan soruşturma sonunda, Beypazarı Cumhuriyet Başsavcılığının 08.08.2017 tarihli ve 2017/1425 Soruşturma, 2017/5 Karar sayılı kararı ile, 5237 sayılı TCK'nın 191/2. maddesi uyarınca beş yıl süre ile kamu davasının açılmasının ertelenmesine, aynı Kanun'un 191/3. maddesi uyarınca bir yıl süre ile denetimli serbestlik tedbiri uygulanmasına, erteleme süresi içerisinde kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi ya da tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması durumunda hakkında kamu davası açılacağının ihtarına karar verildiği, kararda itiraz kanun yoluna başvuru süresinin "7 gün" olarak gösterildiği, tedbirin infazı için dosyanın Denetimli Serbestlik Müdürlüğüne gönderildiği,
+B. Şüphelinin, erteleme süresi zarfında 16.10.2019 ve 25.10.2019 tarihlerinde yeniden kullanmak için uyuşturucu madde bulundurma suçunu işlediğinin anlaşılması üzerine, soruşturma dosyaları birleştirilip erteleme kararının kaldırılarak Beypazarı Cumhuriyet Başsavcılığının 25.02.2020 tarihli ve 2020/385 Soruşturma, 2020/90 Esas, 2020/89 sayılı iddianamesi ile kamu davası açıldığı,
+C. Beypazarı Asliye Ceza Mahkemesinin kanun yararına bozma istemine konu 29.09.2021 tarihli ve 2020/132 Esas, 2021/735 Karar sayılı kararı ile, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı TCK'nın 191/1. ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verildiği ve hükmün kesinleştiği,
+Anlaşılmıştır.
+D. Dosya kapsamına göre, 10.05.2017 tarihli eylem ile ilgili olarak uyuşturucu madde ticareti şüphelilerine yönelik soruşturma sırasında alınan beyanlar doğrultusunda yakalanan sanıkta herhangi bir uyuşturucu ya da uyarıcı madde ele geçirilmediği, sanıktan usulüne uygun alınan örneklere ilişkin tahlil sonucunda herhangi bir uyuşturucu ya da uyarıcı maddeye rastlanmadığının bildirildiği, soruşturma aşamasında alınan savunmasında uyuşturucu ya da uyarıcı madde kullanmadığını beyan ederek suçlamayı kabul etmediği anlaşılmakla; maddî bulgularla desteklenmeyen soyut beyanlar dışında, sanığın kullanmak için uyuşturucu madde bulundurma suçunu işlediğini somut bir olgu olarak ortaya koyan, her türlü şüpheden uzak, yeterli ve kesin delil bulunmadığı gözetilmeden, beraati yerine mahkûmiyetine karar verilmesi, Kanun’a aykırı olup kanun yararına bozma istemi yerinde görülmüştür.
+E. 5271 sayılı CMK'nın 309. maddesinin dördüncü fıkrasının (d) bendi;
+"Hükümlünün cezasının kaldırılmasını gerektiriyorsa cezanın kaldırılmasına, daha hafif bir cezanın verilmesini gerektiriyorsa bu hafif cezaya Yargıtay Ceza Dairesi doğrudan hükmeder." şeklinde
+düzenlenmiş olup kanun yararına bozma istemi yerinde görülmekle, 5271 sayılı CMK'nın 309. maddesinin dördüncü fıkrasının (d) bendi uyarınca bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+III. KARAR
+A. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+B. Beypazarı Asliye Ceza Mahkemesinin 29.09.2021 tarihli ve 2020/132 Esas, 2021/735 Karar sayılı kararının 5271 sayılı CMK'nın 309. maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+C. 5271 sayılı CMK'nın 309. maddesinin dördüncü fıkrasının (d) bendi uyarınca bozma nedeninin cezanın kaldırılmasını gerektirdiği belirlendiğinden;
+Hüküm fıkrasının; "10.05.2017 tarihli eylem yönünden sanığın üzerine atılı kullanmak için uyuşturucu madde bulundurma suçundan, 5271 sayılı CMK'nın 223/2. fıkrasının (e) bendi uyarınca yüklenen suçun sanık tarafından işlendiğinin sabit olmaması nedeniyle BERAATİNE, 16.10.2019 ve 25.10.2019 tarihli eylemler yönünden gereğinin takdir ve ifası için dosyasının ilgili Cumhuriyet Başsavcılığına gönderilmesine" şeklinde DEĞİŞTİRİLMESİNE, hukuka aykırılığın bu şekilde giderilmesine,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+25.02.2025 tarihinde karar verildi.
