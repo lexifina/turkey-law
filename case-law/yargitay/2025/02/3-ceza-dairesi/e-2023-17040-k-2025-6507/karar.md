@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2023/17040 E. , 2025/6507 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+İLK DERECE : İstanbul 35. Ağır Ceza Mahkemesi
+SUÇ : Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+HÜKÜM : 1-TCK'nın 314/2, 220/7-2., 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53, 63. maddeleri uyarınca verilen mahkumiyet kararının düzeltilerek istinaf başvurusunun esastan reddi,
+2-..., .... Sanayi Anonim Şirketi, ..., ...Limited Şirketi, Yapı Yatırım ve Gayrimenkul Anonim Şirketinin TCK 54 ve 55 maddeleri uyarınca müsadare taleplerinin ayrı ayrı reddi kararına ilişkin istinaf başvurusunun esastan reddi,
+3-..., ..... Sanayi Anonim Şirketi, ...,.... Denetim Limited Şirketi, ...l Anonim Şirketinin üzerindeki kayyımlık atama kararının aynen devamına,
+TEMYİZ EDENLER : Sanık müdafi ile katılan şirketler vekili
+
+Dosya incelenerek gereği düşünüldü:
+İstanbul 35. Ağır Ceza Mahkemesinin 03.02.2021 tarihli ve 2019/393 Esas, 2021/77 sayılı kararına karşı katılan şirketler vekilinin 05.03.2021 tarihinde süresinde istinaf dilekçesi sunduğu, 23.03.2021 tarihinde ise gerekçeli istinaf isteminde bulunduğu, İstanbul Bölge Adliye Mahkemesi 27. Ceza Dairesinin 22.09.2022 tarihli ve 2022/408 Esas, 2022/1011 sayılı Kararında katılan şirketler vekilinin silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme ve silahlı terör örgütüne üye olma suçlarına ilişkin istinaf başvurusunun esastan reddine karar verdiği, İstanbul Bölge Adliye Mahkemesi 27. Ceza Dairesinin 10.10.2022 tarihli ek kararı ile de anılan suçlardan katılma hakkı bulunmadığından bahisle istinaf başvurusunun reddine karar vererek ilk kararını düzelttiği, ancak her iki kararda da katılan şirketler vekilinin şirketlerin müsaderesine ilişkin istinaf başvurusu hakkında herhangi bir karar vermediği anlaşılmakla;
+Aralarındaki irtibat (5271 sayılı CMK. madde 8) nedeniyle birlikte görülen hükümlerin bağımsızlığını koruduğunda kuşku bulunmamasına, ilk derece mahkemesince verilen hükümlerin kanun yolunun, kural olarak temyiz değil istinaf olarak belirlenmesine (5271 sayılı CMK madde 272/1), kararı hem maddi hem de hukuki yönden denetlemekle görevli bölge adliye mahkemesine etkin başvuru hakkının temini bakımından, ilk derece mahkemesince verilen her hükmün öncelikle bölge adliye mahkemesince denetlenmesi gerektiği gözetilerek;
+Katılan şirketler vekilinin 05.03.2021 ve 23/03/2021 tarihli süresinde olan istinaf dilekçelerinde şirketlerin müsaderesine ilişkin başvurularına öncelikle CMK'nın 272/1 maddesi kapsamında bölge adliye mahkemesince değerlendirilip bir karar verilmesi, akabinde istemde bulunulması halinde temyiz isteminin değerlendirilmesi gerektiğinden dosyanın iadesi için mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2025 tarihinde oybirliğiyle karar verildi.
