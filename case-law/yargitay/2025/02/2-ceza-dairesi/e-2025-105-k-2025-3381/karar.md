@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2025/105 E. , 2025/3381 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/3689 E., 2024/2784 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : İstinaf başvurularının esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, düzeltilerek onama
+
+I. Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik yapılan temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ''ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları''nın temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan temyiz isteminin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin sanığın üzerine atı suçu işlediğine dair somut delil bulunmadığına, kamera görüntülerinden sanığın bizzat teşhis edilemediğine, suçun işlendiği saatte sanığın kendi evinde olduğuna dair tanıkların mahkemece dinlenmediğine, sanığın savunma hakkının kısıtlandığına ilişkin olduğu belirlenerek, anılan sebeplere yönelik yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+5275 sayılı Kanun’un 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, hırsızlık suçundan kurulan hükümde sanığa ait tekerrüre esas alınan Bakırköy 2. Ağır Ceza Mahkemesinin 21.05.2013 tarihli ve 2006/2 Esas, 2023/860 Karar sayılı ilâmı ile verilen mahkûmiyete ilişkin ilâmında 5237 sayılı Türk Ceza Kanunu'nun 58. maddesinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 01.10.2024 tarihli ve 2024/3689 Esas, 2024/2784 Karar sayılı istinaf başvurularının esastan reddine yönelik hükmünün 5271 sayılı Kanun'un 302/2-4. madde ve fıkrası gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 303/1. maddesine göre düzeltilmesi mümkün olduğundan, Gaziosmanpaşa 18. Asliye Ceza Mahkemesinin 28.06.2024 tarihli ve 2024/490 Esas, 2024/888 Karar sayılı kararının 5237 sayılı Kanun'un 58. maddesinin uygulanmasına ilişkin kısmından “...ve cezasının 5275 sayılı CGTİK'in 108/3. maddesi dikkate alınmak suretiyle infazından sonra denetimli serbestlik tedbirine tabi TUTULMASINA,” ilişkin kısmın çıkartılmasına karar verilmek suretiyle, diğer yönleri usûl ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİ ile hükmün ONANMASINA, dosyanın 5271 sayılı Kanun'un 304/1. maddesi gereğince Gaziosmanpaşa 18. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2025 tarihinde oy birliğiyle karar verildi.
