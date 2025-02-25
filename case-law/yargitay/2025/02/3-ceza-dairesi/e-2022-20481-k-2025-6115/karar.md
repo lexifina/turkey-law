@@ -1,0 +1,24 @@
+3. Ceza Dairesi 2022/20481 E. , 2025/6115 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/729 E., 2020/905 K.
+İLK DERECE MAHKEMESİ : Mersin 8. Ağır Ceza Mahkemesi
+SAYISI : 2017/254 E., 2019/57 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53, 58/9, 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığı görüldü;
+Ceza muhakemesi şartları; soruşturma yapılması, dava açılması veya yargılama icrası için varlığı ya da yokluğu zorunlu görülen şartlardır. İzin, talep (TCK m.12/1,3,4; 13/2,3), şikayet (CMK m. TCK m. 73), uzlaştırma (CMK m.253), diplomatik dokunulmazlık, Ön ödeme (TCK m.75) gibi, bir suç şüphesi nedeniyle açılan soruşturma neticesinde verilen “kovuşturmaya yer olmadığına dair karar” kamu davasının açılması için yeterli şüphe oluşturacak yeni delil elde edilmesine istinaden sulh ceza hâkimliğince kaldırılmadıkça, aynı fiilden dolayı kamu davası açılmasına engel teşkil eden bir kovuşturma şartıdır.
+Cumhuriyet savcısı, soruşturma evresi sonunda, kamu davasının açılması için yeterli şüphe oluşturacak delil elde edilememesi veya kovuşturma olanağının bulunmaması hâllerinde kovuşturmaya yer olmadığına karar verir. Bu karar, suçtan zarar gören ile önceden ifadesi alınmış veya sorguya çekilmiş şüpheliye bildirilir. Kararda itiraz hakkı, süresi ve mercii gösterilir (5271 sayılı CMK madde 172/1).
+Kovuşturmaya yer olmadığına dair karar verildikten sonra kamu davasının açılması için yeterli şüphe oluşturacak yeni delil elde edilmedikçe ve bu hususta sulh ceza hâkimliğince bir karar verilmedikçe, aynı fiilden dolayı kamu davası açılamaz (5271 sayılı CMK madde 172/2).
+Suçtan zarar gören, kovuşturmaya yer olmadığına dair kararın kendisine tebliğ edildiği tarihten itibaren onbeş gün içinde, bu kararı veren Cumhuriyet savcısının yargı çevresinde görev yaptığı ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine itiraz edebilir(5271 sayılı CMK Madde 173/1).
+Sulh ceza hâkimliği, kararını vermek için soruşturmanın genişletilmesine gerek görür ise bu hususu açıkça belirtmek suretiyle, O yer Cumhuriyet başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder; itiraz edeni giderlere mahkûm eder ve dosyayı Cumhuriyet savcısına gönderir. Cumhuriyet savcısı, kararı itiraz edene ve şüpheliye bildirir (5271 sayılı CMK madde 173/3).
+İtirazın reddedilmesi halinde, yeterli şüphe oluşturacak yeni delil elde edilmedikçe ve bu hususta sulh ceza hâkimliğince bir karar verilmedikçe, aynı fiilden dolayı kamu davası açılamaz (5271 sayılı CMK madde 172/2 ve 173/6).
+Konu, mülga 1412 sy CMUK’un 164-167. maddelerinde yer almakta, kamu adına takibata yer olmadığı kararına vaki itirazın reddine dair mercii kararından sonra hukuku amme davası ancak yeni vakıalara ve yeni delillere müsteniden açılabilmekte idi ( CMUK madde167/2. ). Ancak aynı fiilden dolayı kamu davası açılması, ayrıca takibata yer olmadığı kararını kaldıran yeni bir hakimlik/mahkeme kararına bağlı kılınmamıştı.
+Türk Ceza Kanununda öngörülen düşme sebeplerinin varlığı ya da soruşturma veya kovuşturma şartının gerçekleşmeyeceğinin anlaşılması hallerinde, davanın düşmesine karar verilir. Ancak, soruşturmanın veya kovuşturmanın yapılması şarta bağlı tutulmuş olup da şartın henüz gerçekleşmediği anlaşılırsa; gerçekleşmesini beklemek üzere, durma kararı verilir (5271 sayılı CMK madde 223/8).
+Yukarıda belirtilen bilgiler ışığında somut olay değerlendirildiğinde;
+Sanık hakkında Anamur Cumhuriyet Başsavcılığının 2015/2655 numaralı soruşturma dosyası üzerinden silahlı terör örgütüne üye olma suçundan yapılan soruşturma neticesinde kamu davası açmayı gerektirir yeterli delil bulunmadığı gerekçelerine istinaden verilen 18.04.2016 tarihli kovuşturmaya yer olmadığına dair kararın 5271 sayılı Kanun’un 172/2 nci maddesinde öngörülen usule uyularak kaldırılması yoluna gidilmeksizin açıldığı anlaşılan kamu davasının anılan Kanun’un 223/8 maddesi gereğince kovuşturma şartı gerçekleşinceye kadar durmasına karar verilmesi gerektiği gözetilmeksizin yargılamaya devamla hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün öncelikle bu nedenle 5271 sayılı CMK’nın 302/2. maddesi uyarınca, Tebliğname’ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Mersin 8. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2025 tarihinde oy birliğiyle karar verildi.
