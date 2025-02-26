@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2025/1596 E. , 2025/2032 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+İlk Derece Mahkemesince bozmaya uyularak verilen karar davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili; müvekkilinin davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini, 01.01.2019-31.12.2020 yürürlük tarihli ve 01.01.2021-31.12.2022 yürürlük tarihli toplu iş sözleşmelerinden tam olarak yararlandırılmadığını, ancak davalı tarafından Aile Çalışma ve Sosyal Hizmetler Bakanlığının 25.01.2019 tarihli görüş yazısı gerekçe gösterilerek eksik ödeme yapıldığını iddia ederek ödenmeyen fark ücret, ilave tediye, ikramiye, hizmet primi, sendikal alacak, yemek molası ve yemek ücreti, yol ücreti, enflasyon farkı, sendika aidatı ve sağlık yardımı ile fazla çalışma ücreti, gece zammı, ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; dava konusu taleplerin zamanaşımına uğradığını, sürekli işçi kadrosuna geçirilen işçilerin ücretlerinin 696 sayılı KHK, Çalışma ve Sosyal Güvenlik Bakanlığının 375 Sayılı Kanun Hükmünde Kararnamenin Geçici 23. Maddesi Uyarınca Sürekli İşçi Kadrolarına Geçirilen İşçilerin Ücret ve Diğer Mali ve Sosyal Haklarının Belirlenmesinde Esas Alınacak Toplu İs Sözleşmesi Hükümleri'ne ilişkin 12.04.2018 tarihli Genelgesi ve Aile, Çalışma ve Sosyal Hizmetler Bakanlığının 25.01.2019 tarihli görüş yazısı doğrultusunda hesaplanarak ödendiğini, hatalı ve eksik ödeme söz konusu olmadığından davacının talebinin hukuki bir dayanağının bulunmadığını savunarak davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 24.02.2023 tarihli kararı ile; davacının 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçiş yaptığı, kadroya geçiş sırasında imzalanan belirsiz süreli iş sözleşmesinde asgari ücretin belirli bir oran fazlası üzerinden ücret ödeneceğinin açıkça belirtildiği, davacıya iş sözleşmesinde yazılı miktar üzerinden uygulanacak zam oranları doğrultusunda işçilik alacaklarının ödenmesi, ayrıca toplu iş sözleşmelerinin uygulanması gerektiği; bu bağlamda davacının ödenmeyen ücret alacağının bulunduğu gerekçesiyle bilirkişi raporundaki hesaplamalar doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin 24.02.2023 tarihli kararına karşı süresi içinde davalı vekili tarafından istinaf başvurusunda bulunulması üzerine İstanbul Bölge Adliye Mahkemesi 27. Hukuk Dairesinin 28.12.2023 tarihli kararı ile davalının istinaf başvurusunun esastan reddine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+Bölge Adliye Mahkemesinin 28.12.2023 tarihli kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine Dairece, davacının ücretinin ve diğer alacaklarının tespitinde kadroya geçişten itibaren 375 Sayılı Kanun Hükmünde Kararnamenin Geçici 23. Maddesi Uyarınca İdarelerce Sürekli İşçi Kadrolarına Geçirilen İşçilerin Ücret ile Diğer Mali ve Sosyal Haklarının Belirlenmesinde Esas Alınacak Toplu İş Sözleşmesi Hükümleri'nin uygulanması, 31.10.2020 tarihinden sonraki dönem yönünden davacının toplu iş sözleşmesinin tarafı olan sendikaya üye olup olmadığı veya dayanışma aidatı ödeyip ödemediği de belirlenerek ücret ve diğer haklarının tespit edilmesi, talep edilen alacakların ispatı yönünden sadece dosya kapsamında bulunan belgeler dikkate alınıp ispat yükünün hangi tarafa ait olduğu göz önünde bulundurularak karar verilmesi gerektiği, ayrıca çerçeve toplu iş sözleşmesinde taşıt yardımı yönünden mevcut uygulamanın devam ettirileceği öngörüldüğünden kadroya geçiş öncesi hizmet alım ihalesindeki yol konusundaki düzenlemenin değerlendirilmesi gerektiği; son olarak güvenlik görevlilerine gece zammı ödenmeyeceğine ilişkin çerçeve toplu iş sözleşmesi hükmü ve davalı tarafından 01.01.2021-31.12.2022 yürürlük tarihli toplu iş sözleşmesinden kaynaklı fark ödemeler de dikkate alınarak talep edilen alacaklar hakkında bir karar verilmesi gerektiği gerekçesiyle Bölge Adliye Mahkemesi kararının bozularak ortadan kaldırılmasına ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; bozmaya uyularak yapılan yargılamada, aldırılan bilirkişi ek raporuna göre davanın kısmen kabulüne karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde;
+1. Davacıya ilgili mevzuat gereğince ödemelerin eksiksiz yapıldığını, yüzdelik diliminin dikkate alınamayacağını, herhangi bir alacağın bulunmadığını,
+2. Yemek ve yol yardımının hatalı olduğunu ileri sürmüştür.
+B. Değerlendirme ve Gerekçe
+Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık, dava konusu alacakların hesabına esas ücretn belirlenmesi ile alacakların hesaplanmasına ilişkindir.
+Temyiz olunan nihai kararların bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen İlk Derece Mahkemesi kararının bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; davalı vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VII. KARAR
+Açıklanan sebeple;
+Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+Davalı ... harçtan muaf olduğundan harç alınmasına yer olmadığına,
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+26.02.2025 tarihinde oy birliğiyle karar verildi.
