@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2022/181",
+  "karar_no": "2025/137",
+  "decision_date": "2025-02-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1122987200",
+  "source_id": "1122987200",
+  "source_sha256": "e0b9e2521691fbbe3e365461ec5bdc466840591e0e0f65e2e5bd7a179e365c19",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1122987200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
