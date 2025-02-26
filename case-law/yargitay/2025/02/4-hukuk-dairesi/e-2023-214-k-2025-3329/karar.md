@@ -1,0 +1,36 @@
+4. Hukuk Dairesi 2023/214 E. , 2025/3329 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/996 D.İş, 2022/998 K.
+SAYISI : 2022/İHK-55181
+SAYISI : K-2022/229152
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalı nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile teminat altına alınan araç ile davacının sürücüsü olduğu aracın çarpması neticesinde meydana gelen 07.08.2019 tarihli trafik kazasında davacının yaralanarak malul kaldığını ileri sürerek belirsiz alacak olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 19.08.2022 tarihli ıslah dilekçesiyle talebini 165.322,76 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davacı, başvuru şartını eksiksiz yerine getirmediğinden davanın usulden reddi gerektiğini, davacının kazadan kaynaklanan gerçek kalıcı maluliyet oranının tespiti bakımından Genel Şartlar'a uygun maluliyet raporu alınması gerektiğini, kusur oranlarının tespiti için dosyanın Adli Tıp Kurumu Trafik İhtisas Dairesi'ne gönderilmesinin talep ettiklerini, davacının gerekli emniyet tedbirlerini alıp almadığının tespitiyle belirlenecek tazminattan müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirterek davanın reddini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararıyla davanın kabulü ile 165.322,76 TL sürekli iş göremezlik tazminatının 16.05.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararıyla davalı vekilinin itirazlarının reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; davacı, başvuru şartını eksiksiz olarak yerine getirmeksizin dava açtığından davanın usulden reddi gerektiğini, alınan medikal görüşe göre davacının kazaya bağlı maluliyetinin oluşmadığını, sağlık kurulu raporunda kayıtlı sekel ile kaza arasında nedensellik bulunmadığını, söz konusu sağlık raporunun hükme esas almaya yeterli olmadığını, tazminat hesaplamasında asgari ücret baz alınarak TRH 2010 Yaşam Tablosu ile %1,8 teknik faiz oranının kullanılması gerektiğini, SGK'ya yazı yazılarak öncelikle söz konusu kaza nedeniyle davacı tarafa peşin sermaye değerli gelir bağlanıp bağlanmadığının, herhangi bir ödeme yapılıp yapılmadığı hususunun sorulması gerektiğini, müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı 07.08.2019 tarihli trafik kazası sonucu yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik tazminatı talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre, davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2. Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından varsa geçici iş göremezlik süresi ile sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastanelerin adli tıp anabilim dalı başkanlıkları ve benzeri kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden kaza tarihinde yürürlükte bulunan mevzuata göre sağlık kurulu raporu alınmalıdır.
+11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 ilâ 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ilâ 01.06.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 ilâ 20.02.2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik ve 20.02.2019 tarihinden sonra ise Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik yürürlükte olduğundan kaza tarihinde geçerli mevzuat uyarınca sağlık kurulu raporu düzenlenmelidir.
+Somut olayda; eldeki davada kazanın, 07.08.2019 tarihinde meydana geldiği, hükme esas alınan ... Şehir Hastanesi tarafından düzenlenen 27.04.2021 tarihli raporun kaza tarihinde yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun şekilde düzenlenmediği ve davaya konu trafik kazası ile maluliyet arasında illiyet bağının açık ve anlaşılır şekilde kurulmadığı anlaşılmıştır.
+Bu durumda İtiraz Hakem Heyetince; davacının kazadaki yaralanmasına ilişkin olup da dosya kapsamında yer almayan tüm tedavi belgelerinin toplanması; daha sonra, yaralanmanın mahiyeti nazara alınarak ilgili uzman doktorun da bulunduğu en yakın üniversite hastanesinin adli tıp anabilim dalı başkanlığından, davacı bizzat muayene edilmek suretiyle ve kaza ile illiyet bağı kuracak şekilde Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri ve ekindeki cetvellere göre davacının maluliyetini belirleyen denetime elverişli bir rapor alınması ve oluşacak sonuca göre (maluliyet oranı bakımından davalı lehine oluşan usuli kazanılmış haklar dikkate alınarak) karar verilmesi gerekirken eksik inceleme ile karar verilmesi bozmayı gerektirmiştir.
+3. 6100 sayılı Kanun'un 266 ve devamı maddeleri gereğince, çözümü özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar verilir.
+Somut olayda, dava konusu olaya ilişkin hakem heyetlerince kusur raporu alınmadığı, görülmektedir.
+Bu durumda İtiraz Hakem Heyetince, dava konusu trafik kazasına ilişkin dosya arasında mevcut tüm deliller değerlendirilmek suretiyle tarafların olaydaki kusur durumunun ve oranlarının tespiti için konusunda uzman bilirkişiden denetime elverişli, ayrıntılı ve gerekçeli rapor alınıp sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi doğru değildir.
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2.Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek halinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+26.02.2025 tarihinde oy birliğiyle karar verildi.
