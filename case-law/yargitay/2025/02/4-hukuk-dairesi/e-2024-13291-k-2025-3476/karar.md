@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2024/13291 E. , 2025/3476 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/558 D.İş, 2024/557 K.
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : 2024/İHK-28430
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2024/159261
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından duruşma istemli temyiz edilmiş olup duruşma istemi miktar itibarıyla reddedilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 7/a maddesinde elektronik yolla tebligatın, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı hüküm altına alınmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun/HMK) 361/1 hükmü uyarınca Bölge Adliye Mahkemesince verilen kararlara karşı tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabilir. Temyiz dilekçesinin süresinden sonra verilmesi hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-c hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+İtiraz Hakem Heyeti kararı davalı vekilinin KEP adresine 27.05.2024 tarihinde ulaşmış, bu tarihi izleyen beşinci günün sonu olan 01.06.2024 tarihinde tebliğ edilmiş sayılmış, davalı tarafından verilen temyiz dilekçesi ise yasal süre geçirildikten sonra 21.06.2024 tarihinde UYAP üzerinden gönderilmiştir.
+KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin temyiz dilekçesinin süreden REDDİNE,
+27.02.2025 tarihinde oy birliğiyle karar verildi.
