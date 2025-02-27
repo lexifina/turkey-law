@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/16214 E. , 2025/5886 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/494 E., 2020/665 K.
+İLK DERECE MAHKEMESİ : Gaziantep 7. Ağır Ceza Mahkemesi
+SAYISI : 2017/550 E., 2019/37 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM :TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanığın duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1. maddesi gereğince REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1.ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında; savunmasında ByLock kullanıcısı olmadığını bildiren sanığın savunmasının denetlenmesi bakımından;
+a-Sanık adına kayıtlı .... nolu GSM hattı ile ByLock kullanımına ilişkin olarak; ilgili birimlerden ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi, ByLock tespit ve değerlendirme tutanağında bulunması halinde roster kayıtlarında ismi geçen şahısların kimlik bilgilerinin tespitine çalışılarak, bu suçtan sanık olup olmadıklarının, dosya sanığı ile ilgili beyanlarda bulunup bulunmadıklarının araştırılması ve var ise dosyalarının celp edilip incelenmesi, tanık sıfatıyla ifadelerine başvurulması,
+b-Temyiz kanun yolu aşamasında Gaziantep 7. Ağır Ceza Mahkemesinin 19.10.2020 tarihli yazısı ekinde gönderilen ADSL hattı ile ilgili ByLock tespit ve değerlendirme tutanaklarının, 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunması, ByLock tespit ve değerlendirme tutanaklarında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığının araştırılması ve var ise sanık ile ilgili aşama beyanları dosyaya getirtilip, tanık sıfatıyla ifadelerine başvurulması,
+2. Polis memuru olarak görev yapmakta iken FETÖ/PDY silahlı terör örgütü ile irtibat ve iltisakı nedeniyle görevinden ihraç edilen sanığın, dosyadaki mevcut Ankara Cumhuriyet Başsavcılığı Anayasal Düzene Karşı İşlenen Suçlar Soruşturma Bürosunun 18.04.2017 tarih ve 2017/68532 sayılı soruşturması ile FETÖ/PDY emniyet mahrem yapılanması kapsamında ele geçirilen dijital veri inceleme raporunda sanığın tüm liste içerisinde Derece 1 olarak “SAYA”, Güncel Listede 2015 Mart Alan Kodu “SAYA” ve Mart Alan Dışı Kodu “YOK” olarak belirtilen kodlamanın o döneme ilişkin güncelleme yapılmadığı anlamına gelmesi karşısında; kolluk birimlerine sanıkla ilgili olarak yeniden yazı yazılıp sanık hakkında yeni güncel verilere ulaşılıp ulaşılmadığının sorulması, ayrıca anılan raporda zümre başkanı, öğretmeni, vekili olarak belirtilen kişilerin açık kimlik bilgilerinin tespiti ile, haklarında herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilmesi, gerektiğinde bu kişilerin duruşmada tanık sıfatıyla dinlenmelerinin sağlanması neticesinde sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanılarak eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafilerinin temyiz istemleri bu itibarla yerinde görüldüğünden, Tebliğname'de onama isteyen düşünceye iştirak edilmeyerek, hükmün 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Gaziantep 7. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.02.2025 tarihinde oy birliğiyle karar verildi.
