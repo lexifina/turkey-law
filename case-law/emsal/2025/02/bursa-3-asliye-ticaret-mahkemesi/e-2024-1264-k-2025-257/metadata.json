@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/1264",
+  "karar_no": "2025/257",
+  "decision_date": "2025-02-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1124864400",
+  "source_id": "1124864400",
+  "source_sha256": "f4f53aec64fc853ec483bb14f4a9a56eaac78f77ea20b5f297d2a07459b0507b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1124864400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
