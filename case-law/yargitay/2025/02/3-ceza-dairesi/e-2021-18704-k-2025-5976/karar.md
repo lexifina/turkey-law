@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2021/18704 E. , 2025/5976 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI :2018/1145 E., 2018/1471 K.
+İLK DERECE MAHKEMESİ : Sakarya 5. Ağır Ceza Mahkemesi
+SAYISI :017/309 E., 2018/140 K.
+SUÇ :Silahlı terör örgütüne üye olma
+HÜKÜM :Sanıklar hakkında TCK'nın 314/2, 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53/1,2,3, 58/9 delaletiyle 58/6, 63. maddeleri uyarınca verilen ayrı ayrı mahkumiyet kararına ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A. Sanık ... yönünden,
+1- Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16.MD-956 Esas ve 2017/370 Karar sayılı kararı ile onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 Karar sayılı kararı ve Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarih ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock kullanıcısı olmadığını bildiren sanığın savunmasının denetlenmesi bakımından temyiz kanun yolu aşamasında dosyaya gelen 137804 ID nolu Bylock tespit ve değerlendirme tutanağının 5271 sayılı Kanun'un 217 inci maddesi gereğince duruşmada sanık ve müdafiine okunması, ayrıca Bylock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, gerekirse tanık sıfatıyla anlatımlarına başvurularak sonucuna göre bir karar verilmesi gerektiğinin gözetilmemesi,
+2- Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece 5237 sayılı Türk Ceza Kanunu’nun 58 inci maddesinin dokuzuncu fıkrası gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan 58 inci maddesinin altıncı fıkrasının gereğince tekerrür uygulanmasına karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, Tebliğname’ye aykırı olarak BOZULMASINA,
+B. Sanık ... yönünden,
+Sanığın, Ulusal Yargı Ağı Bilişim Sisteminden temin olunan güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 19.05.2020 tarihinde vefat ettiğinin anlaşılması karşısında, Yargıtay Ceza Genel Kurulunun 02.10.2024 tarih, 2021/228 Esas, 2024/281 sayılı ilamı doğrultusunda, 5237 sayılı Türk Ceza Kanunu'nun 64 üncü maddesinin 1 inci fıkrası uyarınca sanık hakkında açılan kamu davasının düşürülmesinde zorunluluk bulunduğu anlaşılmakla, sanık ve müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan hükümlerin 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davalarının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen ölüm nedeniyle DÜŞMESİNE, dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Sakarya 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.02.2025 tarihinde oy birliğiyle karar verildi.
