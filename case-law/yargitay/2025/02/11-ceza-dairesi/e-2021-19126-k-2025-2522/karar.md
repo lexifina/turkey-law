@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/19126 E. , 2025/2522 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/39 E., 2015/77 K.
+SUÇLAR : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, özel belgede sahtecilik
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+1. Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... Hakkında Kamu Kurum Ve Kuruluşlarının Zararına Dolandırıcılık Suçundan Kurulan Beraat Hükümleri Yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre sanıklara yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu Mahkemece kabul ve takdir kılınmış olmakla, katılan kurum vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin, Tebliğname'ye uygun olarak oy birliğiyle ONANMASINA,
+2. Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... Hakkında Özel Belgede Sahtecilik Sanık ... Hakkında Kamu Kurum Ve Kuruluşlarının Zararına Dolandırıcılık Ve Özel Belgede Sahtecilik Suçundan Kurulan Beraat Hükümleri Yönünden
+Sanık ... yönünden; sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 15.09.2024 tarihinde öldüğü anlaşılmakla, kamu davasının TCK'nin 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu; sanıklar ..., ..., ..., ..., ..., ... , ..., ..., ..., ..., ..., ..., ..., ... ve ... yönünden; sanıkların yargılama konusu eylemleri için, 5237 sayılı TCK'nin 207/1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 22.02.2011 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan kurum vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca ayrı ayrı BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. Maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının ölüm ve gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8 maddesi uyarınca Tebliğnameye aykırı olarak ayrı ayrı DÜŞMESİNE, 27.02.2025 tarihinde karar verildi.
