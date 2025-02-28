@@ -1,0 +1,28 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/180
+KARAR NO : 2025/180
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 26/02/2025
+KARAR TARİHİ : 28/02/2025
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili Mahkememize verdiği 26/02/2025 tarihli dava dilekçesinde; müvekkili idare ... tarafından; ihyası talep edilen Tasfiye Halinde...Özel Güvenlik ve Eğitim Hizmetleri Ltd Şti ile dava dışı diğer davalı şirketler aleyhine, İzmir ...İş Mahkemesi’nin 30.06.2022 tarih ve...K. sayılı kararına istinaden icra dosyasına ve yargılama aşamasında mahkeme dosyasına ödenmek zorunda kalınan toplam 137.869,51-TL’nin tahsilini teminen İzmir... Asliye Ticaret Mahkemesi ' nin... E. sayılı dosyasından rücuen tazminat davası açıldığını, yargılama sırasında İzmir ... Asliye Ticaret Mahkemesi ' nce; 24.01.2025 tarih ... sayılı sayfa 471 Ticaret Sicil Gazetesi uyarınca, davalı Tasfiye Halinde... Özel Güvenlik ve Eğitim Hizmetleri Ltd Şti 15.01.2025 tarih ...yevmiye sayılı tasdikli evrakı ile terkin edildiği belirtilerek, taraf teşkilinin sağlanması için taraflarına ihya davası açmak üzere yetki verildiğini, ihyası talep edilen Tasfiye Halinde ...Özel Güvenlik ve Eğitim Hizmetleri Ltd Ştinin, İzmir Ticaret Sicil Müdürlüğü Merkez-... ticaret sicil numarası ile kurulduğu ilan edildiğini, Ticaret sicilinden terkin edilmeden önceki merkez adresi ise...Mah... Karataş Konak/İzmir olduğunu, TTK 547. Maddesi: ''(1) Tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa, son tasfiye memurları, yönetim kurulu üyeleri, pay sahipleri veya alacaklılar, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden, bu ek işlemler sonuçlandırılıncaya kadar, şirketin yeniden tescilini isteyebilirler. (2) Mahkeme istemin yerinde olduğuna kanaat getirirse, şirketin ek tasfiye için yeniden tesciline karar verir ve bu işlemlerini yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir.'' hükmünü, TTK Geçici 7./15. maddesi: ''Bu maddede düzenlenmeyen hususlarda ilgili kanun ve esas sözleşmelerde öngörülen usullere göre hareket edilir. Bu madde gereğince tasfiye edilmeksizin unvanı silinen şirket veya kooperatiflerin ortaya çıkabilecek malvarlığı, unvana ilişkin kaydın silindiği tarihten itibaren on yıl sonra Hazineye intikal eder. Hazine bu şirket ve kooperatiflerin borçlarından sorumlu tutulmaz. Tasfiye memurlarının sorumlulukları konusunda, özel kanunlardaki sorumluluğa ilişkin hükümler saklı kalmak kaydıyla bu Kanun veya Kooperatifler Kanunu hükümleri uygulanır. Ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak (…) mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir.
+'' hükmünü ihtiva ettiğini, TTK Geçici 7. Maddesi uyarınca İzmir ... Asliye Ticaret Mahkemesi ' nin ...E. sayılı dosyasında davalı olarak bulunan Tasfiye Halinde ...Özel Güvenlik ve Eğitim Hizmetleri Ltd Şti adına yargılamaya devam olunabilmesini teminen anılı şirketin ihyasını istemek için İzmir ... Asliye Ticaret Mahkemesi ...E. Sayılı dosyadan dava açıldığını, mahkemenin 03.02.2025 tarihinde verilen tensip uyarınca: ''Ticaret sicil kayıtları geldikten sonra, ihyası istenen Tasfiye Halinde ...Özel Güvenlik ve Eğitim Hizmetleri Ltd. Şti.'nin tasfiye sonu terkin edildiği anlaşılması halinde; tasfiye memurlarına husumet yöneltilmesi gerektiğinden tasfiye memurları aleyhine bu davada birleştirilmek üzere ihya davası açmak üzere davacı vekiline 2 haftalık süre verilmesine'' karar verildiğini belirtmiş , davanın kabulü ile, bu davanın İzmir... Asliye Ticaret Mahkemesi ' nin ... E. sayılı dosyası ile birleştirilmesine, İzmir Ticaret Sicil Müdürlüğü ' nün Merkez - ... no.lu siciline kayıtlıyken terkin olunan Tasfiye Halinde ...Özel Güvenlik ve Eğitim Hizmetleri Ltd. Şti. nin ihyasına karar verilmesini talep etmiştir.
+İzmir... ATM'nin... Esas sayılı dosyasının incelemesinde; davacının ... Genel Müd., davalının İzmir Ticaret Odası Başkanlığı Ticaret Sicili Müdürlüğü, davanın şirketin ihyası davası olduğu, davanın 31/01/2025 tarihinde açıldığı, dosyanın halen derdest olduğu belirlenmiştir.
+Toplanan tüm delillerin değerlendirilmesi sonucunda; davacı tarafça dava dışı Tasfiye Halinde ...Özel Güvenlik ve Eğitim Hizmetleri Ltd Şti'nin ihyasına karar verilmesine yönelik olarak Mahkememize dava açıldığı, Mahkememiz dosyası ile davacı tarafça dava dışı Tasfiye Halinde ...Özel Güvenlik ve Eğitim Hizmetleri Ltd Şti'nin ihyasına karar verilmesine yönelik açılmış olan İzmir... ATM' nin... E. sayılı dosyası arasında hukuki ve fiili irtibat bulunduğu, her iki dosyadaki ihtilafın da dava dışı şirketin ihyası iddiasından kaynaklandığı, her iki dosyanın yargılamasının birlikte yapılıp sürdürülmesinin gerektiği, incelenen tüm dosya kapsamı ile anlaşılmış, Mahkememiz dosyasının İzmir ... ATM' nin ... E. sayılı dosyası ile birleştirilmesine karar vermek gerekmiştir.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Mahkememizin iş bu dava dosyası ile İzmir ... ATM'nin... Esas sayılı dosyası ile arasında hukuki ve fiili irtibat bulunduğu anlaşıldığından dosyanın İzmir...ATM' nin... Esas sayılı dosyası ile HMK 166. maddesi de dikkate alınarak BİRLEŞTİRİLMESİNE,
+Mahkememiz esasının bu şekilde KAPATILMASINA,
+2-Harç, yargılama gideri ve vekalet ücretinin birleştirilen dosyada dikkate alınmasına,
+Dair, esas kararla birlikte İstinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonunda oy birliğiyle karar verildi. 28/02/2025
+
+Başkan ...
+E-imzalıdır
+Üye ...
+E-imzalıdır
+Üye ...
+E-imzalıdır
+Katip ...
+E-imzalıdır
