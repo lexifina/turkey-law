@@ -1,0 +1,36 @@
+T.C.
+İSTANBUL
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2025/129 Esas
+KARAR NO : 2025/177
+
+DAVA : Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi
+DAVA TARİHİ : 11/10/2024
+KARAR TARİHİ : 28/02/2025
+
+Mahkememizde görülmekte olan sıra cetveline yönelik kayıt kabul ve terkin talebi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesi ile;davalı borçlular ... Şirketinin asaleten ve ...'nin müteselsil kefil sıfatı ile dava dışı ... Şirketi ile imzaladığı genel faktoring sözleşmesine göre, bu davalılara kredi kullandırıldığını, kullandırılan kredi borcunun sözleşmeye göre belirlenen süre içinde ödenmemesi üzerine, ... Şirketi ile garantör borçlular ...Şirketi ve ..Şirketinin,...Ortaklığının borçlarından da sorumlu olduğunu ve bu sorumluluk tutarının da dava değerine dahil edildiğini, arasında hem bu kredi borcunun ve hem de ... Şirketinin alacaklısı olduğu yaklaşık 70 adet firmanın kredi borçlarının geri ödenmesine ilişkin olarak, 21.07.2017 tarihli protokol ile bu protokole bağlı 31.05.2018 tarihli 1. ek protokol ve 12.04.2019 tarihli 2. ek protokol; 24.08.2016 tarihli protokol ile bu protokole bağlı 15.09.2017 tarihli 1. ek protokol ve 12.04.2019 tarihli 2. ek protokol; 26.08.2016 tarihli protokol ile bu protokole bağlı 15.09.2017 tarihli 1. ek protokol ve 12.04.2019 tarihli 2. ek protokol; 10.11.2016 tarihli protokol ile bu protokole bağlı 03.11.2017 tarihli 1. ek protokol ve 12.04.2019 tarihli 2. ek protokol; 31.07.2017 tarihli protokol ile bu protokole bağlı 31.05.2018 tarihli 1. ek protokol ve 12.04.2019 tarihli 2. ek protokol; garantörlük protokolü ile 31.07.2020 tarihinde aynı taraflar arasında akdedilen ve yukarıda belirtilen ana protokollerin 4. maddesinde ve 1. ve 2. ek protokollerin 2. maddesinde değişiklikler yapılarak, yukarıdaki protokolleri tadil eden 3. ek protokol olmak üzere toplam 16 adet protokol imzalandığını, söz konusu garantörlük sözleşmelerine göre, davalılar ... Şirketi, ... Şirketi ve ...'ın, dava dışı ... Şirketinden kredi kullanan ... Şirketinin kredi borçlarına garantör olmayı ve bu borcu ödemeyi gayri kabili rücu kabul beyan ve taahhüt ettiklerini, dava dışı ... Şirketinin, bahsi geçen kredi sözleşmesi ve protokollere konu kredi alacağını tüm ferileri ile birlikte 21.12.2020 tarihinde müvekkili şirkete devir ve temlik ettiğini, ancak tüm çabalara rağmen müvekkili şirketin alacağının ödenmediğini, tüm bu nedenlerle fazlaya ilişkin hak, alacak, talep ve dava hakları saklı kalmak kaydıyla davanın kabulü ile, müvekkilinin 1.250.000,00-TL temlik edilen anapara, 817.738,00-TL temlik sözleşmesine kadar işlemiş faiz, 392.812,50-TL 21.12.2020-31.05.2024 tarihleri arası %9 işlemiş yasal faiz, 89.166,67-TL 01.06.2024-16.09.2024 tarihleri arası %24 işlemiş yasal faiz ve 64.985,85-TL %5 BSMV olmak üzere toplam 2.614.703,02-TL alacağının davalılardan tahsilini talep etmiştir.
+Mevcut talep üzerine ... 8. Asliye Ticaret Mahkemesi yapmış olduğu inceleme sonucunda oluşturduğu 24/12/2024 T. ve ...E...K. sayılı kararında " Mahkemenin görevine ilişkin dava şartı noksanlığı bulunduğundan, HMK’nın 114/1-c ve 115/2. maddeleri uyarınca davanın görev yönünden usulden reddine, karar kesinleştiğinde ve süresi içerisinde talep halinde dosyanın, görevli ihtisas mahkemeleri olan İstanbul 1, 2 ve 3. Asliye Ticaret Mahkemelerinden birine tevzi edilmek üzere gönderilmesine," şeklinde karar oluşturmuştur.
+Mevcut dosya kapsamı dikkate alındığında, davalı ... Şirketi hakkında...1. Asliye Ticaret Mahkemesinin 29/09/2021 tarihli, ...E.... K.sayılı kararı ile iflas kararı verildiği, söz konusu kararın 06/06/2022 tarihi itibariyle kesinleşmiş olduğu, eldeki davanın ise davalı şirketin iflasına dair verilen kararın kesinleştiği 06/06/2022 tarihinden sonra ve 11/10/2024 tarihinde açılmış olduğu anlaşılmaktadır.
+Böylelikle davacının alacak talebinde bulunduğu ve aleyhine alacak davası açtığı şirketin dava öncesi iflas ettiği, hatta iflas kararının kesinleştiği açıktır. Gerek Yargıtay uygulaması gerek doktrin görüşleri karşısında, iflas etmiş olan şirkete, iflas tarihi öncesi doğduğu iddia olunan alacak için ancak kayıt ve kabul davası açılabilecek, dava ise iflas masasına yöneltilecektir.
+Davanın kayıt kabul davası olması karşısında ise ve öncelikle dava şartı olan kesin yetki üzerinde durulmalıdır.
+İİK m.235 uyarınca, sıra cetveline itiraz edenler, cetvelin ilanından itibaren onbeş gün içinde iflasa karar verilen yerdeki ticaret mahkemesine dava açmaya mecburdurlar.
+Gerek Yargıtay uygulaması ve genel olarak doktrin görüşleri dikkate alındığında, bu madde uyarınca kayıt kabul davalarında iflas kararı veren yer mahkemesinin kesin yetkili mahkeme olduğu açıktır. İflas kararını veren mahkeme ise açıklandığı üzere ... 1. Asliye Ticaret Mahkemesi'dir.
+Hal böyle olunca HMK m.114/f.1 bent (ç.) hükmü uyarınca ve HMK m. 115/f.2 karşısında davanın kesin yetki nedeni ile ve usulden red olunması zorunlu olup bu eksikliğin usulü açıdan tamamlanabilmesi ise mümkün bulunmamaktadır.
+Yapılan açıklamalar karşısında,HMK m.114/f.1 bend (ç) hükmü uyarınca davalı şirket yönünden Mahkememizin kesin yetkili mahkeme olmaması nedeniyle dava şartı yokluğundan davalı aleyhine açılan davanın usulden reddine, dava dosyası açısından yetkili mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemeleri'nden (1), (2) ve (3) numaralı mahkemelerden birisinin yetkili olduğuna, HMK.m.20/f.1 hükmü uyarınca kanun yoluna başvurulmayarak karar kesinleşmiş ise kararın kesinleştiği tarihten itibaren; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğinden itibaren iki hafta içinde mahkememize başvurulması durumunda dosyanın yetkili İstanbul Anadolu Asliye Ticaret Mahkemeleri'nden (1) , (2) ve (3) numaralı mahkemelerden birisine tevzi edilmek üzere dosyanın İstanbul Anadolu Adliyesi Hukuk Mahkemesi tevzi bürosuna gönderilmesine dair karar vermek gerekmiştir.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-HMK m.114/f.1 bend (ç) hükmü uyarınca davalı şirket yönünden Mahkememizin kesin yetkili mahkeme olmaması nedeniyle dava şartı yokluğundan davalı aleyhine açılan davanın usulden reddine,
+Dava dosyası açısından yetkili mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemeleri'nden (1), (2) ve (3) numaralı mahkemelerden birisinin yetkili olduğuna,
+2-HMK.m.20/f.1 hükmü uyarınca kanun yoluna başvurulmayarak karar kesinleşmiş ise kararın kesinleştiği tarihten itibaren; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğinden itibaren iki hafta içinde mahkememize başvurulması durumunda dosyanın yetkili İstanbul Anadolu Asliye Ticaret Mahkemeleri'nden (1) , (2) ve (3) numaralı mahkemelerden birisine tevzi edilmek üzere dosyanın İstanbul Anadolu Adliyesi Hukuk Mahkemesi tevzi bürosuna gönderilmesine,
+3-Harç, vekalet ücreti ve yargılama giderinin HMK.m.331/f.2 hükmü uyarınca yetkili mahkemece dikkate alınmasına,
+Dair gerekçeli kararın taraf vekillerine tebliğ tarihinden itibaren iki hafta içerisinde mahkememize verecekleri bir dilekçe ile veya bulundukları yerdeki başka bir mahkeme aracılığıyla mahkememize gönderecekleri dilekçe ile HMK.m.341 hükmü uyarınca İstanbul BAM nezdinde istinaf yoluna başvurma hakları bulunduğu hatırlatılmak suretiyle dosya üzerinde yapılan inceleme sonucunda oy birliği ile karar verildi.28/02//2025
+
+Başkan
+
+Üye
+
+Üye
+
+Katip
