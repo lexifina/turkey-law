@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/904",
+  "karar_no": "2025/89",
+  "decision_date": "2025-02-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1124828200",
+  "source_id": "1124828200",
+  "source_sha256": "ef63232f3fe82d7f06f1ef892808a2fdf30b63d1b6a153b908632a6dff28be9c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1124828200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
