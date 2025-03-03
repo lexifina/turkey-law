@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2025/197 E. , 2025/2643 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu veya uyarıcı madde kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Bölge Adliye Mahkemesi 36. Ceza Dairesiyle Bursa Bölge Adliye Mahkemesi 15. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, 05.08.2017 tarihli ve 30145 sayılı Resmi Gazete'de yayımlanan ''Hakimler ve Savcılar Kurulu Genel Kurulunun Kararı'' ile Bursa Bölge Adliye Mahkemesinin faaliyete geçmesi, 25/08/2017 tarihli 694 sayılı Kanun Hükmünde Kararnamenin 136. maddesiyle 5235 sayılı Yasaya eklenen ek madde 1'in "Bölge adliye mahkemelerinin yargı çevresinin 25. maddesi uyarınca değişmesi halinde, bu değişikliğin uygulanması için Resmi Gazete'de belirlenen tarihten önce İlk Derece Mahkemelerince verilen kararların istinaf incelemesinde, karar tarihi itibarıyla yetkili bölge adliye mahkemelerince yargı çevresinin değiştiği gerekçesiyle yetkisizlik kararı verilemez. Yargı çevresinin değiştirilmesinden önce istinaf incelemesinden geçen dosyalar, yeniden istinaf incelemesine konu edilmesi halinde de ilk incelemeyi yapan bölge adliye mahkemesince sonuçlandırılır." hükmü ile Bursa Bölge Adliye Mahkemesi 15. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Bölge Adliye Mahkemesi 36. Ceza Dairesinin 10.10.2022 tarihli ve 2022/3202 Esas, 2022/120 Karar sayılı YETKİSİZLİK kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+03.03.2025 tarihinde karar verildi.
