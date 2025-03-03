@@ -1,0 +1,26 @@
+5. Hukuk Dairesi 2024/10884 E. , 2025/2764 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Kadastro Mahkemesi
+SAYISI : 2019/12 Esas, 2021/6 Karar
+
+2797 sayılı Yargıtay Kanunu'nun 40 ıncı ve Yargıtay İç Yönetmeliği'nin 18 inci maddeleri uyarınca yapılan ön incelemede;
+
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30.12.2013 tarih 9919 sayılı yazıları ile temyiz incelemesi için dosyaların fiziki olarak değil, içindeki dosyadaki bütün belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, incelemenin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+
+Elektronik ortamdan Dairemize gönderilen temyize konu yukarıda esas numarası yazılı dava dosyasının UYAP ortamında yapılan incelemesinde:
+
+Dava dosyası içindeki bütün bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmaktadır.
+Sağlıklı bir incelemesinin yapılabilmesi dosyadaki bütün belgelerin mahkemece taranarak UYAP ekranına aktarılması suretiyle mümkündür. Uyuşmazlığa konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun okunaklı şekilde taranmaması halinde gereken incelemenin yapılması mümkün değildir.
+
+Dava dosyası içindeki bütün bilgi ve belgelerin elektronik ortama aktarılmadığı gibi dosyanın incelemeye elverişli bir düzen ve sistematik içinde olmadığı, bazı belgelerin UYAP ortamındaki adı ile içeriğinin farklı olduğu, dosyada taranması gereken evrakın niteliği de dikkate alındığında dosyanın bu haliyle elektronik ortamda incelemesinin sağlıklı bir şekilde yapılamayacağı anlaşılmaktadır.
+
+Dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203 üncü maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra dosyanın gönderilmesi gerekmektedir.
+
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE
+
+03.03.2025 tarihinde oy birliğiyle karar verildi.
