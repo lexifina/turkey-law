@@ -1,0 +1,45 @@
+Danıştay 4. Daire Başkanlığı 2025/1526 E. , 2025/1343 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2025/1526
+Karar No : 2025/1343
+
+DAVACI : ... Federasyonu
+Yetkilisi ...
+DAVALI : ... Bakanlığı
+
+DAVANIN KONUSU : 27/12/2024 tarih ve 32765 sayılı Resmi Gazete'de Yayımlanan İş Güvenliği Uzmanlarının Görev, Yetki Sorumluluk ve Eğitimleri Hakkında Yönetmelik'te Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile asıl Yönetmeliğe eklenen Geçici 9. maddenin iptali ve yürütmenin durdurulması ve Yönetmeliğe istinaden yapılan uygulamaların iptali istenilmektedir.
+
+DANIŞTAY TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Davanın ehliyet yönünden reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dava dilekçesi 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2/1-a maddesinde; idari davaların idari işlemler hakkında yetki, sebep, şekil, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı menfaatleri ihlal edilenler tarafından açılacağı belirtildikten sonra, Kanun'un 14/3. maddesinde dilekçelerin, a) görev ve yetki, b) idari merci tecavüzü, c) ehliyet, d) idari davaya konu olacak kesin ve yürütülmesi gereken bir işlem olup olmadığı, e) süre aşımı, f) husumet, g) 3. ve 5. maddelere uygun olup olmadıkları yönlerinden sırasıyla inceleneceği, 15. maddenin 1 (b) bendinde de, dilekçelerde 14. maddenin 3/c, 3/d ve 3/e bentlerinde yazılı hallerin bulunması halinde davanın reddine karar verileceğine yer verilmiştir.
+İdarenin hukuka uygun davranmasını sağlayan en önemli denetim araçlarından olmakla birlikte, her idari işleme karşı herkes tarafından iptal davası açılmasının idari işlemlerde istikrarsızlığa neden olmaması ve idarenin işleyişinin bu yüzden olumsuz etkilenmemesi için, dava konusu edilecek işlem ile dava açacak kişi arasında belli ölçüler içinde menfaat ilişkisi bulunmasını öngören yasa koyucu, iptal davaları için "menfaat ihlali"ni, subjektif ehliyet koşulu olarak getirmiştir.
+İptal davasının içtihat ve doktrinde belirlenen hukuki nitelikleri göz önüne alındığında, idare hukuku alanında tek yanlı irade açıklamasıyla kesin ve yürütülmesi zorunlu nitelikte tesis edilen işlemlerin, ancak bu idari işlemle doğrudan meşru, kişisel ve güncel bir menfaat ilgisi kurulabilenler tarafından iptal davasına konu edilebileceğinin kabulü zorunludur. Aksi halde, her idari işlemle dolaylı da olsa bir menfaat ilgisi kurulmak suretiyle dava açılmasını kabul etmek, dava konusu edilecek işlem ile dava açacak kişi arasında belli ölçüler içinde menfaat ilişkisi bulunması şartının ihlali sonucunu doğurur.
+4721 sayılı Türk Medeni Kanunu'nun 96. maddesinde, federasyonların, kuruluş amaçları aynı olan en az beş derneğin, amaçlarını gerçekleştirmek üzere üye sıfatıyla bir araya gelmeleri suretiyle kurulacağı, her federasyonun bir tüzüğünün bulunacağı; 5253 sayılı Dernekler Kanunu'nun 2. maddesinde ise, üst kuruluşun, derneklerin oluşturduğu tüzel kişiliği bulunan federasyonları ve federasyonların oluşturduğu konfederasyonları ifade edeceği belirtilmiştir.
+Benzer bir düzenleme 4688 sayılı Kamu Görevlileri Sendikaları Kanunu'nun 3/(g) maddesinde de yer almaktadır. Anılan maddede sendika, kamu görevlilerinin ortak ekonomik, sosyal ve mesleki hak ve menfaatlerini korumak ve geliştirmek için oluşturdukları tüzel kişiliğe sahip kuruluşlar; konfederasyon ise, değişik hizmet kollarında bu Yasaya tabi olarak kurulmuş en az beş sendikanın bir araya gelerek oluşturdukları tüzel kişiliği olan üst kuruluşlar olarak tanımlanmış olup; aynı Kanun'un 19. maddesinde de, üyelerin idare ile ilgili doğacak ihtilaflarında, ortak hak ve menfaatlerinin izlenmesinde veya hukuki yardım gerekliliğinin ortaya çıkması durumunda üyelerini veya mirasçılarını her düzeyde ve derecedeki yönetim ve yargı organları önünde temsil etmek veya ettirmek, dava açmak ve bu nedenle açılan davalarda taraf olmak sendika ve konfederasyonların görevleri arasında sayılmıştır.
+Danıştay İçtihatları Birleştirme Kurulu'nun 03/03/2006 tarih ve E:2005/1, K:2006/1 sayılı kararında da belirtildiği gibi, 4688 sayılı Kanun'un 19/f maddesi, sendika ve üst kuruluşlara, bizzat taraf oldukları hukuki ilişkiler dolayısıyla davacı ve davalı oluş sıfatları ile ortak çıkarların korunması için tanınan davacı olabilme sıfatından başka, hukuki yardım gerekliliğinin ortaya çıkması durumunda üyelerini veya bunların mirasçılarını her derecedeki yargı organları önünde temsil etmek ve dava açma hakkı tanımaktadır. Kanun koyucu 19/f maddesi ile sendika ve üst kuruluşları, diğer tüzel kişiliklere genel hükümler uyarınca tanınan taraf olma ve dava açma ehliyetinin dışında, üyelerini ve bunların mirasçılarını temsil etme ve ettirme yetkisi ile donatmaktadır. Buna göre, söz konusu maddenin sendikalara ve üst kuruluşlarına tanıdığı yetkinin ehliyet değil, temsil bağlamında değerlendirilmesi gerekmektedir. Başka bir anlatımla kanun koyucu, getirdiği bu düzenleme ile, idare tarafından sendika üyesi kamu görevlisi hakkında tesis edilen bireysel (subjektif) işlemler nedeniyle bu ilişkinin tarafı olmayan sendika ve üst kuruluşa, üyesinin isteğine bağlı olarak uyuşmazlığın çözümünde taraf olarak kendisini temsil etme yetki ve sorumluluğu vermektedir.
+Aktarılan Danıştay İçtihatları Birleştirme Kurulu kararından da anlaşılacağı üzere, 4688 sayılı Kanun'un 19/f maddesiyle, yalnızca sendikalara üyesi kamu görevlisinin menfaatini ihlal eden bireysel işleme karşı, onu temsilen dava açma yetkisi tanınmaktadır. Federasyonun üyelerini, kamu görevlilerinin değil, sendikaların oluşturduğu dikkate alındığında; konfederasyonun/federasyonun, sendika üyesi kamu görevlilerine yönelik düzenleyici işlemlere karşı dava açamayacağının kabulü zorunludur. Zira federasyon, yasayla verilen özel yetki dışında, sadece kendi tüzel kişiliğine yönelen düzenlemelere karşı dava açmaya ehildir.
+Nitekim Danıştay İdari Dava Daireleri Kurulunun bu yönde verilmiş kararları mevcuttur.
+Aynı yaklaşımın, yasal çerçevesi sendika konfederasyonlarına benzeyen bir üst kuruluş olan dernek federasyonları hakkında da uygulanması gerekmektedir. Diğer bir anlatımla, dernek federasyonlarının, yalnızca kendi üyesi olan derneklerin ortak menfaatini ihlal eden düzenlemelere karşı dava açma ehliyeti bulunmaktadır
+Olayda davacı İş Sağlığı ve Güvenliği Dernekleri Federasyonu'nun 27/12/2024 tarih ve 32765 sayılı Resmi Gazete'de Yayımlanan İş Güvenliği Uzmanlarının Görev, Yetki Sorumluluk ve Eğitimleri Hakkında Yönetmelik'te Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile asıl Yönetmeliğe eklenen Geçici 9. maddenin iptali ve yürütmenin durdurulması ve Yönetmeliğe istinaden yapılan uygulamaların iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmıştır.
+Uyuşmazlıkta, söz konusu düzenlemenin iptalini istemekte davacı federasyonun dolayısıyla federasyonu oluşturan iş sağlığı ve güvenliği derneklerinin kendisine ve üyesi derneklere uygulanma olanağı bulunmayan dava konusu düzenleyici işleme karşı dava açma ehliyetinin bulunmadığı sonucuna varılmıştır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. DAVANIN EHLİYET YÖNÜNDEN REDDİNE,
+2. Ayrıntısı aşağıda gösterilen toplam ...-TL yargılama giderinin davacı üzerinde bırakılmasına,
+3. Posta giderleri avansından artan tutarın kararın kesinleşmesinden sonra davacıya iadesine,
+4. Yürütmenin durdurulması hakkında karar verilmediğinden ...-TL YD harcının davacıya iadesine,
+5. Bu kararın tebliğ tarihini izleyen otuz (30) gün içinde Danıştay İdari Dava Daireleri Kurulu nezdinde temyiz yolu açık olmak üzere, 04/03/2025 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY (X) :
+4721 sayılı Türk Medeni Kanunu'nun 96. maddesi uyarınca, kuruluş amaçları aynı olan en az beş derneğin, amaçlarını gerçekleştirmek üzere üye sıfatıyla bir araya gelmeleri suretiyle kurulan federasyonların, tıpkı üyeleri olan derneklerde olduğu gibi, doğrudan tüzel kişiliklerinin hak ve çıkarlarını ilgilendiren konuların yanı sıra, tüzüklerinde belirtilen ve kanunla yasaklanmamış bulunan kuruluş amaçları doğrultusunda dava açmalarına yasal bir engel bulunmamaktadır.
+İş sağlığı ve güvenliği hizmet çalışmalarını ulusal ve uluslararası düzeyde desteklemek ve bu faaliyetleri sürdürülebilir kılmak amacıyla kurulan, mesleğin gelişmesini, İş sağlığı ve güvenliği alanının daha güçlü ve etkin bir yapıya kavuşmasını sağlamakla yükümlü olan davacı Federasyonun, ilgili yönetmelikte yapılan değişiklikle yönetmeliğe eklenen Geçici 9. madde ile çalışma süre ve deneyimi ve başvuru süre şartı karşılandığı halde eğitimsiz ve sınavsız belge sınıfının yükseltilmesine olanak tanınmış olması itibarıyla, Federasyona üye derneklerin ve dernek üyeleri olan İş sağlığı ve güvenliği uzmanlarının menfaatlerini doğrudan etkilediği açık olan düzenleme hakkında dava açmakta hukuki menfaati bulunduğu kuşkusuzdur.
+Bu durumda; dava konusu düzenlemenin iptalini istemede davacı Federasyonun dava açma ehliyeti bulunduğundan, işin esasının incelenmesi gerektiği düşüncesiyle karara katılmıyorum.
