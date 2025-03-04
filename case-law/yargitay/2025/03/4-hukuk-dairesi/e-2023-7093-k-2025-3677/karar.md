@@ -1,0 +1,30 @@
+4. Hukuk Dairesi 2023/7093 E. , 2025/3677 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/205 D.İş, 2023/205
+
+İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 04.08.2017 tarihinde davalının ZMSS olduğu aracın yaptığı tek taraflı trafik kazasında araçta yolcu konumunda bulunan müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ve 10,00 TL bakıcı giderinin davalıdan tahsilini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; başvuran tarafından sunulan maluliyet raporunun usul ve yasaya aykırı olduğunu, raporlar arasında çelişki bulunduğunu, hesaplamanın TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz esas alınarak yapılması gerektiğini, SGK hizmet dökümünün dosyaya sunulması ve geçici iş göremezlik süresi boyunca maaş almaya devam ettiğinin tespit edilmesi halinde geçici iş göremezlik tazminatı talebinin reddi gerektiğini, geçici iş göremezlik ve geçici bakıcı giderinin teminat kapsamı dışında olduğunu, müterafik kusur indirimi yapılması gerektiğini, hatır taşıması olup olmadığının araştırılması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile başvuranın talebinin kısmen kabulüyle, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL geçici bakıcı gideri olmak üzere toplam 200,00 TL'nin 11.11.2021 tarihinden itibaren işleyen avans faiziyle birlikte davalı sigortacıdan alınarak başvurana verilmesine, sürekli iş göremezlik tazminatına ilişkin 4.800,00 TL'lik talebinin reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilince itiraz edilmesi üzerine itirazın reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; dosyaya kazandırılan raporun hüküm kurmaya elverişli olmadığını, raporun bizzat muayene olmadan, evrak üzerinden hazırlandığını, dosyaya sunulan raporla çeliştiğini, çelişkinin giderilmesi için müvekkilinin yetkili hastaneye sevki gerektiğini belirterek İtiraz Hakem Heyeti kararının bozulmasını istemiştir.
+B. Gerekçe
+Uyuşmazlık; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı yolcunun uğradığı zarar nedeniyle sürekli iş göremezlik, geçici iş göremezlik ve geçici bakıcı gideri tazminatı talebine ilişkindir.
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+Maluliyete ilişkin alınacak raporlar 11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 tarihi ile 01.06.2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 tarihi ile 20.02.2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20.02.2019 tarihinden sonra da Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. Eldeki davada kaza, 04.08.2017 tarihinde meydana gelmiştir.
+
+Somut olayda davacı tarafça dosyaya sunulan 22.10.2021 tarihli Kahramanmaraş Sütçü İmam Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik'e göre düzenlenen raporda davacıda % 5 oranında maluliyet oluştuğu tespit edilmiştir. Uyuşmazlık Hakem Heyeti tarafından dosyada maluliyet oranının belirlenmesi için aldırılan ve 2 adli tıp uzmanı ve 1 ortopedi uzmanı tarafından Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre düzenlenen raporda; davacının özür tayinine mahal arızasının bulunmadığı, özür oranının %0 olduğu belirtilmiştir. Bu haliyle dosyada mevcut maluliyet raporları arasında çelişki oluştuğu anlaşılmaktadır.
+İtiraz Hakem Heyetince; davacının maluliyet oranının tespiti için mevcut raporlar arasındaki çelişkiyi giderici dosyada mevcut maluliyet raporlarını hazırlayan sağlık kuruluşları haricinde davacının ikametgahına en yakın ve Sağlık Bakanlığı listesinde yer alan yetkili sağlık kuruluşlarının veya başka Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümlerinden, davacıya ait tedavi ve hastane evraklarının tamamı dosya içerisine alınarak davacının fiziki muayenesi yapılarak meydana gelen araz ile kaza arasında illiyet bağı kurularak, olay tarihinde yürürlükte olan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine uygun olarak rapor alınarak sonucuna göre karar verilmesi gerekirken bu yönün gözetilmemesi doğru olmadığından kararın bozulması gerekir.
+
+VI. KARAR
+Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek halinde davacıya iadesine,04.03.2025 tarihinde oy birliğiyle karar verildi.
