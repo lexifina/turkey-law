@@ -1,0 +1,64 @@
+5. Hukuk Dairesi 2024/7533 E. , 2025/2869 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+SAYISI : 2023/2632 Esas, 2024/519 Karar
+
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+SAYISI : 2020/101 Esas, 2021/488 Karar
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili, tapudan yol olarak terkini davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+
+Kararın davacı idare vekili ve bir kısım davalılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvuruların esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı idare vekili tarafından temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle; Çanakkale ili, ... ilçesi, ... Mahallesi, 326 ada 98 parsel sayılı taşınmazın 5.035,27 m²lik kısmının kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescilini, tapudan yol olarak terkinini talep etmiştir.
+
+II. CEVAP
+Davalılar tarafından cevap dilekçesi sunulmamıştır.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın reddine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı idare vekili ile bir kısım davalılar vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+1.Davacı idare vekili istinaf dilekçesinde özetle; yerel mahkeme kararının usul ve kanuna aykırı olduğunu, kamulaştırma bedelinin depo edildiğini ileri sürerek İlk Derece Mahkemesi kararının kaldırılmasını talep etmiştir.
+
+2.Bir kısım davalılar vekili istinaf dilekçesinde özetle; davanın reddinden sonra kamulaştırma bedeline ilişkin depo kararının yerine getirildiğini ileri sürerek kararın kaldırılmasını talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; İlk Derece Mahkemesince davacı idareye usulünce tebligat yapıldığı, her iki tebligatla da ayrı ayrı iki defa verilen sürelere rağmen kamulaştırma bedelinin depo edilmediği, karardan sonra istinaf aşamasında yatırılıp banka dekontunun istinaf dilekçesine eklendiği, bedelin ikmal edildiği tarih ile günümüz tarihi arasında geçen zamanda gerçekleşen yüksek enflasyon ve paranın satın alma gücünün çok düşmesi ve yasal faizle de bu zararın giderilemeyecek olması, İlk Derece Mahkemesi kararının kaldırılması halinde davalının mülkiyet hakkının ihlaline sebebiyet verileceği anlaşıldığından davacı vekilinin istinaf taleplerinin reddine ayrıca her ne kadar bir kısım davalı taraf vekillerince istinaf yoluna başvurulup depo kararının yerine getirildiğinden bahsedilerek diğer istinaf sebepleri ile kararın kaldırılması talep edilmiş ise de karar tarihi ile Daire karar tarihi arasında geçen yaklaşık 3 yıllık süre zarfında paranın satın alım gücünün düşmesi, davada 118 tane davalı bulunup her bir davalı bakımından ödeme miktarının ayrı ayrı hesaplanıp bu davalıların depo kararına rıza gösterip göstermediğinin tespitinin usul ekonomisine uygun düşmemesi düşmesi nedeniyle depo kararının sonradan yatırılmasına muvafakat edilmediği anlaşılmakla davacı vekilinin istinaf taleplerinin reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı idare vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davacı idare vekili temyiz dilekçesinde özetle; kamulaştırma bedelinin depo edildiğini, mahkemece karşı tarafın muvaffakiyeti sorulmadan davanın reddine karar verildiğini, usul ekonomisi gereğince davanın kabulüne karar verilmesi gerektiğini ileri sürerek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, dava konusu taşınmazın kamulaştırma bedelinin tespiti istemine ilişkindir.
+
+2. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2.Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukukî ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre, usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davacı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+04.03.2025 tarihinde oy birliğiyle karar verildi.
