@@ -1,0 +1,100 @@
+5. Hukuk Dairesi 2024/5139 E. , 2025/2911 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+SAYISI : 2023/2048 Esas, 2024/463 Karar
+
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : ... 2. Asliye Hukuk Mahkemesi
+SAYISI : 2023/138 Esas, 2023/400 Karar
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın taraf vekillerince istinaf edilmesi üzerine Bölge Adliye Mahkemesince başvuruların kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak, davanın yeniden görülmesi için dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+
+Bölge Adliye Mahkemesinin kaldırma kararı üzerine yeniden yargılama yapan İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın taraf vekillerince istinaf edilmesi üzerine Bölge Adliye Mahkemesince başvuruların kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak, davanın yeniden görülmesi için dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+
+Bölge Adliye Mahkemesinin kaldırma kararı üzerine yeniden yargılama yapan İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın taraf vekillerince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı taraf vekillerince temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verilmiştir.
+
+Davacı idare vekilince temyiz incelemesinin duruşmalı olarak yapılmasının istenilmesi üzerine, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 04.03.2025 günü tayin edilerek taraflara tebligat gönderilmiştir.
+
+Duruşma günü davacı idare vekili Avukat ... ve yetki belgesine istinaden davalı vekili Avukat ... gelmişlerdir.
+
+Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verildi.
+
+Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle; Tekirdağ ili, ... ilçesi, ... Mahallesi 163 ada 232 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescilini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde özetle; taşınmazın gerçek değerinin tespitini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+1.Davacı idare vekili istinaf dilekçesinde özetle; aynı kamulaştırma bölgesi içinde aynı bilirkişilerce 510,00 TL değer biçilmiş olduğunu, bu bedeli de kabul etmemekle birlikte mübayenet olduğunu, emsal taşınmazların doğru seçilmediğini, emsal karşılaştırmasının doğru yapılmadığını, emsallerinin dikkate alınmadığını, eski irtifaklar nedeniyle değer düşüklüğünün eksik hesaplandığını, lehe vekâlet ücretine hükmedilmesi gerektiğini ve faize hükmedilmemesi gerekmekle birlikte dava tarihinden faize hükmedilmesinin hatalı olduğunu ileri sürmüştür.
+
+2. Davalı vekili istinaf dilekçesinde özetle; taşınmazın konumu ve yapısı itibarıyla daha yüksek değere sahip olduğunu, bilirkişi tarafından gösterilen emsaller doğru olsa da emsal karşılaştırmasının uygun yapılmadığını, metrekare fiyatının faizle ödenecek tutarın dahi çok gerisinde kaldığını, emsal incelemesinin hatalı yapıldığını, taşınmaz için düşük bedel takdir edildiğini, enflasyon karşısında yasal faize hükmedilmesinin yetersiz olduğunu ileri sürmüştür.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinin 2942 sayılı Kanun'un değerlendirmeye ilişkin hükümlerine aykırılık teşkil etmediği, dava konusu taşınmaz ile emsal taşınmazın emlak metrekare rayiç değerlerinin doğru orantılı olduğu, önceki irtifaklar nedeniyle uygulanan değer azalış oranının yerinde olduğu, Mahkemece iade kararına uyulduğu, taşınmazın bilirkişi raporunda belirlenen niteliğine göre kamulaştırma bedelinin adil ve hakkaniyete uygun olduğu, böylece Mahkeme kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşıldığından istinaf başvurularının esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+1.Davacı idare vekili temyiz ve temyize ek beyan dilekçelerinde özetle; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar ederek kararın bozulmasını talep etmiştir.
+
+2. Davalı vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar ederek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, temel olarak davacı idare ile davalı tapu maliki arasındaki kamulaştırma bedelinin tespiti istemine ilişkindir.
+
+2. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki dava konusu taşınmaza 2942 sayılı Kanun’un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsal karşılaştırması yapılarak değer biçilmesi ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesi yerindedir.
+
+3.Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 tarihli ve 30791 sayılı Resmî Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekâlet ücretine hükmedilmemesi doğrudur.
+
+4.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukukî nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre; davalı vekilinin tüm, davacı idare vekilinin aşağıdaki paragrafın kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+
+5. 01.08.2023 tarihli ve 32266 sayılı Resmî Gazete'de yayımlanan Anayasa Mahkemesinin 05.04.2023 tarihli ve 2022/83 Esas, 2023/69 Karar sayılı kararı ile 04.11.1983 tarihli ve 2942 sayılı Kanun’un 24.04.2001 tarihli ve 4650 sayılı Kanun’un 5 inci maddesiyle değiştirilen 10 uncu maddesine 11.04.2013 tarihli 6459 sayılı Kanun’un 6 ncı maddesiyle eklenen dokuzuncu fıkrası iptal edilmiştir. Dava 01.08.2023 tarihinden önce açılmıştır. Anayasa’nın 153 üncü maddesinin beşinci fıkrasında yer alan; “İptal kararları geriye yürümez.” hükmü ve Yargıtay İçtihadı Birleştirme Kurulunun; “Her davada açıldığı tarihte tespit edilen vaziyet hükme ittihaz olunması iktiza eylemesine…” gerekçesini içeren 28.11.1956 tarihli ve 15/15 sayılı kararı ile; “Her dava açıldığı tarihteki fiili ve hukukî duruma göre karara bağlanır.” genel hukukî prensibini hâvi Yargıtay Hukuk Genel Kurulunun 10.05.2017 tarihli ve 2017/3-990 Esas, 2017/954 Karar sayılı kararları nazara alındığında fark kamulaştırma bedeline 2942 sayılı Kanun’un 10 uncu maddesinin dokuzuncu fıkrası gereğince davanın açıldığı tarihten 4 ay sonrasından başlamak üzere yasal faiz uygulanması gerekirken, yazılı şekilde dava tarihinden itibaren yasal faize hükmedilmesi bozmayı gerektirir.
+
+Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 sayılı Kanun'un 370 inci maddesinin ikinci fıkrası hükmü uyarınca İlk Derece Mahkemesi kararının düzeltilerek onanması gerekir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+1. Davalı vekilinin tüm, davacı idare vekilinin diğer temyiz itirazlarının reddine,
+
+2. Davacı idare vekilinin temyiz itirazının kısmen kabulü ile temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+3.İlk Derece Mahkemesinin kararının hüküm fıkrasının; (5) numaralı bendinin ilk ve ikinci paragraflarında yer alan “tarihinden” kelimesinden sonra gelmek üzere “4 ay sonrası olan 21.04.2020 tarihinden” ibaresinin ayrı ayrı eklenmesi suretiyle DÜZELTİLEREK ONANMASINA,
+
+Davacı idare kendisini vekil ile temsil ettirdiğinden 03.10.2024 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi gereğince belirlenen 28.000,00 TL duruşma vekâlet ücretinin davalıdan alınarak davacı idareye ödenmesine,
+
+Davacı idareden peşin alınan temyiz harcının istek hâlinde iadesine, davalıdan peşin alınan temyiz harcının Hazineye irat kaydedilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+04.03.2025 tarihinde oy çokluğuyla karar verilmiştir.
+
+K A R Ş I O Y
+
+Yargıtay Hukuk Genel Kurulu’nun 21.01.2004 tarihli ve 2004/10-44 Esas, 2004/19 Karar sayılı kararı ve müstakar kararlarında Anayasa Mahkemesinin iptal kararlarının derdest davalara uygulanacağına dair iştirak ettiğimiz kabulü nazara alınarak; davalı tarafın açıkça, "Yasal Faiz"in dışında bir "Faiz"in uygulanmasına ilişkin Hukuk Muhakemeleri Kanunu'nun 26/1 inci maddesinde düzenlenen “Taleple bağlılık ilkesi” kapsamında değerlendirilebilecek bir temyiz talebi de bulunmadığından, sonucu itibarıyla katıldığımız, Dairemiz Sayın çoğunluğu tarafından verilen kararın, "Değerlendirme" bölümünün 5 No.lu bendinde yazılı olan gerekçesine açıkladığımız sebeplerle katılmıyoruz. 04.03.2025
