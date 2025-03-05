@@ -1,0 +1,38 @@
+10. Hukuk Dairesi 2025/2593 E. , 2025/3427 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : Ankara 13. İş Mahkemesi
+SAYISI : 2023/130 E., 2024/342 K.
+
+Bölge Adliye Mahkemesi kararı davalı Kurum vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi ... tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde, davacının 01.03.1991 tarihinde çalışmaya başladığının, davalı şirkette bir günlük çalışma süresinin tespitine ve sigorta başlangıcı olduğunun tespitine karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı SGK vekili cevap dilekçesinde, davanın husumet yönünden, bu mümkün olmazsa zamanaşımı nedeniyle reddini istemiştir.
+Davalı şirket davaya cevap vermemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulü ile davacının 2-4000...04.07 sicil nolu Genel ... ... Ltd. Şti. ünvanlı işyerinde 01.03.1991 tarihinde 1 gün süreyle çalıştığının tespitine, sigorta başlangıcının 18 yaşını ikmal ettiği 10.09.1991 tarihi olduğunun tespitine, davalı şirket aleyhine açılan davanın açılmamış sayılmasına, karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı Kurum vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile başvurunun esastan reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı Kurum vekili, davanın kuşku bırakılmayacak şekilde ispatlanamadığını, Mahkemece eksik inceleme ve hatalı değerlendirme ile hüküm kurulduğunu belirterek kararın bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, sigorta başlangıcının tespiti istemine ilişkindir.
+1.Davanın yasal dayanakları 506 sayılı Sosyal Sigortalar Kanunun 2., 6., 9., 6, 60. maddenin (G) bendi, 79., 108. madde hükümleridir.
+Bir kimsenin sigortalı sayılabilmesi için sigortalı işe giriş bildirgesinin varlığı yeterli olmayıp, aynı zamanda o kimsenin Kanun'un belirlediği biçimde (506 sayılı Kanun'un 2. maddesi ve 5510 sayılı Kanun'un 4/a maddesi) eylemli olarak çalışması da koşuldur. Bu yön 506 sayılı Kanun'un 6. maddesi ile 5510 sayılı Kanun'un 7/a maddesinde ve Yargıtay Hukuk Genel Kurulunun 1999/21-549-555, 2005/21-437-448 ve 2007/21-306-320 sayılı kararlarında da vurgulanmıştır. Bu bakımdan davacının işyerinde eylemli olarak çalışıp çalışmadığının yöntemince araştırılması gerektiği ortadadır.
+Hizmet tespitinin bir türü olan sigortalılık başlangıç tespiti davasında, dava konusu dönem yönünden hem çalışmaların geçtiği işyerinin varlığı hem de sigortalının çalışmalarının gerçek ve sigortalı çalışma olduğunun hiçbir teredüte yol açmayacak şekilde ispatlanması gerekmektedir.
+Bu tür davalar yalnızca bir günlük çalışmanın tespitinden ibaret olarak görülmemeli, bir günlük çalışmanın kabulü ile saptanacak sigortalılık başlangıcının sigortalıya sağlayacağı sigortalılık süresi ile birlikte kazandıracağı haklar dikkate alınmalı ve giriş bildirgesi ile birlikte eylemli çalışmanın bulunup bulunmadığı özellikle belirlenmelidir.
+Bu da dava konusu çalışmaların sigortalı çalışma niteliğinde olup olmadığı, sigortalı çalışma niteliğinde ise çalışmanın varlığı yönünden dönemde bordrolu olan tanık, yoksa komşu işyeri tanığı araştırarak ifadelerinin alınması, varsa bu döneme ilişkin makbuz, fatura, defter gibi tüm kayıt ve belgelerin incelenmesi, 506 ve 5510 sayılı Kanun'lar ile Yargıtay’ın yerleşik içtihatları gereğidir.
+2.Sigortalılığın kabulü ve hüküm altına alınabilmesi için mutlak koşul niteliğindeki hizmet akdinin ve eylemli çalışmanın varlığı ortaya konulmalıdır. Buna göre eldeki davada,mahkemenin verdiği hüküm eksik inceleme ve araştırmaya dayalıdır.
+3.Mahkemenin yazılı hükmü, eksik inceleme ve değerlendirmeye dayalıdır.Yukarıda anılan yasal düzenleme ve açıklamalara göre inceleme konusu dava değerlendirildiğinde, davacı adına davalı ... .... Hiz. Ltd. Şti. ünvanlı işverenin ... sicil no.lu işyerinden 01.03.1991 tarihli işe giriş bildirgesinin verilmiş olduğu, anılan işyerinin boya-dekorasyon mahiyetinde olup 01.04.1987-30.04.2012 tarihleri arasında kanun kapsamında olduğu, işyerinden dava konusu 1991 yılı ile 1992 yılından bordro verilmediğinin bildirildiği,davacının sigorta sicil no.sunun 1991 yılı serisinden olduğu, komşu işyeri araştırmasının sadece emniyet aracılığıyla yapıldığı ancak komşu işyeri tespit edilemdiği,balkaca komşu işyeri araştırması yapılmadığı, dinlenen davacı tanıklarından ...'nın davalı işyerinde çalışması olmadığı, Ankara 3. İş Mahkemesinde 01.93.1991 tarihindeki (19 gün süre ile çalışmasının tespiti talepli açtığı davanın takip edilmediğinden açılmamaış sayılmasına karar verildiği, diğer tanık ...'un ise davalı işyerinden 1990 yılı 1993 yılı içinde sigortalılığının olduğu, dava konusu dönemde olmadığı, diğer tanık ...'in ise 28.02.1990 tarihinde işyerinde işe başladığı yönünde beyanda bulunmasına karşın anılan tanığın hizmet döküm cetvelinde 1977-1992 yılları arasında 4/b sigortalı olduğu görüldüğü, böylelikle davacının dava konusu dönemde çalışmasını tereddütsüz şekilde ortaya koyacak tanık beyanı bulunmamasına karşın, Mahkemece anılan tanık beyanları ile dosyadaki diğer deliller değerlen dirilmek suretiyle eksik araştırma ve incelemeye dayalı şekilde hüküm kurulduğu anlaşılmıştır.
+4.Buna göre, Mahkemece, dava konusu dönemde işyerine komşu işyeri ve kayda geçmiş çalışanlarının, vergi dairesi, SGK ve belediye aracılığıyla da yapılacak araştırmayla yöntemince saptanarak,sigortalılık ve vergi kayıtları da getirtilmek suretiyle re’sen bilgi ve görgülerine başvurulmalı, komşu işyeri ve çalışanları yada diğer işyeri çalışanlarının tespit edilememesi halinde tarafların da beyanları alınarak davacının çalışmasını bilebilecek olan kişiler tespit edilerek sigortalılık ve vergi kayıtları da getirtilmek suretiyle beyanları alınmalı, böylelikle, toplanan ve toplanacak tüm deliller birlikte değerlendirilmek suretiyle davacının işyerinde çalışıp çalışmadığı hususu hiçbir kuşku ve duraksamaya yer bırakmayacak şekilde belirlenmelidir.
+5.5510 sayılı Kanun'un Geçici 7. maddesi yollamasıyla uygulanan mülga 506 sayılı Kanun'un 60/G maddesinde "Bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri prim ödeme gün sayılarının hesabına dahil edilir" hükmü öngörülmüştür.
+Kabule göre de, eldeki davada, davacının 10.09.1973 doğumlu olduğu, tespitine karar verilen 01.03.1991 tarihinde 17 yaşında olduğu, buna göre, davacı yönünden sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 10.09.1991 tarihi olduğu, bu tarihten önceki hizmet süresinin de prim ödeme gün sayısına dahil edilmesi gerektiğine hükmedilmesi yerine yazılı şekilde karar verilmesi, isabetsiz bulunmuştur.
+Açıklanan bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, Mahkemece eksik inceleme ve araştırma sonucu hüküm verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+VII. KARAR
+Açıklanan sebeple,
+1. Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+2. İlk Derece Mahkemesi kararının BOZULMASINA,
+Dosyanın kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+05.03.2025 tarihinde oy birliğiyle karar verildi
