@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2024/12019 E. , 2025/3052 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Bodrum Ağır Ceza Mahkemesiyle Kahramanmaraş 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+Konya 6. Ağır Ceza Mahkemesiyle Alanya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki ihtilafının Dairemizin 25.01.2024 tarihli ve 2024/203 Esas, 2024/819 Karar sayılı ilamı ile Konya 6. Ağır Ceza Mahkemesinin yetkisizlik kararının kaldırılması suretiyle çözüldüğü, Konya 6. Ağır Ceza Mahkemesince Bodrum Ağır Ceza Mahkemesi yetkili olduğu gerekçesiyle yetkisizlik kararı verildiği, Bodrum Ağır Ceza Mahkemesince Kahramanmaraş 5. Ağır Ceza Mahkemesi yetkili olduğu gerekçesiyle yetkisizlik kararı verildiği, Kahramanmaraş 5. Ağır Ceza Mahkemesince karşı yetkisizlik kararı verilerek dosyanın yeniden Dairemize gönderildiği ancak halen geçerliliğini sürdüren 10.06.1942 tarihli ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23.05.2000 tarihli ve 111-117; 27.12.2011 tarihli ve 2010/1-158 Esas, 2011/296 sayılı Kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından merci tayini sonrasında verilen yetkisizlik kararlarının hukuken geçersiz ve yok hükmünde olduğu gözetilerek, yetki uyuşmazlığı hakkında karar verilmesine yer olmadığına,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 05.03.2025 tarihinde karar verildi.
