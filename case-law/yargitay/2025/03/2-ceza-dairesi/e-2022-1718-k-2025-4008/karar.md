@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/1718 E. , 2025/4008 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1105 E., 2019/2105 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk derece mahkemesi kararı kaldırılarak yeniden hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 10.07.2019 tarihli ve 2019/1105 Esas, 2019/2105 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 293/2. maddesinde yer alan "Hüküm, temyiz eden Cumhuriyet savcısına veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin Bölge Adliye Mahkemesince öğrenilmesinden itibaren gerekçe, yedi gün içinde tebliğ edilir." şeklindeki düzenleme karşısında, hüküm tarihinde cezaevinde bulunan ve SEGBİS ile yüzüne karşı gerekçesiz olarak açıklanan ve yasa yolu bildiriminde "CMK'nın 295/1 maddesi gereğince temyiz başvurusunda temyiz nedenleri gösterilmemiş ise gerekçeli kararın tebliğinden itibaren 7 gün içerisinde temyiz nedenleri içeren ek dilekçe verme hakkı bulunduğu" belirtilen, sanık tarafından da gerekçesiz olarak temyiz edilen Bölge Adliye Mahkemesi gerekçeli kararının, 5271 sayılı Kanun'un 295/1. maddesi uyarınca "7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin" ihtaratı ile tebliğ edilmesi zorunluluğuna uyulmaması nedeniyle, gerekçeli kararın sanığa usulüne uygun şekilde (sanığın cezaevinde olması hâlinde cezaevinde tebliği, aksi hâlde son ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması hâlinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi hâlinde temyiz dilekçesi de eklendikten ve ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2025 tarihinde oy birliğiyle karar verildi.
