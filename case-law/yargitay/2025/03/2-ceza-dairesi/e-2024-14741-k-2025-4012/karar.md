@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2024/14741 E. , 2025/4012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/270 E 2016/49 K
+SUÇLAR : Kamu malına zarar verme, görevi yaptırmamak için direnme, kamu görevlisine hakaret
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Kurulan hükümlerin, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Sanığın, katılan polis memuru ... ile şikâyetçi polis memurları ... ve ...'a, "Hepinizin anasını avradını sinkaf edeyim." diyerek sokakta hakaret etmesi, sanığı polis merkezine almak isteyen polis memurlarına yönelik olarak "Sizinle hesaplaşacağız, siz görürsünüz, beyninizi patlatırım." şeklinde sözler söyleyip tehdit ederek, polis memurlarının görevini yaptırmamak için onlara direnmesi, polis merkezindeki kameranın kablosunu koparması şeklindeki eylemlerine uyan, 5237 sayılı TCK'nın 265/1, 43; 125/1, 125/3-a, 125/4, 43; 152/1-a maddelerinde düzenlenen görevi yaptırmamak için direnme, kamu görevlisine hakaret ve kamu malına zarar verme suçları için öngörülen cezaların üst sınırına göre TCK'nın 66/1-e maddesi uyarınca hesaplanan 8 yıllık dava zamanaşımı süresinin 18.02.2016 olan mahkûmiyet tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davalarının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2025 tarihinde oy birliğiyle karar verildi.
