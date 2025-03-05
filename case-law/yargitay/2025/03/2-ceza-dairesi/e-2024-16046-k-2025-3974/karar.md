@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2024/16046 E. , 2025/3974 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/349 E., 2015/655 K.
+SUÇLAR : Kamu malına zarar verme, hakaret, görevi yaptırmamak için direnme, kasten yaralama
+HÜKÜMLER : Mahkûmiyet, beraat, hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : İade, onama
+
+Edremit 3. Asliye Ceza Mahkemesinin, 13.11.2015 tarihli ve 2013/349 Esas, 2015/655 Karar sayılı kararının sanıklar ... ve ... ile suçtan zarar gören İçişleri Bakanlığı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Dairemizin, 05.06.2024 tarihli ilâmında; "Edremit 3. Asliye Ceza Mahkemesinin, 13.11.2015 tarihli ve 2013/349 Esas, 2015/655 Karar sayılı kararının suçtan zarar gören İçişleri Bakanlığı vekilinin 03.06.2021 tarihli dilekçesiyle sanık ... için görevi yaptırmamak için direnme ve hakaret, sanık ... için hakaret, sanık ... için kamu malına zarar verme, görevi yaptırmamak için direnme, hakaret, yaralama, sanık ... için yaralama, sanık ... için görevi yaptırmamak için direnme, sanık ... için yaralama suçlarından kurulan hükümler yönünden de temyiz edilmesine rağmen Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan Tebliğname’de, İçişleri Bakanlığı vekilinin 03.06.2021 tarihli dilekçesiyle sanık ... için görevi yaptırmamak için direnme ve hakaret, sanık ... için hakaret, sanık ... için kamu malına zarar verme, görevi yaptırmamak için direnme, hakaret, yaralama, sanık ... için yaralama, sanık ... için görevi yaptırmamak için direnme, sanık ... için yaralama suçlarından kurulan hükümler yönünden herhangi bir görüş bildirilmediği anlaşılmakla, suçtan zarar gören İçişleri Bakanlığı vekilinin yukarıda belirtilen hükümler için de temyizine ilişkin ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE," karar verildiği, ancak düzenlenen ek tebliğnamede sanık ...'un kamu malına zarar verme suçundan verilen karara ilişkin görüş bildirilmemesi nedeniyle sanık ...'un kamu malına zarar verme suçundan da ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2025 tarihinde oy birliğiyle karar verildi.
