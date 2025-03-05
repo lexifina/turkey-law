@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İzmir Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "esas_no": "2025/42",
+  "karar_no": "2025/32",
+  "decision_date": "2025-03-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1128075700",
+  "source_id": "1128075700",
+  "source_sha256": "3b49b81da0e77b19756288a9f24b1a29a7d495dadeab0f270bb269706bbaa650",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1128075700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
