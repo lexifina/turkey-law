@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2021/5229 E. , 2025/7047 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/211 E., 2020/1093 K.
+İLK DERECE MAHKEMESİ : Zonguldak 2. Asliye Ceza Mahkemesi
+SAYISI: 2018/102 E., 2018/393 K.
+SUÇ : Cumhurbaşkanına hakaret
+HÜKÜM : TCK’nın 229/1, 299/2, 43/1, 62, 53, 63 ve 58/1-6 maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Amacı, somut olayda maddi gerçeğe ulaşarak adaleti sağlamak, suçu işlediği sabit olan faili cezalandırmak, kamu düzeninin bozulmasını önlemek ve bozulan kamu düzenini yeniden tesis etmek olan ceza muhakemesinin en önemli ve evrensel nitelikteki ilkelerinden biri de, öğreti ve uygulamada; "suçsuzluk" ya da "masumiyet karinesi" olarak adlandırılan kuralın bir uzantısı olan ve Latincede; "in dubio pro reo" olarak ifade edilen "şüpheden sanık yararlanır" ilkesidir. Bu ilkenin özü, ceza davasında sanığın mahkûmiyetine karar verilebilmesi bakımından göz önünde bulundurulması gereken herhangi bir soruna ilişkin şüphenin, mutlaka sanık yararına değerlendirilmesidir. Oldukça geniş bir uygulama alanı bulunan bu kural, dava konusu suçun işlenip işlenmediği, işlenmişse sanık tarafından işlenip işlenmediği veya gerçekleştirilme biçimi konusunda bir şüphe belirmesi hâlinde de geçerlidir. Sanığın bir suçtan cezalandırılmasına karar verilebilmesinin temel şartı, suçun hiçbir şüpheye mahal bırakmayacak kesinlikte ispat edilebilmesidir. Gerçekleşme şekli şüpheli veya tam olarak aydınlatılamamış olaylar ve iddialar sanığın aleyhine yorumlanarak mahkûmiyet hükmü kurulamaz. Ceza mahkûmiyeti; toplanan delillerin bir kısmına dayanılıp, diğer kısmı göz ardı edilerek ulaşılan kanaate ya da herhangi bir ihtimale değil, kesin ve açık bir ispata dayanmalı, bu ispat, hiçbir şüphe ya da başka türlü oluşa imkân vermemelidir. Yüksek de olsa bir ihtimale dayanılarak sanığı cezalandırmak, ceza muhakemesinin en önemli amacı olan gerçeğe ulaşmadan hüküm vermek anlamına gelecektir.
+Bu açıklamalar ışığında dosya kapsamı birlikte değerlendirildiğinde; sanığın aşamalarda suçlamayı inkar etmesi, şikayetçi tanığın sanıkla geçmişe dayanan bir husumetinin olduğu şeklinde anlatımının bulunması ve dinlenen diğer tanığın sanığın hakaret içeren sözlerini duymadığı yönünde tanıklık yapması karşısında başka deliller ile doğrulanmayan tanık ile aralarındaki anlaşmazlık da dikkate alındığında sanığın cezalandırılması için yeterli delilin elde edilememesi nedeniyle, atılı suçu da işlediği şüphe boyutunda kalan sanığın atılı suçu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığından sanığın atılı suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, Tebliğname’ye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Zonguldak 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.03.2025 tarihinde oy birliğiyle karar verildi.
