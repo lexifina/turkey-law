@@ -1,0 +1,45 @@
+T.C.
+İSTANBUL
+13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2024/733 Esas
+KARAR NO :2025/206
+
+DAVA:Şirketin İhyası
+DAVA TARİHİ:04/12/2024
+KARAR TARİHİ:06/03/2025
+
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde; Davacı ... Ltd. Şti.’nin ticaret sicilinden terkin edilmesi nedeniyle icra işlemlerinin durduğunu, bu durumun hukuka aykırı olduğunu ve şirketin ihyasının zorunlu hale geldiğini belirttiğini, .... Asliye Hukuk Mahkemesi’nin.... sayılı kararı doğrultusunda... İcra Müdürlüğü’nün ... E. sayılı dosyasında başlatılan icra takibinin, daha sonra yenilenerek ... E. numarasını aldığını, ancak şirketin resen terkin edilmesi nedeniyle icra işlemlerine devam edilemediğini ifade ettiğini, 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7. maddesi uyarınca, belirli şartları sağlayan şirketlerin ticaret sicilinden silinebileceğini, ancak bu süreçte şirketin borçlarının ve tüzel kişiliğinin tamamen ortadan kalkmadığını belirttiğini, ilgili düzenlemeler gereği, şirketin yasal temsilcilerinin silinme tarihinden önceki kamu borçlarından dolayı sorumluluğunun devam ettiğini, ancak yapılan usulsüz terkin işleminin hazinenin yüksek tutardaki alacaklarını tahsil etmesini engellediğini ifade ettiğini, Vergi Usul Kanunu’nun 10. maddesi ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un mükerrer 35. maddesi uyarınca, kamu alacaklarının tüzel kişilikten tahsil edilememesi halinde, yasal temsilcilerin kişisel malvarlıklarından tahsil edilmesi gerektiğini, ancak şirketin usulsüz şekilde terkin edilmesi nedeniyle bu sürecin işletilemediğini belirttiğini, terkin işlemi sonucunda hazinenin icra dosyasında taraf teşkil edemediğini, dolayısıyla hukuki sürecin işletilemediğini ve icra takibinin devam ettirilemediğini ifade ettiğini, şirketin resen terkin edilmesinin usulüne uygun şekilde yapılmadığını, bu nedenle ticaret sicilinden silinmesinin yasal geçerliliği bulunmadığını, tüzel kişiliğin sona ermesi için terkin işlemlerinin eksiksiz tamamlanması gerektiğini, ancak ilgili süreçte yasal düzenlemelere uyulmadığını belirttiğini, bu nedenlerle, yerleşik Yargıtay içtihatlarına ve mevzuata dayanarak, şirketin ihyasının sağlanmasını, ticaret sicilindeki terkin kaydının kaldırılmasını ve icra takibine devam edilmesini talep ettiğini, ayrıca yargılama giderleri ile vekalet ücretinin davalılara yükletilmesini talep ve dava etmiştir.
+CEVAP:
+Davalı vekili cevap dilekçesinde; Davalı ..., ... tarafından açılan ihya davasına karşı savunmasında, müvekkil müdürlüğün yargılama giderleri ve vekâlet ücretinden sorumlu tutulamayacağını belirttiğini, 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7. maddesine 7511 sayılı Kanun ile eklenen hüküm gereğince, usulüne uygun olarak ticaret sicilinden kaydı silinen şirketlerin ihyası davalarında ticaret sicili müdürlüğü aleyhine yargılama gideri ve vekâlet ücretine hükmedilemeyeceğini ifade ettiğini, Ticaret Sicili Müdürlüğü’nün yalnızca yasaların kendisine verdiği yetkiler çerçevesinde işlem yaptığını, yargısal bir yetkisinin bulunmadığını, 6102 sayılı Kanun, ilgili tebliğler ve ticaret sicili yönetmeliği kapsamında hareket ettiğini belirttiğini, dava konusu şirketin, sermayesinin yasal sınırın altında kalması nedeniyle, ilgili mevzuata uygun şekilde resen ticaret sicilinden silindiğini, bu sürecin usulüne uygun olarak işletildiğini, gerekli tebligat ve ilanların yapıldığını, ancak şirketin yükümlülüklerini yerine getirmediğini ve süresi içinde tasfiye memuru bildirmediğini ifade ettiğini, bu nedenle şirketin ticaret sicilinden silinmesinde herhangi bir hukuka aykırılık bulunmadığını, yapılan işlemlerin yasaya uygun olduğunu belirttiğini, davacı tarafın şirketin ihyasını talep etmesi halinde, bunun ancak mahkeme kararıyla mümkün olabileceğini, Ticaret Sicili Müdürlüğü’nün mahkeme kararı olmaksızın ihya işlemi gerçekleştiremeyeceğini vurguladığını, ayrıca şirketin sermaye artırımı yükümlülüğünü yerine getirmediği için tekrar ticari faaliyetlerine devam etmesine izin verilemeyeceğini, ihya edilmesi durumunda yalnızca ek tasfiye işlemi uygulanabileceğini ve bir tasfiye memuru atanması gerektiğini ifade ettiğini, Yargıtay ve Bölge Adliye Mahkemesi kararlarının da ticaret sicili müdürlüklerinin yasal hasım konumunda olduğu için yargılama giderleri ve vekâlet ücretinden sorumlu tutulamayacağını desteklediğini, bu nedenlerle davanın haksız ve yasal dayanaktan yoksun olduğunu belirterek reddini, yargılama giderleri ve vekâlet ücretinin davacı tarafa yükletilmesini talep ve beyan etmiştir.
+Davalı ... İnşaat Ve Ticaret Limited Şirketi'ne usulüne uygun tebliğe rağmen davaya cevap vermediği anlaşıldı.
+DELİLLER
+Davacı vekili delil ve belgelerini ibraz etmiş, davada; delile dayanmışlardır.
+İncelenen ticaret sicil kaydına göre; ... İnşaat Ve Ticaret Limited Şirketi ' nin istanbul Ticaret Sicil Memurluğunun ...-0 sicil numarasında kayıtlı "..." adresinde faaliyet gösterdiği, odaya kayıt tarihinin 16.02.1995 olduğu, Ortakları ve yetkililerinin ... olduğu ve şirketi temsile münferiden yetkili oldukları, Şirketin sicil kaydı 6102 sayılı Türk Ticaret Kanunu'nun Geçici 7.maddesine göre 07/07/2014 tarihinde resen terkin edildiği anlaşılmaktadır.
+.... İcra Müdürlüğünün ... Esas sayılı dosyasının UYAP sistemi üzerinden celp edilerek incelenmesinde; alacaklının ..., borçlunun ... İnşaat Ve Tic. Ltd. Şti., toplam 147.619,92 TL üzerinden 30/06/2014 tarihinde takibe girişildiği görülmüştür.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; Sicilden resen terkin edilen ... İnşaat ve Ticaret Ltd. Şti.'nin sicil kaydının yeniden ihyasına ilişkindir.
+Şirketin ticaret sicilinden silinmesi işlemi kurucu değil, açıklayıcı nitelik taşır. İncelenen dosyalar kapsamına göre; sicilden tasfiye sonucu terkin edilen ... İnşaat Ve Ticaret Limited Şirketi aleyhine açılmış derdest dava bulunduğu anlaşılmaktadır. Bu durumda davacının ihya davası açmakta hukuki menfaati olup, tüzel kişiliğin ihyasının talep edilmesi olanaklı bulunduğundan; İstanbul Ticaret Sicil Memurluğu'nun ...-0 sicil numarasında kayıtlı ... İnşaat Ve Ticaret Limited Şirketi'nin sicil kaydının yeniden ihyasına, anılan şirketin sicil kaydı 6102 sayılı Türk Ticaret Kanunu'nun Geçici 7.maddesine göre 07/07/2014 tarihinde resen terkin edildiği, şirket yöneticilerinin TC. Kimlik numaralarının bilinmediği ve kendilerine ulaşalamadığı anlaşıldığından tasfiye memuru olarak resen Mali Müşavir ...'ın atanmasına karar verilmesi gerektiği sonuç ve kanaatine varılmış, ... İnşaat Ve Ticaret Limited Şirketi'nin .... İcra Müdürlüğünün ... Esas sayılı dava dosyası sınırlı olmak üzere ihyasına karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+Her ne kadar dava dilekçesinde ... İnşaat Ve Ticaret Limited Şirketi hasım olarak gösterilmiş ise de; Hukuk Muhakemeleri Kanunun 114/1-d maddesi hükmüne göre tarafların, taraf ve dava ehliyetine sahip olmaları bir dava şartıdır. Aynı maddenin 2.fıkrasına göre dava şartı noksanlığının tespiti halinde davanın usulden reddine karar verilir. Somut olayda davalı şirketin tasfiye edilerek tüzel kişiliğinin sona erdiği, eldeki dava bakımından pasif husumet ehliyetinin bulunmadığı anlaşıldığından hakkında açılan davanın pasif husumet dava şartı yokluğu nedeniyle usulden reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
+HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Davanın kabulüne, ... İNŞAAT VE TİCARET LİMİTED ŞİRKETİ (...-0)'nin sicil kaydının .... İcra Müdürlüğünün ... Esas sayılı dosyasının yürütülmesi, sonuçlandırılması ve bu uyuşmazlık kapsamında ortaya çıkacak hukuki ihtilafların görülmesi ve infazı işlemleri ile sınırlı olmak üzere yeniden İHYASINA,
+2-... İNŞAAT VE TİCARET LİMİTED ŞİRKETİ hakkında açılan davanın pasif husumet dava şartı yokluğu nedeniyle usulden reddine,
+3-Ek tasfiye işlemlerini yapmak üzere SMMM ...'ın (TC: ...) TASFİYE MEMURU OLARAK tayinine, tasfiye memuruna 20.000,00 TL ücret takdirine, ücretin davacı tarafından depo edilmesine,
+Karar kesinleştiğinde tasfiye memurunun göreve başlamasına,
+4-Kararın Ticaret Sicil Müdürlüğünde tesciline ve Ticaret Sicil Gazetesi'nde ilanına,
+4-)Davacı Harçtan muaf olduğundan harç alınmasına yer olmadığına,
+5-)İstanbul Ticaret Sicil Müdürlüğü yasal hasım olup davanın açılmasına sebebiyet vermediğinden aleyhine yargılama gideri ve vekalet ücretine hükmedilmesine yer olmadığına,
+6-)Davacılar tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+7-)Davacıların gider avansından artan bakiyenin karar kesinleştiğinde ve talep halinde davacıya/vekiline iadesine,
+Davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, tarafların gerekçeli kararı tebliğ tarihinden itibaren iki hafta içerisinde mahkememize verecekleri bir dilekçe ile veya başka bir mahkeme aracılığı ile mahkememize gönderecekleri dilekçe ile HMK 341. madde uyarınca İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yoluna başvurma hakları hatırlatılmak suretiyle oybirliğiyle verilen karar açıkça okunup usulen anlatıldı. 06/03/2025
+
+Başkan ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Katip ...
+e-imzalıdır
