@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2022/25713 E. , 2025/7311 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1077 E., 2021/72 K.
+İLK DERECE MAHKEMESİ : Konya 6. Ağır Ceza Mahkemesi
+SAYISI : 2017/215 E., 2020/233 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ayrıntıları ve hukuki mahiyeti Yargıtay 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 Esas- 2019/6842 sayılı ilamında açıklandığı üzere;
+1- Asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaata ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı", nazara alındığında;
+Sanık hakkında mahrem imam tarafından örgütsel irtibatı sağlamak amacıyla ankesör veya sabit hatlardan periyodik ya da ardışık olarak arandığını gösteren temyiz aşamasında dosyaya geldiği anlaşılan 28.05.2021 tarihli ardışık- tekil sorgu raporu ve dosyada yer alan ankesör büfe analiz raporu ile sanığın HTS kayıtlarının üzerinde bir bilirkişi incelemesi yaptırılarak “gerçekleştirilen arama sayısı, aramaların ardışık ya da periyodik olup olmadığı, aramaların gerçekleştirildiği saatler, konuşma süreleri, sanığın farklı ankesörlü telefonlardan aranıp aranmadığı, ardışık aramaya dahil olan şahısların aynı kuvvete mensup ve aynı rütbede olup olmadıkları, aramaları gizlemek için herhangi bir şifreleme yönteminin kullanılıp kullanılmadığı” hususlarını gösterir bir analiz inceleme ve tespit raporunun düzenlettirilmesi, yine sanık ile birlikte ardışık arandığı tespit edilen şahıslar var ise bu şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilerek gerekirse tanık olarak dinlenmeleri, sanık ile ilgili herhangi bir beyanının olup olmadığının tespiti ile sanığın örgüt içindeki konumunun araştırılarak sanık ile mahrem imam arasındaki irtibata ilişkin evrakların dosyaya getirtilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Sanık savunması ve sanık savunması doğrultusunda tanık beyanları nazara alındığında, suçun sübutu vasfının tayini ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve dosya arasında beyanları olan tanık ... mahkeme huzurunda yeniden dinlenilerek özellikle sanığın örgütün gerçek yüzünün ortaya çıkmasından sonra örgüt hiyerarşisine dahil olduğunu gösterir somut eylemlerinin ortaya konulması bakımından örgütün operasyonel nitelikteki eylemlerinden sonra eyleminin bulunup bulunmadığının, tanığın da "mahrem abi" konumunu doğruladığı görülmekle sanığın sohbetlere ne zamana kadar katıldığının tespitine çalışılarak, sanığın örgütün görünen yüzü çıktıktan sonrada örgütle irtibatını devam ettirip ettirmediğinin şüpheye yol vermeyecek şekilde belirlenmesi gerektiği gözetilmeden eksik hüküm kurulmuş olması,
+Kanuna aykırı, sanık müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğnameye aykırı olarak BOZULMASINA dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Konya 6. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.03.2025 tarihinde oy birliğiyle karar verildi.
