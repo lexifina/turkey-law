@@ -1,0 +1,30 @@
+4. Hukuk Dairesi 2023/3171 E. , 2025/3899 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/136-2023/140
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 31.01.2019 tarihinde karıştığı trafik kazası sonucu karşı araçta yolcu olarak bulunan müvekkilinin yaralanıp sürekli iş göremezliğe uğradığını ve bakım ihtiyacının doğduğunu belirterek fazlaya dair hakları saklı kalmak kaydıyla 4.800,00 TL sürekli iş göremezlik ve 200,00 TL geçici bakıcı giderinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; ceza dosyası kapsamında uzlaşma nedeniyle davacının tazminat talep etme hakkı bulunmadığını, kusuru kabul etmediklerini, maluliyet raporunun hatalı olduğunu, geçici bakıcı gideri yönünden davalının sorumluluğunun bulunmadığını, avans faizi talebinin haksız olduğunu ve davacı lehine 1/5 oranında vekalet ücretine hükmedilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacının %5 oranındaki maluliyeti, davalının %100 kusuru üzerinden TRH 2010 Yaşam Tablosu ve progresif rant yöntemine göre 156.739,20 TL sürekli iş göremezlik tazminatı hesaplandığı, geçici bakıcı gideri yönünden davalının sorumluluğunun bulunmadığı gerekçesiyle davanın kısmen kabulü ile taleple bağlılık ilkesi gereği 4.800,00 TL sürekli iş göremezlik tazminatının 23.12.2021 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline, 200,00 TL bakıcı gideri talebinin reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile maluliyet raporunun usulüne uygun olduğu, kusur ve hesap yönünden alınan bilirkişi raporunun denetime ve hüküm kurmaya elverişli olduğu, vekalet ücreti belirlemesinin uygun bulunduğu gerekçesiyle davalının itirazlarının reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; davanın uzlaşma nedeniyle usulden reddi gerektiğini, maluliyet raporunun hatalı olduğunu, hükme esas alınan aktüer raporun denetime elverişli olmadığını, hesaplama yönteminin hatalı olduğunu beyan etmektedir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından ZMSS poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacı yolcunun sürekli iş göremezlik ve geçici bakıcı gideri talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, tazminat hesaplama yönteminin doğru olmasına göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2. Davalı vekilinin diğer temyiz itirazlarına gelince:
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+Somut olayda; Kahramanmaraş Sütçü İmam Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca düzenlenen 07.12.2021 tarihli raporda, davacının trafik kazası sonrası yaralanmasına bağlı vücudunda (yüz bölgesi) oluşan kalıcı yara izlerine (skar) bağlı sürekli iş göremezlik oranı %3 olarak hesaplanmıştır. Söz konusu maluliyet raporunun; kaza tarihinde yürürlükte olan Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Yönetmeliği hükümlerine göre düzenlenmiş olmasına rağmen, raporu hazırlayan heyette plastik cerrahi uzmanının bulunmadığı, maluliyetin tayini konusunun teknik ve uzmanlık gerektirdiği ve heyet teşekkülü yetersiz olan maluliyet raporu esas alınarak sonuca gidilmesinin isabetli olmadığı anlaşılmaktadır.
+Bu durumda İtiraz Hakem Heyetince; davacıda oluşan arazlar dikkate alınarak kazaya ilişkin tüm tedavi evrakı eklenip (eksik varsa temini ile) dosyada bulunan sağlık kurulu raporu da irdelenmek ve davacı bizzat muayene edilmek suretiyle kaza tarihinde yürürlükte bulunan Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Yönetmeliği hükümlerine uygun olarak ve içerisinde plastik cerrahi uzmanının da bulunduğu davacının yerleşim yerine en yakın üniversite hastanesinin adli tıp anabilim dalı bölümünden, davacının kaza nedeniyle uğradığı çalışma gücü kaybı bulunup bulunmadığı ve varsa oranı konusunda ayrıntılı, gerekçeli ve denetime elverişli, kaza ile illiyet bağı kuran rapor alınarak (usuli kazanılmış haklar gözetilmek suretiyle) sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesis edilmiş olması doğru değildir. Kararın bu nedenle bozulması gerekir.
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2.Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,06.03.2025 tarihinde oy birliğiyle karar verildi.
