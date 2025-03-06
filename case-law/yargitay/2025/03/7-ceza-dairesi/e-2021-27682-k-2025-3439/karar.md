@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2021/27682 E. , 2025/3439 K.
+
+"İçtihat Metni" B O Z M A Ü Z E R İ N E
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/388 E., 2020/274 K.
+ŞİKÂYETÇİ : Tarım ve Orman Bakanlığı
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜMLER : Beraat, eşya müsaderesi
+TEBLİĞNAME GÖRÜŞÜ: Kısmî ret, kısmî onama
+
+Şikâyetçi Tarım ve Orman Bakanlığı vekilinin temyiz isteği yönünden; suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Tarım ve Orman Bakanlığının davaya katılma ve hükümleri temyize yetkisinin bulunmadığı anlaşılmıştır.
+
+Sanıklar hakkında kurulan hükümlerin karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. Şikâyetçi Tarım ve Orman Bakanlığı Vekilinin Temyiz İsteği Yönünden
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanıkların eylemlerinin 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet suçu kapsamında kaldığı, bu suçtan zarar görenin de Gümrük İdaresi olduğu cihetle, suçtan doğrudan zarar görmeyen Tarım ve Orman Bakanlığının 5271 sayılı Ceza Muhakemesi Kanunu’nun 237/1. maddesi uyarınca kamu davasında katılan sıfatının ve aynı Kanun’un 260/1. maddesi
+
+gereği hükümleri temyize hak ve yetkisinin bulunmadığı cihetle, Tarım ve Orman Bakanlığı vekilinin temyiz isteğinin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 317. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+
+II.Katılan Gümrük İdaresi Vekilinin Temyiz İsteği Yönünden
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, katılan vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden, katılan vekilinin temyiz sebeplerinin reddiyle hükümlerin, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA, 06.03.2025 tarihinde karar verildi.
