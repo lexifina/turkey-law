@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/10075 E. , 2025/7082 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/3229 E., 2020/941 K.
+İLK DERECE MAHKEMESİ : Ankara 27. Ağır Ceza Mahkemesi
+SAYISI : 28.09.2018
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5237 sayılı TCK'nın 314/2. maddesi, 3713 sayılı Kanun'un 5/1.maddesi, TCK'nın 62, 53, 58/9, 63/1. maddeleri uyarınca mahkumiyet kararına yapılan istinaf başvurusunun esastan reddi.
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü:
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 sayılı Kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 sayılı Kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock kullanıcısı olmadığını bildiren sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından ilgili birimlerden ByLock tespitine ilişkin belgelerin ve ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi ile tutanakta ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözükenler hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak varsa sanık ile ilgili aşama beyanlarının dosyaya getirilmesi ve sanığın ihraç edilmeden önce emniyet mensubu olduğu hususu da nazara alınarak Ankara Cumhuriyet Başsavcılığına müzekkere yazılarak Anayasal Düzene Karşı İşlenen Suçlar Soruşturma Bürosunun 18.04.2017 tarih ve 2017/68532 sayılı soruşturması kapsamında ele geçirilen FETÖ/PDY emniyet mahrem yapılanmasına ilişkin dijital verilerin incelenmesi sonucunda düzenlenen veri inceleme raporu, bu rapora dayanak teşkil eden gizli tanık ...’un daha önce hakim huzurunda alınmış ifadesi ve delilin el konulmasına ilişkin hakimlik kararı getirtilerek raporda ismi geçen sanığın öğretmeni ile zümre başkanı olarak belirtilen kişilerin açık kimlik bilgilerinin tespiti ile haklarında FETÖ/PDY silahlı terör örgütü ile iltisaklı soruşturma yürütülüp yürütülmediğinin araştırılarak, soruşturma yürütüldüğünün tespit edilmesi durumunda söz konusu dosyaların getirtilip incelenmesi ve UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyanda bulunan olup olmadığının araştırılarak tespit edilmesi halinde dosyaya konularak sanık ve müdafii huzurunda okunup tartışılması ile mümkün olması halinde ilgili kişilerin mahkeme huzurunda tanık sıfatıyla usulüne uygun olarak dinlenerek sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca, Ankara 27. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.03.2025 tarihinde oy birliğiyle karar verildi.
