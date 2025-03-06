@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2025/2281 E. , 2025/1814 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1371 E., 2024/1436 K.
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. GEREKÇE
+Sanığın, Ulusal Yargı Ağı Bilişim Sistemi’nden temin olunan güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 14.10.2024 tarihinde vefat ettiğinin anlaşılması karşısında, Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 Karar sayılı ilamı doğrultusunda 5237 sayılı Türk Ceza Kanunu’nun 64 üncü maddesinin birinci fıkrası uyarınca sanık hakkında açılan kamu davasının düşürülmesinde zorunluluk bulunduğu anlaşılmıştır.
+
+II. KARAR
+Gerekçe bölümünde açıklanan nedenle Sakarya Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 11.09.2024 tarihli ve 2024/1371 Esas, 2024/1436 Karar sayılı kararına yönelik katılan vekilinin temyiz isteği yerinde görüldüğünden hükmün, 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Sakarya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.03.2025 tarihinde karar verildi
