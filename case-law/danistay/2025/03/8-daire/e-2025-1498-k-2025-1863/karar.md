@@ -1,0 +1,15 @@
+Danıştay 8. Daire Başkanlığı 2025/1498 E. , 2025/1863 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2025/1498
+Karar No : 2025/1863
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ
+Davacı... tarafından, Kahramanmaraş Sütçü İmam Üniversitesinde öğretim görevlisi olarak görev yapmakta iken 679 sayılı Kanun Hükmünde Kararname uyarınca kamu görevinden çıkarılması sonrasında Olağanüstü Hal İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin işlemin Ankara 22. İdare Mahkemesinin 27/12/2023 tarih ve E:2022/806, K:2023/1622 sayılı kararıyla iptal edilmesi üzerine göreve iade edilen davacının, mahkeme kararı sonrasında göreve başlatılması ve yoksun kaldığı özlük ve parasal haklarının hak ediş tarihlerinden itibaren enflasyon fark bedelini kapsayacak şekilde faiziyle birlikte ödenmesi istemiyle yaptığı 24/01/2024 tarihli başvurunun, enflasyon fark bedeli yönünden zımnen reddine ilişkin işlemin iptali ile maaşlarının enflasyon fark bedelinin ve kamu görevinden çıkarılması nedeniyle yaşadığı elem ve ıstırap nedeniyle 1.000,000,00 - TL manevi tazminatın, dava tarihinden itibaren yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle ... Üniversitesine karşı açılan davada; Kahramanmaraş 3. İdare Mahkemesinin 26/04/2024 tarih ve E:2024/1119, K:2024/654 sayılı yetki yönünden ret kararı ile Ankara 20. İdare Mahkemesinin 25/06/2024 tarih ve E:2024/905, K:2024/1096 sayılı yetki yönünden ret kararı üzerine ortaya çıkan yetki uyuşmazlığında, 2577 sayılı Kanun'un 43. maddesi uyarınca dava dosyası incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin 1. fıkrasının (a) bendinde ise; idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı sonucuna varılan işbu tam yargı davasına ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin 1. fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran işlemden kaynaklanan uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Ankara İdare Mahkemesi olduğu sonucuna ulaşılmıştır.
+
+Açıklanan nedenlerle; dava konusu uyuşmazlığın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğunun belirlenmesine, dava dosyasının Ankara 20. İdare Mahkemesine gönderilmesine, kararın birer örneğinin Kahramanmaraş 3. İdare Mahkemesi'ne ve taraflara bildirilmesine, 10/03/2025 tarihinde oybirliğiyle karar verildi.
