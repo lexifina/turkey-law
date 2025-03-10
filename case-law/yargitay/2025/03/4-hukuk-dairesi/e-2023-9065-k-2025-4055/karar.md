@@ -1,0 +1,28 @@
+4. Hukuk Dairesi 2023/9065 E. , 2025/4055 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/461 E., 2023/462 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 23.01.2015 tarihinde davacının sevk ve idaresindeki motosiklet ile davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazası sonucu davacının yaralandığını ve malul kaldığını, davalı ... şirketine yapılan başvuruya olumlu yanıt verilmediğini ileri sürerek açtığı belirsiz alacak davasında fazlaya ilişkin hakları saklı kalmak kaydı ile 7.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri toplam 8.000,00 TL tazminatın sigorta şirketine ilk başvuru tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesi talep etmiş, sürekli iş göremezlik tazminatı talebini 290.000,00 TL'ye, geçici iş göremezlik tazminatı talebini 2.847,21 TL'ye, geçici bakıcı gideri talebini 871,09 TL'ye artırmıştır.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; taleplerin zamanaşımına uğradığını, davanın belirsiz alacak davası olarak açılmasında hukuki yarar olmadığını, usulüne uygun alınmış bir maluliyet raporu ile sigorta şirketine başvuru yapılmadığından talebin usulden reddi gerektiğini, maluliyet raporunu kabul etmediklerini, sigortalı araç sürücüsünün kusurunun ispat edilmesi gerektiğini, geçici iş göremezlik tazminatı talebinin poliçe kapsamında olmadığını, hesaplamanın TRH-2010 Yaşam Tablosu ve % 1,65 teknik faiz ile yapılması gerektiğini, müterafik kusur indirimi yapılması gerektiğini, hatır taşıması indirimi yapılması gerektiğini, sigorta şirketine başvuru tarihinden itibaren geçecek 8 işgünü sonrasının faiz başlangıcı, türünün yasal faiz olabileceğini, aleyhe hüküm kurulacak olması halinde davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi' ne (AAÜT) göre belirlenen rakamın 1/5' i oranında olması gerektiğini savunarak davanın reddini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne, 290.000,00 TL sürekli iş göremezlik tazminatı, 2.847,21 TL geçici iş göremezlik tazminatı, 871,09 TL geçici bakıcı gideri olmak üzere 293.718,30 TL tazminatın 29.11.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili tarafından itiraz başvurusunda bulunulması üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile itirazın reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; maluliyet raporunun hükme esas almaya elverişli bulunmadığını, başvuranın tedavi sürecinin tamamlanıp tamamlanmadığının araştırılmadan hüküm kurulmasının hatalı olduğunu, geçici iş göremezlik ve tedavi gideri taleplerinin poliçe kapsamında olmadığını, vekalet ücretinin hatalı belirlendiğini belirterek kararı temyiz etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazası sonucu yaralanan ve malul kalan davacı sürücünün sürekli iş göremezlik ve geçici iş göremezlik tazminatı ile geçici bakıcı gideri talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere; maluliyet raporunun yürürlükteki yönetmelik hükümlerine uygun olmasına, geçici iş göremezlik tazminatı ile geçici bakıcı giderinin poliçe kapsamında olmasına göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2. 5684 sayılı Kanun'un 30 uncu maddesinin (17) numaralı fıkrası, Sigortacılıkta Tahkime İlişkin Yönetmelik’in 16/13 üncü ve AAÜT’nin 17/2 nci maddeleri bir bütün olarak yorumlandığında tarafların avukat ile temsil edildiği hâllerde, taraflar aleyhine hükmedilecek vekâlet ücretinin, her iki taraf için de AAÜT’de yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biri olarak hükmolunması gerektiği anlaşılmaktadır.
+Bu itibarla; İtiraz Hakem Heyetince davacı lehine hükmedilecek vekâlet ücretine ilişkin olarak anılan mevzuat uyarınca maktu vekâlet ücretinin altında kalmamak kaydıyla asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin 1/5’i oranında vekâlet ücreti yerine nispi ve tam vekalet ücretine hükmedilmesi doğru olmamıştır. Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı Kanun'un 370. maddesinin 2. fıkrası hükmü uyarınca Uyuşmazlık Hakem Heyeti kararının düzeltilerek onanması gerekir.
+
+VI. KARAR
+1. Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2. Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının 3. bendinde yer alan "44.120,56 TL" ibaresinin çıkartılarak yerine "9.200,00 TL" ibaresinin yazılmasına, kararın bu şekliyle DÜZELTİLEREK ONANMASINA,
+Peşin alınan temyiz harcının istek halinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,10.03.2025 tarihinde oy birliğiyle karar verildi.
