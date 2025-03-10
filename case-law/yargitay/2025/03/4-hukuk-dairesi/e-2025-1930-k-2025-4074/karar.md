@@ -1,0 +1,27 @@
+4. Hukuk Dairesi 2025/1930 E. , 2025/4074 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/892 E., 2022/889 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 28.04.2021 tarihinde davacının yolcu olarak bulunduğu otomobil ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı karşı aracın karıştığı çift taraflı trafik kazası sonucunda davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 4.000,00 TL sürekli iş göremezlik tazminatı, 500,00 TL geçici iş göremezlik tazminatı ve 500,00 TL geçici bakıcı gideri tazminatı olmak üzere toplam 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini toplam 86.933,86 TL’ye yükseltmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, davalının tahkim başvurusundan önce davacıya tazminat ödediğini, davacının bakiye tazminata ilişkin talebinin reddi gerektiğini, maluliyet raporunun hatalı olduğunu, kusur raporu alınması, müterafik kusur indirimi yapılması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile başvurunun kısmen kabulü ile 68.851,06 TL sürekli iş göremezlik tazminatı, 7.858,03 TL geçici iş göremezlik tazminatı ve 5.366,25 TL geçici bakıcı gideri tazminatı olmak üzere toplam 82.075,34 TL tazminatın 04.03.2022 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili ve davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davalı vekilinin itirazının reddine, davacı vekilinin itirazının kabulüne, Uyuşmazlık Hakem Heyeti kararının hüküm kısmının vekalet ücretine ilişkin bendinin düzeltilmesine, davalı lehine 1/5 oranında 971,70 TL vekalet ücretine hükmedilmesine, hükmün kalan kısmının aynen infazına karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; davanın zamanaşımına uğradığını, başvurunun dava şartı eksikliği nedeniyle usulden reddine karar verilmesi gerektiğini, ceza dosyası kapsamında 5271 sayılı CMK’nın 253 üncü maddesi kapsamında uzlaşma sağlandığından, davacının davalıdan tazminat talep edemeyeceğini, davalının tahkim başvurusundan önce davacıya tazminat ödediğini, davacının bakiye tazminata ilişkin talebinin reddi gerektiğini, maluliyet raporunun ve kusur oranının hatalı olduğunu, SGK tarafından davacıya yapılan rücuya tabi bir ödeme varsa tazminattan mahsup edilmesi, tazminat hesabının TRH 2010 Yaşam Tablosu ve % 1,8 teknik faize göre yapılması, müterafik kusur indirimi yapılması, davacı lehine 1/5 oranında nispi vekalet ücretine hükmedilmesi gerektiğini beyan etmektedir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından ZMSS poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacı yolcunun uğradığı sürekli ve geçici iş göremezlik tazminatı ile geçici bakıcı gideri tazminatı talebine ilişkindir.
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, dava tarihi itibariyle zamanaşımı süresinin dolmadığının anlaşılmasına, ceza soruşturması kapsamındaki uzlaşmanın edimsiz olmasına, 18.10.2023 tarihli ve 32343 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren Anayasa Mahkemesinin 26.07.2023 tarihli ve 2023/43 Esas, 2023/141 Karar sayılı kararı ile 04.12.2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu’nun 06.12.2006 tarihli ve 5560 sayılı Kanun’un 24 üncü maddesiyle değiştirilen 253 üncü maddesinin (19) numaralı fıkrasının beşinci cümlesinin “Uzlaşmanın sağlanması halinde, soruşturma konusu suç nedeniyle tazminat davası açılamaz;…” bölümünün Anayasa’ya aykırı olduğuna ve iptaline karar verilmiş olmasına, kısmi ödemenin ödeme tarihindeki verilere göre yetersiz olduğunun tespit edilmesine, kısmi ödemenin güncelleştirilmiş halinin hesaplanan tazminattan mahsup edilerek bakiye tazminat miktarının belirlenmesine, maluliyet raporunun mevzuat hükümlerine uygun hazırlanmasına, kusur bilirkişi raporunun oluşa uygun ve denetime elverişli olmasına, davaya konu kazanın iş kazası niteliğinde olmamasına, tazminat hesaplama yönteminin doğru olmasına, davacının müterafik kusuru bulunduğuna ilişkin delil olmamasına, davacı lehine hükmedilen vekalet ücretinin doğru olmasına göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+Aşağıda yazılı temyiz harcının davalıya yükletilmesine,
+Dosyanın mahkemeye gönderilmesine,10.03.2025 tarihinde oy birliğiyle karar verildi.
