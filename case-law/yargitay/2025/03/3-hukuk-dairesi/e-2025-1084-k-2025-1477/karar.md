@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2025/1084 E. , 2025/1477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2024/469 E., 2024/647 K.
+DAVA TARİHİ: 29.04.2013
+
+Mahkeme kararı davalı asıl tarafından temyiz edilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 5219 ve 5236 sayılı Kanunlar ile değişik 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun'un 432/4 hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Dosya içeriğine göre, hüküm altına alınan ve temyize konu edilen toplam miktar 7.214,09 TL olup Mahkemenin karar tarihi itibari ile kesinlik sınırı olan 20.520,00 TL’nin altında kalmaktadır.
+KARAR
+Açıklanan sebeple;
+Davalı asılın temyiz dilekçesinin miktardan REDDİNE,
+Peşin alınan temyiz harcının istek hâlinde ilgiliye iadesine,10.03.2025 tarihinde oy birliğiyle karar verildi.
