@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2025/316 E. , 2025/2077 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu ...’nın ilk derece mahkemesi kararını istinaf ettikten sonra 26/01/2024 tarihinde öldüğü, Bölge Adliye Mahkemesi karar tarihinde ölü olduğu, buna rağmen Bölge Adliye Mahkemesi kararının vekalet ilişkisi vekâlet verenin ölümü halinde kendiliğinden sona eren borçlu vekiline tebliğ edildiği, borçlu vekilinin mirasçılardan ... adına temyiz dilekçesi sunmuşsa da bu mirasçıdan alınan vekaletnameyi dosyaya sunmadığı, Bölge Adliye Mahkemesince mirasçılara tebligat yapılmadığı anlaşıldığından; borçlu mirasçılarının tespiti ile Bölge Adliye Mahkemesi kararının mirasçılara tebliğ edilmesi, mirasçıların kararı süresinde temyiz etmeleri halinde dairemize gönderilmesi, ayrıca varsa ... ’ya ait vekaleti sunması için borçlu vekili Av. ...’e süre verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.03.2025 gününde oybirliğiyle karar verildi.
