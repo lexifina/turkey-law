@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2022/5252 E. , 2025/4239 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2249 E., 2020/1325 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, istinaf başvurusunun reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+1-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 272/3-a maddesi uyarınca hapis cezasından çevrilen adli para cezaları hariç olmak üzere, sonuç olarak belirlenen üç bin Türk Lirası dahil adli para cezasına mahkumiyet hükümlerine dair Bölge Adliye Mahkemesi kararlarının kesin olup temyizi mümkün olmadığından sanık müdafiinin temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+2-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+İlk derece Mahkemesince sanık hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin sanığın atılı suçu işlemediğine dair somut delil bulunmadığına, değer azlığı hükmünün uygulanmadığına ve mükerrer ceza verildiğine yönelik olduğu belirlenerek yapılan incelemede;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyet hükmüne yönelik istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Bursa 9. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2025 tarihinde oy birliğiyle karar verildi.
