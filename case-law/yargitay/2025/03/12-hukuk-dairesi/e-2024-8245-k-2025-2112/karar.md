@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2024/8245 E. , 2025/2112 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davalı 3. kişi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İlk derece mahkemesince yapılan yargılama sırasında borçlular vekili çekilme dilekçesi verdikten sonra, davalı borçlu şirketin eski ticaret sicil adresine tebliğler yapılarak karar verildiği, istinaf aşamasında da karar ilamının eski adrese tebliğ edildiği ve dosyanın temyiz incelemesi için gönderildiği görülmüştür. Borçlu şirketin güncel ticaret sicil adresinin 17/11/2021 tarihli ticaret sicil gazetesine göre Konak Mah. Barış (120) Sok. No 3 iç kapı no: 12 .../... olduğu görülmekle dava dilekçesi, tensip zaptı, gerekçeli karar ve karar ilamının, davalı borçlunun güncel adresine tebliğ edilerek, yasal temyiz süresinin geçmesi beklendikten sonra verilmesi halinde, temyiz dilekçesi ve tebliğ mazbatası ile birlikte gönderilmesi için dosyanın İstanbul 25. İcra Hukuk Mahkemesine GERİ ÇEVRİLMESİNE, 10.03.2025 gününde oy birliğiyle karar verildi.
