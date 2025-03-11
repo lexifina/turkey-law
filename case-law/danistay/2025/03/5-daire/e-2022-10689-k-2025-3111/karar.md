@@ -1,0 +1,26 @@
+Danıştay 5. Daire Başkanlığı 2022/10689 E. , 2025/3111 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2022/10689
+Karar No : 2025/3111
+
+Temyiz İsteminde Bulunan (Davacı) : ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ...
+Vekili : Av. ...
+
+İstemin Özeti : 672 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve... sayılı işlemin iptaline karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun vekalet ücreti yönünden düzeltilerek reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY terör örgütü ile irtibatı veya iltisakının bulunmadığı, Yargıtay Ceza Genel Kurulu'nun 24 Haziran 2008 tarihli kararında ''hizmet hareketi'' olarak bilinen oluşumun bir terör örgütü veya suç örgütü olmadığının kesin hükümle saptandığı ve yeni bir yargı kararıyla aynı oluşumun terör örgütü olduğu saptanıncaya kadar yasal olduğu, 26 Mayıs 2016 tarihinden önceki yasal faaliyetlerin terör örgütü üyeliği suçlamasına dayanak yapılamayacağı, kimsenin işlediği zaman yürürlükte bulunan kanunun suç saymadığı bir fiilden dolayı cezalandırılamayacağı, OHAL Komisyonunca hak ihlalleri yönünden inceleme yapılmadığı, kamu görevinden çıkarılmasına dair somut olayda kendisi hakkında ceza hukuku anlamında bir suçlama bulunduğu için ceza hukukuna ilişkin tüm ilkelerin, insan haklarının ve adil yargılanma hakkının tüm gereklerinin uygulanması gerektiği, terör örgütü üyeliğinin kasten işlenebilen bir suç olduğu, non bis in idem ilkesinin ihlal edildiği, bir kişinin aynı suçlamaya dayalı olarak iki kez yargılanıp iki ayrı cezaya mahkum edilemeyeceği, ceza hukuku ilkeleri ile Anayasa ve Avrupa İnsan Hakları Sözleşmesinde güvence altına alınan temel hak ve hürriyetlerinin ihlal edildiği, kamu görevine son verilmesine ilişkin Kanun Hükmünde Kararnamenin amaç, konu ve süre bakımından hukuka ve Anayasaya aykırı olduğu, söz konusu KHK'nın Anayasa'nın 121. ve TBMM İç Tüzüğü'nün 128. maddelerine göre 30 gün içerisinde TBMM Genel Kurulunda onaylanmadığı, bu nedenle kamu görevinden çıkarma işleminin hukuki hiçbir dayanağı kalmadığı, Devlet kurumlarının izni ve onayı ile kurulan ve yasal olarak faaliyetlerine devam eden kurumlarla (banka, sendika, dernek, okul vs.) ilişki içinde olmanın suç olarak kabul edilemeyeceği, örgüt liderinin talimatı doğrultusunda ... hesabına para yatırmadığı, Bank Asya nezdindeki hesap hareketlerinin olağan bankacılık işlemleri olduğu, ...'nın TMSF'ye devredilmesinden sonra da bankacılık faaliyetlerine devam ettiği, darbe girişimiyle hiçbir ilgisinin olmadığı, savunma hakkı tanınmadan tesis edilen kamu görevinden çıkarılmasına ilişkin işlemin hukuka aykırı olduğu iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 11/03/2025 tarihinde oybirliğiyle kesin olarak karar verildi.
