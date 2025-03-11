@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2022/751 E. , 2025/3716 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/467 Esas, 2014/881 Karar
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın İstanbul Kantinciler Esnaf Odası başkanı olduğu, suç tarihinde katılanın Arnavutköy İlçe Milli Eğitim Müdürlüğü tarafından yapılacak Bolluca Türk Tekstil Vakfı İlköğretim Okulu kantin ihalesine katılmak için gerekli evrakı almak için İstanbul Kantinciler Esnaf Odasına geldiği, evrakın hazırlanmasını beklediği sırada sanığın çağırması üzerine odasına gittiği, görüşme sırasında sanığın katılana ''Bu ihaleye girme, burada benim akrabam var, sana başka ihale ayarlarım'' dediği ancak; katılanın ısrarla ihaleye girmek istediğini söyleyip evrakını istemesi üzerine ''Sana bu ihaleye girmeyeceksin, burada ben ne dersem o olur, bu camiada kanun benim'' diye bağırarak üzerine yürüdüğü, akabinde tekme ve tokatla vurup ''Erkeksen ihaleye girersin'' diyerek tehdit ettiği, katılanın basit tıbbi müdahaleyle giderilebilecek ölçüde hafif şekilde yaralandığı iddiasıyla açılan kamu davasında beraat kararı verilmiş ise de; öncelikle iddia konusu ihaleye ilişkin tüm evrakın ilgili kurumdan temin edilmesinden, katılanın ihaleye katılma yeterliğine veya koşullarına sahip olup olmadığının, kimlerin teklif verdiğinin, sanığın akrabasının teklif verip vermediğinin, ihaleyi kimin kazandığının, katılanın talep ettiği mesleki eğitim belgesi ve üzerinde kantin işletmesi olup olmadığına dair belgenin oda tarafından ESBİS sisteminden düzenlenip düzenlenemeyeceğinin, bu amaçla Amasya'dan evrak beklenmesinin gerekli olup olmadığının araştırılmasından, adli emanetteki Odaya ait güvenlik kamerası görüntülerini içeren CD ile katılan vekili tarafından dosyaya sunulan 2013 yılı Eylül ayındaki Oda toplantılarında sanığın katılan ile aralarında geçen olayı anlatarak ''Tokat vurdum, siz ne yapardınız'' şeklinde konuşmalarının bulunduğunu belirttiği CD'nin çözümünün yaptırılmasından, söz konusu toplantılara katılanlardan yeteri kadarının tanık sıfatıyla bilgilerine başvurulmasından sonra hasıl olacak sonuca göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden keza ihaleye fesat karıştırma suçunun yasal unsurlarının oluşmadığının tespit edilmesi halinde Adli Tıp Kurumu ve doktor raporlarında katılanın basit tıbbi müdahaleyle giderilebilecek ölçüde hafif şekilde yaralandığının belirtilmesi nazara alınarak kasten yaralama suçu yönünden de değerlendirme yapılmadan eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA 11.03.2025 tarihinde oy birliğiyle karar verildi.
