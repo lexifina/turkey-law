@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2024/20543 E. , 2025/7366 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/495 E., 2023/1345 K.
+İLK DERECE MAHKEMESİ : Ankara 4. Ağır Ceza Mahkemesi
+SAYISI : 2022/30 E., 2023/72 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Hükümden sonra UYAP ortamında dosyaya geldiği anlaşılan ... ID numaralı ByLock tespit değerlendirme tutanağının ve ... ID numaralı ByLock hesabına ilişkin araştırma tutanağının, Ankara Cumhuriyet Başsavcılığı Terör Suçları Soruşturma Bürosunun 02.04.2024 tarihli 2022/123952 Soruşturma sayılı yazısı ekindeki takipsizlik kararının ve sanık hakkında delil mahiyetindeki bilgi ve belgelerin, Ankara Cumhuriyet Başsavcılığının 12.05.2023 tarihli 2023/104181 Soruşturma sayılı yazısı ekindeki takipsizlik kararının ve sanık hakkında delil mahiyetindeki bilgi ve belgelerin, Ankara 28. Ağır Ceza Mahkemesinin 10.12.2014 tarihli 2024/67 Esas sayılı dosyasına ilişkin duruşma tutanağının, ... şahsın ifade ve teşhis tutanaklarının 5271 sayılı CMK'nın 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, gerekirse ilgili şahısların usulüne uygun olarak tanık sıfatıyla dinlenmelerinin sağlanmasından sonra yargılamaya devamla bir hüküm kurulması gerektiğinin gözetilmesi lüzumu,
+2. UYAP sisteminden yapılan sorgulama sonucunda, sanık hakkında Ankara Cumhuriyet Başsavcılığının 2023/220366 Soruşturma sayılı dosyası kapsamında silahlı terör örgütüne üye olma ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından derdest soruşturma kaydının bulunduğunun anlaşılması karşısında; sanık ile ilgili olarak anılan soruşturma dosyasının temin edilerek incelenmesi, söz konusu soruşturma dosyasının akıbeti araştırılıp dava açıldığının tespiti halinde iş bu dava dosyasıyla birleştirilmesi hususunun tartışılması, dava açılmaması halinde ise Yargıtay denetimine olanak verecek şekilde dosyanın aslı veya onaylı örneğinin dosya münderecatına dahli ile tüm delillerin birlikte değerlendirilmesi gerektiği,
+3. Kabul ve uygulamaya göre de; sanık müdafiinin, temyiz aşamasında sunmuş olduğu 09.10.2024 tarihli dilekçesi ile sanığın Ankara Cumhuriyet Başsavcılığının 2023/220366 sayılı derdest soruşturma dosyasında 23.02.2024 tarihinde etkin pişmanlık kapsamında beyanda bulunduğunu bildirmesi karşısında, sanığın duruşmada hazır edilerek beyanlarının alınıp, vereceği bilgilerin örgüt içerisindeki kaldığı süre, örgütsel faaliyet ve konumlarına uygun faydalı bilgiler olup olmadığı eldeki bilgiler ile örtüşüp örtüşmediği ilgili birimlerden sorulup değerlendirilerek sonucuna göre sanık hakkında 5237 sayılı Kanun'un 221 inci maddesinin 4 üncü fıkrasının 2 nci maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.03.2025 tarihinde oy birliğiyle karar verildi.
