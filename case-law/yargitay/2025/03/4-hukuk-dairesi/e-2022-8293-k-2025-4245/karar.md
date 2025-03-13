@@ -1,0 +1,30 @@
+4. Hukuk Dairesi 2022/8293 E. , 2025/4245 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+SAYISI : 2021/658 E., 2022/724 K.
+İLK DERECE MAHKEMESİ : Ankara 26. Asliye Hukuk Mahkemesi
+SAYISI : 2019/415 Esas 2020/302 Karar
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 22.11.2019 tarihinde Yeni Akit Gazetesi'nin internet sitesinde davalı ... tarafından kaleme alınan, gazetenin Facebook ve Twitter sosyal paylaşım hesaplarında da yer verilen haber nedeniyle müvekkilinin kişilik haklarının saldırıya uğradığını, basın ve ifade özgürlüğü sınırlarının aşıldığını belirterek 20.000,00 TL manevi tazminatın davalılardan tahsili ile haberin yayından kaldırılması ve düzeltme metni yayınlanması talep edilmiştir.
+II. CEVAP
+Davalılar vekili cevap dilekçesinde; dava konusu yazının basın özgürlüğü sınırları içerisinde değerlendirilmesi gerektiğini, kabul anlamına gelmemekle beraber talep edilen manevi tazminat miktarının da fahiş olduğunu belirterek davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; dava konusu haber ile davacının kişilik haklarının saldırıya uğradığı gerekçesiyle davanın kısmen kabulü ile 3.000,00 TL manevi tazminatın davalılardan tahsiline; dava konusu yazının www.yeniakit.com.tr internet sitesinden,
+
+gazetenin Facebook ve Twitter resmi hesaplarından ve yer verildiği diğer mecralardan kaldırılmasına fazlaya ilişkin istemin reddine karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalılar vekili tarafından istinaf başvurusunda bulunulması üzerine; Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; dava konusu yazının, davacı kurum tarafından düzenlenen etkinliğe ve etkinliğe konuşmacı olarak katılacak kişilere yönelik ağır eleştiri niteliğinde olduğu, benzer nitelikteki haberlerin başka basın yayın kuruluşlarında da haber konusu olduğu, haber içeriğinin kamuoyunun ilgisine matuf olduğu, öz ile biçim arasındaki dengenin korunduğu, gazetecilik tekniği gereği okuyucunun ilgisini çekmek için başlığın çarpıcı kullanılabileceği, davacı kurumun söz konusu iddialara ilişkin açıklama yapma imkanına sahip olduğu, davacı kurumun bulunduğu konum itibariyle ağır eleştirilere katlanması gerektiği, dava konusu yayın nedeniyle demokratik bir toplumda davalı tarafın ifade ve basın özgürlüğüne sınırlama getirilmesini gerektirir sosyal bir ihtiyaç bulunmadığı, basın ve ifade özgürlüğü sınırlarının aşılmadığı gerekçesi ile davalılar vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına davanın reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; dava konusu haberin doğru olmadığını, müvekkilinin hedef haline getirildiğini, özle biçim arasındaki dengenin bozulduğunu, yapılmasında kamu yararı bulunmadığını; müvekkilinin kişilik haklarına saldırı niteliğinde olduğunu, basın ve ifade özgürlüğü sınırlarının aşıldığını, verilen kararın usul ve yasaya aykırı olduğunu belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; 22.11.2019 tarihinde Yeni Akit Gazetesi'nin internet sitesinde yayınlanan, gazetenin Facebook ve Twitter sosyal paylaşım sitelerinde de yer verilen haber nedeniyle davacının kişilik haklarının saldırıya uğradığı iddiası ile manevi tazminat, haberin yayından kaldırılması ve düzeltme metni yayınlanması istemine ilişkindir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere; dava konusu haberin toplumun bilgi edinme ve basının haber verme hakkı kapsamında kaldığı, ifade özgürlüğü ve bu bağlamda basın özgürlüğünün asıl, sınırlamanın ise istisna olduğu, sınırlamanın kanuni olması, meşru amaca dayanması ve demokratik toplumda gerekli ve orantılı olmasının gözetilmesi gerektiği; basının, olayları izleme, araştırma, değerlendirme, yayma ve böylece kişileri bilgilendirme, öğretme, aydınlatma ve yönlendirmede yetkili ve aynı zamanda sorumlu olduğu, yayının basın ve ifade özgürlüğü kapsamında kaldığı, Avrupa İnsan Hakları Mahkemesi 22 Nisan 2013 tarihli ve 48876/08 başvuru numaralı kararında “İfade özgürlüğünün, demokratik bir toplumun vazgeçilmez esasını ve bu toplumun gelişiminin ve her bireyin kendini gerçekleştirmesinin temel koşulunu oluşturduğunu, 10. maddenin 2. fıkrası hükümleri saklı kalmak kaydıyla ifade özgürlüğünün sadece kabul edilen, zararsız ya da farklı olan “bilgi” ya da “düşünceler” için değil ama ayrıca hoşa gitmeyen, sarsıcı ya da rahatsız edici olanlar için de geçerli olduğunu, bunların, “demokratik toplumun” onlarsız olamayacağı çoğulculuğun, hoşgörünün ve açık fikirliliğin gereği olduğunu, 10. maddede açıklandığı gibi bu özgürlüğe yapılan sınırlamaların her halde dar yorumlanması gerektiğini ve herhangi bir sınırlama gereksiniminin ikna edici bir biçimde ortaya koyulması gerektiğini...” ifade edildiği; tüm bu açıklamalar ışığında dava konusu yayında yer alan söz ve ifadelerin, davacının kişilik haklarına saldırı oluşturmayacağı anlaşıldığından, temyizen incelenen karar
+usul ve kanuna uygun olup davacı vekili tarafından temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+Aşağıda yazılı temyiz harcının davacıya yükletilmesine,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,13.03.2025 tarihinde oy birliğiyle karar verildi.
