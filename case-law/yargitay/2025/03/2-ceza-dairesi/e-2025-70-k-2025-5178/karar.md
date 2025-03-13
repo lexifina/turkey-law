@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/70 E. , 2025/5178 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2021/459 E., 2024/807 K.
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : İade, düşme, onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I- Sanık hakkında mala zarar verme suçundan kurulan mahkûmiyet hükmü ile iş yeri dokunulmazlığının ihlâli suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararına yönelik temyiz isteminin incelenmesinde;
+Sanığın mala zarar verme ve iş yeri dokunulmazlığının ihlâli suçundan yargılama konusu eylemleri için, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 116/2-4. maddeleri uyarınca öngörülen cezaların türü ve üst haddine göre aynı Kanun’un 66/1-e ve 67/4. maddeleri gereği 8 yıllık olağan zamanaşımı süresinin ilk mahkûmiyet kararının verildiği 08.03.2016 tarihinden bozma üzerine verilen ikinci mahkûmiyet ile hükmün açıklanmasının geri bırakılması kararının verildiği 03.09.2024 tarihinden önce dolduğu gözetilmeden yargılamaya devamla yazılı şekilde kararlar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle Tebliğname'ye kısmen uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca hâlen yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II- Sanık hakkında hırsızlık suçundan kurulan mahkûmiyet hükmüne ilişkin temyiz isteminin incelenmesinde;
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.03.2025 tarihinde oy birliğiyle karar verildi.
