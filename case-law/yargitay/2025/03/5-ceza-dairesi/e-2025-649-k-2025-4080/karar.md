@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2025/649 E. , 2025/4080 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/2266 Esas, 2024/3085 Karar
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : İlk Derece Mahkemesince verilen beraat hükmünün kaldırılarak kamu davasının zamanaşımı nedeniyle düşmesine karar verilmek suretiyle istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesince verilen hükmün temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 223/9. maddesinde, 1412 sayılı Ceza Muhakemeleri Usulü Kanun'un 253/6. maddesine paralel bir şekilde; "Derhal beraat kararı verilebilecek hallerde durma, düşme veya ceza verilmesine yer olmadığı kararı verilemeyeceği" hüküm altına alınmış olup, anılan maddenin gerekçesinde de "Fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen hallerde derhal beraat kararı verilebileceği"nin belirtilmesine, Yargıtay Ceza Genel Kurulunun, 24.06.2016 tarihli ve 126–207 sayılı Kararı başta olmak üzere yerleşmiş uygulamasında, "Zamanaşımının gerçekleşmesi durumunda derhal beraat kararı verilmesini gerektiren haller hariç öncelikle beraat değil, zamanaşımı nedeniyle düşme kararı verilmesi aksi halde yani derhal beraat kararı verilmesini gerektiren hallerde ise zamanaşımı nedeniyle düşme kararı verilmemesi gerektiği" görüşünün benimsenmesine, Yargıtay Ceza Genel Kurulunun, 18.12.2012 tarihli ve 864-1861; 26.06.2012 tarihli ve 978-250 ile 23.01.2007 tarihli ve 254-5 sayılı Kararları başta olmak ve Özel Dairelerce de benimsenmiş olan birçok kararında da açıkça vurgulandığı gibi yargılama yapılmasına engel olup, davayı düşüren hallerden biri olan dava zamanaşımının yargılama sırasında gerçekleşmesi durumunda, yerel mahkeme ya da Yargıtay tarafından resen zamanaşımı kuralı uygulanarak kamu davasının düşmesine karar verilmesinin zorunlu olmasına göre; eylemin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir hal, başka bir deyişle derhal beraat kararı verilmesini gerektiren bir durum bulunmadığından zamanaşımının gerçekleşmesi nedeniyle mahkemece resen ve diğer iddialardan önce davanın düşmesine karar verilmesi zorunluluğuna riayet edilerek, İlk Derece Mahkemesince sanık hakkında görevi kötüye kullanma suçundan kurulan beraat hükmüne yönelik istinaf başvurusu üzerine Bölge Adliye Mahkemesince anılan hükmün kaldırılarak kamu davasının zamanaşımı nedeniyle düşmesine karar verilmek suretiyle istinaf başvurusunun düzeltilerek esastan reddine ilişkin kararına karşı sanık müdafiinin temyizinde hukuki yarar bulunmadığından, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun'un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İstanbul 16. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+13.03.2025 tarihinde karar verildi.
