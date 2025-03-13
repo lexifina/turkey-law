@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2024/9690 E. , 2025/4525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/307 E., 2024/219 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Şikâyetçinin 15.11.2023 tarihli tutanakla zararının giderilmesine dair bir talebi olmadığını belirtmesi karşısında, Yargıtay Ceza Genel Kurulunun 09.02.2016 tarihli, 2013/735 Esas ve 2016/55 Karar sayılı kararında belirtildiği üzere, ödeme yeri tayin edilerek veya şikayetçi adına mahkeme veznesine şikayetçinin belirttiği zarar bedelinin sanık tarafından depo edilmesi sağlanarak sonucuna göre sanığın hukuki durumunun tayini gerekirken, fiili bir iade ve tazmin olmadığı halde 5237 sayılı Türk Ceza Kanunu'nun 168/2. maddesi gereği indirim yapılması suretiyle eksik ceza tayini aleyhe temyiz olmadığından, sanık hakkında hırsızlık suçundan kurulan hükümde, 5237 sayılı Kanun'un 142/1-b maddesi uyarınca belirlenen 2 yıl 6 ay hapis cezasından aynı Kanun'un 143. maddesi uyarınca 1/4 oranında artırım yapılırken hesap hatası sonucu 2 yıl 13 ay 15 gün yerine 3 yıl 1 ay 15 gün hapis cezasına hükmedilmesi usul ve yasaya aykırı ise de, bu hatanın aynı Kanun’un 168/2 ve 62. maddesi ile yapılan indirimlere ilişkin sonraki uygulamalarla düzeltildiğinden ve sonuca etkili olmadığından, bozma nedeni yapılmamıştır.
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.03.2025 tarihinde oy birliğiyle karar verildi.
