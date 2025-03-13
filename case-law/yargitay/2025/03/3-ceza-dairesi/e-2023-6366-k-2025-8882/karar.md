@@ -1,0 +1,35 @@
+3. Ceza Dairesi 2023/6366 E. , 2025/8882 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesi
+TARİHİ : 20.10.2021
+SAYISI : 2020/1634 E., 2021/1551 K.
+İLK DERECE MAHKEMESİ : Antalya 9. Ağır Ceza Mahkemesi
+SAYISI : 2018/42 E., 2020/243 K.
+SUÇ : Silahlı terör örgütüne üye olma
+SUÇ TARİHİ : 27.07.2016
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık ... müdafiinin duruşmalı inceleme isteminin CMK’nın 299/1. maddesi uyarınca REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) Sanık ... hakkında yapılan temyiz itirazının incelenmesinde;
+Mahallinde hukuka uygun olarak ikame olunup usulünce tartışılan delillere ve dosya kapsamına göre, İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin kararlarında bir isabetsizlik bulunmadığı anlaşılan sanık hakkında; yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre ceza verilmesine yer olmadığına dair hükmün ONANMASINA,
+2) Sanık ... hakkında yapılan temyiz itirazının incelenmesinde;
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı Kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu kanun dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır. 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 Esas 2015/1292 Karar 26.10.2015 tarih, 2015/1565-3464 K.).
+5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında etkin pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+
+Bu açıklamalar ışığında, somut olay değerlendirildiğinde;
+Sanığın, temyiz aşamasında sunmuş olduğu 11.03.2025 tarihli dilekçesi ile etkin pişmanlıktan yararlanmak istediğini bildirmesi karşısında, sanığın duruşmada hazır edilerek beyanlarının alınıp, vereceği bilgilerin örgüt içerisindeki kaldığı süre, örgütsel faaliyet ve konumlarına uygun faydalı bilgiler olup olmadığı eldeki bilgiler ile örtüşüp örtüşmediği ilgili birimlerden sorulup değerlendirilerek sonucuna göre sanık hakkında 5237 sayılı Kanun'un 221 inci maddesinin 4 üncü fıkrasının 2. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+
+3) Sanıklar .... ve ...hakkında yapılan temyiz itirazlarının incelenmesinde;
+A) Silahlı terör örgütüne üye olma suçunu işledikleri kabul edilen sanıkların mahkumiyetlerine ilişkin yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla; sanıklar müdafiilerinin temyiz dilekçelerinde ileri sürdükleri sair nedenler yerinde görülmediğinden reddine, ancak;
+Anayasa'nın 138 inci maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun’un 61 inci maddesinin birinci fıkrasında düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanun'un 3 üncü maddesinin birinci fıkrası uyarınca; orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanıkların kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak işlenen fiilin ağırlığıyla orantılı olacak şekilde alt sınırdan uzaklaşmayı gerektirecek herhangi bir neden bulunmamasına rağmen teşdidin derecesinde hataya düşülerek sanıklar hakkında yazılı şekilde fazla ceza tayin edilmesi,
+
+B) Silahlı terör örgütüne üye oldukları ve 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinde öngörülen etkin pişmanlık şartlarını taşıdıkları kabul edilen sanıkların incelenen dosya kapsamı ve delillere göre, kovuşturma aşamalarında örgütte kaldığı süre ve konum itibarıyla, örgütün yapısı, örgütsel faaliyetleri ve örgüt mensupları ile ilgili verdikleri bilgilerin faydalılık derecesi ve etkin pişmanlıkta bulundukları aşama gözetilerek, 5237 sayılı Kanun'un 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Kanun'un 5 inci maddesinin birinci fıkrası uyarınca verilen cezada üçte birden dörtte üçe kadar indirim öngören 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi gereğince adalet ve hakkaniyete uygun, daha üst hadden indirim yapılması gerekirken fazla cezaya hükmedilmesi;
+
+C) Kabul ve uygulamaya göre;
+Etkin pişmanlık hükümlerinden faydalanan sanıklar hakkında TCK’nın 221/5. maddesi uyarınca bir yıl süreyle denetimli serbestlik tedbirine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar müdafiilerinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükümlerin 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Antalya 9. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.03.2025 tarihinde karar verildi.
