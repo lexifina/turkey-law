@@ -1,0 +1,64 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ BAM 20. HUKUK DAİRESİ
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+20. HUKUK DAİRESİ
+
+ESAS NO : 2023/326
+KARAR NO : 2025/530
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA 3. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 15/11/2022
+NUMARASI : 2022/354 E. - 2022/388 K.
+
+DAVANIN KONUSU : Marka İle İlgili Kurum Kararlarının İptali
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 15/11/2022 tarih ve 2022/354 E. - 2022/388 K. sayılı kararın Dairemizce incelenmesi davalı tarafından istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+
+TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ: Davacı vekili, müvekkilinin "..." ibaresinin marka olarak tescili için başvuruda bulunduğunu, başvurunun 2021/153051 numarasını aldığını, başvurunun Markalar Dairesi Başkanlığınca, marka başvurusu kapsamında bulunan “35. Sınıf: Müşterilerin malları elverişli bir şekilde görmesi ve satın alması için Aydınlatma cihazları (taşıtlar, iç ve dış mekanlar için aydınlatma armatürleri). Mallarının bir araya getirilmesi hizmetleri; (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir.)" bakımından reddedildiğini, bu ret kararına itirazlarının da YİDK’nın 2022-M-10356 sayılı kararı ile reddedildiğini, YİDK'nın 2022-M-9072 sayılı kararında ise başvurunun kısmen reddine gerekçe gösterilen 2019/19734 sayılı "..." ibareli markanın "11. Sınıf Aydınlatma Cihazları" için 5/1-ç maddesi hükmü uyarınca kısmi ret kararı verildiğini, oysa firmaların markalarının renk, şekil, fonetik ve anlamsal yönden farklı olması markaların halk tarafından ayırt edilmesini kolaylaştırdığını, müvekkilinin markasında ... kelimesinin yanında "..." ibaresinin bulunduğunu, karşılaştırılan işaretler arasında görsel, anlamsal ya da fonetik algılardan birinde farklılık yaratan ek bir unusun ortaya çıkması halinde 5/1-ç maddesinin uygulanabilirliğinin ortadan kalkacağını ileri sürerek YİDK'nin 2022-M-10356 ve 2022-M-9072 sayılı kararlarının iptali ile 2021/153051 sayılı "..." markasının başvuru kapsamından çıkartılan tüm emtia yönünden tesciline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, müvekkili Kurum kararlarının usul ve yasaya uygun bulunduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, karşılaştırılan markaların kapsamındaki mal ve hizmetlerde aynı veya aynı tür olma ilişkisi olmadığı gibi markalar arasında ayniyet ve ayırt edilemeyecek derecede benzerlik de bulunmadığı gerekçesi ile davanın kabulüne YİDK'nın 2022-M-10356 sayılı kararının iptaline, karar verilmiş, dava konusu yapılan ve yargılamada ileri sürülen YİDK'nın 2022-M-9072 sayılı kararın iptaline ilişkin talep konusunda karar verilmediğinden, davacı tarafın bu konudaki HMK 305/A maddesi uyarınca hükmün tamamlanması istemli talebinin kabulü ile, karşılaştırılan markaların kapsamındaki mal ve hizmetlerde aynı veya aynı tür olma ilişkisi olsa dahi markalar arasında ayniyet ve ayırt edilemeyecek derecede benzerlik de bulunmadığı gerekçesi ile HMK'nın 305/A maddesi uyarınca hükmün tamamlanması talebinin kabulüne, YİDK'nın 2022-M-9072 sayılı kararının iptaline karar verilmiştir.
+
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davalı ... vekili, gerekçeli karara yönelik istinaf başvuru dilekçesinde, davacıya ait marka ile 2000/06220 numaralı marka arasında ilk bakışta göze çarpacak şekilde ayniyet bulunduğunu, davacıya ait marka ile mesnet iki markanın esas ve baskın ögesi sözcük unsuru olan “...” ibaresi olduğunu, “...” ibaresinin tasviri (tanımlayıcı) nitelikte olduğunu, markalarda ilk bakışta göz çarpan ve dikkati çeken unsurun “...” ibaresi olduğu ve davacı tarafından yaratılan ayırt edilemeyecek derece benzerliğin göz ardı edilemeyeceğinin aşikar olduğunu, YİDK tarafından 5/1-ç hükmü kapsamında verilen kısmi ret kararlarının yerinde ve hukuka uygun bulunduğunu, markalar arasında sınıf benzerliği bulunmadığı sonucuna varılmasının isabetli olmadığını, verilmiş olan YİDK kararında hukuka aykırılık bulunmadığını ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını, davanın reddine karar verilmesini istemiş, Mahkemece verilen ek karara yönelik olarak sunulan istinaf başvuru dilekçesinde ise, mahkemece verilen ek karar ile YİDK'nın 2022-M-9072 sayılı kararının iptaline karar verilerek kısa karar ile gerekçeli karar arasında uyumsuzluk yaratıldığını, verilen ek kararın hukuka aykırı olup davanın tümden kaldırılarak reddine karar verilmesi gerektiğini, kısa karar ile gerekçeli karar arasında çelişki bulunduğunu, davanın tüm yönleri ile reddine karar verilmesi gerekirken, kabulüne karar verilmesinin isabetli olmadığını, davacıya ait marka ile redde mesnet markalar arasında ilk bakışta göze çarpacak şekilde ayniyet bulunmadığını, “...” ibaresinin “Işıklandırma, aydınlatma” anlamına gelmekte olup markaya ayırt edicilik kazandırmadığını, YİDK tarafından 5/1-ç hükmü kapsamında verilen kısmi ret kararlarının yerinde ve hukuka uygun bulunduğunu ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını, davanın reddine karar verilmesini istemiştir.
+
+GEREKÇE : Dava, marka ile ilgili Kurum kararlarının iptali istemine ilişkindir.
+İnceleme, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+6100 sayılı HMK’nın 294. maddesi gereğince mahkeme, yargılamanın sona erdiği duruşmada hükmü vererek tefhim eder. Hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hallerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir. HMK.’nın 297/2. maddesi gereğince, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, sıra numarası altında, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir. Yine HMK.’nın 298/2. maddesi gereğince de gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz. Kararın gerekçesi ile hükmün birbirine uyumlu olması gerekir. Öte yandan, kısa kararla gerekçeli kararın çelişkili olması, yargılamanın aleniyetine ve kararların alenen tefhim edilmesine ilişkin Anayasa’nın 141. maddesine de aykırı bir durum yaratır. Ayrıca anılan husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir ödevdir.
+Yargıtay Hukuk Genel Kurulunun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar ve hüküm arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm veya gerekçe başka ise bu durumun, mahkemelere olan güveni sarsacağı tartışmasızdır. İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın, kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir.
+Somut uyuşmazlıkta da, mahkemece, kısa kararda; "1-Davanın KABULÜNE, 2-TÜRKPATENT YİDK'nun 2022-M-10356 sayılı kararının iptaline," karar verildiği ve tefhim edildiği halde, gerekçeli kararda, davanın "TÜRKPATENT YİDK'nin 2022-M-10356 ve 2022-M-9072 sayılı kararlarının iptali" olduğunun belirlendiği, yani davanın iki YİDK kararının iptaline ilişkin bulunduğu belirlenerek davanın kabulüne karar verildiği, ancak kabul hükmünden sonra sadece bir YİDK kararına yönelik hüküm kurulduğu, gerekçe de de sadece bir YİDK kararından bahsedildiği, bu şekilde hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olmadığı anlaşılmıştır. Bu husus, az yukarıda açıklanan kısa karar ile gerekçeli kararın birbirine uygun olması gerektiğine ilişkin ilke ve yasa hükümlerine aykırıdır. O halde anılan İçtihadı Birleştirme Kararı gereğince, açıklanan bu çelişki giderilecek şekilde yeniden bir karar verilmesi zorunlu olduğundan, usul ve yasaya aykırı olan hükmün kaldırılması gereklidir.
+Her ne kadar bölge adliye mahkemeleri, hukuki denetimin yanında aynı zamanda maddi vakıa incelemesi de yaparak, tahkikat sonucuna göre yeniden esas hakkında hüküm kurabilir ya da yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde, veyahut kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında karar verebilirse de somut olayda, kısa karar ile gerekçeli karar çelişkili olduğundan, ortada hukuki ve maddi vakıa denetimine elverişli bir hüküm bulunmamaktadır.
+Ayrıca, davacı vekilince verilen dilekçe üzerine, mahkemece, 12/12/2022 tarihli karar ile; YİDK'nın 2022-M-9072 sayılı kararın iptaline ilişkin talep konusunda karar verilmediğinden, davacı tarafın bu konudaki HMK 305/A maddesi uyarınca hükmün tamamlanması istemli talebinin kabulü ile; HMK 305/A Maddesi uyarınca hükmün tamamlanması talebinin kabulüne, YİDK'nın 2022-M-9072 sayılı kararının iptaline, şeklinde karar verilmiş ise de, mahkemece HMK'nın 305/A maddesi uyarınca verilen bu karar da usul ve yasaya uygun bulunmamaktadır.
+Zira, Hükmün tamamlanması başlıklı HMK'nın 305/A maddesinde, "(1) Taraflardan her biri, nihaî kararın tebliğinden itibaren bir ay içinde, yargılamada ileri sürülmesine veya kendiliğinden hükme geçirilmesi gerekli olmasına rağmen hakkında tamamen veya kısmen karar verilmeyen hususlarda, ek karar verilmesini isteyebilir. Bu karara karşı kanun yoluna başvurulabilir." hükmü bulunmakta olup, Tavzih ve tamamlama talebi ile usulü başlıklı HMK'nın 306. maddesinde de, "Tavzih veya tamamlama, dilekçeye tarafların sayısı kadar nüsha eklenmek suretiyle hükmü veren mahkemeden istenebilir. Dilekçenin bir nüshası, cevap süresi mahkemece belirlenerek karşı tarafa tebliğ edilir. Cevap, tavzih veya tamamlama talebinde bulunan tarafa tebliğ olunur. Mahkeme, cevap verilmemiş olsa bile dosya üzerinde inceleme yaparak karar verir; ancak gerekli görürse iki tarafı sözlü açıklamalarını yapabilmeleri için davet edebilir. Mahkeme tavzih veya tamamlama talebini yerinde gördüğü takdirde 304 üncü madde uyarınca işlem yapar." hükmü bulunmaktadır. Mahkemece, anılan bu hükümlerin de somut uyuşmazlıkta uygulanmadığı, davacı vekilince yapılan talebin bu madde içeriğinde belirlenen usullere göre karşılanmadığı, buna göre de mahkemece verilen ek kararın yerinde olmadığı anlaşılmaktadır.
+Bu itibarla Dairemizce, davalı vekilinin asıl ve ek karara yönelik yukarıdaki hususlara ilişkin istinaf itirazlarının kabulü ile HMK’nın 353/1-a-6. maddesi gereğince yerel mahkeme kararının kaldırılmasına, davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine, kararın niteliğine göre davalı vekilinin diğer istinaf itirazlarının bu aşamada incelenmesine yer olmadığına karar vermek gerekmiştir.
+
+HÜKÜM : Gerekçesi yukarıda belirtildiği üzere;
+1-Davalı vekilinin istinaf başvurularının HMK'nın 353/1-a-6 maddesi gereğince kabulü ile Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi 15/11/2022 gün ve 2022/354 E. - 2022/388 K. sayılı kararı ile 12/12/2022 gün ve 2022/354 E. - 2022/388 K. sayılı ek kararının KALDIRILMASINA;
+2-Dosyanın, davanın yeniden görülmesi için mahkemesine İADESİNE,
+3-Davalı vekilinin diğer istinaf itirazlarının bu aşamada incelenmesine yer olmadığına,
+4-Davalı tarafından istinaf başvurusunda peşin olarak yatırılan 80,70-TL maktu ve 80,70-TL maktu olmak üzere toplam 161,40-TL istinaf karar ve ilam harcının istek halinde davalıya iadesine,
+5-İstinaf aşamasında duruşma açılmadığından taraflar lehine vekalet ücreti takdirine yer olmadığına,
+6-İstinaf aşamasında yapılan yargılama giderlerinin ilk derece mahkemesince yapılacak yargılamada değerlendirilmesine,
+7-Kararın tebliği ve harç işlemlerinin yerel mahkeme tarafından yaptırılmasına,
+Dair, dosya üzerinde yapılan inceleme sonucunda oybirliği ile 14/03/2025 tarihinde HMK 353/1-a-6 maddesi uyarınca KESİN olmak üzere karar verildi.
+
+GEREKÇELİ KARARIN YAZILDIĞI TARİH : 14/03/2025
+
+Başkan
+...
+
+Üye
+...
+
+Üye
+...
+
+Katip
+...
