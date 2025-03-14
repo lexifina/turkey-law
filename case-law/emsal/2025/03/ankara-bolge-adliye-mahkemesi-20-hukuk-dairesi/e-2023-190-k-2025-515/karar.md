@@ -1,0 +1,68 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ BAM 20. HUKUK DAİRESİ
+
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+20.HUKUK DAİRESİ
+
+ESAS NO : 2023/190
+KARAR NO : 2025/515
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA 1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 08/06/2021
+NUMARASI : 2019/10 E. - 2021/188 K.
+
+DAVANIN KONUSU : YİDK Marka Kararının İptali
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 08/06/2021 tarih ve 2019/10 E. - 2021/188 K. sayılı kararın Dairemizce incelenmesi taraf vekillerince istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+
+TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ: Davacı vekili, müvekkilinin "..." ibareli 2018/47061 numaralı başvurusunun davalı ... tarafından SMK’nın 5/1(b) ve (c) maddeleri gerekçe gösterilerek reddedildiğini, oysa müvekkilinin 2018/57798 numaralı "..." ibareli marka başvurusunun herhangi bir itiraza ve redde konu olmadan davalı kurum tarafından tescil edildiğini, müvekkilinin marka başvurusunun ayırt ediciliği haiz ve dolayısıyla marka olarak tescil edilebilecek bir ibare olduğunu, müvekkilinin başvurusunun özgün, ayırt edici ve yeni bir slogan olarak oluşturulduğunu, sektörel bir ibare olmadığı gibi genel ibarelerden de oluşmadığını, kullanım sonucu ayırt edicilik kazandığını ileri sürerek, 2018-M-11382 sayılı YİDK kararının iptaline, 2018/47061 başvuru no ile işlem görmekte olan marka tescil başvurusunun redde konu tüm sınıflar için bütünüyle kabulü ile tescil işlemlerinin devamına karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, müvekkili kurum kararının usul ve yasaya uygun olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamından, uyuşmazlık kapsamında davacının başvurusunda tescil edilmek istenen mallar arasında yer alan 01. sınıf "Sanayide, bilim sahasında, fotoğrafçılıkta, tarım, bahçecilik ve ormancılıkta kullanılan kimyasallar. Gübreler ve topraklar. İşlenmemiş suni reçineler ve işlenmemiş plastikler. Yangın söndürücü maddeler. Kırtasiye, tıbbi ve ev içi kullanım amaçlı olanlar hariç yapıştırıcılar" mallarının bazı teknik alanlara ilişkin mallar oldukları, başvuru kapsamındaki 01. sınıftaki malların, ortalamanın üzerindeki dikkat seviyesindeki tüketici kitlesine hitap ettiği; başvuru konusu markanın tescil edilmek istendiği diğer malların ise 29, 30 ve 32. sınıftaki mallardan oluştuğu, temel gıda maddeleri arasında yer alan bu malların, ortalama tüketici kitlesine hitap ettiği; ancak, 32. sınıf kapsamında yer alan "Biralar; bira yapımında kullanılan preparatlar."ın ortalama seviyedeki tüketicilerin tüketimine hitap etmediği; davacının dava konusuna ilişkin başvurusu, gıda ürünleri üretimin akabinde hiçbir ara işleme tabi tutulmaksızın, doğrudan tüketime konu olan, gıda ürünleri için tüketim hususunda etkili olan “lezzet” unsurunu barındıran ürünleri ifade ettiği, günümüz koşullarında insanların gıda ürünlerinin tüketim sırasında tercihleri bakımından dikkate aldıkları hususlar arasında bu ürünlerin doğal olması, muhafaza edilmesi adına çeşitli işlemlere/kimyasallara tabi tutulmaması, taze olması veya lezzetli olması gibi unsurların bulunduğu, ürün tercihinde etken olan bu hususların marka olarak ayırt edicilik sağlamasının mümkün olmayacağı; zira gıda ürünleri için üretimden doğrudan tüketime konu olmak açısından "tarladan sofraya", "..." gibi ifadelerin kullanılmasının, ürünün tazeliğini, doğallığını ifade ettiği; bu yönüyle de marka olarak ayırt edicilik sağlamasının söz konusu olmayacağı, benzer biçimde başvuru markasındaki "..." ifadesinin de yine gıda tüketiminde etken unsur olup lezzetten söz eden bir ifadenin markasal ayırt edicilik oluşturmasının mümkün olmayacağı; 01. sınıf "Sanayide, bilim sahasında, fotoğrafçılıkta, tarım, bahçecilik ve ormancılıkta kullanılan kimyasallar. Gübreler ve topraklar. İşlenmemiş suni reçineler ve işlenmemiş plastikler. Yangın söndürücü maddeler. Kırtasiye, tıbbi ve ev içi kullanım amaçlı olanlar hariç yapıştırıcılar." ve 32. sınıf: "Bira yapımında kullanılan preparatlar." tazelik, doğallık, lezzet ile ilişkilendirilme vasfını haiz olan mallardan olmayıp, gıdaların üretimi sırasında üreticilerin kullanımına konu olabilecek türden mallar oldukları; belirtilen bu mallar açısından dava konusu başvurunun, ayırt edici niteliği haiz olduğunun düşünüldüğü, bunların dışındaki mallar açısından ise başvuru markasının ayırt edici niteliği bulunmadığı; dava konusu işaretin bir bütün olarak "doğallık, tazelik, lezzetli olma" biçiminde bir algı yaratacağı, toprağın, gıda ürünlerinin yetiştirildiği bir alan olması, doğada var olması, özel bir yöntemle üretilmemesi gibi hususlar dikkate alındığında başvuru konusu işaretin bu ürünler için özellik bildirmesinin söz konusu olmayacağı; gübreler için de doğrudan, telmih yapılmaksızın herhangi bir özellik algısı yaratmasının söz konusu olmayacağı, başvuru markasının tescil talebinin reddedildiği mallardan 01. sınıf "Gübreler ve topraklar." için herhangi bir özellik bildirme durumunun söz konusu olmadığı, ancak söz konusu mutlak ret gerekçesiyle reddedilen 29, 30 ve 32. sınıftaki mallar bakımından ilgili tüketici nezdinde doğrudan özellik bildirir nitelikte olduğunun kabul edildiği; başvuru sahibinin, dava konusu markanın kullanım sonucu ayırt edicilik kazanıldığına ilişkin olarak marka işlem dosyası kapsamında ve dava aşamasında somut deli ileri sürülmediği gerekçesiyle, davanın kısmen kabul kısmen reddi ile, TPMK YİDK'nın 2018-M-1626 sayılı kararının 01. sınıfta yer alan "Sanayide, bilim sahasında, fotoğrafçılıkta, tarım, bahçecilik ve ormancılıkta kullanılan kimyasallar, gübreler ve topraklar. İşlenmemiş suni reçineler ve işlenmemiş plastikler. Yangın söndürücü maddeler. Kırtasiye tipi ve ev içi kullanım amaçlı olanlar hariç yapıştırıcılar." ile 32. sınıfta yer alan "Bira yapımında kullanılan preparatlar." mal ve hizmetleri yönünden iptaline karar verilmiştir.
+
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davacı vekili istinaf başvuru dilekçesinde, müvekkilinin 2018/57798 sayılı ve "..." ibareli markasının dikkate alınmadığını, benzer markaların tescil edildiğini, dava konusu ibarenin tüm mallar için ayırt ediciliği haiz olduğunu, sektörel bir ibare olmadığını, genel ibarelerden de oluşmadığını, Yargıtay kararlarıyla slogan markalara koruma sağlandığını ileri sürerek, yerel mahkeme kararının istinaf incelemesi yapılarak kaldırılmasını ve davanın kabulüne karar verilmesini istemiştir.
+Davalı ... vekili istinaf başvuru dilekçesinde, YİDK kararının numarasının kararda yanlış olarak, 2018-M-11382 olması gerekirken sehven 2018-M-1626 olarak yazıldığını, "kırtasiye, tıbbi" yazılması gerekirken "kırtasiye tipi" şeklinde yazıldığını, 01 ve 32. sınıf yönünden davanın kabulünün hukuka aykırı olduğunu, başvuru konusu işaretin ayırt edici olmadığını, ibarenin tüm mallar bakımından ürünlerin doğallığına ve lezzetine ilişkin açık ve belirgin bir mesaj verir nitelikte olduğunu, ilgili tüketiciler tarafından belirli bir ticari kaynağa ait işaret olarak algılanmayacağını ve tanımlayıcı olduğunu ileri sürerek, yerel mahkemenin kararının istinaf incelemesi yapılarak kaldırılmasını ve davanın reddine karar verilmesini istemiştir.
+
+GEREKÇE : Dava, Marka ile ilgili Kurum kararının iptali istemine ilişkindir.
+İnceleme, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+Yargıtay Hukuk Genel Kurulunun 2013/21-1791 E.-2013/1676 K. sayılı kararında "... mahkeme kararlarının gerekçeli olması Anayasal bir zorunluluktur. Mahkeme kararının gerekçesi, o davaya konu maddi olguların mahkemece nasıl nitelendirildiği, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayanıldığını ortaya koyar; kısaca maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterir, tarafların o dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtay'ın hukuka uygunluk denetimini yapabilmesi için ortada usulüne uygun şekilde oluşturulmuş; hükmün hangi nedenle o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün bulunması zorunludur" denilmiştir. Keza bütün mahkemelerin her türlü kararlarının gerekçeli olarak yazılması gerektiğini öngören Anayasa'nın 141/3. maddesi ile ona paralel bir düzenleme içeren HMK'nın 297. maddesi de bu amacı gerçekleştirmeye yöneliktir. İstinaf denetiminin de gerekçeli karar üzerinden yapılması gerekir.
+Diğer yandan, 6100 sayılı HMK’nın 294. maddesi gereğince mahkeme, yargılamanın sona erdiği duruşmada hükmü vererek tefhim eder. Hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hallerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir. HMK’nın 297/2. maddesi gereğince, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, sıra numarası altında, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir. Yine HMK’nın 298/2. maddesi gereğince de gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz. Kararın gerekçesi ile hükmün birbirine uyumlu olması gerekir. Öte yandan, kısa kararla gerekçeli kararın çelişkili olması, yargılamanın aleniyetine ve kararların alenen tefhim edilmesine ilişkin Anayasa’nın 141. maddesine de aykırı bir durum yaratır. Ayrıca anılan husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir ödevdir.
+Yargıtay Hukuk Genel Kurulunun 2009/19-109 E. - 2009/123 K. sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 E. - 1992-4 K. sayılı Yargıtay İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar ve hüküm arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm veya gerekçe başka ise bu durumun, mahkemelere olan güveni sarsacağı tartışmasızdır. İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın, kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir.
+Somut uyuşmazlıkta da, davacı 2018-M-11382 sayılı YİDK kararının iptalini talep etmiş olup, mahkeme kararının gerekçesinde de bu şekilde belirtildiği halde, mahkemece 2018-M-1626 sayılı YİDK kararının iptaline karar verilmiş, böylece ilk derece mahkemesi kararı kendi içerisinde çelişmiştir.
+Bu husus, az yukarıda açıklanan gerekçeli kararın uyum içinde olması gerektiğine ilişkin ilke ve yasa hükümlerine aykırı olduğu gibi, kararın HMK'nın 391. maddesine uygun bir karar olmadığı, HMK'nın 297. ve Anayasa'nın 141/3. maddesi bağlamında YİDK kararının iptali istemi bakımından yasal gerekçe içermediği açıktır.
+Her ne kadar bölge adliye mahkemeleri, hukuki denetimin yanında aynı zamanda maddi vakıa incelemesi de yaparak, tahkikat sonucuna göre yeniden esas hakkında hüküm kurabilir ya da yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde, veyahut kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında karar verebilirse de somut olayda, hukuki ve maddi vakıa denetimine elverişli bir hüküm bulunmamaktadır.
+Bu nedenle HMK'nın 353/1-a-6. maddesi uyarınca, davanın yeniden görülüp yeni bir karar verilmesi için ilk derece mahkemesine ait kararın esası incelenmeden kaldırılmasına ve dosyanın ilk derece mahkemesine gönderilmesine karar vermek gerekmiş, aşağıdaki şekilde hüküm tesis edilmiştir.
+2-İstinaf kararının neden ve şekline göre, taraf vekillerinin diğer istinaf itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+
+HÜKÜM : Gerekçesi yukarıda belirtildiği üzere;
+1-Davacı ile Davalı ... vekillerinin istinaf başvurusunun HMK'nın 353/1-a-6 maddesi gereğince KABULÜ ile Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi 08/06/2021 gün ve 2019/10 E. - 2021/188 K. sayılı kararının KALDIRILMASINA;
+2-Dosyanın, davanın yeniden görülmesi için mahkemesine İADESİNE,
+3-Taraf vekillerinin diğer istinaf itirazlarının bu aşamada incelenmesine yer olmadığına,
+4-Davacı ile Davalı ... vekillerinin istinaf başvurusunda ayrı ayrı peşin olarak yatırılan 80,70-TL maktu istinaf karar ve ilam harcının istek halinde taraflara ayrı ayrı iadesine,
+5-İstinaf aşamasında duruşma açılmadığından taraflar lehine vekalet ücreti takdirine yer olmadığına,
+6-İstinaf aşamasında yapılan yargılama giderlerinin ilk derece mahkemesince yapılacak yargılamada değerlendirilmesine,
+7-Kararın tebliği ve harç işlemlerinin yerel mahkeme tarafından yaptırılmasına,
+Dair, dosya üzerinde yapılan inceleme sonucunda oybirliği ile 14/03/2025 tarihinde HMK 362/1-a-6 maddesi uyarınca KESİN olmak üzere karar verildi.
+
+GEREKÇELİ KARARIN YAZILDIĞI TARİH: 30/03/2025
+
+Başkan
+...
+
+Üye
+...
+
+Üye
+...
+
+Katip
+...
