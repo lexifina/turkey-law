@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2024/2110
+KARAR NO: 2025/733
+KARAR TARİHİ: 17/03/2025T
+Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 19. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 03/06/2024
+NUMARASI: 2024/314 2024/437
+DAVANIN KONUSU: İİK 89/3. maddesi gereği davacıya gönderilen üçüncü haciz ihbarnamesine karşı açılan menfi tespit.
+Taraflar arasındaki davada İstanbul 3. Asliye Hukuk Mahkemesi ile İstanbul 19. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R Dava, İİK 89/3. maddesi gereği davacıya gönderilen üçüncü haciz ihbarnamesine karşı açılan menfi tespit istemine ilişkindir. İstanbul 3. Asliye Hukuk Mahkemesi Mahkemesince, " ...ticari iş niteliğindeki takip dosyasından gönderilen ihbarnameye karşı açılan menfi tespit davasının İstanbul 7. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.(Dairemizin 2023/360 E. 2023/2277K. Sayılı kararı ve benzer nitelikteki diğer kararları)" şeklinde görev hususu belirtilmiştir. Somut olayda, davalı takip alacaklısının icra takibi kambiyo senedine istinaden yapılmış bir takip olduğu anlaşılmakla davanın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmekle mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 19. Asliye Ticaret Mahkemesi ise, " İİK md. 89/3 uyarınca açılan menfi tespit davalarında takip konusu borcun kambiyo senedinden kaynaklanmasının mahkemelerin görevinin belirlenmesinde etkisinin bulunmaması, davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu..." gerekçesiyle karşı görevsizlik yönünde karar vermiştir.Yargıtay 11. Hukuk Dairesi' nin 2023/5228 Esas, 2023/6468 Karar sayılı BAM Daire kararları arasındaki uyuşmazlığın giderilmesine ilişkin içtihadında, 2004 sayılı Kanun'un 89 uncu maddesinin üçüncü fıkrasına istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasında, görevli mahkemenin; davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle Asliye Hukuk Mahkemesi olduğuna, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının görevin belirlenmesinde bir etkisinin bulunmadığına karar verilmiş ve kararlar arasındaki farklılık bu şekilde giderilmiştir.Her ne kadar daha önceki kararlarda Dairemizce farklı yönde değerlendirme yapılmış ve aksi yönde kararlar verilmiş olsa da, uyuşmazlığın giderilmesine ilişkin Yargıtay kararı uyarınca yapılan değerlendirmede, İİK 89/III maddesine istinaden gönderilen haciz ihbarnamesine karşı açılan menfi tespit davalarında, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının, görevin belirlenmesinde bir etkisinin bulunmadığına ve görevli mahkemenin, davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle, asliye hukuk mahkemesi olduğuna göre, davaya bakmak görevi İstanbul 3. Asliye Hukuk Mahkemesine ait bulunmaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 3. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 17/03/2025 gününde oy birliğiyle karar verildi.
+KANUN YOLU: Kesin olmak üzere
