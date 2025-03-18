@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2022/16661 E. , 2025/4181 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/347 E., 2021/968 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, eşya müsaderesi
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Sanığın eyleminin; a) suç tarihinde yürürlükte bulunan 11.04.2013 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3/5. maddesi kapsamında, b) suç tarihinden sonra 28.06.2014 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ve 15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/5 ve 3/22. maddeleri (7423 sayılı Kanun'un 8. maddesi ile 5607 sayılı Kanun'un 3/22. maddesinin ''3/23." madde olarak değiştirilmiştir) kapsamında kaldığı nazara alınarak suç tarihinde yürürlükte olan 6455 sayılı Kanun ile değişik 5607 sayılı Kanun ve suç tarihinden sonra yürürlüğe giren 6545 sayılı Kanun ve 7242 sayılı Kanunlar ile değişik 5607 sayılı Kanun hükümleri bir bütün halinde ayrı ayrı somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken, sanık hakkında 6545 sayılı Kanun ile değişik 5607 sayılı Kanun uyarınca hüküm tesis edildiği de belirtilmesine
+karşın, belirlenen temel ceza miktarına göre sanık hakkında suç tarihinde yürürlükte bulunan 6455 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/5. maddesi ve suç tarihinden sonra yürürlüğe giren 7242 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/22. maddesi tatbik edilmek suretiyle karma uygulama yapılması ve hükmün karıştırılması, netice ceza miktarına göre, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+Dairemizce benimsenen Yargıtay Ceza Genel Kurulunun 06.12.2023 tarihli ve 2023/7-229 Esas, 2023/650 Karar, 17.01.2024 tarihli ve 2023/7-302 Esas, 2024/7 Karar sayılı kararları doğrultusunda; etkin pişmanlık ihtarı yapılan sanığın, kaçak eşyanın gümrüklenmiş değerinin iki katı tutarı kendisine tanınan imkana karşın ödememsesi, ödeme iradesinde bulunmaması karşısında, sanığın yanıltılmış sayılamayacağı cihetle, Tebliğname'de belirtilen görüşe iştirak edilmemiştir.
+
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların, toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.
+
+Dava konusu eşyanın müsaderesi sırasında uygulama maddesi olan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 54/4. maddesi yerine, aynı Kanun'un 54/1. maddesinin gösterilmesi ve eşya müsaderesine karar verilirken, hüküm fıkrasında müsadere hükmüne atıf yapan 5607 sayılı Kanun'un 13/1. maddesinin gösterilmemesi suretiyle 5271 sayılı Ceza Muhakemesi Kanunu'nun 232/6. maddesine muhalefet edilmesi, hukuka aykırı bulunmuş ise de, bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+Açıklanan nedenle, sanığın temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanun’un 322. maddesi gereği, hükmün müsadereye ilişkin fıkrasının çıkarılması, yerine gelmek üzere hükme ''dava konusu kaçak eşyanın 5607 sayılı Kanun'un 13/1. maddesi yollaması ile 5237 sayılı Kanun'un 54/4. maddesi gereğince müsaderesine" fıkrasının eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün Tebliğname’ye aykırı olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 18.03.2025 tarihinde karar verildi.
