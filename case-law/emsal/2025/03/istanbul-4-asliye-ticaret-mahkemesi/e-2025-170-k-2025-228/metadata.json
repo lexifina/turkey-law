@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/170",
+  "karar_no": "2025/228",
+  "decision_date": "2025-03-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1125140000",
+  "source_id": "1125140000",
+  "source_sha256": "830e78e9a2d3620eee406cbff02434e51c6bda74edf40077ef3f7e38c9512e88",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1125140000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
