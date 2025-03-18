@@ -1,0 +1,48 @@
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2023/
+KARAR NO : 2025/
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI :
+VEKİLİ : Av.
+DAVALI :
+VEKİLİ : Av.
+
+DAVA : Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan)
+DAVA TARİHİ : 30/03/2023
+KARAR TARİHİ : 18/03/2025
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 10/04/2025
+
+Mahkememizde görülmekte olan Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; ... ile davalı ... arasında kira sözleşmesi yapılaması için ... Mobilya adlı Spot ve ikinci el eşya satıcısı olarak davacı tarafından tanınan ...'nın bir araya getirip davacıya kiralaması için daire gösterildiğini, tadilat yapılacağı gerektiğini eşyaların taşınacağı beyanında bulunulduğunu, şikayette bulunulan senedin düzenlenmesine ilişkin daire kira sözleşmesi yapıldığını, kira konusu evin içerisinde ... ve ..., davacı ...' den parça parça olmak üzere emlakçı, depozito ve ilk kira bedeli olarak 11.500,00 TL ücret aldığını, büyük kısmı kira sözleşmesi yapıldığı esnada elden yapıldığını, kalan kısım ise ... isimli bir tanıdığın hesabından davalıların hesabına yapılmış ve karşılıklı daire için sözleşme imzalanmış taraflarla birlikte davalıların ve davacının ortak arkadaşlığı bulunan ... da kira sözleşmesi düzenlenirken orada bulunmakta kira sözleşmesine yapılan ödemelere de şahit olduğunu, Anahtar davacıya teslim edildiğini, fakat davacının teslim edilmesi gereken kira sözleşmesi bir türlü bahaneler ile teslim edilmemiş ortak arkadaş konumunda bulunan ... isimli şahısa verilmiş ... kira sözleşmesini tekrardan davalıya teslim ederek davacıya kira sözleşmesi teslim edilmediğini, davacının 10 gün sonra gidip gördüğünde evde, eşyaların ve evin daha dağınık bir şekilde bulunduğu evin içinin daha pis olduğunu, evin içinde ... isimli şahsın ikamet ettiği ve evi berbat hale getirdiklerini ve evin tadilat tamirat görmediğini aksine daha da harap edildiğini , tamamlanmadığını görmüş ve anahtar bir türlü teslim edilmediğini, davacı ... tarafından durumun sebebi sorulduğunda hiç bir şekilde cevap verilmediğini, kira sözleşmesinde bulunan bilgiler ile ve kira sözleşmesinde bulunan imzanın taklidi ile bir senet düzenlenerek ... 12. İcra Dairesi, 2023/... Esas sayılı icra takibi başlatılmış ve takip kesinleştiğini, 25/12/2022 vade tarihli 42.000,00 TL bedelli ... alacaklı 25/11/2022 düzenlenme tarihli bono dolayısıyla, sahtelik davası ile borçlu olmadığının tespiti ile ... 12. İcra Dairesi, 2023/... Esas sayılı icra takibi Es. Sayılı icra takibinin dava sonuçlanıncaya kadar teminat karşılığı tedbir yoluyla durdurulmasını talep etmektedir.
+CEVAP:
+Davalı vekili cevap dilekçesinde özetle; Davacı, davayı açarken herhangi bir arabulucu başvurusunda bulunmadığını, doğrudan dava açtığını, menfi tespit istemi arabuluculuğa tabi olup, arabuluculuğa tabi olmayan bir dava ile birlikte açılırsa ancak arabuluculuk dava şartına tabi olmayacağı, davacının iddiaları doğru olmadığını, davalının hiç bir şekilde davacının imzasını taklit etmediğini, elden para vermesi hususu doğru olmadığını, davacının ödemeyi kendi hesabından yapmaması dahi, güvenilirliği ve iyi niyeti sarstığını, ... kayıtları hiç bir hususta delil teşkil etmemekte olduğunu, karşı tarafın belirttiği senete ilişkin hususlar doğru olmadığını, davalının herhangi bir kusuru bulunmadığını, bu nedenlerden dolayı davanın reddinin gerektiği beyan edilmiştir.
+HUKUKİ DELİLLER:
+... 4. Genel İcra Dairesinin 2023/... esas sayılı dosyası, ... CBS 2023/ soruşturma sayılı dosyası, imza örnekleri toplandığı, Adli Ve Kriminalistik İncelemeler bilirkişi marifetiyle rapor aldırıldığı görüldü.Adli Ve Kriminalistik İnceleme bilirkişinin 30/05/2024 tarihli raporunda özetle: " İnceleme konusu belge başlığı altında ayrıntılı tanımlaması yapılan 25.12.2022 ödeme tarihli, “42.000” TL bedelli senet üzerinde bulunan borçlu imzaları ile davacı ...’nin dosya muhteviyatında bulunan mevcut belgelerdeki örnek imzalarının mukayesesinde; İmzaların göstermiş oldukları işleklik dereceleri, alışkanlıkları, tersim, istif, meyil, seyir, sürat, istikamet ve tazyik gibi grafolojik ve grafometrik özellikler bakımından birbirlerine kıyasen FARKLI YAPI ve GÖRÜNÜMDE imzalar olmaları nedeniyle senet üzerinde bulunan borçlu imzalarının ...’nin ELİ ÜRÜNÜ OLMADIĞI, Diğer bir ifadeyle senet üzerinde bulunan borçlu imzalarının ... tarafından ATILMADIĞI/İMZALANMADIĞI, " hususlarının tespit edildiği bildirilmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, İİK'nın 72. maddesine dayalı takipten sonra açılan bonoya dayalı takip nedeniyle borçlu olunmadığının tespiti talebine ilişkindir.Tüm dosya kapsamı birlikte değerlendirildiğinde, menfi tespit talebine konu bononun ... 4. Genel İcra Müdürlüğünün 2023/... esas( kapsatılan ... 12. İcra Dairesinin 2023/... esas) sayılı dosyasında davalı tarafça, davacı aleyhine kambiyo senetlerine özgü haciz yolu ile icra takibine konu edildiği, bonoda davacının keşideci, davalının lehtar olduğu, bononun düzenleme tarihinin 25/11/2022 vade tarihinin 25/12/2022 bono bedelinin ise 42.000,00 TL olduğu görülmüştür. Davacı tarafından eldeki davada bonodaki imzasının kendisine ait olmadığını belirterek davalıya borçlu olunmadığının tespitini istemiştir. Davacı asıla ait öncelikle takibe konu senedin keşide tarihi öncesi olmak üzere, ıslak imza barındıran belge asıllarının bulunduğu kurumları bildirmesi için süre verilmiş ve davacı tarafından bildirilen ilgili kurumlara müzekkere yazılarak davacıya ait ıslak imza barındıran belge asılları dosyamız arasına celp edilmiştir. Mahkememizce davacı asıla ait imza örnekleri alınarak dosyamız arasına konulmuştur.Mahkememizce davacı asıla ait imza örnekleri alındıktan sonra dosya arasında bulunan belgeler ile birlikte tüm dosya kapsamının grafoloji bilirkişisine tevdi edilerek senetteki imzanın davacı el ürünü olup olmadığı hususunda rapor tanzimi talep edilmiştir.Alınan 30/05/2024 tarihli bilirkişi raporunda; takibe konu senet üzerinde borçlu imzaları ile davacının muhteviyatında bulunan mevcut belgelerdeki örnek imzalarının mukayesesinde; imzaların göstermiş oldukları işleklik dereceleri, alışkanlıkları, tersim, istif, meyil, seyir, sürat, istikamet ve tazyik gibi grafolojik ve grafometrik özellikler bakımından birbirlerine kıyasen farklı yapı ve görünümde imzalar olmaları nedeniyle senet üzerinde bulunan borçlu imzalarının ...’nin eli ürünü olmadığı tespit edilmiştir. Raporda mukayese edilen belgelerin bononun düzenleme tarihinden önceki ve bu tarihe en yakın belgelerin asılları olup, raporun hüküm kurmaya elverişli olduğu kanaatine varılmıştır. O halde, denetime elverişli uzman bilirkişi raporu uyarınca takibe konu bonoda keşideci imzasının davacı tarafından atılmadığı/imzalanmadığı dolayısıyla takibe konu senette davacının borçlu olmadığı anlaşıldığından davanın kabulü ile; ... 4. Genel İcra Müdürlüğünün 2023/... Esas sayılı takip dosyası ve takip dayanağı senet nedeniyle davalıya borçlu olmadığının tespitine karar vermek gerekmiştir. Davacının kötü niyet tazminatı istemi bakımından yapılan değerlendirmede ise; davaya konu bonoda lehtarın davalı, düzenleyenin ise davacı olduğu, takibin de taraflar arasında gerçekleştiği, arada başkaca cirantaların ya da kişilerin olmadığı, bir kambiyo evrakı olan bononun lehtar ve keşideci arasında hazır bulunmaları esasına göre düzenleneceği, dolayısıyla davalı lehtarın senetlerdeki imzanın davacıya ait olmadığını bilen yahut bilmesi gereken kişi olduğu, bu durumu bilerek icra takibine girişen davalı alacaklının davacı borçlu aleyhine takip yapmakta haksız ve kötü niyetli olduğu, İİK'nın 72/5 maddesinde düzenlenen kötü niyet tazminatından sorumlu tutulması gerekmekle, davalı aleyhine yasal koşulları oluştuğundan kötü niyet tazminatına karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle ;
+1-Davacının davasının KABULÜ İLE; davacının ... 4. Genel İcra Müdürlüğünün 2023/... esas ( kapatılan ... 12. İcra Müdürlüğünün 2023/... esas) sayılı icra takibi ve takibe dayanak olan 25/11/2022 tanzim tarihli, 25/12/2022 vade tarihli, 42.000,00-TL bedelli bonodan dolayı davalıya borçlu olmadığının TESPİTİNE,
+2-2004 sayılı İİK.nun 72/5 maddesi uyarınca kötü niyet tazminatının koşulları oluştuğundan takip konusu asıl alacağın % 20'sine tekabül eden 8.400,00-TL kötü niyet tazminatının davalıdan alınarak davacıya verilmesine,
+3-Harçlar Yasası gereğince alınması gerekli 2.869,02-TL harçtan başlangıçta alınan 894,45-TL peşin harcın mahsubu ile bakiye 1.974,57-TL harcın davalıdan tahsili ile hazineye irat kaydına,
+4-Davacı tarafça yapılan 894,45-TL Peşin Harç, 179,90-TL Başvurma Harcı, 2.500,00-TL Bilirkişi Ücreti ve 589,50-TL tebligat ve posta giderinden oluşan yargılama gideri toplamı olan 4.163,85-TL'nin davalıdan tahsili ile davacıya ödenmesine,
+5-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 30.000,00 TL vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine,
+6-Kesinleşme süreci tamamlanana kadar masraf avanslarının kullanılabileceği nazara alınarak kararın kesinleşmesinden sonra yazı işlerince yapılacak hesaba göre artan avansların yatıran tarafa iadesine,
+Dair, taraf vekillerinin yokluğunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 345. maddesi uyarınca gerekçeli kararın taraflara tebliğinden itibaren 2 hafta içerisinde mahkememize sunulacak yahut mahkememize gönderilmek üzere bir başka mahkemeye verilecek bir dilekçe ile ... Bölge Adliye Mahkemesinde ... açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı. 18/03/2025
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
