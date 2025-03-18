@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2025/944 E. , 2025/2458 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı mahallinden Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dosyanın incelenmesinde; davacının usulsüz tebliğ ve borca itirazının süresi içinde yapıldığı ve sair şikayet talebiyle İcra Mahkemesine başvurduğu, İlk Derece Mahkemesince davanın reddine karar verildiği, verilen kararın davacı tarafından istinafı üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği, verilen kararın temyizi üzerine Dairemizce, Bölge Adliye Mahkemesi kararının onanmasına karar verildiği, onama kararı üzerine davacı tarafın karar düzeltme yoluna başvurduğu Dairemizin 08/11/2024 tarih 2024/7019 Esas, 2024/9447 Karar sayılı ilamıyla karar düzeltmeye ilişkin dilekçenin reddine karar verildiği, böylece olağan kanun yollarının tüketildiği, bu defa davacının 24/02/2025 tarihli dilekçesi ile ihalenin feshi davasının uzun süredir derdest olması sebebiyle dosyanın Yargıtay Hukuk Genel Kurulu’na gönderilmesini talep etmesi üzerine dosyanın Dairemize gönderildiği anlaşılmaktadır.
+Yukarıda yer verilen açıklamalar gözetildiğinde; 27/01/2025 ve 24/02/2025 tarihli dilekçeler ile ilgili olarak Dairemizce yapılacak herhangi bir işlem bulunmadığından dosyanın işlemsiz olarak mahalline iadesi, Dairemiz esasının bu şekilde kapatılması gerekmiştir.
+SONUÇ : Dosyanın mahalline İADESİNE, 18.03.2025 tarihinde oy birliğiyle karar verildi.
