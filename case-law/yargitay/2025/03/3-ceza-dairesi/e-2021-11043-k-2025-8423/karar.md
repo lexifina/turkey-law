@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2021/11043 E. , 2025/8423 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/169 E., 2019/633 K.
+İLK DERECE MAHKEMESİ : Çardak Asliye Ceza Mahkemesi
+SAYISI : 2016/374 E., 2018/375 K.
+SUÇ : Cumhurbaşkanına hakaret, basit yaralama
+HÜKÜM : Cumhurbaşkanına hakaret suçundan; TCK’nın 299/1, 299/2, 43/2 delaletiyle 43/1, 53, 58/6. maddeleri basit yaralama suçundan; TCK'nın 86/2, 53. ve 58/6. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararlarına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 10.04.2019 tarihli ve 2019/169 Esas, 2019/633 sayılı Kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Basit yaralama suçu yönünden yapılan değerlendirme;
+İlk Derece Mahkemelerince verilen beş yıldan az hapis ve adli para cezasına mahkumiyet kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının, 5271 sayılı Kanun'un 286 ncı maddesinin ikinci fıkrasının (a) bendi uyarınca temyiz edilemez nitelikte olduğu anlaşıldığından, sanığın basit yaralama suçu yönünden temyiz talebinin 5271 sayılı Kanun'un 298 inci maddesinin birinci fıkrası uyarınca REDDİNE,
+Cumhurbaşkanına hakaret suçu yönünden yapılan değerlendirme;
+Bölge Adliye Mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazete’de yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanun'a eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+İstinaf Mahkemelerinin türk yargı sistemine dahil olmasıyla kanun yolu yargılamasında yeni bir anlayışı benimseyen kanun koyucunun, hem maddi olay hem de hukuki denetim yapacak olan istinaf başvurusunda sebep gösterme zorunluluğu öngörmezken (5271 sy. CMK madde 273/4), incelemesi hukuki denetimle sınırlı (CMK madde 294/2) olan temyiz yolunda; mülga 1412 sayılı CMUK'tan (madde 305.) da farklı şekilde, re'sen temyiz tercihinden vazgeçerek, temyiz davasını açan ve sınırlayan temyiz dilekçesinde/layihasında temyiz edenin hükmün neden dolayı bozulmasını istediğini/temyiz sebeplerini göstermek zorunda olduğunu (CMK madde 294/1) şart koşmuş ve temyiz dilekçesinin temyiz sebeplerini içermemesi durumunda; tıpkı başvurunun süresi içinde yapılmaması, hükmün temyiz edilemez olması ya da temyiz edenin buna hakkı bulunmaması hallerinde olduğu gibi usulüne uygun açılmış bir temyiz davasından bahsedilemeyeceğinden temyiz isteminin reddedilmesini (CMK madde 298) emretmiş (F.Yenisey-A.Nuhoğlu, Ceza Muhakemesi Hukuku sh. 923, Centel-Zafer Ceza Muhakemesi Hukuku sh. 826, C.Şahin-N.Göktürk Ceza Muhakemesi Hukuku sh. 278) olmasına, anılan Kanunun 289. maddesinin, usulüne uygun açılmış bir temyiz davasının "sınırlı inceleme ilkesinin" bir istisnasını teşkil etmesine (F. Yenisey-A. Nuhoğlu, age sh. 905), şartları ve usulü açık bir şekilde ortaya konulmak şartıyla (AİHM Galstyan/Ermenistan Başvuru No; 26986/03 15.01.2007 t.) öngörülen usul şartlarına uyulmaması sebebiyle kanun yolu başvurusunun reddedilmesinin bu hakkın ihlali sonucunu doğurmayacağının (AİHM Sjöö/İsveç Başvuru No; 37604/97) da istikrar kazanmış yargısal kararlarla kabul edilmesine nazaran; sanığın kanunî süre içerisinde 28.10.2019 tarihli, temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu; ancak öngörülen kanunî süreler içerisinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, REDDİNE, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Çardak Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.03.2025 tarihinde oy birliğiyle karar verildi.
