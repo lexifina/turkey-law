@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2025/1610 E. , 2025/4786 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/435 E., 2018/484 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk Derece Mahkemesi mahkûmiyet kararı kaldırılarak ceza verilmesine yer olmadığına
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, suçtan zarar gören vekilinin temyiz isteminin, sanık hakkında açılan davadan haberdar olmadıklarını, bu sebeple hükmün bozulmasını; Bölge Adliye Mahkemesi Cumhuriyet savcısı ise, sanığın tam olarak ne kadar ilaç çalındığının kurumdan sorularak tespit edilmeden sanığın savunmasına itibar edildiği, ceza verilmesine yer olmadığına kararı verilemeyeceği ilişkin olduğu belirlenerek yapılan incelemede;
+Duruşmadan usulüne uygun haberdar edilmeyen suçtan zarar gören Adalet Bakanlığının gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından, suçtan zarar gören kurumun 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Suçtan zarar gören kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle 5271 sayılı CMK’nın 233 ve 234. maddelerine aykırı davranılması,
+Bozmayı gerektirmiş, Bölge Adliye Mahkemesi Cumhuriyet savcısı ve suçtan zarar gören ... vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/2-b maddesi uyarınca takdiren Bolvadin Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.03.2025 tarihinde oy birliğiyle karar verildi.
