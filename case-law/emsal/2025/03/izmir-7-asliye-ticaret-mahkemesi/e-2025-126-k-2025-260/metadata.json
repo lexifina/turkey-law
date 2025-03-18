@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/126",
+  "karar_no": "2025/260",
+  "decision_date": "2025-03-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1185281500",
+  "source_id": "1185281500",
+  "source_sha256": "1d87c5ded548649fc3395010c5bde345dba05ee2013b1d7f4a3d71919bfd229c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1185281500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
