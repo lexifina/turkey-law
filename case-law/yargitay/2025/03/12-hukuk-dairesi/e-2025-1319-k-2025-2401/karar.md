@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2025/1319 E. , 2025/2401 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticareti usulüne aykırı terk etmek, Sermaye şirketinin iflasını istememek
+HÜKÜM : Beraat
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+1-Sanığın üzerine atılı Ticareti Usulüne Aykırı Terk Etmek suçu yönünden yapılan değerlendirmede;
+Anayasa'nın 141/3, 5271 sayılı CMK’nın 34. ve 230/1-b, 232, CMK’nın 289/1-g maddeleri ile Ceza Genel Kurulu'nun 05.05.2015 tarih ve 2014/145 Esas sayılı kararı gereğince mahkemenin gerekçeli kararında iddia, savunma, tanık beyanları ve diğer deliller somut olarak açıklanarak suçun öğeleri, kanıtlandığı kabul edilen olaylar denetime elverişli şekilde gösterilerek ve deliller tartışılarak mahkemenin ulaştığı sonuç sanık, müşteki, Cumhuriyet savcısı ve diğer okuyan herkesi tatmin edici olması gerekir.Mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık olması ve Yargıtay'ın bu işlevini yerine getirmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanığın eyleminin ve suçun ne olduğunun açık olarak gerekçeye yansıtılması gerekir.
+Somut olayda; kararın dayandığı tüm olguların, bu olgular değerlendirilerek mahkemenin ulaştığı sonuçların, hangi delilin ne gerekçe ile diğerine üstün tutulduğunun açık olarak hükmün gerekçesinde gösterilmesi ve mahkemece ulaşılan vicdani kanı sonucunda hukuki değerlendirilmenin yapılması gerekirken, mahkemece açıklanan hususlara uyulmayarak gerekçesiz hüküm kurulması,
+Bozmayı gerektirmiş ve müşteki vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA,
+2-Sanığın üzerine atılı Sermaye Şirketinin İflasını İstememek suçu yönünden Esas No : 2025/1319
+
+yapılan değerlendirmede;
+Türk Ticaret Kanunu’nun 376. (6762 sayılı TTK’nın 324.) maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumuna göre sanığın hukuki durumunun belirlenmesi gerektiği cihetle, hükme esas alınan 28.08.2023 tarihli bilirkişi raporunda, İİK'nın 345/a maddesi uyarınca, sanığın yetkilisi olduğu ... Restaurant Organizasyon Ltd.Şti.'nin, bilanço kayıtlarına göre; 31.12.2013 tarihi itibari ile şikayet tarihi olan 17.10.2014 tarihi ve 31.12.2014 tarihi itibari borca batık olduğu, borçlu şirketin aktif varlıkları toplamının, kısa ve uzun vadeli borçlarının toplamını karşılamadığı, İİK'nın 179. maddesi ile TTK'nın 376. maddesinde belirtilen iflas koşullarının oluştuğunun tespit edilmesi karşısında, sanığın üzerine atılı suçun unsurlarının oluştuğu anlaşıldığından, sübut bulan suçtan mahkumiyetine dair karar verilmesi gerekirken yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş ve müşteki vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 18.03.2025 tarihinde oy birliğiyle karar verildi.
