@@ -1,0 +1,22 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2024/2394
+KARAR NO: 2025/757
+KARAR TARİHİ: 19/03/2025
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 8. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 12/06/2024
+NUMARASI: 2024/347 2024/506
+DAVANIN KONUSU: 5464 S.K. Uy.Tacirlere Verilen Kurumsal Banka Ve
+K.Kartlarından Kaynaklanan (5411 S.K. 142/1 Hariç) (Menfi
+Tespit)
+Taraflar arasındaki davada İstanbul 8.Asliye Ticaret Mahkemesi ile İstanbul 12.Asliye Hukuk Mahkemesi Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+KARAR Dava,5464 S.K. Uy.Tacirlere Verilen Kurumsal Banka Ve K.Kartlarından Kaynaklanan (5411 S.K. 142/1 Hariç) (Menfi Tespit) talebine ilişkindir.
+İstanbul 12.Asliye Hukuk Mahkemesince,"... davacının İstanbul Ticaret Sicil Müdürlüğünün 30/11/2023 tarihli cevabi yazısına göre gerçek kişi tacir olması, davalının ise tüzel kişi tacir olması ve uyuşmazlığın her iki tarafın da ticari işletmesiyle ilgili hususlardan doğması sebebiyle, ticari dava niteliğindeki bu uyuşmazlığın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiğinden mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.
+İstanbul 8.Asliye Ticaret Mahkemesince,"...Uyuşmazlıkların çözümünde asıl olan bir davanın genel mahkemelerde görülmesidir. Özel mahkemede görüleceğine dair açık bir kanuni düzenleme bulunmayan her davanın, genel mahkemelerde görülmesi esastır. 2004 sayılı kanunn 89. maddesinin üçüncü fıkrasına istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasında görevli mahkeme konusunda kanunda özel bir düzenleme bulunmamaktadır. Buna göre davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle görevli mahkemenin asliye hukuk mahkemesi olduğu, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığının kabulü ile davaya bakma görevi asliye hukuk mahkemesine ait olduğundan(Yargıtay 11. Hukuk Dairesi'nin 06/11/2023 tarih ve 2023/5228 E., 2023/6468 K. Sayılı kararı), mahkememizin görevsiz, görevli mahkemenin İstanbul 12. Asliye Hukuk Mahkemesi olduğuna..." gerekçesiyle görevsizlik kararı verilmiştir.Dava, İİK 89/3. maddesi gereği davacıya gönderilen üçüncü haciz ihbarnamesine karşı açılan menfi tespit istemine ilişkindir.Yargıtay 11. Hukuk Dairesi' nin 2023/5228 Esas, 2023/6468 Karar sayılı BAM Daire kararları arasındaki uyuşmazlığın giderilmesine ilişkin içtihadında, 2004 sayılı Kanun'un 89 uncu maddesinin üçüncü fıkrasına istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasında, görevli mahkemenin; davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle Asliye Hukuk Mahkemesi olduğuna, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının görevin belirlenmesinde bir etkisinin bulunmadığına karar verilmiş ve kararlar arasındaki farklılık bu şekilde giderilmiştir.Her ne kadar daha önceki kararlarda Dairemizce farklı yönde değerlendirme yapılmış ve aksi yönde kararlar verilmiş olsa da, uyuşmazlığın giderilmesine ilişkin Yargıtay kararı uyarınca yapılan değerlendirmede, İİK 89/III maddesine istinaden gönderilen haciz ihbarnamesine karşı açılan menfi tespit davalarında, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının, görevin belirlenmesinde bir etkisinin bulunmadığına ve görevli mahkemenin, davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle, asliye hukuk mahkemesi olduğuna göre, davaya bakmak görevi İstanbul 12.Asliye Hukuk Mahkemesine ait bulunmaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 12.Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 19/03/2025 gününde oy birliği ile karar verildi.
+KANUN YOLU: Kesin olmak üzere
