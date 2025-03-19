@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/9715 E. , 2025/4976 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2767 E. 2021/1852 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin, “beraat kararı verilmesi gerektiğine, suçun unsurlarının oluşmadığına, mahkumiyete yeter delil bulunmadığına, suç işleme kastının bulunmadığına”; sanık ... müdafiinin temyiz isteminin ise ''beraat kararı verilmesi gerektiğine, suçun unsurlarının oluşmadığına, mahkûmiyete yeter delil bulunmadığına, suç işleme kastının bulunmadığına'' ilişkin olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanıklar hakkındaki delillerin birbirini etkileme ihtimali de bulunduğundan her iki sanık yönünden incelenerek, sanıklara yüklenen TCK'nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulu'nun 14.10.2021 tarihli, 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK'nın 150/3. maddesi uyarınca sanık ... müdafinin karar celsesinde hazır edilmesi gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, aynı Kanun'un 304/2-a maddesi uyarınca Urla 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 19.03.2025 tarihinde oy birliğiyle karar verildi.
