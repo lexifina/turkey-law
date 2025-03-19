@@ -1,0 +1,26 @@
+12. Ceza Dairesi 2021/5162 E. , 2025/3042 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2017/578 Esas., 2018/505 Karar
+SUÇ : Taksirle öldürme
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; sanık ve sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince sanık hakkında taksirle öldürme suçundan, 5237 sayılı TCK'nın 85/2, 62/1, 53/6. maddeleri uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına, sürücü belgesinin 1 yıl süre ile geri alınmasına karar verilmiş, sanık, sanık müdafi ve katılanlar vekilinin istinafı üzerine Bölge Adliye Mahkemesince istinaf talebinin kabulü ile 5271 sayılı Kanun’un 280 inci maddesinin ikinci fıkrası uyarınca ilk derece mahkemesi hükmünün kaldırılmasıyla yeniden yapılan yargılama sonucu sanık hakkında taksirle öldürme suçundan, 5237 sayılı TCK'nın 85/2, 62/1, 53/6 ve 63/1. maddeleri uyarınca 3 yıl 4 ay hapis cezası ile cezalandırılmasına, sürücü belgesinin 2 yıl süre ile geri alınmasına ve mahsubuna karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca sanık ve sanık müdafiinin temyiz istemlerinin esastan reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafinin temyiz isteminin; kararın usul ve yasaya aykırı olduğuna ilişkin, sanığın temyiz isteminin; kusur raporuna itiraz edildiğine, ölen sürücünün kusurlu olduğuna ilişkindir.
+
+III. OLAY VE OLGULAR
+1. İlk Derece Mahkemesince, dosyada mevcut belge ve bilgiler, soruşturma ve kovuşturma evrelerinde alınan beyanlarla birlikte dikkate alınarak yapılan değerlendirmede; 01.06.2016 günü saat 06:40 sıralarında gündüz vakti, bölünmüş, iki şeritli düz devlet karayolunda sürücü ...'in sevk ve idaresindeki ... plaka sayılı otomobil ile tali yoldan seyirle geldiği olay yerinde, orta refüj aralığını geçerek bölünmüş yolun Karapınar istikametine giriş yapmak istediğinde, Konya istikametinden Karapınar istikametine seyir halinde olan sürücü ...'ın sevk ve idaresindeki ... plaka sayılı kamyonetin sol ön köşe kesimi ile, otomobilin sağ ön yan kesiminin çarpışması neticesi dava konusu ...'ın ölümü, katılan ...'nın basit tıbbi müdahale ile giderilebilir şekilde, katılan ...'nin hayati tehlike geçirecek şekilde yaralanmasıyla sonuçlanan trafik kazasının meydana geldiği, kaza tespit tutanağında; otomobil sürücüsü ...'in 2918 sayılı KTK'nın 57/1-a. maddesi uyarınca kusurlu olduğunun belirtildiği, Adli Tıp Kurumu Ankara Trafik İhtisas Dairesi Başkanlığının 18/11/2016 tarihli adli raporunda: sürücü ...'in sevk ve idaresindeki otomobil ile olay yerine gelip bölünmüş yoldaki refüj aralığından karşı yol bölümüne geçmek istediğinde yola gereken dikkatini vermemiş, yolu etkin şekilde kontrol etmesi ve bu yol üzerinden gelen araçlara ilk geçiş hakkını verip güvenli ortam oluştuktan sonra yola giriş yapması gerekirken bunu yapmayıp, geldiği refüj aralığından yaklaşmakta olan aracın seyir yoluna yakın mesafeden girerek sebebiyet verdiği olayda dikkatsizliği, tedbirsizliği ve kurallara aykırı hareketleriyle asli kusurlu olduğunun mütalaa edildiği, Yerel Mahkemece, bir kişinin ölümü ve iki kişinin yaralanmasıyla sonuçlanan trafik kazasında sanığın asli kusurlu olduğu kabul edilerek, sanık hakkında 5237 sayılı TCK'nın 85/2. maddesindeki taksirle öldürme suçundan mahkûmiyet kararı verilmiştir.
+
+2. Bölge Adliye Mahkemesi tarafından duruşmalı yapılan inceleme neticesinde, kazada sanık sürücünün asli ve tam kusurlu olduğu kabul edilerek, olayın meydana geliş biçimi, kaza neticesinde bir kişinin ölümü ve iki yaralanması nedeniyle suçun işleniş şekli, kusur durumu ile hak ve nesafet kuralları da gözetilmek sureti ile alt sınırdan bir miktar uzaklaşılmak suretiyle cezalandırılmasına karar verilmiştir.
+
+IV. GEREKÇE ve KARAR
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin kararında sanık ve sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Konya 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+19.03.2025 tarihinde karar verildi.
