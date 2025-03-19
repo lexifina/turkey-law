@@ -1,0 +1,28 @@
+12. Ceza Dairesi 2025/180 E. , 2025/3001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/275 E., 2024/689 K.
+SUÇ : Trafik güvenliğini tehlikeye sokma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+2709 sayılı Türkiye Cumhuriyeti Anayasasının 40/2, 5271 sayılı CMK'nın 34/2, 231/3, 232/6. maddeleri gereğince, hüküm ve kararlarda, başvurulacak yasa yolu, süresi, başvuru yapılacak merci ile başvuru şeklinin anlaşılabilir nitelikte açıkça gösterilmesi zorunluluğuna rağmen, sanığa ilişkin hükme yönelik temyiz yoluna başvuru süresinin 1 hafta olduğu gözetilmeden, Mahkemece dosyanın esası hakkında karar verildikten sonra, hükmün yasa yolu kısmında temyiz yasa yoluna başvuru süresi iki hafta olarak belirtilerek yasa yolunun yanlış gösterilmesi suretiyle sanığın yanıltıldığının anlaşılması karşısında, sanık hakkında kurulan hükme yönelik sanık müdafinin yaptığı temyiz başvurusunun süresinde olduğu kabul edilerek yapılan incelemede;
+
+Dairemizce verilen bozma ilâmı üzerine mahkemece sanık hakkında kurulan hükmün; sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde 1412 sayılı CMUK'un 317. maddesindeki temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+Mahkemece sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, 5237 sayılı TCK'nın 179/3-2, 62/1, 50/3-1.a, 5272-4. maddeleri uyarınca 500,00 TL adli para cezası ile cezalandırılmasına ilişkin verilen kararın, sanık tarafından temyizi üzerine Dairemizin 01.12.2022 tarihli kararıyla bozulmasına karar verildiği, mahkemece bozma ilamına uyulmasına, basit yargılama usulü hükümlerinin sanık hakkında uygulanması yönünde karar verilerek sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, 5237 sayılı TCK'nın 179/3-2, 62/1, 50/3-1.a, 52/2-4 ile 5271 sayılı CMK'nın 251/3. maddeleri uyarınca 360,00 TL adli para cezası ile cezalandırılmasına karar verilmiş, sanık müdafinin itirazı üzerine Dairemizin 21.02.2024 tarihli ilâmı ile, kanun yolu incelemesinin itiraz merciince yapılması gerektiği gerekçesi ile incelenmeden iade kararı verildiği, mahkemece genel hükümler uyarınca yargılama yapılarak sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, 5237 sayılı TCK'nın 179/2, 62/1, 52/2.maddeleri uyarınca 500,00 TL adli para cezası ile cezalandırılmasına karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca sanık müdafinin temyiz istemi hakkında hükmün bozulmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafinin temyiz sebepleri; kararın hukuka ve yasalara aykırı olduğuna ilişkindir.
+
+III. OLAY VE OLGULAR
+Mahkemece, dosyada mevcut belge ve bilgiler, soruşturma ve kovuşturma evrelerinde alınan beyanlarla birlikte dikkate alınarak yapılan değerlendirmede; olay günü saat 03:05 sıralarında doktor raporuna göre 378,6 promil alkollü vaziyette olan sanığın sevk ve idaresindeki araç ile maddi hasarlı trafik kazası yaptığı anlaşılan olayda; sanık hakkında 5237 sayılı TCK'nın 179/3-2. Maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçundan mahkûmiyetine ilişkin kararın sanık tarafından temyizi üzerine Dairemizin 01.12.2022 tarihli ilâmıyla basit yargılama usulü hükümlerinin değerlendirilmesi gerektiğinden bahisle bozulmasına karar verilmesine üzerine Mahkemece, bozma ilamına uyulmasına, basit yargılama usulü hükümlerinin sanık hakkında uygulanması yönünde karar verilerek sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, 5237 sayılı TCK'nın 179/3-2, 62/1, 50/3-1.a, 52/2-4 ile 5271 sayılı CMK'nın 251/3. maddeleri uyarınca 360,00 TL adli para cezası ile cezalandırılmasına karar verilmiş, sanık müdafinin itirazı üzerine Dairemizin 21.02.2024 tarihli ilâmı ile, kanun yolu incelemesinin itiraz merciince yapılması gerektiği gerekçesi ile incelenmeden iade kararı verildiği, mahkemece genel hükümler uyarınca yargılama yapılarak sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, 5237 sayılı TCK'nın 179/3-2, 62/1, 50/3-1.a, 5272-4. maddeleri uyarınca 500,00 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
+
+IV. GEREKÇE ve KARAR
+Mahkemece, sanık hakkında basit yargılama usulü hükümleri uygulanarak trafik güvenliğini tehlikeye sokma suçundan mahkûmiyetine ilişkin verilen karara sanık müdafinin itirazı üzerine, genel hükümler uyarınca yargılama yapıldığı, sanığın savunmasının alındığı ve sanık hakkında trafik güvenliğini tehlikeye sokma suçundan, 5237 sayılı TCK'nın 179/3-2, 62/1, 50/3-1.a, 52/2-4. maddeleri uyarınca 500,00 TL adli para cezası ile cezalandırılmasına karar verildiği anlaşılmakla, tebliğnamede sanığın basit yargılama usulü hükümleri uygulanarak verilen karara karşı yaptığı itiraz konusunda bir karar verilmediği gerekçesi ile bozma öneren görüşe iştirak edilmemiştir.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, Osmaniye 4. Asliye Ceza Mahkemesinin kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık müdafinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye aykırı olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+19.03.2025 tarihinde karar verildi.
