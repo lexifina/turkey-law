@@ -1,0 +1,31 @@
+4. Hukuk Dairesi 2025/1703 E. , 2025/4637 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/1635 E., 2024/1627 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle;kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili; 14.05.2019 tarihinde davalı tarafından ZMMS poliçesi ile teminat altına alınan araçta yolcu konumunda bulunan aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren yasal faizi ile tahsilini talep etmiş, ıslahla talebini toplam 77.737,30 TL olarak belirlemiştir.
+II. CEVAP
+Davalı vekili; KTK m. 97 gereğince gerekli evraklarla usule uygun müracaat edilmediğini, maluliyet raporunun yetkili hastane tarafından düzenlenmediğini, davacının iyileşme süresi tamamlandıktan sonra yetkili üniversite hastanesinden rapor alınması gerektiğini, tazminat hesabının TRH 2010 Yaşam Tablosu esas alınarak yapılması gerektiğini, tarafların kusur durumunun belirlenmesi gerektiğini, faize dava tarihinden itibaren karar verilmesi gerektiğini, vekalet ücretinin 1/5 oranında olması gerektiğini belirtmiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile talebin kısmen kabulüne, 58.711,72 TL'nin 31.12.2019 tarihinden itibaren yasal faizi ile tahsiline karar verilmiştir.
+IV. İTİRAZ
+İtiraz Hakem Heyetinin 24.05.2020 tarih ve 2020/İHK-22127 sayılı kararı ile, Uyuşmazlık Hakem Heyeti kararının usul ve yasaya uygun olduğu gerekçesi ile itirazın reddine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+A. Bozma Kararı
+İtiraz Hakem Heyetinin yukarıda belirtilen kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine Daire'nin 28.03.2023 tarih ve 2022/8669 E.- 2023/4533 K. sayılı ilamında özetle; "Hükme esas kabul edilen raporda; kaza tarihinde 36 yaşında olan davacının TRH 2010 Tablosu'na göre muhtemel bakiye ömür süresi belirlenmeden, TRH 2010 Yaşam Tablosu'nda 99 yaşın esas alındığı gerekçesiyle, bu yaş baz alınarak "devre başı ödemeli belirli süreli rant formülü" üzerinden işleyecek/ bilinmeyen devre hesabının yapıldığı, davacı için, TRH 2010 Yaşam Tablosu'na göre muhtemel bakiye ömrün belirlenmesi ve tazminat hesaplamasının davalı lehine oluşan usuli kazanılmış haklar gözetilerek 2020 yılı verileri (işlemiş/işleyecek devre belirlemesi için) baz alınarak yapılması için, daha önce rapor düzenleyen bilirkişiden ek rapor alınıp, oluşacak sonuca göre (sürekli işgücü kaybı tazminat miktarı için davalı lehine oluşan usuli kazanılmış hak dikkate alınarak) karar verilmesi gerektiği, ayrıca İtiraz Hakem Heyetince davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/13 üncü maddesinin uygulanması gerektiği göz önüne alınarak hesaplanan vekalet ücretinin 1/5'i oranında ücrete hükmedilmesi (hesaplanan miktarın maktu vekalet ücretin altında kalmadığı da dikkate alınarak) gerekirken yazılı şekilde tam nispi vekalet ücretine hükmedilmesi ve davalı ... şirketi vekilinin bu yönleri amaçlayan itiraz başvurusunun reddinin doğru görülmediği" belirtilerek karar bozulmuştur.
+B. İtiraz Hakem Heyetince Bozmaya Uyularak Verilen Karar
+İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile Uyuşmazlık Hakem Heyeti kararına karşı, sigorta şirketi vekilinin yapmış olduğu itirazın kısmen kabulü ile Uyuşmazlık Hakem Heyeti'nin 22.05.2020 tarih K-2020/19849 sayılı kararının kaldırılmasına, talebin kısmen kabulü ile 54.690,78 TL bakiye sürekli iş göremezlik tazminatı ve 1.603,12 TL geçici bakıcı gideri tazminatı olmak üzere toplam 56.293,90 TL'nin 31.12.2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... şirketinden tahsili ile davacıya ödenmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; davacı vekili Av. ... ile yapılan protokol, sulh, feragatname ve ibraname ile; davacı ...’ nın % 4 malul olduğu kabul edilerek ve karşılıklı olarak mutabık kalınarak 18.680,00 TL ödeme yapıldığını ve davacının maluliyetin arttığına ilişkin herhangi bir rapor dosyaya ibraz edilmediğinden bakiye alacağın oluştuğuna ilişkin iddiaların kabul edilemez nitelikte olduğunu, maluliyet tespitinden sonra ödeme tarihindeki veriler dikkate alınarak yapılan ödemenin eksik olup olmadığı hususunun tespit edilmesi gerektiğini, bilirkişi raporunda TRH 2010 Yaşam Tablosundaki terminal yaş olan 99 yaşa kadar tazminat hesabı yapıldığını, oysa bakiye ömür süresine göre hesaplama yapılması gerektiğini, geçici bakıcı giderinin Trafik Sigortası Genel Şartları A.5.b maddesi gereği sağlık gideri teminatı kapsamında olduğunu ve sağlık gideri teminatının ise SGK’nın sorumluluğunda bulunduğunu, kusur raporu alınması gerektiğini, tazminattan hatır taşıması ve müterafik kusur indirimi yapılması gerektiğini, vekalet ücretinin 1/5 olarak verilmesi gerektiğini belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... şirketi tarafından ZMSS poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacı yolcunun sürekli iş göremezlik tazminatı talebine ilişkindir.
+Temyizen incelenen kararın bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı, bozma üzerine alınan 07.11.2024 tarihli hesap raporunun mevzuata uygun olduğu anlaşılmakla; temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VII. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+
+Aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine,
+Dosyanın mahkemeye gönderilmesine,19.03.2025 tarihinde oy birliğiyle karar verildi.
