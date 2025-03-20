@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2024/16641 E. , 2025/5044 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/17 E., 2018/704 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanığın temyizinin kamera görüntülerinde somut delil olmadığına, suçu işlemediğine yönelik olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz sebepleri reddedilmiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Konya 4. Asliye Ceza Mahkemesinin, 2012/1474 Esas – 2013/1007 Karar sayılı mahkûmiyetine konu suçun TCK'nın 157/1. maddesinde düzenlenen dolandırıcılık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alınan bu suçtan dolayı uyarlama yargılaması yapılıp 30.06.2017 tarihli ek kararı ile uzlaşmanın sağlandığından bahisle sanık hakkında düşme kararı verildiğinin anlaşılması karşısında, suç tarihi itibari ile adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkûmiyet kaydı bulunmayan sanık hakkında tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303/1-h maddesi gereği düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı Kanun'un 58. maddesinin uygulanmasına ilişkin kısım çıkarılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Konya 14. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.03.2025 tarihinde oy birliğiyle karar verildi.
