@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2025/517 E. , 2025/5063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/905 E., 2024/1045 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1.maddesi gereği temyiz isteklerinin süresinde olduğu, 294/1.maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinde " Temyiz ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinde ise " Temyiz eden hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır, temyiz sebebi ancak hükmün hukukî yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek sanık ...'in temyiz isteminin, kararı temyiz ettiğine, sanık ... müdafiinin temyiz isteminin, TCK'nın 145.maddesi uyarınca ceza verilmesine yer olmadığına karar verilmesi gerektiğine, mükerrirlik koşullarının oluşmadığına, sanık ... müdafinin temyiz isteminin, beraat kararı verilmesi gerektiğine, etkin pişmanlık, değer azlığı ve tekerrür hükümlerinin hatalı uygulandığına, sanık ... müdafinin temyiz isteminin, sanık hakkında beraat veya ceza verilmesine yer olmadığı kararı verilmesi gerektiğine ve lehe hükümlerin uygulanmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla mahkûmiyet kararları hukuka uygun bulunduğundan, sanıklar müdafileri ve sanık ...'in yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Çorlu 1. Asliye Ceza Mahkemesinin kararlarına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, aynı Kanun'un 304/4. maddesi uyarınca Çorlu 1. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.03.2025 tarihinde oy birliğiyle karar verildi.
