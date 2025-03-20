@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "esas_no": "2024/1476",
+  "karar_no": "2025/513",
+  "decision_date": "2025-03-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1133190500",
+  "source_id": "1133190500",
+  "source_sha256": "bb2c5e41bc960c241a7f5c5c7198b0f586a5cfbed240ab4f1b527fa1651d9cc4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1133190500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
