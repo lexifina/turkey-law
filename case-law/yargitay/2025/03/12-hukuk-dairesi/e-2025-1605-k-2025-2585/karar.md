@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/1605 E. , 2025/2585 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Balıkesir 2. İcra Hukuk Mahkemesinin 30.03.2023 tarih ve 2022/681 E. - 2023/215 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 29.05.2024 tarih ve 2023/1524 E. - 2024/1435 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı asilin kimliği ekli 13.02.2025 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacının davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 18.03.2025 tarihinde oy birliğiyle karar verildi.
