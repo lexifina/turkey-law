@@ -1,0 +1,28 @@
+8. Ceza Dairesi 2024/4187 E. , 2025/2385 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/699 E., 2023/1059 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü;
+
+I.HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı
+Bilecik Ağır Ceza Mahkemesinin, 27.10.2022 tarihli ve 2022/315 Esas, 2022/361 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188/3 ve 58/6-7 maddeleri uyarınca 10 yıl hapis ve 20.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına, cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı
+Bursa Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 18.05.2023 tarihli ve 2023/699 Esas, 2023/1059 Karar sayılı kararı ile ''Sanık hakkında TCK'nın 58. maddesi uygulanırken, tekerrüre esas alınan Balıkesir 1. Asliye Ceza Mahkemesinin 2011/124 Esas, 2012/509 Karar sayılı ve 19/12/2012 tarihinde kesinleşen ilama göre sanığın 2. kez mükerrir olmasına rağmen, Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'nun 108/3. maddesi gereğince 2. Kez tekerrür hükümlerinin uygulanmasının kararda gösterilmemiş olması aleyhe istinaf talebi olmaması nedeniyle sadece eleştirilmekle'' istinaf başvurusunda bulunan sanık ve müdafinin ileri sürdüğü istinaf nedenleri yerinde görülmemiş olmakla, CMK'nın 280/1-a maddesi gereğince istinaf başvurularının esastan reddine ve sanığın tutukluluk halinin devamına karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık Müdafinin Temyiz İstemleri
+Delillerin hatalı değerlendirildiğine, yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Dava dosyası kapsamına göre, iletişimin tespiti ve fiziki takip tutanakları kapsamında sanıkla irtibat sağlayarak uyuşturucu madde temini için buluşmanın gerçekleştiği market önü ve civarında tedirgin hareketler sergileyen ...'nın market çevresinde yürüdüğü ve dükkanın önünde bir şahıs ile sohbet ettiği ve sanık ...'in araçla gelip diğer temyiz dışı sanık ... ile tokalaşmak suretiyle alışveriş yaptıklarının görülmesi üzerine kollukça şahısların yanına gidildiği, ... ve ...'nın tedirgin davranışlar sergilemesi üzerine şahıslar üzerinde kaba üst araması yapıldığı, ... pantolon cebinde yer alan metamfetamin maddesini rızaen kolluk görevlilerine teslim ettiği ve muhafaza altına alındığı iddiasına ilişkin olarak;
+1.Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, arama kararı, fiziki takip tutanağı, iletişimin dinlenmesi ve kayda alınmasına ilişkin tutanaklar, uzmanlık raporu, tutanak mümzilerinin tanık sıfatıyla alınan ifadeleri ile dava dosyası kapsamındaki tüm deliller birlikte değerlendirildiğinde suçun vasfına, sübutuna, delillerin hukuka uygun olarak toplandığına ilişkin takdirlerinde bir isabetsizlik bulunmadığı, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği, sanığın uyuşturucu madde ticareti yaptığına dair kabulde bir isabetsizlik bulunmadığı tespit edilmekle, sanık müdafinin temyiz istemi yerinde görülmemiş, düzeltme nedeni dışında hukuka aykırılık bulunmamıştır.
+2. Yargıtay Ceza Genel Kurulu'nun 23/01/2018 tarihli 2017/12-463 Esas 201/20 Karar ve 04/10/2018 tarihli 2015/8-656 Esas 2018/404 Karar sayılı içtihadında değinildiği üzere 5237 sayılı Kanun'un 52/4. maddesinde yer alan hüküm gereğince, kararda, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin gözetilmemesi hukuka aykırı görülmüş ise de bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenle Yargıtay Cumhuriyet Başsavcılığının 2023/85378 numaralı Tebliğname yerinde görüldüğünden, Bursa Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 18.05.2023 tarihli ve 2023/699 Esas, 2023/1059 Karar sayılı kararının, 5271 sayıı Kanun’un 302/2-4. maddesi gereği BOZULMASINA, bu hususun yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, Bilecik Ağır Ceza Mahkemesinin hüküm fıkrasının 4. maddesinde "ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına" tümcesinin eklenmesi suretiyle, Tebliğname’ye uygun olarak oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Bilecik Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.03.2025 tarihinde karar verildi.
