@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2024/10179 E. , 2025/4614 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Taraflar arasındaki Kurum işlemi iptali davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne ve duruşmanın düzenlendiği 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369. maddesinde sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliğinin 18. maddeleri uyarınca yapılan ön incelemede; davacı vekilinin temyiz dilekçesinin davalı Kuruma tebliğ edilmediği anlaşılmıştır.
+"7201 sayılı Tebligat Kanunu’nun “elektronik tebligat” başlıklı 7/a maddesi; “Aşağıda belirtilen gerçek ve tüzel kişilere tebligatın elektronik yolla yapılması zorunludur. “...11. İdareleri, kamu iktisadi teşebbüslerini veya sermayesinin yüzde ellisinden fazlası kamuya ait diğer ortaklıkları; adli ve idari yargı mercileri, icra müdürlükleri veya hakemler nezdinde vekil sıfatıyla temsile yetkili olan kişilerin bağlı bulunduğu birim…” düzenlemesini, aynı Kanun’un 11. maddesi ise “Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir. Eğer tebligat birden fazla vekile yapılmış ise bunlardan ilkine yapılan tebliğ tarihi asıl tebliğ tarihi sayılır…” düzenlemesini içerdiğinden, davacı vekilinin temyiz dilekçesinin, vekil adı tebliğ mazbatasında belirtilmek suretiyle davalı Kurumun ilgili birimine tebliğ edilmesi için dosyanın Mahkemesine geri çevrilmesine karar verilmiştir.
+Bu itibarla yukarıda belirtildiği şekilde, 7201 sayılı Tebligat Kanunu’nun “elektronik tebligat” başlıklı 7/a maddesi ve 11. maddesi uyarınca, davacı vekilinin temyiz dilekçesinin, vekil adı tebliğ mazbatasında belirtilmek suretiyle davalı SGK Başkanlığının ilgili birimine (SGK Başkanlığı UETS hesabına vekil adı da tebliğ mazbatasında belirtilmek üzere) tebliği ile sözü geçen eksiklik tamamlanmasından sonra dosyanın Daireye gönderilmesi gerekir.
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+24.03.2025 tarihinde oy birliğiyle karar verildi.
