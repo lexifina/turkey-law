@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2023/6388 E. , 2025/2391 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/882 E., 2023/123 K.
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 19.01.2023 tarihli ve 2021/882 Esas, 2023/123 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+Gerekçeli kararın sanık müdafiine 08.02.2023 tarihinde tebliğ edildiği, sanık müdafiinin ise 06.02.2023 tarihinde meydana gelen deprem nedeniyle 01.05.2023 tarihinde temyiz talebinde bulunduğu, 120 Nolu Olağanüstü Hal Kapsamında Yargı Alanında Alınan Tedbirlere İlişkin Cumhurbaşkanlığı Kararnamesi ile Hakimler ve Savcılar Kurulunun 12.02.2023 tarihli Deprem Kapsamında Alınan Tedbirler konulu yazıları ile deprem bölgelerinde bulunan vatandaşlar açısından 06.04.2023 tarihine kadar (bu tarih dahil) sürelerin durduğu dikkate alındığında sanık müdafiinin kanuni süresi içerisinde temyiz talebinde bulunmadığı anlaşılmışsa da, gerekçeli kararın sanığa tebliğ edilmediği, ayrıntıları Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı kararında belirtildiği üzere; Ceza yargılamasında adil yargılanma hakkının bir parçası olarak etkin başvuru yolu, İnsan Hakları Avrupa Sözleşmesinin 13. maddesi ve 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 34/2. maddesi, 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 11/son maddesi ile 5271 sayılı Kanun'un 35/2. maddesindeki düzenlemeler ve müdafii ile vekil arasındaki farklılıklar da gözetildiğinde; sanığın ve müdafiinin yokluğunda verilen hükmün müdafiiden başka, kamu davasının tarafı, süjesi, cezanın sorumlusu kısacası ilgilisi olan sanığa da ayrıca tebliğ edilmesi gerekmektedir. Sanığın, müdafiinin kusurlu davranışı ile kanun yolu başvuru süresini geçirmiş olması, sanığa 7201 sayılı Kanun'un 11/son maddesi uyarınca gerekçeli kararın tebliğ edilmediği de göz önüne alınmakla, Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından sanığa yasal ihtaratları içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükmü gerekçeli olarak temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 24.03.2025 tarihinde karar verildi.
