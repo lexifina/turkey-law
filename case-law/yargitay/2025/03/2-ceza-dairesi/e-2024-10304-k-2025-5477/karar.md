@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2024/10304 E. , 2025/5477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/164 E., 2023/480 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Küçükçekmece 4.Sulh Ceza Mahkemesinin 2010/217 Esas, 2012/1930 Karar sayılı Küçükçekmece 2. Asliye Ceza Mahkemesinin 2012/200 Esas, 2012/1086 Karar sayılı Küçükçekmece 7. Asliye Ceza Mahkemesinin 2013/458 Esas, 2013/707 Karar sayılı hükümlerden hangi hükmün tekerrüre esas alındığının belirtilmemesi karşısında; 5275 sayılı Kanun'un 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, ilâmların tamamının tekerrüre esas alınması ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321/1. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322/1. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı Kanun'un 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine "Küçükçekmece 7. Asliye Ceza Mahkemesinin, 02.07.2013 tarihli ve 2013/458 Esas, 2013/707 Karar sayılı kararı ile hırsızlık suçundan verilen 1 yıl 8 ay hapis cezası tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresi eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.03.2025 tarihinde oy birliğiyle karar verildi.
