@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/5476 E. , 2025/5433 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1062 E., 2020/1729 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 19.10.2020 tarihli ve 2020/1062 Esas, 2020/1729 Karar sayılı kararının, sanık ... müdafii, sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+1- 5271 sayılı Ceza Muhakemesi Kanunu’nun 293/2. maddesinde yer alan "Hüküm, temyiz eden Cumhuriyet Savcısına veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin Bölge Adliye Mahkemesince öğrenilmesinden itibaren gerekçe, yedi gün içinde tebliğ edilir. "şeklindeki düzenleme karşısında; hüküm yokluğunda verilen sanık ... müdafine Bölge Adliye Mahkemesi gerekçeli kararının aynı Kanun'un 295/1. maddesi uyarınca "7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin" ihtaratı ile tebliğ edilmesi zorunluluğuna uyulmaması nedeniyle gerekçeli kararın sanık müdafine usulüne uygun şekilde tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklendikten ve ek Tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+2-Temyiz incelemesine konu 19.10.2020 tarihli gerekçeli kararın, kamu davasına katılan sıfatı ile taraf olan ve hükmü temyize hak ve yetkisi bulunan ...’ya tebliğ edildiğine dair dava dosyasında herhangi bir tebligat evrakına rastlanılmadığından, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde katılana tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda katılanın temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.03.2025 tarihinde oy birliğiyle karar verildi.
