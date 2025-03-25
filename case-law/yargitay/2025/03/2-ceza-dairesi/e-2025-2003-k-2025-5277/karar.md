@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2025/2003 E. , 2025/5277 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/1073 E., 2025/2 K.
+SUÇLAR : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düşme, onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I. Konut Dokunulmazlığının İhlâli Suçundan Kurulan Hükmün Temyiz İncelemesi
+Sanığın eyleminin 5237 sayılı Kanun'un 116/1, 119/1-c maddelerinde düzenlenen suçu oluşturduğu, bu suç için aynı Kanun’un 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımının, 18.08.2010 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II. Hırsızlık Suçundan Kurulan Hükmün Temyiz İncelemesi
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Bozma öncesi yapılan yargılamada, sanığın 3 yıl 6 ay hapis cezasıyla cezalandırıldığı ve anılan hüküm aleyhine bir temyiz istemi bulunmadığı, sanık hakkında tayin olunan 5 yıl hapis cezasının 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 326/son maddesi uyarınca kazanılmış hak gereği sonuç olarak 3 yıl 6 ay hapis cezası üzerinden infazının yapılmasına karar verilmesi ile yetinilmesi gerekirken, sanığın öncelikle neticeten 3 yıl 6 ay hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından "Sanık hakkında 1412 sayılı CMUK'nın 326/son. maddesi uyarınca bozma öncesi hırsızlık suçu nedeniyle verilen 3 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, CEZASININ KAZANILMIŞ HAK OLARAK HÜKMÜN İNFAZINDA ESAS ALINMASINA," ibaresi çıkarılarak yerine "... 1412 sayılı Kanun'un 326/son maddesi uyarınca sanığın cezasının 3 yıl 6 ay hapis cezası üzerinden infazına" ibaresi eklenmek suretiyle, diğer yönleri usûl ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının. Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.03.2025 tarihinde oy birliğiyle karar verildi.
