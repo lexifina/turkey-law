@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/3234 E. , 2025/5475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/4000 E. 2024/2886 K.
+SUÇ : Hırsızlık
+HÜKÜM: İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, “mahkûmiyete yeter delil bulunmadığına şüpheden sanığın faydalanması gerektiğine' sanığın ise ''eksik araştırma yapıldığına'' ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık ve müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+İkinci kez mükerrer olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirine mahkemesince karar verilemeyeceği, bu hususun 5275 sayılı Kanun'un 108/4. maddesi uyarınca, infaz hakiminin görevi kapsamında infaz aşamasında değerlendirilebileceği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararının 5271 sayılı Kanun’un 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303. maddesi gereği hükmün tekerrür hükümlerinin uygulanmasına ilişkin kısmından denetimli serbestlik tedbirinin uygulanmasına ilişkin bölüm çıkarılmak suretiyle 5271 sayılı Kanun'un 302/1. maddesi uyarınca usul ve yasaya uygun olan Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca Yenişehir 1.Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.03.2025 tarihinde oy birliğiyle karar verildi.
