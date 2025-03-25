@@ -1,0 +1,34 @@
+T.C.
+İSTANBUL
+16. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2024/363 Esas
+KARAR NO:2025/230
+
+DAVA:Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ:10/06/2024
+KARAR TARİHİ:25/03/2025
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkilinin meşru hamili ve alacaklısı bulunduğu ... A.Ş., ... Şubesi'ne ait, Keşidecisi ... A.Ş , ... seri numaralı, 04/05/2024 keşide tarihli, 200.000,00-TL bedelli 1 bir adet çekin kaybolduğunu beyanla çekin zayi nedeniyle iptalini ve ödeme yasağı kararı verilmesini talep etmiştir.
+DELİLLER , TAHKİKAT VE GEREKCE :
+Dava ; zayii nedeniyle çek iptali davasıdır.
+Davacı vekili davaya konu 1 adet çek ile ilgili tüm delil ve belgelerini dosyaya ibraz etmiş, zayii olduğunu bildirdiği çeke ait ilanlar yapılmış ve ilana ait gazete nüshaları dosyaya ibraz edilmiştir.
+Mahkememizce muhatap bankaya yazılan müzekkere cevabında davaya konu çekin ibraz edilmediği bilgisi verilmiştir.
+Dosyaya sunulan çek örneği uyarınca talep edenin yetkili hamil olduğu görülmüştür.
+3 aylık yasal sürenin dolduğu ve bu süre içerisinde çekin ibraz edilmediği gibi itiraz edenin de bulunmadığı anlaşılmıştır.
+Bu nedenlerle davanın kabulüne ve çekin iptaline karar vermek gerekmiştir.
+HÜKÜM : Gerekçede açıklandığı üzere :
+1-Davanın KABULÜ ile,
+.... A.Ş., ... Şubesi'ne ait, Keşidecisi ... A.Ş , ... seri numaralı, 04/05/2024 keşide tarihli, 200.000,00-TL bedelli 1 adet çekin ZAYİ NEDENİYLE İPTALİNE,
+2-Karar tarihi itibariyle alınması gerekli 615,40-TL maktu karar ve ilam harcından davacı tarafından yatırılan 427,60-TL harcın mahsubu ile bakiye 187,80-TL'nin talep edenden alınarak Hazineye irat kaydına,
+3-Talep eden tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Bakiye gider avansının karar kesinleştiğinde ve talep halinde ilgili tarafa iadesine,
+Dair, talep eden vekilinin yokluğunda , karşı gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere istinaf dilekçesi sunulmak suretiyle İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.25/03/2025
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
