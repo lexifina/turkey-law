@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2024/7976 E. , 2025/2686 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Ankara 1.İcra Hukuk Mahkemesinin 02.10.2023 tarih ve 2023/1100 E. - 2023/1164 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu, Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesinin 09.10.2024 tarih ve 2024/1691 E. - 2024/1337 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra, vekaletnamede yetkisi olduğu görülen davacı vekilinin 25.03.2025 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacı vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın 6100 sayılı HMK'nın 310/3. maddesi uyarınca İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 26.03.2025 tarihinde oy birliğiyle karar verildi.
