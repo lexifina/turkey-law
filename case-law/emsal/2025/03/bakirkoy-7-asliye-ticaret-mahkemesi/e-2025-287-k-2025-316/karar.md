@@ -1,0 +1,26 @@
+T.C. BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2025/287 Esas
+KARAR NO : 2025/316
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (...))
+DAVA TARİHİ : 25/03/2025
+KARAR TARİHİ : 26/03/2025
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 26/03/2025
+- HMK'nun "Dava Şartlarının İncelenmesi başlıklı 115. maddesi; "(1) Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. (2)Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder. (3)Dava şartı noksanlığı, mahkemece, davanın esasına girilmesinden önce fark edilmemiş, taraflarca ileri sürülmemiş ve fakat hüküm anında bu noksanlık giderilmişse, başlangıçtaki dava şartı noksanlığından ötürü, dava usulden reddedilemez." hükmünü amirdir.
+Tüm dosya kapsamı ve davacının iddiası ile dava konusu çeklerin davacının çek hesabına ait olduğu ve davacının işbu davayı keşideci (hesap sahibi) sıfatı ile açtığı, hamil sıfatı ile açmadığı anlaşılmıştır.
+Mahkememizce de benimsenen birçok yerleşik Yargıtay kararında belirtildiği gibi TTK nun 651. maddesinde genel hüküm ve özel hüküm niteliğindeki TTK. nun 818/s maddesi yollamasıyla 757. maddesi uyarınca ancak hamilin zayi nedeniyle çek iptal davası açabileceği ve keşideci olan davacının dava açma (aktif husumet) ehliyeti olmadığı anlaşılmıştır.
+Zayi olmuş çekler hakkında keşideci, ibraz süresi geçtikten sonra çekten cayabilir veya çekte imzası yoksa her zaman muhatap banka şubesini çekteki imzanın kendisine ait olmadığı yönünde uyarabilir veyahut hamile karşı menfi tespit davası veyahut da lehtara karşı menfi tespit ve/veya istirdat davası açabilir.
+Davacı, çek hesabı sahibi olduğundan hesap sahibi tarafından zayi nedeni ile iptal davası açılamaz. HMK nun 114/1-d (tarafların, taraf ve dava ehliyetine sahip olmaları dava şartıdır) ve HMK nun 115/2. maddeleri gereğince dava şartlarından olan bu hususun sonradan giderilmesi mümkün olmadığından dava şartı yokluğu nedeniyle davanın usulden reddine ilişkin aşağıdaki hükmün kurulması gerekmiştir.
+HÜKÜM : yukarıda açıklanan nedenler uyarınca ;
+1-TTK'nun 818/1-s yollamasıyla TTK.757 maddesine göre iptal talebi hamile ait olduğundan, keşideci olan davacının dava açma hakkının bulunmaması sebebi ile usulden reddine,
+2-Alınması gerekli harç peşin alındığından başkaca harç alınmasına yer olmadığına,
+3-Davacının yaptığı yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Kararın kesinleşmesine kadar yapılan yargılama giderlerinin davacı tarafça peşin olarak yatırılan yargılama gider avansından mahsubu ile bakiye kısmın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, 6100 sayılı HMK'nun 342 ve 345.maddeleri gereğince karşı tarafın sayısı kadar örnek eklenmek suretiyle tebliğden itibaren 2 haftalık süre içerisinde mahkememize verilecek dilekçe ile İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere davacının yokluğunda dosya üzerinde yapılan inceleme sonucunda karar verildi.26/03/2025
+
+Katip ...
+¸
+
+Hakim ...
