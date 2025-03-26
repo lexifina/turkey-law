@@ -1,0 +1,33 @@
+3. Ceza Dairesi 2022/16675 E. , 2025/9536 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/388 E., 2020/789 K.
+İLK DERECE MAHKEMESİ : Nevşehir 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/158 E., 2019/159 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5237 sayılı TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, 5237 sayılı TCK’nın 221/4-son cümlesi, 221/5 62, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği reddine karar verilmekle,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/970 sayılı Kararı ile onanarak kesinleşen, Yargıtay (Kapatılan) 16. Ceza Dairesinin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 sayılı Kararında ve Dairemizin de müstakar kararlarında açıklandığı üzere;
+
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır. Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir.
+
+Silahlı örgüte üyelik suçunun oluşabilmesi için örgütle organik bağ kurulması ve kural olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylem ve faaliyetlerin bulunması aranmaktadır. Ancak niteliği, işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığı, örgütün amacı ve menfaatlerine katkısı itibariyle süreklilik, çeşitlilik ve yoğunluk özelliği olmasa da ancak örgüt üyeleri tarafından işlenebilen suçların faillerinin de örgüt üyesi olduğunun kabulü gerekir. Örgüte sadece sempati duymak ya da örgütün amaçlarını, değerlerini, ideolojisini benimsemek, buna ilişkin yayınları okumak, bulundurmak, örgüt liderine saygı duymak gibi eylemler örgüt üyeliği için yeterli değildir. (Evik, Cürüm İşlemek İçin Örgütlenme, S. 383 vd.)
+
+Örgüte bilerek ve isteyerek katılması, katıldığı örgütün niteliğini ve amaçlarını bilmesi, onun bir parçası olmayı istemesi, katılma iradesinin devamlılık arz etmesi gerekir. Örgüte üye olan kimse, bir örgüte girerken örgütün kanunun suç saydığı fiilleri işlemek amacıyla kurulan bir örgüt olduğunu bilerek üye olmak kastı ve iradesiyle hareket etmelidir. Suç işlemek amacıyla kurulmuş örgüte üye olmak suçu için de saikin "suç işlemek amacı" olması aranır (Toroslu Özel Kısım S. 263-266, Alacakaptan Cürüm İşlemek İçin Örgüt S. 28, Özgenç Genel Hükümler S. 280).
+Suç örgütünün tanımlanıp yaptırıma bağlandığı 5237 sayılı Kanun'un 220 nci maddesinin yedinci fıkrasında yardım fiiline yer verilmiştir. “Örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım eden kişinin, örgüt üyesi olarak” cezalandırılacağı belirtilmiş, anılan normun konuluş amacı, gerekçesinde; “örgüte hakim olan hiyerarşik ilişki içinde olmamakla beraber, örgütün amacına bilerek ve isteyerek hizmet eden kişi, örgüt üyesi olarak kabul edilerek cezalandırılır.” şeklinde açıklanmış, 765 sayılı mülga Türk Ceza Kanunu'nun sistematiğinden tamamen farklı bir anlayışla düzenlenen maddede yardım etme fiilleri de örgüt üyeliği kapsamında değerlendirilerek, bağımsız bir şekilde örgüte yardım suçuna yer verilmemiştir.
+
+Yardım fiilini işleyen failin örgütün hiyerarşik yapısına dahil olmaması, yardımda bulunduğu örgütün 5237 sayılı Kanun'un 314 üncü maddesi kapsamında silahlı terör örgütü olduğunu bilmesi, yardımın örgütün amacına hizmet eder nitelikte bulunması yardım ettiği kişinin örgüt yöneticisi ya da üyesi olması gereklidir. Yardımdan fiilen yararlanmak zorunlu değildir. Örgütün istifadesine sunulmuş olması ve üzerinde tasarruf imkanının bulunması suçun tamamlanması için yeterlidir.
+
+Yardım fiilleri örgüte silah sağlama ve terörün finansmanı dışında tahdidi olarak sayılmamıştır. Her ne surette olursa olsun örgütün hareketlerini kolaylaştıran ve yaşantısını sürdürmeye yönelik eylemler yardım kapsamında görülebilir (Yargıtay Ceza Genel Kurulu 11.11.1991 tarih, Esas 9-242, Karar 305). Yardım teşkil eden hareketin başlı başına suç teşkil etmesi gerekmez. Yardım bir kez olabileceği gibi birden çok şekilde de gerçekleşebilir. Ancak yardım teşkil eden faaliyetlerde devamlılık, çeşitlilik veya yoğunluk var ise örgüt üyesi olarak da kabul edilebilecektir.
+
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Örgütün operasyonel eylemlerinden önce ve sonra üniversite eğitimi döneminde barınma amaçlı örgüt evlerinde kalması dışında ve 2014 yılı başlarında örgüt ile irtibatını kestiğini beyan eden herhangi bir örgütsel özel konum ya da faaliyeti saptanamayan sanığın, örgüt sempatizanı olmak boyutunu aşarak örgütün hiyerarşik yapısına organik bağla dahil olmak suretiyle müsned suçu işlediğine ilişkin mahkumiyetini gerektirir kesin ve yeterli delil elde edilemediğinin anlaşılması karşısında, ispat edilemeyen atılı suçtan beraatine karar verilmesi gerekirken delil ve olguların takdirinde yanılgıya düşülerek yerinde olmayan gerekçe ile yazılı şekilde mahkumiyet hükmü kurulması hukuka aykırıdır.
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname’ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Nevşehir 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.03.2025 tarihinde oy birliğiyle karar verildi.
