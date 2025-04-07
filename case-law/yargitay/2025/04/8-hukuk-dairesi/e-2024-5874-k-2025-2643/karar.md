@@ -1,0 +1,18 @@
+8. Hukuk Dairesi 2024/5874 E. , 2025/2643 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+SAYISI : 2015/159 E., 2022/10 K.
+
+Taraflar arasındaki davadan dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davacı ...'ın davasının kabulüne, diğer davacıların davalarının reddine karar verilmiştir.
+
+Kararın davacı ... ve arkadaşları vekili, davacı ... ve arkadaşları vekili, davalı ... vekili tarafından temyiz edilmesi üzerine, Dairenin 25.03.2024 tarihli ve 2022/5633 Esas, 2024/2050 Karar sayılı ilamı ile İlk Derece Mahkemesi kararının onanmasına karar verilmiştir.
+
+Davacı ... ve arkadaşları vekili, davacı ... ve arkadaşları vekili tarafından Dairece verilen kararın düzeltilmesi istenilmiş olmakla; kesinlik, süre ve diğer usul eksiklikler yönünden yapılan ön inceleme sonucunda, karar düzeltme dilekçesinin kabulüne karar verildikten ve Tetkik Hakimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+KARAR
+Dosya muhtevasına, dava evrakı ile tutanaklar münderecatına, Yargıtay ilâmında açıklanan gerektirici sebeplere göre yerinde olmayan ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 440 ıncı maddesinde yazılı hallerden hiçbirisine uymayan karar düzeltme istemlerinin REDDİNE,
+
+1086 sayılı Kanun'un 442 nci maddesi uyarınca takdiren 3.330,00'ar TL para cezasının karar düzeltme isteyenlerden ayrı ayrı alınarak Hazineye irat kaydına,
+
+891,50'şer TL peşin harcın ret harcına mahsubu ile kalan 391,60'ar TL'nin karar düzeltme isteyenlerden ayrı ayrı alınmasına,
+07.04.2025 tarihinde oy birliğiyle karar verildi.
