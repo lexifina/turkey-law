@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2025/1820 E. , 2025/5013 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 85. Asliye Ceza Mahkemesiyle Kahramanmaraş 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+Kahramanmaraş 6. Asliye Ceza Mahkemesinin, 21.10.2024 tarihli ve 2024/680 Esas, 2024/749 Karar sayılı ilamı ile verilen yetkisizlik kararına karşı müşteki vekili tarafından 18.11.2024 tarihli dilekçe ile itiraz edildiği ancak itirazın karara bağlanmadığı anlaşılmakla; CMK'nin 18/3. maddesi uyarınca Kahramanmaraş 6. Asliye Ceza Mahkemesince verilen yetkisizlik kararının itirazı kabil kararlardan olduğu, yapılan itirazın mercince değerlendirilmesi gerektiği, bu cihetle yetkisizlik kararının henüz kesinleşmediği ve bu suretle ortada çözümü gereken yetki ihtilafının henüz doğmadığı anlaşılmakla;
+Dava dosyasının merciince değerlendirilip karar verilmek üzere incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE, 07.04.2025 tarihinde karar verildi.
