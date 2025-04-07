@@ -1,0 +1,35 @@
+T.C. BAKIRKÖY 8. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2025/160 Esas
+KARAR NO : 2025/287 Karar
+
+DAVA KONUSU : Kıymetli Evrak İptali
+DAVA TARİHİ : 20/02/2025
+KARAR TARİHİ : 07/04/2025
+KARARIN YAZILDIĞI TARİH : 18/04/2025
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali davasının yapılan açık yargılaması sonunda,
+TALEP: Talep eden vekili tarafından sunulan dava dilekçesinde özetle; dava konusu çekin kaybolmak suretiyle zayi olduğunu, yapılan tüm araştırmalara rağmen ilgili çekin bulunamadığını, bahse konu çeklerin 3. Kişilere ödenmesini engellemek amacıyla ödeme yasağı konulmasını, yargılama sonucunda çeklerin iptaline karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava; TTK'nın 818/1-s maddesi atfıyla aynı yasanın 757 ve takip eden maddelerine göre açılan zayi nedeniyle çek iptali istemine ilişkin çekişmesiz yargı işidir.
+Talep eden vekili tarafından 25/03/2025 tarihinde sunulan feragat dilekçesi ile feragat talebinde bulunulduğu görülmüştür.
+HMK madde 307 hükmü;"Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir. "
+HMK madde 309 hükmü; "Feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. (2) Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. (3) Kısmen feragat veya kabulde, feragat edilen veya kabul edilen kısmın, dilekçede yahut tutanakta açıkça gösterilmesi gerekir.(4) Feragat ve kabul, kayıtsız ve şartsız olmalıdır. "
+HMK madde 310 hükmü; "Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. "
+HMK madde 311 hükmü; "Feragat ve kabul, kesin hüküm gibi hukuki sonuç doğurur. İrade bozukluğu hâllerinde, feragat ve kabulün iptali istenebilir."
+Davadan feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir. Davadan feragat, davacının mahkemeye karşı yapacağı tek taraflı bir irade beyanı olup feragatın geçerliliği için bunun davalı ve mahkeme tarafından kabul edilmesine veya davalının muvafakat etmesine gerek yoktur. Somut olayda, davacı vekilinin feragat beyanı nedeniyle 6100 Sayılı HMK'nun 307-312. maddeleri gereğince, davanın reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki gibi hüküm fıkrası oluşturulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+AÇILAN DAVANIN FERAGAT NEDENİYLE REDDİNE,
+1-Harç peşin alındığından başkaca harç alınmasına yer olmadığına,
+2-Talep eden tarafından yapılan yargılama giderlerinin kendisi üzerinde bırakılmasına,
+3-HMK madde 333 uyarınca talep eden tarafça yatırılan ve kullanılmayan bakiye gider avansının karar kesinleştiğinde talep edene iadesine,
+
+4-Ödeme yasağının derhal kaldırılmasına, bu konuda muhatap bankaya müzekkere yazılmasına,
+5-Talep eden tarafından yatırılan teminatın 6100 sayılı HMK'nın 392/2'nci maddesi uyarınca asıl davaya ilişkin hükmün kesinleşmesinden veya ihtiyati tedbir kararının kalkmasından itibaren bir ay içinde tazminat davasının açılmaması hâlinde yatırana iadesine,
+6-HMK'nın uygulanmasına dair yönetmeliğin 58/1 maddesi gereğince talep eden veya vekilinin talebi halinde gerekçeli kararın taraflara tebliğine,
+Dair; 6100 sayılı HMK.'nun 341. ve devamı maddeleri gereğince gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere talep edenin yokluğunda dosya üzerinde yapılan inceleme neticesinde karar verildi. 07/04/2025
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
