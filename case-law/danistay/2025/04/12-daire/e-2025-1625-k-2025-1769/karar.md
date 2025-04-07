@@ -1,0 +1,22 @@
+Danıştay 12. Daire Başkanlığı 2025/1625 E. , 2025/1769 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2025/1625
+Karar No : 2025/1769
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+... vekili Av. ... tarafından Aydın Valiliği karşı açılan davada, Aydın 2. İdare Mahkemesinin 31/01/2025 tarih ve E:2023/1333, K:2025/79 sayılı kararı ile Ankara 8. İdare Mahkemesinin 27/02/2025 tarih ve E:2025/279, K:2025/274 sayılı kararı arasında çıkan yetki uyuşmazlığına ilişkin dosya, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 43. maddesinin birinci fıkrasının (b) bendi uyarınca incelenerek işin gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin üçüncü fıkrasında; kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal haklarıyla ilgili davalarda yetkili mahkemenin, ilgilinin görevli bulunduğu yer idare mahkemesi olduğu hükme bağlanmıştır.
+Dosyanın incelenmesinden; Aydın Kadın Doğum ve Çocuk Hastalıkları Hastanesinde ... olarak görev yapmakta iken hizmet sözleşmesinin sona ermesi nedeniyle ilişiği kesilen davacı tarafından; bu işlemin İzmir Bölge İdare Mahkemesinin 2. İdari Dava Dairesinin 28/09/2023 tarih ve E:2023/1146, K:2023/1603 sayılı kararıyla iptal edilmesi ve yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi üzerine, sözleşmesinin feshedildiği 14/07/2022 tarihinden itibaren yoksun kaldığı mali haklarının yasal faiziyle ödenmesi için Aydın Valiliğine yaptığı 25/10/2023 tarihli başvurunun zımnen reddi üzerine, yoksun kaldığı parasal haklarına karşılık, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00 - TL'nin yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; dava tarihi itibarıyla Ankara ilinde görev yapan ve kamu görevlisi olan davacının parasal haklarına ilişkin uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin üçüncü fıkrası uyarınca, davacının görev yaptığı yerdeki Ankara İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; davanın görüm ve çözümünde Ankara İdare Mahkemesinin yetkili olduğuna, dava dosyasının Ankara 8. İdare Mahkemesine gönderilmesine, kararın Aydın 2. İdare Mahkemesine ve taraflara bildirilmesine, 07/04/2025 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İptal ve tam yargı davaları” başlıklı 12. maddesinde, “İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi, ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler." hükmü yer almaktadır.
+2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde ise; idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin, zararı doğuran uyuşmazlığı çözümlemeye yetkili yer idare mahkemesi olduğu kuralına yer verilmiştir.
+Dosyanın incelenmesinden; Aydın Kadın Doğum ve Çocuk Hastalıkları Hastanesinde ... olarak görev yapmakta iken hizmet sözleşmesinin sona ermesi nedeniyle ilişiği kesilen davacı tarafından; bu işlemin İzmir Bölge İdare Mahkemesinin 2. İdari Dava Dairesinin 28/09/2023 tarih ve E:2023/1146, K:2023/1603 sayılı kararıyla iptal edilmesi ve yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi üzerine, sözleşmesinin feshedildiği 14/07/2022 tarihinden itibaren yoksun kaldığı mali haklarının yasal faiziyle ödenmesi için Aydın Valiliğine yaptığı 25/10/2023 tarihli başvurunun zımnen reddi üzerine, yoksun kaldığı parasal haklarına karşılık, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00 - TL'nin yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle dava açıldığı anlaşılmaktadır.
+Bu durumda; iptal kararına dayalı olarak açıldığı ve iptal edilen işlemden kaynaklandığı sonucuna varılan işbu tam yargı davasına ilişkin uyuşmazlığın görüm ve çözümünde yetkili mahkemenin; 2577 sayılı Kanun'un 36. maddesinin birinci fıkrasının (a) bendinde belirtildiği üzere, zararı doğuran uyuşmazlığı çözümlemeye yetkili idare mahkemesi olan Aydın İdare Mahkemesi olduğu görüşüyle karara katılmıyoruz.
