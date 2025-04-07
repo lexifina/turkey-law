@@ -1,0 +1,52 @@
+10. Ceza Dairesi 2024/4246 E. , 2025/3814 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/224 E., 2019/416 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+İNCELEME KONUSU KARAR: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+Sakarya 4. Asliye Ceza Mahkemesinin yukarıda belirtilen kararı ile hükümlü hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı TCK'nın 191/1 ve 62/1.maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verildiği, hükmün, istinaf edilmeksizin 10.06.2019 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+
+Adalet Bakanlığının, 5271 sayılı CMK'nın 309/1. maddesi uyarınca, 18.03.2024 tarihli ve 2023/31944 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet
+Başsavcılığının, 03.04.2024 tarihli ve KYB - 2024/34625 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+
+Yargıtay Cumhuriyet Başsavcılığının, 03.04.2024 tarihli ve KYB - 2024/34625 sayılı kanun yararına bozma isteminin;
+
+"5237 sayılı Kanun'un 191/2. maddesinin 2. cümlesinde yer alan "Cumhuriyet savcısı, bu durumda şüpheliyi, erteleme süresi zarfında kendisine yüklenen yükümlülüklere uygun davranmadığı veya yasakları ihlal ettiği takdirde kendisi bakımından ortaya çıkabilecek sonuçlar konusunda uyarır." şeklindeki düzenleme gereğince "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların şüpheliye tebliğ edilmesi gerekirken, şüpheli hakkında verilen kamu davasının açılmasının ertelenmesi kararında itiraza ilişkin kanun yolu ve süresinin gösterilmediği, Anayasa'nın 40/2, 5271 sayılı Ceza Muhakemesi Kanunu'nun 34/2, 231/2 ve 232/6. maddeleri uyarınca da, bu karara karşı başvurulacak kanun yolu, mercii, başvuru şekli, süresi ve bu sürenin başlangıcının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerektiği, hatta Yargıtay 10. Ceza Dairesinin 13.09.2021 tarihli ve 2019/8201 esas ve 2021/8593 karar sayılı ilamında da belirtildiği üzere hakkında kamu davasının açılmasının ertelenmesi kararı verilen kişilere bu karara 15 gün içinde itiraz hakkı bulunduğuna ilişkin bildirimi içermeyen tebliğin geçersiz olduğu, bu bağlamda, kamu davasının açılmasının ertelenmesi kararında 5271 sayılı Kanun'un 173. maddesi uyarınca "kararın tebliğinden itibaren 15 gün içerisinde sulh ceza hakimliğine itiraz hakkı bulunduğunun" gösterilmemesi suretiyle sanığın yanıltıldığı, böylece erteleme kararı kesinleşmediğinden usulüne uygun yapılmış tedavi ve denetim faaliyetinden söz edilemeyeceği gibi ihlal oluşturan eylemden de bahsedilemeyeceği cihetle, kovuşturma şartı gerçekleşmediğinden kamu davasının durmasına karar verilmesi gerektiği gözetilmeden, yazılı şekilde mahkûmiyet kararı verilmesinde isabet görülmemiştir."
+
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+
+A. Şüpheli hakkında, 24.08.2014 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma suçundan yapılan soruşturma sonunda, Sakarya Cumhuriyet Başsavcılığının 09.10.2014 tarihli ve 2014/17356 Soruşturma, 2014/147 Karar sayılı kararı ile, 5237 sayılı TCK'nın 191/2. maddesi uyarınca
+beş yıl süre ile kamu davasının açılmasının ertelenmesine, aynı Kanun'un 191/3.maddesi uyarınca bir yıl süre ile denetimli serbestlik tedbiri uygulanmasına ve denetimli serbestlik süresi içinde tedaviye tabi tutulmasına, erteleme süresi içerisinde kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi ya da tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması durumunda hakkında kamu davası açılacağının ihtarına karar verildiği, kararda itiraz kanun yolunun gösterilmediği, kararın şüpheliye 22.10.2014 tarihinde usûlüne uygun şekilde tebliğ edildiği, tedbirin infazı için Denetimli Serbestlik Müdürlüğüne gönderildiği,
+
+B. Şüphelinin, kendisine yüklenen tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere uygun davranmamakta ısrar ettiğinin bildirilmesi üzerine, erteleme kararının kaldırılarak Sakarya Cumhuriyet Başsavcılığının 04.03.2015 tarihli ve 2014/17356 Soruşturma, 2015/1551 Esas, 2015/1216 sayılı iddianamesi ile kamu davası açıldığı,
+
+C. Yapılan yargılama sonucunda, Sakarya 4.Asliye Ceza Mahkemesinin 16.06.2015 tarihli ve 2015/200 Esas, 2015/554 Karar sayılı kararı ile, sanığın, 5237 sayılı TCK'nın 191/1 ve 62/1.maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 23.06.2015 tarihinde itiraz edilmeksizin kesinleştiği,
+
+D. Sanığın denetim süresi içerisinde 22.06.2018 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma suçundan Sakarya 6.Asliye Ceza Mahkemesinin 25.12.2018 tarihli ve 2018/607 Esas, 2018/936 Karar sayılı kararı ile mahkûm edildiğinin ihbar edilmesi üzerine, Sakarya 4.Asliye Ceza Mahkemesinin kanun yararına bozma istemine konu 23.05.2019 tarihli ve 2019/224 Esas, 2019/416 Karar sayılı kararı ile, hükmün açıklanmasına, sanığın, TCK'nın 191/1 ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verildiği, hükmün istinaf edilmeksizin kesinleştiği,
+
+Anlaşılmıştır.
+
+E. Kanun yararına bozma istemi ve Tebliğnamede karar numarasının "2019/416" yerine "2016/416" olarak yazılması maddi hata kabul edilerek yapılan incelemede:
+
+Kamu davasının açılmasının ertelenmesi kararı ile bu karara bağlı olarak verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararlara yönelik TCK'nın 191. maddesinin ikinci fıkrasının ikinci cümlesinde yer alan "Cumhuriyet savcısı, bu durumda şüpheliyi, erteleme süresi zarfında
+
+kendisine yüklenen yükümlülüklere uygun davranmadığı veya yasakları ihlal ettiği takdirde kendisi bakımından ortaya çıkabilecek sonuçlar konusunda uyarır." şeklindeki düzenleme gereği, "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen "tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına" ilişkin kararların itiraz yolu açık olmak üzere verilmesi ve şüpheliye tebliğ edilmesi gerektiği, şüpheliye hakkında verilen karara karşı itiraz hakkı tanınmadan ve kendisine tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı gibi beş yıllık erteleme süresinin de işlemeye başlamayacağı,
+
+Sanık hakkında Sakarya Cumhuriyet Başsavcılığınca verilen 09.10.2014 tarihli kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin karar şüpheliye tebliğ edilmiş ise de, karara karşı itiraz kanun yolunun gösterilmediği, Anayasanın Temel Hak ve Hürriyetlerin Korunması başlıklı 40. maddesindeki düzenleme ile 5237 sayılı TCK'nın 191/2 ve 5271 sayılı CMK'nın 171, 172 ve 173. maddeleri uyarınca, başvurulacak kanun yolunun, merciinin, başvuru şekli, süresi ve bu sürenin başlangıcının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerekmekte olup; "kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen "denetimli serbestlik tedbiri uygulanmasına" ilişkin kararda kanun yolunun gösterilmemesi nedeniyle kararın usûlüne uygun şekilde kesinleştiğinden söz edilemeyeceği, usûlsüz olarak verilen kamu davasının açılmasının ertelenmesi kararı ile denetimli serbestlik tedbirinin infazına başlanamayacağı gibi, beş yıllık erteleme süresinin de işlemeye başlamayacağı, Müdürlükçe yapılan işlemlerin hukuki sonuç doğurmayacağı, dolayısıyla yükümlülük ihlâlinden sözedilemeyeceği anlaşıldığından;
+
+Mahkemesince, kovuşturma şartı gerçekleşmediğinden 5271 sayılı CMK'nın 223/8. maddesinin ikinci cümlesi uyarınca "durma" kararı verilerek, şüpheli hakkında kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin kararın, karara karşı, tebliğ tarihinden itibaren 5271 sayılı CMK'nın 173.maddesinin 7499 sayılı Kanun ile değişik haline göre "iki hafta" içinde ilgili sulh ceza hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte usûlüne uygun bir şekilde tebliğ edilmesinin sağlanması ve usûlüne uygun şekilde kesinleştirilmesini takiben geçerli tebligat işlemleri yapılarak erteleme ve denetimli serbestlik kararının infazının sonucunun beklenilmesi gerektiği gözetilmeden mahkûmiyetine karar verilmesi, Kanun’a aykırı olup kanun yararına bozma istemi yerinde görülmüştür.
+
+III. KARAR
+
+A. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+B. Sakarya 4. Asliye Ceza Mahkemesinin 23.05.2019 tarihli ve 2019/224 Esas, 2019/416 Karar sayılı kararının 5271 sayılı CMK'nın 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+5271 sayılı CMK'nın 309/4-b maddesi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+07.04.2025 tarihinde karar verildi.
