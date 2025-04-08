@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/8290 E. , 2025/5104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/220 Esas, 2016/488 Karar
+SUÇ : Defter, kayıt ve belgeleri ibraz etmeme, tefecilik, sahte fatura düzenleme ve kullanma
+HÜKÜM : Beraat, mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Başvurularının kapsamına göre incelemenin; katılan vekilinin, sanıklar hakkında defter, kayıt ve belgeleri ibraz etmeme suçundan kurulan beraat hükmüne, sanığın ise kendisi hakkında tefecilik ile sahte fatura düzenleme ve kullanma suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığın üzerine atılı defter, kayıt ve belgeleri ibraz etmeme suçunun, 213 sayılı Vergi Usul Kanunu'nun (213 sayılı Kanun) 359/a-2; tefecilik suçunun, suç tarihi itibarıyla lehe olan 7242 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile yapılan değişiklik öncesi 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 241/1; sahte fatura düzenleme ve kullanma suçunun, suç tarihi itibarıyla lehe olan 7394 sayılı Hazineye Ait Taşınmaz Malların Değerlendirilmesi ve Katma Değer Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun ile Bazı Kanunlarda ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun ile yapılan değişiklik öncesi 213 sayılı Kanun'un 359/b maddesi uyarınca belirlenecek cezalarının üst sınırları itibarıyla 5237 sayılı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, suç tarihi olan 2010 yılı Şubat ayı ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı Kanun'un 7/2 ile 5320 sayılı Kanun'un 8/1. maddeleri de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davalarının aynı Yasa'nın 322/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 223/8. maddeleri gereğince zamanaşımı sebebiyle ayrı ayrı DÜŞMESİNE 08.04.2025 tarihinde oy birliğiyle karar verildi.
