@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2021/19350 E. , 2025/4073 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2013/294 E., 2015/197 K.
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 11.06.2013 tarihli ve 2013/15-239 Esas, 2013/289 Karar sayılı kararında açıklandığı üzere, sanığın internet sitesine ilan vererek bu sistem üzerinden katılandan menfaat temin etmesine göre, bilişim sistemi olan internetin araç olarak kullanıldığının anlaşılması karşısında; eyleminin 5237 sayılı Kanun'un 158 inci maddesinin birinci fıkrasının (f) bendindeki "bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek "basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık" suçundan hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların eleştiri dışında doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir. Ancak;
+Yargıtay tarafından düzeltilmesi mümkün görülen, "Mahkemece tekerrüre esas alınan Ankara 23. Asliye Ceza Mahkemesinin 2012/73 Esas ve 2012/131 Karar sayılı mahkûmiyet hükmünün suç tarihinden sonra 22.02.2012 tarihinde kesinleştiği , bu nedenle tekerrüre esas alınamayacağı, ancak sanığın adli sicil kaydındaki Şişli( Kapatılan) 11. Asliye Asliye Ceza Mahkemesinin 2005/554 Esas, 2010/329 Karar sayılı ilamın tekerrüre esas alınması gerektiğinin gözetilmemesi;
+Yasaya aykırı olduğundan, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun, aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki tekerrüre esas alınan mahkeme bilgilerinin '' Şişli( Kapatılan) 11. Asliye Ceza Mahkemesinin 2005/554 Esas, 2010/329 Karar ''olarak değiştirilmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün, Tebliğname'ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+Aleyhe temyiz bulunmadığı gözetilerek, 1412 sayılı Kanun'un 326 ncı maddesinin son fıkrası ve 5275 sayılı Kanun'un 108 inci maddesinin ikinci fıkrası gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olamayacağı hususunun infaz aşamasında gözetilmesine
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+08.04.2025 tarihinde karar verildi.
