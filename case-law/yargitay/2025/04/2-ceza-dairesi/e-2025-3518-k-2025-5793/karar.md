@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2025/3518 E. , 2025/5793 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2024/5081 E., 2024/3533 K.
+SUÇ : Hırsızlık
+HÜKÜM: Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ :Onama
+
+İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin 18.12.2024 tarihli ve 2024/5081 Esas 2024/3533 Karar sayılı kararının sanık ve müdafii tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Katılan sıfatını alabilecek şekilde suçtan zarar gören, soruşturma evresinde şikâyetçi olduğunu bildiren ve davaya katılma hakkı bulunan şikâyetçi ...'ın 5271 sayılı Kanun'un 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, şikâyetçiye kovuşturma evresinde yöntemine uygun şekilde aynı Kanun'un 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle şikâyetçinin açılan davadan usûlüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığı gibi İlk Derece Mahkemesince yokluğunda verilen kararın MERNİS adresinde doğrudan Tebligat Kanunu’nun 21/2. maddesi gereğince tebliğ edildiği ve bu şekilde yapılan tebliğ işleminin de geçersiz olduğunun anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda karar verilen şikâyetçi ...'a İstanbul 33. Asliye Ceza Mahkemesinin, 24.10.2024 tarihli ve 2024/593 Esas, 2024/718 Karar sayılı kararı ile İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin 18.12.2024 tarihli ve 2024/5081 Esas, 2024/3533 Karar sayılı kararının tebliğinin gerektiği gözetilerek, hükmün usulüne uygun olarak (öncelikle bilinen en son adresine tebliğ yapılması, bu adresinde tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) şikâyetçiye tebliğ edilmesi, tebligat belgesi ve sunması hâlinde temyiz dilekçesi eklenip, hükmü temyiz etmesi halinde bu hususta ek Tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.04.2025 tarihinde oy birliğiyle karar verildi.
