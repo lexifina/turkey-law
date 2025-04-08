@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2025/1848 E. , 2025/5688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/120 E., 2021/977 K.
+SUÇ : Hırsızlık
+KARAR : Mahkûmiyet
+KANUN YARARINA BOZMA YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının 05.02.2025 tarihli ve KYB-2025/11120 sayılı kanun yararına bozma isteminin;
+
+"Benzer bir olaya ilişkin Yargıtay 2. Ceza Dairesinin 02/02/2021 tarihli ve 2020/30222 esas, 2021/1466 karar sayılı ilamında, "...5271 sayılı CMK'nun 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenleme uyarınca, 5237 sayılı TCK'nun 142/2-h maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, sanığın yakalama sureti ile başka mahkeme tarafından sorguya çekilemeyeceği gözetilmeden savunma hakkı kısıtlanarak yargılamaya devamla, mahkumiyetine karar verilmesi nedeniyle kanun yararına bozma istemi yerinde görüldüğünden,..." şeklinde belirtildiği üzere, sanık hakkında mahkumiyetine esas 5237 sayılı Kanun’un 142/2-h maddesinde düzenlenen hırsızlık suçunun alt sınırının 5 yıl olması karşısında, 5271 sayılı Kanun’un 196/2. maddesi gereğince sanığın istinabe sureti ile başka mahkeme tarafından sorguya çekilemeyeceği gözetilmeksizin, sanık hakkındaki yakalama kararının infazı sırasında Ankara 21. Asliye Ceza Mahkemesince alınan savunmasına dayalı olarak ve savunma hakkı kısıtlanarak sanığın mahkumiyetine karar verilmesinde isabet görülmemiştir.” şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+5271 sayılı Ceza Muhakemesi Kanunu'nun 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenleme uyarınca, 5237 sayılı Türk Ceza Kanunu'nun 142/2-h maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, hükümlünün yakalama sureti ile başka mahkeme tarafından sorguya çekilemeyeceği gözetilmeden, savunma hakkı kısıtlanarak yargılamaya devamla mahkûmiyetine karar verilmesi, hukuka aykırı bulunmuştur.
+III. KARAR
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE, Ankara 24. Asliye Ceza Mahkemesinin, 11.11.2021 tarihli ve 2021/120 Esas, 2021/977 Karar sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği KANUN YARARINA BOZULMASINA, aynı Kanun’un 309/4. maddesinin (b) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.04.2025 tarihinde oy birliğiyle karar verildi.
