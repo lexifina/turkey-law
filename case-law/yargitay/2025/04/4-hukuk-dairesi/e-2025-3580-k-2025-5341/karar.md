@@ -1,0 +1,37 @@
+4. Hukuk Dairesi 2025/3580 E. , 2025/5341 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2025/239 Değişik İş, 2025/228 Karar
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : KIT/2025-371
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : 2022/16113
+
+İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü;
+I. DAVA
+Davacı vekili dava dilekçesinde; 23.04.2017 tarihinde, müvekkili davacının sevk ve idaresindeki motosiklet ile davalıya trafik sigortalı aracın karıştığı çift taraflı trafik kazasında, davacının yaralandığını, davadan önce sigorta şirketine başvuru yaptıklarını ancak eksik ödeme yapıldığını belirtip kısmi olarak açtıkları davada fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 5.000,00 TL sürekli iş göremezlik ve geçici iş göremezlik tazminatının tahsilini talep etmiştir. Yargılama sırasında dava değerini 216.829,71 TL sürekli iş göremezlik tazminatı ve 6.318,27 TL geçici iş göremezlik tazminatı olmak üzere artırmıştır.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; başvuru şartının gerçekleşmediğini, ödeme ile sorumluluklarının kalmadığını, maluliyet raporunu kabul etmediklerini, sigortalı aracın kazada kusurunun olmadığını, geçici iş göremezlik tazminatı ve bakıcı giderinden sorumlu olmadıklarını, hesaplamanın TRH 2010 Yaşam Tablosu ve %1,8 teknik faize göre yapılması gerektiğini, faiz talep edilemeyeceğini, davacı lehine vekalet ücretinin nispi ücretin 1/5'i oranında verilebileceğini beyanla davanın reddi gerektiğini savunmuştur.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararı ile davacının başvuruda sunduğu maluliyet raporunda, kaza tarihinde yürürlükte olan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik ve ekindeki cetvellere göre %11 oranında sürekli ve 6 ay geçici iş göremezliğinin tespit edildiği, buna göre TRH 2010 Yaşam Tablosu ve progresif rant esasına göre belirlenen tazminatın hükme esas alındığı, davalıya sigortalı aracın kazanın meydana gelmesinde %75 kusurlu olduğu gerekçesiyle başvurunun kabulü ile 216.829,71 TL sürekli iş göremezlik 6.318,27 TL geçici iş göremezlik olmak üzere toplam 223.147,98 TL bakiye tazminatın 12.07.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+IV. İTİRAZ
+İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davalının diğer itirazlarının reddine, vekalet ücreti yönünden itirazın kabulüne, kararın bu yönden düzeltilmesine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+A. Bozma Kararı
+İtiraz Hakem Heyetinin kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine Dairenin 25.04.2024 tarihli, 2022/8917 Esas 2024/3796 Karar sayılı ilamıyla; "1-Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre; karar usul ve kanuna uygun olup davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.2-6098 sayılı Türk Borçlar Kanunu’nun (TBK) 52 nci maddesi uyarınca zarar gören, zararı doğuran fiile razı olmuş veya zararın doğmasında ya da artmasında etkili olmuş yahut tazminat yükümlüsünün durumunu ağırlaştırmış (müterafik kusur hâli söz konusu) ise hâkim, tazminatı indirebilir veya tamamen kaldırabilir. Müterafik kusura ilişkin savunma bir def’i olmadığından bu yönde bir savunma olmasa da resen dikkate alınması gerekir.2918 sayılı Karayolları Trafik Kanunu’nun 78 inci ve Karayolları Trafik Yönetmeliği’nin 150 nci maddesi ve eki Cetvel uyarınca; motorlu bisiklet ve motosikletlerde sürücülerin koruma başlığı ve koruma gözlüğü, yolcuların ise koruma başlığı (kask) takması zorunludur.Somut olayda; motosiklette sürücüsü konumunda bulunan davacının trafik kazasında baş bölgesinden de yaralandığı (mandibula kırığı) sabit olduğu gibi, davacı soruşturma dosyasındaki ifadesinde de kaza sırasında kask takmadığını beyan etmiştir. Buna göre; davacının koruyucu başlık (kask) takmaması nedeniyle zararın oluşumunda veya artmasında katkısının bulunduğu gözetilerek TBK’nın 52 nci maddesi gereğince Dairemizin yerleşik uygulamasına göre %20 oranında müterafik kusur indirimi yapılmak suretiyle davalının sorumlu olduğu tazminat miktarının belirlenmesi gerekirken yazılı şekilde hüküm tesisi doğru görülmemiştir.2.5684 sayılı Sigortacılık Kanunu'nun 30/17 nci, Sigortacılıkta Tahkime İlişkin Yönetmelik’in 16/13 üncü Avukatlık Asgarî Ücret Tarifesi'nin (AAÜT) 17/2 nci maddeleri bir bütün olarak yorumlandığında tarafların avukat ile temsil edildiği hâllerde, taraflar aleyhine hükmedilecek vekâlet ücretinin, her iki taraf için de AAÜT’de yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biri olarak hükmolunması gerektiği anlaşılmaktadır.Bu itibarla; Uyuşmazlık Hakem Heyetince davacı lehine hükmedilecek vekâlet ücretine ilişkin olarak anılan mevzuat uyarınca maktu vekâlet ücretinin altında kalmamak kaydıyla asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin 1/5’i oranında vekâlet ücreti yerine nispi ve tam vekâlet ücretine hükmedilmesi ve İtiraz Hakem heyetince davalı vekilinin bu yöne ilişkin itirazının reddine karar verilmesi doğru olmamıştır."gerekçeleriyle karar bozulmuştur.
+B. İtiraz Hakem Heyetince Bozmaya Uyularak Verilen Karar
+İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; bozmaya uyularak yapılan yargılama sonucunda başvurunun kısmen kabulüne, 172.446,18 TL sürekli iş göremezlik ve 5.054,61 TL geçici iş göremezlik olmak üzere toplam 177.500,79 TL tazminatın 12.07.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte aleyhine başvuru yapılmış olan Türkiye Sigorta A.Ş'den alınarak başvuru sahibine ödenmesine karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; kararın hatalı olduğunu, maluliyet raporunu kabul etmediklerini, hesabı kabul etmediklerini, geçici iş göremezlik tazminatından sorumlu olmadıklarını, vekalet ücretinin hatalı olduğunu belirterek kararın bozulmasını istemiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı sürücünün uğradığı zarar nedeniyle sürekli iş göremezlik tazminatı talebine ilişkindir.
+Temyizen incelenen kararın bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; davalı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VII. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+Aşağıda yazılı temyiz harcının davalıya yükletilmesine,
+Dosyanın mahkemeye gönderilmesine,
+08.04.2025 tarihinde oy birliğiyle karar verildi.
