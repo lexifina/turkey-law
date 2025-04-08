@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2022/19717 E. , 2025/10634 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/48 E. - 2019/1610 K.
+İLK DERECE MAHKEMESİ : Antalya 9. Ağır Ceza Mahkemesi
+SAYISI : 2018/142 E. - 2018/329 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53/1-a,c,d,e, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 sayılı Kararı ile
+onanarak kesinleşen Yargıtay (kapatılan) 16. Ceza Dairesinin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 sayılı Kararı ile Anayasa Mahkemesinin ... Kara başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock kullanıcısı olmadığını bildiren sanığın savunmasının denetlenmesi, örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-UYAP kayıtlarının incelenmesinden sanık hakkında Antalya 2. Ağır Ceza Mahkemesinin 2023/81 Esas numaralı dosyası ile silahlı terör örgütüne üye olma ve Terörizmin finansmanının önlenmesi olma suçlarından derdest ceza dava dosyası bulunduğu anlaşılmakla, anılan bu suçların temadi eden suçlardan olduğu, sanığın incelenen bu dava dosyası ile temadi kesilmiş ise de sanığın Antalya 2. Ağır Ceza Mahkemesinin 2023/81 Esas sayılı dava dosyasının incelenerek dosyada sanığın anılan bu dava öncesine ilişkin geçmiş beyanları ile sanık hakkında beyanda bulunan tanıklar varsa onaylı ifade örneklerinin getirilerek duruşmada 5271 sayılı Kanun'un 217 nci maddesi uyarınca sanık ve müdafiine okunması, beyan sahiplerinin duruşmada tanık sıfatı ile dinlenerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma neticesinde yazılı şekilde hüküm kurulması,
+3-UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut bilgi olup olmadığının araştırılması, tespit edilmesi halinde bu şahısların usulüne uygun olarak tanık sıfatıyla dinlenmelerinden sonra tüm delillerin 5271 sayılı Kanun’un 217 nci maddesi uyarınca sanık ve müdafiine diyeceklerinin sorulduktan sonra sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+4-Kabul ve uygulamaya göre de;
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih. 2014/140 Esas, 2015/85 sayılı iptal Kararı ile TCK'nın 53 üncü maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmaması,
+Kanuna aykırı, sanık müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Antalya 9. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.04.2025 tarihinde oy birliğiyle karar verildi.
