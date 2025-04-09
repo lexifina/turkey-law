@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/2273 E. , 2025/5883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/219 E., 2021/467 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Bozmadan önce kurulan 19.11.2015 tarihli ilk kararda, sanığın adlî sicil kaydında yer alan Samsun 2. Asliye Ceza Mahkemesinin 2008/208 Esas, 2008/384 Karar sayılı ilâmı tekerrüre esas alınarak sanık hakkında 1. kez mükerrirlik hükümlerinin uygulanmasına karar verildiği ve ilk hükmün sadece sanık tarafından temyiz edilmiş olması karşısında, bozmadan sonra kurulan 20.04.2021 tarihli kararda, sanığın adli sicil kaydında yer alan Samsun 3. Asliye Ceza Mahkemesinin 2008/200 Esas, 2009/3 Karar sayılı ilâmı tekerrüre esas alınarak tekerrür hükümleri uygulanırken 1412 sayılı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış hakkının korunmasının gerektiği ve 1. kez mükerrirlik hükümlerinin uygulanmasının gerektiği gözetilmeden, sanık hakkında bu defa 2. kez mükerrirlik hükümlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak, bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasının sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 58. maddesinin uygulanmasına ilişkin "8. ve 16. No.lu" bentlerindeki "ikinci kez" ibarelerinin çıkartılmasına karar verilmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.04.2025 tarihinde oy birliğiyle karar verildi.
