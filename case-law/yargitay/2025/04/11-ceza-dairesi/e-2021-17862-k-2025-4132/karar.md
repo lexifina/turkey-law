@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2021/17862 E. , 2025/4132 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/296 E., 2014/372 K.
+SUÇ : Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının,
+siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak
+kullanılması suretiyle dolandırıcılık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanıklar hakkında kasıtlı suçtan hapis cezalarına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı Kanun'un 53. maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde, yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı Kanun'un 53/3 maddesinin birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen; “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin infaz aşamasında gözetilmesi mümkün görüldüğünden bu husus bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+
+Yargıtay Ceza Genel Kurulunun, 06.04.2010 tarihli ve 2010/4-71 Esas, 2010/76 Karar sayılı kararında belirtildiği gibi 5237 sayılı TCK'nın 51. maddesiyle ceza infaz kurumu hâline getirilen erteleme müessesesinin sadece hapis cezaları yönünden uygulanabilir olduğu, adli para cezasının ertelenmesine karar verilemeyeceği gözetilmeksizin sanıklar hakkında hapis cezaları ile birlikte hükmolunan adli para cezalarının da ertelenmesine karar verilmesi ve cezanın ertelenmesine karar verilen hâllerde, aynı Kanun'un 51/3. maddesi gereği Mahkemece mahkûm olunan ceza süresinden az olamayacak şekilde 1 yıldan 3 yıla kadar bir denetim süresinin belirlenmesi gerekirken infazda tereddüte yol açacak şekilde sadece sanıkların denetim süresine tabi tutulmalarına karar verilmekle yetinilmesi suretiyle 5237 sayılı TCK'nın 51/1 ve 3. maddelerinin ihlâli,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan sanıklar hakkında kurulan (3) ve (4) numaralı hükümlerde 5237 sayılı TCK'nın 51/1. fıkrasının uygulandığı paragraflarda yer alan "cezanın" ibarelerinin hükümlerden çıkarılması ve yerlerine "hapis cezasının" ibarelerinin eklenmesi; aynı numaralı hükümlerde 5237 sayılı TCK'nın 51/3. fıkrasının uygulandığı paragraflarda yer alan "DENETİM SÜRESİNE TABİ TUTULMASINA" ibarelerinden hemen önce gelmek ve 5237 sayılı TCK'nın 51/3. maddesinin ikinci cümlesi gereği denetim süresinin mahkûm olunan ceza süresinden az olamayacağı gözetilerek "1 yıl 8 ay" ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin, Tebliğname'ye aykırı olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 09.04.2025 tarihinde karar verildi.
