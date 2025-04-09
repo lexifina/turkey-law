@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/16705 E. , 2025/4242 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık hakkında 5237 sayılı Kanun'un 157 nci maddesinin birinci fıkrası gereğince kamu davası açıldığı ve aynı Kanun'un 158 inci maddesinin birinci fıkrasının (f) bendi gereğince görevsizlik kararı verilmiş olmasına ve esas hakkındaki mütalaada da yer almasına rağmen ek savunma hakkı tanınmadan aynı maddenin birinci fıkrasının son cümlesinin uygulanması suretiyle 5271 sayılı Kanun'un 226 ncı maddesine muhalefet edilmesi nedeniyle hükmün bozulması yönündeki tebliğname görüşüne, 5237 sayılı Kanun'un 158 inci maddesinin birinci fıkrasının (f) bendinde suç oluşturan fiilin, aynı Kanun'un birinci fıkrasının son cümlesinde ise bu fiile uygulanacak ceza miktarının düzenlenmiş, suça konu iddianamede yüklenen suçun unsurlarını oluşturan fiillerin nelerden ibaret olduğunun hiçbir tereddüte yer bırakmayacak biçimde açıklanmış, yine görevsizlik kararında sanığın üzerine atılı suçun ne olduğunun hiçbir şüpheye yer vermeyecek şekilde anlatılmış ve suç vasfı olarak 158/1-f olarak gösterilmiş olup buna göre sanığa savunmasını yapabilme ve delillerini sunabilme imkanı tanınmış olması, sanığın kime karşı ne şekilde ve hangi fiille suç işlediğini bilmesi, cezanın arttırılmasını gerektiren ve sonradan ortaya çıkan bir husus olmadığı gibi suç vasfında da bir değişiklik söz konusu olmadığı, sanığın savunma hakkının kısıtlanmadığı, bu hususta ek savunma verilmesine gerek olmadığı anlaşıldığından bu nedenlerle hükmün bozulması yönündeki tebliğname görüşüne iştirak edilmemiştir.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suçun vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname'ye aykırı olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.04.2025 tarihinde karar verildi.
