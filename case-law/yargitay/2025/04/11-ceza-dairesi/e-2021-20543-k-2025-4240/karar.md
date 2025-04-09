@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/20543 E. , 2025/4240 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka veya ... kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+... Fındık Mamülleri isimli şirketin yetkilisi olan sanıkların katılan ...'e satmış oldukları fındık mahsülleri karşılığında 27.01.2009 keşide tarihli 16.000,00 TL bedelli çek ile 22.02.2009 keşide tarihli 15.000,00 TL bedelli çeki aldıkları, satılan malların teslim edilmemesi nedeniyle katılan tarafından ödenmeyecek olan söz konusu çeklerin sanıklar tarafından keşide tarihlerinin ay kısımlarında tahrifat yaparak teminat amacıyla ... ve ... Bankası A.Ş.'ye ciro ettikleri iddia olunan olayda, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; önceden doğan borç için sonradan yapılan hileli hareketlerin dolandırıcılık suçuna vücut vermeyeceği nazara alınarak, katılan Bankanın 16.04.2013 tarihli yazısı ile ne amaçla verildiği anlaşılmayan suça konu çeklerin, kredilerin kullanımı sırasında mı yoksa ... kullandırıldıktan sonra mı verildiği, banka kayıtlarına hangi tarihte geçtiği, borcu karşılamaya yeterli başkaca bir teminat alınıp alınmadığı kredinin sanıkların hesabına ne zaman aktarıldığı hususlarının ilgili banka nezdinde araştırılması, var ise teslim makbuzu vb. belgeler ile ilgili kayıt asıllarının ya da onaylı suretlerinin getirtilip dosyaya eklenmesi, ... borcuna ilişkin ödeme bulunup bulunmadığı ve miktarı da net olarak belirlenip, kısmi ödeme varsa katılan bankanın muvafakatının olup olmadığının sorulmasından sonra sanıkların hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve araştırma ile yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanıkların müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.04.2025 tarihinde karar verildi.
