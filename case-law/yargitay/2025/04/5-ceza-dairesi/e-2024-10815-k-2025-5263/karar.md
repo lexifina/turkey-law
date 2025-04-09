@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2024/10815 E. , 2025/5263 K.
+
+"İçtihat Metni"5607 sayılı Kanun'a muhalefet suçundan sanıklar ... ve Abdulkadir Akay hakkında yapılan yargılama sırasında; İstanbul 57. Asliye Ceza Mahkemesiyle Diyarbakır 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Diyarbakır 1. Asliye Ceza Mahkemesinin, 29.02.2024 tarihli, 2024/146 Esas ve 2024/596 sayılı yetkisizlik Kararının içerik itibarıyla birleştirmeye muvafakat etmeme kararı niteliğinde olduğu, Diyarbakır 1. Asliye Ceza Mahkemesinin sanık Abdulkadir Akay yönünden dosyalar arasında irtibat bulunduğunu kabul etmesi ve diğer sanık ... bakımından tefrik kararı vermesi nedeniyle sanık Abdulkadir Akay açısından uyuşmazlığın bulunmadığı, diğer sanık ... yönünden mahkemeler arasında olumsuz birleştirme uyuşmazlığının doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosyaların içeriğine ve Diyarbakır 1. Asliye Ceza Mahkemesinin 2019/1126 Esas sayılı dosyasında 31.05.2024 tarihinde karar verilmiş olmasına göre, bu aşamada fiilen birleştirme imkanı bulunmadığından, İstanbul 57. Asliye Ceza Mahkemesinin 2019/594 Esas sayılı dava dosyası ile Diyarbakır 1. Asliye Ceza Mahkemesinin 2019/1126 Esas sayılı dava dosyasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA,
+İstanbul 57. Asliye Ceza Mahkemesinin, 27.12.2019 tarihli ve 2019/594 Esas, 2019/564 sayılı BİRLEŞTİRME KARARININ ve Diyarbakır 1. Asliye Ceza Mahkemesinin, 29.02.2024 tarihli ve 2024/146 Esas, 2024/596 sayılı YETKİSİZLİK KARARININ oy birliğiyle ayrı ayrı KALDIRILMASINA,
+
+Davaların ayrı ayrı YÜRÜTÜLMESİNE,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.04.2025 tarihinde karar verildi.
