@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2025/1522 E. , 2025/5193 K.
+
+"İçtihat Metni"Tazminat talebi hakkında yapılan inceleme sırasında; Kocaeli 4. Ağır Ceza Mahkemesiyle Kocaeli 1. Asliye Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye verilmekle incelendi;
+Dosya mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, Yargıtay İçtihadı Birleştirme Kurulunun, 20.06.1960 tarihli ve 1960/14 sayılı Kararıyla; "Hukuk ve ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde hukuk dairesinin, cezaya ilişkin olduğu takdirde de ceza dairesinin merci tayinine vazifeli olacağına" karar verilmiş olmasına ve uyuşmazlık konusu olayda herhangi bir suç soruşturması bulunmaksızın manevi zararın oluştuğu iddiasıyla tazminat yönünde talepte bulunulmasına göre; Kocaeli 4. Ağır Ceza Mahkemesiyle Kocaeli 1. Asliye Hukuk Mahkemesi arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 21, 22 ve 23 üncü maddeleri gereğince Yargıtay 5. Hukuk Dairesine ait olduğundan Dairemizin oy birliğiyle GÖREVSİZLİĞİNE,
+Dava dosyasının ilgili Daireye gönderilmesine,09.04.2025 tarihinde karar verildi.
