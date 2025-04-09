@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2024/4865 E. , 2025/4155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Düşme
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Dosyanın uzlaştırma bürosuna gönderilerek ilk uzlaştırma teklifinin yapıldığı tarihten itibaren uzlaştırma müzakerelerinin sonuçsuz kalması nedeniyle uzlaştırmacının raporunu düzenleyerek büroya verdiği tarihe kadar geçen sürede zamanaşımı süresinin durduğu belirlenerek yapılan incelemede;
+Sanık ... müdafiinin ve sanık ...'ın temyiz istemi yönünden; sanıklara yüklenen dolandırıcılık suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının, 08.11.2009 olan suç tarihinden hüküm tarihine kadar gerçekleştiği,
+Sanık ... ... hakkındaki hükme dair temyiz istemi yönünden ise; sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 17.12.2024 tarihinde öldüğü anlaşılmakla kamu davasının 5237 sayılı TCK’nın 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu anlaşılmakla,
+Sanık ... müdafiinin, sanıklar ... ve sanık ...'ın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar ... ve ... hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle, sanık ... ... hakkındaki kamu davasının ise ölüm nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye uygun olarak, oy birliğiyle DÜŞMESİNE, 09.04.2025 tarihinde karar verildi.
