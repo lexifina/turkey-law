@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2025/1836 E. , 2025/5253 K.
+
+"İçtihat Metni"5607 sayılı Kanun'a muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Körfez 1. Asliye Ceza Mahkemesiyle Güroymak Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Körfez 1. Asliye Ceza Mahkemesinin sanık ... yönünden dosyalar arasında irtibat bulunduğunu kabul etmesi ve bu sanık yönünden birleştirmeye muvafakat vermesi nedeniyle sanık ... açısından uyuşmazlığın bulunmadığı, adı geçen sanık dışındaki sanıklar yönünden mahkemeler arasında olumsuz birleştirme uyuşmazlığının doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanık ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Güroymak Asliye Ceza Mahkemesinin 2023/139 Esas sayılı davası ile Körfez 1. Asliye Ceza Mahkemesinin 2017/486 Esas sayılı davasının BİRLEŞTİRİLMESİNE,
+Körfez 1. Asliye Ceza Mahkemesinin, 28.11.2024 tarihli ve 2017/486 Esas, 2024/959 sayılı KARARININ oy birliğiyle KALDIRILMASINA,
+Davanın Körfez 1. Asliye Ceza Mahkemesi dosyası üzerinden YÜRÜTÜLMESİNE,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,09.04.2025 tarihinde karar verildi.
