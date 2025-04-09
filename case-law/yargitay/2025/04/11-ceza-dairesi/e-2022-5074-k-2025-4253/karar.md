@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2022/5074 E. , 2025/4253 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2021/520 Esas, 2022/119 Karar
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafiinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Tekerrüre esas alınan Kadirli 1. Asliye Ceza Mahkemesinin 02.12.2009 tarihli ve 2009/211 Esas, 2009/425 Karar sayılı kararı ilâmına konu dolandırıcılık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nin 253. maddesi uyarınca uzlaşma kapsamına alındığı, bu suç yönünden uyarlama yargılaması yapılarak, mahkemenin 25.12.2017 tarihli ek kararı ile uzlaşmanın sağlanması nedeni ile davanın düşmesine karar verildiği anlaşıldığından belirtilen hükümlülüğün tekerrüre esas alınamayacağı ve sanığın adli sicilinde yer alan Kadirli 1. Asliye Ceza Mahkemesinin 01.10.2010 tarihli ve 2010/20 Esas, 2010/379 Karar sayılı kararı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından tekerrür hükümlerinin uygulanmasına ilişkin paragrafın tamamen çıkartılması ile yerine ''Kadirli 1. Asliye Ceza Mahkemesinin 16.12.2013 kesinleşme tarihli ve 2010/20 Esas, 2010/379 Karar sayılı ilamıyla hükmolunan 6 ay hapis cezasına ilişkin hükümlülüğünün tekerrüre esas olduğu anlaşılmakla, TCK'nin 58/6-7. maddeleri uyarınca verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesi suretiyle, hükmün, Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.04.2025 tarihinde karar verildi.
