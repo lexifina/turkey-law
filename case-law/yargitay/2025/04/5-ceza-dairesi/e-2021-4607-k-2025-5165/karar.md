@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/4607 E. , 2025/5165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/3 Esas, 2020/156 Karar
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Kamu davalarının zamanaşımı nedeniyle düşmesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar hakkında icrai davranışla görevi kötüye kullanma suçundan kurulan mahkumiyet hükümlerinin mahiyetine göre suçtan doğrudan zarar görmesi söz konusu olmayan, bu nedenle hükümleri temyiz etme hakkı bulunmadığı anlaşılan Hazinenin vekili aracılığıyla yapmış olduğu temyiz talebinin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanununun (1412 sayılı Kanun) 317. maddesi uyarınca REDDİNE, incelemenin katılan ... vekilinin tüm sanıklar hakkında, müdafiinin sanık ... hakkında kurulan hükümlere yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıkların eylemlerinin sübutu halinde icrai davranışla görevi kötüye kullanma suçunu oluşturabileceği, bu suçun 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 257/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4 maddelerinde belirtilen 12 yıllık olağanüstü dava zamanaşımı süresine tabi olduğu, son suç tarihi olan 29.05.2006 ile inceleme günü arasında, durma süreleri nazara alındığında dahi, bu sürenin gerçekleştiği anlaşıldığından ayrıca UYAP sisteminden temin edilen nüfus kayıt örneğine göre sanık ...'in hükümden sonra 02.06.2023 tarihinde öldüğünün tespit edilmiş olması karşısında Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 sayılı Kararı gereğince, adı geçen sanık hakkında açılan kamu davasının 5237 sayılı Kanun'un 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması nedeniyle hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Kanun'un 321/1. maddesi uyarınca BOZULMASINA ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı ve ölüm nedeniyle ayrı ayrı DÜŞMESİNE 09.04.2025 tarihinde oy birliğiyle karar verildi.
