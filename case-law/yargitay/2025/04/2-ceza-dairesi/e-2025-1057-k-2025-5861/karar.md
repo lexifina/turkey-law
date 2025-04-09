@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/1057 E. , 2025/5861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/620 E., 2024/717 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Düzeltilerek onama
+
+Bozma üzerine kurulan hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen 6. maddesinin 1. fıkrasının (d) bendi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Yargıtay 6. Ceza Diresinin 30.03.2022 tarihli bozma ilâmından önce verilen ve sanık müdafii tarafından temyiz edilen 18.05.2016 tarihli kararda sanık hakkında 5237 sayılı TCK'nın 142/2-h, 143, 168/1. maddeleri uyarınca hükmolunan 2 yıl 6 ay hapis cezasının 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanık lehine infaz bakımından kazanılmış hak teşkil ettiği gözetilmeden, bozma üzerine aynı Kanun’un 142/1-e, 143, 62. maddeleri gereğince hükmedilen 3 yıl 9 ay hapis cezasının, 2 yıl 6 ay hapis cezası üzerinden infazı yerine, sanığın sonuç olarak 3 yıl 9 ay hapis cezası ile cezalandırılmasına karar verilmek suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı Tebliğname'ye uygun olarak BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, “5237 sayılı TCK'nın 142/1-e, 143, 62. maddeleri uyarınca sanığın 3 yıl 9 ay hapis cezasıyla cezalandırılmasına, 1412 sayılı CMUK’un 326/son maddesi gereği kazanılmış hakkı gözetilerek, sanık hakkında hükmolunan 3 yıl 9 ay hapis cezasının, 2 yıl 6 ay hapis cezası üzerinden infazının yapılmasına” karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.04.2025 tarihinde oy birliğiyle karar verildi.
