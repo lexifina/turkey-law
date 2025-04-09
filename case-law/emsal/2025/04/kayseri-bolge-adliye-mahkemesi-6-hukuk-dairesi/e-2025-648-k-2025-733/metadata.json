@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2025/648",
+  "karar_no": "2025/733",
+  "decision_date": "2025-04-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1133723400",
+  "source_id": "1133723400",
+  "source_sha256": "3ce4b5d20a4fbaee797283c01b035c49854911e40f39e2825d00967f5a38e2e9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1133723400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
