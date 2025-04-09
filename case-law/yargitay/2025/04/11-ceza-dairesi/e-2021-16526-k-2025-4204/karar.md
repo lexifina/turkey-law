@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2021/16526 E. , 2025/4204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanıkların üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+1.Sanık ... hakkında kurulan mahkumiyet hükmü yönünden
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+1.Sanık ... hakkında kurulan mahkumiyet hükmü yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 tarihli ve 2013/8-151/304 sayılı ilamında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerekeceğinden, adli sicil kaydında yer alan ve daha ağır bir cezayı içeren Manisa 1. Asliye Ceza Mahkemesinin 2010/336-2011/762 sayılı ilamıyla hükmolunan 5 yıl hapis cezasının tekerrüre esas alınması gerektiği gözetilmeden, Kumluca Asliye Ceza Mahkemesi'nin 2005/104, 2009/127 sayılı 2 yıl 6 ay hapis cezasına ilişkin hükmün esas alınması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm kısmındaki A/6. bendinin tamamen çıkarılarak yerine "Sanığın Manisa 1. Asliye Ceza Mahkemesinin 2010/336-2011/762 sayılı ilamı ile hükmolunan 5 yıl hapis cezasına ilişkin hükümlülüğünün tekerrüre esas olduğu anlaşılmakla, TCK'nin 58/6-7. maddesi uyarınca verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" paragrafının eklenmesi suretiyle hükmün Tebliğnameye aykırı olarak oy birliğiyle DÜZELTİLEREK ONANMASINA, bozma öncesi aleyhe temyiz bulunmadığı gözetilerek, 1412 sayılı Kanun'un 326/son ve 5275 sayılı Kanun’un 108 inci maddesinin ikinci fıkrası gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olamayacağı hususunun infaz aşamasında gözetilmesine,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.04.2025 tarihinde karar verildi.
