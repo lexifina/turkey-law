@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2024/9725 E. , 2025/6364 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/605 E., 2023/899 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- Sanık hakkında 5237 sayılı Kanun'un 142/1-e maddesi ile belirlenen temel cezadan aynı Kanun'un 143.maddesi ile artırım yapılırken suç tarihinde yürürlükte olan 5237 sayılı Kanun’un 143. maddesi uyarınca cezanın en fazla üçte birine kadar artırılabileceği gözetilmeden, suç tarihinden sonra yürürlüğe giren 6545 sayılı Kanun ile değişik 143. maddesi gereğince yarı oranında artırım yapılmak suretiyle sanık hakkında fazla ceza tayin edilmesi ,
+2- Mahkemece CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı da gözetilmek suretiyle sonuç olarak belirlenen 1 yıl 1 ay 10 gün hapis cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, 1 yıl 1 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının temel cezadan sonraki kısımlarının çıkarılarak yerine "TCK 142/1-e maddesi ile belirlenen temel cezadan aynı Kanun'un 143. maddesi gereğince 1/3 artırım yapılarak 2 yıl 8 ay hapis cezası ile cezalandırılmasına, bu cezadan aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılarak 2 yıl 2 ay 20 gün hapis cezası ile cezalandırılmasına, CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı da gözetilmek suretiyle sanığın cezasının 1 yıl 1 ay 10 gün hapis cezası üzerinden infazına" ibareleri eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2025 tarihinde oy birliğiyle karar verildi.
