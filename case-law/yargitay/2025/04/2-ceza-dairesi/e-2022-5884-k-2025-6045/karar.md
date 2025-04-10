@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2022/5884 E. , 2025/6045 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/3111 E., 2020/2308 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, düzeltilerek onama
+
+Sanık müdafiinin duruşmalı inceleme talebinin, tayin olunan ceza süreleri itibarıyla 5271 sayılı Ceza Muhakemesi Kanunu’nun 299/1. maddesi gereği reddine karar verilmekle, gereği düşünüldü:
+I.Sanık hakkında iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II.Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, tanık beyanına itibar edilerek hüküm verildiğine, zarar tespiti yapılmadığına, alt sınırdan uzaklaşılmasının hukuka aykırı olduğuna ilişkin olduğu belirlenerek, yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1-Şikâyetçinin 28.09.2021 tarihinde verdiği dilekçe ile, sanığın 30.10.2019 tarihinde zararına yönelik ödeme yaptığını ve sanıktan şikâyetçi olmadığını belirttiğinin anlaşılması karşısında; sanığın zararı kovuşturma aşamasında gidermesi nedeniyle sanık hakkında 5237 sayılı Kanun'un 168/2. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanmasında zorunluluk bulunması,
+2- 5271 sayılı Ceza Muhakemesi Kanunu'nun 324. maddesinin 2 ve 3. fıkralarında yargılama giderlerinin neleri kapsayacağının, kimin tarafından belirleneceğinin, kime ve nasıl yükletileceğinin düzenlendiği, buna göre iştirak hâlinde her bir sanığın sebebiyet verdiği yargılama giderlerinin ayrı ayrı, ortak yargılama giderlerinden ise paylarına düşen oranın belirlenerek karar verilmesi gerekirken yargılama giderlerinin ne şekilde tahsil edileceğinin belirtilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı CMK’nın 304/2-a maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın Yalova 5. Asliye Ceza Mahkemesine, kararın bir örneğinin de Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2025 tarihinde oy birliğiyle karar verildi.
