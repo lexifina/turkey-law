@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Kayseri Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2024/298",
+  "karar_no": "2025/667",
+  "decision_date": "2025-04-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1131492300",
+  "source_id": "1131492300",
+  "source_sha256": "d618077a278945092879bd0e73914b349e61bc44f2b79c6af1e4c223f18994a9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1131492300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
