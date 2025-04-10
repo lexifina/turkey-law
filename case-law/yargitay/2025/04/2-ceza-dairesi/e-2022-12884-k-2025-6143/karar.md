@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/12884 E. , 2025/6143 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/180 E., 2021/1010 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 31.03.2021 tarihli ve 2020/180 Esas, 2021/1010 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi hâlinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerekirken, katılanın yokluğunda verilen kararın, bilinen son adresinden farklı bir adreste muhtara tebliğ edilmesi nedeniyle yapılan tebliğ işleminin geçersiz olduğu anlaşıldığından; İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin 31.03.2021 tarihli kararının usulüne uygun olarak katılana ( öncelikle bilinen en son adresine tebliğ yapılması, bu adresinde tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliği ile buna ilişkin belge ve sunulması halinde temyiz dilekçesi de eklendikten sonra bu konuda ek Tebliğname düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2025 tarihinde oy birliğiyle karar verildi.
