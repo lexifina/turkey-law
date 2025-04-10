@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "esas_no": "2021/1946",
+  "karar_no": "2025/448",
+  "decision_date": "2025-04-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1139807300",
+  "source_id": "1139807300",
+  "source_sha256": "7a8f523226808ea44d037e37a24ea0bd5b4358513de964c3721671e96dda68ac",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1139807300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
