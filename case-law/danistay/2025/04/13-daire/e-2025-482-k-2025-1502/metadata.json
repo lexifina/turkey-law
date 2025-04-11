@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "13. Daire",
+  "chamber_as_listed": "13. Daire",
+  "esas_no": "2025/482",
+  "karar_no": "2025/1502",
+  "decision_date": "2025-04-11",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1164803600",
+  "source_id": "1164803600",
+  "source_sha256": "73218a8c1927f90c68281d1c51a52783dfb81eb30ce1005762ae81a4cbb1bbc6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1164803600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
