@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2025/1685 E. , 2025/2897 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2022/443 E., 2024/652 K.
+K A R A R
+
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakameleri Kanunu’nun (6100 sayılı Kanun) Geçici 3. maddesi gereği; Bölge Adliye Mahkemelerinin 26.09.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un ( 5235 sayılı Kanun ) Geçici 2. maddesi uyarınca Resmi Gazete’de ilan edilecek göreve başlama tarihine kadar 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun ) temyize ilişkin yürürlükteki hükümlerinin, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun’un 26.09.2004 tarihli ve 5235 sayılı Kanun’la yapılan değişiklikten önceki 427 ila 454 üncü madde hükümlerinin uygulanmasına devam olunacağı, 341. maddesinde İlk Derece Mahkemelerinden verilen nihai kararlara karşı istinaf yoluna başvurulabileceği, 361. maddesinde bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı temyiz yoluna başvurulabileceği, 373. maddesinde de Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabileceği hükme bağlanmış; 07.11.2015 tarihli ve 29525 sayılı Resmi Gazete'de yayımlanan karara göre de bölge adliye mahkemelerinin 20.07.2016 tarihinde göreve başlaması kararlaştırılmıştır.
+Buna göre, Beykoz 1. Asliye Hukuk Mahkemesinin 2022/443 Esas sayılı dosyasında yapılan yargılamada, Yargıtay bozma ilamı bulunmadığından ve 26.11.2024 karar tarihi itibarıyla başvurulması gereken kanun yolu istinaf olduğundan, dosyanın kanun yolu incelemesi yapılabilmesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere İlk Derece Mahkemesine iadesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle;
+Dosyanın istinaf incelemesi yapılmak ve İstanbul Bölge Adliye Mahkemesi ilgili Hukuk Dairesine gönderilmek üzere dosyanın İlk Derece Mahkemesine İADESİNE,
+14.04.2025 tarihinde oy birliğiyle karar verildi
