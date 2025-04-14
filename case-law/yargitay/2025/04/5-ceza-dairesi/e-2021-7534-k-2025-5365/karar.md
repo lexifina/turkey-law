@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/7534 E. , 2025/5365 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Rüşvet verme (sanık ... hakkında),
+rüşvet alma (sanık ... hakkında)
+HÜKÜM : Sanıklardan ...'nun eyleminin icrai davranışla görevi kötüye kullanma, ...'in eyleminin bu suça azmettirme olarak kabulüyle sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı düşmesine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Jandarma Genel Komutanlığının, sanık ...'nun üzerine atılı rüşvet alma suçunun zarar göreni olduğu, bu itibarla davaya katılma ve kanun yoluna başvurma hakkının bulunduğu, yargılama sırasında vekili marifetiyle 23.01.2017 havale tarihli dilekçe ile davaya katılma talebinde bulunduğu ancak katılma isteminin karara bağlanmadığı anlaşılmakla, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237/2. maddesi gereğince davaya katılan olarak KABULÜNE, diğer taraftan Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14.02.2017 tarihli ve 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hâli" olarak anlaşılması gerektiği, sanık ...'in kamu görevlisi olmadığı ve hakkında rüşvet verme suçundan kamu davası açıldığının anlaşılması karşısında, bu sanık hakkında atılı suçtan açılan kamu davasına 5271 sayılı Kanun'un aynı maddesine göre suçtan doğrudan zarar görmeyen Jandarma Genel Komutanlığının katılma hakkının olmadığı anlaşılmakla, vekilinin bu sanık hakkında verilen hükme yönelik temyiz isteminin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi uyarınca REDDİNE, incelemenin sanık ... hakkında verilen düşme hükmüne yönelik katılan ... vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek ve gerekçesi gösterilmek suretiyle verilen zamanaşımı nedeniyle düşme hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA 14.04.2025 tarihinde oy birliğiyle karar verildi.
