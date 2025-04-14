@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/277",
+  "karar_no": "2025/217",
+  "decision_date": "2025-04-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1164410800",
+  "source_id": "1164410800",
+  "source_sha256": "c915303aeb5b74304340ea011c1bc51c21c3b7b771a4238eaad2bdacfe3de47e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1164410800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
