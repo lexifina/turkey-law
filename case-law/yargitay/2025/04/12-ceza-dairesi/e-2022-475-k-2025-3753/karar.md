@@ -1,0 +1,24 @@
+12. Ceza Dairesi 2022/475 E. , 2025/3753 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1629 E., 2021/7 K.
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; davacı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı anlaşılmakla, gereği düşünüldü;
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacının haksız yargılama, yakalama, gözaltı, nedeniyle 100.000,00 TL maddi, 200.000,00 TL manevi tazminatın gözaltı tarihinden yasal faiz talebinin kısmen kabulü ile 280,80 TL maddi, 500,00 TL manevi tazminatın gözaltı tarihinden yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının maddi tazminatın 300,90 TL olması gerektiğinden düzeltilerek esastan reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davacı vekilinin temyiz isteminin reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz istemi; müvekkilinin haksız yargılandığını, işinden olduğunu, yargılama nedeniyle özel vekil tuttuğunu, usul ve yasaya aykırı karar verildiğini, hükmedilen tazminatların eksik olduğunu, belirtmiştir.
+
+III. DAVA KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan Van 4. Ağır Ceza Mahkemesinin 2018/156 Esas, 2019/85 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 21.02.2017 - 27.02.2017 tarihleri arasında 6 gün gözaltında kaldığı, yapılan yargılama neticesinde beraatine karar verildiği, kararın 17.02.2020 tarihinde kesinleştiği, kesinleşmiş kararın davacı asile tebliğ edilmediğini, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı, gözaltı süresinin infaz gördüğü ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+İlk Derece Mahkemesince kurulan hükme yönelik davalı vekilinin ve davacı vekilinin istinaf başvurularının, düzeltilerek esastan reddine karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşılmakla, Van Bölge Adliye Mahkemesi 2. Ceza Dairesinin kararında davacı vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Van 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Van Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.04.2025 tarihinde karar verildi.
