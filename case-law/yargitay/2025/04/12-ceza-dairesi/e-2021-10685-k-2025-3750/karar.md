@@ -1,0 +1,31 @@
+12. Ceza Dairesi 2021/10685 E. , 2025/3750 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/4684 E., 2019/2584 K.
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; davacı vekili ve katılma yoluyla davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacının haksız soruşturma, gözaltı, tutuklama nedeniyle, 150.000,00 TL maddi, 500.000,00 TL manevi tazminatın gözaltı tarihinden yasal faizine ilişkin talebinin kısmen kabulü ile 770,00 TL maddi tazminatın kovuşturmaya yer olmadığına dair karar tarihinden, 7.217,45 TL maddi tazminatın gözaltı tarihinden, 8.500,00 TL manevi tazminatın gözaltı tarihinden faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekili ve davalı vekilinin istinaf başvurularının maaş maddi tazminatın fazla olduğundan 3.538,96 TL olması gerektiğini, manevi tazminatın eksik olduğundan 17.000,00 TL olması gerektiğini ve buna göre değişen vekalet ücretinin 2.557,08 TL olması gerektiğinden düzeltilerek esastan reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin ve davacı vekilinin temyiz isteminin reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz istemi; kararın usul ve yasaya aykırı olduğunu, maddi tazminatın hatalı hesap edildiğini, tazminata esas dosyada ödenen vekalet ücretinin ödenmesi gerektiğini, mülkiyet hakkının, kişi özgürlüğü ve güvenliği hakkının ihlal edildiğini, hükmedilen tazminatların eksik olduğunu, Davalı vekilinin temyiz istemi; kararın usul ve yasaya aykırı olduğunu, bölge adliye mahkemesinin tazminatı arttırmaması gerektiğini, Yargıtay Ceza Genel Kurulunun örnek kararına aykırı karar verildiğini, davalı lehine vekalet ücretine hükmedilmesi gerektiğini, belirtmiştir.
+
+III. DAVA KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan Mersin Cumhuriyet Başsavcılığının 2017/20630 Soruşturma, 2017/28569 Karar sayılı soruşturma dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 09.08.2016 - 03.02.2017 tarihleri arasında 178 gün gözaltında ve tutuklu kaldığı, yapılan yargılama neticesinde kovuşturmaya yer olmadığına karar verildiği, kararın 29.12.2017 tarihinde kesinleştiği, kesinleşmiş kararın davacı asile tebliğ edilmediğini, gözaltı ve tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı, gözaltı ve tutukluluk süresinin infaz gördüğü ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+İlk Derece Mahkemesince kurulan hükme yönelik davalı vekilinin ve davacı vekilinin istinaf başvurularının, düzeltilerek esastan reddine karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz sebeplerine, davacı vekilinin maddi tazminatın eksik olduğuna, ve ve sair temyiz sebeplerinin reddine, ancak;
+
+1. Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda çok eksik manevi tazminata hükmolunması,
+
+2.UYAP'tan yapılan kontrolde kamuda aktif çalışan olarak görünen davacının geriye dönük maaş alacaklarının idare tarafından kendisine ödenmesi gerektiği anlaşıldığından, davacının görevine iade edilip edilmediği araştırılarak iade edilmesi halinde maaş farkının idare tarafından ödenmesi gerektiğinden, maaş maddi tazminat talebinin reddine karar verilmemesi,
+
+Hukuka aykırı olup, açıklanan nedenlerle davacı vekilinin ve davalı vekilinin temyiz istemi yerinde görüldüğünden Adana Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/2-b maddesi uyarınca Adana Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.04.2025 tarihinde karar verildi.
