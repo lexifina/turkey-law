@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2024/3190 E. , 2025/3775 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/59 E 2024/158 K
+KARAR : Davanın kısmen kabulü
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Karar tarihi itibarıyla temyiz kesinlik sınırının 20.520,00 TL olduğu, davacı lehine hükmedilen tazminat miktarının 3.302,48 TL olduğu, 6100 sayılı HMK'nın geçici 3/2. maddesi gereği yürürlükte bulunan 1086 sayılı HMK'nın 21.07.2004 tarihli Resmî Gazete’de yayımlanarak yürürlüğe giren 5219 sayılı Kanun’un 2. maddesi ile değişik 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün kesin nitelikte olması nedeniyle davalı vekilinin temyiz isteminin, 1086 sayılı HMK'nın 432. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.04.2025 tarihinde karar verildi.
