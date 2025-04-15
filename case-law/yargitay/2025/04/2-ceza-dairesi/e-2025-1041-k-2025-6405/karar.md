@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/1041 E. , 2025/6405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2017/196 E., 2024/1049 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düşme
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanun'un 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanun’un 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Hükmedilen cezanın türü ve süresine göre sanık ... müdafiinin duruşmalı inceleme talebinin, 5320 sayılı Kanun’un 8/1. maddesi aracılığı ile 1412 sayılı Kanun’un 318/1. maddesi gereği reddine karar verilmekle, gereği düşünüldü:
+Sanıkların hırsızlık ve konut dokunulmazlığının ihlâli suçlarından eylemlerine uyan 5237 sayılı Türk Ceza Kanunu’nun 142/1-b, 116/1, 119/1-c maddeleri uyarınca öngörülen cezaların türü ve üst sınırlarına göre aynı Kanun’un 66/1-e maddesi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, 5237 sayılı Kanun’un 67/2-d maddesi uyarınca zamanaşımı süresini kesen son işlemin 14.11.2013 tarihli mahkûmiyet kararı olduğu ve bu tarihten, ikinci karar tarihi olan 12.11.2024 tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu gözetilmeden düşme kararı yerine yargılamaya devamla yazılı şekilde mahkûmiyet hükümleri kurulması,
+Bozmayı gerektirmiş, katılan vekili ile sanık ..., sanık ... ile sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2025 tarihinde oy birliğiyle karar verildi.
