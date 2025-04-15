@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2024/734 Esas
+KARAR NO: 2025/245
+DAVA: Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ: 27/09/2024
+KARAR TARİHİ: 15/04/2025
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA:Davacı vekili dava dilekçesinde özetle, -----adresinde mukim ----- tarafından ---- lehine tanzim edilmiş olan ---- bedelli senetin, hamil ------- tarafından tahsil cirosuyla müvekkili bankaya devredildiğini ancak senedin zayi olduğunu beyan ederek senetin iptaline karar verilmesini talep ve dava etmiştir.
+
+İNCELEME ve GEREKÇE: Dava, zayi nedeniyle senet iptali istemine ilişkindir. TTK.757-765.maddelerinde yer alan yasal düzenlemeye, yerleşik uygulamaya ve ilmi açıklamalara göre zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca hamile aittir. Davacı tarafça sunulan çek örneği gözetildiğinde davacının eldeki davayı açma hakkının bulunduğu anlaşılmıştır. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibine iptal kararı alarak, hakkını senetsiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.(TTK.652.m.)Talep TTK.760-762.maddeleri uyarınca ilan edilmiş, senet mahkememize ve ilgili bankaya ibraz edilmemiştir. Tüm dosya kapsamına göre, dava konusu senedin davacı yedinde iken zayii olduğu sonucuna varıldığından davanın kabulüne dair aşağıdaki şekilde karar verilmiştir.
+
+GEREĞİ DÜŞÜNÜLDÜ: Ayrıntısı gerekçeli kararda yazılacağı üzere;
+1)Davacı tarafından hasımsız olarak açılan zayi nedeniyle senet iptali davasının KABULÜ ile; düzenleyeni --------- bedelli senedin ZAYİ NEDENİYLE İPTALİNE,
+2)Alınması gereken 615,40 TL maktu karar ve ilam harcının, peşin alınan 427,60 TL harçtan mahsubu ile bakiye 187,80 TL harcın davacıdan tahsili ile hazineye irat kaydına,
+3)Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4)Bakiye gider avansının karar kesinleştiğinde talep halinde yatırana iadesine,
+Mahkememizin bu kararına karşı gerekçeli kararın tebliğinden itibaren (2) hafta içinde (HMK 345/1), mahkememize veya mahkememize gönderilmek üzere başka yer mahkemesine dilekçe verilmek suretiyle, -------- Mahkemesi ilgili hukuk dairesince incelenmek üzere tarafların istinaf yasa yoluna başvuru hakkı bulunduğuna dair davacı vekilinin yokluğunda verilen karar açıkça okunup usulen anlatıldı.15/04/2025
