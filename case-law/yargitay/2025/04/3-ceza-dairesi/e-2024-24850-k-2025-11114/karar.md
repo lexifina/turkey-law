@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2024/24850 E. , 2025/11114 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2023/165 E. - 2024/283 K.
+SUÇ : Devletin birliğini ve ülke bütünlüğü bozma, kişiyi yerine getirdiği kamu görevi nedeniyle tasarlayarak öldürmeye teşebbüs
+HÜKÜM: TCK’nın 302/1, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca mahkumiyetine dair karar
+TCK’nın 302/2 delaletiyle TCK’nın 82/1-a-c-g, 3713 sayılı Kanun’un 5/1, TCK’nın 35/2, 62, 53, 58/9 ve 63. maddeleri uyarınca mahkumiyetine dair karar
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İlk Derece Mahkemesinde bozma üzerine verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Sanık müdafiinin duruşmalı inceleme talebinin, İlk Derece Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, istinaf aşaması ve temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanun'un 94 üncü maddesi ile değişik CMK’nın 299/1 inci maddesi uyarınca takdiren REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bozma üzerine yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın üyesi bulunduğu silahlı terör örgütünün Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayı gerçekleştirdiği, sübutu kabul olunan eylemlerin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ve ülke genelindeki organik bütünlüğüne göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip kovuşturma sonuçlarına uygun şekilde vasfı tayin edildiği, cezayı azaltıcı sebebin niteliği takdir kılındığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, temyiz dilekçesinde ileri sürülen savunmaların özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tiplerine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden Devletin Birliğini ve Ülke Bütünlüğü Bozma ve Kişiyi Yerine Getirdiği Kamu Görevi Nedeniyle Tasarlayarak Öldürmeye Teşebbüs suçlarından 5271 sayılı CMK’nın 302/1 inci maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Şırnak 2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2025 tarihinde oy birliğiyle karar verildi.
