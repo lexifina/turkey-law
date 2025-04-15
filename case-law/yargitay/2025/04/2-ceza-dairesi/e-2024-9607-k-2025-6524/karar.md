@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2024/9607 E. , 2025/6524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/39 E., 2016/95 K.
+SUÇLAR : Hırsızlık, kamu malına zarar verme
+HÜKÜMLER : Mahkûmiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir oldukları, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi uyarınca temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanıkların DSİ'ye ait sulama pompası binasının bulunduğu trafonun giriş kapısı üzerinde bulunan kilidi kırarak trafoyu açtıkları, trafonun üzerinde bulunan bakır telleri sökmeye çalıştıkları sırada köylüler tarafından fark edilmeleri şeklindeki hırsızlık ve kamu malına zarar verme suçundan sanıkların eylemlerine uyan ve 5237 sayılı Kanun'un 142/1-a ve 152/1-a maddelerinde düzenlenen cezanın üst sınırına göre aynı Kanun’un 66/1-e maddesinde belirtilen 8 yıllık dava zamanaşımının, hırsızlık suçu bakımından mahkûmiyet hükmünün verildiği 24.05.2016 tarihinden, kamu malına zarar verme suçu bakımından zamanaşımını en son kesen işlem olan 04.08.2015 tarihli sorgudan inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii, katılan vekili, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının, 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2025 tarihinde oy birliğiyle karar verildi.
