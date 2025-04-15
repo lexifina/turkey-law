@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2021/20079 E. , 2025/6702 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/42 E., 2019/612 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesinin 02.03.2019 tarihli ve 2018/42 Esas, 2019/612 Karar sayılı kararının sanıklar müdafileri ile sanık ... tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+1. Temyiz incelemesine konu 07.03.2019 tarihli kararın, kamu davasına katılan sıfatı ile taraf olan ve hükmü temyize hak ve yetkisi bulunan katılan ...'ya tebliğ edildiğine dair dava dosyasında herhangi bir tebligat mazbatasına rastlanılmadığı, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın katılan ...'ya usûlüne uygun şekilde (öncelikle katılanın ifadesinde bildirdiği son bilinen adresine MERNİS şerhi bulunmaksızın tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2. 5271 sayılı Ceza Muhakemesi Kanunu'nun 295/1. maddesi uyarınca "7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin" ihtaratı ile tebliğ/tefhim edilmesi zorunluluğuna uyulmaması nedeniyle, gerekçeli kararın sanık ...'na usulüne uygun şekilde (sanığın cezaevinde olması hâlinde cezaevinde tebliği, aksi hâlde son ifadesinde bildirdiği bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi hâlinde temyiz dilekçesi de eklendikten ve ek Tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2025 tarihinde oy birliğiyle, karar verildi.
