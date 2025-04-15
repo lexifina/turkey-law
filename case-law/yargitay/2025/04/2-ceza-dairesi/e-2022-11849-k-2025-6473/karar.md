@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/11849 E. , 2025/6473 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/3985E., 2021/696 K.
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat kararı verilmek suretiyle düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; katılan vekilinin temyiz isteminin, dosya kapsamındaki deliller ile Yargıtay içtihatları birlikte değerlendirildiğinde atılı suçun unsurları itibarıyla oluştuğuna ve sanık hakkında mahkûmiyet kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Suçun yasal unsurlarının oluşmadığından bahisle 5271 sayılı Kanun'un 223/2-a. maddesi uyarınca sanığın beraatine karar verildiği hâlde; hüküm fıkrasında uygulama maddesinin aynı Kanun'un 223/2-e. maddesi olarak belirtilmesi, mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Sanık hakkında katılana yönelik eylemi sebebiyle mala zarar verme suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesince kurulan mahkûmiyet hükmü kaldırılarak verilen beraat kararı hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, Tebliğname'ye uygun olarak usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca İstanbul Anadolu 23. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2025 tarihinde oy birliğiyle karar verildi.
