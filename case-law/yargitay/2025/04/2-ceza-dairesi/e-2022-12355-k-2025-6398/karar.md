@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/12355 E. , 2025/6398 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1806 E., 2021/729 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk Derece Mahkemesi beraat kararı kaldırılarak mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, somut delil bulunmadığına, hırsızlık kastı bulunmadığına, gece olmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+Yaz saati uygulamasının kalıcı hale geldiği 27.03.2016 tarihinden sonra işlenen suçlarda, eylemin gece sayılan zaman aralığında olup olmadığının belirlenmesi için UYAP sisteminde yer alan ''Güneşin Doğuş - Batış Zamanlarına'' ilişkin tabloda yer alan ''Yaz saati uygulanmasında, tablodaki değerlere (1) saat ilave edilecektir'' şeklindeki açıklama da dikkate alınarak öncelikle güneşin güncel doğuş-batış saatleri bulunup, bu sonuca göre TCK'nın 6/1-e maddesi kapsamında güneşin batmasından bir saat sonra başlayan ve doğmasından bir saat önceye kadar devam eden gece vaktinin tespiti gerektiği belirlenerek bu bilgiler ışığında, somut olayda, olay günü güneşin doğuş vaktinin saat 03.55 olduğu, yaz vakti uygulaması da dikkate alındığında gece vaktinin saat 03.55'e kadar devam ettiği, dosya içerisindeki kamera izleme tutanağına göre, olayın saat 18.35, 18.54 ve 04.05 sıralarında olduğu anlaşıldığından hırsızlık suçunun gece vakti işlendiğine dair delilerin neler olduğu tartışılmadan sanık hakkında 5237 sayılı TCK'nın 143. maddesi gereğince cezasında artırım yapılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, aynı Kanun’un 304/2. maddesi uyarınca Trabzon Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2025 tarihinde oy birliğiyle karar verildi.
