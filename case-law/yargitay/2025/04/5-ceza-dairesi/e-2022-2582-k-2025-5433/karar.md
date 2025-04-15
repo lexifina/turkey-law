@@ -1,0 +1,18 @@
+5. Ceza Dairesi 2022/2582 E. , 2025/5433 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/229 E., 2015/240 K.
+SUÇ : Zimmet (sanık ... hakkında), suç eşyasının satın alınması veya kabul edilmesi (sanık ... hakkında)
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi karşısında, 3628 sayılı Yasa'nın değişiklik öncesindeki 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde zimmet suçu yönünden müdahil sıfatını kazandığı, Hazinenin suç eşyasının satın alınması veya kabul edilmesi suçundan doğrudan zarar görmediği, bu nedenle bahse konu suçtan verilen hükmü temyiz etme hakkının bulunmadığı anlaşılmakla, temyiz isteminin anılan suç bakımından 5320 sayılı Yasa’nın 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 317. maddesi gereğince REDDİNE, başvurularının kapsamına göre incelemenin; sanıkların haklarında kurulan mahkumiyet, katılan Hazine vekilinin sanık ... hakkında zimmet suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+1-Sanıklardan ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan mahkumiyet hükmüne ilişkin temyiz itirazlarının incelenmesinde;
+Sanığa isnat edilen ve oluşa uygun olarak sübutu kabul edilen eylemine uyan suç eşyasının satın alınması veya kabul edilmesi suçunun 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 165. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 27.10.2015 tarihli mahkumiyet hükmü ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+2-Sanık ... hakkında zimmet suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Zimmet miktarı olarak kabul edilen 6.000,00 TL'nin suç tarihindeki ekonomik koşullara ve Dairemiz uygulamalarına göre değer azlığı sınırında kalması nedeniyle 5237 sayılı Kanun'un 249. maddesinin uygulanması gerektiğinin nazara alınmaması sureti ile sanık hakkında fazla cezaya hükmedilmesi,
+Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle 5237 sayılı Kanun'un 53. maddesinin birinci fıkrasıyla ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, katılan Hazine vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA 15.04.2025 tarihinde oy birliğiyle karar verildi.
