@@ -1,0 +1,22 @@
+T.C.
+İZMİR
+3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/315
+KARAR NO : 2025/332
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 11/04/2025
+KARAR TARİHİ : 15/04/2025
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacılar vekili tarafından sunulan dava dilekçesinde; Sürücü ...'ın sevk ve idaresindeki ... plaka sayılı araç ile 25.09.2022 tarihinde İzmir ...caddesi istikametinde süratli bir şekilde seyrederken direksiyon hakimiyetini kaybederek orta refüjde beklemekte olan müvekkili ve diğer aile fertlerine çarpmak suretiyle ağır yaralanmalarına neden olduğunu, olayda direksiyon hakimiyetini kaybederek aracın kontrolden çıkmasına ve kazanın oluşmasına sigortalı araç sürücüsü ... tam kusurlu olarak sebep olduğunu, olay sonrası aracın sahibi davalı ...’ın bağlı bulunduğu sigorta şirketi ... A.Ş’ye zararın karşılanması hususunda başvuruda bulunulmasına karşın, sigorta şirketi zararı karşılamadığını, kaza neticesinde Ege Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından rapor düzenlenmiş olup, yapılan ilk tetkiklerde; ...’ nun ( TC : ... ) “vücudunda kemik kırıkları olduğu , basit bir tıbbi müdahaleyle giderilebilecek ölçüde hafif olmadığı” tespit edildiği, kaza sonrası sürücü ... hakkında İzmir Cumhuriyet Başsavcılığının ... sayılı dosyasından açılan soruşturma sonucu İzmir .... Asliye Ceza Mahkemesinin... E sayılı dosyasından “Taksirle birden çok kişinin yaralanmasına sebep olma suçundan” dava açıldığı, yargılama sürecinde alınan bilirkişi raporunda davalı ...’ ın olayda tam kusurlu oldu tespit edilmiş ve sanık hakkında Mahkumiyet karar verildiği ve kararın kesinleştiğini, söz konusu trafik kazası sonrası davalılar aleyhine İzmir ....Asliye Ticaret Mahkemesin ... E sayılı dosyasından davacı müvekkil ... nun uğradığı maddi ( sürekli iş görmezlik ve tedavi giderleri ) ve manevi zararlarının tazmini yönünden fazlaya ilişkin haklar saklı tutulmak kaydıyla dava açıldığı ve davanın halen derdest olduğunu belirterek konusu ve tarafları aynı olan İzmir....Asliye Ticaret Mahkemesin ... E sayılı dosyasıyla birleştirilmesine ve o dosya üzerinden davanın görülmesine karar verilmesine, davanın HMK’nın 107. maddesine göre “belirsiz alacak davası” olarak kabulüne , yargılama sırasında toplanacak delillere, mahkemece yapılacak incelemelere ve bilirkişiden alınacak rapora göre dava değeri artırılmak üzere ve fazlaya ilişkin haklarımız saklı kalmak kaydıyla 100- TL geçici iş görmezlik tazminatının olay tarihinden itibaren işleyecek ticari faiziyle birlikte (davalı ... Sigorta A.Ş yönünden sigorta poliçesiyle sınırlı olmak üzere ) davalılardan müştereken ve müteselsilen tahsiline, yargılama giderlerinin ve avukatlık ücretinin davalı tarafa yükletilmesine karar verilmesinin talep görülmüştür.
+Yukarıda belirtilen hususun dosya kapsamı ile birlikte değerlendirilmesinde bahse konu Mahkememizin ... esas sayılı dosyası ile mevcut dava dosya davalılarının aynı olduğu, 25/09/2022 tarihinde meydana gelen trafik kazasından kaynaklı maddi tazminat talepli olduğu, ... sayılı dosyada davacı ... açısından tedavi gideri, çalışma gücü azalmasından kaynaklı maddi ve manevi tazminat talep edildiği, Mahkememiz... Esas sayılı dosyasında aynı davacı açısından geçici iş göremezlik talep edildiği, dosyaların derdest olduğu gibi Mahkememiz dosyasının daha sonra açıldığı göz önüne alındığında aralarında hukuki ve fiili irtibat bulunduğu anlaşılarak davanın Mahkememizin ... esas sayılı dosyası yönünden ek dava olacağından dosyalar arasında fiili ve hukuki, bağlantı olması sebebi ile HMK 166. Madde gereği iş bu davanın Mahkememizin ... esas sayılı dosyası ile birleştirilmesine karar verilerek aşağıdaki şekilde hüküm kurulmutur.
+HÜKÜM: Yukarıda Açıklanan Nedenlerle;
+1- Mahkememizdeki bu dava ile İzmir ... ATM'nin ... Esas sayılı dosyası arasında hukuki ve fiili irtibat nedeni ile ve usul ekonomisi gereği HMK 166 mad. gereği DAVANIN BİRLEŞTİRİLMESİNE,
+2- Mahkememiz esasının bu şekilde kapatılarak yargılamaya birleştirilen dava dosyası olan İzmir ... ATM'nin ... Esas sayılı dosyası üzerinden devam olunmasına,
+3- Birleştirme kararı nihai bir karar olmadığından yargılama giderlerinin birleştirilen dosya üzerinden karara bağlanmasına,
+4- Birleştirme kararının gecikmeksizin İzmir ... ATM'nin ...Esas sayılı dosyasına bildirilmesine,
+5- Dosya üzerinden yapılan inceleme neticesinde 6100 sayılı HMK'nın 166/1 Maddesi ve 168. Maddesi göz önüne alınarak kesin olmak üzere karar verildi. 15/04/2025
+Katip ...
+e-imzalı
+Hakim ...
+e-imzalı
