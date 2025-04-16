@@ -1,0 +1,51 @@
+Danıştay 6. Daire Başkanlığı 2022/3506 E. , 2025/2079 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2022/3506
+Karar No : 2025/2079
+
+TEMYİZ EDEN (DAVALI) : ... Belediye Başkanlığı/...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ... Yapı Denetim Limited Şirketi
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Van ili, Edremit ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan yapının imar mevzuatına aykırı yapılması ve inşaatın devam etmesi nedeniyle yapının denetiminden sorumlu olan davacı şirkete, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 1.218.003,01-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Edremit Belediye Encümeni kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığa konu yapının imar mevzuatına aykırı yapıldığı ve sorumluluğu bulunduğundan bahisle davacı yapı denetim şirketine 3194 sayılı İmar Kanununun 42. maddesi uyarınca idari para cezası verilmesine yönelik dava konusu belediye encümeni kararında hukuka uyarlık bulunmadığı, yapının imar mevzuatına aykırı yapılmasından ötürü 4708 sayılı Kanun maddeleri kapsamında sorumluluğu bulunan ve bu Kanundaki idari yaptırımlara tabi olan yapı denetim şirketine idari para cezası verileceği veya diğer yaptırımların uygulanacağının açık olduğu sonucuna varılmıştır.
+Belirtilen gerekçelerle dava konusu işlem hukuka aykırı bulunarak dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi İdari Dava Dairesi kararının özeti: Davacıya fenni mesul sıfatıyla 3194 sayılı Kanununun 42. maddesi uyarınca para cezası verilebilmesi olanaklı olmakla birlikte, aykırılık teşkil eden durumun nelerden ibaret olduğu, aykırılık içeren alanların nasıl bulunduğu hususunda yeterli tespitler içermeyen ve para cezası verilmesine elverişli olmayan yapı tatil tutanakları dayanak yapılmak suretiyle para cezası verilmesine ilişkin dava konusu belediye encümen kararında hukuka uyarlık bulunmadığından dava konusu işlemin iptali yolundaki İdare Mahkemesi kararında sonucu itibarıyla aykırılık görülmediği, bu nedenle istinaf başvurusunun belirtilen gerekçeyle reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI :Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi İdari Dava Dairesi kararının, kararda belirtilen gerekçeyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY : Van ili, Edremit ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmazda davalı idarece yapılan inceleme neticesinde düzenlenen ... tarih ve ... sayılı yapı tatil tutanağında; ruhsattaki eksikliklerden ve inşaatın ilgili mevzuat hükümlerine aykırı bir şekilde kontrolsüz devam ettiği, yapı denetim firmasının da sorumluluklarını yerine getirmediğinin tespit edildiğinden gerekli işlemlerin başlatıldığı ve ruhsatın hükümsüz hale geldiği, tutanak tarihinden itibaren bir ay içerisinde yapı denetim kuruluşuyla sözleşme yapılıp yapıların ruhsata bağlanmasının gerektiği aksi takdirde 3194 sayılı İmar Kanununu 32.maddesi gereğince işlem başlatılacağı" belirtilmiştir.
+Edremit Belediye Encümeninin ... tarih ve ... sayılı kararıyla, 4/A (konut) ve 3/A (ticari) yapı sınıfı grubundaki yapıların 3194 sayılı İmar Kanununa aykırı yapıldığı ve yapı denetim kuruluşu olan davacının da bu kapsamda sorumluluğunu yerine getirmediğinden bahisle davacı şirkete, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 1.218.003,01-TL idari para cezası verilmesine karar verilmiştir.
+Bunun üzerine görülmekte olan dava açılmıştır.
+
+İLGİLİ MEVZUAT ve HUKUKİ DEĞERLENDİRME:
+Dava konusu işlemin tesis edildiği tarihte yürürlükte olan 3194 sayılı İmar Kanununun 28. maddesinin 2. fıkrasında “Yapıda inşaat ve tesisat işleri ile kullanılan malzemelerin kamu adına denetimine ilişkin fenni mesuliyet, ruhsat eki etüt ve projelerin gerektirdiği uzmanlığı haiz meslek mensupları tarafından ayrı ayrı üstlenilmek zorundadır. Fenni mesul mimar ve mühendisler uzmanlık alanlarına göre; yapının, tesisatı ve malzemeleri ile birlikte, bu Kanuna, ilgili diğer mevzuata, uygulama imar planına, ruhsata, ruhsat eki etüt ve projelere, standartlara ve teknik şartnamelere uygun olarak inşa edilmesini denetlemekle görevlidir. Yapı sahibine ve idareye karşı sorumlu olan fenni mesuller, uzmanlık alanına uygun olarak yapıda yetki belgesi olmayan usta çalıştırılması veya şantiye şefi bulundurulmaksızın yapım işinin sürdürülmesi veya yapının mevzuata aykırı yapılması veya istifaları halinde, bu durumları altı iş günü içinde ilgili idareye yazılı olarak bildirmek zorundadır. Aksi takdirde, fenni mesuller kanuni mesuliyetten kurtulamaz. Bildirim üzerine, en geç üç iş günü içinde 32 nci maddeye göre işlem yapılır.” hükmüne yer verilmiştir.
+Aynı Kanunun 42. maddesinin 1. fıkrasında; bu maddede belirtilen ve imar mevzuatına aykırılık teşkil eden fiil ve hallerin tespit edildiği tarihten itibaren on iş günü içinde ilgili idare encümenince sorumlular hakkında, üstlenilen her bir sorumluluk için ayrı ayrı olarak bu maddede belirtilen idari müeyyielerin uygulanacağı, 2. fıkrasında; ruhsat almaksızın veya ruhsata, ruhsat eki etüt ve projelere veya imar mevzuatına aykırı olarak yapılan yapının sahibine, yapı müteahhidine veya aykırılığı altı iş günü içinde idareye bildirmeyen ilgili fenni mesullere yapının mülkiyet durumuna, bulunduğu alanın özelliğine, durumuna, niteliğine ve sınıfına, yerleşmeye ve çevreye etkisine, can ve mal emniyetini tehdit edip etmediğine ve aykırılığın büyüklüğüne göre, beşyüz Türk Lirasından az olmamak üzere, maddede öngörülen şekilde hesaplanan idari para cezaları uygulanacağı belirtilmiştir.
+Dava konusu işlemin tesis edildiği tarihte yürürlükte olan 4708 sayılı Yapı Denetimi Hakkında Kanunun 1. maddesinin 1. fıkrasında; Bu Kanunun amacının, can ve mal güvenliğini teminen, imar plânına, fen, sanat ve sağlık kurallarına, standartlara uygun kaliteli yapı yapılması için proje ve yapı denetimini sağlamak ve yapı denetimine ilişkin usul ve esasları düzenlemek olduğu, 2. maddesinin 3. fıkrasının (c) bendinde; yapı denetim kuruluşlarının yapının, ruhsat ve ekleri ile mevzuata uygun olarak yapılmasını denetleme, (g) bendinde; ruhsat ve eklerine aykırı uygulama yapılması halinde durumu üç iş günü içinde ilgili idareye bildirme görevlerini yerine getirmekle yükümlü oldukları, 3.maddesinin 1.fıkrasında; bu Kanunun uygulanmasında, yapı denetim kuruluşlarının imar mevzuatı uyarınca öngörülen fennî mesuliyeti ilgili idareye karşı üstleneceği, 8. maddesinde; yapı denetim kuruluşlarından bu Kanunda ve ilgili mevzuatta öngörülen esaslara göre denetim görevini yerine getirmedikleri tespit edilenlere, tespit edilen fiil ve hâllerin durumuna göre idari yaptırımlar uygulanacağı, 8.maddenin 1. fıkrasının (ç) bendinde "hataların yapının taşıyıcı sistemini etkilememesi kaydı ile, 2 nci maddenin dördüncü fıkrasının (a) veya (c) ile (g) bentlerinde belirtilen görevlerin yerine getirilmediğinin tespiti hâlinde, tespite konu olan yapı denetimi hizmet sözleşmesi bedelinin %20’si kadar idari para cezası verileceği, 14/02/2020 tarih ve 7221 sayılı Kanunun 25. maddesi ile 4708 sayılı Kanunun 8. maddesine eklenen fıkrada; bu Kanun ve ilgili mevzuata göre görevini yerine getirmeyen yapı denetim kuruluşları hakkında bu madde uyarınca idari para cezası uygulanmasını gerektiren fiillerin tespiti halinde ayrıca 3194 sayılı Kanun uyarınca idari para cezası uygulanmayacağı, hüküm altına alınmıştır.
+Yukarıda yer verilen mevzuat hükümlerinin bir bütün halinde değerlendirilmesinden, 4708 sayılı Yapı Denetimi Hakkında Kanunun, yapıların imar planına, fen, sanat ve sağlık kurallarına uygun olarak yapılmasının denetlenmesi amacıyla kabul edildiği, anılan Kanuna göre yapı denetim kuruluşlarının imar mevzuatı uyarınca fenni mesuliyeti idareye karşı üstlendiği, söz konusu fiile karşılık yapı denetim faaliyetinde bulunacakların ve sorumluluğun kapsam ve mahiyetinin ve yerine getirilmemesi halinde uygulanacak yaptırımların ise açıkça düzenlendiği, ruhsat ve eklerine veya mevzuata aykırı yapı yapılması halinde bu durumu idareye bildirmeyen yapı denetim kuruluşlarına duruma göre idari para cezası verilmesinin öngörüldüğü dikkate alındığında artık bu Kanun uyarınca yaptırım uygulanabileceği sonucuna ulaşılmıştır.
+Bu itibarla uyuşmazlık konusu olayda yapı denetim kuruluşunun görev ve sorumlulukları ile uygulanacak idari yaptırımların düzenlendiği 4708 sayılı Yapı Denetimi Hakkında Kanun maddeleri uyarınca davacı hakkında yaptırım uygulanabileceği anlaşıldığından dava konusu inşaatın ruhsat ve eklerine aykırı yapılmasından dolayı davacı yapı denetim kuruluşunun 3194 sayılı Kanunun 42. maddesi kapsamında para cezasıyla cezalandırılamayacağı sonucuna varılmıştır.
+Danıştay İdari Dava Daireleri Kurulunun 06/06/2024 tarihli, E:2023/2112, E:2024/1315 sayılı kararı da bu yöndedir.
+Bu durumda dava konusu işlemin iptali yolundaki Mahkeme kararına yapılan istinaf başvurusunun değişik gerekçeyle reddine ilişkin temyize konu Bölge İdare Mahkemesi kararında sonucu itibarıyla isabetsizlik görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Davalının temyiz isteminin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun değişik gerekçeyle reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı
+kararının yukarıda belirtilen gerekçeyle ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de anılan Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 16/04/2025 tarihinde, kesin olarak, oybirliğiyle karar verildi.
