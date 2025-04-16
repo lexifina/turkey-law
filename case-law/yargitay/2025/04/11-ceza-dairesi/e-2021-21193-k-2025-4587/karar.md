@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/21193 E. , 2025/4587 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, sanığın yokluğunda verilen hükmün dosyada bilinen en son adresine 7201 sayılı Kanun'un 21/1. maddesine göre tebliğ edilmesi gerekirken, doğrudan aynı zamanda MERNİS adresi olan adresine aynı kanunun 21/2. Maddesine göre yapılan tebliğin usulsüz olduğu, bu nedenle sanık müdafinin temyiz isteminin öğrenme üzerine ve süresinde olduğu, temyiz istemini reddini gerektirir bir durumun bulunmadığı tespit edilmekle, sanık müdafinin duruşmalı inceleme isteminin koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 318. maddesi uyarınca reddine oy birliğiyle karar verildikten sonra gereği düşünüldü:
+Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olan, 5237 sayılı TCK'nin 53. maddesindeki hak yoksunluklarının, Anayasa Mahkemesi'nin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Aynı suç işleme kararı kapsamında katılandan 250,00 TL menfaat temin edip, daha sonra yapılan telefon görüşmesinde 500,00 TL daha para talep edildiğinin anlaşılması karşısında, sanık hakkında 5237 sayılı Kanun'un 43 üncü maddesinin birinci fıkrası gereğince zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi hukuka aykırı bulunmuş ise de aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezanın kanunî takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün eleştiri dışında, Tebliğnameye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+16.04.2025 tarihinde karar verildi.
