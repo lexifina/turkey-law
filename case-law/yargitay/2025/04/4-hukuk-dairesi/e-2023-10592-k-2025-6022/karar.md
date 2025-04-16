@@ -1,0 +1,35 @@
+4. Hukuk Dairesi 2023/10592 E. , 2025/6022 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/419 Değişik İş, 2023/419 Karar
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : 2023/İHK-34075
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2023/135334
+
+İtiraz Hakem Heyeti kararı davacılar vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacılar vekili dava dilekçesinde; 30.06.2020 tarihinde davalı nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta poliçesi ile teminat altına alınan araç ile davacının sevk ve idaresinde bulunan bisiklete çarpışması neticesinde meydana gelen trafik kazasında davacının yaralanarak malul kaldığını ileri sürerek, Hukuk Muhakemeleri Kanunu'nun 107. maddesi gereğince fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL sürekli iş göremezlik tazminatı ve 50,00 TL geçici bakıcı gideri olmak üzere toplam 150 TL'nin başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; başvuru sahibinin sunmuş olduğu maluliyet raporunun mevzuata uygun olmadığını, kusur durumunun tespiti gerektiğini, geçici bakıcı giderinin teminat dışı olduğunu, hesaplanacak tazminat tutarından müterafik kusur indirimi yapılması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+III. UYUŞMAZLIK HAKEM KARARI
+Uyuşmazlık Hakeminin yukarıda tarih ve sayısı belirtilen kararıyla; davacı tarafça dosyaya sunulan raporun heyet teşekkülü bakımından kaza tarihinde yürürlükte olan Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olmadığı, başvuru şartının yerine getirilmediği gerekçesiyle başvurunun usulden reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakeminin yukarıda belirtilen kararına karşı süresi içinde davacılar vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacılar vekilinin itirazlarının reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacılar vekili temyiz dilekçesinde; ... Üniversitesi ... Eğitim ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan raporun ilgili Yönetmeliğe uygun düzenlendiğini, aksi kabulde dahi yeni bir rapor alınıp yargılamaya devam edilerek bu eksikliğin giderilebileceğini, verilen kararın ağır hak kaybı yarattığını belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı 30.06.2020 tarihli trafik kazası sonucu yaralanıp malul kalan davacının sürekli iş göremezlik tazminatı ve geçici bakıcı gideri talebine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümlerinde çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetince, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir.
+11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 ilâ 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ilâ 01.06.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 ilâ 20.02.2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik ve 20.02.2019 tarihinden sonra ise Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik yürürlükte olduğundan kaza tarihinde geçerli mevzuat uyarınca sağlık kurulu raporu düzenlenmelidir.
+Somut olayda; kaza neticesinde davacının maruz kaldığı yaralanmaya ilişkin olarak ... Üniversitesi ...Eğitim ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 26.08.2022 tarihli raporda, davacının alt ekstremiteye ilişkin sürekli özür oranının Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmelik hükümlerine göre (ilgili cetvelde özür oranları olmadığından Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik cetveline göre hesaplama yapıldığı belirtilerek ) %10 olduğu rapor edilmiştir.
+Her ne kadar raporda, kaza tarihinde yürürlükte ve geçerli olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik ve eki cetvelleri kullanılmış ise de raporu düzenleyen heyetin içinde maluliyetin niteliğine göre ortopedi uzmanının bulunmadığı anlaşılmakta olup raporun kaza tarihi itibariyle yürürlükte olan yönetmeliğe uygun olmadığı açıktır.
+Uyuşmazlık Hakem Heyetince, raporun heyet teşkili bakımından kaza tarihinde yürürlükte olan Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun bir rapor olmadığı, başvuru şartının yerine getirilmediği gerekçesiyle başvurunun usulden reddine karar verilmiş; davacı vekilinin karara yönelik itirazları İtiraz Hakem Heyetince reddedilmiştir.
+
+2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesi ile, zorunlu mali sorumluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği düzenlenmiş olmakla birlikte, bu başvurunun yapıldığı; ancak, eksik ya da usule uygun olmayan belge ile başvurulduğu savunmasının olduğu durumlarda ise, usule uygun olmadığı savunulan belgedeki eksikliğin tamamlanabileceği açıktır.
+Açıklanan hukuki ve maddi vakıalar karşısında; davacının kazadaki yaralanmasına ilişkin olup da dosya kapsamında yer almayan tüm tedavi belgelerinin toplanması; daha sonra, yaralanmanın mahiyeti nazara alınarak içerisinde ortopedi uzmanının da bulunduğu, davacının yaralanmasına ilişkin önceki raporların alındığı tedavi birimleri dışında en yakın üniversite hastanesinin adli tıp anabilim dalı başkanlığından, davacı bizzat muayene edilmek suretiyle ve kaza ile illiyet bağı kuracak şekilde kaza tarihi itibariyle çocukların bedensel zararının belirlenmesi yönünden de geçerli ve yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri ve ekindeki cetvellere göre davacının maluliyetini belirleyen denetime elverişli bir rapor alınması ve oluşacak sonuca göre karar verilmesi gerekirken, yanılgılı değerlendirmeyle yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+VI. KARAR
+Açıklanan nedenlerle;
+Davacılar vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davacılara iadesine,Dosyanın mahkemeye gönderilmesine,16.04.2025 tarihinde oy birliğiyle karar verildi.
