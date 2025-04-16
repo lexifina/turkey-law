@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2024/6082 E. , 2025/4642 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesinin, yukarıda tarih ve sayısı belirtilen istinaf başvurusunun esastan reddi kararının katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 08.11.2022 tarihli ve 2022/11-436 Esas, 2022/705 Karar sayılı kararı nazara alındığında; sanık hakkında silahlı terör örgütü üyeliği suçundan Balıkesir 2. Ağır Ceza Mahkemesinin, 24.11.2022 tarihli ve 2021/569 Esas, 2022/623 Karar sayılı kararıyla kurulan beraat hükmüne yönelik katılanlar Hazine ve Maliye Bakanlığı ile ... vekillerinin istinaf başvurularının Bölge Adliye Mahkemesi tarafından usulden reddine ilişkin hükmüyle ilgili katılan kurumlar vekilinin itirazının merciince kesin olarak reddine karar verildiği ve silahlı terör örgütüne üye olmak suçundan verilen beraat hükmünün kesinleştiği, sanık hakkında İlk Derece Mahkemesi tarafından, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca nitelikli dolandırıcılık suçundan verilen beraat kararının istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliğine ilişkin olarak anılan suçun üst sınırının gerektirdiği cezanın belirlenmesinde TCK'nın 158/3. maddesinin dikkate alınamayacağı belirlenerek yapılan incelemede;
+5271 sayılı Kanun’un 286 ncı maddesinin ikinci fıkrasının (g) bendinde yer verilen; “On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak (…) istinaf başvurusunun esastan reddine dair kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, katılan vekilinin temyiz isteğinin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Balıkesir 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+16.04.2025 tarihinde karar verildi.
