@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/10383 E. , 2025/11223 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1909 E., 2020/310 K.
+İLK DERECE MAHKEMESİ : Samsun 3. Ağır Ceza Mahkemesi
+SAYISI : 2016/215 E., 2018/161 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜMLER : Sanık ... yönünden beraat kararı ile sanıklar ... ve ... yönünden TCK’nın 314/3 ve 220/7. maddeleri delaletiyle TCK’nın 314/2, 220/7, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3 ve 63. maddeleri uyarınca verilen mahkûmiyet kararlarının kaldırılarak; TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık ...'nın duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1. maddesi gereğince REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Mahkumiyetlere esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve soruşturma aşamasındaki beyanları okunmakla yetinilen ... B.'nin doğrudan aleni duruşmada sanıkların huzurunda veya 5271 sayılı Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3-d ve Anayasa'nın 36 ncı maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması, sanıkların örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanlarının alınması gerektiği gözetilmeden; ifade metinlerinin okunması ile yetinilerek 5271 sayılı Kanun'un 181 inci maddesinin birinci fıkrası ve 210 uncu maddelerine muhalefet edilmesi,
+2. ... yönünden hükümden sonra UYAP ortamında dosyaya geldiği anlaşılan Samsun Cumhuriyet Başsavcılığının 20.03.2024 tarihli yazısı ve eklerinin ve istinaf aşamasında dosyaya geldiği anlaşılan Samsun Cumhuriyet Başsavcılığının 07.06.2018 tarihli yazısı ekindeki Yadigar ... Ç. isimli şahsın ifade ve teşhis tutanaklarının, ... ve ... yönünden istinaf aşamasında dosyaya geldiği anlaşılan ... B. isimli şahsın ifade ve teşhis tutanaklarının 5271 sayılı CMK'nın 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, ayrıca UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak sanıklar hakkında herhangi bir şüpheli beyanı bulunup bulunmadığının tespit edilmesi, varsa aşama beyanlarının dosyaya getirtilmesi, gerekirse ilgili şahısların usulüne uygun olarak tanık sıfatıyla dinlenmelerinin sağlanmasından sonra yargılamaya devamla bir hüküm kurulması gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+3. Kabul ve uygulamaya göre de; silahlı terör örgütüne üye olma suçunun temadi eden suçlardan olması ve suç tarihinin de temadinin kesildiği tarih olarak kabul edilmesi karşısında, sanık ... yönünden suç tarihinin sanığın 02.12.2016 olarak yazılmaması,
+Kanuna aykırı, sanıklar ve sanıklar müdafilerinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükümlerin 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, sanık ...'in bozma nedeni ve tutuklulukta geçirdiği süre gözetilerek 5271 sayılı CMK'nın 109/3-a maddesi gereğince "yurt dışına çıkamamak" adli kontrol tedbirinin uygulanması suretiyle TAHLİYESİNE, başka suçtan hükümlü veya tutuklu bulunmadığı takdirde DERHAL SALIVERİLMESİNİN sağlanması için ilgili yer Cumhuriyet Başsavcılığına müzekkere yazılmasına, dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca takdîren Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.04.2025 tarihinde oy birliğiyle karar verildi.
