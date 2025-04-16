@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2017/590",
+  "karar_no": "2025/80",
+  "decision_date": "2025-04-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1139560200",
+  "source_id": "1139560200",
+  "source_sha256": "2ab58c108b7db9673433918f106a62812a6b544d324a074ffefc004320d1373b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1139560200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
