@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/19780 E. , 2025/11339 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/643 E., 2020/777 K.
+İLK DERECE MAHKEMESİ : Yozgat 2. Ağır Ceza Mahkemesi
+SAYISI : 2019/95 E., 2020/108 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5237 sayılı TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, 5237 sayılı TCK’nın 62/1, 53/1-2-3 ve 58/9. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Tanık ... B.'nin soruşturma aşamasında, sanığın yapı içerisinde ... D.'ye bağlı olduğunu belirtmesi, sanığın sohbetlerine katılmadığını beyan etmesi ve etkin pişmanlık kapsamında beyanda bulunan ... D.'nin de kendi dosyasında sanıkla ilgili olarak yapı içerisinde herhangi bir görevi olmadığını beyan etmiş olması karşısında; ... B. isimli kişinin tanık olarak dinlenilmesi, sanık ve müdafiine soru sorma hakkı tanındıktan ve soruşturma aşamasındaki beyanları ile çelişki olması halinde çelişkinin giderilmesi gerektiğinin gözetilmemesi,
+2- Tanık ... B.'nin soruşturma aşamasında, sanığın örgüt toplantılarında faal ve etkin şekilde ablalık yaptığını beyan etmiş olması karşısında; ... B.'nin ifade tutanaklarının onaylı örneklerinin dosya arasına getirtilerek, 5271 sayılı Kanun'un 217 nci maddesi uyarınca sanık ve müdafiine okunup diyecekleri sorulduktan sonra doğrudan aleni duruşmada sanık ve müdafinin huzurunda veya 5271 sayılı Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci maddeleri gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181 inci maddesinin birinci fıkrasında öngörülen usule riayet edilmek suretiyle istinabe yoluyla tanık olarak dinlenilmesinin sağlanması, sanık ve müdafiine soru sorma hakkı tanınması ve soruşturma aşamasındaki beyanları ile çelişki olması halinde çelişkinin giderilmesi gerektiğinin gözetilmemesi,
+3- Ayrıca UYAP veri havuzundan araştırma yapılarak sanık hakkında başkaca herhangi bir tanık veya etkin pişmanlık beyanı olup olmadığının saptanması, bulunması halinde bilgi ve belgelerin onaylı örneklerinin dosya içerisine getirtilmesi, gerekmesi halinde ilgili şahısların tanık olarak dinlenmelerinin sağlanması; tüm bu delillerin 5271 sayılı Kanun'un 217 inci maddesi uyarınca duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+4- Kabul ve uygulamaya göre de;
+Sanığın soruşturma aşamasında etkin pişmanlıktan yararlanmak istediğini bildirdiği halde kovuşturma aşamasında sanığa 5237 sayılı Kanun’un 221 inci maddesinde düzenlenen etkin pişmanlık hükümlerinin şartları, hüküm ve sonuçları hatırlatılıp, etkin pişmanlık hükümlerinden yararlanmak istemesi halinde yeniden savunması alınmak suretiyle vereceği bilgilerin örgütte geçirdiği süre, konum ve faaliyetleri itibariyle yeterli olup olmadığı değerlendirilip, eldeki mevcut bilgiler ile örtüşüp örtüşmediği de ilgili birimlerden sorularak sonucuna göre hakkında 5237 sayılı Kanun’un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinde yazılı etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı tartışıldıktan sonra bir karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname’ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Yozgat 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.04.2025 tarihinde oy birliğiyle karar verildi.
