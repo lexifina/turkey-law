@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2025/91 E. , 2025/5460 K.
+
+"İçtihat Metni"Resmî belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara Batı 2. Asliye Ceza Mahkemesiyle Antalya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü.
+Ankara Batı 2. Asliye Ceza Mahkemesinin 24.09.2024 tarihli ve 2024/1187 Esas, 2024/920 Karar sayılı ilamı ile verilen yetkisizlik kararına karşı sanıklar müdafii tarafından istinaf incelemesi yapılarak kaldırılması talepli dilekçe verilmiş ise de 5271 sayılı Ceza Muhakemesi Kanunu'nun 18/3. maddesi uyarınca Ankara Batı 2. Asliye Ceza Mahkemesince verilen yetkisizlik kararının itirazı kabil kararlardan olduğu, sanıklar müdafiinin 04.10.2024 tarihli dilekçesinin itiraz mahiyetinde kabul edilerek mercince değerlendirilmesi gerektiği, bu cihetle yetkisizlik kararının henüz kesinleşmediği ve bu suretle ortada çözümü gereken yetki ihtilafının henüz doğmadığı anlaşılmakla;
+İncelenmeyen dava dosyasının gereği için mahkemesine iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE,16.04.2025 tarihinde karar verildi.
