@@ -1,0 +1,32 @@
+T.C.
+İSTANBUL
+1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+ESAS NO : 2025/74 Esas
+KARAR NO : 2025/102
+
+DAVA : Tazminat (Fikir Ve Sanat Eseri Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 22/04/2025
+KARAR TARİHİ : 02/05/2025
+
+Mahkememizde görülmekte bulunan Tazminat (Fikir Ve Sanat Eseri Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA:Davacı vekili dava dilekçesinde özetle; Ulusal ve uluslararası tüm otoriteler tarafından sinemalarının çehresini değiştirdiği kabul edilen, sadece oyunculuğu ile değil karakteriyle de sinemalarına ismini altın harflerle yazdıran, onyıllar içinde aldığı sayısız ödülden de görüleceği üzere başlı başına sanatımızın bir mirası haline gelmiş olan müvekkili ...'ın, ... döneminde imza attığı bu yapımların çoğu bakımından, o dönem var olmayan haklarını doğal olarak devretmediğini, hatta çoğu yapımda yazılı bir sözleşme dahi akdetmediğini, buna rağmen, müvekkilinin ismiyle ve performansıyla ünlenen bu yapımların, on yıllardır çeşitli suretlerde, müvekkilinin izni olmaksızın kullanıldığını, müvekkilinin ise bu kullanımlardan en ufak karşılık elde edemediğini, ... döneminde icracı sanatçı olarak sinema yapımlarında rol alan oyuncular bakımından, FSEK m. 51 hükmünün kıyasen uygulanması sonucunda, henüz mevcut olmayan hakların, o dönem yapılan bir sözleşmeyle devredilmiş olamayacağını, Yargıtay Hukuk Genel Kurulu’nun, ...Esas, ...Karar sayılı ve 01.12.2022 tarihli ilamıyla (Buradan itibaren "...")] sabit hale geldiğini, müvekkili ... bakımından yapılan araştırmalar ışığında, müvekkilinin başrol olarak yer aldığını ve “... ” olarak tanınan birçok yapım bakımından, davalı yan ile müvekkili arasında akdedilmiş bir sözleşme bulunmadığını ve bulunamayacağını, bir sözleşmenin varlığı öne sürülse dahi davalı yanın gelir elde ettiği mevcut yayma biçimlerinin (... kanalları vb…) anılan dönemde ilgili teknolojilerin mevcut olmamasından ve sözleşmelerin yalnızca sinema salonlarında gösterime ilişkin olmasından ötürü ilgili sözleşmelerde FSEK m. 52 hükmünün gereği gibi anılmış olamayacağını, münhasır bir sözleşmeden bağımsız olarak, müvekkilden icracı sanatçı sıfatıyla bu kullanımların gerçekleştirilmesi için 21.02.2001 tarihinden sonra bu kullanımlara ilişkin yeni komşu hakları doğrultusunda alınmış olması gereken izinlerin alınmadığının ortaya çıktığını, bunlar ışığında, sinema salonlarında gösterimleri sonlanmış olmasına rağmen, bu yeni teknolojilere dayanan yayma yöntemleri üzerinden davalı yanca ciddi gelirler elde edildiğini, anılan kullanımlardaki maddi ve manevi zararların tazmini için işbu davanın açılması gereği doğduğunu, şöyle ki; 21.2.2001 tarihinde, 4630 sayılı Kanun ile 5846 Sayılı Kanun’da yapılan değişiklikler sonucunda, FSEK’in eser sahibinin haklarına komşu hakları düzenleyen 80/I-1-A hükmü ile, icracı sanatçılar olarak oyuncular lehine bir dizi mali hak ortaya konulduğunu beyan ederek her türlü hukuki ve cezai dava ve başvuru hakları ve fazlaya ilişkin her türlü dava ve talep hakları saklı kalmak kaydıyla şimdilik 10.000 TL maddi ve 10.000 TL manevi tazminatın, dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesini, işbu dosyanın, ... 1. Fikri ve Sınai Haklar Hukuk Mahkemesi ... E sayılı dosya ile birleştirilmesini, tüm yargılama giderleri ve vekalalet ücretlerinin davalı yana yükletilmesine karar verilmesini talep etmiştir.
+SAVUNMA:
+Tensiben birleştirme kararı verildiğinden henüz dilekçe teatileri tamamlanmadığından davalı beyanı dosyaya girmemiştir.
+DELİLLERİN TARTIŞILMASI VE GEREKÇE:
+Dava konusu uyuşmalık; Davacının mali hakları devredilmemiş bazı icralarını çoğaltan, çoğaltılmış nüshalarını yayan, umuma ileten, erişime açan, başka şirketlere devreden davalının eylemleri neticesinde davacı lehine tazminata hükmedilmesi ile şimdilik 10.000,00 TL maddi ve 10.000,00 TL manevi tazminat talepli olarak ve dosyanın ... 1. FSHH.Nin ...E. Sayılı dosyası ile birleştirilmesi talepli açılmıştır.
+Davacı vekili, ... 1.FSHHM'nin ... Esas sayılı dava dosyası ile iş bu dava dosyasının birleştirilmesi yönünde karar verilmesini talep etmiş, talep üzerine ilgili dosyanın celbi sağlanmış olup;
+Bilindiği üzere 6100 sayılı HMK'nun 166.maddesinde "(1) Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar. (2) Davalar, ayrı yargı çevrelerinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış ise bağlantı sebebiyle birleştirme ikinci davanın açıldığı mahkemeden talep edilebilir. Birinci davanın açıldığı mahkeme, talebin kabulü ile davaların birleştirilmesine ilişkin kararın kesinleşmesinden itibaren, bununla bağlıdır. (3) Birleştirme kararı, derhal ilk davanın açıldığı mahkemeye bildirilir." hükmünün yer aldığı bilinmektedir.
+... 1.Fikri ve Sınai Haklar Hukuk Mahkemesi'nin ... Esas sayılı dosyası incelendiğinde ise tarafların aynı olduğu, her iki dava konusu ve iddialarının aynı olduğu, iki davanın birlikte görülüp değerlendirilmesinin usul ekonomisine uygun düşeceği, Davalar arasında delil takdiri yönünden birlikte görülmesinin zaruri olduğu, arasında irtibat bulunduğu, Mahkememizin işbu dava dosyası ile ... 1.FSHHM'nin ...Esas sayılı dosyaları arasında hukuki ve fiili irtibat bulunması,biri hakkında verilecek hükmün diğer dava dosyasınıda etkileyecek olması nedeniyle HMK 166/1 MADDE GEREĞİNCE her iki dava dosyasının BİRLEŞTİRİLMESİNE, dair aşağıdaki şekilde karar verilmiştir.
+HÜKÜM:
+1-Mahkememizin 2025/74 esas sayılı dava dosyası ile ... 1.FSHHM'nin ... esas sayılı dosyaları arasında hukuki ve fiili irtibat bulunması,biri hakkında verilecek hükmün diğer dava dosyasınıda etkileyecek olması nedeniyle HMK 166/1 MADDE GEREĞİNCE her iki dava dosyasının BİRLEŞTİRİLMESİNE,
+2-Mahkememizin 2025/74 esas sayılı dava dosyasının esasının kapatılarak, yargılamaya ... 1 Nolu Fikri Ve Sınai Haklar Hukuk Mahkemesinin ... esas sayılı dava dosyası üzerinden devam edilmesine,
+3-Harç ve yargılama giderleri ile sair taleplerin birleşen dosya üzerinden değerlendirilmesine,
+Dair karar tarafların yokluğunda dosya üzerinden yapılan inceleme sonucunda ,esas hükümle birlikte İSTİNAF YASA YOLU AÇIK olmak üzere karar verildi. 02/05/2025
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
