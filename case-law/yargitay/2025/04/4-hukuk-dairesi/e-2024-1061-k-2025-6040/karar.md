@@ -1,0 +1,29 @@
+4. Hukuk Dairesi 2024/1061 E. , 2025/6040 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2023/750 D.İş, 2023/754 K.
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : İHK-2023/58166
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2023/331967
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalı şirket nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı trafik kazası sonucu sigortalı araçta yolcu olan davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; yargılama sırasında sunulan ıslah dilekçesi ile talebini 430.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davalı şirkete usulüne uygun başvuru yapılmadığını, bu nedenle başvurunun dava şartı noksanlığı sebebiyle usulden reddine karar verilmesi gerektiğini, dosyaya sunulan maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümlerine göre düzenlenmediğini, davalı şirketin ancak sigortalı araç sürücüsünün kusur oranı ve poliçe limiti oranında sorumlu olduğunu, tazminat hesabının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz yöntemi esas alınarak yapılması gerektiğini ve davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi'nde belirlenen vekalet ücretinin 1/5'i kadar olması gerektiğini belirterek davanın reddini istemiştir.
+III.UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulü ile 430.000,00 TL sürekli iş göremezlik tazminatının 02.03.2023 tarihinden itibaren işleyecek yasal faizi birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile dosyada mevcut maluliyet raporu, aktüer bilirkişi raporu ve hesaplamaların mevzuat ve içtihatlara uygun olduğu, Uyuşmazlık Hakem Heyeti kararında davacı lehine tam vekalet ücretine hükmedilmesinin ise usul ve yasaya aykırı olduğu ve davacı lehine maktu vekalet ücretinin altında kalmamak kaydı ile Avukatlık Asgari Ücret Tarifesi'nde belirlenen vekalet ücretinin 1/5'i kadar vekalet ücreti takdir edilmesi gerektiği belirtilerek davalı vekilinin itirazının vekalet ücreti yönünden kısmen kabulü ile Uyuşmazlık Hakem Heyeti kararının vekalet ücreti yönünden düzeltilmesine karar verilmiş, davalı vekilinin diğer itirazları ise reddedilmiştir.
+V.TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Davalı vekili temyiz dilekçesinde; davalı ... şirketine usulüne uygun başvuru yapılmadığını, bu nedenle başvurunun dava şartı noksanlığı sebebiyle usulden reddine karar verilmesi gerektiğini, dosyada mevcut maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümlerine uygun şekilde hazırlanmadığını, tarafların kusur oranlarının belirlenmesi için kusur raporu alınması gerektiğini, tazminat tutarının TRH 2010 Yaşam Tablosu ve % 1,65 teknik faiz yöntemi esas alınarak belirlenmesi gerektiğini ve taraflar arasında uzlaşma sağlanıp sağlanmadığının araştırılması gerektiğini ileri sürerek İtiraz Hakem Heyeti kararının bozulmasını istemiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı yolcunun sürekli iş göremezlik tazminatı talebine ilişkindir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile özellikle, davacı tarafından davalı ... şirketine usul ve yasaya uygun başvuru yapılmış olmasına, davacının maluliyet oranının kaza tarihinde yürürlükte olan yönetmelik hükümlerine uygun biçimde belirleyen uzman heyet raporunun karara esas alınmasında isabetsizlik görülmemesine, tazminatı Dairemizin yerleşik uygulamalarına uygun biçimde ve usulünce hesap eden aktüer raporun karara esas alınmış olmasına, Kadirli 1.Asliye Ceza Mahkemesi'nin 2022/548 esas sayılı dosyasında trafik bilirkişiden alınan 11.10.2022 tarihli oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına, 18.10.2023 tarihinde Resmî Gazete’de yayımlanan 26.07.2023 tarih ve 2023/43 Esas-2023/141 Karar sayılı Anayasa Mahkemesi kararı ile “04.12.2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu’nun 06.12.2006 tarihli ve 5560 sayılı Kanun’un 24 üncü maddesiyle değiştirilen 253 üncü maddesinin (19) numaralı fıkrasının beşinci cümlesinin “Uzlaşma sağlanması halinde, soruşturma konusu suç nedeniyle tazminat davası açılamaz; …” bölümünün Anayasa’ya aykırı olduğuna ve iptaline karar verildiğinden, soruşturma aşamasındaki uzlaşmanın eldeki tazminat davasına etki etmeyecek olmasına ve kararda belirtilen gerekçelere göre karar usul ve kanuna uygun olup davalı vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+Aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine,
+Dosyanın mahkemeye gönderilmesine,17.04.2025 tarihinde oy birliğiyle karar verildi.
