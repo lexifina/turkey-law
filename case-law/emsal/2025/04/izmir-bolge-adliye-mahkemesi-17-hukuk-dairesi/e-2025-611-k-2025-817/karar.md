@@ -1,0 +1,40 @@
+T.C.
+İZMİR
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+
+DOSYA NO : 2025/611
+KARAR NO : 2025/817
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : İZMİR 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 17/02/2025
+NUMARASI : 2025/152 Esas 2025/153 Karar
+DAVANIN KONUSU : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+KARAR TARİHİ : 17/04/2025
+KARAR YAZIM TARİHİ : 17/04/2025
+
+Davacı vekili tarafından yukarıda belirtilen karara karşı istinaf yasa yoluna başvurulması üzerine, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca yapılan ön inceleme sonucunda.
+GEREĞİ GÖRÜŞÜLDÜ:
+DAVA :
+Davacı vekili, dava dilekçesinde özetle; davalıya dilekçe ekinde sunulan ürünlerin teslim edilmesine rağmen, fatura borcunun bir kısmının müvekkili şirkete ödendiğini, kalan kısmının ödenmemesi nedeniyle davalı şirket hakkında İzmir 16. İcra Dairesinin 2024/5409 Esas sayılı dosyası kapsamında takibe geçildiğini, davalı tarafından ödeme emrine haksız ve kötüniyetli olarak itiraz edildiğini beyan etmekle, davanın kabulüne, itirazın iptaline ve takibin devamına, alacağın %20'sinden aşağı olmamak üzere davalı aleyhine icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
+Mahkemece; "...Tüm dosya kapsamı, davacının iddiaları, İzmir 16. İcra Dairesinin 2024/5409 Esas sayılı dosyası ile sair deliller birlikte değerlendirildiğinde; davaya konu uyuşmazlığın taraflar arasındaki ilaç ürünleri alım satımına dair olarak bulunan ticari ilişki kapsamında, davacı şirket tarafından davalı şirkete satıldığı ve teslim edildiği iddia edilen ürünlere binaen davalı şirket adına düzenlenen fatura bedelinden, davalı şirket tarafından ödenen bedelin mahsubu ile bakiye alacak bedelinin tahsili amacıyla davalı şirket aleyhinde başlatılan icra takibine davalı tarafından süresinde yapılan itirazın iptali ile asıl alacağın %20'sinden az olmamak üzere icra inkar tazminatının davalı şirketten tahsili ile davacı şirkete verilmesi taleplerine ilişkin olduğu, İzmir 16. İcra Dairesinin 2024/5409 Esas sayılı dosyasında davacı alacaklı vekili tarafından davalı borçlu aleyhinde 10.016,00-TL asıl alacak, 2.165,00-TL işlemiş faiz olmak üzere toplam 12.181,00-TL toplam alacak üzerinden takip başlatıldığı, davalı tarafın süresinde sunmuş olduğu itiraz dilekçesi çerçevesinde takibin durdurulmasına karar verildiği, tarafların tacir sıfatını haiz ticaret şirketi olmaları ve uyuşmazlığın ticari işletmelerini ilgilendirir mahiyette olması çerçevesinde davanın nispi ticari dava olduğu, bu kapsamda dava açılmadan önce arabuluculuk dava şartı yoluna başvurulmasının zorunlu olduğu, dava dilekçesinde dava açılmadan önce zorunlu arabuluculuk dava şartı açısından başvuru yapıldığı ve görüşmelerin anlaşamama ile sonuçlandığına dair herhangi bir beyanda bulunulmadığı gibi son anlaşamama tutanağı aslı veya arabulucu tarafından onaylanmış bir örneğinin mahkememize sunulmadığı, davanın ikame edilmesinden önce davacı tarafça zorunlu arabuluculuk dava şartı yoluna başvurulmadığı, bu kapsamda dava açılırken zorunlu dava şartının yerine getirilmediği, dava şartlarının bulunup bulunmadığının yargılamanın her aşamasında mahkemece re'sen gözetileceği, dava şartı noksanlığını belirleyen hakimin davayı usulden reddetmekle yükümlü olduğu, arabuluculuk dava şartının sonradan tamamlanabilecek dava şartlarından olmadığı, 6102 sayılı Türk Ticaret Kanunu'nun 5/A. maddesi ile 6235 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 3/1. ve 18/A. maddeleri gereğince dava tarihi itibariyle zorunlu arabuluculuk yoluna başvurulmasının dava şartı olmasına rağmen davacı vekilince görevsiz mahkemede dava açılırken niteliği itibariyle zorunlu arabuluculuk dava şartına tabi talep açısından zorunlu arabuluculuk dava şartına başvurulmadığı göz önünde bulundurulduğunda, açılan davanın dava şartı yokluğu nedeniyle usulden reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur...." şeklinde karar verildiği görülmüştür.
+İSTİNAF NEDENLERİ :
+Davacı vekili istinaf dilekçesinde; davalı taraf aleyhine icra takibi başlatıldığını, itiraz edilmesi sonucunda itirazın iptali davası açıldığını, zorunlu arabuluculuk sürecinin tamamlandığını, davalıya dilekçe ekinde sunulan ürünlerin teslim edilmesine rağmen, fatura borcunun bir kısmının müvekkili şirkete ödendiğini, kalan kısmının ödenmemesi nedeniyle davalı şirket hakkında İzmir 16. İcra Dairesinin 2024/5409 Esas sayılı dosyası kapsamında takibe geçildiğini, davalı tarafından ödeme emrine haksız ve kötüniyetli olarak itiraz edildiğini, davanın kabulüne, itirazın iptaline ve takibin devamına, alacağın %20'sinden aşağı olmamak üzere davalı aleyhine icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve istinaf etmiştir.
+HUKUKİ NİTELENDİRME,
+DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ:
+Dairemizce HMK'nın 355 maddesi kapsamında istinaf dilekçesinde belirtilen sebeplerle ve kamu düzenine ilişkin hükümlerle sınırlı olmak üzere inceleme yapılmıştır.
+Hukuk Muhakemeleri Kanunu'nun 24/11/2016 tarihli ve 6763 Sayılı Kanun'un 41. maddesi ile değiştirilen 341/2 fıkrasında öngörülen kesinlik sınırı 3.000,00 Türk Lirasıdır. 6100 Sayılı HMK'nın ek 1. maddesi uyarınca 01/01/2025 tarihinden itibaren ise, bu sınır 40.660,00 Türk Lirasıdır. Davacı tarafın istinafa konu ettiği miktarın 18.885,02 TL olması nedeniyle 17/02/2025 tarihli karar bu yönü ile kesin niteliktedir.(Yargıtay 19. HD. 2019/2829 E ve 2019/4446 Karar sayılı ilamı da bu doğrultudadır.)
+Somut olayda; mahkemece verilen karar kesin nitelikte olup, kesin olan kararlara karşı HMK'nın 346. maddesi hükmü uyarınca ilk derece mahkemesince istinaf dilekçesinin reddine karar verilebileceği gibi, HMK'nın 352. maddesi uyarınca yapılan ön inceleme sonucunda Bölge Adliye Mahkemesince de bu yönde karar verilebilir. Bu karar usule ilişkin nihai karardır. Bölge Adliye Mahkemesince verilen bu usulden ret kararına karşı temyiz yolu da kapalıdır.(Yargıtay 11. Hukuk Dairesinin 05/01/2018 tarih, 2017/5397 esas ve 2018/5 karar sayılı ilamı bu yöndedir.)
+Öte yandan; mahkemece verilen kararlara karşı tarafların hangi kanun yoluna ve hangi sürede başvuracağının tereddüde mahal vermeyecek şekilde belirtilmesi, bu belirlemenin tarafların iradesini yanıltmayacak bir şekilde doğru olarak yapılması gerekeceği, başka bir deyişle, verilen karar, ara ve ek kararlarda, yargı mercii tarafından hem kanun yolunun hem de kanun yoluna ilişkin başvuru süresinin tarafları hataya düşürmeyecek şekilde doğru olarak gösterilmesi gerekecektir. Aksi takdirde, bu durumun tarafların haklarını arayabilmelerini zorlaştıracağı, dolayısıyla mahkemece verilen kararda kanun yolunun hatalı belirlenmesi durumunda, hatalı belirlemenin sonuçlarının taraflara yükletilmeyeceğinden gerek istinaf başvuru harcı ve gerekse istinaf karar harcının taraflardan tahsiline yer olmadığına karar vermek gerekmiştir.
+Yukarıda açıklanan gerekçelerden HMK'nın 352. maddesindeki düzenleme gereğince mahkeme hükmünün kesin olması nedeniyle davacı vekilinin istinaf başvurusunun usulden reddine karar verilerek aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-İlk derece mahkemesi kararı, Hukuk Muhakemeleri Kanunu'nun 341/2. maddesi uyarınca kesin olması sebebiyle davacı vekilinin istinaf başvurusunun USULDEN REDDİNE,
+2-Davacının yatırmış olduğu 1.683,10 TL istinaf kanun yolu başvuru harcı ve 615,40 TL istinaf karar harcının istemi halinde davacıya iadesine,
+3-Taraflarca yapılan istinaf yargılama giderlerinin kendi üzerilerinde bırakılmasına,
+4-Kararın tebliği, kesinleştirme, harç ve yargılama giderlerinin iadelerinin ilk derece mahkemesince yerine getirilmesine,
+Dair, dosya üzerinde yapılan ön inceleme sonucunda uyuşmazlık konusu miktar dikkate alındığında Hukuk Muhakemeleri Kanunu'nun 352 maddesi uyarınca kesin olmak üzere oy birliğiyle karar verildi. 17/04/2025
