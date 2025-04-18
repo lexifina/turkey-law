@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2025/515",
+  "karar_no": "2025/583",
+  "decision_date": "2025-04-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1135695500",
+  "source_id": "1135695500",
+  "source_sha256": "e499d9f23da41da5588b0238a0c9ef95cc5f628cf3490d4af0e70e703d0cd172",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1135695500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
