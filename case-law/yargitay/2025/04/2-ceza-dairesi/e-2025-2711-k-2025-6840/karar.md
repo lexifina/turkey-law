@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2025/2711 E. , 2025/6840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2006/762 E., 2007/1063 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi
+
+Gaziantep 2. Asliye Ceza Mahkemesinin, 05.10.2007 tarihli ve 2006/762 Esas, 2007/1063 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanığın yokluğunda verilen mahkûmiyet hükmüne ilişkin 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre yapılan tebligatın geçerli olabilmesi için, ilgilinin kendisine veya adına tebliğ yapılabilecek kimselere, belirtilen adreste kanunun gösterdiği usullere göre daha önceden bir tebligatın yapılmış olması gerekmekte olup, sanığın sorgusunda belirtmiş olduğu adresine daha önce her hangi bir geçerli tebligat yapılmamış olması nedeni ile 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre yapılan tebligatın usulsüz olduğu, dosya kapsamına göre, 07.05.2010 tarihinde sanığa cezaevinde müddetnamenin tebliğ edildiği; her ne kadar yokluğunda verilen hükmün yasa yolu bildiriminde 5271 sayılı Kanun'un 263. maddesine göre “bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceğinin belirtilmemesi” nedeniyle tebliğ tarihinde cezaevinde olan sanığa yapılan tebliğin usûlsüz olduğu belirlenmiş ise de; sanığın cezaevi idaresi aracılığıyla mahkemeye gönderdiği, 06.07.2021 tarihli yargılamanın yenilenmesi talepli dilekçesinin bulunduğunun anlaşılması karşısında; anılan tarih itibariyle karardan ve 5271 sayılı Kanun 263. maddesinde belirtilen usulden haberdar olması, 05.10.2007 tarihli hükmü, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 310/1-2. maddesinde öngörülen bir haftalık yasal süreden sonra 08.01.2025 tarihinde temyiz etmesi karşısında, süresinde olmayan temyiz isteminin 1412 sayılı Kanun’un 317. maddesi gereği, Tebliğname'ye uygun olarak, REDDİNE, esası incelenmeyen dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.04.2025 tarihinde oy birliğiyle karar verildi.
