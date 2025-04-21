@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/16771 E. , 2025/4851 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2013/640 E., 2014/477 K.
+SUÇ : Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü;
+Kasıtlı suçtan hapis cezasının kanuni sonucu olan 5237 sayılı Kanun'un 53. maddesinde düzenlenen hak yoksunluklarına hükmedilmemesi isabetsizliğinin ve hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesine ilişkin 28.06.2014 tarihli Resmi Gazete’de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+5237 sayılı Kanun'un 158/1. (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde eğer suçtan elde edilecek haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde, asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenmesi gerektiği ve somut olayda sanığın müşteki ... Bankasından temin ettiği maddi menfaat miktarının 6.000,00 Türk lirası olduğu gözetilmeksizin, adli para cezasının 600 gün üzerinden hesaplanmaya başlanması gerekirken, 2.000,00 Türk lirası üzerinden hesaplanmaya başlanarak eksik adli para cezası tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanık tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların eleştiri dışında kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA, 21.04.2025 tarihinde karar verildi.
