@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2022/11154 E. , 2025/6979 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/655 E., 2020/1312 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94. maddesiyle değişik 5271 sayılı Kanun’un 299. maddesinin birinci fıkrası gereği reddine karar verilerek yapılan incelemede;
+
+I- Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde,
+Sanığın konut dokunulmazlığının ihlâli suçundan mahkûmiyetine dair ilk derece mahkemesi kararının istinaf edilmesi üzerine Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin 24.09.2020 tarihli ve 2020/655 Esas, 2020/1312 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+
+II- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık müdafiinin temyiz isteminin "Delillerin hukuka aykırı olarak toplandığı, bu nedenle ikrarın da delil olarak kullanılamayacağı, TCK’nın 145. maddesinin uygulanması gerektiği, sanığın ikrarı nedeniyle 168. maddenin uygulanması gerektiği, sanık hakkında daha önceki suç kayıtları gözetilerek hüküm verildiği, şüpheden sanığın yararlanması gerektiğine" ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/2-h maddesi uyarınca hüküm kurulduğu hâlde, hüküm fıkrasında uygulama maddesinin aynı Kanun'un 142/1-h maddesi olarak yazılması mahâllinde düzeltilmesi mümkün yazım hatası kabul edilmiş, 5271 sayılı Kanun'un 232/2-b. maddesi uyarınca gerekçeli karar başlığında belirtilmesi gereken mahkeme başkanı ve üyelerinin sicil numaralarının yazılmaması mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Sanık hakkında şikâyetçiye yönelik eylemi sebebiyle hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesi kararına yönelik düzeltilerek istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, Tebliğname'ye uygun olarak usul ve yasaya uygun olan Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Sapanca Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.04.2025 tarihinde oy birliğiyle karar verildi.
