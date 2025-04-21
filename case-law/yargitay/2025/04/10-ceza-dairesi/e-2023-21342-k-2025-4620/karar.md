@@ -1,0 +1,26 @@
+10. Ceza Dairesi 2023/21342 E. , 2025/4620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/145 E., 2019/1167 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+İNCELEME KONUSU KARAR: Hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+Ankara 40. Asliye Ceza Mahkemesinin yukarıda belirtilen kararı ile sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı TCK'nın 191/1, 62. ve 53. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve 5271 sayılı CMK'nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği ve hükmün, itiraz edilmeksizin 12.03.2020 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı CMK'nın 309/1. maddesi uyarınca, 09.10.2023 tarihli ve 2023/17919 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 13.11.2023 tarihli ve KYB-2023/108683 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 13.11.2023 tarihli ve KYB-2023/108683 sayılı kanun yararına bozma isteminin;
+“Benzer bir konuya ilişkin olarak Yargıtay 10. Ceza Dairesinin 23/12/2019 tarihli ve 2019/5427 esas, 2019/8638 karar sayılı ve aynı Dairenin 05/10/2020 tarihli ve 2020/3684 esas, 2020/4900 karar sayılı ilâmlarında da değinildiği üzere, şüpheli hakkında verilen "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların, şüpheliye tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı, somut olayda, şüpheli hakkında verilen kamu davasının açılmasının ertelenmesine ve 1 yıl süre ile tedavi ve denetimli serbestlik tedbiri uygulanmasına dair karara karşı itiraz yoluna başvuru süresinin 15 gün yerine 7 gün olarak belirtilmek suretiyle şüphelinin yanıltıldığı, usulüne uygun bir yasa yolu bildirimi yapılmaması nedeniyle kamu davasının açılmasının ertelenmesine dair kararın kesinleşmediği ve bu nedenle kovuşturma şartının gerçekleşmediği cihetle, durma kararı verilmesi yerine, yazılı şekilde karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+A. Şüpheli hakkında, 05.01.2018 ve 01.06.2018 tarihlerinde işlediği kullanmak için uyuşturucu madde bulundurma suçlarından yapılan soruşturma sonunda, Ankara Cumhuriyet Başsavcılığının 19.07.2018 tarihli ve 2018/139150 Soruşturma, 2018/1779 Karar sayılı kararı ile, 5237 sayılı TCK'nın 191/2. maddesi uyarınca beş yıl süre ile kamu davasının açılmasının ertelenmesine, aynı Kanun'un 191/3. maddesi uyarınca bir yıl süre ile tedavi ve denetimli serbestlik tedbiri uygulanmasına, erteleme süresi içerisinde kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi ya da yasakları ihlal etmesi, tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması durumunda hakkında kamu davası açılacağının ihtarına karar verildiği, erteleme karar içeriğinde, karara karşı itiraz kanun yoluna başvuru süresinin, "15 gün" yerine "7 gün" olarak gösterildiği, tedbirin infazı için kararın Denetimli Serbestlik Müdürlüğüne gönderildiği,
+B. Şüphelinin, kendisine yüklenen tedavi ve denetimli serbestlik tedbirinin gerektirdiği yükümlülüklere çağrıya uymayarak uygun davranmadığının bildirilmesi üzerine, erteleme kararının kaldırılarak Ankara
+
+Cumhuriyet Başsavcılığının 28.01.2019 tarihli ve 2018/139150 Soruşturma, 2019/5821 Esas, 2019/4141 sayılı iddianamesi ile kamu davası açıldığı,
+C. Ankara 40. Asliye Ceza Mahkemesinin kanun yararına bozma istemine konu 10.12.2019 tarihli ve 2019/145 Esas, 2019/1167 Karar sayılı kararı ile, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı TCK'nın 191/1, 62. ve 53. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve 5271 sayılı CMK'nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın itiraz edilmeksizin kesinleştiği,
+Anlaşılmıştır.
+D. Dosya kapsamına göre, Olaylar nedeniyle yürütülen soruşturmalar neticesinde sanıkta herhangi bir uyuşturucu ya da uyarıcı madde ele geçirilmediği ve olaylara müteakip kamu davası açılmadan önce de sanığın uyuşturucu madde kullandığının teknik yöntemlerle de saptanmadığı anlaşılmakla; unsurları oluşmayan 05.01.2018 ve 01.06.2018 tarihli eylemlerinden dolayı yürütülen kullanmak için uyuşturucu madde bulundurma suçundan beraati yerine hükmün açıklanmasının geri bırakılmasına karar verildiği, bu hususun mahkemenin takdiri ve delillerin değerlendirilmesinde hataya düşülmesi durumunu aşan mutlak hukuka aykırılık niteliğinde olduğu, anlaşılmıştır.
+E. İnceleme konusu hüküm hakkında belirlenen husus yönünden de kanun yararına bozma isteminde bulunulup bulunulmayacağına ilişkin Adalet Bakanlığından görüş istenilmesine karar vermek gerekmiştir.
+III. KARAR
+Gerekçe bölümünde tespit edilen husus yönünden kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dava dosyasının, Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+21.04.2025 tarihinde karar verildi.
