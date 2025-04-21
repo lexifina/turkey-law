@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/10135 E. , 2025/7084 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2227 E., 2021/361 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İlk derece kararı kaldırılarak beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek Bölge adliye mahkemesi Cumhuriyet savcısının temyiz isteğinin "sanığın savunmasında belirttiği ... isimli şahsın araştırılarak tanık sıfatıyla beyanları alınmadan duruşma açılmaksızın beraat kararı verilmesinin usul ve yasaya aykırı olduğuna" yönelik olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK’nın 142. maddesinde 6545 sayılı Kanun’un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen TCK’nın 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14/10/2021 tarihli, 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK’nın 150/3. maddesi uyarınca sanığa hırsızlık suçundan zorunlu müdafii tayin edilip, savunmasının zorunlu müdafii huzurunda alınması gerektiği gözetilmeden, Bölge adliye mahkemesince duruşma açılmaksızın dosya üzerinden karar verilmek suretiyle aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılarak sanığın savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, Bölge adliye mahkemesi Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle, diğer yönleri incelenmeyen hükmün Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı CMK’nın 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.04.2025 tarihinde oy birliğiyle karar verildi.
