@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2024/16607 E. , 2025/7229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/172 E., 2016/154 K.
+SUÇLAR :Kamu malına zarar verme, kasten yaralama, kamu görevlisine görevinden dolayı hakaret, görevi yaptırmamak için direnme
+HÜKÜMLER :Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 maddesi uyarınca temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Katılan sıfatını alabilecek surette kamu malına zarar verme suçundan zarar görmüş bulunan müşteki İçişleri Bakanlığı'nın duruşmadan usulüne uygun haberdar edilmediği, gerekçeli kararın tebliği üzerine hükmü temyiz ederek davaya katılma iradesini açıkça ortaya koyduğu anlaşılmakla müşteki kurumun 5271 sayılı CMK'nın 237/2. madde ve fıkrası uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Sanıkların yargılama konusu eylemleri için, 5237 sayılı Türk Ceza Kanunu’nun 86/2 ve 86/3-e, 125/3-a, 125/4, 265/1, 152/1-a maddeleri uyarınca belirlenecek cezaların üst sınırına göre aynı Kanun’un 66/1-e maddesinde belirtilen 8 yıllık olağan dava zamanaşımının, zamanaşımını kesen son işlem olan 06.05.2016 tarihli mahkûmiyet tarihinden itibaren inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafii ve katılan kurum vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle 1412 sayılı Kanun'un 321/1. maddesi gereği BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının, 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle Tebliğname'ye aykırı olarak DÜŞÜRÜLMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2025 tarihinde oy birliğiyle karar verildi.
