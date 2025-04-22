@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/11689 E. , 2025/4937 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/17 E., 2016/210 K.
+SUÇLAR : Kamu görevlisinin resmi belgede sahteciliği, görevi kötüye kullanma
+HÜKÜMLER : Beraat
+TEMYİZ EDENLER : Katılanlar vekilleri
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Sanıkların üzerine atılı görevi kötüye kullanmak suçundan zarar gördüğü anlaşılan ve öğrenme üzerine verdiği temyiz dilekçesi ile katılma iradesini ortaya koyan ... vekilinin 5271 sayılı CMK'nin 237/2. maddesi uyarınca davaya katılma hakkı bulunduğu anlaşılmakla, katılan sıfatıyla kabulüne karar verilerek yapılan incelemede; yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+1. Sanıklar ... ve ... Hakkında Kamu Görevlisinin Resmi Belgede Sahteciliği Suçundan Kurulan Beraat Hükümleri Yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre yüklenen suç açısından sanıkların kast veya taksirinin bulunmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan ... vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin, Tebliğname'ye uygun olarak oy birliğiyle ONANMASINA,
+2. Sanık ... Hakkında Kamu Görevlisinin Resmi Belgede Sahteciliği Ve Görevi Kötüye Kullanma, Sanıklar ... ve ... Hakkında Görevi Kötüye Kullanma Suçundan Kurulan Beraat Hükümleri Yönünden
+Sanık ... yönünden; UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 26.12.2024 tarihinde öldüğü anlaşılmakla, kamu davasının TCK'nin 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu; sanıklar ... ve ... yönünden; sanıklara yüklenen görevi kötüye kullanma suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanıkların sorgularının yapıldığı 14.03.2016 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan Bakanlık vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca ayrı ayrı BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının ölüm ve gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca ayrı ayrı DÜŞMESİNE, 22.04.2025 tarihinde karar verildi.
