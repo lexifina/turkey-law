@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2025/2067 E. , 2025/7127 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2024/311 E., 2024/510 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerekirken, katılanlar ... ile ...'nın yokluklarında verilen kararın son bildirdikleri adreslere tebliğe çıkarılmadan farklı adreslerde tebliğ edilmesi nedeniyle yapılan tebligat işlemlerinin geçersiz olduğu anlaşılmakla; yokluklarında verilen karar ile temyiz dilekçelerinin öncelikle katılanlar ... ile ...'nın bildirdikleri en son adreslerine başvurabilecekleri kanun yolları ve başvuru süresini bildirir biçimde usulüne uygun olarak tebliğinin yapılması, bu adreslerine tebliğ yapılamaması halinde katılanların güncel MERNİS adreslerine usulüne uygun olarak tebliğ edilmesi, tebliğ - tebellüğ evrakının ve hükmü temyiz etmeleri durumunda temyiz dilekçelerinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2025 tarihinde oy birliğiyle karar verildi.
