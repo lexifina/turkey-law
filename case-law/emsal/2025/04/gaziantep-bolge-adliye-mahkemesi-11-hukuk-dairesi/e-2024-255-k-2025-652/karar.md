@@ -1,0 +1,88 @@
+T.C.
+GAZİANTEP
+BÖLGE ADLİYE MAHKEMESİ
+11. HUKUK DAİRESİ
+
+DOSYA NO :.
+KARAR NO :..
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN :....
+ÜYE : ....
+ÜYE :...
+KATİP :....
+İNCELENEN KARARIN
+MAHKEMESİ : GAZİANTEP 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : ...
+NUMARASI :....
+DAVACI :.....
+VEKİLLE : .....
+DAVALI :....
+VEKİLLERİ : Av.....
+İLİŞKİLİ KİŞİ :....
+DAVANIN KONUSU : Menfi Tespit (Ticari İlişkiden Kaynaklanan)
+İSTİNAF KARARININ
+KARAR TARİHİ : ...
+YAZIM TARİHİ :...
+
+Taraflar arasında görülen davada .. karar sayılı kararın istinaf incelemesi taraflarca istenmiş, 6100 sayılı HMK’nın 353. maddesi gereğince tetkikatın evrak üzerinde yapılmasına karar verildikten ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor ile istinaf sebepleri dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları, tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+
+- K A R A R -
+DAVA: Davacı vekili dava dilekçesinde özetle, davacı şirket ile davalı arasında.. tarihinde......... imzalandığını, sözleşme gereği davacı tarafından davalıya .. m3 hafriyatın kaldırılması karşılığında her biri .. TL bedell.. adet çek ile toplam .. TL ödendiğini, davacı şirkete......... yevmiye numaralı ihtarnamesi ile .. m3 hafriyat toprağı çıkarıldığı, buna bağlı olarak ... hafriyatın karşılığının .. TL olduğu, sözleşme düzenlenirken .. TL avans alındığı, geriye davacı şirketin .. TL borcunun bulunduğunun ihtar edildiğini, davalı tarafından davacı aleyhine .........TL bedelli takip başlatıldığını, ödeme emrine süresi içinde itiraz edilemediğinden takibin kesinleştiğini, davacının davalıya borcu bulunmadığını, davalının davacının şirket nezdinde herhangi bir hak ve alacağı olduğu düşünülse dahi davalının alacaklarının zamanaşımına uğradığını, .......yevmiye numaralı ihtarname ile .. m3 hafriyat toprağı çıkarıldığı ihtar edilmişse de bu iddiayı kabul etmelerinin mümkün olmadığını, sözleşme gereği olarak davalı tarafın .. m3 hafriyat kaldırdığını, kabul anlamına gelmemekle beraber taraflarına keşide edilen ihtarnamede her bir m3 hafriyatın kaldırılmasının maliyetinin .. TL olduğunun belirtildiğini, dolayısıyla davalı tarafından talep edilebilecek bedelin ....TL olacağını, bu bedelin davacı şirket tarafından her biri .. TL bedelli ..adet çek ile ödendiğini, bu nedenlerle davacının .. Esas sayılı dosyasına konu borçtan dolayı davalıya .. TL borcunun olmadığının tespitini talep ve dava etmiştir.
+
+CEVAP: Davalı vekili cevabında özetle; davacı şirket ile dava dışı ......... kayıt numaralı ihale ile.......... İşi ihalesini aldığını, söz konusu yapım işinin mahiyeti ve özellikleri gereğince ortaya çıkan hafriyat yıkıntı ve atıkların depolanması ve imhası için davalı şirketle .. tarih ve .. numaralı ... imzalandığını, iş bu sözleşmenin .. tarih ve .. sayılı . . yayınlanan . ....gereğince taraflar arasında akdedildiğini, anılan yönetmeliği göre davacının söz konusu yapım işi nedeni ile atık üreticisi olduğunu, ... ilgili yönetmelikteki yükümlülüklerinin yerine getirmesi amacı ile .. tarih ve .. Karar sayılı . . ile . . ...i hükümlerine uygun olarak yürütülmesi için söz konusu işin, 5216 sayılı ... Kanunun 26. maddesi gereğince davalı şirketin .. yıllık süre ile aylık bedelinin KDV hariç .. TL olarak belirlenerek devredilmesinin kabul edildiğini, yine . . . . tarih ve . Karar sayılı Meclis kararı ile . sayılı . . Kanunun 26. maddesi gereği . . ... ve ...ne hafriyat toprağı inşaat ve yıkıntı atıklarının depolama işinin yapılabilmesi için .. İlçesi .. bulunan alanın .. yıl süre ile tahsisinin yapılmasının ve aylık bedelinin .. TL + KDV olarak kararlaştırıldığını, davacının söz konusu yapım işe ile ilgili çıkacak inşaat yıkıntı atıklarının taşınması hususunda.. numaralı . . . . tarafından . . ve .. düzenlendiğini, davalı ile ...arasında imzalanan protokollerde davalının inşaat ve yıkıntı atıklarının bedellerini talep etme hakkı olduğunu, atık bedellerini ödemekle yükümlü olan davacı ile anılan meclis kararları çerçevesinde yetkilendirilen davalı şirket arasında .. Tarih ve .. numarası . . İnşaat ve . . .. imzalandığı, bu sözleşme gereğince ödenmeyen bedellerin tahsilinin davacıdan talep edildiğini, öncelikle davacıya ... tarih ve .. yevmiye numaralı İhtarnamenin gönderidiğini, akabinde ise ödeme olmaması nedeni ile de .. Esas sayılı dosyası ile ilamsız icra takibine başlanıldığını,... ve Kabul Belgesinde oluşacak atık miktarının tahmini olarak .. metreküp olarak belirlendiğini, müvekkili tarafınsan söz konusu .. Tarih ve .. numaralı .... bu tahmini miktarın yazıldığını, davacının ihale ile aldığı yapım işinde çıkarılan toplam atık miktarının .. metreküp olduğunu, . . .. tarafından düzenlenmiş olan .. tarihli en son hakediş bilgilerini içerir icmal tablosunun . poz’unda hafriyat atık miktarının .. metreküp olduğunu,.. belirtilen .. metreküp ile arasındaki farkın .. m³ olduğu, bu .. metreküp farkın sözleşmede taraflarca belirlenen birim fiyat olan .. TL (KDV dâhil) ile çarpıldığında ise davacının sözleşme hükümlerine göre ödemesi gereken eksik kalan bedelin .. TL olduğunu, bu miktar üzerinden takip başlatıldığını, bu nedenlerle öncelikle davanın usulden reddini, mahkemece kabul edilmemesi halinde davanın esastan reddini talep etmiştir.
+KARAR: Mahkemece "..Bahse konu yönetmelikte açıkça çıkarılacak hafriyat miktarının önceden tam olarak tespiti mümkün olmadığından, tahmini olarak alınacak izin belgesinde yazılması gerektiği hüküm altına alınmıştır. Bu durumda hafriyatın gerçek miktarının tahmini olarak yazılandan daha az yada daha fazla olması mümkündür. Mahkememizce gerçek hafriyat miktarının tespiti için bilirkişi raporu alınmıştır. Alınan kök ve ek rapor sonunda gerçek hafriyat miktarının .. m³ olduğu tespit edilmiştir. Taraflar arasında hafriyatın miktarı konusunda niza bulunsa da birim fiyat üzerinde bir çekişme mevcut değildir. Hafriyatın m3 taşıma ve depolama bedelinin .. TL olduğu aşamalarda tarafların yazılı beyanlarında dile getirilmiştir. Davalı taraf toplam hafriyat miktarını .. m3 olarak tespit etmiş ve bu miktar üzerinden talepte bulunmuştur. Davalının tespiti bilirkişilerce tespit edilen miktardan daha az olduğu ve talep ile bağlılık kuralı gereği .. m3 esas alınarak davalının hak ettiği bedel hesaplanacaktır. Bu durumda davalının, davacıdan .. TL talep etmesi mümkündür. Taraflar arasında daha önce .. TL ödeme yapıldığı konusunda da çekişme bulunmamaktadır. Bu durumda bakiye alacak .. TL olup takipte talep edilen hafriyat bedelinin yerinde olduğu anlaşılmıştır.
+Davalının takipte talep ettiği ikinci alacak kalemi, asıl alacağa/ hafriyat bedeline yönelik alacağın işlemiş faiz miktarı olan .. TL dir. Taraflar arasındaki sözleşmenin 6.3 maddesinde vadenin nasıl belirleneceği hüküm altına alınmıştır. Buna göre; ödeme için önce bir bildirim yapılmalı, bildirimin yapılmasından sonra 30 gün içinde de ödeme gerçekleştirilmelidir. Davalı bu yönde bir bildirimde bulunduğunu ispat edememiştir. Bu durumda davacının temerrütünden bahsedilemeyecektir. Temerrüt gerçekleşmediğine göre temerrüt faizi talebininde mümkün olamayacağı düşünülmüş, takipteki alacak kalemlerinden .. TL işlemiş temerrüt faizi talebi yönünden dava kabul edilmiştir.
+Davalının takipte talep ettiği üçüncü alacak kalemi .. TL ihtarname gideridir. Davacı, davalıya ...yevmiye numaralı ihtarı göndererek alacak talebinde bulunmuştur. İlgili noterliğe yazılan müzekkereye ekli noterlik makbuzuna göre davacı bu ihtarnameyi göndermek için .. TL masraf yapmıştır. TBK 112 maddesi uyarınca borç ifa edilmediğinde, borçlu kendisine hiç bir kusur yüklenemeyeceğini ispat etmedikçe alacaklının bundan doğan zararını ödemekle yükümlüdür. Bu hüküm sebebiyle alacaklı/ davalının, davacıdan ihtar giderini isteyebileceği kanaatine ulaşılmıştır.
+Davalının takipte talep ettiği dördüncü alacak kalemi ihtarname giderine 62,04 TL işlemiş faiz talebidir. İhtarname giderinin işlemiş faiz miktarını bilirkişiler kök raporlarında hesaplamışlardır. Buna göre davacının temerrüte düştüğünün kabulü halinde işlemiş faiz miktarı 0,24 TL olarak hesaplanmıştır. Yani ihtar masrafının ödendiği .. ile takip tarihi arasında işleyecek faiz miktarı 0,24 TL olacaktır. Mahkememizce davacının temerrüte düşürülmediği kabul edilmiştir. Bu durumda bu alacak kalemi içinde davanın kabulü gerekmiştir.
+Anlatılan gerekçeler karşısında davanın işlemiş faizler yönünden kabulü gerekmiş, fazlaya dair talep reddedilmiştir. Kısa karar yazılırken davanın işlemiş faizler yönünden kabul edildiği yazılmış olmasına rağmen işlemiş faiz miktarları toplanırken sehven hesap hatası yapılmıştır. HMK 304 maddesine göre;
+"Hükümdeki yazı ve hesap hataları ile diğer benzeri açık hatalar, mahkemece resen veya taraflardan birinin talebi üzerine düzeltilebilir."
+Bu durumda iki kalem işlemiş faiz miktarının toplanmasında yapılan hesap hatası resen düzeltilmiş, aşağıdaki şekilde hüküm kurulmuştur.
+Her ne kadar davacı dava dilekçesinde takibin kötü niyetli olarak yapıldığını beyan ile lehine tazminata hükmedilmesini istemiş ise de; takibin salt davacıyı zarara uğratmak kastı ile ve kötü niyetli olarak yapıldığı ispat edilemediğinden, şartları oluşmayan tazminat talebinin reddi gerekmiştir..." şeklinde karar verilmiştir.
+İSTİNAF NEDENLERİ: Karara karşı taraflar istinaf isteminde bulunmuştur.
+Davacı vekili istinaf dilekçesinde özetle; davalının davacı şirket nezdinde herhangi bir hak ve alacağı olduğu düşünülse dahi davalının alacakları zamanaşımına uğradığını, savalı tarafça dayanak alınan sözleşme kapsamında davacının davalı tarafa herhangi bir borcu bulunmadığını, Yerel Mahkeme kararında hafriyatın gerçek miktarının tahmini olarak yazılandan daha az yada daha fazla olması mümkün olduğunu belirtse de, sözleşmeye yazılan hafriyat miktarı ile davacının çıkarıldığını iddia ettiği hafriyat miktarı arasında fahiş bir fark bulunduğunu, davalı taraf .. tarihli delil dilekçesi ile bilirkişi raporunda esas alınan imzalı borulama ve ünite kazılarına ait evrakları dosyaya sunduğunu, HMK 141. maddesi çerçevesinde ikinci cevap dilekçesi vermesinden sonra savunmanın genişletilmez ve değiştirilmez olduğundan ilk derece mahkemesi kararının kaldırılması talebiyle istinaf kanun yoluna başvurmuştur.
+Davalı vekili istinaf dilekçesinde özetle, ihale adi ortaklık tarafından üstlendiği, izin belgesinde, yapılacak tadilat/tamirat/inşaat/yıkımın türü ile oluşacak tahmini atık miktarı belirtildiğini, mahkemesince de davanın kısmen kabul kararına dayanak olarak gösterilen hususlarda tamamıyla hukuka aykırı ve mesnetsiz temellere dayandığını, mahkemece verilen kısa karar ile gerekçeli karar uyumsuzluğundan ilk derece mahkemesi kararının kaldırılması talebiyle istinaf kanun yoluna başvurmuştur.
+DEĞERLENDİRME VE GEREKÇE:
+İstinaf kanun yolu başvurusuna konu edilen karar hakkında inceleme; 6100 sayılı HMK'nın 355. maddesi uyarınca, istinafa gelen tarafın sıfatı ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılmış, kamu düzenine aykırılık olup olmadığı resen gözetilmiş, ayrıca HMK'nın 357. maddesindeki "İlk Derece Mahkemesinde ileri sürülmeyen iddia ve savunma istinafta dinlenemez ve istinafta yeni delillere dayanılamaz." kuralı nazara alınmıştır.
+Dava, davalı tarafından... Esas sayılı dosyası ile başlatılan icra takibi nedeniyle borçlu olunmadığının (..) tespiti talebine ilişkindir.
+...... Karar sayılı ilamıyla, davanın kısmen kabul kısmen reddine, davacının ....... Esas sayılı takip doyasında asıl alacağa işlemiş faizi olarak talep edilen .. ile ihtarname giderinin faizi olarak talep edilen .. yönünden olmak üzere toplam .. borçlu olmadığının tespitine, şartları oluşmadığından tazminat taleplerinin reddine karar verilmiştir.
+Karara karşı taraflar istinaf kanun yolu başvurusunda bulunmuşlardır.
+Dosyanın incelenmesinde .. tarihinde yapılan duruşma sonucunda "davanın kısmen kabulü ile davacının ...Esas sayılı takip dosyasında işlemiş faizler yönünden .. borçlu olmadığının tespitine, tarafların tazminat taleplerinin reddine, sair hususların gerekçeli kararda değerlendirilmesine" karar verilmiş olmasına rağmen gerekçeli kararda "kısa karar yazılırken davanın işlemiş faizler yönünden kabul edilmiş olduğu yazılmış olmasına rağmen işlemiş faiz miktarları toplanırken sehven hesap hatası yapılmıştır. HMK'nın 304.maddesine göre "hükümdeki hesap ve yazı hatalarıyla diğer benzeri açık hatalar mahkemece resen veya taraflardan birinin talebi üzerine düzeltilebilir." bu durumda 2 kalem işlemiş faiz hesaplanmasında yapılan hesap hatası resen düzeltilmiş ve aşağıdaki şekilde hüküm kurulmuştur." denilmiştir.
+Kısa kararda bulunmayan ihtarname giderinin faizi olarak kabul edilen 62,04TL gerekçeli kararda hüküm fıkrasına eklenmiştir.
+Kısa karar, bir davayı sona erdiren (nihai) temyizi-istinafı mümkün olan son kararlardandır. Bu kararla mahkeme davadan elini çeker ve davayı sona erdirmiş olur. Asıl olan kısa karardır. Bu gibi hallerde de Hukuk Muhakemeleri Kanununun 297. maddesine uygun olarak tarafların hak ve yükümlülüklerini açıkça gösteren kısa karar ile daha sonra yazılan gerekçeli kararın da buna uygun olarak düzenlenmesi gereklidir. .....
+6100 Sayılı HMK.nun 297. maddesinde gerekçeli kararda hangi hususların bulunmasının zorunlu olduğu tek tek sayılmıştır. HMK.nun 297. vd. maddelerine göre gerekçeli karar ile duruşma sırasında verilen kısa karar arasında çelişki olmaması gerekir. HMK'nın 298/2 maddesi gereğince sonradan yazılacak gerekçeli kararın kısa karara uygun olması tefhim edilen kısa karara aykırı olmaması gerekir.
+Adil yargılanma hakkı Anayasamızın 36/1. maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenmiştir. . . ... bireysel başvuruya ilişkin kararlarında, gerekçeli karar hakkının adil yargılanma ilkesinin somut görünümlerinden olduğu belirtilmiştir. Anayasanın 141/3. maddesine göre, bütün mahkemelerin her türlü kararlarının gerekçeli olarak yazılması zorunludur.
+Yargıtay Hukuk Genel Kurulunun 24.02.2010 tarihli, 2010/1-86 Esas ve 2010/108 Karar sayılı kararında da belirtildiği üzere; yasanın anladığı anlamda oluşturulacak hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar; kararın gerekçesinin de sonucu ile tam bir uyum içinde, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığını ortaya koyacak; kısaca maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterecek nitelikte olması gerekir. Zira tarafların bu dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtayın hukuka uygunluk denetimini yapabilmesi için, ortada, usulüne uygun şekilde oluşturulmuş; hükmün hangi nedenle o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün ve buna uyumlu hüküm fıkralarının bulunması zorunludur.
+Kısa karar ile gerekçeli kararın çelişkili olması halinde yasaya uygun biçimde, gerekçeyi içeren bir hüküm olduğundan söz edilemez. Kararın gerekçesi ile hüküm fıkrası ve kısa karar arasında çelişki yaratılması Anayasa ile teminat altına alınan adil yargılanma hakkı ilkesine ve kararların gerekçeli olması gerektiğine dair Anayasa ve Yasa hükümlerine açıkça aykırıdır. ..
+İstinaf incelemesi yapılan kararda kısa kararla gerekçeli karar arasında çelişki meydana getirilerek karar verilmesinin hatalı olduğu anlaşılmıştır. Her ne kadar gerekçeli kararda HMK 304.maddes uyarınca yanlışlık hesap hatası olarak düzeltilmiş ise de, gerekçeli kararda eklenen alacak kaleminin müstakil bir alacak kalemi olduğu basit bir hesap hatası olmadığı bu sebeple HMK 304.maddesi uyarınca bu eksikliğin giderilmeyeceği anlaşılmıştır.
+6100 sayılı HMK.nun 353/1-a/6.maddesinde, tarafların davanın esasıyla ilgili olarak gösterdikleri delillerin hiçbiri toplanmadan veya gösterilen deliller hiç değerlendirilmeden karar verilmiş olması hususu davanın esası incelenmeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar verilen hallerden sayılmıştır.
+Bu itibarla, mahkemece yukarıda anılan hususlara ilişkin delil toplanmadan, inceleme ve değerlendirme yapılmadan karar verilmesi nedeniyle, HMK'nın 353/1-a/6. maddesi uyarınca kararın kaldırılmasına, davanın yeniden görülmesi için mahkemesine gönderilmesine karar verilmiştir.
+HÜKÜM : Yukarıda Açıklanan Nedenlerle;
+1-Tarafların vaki istinaf başvurusunun HMK'nın 353/(1)-a.6 maddesi uyarınca KABULÜNE,
+2... Karar sayılı istinafa konu kararının KALDIRILMASINA,
+3-Dosyanın yukarıda belirtilen hususların ikmali ile oluşacak sonuca göre karar verilmek üzere yeniden görülmesi için kararı veren mahal mahkemesine iadesine, sair istinaf sebeplerinin şu aşamada incelenmesine yer olmadığına,
+4-Taraflarca yatırılan istinaf karar harcının ilk derece mahkemesi tarafından talep halinde iadesine,
+5-İstinaf sair masraflarının ilk derece mahkemesince yeniden verilecek kararda nazara alınmasına,
+6-İstinaf yargılaması duruşmalı yapılmadığından vekalet ücreti tayinine yer olmadığına,
+7-HMK'nın 359/4 maddesi gereğince işbu kararın ilk derece mahkemesince taraflara tebliğine,
+Dair, dosya üzerinden yapılan tetkikat neticesinde HMK'nın 353. maddesi uyarınca kesin olmak üzere oy birliği ile karar verilmiştir..
+
+. .
+Başkan
+.
+¸e-imzalıdır
+. . .
+Üye
+.
+¸e-imzalıdır
+. .
+Üye
+..
+¸e-imzalıdır
+. . .
+Katip
+..
+¸e-imzalıdır
+
+NOT: BU BELGE ELEKTRONİK İMZA İLE İMZALANMIŞ OLUP AYRICA ISLAK İMZA UYGULANMAYACAKTIR. "5070 Sayılı Yasanın 5. ve 22. maddeleri gereğince elektronik imza ile oluşturulan belgeler elle atılan ıslak imza ile aynı hukuki sonucu doğurur."
