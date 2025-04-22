@@ -1,0 +1,22 @@
+12. Ceza Dairesi 2025/421 E. , 2025/4190 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/277 E., 2024/410 K.
+HÜKÜM : Davanın reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Davacının tazminat talebi hakkında dairemizce verilen bozma kararı üzerine kurulan hükmün; davacı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız elkoyma nedeniyle 250.000,00 TL maddi ve 250.000,00 TL manevi tazminatın el koyma tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin maddi tazminat yönünden kısmen kabulü ile araç değerinden tasfiye sonucu davacı şirkete ödenen bedelin düşülmesi suretiyle elde edilen 78.583,22 TL ve el koyma süresince yoksun kalınan kar miktarı olarak belirlenen 67.500,00 TL olmak üzere toplamda 146.083,22 TL maddi tazminatın el koyma tarihinden işletilecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, manevi tazminat talebinin ise reddine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının maddi tazminatın hesaplamasında tasfiye bedeli olarak davacı şirkete ödenen 27.466,10 TL'ye, 2.774,00 TL faiz işletildiği, bu miktarın da aracın değeri olarak belirlenen tutardan düşülmesi gerektiğinden bahisle maddi tazminatın 143.335,22 TL'ye indirilmesi suretiyle düzeltilerek esastan reddine karar verilmiş, Dairemizce davalı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesince kurulan hükmün bozulmasına karar verilmiş, bozma üzerine yapılan yargılamada davanın reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davacı vekilinin temyiz isteminin reddi ile hükmün onanmasına görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz sebepleri; uygulanan tedbirin orantısız olduğuna, davacı şirkete ait aracın piyasa değerinin çok altında satılması suretiyle şirketin zarara uğratıldığına, davanın reddine karar verilmesinin usul ve yasaya aykırı olduğuna ilişkindir.
+
+III. DAVANIN KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan Kızıltepe 1. Asliye Ceza Mahkemesinin 2016/275 Esas – 2016/591 Karar sayılı ceza dosyası kapsamında, 3. kişi konumundaki davacı şirkete ait çekici ve dorseye 5607 sayılı Kaçakçılıkla Mücadele Kanunu kapsamında kaçak sigara taşımada kullanıldığı gerekçesiyle 16.05.2016 tarihinde el konulduğu, çekici ve dorse üzerinde 5607 sayılı Kanun kapsamında halihazırda şerh bulunduğunun anlaşılması üzerine 17.05.2016 tarihli karar ile 5607 sayılı Kanun'un 10/2. maddesi gereğince kaçakçılık suçunun işlenmesinde tekrar kullanıldığı gerekçesiyle fiilen el koyma kararı verildiği, yapılan yargılama sonunda sanığın atılı suçtan mahkumiyetine, davacı şirkete ait çekicinin müsaderesine, dorsenin ise müsaderesine yer olmadığına karar verildiği, kararın istinaf edilmesi neticesinde Gaziantep Bölge Adliye Mahkemesi 11. Ceza Dairesince çekici ve dorsenin müsaderesine yer olmadığına karar verildiği, anılan kararın 15.06.2017 tarihinde kesinleştiği, kesinleşen kararın davacı asile tebliğ edilmediği, muhafaza altına alınma tarihi itibariyle yürürlükte bulunan 5271 sayılı Kanun'un 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ancak kanunda öngörülen yasal şartların oluşmadığı belirlenerek davanın reddine karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Bozma ilamına uyularak yapılan yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluşmadığının saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşılmakla, davacı vekili tarafından öne sürülen temyiz sebepleri ve CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, CMK'nın 304/4. maddesi uyarınca Mardin 1. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2025 tarihinde karar verildi.
