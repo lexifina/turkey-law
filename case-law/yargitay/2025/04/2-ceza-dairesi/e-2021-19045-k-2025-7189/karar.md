@@ -1,0 +1,21 @@
+2. Ceza Dairesi 2021/19045 E. , 2025/7189 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/993 E., 2018/1361 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddine, düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, ret, bozma
+
+I- Sanıklar ... ve ... hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçundan kurulan beraat hükümleri ile sanık ... hakkında verilen karar verilmesine yer olmadığına dair karara yönelik temyiz isteminin incelenmesinde;
+
+Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 04.05.2018 tarihli ve 2018/993 Esas, 2018/1361 Karar sayılı kararının sanıklar müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanıklar müdafiinin sanıklar ... ve ... hakkında verilen beraat kararını ve sanık ... hakkında verilen karar verilmesine yer olmadığına dair kararı temyiz etmekte hukuki yararı bulunmadığı gibi, hükmün gerekçesine yönelik bir temyiz nedeni de olmadığından, temyiz isteminin 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname'ye uygun olarak REDDİNE,
+II- Sanık ... hakkında iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının" temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+III- Sanık ... hakkında hırsızlık suçundan kurulan hükümlere karşı istinaf isteminin esastan reddine dair karara yönelik temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın, esas mahkemede müdafii eşliğinde savunmada bulunduğu anlaşılmakla Tebliğname'deki bozma düşüncesine iştirak edilmemiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafinin temyiz isteminin sanık hakkında dosya içerisinde mahkumiyetine yeterli somut delil bulunmamasına rağmen mahkumiyet hükmü kurulmasına, teşdit gerekçesinin gösterilmemesine, etkin pişmanlık hükümlerinin uygulanmama gerekçesinin belirtilmemesine, 5237 sayılı Kanun'un 43 ve 62. maddesinin uygulanması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanığın hüküm tarihinde Çorum L Tipi Kapalı Ceza İnfaz Kurumu’nda başka bir suçtan tutuklu olduğunun UYAP kayıtlarından anlaşılması karşısında; sanığa duruşmadan vareste tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün açıklandığı 05.10.2017 tarihli duruşmada hazır edilmeyerek hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı Kanun'un 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye değişik gerekçeyle uygun olarak BOZULMASINA, dava dosyasının, aynı Kanun'un 304/2-a. maddesi uyarınca Kargı Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2025 tarihinde oy birliğiyle karar verildi.
