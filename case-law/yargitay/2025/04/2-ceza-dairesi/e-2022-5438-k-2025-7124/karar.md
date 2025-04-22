@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/5438 E. , 2025/7124 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2019/581 E., 2019/2773 K.
+SUÇLAR : Mala zarar verme, tehdit
+HÜKÜMLER : Mahkûmiyet, hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ :İade, onama
+
+I) Sanık hakkında tehdit suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz isteminin incelenmesinde;
+Söke Ağır Ceza Mahkemesinin, 13.12.2018 tarihli ve 2018/169 Esas, 2018/449 Karar sayılı karar ile sanık hakkında yağmaya teşebbüs suçundan verilen beraat kararının, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 11.12.2019 tarihli ve 2019/581 Esas, 2019/2773 Karar sayılı kararı ile kaldırılmasına ve sanık hakkında tehdit suçundan kurulan hükmün açıklanmasının geri bırakılmasına karar verildiği, sanık müdafiinin itirazı üzerine İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 02.03.2020 tarihli ve 2020/27 D. İş sayılı kararı ile hükmün açıklanmasının geri bırakılması kararının kaldırılmasından sonra, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 01.10.2020 tarihli ve 2020/647 Esas, 2020/1712 Karar sayılı kararı ile tehdit suçundan kurulan mahkûmiyet hükmüne yönelik temyiz isteminin de Yargıtay 6. Ceza Dairesinin, 06.11.2023 tarihli ve 2022/2347 Esas, 2023/14106 Karar sayılı kararı ile incelenip temyiz isteminin esastan reddine karar verildiği anlaşıldığından; dosyanın incelenmeksizin mahalline İADESİNE,
+II) Sanık hakkında mala zarar verme suçundan kurulan mahkûmiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+İlk derece mahkemesince sanık hakkında beraat kararı verildiği, katılan vekilinin istinaf talebi üzerine İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince davanın yeniden görülmesine karar verilerek duruşma açılıp, ilk derece mahkemesinin beraat kararı kaldırılarak sanığın mala zarar verme suçundan 5237 sayılı Kanun'un 151/1 ve 62. maddeleri uyarınca doğrudan 2.000,00 TL adli para cezası ile cezalandırılmasına karar verildiği belirlenerek yapılan incelemede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 272/3-a. maddesi uyarınca, hapis cezasından çevrilen adli para cezaları hariç olmak üzere, sonuç olarak belirlenen 3.000,00 TL dahil adli para cezasına ilişkin mahkûmiyet hükümlerine dair Bölge Adliye Mahkemesi Kararları kesin olup temyizi mümkün olmadığından sanık müdafiinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi gereğince REDDİNE, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Söke Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2025 tarihinde oy birliğiyle karar verildi.
