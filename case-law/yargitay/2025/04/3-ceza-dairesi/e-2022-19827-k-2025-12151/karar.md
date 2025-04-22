@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/19827 E. , 2025/12151 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2018/2063 E. 2020/820 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜMLER: TCK’nın 314/2, 3713 sayılı Kanun’un 5, TCK’nın 62, 53, 58/7 ve 9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi(her iki sanık için)
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanıklar müdafiisinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, sanıkların çocuklarını örgüte müzahir okula göndermesinin müsnet suç yönünden delil ya da örgütsel faaliyetler olarak kabul edilmeyeceği belirlenerek yapılan incelemede;
+I. Sanık ... yönünden;
+Yargılama sürecindeki usûli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafiisinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II. Sanık ... yönünden;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 sayılı kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 sayılı kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve ... başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte;
+Savunmasında ByLock kullanıcısı olmadığını bildiren sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından hükme esas alınan ... user ID numaralı ve hükümden sonra gelen ... user id numaralı ByLock tespit ve değerlendirme tutanaklarında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, hükümden sonra gelen ... user ID numaralı ByLock tespit ve değerlendirme tutanağı ile birlikte 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada okunup tartışılmasından ve beyan sahiplerinin tanık olarak usulüne uygun biçimde dinlenmesinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve yetersiz belge ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanıklar müdafiisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı ayrı ayrı BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 16. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.025 tarihinde oy birliğiyle karar verildi.
