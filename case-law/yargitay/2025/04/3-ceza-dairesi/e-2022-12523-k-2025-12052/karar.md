@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/12523 E. , 2025/12052 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2020/418 E., 2022/95 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM: TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Düzelterek onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1 inci maddesi gereğince REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Ayrıntıları ve hukuki mahiyeti Yargıtay (Kapatılan) 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 Esas, 2019/6842 Karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek; Hükümden sonra 19.01.2023 tarihinde dosya arasında gelen Ankara Cumhuriyet Başsavcılığının ... soruşturma numaralı kovuşturmaya yer olmadığına dair kararı ve ekinde yer alan İstanbul Cumhuriyet Başsavcılığınca yürütülen ... soruşturma sayılı dosyasın kapsamında elde edilen verilerden tanzim edilen ankesörlü/büfe sorgu raporunun duruşmada sanık ve müdafiine okunarak raporda sanıkla birlikte ardışık arandığı tespit edilen şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilmesi ve tanık olarak dinlenilmeleri sağlanması gerektiği lüzumu,
+
+2- Hts Detay İnceleme Bilirkişi raporuna göre ardışık aramalar kapsamında ardışık şekilde arandığı tespit edilen diğer şahıslar ..., ..., ..., ..., ..., ..., ... ve ... hakkında bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilerek UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığı araştırılarak, varsa ilgili şahısların ifade tutanaklarının aslı veya onaylı suretlerinin getirtilip 5271 sayılı Kanun'un 217 nci maddesi gereğince okunup tartışılması ile bahsi geçen tüm ifade sahiplerinin tanık olarak usulüne uygun olarak dinlendikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve inceleme ile yetersiz belgelere dayanılarak yazılı şekilde karar verilmesi,
+3- Kabul ve uygulamaya göre;
+A- Hüküm fıkrasında atıf maddesi olarak silahlı terör örgütlerine uygulama imkanı bulunmayan 3713 sayılı Kanun'un 7/1. maddesinin gösterilmesi,
+B- Yargılama giderlerinin tahsiline karar verilirken, duruşmada segbis vasıtasıyla kaydedilen savunmaya ilişkin SEGBİS çözüm tutanağı düzenleyen bilirkişiye ödenen ücretin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 22. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2025 tarihinde oy birliğiyle karar verildi.
