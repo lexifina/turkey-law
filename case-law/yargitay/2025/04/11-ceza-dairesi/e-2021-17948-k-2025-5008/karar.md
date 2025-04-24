@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2021/17948 E. , 2025/5008 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SUÇ : Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle dolandırıcılık
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+5237 sayılı Kanun'un 158 inci maddesinin birinci fıkrasının (b) bendinde düzenlenen nitelikli dolandırıcılık suçunun oluşabilmesi için sanığın, mağdurun "içinde bulunduğu tehlikeli veya zor şartlardan" yararlanmak suretiyle haksız bir yarar elde etmesinin gerektiği, "Sanık ...'in 07.06.2006 tarihinde saat 20:00 sıralarında şikayetçi ...'un evinin avlu kısmı arkasında bulunan motosikletin kilidini kırarak hırsızladığı, sanığın şikayetçinin çalınan motosikletini bulmak bahanesiyle ondan 600 TL para alarak bu parayı iade etmediği, böylelikle sanığın çalınan motosikleti bulmak amacıyla şikayetçinin içinde bulunduğu zor şartlardan yararlanmak sureti ile şikayetçiden hileli davranışlarla para aldığı ve dolandırıcılık suçunu işlediği" iddia ve kabul edilen somut olayda, şikayetçinin içinde bulunduğu durumun tek başına gerçek ve yakın anlamda "tehlikeli veya zor şartlar" kapsamında kabul edilebilecek nitelikte olmadığı anlaşıldığından sanığın eyleminin TCK'nın 157/1 maddesinde düzenlenen basit dolandırıcılık suçunu oluşturduğu belirlenerek yapılan incelemede;
+
+Sanığa yüklenen “dolandırıcılık” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 07.06.2006 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğname' ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.04.2025 tarihinde karar verildi.
