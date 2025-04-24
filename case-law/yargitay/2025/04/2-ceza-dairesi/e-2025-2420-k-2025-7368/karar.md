@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/2420 E. , 2025/7368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/1568 E., 2024/1695 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1.maddesi gereği temyiz isteklerinin süresinde olduğu, 294/1.maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin hakkında kurulan hükümde lehe olan kanun maddelerinin uygulanması ve kararın bozulmasına, sanık müdafiinin temyiz isteminin ise, dosyada sanığın savunmasının aleyhine yalnızca araçta bulunan tornavida üzerindeki biyolojik bulguların çıktığına, sanığın atılı suçu işlediğine ilişkin her türlü şüpheden uzak kesin ve inandırıcı bir delil olmadığına, sanık hakkında beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+İzmir 27. Asliye Ceza Mahkemesinin, 27.11.2024 tarih ve 2024/1568 Esas, 2024/1695 Karar sayılı kararının sanığa 27.11.2024 tarihinde tefhim edildiği, sanığın cezaevi aracılığıyla 29.11.2024 tarihli temyiz dilekçesi sunduğu ve sanığın temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla mahkûmiyet kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir 27. Asliye Ceza Mahkemesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, aynı Kanun'un 304/4. maddesi uyarınca İzmir 27. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.04.2025 tarihinde oybirliğiyle karar verildi.
