@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/4699 E. , 2025/7436 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/921 E., 2020/864 K.
+SUÇ : Hırsızlık
+HÜKÜM : Hükmün kaldırılarak yeni hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I-Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanığın yokluğunda verilip 07.04.2020 tarihinde usûlüne uygun şekilde tebliğ edilen karara karşı, 5271 sayılı Ceza Muhakemesi Kanunu’nun 291/1. maddesinde belirlenen 15 günlük kanunî süre geçtikten sonra 31.12.2021 tarihinde temyiz isteminde bulunulduğu anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+II-Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında ilk derece mahkemesince 5237 sayılı Kanun'un 157/1. maddesi uyarınca uzlaşma sebebiyle davanın düşürülmesine karar verildiği, kararın istinaf edilmesi üzerine İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesi tarafından sanık hakkında aynı Kanun'un 142/2-h, 168/1 ve 62. maddeleri uygulanmak suretiyle neticeten 1 yıl 4 ay 20 gün hapis cezası ile cezalandırılmasına karar verildiği anlaşılmakla verilen kararın; 5271 sayılı Ceza Muhakemeleri Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin; işlediği suçun dolandırıcılık olduğuna, cezanın yanlış verildiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyete dair karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Bergama 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.04.2025 tarihinde oy birliğiyle karar verildi.
