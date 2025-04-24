@@ -1,0 +1,39 @@
+Danıştay 5. Daire Başkanlığı 2021/1555 E. , 2025/4563 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2021/1555
+Karar No : 2025/4563
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av. ...
+
+İstemin Özeti : Davacı tarafından, 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname'nin 4. maddesi uyarınca kamu görevinden çıkarılmasına ilişkin ... tarih ve ... sayılı işlemin iptali ile işlem nedeniyle yoksun kaldığı özlük haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Savunma hakkı tanınmadan 667 sayılı Kanun Hükmünde Kararname'nin 4. maddesi uyarınca kamu görevinden çıkarılmasının hukuka aykırı olduğu, ceza yargılaması sonucunda silahlı terör örgütüne üyelik suçundan hakkında beraat kararı verildiği, Anayasa ve Avrupa İnsan Hakları Sözleşmesinde güvence altına alınan temel hak ve hürriyetlerden adil yargılanma hakkının, suç ve cezaların kanuniliği ilkesinin, suç ve cezaların şahsiliği ilkesinin, masumiyet karinesinin ihlal edildiği, Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan "adli yardım, hükmün kesinleşmesine kadar devam eder." düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin varlığı halinde mümkün olup, davacı tarafından ileri sürülen hususlar bunlardan hiçbirine uymamaktadır.
+Davalı idarece, davacının eşi ...'nin teğmen olarak görev yapmakta iken örgütle irtibat ve iltisakı nedeniyle 667 sayılı Kanun Hükmünde Kararname'nin 4/1(a) maddesi uyarınca kamu görevinden çıkarılmasına karar verildiği ileri sürüldüğünden, davacının eşi ile ilgili durumun değerlendirilmesi gerektiği sonucuna varılmıştır.
+FETÖ'nün örgütsel amaçlarına ulaşmak için evlilik müessesesi ve aile yaşamı ile ilgili olarak kullandığı yöntemlere ilişkin tespit ve değerlendirmeler :
+FETÖ tarafından Devleti ele geçirme ve yeni bir düzen kurma yönündeki örgütsel amaçlarına ulaşmak için mensuplarının evliliklerinin ve aile yaşamlarının örgüt menfaatlerine hizmet edecek şekilde düzenlenmesi yönünde faaliyetlerde bulunulmuştur. Bu kapsamda katalog evliliği olarak adlandırılan yöntemle örgüt mensuplarının örgüt dışından kişilerle evlenmeleri yasaklanmış ve kendi aralarındaki evlenmeleri de örgütün yönlendirmesi ile gerçekleştirilmiştir. Bu suretle şüpheye yer bırakılmayacak şekilde örgüte sadakatin sağlanması amaçlanmış ve örgüt mensuplarının örgüt dışından kişilerle evlenmelerinin engellenmesi için telkin, baskı, dışlama veya tehdit gibi yöntemlere başvurulmuştur.
+Örgütün evlilikle ilgili anılan uygulamaları kapsamında evlendirme sorumlusu olarak belirlenen kişiler ile bunlara yardımcı olan örgüt mensupları aracılığıyla katalog evlilikler gerçekleştirilmiş, bu evliliklerin genellikle meslektaşlar arasında gerçekleştirilmesine özen gösterilmiş, eşlerin ikamet edeceği yere örgüt tarafından karar verilmesi, örgüt lideri Fetullah Gülen'den evlilik sonrası doğan çocuklara isim koymasının istenmesi, çocukların eğitimi ile ilgilenilmesi gibi uygulamalara başvurulmuş, örgütün sohbet toplantılarına veya gruplarına eşlerle birlikte katılım sağlanmasına önem verilmiş, bu toplantıların erkek ve bayanlar için ayrı ayrı gruplarda/odalarda gerçekleştirilmesi ve eşlerden her birinin bu gruplardan birinin sorumlusu olması gibi uygulamalara gidilmiş, ByLock uygulamasının kimi durumlarda eşin telefonuna yüklenmesi yöntemi izlenmiş ve örgütten alınan talimatlar doğrultusunda izlenen her türlü tutum ve davranış ile gerçekleştirilen faaliyete eşin de katılımına önem verilmiştir.
+Sonuç itibarıyla, FETÖ'nün örgütsel amaçlarını tam bir gizlilik içerisinde gerçekleştirebilmesi için eşlerin de örgüt mensubu olmasına, örgüte bağlılık göstermesine ve hizmet etmesine özel önem verildiği anlaşılmaktadır.
+Davacının eşi ile ilgili maddi ve hukuki süreç :
+UYAP ortamından yapılan inceleme sonucunda, davacı ile eşinin .. tarihinde evlendikleri, müşterek iki çocuklarının bulunduğu görülmüştür.
+Davacının eşinin, teğmen olarak görev yapmakta iken 667 sayılı Kanun Hükmünde Kararname'nin 4/1(a) maddesi uyarınca ... tarih ve ... sayılı işlemle kamu görevinden çıkarıldığı anlaşılmaktadır.
+UYAP ortamından yapılan inceleme sonucunda, davacının eşinin silahlı terör örgütüne üye olma suçundan 6 yıl 3 ay hapis cezası ile cezalandırılmasına ilişkin ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun, ... Bölge Adliye Mahkemesi ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla reddedildiği, söz konusu kararın Yargıtay ... Ceza Dairesinin ... tarih ve E:.., K:... sayılı kararıyla onanarak kesinleştiği görülmüştür.
+Davacının eşi tarafından, kamu görevinden çıkarılmasına ilişkin ... tarih ve ... sayılı işlemin iptaline karar verilmesi talebiyle açılan davada, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile davanın reddine karar verildiği, bu karara karşı yapılan istinaf başvurusunun, ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararıyla reddedildiği, söz konusu kararın temyiz edilmesi üzerine Dairemizin 15/04/2025 tarih ve E:2021/2080, K:2025/4019 sayılı kararıyla onandığı görülmüştür.
+Davacının durumunun değerlendirilmesi :
+FETÖ'nün yukarıda yer verilen yapısı ve işleyiş kuralları uyarınca evlilik ve aile yaşamına kadar yansıyan faaliyetlerde bulunduğu ve eşinin (yargı kararıyla tespit edilen) FETÖ silahlı terör örgütü içerisindeki konumu dikkate alındığında, davacının söz konusu örgütün faaliyetlerinden ve eşinin örgüt içerisindeki konumundan haberdar olmamasının hayatın olağan akışına uygun olmadığı gibi, davacının, eşinin söz konusu örgüt içerisindeki faaliyetlerine karşı çıktığı yönünde bir delil de bulunmadığı, bu durumun davacı açısından FETÖ ile irtibat ve iltisakı bulunduğu kanaati oluşmasına neden olan bir delil niteliğinde olduğu sonucuna ulaşılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 24/04/2025 tarihinde oybirliğiyle kesin olarak karar verildi.
