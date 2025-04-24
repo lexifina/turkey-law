@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/6885 E. , 2025/5666 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/187 Esas, 2015/193 Karar
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet (sanık ... hak.), hükmün açıklanmasının geri bırakılması (sanık ... hak.)
+TEBLİĞNAME GÖRÜŞÜ : İncelenmeksizin iade, onama
+
+Mahalli mahkemece verilen hüküm ve karar temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar haklarında zimmet ve görevi kötüye kullanma suçlarından kamu davası açıldığı, 3628 sayılı Yasa'nın 17 ve 18. maddelerine göre ilgili kamu kurum veya kuruluşlarının zimmet suçunun zarar göreni oldukları, ayrıca 1163 sayılı Kooperatifler Kanunu'nun Ek 2. maddesinin ikinci fıkrası gereğince ilgili bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunma hakkına sahip olduğu, bu itibarla 5271 sayılı Ceza Muhakemesi Kanunu'nun 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Tarım ve Orman Bakanlığının dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanun'un 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği ancak dosyada Tarım ve Orman Bakanlığının duruşmadan haberdar edildiğine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; öncelikle davanın ve hükmün adı geçen Bakanlığa bildirildiğini gösteren evrakın var ise dosya içine konulmasından, aksi hâlde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi hâlinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın Kayseri 2. Ağır Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 24.04.2025 tarihinde oy birliğiyle karar verildi.
