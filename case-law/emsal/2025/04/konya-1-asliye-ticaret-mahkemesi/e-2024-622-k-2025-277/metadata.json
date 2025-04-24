@@ -1,0 +1,14 @@
+{
+  "court": "Konya 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Konya 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/622",
+  "karar_no": "2025/277",
+  "decision_date": "2025-04-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1143589200",
+  "source_id": "1143589200",
+  "source_sha256": "e2622d915f4923db886651f9dda3669973b001ec4e4a48d2fd8319c0dbfd8847",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1143589200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
