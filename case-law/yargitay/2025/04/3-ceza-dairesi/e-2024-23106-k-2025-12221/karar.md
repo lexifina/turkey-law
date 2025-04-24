@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2024/23106 E. , 2025/12221 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/442 E., 2023/1334 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5271 sayılı CMK’nın 223/2-e maddesi uyarınca İlk Derece Mahkemesince verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Hukuki mahiyeti Dairemiz tarafından benimsenen Yargıtay (Kapatılan) 16. Ceza Dairesi'nin 13.11.2019 tarih ve 2018/5526 Esas - 2019/6842 sayılı ilamında ayrıntıları açıklandığı üzere;
+Asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı", hususu gözetildiğinde;
+Sanığın, örgütsel komunun tespiti, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla ankesörlü hatlardan aranıp aranmadığın her türlü şüpheden uzak tespiti bakımından, dosyada yer alan analiz tutanaklarına göre sanık ile ardışık olarak arandığı tespit edilen asker şahıslar hakkında soruşturma ve kovuşturma bulunan şahısların varsa sanık ile ilgili aşama beyanları denetime imkan verecek şekilde dosyaya getirtilerek bu şahısların tanık sıfatıyla dinlenilmesi; sanık hakkında Türkiye geneli HTS/büfe analiz raporları da temin edilip bu kapsamda ardışık aranan başkaca şahısların olup olmadığının araştırılarak ile başkaca asker şahıslarla ardışık olarak arandığı tespit edildiği takdirde, tespit edilen şahıslar hakkında soruşturma ve kovuşturma bulunan şahısların varsa sanık ile ilgili aşama beyanları denetime imkan verecek şekilde dosyaya getirtilerek bu şahısların da tanık sıfatıyla dinlenilmesi, ayrıca güncelenen UYAP örgütlü suçlar bilgi bankasında araştırma yapılarak, sanık hakkında bilgi yahut beyan olup olmadığının tespit edilerek, var ise beyan sahiplerinin de tanık olarak dinlenmesinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma sonucunda yazılı şekilde hüküm kurulması, hukuka aykırı bulunmuştur.
+Kanuna aykırı; Bölge adliye mahkemesi Cumhuriyet savcısının temyiz talepleri bu itibarlarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının 5271 sayılı CMK’nın 304/2-a maddesi uyarınca Ankara 21. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.04.2025 tarihinde oy birliğiyle karar verildi.
