@@ -1,0 +1,62 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ BAM 22. HUKUK DAİRESİ Esas-Karar No: 2023/68 - 2025/458
+
+T.C.
+A N K A R A
+B Ö L G E A D L İ Y E M A H K E M E S İ
+22. H U K U K D A İ R E S İ
+
+ESAS NO : 2023/68 (ESASTAN RET )
+KARAR NO : 2025/458
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA 11. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 01/11/2022
+ESAS-KARAR NO : 2022/61 E - 2022/787 K
+
+DAVANIN KONUSU : Alacak
+KARAR TARİHİ : 25/04/2025
+YAZILDIĞI TARİH : 26/05/2025
+
+Taraflar arasında yukarıda bilgileri belirtilen kararın Dairemizce incelenmesi davalı vekili tarafından istenmiş, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca, yapılan ön inceleme sonucu, istinaf dilekçesinin süresi içinde verildiği ve eksiklik bulunmadığı anlaşıldığından inceleme aşamasına geçilmiştir. İncelemenin dosya üzerinde yapılmasına karar verildi.
+GEREĞİ GÖRÜŞÜLDÜ
+İDDİANIN ÖZETİ
+Davacı vekili, müvekkilinin davalı şirketten 10/12/2020 tarihinde satın aldığı ... 256 GB cep telefonunun hatalar verdiğini, bu hataların günlük kullanımda aksaklıklar yaşanmasına yol açtığını, dava konusu telefonun 01/09/2021 tarihinde ... Yetkili Teknik servisine teslim edildiğini, servis tarafından tamir gördükten sonra iade edildiğini, ancak hatalar devam ettiğinden dava konusu şikayetin bir çok kez tekrar ettiğini ve halihazırda giderilemediğini belirterek ayıplı malın ayıpsız misli ile değiştirilmesine, ayıpsız misli ile değişim mümkün değil ise sözleşmeden dönme haklarını kullanarak telefon bedelinin 10/12/2020 tarihinden itibaren işleyecek ticari faizi ile iadesine karar verilmesini talep ve dava etmiştir.
+SAVUNMANIN ÖZETİ
+Davalı vekili, müvekkilinin ürünlerini kullanıcılara teslim etmeden testlere tabi tuttuğunu ve arızaların tam olarak giderilmeden teslim edilmediğini, davaya konu telefonda donanımsal bir arazı bulunmadığını, davacı tarafından da bu durumun aksini gösterir herhangi bir bilgi belge veya teknik tespit değerlendirme paylaşmadığını bildirerek davanın reddini istemiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ
+Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, dava konusu ... ... model/ marka cep telefonunun ayıplı olduğu ve ayıbın davacının kullanımından kaynaklanmadığı, üretim hatasından kaynaklandığı belirtilerek davanın kabulüne karar verilmiştir.
+İSTİNAF SEBEPLERİ
+İstinaf eden-davalı vekili tarafından;
+Müvekkilinin ürünlerini kullanıcılara teslim etmeden testlere tabi tuttuğunu ve arızaların tam olarak giderilmeden teslim edilmediğini, hükme esas alınan bilirkişi raporunun yeterli araştırma ve incelemeyi içermediğini, sadece google maps aplikasyonunda doğru çalışıp çalışmadığının denendiğini, yine ... marka cihazlarda kullanım imkanı bulunan maps isimli uygulamada çalışıp çalışmadığının kontrol edilmediğini, uygulamanın teknik bir inceleme içermediğini, ortalama bir kullanıcı tarafından yapılan gözleme dayandığını bildirerek başvurulmuştur.
+UYUŞMAZLIK KONUSU OLAN HUSUSLAR
+Uyuşmazlık taraflar arasındaki satım sözleşmesine konu cihazın ayıplı olup olmadığı ve misli ile değişim koşullarının bulunup bulunmadığı noktasında toplanmaktadır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava, satım sözleşmesini konu alan cihazın ayıplı olduğu iddiasına dayalı misli ile değişim, mümkün olmadığı takdirde cihazın bedelinin tahsili istemine ilişkindir.
+İnceleme, 6100 sayılı HMK’nin 355. maddesi uyarınca istinaf dilekçesinde ileri sürülen sebeplerle sınırlı, ancak kamu düzenine ilişkin nedenler resen göz önünde tutularak yapılmıştır.
+Mahkemece, yargılamanın HMK'da düzenlenen usul kurallarına uygun olarak yapılmış olmasına, kamu düzenine aykırılık hallerinin bulunmamasına, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirilip yasal düzenlemelere uygun isabetli, yeterli gerekçeyle karar verilmiş olmasına, ileri sürülen istinaf sebepleri dikkate alındığında mahkeme kararında usul ve esas yönünden yasaya aykırılığın olmamasına göre davalı vekilinin istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
+HÜKÜM :Gerekçesi yukarıda açıklandığı üzere;
+1-Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1.maddesi gereğince ESASTAN REDDİNE,
+2-Harçlar Kanunu gereğince alınması gereken 853,80 TL istinaf karar ve ilam harcı peşin yatırıldığından başkaca harç alınmasına yer olmadığına,
+3-İstinaf eden tarafından yapılan istinaf posta giderlerinin üzerinde bırakılmasına,
+4-İstinaf incelemesi sırasında duruşma açılmadığından karşı taraf lehine vekalet ücretine hükmedilmesine yer olmadığına,
+5-HMK'nin 333.maddesi gereğince gider avansından kalanının karar kesinleştiğinde yatırana iadesine,
+6-Kararın tebliğinin ilk derece mahkemesince yapılmasına,
+HMK'nin 362/1.a maddesi gereğince dosya üzerinden yapılan inceleme sonunda kesin olmak üzere 25/04/2025 tarihinde oybirliği ile karar verildi.
+
+Başkan
+e-imzalıdır
+
+Üye
+e-imzalıdır
+
+Üye
+e-imzalıdır
+
+Katip
+e-imzalıdır
+
+NOT: BU BELGE ELEKTRONİK İMZA İLE İMZALANMIŞ OLUP, AYRICA FİZİKİ OLARAK İMZALANMAYACAKTIR.
+"5070 sayılı Kanun m. 5 ve 6098 sayılı TBK m. 15. uyarınca elektronik imza ile oluşturulan belgeler elle atılan fiziki imza ile aynı sonucu doğurur."
