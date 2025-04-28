@@ -1,0 +1,41 @@
+1. Ceza Dairesi 2025/1098 E. , 2025/3313 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1637 E., 2024/1258 K.
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bursa Bölge Adliye Mahkemesi 12. Ceza Dairesinin 23.05.2024 tarihli ve 2023/1637 Esas, 2024/1258 Karar sayılı kararının katılan Bakanlık vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+Sanık hakkında, katılan ...'e yönelik kasten yaralama suçundan kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/2-d maddesinin ilgili bölümünde yer verilen; “… ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3.maddesi kapsamında da bulunmadığı anlaşılmakla, katılan kurum vekilinin temyiz isteminin 5271 sayılı Kanun’un 298/1.maddesi uyarınca, Tebliğname’ye uygun olarak, oy çokluğu ile REDDİNE,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304/1.maddesi uyarınca Bozüyük 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 12.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+28.04.2025 tarihinde karar verildi.
+
+K A R Ş I O Y
+
+Sanık ... hakkında, mağdur ...’i basit kasten yaralama suçundan, yerel mahkeme olan Bozüyük 1. Asliye Ceza Mahkemesinin 15/02/2023 tarih, 2022/440 E. 2023/143 K. sayılı kararı ile TCK'nin 86/2, 62, 51, CMK'nin 251/3. maddeleri uyarınca 2 ay 15 gün hapis cezasının ertelenmesine ve 1 yıl denetim süresi belirlenmesine karar verilmiştir.
+Kararın aleyhe istinafı üzerine, Bursa Bölge Adliye Mahkemesi 12. Ceza Dairesinin 23/05/2024 gün ve 2023/1637 E. 2024/1258 K. İle yerel mahkeme hükmün kaldırılarak, TCK'nin 86/2, 62/1, 53/1, 58/1, 251/3 maddeleri uyarınca 2 ay 15 gün hapis cezasına, sanığın sabıkası nedeniyle ilk defa hakkında, TCK 58/6. maddesi gereğince “Mükerrirlere Özgü İnfaz Rejiminin uygulanmasına” karar verilmiştir.
+Kararın temyizi üzerine, sayın dairemiz çoğunluğu bu kararı, temyizen incelemeyerek, CMK 286/2-d. maddesi gereğince RED’dine karar vermiştir.
+Bölge Adliye Mahkemesince aleyhe istinaf üzerine, CMK 286/2-d maddesi gereği kesin cezaya, TCK 58. maddesi gereğince ilk defa “Mükerrirlere Özgü İnfaz Rejiminin uygulanmasına” karar verildiğinden, kararın temyizen incelenmesi gerektiğini düşündüğümden, aşağıdaki gerekçelerle sayın çoğunluk kararına muhalifim.
+İlk derece mahkemesince verilen kesin bir hükme, aleyhe istinaf yoluna başvurulması üzerine, İstinaf(BAM)’si tarafından TCK 58/6-7. maddeleri gereğince “mükerrirlere özgü infaz rejimine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmiş ise, bu durumda bölge adliye mahkemesinin kararı temyize konu teşkil edebilecek midir?
+Mükerrirlere özgü infaz rejimi TCK 58. maddesi bir güvenlik tedbiri olarak kanunda yazılı olmasına rağmen, Yargıtay CGK kararlarına göre, hükümlünün cezaevinde daha fazla kalmasını sağladığından, maddi ceza hukukuna konu teşkil ettiğinden ve yine kazanılmış hakka da konu teşkil edeceğinden, kesin
+
+kararın aleyhe istinafı üzerine, bölge adliye mahkemesinin TCK 58/6-7. maddeleri gereğince “mükerrirlere özgü infaz rejimine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ilk defa karar vermesi durumunda, kesin hüküm mükerrirlere özgü infaz rejimi uygulanarak temyizi kabil hale gelecektir.
+Yargıtay CGK’nun 30.11.2010 tarih, 2010/5-237 Esas ve 2010/242 sayılı kararı uyarınca, miktar itibariyle kesin nitelikte adli para cezası hükmedildiği halde sanık hakkında TCK’nin 58/6-7. maddesi uyarınca mükerrirliğe özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirine karar verilmesi halinde verilen hüküm kesin olmayıp, temyiz kanun yoluna tabi olacaktır. Temyiz için geçerli olan bu husus, İstinaflar yürürlüğe girdiği nedenle şu an BAM’lar için de aynen geçerlidir.
+Yine Yargıtay CGK’nun 04.10.2023 tarih, 2023/347 Esas ve 2023/500 sayılı kararı uyarınca, “İlk derece mahkemesince verilen hapis cezasına ilişkin mahkumiyet hükmünün aleyhe istinaf edilmesi üzerine, bölge adliye mahkemesince yapılan incelemede TCK 58. maddesi eklenmek suretiyle “İstinaf Başvurusunun Düzeltilerek Esastan Reddine” ilişkin verilen kararın temyizinin mümkün olduğuna” dair karar verilmiştir.
+Bu Ceza Genel Kurul kararı ile birlikte, aleyhe istinaf üzerine Bölge Adliye Mahkemesi ilk defa TCK 58. maddesini ekleyerek, sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına dair karar vererek, “İstinaf Başvurusunun Düzeltilerek Esastan Reddine” karar vermesi durumunda, bu karar kesin olmayacak, temyizi kabil olacaktır.
+CMK 286. maddesi gereğince kesin olan ve temyizi kabil olmayan hüküm hakkında, ilk defa istinaf-bölge adliye mahkemesince TCK 58. maddesi eklenerek mükerrirlere özgü infaz rejimine göre çektirilmesine ve denetimli serbestlik tedbirine uygulanmasına karar verilmesi nedeniyle kesin hüküm, temyizi kabil hale gelecektir.
+Örneğin-1; -İlk derece mahkemesi kararı: sanık hakkında neticesi sebebiyle kasten yaralama suçundan açılan kamu davasında 4 yıl 6 ay hapis cezası verilmiş ise,
+-İstinaf(BAM)’ın kararı: Katılan tarafından istinafa başvurulması üzerine, istinaf(BAM) duruşma açarak veya açmadan, sanık hakkında sabıkası nedeniyle TCK 58/6-7. maddeleri gereğince “mükerrirlere özgü infaz rejimine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ve İstinaf başvurusunu esastan red’dine” karar vermiş ise,
+-Bu durumda, yerel mahkemenin hükmü 5 yılın altında olduğu için CMK 286/2-a maddesi gereği kesin hüküm olsa da, istinaf ilk defa mükerrirlere özgü infaz rejimini uygulaması nedeniyle, yukarıda belirtilen Yargıtay CGK kararı gereğince hüküm temyizi kabil hale gelecektir. Bölge adliye mahkemesinin bu tür kararı kesin değildir. Temyizi kabildir.
+Örneğin-2; -İlk derece mahkemesi kararı: sanık hakkında nitelikli mala zarar verme suçundan açılan kamu davasında 4 yıl hapis cezası verilmiş ise,
+-İstinaf(BAM)’ın kararı: Katılan tarafından istinafa başvurulması üzerine, istinaf(BAM) duruşma açarak veya açmadan, sanık hakkında sabıkası nedeniyle TCK 58/6-7. maddeleri gereğince “ikinci kez mükerrirlere özgü infaz rejiminin uygulanmasına ve İstinaf başvurusunu esastan red’dine” karar vermiş ise,
+-Bu durumda, yerel mahkemenin hükmü 5 yılın altında olduğu için CMK 286/2-a maddesi gereği kesin hüküm olsa da, istinaf ilk defa ikinci kez mükerrirlere özgü infaz rejiminin uygulaması nedeniyle, yukarıda belirtilen Yargıtay CGK kararı gereğince hüküm temyizi kabil hale gelecektir. Bölge adliye mahkemesinin bu tür kararı kesin değildir. Temyizi kabildir.
+
+Örneğin-3; -İlk derece mahkemesi kararı: sanık hakkında basit kasten yaralama suçundan 5237 sayılı TCK’nin 86/2, 62, 51, CMK'nın 251/3 maddeleri uyarınca 2 ay 15 gün hapis cezası ile cezalandırılmasına dair karar verilmiş ise,
+-İstinaf(BAM)’ın kararı: Aleyhe istinafa başvurulması üzerine, Bölge Adliye Mahkemesince ilk derece mahkemesi kararı kaldırılarak, sanık hakkında basit kasten yaralama suçundan 5237 sayılı TCK'nın 86/2, 62/1, 53/1, 58/1, 251/3 maddeleri uyarınca 2 ay 15 gün hapis cezasına, sanığın sabıkası nedeniyle ilk defa hakkında, TCK 58/6. maddesi gereğince “Mükerrirlere Özgü İnfaz Rejiminin uygulanmasına” karar verilmiş ise,
+-Bu durumda, suçun türü itibarıyla TCK 86/2. maddesi basit kasten yaralama suçunun üst sınırı 2 yıldan az olduğu için CMK 286/2-d maddesi gereği ceza kesin olsa da, istinaf ilk defa mükerrirlere özgü infaz rejiminin uygulamasına karar verdiğinden, yukarıda belirtilen Yargıtay CGK kararı gereğince kesin hüküm temyizi kabil hale gelecektir. Bölge adliye mahkemesinin bu tür kararı kesin değildir. Temyizi kabildir.
+Sonuç olarak; Bölge Adliye Mahkemesince aleyhe istinaf üzerine, TCK 58. maddesi uygulanarak ilk defa “Mükerrirlere Özgü İnfaz Rejiminin uygulanmasına” karar verildiğinden, kesin kararların Bölge Adliye Mahkemesince ilk defa tekerrür hükümleri uygulanması nedeniyle temyizi kabil hale geleceği nedenle, kararın temyizen incelenmesi gerektiğini düşündüğümden, yukarıdaki CGK kararları ve gerekçelerle sayın çoğunluk kararına muhalifim.
