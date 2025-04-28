@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/10696 E. , 2025/7490 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1123 E., 2021/895 K.
+SUÇLAR :Hırsızlık, konut dokunulmazlığının ihlâli, 6136 sayılı Kanuna Muhalefet
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, mahkûmiyet, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması, temyiz isteminin reddi, temyiz isteminin reddine dair ek kararın onanması
+
+İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 25.03.2021, 01.06.2021 (ek karar) tarihli ve 2020/1123 Esas, 2021/895 Karar sayılı kararının katılanlar ve sanığın temyizleri üzerine yapılan ön inceleme neticesinde;
+İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin 25.03.2021 tarihli ve 2020/1123 Esas, 2021/895 Karar sayılı kararı katılanlar ..., ..., ... tarafından 25.03.2021 tarihli dilekçeler ile temyiz olunmuş ise de; kararda yalnızca 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinde belirtilen 15 günlük temyiz süresine ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere, 5271 sayılı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesi tarafından katılanlara "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçelerinin sunulması, aksi takdirde temyiz istemlerinin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükümleri gerekçeli olarak temyiz etmeleri hâlinde temyiz dilekçeleri ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması hâlinde ise mevcut hâliyle incelenmek üzere yeniden Dairemize gönderilmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 28.04.2025 tarihinde oy birliğiyle karar verildi.
