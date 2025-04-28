@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2025/1642 E. , 2025/3356 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte, borçlu avalistin icra mahkemesine başvurusunda, borca itirazlarını ileri sürerek takibin iptalini talep ettiği, ilk derece mahkemesince, davanın reddine karar verilmesi üzerine borçlu vekili tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddi kararına karşı borçlu vekilinin temyiz yoluna başvurusu üzerine dosyanın Dairemize gönderilmesinden sonra, aynı vekilin 21.04.2025 tarihli dilekçesi ile istinaf kanun yolundan feragat ettiği anlaşılmakla, borçlu vekilinin feragat beyanının, istinaf kanun yolundan mı, temyiz kanun yolundan mı feragat olduğuna ilişkin alınacak beyanı ile gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.04.2025 tarihinde oy birliğiyle karar verildi.
