@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2023/17660 E. , 2025/12794 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/455 E. - 2022/45 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3, 5/1, 62/1, 53/1-2-3, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet kararı kaldırılarak CMK'nın 223/2-e maddesi uyarınca beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Savunmalarında örgütsel bağını kabul etmeyen ancak örgütün emniyet mahrem yapılanmasındaki faaliyetlerine ilişkin olarak dosya içerisinde yer alan örgüt mensubu gizli tanık ...'dan ele geçirilen micro SD kart üzerinde yapılan inceleme sonucunda Emniyet Genel Müdürlüğü KOM Daire Başkanlığı tarafından hazırlanan, sanığa ilişkin veri inceleme raporuna göre; sanığın ... olarak kodlanması karşısında ilgili birimlere müzekkere yazılarak veri inceleme raporunun güncel liste halinin teminine çalışılması, temin edilirse zümre başkanı, öğretmen ve vekil olarak belirtilen kişilerin gerçek kimliklerinin tespit edilip, bu şahıslara yönelik silahlı terör örgütüne üye olma suçundan herhangi bir soruşturma ya da kovuşturma olup olmadığının belirlenmesi, var ise söz konusu şahısların tüm aşama ifadelerinin getirtilerek, tanık olarak dinlenilmelerinin sağlanması,
+Sanığın görev yapmış olduğu yerlere bildirdiği cep telefonu haricinde operasyonel hat kullanıp kullanmadığının tespiti açısından ..., hesaplarının bulunduğu banka, elektrik ve su idaresi gibi kurumlara bildirmiş olduğu başkaca cep telefonu hattı bulunup bulunmadığı sorularak, var ise bu hatta ilişkin emniyet birimlerince düzenlenen kişiselleştirilmiş ayrıntılı analiz raporlarının temin edilmesi, bununla birlikte Emniyet kayıtlarının yanı sıra BTK’dan alınan baz istasyonunu gösterir HTS kayıtlarının “...” saniyeli çağrılar da dahil olmak üzere getirilmesi; sanığın bu hat ile örgütün operasyonel hatlarıyla iletişiminin olup olmadığının tespitine çalışılıp, HTS analiz raporuna göre; sanığın iletişim içinde olduğu, haklarında soruşturma ve kovuşturma olan kişilerin ByLock kullanıcısı olup olmadıkları, ByLock kullanıcısı olduklarının belirlenmesi halinde ise tespit değerlendirme tutanaklarında sanığın ekleyenler yahut eklenenler arasında kaydının bulunup bulunmadığının tespit edilmesi,
+Uyap örgütlü suçlar bilgi bankasından sanık hakkında başkaca beyanların bulunup bulunmadığı araştırılması, var ise aşama beyanlarının onaylı suretlerinin getirtilmesi ve mümkün olması halinde usulüne uygun bir şekilde tanık sıfatıyla dinlenmelerinden sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme neticesinde yazılı şekilde hüküm kurulması,
+2-Kabul ve uygulamaya göre de;
+Sanık hakkında 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraat kararı verilmesi gerekirken, aynı Kanun'un 223 üncü ikinci fıkrasının (c) bendi uyarınca beraatine karar verilmesi,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.04.2025 tarihinde oy birliğiyle karar verildi.
