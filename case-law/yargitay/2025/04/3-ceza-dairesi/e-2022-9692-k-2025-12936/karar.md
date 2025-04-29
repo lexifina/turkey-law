@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2022/9692 E. , 2025/12936 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2018/255 E., 2020/1023 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5, TCK’nın 62/1, 53, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- İlk Derece Mahkemesi tarafından silahlı terör örgütüne üye olma suçundan sanığın mahkumiyetine dair kararı hukuka aykırı olduğunu değerlendiren bölge adliye mahkemesinin, 5271 sayılı CMK'nın 280/1-e, 2 madde ve fıkraları gereğince usulüne uygun duruşma açıp, hukuka aykırı bulduğu ilk derece mahkemesi hükmünün kaldırarak yeniden hüküm kurması gerekirken, aynı Kanun'un 280/1-a ve 303/1-a maddelerine yanlış anlam yükleyerek duruşma açmaksızın dosya üzerinden ilk derece mahkemesi hükmünü düzelterek, yazılı şekilde silahlı terör örgütü üyeliği suçundan suçundan "2 yıl 1 ay" hapis cezası ile cezalandırılmasına karar verilmesi,
+2- Örgütsel amaçla ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını örgütsel amaçla kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ByLock tespitine ilişkin belgelerin ve ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi ile; ekleyen, eklenen ve aynı grupta yer alan kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örnekleri getirtilerek incelenmesi ve ekli kişilerin tanık olarak ifadelerine başvurulduktan sonra tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+3- Sorgu savunmasında ve kovuşturma aşamasında kendi hattına gizli iletişim programının indirenin ismi dışında konumuyla mütenasip bilgisini samimiyetle paylaşmayan sanık hakkında etkin pişmanlık hükümleri uygulanmasında dosya kapsamıyla uyumlu olmayacak oranda fazla indirimle eksik ceza tayin edilmesi,
+Kanuna aykırı, sanık müdafiinin ve bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine, Yargıtay ilamının bir örneğinin bilgi için Erzurum 3. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2025 tarihinde oy birliğiyle karar verildi.
