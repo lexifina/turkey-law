@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/37333 E. , 2025/12973 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1009 E., 2021/1023 K.
+SUÇ : Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+HÜKÜM : TCK’nın 314/3 ve 220/7. maddesi delaletiyle TCK’nın 314/2, 220/7, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299. maddesinin birinci fıkrası gereği REDDİNE karar verilmekle, gereği düşünüldü:
+Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunu işlediği kabul edilen sanığın mahkumiyetine ilişkin yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla; sanık müdafinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden reddine, ancak;
+A-) Sanığın savunmaları arasındaki çelişkiyi gidermek üzere şirket hissesini bedelsiz alıp almadığı hususunun tekrar beyanı alınarak giderilmesi ve örgüt üyeliği ve yardıma etkin pişmanlık olup olmadığının değerlendirilmesi gerektiği,
+B-) Kabul ve uygulamaya göre;
+1. Anayasa'nın 138/1. maddesi hükmü, 6352 sayılı Kanun'un amaç, kapsam ve gerekçesi, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı sanığın kasta dayalı kusuru, güttüğü amaç ve saik ile sübutu kabul edilen silahlı terör örgütüne yapılan yardımın derecesi ve niteliği de göz önünde bulundurularak; sanık hakkında silahlı terör örgütüne yardım etme suçundan kurulan mahkumiyet hükmü açısından; dosyada mevcut delillere göre, mahkeme kabulünde isabetsizlik olmayıp, yardımın niteliğine göre TCK'nın 220. maddesinin 7. fıkrasının 2. cümlesinde yer alan düzenleme uyarınca hukuka, vicdana, dosya kapsamına uygun ve gösterilen indirim miktarı ile orantılı şekilde üst sınıra yakın indirim yapılması gerektiği gözetilmeden yasal gerekçe de gösterilmeksizin yazılı şekilde uygulama yapılmak suretiyle fazla ceza tayini,
+2. Temel cezadan TCK'nın 220/7. maddesi gereğince indirim tatbik edilirken tatbik edilen maddenin cümlesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+3. Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçunda suç tarihinin yardım teşkil eden eylem ve faaliyetin son olarak gerçekleştiği tarih olduğu kabul edildiğinden, Bölge Adliye Mahkemesinin ve İlk Derece Mahkemesinin gerekçeli karar başlıklarında, suç tarihinin "05.02.2015" yerine “2014 yılı” olarak gösterilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Antalya 10. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2025 tarihinde oy birliğiyle karar verildi.
