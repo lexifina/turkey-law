@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2023/800 E. , 2025/6825 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+SAYISI: 2022/425 E., 2022/436 K.
+Taraflar arasındaki haksız fiil nedeniyle maddi ve manevi tazminat istemli davadan dolayı yapılan yargılama sonunda, İlk Derece Mahkemesi'nce davanın kısmen kabul kısmen reddine karar verilmiştir. İlk Derece Mahkemesi kararı davacılar vekili, davalı ... vekili ile davalı ... Ltd. Şti. vekili tarafından temyiz edilmekle; Dairenin 22.05.2018 tarih ve 2016/8713E.-2018/4364 K. sayılı ilamı ile kararın bozulmasına karar verilmiştir. İlk Derece Mahkemesince bozma sonrası yapılan yargılama neticesinde önceki kararda direnilmesine karar verilmiş, direnme kararı davacılar vekili, davalı ... vekili ile davalı ... Ltd. Şti. vekili tarafından temyiz edilmiştir. Hukuk Genel Kurulu'nun 17.05.2022 tarih ve 2019/4-810 E.-2022/641 K. sayılı ilamı ile direnme kararının usulden bozulmasına karar verilmiştir. Hukuk Genel Kurulu'nun bozma kararı sonrasında İlk Derece Mahkemesi'nce yapılan yargılama neticesinde bozulan hususlar yönünden infazda tereddüt yaratmayacak şekilde hüküm tesis edilerek davanın kısmen kabulüne karar verilmiş, karar davacılar vekili, davalı ... vekili ile davalı ... Ltd. Şti. vekili tarafından temyiz edilmiştir. Hukuk Genel Kurulu'nun 17.05.2022 tarih ve 2019/4-810 E.-2022/641 K. sayılı ilamı ile direnme kararının usulden bozulmasına karar verilmiş olmakla bozma kararı sonrasında İlk Derece Mahkemesi'nce verilen 15.11.2022 tarih ve 2022/425 E.-2022/436 K. sayılı kararın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+KARAR
+Açıklanan sebeple;
+Dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE,29.04.2025 tarihinde oy birliğiyle karar verildi.
