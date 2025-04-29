@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/11494 E. , 2025/12928 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2018/2063 E., 2020/434 K.
+SUÇ : Silahlı terör örgütüne üye olma, Kamu kurum ve kuruluşlarının zararına dolandırıcılık, Resmi belgede sahtecilik
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5, TCK’nın 62, 53, 58/9 ve 63.maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet ve 5271 sayılı CMK’nın 223/2-e maddesi uyarınca İlk Derece Mahkemesince verilen beraat kararına ilişkin istinaf başvurularının reddi ve esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Ret, Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Bölge Adliye Mahkemesince kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından ...'nın istinaf başvurusunun suçun niteliği itibariyle doğrudan doğruya zarar görmemesi ve bu nedenle de davaya katılma hakkının bulunmaması sebebiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 279 uncu maddesinin birinci fıkrasının (b) bendi uyarınca reddine karar verildiği, bahse konu kararın; 5271 sayılı Kanun’un 279 uncu maddesinin birinci fıkrasının son cümlesi uyarınca itiraz yoluna tabi olduğu anlaşılmakla temyiz incelemesine yer olmadığına, dava dosyasının bu talepler yönünden İNCELENMEKSİZİN İADESİNE,
+Yargılama konusu resmi belgede sahtecilik suçunun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan ...'nın davaya katılmasına ilişkin verilen karar hukuki değerden yoksun olup 5271 sayılı Kanun’un 260 ıncı maddesinin birinci fıkrası gereği temyize hak ve yetkisinin bulunmadığı dikkate alındığında anılan Kanun’un 298 inci maddesinin birinci fıkrası uyarınca temyiz talebinin REDDİNE,
+Sanık müdafiinin silahlı terör örgütüne üye olma suçuna ilişkin temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+1- Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; İptal edilen 2010 yılı KPSS'de soruların örgüt tarafından önceden verildiği hususunda güçlü kanaat oluştuğu tespitini içeren bilirkişi raporu dışında anılan örgütün hiyerarşik yapısına organik bağla katıldığına ilişkin kesin ve yeterli delil ikame olunamadığından, müsnet suçtan beraatine karar verilmesi gerekirken şüpheye dayalı belge ve delillerin değerlendirilmesinde düşülen yanılgı sonucu yazılı şekilde mahkumiyetine karar verilmesi,
+2- Kabul ve uygulamaya göre;
+A- Silahlı terör örgütüne üye olma suçundan verilen cezanın 3713 sayılı Kanun’un 5 inci maddesi ile artırılması sırasında artırım oranının doğru uygulanmasına karşın, uygulanan kanun maddesinin aynı Kanun’un 5 inci maddesinin birinci fıkrası olarak gösterilmesi gerektiğinin gözetilmemesi,
+B- Toplam 11,00 TL'den ibaret yargılama giderinin, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106 ncı maddesindeki terkin sınırının altında kaldığı anlaşıldığından CMK'nın 324/4 üncü maddesi uyarınca bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Ankara 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2025 tarihinde oy birliğiyle karar verildi.
