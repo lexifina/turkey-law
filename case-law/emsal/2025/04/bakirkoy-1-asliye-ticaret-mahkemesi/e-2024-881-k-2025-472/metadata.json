@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/881",
+  "karar_no": "2025/472",
+  "decision_date": "2025-04-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1161249000",
+  "source_id": "1161249000",
+  "source_sha256": "5a53a57e77da710ba02349e70e3cf00a200a3d4a5f8ad39ef2d77c2365d3af25",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1161249000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
