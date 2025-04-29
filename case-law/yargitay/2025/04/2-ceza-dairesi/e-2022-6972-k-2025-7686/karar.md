@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/6972 E. , 2025/7686 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2019/1141 E., 2020/1227 K.
+SUÇLAR : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin, 24.09.2020 tarihli ve 2019/1141 Esas, 2020/1227 Karar sayılı kararının, sanıklar müdafileri tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Temyiz dışı sanık ...'in atandığından haberdar olduğu müdafiine 24.09.2020 tarihli kararın 07.10.2020 tarihinde tebliğ edildiği ve müdafiin kararı temyiz etmediği; her ne kadar 7201 sayılı Tebligat Kanunu’nun 11. maddesi uyarınca vekil vasıtası ile takip edilen işlerde, sanığa yeniden karar tebliği gerekmediği belirtilmiş ise de Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı ilâmında da bahsedildiği üzere, 7201 sayılı Kanun'un 11. maddesinin son cümlesi ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/2. maddesi gereğince sanığın ve müdafiin yokluğunda verilen hükmün müdafiden başka sanığa da ayrıca tebliğ edilmesinin gerektiği, ancak sanığa kararın tebliğ edildiğine dair dava dosyasında herhangi bir tebligat belgesine rastlanılmadığı, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu 24.09.2020 tarihli gerekçeli kararın sanık ...'e tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde (sanığın cezaevinde olması halinde cezaevinde okunup anlatılarak bizzat tebliği, aksi hâlde sanığın son bilinen adresine MERNİS şerhi yazılmaksızın kararın tebliği, bu adrese de tebliğ yapılamaması hâlinde güncel MERNİS adresine MERNİS şerhli olarak tebliğ yapılmak suretiyle) sanığa tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2025 tarihinde oy birliğiyle karar verildi.
