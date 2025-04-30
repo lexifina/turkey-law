@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2024/15785 E. , 2025/14139 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/212 E., 2024/375 K.
+SUÇ : Silahlı terör örgütüne üye olma, kamu kurum ve kuruluşları zararına dolandırıcılık
+HÜKÜM : Sanık hakkında kamu kurum ve kuruluşları zararına dolandırıcılık suçundan 5271 sayılı CMK'nın 223/2-a maddesi uyarınca verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi Sanık hakkında silahlı terör örgütüne üye olma suçundan 5271 sayılı CMK'nın 223/2-e maddesi uyarınca verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret- Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+1-Katılan Kurum vekilinin kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan verilen beraat hükmüne yönelik temyiz istemlerinin incelenmesinde;
+5271 sayılı Kanun’un 286 ncı maddesinin ikinci fıkrasının (g) bendinde yer verilen; “On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak (…) istinaf başvurusunun esastan reddine dair kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, katılan kurum vekilinin temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+2-Bölge adliye mahkemesi Cumhuriyet savcsının silahlı terör örgütüne üye olmak suçundan verilen beraat hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Dosya kapsamına göre sanık hakkında beyanda bulunan ...'ın doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı CMK’nın 180/1-2-5 maddesi gereğince SEGBİS kullanılmak suretiyle ilk derece mahkemesince tanık sıfatıyla etraflıca beyanları alınıp, beyanlarının içeriğinin denetlenmesi açısından özellikle kolluktaki teşhisinde geçen ... ve ... isimli şahısların açık kimlik bilgilerinin araştırılarak tespiti ve haklarında aynı suçtan soruşturma/kovuşturma bulunması halinde dosyalarının örneğinin getirtilip, bu şahısların mahkemece tanık sıfatıyla dinlenilmesinden, yine UYAP örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut ifade olup olmadığı araştırılıp, bulunması halinde beyan ve ifadelerin onaylı örneklerinin dosya arasına getirtilip elde edilen tüm bilgi ve belgelerle birlikte CMK'nın 217. maddesi uyarınca duruşmada sanık ... müdafiine okunarak diyecekleri sorulmasından, gerektiğinde ve mümkün olduğu takdirde ifade/beyan sahiplerinin tanık sıfatıyla beyanları alınmasından sonra bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcsının temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA,
+dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca ... 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2025 tarihinde oy birliğiyle karar verildi.
