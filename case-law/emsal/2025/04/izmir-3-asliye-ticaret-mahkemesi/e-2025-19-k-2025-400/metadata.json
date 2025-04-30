@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/19",
+  "karar_no": "2025/400",
+  "decision_date": "2025-04-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1170255000",
+  "source_id": "1170255000",
+  "source_sha256": "f85940d8d02d84312fb18261ef8e89ea1a77757d4a97cac72a7e67573aad58bb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1170255000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
