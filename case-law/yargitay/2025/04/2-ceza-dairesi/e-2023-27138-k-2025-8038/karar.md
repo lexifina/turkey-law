@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/27138 E. , 2025/8038 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/818 E., 2023/555 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1.maddesi gereği temyiz isteklerinin süresinde olduğu, 294/1.maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanun'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafinin temyiz isteminin, '' sanığın üzerine atılı suçu işlemediğine, işlediği kabul edilse bile bir kez yerine iki kez cezalandırılmasının yanlış olduğuna kararın usul ve yasaya aykırı olup bozulmasına;" o yer Cumhuriyet savcısının, temyiz isteminin ''sanığın ikinci eyleminin sabit olmadığına ve bir kez cezalandırılması gerektiğine, kararın usul ve yasaya aykırı olup bozulmasına'' ilişkin olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK'nın 225/1. maddesine göre, hükmün konusunun iddianamede gösterilen eylemle sınırlı olduğunun belirtilmiş olması karşısında, sanık hakkında düzenlenen iddianame içeriğinin 03.02.2015 tarihli hırsızlık eylemine ilişkin olduğu; sanığın işlemiş olduğu birinci eyleme ilişkin iddianamede herhangi bir anlatım bulunulmadığı anlaşılmakla, söz konusu eyleme ilişkin hırsızlık suçundan dolayı suç duyurusunda bulunulup, Cumhuriyet savcılığı tarafından kamu davası açılması sağlanarak ve her iki dava birleştirilerek sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin ve O yer Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5271 sayılı Kanun’un 302/2. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/4. maddesi uyarınca Denizli 6. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2025 tarihinde oy birliğiyle karar verildi.
