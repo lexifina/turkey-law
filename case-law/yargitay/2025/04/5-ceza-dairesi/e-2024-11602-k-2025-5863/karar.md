@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2024/11602 E. , 2025/5863 K.
+
+"İçtihat Metni"5607 sayılı Kanun'a muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Erzurum Bölge Adliye Mahkemesi 5. Ceza Dairesiyle İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesinin 25.09.2024 tarihli kararının görevsizlik değil yetkisizlik kararı mahiyetinde olduğu, dosyanın uyuşmazlığın konusu itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum Bölge Adliye Mahkemesi 5. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesinin, 25.09.2024 tarihli ve 2024/2190 Esas, 2024/2534 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2025 tarihinde karar verildi.
