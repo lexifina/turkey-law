@@ -1,0 +1,15 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+12. HUKUK DAİRESİ
+DOSYA NO: 2025/647
+KARAR NO: 2025/713
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 12. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 25/02/2025 (D.İş Karar)
+NUMARASI: 2025/98 D.İş - 2025/106 Karar
+TALEP: Delil Tespit
+GEREĞİ DÜŞÜNÜLDÜ: İstinafa konu karar, HMK'nın 400. ve devam maddelerine dayanan delil tespiti talebidir. HMK'nın 341. maddesinde istinaf kanun yoluna başvurulabilen kararlar açık bir şekilde belirtilmiş olup, delil tespitine ilişkin talepler hakkında verilen kararlar yer almamaktadır. Delil tespitinin düzenlendiği HMK 400 ile 406. maddeleri arasında yer alan hükümlerde de delil tespitine ilişkin kararlara karşı herhangi bir kanun yolu öngörülmemiştir. Sadece karşı tarafa tebligat yapılmaksızın yapılan delil tespitinde karşı tarafın delil tespiti kararına itiraz edilebileceği belirtilmiş olup, delil tespiti talebinin tamamen reddedilmesi durumunda tespit talep edenin başvurabileceği bir kanun yolu açıkça düzenlenmediğinden ve kanunun açıkça düzenlemediği bir konuda yorumla da kanun yolu ihdas edilemeyeceğinden; kararın istinafa tabi olmayan kesin olarak olarak verilmiş bir karar olduğunun kabulü gerekir. Açıklanan nedenlerle, kesin nitelikteki ilk derece mahkemesi ret kararına karşı istinaf kanun yoluna başvurulması mümkün olmadığından istinaf başvurusunun usulden reddine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle: Tespit isteyen vekilinin HMK'nın 346/1 maddesi uyarınca istinaf dilekçesinin USULDEN REDDİNE, İstinaf yoluna başvuran tarafından yapılan giderlerin üzerinde bırakılmasına, Dosya üzerinde yapılan inceleme sonunda kesin olmak üzere oy birliği ile karar verildi.02/05/2025
