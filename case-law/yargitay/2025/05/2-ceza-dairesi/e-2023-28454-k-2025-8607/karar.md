@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/28454 E. , 2025/8607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/298 E., 2023/169 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinde "Temyiz ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinde ise "Temyiz eden hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır, temyiz sebebi ancak hükmün hukukî yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, suçun gece vakti işlendiğine dair dosya kapsamında delil bulunmamasına rağmen gece vakti işlenmesi nedeniyle artırım yapıldığı ve sanığın zararı samimi olarak gidermek isteği halde şikâyetçi kabul etmediği için zararı gidermeye imkân bulamadığı, bu nedenle etkin pişmanlık hükümlerinin uygulanması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108/3. maddesinde belirlenen "İkinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlü koşullu salıverilmez." hükmü uyarınca hakkında ikinci kez tekerrür hükümleri uygulanan sanığın cezasının infazından sonra denetimli serbestlik hükümlerinin uygulanmasına mahkemesine karar verilemeyeceği, bu hususun 5275 sayılı Kanun'un 108/4. maddesi uyarınca infaz hâkiminin görevi kapsamında infaz aşamasında değerlendirilebileceği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye aykırı olarak olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasında yer alan "... Mükerrir hakkında cezanın infazından sonra başlamak üzere TCK 58/6. maddesi gereğince denetimli serbestlik tedbirinin uygulanacağının ihtarına" cümlesinin çıkarılması suretiyle hükmün ESASTAN REDDİ İLE DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi uyarınca Antalya 23. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.05.2025 tarihinde oy birliğiyle karar verildi.
