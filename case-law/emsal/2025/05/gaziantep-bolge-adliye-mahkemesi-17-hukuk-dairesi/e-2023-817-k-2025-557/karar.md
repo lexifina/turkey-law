@@ -1,0 +1,43 @@
+T.C.
+GAZİANTEP
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+
+ESAS NO :.
+KARAR NO :....
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+BAŞKAN :.....
+ÜYE :....
+ÜYE : ...
+KATİP :....
+İNCELENEN KARARIN
+MAHKEMESİ : GAZİANTEP 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : .....
+NUMARASI :.
+DAVACILAR : ...
+VEKİLLERİ : Av. .....
+DAVALI : 1 ...
+VEKİLLERİ : Av..
+DAVALI : 2 ...
+VEKİLLERİ : Av...
+DAVANIN KONUSU : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan )
+KARAR TARİHİ : ...
+GEREKÇE TARİHİ :....
+
+........karar sayılı dosyasının istinaf edilmesi nedeniyle dairemize gönderilen dava dosyasının ön incelemesinde;
+GEREĞİ DÜŞÜNÜLDÜ;
+6100 sayılı HMK'nın 301/1 maddesi uyarınca kararın taraflara ve aynı kanunun 347/1 maddesi uyarınca da istinaf başvuru dilekçesinin karşı tarafa usulüne uygun şekilde tebliğ edilmesi zorunludur.
+Uyap kayıtlarından davalı . .. ilk derece mahkemesinin karar tarihinden sonra.... tarihinde vefat ettiği, gerekçeli kararın ve istinaf dilekçesinin . . davalının vefatından sonra .... tarihinde tebliğ edildiği anlaşılmaktadır.
+Gerçek kişilerin kişiliği ve bununla medeni haklardan istifade (..) ehliyeti ölümle sona erer. TMK'nun 28/1.maddesi gereğince dava devam ederken taraflardan birinin ölümü halinde ölen kişinin taraf ehliyeti son bulur. Davalı asilin vefat ettiği tarihte yürürlükte bulunan... maddesi uyarınca; kural olarak, ölüm halinde vekâlet ilişkisi sona erer hükmü gereği vekalet ilişkisi son bulmuştur. ...maddesi gereğince müvekkilin sağlığında düzenlediği vekaletname ile yetkili kıldığı avukat, müvekkilinin dava açıldıktan sonra ölmesi halinde ölüm ile vekalet ilişkisi son bulacağından ölen kişi adına davaya devam edemez.
+Dosya kapsamına göre, davalı . .. vekili tarafından davalının mirasçılarına ait vekaletname sunulmadığı gibi, mirasçılara kararın tebliğ edildiğine ilişkin bir belge veya bilgi de bulunamamıştır. Bu halde öncelikle, vekilin davalı mirasçılarının vekili olduğuna dair varsa vekaletnamelerinin dosya içerisine konulması, bunun mümkün olmaması halinde gerekçeli kararın ve istinaf başvuru dilekçesinin davalı mirasçılarına 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek yasal sürelerin dolmasının beklenilmesi ve sonucuna göre işlem yapılarak dosyanın dairemize gönderilmesi için mahal mahkemesine geri çevrilmesi gerekmiştir.
+KARAR:Gerekçesi yukarıda açıklandığı üzere;
+Yukarıda açıklanan eksikliğin ikmali amacıyla dosyanın mahalline GERİ ÇEVRİLMESİNE,
+6100 Sayılı Hukuk Muhakemeleri Kanununun 352/1 maddesi gereğince dosya üzerinde yapılan ön inceleme sonunda oy birliğiyle karar verildi. ..
+
+Başkan Üye Üye Katip
+.
+e-imza e-imza e-imza e-imza
+İ.S.
