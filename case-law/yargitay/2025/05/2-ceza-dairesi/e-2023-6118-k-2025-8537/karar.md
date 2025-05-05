@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/6118 E. , 2025/8537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/293 E., 2021/459 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibari ile 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Kendisine uzlaştırma işlemlerini gerçekleştirmek üzere dosya tevdi edilen uzlaştırmacının öncelikle uzlaştırma teklifi yapılacak ilgililere telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle uzlaştırma teklifi yapmak üzere çağrı yapması, şayet belirtilen şekilde çağrı yapılamaz ise bu defa uzlaştırmacının ilgili savcılık nezdinde kurulmuş uzlaştırma bürosundan uzlaşma teklifi yapılmasını talep etmesi gerektiği, böyle bir taleple karşılaşan büronun da muhatabına ulaşamaması durumunda öncelikle muhatabın bilinen son adresine tebliğ yapması, tebligatın iade gelmesi durumunda bu defa muhatabın mernis adresinin bulunması halinde 7201 sayılı Kanun'un 21/2. maddesi gereğince işlem yapılması, mernis adresinin bulunmaması halinde ise önceden usulü ile tebliğ yapılmış adresi var ise o adrese anılan Kanun'un 35. maddesine göre, böyle bir adres de mevcut değil ise ilanen tebliğ yapılarak tebligat işlemlerinin sonuçlandırılması gerektiği,
+Dosya kapsamına göre ise; Yargıtay 6. Ceza Dairesinin 21.04.2021 tarihli bozma ilamına uyularak dosyanın uzlaştırmacıya tevdi edildiği, ancak sanığa uzlaştırma teklifinde bulunulmadan, şikâyetçinin uzlaşma teklifini reddetmesi sebebi ile uzlaştırma işlemi sonlandırılmak sureti ile Mahkemece, usulüne uygun olarak yapılmayan uzlaştırma işlemleri ve uzlaştırma raporuna dayanılarak, eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle Tebliğname'ye değişik gerekçe ile uygun olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 326/son maddesinin gözetilmesine, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.05.2025 tarihinde oy birliğiyle karar verildi.
