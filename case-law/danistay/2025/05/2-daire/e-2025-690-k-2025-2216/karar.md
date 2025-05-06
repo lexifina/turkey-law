@@ -1,0 +1,21 @@
+Danıştay 2. Daire Başkanlığı 2025/690 E. , 2025/2216 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2025/690
+Karar No : 2025/2216
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davacı ... vekili Av. ... tarafından; Mardin İl Jandarma Komutanlığı bünyesinde sözleşmeli uzman çavuş olarak görev yapan müvekkilinin, muvazzaf astsubaylığa geçiş mülakat sınavında başarısız sayılmasına ilişkin işlemin iptali istemiyle Jandarma Genel Komutanlığına karşı açılan davada, Ankara 27. İdare Mahkemesince; dava konusu işlemin davacının ilerleme, yükselme ve özlük haklarına ilişkin işlem olduğu ve davacının da Mardin (İl Jandarma Komutanlığı) ilinde görevde bulunduğu dikkate alındığında, söz konusu uyuşmazlığın görüm ve çözümünde, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrası uyarınca, davacının görevli bulunduğu yer olan Mardin İdare Mahkemesinin yetkili olduğu yolunda verilen 05/07/2024 günlü, E:2024/897, K:2024/806 sayılı karar ile Mardin 3. İdare Mahkemesince; işbu uyuşmazlığın kamu görevlisinin yükselmesi ve özlük haklarına ilişkin olmadığı anlaşılmakla, uyuşmazlığın görüm ve çözümünde, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinin 1. fıkrasında düzenlenen genel yetki kuralı uyarınca söz konusu işlemi tesis eden Jandarma ve Sahil Güvenlik Akademisi Başkanlığı'nın bulunduğu Ankara ilinin idari yargı yetkisi bakımından bağlı bulunduğu Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 26/12/2024 günlü, E:2024/985, K:2024/1650 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü;
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesinde; "Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir." hükmüne yer verilmiştir.
+Bakılan davada, uzman çavuşluktan muvazzaf astsubaylığa geçme işlemi ve bu süreçteki değerlendirmelerin Jandarma ve Sahil Güvenlik Akademisi tarafından tesis edilmesi ve uyuşmazlığın görevde yükselme olarak değerlendirilmeyecek işlemden kaynaklanması karşısında, 2577 sayılı Kanun'da veya diğer kanunlarda düzenlenen özel yetki hallerine girmediği anlaşılan davanın görüm ve çözümünde, yukarıda anılan kanun hükmü uyarınca işlemi tesis eden Jandarma ve Sahil Güvenlik Akademisinin bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu sonucuna ulaşılmıştır.
+Açıklanan nedenlerle, dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ankara 27. İdare Mahkemesine gönderilmesine, kararın Mardin 3. İdare Mahkemesine ve taraflara bildirilmesine, 06/05/2025 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+2577 sayılı İdari Yargılama Usulü Kanunu'nun, idari davalarda genel yetkiyi düzenleyen 32. maddesinin 1. fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla bu Kanun'da veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesi olduğu hükme bağlanmış; aynı maddenin 2. fıkrasında ise bu Kanun'un uygulanmasında yetkinin kamu düzeninden olduğu vurgulanmıştır.
+Aynı Kanunun "Kamu görevlileri ile ilgili davalarda yetki" başlıklı 33. maddesinin 3. fıkrasında ise; "Kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal hakları ve mahalli idarelerin organları ile bu organların üyelerinin geçici bir tedbir olarak görevden uzaklaştırılmalarıyla ilgili davalarda yetkili mahkeme ilgilinin görevli bulunduğu yer idare mahkemesidir." hükmü yer almaktadır.
+Uyuşmazlık; Mardin İl Jandarma Komutanlığı bünyesinde sözleşmeli uzman çavuş olarak görev yapmakta olan davacının, muvazzaf astsubaylığa geçiş mülakat sınavında başarısız sayılmasına ilişkin işlemden kaynaklanmaktadır.
+Bu durumda, davanın görüm ve çözümünde, 2577 sayılı Kanun'un 33/3. maddesinde öngörülen özel yetki kuralı uyarınca, davacının görev yaptığı yer idare mahkemesi olan Mardin İdare Mahkemesi yetkili olduğundan, yetkili yargı yeri olarak Ankara İdare Mahkemesinin belirlenmesi yolundaki çoğunluk kararına katılmıyorum.
