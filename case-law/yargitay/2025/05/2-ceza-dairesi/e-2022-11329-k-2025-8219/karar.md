@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2022/11329 E. , 2025/8219 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2028 E., 2021/103 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddine, istinaf başvurusunun düzeltilerek esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I. Sanık Hakkında İş Yeri Dokunulmazlığının İhlâli Suçundan Kurulan Hükme Yönelik Temyiz İncelemesi
+Sanık hakkında hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+
+II. Sanık Hakkında Hırsızlık Suçundan Kurulan Hükmün Temyiz İncelemesi
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin usûl ve yasaya aykırı olarak yüksek ceza verildiğine, şikâyet bulunmadığına, zararın giderildiğine, lehe hükümlerin uygulanmadığına, suçu işlemediğine, sanık müdafiinin temyiz isteminin, suçun unsurlarının oluşmadığına, lehe hükümlerin uygulanmadığına, eksik araştırma ile yanlış karar verildiğine, ceza verilecekse de düşük bir ceza verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Hakkında beraat kararı verilen inceleme dışı sanık ...'ın eylemi kolluğa bildirerek eşyaları sanık ...'nin ikâmetine götürdüklerini bildirdiği ve kolluk görevlileri tarafından sanık ...'nin ikâmetine görüşmeye gidildiğinde suç konusu eşyaların nerede olduğunun sorulması üzerine sanığın eşyaları ikâmetinin eklentisi niteliğindeki kömürlükten kendi rızası ile herhangi bir arama el koyma kararı bulunmaksızın teslim ettiği olayda; sanık hakkında 5237 sayılı Kanun'un 168/1. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı Kanun'un 304/2-a. maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın Ilgın Asliye Ceza Mahkemesine, kararın bir örneğinin de Konya Bölge Adliye Mahkemesi 4. Ceza Dairesine, gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.05.2025 tarihinde oy birliğiyle karar verildi.
