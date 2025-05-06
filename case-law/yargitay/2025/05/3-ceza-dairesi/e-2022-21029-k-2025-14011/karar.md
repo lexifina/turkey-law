@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2022/21029 E. , 2025/14011 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2018/3365 E., 2020/1095 K.
+İLK DERECE MAHKEMESİ: Ankara 29. Ağır Ceza Mahkemesi
+SAYISI: 2018/981 E., 2018/388 K.
+SUÇ: Silahlı terör örgütüne üye olma
+HÜKÜM: TCK’nın 314/2, 3713 sayılı Kanun’un 3, 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-BDDK'nın 29.05.2015 tarihli kararı ile temüttü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanunu'nun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, FETÖ/PDY silahlı terör örgütü ile iltisaklı Asya Katılım Bankası A.Ş'de gerçekleştirilen rutin hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilerek, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alındığında; sanığın, örgüte müzahir Bank Asya'da hesap açıp, para yatırmak şeklindeki eylemlerinin, ilk hesap açılış tarihinden itibaren, örgüt liderinin talimatı öncesi ve bu talimat sonrasını da kapsayacak şekilde, ayrıca Bank Asya'nın TMSF'ye devir tarihi olan 29.05.2015 tarihi sonrası da dahil olmak üzere Bank Asya kayıtları üzerinde konusunda uzman bilirkişi marifetiyle inceleme yaptırılıp, aldırılacak ayrıntılı rapor sonucuna göre, suç kastı da değerlendirilmek suretiyle, örgüt liderinin talimatı doğrultusunda para yatırma, hesap açma işlemlerinin olup olmadığı kuşkuya yer bırakmayacak şekilde tespiti, temyiz kanun yolu aşamasında dosyaya gelen Hasan Sezer'e ait ifade ve teşhis tutanaklarının, keza UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında araştırma yapılarak sanık ile ilgili herhangi bir beyan olup olmadığının tespiti ile varsa tüm ifade sahiplerinin tanık sıfatıyla dinlenmeleri suretiyle tüm delillerin 5271 sayılı CMK'nın 217 nci maddesi uyarınca duruşmada okunup tartışılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 29. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.05.2025 tarihinde oy birliğiyle karar verildi.
