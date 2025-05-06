@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2022/13419 E. , 2025/8263 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2433 E., 2021/266 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; katılan vekilinin temyiz isteminin, sanık hakkında temel cezanın alt sınırdan belirlenmesinin usul ve yasaya aykırı olduğuna, zincirleme suç nedeniyle üst sınırdan cezada artırım yapılması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Tüm dosya kapsamına göre; sanığın, katılan şirkete ait olan mağazadan aynı suç işleme kararının icrası kapsamında birden fazla kez hırsızlık yaptığı ve 27.01.2020 tarihinde suça konu mağazada yakalanan sanığın, aynı gün aldığı kitapları alışveriş merkezinin emanet dolabına sakladığını belirtip 16 adet kitabın katılan şirket iadesini sağladığının anlaşılması karşısında; zararın soruşturma aşamasında kısmen tazmin edildiği dikkate alınarak, katılandan kısmî iade nedeniyle sanık hakkında etkin pişmanlık hükümlerinin uygulanmasına rıza gösterip göstermediği açıkça sorulup sonucuna göre sanık hakkında 5237 sayılı Kanun'un 168/1-4. maddesinin uygulanması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan sebeplerle Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının 5271 sayılı Kanun'un 304/2-a. maddesi uyarınca bozma nedeni de dikkate alınarak gereği için "İstanbul 2. Asliye Ceza Mahkemesine, kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine" gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.05.2025 tarihinde oy birliğiyle karar verildi.
