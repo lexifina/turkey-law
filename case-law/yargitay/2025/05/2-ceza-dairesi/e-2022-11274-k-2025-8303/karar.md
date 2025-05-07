@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/11274 E. , 2025/8303 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1149 E., 2020/2193 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurularının esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin 30.11.2020 tarihli ve 2020/1149 Esas, 2020/2193 Karar sayılı kararının sanıklar ve sanıklar müdafii tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+1. İlk Derece Mahkemesinde 02.07.2019 tarihli duruşmada kamu davasına katılma isteminde bulunan ve katılma isteği karara bağlanmayan şikâyetçi ...'ın yokluğunda verilen 30.11.2020 tarihli kararın, 5271 sayılı Ceza Muhakemeleri Kanunu'nun 35/2 ve 260/1. maddeleri uyarınca şikâyetçiye tebliğinin gerektiği; ancak dava dosyasında herhangi bir tebligat mazbatasına rastlanılmadığı, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen şikâyetçiye tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın şikâyetçi ...'a usûlüne uygun şekilde (öncelikle şikâyetçinin ifadesinde bildirdiği son bilinen adresine MERNİS şerhi bulunmaksızın tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesi ile;
+2. Sanık ...'in temyiz isteminin konut dokunulmazlığının ihlâli suçundan verilen kararı da kapsadığı hâlde bu suç yönünden verilen istinaf başvurusunun esastan reddi kararına ilişkin Tebliğname'de görüş belirtilmediği, ayrıca dosya üzerinden ve UYAP'tan yapılan incelemede, dosya Yargıtaya gönderildikten sonra sanık ...'ün 01.03.2021 ve 26.05.2021 tarihli temyiz dilekçeleri ile temyiz isteminde bulunduğu belirlenmekle; sanık ...'in konut dokunulmazlığının ihlâli suçundan kurulan hükme ilişkin temyiz istemi ile sanık ...'ün hırsızlık ve konut dokunulmazlığının ihlâli suçlarından kurulan hükümlere ilişkin temyiz istemi ile ilgili olarak ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.05.2025 tarihinde oy birliğiyle karar verildi.
