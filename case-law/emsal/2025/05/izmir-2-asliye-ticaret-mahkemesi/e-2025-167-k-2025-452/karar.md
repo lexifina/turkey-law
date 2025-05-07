@@ -1,0 +1,37 @@
+T.C.
+İZMİR
+2. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/167 Esas
+KARAR NO : 2025/452
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 21/02/2025
+KARAR TARİHİ : 07/05/2025
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili, dava dilekçesi ve duruşmalarda özetle; Müvekkili ile sicilden 06.01.2020 tarihinde resen terkin edilen şirket arasinda 05/10/2012 tarihli ve 6.986,05-TL tutarli karsiliksiz çek bulundugu, şirketin aralarındaki alacak ilişkisine aykırı davranışı sebebiyle müvekkili bankanin şirketten tahsil edilemeyen alacağı bulunduğu için şirketin ihyasının gerektiğini, sicilden resen terkin edilen ... Ve Kağıt Ürünleri Sanayi Ticaret Limited Şirketi isimli şirketin...Ticaret sicil numarasi ile Torbali Ticaret Sicil Müdürlüğü'ne kayıtlı olup şirketin adresinin ...Mah....Cad. No :... Yazıbaşı Torbalı/İzmir olduğunu, davalı tarafa karşı uyuşmazlık konusu alacağın tahsili amacıyla İzmir... İcra Müdürlüğü'nün... Esas sayılı dosyası ile icra takibi başlatıldığını, tüzel kisiliğin sona erdirilmesi için tasfiye islemlerinin eksiksiz tamamlanması gerektiğini, eğer tasfiye işlemleri gerektigi gibi tamamlanmadığını ve tasfiyesi gereken hususlar eksik bırakılmış ise, tüzel kişilik ticaret sicilinden silinse bile, tüzel kisiligin sona erdiğinin kabulünün olanaksız olduğunu, TTK 547 maddesi'nin 1. Fıkrası uyarınca "Tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa, son tasfiye memurları, yönetim kurulu üyeleri, pay sahipleri veya alacaklılar, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden, bu ek islemler sonuçlandırılıncaya kadar, şirketin yeniden tescilini isteyebilirler." denilmek suretiyle alacaklıların şirketin ihyasını talep edilebileceği düzenlendiğini, ek tasfiyenin sadece tasfiyenin kapanmış olmasına rağmen halen alınması zorunlu ek tedbirlere gereksinim duyulması halinde söz konusu olabileceğini, zorunluluk yoksa ek tasfiyeye gidilemeyeceğini, bu hüküm bağlamında şirketin yeniden sicile kaydedilmesini ve ek tasfiye yapılmasını zorunlu kılabilecek durumların TTK 547. Maddenin gerekçesinde açıkça belirtildiğini, Bankacılık Düzenleme ve Denetleme Kurulu'nun 29/05/2015 tarih ...sayılı ile...A.Ş.'nin Tasarruf Mevduati Sigorta Fonu'na devredildiğini, akabinde İstanbul.... Asliye Ticaret Mahkemesi'nin... Esas sayılı dosyasından Tasarruf Mevduatı Sigorta Fonu (TMSF) tarafından açılan iflas davasında, 5411 sayılı Bankacılık Kanunu'nun 106. Maddesi uyarınca ...Bankası A.Ş.'nin iflasına, iflasın 16/11/2017 tarih ve saat 15:28 itibariyle açılmasına, iflas tasfiyesinin Tasarruf Mevduatı Sigorta Fonu tarafından yerine getirilmesine karar verildiğini, İflas kararının 27/01/2020 tarihinde Yargıtay incelemesinden de geçerek kesinleştiğini, dava açmakta hukuki yararlarının olduğunu bildirerek fazlaya ilişkin hakları saklı kalmak kaydıyla; 06/01/2020 tarihinde sicil kaydı silinerek sicilden resen terkin olunan ... Ambalaj ve Kağıt Ürünleri Sanayi Ticaret Limited Şirketi'nin ihyasına karar verilmesini talep ve dava ettiği görülmüştür.
+DELİLLER :Davacı vekili iddiasını ispata yönelik olarak; İzmir .... İcra Müdürlüğü'nün ... Esas sayılı dosyası, keşif ve bilirkişi incelemesi, tanık, Yargıtay Kararları ile olaya tatbiki mümkün her türlü yasal delile dayandığı görülmüştür.
+... Ambalaj Kağıt Ürünleri Oto Yedek Parça Sanayi ve Ticaret Limited Şirketi'ne ait sicil dosyasının gönderildiği, şirketin Torbalı Ticaret Sicil Müdürlüğü-... sicil nosu ile kayıtlı iken, 18/09/2015 tarihinde resen terkin edildiği görülmüştür.
+İzmir... İcra Müdürlüğünün ... sayılı takip dosyasının celp ve tetkikinde; alacaklı...Bankası A.Ş. Tarafından borçlu ...ve Kağıt Ürünleri Sanayi Ticaret Limited Şirketi ve... ambalaj ve Kağıt Ürünleri Sanayi Ticaret Limited Şirketi aleyhine 15/10/2012 tarihinde İzmir ... İcra Müdürlüğünü... Takip sayılı dosyası ile takip başlatıldığı, alacaklı vekilinin yenileme talebi gönderilerek yine İzmir... İcra Müdürlüğünün...Esas numarasını aldığı görülmüştür.
+DEĞERLENDİRME :Dava; limited şirketin ihyası istemine ilişkin olduğu, yapılan yargılama, toplanan kanıtlar ve tüm dosya kapsamından anlaşılacağı üzere,
+Taraflar arasındaki uyuşmazlık, 6102 sayılı TTK'nın 547. maddesi uyarınca sicilden resen terkin işlemi yapılan şirketin ek tasfiye işlemlerinin tamamlanması için ihyasının gerekip gerekmediği noktasında toplanmaktadır.
+İhyası talep edilen şirketin 6102 Sayılı kanunun geçici 7. Maddesi uyarınca sicil kaydından resen 18/09/2015 tarihinde ticaret sicilinden terkin edildiği ve şirketin son yetkili temsilcisi olan ...n 06/11/2022 tarihinde vefat ettiği tespit edilmiştir.
+Esasen yasa koyucu ticaret sicilinden terkin olunan şirketlerin yeniden ticari faaliyete devamına ve ihyasına izin vermemiştir. Ancak, terkin edilen şirket adına mal varlığının bulunduğu ve tasfiye işlemlerinin tam olarak tamamlanması için ihyasına izin verilebilir. İhyası istenilen...Ambalaj Kağıt Ürünleri Oto Yedek Parça Sanayi ve Ticaret Limited Şirketi Torbalı Ticaret Sicil Müdürlüğü'nün ... sicil numarasında kayıtlı iken ticaret sicil müdürlüğü tarafından resen terkin edildiği, davacı tarafından İzmir .... İcra Müdürlüğünün... Esas sayılı takip dosyasında ihyası istenen şirket aleyhine takip başlatıldığın, dava dosyasında taraf teşkilinin sağlanması ve infazının sağlanması gerektiğinden, davacının bu davayı açmasında hukuki yararının mevcut olduğu, davanın açılmasına davalı tarafın sebebiyet vermediği, yasal hasım olduğu kanaatine varılarak davanın kabulü ile, şirketin son yetkili temsilcisinin 06/11/2022 tarihinde vefat ettiğinden söz konusu şirkete daha önce İzmir ... Asliye Ticaret Mahkemesinin ...Karar sayılı dosyasının 17/12/2019 tarihli ek kararı ile atanan...'ın tasfiye memuru olarak atanmasına karar verilerek aşağıda yazılı hüküm kurulmuştur.
+HÜKÜM: Gerekçesi HMK 294/4 mad. gereğince bir ay içinde açıklandığı üzere;
+Davanın KABULÜ ile Torbalı Ticaret Sicil Müdürlüğünün Merkez-... sicil numarası ile kayıtlı iken tasfiye sonucu 18/09/2015 tarihinde sicilden terkin edilen Tasfiye Halinde... Ambalaj ve Kağıt Ürünleri Sanayi Ticaret Limited Şirketi'nin tarafı olduğu İzmir... İcra Müdürlüğü'nün... Esas sayılı takip dosyasının görülüp sonuçlandırılması ve infazı işlemleri ile ilgili ek tasfiye işlemleri ile sınırlı olmak kaydı ile ticaret siciline yeniden tescili ile İHYASINA,
+Şirketin son yetkilisi temsilcis...TC Kimlik numaralı...'ün 06/11/2022 tarihinde vefat ettiği anlaşıldığından, söz konusu şirkete ... T.C. Kimlik numaralı ...'ın tasfiye memuru olarak ATANMASINA,
+Mahkememizce resen atanan tasfiye memuruna sarf edeceği emek ve mesaisine karşılık 30.000,00-TL ücret ödenmesine, tasfiye memuru ücretinin davacı tarafça karşılanmasına,
+Keyfiyetin ticaret sicile tesciline ve ilanına,
+Davacı taraf harçtan muaf olduğundan harç alınmasına yer olmadığına
+Davalı Ticaret Sicil Müdürlüğü yasal hasım olması ve davanın açılmasına sebebiyet vermemesi nedeniyle, davalı aleyhine davacı yararına vekalet ücreti hükmedilmesine yer olmadığına,
+Davacı tarafça yapılan yargılama giderinin davacı üzerinde bırakılmasına,
+Davacı tarafça peşin yatırılan gider avansından arta kalan kısmın karar kesinleştiğinde davacıya iadesine,
+Dair davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, kararın tebliğinden itibaren 2 hafta içinde İstinaf yolu açık olmak üzere oy birliği ile verilen karar açıkca okunup usulen anlatıldı.07/05/2025
+
+Başkan...
+E imza
+Üye ...
+eimza
+Üye...
+eimza
+Katip...
+eimza
