@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+45. HUKUK DAİRESİ
+DOSYA NO: 2025/620
+KARAR NO: 2025/510
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 11. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2025/175
+ARA KARAR TARİHİ: 12/03/2025
+DAVA: İtirazın İptali
+KARAR TARİHİ: 07/05/2025
+6100 sayılı Hukuk Muhakemeleri Kanununun 353 ncü maddesi uyarınca dosya incelendi,
+GEREĞİ DÜŞÜNÜLDÜ: Dava, hizmet sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine vaki itirazın iptaline dair olup, istinaf incelemesine konu talep ise ihtiyati haciz istemine ilişkindir. 6100 sayılı Hukuk Muhakemeleri Kanunun 341/2. maddesinde "Miktar veya değeri üç bin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Ancak manevi tazminat davalarında verilen kararlara karşı, miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir.", aynı yasanın "Parasal sınırların artırılması" üst başlığı ile Ek Madde 1'de, "(1) 200 üncü, 201 inci, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırlar her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz. (2) 200 üncü ve 201 inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır." hükümleri yer almaktadır. İstinaf incelemesine konu ara kararın verildiği tarih 12/03/2025 olup dava değeri 7.862,43 TL'dir. İlk Derece Mahkemesin ara kararının verildiği tarih itibariyle istinaf kanun yoluna başvuru için parasal sınır 40.000,00 TL olarak belirlenmiştir. Yani bu miktarın altında olan kararlar kesin olup, istinafa konu kararın verildiği tarih itibariyle kararın kesin olduğu tespit edilmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunun 346. maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi, bu konuda olumlu ya da olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1.b maddesi gereğince, istinaf mahkemesince karar verilir. Açıklanan yasal düzenlemeler gereğince, kanun yolu başvurusuna konu edilen ara kararın, karar tarihi itibariyle kesin nitelikte olması nedeniyle, istinafı kabil bir karar olmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun 6100 sayılı HMK 352/1.b maddesi uyarınca reddine karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nun 352/1.b maddesi uyarınca USULDEN REDDİNE,2-Davacı tarafından yatırılan istinaf başvuru harcının Hazineye irat kaydına,3-Davacı tarafça yatırılan istinaf karar harcının talep halinde ilk derece mahkemesince iadesine,4-İstinaf yargılaması için davacı tarafça yapılan giderlerin davacı üzerinde bırakılmasına, 5-Yatırılan gider avansından kalan kısmın davacıya ilk derece mahkemesince iadesine, 6-Kararın ilk derece mahkemesince taraflara tebliğine, Dosya üzerinden yapılan inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 352/1.b bendi gereğince kesin olmak üzere oybirliği ile karar verildi.07/05/2025
