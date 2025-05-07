@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2021/6863 E. , 2025/6141 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/62 Esas, 2015/112 Karar
+SUÇ : Zimmet, görevi kötüye kullanma, güveni kötüye kullanma
+HÜKÜM : Mahkumiyet (sanıklar ..., ... ve ... üzerlerine atılı eylemlerin kül halinde zincirleme olarak icrai davranışla görevi kötüye kullanma suçunu oluşturduğunun kabulü ile bu suçtan, sanık ...'nın üzerine atılı zimmet, güveni kötüye kullanma ve görevi kötüye kullanma suçlarına ilişkin eylemlerin bir bütün halinde hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunun kabulü ile bu suçtan, sanıklar ... ve ...'in üzerlerine atılı icrai davranışla görevi kötüye kullanma suçundan)
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... Hakkında Hizmet Nedeniyle Güveni Kötüye Kullanma Suçundan Kurulan Hüküm Yönünden:
+Sanık hakkında tayin edilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasına esas alınan tam gün sayısının hüküm fıkrasında gösterilmemesi suretiyle 5237 sayılı Kanun'un 52. maddesinin üçüncü fıkrasına muhalefet edilmesi sonuca etkili görülmediğinden, 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesindeki düzenlemeye aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına karar verilmesinin infaz sırasında nazara alınması mümkün bulunduğundan, yüklenen suçu 5237 sayılı Kanun'un 53/1-a madde-fıkra ve bendindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanık hakkında aynı Kanun'un 53/5. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiinin temyiz itirazlarının reddiyle eleştirilen husular dışında usul ve kanuna uygun olan hükmün ONANMASINA,
+Sanıklar ..., ..., ..., ... ve ... Hakkında İcrai Davranışla Görevi Kötüye Kullanma Suçundan Kurulan Hükümler Yönünden İse:
+Mahkemece oluşa uygun olarak sübutu kabul edilen eylemlerin icrai davranışla görevi kötüye kullanma suçunu oluşturacağı ve bu suçun 5237 sayılı Türk Ceza Kanunu'nun 257/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık ilaveli dava zamanaşımı süresine tabi olduğu, 2009 yılı olan suç tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükümlerin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321/1. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 07.05.2025 tarihinde oy birliğiyle karar verildi.
