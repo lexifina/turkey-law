@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/12302 E. , 2025/8317 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2281 E., 2021/343 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır" ve aynı Kanun'un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukukî yönüne ilişkin olabilir” şeklinde düzenlendiği de gözetilerek sanık müdafîinin temyiz isteminin, kamera kayıtlarının yetersiz olduğuna, görüntüdeki kişinin sanık olmadığına, lehe hükümlerin uygulanması gerektiğine, suçun gece vakti işlendiğine dair delil bulunmadığına, suçun işlendiği yer itibarıyla bina ve eklenti durumunun bulunmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan 5237 sayılı Kanun'un 142/1-e,143. maddeleri gereğince dava açıldığı hâlde aynı Kanun'un 142/2-h, 143 maddelerinden sanığın ek savunmasının alındığı 19.02.2019 tarihli celsede, 5271 sayılı CMK’nın 150/3. maddesi uyarınca istemi aranmaksızın zorunlu olarak atanan müdafîinin CMK'nın 188/1. maddesi gereğince hazır bulundurulması gerektiği gözetilmeden duruşmaya devamla esas hakkında karar verilmek suretiyle savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanık müdafîinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının 5271 sayılı Kanun’un 304/2-a maddesi uyarınca Kuşadası 3. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.05.2025 tarihinde oy birliğiyle karar verildi.
