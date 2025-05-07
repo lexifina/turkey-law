@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2025/2502 E. , 2025/3719 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen direnme kararın müddeti içinde temyizen tetkiki alacaklı, ihale alıcılarından ... İmalat Sanayi ve Tic. A.Ş. ve borçlular tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Taraflar arasındaki dava sonucunda Bölge Adliye Mahkemesince verilen hükmün Dairemizce özet ve sonuç olarak "... 6100 sayılı HMK'nın 359/2 maddesi gözetilmek suretiyle şikayetçi borçlular ve davalı alacaklı ... A.Ş'nin istinaf dilekçelerinde ileri sürdüğü hususlar incelenerek başvuru hakkında olumlu ya da olumsuz bir karar verilmesi gerektiği..." gerekçesi ile bozulması üzerine, verilen direnme kararına ilişkin dava dosyası Dairemize gönderilmiş olmakla, dosyadaki belgeler okundu, gereği görüşülüp, düşünüldü:
+Direnme kararının 6100 sayılı Hukuk Mahkemeleri Kanunu’nun 373/5. maddesi gereğince değerlendirilmesinde, Bölge Adliye Mahkemesinin direnme kararının yerinde olduğu anlaşılmakla, esasa ilişkin yapılan temyiz incelemesinde;
+SONUÇ :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 615,40'ar TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenlerden tahsiline, 07.05.2025 gününde oy birliğiyle karar verildi.
