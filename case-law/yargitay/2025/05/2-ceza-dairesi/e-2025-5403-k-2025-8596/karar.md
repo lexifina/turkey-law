@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2025/5403 E. , 2025/8596 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1857 E., 2024/1356 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+I-Sanık hakkında kurulan hükme yönelik sanığın temyiz isteminin incelenmesinde;
+Sanığın 5271 sayılı Ceza Muhakemesi Kanunu'nun 291/1. maddesinde belirlenen kanunî süre içerisinde temyiz isteminde bulunduğu; Yargıtay 2. Ceza Dairesinin 17.10.2024 tarihli ilâmı üzerine, sanığa 27.02.2025 tarihinde 5271 sayılı Kanun'un 295/1. maddesi uyarınca tebliğ tarihinden itibaren 7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin ihtaratlı tebligatın yapıldığı, ancak sanığın aynı Kanun’un 295/1. maddesinde öngörülen 7 günlük kanunî süre içinde temyiz nedenlerini içeren gerekçeli temyiz dilekçesini sunmadığı anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname'ye aykırı olarak, REDDİNE,
+II-Sanık hakkında kurulan hükme yönelik sanık müdafiinin temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, sanığın suçu işlediğine dair delilin bulunmadığına, araçta parmak izi bulunmadığına, beraate karar verilmesi gerektiğine ilişkin olduğu belirlenerek, yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyete dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca İstanbul Anadolu 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.05.2025 tarihinde oy birliğiyle karar verildi.
