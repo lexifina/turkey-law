@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2023/8618 E. , 2025/13829 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2021/1220 E., 2021/1644 K.
+İLK DERECE MAHKEMESİ: Kırıkkale 1. Ağır Ceza Mahkemesi
+SAYISI: 2021/126 E., 2021/256 K.
+SUÇ: Silahlı terör örgütüne üye olma, kamu kurum ve kuruluşları zararına dolandırıcılık, resmi belgede sahtecilik 28.04.2017 (silahlı terör örgütüne üye olma)
+HÜKÜM: 1- TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53/1-2-3, 58/9, 63 maddeleri gereğince verilen mahkûmiyet hükmüne yönelik istinaf başvurularının, 5271 sayılı CMK'nın 279/1-b maddesi uyarınca reddi ve esastan reddi
+2- TCK'nın 158/1-e, 158/1-son, 158/3, 43/1, 62, 52/2-4 ve 63. maddeleri uyarınca verilen mahkumiyet kararına yönelik yönelik istinaf başvurularının, 5271 sayılı CMK'nın 279/1-b maddesi uyarınca reddi ve düzeltilerek esastan reddi
+3- Resmi Belgede Sahtecilik suçundan CMK'nın 223/2-a maddesi uyarınca verilen beraat kararına yönelik istinaf başvurularının, 5271 sayılı CMK'nın 279/1-b maddesi uyarınca reddi,
+TEBLİĞNAME GÖRÜŞÜ: Ret, onama
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatları, başvuruların süreleri, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Bölge adliye mahkemesince silahlı terör örgütüne üye olma ve resmi belgede sahtecilik suçlarından Hazine ve Maliye Bakanlığının istinaf başvurusunun, silahlı terör örgütüne üye olma, resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından İç İşleri Bakanlığı, Polis Akademisi Başkanlığı ve Emniyet Genel Müdürlüğünün suçların nitelikleri itibariyle doğrudan doğruya zarar görmemesi ve bu nedenle de davaya katılma haklarının bulunmaması sebebiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 279 uncu maddesinin birinci fıkrasının (b) bendi uyarınca reddine karar verildiği, bahse konu kararın; 5271 sayılı Kanun’un 279 uncu maddesinin birinci fıkrasının son cümlesi uyarınca itiraz yoluna tabi olduğu (ve itiraz merciince de bu hususta bir karar verildiği) anlaşılmakla temyiz incelemesine yer olmadığına, dava dosyasının bu talepler yönünden İNCELENMEKSİZİN İADESİNE,
+Temyiz talebinin başkaca reddi nedenleri bulunmadığından işin esasına geçildi;
+Sanık müdafiinin silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarına, Hazine ve Maliye Bakanlığının ise nitelikli dolandırıcılık suçuna ilişkin kurulan hükümlere ilişkin temyiz istemleri yönünden;
+Dosya kapsamında elde edilen bilirkişi raporu ve sanığın örgütün mahrem hizmetler içerisinde polis olarak göre yapması karşısında; 2010 yılı Komiser Yardımcılığı sınav sorularını aldığına yönelik mahkeme kabulünde bir isabetsizlik bulunmamıştır.
+Yargılama sürecindeki usûli işlemlerin kanuna uygun olarak yapıldığı, hükümlere esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanıların kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tiplerine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin ve ... vekilinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle sanık hakkında kurulan nitelikli dolandırıcılık ve silahlı terör örgütüne üye olma suçlarına ilişkin kurulan hükümlerin tebliğnameye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Kırıkkale 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.05.2025 tarihinde oy birliğiyle karar verildi.
