@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2025/309 E. , 2025/2482 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+SAYISI : 2024/2526 E., 2024/2711 K.
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 14. Asliye Hukuk Mahkemesi
+SAYISI : 2021/119 E., 2024/104 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; davalı vekili tarafından 07.05.2025 tarihinde UYAP sistemi üzerinden gönderilen dilekçeyle, davacının davasından feragat ettiği bildirilmiş olmasına rağmen davacının feragat beyanını içerir dilekçenin dosya arasında bulunmadığı anlaşılmıştır.
+
+Bu itibarla; davacının varsa davadan feragat beyanını içerir dilekçesinin temin edilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesine GERİ ÇEVRİLMESİNE, 08.05.2025 tarihinde oy birliğiyle karar verildi.
