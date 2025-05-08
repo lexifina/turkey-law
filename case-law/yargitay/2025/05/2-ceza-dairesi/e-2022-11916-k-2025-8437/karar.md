@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/11916 E. , 2025/8437 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1639 E., 2020/1975 K.
+SUÇ : Hırsızlık
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan 5237 sayılı Türk Ceza Kanunu'nun 142/2-h. maddesi uyarınca 5 yıl 3 ay hapis cezası verildiği, sanığın istinaf talebi üzerine Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesince İlk Derece Mahkemesi hükmü kaldırılıp, sanık hakkında 5237 sayılı Kanun'un 142/1-e. maddesi uyarınca 3 yıl hapis cezasına hükmedildiği anlaşılmakla, verilen kararın 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, olay yerinde kaza yapan kişinin kendi adını verdiğine, olay yeri kamera görüntüleri istenseydi kendisinin olayla ilgisinin olmadığının ortaya çıkacağına, ismini veren kişi ile kavgalı olduğuna, ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Olay yeri görgü tespit tutanağına, katılan beyanlarına ve tüm dosya içeriğine göre; sanığın katılanın ikâmetine bitişik vaziyette üç cephesi ve üzeri kapalı olup tek cephesi tamamen açık olan ve garaj olarak kullanılan yerden katılana ait motosikleti çalması şeklindeki eyleminin 5237 sayılı Türk Ceza Kanunu'nun 142/2-h. maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden aynı Kanun'un 142/1-e. maddesi ile uygulama yapılması suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı Tebliğname'ye uygun olarak BOZULMASINA, yeni kurulacak hükümde 5237 sayılı CMK'nın 307/5. maddesinin gözetilmesine dava dosyasının, aynı Kanun’un 304/2-b maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hüküm verilmek üzere Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.05.2025 tarihinde oy birliğiyle karar verildi.
