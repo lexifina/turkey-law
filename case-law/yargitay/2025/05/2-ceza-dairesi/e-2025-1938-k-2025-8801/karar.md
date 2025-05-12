@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2025/1938 E. , 2025/8801 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/81 E., 2024/9 K.
+SUÇLAR : Hırsızlık,iş yeri dokunulmazlığının ihlâli,mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında bozma üzerine hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarından kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun'un 310. maddesi uyarınca temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde
+14.04.2011 tarihli Resmî Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanunun 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL dâhil adlî para cezasına mahkûmiyet hükümlerinin temyizi mümkün olmadığından sanık ... ve müdafii, sanık ... temyiz istemlerinin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 317. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanıklar ... ve ... hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Sanıkların eylemlerine uyan 5237 sayılı Kanun'un 116/2, 119/1-c ve 62. maddelerinde tanımlanan suç için öngörülen cezaların türü ve üst sınırına göre, aynı Kanun’un 66/1-e maddesine göre hesaplanan 8 yıllık dava zamanaşımının, sanıklar hakkında ilk mahkûmiyet kararının verildiği 07.04.2015 tarihinden sanıklar hakkında bozma sonrası mahkûmiyet kararının verildiği 09.01.2024 tarihine kadar geçtiği gözetilmeden sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesi yerine mahkûmiyetlerine karar verilmesi;
+Bozmayı gerektirmiş, sanık ... ve müdafii, sanık ... ve müdafiinin temyiz nedenleri bu bakımdan yerinde görüldüğünden, hükümlerin açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun’un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında iş yeri dokunulmazlığın ihlâli suçundan açılan kamu davalarının 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞMESİNE,
+III. Sanıklar ..., ... ve ... hakkında hırsızlık suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.05.2025 tarihinde oy birliğiyle karar verildi.
