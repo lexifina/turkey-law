@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2025/3281 E. , 2025/8651 K.
+
+"İçtihat Metni" MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1639 E., 2024/2137 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+I. Mala zarar verme suçuna ilişkin yapılan incelemede;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanıklar ve sanık ... müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca Tebliğname'ye aykırı olarak REDDİNE,
+II. Hırsızlık suçuna ilişkin yapılan incelemede ise;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık ...'nin temyiz isteminin "cezanın yüksek olduğuna", sanık ... müdafiinin ve sanık ...'nin temyiz istemlerinin ise "somut delil olmadığına" yönelik olduğu belirlenerek yapılan incelemede;
+Kısa kararın açıklandığı 23.01.2023 tarihli oturumda, Cumhuriyet savcısından tevsii tahkikat talebi olup olmadığı sorulduktan sonra "Sanıktan CMK 216/3 maddesi gereğince son sözü soruldu" denilerek, hangi sanıktan son sözünün sorulduğu belirtilmeksizin karar verilmek suretiyle 5271 sayılı Kanun'un 216. maddesine aykırı davranılması suretiyle sanıkların savunma hakkı kısıtlanması,
+Bozmayı gerektirmiş, sanıkların ve sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle, 5271 Sayılı Kanun'un 302/2. maddesi gereği Tebliğname'ye uygun olarak BOZULMASINA, aynı Kanun'un 304/2-a maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın Silivri 3. Asliye Ceza Mahkemesine, kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.05.2025 tarihinde oy birliğiyle karar verildi.
