@@ -1,0 +1,56 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ... Esas - ... Karar
+T.C
+TÜRK MİLLETİ ADINA
+KONYA . ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+
+ESAS NO :
+KARAR NO :
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVALI :
+VEKİLİ :
+DAVA : İtirazın İptali
+DAVA TARİHİ :
+KARAR TARİHİ :
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davacı şirketin alacağının tahsili amacıyla Bakırköy . İcra Müdürlüğünün ... Esas sayılı dosyası üzerinden borçlu hakkında cari hesap alacağına dayanarak ilamsız icra takibi başlatıldığını, davalı borçlunun yetki itirazı üzerine dosya yetkili icra müdürlüklerine gönderilerek Konya . İcra Müdürlüğü ... esasına kaydedildiğini, ancak davalı borçlu, işbu icra takibine de borçlu olmadığını iddia ederek itiraz ettiğini, takibi durdurduğunu, davalı tarafın işbu itirazları sadece takibi sürüncemede bırakarak davacının haklı alacağına kavuşmasını engellemek amacıyla yapıldığını, davalı kargo taşımacılığı hizmeti aldığını, ancak ödemediği hizmet bedelleri nedeniyle davacı şirketin alacağı oluştuğunu, edimini ifa etmeyen davalı borçlu bilinçli olarak davacının haklı alacağına kavuşmasını engellemeye çalıştığını, likit bir alacağın mevcut olduğunu belirterek, davanın kabulüne, fazlaya ilişkin hak ve alacak talep etme haklarının saklı kalmak kaydı ile; davalının haksız ve mesnetsiz itirazının iptaline ve Konya . İcra Müdürlüğü ... esas sayılı icra dosyasının takip tarihi itibariyle işleyecek avans faizi, vekalet ücreti ve tüm ferileri ile birlikte devamına karar verilmesini, davalı aleyhine alacağın %20'sinden az olmamak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; davalının davacıya borçlu olmadığını, borcu ispat etme yükünün davacıda olduğunu, davacı şirket edimini ifa etmeyerek davalının ticari güvenilirliğine zarar verdiğini, bununla da kalmayarak yerine getirmediği işin bedelini talep ettiğini, davacı üstlendiği hizmeti değil ayıplı ifa etmek, ifa etmediğini, alacak talebi taraflar arasındaki sözleşmeye aykırı olduğunu, yerine getirilmeyen edimin ücretinin talep edildiğini, davacının haksız takibindeki takip çıkışı tutar 5.126,97 TL olduğunu, davalı takibe geçilmeden önceki süreçte ve arabuluculuk görüşmelerinde davacı şirket tarafından kaybedilen mallarının fatura bedelini istemiş ve bu miktarı takas/mahsup etmek istediğini bildirmişse de davacı şirket bu talepleri kabul etmediğini, davacı şirketin ticari defter ve kayıtlarından ürünlerin teslim edildiği yönündeki iddianın araştırılmasını, sözde teslime ilişkin gerekli belgelerin celbini talep ettiklerini belirterek, davacının davasının reddine karar verilmesini talep etmiştir.
+Dilekçeler aşaması tamamlanmış, taraflara duruşma gününü bildirir davetiye tebliğ edilerek duruşma açılmıştır.
+Mahkememizce Konya Vergi Dairesi Başkanlığı'na, Konya Esnaf ve Sanatkarlar Odaları Birliği Başkanlığı'na, Konya Ticaret Sicili Müdürlüğü'ne, Konya 4. İcra Müdürlüğü'ne yazılar yazılarak gerekli bilgi ve belgeler getirtilerek dosyamız arasına alınmıştır. rapor alınarak, SMMM bilirkişi raporunun tebliğinin temini sağlanmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; cari hesap alacağından kaynaklı başlatılan icra takibine davalının yapmış olduğu itirazın üzerine açılan itirazın iptali davasına ilişkindir.
+Konya . İcra Müdürlüğü'nün ... Esas sayılı takip dosyasının incelenmesinde; alacaklısının ... Servisi A.Ş., borçlusunun ... olduğu, borcun cari hesap alacağından kaynaklandığı, 5.126,97 TL üzerinden takip başlatıldığı görülmüştür.
+İtirazın iptali davası; 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 67 ve devamı maddelerinde düzenlenmiştir. Buna göre itirazın iptali davasında; i) İlamsız takip yapılmış olması, ii) Borçlunun bu takibe itiraz etmesi, iii) İtirazın alacaklıya (davacıya) tebliğinden itibaren alacaklının, bir yıl içinde mahkemeye başvurmuş olması yasal koşullarının gerçekleşmesi gerekir.
+Takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan takip borçlusuna karşı açılan itirazın iptali davasının konusu, icra takibine konu edilen alacaklar olup, davanın amacı itirazla duran takibin devamını sağlamaktır. Bu dava, yargılama usulü bakımından genel hükümlere tabidir. Davalı borçlunun icra dosyasında ileri sürdüğü itirazlar dışındaki itirazlarını da bu dava içinde ancak cevap süresi içinde ileri sürmesi olanaklıdır. Eğer cevap süresi içinde davalı/borçlu diğer itirazlarını ileri sürmezse mahkeme bunları kendiliğinden göz önüne alamaz, takibe itiraz edilirken bildirilen sebeplerle sınırlı araştırma yapmak durumunda kalır. (Yargıtay Hukuk Genel Kurulu'nun 17.09.2019 tarihli ve ... E., ... K.; 25.11.2020 tarihli ve ... E., ... K. sayılı ilamları)
+Dava, yargılama usulü bakımından genel hükümlere tabi olduğundan; ispat külfeti normal bir alacak davasındaki ile aynıdır. Ancak her iki dava ispat yöntemleri ve hukukî sonuçları bakımından farklılıklar göstermektedir. Bu bağlamda belirtmek gerekirse; HMK’nın 190. maddesi gereğince ispat yükü, kanunda özel düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukukî sonuçtan kendi lehine hak çıkaran tarafa aittir. Bu genel kuralın dışında bazı hâllerde ispat yükü yer değiştirerek davalı tarafa geçer. Bu hâllerden birisi davalının ödeme savunmasında bulunmasıdır. Davacı ya da davalı iddiasını ya da savunmasını HMK’da belirtilen hükümlere göre ispat etmelidir. Buna göre yapılacak yargılama sonunda mahkemece verilecek karar ya davanın kabulü ya da reddine yönelik olacak; davanın kabulü hâlinde takibin devamı hükmünü de içerecektir.
+Bu kapsamda itirazın iptali davası; icra takibine sıkı sıkıya bağlı, itiraz üzerine duran icra takibinin devam edebilmesini sağlayan ve takip hukuku içinde olmakla birlikte, maddi hukuk ilişkisinin incelenerek uyuşmazlığı kesin hükümle sonuçlandıran bir davadır. Davanın takibe bağlılığı alacağın miktarı bakımından söz konusu olduğu gibi alacağın kaynağı bakımından da geçerlidir. (Yargıtay HGK'nın 22/11/2022 gün ve ... E ... K sayılı ilamı)
+6102 sayılı Türk Ticaret Kanunu’nun (TTK) 89. (6762 sayılı TTK’nin 87.) maddesine göre iki kişinin herhangi bir hukukî sebep veya ilişkiden doğan alacaklarını teker teker ve ayrı ayrı istemekten karşılıklı olarak vazgeçip bunları kalem kalem alacak ve borç şekline çevirerek hesabın kesilmesinden sonra çıkacak artan tutarı isteyebileceklerine ilişkin sözleşme cari hesap sözleşmesi olarak tanımlanmıştır. Aynı maddelerde cari hesap sözleşmelerinin yazılı yapılmadıkça geçerli olmayacağı belirtilmiştir. Buna göre, taraflar arasında yazılı bir cari hesap sözleşmesi bulunmadıkça TTK’nin cari hesaba ilişkin hükümleri uygulanamayacaktır. Açık hesap ilişkisi ise önceki borçlar tahsil edilmemesine rağmen taraflar arasındaki ticari ilişkinin devam etmesi durumudur. Açık hesap ilişkisinde taraflar tek taraflı ya da karşılıklı olarak alacaklarını hesaba kaydedip belirli hesap dönemlerine bağlı kalmaksızın hesaplaşma yaptıklarından, bu ilişkiye TTK’nin cari hesaba ilişkin hükümleri uygulanamaz. (Yargıtay Hukuk Genel Kurulu'nun ... E ... K sayılı ilamı)
+Somut olayda, her ne kadar takip dayanağı olarak cari hesap ilişkisi gösterilmiş ise de, taraflar arasında yazılı cari hesap sözleşmesi bulunmadığından takip dayanağının açık hesaptan kaynaklı alacak olduğu kabul edilmiştir.
+6100 sayılı HMK'nın 222/2. maddesine göre; Ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır.
+6100 sayılı HMK'nın 222/3. maddesine göre; İkinci fıkrada belirtilen şartlara uygun olarak tutulan ticari defter kayıtlarının sahibi ve halefleri lehine delil olarak kabul edilebilmesi için, diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması veya diğer tarafın ticari defterlerini ibraz etmemesi yahut defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir.
+Taraflar arasındaki borç - alacak durumuna ilişkin olarak SMMM bilirkişiden davacının defterlerinin incelenmesi sonucunda düzenlenen 04/02/2025 tarihli raporda sonuç olarak; Uyap dosya bilgisi, ibraz edilen davacı taraf ticari defterleri, yardımcı kayıt belgelerin incelenmesi neticesinde; davacının ticari defter belgeleri incelendiğinde davacının davalıdan 5.070,47 TL alacağı olduğunun görüldüğünü belirtmiştir.
+Tüm dosya kapsamı üzerinden yapılan değerlendirmede;
+davalı ile davacı arasında ticari ilişkinin mevcut olduğu, Konya . İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında davacı tarafından davalıya karşı cari hesap alacağına ilişkin takip başlatıldığı, davacının ticari defterlerinde yapılan inceleme sonucunda düzenlenen 04/02/2025 tarihli bilirkişi raporunda sonuç olarak; davalının 5.070,47 TL tutarında davacıya borçlu olduğunun tespit edildiği belirtilmiş olup, dosya arasında mevcut ve Mahkememizce itibar edilen bilirkişi raporları ve davacının talebi dikkate alındığında davanın kabulüne karar verilerek aşağıdaki şekilde hüküm kuurlmuştur.
+Tarafların feri nitelikteki tazminat istemleri yönünden yapılan değerlendirmede; takibe itirazın haksız olması ve alacağın likit olması nedeniyle hükmedilen alacağın % 20'si oranında davacı lehine tazminata hükmetmek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Yukarıda açıklanan gerekçelerle ;
+1-Davanın KABULÜ İLE;Konya . İcra Müdürlüğü'nün ... esas sayılı dosyasındaki takibe yapılan itirazın iptaline ile 5.070,47 TL asıl alacağa takip tarihinden itibaren işleyecek avans faizi üzerinden TAKİBİN DEVAMINA,
+2-İtirazın iptaline karar verilen asıl alacak 5.070,47 TL üzerinden davacı lehine %20 icra inkar tazminatının davalıdan alınıp davacıya VERİLMESİNE,
+3-Karar tarihi itibariyle (ve dava değerinin 5.070,47 TL olduğunun kabulü ile) alınması gereken 615,40 TL nispi karar ve ilam harcından, peşin alınan 427,60 TL harcın mahsubu ile kalan 187,80 TL eksik harcın davalıdan alınarak Hazine'ye gelir kaydına,
+4-Davacı tarafından yapılan 427,60 TL peşin harç gideri, 427,60 TL başvuru harcı gideri, 3.200 TL bilirkişi ücreti gideri, 244 TL tebligat ve posta gideri olmak üzere 4.299,20 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-Davalı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+6-Karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca (dava değerinin 5.070,47 TL olduğunun kabulü ile) davacı vekili için 5.070,47 TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-Arabuluculuk görüşmelerinden dolayı Hazine tarafından (suçüstü ödeneğinden) yapılan 3.600 TL yargılama giderinin, davalıdan alınarak Hazine'ye gelir kaydına, bu amaçla 492 s. Harçlar Kanunu'nun 28/a maddesi gereğince harç tahsil müzekkeresi yazılmasına,
+8-Davacı tarafından yatırılan gider avansından artan kısmının 6100 s. HMK.nun 333. maddesine göre karar kesinleştiğinde re'sen davacı tarafa iadesine,
+Dair, davacı vekilinin ve davalı vekilinin yüzüne karşı kesin olmak üzere verilen karar açıkça okunup usulen anlatıldı. 12/05/2025
+
+Katip Hakim
+
+Bu belge 5070 sayılı kanun uyarınca Elektronik İmza ile imzalanmıştır.
