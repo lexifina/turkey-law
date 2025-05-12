@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2023/14711 E. , 2025/5149 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/502 E., 2022/758 K.
+SUÇLAR : Silahla tehdit, kişiyi hürriyetinden yoksun kılma, kasten yaralama
+HÜKÜMLER : Mahkûmiyet, hüküm kurulmasına yer olmadığına
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yargıtay Birinci Başkanlık Kurulunun, Dairelerin iş bölümünü düzenleyen 18.01.2024 tarihli ve 2024/1 sayılı kararının Ortak Hükümler başlığını taşıyan 4 üncü bendinde, “Daha önce başka Dairelerde görülmekte olup da Dairesi değiştirilen dava dosyaları tekrar Yargıtaya gelmesi hâlinde mevcut hâlleriyle ilgili Daireye/Dairelere gönderilir ve bu Dairece sonuçlandırılır. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtaya gelmesi hâlinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli Daire/Daireler tarafından yapılır.” şeklindeki düzenlemeye, Ortak Hükümler kısmının 7 nci maddesinin ikinci fıkrasında "Temyiz kanun yoluna tabi olmaması nedeniyle ilk bakışta reddedilecek temyiz talepleri ile yalnızca sanık lehine vekâlet ücreti hükmedilmesi istemine yönelik temyiz talepleri görevli dairenin belirlenmesinde göz önünde bulundurulmaz" şeklindeki düzenlemeye yer verildiğinin anlaşılması karşısında;
+
+Mahkûmiyet kararındaki nitelendirmeye, tebliğname tarihine, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'un 8 inci maddesi ile değişik 14 üncü maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 18.01.2024 tarihli ve 2024/1 sayılı iş bölümü kararına göre, temyizin kapsamına göre sanık hakkında temyiz incelemesine konu olan silahla tehdit suçundan kurulan "hüküm kurulmasına yer olmadığına" dair karar ile 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 86 ncı maddesinin birinci fıkrasına uyan kasten yaralama suçundan ve 5237 sayılı Kanun'un 109 uncu maddesinin ikinci fıkrası uyarınca kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlere yönelik temyizi inceleme görevinin ceza miktarı daha ağır olan kişiyi hürriyetinden yoksun kılma suçu yönünden görevli Yargıtay 8. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye gönderilmesine, Oy birliğiyle, 12.05.2025 tarihinde karar verildi.
