@@ -1,0 +1,30 @@
+5. Ceza Dairesi 2024/3753 E. , 2025/6209 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Ceza Dairesi
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/1. maddesi ve 1136 sayılı Avukatlık Kanunu'nun 59. maddesinin son fıkrası uyarınca temyiz edilebilir olduğu, 5271 sayılı Kanun'un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesince temyiz isteminin süresinde olduğu, 294/1. maddesine istinaden temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereğince temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Dosya kapsamına göre uygun görülmeyen sanık müdafiinin duruşmalı inceleme talebinin 5271 sayılı Kanun'un 299. maddesi uyarınca takdiren reddine ve incelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+A. İlk Derece
+Adana 12. Ağır Ceza Mahkemesinin, 24.05.2022 tarihli ve 2021/96 Esas, 2022/203 sayılı Kararı ile sanığın ihmali davranışla görevi kötüye kullanma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 257/2, 62/1, 50/1-a ve 52/2. maddeleri gereğince 75 tam gün karşılığı 1.500,00 TL adli para cezası ile cezalandırılmasına hükmolunmuştur.
+B. İstinaf
+Adana Bölge Adliye Mahkemesi 15. Ceza Dairesinin, 11.07.2023 tarihli ve 2022/982 Esas, 2023/807 sayılı Kararı ile istinaf başvurusunun esastan reddine karar verilmiştir.
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık Müdafiinin Temyiz İstemi
+Müvekkiline istinaf harcı için masraf verilmediği, eksik ve hatalı inceleme ile mahkumiyet hükmü kurulmasının usul ve yasaya aykırı olduğu ve sair hususlara ilişkindir.
+B. Değerlendirme ve Gerekçe
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak,
+5271 sayılı Kanun'un 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, Yargıtay Ceza Genel Kurulunun, Dairemizce de benimsenen 03.02.2009 tarihli ve 2008/11-250 Esas, 2009/13 sayılı Kararında da açıklandığı üzere, 5271 sayılı Kanun'un 231/6-c maddesinde düzenlenen "giderilmesi gereken zarar" kavramının, somut, belirlenebilir maddi zarar olduğu, buna karşın dava konusu edilen eylemin, katılanın mağduriyetine yol açtığı, giderilmesi gereken somut ve maddi bir zararın belirlenmediği gözetilerek, aynı Kanun'un 231. maddesinin uygulanmasına engel sabıkası bulunmayan sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 231/6. maddedeki objektif ve subjektif koşullar değerlendirilmeksizin, "Sanığın katılanın zararını gidermemesi nedeniyle" şeklindeki yasal ve yeterli olmayan gerekçe ile 5271 sayılı Kanun'un 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesindeki düzenlemeye aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına karar verilmesi,
+Hukuka aykırı görülmüştür.
+III. KARAR
+Değerlendirme ve gerekçe bölümünde açıklanan nedenlerle, sanık müdafiinin temyiz istemi yerinde görüldüğünden Adana Bölge Adliye Mahkemesi 15. Ceza Dairesinin kararının 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun'un 304/2-a maddesi gereği Adana 12. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,12.05.2025 tarihinde karar verildi.
