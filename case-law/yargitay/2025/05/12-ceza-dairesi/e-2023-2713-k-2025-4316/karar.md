@@ -1,0 +1,21 @@
+12. Ceza Dairesi 2023/2713 E. , 2025/4316 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1008 E., 2022/1745 K.
+SUÇ : Verileri hukuka aykırı olarak verme veya ele geçirme
+HÜKÜM : İstinaf başvurusunun kabulü ile; İlk derece mahkemesi kararı kaldırılarak kurulan beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; katılanlar vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 5271 sayılı Ceza Muhakemesi Kanununun (5271 sayılı Kanun) 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince sanık hakkında verileri hukuka aykırı olarak verme veya ele geçirme suçundan 5237 sayılı Türk Ceza Kanununun (5237 sayılı Kanun) 136/1, 137/1-b, 62 ve 53. maddeleri gereğince 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiş, kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesince; "... şikayete konu bilgi ve belge içeriklerini üçüncü kişi ya da kişilerle paylaştığı ve/veya çoğaltarak dağıttığına ilişkin hakkında bir iddia ileri sürülmeyen sanığın, açmış olduğu davadaki iddialarını ispatlama amacını taşıyan eyleminde, hukuka aykırı hareket etme bilinciyle davranmadığı anlaşıldığından beraatine karar verilmesi gerekirken delillerin takdirinde yanılgıya düşülerek yazılı şekilde mahkumiyetine karar verilmesi kanuna aykırı olmakla... sanık ... hakkında katılana yönelik kişisel verileri, hukuka aykırı olarak ele geçirmek veya yaymak suçundan TCK 136/1 maddesi uyarınca cezalandırılması talebiyle kamu davası açılmış ise de, atılı suçun unsurları itibariyle oluşmadığı anlaşılmakla CMK 223/2-a maddesi uyarınca sanığın BEREAATİNE..." dair karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca temyiz isteminin esastan reddi ile hükmün onanması kararı verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılanlar vekilinin temyiz istemi, sanığın mahkumiyetine karar verilmesi gerektiğine ilişkindir.
+III. OLAY VE OLGULAR
+İlk Derece Mahkemesince, dosyada mevcut belge ve bilgiler, soruşturma ve kovuşturma evrelerinde alınan beyanlarla birlikte dikkate alınarak yapılan değerlendirmede; katılanlara ait şirkette muhasebe sorumlusu olarak görev yapan sanığın çalışanlara yapılan ödemelere ilişkin belgeleri iş mahkemesinde açmış olduğu ücret tespiti davasına delil olarak sunduğu olayda sanık hakkında 5237 sayılı Kanunun 136/1. maddesindeki verileri hukuka aykırı olarak verme veya ele geçirme suçundan mahkumiyet kararı verilmiştir.
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesinin kararı kaldırılarak şikayete konu bilgi ve belge içeriklerini üçüncü kişi ya da kişilerle paylaştığı veya çoğaltarak dağıttığına ilişkin hakkında bir iddia ileri sürülmeyen sanığın, açmış olduğu davadaki iddialarını ispatlama amacını taşıyan eyleminde, hukuka aykırı hareket etme bilinciyle davranmadığı gerekçesiyle, verileri hukuka aykırı olarak verme veya ele geçirme suçunun yasal unsurlarının oluşmadığı anlaşılmakla 5237 sayılı Kanun'un 223/2-a maddesi uyarınca sanığın beraatine karar verilmiştir.
+IV. GEREKÇE VE KARAR
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşılmakla, İstanbul Bölge Adliye Mahkemesi 26. Ceza Dairesinin kararında katılanlar vekili tarafından öne sürülen tüm temyiz sebepleri ve 5271 sayılı Kanunun 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden aynı Kanun'un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanunun 304/1. maddesi uyarınca Bakırköy 42. Asliye Ceza Mahkemesine Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 26. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.05.2025 tarihinde oybirliğiyle karar verildi.
