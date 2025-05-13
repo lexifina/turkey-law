@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2025/1451 E. , 2025/3919 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı üçüncü kişi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Talep, 3. kişinin açtığı istihkak davasına ilişkindir. İlk Derece Mahkemesince davanın kabulüne karar verildiği, Bölge Adliye Mahkemesince kararın kaldırılmasına, davanın reddine karar verildiği görülmüştür.
+Dava konusu 26/10/2023 tarihli hacze ilişkin İstanbul 39. İcra Hukuk Mahkemesi 2023/645 Esas, 2023/787 Karar sayılı, 23/11/2023 tarihli kararıyla davacı üçüncü kişinin, haczin İİK 99. maddesine göre yapılmış sayılmasına ilişkin şikayetinin kabul edildiği, kararın kesin olarak verildiği, davacı vekilinin 24/11/2023 beyan dilekçesiyle ilk derece mahkemesine bildirdiği, ilgili şikayet dosyasının uyaptan incelenmesinde gerekçeli kararın 09/12/2023 tarihinde taraflara tebliğ edildiği görülmüştür.
+O halde, şikayet davasının sonucuna göre, 3. kişinin açmış olduğu istihkak davasının konusuz kalıp kalmadığının değerlendirilmesi için Bölge Adliye Mahkemesinin kararının bozulmasına karar verilmiştir.
+SONUÇ: Davacının temyiz itirazlarının kabulüne, İzmir Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin, 23/12/2024 tarih ve 2024/1280 E. - 2024/3447 K. sayılı kararının yukarıda yazılı nedenle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 371. maddeleri uyarınca BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, dosyanın Bölge Adliye Mahkemesine gönderilmesine, 13/05/2025 gününde oy birliğiyle karar verildi.
