@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/8 E. , 2025/8979 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/445 E., 2023/909 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I- Sanık ... hakkında hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun, 31.10.2012 tarihli ve 2011/777 Esas, 2012/1819 Karar sayılı ilâmında da açıklandığı üzere önceki kararı temyiz etmeyen veya temyiz talebi reddedilen hükümlünün sonraki hükmü temyiz edemeyeceğine ilişkin ilke ve kabuller karşısında; Dairemizin 28.02.2023 tarihli ve 2023/538 Esas, 2023/900 Karar sayılı ilâmındaki sanık ...'nun hakkındaki bozmanın, mahkeme tarafından bozma sonrası 03.07.2023 tarihli ek karar ile hükmü temyiz etmeyen sanık ...'ya sirayetine karar verilmesi ile incelemeye konu dosyada sanık hakkında da 31.10.2023 tarihli hüküm ile sanığın mahkûmiyetine karar verildiği, bu hükme ilişkin sanığın temyiz isteminde bulunduğu ancak sanığın sirayet nedeniyle bozma sonrası verilen hükmü temyiz etme hakkı mümkün olmadığından, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 325. maddesi gereği bozma ilâmından sirayet nedeniyle yararlanan sanık hakkında, bozma sonrası verilen mahkumiyet hükümlerine yönelik temyiz talebinin 5320 sayılı Kanun'un 8/1. maddesi delaletiyle 1412 sayılı Kanun'un 317. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II- Sanık ... hakkında hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesine gelince;
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi uyarınca yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1 maddesi uyarınca temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi uyarınca temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.05.2025 tarihinde oy birliğiyle karar verildi.
