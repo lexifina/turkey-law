@@ -1,0 +1,29 @@
+Danıştay 5. Daire Başkanlığı 2025/6811 E. , 2025/5524 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2025/6811
+Karar No : 2025/5524
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Av....
+
+İstemin Özeti : 701 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali ile işlem nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: Adil yargılanma hakkının, savunma hakkının, mahkemeye erişim hakkının ve tabii hakim ilkesinin, kanunsuz ceza olmaz ilkesinin, masumiyet karinesinin ihlal edildiği, Bölge İdare Mahkemesi kararının gerekçesiz olduğu, Anayasa ve Avrupa İnsan Hakları Sözleşmesinde düzenlenen temel hak ve özgürlüklerinin ihlal edildiği, OHAL döneminde alınan tedbirlerin geçici ve nihai nitelikte tedbirler olması gerektiği, ölçülülük ilkesinin görmezden gelinemeyeceği, Anayasa'ya ve kanunlara sadakat yükümlülüğüne aykırı hareket etmediği, ... kod adlı gizli tanıktan ele geçirilen SD kart fişlemesinde mevcut verilerin içeriği, elde edilme ve dosyaya kazandırılma yönteminin hukuka aykırı olduğu, veri inceleme raporunun tutarsız olduğu, hakkında kovuşturmaya yer olmadığı kararı verildiği, bu nedenle de tesis edilen işlemin sebep unsuru yönünden sakat nitelik taşıdığı iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının gerekçe eklenmesi suretiyle onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Bununla birlikte Ankara Cumhuriyet Başsavcılığı Anayasal Düzene Karşı İşlenen Suçlar Soruşturma Bürosunun ... sayılı soruşturması kapsamında gizli tanık ...'dan elde edilen dijital materyal içeriğinde, FETÖ/PDY terör örgütünün, Emniyet Teşkilatında kadrolaşma ve mahrem yapılanma faaliyetleri ile örgütün emniyet mensuplarını kodlamasına ilişkin bilgi ve belgelere ulaşılmış olup, söz konusu kodlama sistemi incelendiğinde, nitelikleri itibarıyla görüşülmesi uygun görülüp örgüt tarafından "ilgi" sınıfı içerisinde kodlanan bir kişinin örgüte kazandırılması çalışmasını yapmak üzere örgüte bağlılığı üst derecelerde kodlanan ve "stajyer" olarak nitelendirilen bir takip görevlisinin atandığı, yaklaşık dokuz aylık süreçte örgüt tarafından kazanılmak istenen söz konusu kişinin, insani ilişki kurmak aşamasından başlayıp, toplantılarına katılmak, himmet vermek, diğer grup üyeleriyle tanıştırılmak, verilen görevleri yerine getirmek ve mahrem sorumluyla tanıştırılmak gibi aşamalardan geçirildiği, mahrem sorumludan onay alınmak suretiyle "alan içi" sınıfında kodlandığı anlaşılmaktadır. Bir kişinin "alan-içi" kategorisinde kodlandıktan sonra çeşitli sebeplerle örgütten uzaklaşma sürecine girmesi halinde ise "ümit" veya "serhat" kategorisinde kodlandığı ve örgütün bu şekilde kodladığı kişileri yeniden kazanmaya çok önem verdiği, bu kişilere yönelik takip ve temas faaliyetlerinde bulunduğu anlaşılmaktadır. Öte yandan, örgütün kodladığı kişilere yönelik değerlendirmelerini periyodik aralıklarla gözden geçirmek suretiyle kodlandırmayı tekrarladığı anlaşılmaktadır.
+Dosyanın incelenmesinden, temyize konu İdare Dava Dairesi kararıyla hukuka uygun bulunan İdare Mahkemesi kararında "...Davacının, Ankara Cumhuriyet Başsavcılığı’nın ... hazırlık numaralı dosyası kapsamında ele geçirilen emniyet teşkilatı personeline ait örgüt arşivinde bulunan detay bilgisinde; davacının örgüt tarafından "ALAN: EA" olarak kodlandığı bahsi geçen kodlamanın "FETÖ içerisinde olup örgüt benim örgütüm diyen ancak bazı zaafları olan kişiyi" ifade ettiği, ...'' gerekçesine yer verilmiş, davacıya ilişkin 17/06/2020 tarihli veri inceleme raporunun incelenmesinden de, davacının 2015 MART ALAN: SC, 2015 MART ALAN DIŞI: CA, ALAN: EA, AD: SAKT olarak kodlandığı anlaşılmış olup, davacıya ilişkin "SAKT (17-25 Aralık sürecinden etkilenmiş ancak tekrar örgüte aktarıma hazır hale gelmiş kişileri ifade ettiği,)" şeklindeki kodlama bilgisi, davacının FETÖ/PDY terör örgütü ile irtibat ve iltisakını ortaya koyan bir unsur olarak değerlendirilmiştir.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçenin eklenmesi suretiyle ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 13/05/2025 tarihinde oybirliğiyle kesin olarak karar verildi.
