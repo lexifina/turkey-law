@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2022/13641 E. , 2025/8867 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1308 E., 2021/1511 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama, bozma
+
+Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 28.05.2021 tarihli ve 2021/1308 Esas, 2021/1511 Karar sayılı kararının, sanık ... ve sanıklar müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+1. Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin temyiz incelemesine konu 28.05.2021 tarihli gerekçeli kararın, kamu davasına katılan sıfatı ile taraf olan ve hükmü temyize hak ve yetkisi bulunan ...'e tebliğ edildiğine dair dava dosyasında herhangi bir tebligat evrakına rastlanılmadığından, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde gerekçeli kararın usûlüne uygun şekilde katılana tebliğinin gerektiği,
+2. Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin temyiz incelemesine konu 28.05.2021 tarihli kararında 5271 sayılı Ceza Muhakemesi Kanunu'nun 295/1. maddesi uyarına "7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin" ihtaratı ile tebliğ edilmesi zorunluluğuna uyulmaması ve sanık ...'in temyiz dilekçesinin gerekçe içermemesi nedeniyle, gerekçeli kararın sanık ...'e usulüne uygun şekilde tebliğinin gerektiği,
+Anlaşıldığından, gerekçeli kararın katılana ve sanık ...'e usulüne uygun şekilde (sanığın ceza infaz kurumunda olması halinde cezaevinde 5271 sayılı CMK'nın 35. maddesine göre karar içeriği kendisine okunup/anlatılmak ve aynı Kanun'un 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği de belirtilmek suretiyle tebliği, aksi halde son ifadesinde bildirdiği bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle), 5271 sayılı CMK'nın 295/1. maddesinde düzenlenen ihtarı ile tebliğ edilerek, tebliğ belgeleri ve sunulması halinde temyiz dilekçeleri de eklenerek ve ek Tebliğname düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.05.2025 tarihinde oy birliğiyle karar verildi.
