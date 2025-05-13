@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2025/2984 E. , 2025/3928 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen karar dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri Yargıtay Büyük Genel Kurulunun 18.01.2024 tarihli ve 1 sayılı kararıyla kabul edilen Yargıtay İş Bölümünde gösterilmiştir.
+Bununla birlikte, 2797 sayılı Yargıtay Kanunu'nun 60. maddesi gereğince, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçesiyle birlikte dosyayı görevli olduğu kanısına vardığı ilgili Hukuk Dairesine gönderecektir.
+Yargıtay İş Bölümüne göre "Sulh Hukuk Mahkemelerince verilen ortaklığın satılarak giderilmesine dair kararlar nedeniyle satış memurluklarınca yapılacak satışlar ve satışa hazırlık işlemlerine ilişkin şikayetler ve ihalenin feshi talepleri hakkında Sulh Hukuk Mahkemelerince verilen hüküm ve kararlar" Dairemiz görev alanına girmektedir.
+Diğer taraftan, Sulh Hukuk Mahkemelerince verilen vesayet altındaki kişinin taşınmazının satışına dair vasiye yetki verilmesine ilişkin karar nedeniyle satış memurluğunca yapılan ihalenin feshi talepleri Dairemiz görev alanında bulunmamaktadır.
+İnceleme konusu Bölge Adliye Mahkemesince verilen karar, 4721 sayılı TMK'nın 2. kitabının, "Vesayet" başlıklı 3. kısmında yer alan maddelerden (TMK m. 396-494) kaynaklanan davalar nedeniyle verilen hüküm ve kararlara (Sulh Hukuk Mahkemesince verilen vesayet altındaki kişinin taşınmazının satışına dair vasiye yetki verilmesine ilişkin karar nedeniyle satış memurluğunca yapılan ihalenin feshi talebine) ilişkin olup, yukarıda sözü edilen Yargıtay Büyük Genel Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 2. Hukuk Dairesinin görevi içine girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerden ötürü 2797 sayılı Yargıtay Kanunu'nun 60. maddesi gereğince dosyanın görevli Yargıtay 2. Hukuk Dairesine gönderilmesine, 13.05.2025 tarihinde oy birliğiyle karar verildi.
