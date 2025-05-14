@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2023/21787 E. , 2025/15163 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2021/113 E., 2022/574 K.
+İLK DERECE MAHKEMESİ: Ankara 20. Ağır Ceza Mahkemesi
+SAYISI: 2019/263 E., 2020/412 K.
+SUÇ: Silahlı terör örgütüne üye olma
+HÜKÜM: 5271 sayılı CMK’nın 223/2-e maddesi uyarınca verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Oluş, iddia, mahkeme kabulü ve tüm dosya kapsamı nazara alındığında;
+Kara Kuvvetleri Komutanlığı bünyesinde astsubay olarak görev yapmakta olan sanığın, bizzat kullandığı GSM hattında ankesör/ardışık/periyodik arama kayıtlarının bulunduğunun anlaşılması karşısında; öncelikle 19.08.2020 tarihli bilirkişi raporunda tespit edilen ve sanıkla birlikte
+28.10.2013 ve 05.11.2013 tarihlerinde Erzincan ilinde bulunan ankesör/sabit hatlardan ardışık arandığı tespit edilen ..., ... ve ... isimli askeri personel şahıslar hakkında herhangi bir soruşturma ya da kovuşturma olup olmadığı araştırılarak bulunması halinde adı geçen şahısların tüm aşama ifadelerinin getirtilerek gerekirse tanık olarak dinlenmelerinin sağlanması; sanığın kullandığını bildirdiği GSM hattı dışında operasyonel ve/veya patates hat kullanıp kullanmadığına yönelik yetkili kurumlar nezdinde araştırma yapılması, yine bütün görev yerlerini kapsayan HTS kayıtları getirtilerek üzerinde yaptırılacak bilirkişi incelemesi sonucunda “gerçekleştirilen arama sayısı, aramaların ardışık ya da periyodik olup olmadığı, aramaların gerçekleştirildiği saatler, konuşma süreleri, farklı ankesörlü telefonlardan aranıp aranmadıkları, ardışık aramaya dahil olan şahısların aynı kuvvete mensup ve aynı rütbede olup olmadıkları, aramaları gizlemek için herhangi bir şifreleme yönteminin kullanılıp kullanılmadığı” hususlarını gösterir analiz inceleme ve tespit raporunun düzenlettirilmesi, ayrıca sanığın tüm görev yaptığı yerlerin tespiti ile ilgili yerlere yazı yazılmak suretiyle görev yaptığı yerler itibariyle hakkında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının saptanması, varsa buna ilişkin bilgi ve belgelerin getirtilmesi, sanıkla birlikte ardışık arandığı tespit edilen diğer şahıslar var ise bu şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin temin edilmesi ile birlikte UYAP bilgi havuzunda araştıma yapılarak sanık hakkında herhangi bir ifade yahut beyan bulunup bulunmadığının araştırılması, varsa onaylı örneklerinin getirilerek duruşmada 5271 sayılı Kanun'un 217. maddesi uyarınca sanık ve müdafiine okunması, gerekirse de ifade yahut beyan sahiplerinin duruşmada tanık sıfatı ile dinlenerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştıma neticesinde yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, bölge adliye mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeplerden dolayı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 20. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.05.2025 tarihinde oy birliğiyle karar verildi.
