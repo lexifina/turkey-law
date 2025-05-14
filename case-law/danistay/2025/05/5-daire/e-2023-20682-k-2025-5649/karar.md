@@ -1,0 +1,27 @@
+Danıştay 5. Daire Başkanlığı 2023/20682 E. , 2025/5649 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2023/20682
+Karar No : 2025/5649
+
+Temyiz İsteminde Bulunan (Davacı): ...
+Vekili : Av. ...
+
+Karşı Taraf (Davalı) : ... Bakanlığı / ANKARA
+Vekili : Hukuk Müşaviri ...
+
+İstemin Özeti : 677 sayılı Kanun Hükmünde Kararnamenin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılan davacı tarafından, göreve iade talebiyle OHAL İşlemleri İnceleme Komisyonuna yaptığı başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali ile bu işlem nedeniyle yoksun kalındığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan davanın reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine ilişkin ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+Temyiz İsteminde Bulunan Davacının İddialarının Özeti: FETÖ/PDY ile irtibat ve iltisakına dair hiçbir somut delil gösterilmeden, hiçbir yargısal güvence sunulmadan ve savunması alınmadan kamu görevinden çıkarıldığı, kamu görevlilerinin zorunlu emeklilik yaşına kadar kendileri istemedikçe mesleklerinden çıkarılamayacakları ve emeklilik yaşına kadar çalışma, maaş elde etme ve emeklilik haklarına sahip olmasının mülkiyet hakkının koruması altında olduğu, Anayasa'nın 15. ve 121. maddeleri uyarınca OHAL KHK’ları ile sadece durumun gerektirdiği ölçüde OHAL’in neden olduğu konularla ve OHAL süresiyle sınırlı geçici tedbirler alınabileceği, Kanun Hükmünde Kararnamenin 30 gün içerisinde TBMM Genel Kurulunda görüşülmediği, savunma hakkı tanınmadıkça disiplin cezası verilemeyeceği, kimsenin işlendiği zaman suç oluşturmayan bir eylemden dolayı suçlanıp cezalandırılamayacağı, dava konusu işlemin sebep, maksat ve şekil unsurları yönünden hukuka aykırı olduğu, kanuna aykırı elde edilmiş bulguların delil olarak kabul edilemeyeceği, Milli İstihbarat Teşkilatı, Emniyet Genel Müdürlüğü ve Jandarma tarafından elde edilen istihbari nitelikteki bilgilerin hiçbir yargılamada kullanılamayacağı, ByLock kullanmadığı, ByLock’a ilişkin ID ve içerik kaydının mevcut olmadığı, dava konusu işlem ile masumiyet karinesi, kamu hizmetine girme hakkı, ölçülülük ilkesi, silahların eşitliği ve çekişmeli yargılama ilkeleri, özel hayata ve aile hayatına saygı hakkı, kanunsuz suç ve ceza olmaz ilkesi gibi Anayasa ve AİHS ile güvence altına alınan haklarının ihlal edildiği iddia edilmektedir.
+
+Davalı İdarenin Savunmasının Özeti: Savunma verilmemiştir.
+Danıştay Tetkik Hakimi : ...
+Düşüncesi : İdare Dava Dairesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Beşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesi uyarınca adli yardım talebi daha önce kabul edilmiş olan davacının, aynı Kanun'un 335. maddesinin 3. fıkrasında yer alan ''adli yardım hükmün kesinleşmesine kadar devam eder'' düzenlemesi gereğince temyiz aşamasındaki adli yardım talebi hakkında karar verilmesine yer olmadığına karar verilerek gereği görüşüldü:
+Bölge idare mahkemesi idare dava daireleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür.
+Öte yandan, dava dosyasında yer alan belgeler ve UYAP kayıtlarının incelenmesinden; davacı hakkında yürütülen ceza yargılaması neticesinde ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile, davacının üzerine atılı FETÖ/PDY silahlı terör örgütüne üye olma suçundan mahkumiyetine yeterli derecede her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle Ceza Muhakemeleri Kanununun 223/2-e maddesi uyarınca beraat kararı verildiği; karara karşı yapılan istinaf isteminin, ... Bölge Adliye Mahkemesi ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla esastan reddedildiği, söz konusu kararın Yargıtay ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararı ile bozulduğu ve bozma sonrası yargılama neticesinde ... Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile davacının mahkumiyetine karar verildiği görülmüş olmakla birlikte, yargılama süreci devam eden ceza davasının davacı aleyhine bir durum olarak değerlendirilmesi masumiyet karinesi gereğince mümkün değildir. Bununla birlikte, dava dosyasında yer alan davacı hakkındaki tespitler değerlendirildiğinde, davacının FETÖ/PDY ile iltisak ve irtibatının bulunduğu sonucuna varılmıştır.
+Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA, temyiz giderlerinin istemde bulunan üzerinde bırakılmasına, adli yardım talebinin daha önce kabul edilmiş olması nedeniyle temyiz aşamasında tahsil edilmeyen yargılama giderinin tahsili için Mahkemesince müzekkere yazılmasına, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de belirtilen İdare Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 14/05/2025 tarihinde oybirliğiyle kesin olarak karar verildi.
