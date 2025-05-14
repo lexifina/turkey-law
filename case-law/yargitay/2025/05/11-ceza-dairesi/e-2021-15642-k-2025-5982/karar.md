@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/15642 E. , 2025/5982 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık, kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli olan belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle,
+Sanık müdafiinin duruşmalı inceleme talebinin, hükmolunan cezaların süresine göre koşulları bulunmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine karar verilmekle, gereği düşünüldü:
+Resmi belgede sahtecilik suçundan hüküm kurulurken 5237 sayılı TCK'nin 62. maddesi nedeniyle indirim yapılması sonrası sonuç cezanın 3 yıl ay 15 gün yerine 2 yıl 13 ay 15 gün olarak eksik belirlenmesi, mahsup sonrası ceza doğru olduğundan;
+5237 sayılı Türk Ceza Kanunu'nun 158 inci maddesinin birinci fıkrasının (e), (f), (j), (k) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanunun 52 nci maddesi uyarınca 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği, buna göre somut olayda haksız menfaat miktarlarının 13.02.2007 tarihli eylemde 27.000,00 TL, 26.02.2007 tarihli eylemde 28.000,00 TL ve mahsuba konu İzmir 2. Ağır Ceza Mahkemesi'nin 17/11/2011 tarihli 2008/12 esas ve 2011/295 sayılı kararında belirtilen 07.12.2006 tarihli eylemde 21.800,00 TL olduğundan toplam zarar 76.800,00 TL olarak belirlenip bu miktar üzerinden uygulama yapılması gerekir iken 1500 gün olarak belirlenmesi suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasıflarının doğru biçimde belirlendiği, eleştiri nedenleri dışında cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanık müdafiinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+14.05.2025 tarihinde karar verildi.
