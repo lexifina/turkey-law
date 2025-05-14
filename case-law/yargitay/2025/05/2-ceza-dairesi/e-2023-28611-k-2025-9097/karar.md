@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2023/28611 E. , 2025/9097 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/544 E. 2023/330 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Soruşturma evrakı, katılan beyanı ve kamera görüntülerine göre suç tarihinin 18.02.2015 olduğunun tespiti ile, tebliğnamede bozma isteyen görüşe iştirak edilmemiştir.
+I)Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde:
+Katılan vekilinin 11.07.2023 tarihli temyiz talebinin; sanık hakkında mahkûmiyet kararı verildiği hâlde, katılan lehine vekâlet ücretine hükmedilmemesine yönelik olduğu belirlenerek yapılan incelemede;
+18.02.2015 olan suç tarihinin gerekçeli karar başlığında 18.02.2014 olarak yazılması mahallinde düzeltilebilir yazım hatası olarak nitelendirilmiştir.
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanığın cezalandırılmasına karar verilmiş olması karşısında, kendisini vekil ile temsil ettiren katılan lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14/1. maddesi uyarınca, maktu vekâlet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekili ile sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, "hüküm tarihi itibariyle yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 9.200,00 TL maktu vekâlet ücretinin sanıktan alınarak katılana verilmesine" karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün Tebliğname'ye aykırı olarak DÜZELTİLEREK ONANMASINA,
+II)Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde:
+1) 5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde, 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun’un 142/2-b ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanığa mahkemece müdafii atanmış olmakla birlikte, yakalama üzerine savunmasının alındığı Bakırköy 32. Asliye Ceza Mahkemesince 09.04.2023 tarihinde zorunlu müdafii atanması gerektiği gözetilmeden savunması alınıp yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle sanığın savunma hakkının kısıtlanması,
+2) 5271 sayılı CMK'nın 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenleme uyarınca, 5237 sayılı TCK'nın 142/2-b, 143. maddelerinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, sanığın talimat ile başka mahkeme tarafından sorguya çekilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin ve sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.05.2025 tarihinde oy birliğiyle karar verildi.
