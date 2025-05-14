@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2021/7768 E. , 2025/6325 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/165 Esas, 2016/191 Karar
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tebliğname'de ismine yer verilen sanık ... hakkında bir temyiz talebinin bulunmadığı, sanıklar ..., ..., ... ve ... müdafiinin temyiz isteminin de vekalet ücretine yönelik olduğu gözetilerek buna hasren yapılan incelemede;
+Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 3/1. maddesinde yer alan “Yargı yerlerince avukata ait olmak üzere karşı tarafa yükletilecek avukatlık ücreti, bu Tarifede yazılı miktardan az ve üç katından çok olamaz. Bu ücretin belirlenmesinde, avukatın emeği, çabası, işin önemi, niteliği ve davanın süresi göz önünde tutulur” ve 14/4. maddesinde yer alan “Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir” biçimindeki düzenlemeler ile Ceza Genel Kurulunun 01.06.2021-12/45-234 sayılı Kararında belirtilen “Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ve ilke olarak sanıkların adedini ya da bir sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip olunan dava dosyası adedini ele almakta ve taraflara yükletilecek avukatlık ücretinin her dava dosyası için ayrı ayrı tayinini öngörmüş bulunmaktadır. Buna göre ayrı ayrı dava açılmadıkça vekâlet ücretinin de ayrı ayrı tayin ve takdiri mümkün değildir” ve “...aynı dava dosyasında aynı suçtan yargılanan birden fazla sanığın tek müdafi ile temsil edilmesi ve yargılama sonucunda sanıklar hakkında beraat kararı verilmesi sebebiyle, Avukatlık Kanunu'nun 169. maddesi ile Avukatlık Asgari Ücret Tarifesi'nin 3. maddesi uyarınca avukatın emeği, çabası, işin önemi, niteliği ve davanın süresi göz önünde tutularak tarifede yazılı miktardan az ve üç katından çok olamayacak şekilde avukatlık ücretinin belirlenmesi gerektiği” hususları nazara alınarak, kendilerini tek vekille temsil ettiren ve haklarında beraat kararları verilen sanıklar ..., ..., ... ve ... yönünden vekalet ücretine hükmedilmemesi,
+Kanuna aykırı, sanıklar ..., ..., ... ve ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “Kendilerini aynı vekille temsil ettiren sanıklar ..., ..., ... ve ... yönünden sanıklar müdafiinin emeği, çabası, işin önemi, niteliği ve davanın süresi ve karar tarihindeki Avukatlık Asgari Ücret Tarifesi de göz önünde tutularak takdir edilen 2.500,00 TL maktu vekalet ücretinin Hazineden alınarak payları oranında adı geçen sanıklara verilmesine,” ibaresinin eklenmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA 14.05.2025 tarihinde oy birliğiyle karar verildi.
