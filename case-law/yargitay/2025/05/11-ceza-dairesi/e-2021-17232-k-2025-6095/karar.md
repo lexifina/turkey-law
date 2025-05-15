@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2021/17232 E. , 2025/6095 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/147 E., 2014/383 K.
+SUÇLAR : Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Beraat, mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, Cumhuriyet savcısının temyiz isteminin sanık ... hakkında kurulan hükümlere yönelik olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+Sanık ... hakkında kasıtlı suçtan hapis cezasına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı Kanun'un 53 üncü maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde, yürürlüğe giren 7242 sayılı Kanun’un 10 uncu maddesi ile 5237 sayılı Kanun'un 53 üncü maddesinin üçüncü fıkrasının birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+Sanık ...'ın, ... plakalı otoyu ağır hasarlı olarak satın alıp, diğer sanık ... adına trafiğe tescilini yaptırdığı, sonrasında çalınan ... plakalı otoyu ele geçirerek, motor ve şasi numarasını değiştirerek, buna göre düzenlenmiş motorlu araç trafik ve tescil belgeleriyle katılana ... Noterliğinde 25.11.20123 tarih ve ... yevmiye numarasıyla yapılan oto satım sözleşmesiyle 8.650 TL'ye satışını ve tescilini sağlayan sanığın, 5237 sayılı TCK'nın 43/1 maddesi kapsamında, aynı suç işleme kararıyla Kanun'un aynı hükmünü değişik zamanlarda birden fazla kez ihlal ederek değişik zamanlarda birden fazla sahte belge düzenlemesi karşısında, noterde düzenlenen belgeler de nazara alınarak TCK' nın 204/1-3, 43/1 maddeleri gereğince zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+Sanık ...'a yüklenen "kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik" suçları yönünden, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği; sanık ...'ya yüklenen "kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik" suçları yönünden ise, yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla Cumhuriyet savcısı ve sanık ... ve müdafiinin temyiz nedenleri yerinde görülmediğinden mahkûmiyet ve beraate ilişkin hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.05.2025 tarihinde karar verildi.
