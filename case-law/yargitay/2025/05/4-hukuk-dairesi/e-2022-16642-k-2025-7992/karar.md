@@ -1,0 +1,31 @@
+4. Hukuk Dairesi 2022/16642 E. , 2025/7992 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+SAYISI : 2022/1743 E., 2022/1451 K.
+
+Bölge Adliye Mahkemesi kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin yardım gönüllülerini taşıyan Mavi Marmara isimli gemi ile Gazze'ye insani yardım götürmek amacıyla uluslararası sularda seyrederken İsrail Devleti silahlı güçleri tarafından uygulanan saldırı nedeniyle silahla yaralandığını, kötü muameleye ve psikolojik işkenceye maruz kaldığını belirterek 28.06.2016 tarihli Türkiye Cumhuriyeti ile İsrail Devleti Arasında Tazminata İlişkin Usul Anlaşmasına göre 1.000.000,00 TL manevi tazminatın olay tarihinden yasal faizi ile beraber davalıdan tahsili ile haksız saldırının kınanması ve bu kararın yayınlanması isteminde bulunmuştur.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davanın idari yargıda görülmesi gerektiğini, hükmedilecek manevi tazminat miktarının sebepsiz zenginleşmeye yol açmaması gerektiğini, yasal hasım konumunda olduklarından aleyhlerine vekalet ücreti ve yargılama giderine hükmedilmemesi gerektiğini belirterek davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile İsrail Devleti tarafından sadece insani sebeplerle hareket eden, silah bulundurmayan ve silahlı eylemde bulunmak gibi bir amaç da taşımayan kişilere yönelik, gereklilik ve ölçülülük ilkelerine aykırı biçimde müdahale edildiği, bu müdahalenin haksız fiil niteliğinde olduğu, hukuka uygun ve meşru kullanılmayan egemen güce dayalı davaya konu eylemlerin manevi tazminatı gerektirdiği gerekçesiyle davanın kısmen kabulü ile 60.000,00 TL manevi tazminatın 31.05.2010 tarihinden işleyecek yasal faizi ile beraber davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili ve davalı vekili tarafından istinaf başvurusunda bulunulması üzerine; Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; İsrail Devletinin haksız saldırısı nedeniyle Mavi Marmara gemisinde yolcu olarak bulunan davacının manevi olarak zarara uğradığı konusunda tereddüt olmadığı, olay tarihi, olayın gelişim süreci ve davacının yaralanma derecesi değerlendirildiğinde hükmedilen manevi tazminat miktarının yerinde olduğu gerekçesiyle istinaf başvurularının esastan reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; İsrail Devletinin tüm dünyanın gözü önünde yapmış olduğu hukuk dışı muamele ve işkence nedeniyle hükmedilen manevi tazminatın yetersiz ve kabul edilemez miktarda olduğunu, müvekkilinin omzundan silahla yaralanmış şekilde gemide uzun süre kelepçeli şekilde bekletildiğini, bedensel bütünlüğünün zarar gördüğünü, Adli Tıp Kurumu raporu ile travma sonrası stres bozukluğunun saptandığını, hükmedilen manevi tazminat miktarının hakkaniyete uygun olmadığını belirtmiştir.
+Davalı vekili temyiz dilekçesinde; hükmedilen tazminatın sebepsiz zenginleşmeye yol açacak miktarda olduğunu, davada yasal hasım konumunda olduklarından vekalet ücreti ve yargılama giderlerinden muaf tutulmaları gerektiğini, kararın usul ve yasaya aykırı olduğunu belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; Gazze'ye insani yardım götürmek amacıyla yardım gönüllülerini taşıyan Mavi Marmara isimli gemide yolcu olarak bulunan davacının İsrail Devleti silahlı güçleri tarafından uygulanan saldırı nedeniyle yaralandığı, kötü muameleye ve psikolojik işkenceye maruz kaldığı iddiası ile manevi tazminat ile haksız saldırının kınanması ve yayın talebine ilişkindir.
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına göre davalı vekilinin tüm temyiz itirazları yerinde görülmemiştir.
+2. Davacı vekilinin temyiz itirazlarının incelenmesinde;
+818 sayılı Borçlar Kanunu’nun 47. maddesi (6098 sayılı TBK 56) hükmüne göre hâkimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Somut olayda; olayın oluş şekli, olay tarihi, olayda davacının silahla omzundan ve sırtından yaralanması ve yukarıdaki ilkeler göz önüne alındığında davacı yararına hükmedilen manevi tazminat miktarı azdır. Daha üst düzeyde manevi tazminata hükmedilmek üzere kararın davacı yararına bozulması gerekmiştir.
+VI. KARAR
+1. Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenlerle davalı vekilinin tüm temyiz itirazların REDDİNE,
+2. Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA, İlk Derece Mahkemesi kararının BOZULMASINA,
+492 Sayılı Harçlar Kanunu’nun 13/J maddesi uyarınca davalıdan harç alınmamasına,
+Peşin alınan temyiz karar harcının istek hâlinde davacıya iadesine,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+15.05.2025 tarihinde oy birliğiyle karar verildi.
