@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2024/4363 E. , 2025/14734 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI: 2021/1116 E. - 2022/1469 K.
+İLK DERECE MAHKEMESİ: Ankara 34. Ağır Ceza Mahkemesi
+SAYISI: 2019/136 E. - 2021/184 K.
+SUÇ : Devletin gizli kalması gereken bilgilerini siyasal veya askeri casusluk amacıyla temin etme
+HÜKÜM: TCK'nın 328/1, 43/1, 62/1, 53/1-2-3, 58/9, 63. maddeleri gereğince verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi.
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme isteminin 01.02.2018 tarih ve 7079 sayılı Kanunun 94 üncü maddesi ile değişik CMK'nın 299/1 inci maddesi uyarınca takdiren REDDİNE,
+
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Dairemizin 29.03.2023 tarih 2021/3007 esas 2023/2500 karar, 12.06.2023 tarih 2021/10947 esas 2023/4169 karar, 21.09.2023 tarih 2021/11785 esas 2023/6037 karar ve 17.01.2024 tarih 2021/11494 esas 2024/703 karar sayılı istikrar kazanmış kararlarından da anlaşılacağı üzere; Devlet güvenliği, devletin iç veya dış siyasal yararları ve milli savunmaya ilişkin gizli bilgileri siyasal ve askeri casusluk maksadıyla temin etmek suçunda; failin kişilik özellikleri, bilgilerin temin edilme zaman ve yeri, bilgilerin temin edilme yöntemi, bir örgüt mensubu ise örgütün amaç ve faaliyetleri gibi, kriterlere bakılması gerektiği hususu gözetildiğinde; FETÖ/PDY'nin casusluk faaliyetlerini de kapsayan silahlı bir terör örgütü olması, FETÖ/PDY silahlı terör örgütünün amaçlarını gerçekleştirmek amacıyla üyelerini Polis ve Jandarma teşkilatı, Milli İstihbarat Teşkilatı ve Genel Kurmay Başkanlığı gibi kuvvet kullanma yetkisine haiz kurumlara sızdırdığının bilinmesi, bu kapsamda sanık ...'ın milli güvenlik istihbaratının en üst düzeyde yürütüldüğü ve milli güvenliğin sağlanması konusunda çok önemli bir konumda bulunan Milli İstihbarat Teşkilatına 2014 yılında girdiği, 2014 yılında eğitim ünitesinde, 2014-2018 yılları arasında Erzincan ünitesinde, 2018-2019 yılları arasında Bursa ünitesinde güvenlik istihbaratı konularında görev yürüttüğü, mezkur dönemde örgütün MİT mahrem yapılanması içerisinde "öğrenci" konumunda faaliyette bulunarak, örgüt hiyerarşisinde üstü konumunda olan mahrem abileri ile belirli periyotlar içerisinde yüz yüze bazen de örgütün gizli iletişim programları ve araçları marifetiyle paylaşımda bulunmak amacıyla teşkilata ilişkin gizli bilgileri temin ettiği, bu durumun tanık beyanları, sanığın ikrarı ve tüm dosya kapsamından açıkca anlaşılmış olmakla, sanığın eyleminin zincirleme şekilde siyasi casusluk kapsamında değerlendirilmesi gerektiği belirlenerek sanığın mahkumiyetine dair kurulan hükümde hukuka aykırılık bulunmamıştır.
+Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Oluş, iddia, mahkeme kabulü ve tüm dosya kapsamı nazara alındığında;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1 inci maddesi gereğince temyiz davasının esastan reddiyle hükmün Tebliğname'ye aykırı olarak ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Ankara 34. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.05.2025 tarihinde oy birliğiyle karar verildi.
