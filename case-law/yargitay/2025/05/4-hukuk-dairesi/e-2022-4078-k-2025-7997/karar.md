@@ -1,0 +1,32 @@
+4. Hukuk Dairesi 2022/4078 E. , 2025/7997 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+SAYISI : 2021/810 Esas 2022/131 Karar
+
+Bölge Adliye Mahkemesi kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili asıl ve birleşen dava dilekçesinde; müvekkilinin yardım gönüllülerini taşıyan ... isimli gemi ile Gazze'ye insani yardım götürmek amacıyla uluslararası sularda seyrederken ... silahlı güçleri tarafından uygulanan saldırı nedeniyle yaralandığını, kötü muameleye ve psikolojik işkenceye maruz kaldığını belirterek 28.06.2016 tarihli Türkiye Cumhuriyeti ile ... Arasında Tazminata İlişkin Usul Anlaşmasına göre asıl davada 300.000,00 TL manevi tazminatın davalıdan tahsili ile haksız saldırının kınanması ve bu kararın yayınlanması; birleşen davada fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL maddi tazminatın davalıdan tahsili isteminde bulunmuştur.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; 28.06.2016 tarihinde Türkiye Cumhuriyeti ile ... arasında imzalanan ve TBMM tarafından 20.08.2016 tarih 6743 sayılı Kanun ile onaylanması uygun bulunan Tazminata İlişkin Usul Anlaşması gereğince davanın kendilerince takip edileceğini, hükmedilecek manevi tazminat miktarının sebepsiz zenginleşmeye yol açmaması gerektiğini belirterek davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; ... tarafından sadece insani sebeplerle hareket eden, silah bulundurmayan ve silahlı eylemde bulunmak gibi bir amaç da taşımayan kişilere yönelik, gereklilik ve ölçülülük ilkelerine aykırı biçimde müdahale edildiği, davacının Gazze'ye insani yardım götürmek için yola çıkan ... gemisinde gönüllü olarak bulunması, uluslararası sulardan başlayarak ... sınırları içinde devam eden haksız, hukuka aykırı, eylemlere maruz kalması nedeniyle manevi olarak zarara uğradığı gerekçesiyle asıl davada manevi tazminat talebinin kabulü ile 300.000,00 TL manevi tazminatın davalıdan tahsiline; birleşen davanın feragat nedeniyle reddine karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili tarafından istinaf başvurusunda bulunulması üzerine; Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; İsrail Devletinin haksız saldırısı nedeniyle ... gemisinde yolcu olarak bulunan davacının manevi olarak zarara uğradığı konusunda tereddüt olmadığı ancak olay tarihi, olayın gelişim süreci ve davacının yaralanma derecesi değerlendirildiğinde hükmedilen manevi tazminat miktarının fazla olduğu gerekçesi ile davalı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulü ile 40.000,00 TL manevi tazminatın davalıdan tahsiline, birleşen davanın feragat nedeniyle reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; ...'nin tüm dünyanın gözü önünde yapmış olduğu hukuk dışı muamele ve işkence nedeniyle hükmedilen manevi tazminatın yetersiz ve kabul edilemez miktarda olduğunu, caydırıcı ve hakkaniyete uygun olmadığını, kararın miktar yönünden usul ve yasaya aykırı olduğunu belirtmiştir.
+
+Davalı vekili temyiz dilekçesinde; manevi tazminat miktarının sebepsiz zenginleşmeye yol açmaması gerektiğini, miktar yönünden fazla olduğunu, davada yasal hasım konumunda olduklarından vekalet ücreti ve yargılama giderlerinden muaf tutulmaları gerektiğini, kararın usul ve yasaya aykırı olduğunu belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; Gazze'ye insani yardım götürmek amacıyla yardım gönüllülerini taşıyan ... isimli gemide yolcu olarak bulunan davacının ... silahlı güçleri tarafından uygulanan saldırı nedeniyle yaralandığı, kötü muameleye ve psikolojik işkenceye maruz kaldığı iddiası ile asıl davada manevi tazminat, haksız saldırının kınanması ve yayın talebi; birleşen davada maddi tazminat talebine ilişkindir.
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına göre davalı vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2. Davacı vekilinin diğer temyiz itirazlarının incelenmesinde;
+818 sayılı Borçlar Kanunu’nun 47. maddesi (6098 sayılı TBK 56) hükmüne göre hâkimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Somut olayda; olayın oluş şekli, olay tarihi, davacının maruz kaldığı hukuk dışı ve kötü muamele ile yukarıdaki ilkeler göz önüne alındığında davacı yararına hükmedilen manevi tazminat miktarı azdır. Davacı yararına daha üst düzeyde manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+VI. KARAR
+1.Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davalı vekilinin tüm, davacı vekilinin diğer temyiz itirazlarının REDDİNE
+2.Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek halinde davacıya iadesine,
+492 Sayılı Harçlar Kanunu’nun 13/J maddesi uyarınca davalıdan harç alınmamasına,
+Dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+15.05.2025 tarihinde oy birliğiyle karar verildi.
