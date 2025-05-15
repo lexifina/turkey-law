@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2023/19775 E. , 2025/5367 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/546 E. 2023/700 K.
+SUÇ : Nitelikli Yağma
+HÜKÜMLER : İstinaf Başvurusunun Esastan Reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesinin 14.04.2023 tarihli ve 2023/546 Esas, 2023/700 Karar sayılı kararı ile istinaf başvurusunun esastan reddine karar verildiği, kararının 09.05.2023 tarihinde sanığa, 23.04.2023 tarihinde sanık müdafiine tebliğ edildiği, temyiz edilmemesi üzerine 25.05.2023 tarihinde kesinleştirilerek mahkemeye iade edildiği anlaşılmıştır. Ancak 7201 sayılı Tebligat Kanununa aykırı olara cezaevinde bulunan sanığa usulsüz olarak tebliğ edildiği anlaşılmakla, temyiz talebinin reddine dair ek karara karşı yapılan 19.07.2023 tarihli temyiz talebinin süresinde olduğu kabul edilmekle, Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesinin 14.04.2023 tarihli ve 2023/546 Esas 2023/700 Karar sayılı temyiz talebinin reddine dair ek karar kaldırılarak yapılan incelemede;
+
+Sanık ... tarafından gönderilen temyiz dilekçesinde sebep bildirilmediği anlaşılmakta ise de; Yargıtay Ceza Genel Kurulunun, 17.03.2021 tarihli ve 2019/9 MD-554 Esas, 2021/117 Karar sayılı kararında ayrıntıları izah edildiği üzere sanık ...'a, 5271 sayılı Ceza Muhakemesi Kanun'un 295 inci maddesinin birinci fıkrasında, temyiz nedenlerini içeren dilekçenin sunulması için öngörülen yedi günlük süre ihtarında bulunulmadığı da gözetilerek temyiz iradesini açıkladığı belirlenen sanığa; "5271 sayılı Kanun'un 295 inci maddesinin birinci fıkrası uyarınca gerekçeli kararın tebliğinden itibaren yedi gün içinde temyiz nedenlerini bildirir gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içerir tebligat ile gerekçeli kararının tebliğ edilmesi gerektiği, temyiz dilekçesi vermesi halinde ise ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca takdîren Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.05.2025 tarihinde oy birliğiyle karar verildi.
