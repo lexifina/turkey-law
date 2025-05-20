@@ -1,0 +1,32 @@
+4. Hukuk Dairesi 2024/617 E. , 2025/8039 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+SAYISI: 2023/590 E., 2023/629 K.
+
+İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda davalı vekilinin temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 17.07.2019 tarihinde davacı müvekkili yaya konumunda iken davalıya Zorunlu Mali Sorumluluk Sigortası (ZMSS) sigorta poliçesi ile sigortalı aracın çarpması sonucu müvekkilinin yaralandığını, artan maluliyet sebebiyle sürekli iş göremezlik tazminatı için fazlaya ilişkin hakları saklı tutularak 25.000,00 TL tazminatın temerrüt tarihinden işleyecek reeskont faizi ile birlikte davalıdan tahsilini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; ihtiyari arabuluculuk sonucu ödeme yapıldığından davanın reddine karar verilmesini talep etmiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile taraflar arasında 24.08.2020 tarihli ihtiyari arabuluculuk tutanağı imzalandığını, 6325 sayılı Arabuluculuk Kanunu 18/5 inci maddesinde yer alan "Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz" hükmü gereği davacının yeniden başvuruda bulunamayacağı gerekçesiyle davanın usulden reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile ihtiyari arabuluculuk anlaşması imzalandığından dava açılamayacağı gerekçesiyle davacının itirazının reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; müvekkilin maluliyetinin daha fazla oluşu, davalı ... ile anlaşma imzalanan dönemde bilinemez bir olgu olduğunu, davalının yaptığı ödemede maluliyet oranını bilmediklerini, artan oranın tespiti hususunda dosyanın adli tıp uzmanı bilirkişiye tevdi edilerek karar verilmesi gerekirken başvurunun usulden reddine karar verilmesinin doğru olmadığını belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik tazminat talebine ilişkindir.
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından geçici iş göremezlik süresi ile sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+Davacıya belirlenen iş göremezlik oranı üzerinden tazminat ödemesi yapan davalının hukuki durumunun, kaza tarihinde yürürlükte olan yönetmelik hükümleri uyarınca alınacak yeni bir raporda, artan maluliyet ile gelişen durum olup olmadığı sorunu çözüldükten sonra değerlendirilmesi gerekir. Gelişen durumun varlığı hâlinde gelişen durum yönünden yeniden dava açılabilmesi mümkündür.
+Gelişen durum; olay sonucu meydana geldiği hâlde, başlangıçta bilinen yaralanmalar dışında, sonradan ortaya çıkan veya gelişen, olaya bağlı vücut bütünlüğünü bozan sonuçlar olarak tanımlanabilir.
+Trafik kazası sonucu yaralanmalar nedeni ile ortaya çıkan zarar, kendi özel yapısı içerisinde, sonradan değişme eğilimi gösteriyor, zararı doğuran eylem veya işlemin doğurduğu sonuçlarda (zararın nitelik veya kapsamında) bir değişiklik ortaya çıkıyor ise artık “gelişen durum” ve dolayısıyla gelişen bu durumun zararın nitelik ve kapsamı üzerinde ortaya çıkardığı değişiklikler söz konusu olmaktadır. Böyle hâllerde zararın kapsamını belirleyecek husus, gelişmekte olan bu durumdur ve bu gelişme sona ermedikçe zarar henüz tamamen gerçekleşmiş sayılamaz. Gelişen durumun söz konusu olup olmadığı her olaya özgü olarak dosyaya sunulan delillere göre belirlenir.
+Bu itibarla; davacıdaki yaralanmanın hangi tarihli tedaviyle tamamen iyileştiği, iyileşme sonrası aynı yaralanma nedeniyle gelişen bir durumun bulunup bulunmadığı, varsa gelişen durumun hangi tarihte sona erdiği kesin olarak belirlenmelidir. Çünkü tedavinin ne zaman sona erdiği ve sürekli iş göremezlik oranının hangi tarihte kesin olarak belirlenebilir hâle geldiği, gerçek zararın tespiti açısından önemlidir.
+İtiraz Hakem Heyetince; kaza sonrası tüm tedavi belgeleri, davalı ... nezdindeki maluliyet raporları, medula sisteminde kayıtlı evraklarınında getirtilerek davacının %14 oranında sürekli iş göremezliğini belirleyen ... Adli Tıp Başkanlığı'nın 04.10.2021 raporu, sağlık kurulu raporu ile arabuluculuk anlaşmasından sonra tedavi edilip edilmediği, maluliyet oranının belirlenmesine etki eden fiziksel ve fonksiyonel arazlarda zaman içinde gelişim olup olmadığını belirlemeye elverişli, yeni bir sağlık kurulu raporu alınmalıdır. Söz konusu rapor, oluşturulacak farklı bir uzman doktor heyetince, kaza tarihinde yürürlükte bulunan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak ve bizzat muayene edilerek düzenlenmelidir.
+Açıklanan nedenlerle; davacıdaki yaralanmanın gelişen durum olup olmadığı ve davaya konu kaza nedeniyle davacının artan maluliyetinin bulunup bulunmadığı hususlarında gerekçeli, denetime elverişli ve kaza ile illiyet bağının kurulduğu yeni bir rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+VI. KARAR
+Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek halinde davacıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+20.05.2025 tarihinde oy birliğiyle karar verildi.
