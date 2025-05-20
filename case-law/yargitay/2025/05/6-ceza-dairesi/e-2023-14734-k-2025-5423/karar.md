@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2023/14734 E. , 2025/5423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/2846 E., 2022/2780 K.
+SUÇLAR : Tehdit, hakaret, kasten yaralama
+HÜKÜMLER : Mahkûmiyet kararı kaldırılarak yeniden kurulan beraat, istinaf başvurusunun reddine dair ek karar
+TEBLİĞNAME GÖRÜŞÜ : Ret - Onama
+
+Sanık hakkında, Korkuteli 1. Asliye Ceza Mahkemesinin, 25.05.2022 tarihli ve 2021/191 Esas, 2022/13 Karar sayılı kararı ile tehdit suçundan, 5237 sayılı Türk Ceza Kanunu'nun 106 ncı maddesinin birinci fıkrasının birinci cümlesi, 62, 52 nci maddesi uyarınca verilen mahkûmiyet kararının, istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından İlk Derece Mahkemesi kararının kaldırılmasına karar verilmekle, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca sanığın beraatine karar verildiği bu karara yönelik temyizin niteliği karşısında; 5271 sayılı Kanun’un 286 ncı maddesinin ikinci fıkrasının (d) bendinde belirtildiği üzere ilk defa bölge adliye mahkemesince verilen mahkûmiyet kararlarının; aynı Kanun’un 272 nci maddesinin üçüncü fıkrasında belirtilen kesin hüküm niteliğindeki kararlardan biriyle sonuçlanmaması hâlinde temyiz edilebilir olduğu, incelemeye konu suçun 5271 sayılı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı, yine sanık hakkında hakaret ve kasten yaralama suçundan hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, İlk Derece Mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığı anlaşılmakla, sanık müdafii ile katılan vekilinin temyiz isteminin 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye kısmen uygun kısmen aykırı olarak, oy birliğiyle REDDİNE,
+
+Dava dosyasının, 5271 sayılı Kanun'un 304 üncü maddesinin birinci fıkrası uyarınca Korkuteli Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,20.05.2025 tarihinde karar verildi.
