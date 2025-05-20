@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2022/13893 E. , 2025/7363 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/893 E., 2021/396 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, katılan vekilinin yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.
+
+Suç tarihinde yürürlükte olan 5607 sayılı Kaçakçılıkla Mücadele Kanunun'un (5607 sayılı Kanun) 5/2. maddesinin "Yedinci fıkrası hariç, 3. maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi gereği kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği, 5607 sayılı Kanun'un 5/2. maddesinin son cümlesinin "Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" hükmünü içerdiği, sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı, soruşturma aşamasında kamu zararından haberi olmayan ve etkin pişmanlıktan faydalanma imkanı olduğu bildirilmeyen sanığın bozma ilamından sonra suça konu eşyanın gümrüklenmiş değerinin iki katını yatırarak etkin pişmanlık hükümlerinden yararlanma iradesini ortaya koyduğu gözetilerek, 5607 sayılı Kanun'un 5/2. maddesi gereği cezada 1/2 oranında indirim yapılması gerekirken yazılı şekilde 1/3 oranında indirim yapılmak suretiyle fazla ceza tayini hukuka aykırı bulunmuş, bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+Açıklanan nedenlerle katılan vekilinin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Kanunu'nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi gereği hükmün 5 numaralı paragrafından ''1/3 oranında indirim yapılarak 8 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına'' ibaresinin çıkarılarak yerine ''1/2 indirim yapılarak 6 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, hükmün 6 numaralı paragrafından ''6 ay 20 gün hapis ve 1 gün adli para cezası ile cezalandırılmasına'' ibaresinin çıkarılarak yerine "5 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi suretiyle hükmün Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 20.05.2025 tarihinde karar verildi.
