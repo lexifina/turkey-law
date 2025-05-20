@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2022/23301 E. , 2025/15020 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/528 E., 2020/26 K.
+İLK DERECE MAHKEMESİ : Kayseri 4. Ağır Ceza Mahkemesi
+SAYISI : 2018/143 E., 2018/341 K.
+SUÇ: Silahlı terör örgütüne üye olma
+HÜKÜM: TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Oluş, iddia, mahkeme kabulü ve dosya kapsamına göre; sanığın, gizli tanık ...’dan ele geçirilen micro SD kart üzerinde yapılan inceleme sonucunda düzenlenen veri inceleme raporunda "SAY" kodu ile kodlandığının belirtilmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, öncelikle ilgili makamlara yazı yazılarak gizli tanık ...’dan ele geçirilen micro SD kart üzerinde son dönemde yapılan çalışmalar neticesinde sanık hakkında güncel liste bilgilerinin bulunup bulunmadığı hususunun araştırılması ve var ise güncel veri inceleme raporunun dosyaya celp edilmesi, sanık hakkında yargılama aşamasında mevcut olan rapor itibarıyla zümre başkanı ve öğretmen olarak gösterilen kişiler dahil olacak şekilde tespit edilmesi halinde sanık hakkında düzenlenen güncel raporda zümre başkanı, öğretmeni ve vekili olarak gösterilen kişilerin açık kimlik bilgilerinin tespiti ile haklarında FETÖ/PDY silahlı terör örgütü ile iltisaklı soruşturma yürütülüp yürütülmediğinin araştırılarak, soruşturma yürütüldüğünün tespit edilmesi halinde söz konusu dosyaların getirtilip incelenmesi ve mahkeme huzurunda tanık olarak dinlenmelerinin sağlanılması, UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut bilgi olup olmadığının araştırılması, hükümden sonra dosyaya UYAP sistemi üzerinden gelen deliller kapsamında; 02.06.2023 tarihinde gelen- başka dosya şüphelileri ... K. ve ... Ç.'den ele geçirilen dökümanlarda sanığa ait olduğu değerlendirilen bilgilere ilişkin evrakların, 26.09.2018 tarihinde gelen- dijital materyal inceleme raporunun, 17.04.2019 tarihinde gelen- MASAK raporunun ve elde edilecek tüm sair delillerin, 5271 sayılı CMK’nın 217 nci maddesi uyarınca sanık ve müdafiine diyeceklerinin sorulması, var ise sanık hakkında beyanda bulunan şahısların da usulüne uygun olarak tanık sıfatıyla dinlenmeleri sağlandıktan sonra sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerle hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca Tebliğname'ye uygun olarak BOZULMASINA, 5271 sayılı CMK’nın 304. maddesi uyarınca Kayseri 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise bilgi için Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.05.2025 tarihinde oy birliğiyle karar verildi.
