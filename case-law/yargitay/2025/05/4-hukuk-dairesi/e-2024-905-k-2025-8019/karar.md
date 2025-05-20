@@ -1,0 +1,37 @@
+4. Hukuk Dairesi 2024/905 E. , 2025/8019 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+SAYISI: 2023/746 E.- 2023/753 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili ile katılma yoluyla davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I.DAVA
+Davacı vekili dava dilekçesinde; davacının yolcu olduğu araç ile davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 15.04.2019 tarihinde karıştığı çift taraflı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile 50,00 TL sürekli iş göremezlik tazminatı, 25,00 TL geçici iş göremezlik tazminatı ve 25,00 TL geçici bakıcı gideri tazminatı olmak üzere toplam 100,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiz ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla toplam talebini 360.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; eksik evrakla başvuru nedeniyle usulden red kararı verilmesi gerektiğini, maluliyet raporunun hatalı olduğunu, geçici taleplerden davalının sorumlu olmadığını, hesaplamada TRH-2010 Yaşam Tablosu ve %1,65 teknik faizin esas alınması gerektiğini, davacının yolcu olduğu araçta istiap haddinin 2 kişi ile aşıldığını, bu nedenle müterafik kusur indirimi yapılması gerektiğini, davacının yaşı dikkate alındığında sürekli maluliyet tayininin hatalı olduğunu, kusur raporu alınması gerektiğini, faiz talebinin yersiz olduğunu, kabul anlamına gelmemek üzere ancak dava tarihinden itibaren ve yasal faize hükmedilebileceğini ve davacı lehine hükmedilecek vekalet ücretinin 1/5 oranında olması gerektiğini belirterek davanın reddini talep etmiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacı tarafından sunulan 19.12.2022 tarihli maluliyet raporunun usule uygun olduğu, davacıda %5 oranında sürekli maluliyet bulunduğu, hesap raporunun denetime elverişli olduğu gerekçesiyle, başvurunun kısmen kabulüne, toplam 359.975,00 TL tazminatın yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin 25,00 TL geçici iş göremezlik tazminatının reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilinin itiraz başvurusunda bulunması üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacı lehine hükmedilen nispi vekalet ücretinin hatalı olduğu gerekçesiyle davalının itirazlarının vekalet ücreti yönünden kısmen kabulüne karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; eksik evrakla başvuru nedeniyle usulden red kararı verilmesi gerektiğini, maluliyet raporunun hatalı olduğunu, hesaplamada TRH-2010 Yaşam Tablosu ve %1,65 teknik faizin esas alınması gerektiğini, davacının yolcu olduğu araçta istiap haddinin 2 kişi ile aşıldığını, bu nedenle müterafik kusur indirimi yapılması gerektiğini, davacının yaşı dikkate alındığında sürekli maluliyet tayininin hatalı olduğunu, kusur raporu alınmadan karar verilmesinin hatalı olduğunu, uzlaşmanın araştırılması gerektiğini belirterek kararın bozulmasını talep etmiştir.
+Davacı vekili katılma yoluyla temyiz dilekçesinde; davacı lehine hükmedilen vekalet ücretinin hatalı olduğunu, nispi vekalet ücretine hükmedilmesi gerektiğini belirterek kararın bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davacının yolcu olduğu araç ile davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacının tazminat talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına, hesaplama yönteminin yerinde olmasına, hesaplamanın doğru yapılmış olmasına, kusur oranlarının isabetli tespit edilmiş olmasına, vekalet ücretinin doğru hükmedilmiş olmasına ve temyiz olunan kararda belirtilen gerekçelere göre davacı vekilinin tüm, davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2.Davalı vekilinin diğer temyiz itirazları yönünden;
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata yapılması gerekir.
+Somut olayda hükme esas alınan ... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 19.12.2022 tarihli sağlık kurulu raporunda, davacının olay tarihi itibariyle 11 aylık olduğu, trafik kazası sonrası femur kırığı yaşadığı, bu nedenle meydana gelen yaralanmasına bağlı sürekli iş göremezlik oranının %5 olduğu anlaşılmaktadır. Maluliyete konu yaralanmaya ilişkin tüm tedavi evraklarının temin edilerek, rapor hazırlanırken incelenip değerlendirilmek suretiyle, davacının bizzat muayenesi yapılarak en yakın üniversite adli tıp anabilim dalı başkanlığından (önceki rapordan farklı bir yetkili sağlık kuruluşu olmak kaydıyla) davacının olay tarihindeki yaşı da gözetilmek suretiyle yeniden maluliyet raporu alınarak sonuca gidilmesi gerekirken bu hususa uyulmamış olması doğru görülmemiştir.
+
+Şu halde, İtiraz Hakem Heyeti tarafından olay tarihinde yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik, eki cetvel ve listeler ile davacının tüm tedavi evrakı ve raporları temin edilip, davacıyı bizzat muayene etmek suretiyle en yakın üniversite adli tıp anabilim dalı başkanlığından yeni bir heyetten yeniden maluliyet raporu alınarak sonuca gidilmesi gerekirken, yetersiz maluliyet raporunun esas alınarak sonuca gidilmesinin isabetli olmadığı anlaşılmış, kararın bu nedenle bozulması gerekmiştir.
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle katılma yoluyla temyiz eden davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2.Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Aşağıda dökümü yazılı temyiz harcının temyiz eden davacıdan alınmasına,
+Peşin alınan temyiz harcının istek halinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+20.05.2025 tarihinde ...'ın karşı oyu ve oy çokluğuyla karar verildi.
+
+KARŞI OY
+Dosya kapsamından,15.04.2019 tarihli kaza nedeniyle 19.02.2022 tarihinde düzenlenen ve Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerinin esas alındığı, bacak kırığı nedeniyle %5 oranında maluliyeti olduğu tespit edilen davacının bizzat muayene edildiği, 2 adli tıp uzmanı ve 1 ortopedi uzmanı ile 1 romatoloji uzmanını bulunduğu heyetten alınan raporun mevzuata ve usule uygun olduğu yeniden maluliyet raporu alınmasına gerek bulunmadığı görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum.
