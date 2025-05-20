@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2021/19719 E. , 2025/6274 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2013/332 E., 2015/172 K.
+SUÇLAR :Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, düşme
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü;
+1.Sanık ... hakkında bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan, sanık ... hakkında ise resmi belgede sahtecilik suçundan kurulan hükümlere yönelik sanıkların temyiz başvurularının incelenmesinde;
+a.Sanık ...'ın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 23.08.2023 tarihinde öldüğü anlaşılmakla, kamu davalarının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu,
+b.Sanığa yüklenen "resmi belgede sahtecilik" suçunun Kanundaki cezasının türü ve üst sınırına göre 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği,
+Bu itibarla sanıkların temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen ölüm ve dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca Tebliğname'ye kısmen uygun olarak, oy birliğiyle DÜŞMESİNE,
+
+2.Sanık ... hakkında bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan kurulan hükümlere yönelik temyiz başvurusunun incelenmesinde;
+a.Yargıtay Ceza Genel Kurulunun 15.11.2018 tarihli ve 2018/339 Esas, 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma istediğinde bulunmayan sanığın hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu belirtildiğinden; UYAP sisteminden yapılan sorgulamaya göre sanık ...'ın hüküm tarihinde yargı çevresi dışında... Kurumunda bulunduğunun anlaşılması karşısında; savunmasında duruşmalardan vareste tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, kısa kararın okunduğu oturumda hazır edilmeksizin ya da ses ve görüntü bilişim sistemi (SEGBİS) aracılığı ile savunması alınmaksızın hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı CMK'nın 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+
+b.Kabule göre de; 1. İddianamede sevk maddesi olarak 5237 sayılı TCK'nın 142/1.b, 204/1 (2 kez), 158/1.f-son (2 kez), 35, 53 ve 63. maddelerinin uygulanması istenerek kamu davası açıldığı ve tekerrür ile ilgili sevk maddesi yer almadığı halde, 5271 sayılı CMK'nın 226. maddesi uyarınca sanığa ek savunma hakkı verilmeden ve adli sicil kaydı da okunmadan 5237 sayılı TCK'nın 58. maddesi uygulanmak suretiyle savunma hakkının kısıtlanması,
+2. 5237 sayılı TCK'nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının ve hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesine ilişkin 28.06.2014 tarihli Resmi Gazete’de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişikliğin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerinin Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına
+20.05.2025 tarihinde karar verildi.
