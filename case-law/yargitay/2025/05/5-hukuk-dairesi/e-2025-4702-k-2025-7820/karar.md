@@ -1,0 +1,33 @@
+5. Hukuk Dairesi 2025/4702 E. , 2025/7820 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2025/2 Esas, 2025/1 Karar
+
+I. YARGI YERİ BELİRLENMESİNE KONU KARARLAR
+A.İstanbul 27. Asliye Hukuk Mahkemesinin 03.12.2024 Tarihli ve 2024/371 Esas, 2024/508 Karar Sayılı Kararı
+Kaydı düzeltilmek istenen kişinin nüfusa kayıtlı olduğu yerin Menemen/İzmir olması nedeniyle yetkisizlik kararı verilmiştir.
+
+B. Menemen 1. Asliye Hukuk Mahkemesinin 08.01.2025 Tarihli ve 2025/2 Esas, 2025/1 Karar Sayılı Kararı
+Davacının yerleşim yeri adresinin Beşiktaş/İstanbul olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+
+II. GEREKÇE
+A. Uyuşmazlık
+Uyuşmazlık, 5490 sayılı Nüfus Hizmetleri Kanunu’nun (5490 sayılı Kanun) 36 ncı maddesinin birinci fıkrasının a bendi uyarınca nüfus kayıtlarının düzeltilmesi istemine ilişkindir.
+
+B. İlgili Hukuk
+1. Farklı bölge adliye mahkemelerinin yargı çevresinde kalan İlk Derece Mahkemeleri ile Bölge Adliye Mahkemeleri arasındaki yetki ve görev uyuşmazlıklarının giderilmesi isteminin hukuki dayanağı, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 21... nci maddeleri ile 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un (5235 sayılı Kanun) 36 ncı maddesinin üçüncü fıkrasında yer alan düzenlemelerdir.
+
+2. 5490 sayılı Kanun’un “Nüfus davaları” başlıklı 36 ncı maddesinin birinci fıkrasının a bendi.
+
+3. 4721 sayılı Kanun’un “Yerleşim yeri” başlıklı 19 uncu maddesinin birinci fıkrası.
+
+C. Değerlendirme
+Nüfus kaydının düzeltilmesi talebi bakımından dosyanın incelenmesi sonucunda, nüfus kaydı düzeltilmesi istenilenin yerleşim yeri adresinin ve adres kayıt sistemine kayıtlı adresinin bulunmadığı, dosya kapsamında yapılan incelemeden nüfus siciline kayıtlı olduğu yerin ise Menemen/İzmir olduğu anlaşıldığından, uyuşmazlığın Menemen 1. Asliye Hukuk Mahkemesince sonuçlandırılması gerekmektedir.
+
+III. KARAR
+Açıklanan sebeplerle;
+6100 sayılı Kanun’un 21... nci maddeleri ile 5235 sayılı Kanun’un 36 ncı maddesinin üçüncü fıkrası gereğince Menemen 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE,
+20.05.2025 tarihinde oy birliğiyle kesin olarak karar verildi.
