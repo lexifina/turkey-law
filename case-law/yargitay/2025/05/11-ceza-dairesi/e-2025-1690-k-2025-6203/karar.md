@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2025/1690 E. , 2025/6203 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/279 E. 2024/569 K.
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Düşme, mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A.Katılan ...'ye Yönelik Eylemi Nedeniyle Sanık ... Hakkında Kurulan Düşme Hükmüne Yönelik Sanık Müdafiinin; Katılanlar ... ve ...'a Yönelik Eylemleri Nedeniyle Sanıklar Hakkında Kurulan Mahkûmiyet Hükümlerine Yönelik Sanıklar ... ve ... Müdafii ile Sanık ... Müdafiinin Temyizlerinin İncelenmesinde
+Sanıkların üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nin 253 ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği, katılan ... yönünden uzlaşmanın sağlandığı, ancak katılanlar ... ve ... yönünden uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılama sonucunda, katılan ...'ye yönelik eylemi nedeniyle sanık ... hakkında kurulan düşme hükmü yönünden; taraflar arasında uzlaşma sağlandığı cihetle Mahkemece düşme hükmü verilmesinde hukuka aykırılık bulunmadığından ve sanık müdafiinin temyiz istemi yerinde görülmediğinden, katılanlar ... ve ...'a yönelik eylemleri nedeniyle sanıklar hakkında kurulan mahkûmiyet hükümleri yönünden; yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiillerin sanıklar tarafından işlendiğinin tespit edildiği, suç vasfının doğru biçimde belirlendiği, cezaların kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanıklar ... ve ... müdafii ile sanık ... müdafiinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+B.Katılan ...'a Yönelik Eylemleri Nedeniyle Sanıklar Hakkında Kurulan Mahkûmiyet Hükümlerine Yönelik Sanıklar ... ve ... Müdafii ile Sanık ... Müdafiinin Temyizlerinin İncelenmesinde
+İlk uzlaştırma teklifinin yapıldığı tarihten uzlaşmanın sonuçsuz kaldığı tarihe kadar 5271 sayılı CMK'nin 253/21 ve Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 34. maddeleri uyarınca zamanaşımı süresinin durduğu gözetilerek yapılan incelemede;
+Sanıkların yargılama konusu dolandırıcılık eylemi için, 5237 sayılı TCK'nin 157. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanunun 66/1-e ve 67/4. maddeleri gereği öngörülen 12 yıllık olağanüstü zamanaşımı süresinin, uzlaştırma işlemi nedeniyle ... süre de eklendiği hâlde, 09.04.2013 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanıklar ... ve ... müdafii ile sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki ...'a yönelik eylemleri nedeniyle açılan kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğnameye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.05.2025 tarihinde karar verildi.
