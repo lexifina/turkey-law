@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2025/1655 E. , 2025/4153 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dava, alacaklının İİK’nın 99. maddesine dayalı istihkak iddiasının reddi talebine ilişkindir. Mahkemece, borçluya ait banka hesabında bulunan paranın haczedilmesi nedeniyle mülkiyet karinesinin aksini ispat yükünün davalı 3. kişide olduğu, davalı 3.kişi tarafından sunulan dekontun açıklama kısmının iddianın ispatı için yeterli olmadığı, karinenin aksinin kesin ve inandırıcı delillerle ispat edilemediği gerekçesi ile davanın kabulü ile haczin kaldırılmasına karar verilmiş, karara karşı davalı 3. kişi istinaf yoluna başvurmuştur.
+Bölge Adliye Mahkemesince, geçerli bir istihkak iddiası olmadığı gerekçesi ile davanın usulden reddine karar verilmesi üzerine karar davacı vekili tarafından temyiz edilmiştir.
+Hemen belirtilmelidir ki; istihkak davalarında geçerli bir icra takibinin bulunması dava şartıdır ve yargılamanın her aşamasında re’sen gözetilmelidir.
+Dosyadaki bilgi ve belgelerden; Küçükçekmece 3. İcra Hukuk Mahkemesi’nin 19.07.2023 gün 2023/484 Esas, 2023/548 Karar sayılı kararı ile; dayanak icra takibinin iptaline karar verilmiş, karar 20.11.2023 tarihinde kesinleşmiştir.
+Takibin iptali kararının kesinleşmesi üzerine, borçlu hakkındaki takibin ve haczin geçerliliği ortadan kalktığı için dava konusuz kalmıştır. Bu nedenle, konusuz kalan davada karar verilmesine yer olmadığına, maktu karar ve ilam harcı ile yargılama giderleri ve nispi vekâlet ücretinin davanın açılmasına neden olan tarafa yükletilmesine karar verilmesi gerekir. Bu husus dikkate alınmadan yazılı biçimde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ : Davacı/alacaklının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nın 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nın 373/2. maddeleri uyarınca (BOZULMASINA), peşin alınan temyiz harcının istek halinde ilgiliye iadesine,
+dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 21.05.2025 gününde oy birliği ile karar verildi.
