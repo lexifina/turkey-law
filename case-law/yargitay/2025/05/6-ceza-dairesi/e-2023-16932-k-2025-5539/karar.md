@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2023/16932 E. , 2025/5539 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Silahla yağma
+HÜKÜMLER : Esastan ret, düzeltilerek esastan ret
+TEBLİĞNAME GÖRÜŞÜ : Ret - Onama
+
+Sanık ... ve müdafiinin yokluğunda verilen Sakar Bölge Adliye Mahkemesinin 19.12.2022 tarihli karar eteğinde, " ...kararın tebliğinden itibaren 15 gün içerisinde hükmü veren Dairemize bir dilekçe verilmesi ya da zabıt katibine beyanda bulunup tutanak düzenlettirilip Hakime onaylatma veya bir başka ilk derece mahkemesi ya da Bölge Adliye Mahkemesi Ceza Dairesi aracılığı ile dilekçe gönderilmek, ilgilinin cezaevinde bulunması halinde ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak veya bu hususta dilekçe vermek suretiyle, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca Yargıtay ilgili ceza dairesi nezdinde TEMYİZ kanun yolu açık olmak üzere, hükmün temyiz edilmemesi halinde kesinleşeceği ve infaza verileceği hususu bildirilerek..." denildiği ve Kanun'un 295/1. maddesindeki ek yedi (7) günlük süreden hiç söz edilmediği için, yanıltma nedeniyle; temyiz isteminde sebep bildirmeyen sanık ... müdafiine ve sanığa "...gerekçeli kararın tebliğinden itibaren yedi (7) gün içerisinde gerekçelerini bildirmemeleri halinde, temyiz başvurusunun sebep yokluğundan ret edileceği..." ihtarını içerir tebligat yapılarak, tebliğ belgesi ve sunulmaları halinde temyiz dilekçeleri de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca takdîren Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,21.05.2025 tarihinde oy birliğiyle karar verildi.
