@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2025/2809 E. , 2025/4229 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+TARİHLERİ : 13.11.2024-10.01.2025 (Ek Karar)
+
+Borçlular : ...Teknolojileri San.Tic.Ltd.Şti., (İflas Nedeniyle) Tasfiye ... Teknolojileri Sanayi Ve ... Şirketi
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/3. kişi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+02.03.2005 tarih ve 5311 sayılı Kanun'un 24. maddesi ile değişik 2004 sayılı İİK'nın 363/1. maddesine göre; istinafı kabil olan icra mahkemesi kararlarına karşı, ait olduğu alacak, hak veya malın değer veya miktarı 1.000,00 TL’yi geçmesi şartıyla istinaf yoluna başvurulabilir. Anılan hükümdeki kesinlik sınırının, aynı Kanunun ek (1). maddesi dikkate alındığında, 01.01.2024 tarihinden itibaren 66.090,00 TL, 01.01.2025 tarihinden itibaren de 95.000,00 TL olarak uygulanması gerekmektedir.
+Somut olayda, davacının (3. kişi) icra mahkemesine başvurduğu, İstanbul 45. İcra Hukuk Mahkemesinin 02.07.2024 tarih ve 2023/620 E.-2024/416 K. sayılı kararı ile dava konusuz kaldığından karar verilmesine yer olmadığına karar verildiği, davacı (3. kişi) tarafından, ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesinin 13.11.2024 tarih ve 2024/2329 E.-2024/2120 K. sayılı kararı ile istinaf başvurusunun İİK’nın 363/1. ve 365/3. maddeleri gereğince usulden reddine kesin olmak üzere karar verildiği, bu kararın temyiz edilmesi üzerine; Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
+Temyize konu uyuşmazlık, davacı (3. kişi) aleyhine hükmedilen vekalet ücreti ile yargılama giderlerine ilişkin olup, İlk Derece Mahkemesinin karar tarihine göre yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından İİK’nın 363/1. ve 365/1-son maddeleri gereğince istinaf isteminin reddi kararı doğru olup, anılan Bölge Adliye Mahkemesinin temyiz talebinin reddine ilişkin son kararının onanması gerekmiştir.
+SONUÇ :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesinin temyiz talebinin ESAS NO :2025/...
+
+reddine dair son kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca (ONANMASINA), alınması gereken 615,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 21.05.2025 tarihinde oy birliğiyle karar verildi.
