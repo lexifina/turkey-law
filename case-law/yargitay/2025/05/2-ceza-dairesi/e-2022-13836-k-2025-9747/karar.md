@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2022/13836 E. , 2025/9747 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2569 E., 2021/1507 K.
+SUÇ : Hırsızlık
+HÜKÜM : Hükmün kaldırılarak yeni hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında hırsızlık suçundan ilk derece mahkemesince 5271 sayılı Kanun'un 223/3-d maddesi uyarınca ceza verilmesine yer olmadığına karar verildiği, kararın istinaf edilmesi üzerine Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesi tarafından sanık hakkında 5237 sayılı Kanun'un 142/1-a, 168/2 ve 62. maddeleri uygulanmak suretiyle neticeten 1 yıl 3 ay hapis cezası ile cezalandırılmasına ilişkin verilen kararın; 5271 sayılı Ceza Muhakemeleri Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin; suç kastının olmadığına, hataya düştüğüne, zararı giderdiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyete dair karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile Tebliğname'ye uygun olarak HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Akçadağ Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gazintep Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.05.2025 tarihinde oy birliğiyle karar verildi.
