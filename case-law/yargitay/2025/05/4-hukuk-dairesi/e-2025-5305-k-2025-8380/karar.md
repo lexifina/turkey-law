@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2025/5305 E. , 2025/8380 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/1566 Değişik İş - 2024/1658 Karar
+
+İtiraz Hakem Heyeti kararı davacı vekili ve katılma yoluyla davalı vekili tarafından temyiz edilmekle yapılan ön inceleme sonucunda gereği düşünüldü:
+1. Davacı vekilinin temyizi yönünden;
+7201 sayılı Tebligat Kanunu'nun 7/a maddesinde elektronik yolla tebligatın, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılacağı hüküm altına alınmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun/HMK) 361/1 hükmü uyarınca bölge adliye mahkemesince verilen kararlara karşı tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabilir. Temyiz dilekçesinin süresinden sonra verilmesi hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-c hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+İtiraz Hakem Heyeti kararı davacı vekilinin KEP adresine 02.12.2024 tarihinde ulaşmış, bu tarihi izleyen beşinci günün sonu olan 07.12.2024 tarihinde tebliğ edilmiş sayılmış, davacı tarafından verilen temyiz dilekçesi ise yasal süre geçirildikten sonra 27.12.2024 tarihinde UYAP üzerinden gönderilmiştir.
+2. Davalı vekilinin katılma yoluyla temyizi yönünden;
+Davalı vekili kararın kendisine tebliği üzerine süresinde temyiz isteminde bulunmayıp sonradan davacı vekilinin temyizine katılmak suretiyle temyiz dilekçesi vermiştir. Katılma yoluyla temyiz asıl temyiz talebine bağlıdır. Diğer bir deyişle; katılma yoluyla temyizin incelenebilmesi için; karşı tarafın usulüne uygun, süresinde ve temyizi kabil bir kararın varlığı gerekir. Somut olayda davacı vekilinin temyiz istemi süreden reddedildiğinden ve usulüne uygun bir temyizin varlığından söz edilemeyeceğinden davalı vekilinin temyiz dilekçesinin de reddi gerekmiştir.
+KARAR
+1. Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin süreden REDDİNE,
+2. Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin REDDİNE,
+Peşin alınan temyiz harcının istek halinde davacıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+22.05.2025 tarihinde oy birliğiyle karar verildi.
