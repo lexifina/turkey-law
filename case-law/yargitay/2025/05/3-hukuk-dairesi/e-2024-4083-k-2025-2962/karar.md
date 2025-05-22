@@ -1,0 +1,29 @@
+3. Hukuk Dairesi 2024/4083 E. , 2025/2962 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2019/76 E., 2019/446 K.
+
+Mahkemece bozmaya uyularak verilen karar, davalılardan ... A.Ş. vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili; müvekkilinin üzerinde bağ evi bulunan taşınmazının 28.07.2009 tarihinde davalı .... çalışanlarının baz istasyonunu tamir etmek için çalışma yaptıkları sırada yandığını, müvekkilinin Kahramanmaraş 2. Asliye Hukuk Mahkemesinde 2009/197 D.iş dosyası ile tespit yaptırdığını, bilirkişi raporu ile bitkisel zararının 3.273,00 TL olduğunun tespit edildiğini, taşınmazın değer kaybına uğradığını, müvekkilinin meyve ağaçlarının semerelerinden yararlanamadığını, yangın neticesinde zararın 100.000,00 TL olduğunu ileri sürerek; fazlaya ilişkin hakları saklı olmak üzere, 10.000,00 TL manevi, 15.000,00 TL maddi tazminatın yangın tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini istemiş, 06.09.2011 tarihli celsede, ... Ltd. Şti. aleyhine açtıkları davadan feragat ettiklerini bildirmişlerdir.
+II. CEVAP
+1.Davalı ... A.Ş. vekili; Mahkemenin yetkili olmadığını, olay yerinden çok uzakta bulunan baz istasyonunda çalışmalar tamamlandıktan sonra yangının başladığını, yangını uzaktan gören müvekkili şirketin taşeron şirketi çalışanlarınca itfaiyeye haber verildiğini ve yangının söndürülmesinin sağlandığını, ceza dosyasında yapılan yargılama sonucunda, yangına ...'e ait olan baz istasyonunun ve müvekkili şirketin taşeron şirketi çalışanlarının sebep olmadığının anlaşıldığını, bilirkişi raporuna itiraz ettiklerini savunarak, davanın reddini istemiştir.
+2.Davalı ....; yangına sebebiyet verdiği iddia olunan şahısların müvekkili şirketin çalışanları olmadığını, bilirkişi raporuna itiraz ettiklerini savunarak, davanın reddini istemiştir.
+III. MAHKEME KARARI
+Mahkemenin 11.02.2014 tarihli kararıyla; davalı ... Ltd. Şti. aleyhine açılan davanın feragat nedeniyle reddine, davalı ... A.Ş. aleyhine açılan davanın reddine, davalı ... aleyhine açılan davanın kısmen kabulüne, 3.273,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'den alınarak davacıya verilmesine, manevi tazminat talebinin reddine karar verilmiş; karar, taraf vekillerince temyiz edilmiştir.
+IV. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+1.Dairemizce verilen 12.03.2018 tarihli ilamla; bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmediği belirtilerek, Mahkemece, delil tespiti dosyasında yer alan bilirkişi raporuna dayanılarak (yeniden keşif ve bilirkişi incelemesi yapılmaksızın) karar verildiği, işbu rapora davalılar tarafından itiraz edildiği, Mahkemece gerçek zarar miktarının araştırılması için ziraat mühendisi bilirkişiden bilimsel verilere dayalı, denetime açık rapor alınarak oluşacak sonuca göre bir karar verilmesi gerektiği, ... A.Ş. çalışanlarının ... A.Ş.ye ait baz istasyonunun tamirini yaptıkları sırada baz istasyonunun bulunduğu elektrik direğinde patlama olduğu ve yangının çıktığı, dosyada yeralan ... EDAŞ yazısından, hattın ... A.Ş. ve ... A.Ş. tarafından işletildiğinin anlaşıldığı, bu durumda olay nedeniyle doğan zarardan iki davalının da sorumlu tutulması gerektiği, davalılar arasında yapılan ve sorumlulukların paylaşımını içeren sözleşmelerin davacıyı bağlamasının mümkün olmadığı gerekçesiyle, karar davacı yararına bozulmuştur.
+2.Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; ziraat mühendisi bilirkişiden alınan rapor ile yangın sebebiyle davacıya ait taşınmazda oluşan zararın 5.237,22 TL olduğunun tespit edildiği gerekçesiyle; davalı ... Ltd. Şti. aleyhine açılan davanının feragat nedeniyle reddine, davalı ... ve ... A.Ş. aleyhine açılan davanın kısmen kabulüne, 5.237,22 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, manevi tazminat talebinin reddine karar verilmiş; karara karşı, süresi içine davalılardan ... A.Ş. vekili temyiz isteminde bulunmuştur.
+V. TEMYİZ
+A.Temyiz Sebepleri
+Davalı ... vekili; dava konusu taşınmazda meydana gelen yangında müvekkili şirkete izafe edilebilecek herhangi bir kusurun bulunmadığını, yangının çıktığı sırada çalışma yapanların müvekkili şirketin çalışanları olmadığını, kabul anlamına gelmemek kaydıyla mezkur zararın vücuda gelmesinde davacının herhangi bir ihmal ve sorumluluğunun bulunup bulunmadığının da araştırılması gerektiğini, yargılamanın hiçbir safhasında yangının neden çıktığının tam ve kesin olarak tespit edilemediğini ifade ederek; kararın bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; baz istasyonunun bulunduğu elektrik direğindeki patlama sonucu meydana gelen yangın nedeniyle oluşan zararın tazmini istemine ilişkindir.
+Temyize konu edilen Mahkeme kararının; uyulan bozma ilamında gösterildiği şekilde inceleme ve araştırma yapılarak, yine bozma ilamında belirtilen hukuki esaslar gereğince verildiği, alınan bilirkişi raporunun denetime elverişli ve hüküm vermeye yeterli olduğu anlaşılmakla, davalı ... vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Mahkeme kararının ONANMASINA,
+Aşağıda yazılı bakiye temyiz harcının temyiz edene yükletilmesine,
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Muhakemeleri Kanunu'nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere,
+22.05.2025 tarihinde oy birliğiyle karar verildi.
