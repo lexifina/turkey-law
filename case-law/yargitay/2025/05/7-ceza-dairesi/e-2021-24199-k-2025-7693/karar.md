@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2021/24199 E. , 2025/7693 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/497 E., 2021/40 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+SUÇ TARİHLERİ :
+HÜKÜM : Mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kanun iadesi üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü: Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir. 30.10.2015 tarihli eylemle ilgili olarak 11.11.2015 tarihinde iddianame düzenlendiği, 28.12.2015 tarihli eylemle ilgili olarak 11.01.2016 tarihinde iddianame düzenlendiği anlaşılmakla, 11.11.2015 tarihli iddianame nedeniyle hukukî kesinti gerçekleştiğinden, 28.12.2015 tarihli eylemin 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 43. maddesi kapsamında kalmadığı ve ayrı hüküm kurulması gerekirken zincirleme suç hükümlerine göre hüküm kurulması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır. Gerekçeli karar başlığında "28.12.2015" tarihli suç tarihinin yazılmaması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir. Nazilli 1. Asliye Ceza Mahkemesinin, 26.05.2016 tarihli ve 2015/983 Esas, 2016/574 Karar sayılı kararı ile sanık hakkında kurulan mahkûmiyet hükmünde 5237 sayılı Kanun'un 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması ve bu kararın yalnızca sanık tarafından temyiz edilmiş olması nedeniyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 326. maddesinin son fıkrası uyarınca kazanılmış hak gözetilerek kanun iadesi üzerine kurulan hükümde 5237 sayılı Kanun'un 58. maddesi uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi hukuka aykırı bulunmuş ise de, bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+Açıklanan nedenlerle, sanığın temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi gereği hüküm fıkrasından tekerrür hükümlerinin uygulanmasına ilişkin 12 numaralı paragrafın çıkartılması suretiyle hükmün, Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 22.05.2025 tarihinde karar verildi.
