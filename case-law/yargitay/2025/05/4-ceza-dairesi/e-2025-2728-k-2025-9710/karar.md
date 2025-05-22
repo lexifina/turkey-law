@@ -1,0 +1,32 @@
+4. Ceza Dairesi 2025/2728 E. , 2025/9710 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2023/115 E., 2023/457 K.
+SUÇ : İmar kirliliğine neden olma
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+İmar kirliliğine neden olma suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 184/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve cezasının aynı Kanun'un 58. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine dair ... 2. Asliye Ceza Mahkemesinin 14.09.2023 tarihli ve 2023/115 Esas, 2023/457 Karar sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 06.03.2025 gün ve 2025/20142 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+"Benzer bir olaya ilişkin Yargıtay 10. Ceza Dairesinin 28/12/2017 tarihli ve 2017/7764 esas, 2017/7536 karar sayılı ilamında, "... sanık hakkında tekerrür hükümlerinin uygulanmasına dair hüküm fıkrasının karardan çıkartılmasına dair anılan Mahkemenin 11/08/2017 tarihli ve aynı esas sayılı ek kararına karşı yapılan itirazın reddine ilişkin mercii ... 11. Ağır Ceza Mahkemesinin 08/09/2017 tarihli ve 2017/851 değişik iş sayılı kararının, Mahkemece hükmün kesinleşmesinden sonra ek kararla hükümde değişiklik yapılamayacağı cihetle, hukuki değerden yoksun olduğu..." şeklinde belirtildiği üzere, sanık hakkındaki cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin hükmün kaldırılmasına dair ... 2. Asliye Ceza Mahkemesinin 15/12/2023 tarihli ve 2023/115 esas, 2023/457 sayılı ek kararının hukuki değerden yoksun ve yok hükmünde olduğu değerlendirilerek yapılan incelemede;
+5237 sayılı Kanun’un 58/1-2. madde ve bentlerinde yer alan “(1) Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi halinde, tekerrür hükümleri uygulanır.(2) Tekerrür hükümleri, önceden işlenen suçtan dolayı; a) Beş yıldan fazla süreyle hapis cezasına mahkûmiyet halinde, bu cezanın infaz edildiği tarihten itibaren beş yıl, b) Beş yıl veya daha az süreli hapis ya da adlî para cezasına mahkûmiyet halinde, bu cezanın infaz edildiği tarihten itibaren üç yıl, Geçtikten sonra işlenen suçlar dolayısıyla uygulanmaz.” şeklindeki düzenleme nazara alındığında;
+Dosya kapsamına göre, ... 2. Asliye Ceza Mahkemesince tekerrüre esas alınan ... 16. Asliye Ceza Mahkemesinin 13/04/2016 tarihli ve 2015/85 esas, 2016/339 sayılı kararına konu kamu malına zarar verme suçundan hükmedilen erteli 5 ay hapis cezasına ilişkin kararın 21/04/2016 tarihinde kesinleştiği ve belirlenen 1 yıllık denetim süresinin sonu olan 21.04.2017 tarihinde infaz edildiği, incelemeye konu ... 2. Asliye Ceza Mahkemesinin 14/09/2023 tarihli kararına konu suçun ise 5237 sayılı Kanun'un 58/2-b bendinde düzenlenen 3 yıllık süreden sonra 28.09.2022 tarihinde işlendiği ve bu sebeple ... 16. Asliye Ceza Mahkemesinin 13/04/2016 tarihli kararının tekerrüre esas alınamayacağı ve sanığın adli sicil kaydında başkaca tekerrüre esas alınabilecek nitelikte ilâmın da bulunmadığı cihetle, sanık hakkında tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir." şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+5237 sayılı Kanun’un “Suçta tekerrür ve özel tehlikeli suçlular.” başlıklı 58. maddesinde;
+“(1) Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi hâlinde, tekerrür hükümleri uygulanır. Bunun için cezanın infaz edilmiş olması gerekmez.
+(2) Tekerrür hükümleri, önceden işlenen suçtan dolayı;
+a) Beş yıldan fazla süreyle hapis cezasına mahkûmiyet hâlinde, bu cezanın infaz edildiği tarihten itibaren beş yıl,
+b) Beş yıl veya daha az süreli hapis ya da adlî para cezasına mahkûmiyet hâlinde, bu cezanın infaz edildiği tarihten itibaren üç yıl,
+Geçtikten sonra işlenen suçlar dolayısıyla uygulanmaz.
+(3) Tekerrür hâlinde, sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezası ile adlî para cezası öngörülmüşse, hapis cezasına hükmolunur.
+(4) Kasıtlı suçlarla taksirli suçlar ve sırf askerî suçlarla diğer suçlar arasında tekerrür hükümleri uygulanmaz. Kasten öldürme, kasten yaralama, yağma, dolandırıcılık, uyuşturucu veya uyarıcı madde imal ve ticareti ile parada veya kıymetli damgada sahtecilik suçları hariç olmak üzere; yabancı ülke mahkemelerinden verilen hükümler tekerrüre esas olmaz.
+(5) Fiili işlediği sırada onsekiz yaşını doldurmamış olan kişilerin işlediği suçlar dolayısıyla tekerrür hükümleri uygulanmaz.
+(6) Tekerrür hâlinde hükmolunan ceza, mükerrirlere özgü infaz rejimine göre çektirilir. Ayrıca, mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanır.
+(7) Mahkûmiyet kararında, hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağı belirtilir." hükümlerine yer verilmiştir.
+Bu kapsamda Yerel Mahkemenin 14.09.2023 tarihli kararıyla dosyadan el çektikten sonra vermiş olduğu kararda değişiklik yapamayacağı, bu nedenle 15.12.2023 tarihli ek kararın hukuki değerden yoksun olduğu belirlenerek yapılan değerlendirmede; sanığın tekerrüre esas alınan önceki mahkûmiyetinin 1 yıl erteli hapis cezası olması ve ertelemeye bağlı denetim süresinin sonu itibarıyla 3 yıllık sürenin, incelemeye konu dosyadaki suç tarihinden önce dolması ve sanığın tekerrüre esas başka bir mahkûmiyetinin de bulunmadığının anlaşılması karşısında, yasal koşulları oluşmadığı halde, mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi Kanuna aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Sanık hakkında imar kirliliğine neden olma suçundan kurulan hükme ilişkin ... 2. Asliye Ceza Mahkemesinin 14.09.2023 tarihli ve 2023/115 Esas, 2023/457 Karar sayılı kararının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3.5271 sayılı Kanun'un 309/4-(d) bendi uyarınca karardaki hukuka aykırılık, hükmün Yargıtay tarafından düzeltilmesini gerektirmekle; hüküm fıkrasında yer alan tekerrür hükümlerinin uygulanmasına ilişkin bölümlerin hükümden ÇIKARILMASINA, karardaki diğer hususların olduğu gibi bırakılmasına,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+22.05.2025 tarihinde karar verildi.
