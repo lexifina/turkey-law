@@ -1,0 +1,17 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/945 Esas
+KARAR NO: 2025/415
+DAVA: Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 05/12/2024
+KARAR TARİHİ : 22/05/2025
+
+DAVA:Talep Eden Vekili 24/05/2023 Tarihli Talep Dilekçesinde Özetle; Keşideci ------- bedelli çekin uhdesinde iken kaybolduğunu, çeklerin çalınmış veya kaybolmuş olabileceğini çeklerin üçüncü şahıslar tarafından kullanılması ihtimalinin bulunduğunu, kötü niyetli üçüncü şahısların eline geçmesi halinde telafisi imkansız zararlar doğabileceğini belirterek çeklerin iptaline, ayrıca ihtiyati tedbir yolu ile bankaya ibraz edilmelerinin önlenmesine karar verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE KANAAT :Dava, hukuki niteliği itibariyle TTK'nın 818/s madde hükmü delaletiyle, aynı kanunun 757.madde hükümlerinde belirtilen zayi nedeniyle çekin iptali isteğine ilişkindir. Davacı vekili, 22.05.2025 tarihli feragat dilekçesi ile dosyadan feragat ettiklerini, feragat nedeniyle davanın reddine karar verilmesini talep etmiştir. Davacı vekilinin vekaletnamesinde davadan feragat yetkisinin bulunduğu anlaşılmıştır. Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir(HMK m.307). Feragat, dilekçeyle veya yargılama sırasında sözlü olarak yapılabileceği gibi, hüküm ifade edebilmesi de karşı tarafın ve mahkemenin muvafakatine bağlı değildir, ancak feragat kayıtsız ve şartsız olmalıdır(HMK m.309). Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir(HMK m.310) ve kesin hüküm gibi hukuki sonuç doğurur(HMK m.311). Vekilin davadan feragat etmesi halinde, bu konuda vekaletnamesinde özel yetki bulunmalıdır(HMK m.74). Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan yargılama sonunda; toplanan deliller, feragat, iddia ve beyanlar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı vekilinin feragat beyanı ile kayıtsız ve şartsız olarak yargılama sırasında davasından feragat ettiğini bildirdiğinden, feragat beyanının yasal şartları taşıdığı, görülmekle feragat nedeniyle davanın reddine karar verilmesi gerektiği sonuç ve vicdani kanaatine varılarak aşağıdaki şekilde hüküm tesis edilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda ayrıntılı olarak açıklandığı üzere;
+1-Davanın feragat nedeniyle REDDİNE,
+2-Harçlar kanununa göre 1/3 oranında alınması gerekli 142,54 TL harcın, davacı tarafça dava açılırken dosyaya yatırılan 427,60 TL harçtan mahsubu ile arta kalan bakiye 285,06 TL'nin karar kesinleştiğinde ve talep halinde davacıya iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Artan gider avansının karar kesinleştiğinde HMK Gider Avansı Tarifesinin 5. Maddesi uyarınca yatıran tarafa iadesine,
+Dair, davacı vekilinin yokluğunda gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içinde Mahkememize veya Mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile-------- Adliye Mahkemesi'ne istinaf yasa yolunun açık olduğu, istinaf dilekçesinde istinaf yoluna başvuru konusu edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, istinaf yoluna başvurulmasının İİK'nın 36. maddesi saklı kalmak kaydıyla kararın icrasını durdurmayacağı, süresi içerisinde karara karşı istinaf yoluna başvurulmaması halinde hükmün kesin hüküm ve kesin delil oluşturacağı açıklanmak suretiyle açık duruşmada verilen karar açıkça okunup usulen anlatıldı.22/05/2025
