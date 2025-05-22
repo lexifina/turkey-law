@@ -1,0 +1,14 @@
+{
+  "court": "Adana Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "chamber_as_listed": "Adana Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "esas_no": "2024/943",
+  "karar_no": "2025/855",
+  "decision_date": "2025-05-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1143619900",
+  "source_id": "1143619900",
+  "source_sha256": "079aadf6ad097c4b27a04cb775f9b3cb98ac6256f5ed65f7350afe5610b2d38b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1143619900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
