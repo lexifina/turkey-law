@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/3379 E. , 2025/9734 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/818 E., 2020/872 K.
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Beraat kararı verilmek suretiyle düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Katılan kurum vekilinin temyiz isteminin kamu malına zarar verme suçundan kurulan beraat hükmüne yönelik olduğu belirlenerek yapılan incelemede;
+Sanığın kamu malına zarar verme suçundan ilk derece mahkemesince mahkûmiyetine karar verildiği, kararın istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesi tarafından hükmün kaldırılarak sanığın 5271 sayılı Kanun'un 223/2-a maddesi uyarınca beraatine ilişkin verilen kararın; 5271 sayılı Ceza Muhakemeleri Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı CMK’nın 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin; kurumun zararının oluştuğuna, tutanakta çitlerin zarar gördüğünün belirtildiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kamu malına zarar verme suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, beraate dair karar hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Ankara 6. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.05.2025 tarihinde oy birliğiyle karar verildi.
