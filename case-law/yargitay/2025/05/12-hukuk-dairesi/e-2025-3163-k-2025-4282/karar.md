@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/3163 E. , 2025/4282 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı İlk Derece Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Malatya 1. İcra Hukuk Mahkemesi'nin 22/02/2024 tarih ve 2023/230 E. 2024/82 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, İlk Derece Mahkemesince istinaf başvurusunun süreden reddine dair ek karar verildiği, iş bu ek karara karşı istinaf yoluna başvurulması üzerine Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 01/10/2024 tarih ve 2024/856 E. 2024/1505 K. sayılı kararı ile mahkemenin ek kararının kaldırılmasına, ücreti vekalete yönelik istinaf başvurusunun usulden, sair iddialar yönündeki istinaf başvurusunun ise süre yönüyle reddine karar verildiği, bu karara karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 08/01/2025 havale tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak temyizden feragat ettiği anlaşılmakla, temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ : Davacı vekilinin temyiz isteminin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366 ve 349/2. maddeleri uyarınca (REDDİNE), 22.05.2025 gününde oybirliğiyle karar verildi.
