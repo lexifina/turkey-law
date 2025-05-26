@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2025/4321 E. , 2025/9918 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/912 E., 2025/456 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+KARARLAR : Bozma, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, bozma
+
+Sanık ... hakkında hırsızlık ve iş yeri dokunulmazlığının ihlâli suçlarından verilen bozma kararlarının temyizinin kabil olmadığından bahisle verilen temyiz isteminin reddine dair 03.03.2025 tarihli ek karara yönelik sanık ... müdafiinin temyiz talebinde bulunmadığı gözetilerek yapılan incelemede;
+I.Sanık ... hakkında iş yeri dokunulmazlığının ihlâli suçundan verilen hükme ilişkin olarak;
+5271 sayılı CMK'nın 286/1. maddesinde düzenlenen, ''Bölge adliye mahkemesi ceza dairelerinin bozma dışında kalan hükümleri temyiz edilebilir.'' şeklindeki düzenleme karşısında sanık ... hakkında verilen bozma kararlarının; sanık ...'e ilişkin olarak ise, 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanıklar müdafileri ve sanık ...'in temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II.Sanık ... hakkında hırsızlık suçundan verilen hükme ilişkin olarak ise;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin "somut delil olmadığına", sanığın temyiz isteminin ise "beraatine" yönelik olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK'nın 193. maddesi hükmüne aykırı olarak, aynı Kanun'un 147 ve 191. maddeleri uyarınca sanığın sorgusu yapılmadan ve savunması alınmadan mahkûmiyet hükmü kurulması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun'un 302/2. maddesi gereği, Tebliğname'ye uygun olarak BOZULMASINA, aynı Kanun'un 304/2-a maddesi uyarınca bozma nedeni de dikkate alınarak gereği için dosyanın Nizip 2. Asliye Ceza Mahkemesine, kararın bir örneğinin de Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.05.2025 tarihinde oy birliğiyle karar verildi.
