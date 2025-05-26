@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2025/1935 E. , 2025/6587 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ordu 2. Ağır Ceza Mahkemesiyle Trabzon 1. Ağır Ceza Mahkemesi ve Denizli 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Ordu 2. Ağır Ceza Mahkemesinin, Denizli 6. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı vermesi üzerine olumsuz yetki uyuşmazlığının doğduğu ve Denizli 6. Ağır Ceza Mahkemesinin, 11.12.2024 tarihli ve 2024/812 Esas, 2024/639 sayılı ikinci kez verilen yetkisizlik Kararının hukuki değerden yoksun ve yok hükmünde olduğu tespit edilmekle gereği düşünüldü:İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Trabzon 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 2. Ağır Ceza Mahkemesinin, 16.10.2024 tarihli ve 2024/385 Esas, 2024/333 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA, Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.05.2025 tarihinde karar verildi.
