@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/3878 E. , 2025/9976 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/404 E., 2020/1130 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk Derece Mahkemesi kararı kaldırılarak yeni hüküm tesisi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin; kararın usul ve yasaya aykırı olduğuna, savunmalarının mahkemede ve savcılıkta özet olarak geçirildiğine ve söylediklerinin tam olarak anlaşılmadan zapta geçildiğine, beyanlarına itibar edilmediğine, müştekinin yaşına bakılarak kendisi genç olduğu değerlendirilerek hüküm kurulduğuna, atılı suçu işlemediğine ve İnsan Hakları Avrupa Sözleşmesi ile Medeni ve Siyasi Haklar Sözleşmesine ilk derece mahkemesi ve Sakarya Bölge Adliye Mahkemesince uyulmadığına yönelik olduğu belirlenerek yapılan incelemede;
+Tüm aşamalarda suçlamayı kabul etmeyen sanığın, katılanını soyut iddiası dışında, atılı suçu işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil olmadığı hâlde beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı CMK'nın 304/2. maddesi uyarınca bozma nedeni de dikkate alınarak yeniden incelenmek ve hükmün verilmek üzere dosyasının Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.05.2025 tarihinde oy birliğiyle karar verildi.
