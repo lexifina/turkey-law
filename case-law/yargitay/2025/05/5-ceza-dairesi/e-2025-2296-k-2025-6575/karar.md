@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2025/2296 E. , 2025/6575 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesiyle Diyarbakır Bölge Adliye Mahkemesi 5. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara Bölge Adliye Mahkemesi 7. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 06.07.2023 tarihli ve 2022/1054 Esas, 2023/1759 sayılı YETKİSİZLİK kararının oy birliğiyle KALDIRILMASINA, Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.05.2025 tarihinde karar verildi.
