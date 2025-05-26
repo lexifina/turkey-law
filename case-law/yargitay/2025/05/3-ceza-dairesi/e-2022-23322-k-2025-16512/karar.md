@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2022/23322 E. , 2025/16512 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/728 E., 2020/1150 K.
+İLK DERECE MAHKEMESİ : Kayseri 2. Ağır Ceza Mahkemesi
+SAYISI : 2019/237 E., 2019/246 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM: TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9, 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Öncelikle sanığın tüm görev yaptığı yerler itibariyle hakkında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının saptanıp, varsa buna ilişkin bilgi ve belgeler ile yine tüm görev yaptığı yerleri kapsayan baz istasyonunu gösterir HTS kayıtlarının “0” saniyeli çağrılar da dahil olmak üzere BTK’dan getirtilerek, bu belgeler ile dosyada mevcut sanığın mahrem imam tarafından örgütsel irtibatı sağlamak amacıyla ankesör/sabit hatlardan periyodik ya da ardışık olarak arandığını gösteren HTS inceleme tutanağı üzerinde yaptırılacak bilirkişi incelemesi sonucunda “gerçekleştirilen arama sayısı, aramaların ardışık ya da periyodik olup olmadığı, aramaların gerçekleştirildiği saatler, konuşma süreleri, farklı ankesörlü telefonlardan aranıp aranmadıkları, ardışık aramaya dahil olan şahısların aynı kuvvete mensup ve aynı rütbede olup olmadıkları, aramaları gizlemek için herhangi bir şifreleme yönteminin kullanılıp kullanılmadığı” hususlarını gösterir bağımsız ve tarafsız bilirkişiden bilirkişi raporunun düzenlettirilmesi, ayrıca sanıkla birlikte ardışık arandığı tespit edilen şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlenerek şahısların tüm aşama ifadelerinin getirtilip tanık olarak dinlenmelerinin sağlanması ve UYAP’ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak, sanık hakkında başkaca bir beyan yahut ifade bulunup bulunmadığı da araştırılıp, varsa bu beyan yahut ifadelerin aslı veya onaylı suretlerinin getirtilmesi, ifade yahut beyan sahiplerinin tanık sıfatıyla bilgisine başvurulmasından sonra tüm bu delillerin CMK’nın 217. maddesi uyarınca sanık ve müdafiine duruşmada okunup diyecekleri sorularak tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Kayseri 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.05.2025 tarihinde oy birliğiyle karar verildi.
