@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/16836 E. , 2025/10017 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1838 E., 2023/363 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine verilen kararın, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1 maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz isteklerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, suçlamayı kabul etmediğine, tanığın tekrar dinlenmesini istediğine, hakkında beraat kararı verilmesi gerektiğine; sanık müdafiinin temyiz isteminin, delillerin tamamının toplanmadığına, eksik soruşturma yapılmadığına, kararın usul ve yasaya aykırı olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+UYAP ortamından alınan nüfus kayıt örneğine göre sanığın karar tarihinden sonra, 26.06.2024 tarihinde öldüğü anlaşılmakla, 5237 sayılı Türk Ceza Kanunu’nun 64/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri uyarınca ölüm nedeniyle hakkında düşme kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye değişik gerekçeyle uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5271 sayılı Kanun'un 303. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, aynı Kanun'un 223/8. maddesi gereğince ölüm nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının 5271 sayılı Kanun'un 304/1. maddesi uyarınca Antalya 29. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.05.2025 tarihinde oy birliğiyle karar verildi.
