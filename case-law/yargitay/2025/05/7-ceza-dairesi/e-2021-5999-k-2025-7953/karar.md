@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2021/5999 E. , 2025/7953 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/336 E., 2016/333 K.
+SUÇ : 7258 sayılı Kanun'a muhalefet
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Sanığın bahis oynattığı sitenin yurt dışı kaynaklı olması nedeniyle eyleminin 7258 sayılı Kanun'un 5/1-b maddesinde düzenlenen suçu oluşturduğu anlaşılmakla; 5271 sayılı Ceza Muhakemesi Kanunu'nun 116. ve 119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, Mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca bulunan hal nedeniyle Cumhuriyet savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen bilgisayar sabit diski ve kupon yazıcısının yasak delil niteliğinde olduğu, bilgisayar üzerinde yapılan incelemede atılı suçun işlendiğine dair deliller ele geçirilmesinin sonucu değiştirmeyeceği, öte yandan gizli soruşturma görevlendirilmesinin usul ve esaslarının düzenlendiği 5271 sayılı Kanun'un 139/7. maddesinde gizli soruşturmacı görevlendirilebilecek suçların sınırlı olarak sayıldığı, sanığın üzerine atılı 7258 sayılı Kanun'a muhalefet suçuna ise anılan maddede yer verilmediği, kaldı ki bahsi geçen maddede öngörülen usule de uyulmadığı, bu itibarla hukuka uygun şekilde görevlendirilmiş gizli soruşturmacı olmayan kolluk görevlilerinin bu suretle elde ettiği deliller de hukuka aykırı olduğundan hükme esas alınamayacağı, başkaca da sanığın atılı suçu işlediğini gösterir her türlü şüpheden uzak kesin delil ve sanığın ikrarının da bulunmadığı nazara alındığında, Anayasanın 38/2, 5271 sayılı Kanun'un 206/2-a, 217/2 ve 230/1. maddelerine göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkûmiyet hükmü kurulamayacağı gözetilerek, sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi hukuka aykırı bulunmuştur. Açıklanan nedenlerle sanık müdafiin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321/1. maddesi gereği Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 26.05.2025 tarihinde karar verildi.
