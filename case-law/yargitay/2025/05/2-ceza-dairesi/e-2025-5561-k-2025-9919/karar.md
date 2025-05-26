@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2025/5561 E. , 2025/9919 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/583 E., 2024/2633 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi
+
+Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 18.12.2024 gün ve 2024/583 Esas,2024/2633 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-b maddesi uyarınca ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; incelemeye konu suçun, aynı Kanun’un 286 ncı maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Kütahya 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.05.2025 tarihinde oy birliğiyle karar verildi.
