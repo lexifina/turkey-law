@@ -1,0 +1,59 @@
+T.C.
+GAZİANTEP
+BÖLGE ADLİYE MAHKEMESİ
+4. HUKUK DAİRESİ
+
+ESAS NO : ..
+KARAR NO :..
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ...
+ÜYE : ...
+ÜYE : ...
+KATİP : ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : ŞANLIURFA ASLİYE TİCARET MAHKEMESİ
+TARİHİ : ...
+XNUMARASI :....
+DAVACI : ....
+VEKİLLERİ : Av. ...
+: Av. ...
+DAVALILAR : 1 -....
+VEKİLİ : Av. ....,
+:..
+VASİ : .... .
+DAVANIN KONUSU : Tapu İptali Ve Tescil
+KARAR TARİHİ : ..
+KARAR YAZIM TARİHİ : ..
+
+Mahalli mahkemesince verilen karar re'sen merci tayini yönünden dairemize gelmiş olup, dosyanın inceleme aşamasında duruşma yapılmadan karar verilebilecek hallerden olduğu anlaşılmış olmakla, dosya heyetçe incelendi;
+GEREĞİ DÜŞÜNÜLDÜ:
+Dava, satış vaadi sözleşmesine dayalı tapu iptal tescil istemine ilişkindir.
+.. Asliye Hukuk Mahkemesince, .. Asliye Ticaret Mahkemesinin sınırlarının yargı çevresi .. ilinin mülki sınırları olarak belirlenmesi nedeniyle mahkemenin Ticaret Mahkemesi sıfatı bulunmadığını, bu nedenle dosyanın .. Asliye Ticaret mahkemesine tevzi edilmesi gerekirken sehven mahkemeye tevzi edildiği gerekçesiyle görevsizlik kararı verilmiştir.
+.. Asliye Ticaret Mahkemesince, davacının gerçek kişi olduğu, tacir olduğunun tespit edilemediği dolayısıyla davacının tacir sıfatının bulunmadığı anlaşılmaktadır. Ayrıca eldeki dava tapu iptali tescil davası olup davalı şirketin ticari işletmesi ile ilgili olduğu da sabit olmadığı, ticari davaların TTK'nun 4. maddesinde sayılmış olup anılan maddenin 1.fıkrasında her iki tarafı tacir olan uyuşmazlıklar (nispi ticari dava) ile maddenin alt bentlerinde sayılan hususlardan kaynaklanan uyuşmazlıklar (mutlak) ticari dava olarak kabul edildiği, olayda, gerçek kişi olan davacı tacir olmadığı gibi, uyuşmazlık maddenin alt bentlerinde sayılan mutlak ticari dava konularından da kaynaklanmadığı, bu nedenlerle uyuşmazlığın Ticaret Mahkemesinde değil, genel mahkemede çözümlenmesi gerektiğinden davaya bakma görevinin Asliye Hukuk Mahkemesi’ne ait olması sebebiyle her ne kadar davanın ticaret mahkemesi sıfatıyla açıldığı gerekçesiyle dosya mahkemeye gönderilmiş ise de hukuki niteleme yetkisi mahkemede olduğundan karşı görevsizlik kararı verilmiştir.
+Merci tayini için dosyanın Dairemize gönderilmesi üzerine yapılan inceleme sonucunda;
+Somut olayda; davacı, davalı ile aralarındaki .. Noterliğinde düzenlenen taşınmaz satış vaadi sözleşmesine dayalı tapu iptali tescil talebine bulunmuş olup, tarafların ticari ortaklığının bulunması tek başına görevi belirlemek için yeterli değildir. Bir davanın ticaret mahkemesinde görülmesi için nispi ya da mutlak ticari davalardan olması gerektiğinden taraflar arasındaki tapu iptali tescile dayalı davanın genel görevli asliye hukuk mahkemesinde görülmesi gerekmektedir.
+İzah olunan gerekçeler ışığında .. . Asliye Hukuk Mahkemesinin yargı yeri olarak belirlenmesi gerektiği
+HÜKÜM :Yukarıda açıklanan nedenlerle;
+HMK'nın 21, 22 ve 23. Maddeleri gereğince .. ASLİYE HUKUK MAHKEMESİNİN YARGI YERİ OLARAK BELİRLENMESİNE,
+Dosyanın Siverek 4. Asliye Hukuk Mahkemesine gönderilmesi amacıyla merci tayinine başvuran . ASLİYE TİCARET MAHKEMESİ'ne GÖNDERİLMESİNE,
+Dair dosya üzerinden yapılan inceleme sonunda HMK 23/2 ve 362/1-c maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi. 26/05/2025
+
+...
+Başkan
+...
+¸e-imzalı
+...
+Üye
+...
+¸e-imzalı
+...
+Üye
+...
+¸e-imzalı
+...
+Katip
+...
+¸e-imzalı
