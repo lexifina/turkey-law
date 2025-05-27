@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2025/6064 E. , 2025/10108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/389 E., 2021/558 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkûmiyet, temyiz isteminin reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Sanık hakkında kurulan hükümlerin, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Kanun'un 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I- Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin reddine dair ek karara ilişkin temyiz isteminin incelenmesinde;
+Doğrudan tayin edilen adlî para cezasının miktarı itibarıyla hüküm tarihinde yürülükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanık müdafiinin temyiz isteminin reddine ilişkin 01.02.2022 tarihli ek karar usul ve kanuna uygun bulunduğundan, temyizin reddine ilişkin ek kararın Tebliğname'ye uygun olarak ONANMASINA,
+II- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Her ne kadar 5271 sayılı Kanun'un 231/11. maddesi uyarınca hükmün aynen açıklanması gerekmekte ise de, Dairemizin, 04.06.2014 tarihli ve 2013/26321 Esas, 2014/15722 Karar sayılı ilâmından önce verilen ve yalnız sanık müdafii tarafından temyiz edilen mahkemenin 22.11.2021 tarihli kararı ile 7.000,00 TL hapisten çevrili adlî para cezasına hükmedildiği ve bu hususun 1412 sayılı Kanun'un 326/son maddesi uyarınca sanık lehine infaz bakımından kazanılmış hak teşkil ettiği gözetilmeyerek, sanık hakkında 11 ay 20 gün hapis cezasına hükmedilmek suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 Sayılı Kanun’un 8/1. maddesi yollaması ile 1412 sayılı Kanun’un 321. maddesi gereği BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeyip aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün olduğundan, "sanık hakkında 5237 sayılı Kanun'un 142/1-b, 143, 35 ve 62. maddeleri uyarınca hükmolunan 11 ay 20 gün hapis cezasının 7.000,00 TL adlî para cezası üzerinden infazının yapılmasına" karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.05.2025 tarihinde oy birliğiyle karar verildi.
