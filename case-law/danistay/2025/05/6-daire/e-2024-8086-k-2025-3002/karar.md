@@ -1,0 +1,62 @@
+Danıştay 6. Daire Başkanlığı 2024/8086 E. , 2025/3002 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2024/8086
+Karar No : 2025/3002
+
+TEMYİZ EDEN (DAVALI) : ... Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ... İnşaat Otomotiv ve Ticaret A.Ş.
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: İstanbul ili, Kadıköy ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlara ilişkin olarak 3194 sayılı Kanunun 23. maddesi uyarınca teknik alt yapı katılım bedeli olarak 3.179.790,56-TL'nin tahakkuk ettirilmesine ilişkin düzenlenen ... tarihli, ... sayılı ihbarnamenin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacı şirketten istenen altyapı katılım bedelinin imar planı notlarına istinaden talep edildiği, İmar Kanunu ve Mekansal Planlar Yapım Yönetmeliğinde her ölçekteki planların plan notları ve raporuyla bir bütün olarak hazırlanacağının belirtildiği, plan notu ile planın uygulanmasına ilişkin kuralların gösterildiği, planlarda belirlenen koşulları açıklayıcı, belirleyici ve bütünleyici nitelikte olduğu ve yapılaşma şartları, parsel büyüklüğü, parsel derinliği, kat adedi, yükseklik gibi hususlara yer verdiği, bu durumda, 3194 sayılı Kanunun 23. maddesi kapsamında altyapı katılım bedeli gibi bir yükümlendirici işlemin imar planı notlarıyla düzenlenerek davacı şirketten talep edilmesine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi İdari Dava Dairesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu ... İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve istinaf dilekçelerinde ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanununun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davanın süresinde açılmadığı, dava konusu bedelin 3194 sayılı Kanunun 23. maddesi uyarınca hesaplanarak talep edildiği, dava konusu işlemin mevzuata uygun olduğu, temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ ...'İN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Bakanlar Kurulunun 09/05/2013 tarihli kararıyla Fikirtepe Mahallesi ve çevresinde riskli alan belirlemesi yapılmış olup bu karar 31/05/2013 tarihli, 28663 sayılı Resmi Gazetede yayımlanmıştır.
+Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 03/11/2014 tarihinde tadilen onaylanan 1/1000 ölçekli Fikirtepe ve Çevresi Uygulama İmar Planının 44 sayılı plan notunda: "Tüm yol ve altyapı bedelleri mülkiyet sahipleri veya yatırımcı/müteahhit firma tarafından karşılanacaktır. Bu alt yapı masrafları harcamalara katılma payı olarak İstanbul Büyükşehir Belediyesi Başkanlığı tarafından mimari avan proje onayı aşamasında tahsil edilecektir" düzenlemesine yer verilmiş olup söz konusu plan notu kapsamında uyuşmazlık konusu taşınmaza ilişkin olarak davalı idare tarafından brüt alan üzerinden hesaplanan alt yapı katılım bedelinin istenilmesi üzerine davacı tarafından anılan işlemin ve bu işlemin dayanağı olarak gösterilen başkanlık olurlarının iptali istemiyle açılan davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusu üzerine; ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararıyla, 3194 sayılı İmar Kanununun 23.maddesi uyarınca alt yapı katılım bedelinin hesaplanmasında yapı ruhsatı verilen imar parselinin hizasına rastlayan alt yapı katılım bedelinin belirlenmesi ve buna göre ruhsat sahibinden alt yapı katılım bedelinin talep olunması gerekirken ada bazında alt yapı katılım bedeli hesaplanarak ve bu bedelin hesabında kamuya terk edilen alanın da dikkate alınması suretiyle brüt alan üzerinden yapılan hesaplama sonucu belirlenen altyapı katılım bedeline ilişkin dava konusu işlemlerde hukuka uyarlık görülmediği gerekçesiyle istinaf başvurusunun kabulüne, Mahkeme kararının kaldırılarak dava konusu işlemlerin iptaline dair karar Danıştay Altıncı Dairesinin 16/03/2022 tarih ve E:2019/21993, K:2022/3142 sayılı kararıyla onanarak kesinleşmiştir.
+Anılan karar üzerine davalı idare tarafından; 3194 sayılı Kanunun 23. maddesi uyarınca parsel hizasına rastlayan kısım yönünden 2016 yılı birim fiyatları üzerinden yapılan hesaplama sonucu teknik alt yapı bedeli 3.179.790,56-TL olarak belirlenmiş olup önce dava konusu ihbarname, devamında ise aynı bedele yönelik ... tarihli, ... sayılı ödeme emri düzenlenmiştir.
+... tarihli, ... sayılı ödeme emrinin iptali istemiyle açılan davada; ... tarih ve ... sayılı tahakkuk işleminin tüzel kişilik olan davacı şirketin yetkili temsilcisine tebliğ edilmesi, yetkili kişi bulunmaması halinde, varsa evrak memuruna o da yoksa tebliğ mazbatasında bu durum belirtilerek diğer bir çalışana tebliğ yapılması gerekirken bu hususlara dikkat edilmeden söz konusu yazının doğrudan şirketi temsile yetkili olmayan çalışana tebliğ edildiği, dolayısıyla tebligat usulüne uygun yapılmadığından alacağın kesinleşmediği sonucuna varılarak, kesinleşmeyen alt yapı katılım bedelinin tahsili için davacı şirket hakkında düzenlenen dava konusu ödeme emrinde hukuka uyarlık görülmediği" gerekçesiyle dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar, Danıştay Altıncı Dairesinin 25/02/2025 tarih ve E:2023/8120, K:2025/942 sayılı kararıyla onanarak kesinleşmiştir.
+Davacı tarafından; ... tarihli, ... sayılı ihbarnamenin, ödeme emrinin dava konusu edildiği dava sürecinde 16/01/2023 tarihinde öğrenildiğinden bahisle 10/02/2023 tarihinde iptali istemiyle bakılmakta olan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+3194 sayılı İmar Kanununun "Geliştirme Alanlarında Yapı Ruhsatı" başlıklı 23. maddesinde: "İskan hudutları içinde olup da, imar planında beldenin inkişafına ayrılmış bulunan sahalarda her ne şekilde olursa olsun, yapı izni verilebilmesi için;
+a) Bu sahaların imar planı esaslarına ve yönetmelik hükümlerine uygun olarak parselasyon planlarının belediye encümeni veya il idare kurulunca tasdik edilmiş bulunması,
+b) Plana ve bulunduğu bölgenin şartlarına göre yollarının, pis ve içme suyu şebekeleri gibi teknik alt yapısının yapılmış olması, şarttır.
+Ancak, bunlardan parselasyon planları tasdik edilmiş olmakla beraber yolu, pis ve içme suyu şebekeleri gibi teknik alt yapısı henüz yapılmamış olan yerlerde, ilgili idarenin izni halinde ve ilgili idarece hazırlanacak projeye uygun olarak yaptıranlara veya parselleri hizasına rastlayan ve yönetmelikte belirtildiği şekilde hissesine düşen teknik alt yapı bedelini %25 peşin ödeyip geri kalan %75'ini alt yapı hizmetinin ilgili idaresince tamamlanacağı tarihten en geç altı ay içinde ödemeyi taahhüt edenlere de yapı ruhsatı verilir. Kanalizasyon tesisinin yapı bitirilip kullanılmaya başlanacağı tarihe kadar yapılmaması halinde, fosseptik veya benzeri geçici bir tesis yaptırılması yoluna gidilir. Bu yapılmadığı takdirde yapıya kullanma izni verilemez. Ana tesis yapıldığında yapı sahibi veya sahipleri lağım ayaklarını bu tesise bağlamaya mecburdurlar.
+Toplu mesken alanlarında, ilgili şahıs veya kurumlarca ilgili idarenin izni ile bütünü inşa ve ikmal edilen teknik altyapının iki tarafındaki diğer parsellerin sahiplerinden, kendi parsellerine isabet eden bedel alınmadıkça, kendilerine yapı ruhsatı verilmez.
+Toplu mesken alanlarında altyapı tesisleri belediyelerce onaylı projesine göre ilgili şahıs veya kurumlarınca yapılmışsa belediyece altyapı hizmetleri nedeniyle hiçbir bedel alınmaz.
+Alınan bu paralar teknik altyapıyı yaptıranlara veya bu meblağı önceden ilgili idareye ödeyenlere aynen geri verilir.
+Şu kadar ki, bir yolun iki tarafındaki parsel sahipleri bahis konusu yol bedellerini ve bir kanalizasyon şebekesinden istifade eden veya etmesi gereken parsel sahipleri teknik altyapı bedellerini ilgili idareye vermedikçe ilgili idarenin bu tesisleri inşa ve ikmali mecburiyeti yoktur.
+Mevcut binalarda esaslı değişiklikler ve ilaveler yapılması da bu madde hükümlerine bağlı olmakla beraber, bunların tamirleri için yukarıdaki şartlar aranmaz.
+Bu maddenin tatbikinde 6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri tatbik olunur. Tatbikatla ilgili diğer hususlar imar yönetmeliğinde belirtilir.
+İmar planları ilke kararları ile yoğunluk ve yapı düzeninde düzeltme ve yenileme getirilen yerleşik alanlardaki uygulamada mevcut şehirsel teknik ve sosyal altyapının tevsii ya da yenilenmesi gereken durumlarda, şehirsel hizmetlerin yerine getirilmesi ile ilgili olarak kanunlarda belirtilen katılma payları bu hizmetlerden yararlanacak arsa, yapı ya da bina sahiplerinden usulünce alınır.
+İmar planlarında meskün saha olarak belirtilen yerlerde ise, gayrimenkul sahiplerince pis su mecralarının, yapının bulunduğu sokaktaki lağım şebekesine veya varsa umumi fosseptiğe bağlanması, lağım şebekesi veya umumi fosseptik olmayan yerlerde mahalli ihtiyaç ve vesaite göre ilgili idarece verilecek esaslar dahilinde gayrimenkulün içinde, lüzumlu tesisatın yapılması mecburidir. Bu bağlantılar mal sahibi tarafından ilgili idarece yapılacak tebligatla verilecek müddet zarfında yaptırılmadığı takdirde ilgili idare tarafından yıktırılır." hükmüne yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Uyuşmazlıkta, 3194 sayılı Kanunun 23. maddesi uyarınca davacı adına teknik alt yapı bedeli hesaplanarak tahakkuk ettirildiğinden teknik alt yapı bedeli istenebilmesi için söz konusu 23. maddede öngörülen koşulların gerçekleşmesi gerekmektedir.
+3194 sayılı İmar Kanununun 23. maddesinin 1. fıkrasında, imar planında beldenin inkişafına ayrılmış alanlarda yapı izni verilebilmesi bu alanda parselasyon işleminin ve teknik altyapının yapılmış olması şartına bağlanmış, anılan maddenin 2. fıkrasında ise istisnai olarak imar planında beldenin inkişafına ayrılmış ve parselasyonu yapılmış olmakla beraber teknik altyapısı henüz yapılmamış yerlerde hissesine düşen teknik alt yapı bedelinin %25'ini peşin ödeyip geri kalan %75'ini alt yapı hizmetinin ilgili idaresince tamamlanacağı tarihten en geç altı ay içinde ödemeyi taahhüt edenlere de yapı ruhsatı verilebileceğine ilişkin düzenleme getirilmiştir. Bu madde kapsamında, yapı ruhsatı düzenlenmesi aşamasında ruhsat talebinde bulunanlardan teknik alt yapı bedeli istenebilmesi için yapı ruhsatının düzenlendiği tarihte ruhsatlandırılması istenen taşınmaza ait teknik alt yapının tamamlanmamış olması gerekir.
+Bu durumda; davacı tarafından yapı ruhsatı talebinde bulunulduğu tarihte taşınmazın inkişaf alanında kalıp kalmadığı, parselasyon işleminin yapılıp yapılmadığı, taşınmazı çevreleyen yolların hangilerinin hesaplamaya dahil edildiği, söz konusu yolların ve teknik alt yapının tamamlanıp tamamlanmadığı hususlarının araştırılması suretiyle, anılan taşınmaz nedeniyle 3194 sayılı Kanunun 23. maddesi uyarınca teknik alt yapı bedeli tahsil edilip edilemeyeceği tespit edilerek ulaşılan sonuca göre yeniden bir karar verilmesi gerekmekte olup eksik inceleme ve araştırma sonucu verilen temyize konu kararda hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanunun 49. maddesine uygun bulunan davalının temyiz isteminin kabulüne,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 27/05/2025 tarihinde kesin olarak oybirliğiyle karar verildi.
