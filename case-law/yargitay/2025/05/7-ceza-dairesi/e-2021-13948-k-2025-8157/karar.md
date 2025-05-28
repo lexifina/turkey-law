@@ -1,0 +1,27 @@
+7. Ceza Dairesi 2021/13948 E. , 2025/8157 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/635 E., 2020/697 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+SUÇ TARİHLERİ :
+HÜKÜM : Mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Birleşen Karşıyaka 1. Asliye Ceza Mahkemesinin 2014/6 Esas, 2014/64 Karar sayılı dosyasındaki 06.12.2013 tarihli olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir. Ancak;
+
+04.12.2013 tarihinde ihbar üzerine olay yerine intikal eden kolluk görevlilerince sanığa ait seyyar manav tezgahının altından siyah poşetler içerisinden 176 paket kaçak sigara ele geçirilen olayda; arama yapılmasına dayanak teşkil eden mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, sanığın kaçak sigaraları ticari amaçla bulundurduğuna dair ikrarının da olmadığı cihetle, Anayasa'nın 38/2. maddesi, 5271 sayılı Ceza Muhakemesi Kanunu'nun 206/2, 217/2 ve 230/1. maddelerine göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkûmiyet hükmü kurulamayacağı ve zincirleme suç hükümleri kapsamında değerlendirilemeyeceği gözetilerek anılan eylem yönünden sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+
+Kabule göre de;
+
+1.10.12.2022 tarihli Resmî Gazete'de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Kanun'un 8. maddesi ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3. maddesinin 22. fıkrasının ''3/23." madde ve fıkrası olarak değiştirildiği dikkate alınarak, hükümden sonra 15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve 5607 sayılı Kanun'un 5/2. maddesinin son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır." düzenlemesinin getirildiği, Mahkemece soruşturma aşamasında kendisine ihtaratta bulunulmayan sanığa 06.12.2013 tarihli eyleminde ele geçen suç konusu sigaranın gümrüklenmiş değerinin iki katı tutarını hüküm tarihine kadar ödemesi halinde cezasından 1/2 oranında indirim yapılacağının açıkça ihtar edilmesi gerekirken yalnızca bozma ilamı okunmak suretiyle ihtarat yapılması,
+
+2.Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18-son cümlesi delaleti ile anılan Kanun'un 3/5, 3/10, 3/23 ve 5/2. maddeleri somut olaya ayrı ayrı uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan Kanun'un belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan karma uygulama yapılarak yazılı şekilde hüküm tesisi,
+
+3.Sanığın tekerrüre esas alınan adlî sicil kaydının 5607 sayılı Kanun'a muhalefet suçundan verilen mahkûmiyet hükmüne ilişkin olduğu anlaşılmış olup, hükümden sonra 15.04.2020 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/23. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, sanık hakkında tekerrüre esas alınan ilâmla ilgili öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden araştırılarak, neticesine göre söz konusu ilâmın tekerrüre esas alınıp alınmayacağının mahkemesince değerlendirilmesinde zorunluluk bulunması,
+
+4.Sanık hakkında hem adlî para cezası hem de hapis cezası verildiği ve adlî para cezaları bakımından 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının 5237 sayılı Kanun'un 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi, hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, sanığın temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 28.05.2025 tarihinde karar verildi.
