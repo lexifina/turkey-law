@@ -1,0 +1,22 @@
+3. Ceza Dairesi 2022/12142 E. , 2025/16355 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2019/1594 E., 2020/480 K.
+İLK DERECE : Ankara 19. Ağır Ceza Mahkemesi
+SAYIS: 2017/69E., 2018/108 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM: TCK’nın 314/2, 3713 sayılı Kanun'un 5, TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca kurulan mahkumiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedeni bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Oluş, iddia, mahkeme kabulü ve tüm dosya kapsamına göre;
+1-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/956 esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas,
+
+2017/3 sayılı kararında; "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının" kabul edildiği gözetilmekle,
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, öncelikle ilgili birimlerden ayrıntılı olarak ByLock tespit ve değerlendirme tutanağının getirtilmesi, tespit ve değerlendirme raporunun temin edilememesi halinde öncelikle; sanığın kullanımında olan GSM hatlarına ilişkin emniyet birimlerince düzenlenen kişiselleştirilmiş ayrıntılı analiz raporlarının temin edilmesi, bununla birlikte Emniyet kayıtlarının yanı sıra BTK’dan alınan baz istasyonunu gösterir HTS kayıtlarının “0” saniyeli çağrılar da dahil olmak üzere getirilmesi; sanığın bu hatlar ile örgütün operasyonel hatlarıyla iletişiminin olup olmadığının tespite çalışılıp, HTS Analiz Raporuna göre; sanığın iletişim içinde olduğu, haklarında soruşturma ve kovuşturma olan kişilerin ByLock kullanıcısı olup olmadıkları, ByLock kullanıcısı olduklarının belirlenmesi halinde tespit değerlendirme tutanaklarında sanığın ekleyenler yahut eklenenler arasında kaydının bulunup bulunmadığının tespit edilmesi lüzumu,
+2-Talimat mahkemesince ifadesi alınan tanık ...'nın beyanlarının suçun sübutu açısından belirleyici nitelikte olması ve sanık savunmasının da denetlenmesi gerekliliği karşısında, adı geçen tanığın duruşmaya getirtilerek, taraflara da soru sorma hakkı tanınmak suretiyle beyanlarının tespit edilmesi gerektiğinin düşünülmemesi,
+3-Hükümden sonra dosyaya geldiği anlaşılan ..., ... ve ... isimli şahıslara ait ifade ve teşhis tutanakları ile Ankara Cumhuriyet Başsavcılığının 2016/180056 sayılı soruşturması kapsamında düzenlenen 06.07.2022 tarihli Araştırma Tutanağı ve 11.03.2019 tarihinde Tokat Cumhuriyet Başsavcılığı tarafından FETÖ/PDY Silahlı Terör Örgütü Hakimlik/Savcılık sınavlarına hazırlık MAHREM hücre evleri ile ilgili yürütülmekte olan soruşturma kapsamında gönderilen evrakların 5237 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunarak, diyeceklerinin sorulması, gerekirse de ifade veya beyan sahiplerinin duruşmada tanık sıfatı ile ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304. maddesi uyarınca dosyanın Ankara 19. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.05.2025 tarihinde oy birliğiyle karar verildi.
