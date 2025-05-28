@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2025/2120 E. , 2025/16020 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI: 2024/340 E., 2024/326 K.
+SUÇ : Anayasal düzeni zorla değiştirmeye kalkışmak
+HÜKÜM:Yargılamanın yenilenmesi talebinin kabulüyle gerçekleştirilen yargılama neticesinde; CMK'nın 323/1 maddesi gereğince İstanbul (Kapatılan) 2 Nolu Devlet Güvenlik Mahkemesinin 2002/238 esas, 2002/260 karar ve 12.11.2002 tarihli ilamının CMK'nın 323/1. maddesi gereğince iptali ile CMK 223/2-e maddesi uyarınca verilen beraat kararı
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Dosya incelenerek gereği düşünüldü:
+Hükümlü/sanık hakkında düzenlenen iddianame uyarınca yapılan yargılama neticesinde; İstanbul (Kapatılan) 2 nolu Devlet Güvenlik Mahkemesinin 12.11.2002 tarihli ve 2002/238 Esas - 2002/260 Karar sayılı kararı ile, hükümlü/sanık hakkında Anayasal düzeni zorla değiştirmeye kalkışma suçundan mahkumiyet hükmü kurulduğu, Yargıtay (kapatılan) 16. Ceza dairesinin 12.04.2016 tarihli ve 2015/1474 esas ve 2016/2384 karar sayılı kararı ile hükümlü/sanık hakkında kurulan hükmün onanmasına karar verildiği ve kesinleştiği, hükümlü/sanık müdafiinin başvurusu üzerine; yargılamanın yenilenmesine karar verildiği, yapılan yargılama sonucunda ise İstanbul 10. Ağır Ceza Mahkemesi 10.10.2024 tarihli ve 2024/340 Esas- 2024/326 sayılı kararı ile hükümlü/sanık hakkında İstanbul (Kapatılan) 2 nolu Devlet Güvenlik Mahkemesinin 12.11.2002 tarihli ve 2002/238 Esas - 2002/260 Karar sayılı mahkumiyet hükmünün CMK'nın 323/1 maddesi gereğince ortadan kaldırılmasına (iptaline) ve sanığın CMK'nın 223/2-e maddesi uyarınca beraatine karar verildiği belirlenerek yapılan incelemede;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına dair gerekçenin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; o yer Cumhuriyet savcısının temyiz isteminde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükmün tebliğnameye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İstanbul 10. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.05.2025 tarihinde oy birliğiyle karar verildi.
