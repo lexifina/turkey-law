@@ -1,0 +1,33 @@
+8. Ceza Dairesi 2024/4774 E. , 2025/4333 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1808 E., 2023/1287 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94 üncü maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 299/1. maddesi gereği takdiren reddine karar verilmekle, gereği düşünüldü:
+
+I.HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı
+Gaziantep 3. Ağır Ceza Mahkemesinin, 14.07.2023 tarihli ve 2022/411 Esas, 2023/291 Karar sayılı kararı ile sanık hakkında uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188/3, 188/4-a, 43, 62, 52, 53 ve 58/6. maddeleri uyarınca 15 yıl 7 ay 15 gün hapis cezası ve 31.240,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+B. Bölge Adliye Mahkemesi Kararı
+Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 06.09.2023 tarihli ve 2023/1808 Esas, 2023/1287 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan ve re'sen de istinafa tabi olan hükme yönelik, sanığın eylemlerinin üç ayrı suç oluşturduğu halde zincirleme suç hükümlerinin uygulanması hususu eleştirilerek, sanık müdafiinin istinaf başvurusunun 5271 sayılı Kanun'un 280/1-a. maddesi uyarınca esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık ve Müdafiinin Temyiz İstemleri
+Suçun unsurlarının oluşmadığına, her türlü şüpheden uzak, kesin ve somut delil bulunmadığına, etkin pişmanlık hükümlerinin uygulanması gerektiğine, zincirleme suç hükümlerinin uygulanmaması gerektiğine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Dava dosyası kapsamına göre;
+07.09.2021 tarihinde, uyuşturucu madde sattığı bilgisi üzerine sanığın ikametinde yapılan aramada eroin, metamfetamin ile hassas terazinin ele geçirildiği, 16.09.2021 tarihinde alınan ihbar üzerine sanığın üzerinde suça konu metamfetamin ele geçirildiği ve adli kontrol kararı ile serbest bırakıldığı, ardından 17.09.2021 tarihinde yine istihbari bilgi üzerine durdurulan sanığın üzerinde eroin ve metamfetamin, aracında ise hassas terazi ele geçirildiği iddialarına ilişkin olarak;
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, olay tutanakları, ihbarların içeriği, ele geçen maddelerin kişisel kullanım miktarının üzerinde olması ve çeşitliliği, uyuşturucu madde ticaretine yönelik olduğu değerlendirilen mesaj içerikleri, sanığın ikrarı, kriminal rapor ile tüm dosya kapsamından sanığın uyuşturucu madde ticareti yaptığına dair kabulde, koşulları oluşmadığından etkin pişmanlık hükümlerinin uygulanmamasında bir isabetsizlik bulunmadığı anlaşılmakla, sanık ve müdafiinin temyiz sebeplerinin incelenmesinde düzeltme nedeni dışında hukuka aykırılık bulunmamıştır.
+Sanığa verilen adli para cezasının taksitlendirilmesine karar verildikten sonra kararda "5275 sayılı Kanun’un 106/3. maddesi uyarınca “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, ödenmeyen adli para cezasının ödenmeyen kısmının tamamının muaccel hale geleceği, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilebileceği, günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirleneceği ve hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirileceğinin sanığa ihtaratına " ibaresinin yazılması hukuka aykırı görülmüş ise de bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık ve müdafiinin temyiz istemleri yerinde görüldüğünden, Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 06.09.2023 tarihli ve 2023/1808 Esas, 2023/1287 Karar sayılı kararının, 5271 sayılı Kanun’un 302/2-4. maddesi gereği BOZULMASINA, bu hususun yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, Gaziantep 3. Ağır Ceza Mahkemesinin hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin kısmından "5275 sayılı Kanun’un 106/3. Maddesi uyarınca “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, ödenmeyen adli para cezasının ödenmeyen kısmının tamamının muaccel hale geleceği, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilebileceği, günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirleneceği ve hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirileceğinin sanığa ihtaratına" ibaresinin çıkartılarak yerine “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi suretiyle, Tebliğname’ye uygun olarak oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1.maddesi uyarınca Gaziantep 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.05.2025 tarihinde karar verildi.
