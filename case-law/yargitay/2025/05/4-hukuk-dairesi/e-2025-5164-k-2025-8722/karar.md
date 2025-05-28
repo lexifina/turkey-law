@@ -1,0 +1,36 @@
+4. Hukuk Dairesi 2025/5164 E. , 2025/8722 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2025/343 Değişik İş, 2025/337 Karar
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 08.07.2014 tarihinde davalı ... nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortalı olan tırın dinlenme tesisine girmek için manevra yaptığı sırada, davacının sürücüsü olduğu motosiklet ile çarpışmasına bağlı gerçekleşen trafik kazasında müvekkilinin yaralandığını ve malul kaldığını ileri sürerek, fazlaya ilişkin haklarını saklı tutarak 5.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, talebini ıslah ile toplam 268.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; maluliyet raporunu kabul etmediklerini, başvuru şartlarının gerçekleşmediğini, taleplerin zamanaşımına uğradığını, kusur tespiti yapılması gerektiğini, geçici iş göremezlik ve geçici bakıcı giderinlerinden sorumlulukları olmadığını, başvurunun kabulü halinde 1/5 oranında vekalet ücretine hükmedilmesi gerektiğini ileri sürerek davanın reddini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararıyla; başvurucunun geçirmiş olduğu trafik kazası nedeni ile malul kaldığı, davalı ... şirketinin kazaya karışan aracın ZMSS poliçesi uyarınca işletene düşen hukuki sorumluluğu üstlenmesi nedeni ile sorumluluğunun bulunduğu gerekçesi ile başvuru sahibinin talebinin kabulü ile 268.000,00 TL'nin 06.04.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyeti kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine, İtiraz Hakem Heyetince; itirazın reddine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+A. Bozma Kararı
+İtiraz Hakem Heyetinin yukarıda belirtilen kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine Dairenin 25.01.2022 tarihli ve 2022/1646 Esas, 2023/1013 Karar sayılı ilamıyla; maluliyet raporunun hatalı mevzuata göre alındığı, kusur raporu alınması gerektiği ve vekalet ücretinin hatalı belirlendiği gerekçesiyle kararın bozulmasına karar verilmiştir.
+B. İtiraz Hakem Heyetince Bozmaya Uyularak Verilen Karar
+İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; başvurunun kabulüne, 268.000,00 TL sürekli iş göremezlik tazminatının 06.04.2021 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; bozma sonrası düzenlenen maluliyet raporunun kaza tarihinde yürürlükte olan yönetmeliğe uygun olmadığını, hesaplamada TRH 2010 Yaşam Tablosu ile %1,8 teknik faiz yönteminin uygulanması gerektiğini ileri sürerek İtiraz Hakem Heyeti kararının bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik tazminatı talebine ilişkindir.
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına, Anayasa Mahkemesinin 17.07.2020 tarihli ve 2019/40-2020/40 sayılı kararı sonrasında %1,8 teknik faizin uygulanma imkanı olmaması ile temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2. Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından geçici iş göremezlik süresi ile sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 ilâ 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ilâ 01.06.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 ilâ 20.02.2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik ve 20.02.2019 tarihinden sonra ise Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik yürürlükte olduğundan kaza tarihinde geçerli mevzuat uyarınca sağlık kurulu raporu düzenlenmelidir.
+Davacı dava dilekçesi ile sürücüsü olduğu motosikletin sigortalı araçla çarpışması ile maluliyetinin oluştuğunu ileri sürerek tazminat isteminde bulunmuş, hakemlikçe davanın kabulüne karar verilmiştir. Dairece dosyaya sunulan maluliyet raporunun kaza tarihinde yürürlükte olan yönetmelik hükümlerine uygun düzenlenmediği gerekçesi ile bozma kararı verilmiş, hakemlikçe bozmaya uyulmakla davacıya yönetmeliğe uygun maluliyet raporu alması için süre verilmiş, davacı tarafından 13.06.2024 tarihli... Başkanlığı tarafından düzenlenen maluliyet raporu dosyaya sunulmuş, hakemlikçe bu rapor esas alınarak hüküm kurulmuştur.
+Hakemlikçe bozma ilamına uyulmakla beraber bozma gereğinin tam olarak yerine getirilmediği anlaşılmaktadır. Bozma kararı sonrasında alınan maluliyete ilişkin raporun önceki raporun alındığı aynı hastaneden alındığı ve bir kısmı aynı uzman doktorlar tarafından düzenlendiği, 13.06.2024 tarihli ikinci raporda maluliyet oranının bu kez ilk rapordan farklı belirlendiğinin anlaşılmasına göre yapılması gereken iş; farklı bir üniversite hastanesinin adli tıp anabilim dalı başkanlığından mevcut raporlar arasında oluşan çelişki de giderilecek şekilde, davalının usuli kazanılmış hakları gözetilerek davacının kazaya ilişkin tüm tedavi evrakı eklenip (eksik varsa temini ile) dosyada bulunan sağlık kurulu raporları da irdelenmek ve bizzat muayene edilmek suretiyle kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik hükümlerine uygun olarak ve yukarıda açıklandığı şekilde yetkili sağlık kurulundan rapor alınıp sonucuna göre karar verilmesi gerekirken yazılı olduğu şekilde hüküm kurulması bozmayı gerektirmiştir.
+VII. KARAR
+1. Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2. Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+28.05.2025 tarihinde oy birliğiyle karar verildi.
