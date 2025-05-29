@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2022/13000 E. , 2025/10310 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2329 E., 2021/187 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜM : İlk derece mahkemesi kararının kaldırılarak yeni hükümler tesisi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I.Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-b maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+
+II.Sanık hakkında hırsızlık suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince iki kez 5237 sayılı Türk Ceza Kanunu'nun 142/2-h, 143, 62. maddeleri uyarınca sanığa 6 yıl 3 ay hapis cezası verildiği, sanık müdafiinin istinaf talebi üzerine Bölge Adliye Mahkemesince İlk Derece Mahkemesi hükümlerindeki 143. madde kaldırılıp, sanık hakkında iki kez 5237 sayılı Kanun'un 142/2-h, 62. maddeleri uyarınca 4 yıl 2 ay hapis cezalarına hükmedildiği anlaşılmakla, verilen kararın 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanığın suçsuz olup hakkında şüpheden uzak somut delil bulunmadığına, tanık beyanlarına göre tanık olarak dinlenen ve katılan ...’ın yanında çalışan ...’ün planlı olarak hareket ederek suçlamayı sanığın üzerine attığının sabit olduğuna, kararın usul ve yasaya aykırı olup bozulması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesi kararı kaldırılarak verilen kararlar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Çaycuma 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.05.2025 tarihinde oy birliğiyle karar verildi.
