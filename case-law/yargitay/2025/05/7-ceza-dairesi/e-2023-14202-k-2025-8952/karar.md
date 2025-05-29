@@ -1,0 +1,31 @@
+7. Ceza Dairesi 2023/14202 E. , 2025/8952 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/43 E., 2015/266 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜMLER : Sanıklar hakkında ayrı ayrı mahkûmiyet, kaçak eşyanın müsaderesi,
+nakil aracının iadesi
+TEMYİZ EDENLER : Katılan ... İdaresi vekili
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanıklar hakkında kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I.Nakil Aracının İadesine Yönelik Temyiz İsteminin İncelenmesinde
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, katılan ... İdaresi vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden, katılan vekilinin temyiz sebeplerinin reddiyle nakil aracının iadesine ilişkin hükmün, Tebliğname’ye aykırı olarak, oy birliğiyle ONANMASINA,
+
+II.Sanıklar Hakkındaki Mahkûmiyet Hükümlerine Yönelik Temyiz İsteminin İncelenmesinde
+Olayın oluş biçimi, sanıkların aşamalardaki savunması, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanıklar ..., ... ve ... tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1.10.12.2022 tarihli Resmî Gazete'de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Kanun'un 8. maddesi ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3. maddesinin 22. fıkrasının ''3/23." madde ve fıkrası olarak değiştirildiği dikkate alınarak, hükümden sonra 15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/23. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar pek hafif olması halinde üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve dava konusu kaçak eşyanın gümrüklenmiş değerinin iki katının ödenmesi halinde, soruşturma evresinde etkin pişmanlık konusunda ihtarat yapılmamış ise verilecek cezada 1/2 oranında, yapılmış ise 1/3 oranında indirim yapılacağı belirtilerek 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi uyarınca etkin pişmanlık ihtarında bulunulması gerektiği de göz önünde bulundurulmak suretiyle, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12/2. maddesi gereği ilgili hükümlerin yasal koşullarının oluşup oluşmadığının Mahkemesince saptanması ve sonucuna göre uygulama yapılmasında zorunluluk bulunması bozmayı gerektirmiştir.
+
+2.Olay tutanağına göre; suç tarihinde, Suriye ülkesinden yasa dışı yollarla kaçak eşya getirileceği ihbarı üzerine, sınıra yakın olan olay mahalline gidildiğinde yolun 10 metre alt kısmında çalılar arasına gizlenmiş altı adet çuval içerisinde üzerinde yabancı ibareler yazılı olan 454 adet konserve, 320 adet makarna, 19 adet hurma cinsi kaçak eşya ele tespit edilerek, yolun kenarında bekleyen malen sorumlu adına kayıtlı aracın yanında bulunan sanıklar yakalanarak, suça konu kaçak eşyaların ele geçirildiği olayda; sanıklar ... ve ...'nin aşamalarda Suriye tarafından ücret karşılığında suça konu kaçak eşyaları getirdiklerini, eşyaların kendilerine ait olmadığını, birbirlerini tanımadıklarını beyan etmeleri, sanık ...'in aşamalarda, Suriye ülkesine gidecek akrabalarını araçla sınıra getirdiğini, geri dönerken diğer sanıkları yardım amaçlı araca aldığını ve suçlamayı kabul etmediğini beyan etmesi gözönüne alındığında ve dosya kapsamına göre, sanıkların kaçakçılık eylemine fikir ve eylem birliği içerisinde katıldıklarına dair delil elde edilemediği ve 5607 sayılı Kanun'un 4/2. maddesinde düzenlenen suçun üç veya daha fazla kişi tarafından birlikte işlenmesi koşulu gerçekleşmediği halde toplu kaçakçılıktan artırım yapılarak sanıklar hakkında fazla ceza tayin edilmesi,
+
+3.Hapis cezası ertelenen sanıklar hakkında; denetim süresinin belirlenmesine, sanıkların denetim süresi içinde kasıtlı bir suç işlemeleri halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağına karar verilirken uygulama maddelerinin gösterilmemesi suretiyle 5271 sayılı Kanun’un 232/6. maddesine aykırı davranılması,
+
+4.5237 sayılı Kanun'un 53. maddesinde öngörülen hak yoksunlukları uygulanırken, 15.04.2020 tarih ve 31100 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile anılan maddede yapılan değişiklik ve Anayasa Mahkemesi'nin 5237 sayılı Kanun'un 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 tarihli Resmi Gazete'de yayımlanan 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunmaktadır.
+
+5.Dava konusu kaçak eşyanın 5607 sayılı Kanun'un 13/1. maddesi yollamasıyla 5237 sayılı Kanun'un 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken, yazılı şekilde karar verilmesi, hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, katılan ... İdaresi vekilinin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, 29.05.2025 tarihinde karar verildi.
