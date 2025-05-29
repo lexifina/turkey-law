@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/4045 E. , 2025/10801 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/138 E., 2024/137 K.
+SUÇ : Konut dokunulmazlığının ihlâli
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun'un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinde '' Temyiz ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinde ise '' Temyiz eden hükmün neden bozulması istediğini temyiz başvurusunda göstermek zorundadır, temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanığın suçu işlemediği, suç işleme kastının olmadığı, cezalandırılmaya yeterli her türlü şüpheden uzak kesin ve somut delil bulunmadığı ve ikinci kez tekerrür hükümlerinin uygulanmaması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108/3. maddesinde belirlenen "İkinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlü koşullu salıverilmez." hükmü uyarınca hakkında ikinci kez tekerrür hükümleri uygulanan sanığın cezasının infazından sonra denetimli serbestlik hükümlerinin uygulanmasına mahkemesince karar verilemeyeceği, bu hususun aynı Kanun'un 108/4. maddesi uyarınca infaz hakiminin görevi kapsamında infaz aşamasında değerlendirilebileceği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasında yer alan "cezanın infazından sonra denetimli serbestlik uygulanmasına" cümlesinin çıkarılması suretiyle, hükmün ESASTAN REDDİ İLE DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi uyarınca Ödemiş 2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.05.2025 tarihinde oy birliğiyle karar verildi.
