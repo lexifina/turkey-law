@@ -1,0 +1,23 @@
+11. Ceza Dairesi 2022/7322 E. , 2025/6829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/879 E., 2021/579 K.
+SUÇLAR : Dolandırıcılık, Tehdit
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+A.Sanık ... ile ... Hakkında Dolandırıcılık Suçundan Kurulan Hükümlere Yönelik Sanıklar Müdafiinin Temyizi Yönünden;
+Dolandırıcılık suçu yönüyle suç tarihinin noter araç satış sözleşme tarihi olan 10.12.2012 tarihi olduğu belirlenerek yapılan incelemede;
+
+Sanıklara yüklenen "dolandırıcılık" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının,10.12.2012 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği, bu itibarla sanıklar müdafiinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+B.Sanık ... Hakkında Tehdit Suçundan Kurulan Hükme Yönelik Sanık Müdafiinin Temyizi Yönünden;
+Ceza Muhakemesinde Uzlaştırma Yönetmeliği ve 7201 sayılı Tebligat Kanunu hükümleri uyarınca kendisine uzlaştırma işlemlerini gerçekleştirmek üzere dosya tevdi edilen uzlaştırmacının öncelikle uzlaştırma teklifi yapılacak ilgililere telefon, telgraf, faks, elektronik posta gibi araçlardan yararlanılmak suretiyle uzlaştırma teklifi yapmak üzere çağrı yapması, şayet belirtilen şekilde çağrı yapılamaz ise bu defa uzlaştırmacının ilgili savcılık nezdinde kurulmuş uzlaştırma bürosundan uzlaşma teklifi yapılmasını talep etmesi gerektiği, böyle bir taleple karşılaşan büronun da muhatabına ulaşamaması durumunda öncelikle muhatabın bilinen son adresine tebliğ yapması, tebligatın iade gelmesi durumunda bu defa muhatabın mernis adresinin tespitini yaparak tebligat zarfı üzerine söz konusu adresin mernis adresi olduğunu belirtmeden tebliğ yapması, yine tebligatın iade gelmesi durumunda bu defa tebligat parçası üzerine adresin MERNİS adresi olduğu ve 7201 sayılı Kanun'un 21/2. maddesi uyarınca işlem yapılması belirterek tebliğ yapması gerektiği cihetle,05.03.2021 tarihli uzlaştırma raporuna göre sanık ...'ün uzlaşma tekliflini kabul ettiğinin anlaşılması karşısında, katılan ...'a usulüne uygun olarak uzlaşma tebligatları yapılarak sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden usulsüz ve eksik yapılan tebligat işlemine dayanılarak ve uzlaşmanın gerçekleşmediği kabul edilerek yazılı şekilde hüküm kurulması,
+
+Kabule göre de;
+1. Sanığa yüklenen ve üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren tehdit suçundan dolayı kurulan hükümlerden önce, 16.03.2021 tarih ve 31425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli 2020/81 Esas ve 2021/4 Karar sayılı kararı ile 5271 sayılı CMK'ya 17.10.2019 tarih ve 7188 sayılı Kanun’un 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “hükme bağlanmış” ibaresinin basit yargılama usulü yönünden Anayasa’ya aykırı bulunarak iptal edilmiş olması karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2.Ayrıntıları Yargıtay Ceza Genel Kurulunun 04.10.2018 tarihli ve 2015/8-656 Esas, 2018/404 Karar sayılı içtihadında belirtildiği üzere; 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma tedbirine de karar verilebileceği gözetilmeden, sanık hakkında kurulan hükümde infaz yetkisini de kısıtlar şekilde adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmiş olması,
+
+Yasaya aykırı sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi gereği sanığın sonuç ceza miktarı bakımından kazanılmış haklarının SAKLI TUTULMASINA, 29.05.2025 tarihinde karar verildi.
