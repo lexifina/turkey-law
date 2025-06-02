@@ -1,0 +1,43 @@
+Danıştay 12. Daire Başkanlığı 2022/6026 E. , 2025/2927 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/6026
+Karar No : 2025/2927
+
+TEMYİZ EDEN (DAVALILAR) : 1- ... Genel Komutanlığı
+2- ... Valiliği
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Kütahya İli, ... İlçe Jandarma Karakol Komutanlığında sözleşmeli jandarma uzman onbaşı olarak görev yapan davacının, 15/11/2019 tarihinde görevden uzaklaştırılması ve hakkında yapılan disiplin soruşturması neticesinde meslekten çıkarma cezası ile cezalandırılmasının teklif edilmesi nedeniyle kendisinden istifade edilemeyeceğinden bahisle, 31/12/2019 tarihinde sona erecek olan sözleşmesinin yenilenmemesine ilişkin işlemin iptali ile işlem sebebiyle yoksun kaldığı haklarının işlem tarihinden itibaren her ay işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının sona eren sözleşmesinin yenilenmemesinin, davacının bulunduğu kamu görevini üstlenmesinin, idarece yürütülen hizmetin gerekleri bakımından uygun görülmemesinden kaynaklandığı, davacı hakkında yapılan disiplin soruşturmasında ifadesine başvurulan tanıkların bir kısmının soruşturmacı tarafından alınan ifadelerinde; davacının da kayıt esnasında kamera kayıt odasında olduğuna, elinde cep telefonu bulunduğuna, .... ve davacı tarafından görüntülerin çekildiğine ilişkin beyanlarının bulunduğu ve söz konusu fiil nedeniyle davacının görevden uzaklaştırılarak, meslekten çıkarma cezasıyla cezalandırılmasının teklif edildiği, bir an için davacı tarafından olay esnasında cep telefonuyla görüntülerin kayda alınmadığı kabul edilse dahi, söz konusu ortamda bulunulması ve sonrasında bu durumun amirlerine iletilmemesi hususları bir arada değerlendirildiğinde, bu durumun güven ilkesini zedeleyen ve görev yapma niteliğini ortadan kaldıran bir durum olarak değerlendirilmesinin makul olduğu, dolayısıyla söz konusu fiil ile yürütülen kamu görevinin hassasiyeti dikkate alındığında, davalı idarenin davacının sözleşmesini yenilemeye zorlanamayacağı ve davacının sözleşmesinin yenilenmemesi konusundaki takdir yetkisinin kamu yararı amacı ve hizmet gerekleri kapsamında objektif ve hukuka uygun kullanıldığı sonucuna varıldığından, dava konusu işlemde hukuka ve mevzuata aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince, Danıştay Onikinci Dairesinin 24/11/2021 tarih ve E:2021/4306, K:2021/6122 sayılı bozma kararına uyularak; bakılan davada; uyuşmazlık, doğrudan davacının meslekten çıkarılması ile sonuçlanan disiplin cezasına ilişkin uyuşmazlık olmamakla birlikte dava konusu sözleşmenin yenilenmemesi işleminin gerekçelerinden biri hakkında yapılan disiplin soruşturması neticesinde meslekten çıkarma cezasıyla cezalandırılmasının teklif edilmesi olduğundan, bu işlemin de incelenmesi gerekmektiği; dava dosyasında mevcut soruşturma raporu, tanık ifadeleri ve diğer bilgi ve belgelerin incelenmesinden; davacının sadece tanık ifadelerine dayalı olarak disiplin cezası ile cezalandırıldığı, tanık ifadelerinin birbiriyle çelişkili olduğu, yalnızca ...'nin davacının da görüntüleri cep telefonuna kayıt ettiğini söylediği, teknik olarak tespiti gereken bir konuda teknik inceleme yapılmadığı, Telekomünikasyon firmasından rahatlıkla öğrenilebilecek; görüntü paylaşılıp paylaşılmadığı, kimin tarafından paylaşıldığı hususlarının dahi tespit edilmediği; dava konusu sözleşmenin yenilenmemesi işleminin ikinci gerekçesi olarak gösterilen; görevden uzaklaştırıldığından kendisinden istifade edilemeyecek olması hususuna gelince; kamu görevlisi olan herkes hayatının bir döneminde haklı ya da haksız suç isnadına maruz kalması neticesinde görevden uzaklaştırılabileceği, hukukun evrensel ilkelerinden olan; masumiyet karinesi gereğince hakkında hüküm verilene kadar herkes masum olduğu, kaldı ki, davacı hakkındaki görevden uzaklaştırma tedbirinin 15/11/2019 tarihinde alındığı, 31/12/2019 sözleşme süresinin bitiminde de yenilememe işlemi tesis edildiği, dolayısıyla hizmetinden istifade edilememe hususuna yetecek kadar bir süre de geçmediği, ayrıca dava konusu suç isnadıyla ilgili 23/01/2020 tarihinde ... Cumhuriyet Başsavcılığının ... nolu soruşturmasında kovuşturmaya yer olmadığına karar verildiği; bu durumda, davacının "kendisinden istifade edilemeyecek" personel olarak değerlendirilmesi için ilgili mevzuat hükümlerinde öngörülen koşulların gerçekleşmediği sonucuna ulaşıldığından, sözleşmesinin yenilenmemesine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle istinaf başvurusunun kabulüne, İdare Mahkemesi kararının kaldırılmasına, dava konusu işlemin iptaline, işlem nedeniyle yoksun kaldığı parasal haklarının işlem tarihinden itibaren her ay işleyecek yasal faiziyle birlikte davacıya ödenmesine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafın görevden uzaklaştırma işlemine karşı ... İdare Mahkemesinin ... esas sayılı dosyasında açtığı davanın reddedildiği, davacının aynı eyleminden ayrıca meslekten çıkarma cezası ile de cezalandırıldığı, savunmasının alındığı, olayla ilgili diğer personele eşitlik ilkesi gözetilmeden ceza verilmesinin gerçeği yansıtmadığı, işlemin hukuka uygun olduğu, idare aleyhine yargılama giderlerine hükmedilemeyeceği belirtilerek, Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Bölge İdare Mahkemesi kararının usul ve yasaya uygun olduğu belirtilerek, temyiz isteminin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının faiz başlangıç tarihi yönünden düzeltilerek onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+Öte yandan, davacının işlem nedeniyle yoksun kaldığı parasal haklara uygulanacak "yasal faizin başlangıç tarihi"nin, dava açma tarihi olan 13/02/2020 tarihi esas alınarak, bu tarihten itibaren hesaplanacak yasal faiziyle birlikte idarece davacıya ödenmesine karar verilmesi gerekirken; söz konusu parasal hakların, "yoksun kaldığı parasal hakların işlem tarihinden itibaren her ay işleyecek yasal faiziyle birlikte davacıya ödenmesine" şeklinde hüküm kurulmasında hukuka ve Danıştay içtihatlarına uygunluk bulunmamakta ise de; bu yanlışlık, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin birinci fıkrasının (b) bendi uyarınca yeniden yargılama yapılmasına ihtiyaç duyulmayan eksiklik ve yanlışlık kapsamında olduğundan, söz konusu kararın, "Dava konusu işlem nedeniyle davacının yoksun kaldığı parasal hakların, dava açma tarihi olan 13/02/2020 tarihinden itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesine" şeklinde düzeltilerek onanması gerektiği sonucuna varılmıştır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarelerin temyiz isteminin reddine,
+2. Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, İdare Mahkemesi kararının kaldırılması, dava konusu işlemin iptali ile işlem nedeniyle yoksun kaldığı parasal hakların işlem tarihinden itibaren her ay işleyecek yasal faiziyle birlikte davacıya ödenmesi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın yukarıda belirtilen şekilde DÜZELTİLEREK ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, kesin olarak, 02/06/2025 tarihinde oybirliğiyle karar verildi.
