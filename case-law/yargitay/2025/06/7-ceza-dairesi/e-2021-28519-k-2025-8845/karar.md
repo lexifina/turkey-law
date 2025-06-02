@@ -1,0 +1,34 @@
+7. Ceza Dairesi 2021/28519 E. , 2025/8845 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/1065 E., 2020/559 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında kanun iadesi üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+1.10.12.2022 tarihli Resmî Gazete'de yayımlanıp, aynı gün yürürlüğe giren 7423 sayılı Kanun'un 8. maddesi ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3. maddesinin 22. fıkrasının ''3/23." madde ve fıkrası olarak değiştirildiği dikkate alınarak, hükümden sonra 15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/23. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar pek hafif olması halinde üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve dava konusu kaçak eşyanın gümrüklenmiş değerinin iki katının ödenmesi halinde, soruşturma evresinde etkin pişmanlık konusunda ihtarat yapılmamış ise verilecek cezada 1/2 oranında, yapılmış ise 1/3 oranında indirim yapılacağı belirtilerek, 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesinde yer alan “Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine; a) Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında, b) Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır.” şeklindeki düzenleme karşısında, Kanun'un emredici düzenlemesi gereği bizzat sanığa usulüne uygun etkin pişmanlık ihtaratı yapılarak sonucuna göre hukukî durumunun değerlendirilmesi gerekirken, sanık yerine sanık müdafiine ihtaratta bulunularak, ödeme yapmadığından bahisle sanık hakkında etkin pişmanlık hükümlerinin uygulanmaması,
+
+2.Sanığın 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/5 ve 3/10. maddeleri gereği mahkûmiyetine karar verilmesi sırasında bu hükümlere atıf yapan aynı Kanun'un 3/18. maddesinin gösterilmemesi suretiyle 5271 sayılı Ceza Muhakemesi Kanunu'nun 232/6. maddesine muhalefet edilmesi,
+
+3.5237 sayılı Türk Ceza Kanunu'nun 53/1-b bendinde yer alan hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi, hususları hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, sanık müdafiin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye aykırı olarak, oy çokluğuyla BOZULMASINA, 02.06.2025 tarihinde karar verildi.
+
+K A R Ş I D Ü Ş Ü N C E
+
+Kolluk görevlileri tarafından tutulan tutanakta belirtildiği üzere; kimlik kontrolü yapılmak üzere sanığın aracının durdurulduğu, aracın içinin el feneri ile aydınlatıldığı sırada arka koltukta siyah poşetlerin görüldüğü, şahsa poşetlerde ne olduğunun sorulduğu, şahsın poşetleri araçtan çıkararak verdiği, incelediklerinde çok sayıda sigara olduğunu gördükleri, şahsın sigaraları rızasıyla teslim ettiği, kolluk görevlilerinin adli işlem yaptıkları anlaşılmaktadır.
+Yargıtay Ceza Genel Kurulu 2013/610 Esas ve 2014/512 sayılı kararında ve bu karara benzer birden çok kararında adli arama ve önleme aramasının hangi hallerde yapılacağına ilişkin belirlemeler yapmış, ayrıca karar alınmadan yapılacak aramalarla ilgili de görüş ortaya koymuştur.
+Yargıtay Ceza Genel Kurulunun 2013/610 Esas ve 2014/512 sayılı kararında:
+“Ceza muhakemesinin kurallarının işlemeye başlaması "başlangıç şüphesi" ile olmaktadır. Bu nedenle koruma tedbirleri bir suçun işlendiği izlenimini veren hâlin öğrenilmesinden sonraki aşamada başvurulan adli nitelikli tedbirlerdir.
+Önleme aramasında tehlikeli bir kişi veya eşya aranmakta olup önleme aramasının muhatapları da suç şüphesi altında olmayan kişilerdir.
+CMK'nun 161/2 ve PVSK'nun Ek 6. maddeleri uyarınca edinilen bilgi veya alınan ihbar veya şikâyet üzerine veya kendiliğinden bir suçla karşılaşan kolluğun, olay yerinde kişilerin ve toplumun sağlığına, vücut bütünlüğüne veya malvarlığına zarar gelmemesi ve suçun delillerinin kaybolmaması ya da bozulmaması için gerekli acele tedbirleri aldıktan sonra durumu derhal Cumhuriyet savcısına bildirmesi ve Cumhuriyet savcısının talimatı doğrultusunda işin aydınlatılması için gerekli soruşturma işlemlerini yapması gereklidir.
+Başlangıçta suç işlenmesinin önlenmesi düşüncesi olsa bile, suç şüphesi ortaya çıktığı andan itibaren yapılacak durdurma ve arama adli bir nitelik taşıyacaktır.”
+denilmiştir.
+Kolluk görevlilerinin arama kararı olmaksızın kaba üst araması yapabilecekleri mümkün iken, suç eşyasının aranması bu kapsamda değildir.
+Somut olayda bir arama kararı olmadığı gibi Cumhuriyet savcısına bilgi verilerek yapılmış bir işlemde bulunmamaktadır. Öncelikle araçta kaçak sigara olduğunun öğrenilmesi başlangıç şüphesini oluşturmaktadır. Başlangıç şüphesi oluştuğu andan itibaren CMK kurallarına uygun şekilde adli işlem yapılması zorunludur.
+Yukarıda bahsi geçen Yargıtay Ceza Genel Kurulunun kararında belirtildiği gibi, suçla karşılaşan kolluğun, olay yerinde kişilerin ve toplumun sağlığına, vücut bütünlüğüne veya malvarlığına zarar gelmemesi ve suçun delillerinin kaybolmaması ya da bozulmaması için gerekli acele tedbirleri aldıktan sonra durumu derhal Cumhuriyet savcısına bildirmesi ve Cumhuriyet savcısının talimatı doğrultusunda işin aydınlatılması için gerekli soruşturma işlemlerini yapması şarttır. Buna uymayan kolluğun yaptığı işlemler usulüne uygun olmayıp, deliller hukuka aykırı şekilde elde edilmiş olduğundan, yerel mahkemenin kararının yapılan işlemlerin ve aramanın usulsüz olması ve sanığın beraatine karar verilmesi gerekçesiyle bozulması gerektiğini düşündüğümden heyetimizin sayın çoğunluğunun aksi yöndeki görüşlerine iştirak etmiyorum. 02.06.2025
