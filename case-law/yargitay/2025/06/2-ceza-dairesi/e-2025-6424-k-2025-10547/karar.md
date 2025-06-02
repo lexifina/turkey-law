@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2025/6424 E. , 2025/10547 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık,konut dokunulmazlığının ihlâli
+KARAR : Temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesi tarafından verilen 11.12.2024 tarihli ve 2024/41 Esas, 2024/2183 Karar sayılı kararının sanık tarafından temyiz edildiği belirlenmekle gereği düşünüldü:
+Bölge Adliye Mahkemesi tarafından verilen 04.07.2024 tarihli ve 2024/41 Esas,2024/2183 Karar sayılı istinaf başvurusunun düzeltilerek esastan reddine dair kararın sanığın ve müdafiinin yokluğunda verildiği; sanığa tebliğ edilen kararın müdafiine tebliğ edilmediğinin anlaşılması karşısında; Ceza Genel Kurulu’nun 24/02/2022 tarih 2019/16-573 Esas ve 2022/119 Karar sayılı kararında“Ceza yargılamasında adil yargılanma hakkının bir parçası olarak etkin başvuru yolu, İnsan Hakları Avrupa Sözleşmesi'nin (İHAS) 13. maddesi ve CMK'nın 34. maddesinin ikinci fıkrası, Tebligat Kanunu'nun 11. maddesinin son cümlesi ile CMK'nın 35. maddesinin 2. fıkrasındaki düzenlemeler ve müdafii ile vekil arasındaki farklılıklar da gözetildiğinde; sanığın ve müdafiinin yokluğunda verilen hükmün müdafiden başka, kamu davasının tarafı, süjesi, cezanın sorumlusu kısacası ilgilisi olan sanığa da ayrıca tebliğ edilmesi gerekmektedir.” şeklindeki kabul ve ilkeler göz önüne alındığında, gerekçeli kararın sanık müdafiine de tebliğ edilmesi gerekirken bu hususun göz ardı edilmesi sebebiyle gerekçeli kararın sanık müdafiine tebliğ edildiğine ilişkin evrakın varsa dosyaya eklenmesi, aksi takdirde gerekçeli kararın sanık müdafiine tebliği ile, tebliğ- tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2025 tarihinde oy birliğiyle karar verildi.
