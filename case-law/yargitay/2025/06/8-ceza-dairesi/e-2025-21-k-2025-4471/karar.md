@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2025/21 E. , 2025/4471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/300 Esas 2024/5 Karar
+SUÇLAR : Korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme, alkollü araç kullanmak sureti ile trafik güvenliğini tehlikeye sokmak, suç üstlenme, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma,
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Zamanaşımı nedeniyle düşme
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık hakkında yargılama konusu eylemler olan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 179/3. maddesi delaletiyle 179/2, 170/1.c., 38/1 delaletiyle 270/1.c. maddesi ve 6136 sayılı Kanun'un 13/1. maddesi uyarınca belirlenecek cezaların türü ve üst haddine göre aynı Kanun'un 66/1-e maddesi gereği 8 yıl olağan zamanaşımı süresinin öngörüldüğü anlaşılmış, 5237 sayılı Kanun'un 67/2-d maddesi uyarınca bozma öncesi zamanaşımı süresini kesen son işlemin ilk mahkumiyet tarihi olan 16.02.2016 tarihinden (seri muhakeme usulü uygulanması için durma süresi de eklendiğinde) hüküm tarihine kadar gerçekleştiği gözetilerek düşme kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde mahkumiyet hükümleri kurulması hukuka aykırı bulunmuştur. Açıklanan nedenle Samsun 16. Asliye Ceza Mahkemesinin, 10.09.2024 tarihli 2024/300 Esas 2024/5 Karar sayılı kararına yönelik sanık müdafinin temyiz isteği yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında açılan kamu davasının 5271 sayılı Kanun’un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2025 tarihinde karar verildi.
