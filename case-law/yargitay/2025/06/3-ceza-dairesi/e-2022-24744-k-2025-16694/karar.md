@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/24744 E. , 2025/16694 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/14 E. - 2020/972 K.
+İLK DERECE MAHKEMESİ : Kayseri 4. Ağır Ceza Mahkemesi
+SAYISI : 2018/495 E. - 2018/717 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Hükmedilen cezanın süresine göre koşulları bulunmadığından sanık müdafiinin duruşmalı inceleme isteminin CMK’nın 299 uncu maddesi gereğince REDDİNE,
+1- Asker bir şahsın, örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından aranması ve "her türlü şüpheden uzak, kesin kanaata ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" nazara alındığında temyiz kanun yolu aşamasında UYAP sistemi üzerinden gelen evraklar ve ekinde haklarında soruşturma yürütülen şahıslara ait ardışık arama tutanaklarına göre sanık ile ardışık olarak arandıklarına ilişkin tespit karşısında şahısların tüm aşama ifadelerinin dosyaya getirtilerek gerekirse tanık olarak dinlenmeleri de sağlanarak sanık ile ilgili herhangi bir beyanlarının olup olmadığının tespitinden ve sanığın ardışık arandığı kişilerin arama tarihlerini kapsayacak şekilde HTS ve baz sinyal kayıtlarının getirtilerek sanık ile bahse konu kişilerin görüşme ve araya gelme durumlarının tespiti yönünden inceleme yapılması, gerek görülmesi halinde bu konuda bilirkişi incelemesi yaptırılması ve UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut bilgi olup olmadığının araştırılması, tespit edilmesi halinde bu şahısların usulüne uygun olarak tanık sıfatıyla dinlenmeleri sağlanarak elde edilecek tüm bu delillerin 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafine okunarak diyeceklerinin sorulması ve sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerekliliği,
+Kabul ve uygulama göre;
+2- Anayasanın 138 inci maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun’un 61 inci maddesinin birinci fıkrasında düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanunun 3 üncü maddesinin birinci fıkrası uyarınca; orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak işlenen fiilin ağırlığıyla orantılı olacak şekilde hakkaniyete uygun bir cezaya hükmedilmesi gerekliliği,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Kayseri 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2025 tarihinde oy birliğiyle karar verildi.
