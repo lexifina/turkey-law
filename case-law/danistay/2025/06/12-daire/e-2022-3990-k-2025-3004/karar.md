@@ -1,0 +1,44 @@
+Danıştay 12. Daire Başkanlığı 2022/3990 E. , 2025/3004 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2022/3990
+Karar No : 2025/3004
+
+TEMYİZ EDEN (DAVALI) : ... Bakanlığı
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ... Kuvvetleri Komutanlığı ... Komutanlığına bağlı ... Komutanlığında ... olarak görev yapan davacının, hava değişimi ve istirahat sürelerinin geriye doğru son bir yıl içerisinde 90 günü geçtiğinden bahisle sözleşmesinin feshedilmesine ilişkin Deniz Eğitim ve Öğretim Komutanlığı Personel Başkanlığının ... tarih ve ... sayılı işleminin iptali ile sözleşmenin haksız feshi nedeniyle alamadığı ve geri ödemek zorunda kaldığı maaşlar ve ek ödemelerinin yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu işlemin tesis edildiği tarihte davacının almış olduğu istirahat/hava değişimi sürelerinin toplamının üç aydan fazla olduğu anlaşılmış ise de, görevi dolayısıyla rahatsızlıklar geçirmiş olduğunu ileri süren davacının, sağlık sorunun görev dönemi içerisinde meydana geldiği de göz önünde bulundurulduğunda, sağlığının bozulmasının vazifesiyle irtibatlı olup olmadığı yönünde idarece gerekli araştırma ve idari tahkikat yapılmadan istirahat süresinin son bir yıl içerisinde 90 günü geçtiği gerekçesiyle sözleşmesinin feshedilmesinin hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline, davacının yoksun kaldığı parasal haklarının ödenmesi isteminin kabulüne, bu kapsamda işlem nedeniyle ödenmeyen maaşların ve ek ödemelerin hak ediş tarihinden itibaren ödemenin yapılacağı tarihe kadar işleyecek yasal faiziyle birlikte davalı idarece davacıya ödenmesine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını gerektirecek nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Dava konusu işlemin tüm unsurlarıyla hukuka uygun olduğu belirtilerek, temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Temyize konu kararın usul ve yasaya uygun olduğu belirtilerek, temyiz isteminin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ: ...
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+Diğer taraftan, 2577 sayılı İdari Yargılama Usulü Kanunu'nun, 6545 sayılı Kanun'un 22. maddesiyle değişik "Temyiz incelemesi üzerine verilecek kararlar" başlıklı 49. maddesinin birinci fıkrasının (b) bendinde; temyiz incelemesi sonunda kararda yeniden yargılama yapılmasına ihtiyaç duyulmayan maddi hatalar ile düzeltilmesi mümkün eksiklik veya yanlışlıklar varsa Danıştayın kararı düzelterek onayacağı kuralına yer verilmiştir.
+Bir idari işlem veya eylem nedeniyle uğranılan zararın tazmini istemiyle açılan davalarda, uygulanacak yasal faizin başlangıç tarihi olarak; idareye başvuru varsa başvuru tarihinin, başvuru yoksa davanın açıldığı tarihin esas alınması gerektiği hususu, Danıştay içtihatlarıyla istikrar kazanmıştır.
+Bu durumda, İdare Mahkemesince, dava konusu işlem nedeniyle davacının yoksun kaldığı maaşlara ve ek ödemelere uygulanacak yasal faizin başlangıç tarihi olarak dava tarihi esas alınması gerekirken, "ödenmeyen maaşların ve ek ödemelerin hak edildiği tarihten ödemenin yapılacağı tarihe kadar işleyecek yasal faiziyle birlikte davacıya ödenmesine" şeklinde hüküm kurulmasında, hukuka ve Danıştay içtihatlarına uygunluk bulunmamakta ise de; bu yanlışlık 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin birinci fıkrasının (b) bendi uyarınca yeniden yargılama yapılmasına ihtiyaç duyulmayan eksiklik ve yanlışlık kapsamında olduğundan; söz konusu kararın, "ödenmeyen kalınan maaşların ve ek ödemelerin dava açma tarihi olan 11/04/2021 tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesine" şeklinde düzeltilmesi gerekmektedir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline, davacının yoksun kaldığı parasal haklarının ödenmesi isteminin kabulüne, bu kapsamda işlem nedeniyle ödenmeyen maaşların ve ek ödemelerin hak ediş tarihinden itibaren ödemenin yapılacağı tarihe kadar işleyecek yasal faiziyle birlikte davalı idarece davacıya ödenmesine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen şekilde DÜZELTİLEREK ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesine gönderilmesine, kesin olarak, 03/06/2025 tarihinde oybirliğiyle karar verildi.
