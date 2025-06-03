@@ -1,0 +1,41 @@
+4. Hukuk Dairesi 2024/2304 E. , 2025/9080 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/110 E.- 2024/110 K.
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : 2023/İHK-49429
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2023/248535
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I.DAVA
+Davacı vekili dava dilekçesinde; davacının sürücüsü olduğu motosiklet ile davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 15.09.2020 tarihinde karıştığı çift taraflı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile toplam 8.001,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla toplam talebini 375.039,78 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; eksik evrakla başvuru nedeniyle usulden red kararı verilmesi gerektiğini, maluliyet raporunun hatalı olduğunu, hesaplamada TRH-2010 Yaşam Tablosu ve %1,8 teknik faizin esas alınması gerektiğini, faiz talebinin yersiz olduğunu, davacının sürücü belgesinin olmaması ve tescilsiz motosiklet kullanması nedeniyle müterafik kusur indirimi yapılması gerektiğini, kusur raporu alınması gerektiğini, kabul anlamına gelmemek üzere ancak dava tarihinden itibaren ve yasal faize hükmedilebileceğini, davacı lehine hükmedilecek vekalet ücretinin 1/5 oranında olması gerektiğini belirterek davanın reddini talep etmiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacı tarafından sunulan 31.10.2022 tarihli maluliyet raporuna yönelik davalının itirazı olduğu, itiraz nedeniyle hakem tarafından sağlık kurulu raporu alındığı, alınan 08.07.2023 tarihli sağlık kurulu raporuna göre Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre davacıya davaya konu trafik kazasından kaynaklanan sürekli maluliyetin oluşmadığının belirtildiği, raporun denetime elverişli ve usule uygun olduğu gerekçesiyle başvurunun reddine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilinin itiraz başvurusunda bulunması üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile, davacının sunduğu maluliyet raporu (%5) ile Uyuşmazlık Hakem Heyeti tarafından alınan sağlık kurulu raporu (%0) arasında çelişki oluştuğu, çelişkiyi gidermek ve kaza ile zarar arasındaki illiyeti araştırmak amacıyla yeni bir maluliyet raporu sunulması yoluna gidildiği, davacı tarafından sunulan 24.11.2023 tarihli maluliyet raporuna göre davacıda %4 oranında sürekli maluliyetin olduğu, raporun çelişkiyi giderecek nitelikte ve usule uygun olduğu gerekçesiyle davacının itirazlarının kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, esas hakkında yeniden hüküm tesisine, başvurunun kabulüne, 375.039,78 TL sürekli iş göremezlik tazminatının avans faiz ile davalıdan tahsiline karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; eksik evrakla başvuru nedeniyle usulden red kararı verilmesi gerektiğini, maluliyet raporunun hatalı olduğunu, kaza ile zarar arasındaki illiyet bağının netleştirilmesi gerektiğini, hesaplamada TRH 2010 Yaşam Tablosu ve %1,8 teknik faizin esas alınması gerektiğini, davacının sürücü belgesinin olmaması ve tescilsiz motosiklet kullanması nedeniyle müterafik kusur indirimi yapılması gerektiğini, kusur raporunun Adli Tıp Kurumu Trafik İhtisas Dairesi'nden alınması gerektiğini belirterek davanın reddini talep etmiştir.
+B. Gerekçe
+Uyuşmazlık, davacının sürücüsü olduğu motosiklet ile davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanan davacının tazminat talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2.Davalı vekilinin diğer temyiz itirazları yönünden;
+a.Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata yapılması gerekir.
+Somut olayda hükme esas alınan ... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 24.11.2023 tarihli sağlık kurulu raporunda, davacının trafik kazası sonrası sol kolunda skar meydana geldiği, bu nedenle meydana gelen yaralanmasına bağlı sürekli iş göremezlik oranının toplam %4 olarak hesaplandığı anlaşılmaktadır. Maluliyet raporunda yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri uygulanmış ise de; maluliyete konu yaralanmanın niteliği gözetildiğinde estetik ve plastik cerrahi uzmanının da içinde bulunduğu heyetten rapor alınması gerekirken bu hususa uyulmamış olması doğru görülmemiştir.
+
+Şu halde, İtiraz Hakem Heyeti tarafından Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik, eki cetvel ve listeler ile davacının tüm tedavi evrakı ve raporları temin edilip, davacıyı bizzat muayene etmek suretiyle en yakın üniversite adli tıp anabilim dalı başkanlığından içinde estetik ve plastik cerrahi uzmanının da bulunduğu yeni bir heyetten yeniden maluliyet raporu alınarak sonuca gidilmesi gerekirken, yetersiz maluliyet raporu esas alınarak sonuca gidilmesinin isabetli olmadığı anlaşılmış, kararın bu nedenle bozulması gerekmiştir.
+b. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 266 ve devamı maddeleri gereğince, çözümü özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar verilir.
+Dosyadaki bilgi ve belgeler incelendiğinde, kaza tespit tutanağının düzenlenmediği, hakem heyeti tarafından kusur raporu alınmadığı, ceza yargılamasında alınan kusur raporunun esas alındığı, alınan ceza kusur raporuna göre davacının sürücüsü olduğu motosikletin %25 oranında tali kusurlu olduğu, davalı tarafından sigortalı araç sürücüsünün %75 oranında asli kusurlu olduğu kabul edilerek davacının tazminat talebinin hesaplandığı anlaşılmaktadır.
+Olayın meydana geliş şekli, kaza tespit tutanağının düzenlenmemiş olması, hakemce kusur raporu alınmamış olması gibi hususlar değerlendirildiğinde, kusur oranlarına ilişkin yapılan araştırma yeterli görülmemiş olup eksik inceleme ile hüküm kurulamaz.
+Şu halde; İtiraz Hakem Heyetince dava konusu trafik kazasına ilişkin dosya arasında mevcut tüm deliller değerlendirilmek suretiyle tarafların olaydaki kusur oranlarının tespiti için üniversite öğretim üyelerinden seçilecek üç kişilik uzman bilirkişi kurulundan kusur oranları arasında oluşabilecek çelişkiyi de giderecek mahiyette, uzlaştırıcı, denetime açık, ayrıntılı ve kusur oranlarının belirtildiği rapor aldırılarak sonucuna göre karar vermek gerekirken, eksik inceleme ve araştırma sonucu hüküm kurulmuş olması doğru değildir.
+
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2.Yukarıda (2-a) ve (2-b) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek halinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+03.06.2025 tarihinde oy birliğiyle karar verildi.
