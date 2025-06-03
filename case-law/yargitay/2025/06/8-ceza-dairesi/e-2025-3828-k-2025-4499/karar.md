@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2025/3828 E. , 2025/4499 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/529 E., 2024/460 K.
+SUÇ : Cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Düşme
+
+Yapılan ön inceleme neticesinde sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmiştir. Sanığın yargılama konusu eylemi için, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun)109/1. fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, 5237 sayılı Kanun’un 67 nci maddesinin ikinci fıkrasının (d) bendi uyarınca zamanaşımı süresini kesen işlemlerden birisinin (İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 13/07/2016 tarihli 2015/327 Esas, 2016/202 Karar sayılı dosyası) sanık hakkında 13/07/2016 tarihinde verilen mahkûmiyet kararı olduğu, son işlemin ise aynı mahkemesinin İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 14/10/2024 tarihli 2024/529 Esas, 2024/460 Karar sayılı dosyası) 14.10.2024 tarihli mahkumiyet kararı olduğu, her iki karar arasında 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu görülmüştür. Açıklanan nedenle sanık müdafiinin temyiz isteği yerinde görüldüğünden, sair yönleri incelenmeksizin hükmün CMUK'nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle, 5237 sayılı TCK'nun 66/1-e, 67/3 ve CMK'nun 223. maddeleri gözetilerek Tebliğname’ye uygun olarak oy birliğiyle DÜŞMESİNE, Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İstanbul Anadolu 8. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.06.2025 tarihinde karar verildi.
