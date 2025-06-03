@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/13619 E. , 2025/10977 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/927 E., 2021/2466 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 24.06.2021 tarihli ve 2020/927 Esas, 2021/2466 Karar sayılı kararının sanık ... müdafii Av. ... ..., sanık ... müdafii Av. ... tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Her ne kadar 7201 sayılı Tebligat Kanunu’nun 11. maddesi uyarınca vekil vasıtası ile takip edilen işlerde tebligatın vekile yapılması gerektiği belirtilmiş ise de Yargıtay Ceza Genel Kurulunun 24.02.2022 tarih, 2019/573 Esas, 2022/119 Karar sayılı ilâmında da bahsedildiği üzere; 7201 sayılı Kanun’un 11. maddesinde yapılan değişikliğe ilişkin (...Ancak, 5271 sayılı Ceza Muhakemesi Kanunu'nun, kararların sanıklara tebliğ edilmelerine ilişkin hükümleri saklıdır) gerekçede ortaya konan sakıncalı hâlin gerçekleşmiş olması nedeniyle, hakkında mahkûmiyet hükmü kurulan sanık ...'in yokluğunda verilen kararın adı geçen sanığa tebliğ edildiğine dair belgeye rastlanılmadığından, bahsedilen evrak varsa dosyaya eklenmesi, aksi takdirde usulüne uygun şekilde sanık ...'e (Ceza infaz kurumunda olması hâlinde cezaevinde karar içeriği kendisine okunup/anlatılmak suretiyle tebliği, aksi hâlde son ifadesinde bildirdiği bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine CMK'nın 295/1. maddesi uyarınca gerekçeli kararın tebliği tarihinden itibaren 7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin ihtaratlı olarak tebliğ yapılmak suretiyle) gerekçeli karar tebliğ edilerek, tebliğ belgesi ve sunulması hâlinde temyiz dilekçesi de eklenerek ve ek Tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.06.2025 tarihinde oy birliğiyle karar verildi.
