@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2022/10176 E. , 2025/6928 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/226 Esas, 2016/35 Karar
+SUÇ : Zimmet
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi:
+Duruşma gün ve saatini bildiren davetiye tebliğine rağmen duruşmaya gelmeyen ve usulüne uygun katılma talebinde bulunmayan ... ile yine duruşma gün ve saatini bildiren davetiye tebliği sonrasında 28.01.2016 hakim havale tarihli dilekçeye göre hüküm kurulduktan sonra katılma dilekçesi göndermiş olan Hazinenin katılan sıfatını kazanmadıkları, bu itibarla hükmü temyiz haklarının olmadığı gözetilerek, vekillerinin temyiz istemlerinin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 317. maddesi uyarınca ayrı ayrı REDDİNE, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260/1. maddesine göre sanık hakkında zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Tarım ve Orman Bakanlığının kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu'nun 18/2. maddesi uyarınca başvuru tarihinde müdahil sıfatını kazandığı kabul edilerek, incelemenin ... vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığa isnat edilen eylemlerin sübutu halinde 5237 sayılı Türk Ceza Kanunu'nun 257/2. maddesinde düzenlenen ihmali davranışla görevi kötüye kullanma suçunu oluşturacağı, bu suçun söz konusu maddede öngörülen cezasının üst sınırına göre aynı Kanun'un 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 02.06.2015 tarihli sorgu ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Kanun'un 321/1. maddesi uyarınca BOZULMASINA ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 04.06.2025 tarihinde oy birliğiyle karar verildi.
