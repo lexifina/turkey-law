@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2024/25536 E. , 2025/4629 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/723 Esas, 2024/844 Karar
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Ret, zamanaşımı nedeniyle düşme
+
+Suçtan zarar gören Hazine ve Maliye Bakanlığı vekilinin temyiz talebinde bulunmak suretiyle davaya katılma iradesini ortaya koyduğu anlaşılmakla, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan temyiz incelemesinde;
+A. Sanık Müdafiinin Temyiz İstemi Yönünden; Sanık müdafiinin yüzüne karşı verilip, usûlüne uygun şekilde tefhim edilen karara karşı, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310/1. maddesinde belirlenen bir haftalık kanunî süre geçtikten sonra 05.01.2024 tarihinde temyiz isteminde bulunduğu, hükmün, 1412 sayılı Kanun’un 305/1. maddesi gereği re’sen temyize de tabi olmadığı anlaşılmakla, sanık müdafiinin temyiz isteminin, 1412 sayılı Kanun’un 317. maddesi gereği, Tebliğname’ye uygun olarak oy birliğiyle REDDİNE,
+
+B. Katılan Bakanlık Vekilinin Temyiz İstemi Yönünden; Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü: Sanık hakkında yargılama konusu eylem için, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 154/1.maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66/1-e maddesi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, 5237 sayılı Kanun’un 67/2-a maddesi uyarınca zamanaşımı süresini kesen son işlemin sanığın savunmasının alındığı 24.12.2015 tarihi olduğu ve bu tarihten sanık hakkında beraat kararının verildiği 26.12.2023 tarihine kadar, 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş olduğu belirlenmiştir. Açıklanan nedenle katılan vekilinin temyiz istemi yerinde görüldüğünden, hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 321. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak oy birliğiyle DÜŞMESİNE, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.06.2025 tarihinde karar verildi.
