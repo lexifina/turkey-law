@@ -1,0 +1,44 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+TÜRK MİLLETİ ADINA
+T.C.
+KONYA
+. ASLİYE TİCARET MAHKEMESİ
+KARAR
+ESAS NO :
+KARAR NO :
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVALI :
+DAVA : Menfi Tespit (Ticari İlişkiden Kaynaklanan)
+DAVA TARİHİ :
+KARAR TARİHİ :
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH :
+Mahkememizde görülmekte olan Menfi Tespit (Ticari İlişkiden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin mahkememize sunmuş olduğu dava dilekçesinde özetle; Müvekkili şirket ile davalı şirket arasındaki ticari ilişki olduğunu, taraflar arasında edim-ifa yükümlülüğü olduğunu, davalı tarafın bu yükümlülüğe aykırı davrandığını ve ifa yükümlülüğünü yerine getirmediğini, ancak müvekkilinin henüz yerine getirilmemiş ifa yükümlülüğü için ... Bankası ... Şubesi, ... Çek Nolu, 31.05.2025 tarihli, 300.000 TL bedelli, ... Bankası ... Şubesi, ... Çek Nolu, 30.06.2025 tarihli, 300.000 TL bedelli çekleri keşide ettiğini ve davalıya elden teslim ettiğini, çeklerin bedelsiz kaldığı için iadesine yönelik şifaen bildirimde bulunulmuş ise de, hiçbir şekilde geri dönüş yapılmadan müvekkilinin icra takibi tehdidi ile karşı karşıya kaldığını, arabuluculuk görüşme aşamasında olduğunu, henüz sonuçlanmadığını, her ne kadar arabuluculuk görüşmeleri neticelenmemiş olsa da müvekkilinin gelinen aşamada çeklerin vadesi gelmiş olmasından ötürü zor durumda kalacağından işbu menfi tespit davasının ikame edildiğini, müvekkiline hiçbir şekilde bu zaman değin mal teslimi yapılmadığını, muhatap banka tarafından ödenmemesi ve icra takibine konu edilememesi yönünde gerek davalı gerekse çekin 3. Şahıslarda bulunması ihtimalide gözetilerek öncelikli olarak teminatsız olarak ihtiyati tedbir kararı verilmesi, davalıya verilen ancak bedelsiz kalan ... Bankası ... Şubesi, ... Çek No’ lu, 31.05.2025 tarihli, 300.000 TL bedelli; ... Bankası ... Şubesi, ... Çek No’ lu, 30.06.2025 tarihli, 300.000 TL bedelli çeklerden dolayı müvekkilinin borçlu olmadığının tespitine ve söz konusu çeklerin müvekkiline iadesine, haksız ve kötüniyetli davalının, dava konusu çek bedellerinin %20 oranında tazminata mahkum edilmesine, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+DEĞERLENDİRME VE GEREKÇE:
+Davacı dava dilekçesiyle, müvekkili ile davalı arasında ticari ilişki olduğunu, bu ticari ilişki nedeniyle müvekkilini çek keşide ettiğini, davalının ifa yükümlülüğünü yerine getirmediğini, dava konusu çeklerin davalıya elden teslim edildiğini, bedelsiz kalan çeklerin iadesi için davalı ile şifahen bildirimde bulunulduğunu ancak geri dönüş yapılmayarak müvekkilinin icra takibi tehdidi ile karşı karşıya kaldığını, dava konusu hususa ilişkin olarak arabuluculuk görüşmelerinin başladığını ancak henüz tamamlanmadığını, müvekkilinin telafisi mümkün olmayan zararlara uğramasının önlenmesi için dava konusu çekler üzerinde ihtiyati tedbir kararı verilmesini, müvekkilinin çeklere ilişkin olarak borçlu olmadığının tespitine ve çeklerin müvekkiline iadesine karar verilmesini talep ve dava etmiştir.
+Mahkememizce; dava dilekçesi ile dosya arasındaki tüm kayıt ve belgeler tek tek incelenmiştir.
+HMK nun DAVA ŞARTLARI başlıklı 114. maddesi; "(1)Dava şartları şunlardır: a)Türk mahkemelerinin yargı hakkının bulunması. b)Yargı yolunun caiz olması. c)Mahkemenin görevli olması. ç)Yetkinin kesin olduğu hâllerde, mahkemenin yetkili bulunması. d)Tarafların, taraf ve dava ehliyetine sahip olmaları; kanuni temsilin söz konusu olduğu hâllerde, temsilcinin gerekli niteliğe sahip bulunması. e)Dava takip yetkisine sahip olunması. f)Vekil aracılığıyla takip edilen davalarda, vekilin davaya vekâlet ehliyetine sahip olması ve usulüne uygun düzenlenmiş bir vekâletnamesinin bulunması. g)Davacının yatırması gereken gider avansının yatırılmış olması. ğ)Teminat gösterilmesine ilişkin kararın gereğinin yerine getirilmesi. h)Davacının, dava açmakta hukuki yararının bulunması. ı)Aynı davanın, daha önceden açılmış ve hâlen görülmekte olmaması. i)Aynı davanın, daha önceden kesin hükme bağlanmamış olması. (2)Diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır." hükmünü amirdir.
+HMK nun DAVA ŞARTLARININ İNCELENMESİ başlıklı 115. maddesi; "(1) Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. (2)Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder. (3)Dava şartı noksanlığı, mahkemece, davanın esasına girilmesinden önce fark edilmemiş, taraflarca ileri sürülmemiş ve fakat hüküm anında bu noksanlık giderilmişse, başlangıçtaki dava şartı noksanlığından ötürü, dava usulden reddedilemez." hükmünü amirdir.
+01.01.2019 tarihinde yürürlüğe giren 7155 sayılı Abonelik Sözleşmesinden Kaynaklanan Para Alacaklarına İlişkin Takibin Başlatılması Usulü Hakkında Kanunla 6102 sayılı Türk Ticaret Kanununa eklenen 5/A maddesi, ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkındaki uyuşmazlıklarda, dava açılmadan önce arabulucuya başvurulmuş olmasını dava şartı haline getirmiştir.
+TTK’nin 5/A maddesine göre, “Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.” denilmektedir.
+Mahkememizce bu tespit yapıldıktan sonra dava dosyası incelendiğinde; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu m.18 A, " (1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.
+Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir."
+Davacı her ne kadar dava dilekçesi ile arabuluculuk başvurusunda bulunulduğunu belirtmiş ise de; arabuluculuk görüşmeleri sonuçlanmadan işbu davanın ikmal edildiği anlaşılmakla; ticari uyuşmazlıklarda arabuluculuk dava şartının usulüne uygun şekilde gerçekleştirilmesi gerekirken, anlaşmazlık yönündeki son tutanak düzenlenmeden davanın açıldığı ve bu cihetle ticari uyuşmazlıklarda dava şartı olan arabuluculuk dava şartının yerine getirilmediği anlaşılmakla, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu m.18 A/2 maddesi gereğince davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
+İhtiyati tedbir gerekçesi; her ne kadar davacı vekili dava konusu hususa ilişkin olarak çeklerin tahsilinin durdurulması için ihtiyati tedbir talebinde bulunmuş ise de; usulüne uygun açılmış bir dava bulunmadığından ve davanın reddine karar verildiğinden fer'i mahiyetteki ihtiyati tedbir taleplerinin reddine karar verilmiştir.
+HÜKÜM: Yukarıda gerekçesi açıklanan nedenlerle;
+1-Davacı vekilinin davalı aleyhine açtığı davanın 6102 sayılı Türk Ticaret Kanununun 5 inci maddesinden sonra gelmek üzere 7155 sayılı yasanın 20. maddesi ile eklenen 5/A, 6325 Sayılı Hukuk Uyuşmazlıklarda Arabuluculuk Kanunu'nun 7155 sayılı yasa ile eklenen 18/A-2 ve 6100 Sayılı HMK'nın 114/2, 115/1-2 maddeleri gereğince dava şartı yokluğundan USULEN REDDİNE,
+2-Davacı vekilinin ihtiyati tedbir talebinin REDDİNE,
+3-Alınması gereken 615,40 TL karar ve ilam harcına karşılık peşin alınan 10.246,50 TL harcın mahsubu ile fazla yatırılan 9.631,10 TL karar ve ilam harcının Harçlar Kanunun 31. Maddesi gereğince karar kesinleştiğinde talep halinde davacıya iadesine,
+4-Davalı şirketi kendisini bir vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi göre belirlenen 30.000,00 TL vekalet ücretinin davacıdan alınarak davalıya ödenmesine,
+5-Davacının yaptığı tüm yargılama giderlerinin kendi üzerinde bırakılmasına,
+6-Davacı tarafından HMK 333. Md gereği yatırılan ve dosyada bakiye kalan gider avansının karar kesinleştiğinde davacıya iadesine,
+Dair; tarafların yokluğunda kararın taraflara tebliğinden itibaren iki haftalık süre içerisinde Konya Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere yapılan yargılama sonunda tensiben karar verildi.04/06/2025
+
+Katip Hakim
