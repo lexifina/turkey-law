@@ -1,0 +1,21 @@
+1. Ceza Dairesi 2024/781 E. , 2025/4502 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1171 E., 2023/1190 K.
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : İstinaf başvurularının esastan reddi
+TEMYİZ EDENLER : Sanık müdafiileri
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurularının esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Şanlıurfa 7. Ağır Ceza Mahkemesinin, 17.03.2020 tarihli ve 2019/316 Esas, 2020/142 Karar sayılı kararı ile; sanık hakkında kasten öldürmeye teşebbüs suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 81/1, 35/2, 29/1, 53/1, 58/6. maddeleri uyarınca 6 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+2. Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 12.10.2023 tarihli ve 2020/1171 Esas, 2023/1190 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiilerinin istinaf başvurularının 5271 sayılı Kanun’un 280/1-a maddesi uyarınca haksız tahrik indiriminin asgari oranda uygulanması gerektiğinin gözetilmemesi eleştirilerek esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiilerinin temyiz sebepleri özetle; kararın usul ve yasaya aykırı olduğuna, sanığın öldürme kastı olmadığına, suç vasfının kasten yaralama olduğuna, fazla ceza tayin edildiğine, meşru savunma ve sınırının aşılması koşullarının oluştuğuna, üst hadden haksız tahrik indirimi ile takdiri indirimin uygulanması, beraat kararı verilmesi gerektiğine ilişkindir.
+III. GEREKÇE
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, alınan raporların yeterli ve hüküm kurmaya elverişli olduğu, suçta kullanılan aletin elverişliliği, hedef alınan vücut bölgeleri, atış sayısı ve mağdurda meydana gelen yaralanmanın ağırlığı hususları birlikte değerlendirildiğinde, sanığın kastının öldürmeye yönelik olduğu, suç vasfının kasten öldürmeye teşebbüs olarak kabulünde isabetsizlik bulunmadığı, saldırı ile savunma arasında orantı bulunmadığından meşru savunma ve sınırının aşılması koşullarının oluşmadığı, mağdurdan sanığa yönelen ve haksız tahrik oluşturan eylemlerin niteliği ve ulaştığı boyut dikkate alındığında Bölge Adliye Mahkemesinin asgari oranda haksız tahrik indirimi uygulanması gerektiğine yönelen eleştirisinin isabetli olduğu, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmamasına karar verildiği anlaşıldığından, sanık müdafiilerinin temyiz sebeplerinin incelenmesinde hükümde hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 12.10.2023 tarihli ve 2020/1171 Esas, 2023/1190 Karar sayılı kararında sanık müdafiileri tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Şanlıurfa 7. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+10.06.2025 tarihinde karar verildi.
