@@ -1,0 +1,22 @@
+1. Ceza Dairesi 2025/1047 E. , 2025/4525 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/312 E., 2024/267 K.
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+TEMYİZ EDENLER : Sanık müdafileri
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddi ile hükmün onanması
+
+Sanık hakkında bozma üzerine kurulan hükmün; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/1 ve 307/3. maddeleri uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94. maddesiyle değişik 5271 sayılı Kanun’un 299/1. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Muğla 3. Ağır Ceza Mahkemesinin, 25.02.2022 tarihli ve 2022/1 Esas, 2022/52 Karar sayılı kararı verilen hükmün Cumhuriyet savcısı ve sanık müdafii tarafından istinaf edilmesi üzerine, İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 02.12.2022 tarihli ve 2022/1825 Esas, 2022/3684 Karar sayılı kararı ile İlk Derece Mahkemesince kurulan hükme yönelik istinaf başvurularının 5271 sayılı Kanun’un 280/1-a maddesi uyarınca esastan reddine karar verilmiş, bu kararın sanık müdafileri tarafından temyizi üzerine Yargıtay 1. Ceza Dairesinin 15.04.2024 tarihli ve 2023/3649 Esas, 2024/2452 Karar sayılı ilâmı ile "temel cezanın fazla belirlenmesi" nedeniyle bozulmasına ve dava dosyasının 5271 sayılı Kanun'un 304/2-a maddesi uyarınca İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
+2. Muğla 3. Ağır Ceza Mahkemesinin, 06.09.2024 tarihli ve 2024/312 Esas, 2024/267 Karar sayılı kararı ile sanık hakkında katılana yönelik kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu'nun 86/1, 86/3-e, 87/1-d-son, 29, 53, 58. maddeleri uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına, ikinci kez tekerrür hükümlerinin uygulanmasına, karar verilerek dava dosyası, 5271 sayılı Kanun'un 307/3. maddesi uyarınca doğrudan temyiz merciine gönderilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafilerinin temyiz sebepleri özetle; meşru savunma ve meşru savunmada sınırın aşılması hükümlerinin uygulanması gerektiğine, temel cezanın fazla belirlendiğine, haksız tahrikin derecesine, takdiri indirim hükmünün uygulanması gerektiğine ve tekerrüre, ilişkindir.
+III. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, hükme esas alınan adli raporların yeterli olduğu, meşru savunma ve sınırın aşılması hükümlerinin uygulanma koşullarının bulunmadığı, katılandan sanığa yönelen ve haksız tahrik oluşturan eylemin niteliği ve ulaştığı boyut dikkate alındığında belirlenen indirim oranının isabetli olduğu, tekerrür hükümlerinin doğru biçimde uygulandığı, eyleme uyan suç vasfı ile yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmamasına karar verildiği anlaşılmakla, sanık müdafilerinin temyiz sebeplerinin incelenmesinde hükümde hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Muğla 3. Ağır Ceza Mahkemesinin, 06.09.2024 tarihli ve 2024/312 Esas, 2024/267 Karar sayılı kararında sanık müdafileri tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/4. maddesi uyarınca Muğla 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 1.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+10.06.2025 tarihinde karar verildi.
