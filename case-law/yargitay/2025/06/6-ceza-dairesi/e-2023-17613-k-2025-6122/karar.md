@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2023/17613 E. , 2025/6122 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1718 E., 2021/2890 K.
+MAĞDURLAR : ..., ...
+SUÇ : Nitelikli yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Esastan red, yeniden hüküm kurulması
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...'in yüzüne karşı karar verildiği sanık müdafiinin 22.11.2021 tarihinde süre tutum talebinde bulunduğu ancak sanık müdafiine 04.01.2022 ve 20.02.2023 tarihlerinde gerekçeli karar tebliğ edilmesi karşısında temyiz dilekçesi verilmemesi üzerine Yargıtay Cumhuriyet Başsavcılığı tarafından 6-2023/38722 sayı 31.05.2023 tarihli yazısına istinaden sanık ...'e ...T Tipi Kapalı Ceza İnfaz Kurumunda tebliğ tebellüğ belgesi düzenlendiği görülmüş ise de bu belgede tebliğ edilen evrak bilgilerinde İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin karar tarihinin yanlış yazıldığı, tebliğ evrakında tebliğ edildiği tarihinde bulunmadığı görülmüş olmakla bu tebliğden sonra sanığın cezaevi aracılığıyla 19.06.2023 tarihinde gönderdiği dilekçe ile temyiz talebinde bulunduğu ancak sanık tarafından sunulan temyiz dilekçinin de temyiz sebeplerini içermediği, mahkeme karar eteğinde gerekçeli temyiz dilekçesi verilmesi gerektiğine ilişkin ibarenin bulunmadığı ve "5271 sayılı Kanun'un 295/1 maddesi gereğince temyiz başvurusunda temyiz nedenleri gösterilmemişse gerekçeli kararın tebliğinden itibaren yedi gün içinde bu nedenleri içeren bir ek dilekçenin hükmü veren Daireye verilmesi ya da zabıt katibine beyanda bulunup tutanak tutturup, hakime onaylatmak veya bir başka ilk derece Ceza Mahkemesi ya da Bölge Adliye Mahkemesi Ceza Dairesi aracılığıyla vermek suretiyle; Yargıtay ilgili ceza dairesine temyiz yasa yoluna başvurma hakkı açık olmak üzere" şeklinde açıklama olmadığının anlaşılması karşısında; sanık ...'e 5271 sayılı Kanun'un 295/1 maddesini içerir şerhli davetiyenin usulüne uygun tebliği ile tebliğ tebellüğ evraklarının ve dilekçe sunması halinde temyiz dilekçelerinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek tebliğname düzenlenmesinden sonra dosyanın Dairemize gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,11.06.2025 tarihinde oy birliğiyle karar verildi.
