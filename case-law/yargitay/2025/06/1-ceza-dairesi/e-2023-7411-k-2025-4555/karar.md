@@ -1,0 +1,27 @@
+1. Ceza Dairesi 2023/7411 E. , 2025/4555 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/822 E., 2023/778 K.
+SUÇLAR : Nitelikli kasten öldürme, kamu görevlilerine karşı görevinden dolayı hakaret
+HÜKÜMLER : İstinaf başvurularının esastan reddi kararları
+TEMYİZ EDENLER : Sanık ve müdafii
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddi ile hükümlerin onanması
+
+İlk Derece Mahkemesince sanık hakkında kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Tekirdağ 1. Ağır Ceza Mahkemesinin, 21.02.2023 tarihli ve 2022/201 Esas, 2023/93 Karar sayılı kararı ile;
+a) Sanık hakkında maktul ...'a karşı nitelikli kasten öldürme suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 82/1-g, 53, 58. maddeleri uyarınca ağırlaştırılmış müebbet hapis cezası ile cezalandırılmasına, cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine ve hak yoksunluklarına,
+
+b) Sanık hakkında maktul ...'a karşı nitelikli kasten öldürme suçundan, 5237 sayılı Kanun'un 82/1-g, 53, 58. maddeleri uyarınca ağırlaştırılmış müebbet hapis cezası ile cezalandırılmasına, cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine ve hak yoksunluklarına,
+c) Sanık hakkında katılanlar ... ve ...'e karşı kamu görevlilerine karşı görevlerinden dolayı hakaret suçundan, 5237 sayılı Kanun'un 125/3-a, 43/2 delaletiyle 43/1, 53, 58. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine ve hak yoksunluklarına,
+Karar verilmiştir.
+2. İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 01.06.2023 tarihli ve 2023/822 Esas, 2023/778 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik sanık ve müdafiinin istinaf başvurularının 5271 sayılı Kanun'un 280/1-a maddesi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafiinin temyiz sebepleri özetle; sanığın üzerine atılı suçun unsurlarının oluşmadığına, atılı suçları işlediğine dair somut ve kesin bir delil bulunmadığına, sanığın kendisini ve ailesini korumak amacıyla rastgele ateş ettiğine, dolayısıyla bilerek ve isteyerek eylemini gerçekleştirmediğine, bu nedenle kasten öldürme suçundan beraatine karar verilmesi gerektiğine, yine sanığın hakaret sözlerini alkolün etkisi ile söylediğinden bu suçtan da beraatine karar verilmesi gerektiğine, aksi kanaat olursa da sanık lehine olan hükümlerin uygulanması gerektiğine, sanığın olayda karşısındaki kişilerin devlet memuru olduklarını bilmediğine, bu konuda kendisine bir uyarı ya da ikazda da bulunulmadığına, dolaysıyla kendisine fazla ceza tayin edildiğine ilişkindir.
+III. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükümlere esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, hükümlere esas alınan adlî raporların yeterli olduğu, kamu görevlileri olan maktulleri yerine getirdikleri görev nedeniyle kasten öldürme ve kamu görevlisi olan katılanlara görevlerinden dolayı hakaret eylemlerinin sanık tarafından bilerek ve isteyerek doğrudan kastla gerçekleştirildiğinin saptandığı, suçların unsurlarının oluştuğu, eylemlere uyan suçların vasıflarının doğru biçimde belirlendiği, yargılama sonucunda oluşan
+kanaat ve takdire göre ceza yaptırımlarının yasal bağlamda ve gerekçeleri gösterilerek belirlendiği, meşru savunma, meşru savunmada sınırın aşılması ve haksız tahrik hükümlerinin uygulanma koşullarının bulunmadığı, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmamasına karar verildiği, hakaret suçu yönünden hükmün açıklanmasının geri bırakılması, erteleme ve seçenek yaptırımlara çevirme hükümlerinin uygulanma şartlarının oluşmadığı, sanık lehine uygulanabilecek lehe hüküm bulunmadığı anlaşıldığından, ileri sürülen temyiz sebeplerinin incelenmesinde hükümlerde hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe başlığı altında açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 01.06.2023 tarihli ve 2023/822 Esas, 2023/778 Karar sayılı kararında sanık ve müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Tekirdağ 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+11.06.2025 tarihinde karar verildi.
