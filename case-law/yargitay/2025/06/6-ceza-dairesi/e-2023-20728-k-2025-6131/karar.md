@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2023/20728 E. , 2025/6131 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1598 E., 2022/2068 K.
+SUÇLAR : Tefecilik yapmak, nitelikli yağmaya teşebbüs, cebir tehdit veya hilekullanarak kişiyi hürriyetinden yoksun kılma, hukuki bir ilişkidenkaynaklanan alacağın tahsili amacıyla birden fazla kişiyle birliktetehdit, tehdit, yaralama
+HÜKÜMLER : -İlk derece mahkemesi mahkumiyet hükmü kaldırılarak, zamanaşımı nedeniyle davanın düşmesine ilişkin düzeltilerek istinaf başvurusunun esastan reddine,-Mahkumiyet hükmü kaldırılarak yerinden mahkumiyet hükmükurulmasına, -İstinaf başvurusunun esastan reddine,
+
+Temyiz incelemesine konu eylem için Mahkeme kararındaki kanunî nitelendirmeye ve uygulanan Kanun maddelerine göre; Mahkemece 5237 sayılı Türk Ceza Kanunu'nun 241 inci maddesi uyarınca kurulan hükme yönelik temyiz başvurusunun incelenmesine ilişkin görev ve yetkinin, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 26.01.2022 tarihli ve 31731 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 26.01.2022 tarihli ve 2022/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü A) Ortak Hükümler 7. Maddesinin ikinci fıkrası "Temyiz kanun yoluna tabi olmaması nedeniyle ilk bakışta reddedilecek temyiz talepleri ile yalnızca sanık lehine vekâlet ücreti hükmedilmesi istemine yönelik temyiz talepleri görevli Dairenin belirlenmesinde göz önünde bulundurulmaz." maddesi uyarınca ve aynı kararın 6. maddesi "Temyiz incelemesine konu olan suçların ceza miktarlarında sonradan değişiklik olması hâlinde tebliğname tarihindeki suçun temel şekline göre ceza miktarları göz önünde bulundurularak görevli Ceza Dairesi belirlenir." hükmü uyarınca Yüksek Yargıtay 5. Ceza Dairesine ait oduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, Oy birliğiyle 11.06.2025 tarihinde karar verildi.
