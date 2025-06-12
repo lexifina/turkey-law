@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2025/2471 E. , 2025/2983 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+SAYISI : 2021/115 E., 2023/485 K.
+
+2797 sayılı Yargıtay Kanunu'nun 40. ve Yargıtay İç Yönetmeliği'nin 18. maddeleri uyarınca yapılan ön incelemede; Dairemizin önceki geri çevirme kararıyla, davalı Hazine temsilcisinin temyiz dilekçesinin UYAP sistemi üzerinden 19.12.2024 tarihinde gönderildiği, dosya gönderme kontrol formunda temyiz tarihinin 21.11.2024 olarak, dosya gönderme formunda ise 19.12.2024 tarihi olarak belirtildiği anlaşılmakla, temyiz dilekçesinin mahkeme temyiz defterine hangi tarihte kaydedildiğinin araştırılması gereğine değinilmiş, geri çevirme kararımız üzerine davalı Hazine temsilcisi tarafından sunulan zimmet defterinin ilgili sayfasının fotokopisinin dosya arasına alındığı ancak temyiz dilekçesinin mahkeme temyiz defterine hangi tarihte kaydedildiğinin anlaşılamadığı, yine gerekçeli kararı tebliğ alan ...’in Hazine vekili adına tebligatı almaya yetkili olup olmadığının anlaşılamadığı, öte yandan dahili davalı ... vekiline tebliğ edilen gerekçeli kararı içerir davetiyenin, dahili davalı vekilinin Kurumdan ayrılmış olması sebebiyle iade edildiği, bunun üzerine Mahkemece ilgili Kuruma gerekçeli kararın yeniden tebliğ edildiğine ilişkin dosya içerisinde herhangi bir belge veya bilgi bulunmadığı anlaşılmıştır.
+Bu itibarla;
+1. Davalı Hazine temsilcisinin temyiz dilekçesinin mahkeme temyiz defterine hangi tarihte kaydedildiğinin araştırılması, gerek fiziki ve gerekse UYAP sisteminde kayıtlı temyiz defterinin bu tarihe ilişkin bölümünün onaylı bir örneğinin çıkartılarak dosyaya eklenmesi,
+
+2. Davalı Hazine vekili Av. ... adına tebliğe çıkartılan gerekçeli karar, .... ünvanlı ...’e tebliğ edilmiş ise de adı geçenin davalı Hazine vekili adına tebligatı almaya yetkili memur olup olmadığı anlaşılamadığından, adı geçenin Hazine vekili adına tebligatı almaya yetkili olup olmadığının ... Defterdarlığı Muhakemat Müdürlüğünden araştırılması, alınacak cevaba göre davalı Hazineye yapılan tebligatın geçerli olmadığı sonucuna varılması halinde, gerekçeli kararın davalı Hazine vekiline 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanması Hakkında Yönetmelik hükümleri uyarınca tebliğ edilerek temyiz süresinin beklenilmesi,
+
+3. Dosya arasında, gerekçeli kararın dahili davalı ... Başkanlığına tebliğ edildiğine dair herhangi bir bilgi ve belge bulunmadığından, adı geçen Kuruma gerekçeli kararın tebliğ edilip edilmediği (tebligatın iadesi sonrası) araştırılarak tebliğ edilmiş ise tebliğ belgesinin dosya arasına konulması ya da kayıtlara dayanılarak bu durumun belgelendirilmesi; tebliğ edilmemişse gerekçeli kararın anılan dahili davalıya 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi; geri çevirme gereklerinin eksiksiz olarak yerine getirildiğinin mahkeme hakimi tarafından kontrol edildikten sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekir.
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Kalecik Sulh Hukuk Mahkemesine GERİ ÇEVRİLMESİNE,
+12.06.2025 tarihinde oy birliği ile karar verildi.
