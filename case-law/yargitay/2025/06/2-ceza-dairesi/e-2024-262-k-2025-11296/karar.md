@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2024/262 E. , 2025/11296 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/597 E., 2023/271 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun'un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I- Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA,
+II- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında hırsızlık suçundan hüküm kurulurken 5237 sayılı Kanun'un 142/2-h, 168/2, 62, maddelerine göre belirlenen 2 yıl 1 ay hapis cezasının, kazanılmış hak gözetilip sonuç olarak 5 ay hapis ve 80,00 TL adli para cezası üzerinden infazının yapılmasına karar verilmesi gerekirken, sanık hakkında 5 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına karar verilmesi ve denetim süresinin kazanılmış hakka konu olamayacağı hususu dikkate alındığında, cezası ertelenen sanık hakkında 5237 sayılı Kanun'un 51/3. maddesi gereği denetim süresinin 2 yıl 1 ay olarak belirlenmesi gerektiği gözetilmeden 1 yıl olarak belirlenmesi suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından ".. 5 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına" ve "Cezaları ertelenen hükümlü hakkında TCK 51/3. maddesi gereğince 1 yıl denetim süresi belirlenmesine" ibareleri çıkarılarak yerine ".. sanığın cezasının 5 ay hapis ve 80,00 TL adli para cezası üzerinden infazına" ve "5237 sayılı Kanun'un 51/3. maddesi uyarınca; hırsızlık suçundan cezası ertelenen sanık hakkında denetim süresinin 2 yıl 1 ay olarak belirlenmesi" ibareleri eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.06.2025 tarihinde oy birliğiyle karar verildi.
