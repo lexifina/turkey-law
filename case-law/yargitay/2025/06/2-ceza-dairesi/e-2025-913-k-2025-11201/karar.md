@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2025/913 E. , 2025/11201 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1110 E., 2024/1977 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 27.06.2024 tarihli ve 2024/1110 Esas, 2024/1977 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Dosya içeriğine göre, sanığın temyiz dilekçesinde, 5271 sayılı Kanun'un 294. ve 295. maddelerinde belirtilen şekilde temyiz nedenleri bulunmadığı, her ne kadar Yargıtay Cumhuriyet Başsavcılığının 14.10.2024 tarihli eksikliği giderme yazısı ile sanığa gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin ihtaratlı tebligat yapılmadığından bahisle gerekçeli kararın ihtaratlı olarak gönderilmesi istendiği ve bunun üzerine de sanığın gerekçeli temyiz dilekçesi sunduğu anlaşılmış ise de; Bölge Adliye Mahkemesinin karar tarihi itibariyle 5271 sayılı Kanun'un 293 ve 295. maddelerinde, 7499 sayılı kanun ile yapılan değişiklikle ayrıca bir ihtarat yapılmasına gerek olmadığı, bu nedenle de Yargıtay Cumhuriyet Başsavcılığı tarafından gönderilen eksikliğin giderilmesi yazısı neticesinde sanığa gönderilen ihtaratlı tebligatın ayrıca bir temyiz hakkı vermeyeceği belirlenerek yapılan incelemede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' şeklinde düzenlendiği de gözetilerek hırsızlık suçundan verilen karar temyiz edilirken herhangi bir gerekçe gösterilmediğinden sanığın temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye aykırı olarak REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304. maddesi uyarınca Ürgüp Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.06.2025 tarihinde oy birliğiyle karar verildi.
