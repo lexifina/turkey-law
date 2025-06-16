@@ -1,0 +1,26 @@
+12. Ceza Dairesi 2022/979 E. , 2025/5239 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1365 E., 2020/3307 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : İstinaf başvurularının esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; davacı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı nedeniyle 250.000 TL maddi ve 250.000 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile 67.36 TL maddi ve 150 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının esastan reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davacı vekilinin temyiz istemlerinin esastan reddine karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz sebepleri; hükmedilen tazminat miktarının eksik olduğuna ilişkindir.
+
+III. DAVANIN KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan İzmir 13. Ağır Ceza Mahkemesinin 2019/174 Esas - 2019/571 Karar sayılı yargılama dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 30.07.2019 - 31.07.2019 tarihleri arasında 1 gün gözaltında kaldığı, yapılan yargılama sonunda beraatine karar verildiği, kararın 27.11.2019 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı tarafından aynı konuda açılan davanın bulunmadığı, gözaltı süresinin mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+İlk Derece Mahkemesince kısmen kabul edilen davada, Bölge Adliye Mahkemesince bir isabetsizlik görülmediği anlaşılmıştır.
+
+IV. GEREKÇE VE KARAR
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşılmakla, İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesinin kararında davacı vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca İzmir 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+16.06.2025 tarihinde karar verildi.
