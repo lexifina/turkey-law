@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2022/749 E. , 2025/6941 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SUÇ : Rüşvet alma ve rüşvet verme
+HÜKÜM: Beraat
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260/1. maddesine göre rüşvet alma suçundan katılan sıfatını alabilecek surette zarar görmüş olan ... Belediye Başkanlığının kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi ile usul hükümlerinin derhal uygulanacağı hususu karşısında, 7417 sayılı Kanun'un 40. maddesiyle değişik 3628 sayılı Kanun’un 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde müdahil sıfatını kazandığına, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun, 14.02.2017 tarihli ve 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hâli" olarak anlaşılması gerektiği, sanıklar ... ve ...'un kamu görevlisi olmadıkları ve haklarında rüşvet verme suçundan kamu davası açıldığı, bu itibarla sanıklar hakkında bu suçtan açılan kamu davasına 5271 sayılı Kanun'un 237. maddesine göre suçtan doğrudan zarar görmeyen ... Belediye Başkanlığının katılma hakkı olmadığı anlaşılmakla, vekilinin anılan sanıklar haklarında kurulan beraat hükümlerine yönelik temyiz isteminin, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi uyarınca REDDİNE, incelemenin katılan ... vekilinin ve O yer Cumhuriyet savcısının sanık ... hakkında rüşvet alma suçundan kurulan beraat hükmüne yönelik temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekili ile O yer Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA 16.06.2025 tarihinde oy birliğiyle karar verildi.
