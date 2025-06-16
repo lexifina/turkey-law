@@ -1,0 +1,62 @@
+5. Hukuk Dairesi 2024/10533 E. , 2025/8877 K.
+
+"İçtihat Metni"MAHKEMESİ : Diyarbakır Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+SAYISI : 2022/3321 Esas, 2024/1404 Karar
+KARAR : Esastan ret
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı kayyımı vekilince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı kayyımı vekili tarafından temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle; ... ili, ... ilçesi, ... Mahallesi 211 ada 18 parsel sayılı taşınmazın ifrazıyla oluşan 20045 ada 22 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescilini talep etmiştir.
+
+II. CEVAP
+Davalı kayyımı vekili cevap dilekçesinde özetle; dava konusu taşınmazın kamulaştırma bedeli belirlenirken 2942 sayılı Kanun'un 15 inci maddesinde öngörülen şekilde arazinin halihazırdaki durumuna gerçek vasıf, eğim ve sınıfına göre değerlendirme yapılması gerektiğini, dava konusu taşınmazın arsa vasfında olup, arsa vasfında olan bu taşınmazın değeri emsal alınarak tespit edilmesi gerektiğini, parselin bütün kriterleri dikkate alınmadan gerçek dışı değer takdiri yoluna gidilmemesini, dava konusu taşınmazın şehir merkezine çok yakın olup, ulaşım sorunu olmadığı ve dava konusu taşınmazın tarihi ve merkezi bir yerde olduğunu, dava konusu taşınmazın kamulaştırma bedelinin belirlenerek kayyım lehine vekâlet ücretine hükmedilmesine karar verilmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı kayyımı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı kayyımı vekili istinaf dilekçesinde özetle; dava konusu taşınmaz için belirlenen kamulaştırma bedelinin düşük olduğunu, taşınmazın gerçek değerinin belirlenmesini, gerçek piyasa araştırması yapılarak bilirkişilerden rapor alınması gerektiğini ileri sürerek kararın kaldırılmasını talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile arsa niteliğindeki taşınmaza 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsal karşılaştırması yapılarak; üzerinde bulunan yapıya da yapı birim maliyet cetveli esas alınıp yıpranma payı düşülerek değer biçilmesinin yerinde olduğu ve Anayasa Mahkemesinin 27.11.2020 tarihli ve 31317 sayılı Resmî Gazete'de yayımlanan 16.07.2020 tarihli ve 2018/104 Esas, 2020/39 Karar sayılı iptal kararı sebebiyle tespit edilen bedelin kararın kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin İlk Derece Mahkemesince verilen kararın usul ve kanuna uygun olduğu anlaşıldığı gerekçesiyle davalı kayyımı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı kayyımı vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı kayyımı vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürdüğü sebepleri ileri sürerek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, dava konusu taşınmazın kamulaştırma bedelinin tespitine ilişkindir.
+
+2. Değerlendirme
+1. Bölge Adliye Mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki taşınmaza 2942 sayılı Kanun’un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+
+3. Dava konusu ... ili, ... ilçesi, ... Mahallesi 211 ada 18 parsel sayılı taşınmazın ifrazıyla oluşan 20045 ada 22 parsel sayılı taşınmazın tapu kaydında üzerinde ... oğlu ... tarafından yapılmış kargir ev olduğuna ilişkin şerh bulunduğu anlaşılmakta olup adı geçen kişi davaya dahil edilip taraf teşkili sağlandıktan sonra yapının gerçek sahibi de tespit edilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hatalıdır.
+
+4. Kabule göre de tespit edilen kamulaştırma bedelinin kayyıma ödenmesine karar verilmesi gerektiğinin düşünülmemesi bozmayı gerektirmiştir.
+
+VI. KARAR
+Açıklanan sebeple;
+1. Davalı kayyımı vekilinin temyiz itirazlarının kabulü ile temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+2. İlk Derece Mahkemesi kararının BOZULMASINA,
+
+Davalı kayyımından peşin alınan temyiz harcının istenildiğinde iadesine,
+
+Dosyanın İlk Derece Mahkemesine, kararının bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+16.06.2025 tarihinde oy birliğiyle karar verildi.
