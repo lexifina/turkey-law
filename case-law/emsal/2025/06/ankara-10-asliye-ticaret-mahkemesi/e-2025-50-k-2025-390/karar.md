@@ -1,0 +1,39 @@
+T.C. ... 10. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+YARGILAMA YETKİSİNİ KULLANAN
+T.C.
+...
+10. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2025/112
+KARAR NO : 2025/425
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ......
+ŞİRKETİ - ...
+VEKİLLERİ : Av. ... -
+Av. ... -
+DAVALI : ... - ......
+DAVA : İtirazın İptali
+DAVA TARİHİ : 20/05/2014
+İŞLEMDEN KALDIRMA TARİHİ : 12/02/2025
+KARAR TARİHİ : 25/06/2025
+
+Mahkememizde görülmekte olan itirazın iptali davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+1-Mahkememizce yukarıda esas numarası, tarafları ve niteliği yazılı davanın 12/02/2025 tarihli yapılan yargılamasında HMK'nın 150. maddesi uyarınca yasal süresinde yenileninceye kadar dosyanın işlemden kaldırılmasına karar verilmiş ve anılan düzenlemede açıklanan 3 aylık süre geçtiği halde yenilenmemiş olduğundan davanın AÇILMAMIŞ SAYILMASINA,
+
+2-Davacı harçtan muaf olduğundan harç alınmasına yer olmadığına,
+3-Yargılama giderlerinin davacı üzerinde bırakılmasına,
+Dair, tarafların yokluğunda, kararın tebliği tarihinden itibaren 2 hafta içinde ... Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda 25/06/2025 tarihinde oy birliği ile karar verildi.
+Başkan ...
+✎ e-imzalıdır
+Üye ...
+✎ e-imzalıdır
+Üye ...
+✎ e-imzalıdır
+Katip ...
+✎ e-imzalıdır
