@@ -1,0 +1,64 @@
+T.C. BURSA BAM 5. HUKUK DAİRESİ Esas-Karar No:
+T.C.
+BURSA
+BÖLGE ADLİYE MAHKEMESİ
+5. HUKUK DAİRESİ
+
+DOSYA NO : KARAR NO :
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN :
+ÜYE :
+ÜYE :
+KATİP :
+
+İNCELENEN KARARIN
+MAHKEMESİ : BALIKESİR ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 26/03/2025
+NUMARASI :
+
+İHTİYATİ TEDBİR
+TALEP EDEN DAVACI :
+DAVALILAR :
+DAVANIN KONUSU : İhtiyati Tedbir
+İSTİNAF KARAR TARİHİ : 17.06.2025
+KARAR YAZIM TARİHİ : 17.06.2025
+
+Yukarıda bilgileri yazılı karara karşı yapılan istinaf başvurusu nedeniyle dosya inceleme sırası beklerken ihtiyati haciz isteyen davacı/alacaklı vekilleri tarafından verilen dilekçe ve dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+Talep, 6102 sayılı TTK mad.1352 uyarınca deniz alacağına ilişkin ihtiyati tedbir istemine ilişkindir.
+Mahkemece yapılan yargılama neticesinde; yasal koşulları oluşmayan ihtiyati tedbir talebinin reddine karar verilmiştir.
+Karara karşı davacı/alacaklı tarafından istinaf kanun yoluna başvuruda bulunulmuştur.
+Dosya, Dairemizce inceleme yapılmak üzere inceleme sırası beklerken davacı/alacaklı vekilleri tarafından gönderilen 29.05.2025 tarihli dilekçe ile istinaf kanun yolundan feragat edildiğinin bildirilmiş olduğu gölmüştür.
+Davacı/alacaklı vekillerine ait vekaletnamenin incelenmesi neticesinde; istinaf kanun yolundan feragat etmeye yetkinin mevcut olduğu görülmüştür.
+Feragat davanın her aşamasında yapılabilir ve re'sen gözetilir.
+Feragat yapıldığı anda kesin hükmün sonuçlarını doğuran bir işlemdir.
+HMK 349. maddesine göre dosyanın Bölge Adliye Mahkemesine gönderildikten sonra ve henüz karara bağlanmamış ise, başvurudan feragat edildiği takdirde; başvurunun feragat nedeniyle reddine karar verileceği belirlenmiştir.
+Bu sebeple davalı/vekili istinaf kanun yolu başvurusundan feragat etmesi nedeniyle, istinaf başvurusunun feragat nedeniyle reddine karar verilmiştir.
+Davacı/alacaklı istinaf başvurusundan feragat ettiğinden, istinaf başvurusunun feragat nedeniyle reddine karar verilmiştir.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere:
+1-) Davacı/alacaklı vekilinin istinaf başvurusunun HMK 349.maddesi gereğince FERAGAT nedeniyle usulden reddine,
+2-) Davacı/alacaklı tarafından peşin olarak yatırılan istinaf karar harcının istek halinde yatırana iadesine, bakiye başvurma harcının hazineye irat kaydına,
+3-) Davacı/alacaklı tarafından yapılan istinaf dosya gönderme masrafının üzerinde bırakılmasına, gider avansından artan tutarın işi bitmekle yatırana iadesine,
+4-) Karar harç ve tebliğ işlemlerinin ilk derece mahkemesince yerine getirilmesine,
+Dosya üzerinden yapılan inceleme sonucu, oy birliği ile KESİN OLARAK karar verildi. 17.06.2025
+
+...
+Başkan
+...
+¸e-imza
+...
+Üye
+...
+¸e-imza
+...
+Üye
+...
+¸e-imza
+...
+Katip
+...
+¸e-imza
