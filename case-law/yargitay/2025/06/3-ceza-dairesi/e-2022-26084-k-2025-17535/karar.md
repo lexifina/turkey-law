@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2022/26084 E. , 2025/17535 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2147 E., 2021/48 K.
+İLK DERECE MAHKEMESİ : Manisa 2. Ağır Ceza Mahkemesi
+SAYISI : 2017/200 E., 2018/220 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 221/4, 62, 53, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararının kaldırılarak sanığın TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 221/4, 62, 53, 58/9 ve 63. maddeleri uyarınca mahkûmiyetine
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Karar tarihi itibariyle yürürlükte bulunan ancak daha sonra ilga edilen 5271 sayılı Ceza Muhakemesi Kanunu'nun 293 üncü maddesinin ikinci fıkrasında yer alan ''Hüküm, temyiz eden Cumhuriyet savcısına veya ilgililere gerekçesiyle birlikte açıklanmamışsa; hükmün temyiz edildiğinin
+bölge adliye mahkemesince öğrenilmesinden itibaren gerekçe yedi gün içinde tebliğ edilir.", 5271 sayılı Kanunu'nun 294 üncü maddesinin birinci fıkrasında yer alan "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır." ve yine aynı Kanun'un karar tarihi ile itibariyle yürürlükte bulunan ancak daha sonra ilga edilen 295 inci maddesinde yer alan "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir.'' şeklindeki düzenlemeler de gözetilerek yapılan değerlendirmede, sanık müdafiinin 15.11.2021 tarihli yasal süresinde vermiş olduğu temyiz dilekçesinin herhangi bir gerekçe içermediği ancak kararın son bölümünde veya gerekçeli karar tebligat mazbatasında, temyiz başvurusunda hükmün neden dolayı bozulmasının istendiğine dair temyiz sebebi gösterilmesinin zorunlu olduğuna, gösterilmemesi halinde ise temyiz isteminin reddedileceğine dair bildirimi içeren ihtaratın yer almadığının anlaşılması karşısında; Yargıtay Ceza Genel Kurulunun 17.03.2021 tarih ve 2019/9.MD-554 esas ve 2021/117 karar sayılı ilamında belirtildiği üzere, hak kaybının önlenmesi bakımından sanık ve müdafiine yukarıda açıklanan ilkeler doğrultusunda yapılacak meşruhatlı tebligatla, tebliğden itibaren yedi günlük süre içerisinde, yasal düzenlemeye uygun şekilde temyiz nedenlerini bildirir ek dilekçe verebileceği, aksi halde sebep yokluğundan temyiz isteminin reddedileceği hususunda ihtar yapılmasının gerektiği gözetilerek söz konusu eksikliğin giderilmesi sureti ile iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.06.2025 tarihinde oy birliğiyle karar verildi.
