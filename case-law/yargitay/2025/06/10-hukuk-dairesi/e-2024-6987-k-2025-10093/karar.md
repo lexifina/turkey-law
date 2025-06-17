@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2024/6987 E. , 2025/10093 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+SAYISI : 2024/479 E., 2024/492 K.
+İLK DERECE MAHKEMESİ : Antalya 2. İş Mahkemesi
+SAYISI : 2020/258 E., 2023/206 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliğinin 18 maddeleri uyarınca yapılan ön incelemede;
+1.Davacının dava konusu işlem ve bu kapsamda tahakkuk ettirilen idari para cezasının iptali istemi ile açtığı idari davaların veya davanın davacıdan sorularak tespiti ile bu davaya ilişkin olarak kesinleşmesi halinde dava açılış tarihini ve gerekçeli karar tebliğini gösterir belgeler ile birlikte dosya aslının, aslı mümkün değil ise onaylı ve okunaklı suretlerinin celbi;
+2.Davaya konu işyerinin müfredat kartları ile her biri bakımından primlerin zamanında ödenip ödenmediği ile ödenmemiş prim borçlarının bulunup bulunmadığı hususlarının; davacının davaya konu dönem öncesinde ve sonrasında yararlandığı prim teşvik hükümlerinin ve dava konusu işlem öncesinde herhangi bir prim teşvik işlemi yapılıp yapılmadığının; hangi kanun kapsamında ve hangi dönem prim teşviklerinin iptal edildiğinin; bu bağlamda hangi dönemler için davacı tarafından veya re'sen ek bildirge ve bordro tanzim edildiğinin davalı Kurumdan sorulması ile alınacak açıklamalı ve cevabi yazının dosya arasına celbi gerektiği belirlenmiştir.
+Bu itibarla sözü geçen eksiklik giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+17.06.2025 tarihinde oy birliğiyle karar verildi.
