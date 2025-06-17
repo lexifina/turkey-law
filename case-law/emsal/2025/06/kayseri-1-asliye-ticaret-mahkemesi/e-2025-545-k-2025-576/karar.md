@@ -1,0 +1,43 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ...Esas - ...
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : ...
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : ...
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle;21/02/2024 tarihinde davalı şirket tarafından ... numaralı kasko poliçesi kapsamında sigortalı olan 07 ... plakalı araçla müvekkiline ait 19 ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiğini, meydana gelen kaza sonrası taraflar arasında kaza tespit tutanağı düzenlendiğini, davalı sigorta şirketince sigortalı olan 07 ... plakalı araç sürücüsünün 2918 sayılı Karayolları Trafik Kanununu ihlal ederek meydana gelen kazaya %100 kusuru ile sebebiyet verdiği Sigorta Bilgi ve Gözemi Merkezi raporu ile tespit edildiğini, ayrıca yaşanan kazaya ilişkin müvekkilinin aracında oluşan hasar ara fark bedelinin tahsili amacıyla Kayseri 2.Asliye Ticaret Mahkemesinin ...Esas sayılı dosyası ile dava açıldığını, yargılama kapsamında hazırlanan bilirkişi raporunun da yaşanan kazada müvekkili ...'in kusursuz olduğu, 07 ... plakalı aracın %100 kusurlu olduğu tespit edildiğini, söz konusu kaza nedeniyle müvekkilinin aracında maddi hasar ve değer kaybı meydana geldiğini, tamamen onarılmış olsa dahi, kazaya uğrayan aracın tahribatının izlerini taşıdığını, kazaya uğrayan aracın aynı nitelikteki hiç hasara uğramayan bir aracın değerinden düşük ve cari değerini kaybettiğini belirterek davanın kabulü ile tüm kalemlerdeki taleplerine dair fazlaya ilişkin talep ve dava haklarının saklı kalmak kaydı ile 29/09/2024 tarihinden itibaren işleyecek yasal faizi ile birlikte 100,00 TL belirsiz alacak olarak değer kaybı tazminatının davalıdan alınarak vekil edene ödenmesine,yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini arz ve talep etmiştir.
+Davalı tarafa henüz tebligat yapılmamış olup, tensiben birleştirme kararı verilmiştir.
+GEREKÇE :
+Dava, maddi zararın tazminine ilişkindir.
+Dosyadaki mevcut evraklar ve Kayseri 2. Asliye Ticaret Mahkemesi dosyasının incelenmesinde; mahkememizde açılan işbu dava dosyası ile Kayseri 2. Asliye Ticaret Mahkemesi'nin ...esas sayılı dosyası arasında şahsi, hukuki ve fiili bağlantı olduğu ve Kayseri 2. Asliye Ticaret Mahkemesi'nin ...esas sayılı davasının işbu dava dosyasından daha önce açıldığı, davaların taraflarının aynı kişiler, davaların konusunun da aynı olduğu ve ileri sürülen iddiaların aynı nitelikte de olması nedeniyle yargılamanın birlikte yürütülmesinin usul ekonomisi ilkesine uygun olacağı kanaatine varılmıştır.
+İzah edilen tüm nedenlerle HMK'nın 166. maddesi gereğince mahkememiz dava dosyasının daha önce açılan Kayseri 2. Asliye Ticaret Mahkemesi'nin ... esas sayılı dava dosyası üzerinden birleştirilmesine, mahkememiz esasının bu şekilde kapatılmasına, yargılamaya Kayseri 2. Asliye Ticaret Mahkemesi'nin ... esas sayılı dava dosyası üzerinden devam edilmesine karar vermek gerekmiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-HMK'nun 166. maddesi uyarınca aralarında şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, iş bu davanın Kayseri 2. Asliye Ticaret Mahkemesi'nin daha önce açılan ve halen derdest olan ... esas sayılı dosyası ile BİRLEŞTİRİLMESİNE,
+2-Yargılamanın Kayseri 2. ATM'nin ... esas sayılı dosyası üzerinden yürütülmesine,
+3-Bu esasın birleştirme nedeniyle kapatılmasına, dosyanın Kayseri 2. Asliye Ticaret Mahkemesinin ... Esas sayılı dosya içerisine gönderilmesine,
+4-Yargılama harçları, vekalet ücreti ve yargılama giderlerinin birleştirilen dosya üzerinde dikkate alınmasına,
+Dair, dosya üzerinden yapılan inceleme sonucu esas hüküm ile birlikte kanun yolu açık olmak üzere karar verildi.17/06/2025
+
+Katip ...
+¸e-imzalı
+
+Hakim ...
+¸e-imzalı
+
+*5070 sayılı Kanun hükümlerine uygun olarak elektronik imza ile imzalanmıştır.*
