@@ -1,0 +1,30 @@
+11. Hukuk Dairesi 2024/6445 E. , 2025/4177 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+SAYISI : 2024/1239 Esas, 2024/1427 Karar
+HÜKÜM : Davanın reddi
+
+Bölge Adliye Mahkemesi kararı devreden davacı ile devralan davacı vekili tarafından temyiz edilmekle; temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+KARAR
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin 31.12.2019 başvuru tarihli, 2019/.... sayılı "..." ibareli marka başvurusunun, davalı Kurum tarafından 6769 sayılı Sınai Mülkiyet Kanunu'nun (SMK) 5/1-b,c,f,i hükümleri uyarınca reddine karar verildiğini, halbuki tescili talep edilen “...” ibaresinin ayırt edici nitelikte bir marka olduğunu, bunun yanında müvekkili tarafından da kullanım yoluyla ayırt edicilik kazandırıldığını, Kurumun daha evvel verdiği kararlar ile iş bu kararın çeliştiğini ileri sürerek 2020-M-6200 sayılı Yeniden İnceleme ve Değerlendirme Kurulu (YİDK) kararının iptaline ve markanın tesciline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde, Müvekkili Kurum kararının usul ve yasaya uygun olduğunu savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, reddine karar verilen mal ve hizmetlerin tamamı bakımından SMK'nın 5/1-b,c hükümlerince tescil engelinin bulunmadığı, marka başvurusunda yer alan "Müşterilerin malları elverişli bir şekilde görmesi ve satın alması için Biralar; bira yapımında kullanılan preparatlar. Maden suları, kaynak suları, sofra suları, sodalar. Sebze ve meyve suları, bunların konsantreleri ve özleri, meşrubatlar. Enerji içecekleri (alkolsüz); proteinle zenginleştirilmiş sporcu içecekleri. Alkollü içecekler (biralar hariç): Şaraplar, viskiler, likörler, alkol içeren kokteyller. mallarının bir araya getirilmesi hizmetleri; (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir.)" hizmetleri bakımından ilgili ürünlerin rakı içerikli ya da doğrudan rakı ürününü işaret ettiği yönünde bir izlenimi tüketicide yaratabileceği kanaatine varıldığı, bu nedenle bu mal ve hizmetler bakımından, dava konusu marka başvurusunun SMK'nın 5/1-f hükmü uyarınca tescil edilemeyecek bir işaret olduğu, dava konusu marka başvurusu kapsamından çıkartılan; "Rakı coğrafi işareti özelliklerine uygun rakılar, Müşterilerin malları elverişli şekilde görmesi ve satın alması için rakılar mallarının bir araya getirilmesi hizmetleri (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir)." mal ve hizmetleri bakımından ise "..." ibaresinin SMK'nın 5. maddesinde düzenlenen mutlak tescil engellerinden herhangi birini barındırmadığı, bu mal ve hizmetler bakımından davanın kabulüne karar vermek gerektiği gerekçesiyle davanın kısmen kabulüne, "Rakı coğrafi işareti özelliklerine uygun rakılar, Müşterilerin malları elverişli şekilde görmesi ve satın alması için rakılar mallarının bir araya getirilmesi hizmetleri (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir)." mal ve hizmetleri bakımından 2020-M-6200 sayılı YİDK kararının iptaline, fazlaya ilişkin istemin reddine karar verilmiş, hüküm, davalı vekilince istinaf edilmiştir.
+
+IV. BÖLGE ADLİYE MAHKEMESİ KARARI
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, dava konusu başvurunun "Rakı coğrafi işareti özelliklerine uygun rakılar, Müşterilerin malları elverişli şekilde görmesi ve satın alması için rakılar mallarının bir araya getirilmesi hizmetleri (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir)." mal ve hizmetleri bakımından, SMK'nın 5/1-b,c hükümleri gereğince somut ayırt ediciliği bulunmadığı gibi tanımlayıcı da olduğu ve marka olarak tescil edilemeyeceği, bu nedenle davanın tümden reddine karar vermek gerektiği gerekçesiyle davalı vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, yeniden hüküm kurulmasına, davanın reddine karar verilmiş, hüküm, devreden ve devralan davacıların vekilince temyiz edilmiştir.
+
+V. TEMYİZ
+A. Dava ve Hukuki Nitelendirme
+Dava, YİDK kararının iptali talebine ilişkin olup; uyuşmazlık, davacının 2019/... sayılı "..." ibareli marka başvurusunun, "Rakı coğrafi işareti özelliklerine uygun rakılar, Müşterilerin malları elverişli şekilde görmesi ve satın alması için rakılar mallarının bir araya getirilmesi hizmetleri (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir)." mal ve hizmetler bakımından, SMK'nın 5. maddesince tescil engelinin bulunup bulunmadığı noktasında toplanmaktadır.
+
+B. Değerlendirme ve Gerekçe
+İlk Derece Mahkemesince verilen karara yönelik olarak yapılan istinaf başvurusu üzerine 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi aynı Kanun'un 369/1 hükmü ve 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+
+VI.SONUÇ: Yukarda açıklanan nedenlerle, devreden ve devralan davacıların vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA, aynı Kanun'un 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine,
+17.06.2025 tarihinde kesin olarak oy birliğiyle karar verildi.
