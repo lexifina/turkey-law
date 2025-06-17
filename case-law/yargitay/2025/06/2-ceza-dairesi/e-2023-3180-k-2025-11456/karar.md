@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/3180 E. , 2025/11456 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2754 E., 2020/953 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, düzeltilerek istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I - Konut dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde,
+Adana Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 08.06.2020 tarihli ve 2019/2754 Esas, 2020/953 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+Sanık hakkında, Adana 8. Asliye Ceza Mahkemesinin, 21.05.2019 tarihli ve 2019/83 Esas, 2019/409 Karar sayılı kararı ile konut dokunulmazlığının ihlâli ve mala zarar verme suçlarından 5237 sayılı Türk Ceza Kanunu'nun 116/1 ve 151/1. maddeleri uyarınca sırasıyla kurulan 6 ay ve 4 ay hapis cezaları ile mahkûmiyet hükümlerine konu cezaların türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararları ve bu kararlara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçların, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanığın temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II - Hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde,
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır” ve aynı Kanun'un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir” şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin haksız yere ceza aldığına, çift mükerrer uygulaması yapıldığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 7. Ceza Dairesi’nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Adana 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.06.2025 tarihinde oy birliğiyle karar verildi.
