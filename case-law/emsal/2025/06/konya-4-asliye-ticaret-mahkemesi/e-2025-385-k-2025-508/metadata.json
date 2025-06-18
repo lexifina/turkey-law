@@ -1,0 +1,14 @@
+{
+  "court": "Konya 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Konya 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/385",
+  "karar_no": "2025/508",
+  "decision_date": "2025-06-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1159651000",
+  "source_id": "1159651000",
+  "source_sha256": "dd4fc1f0a9a13ad3324c55b88e71d2887dee8f9fce8397ff8e14fdbb9d0c55de",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1159651000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
