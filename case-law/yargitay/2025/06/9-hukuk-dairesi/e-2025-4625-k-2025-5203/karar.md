@@ -1,0 +1,42 @@
+9. Hukuk Dairesi 2025/4625 E. , 2025/5203 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2024/348 E., 2025/66 K.
+
+İlk Derece Mahkemesince bozmaya uyularak verilen karar davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin Türkiye Kömür İşletmeleri (...................) Genel Müdürlüğüne bağlı linyit kömür üretiminde faaliyet gösteren ....................................... Sanayi ve Ticaret Anonim Şirketinin (.........Şirketi) çalışanı olduğunu, en başından beri davalının asıl işçisi olmasına rağmen muvazaalı olarak alt işveren işçisiymiş gibi gösterilerek haklarının kısıtlandığını, toplu iş sözleşmesi hükümlerinden yararlanması gerektiğini, davacının, işyerinde imzalanan toplu iş sözleşmesinin tarafı olan sendikaya üye olduğunu ileri sürerek ilave tediye alacağı ile toplu iş sözleşmesinden kaynaklanan ücret farkı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+1. Davalı vekili cevap dilekçesinde; zamanaşımı def'i ve husumet itirazında bulunduklarını, müvekkilinin işi anahtar teslim iş olarak verdiğini, ihale makamı olan Kurumun herhangi bir sorumluluğunun bulunmadığını, çalışanların emir ve talimatları ihaleyi alan firmadan aldıklarını, davacının Kurum işçisi olmadığını ve Kurumun tarafı olduğu toplu iş sözleşmesinden yararlanmak istediğine dair bir talebi bulunmadığını savunarak davanın reddini istemiştir.
+2. İhbar olunan ..................... Şirketi vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, müvekkilinin İdare tarafından açılan ihaleleri kazanarak kömür üretim işi yaptığını, davalı ile müvekkili Şirket arasındaki ilişkinin ihale usulü ile hizmet alımı işi olduğunu ve muvazaanın söz konusu olmadığını, davacının müvekkili Şirket çalışanı olduğunu, davacının ................ Sendikası ile müvekkili arasında imzalanmış olan toplu iş sözleşmesi hükümlerinden yararlandığını ve herhangi bir hak kaybının söz konusu olmadığını savunarak davanın reddini isteniştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 30.11.2021 tarihli kararı ile; davacının...................Sendikasına üye olduğu, asıl işveren alt işveren ilişkisinin muvazaalı olduğunun sabit olduğu, davalı Kuruma yazılan müzekkere cevabında davacının sendika üyeliğinin davalı Kuruma bildirilmediğinin, ............Sendikasına yazılan müzekkere cevabında ise işçinin sendika üyeliğinin asıl işverene bildirilmesi usulünün uygulanmadığının belirtildiği; buna göre davacının sendika üyeliğinin davalı Kuruma bildirilmediğinin anlaşıldığı gerekçesiyle davacının toplu iş sözleşmesinden doğan alacak taleplerinin reddine, ancak davacı 6772 sayılı Devlet ve Ona Bağlı Müesseselerde Çalışan İşçilere İlave Tediye Yapılması ve 6452 Sayılı Kanunla 6212 Sayılı Kanunun 2 nci Maddesinin Kaldırılması Hakkında Kanun gereği ilave tediye alacağına hak kazandığından dava konusu ilave tediye alacağının hüküm altına alınmasına karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin 30.11.2021 tarihli kararına karşı süresi içinde taraf vekillerince istinaf başvurusunda bulunulması üzerine Bursa Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 10.05.2024 tarihli kararı ile; dosya kapsamına göre davalı Kurumun hizmetin yürütülmesine ilişkin teknolojik imkânları, araç, gereç ve ekipmanı itibarıyla ihbar olunan Şirketten daha üstün durumda olduğu, asıl işin alt işverene verilebilmesinin en önemli şartının verilen işin, işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerden olması şeklinde belirlenebileceği; ancak davalı ve ihbar olunan Şirket arasında kanuna uygun bir asıl işveren alt işveren ilişkisi kurulmadığından davacının başlangıçtan itibaren TKİ Genel Müdürlüğü işçisi olarak kabulünün doğru olduğu, buna göre İlk Derece Mahkemesinin ilave tediye alacağının kabulüne dair kararının isabetli bulunduğu, davacının toplu iş sözleşmesinden yararlandırılmasına yönelik talebi yönünden ise Yargıtay 9. Hukuk Dairesinin 16.06.2021 tarihli ve 2021/5906 Esas, 2021/10352 Karar sayılı kararının da Dairenin kararını teyit edecek nitelikte olduğu, dosya kapsamına göre davacının sendika üyeliğinin Kuruma bildirilmediğinin anlaşıldığı, bu nedenle toplu iş sözleşmesinden yararlanmasının mümkün olmadığı gerekçeleriyle taraf vekillerinin istinaf başvurularının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 353/1-b(1) hükmü uyarınca esastan reddine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+Bölge Adliye Mahkemesinin 10.05.2024 tarihli kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine Dairece; arabuluculuk son tutanak tarihinden sonra ihtilaf konusu olan, son tutanak tarihi ile hesaplamaya esas alınan tarihi arasında kalan talep dönemi için arabuluculuk dava şartının yerine getirilmediği, bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerektiği ve arabuluculuk son tutanak tarihi itibarıyla ilave tediye alacağı yönünden muacceliyet gerçekleşmediği gerekçesiyle kararın bozulmasına karar verilmiştir.
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; bozma kararı doğrultusunda arabuluculuk son tutanak tarihinden sonraki dönem yönünden arabuluculuk dava şartı gerçekleşmediği gerekçesiyle bu dönem yönünden ilave tediye alacağı talebinin dava şartı yokluğu sebebiyle reddine karar verilerek davanın kısmen kabulüne karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde;
+1. Husumet itirazında bulunduklarını,
+2. Zamanaşımı def'inde bulunduklarını,
+3. Muvazaayı kabul etmediklerini,
+4. Hesap raporunun hatalı olduğunu,
+5. Faiz başlangıç tarihleri ile işletilen faiz türlerinin hukuka aykırı olduğunu,
+6. Yargılama gideri, harç, arabuluculuk ücreti ve vekâlet ücretinin hatalı olduğunu ileri sürmüştür.
+B. Değerlendirme ve Gerekçe
+Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık, hesaplamaya esas alınan talep dönemi için arabuluculuk dava şartının yerine getirilip getirilmediğine, ilave tediye ücretinin hesabına, yargılama gideri ve vekâlet ücretine ilişkindir.
+1. Temyizen incelenen İlk Derece Mahkemesi kararında ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı ve bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; davalı vekilinin aşağıdaki paragrafın kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin (AAÜT) "Tarifelerin Üçüncü Kısmına Göre Ücret" başlıklı 13. maddesinin 1 ve 2. fıkraları;
+"(1) Bu Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için bu Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 10 uncu maddenin üçüncü fıkrası ile 12 nci maddenin birinci fıkrası, 16 ncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla) bu Tarifenin üçüncü kısmına göre belirlenir.
+(2) Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez." şeklindedir.
+Davada reddedilen toplam miktar 61.619,12 TL olup karar tarihinde yürürlükte olan AAÜT'nin 13/1 hükmünde yer alan düzenleme gereği davalı lehine 30.000,00 TL vekâlet ücreti takdir edilmesi gerekirken yazılı şekilde karar verilmiş olması hatalı olup bozmayı gerektirir.
+Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 sayılı Kanun'un 370/2 hükmü uyarınca hükmü İlk Derece Mahkemesi kararının düzeltilerek onanması gerekir.
+VII. KARAR
+Açıklanan sebeple;
+1. Davalı tarafın diğer temyiz itirazlarının reddine,
+2. Davalı tarafın İlk Derece Mahkemesi kararına yönelik temyiz itirazının kabulü ile İlk Derece Mahkemesi kararının, hüküm fıkrasının (11) numaralı bendinde yer alan "9.859,06 TL" ibaresinin çıkartılarak yerine "30.000,00 TL" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA,
+Peşin alınan temyiz karar harcının istek hâlinde ilgiliye iadesine,
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+18.06.2025 tarihinde oy birliğiyle karar verildi.
