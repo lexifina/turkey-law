@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2024/25956 E. , 2025/4942 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/139 Esas, 2024/1233 Karar
+SUÇLAR : 5464 sayılı Kanuna Aykırılık,Vergi Usul Kanununa Aykırılık(Sahte Fatura Düzenlemek ve Kullanmak)
+HÜKÜMLER : Mahkumiyet, Hükmün Açıklanmasının Geri Bırakılması
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Temyiz incelemesine konu eylemler için Mahkeme kararındaki kanunî nitelendirmeye ve uygulanan Kanun maddelerine, temyize konu Kahramanmaraş 3. Asliye Ceza Mahkemesinin 24.10.2024 tarihli, 2023/139 Esas, 2024/1233 Karar sayılı kararında bozma üzerine sanık hakkında 5464 sayılı Kanuna Aykırılık suçundan mahkumiyet ve Vergi Usul Kanununa Aykırılık suçundan kurulan hükmün açıklanmasının geri bırakılması kararları verildiği, sanık hakkında Vergi Usul Kanununa Aykırılık suçundan kurulan hükmün açıklanmasının geri bırakılması kararının karar tarihi itibariyle temyizi kabil olduğu, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan Tebliğname’de, Vergi Usul Kanununa Aykırılık suçundan kurulan hükmün açıklanmasının geri bırakılması kararı yönünden herhangi bir görüş bildirilmemişse de sanık müdafii tarafından her iki suçtan verilen kararın da temyiz edildiği dikkate alındığında temyiz başvurusunun incelenmesine ilişkin görev ve yetkinin, Tebliğname tarihi ve temyizin kapsamına göre; birden fazla suçun yer aldığı, hükümlerin temyiz incelenmesinde incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılacağı, ''Vergi Usul Kanununa Aykırılık'' suçunun yaptırımının daha ağır olduğu ve 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulunun, 18.01.2024 tarihli ve 2024/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 5. ve 7. fıkraları uyarınca, temyiz inceleme görevi Yargıtay Yüksek (11). Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili daireye GÖNDERİLMESİNE, oy birliğiyle 18.06.2025 tarihinde karar verildi.
