@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2025/2470 E. , 2025/3123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 1983/557 E., 1986/1002 K.
+
+Taraflar arasında görülen kadastro öncesi nedene dayalı tapu iptali ve tescil istekli davadan ötürü yapılan yargılama sonucunda davanın kabulüne karar verilmiş olup karara karşı davalı vekili tarafından temyiz yoluna başvurulduğu anlaşılmakla; dosya tetkik olunarak gereği düşünüldü:
+
+Mahkemece önceki tetkiksiz iade kararından sonra, bir kısım evrakın dosya arasına alındığı, ardından dosyanın yeniden temyiz incelemesi için Dairemize gönderildiği anlaşılmaktadır.
+
+Ne var ki, bir dava dosyasının ihyasının tamamlanması için, şayet o dava dosyası zayi olmasaydı muhteviyatında yer alacak belge ve kayıtlar nelerden ibaret ise bunların dosyaya ikmali için davanın tarafları ve resmi kurumlar aracılığı ile yeniden tahkikat yürütülmesi, resmi kurumlara yazılacak müzekkerelere verilecek cevapların dosyasına eklenmesi, ancak bu şekilde tüm araştırmalar sonucunda ulaşılamayan belge ve kayıtların tutanağa bağlanması, ulaşılan kayıtların ise dosya muhtevasına alınması, böylece dosya ikmal edildikten sonra ihya işlemlerinin tamamlanması gerekmektedir.
+Eldeki dava dosyası incelendiğinde; çekişmeli taşınmaza komşu 307, 308 ve 311 parsellere uygulanan tapu kayıtlarının keşif sırasında zemine tatbik edildiği ayrıca taşınmazın bulunduğu yörede iskan çalışması yapıldığı ve iskan kayıtları tesis edildiği dosya arasında yer alan karar suretinden anlaşılmaktadır. Şu halde öncelikle taşınmaza komşu parsellerin kadastro tutanaklarının birer sureti ile var ise bu taşınmazlara revizyon gören tapu kayıtları tesisinden itibaren tüm tedavülleri ile birlikte celp edilmeli, öte yandan çekişmeli taşınmazın bulunduğu çalışma alanında yapılan iskan çalışmalarına ilişkin harita ve dağıtım tutanakları temin edilmeli, bu uğurda Ağustos 1934 tarih, 308, 315, 377 sıra numaralı tapu kayıtları oluşumuna esas belgeler ile birlikte tesisinden itibaren tüm tedavülleri ile birlikte temin edilmeli, alınan yazı cevapları dava evrakına eklenmeli, bu şekilde ulaşılabilen tüm kayıtlar dosya arasına getirtilmelidir.
+Mahkemece, 4473 sayılı Yangın, Yer Sarsıntısı, Seylap ve Heyelan Sebebiyle Mahkeme ve Adliye Dairelerinde ... Dosyalar Hakkında Yapılacak Muamelelere Dair Kanun ve Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünün 107 sayılı genelgesi uyarınca dosyanın ihyası için gerekli tüm işlemler tamamlanıp dosya usulü dairesinde ihya edilmeksizin yeniden temyiz incelemesine gönderilmiş olup mevcut haliyle Yerel Mahkeme kararının denetimi mümkün olmadığından gönderilen evrakın Mahkemesine TETKİKSİZ İADESİNE,
+18.06.2025 tarihinde oybirliğiyle karar verildi.
