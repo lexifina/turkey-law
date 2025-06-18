@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2025/3624 E. , 2025/4659 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası daireye elektronik olarak gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dairemizin 05.05.2025 tarih ve 2025/2353 Esas-2025/3572 Karar sayılı ilamı ile Bölge Adliye Mahkemesi kararının bozulmasına karar verildiği, dosyanın Bölge Adliye Mahkemesine gönderildiği, ilgili Bölge Adliye Mahkemesince temyiz formunda maddi hata kısmı işaretlenerek dosyanın tekrar Dairemize iade edildiği anlaşılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 304/1 maddesinde; “Hükümdeki yazı ve hesap hataları ile diğer benzeri açık hatalar, mahkemece resen veya taraflardan birinin talebi üzerine düzeltilebilir” hükmüne yer verilmiştir.
+Yine aynı Kanunun 373/2 maddesinde; "Bölge adliye mahkemesinin düzelterek veya yeniden esas hakkında verdiği karar Yargıtayca tamamen veya kısmen bozulduğu takdirde dosya, kararı veren bölge adliye mahkemesi veya uygun görülen diğer bir bölge adliye mahkemesine gönderilir. " şeklindeki hüküm yer almaktadır.
+Somut olayda; Dairemizce, temyize konu edilen İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 05.12.2024 tarih ve 2024/2557 Esas-2024/3322 Karar nolu kararının incelendiği ve neticede bahsi geçen kararın bozulmasına karar verildiği ancak Dairemiz ilamının sonuç kısmında İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi kararının bozulduğu hükmüne yer verilmesi gerekirken Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi ilamının bozulduğu hükmüne yer verildiği dolayısıyla Dairemiz ilamının sonuç kısmında maddi hata yapıldığı anlaşılmakla; Dairemiz ilamının sonuç kısmının aşağıdaki şekilde düzeltilmesine karar vermek gerekmiştir.
+SONUÇ :
+Dairemizin 05.05.2025 tarih ve 2025/2353 Esas-2025/3572 Karar sayılı ilamının sonuç bölümünde yer alan “...Ankara...” ibaresinin karar metninden çıkarılmasına, yerine "....İstanbul...” ibaresinin yazılmasına, maddi hatanın bu şekilde re'sen düzeltilmesine, 18.06.2025 tarihinde oy birliğiyle karar verildi.
