@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/2048 E. , 2025/11552 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2014 E., 2019/213 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I- Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükmün yapılan incelemesinde;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2. maddesinin (b) bendinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II- Sanık hakkında hırsızlık suçundan kurulan hükmün yapılan incelemesinde;
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan 5 yıl 15 ay hapis cezası verildiği, sanık müdafiinin istinaf talebi üzerine Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince ilk derece mahkemesi kararı kaldırılarak sanığın 4 yıl 2 ay hapis cezası ile cezalandırılmasına hükmedildiği anlaşılmakla, hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, HTS kayıtlarının tek başına delil olmadığı, tanık beyanlarının çelişkili olduğu, görüntü kayıtlarının sanık lehine olup sanık için aleyhe başka beyan olmadığı ve sanığın suçu işlediğine dair şüphenin olduğuna yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı ve hukuka uygun olduğu kabul edildiğinden, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304. maddesi uyarınca Iğdır 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.06.2025 tarihinde oy birliğiyle karar verildi.
