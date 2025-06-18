@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/5742 E. , 2025/11548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/1057 E., 2025/443 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 231. maddesinin sekizinci fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve 5271 sayılı Kanun'un 231/11. maddesinde denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre sanık bakımından hükmün açıklanmasının geri bırakılması kararının kesinleştiği 10.12.2019 tarihi itibarıyla duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 10.01.2023 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Suça konu çalınan malın suç tarihindeki değeri az kabul edilmediğinden 5237 sayılı Türk Ceza Kanunu'nun 145. maddesinin uygulanması ve sanığın yargılama aşamasında zararı gidermek istediğini söylediği, şikayetçinin ise zarar talebinin olmadığını belirtmesi karşısında; zararın giderilmesi için tevdii mahalli belirlenerek, zararın giderilmesi yoluna gidilmeden, sanık hakkında 5237 sayılı Kanun'un 168/2. maddesinin uygulanması, aleyhe temyiz bulunmadığından, bozma nedeni yapılamamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, uyulan bozmaya, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.06.2025 tarihinde oy birliğiyle karar verildi.
