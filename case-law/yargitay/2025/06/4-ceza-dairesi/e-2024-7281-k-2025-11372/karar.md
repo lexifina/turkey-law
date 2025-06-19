@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2024/7281 E. , 2025/11372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2016/79 E., 2016/755 K.
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Yapılan ön inceleme neticesinde, sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz isteklerinin süresinde olduğu, temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+Sanığın yargılama konusu eylemi için 5237 sayılı Türk Ceza Kanunu'nun 184/1. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre, aynı Kanun'un 66/1-e maddesi gereği 8 yıllık olağan dava zamanaşımı öngörüldüğü anlaşılmış, 67/2-d maddesi uyarınca zamanaşımını son kesen işlem olan mahkumiyet hükmünün kurulduğu 13.07.2016 tarihinden, temyiz incelemesi tarihine kadar 8 yıllık olağan dava zamanaşımının gerçekleşmiş olduğu belirlenmiştir.
+Açıklanan nedenle sanık ile katılan vekilinin temyiz istekleri yerinde görüldüğünden HÜKMÜN, 1412 sayılı Ceza Muhakemesi Usulü Kanunu'nun 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1-1. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+19.06.2025 tarihinde karar verildi.
