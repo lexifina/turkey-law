@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2022/10258 E. , 2025/11681 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/2228 E., 2021/2765 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Düzeltilerek istinaf başvurusunun esastan reddi, İlk Derece Mahkemesinin mahkûmiyet kararı kaldırılarak beraati, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Katılanın temyiz isteminin iş yeri dokunulmazlığının ihlâli suçundan verilen beraat kararı ile sınırlı olduğu belirlenerek yapılan incelemede;
+I.Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik sanığın temyiz isteminin reddine ilişkin 16.12.2021 tarihli ek karara karşı sanığın temyiz isteminin incelenmesinde;
+Bölge Adliye Mahkemesi tarafından verilen 16.12.2021 tarihli ve 2021/2228 Esas, 2021/2765 Karar sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 296/2. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü;
+Hükmolunan cezaların miktar ve türleri gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında; temyiz isteminin reddine dair 16.12.2021 tarihli ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz isteminin reddiyle, temyiz isteminin reddine dair ek kararın Tebliğname'ye uygun olarak ONANMASINA,
+II.Sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan beraat hükmüne yönelik katılanın temyiz isteminin incelenmesinde;
+Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 04.11.2021 tarihli ve 2021/2228 Esas, 2021/2765 Karar sayılı kararının, katılan tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-d maddesi uyarınca, ilk defa Bölge Adliye mahkemesince verilen ve 272/3. maddesi kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, İlk Derece Mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü Bölge Adliye Mahkemesi kararlarının temyizinin mümkün olmaması karşısında; incelemeye konu suçun, aynı Kanun’un 286/3.maddesi kapsamında da bulunmadığı dikkate alındığında, katılanın temyiz isteminin, 5271 sayılı Kanun’un 298/1.maddesi uyarınca, Tebliğname’ye aykırı olarak, REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304. maddesi uyarınca Antalya 31. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.06.2025 tarihinde oy birliğiyle karar verildi.
