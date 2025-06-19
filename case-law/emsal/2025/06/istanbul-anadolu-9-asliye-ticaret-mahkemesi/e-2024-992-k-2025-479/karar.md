@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/992 Esas
+KARAR NO : 2025/479
+DAVA : İtirazın İptali (Eser Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 11/11/2024
+KARAR TARİHİ : 19/06/2025
+
+Mahkememizde görülmekte olan İtirazın İptali (Eser Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesiyle özetle; müvekkilinin davalıdaki alacağın tahsili için faturalar, ve cari hesap ektresi dayanak gösterilerek davalı aleyhine --------İcra Müdürlüğü’nün ------------- E. sayılı dosyası kapsamında icra takibi başlatıldığını, davalı-borçlu borca ilişkin itirazlarda bulunduğunu ve takibin durduğunu, itiraz sürecini uzatmak için yapıldığını ve bu haksız itirazın iptalinin gerektiğini, müvekkilinin paslanmaz korkuluk imalatı ve ustası olarak faaliyet gösterdiğini, davalının inşaatına alüminyum korkuluk işlemlerini eksiksiz bir şekilde yapmış olup ------------- Nolu 15.08.2024 tarihli 134.400,00 TL faturası ile davalıdan talep edildiğini, davalının fatura bedelinin tamamını ödediğini, davalının borcunun olmadığı iddiasının gerçeği yansıtmadığını, açıklanan nedenlerle; borçlunun, icra takibine yaptığı itirazın iptali ile ----------- İcra Müdürlüğü’nün ---------- Esas sayılı dosyasından takibin devamına, davalı aleyhine %20’dan aşağı olmamak üzere tazminata hükmedilmesine, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.Davalıya dava dilekçesinin usulüne uygun olarak tebliğ edildiği, yasal süresi içerisinde cevap dilekçesi sunmadığı görüldü.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE; Davacı vekili 19/06/2025 tarihli dilekçesi ile davadan feragat edildiğini beyan ve talep etmiştir. Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir (HMK m.307). Feragat, dilekçeyle veya yargılama sırasında sözlü olarak yapılabileceği gibi, hüküm ifade edebilmesi de karşı tarafın ve mahkemenin muvafakatine bağlı değildir, ancak feragat kayıtsız ve şartsız olmalıdır(HMK m.309). Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir(HMK m.310) ve kesin hüküm gibi hukuki sonuç doğurur(HMK m.311).Vekilin davadan feragat etmesi halinde, bu konuda vekaletnamesinde özel yetki bulunmalıdır(HMK m.74). Feragat beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir(HMK m.312).Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan deliller, feragat, iddia ve beyanlar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı taraf 19/06/2025 tarihli dilekçe ile kayıtsız ve şartsız olarak yargılama sırasında davasından feragat ettiğini bildirdiğinden, feragat beyanının yasal şartları taşıdığı, talep eden vekilinin vekaletnamesinde feragat özel yetkisi de bulunduğu, HMK m.312 maddesi gereğince yargılama giderleri davacı üzerinde bırakılmasına, davanın usulüne uygun feragat nedeniyle reddine dair aşağıdaki şekilde hüküm tesis edilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklanan nedenlerle;
+1-Davanın feragat nedeniyle REDDİNE,
+2-Harçlar Kanunu gereğince alınması gereken 615,40 TL karar ve ilam harcından, başlangıçta alınan 427,60 TL peşin harcın mahsubu ile bakiye kalan 187,80 TL karar harcının davacıdan alınarak hazineye irat kaydına,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-6325 Sayılı Yasa' nın 18/A maddesinin 11 ve 13. Fıkraları uyarınca zorunlu arabuluculuk nedeniyle arabulucuya hazine tarafından ödenen 3.600,00 TL'nin davacıdan tahsili ile hazineye irat kaydına,
+5-Karar kesinleştiğinde, HMK Gider Avansı Tarifesinin 5. maddesi uyarınca, artan gider avansının talep halinde yatıran tarafa iadesine,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğinden itibaren İKİ HAFTA içerisinde dilekçe ile başvurulacak İSTİNAF yolu açık olmak üzer verilen karar açıkça okundu, usulen anlatıldı 19/06/2025
