@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/2185 E. , 2025/11648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/3607 E., 2019/2138 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin 31.10.2019 tarihli ve 2018/3607 Esas, 2019/2138 Karar sayılı kararının sanık müdafii tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+İnceleme dışı sanık ... müdafiine temyiz incelemesine konu gerekçeli kararın usûlüne uygun şekilde tebliğ edildiği ve sanık müdafiinin temyiz yoluna başvurmadığı, sanık ...'un kendisine ise kararın tebliğ edilmediği, Ceza Genel Kurulu’nun 24.02.2022 tarih, 2019/16-573 Esas ve 2022/119 Karar sayılı kararında “Ceza yargılamasında adil yargılanma hakkının bir parçası olarak etkin başvuru yolu, İnsan Hakları Avrupa Sözleşmesi'nin (İHAS) 13. maddesi ve CMK'nın 34. maddesinin ikinci fıkrası, Tebligat Kanunu'nun 11. maddesinin son cümlesi ile CMK'nın 35. maddesinin 2. fıkrasındaki düzenlemeler ve müdafi ile vekil arasındaki farklılıklar da gözetildiğinde; sanığın ve müdafisinin yokluğunda verilen hükmün müdafiden başka, kamu davasının tarafı, süjesi, cezanın sorumlusu kısacası ilgilisi olan sanığa da ayrıca tebliğ edilmesi gerekmektedir.” şeklindeki kabul ve ilkeler göz önüne alındığında, gerekçeli kararın sanık ...'a da tebliğ edilmesi gerekirken bu hususun göz ardı edilmesi sebebiyle gerekçeli kararın sanık ...'a tebliğ edildiğine ilişkin evrakın varsa dosyaya eklenmesi, aksi takdirde gerekçeli kararın (Öncelikle sanığın son bilinen adresine tebliğ yapılması, bu adrese tebligat yapılamaması hâlinde güncel MERNİS adresine tebliğ yapılmak suretiyle) sanık ...'a tebliği ile, tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.06.2025 tarihinde oy birliğiyle karar verildi.
