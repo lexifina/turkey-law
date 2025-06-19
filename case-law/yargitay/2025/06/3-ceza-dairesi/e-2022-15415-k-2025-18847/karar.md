@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2022/15415 E. , 2025/18847 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1613 E., 2020/513 K.
+İLK DERECE MAHKEMESİ : İzmir 2. Ağır Ceza Mahkemesi
+SAYISI : 2017/348 E., 2019/286 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+5235 sayılı Kanun'un 33 üncü maddesi gereğince Adli Yargı İlk Derece Mahkemelerince verilen ve kesin olmayan hüküm ve kararlara karşı yapılacak başvuruları inceleyip karara bağlamakla görevli olan Bölge Adliye Mahkemelerinin, Adli Yargı İlk Derece Mahkemelerine ve Sulh Ceza Hakimliklerine nazaran yüksek görevli mahkeme olduğunda tereddüt bulunmamasına, 5320 sayılı Kanun'un 11 inci maddesinin 5271 sayılı Kanun'un 23/2 nci maddesinin uygulanma alanı ile ilgili olmasına, bir karar veya hükme katılan hakimin, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamayacağına ilişkin aynı Kanun'un 23/1 maddesi sarahatine ve Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 04.02.2014 tarih 1-538, 29 sayılı kararlarına nazaran; sanık hakkında soruşturma aşamasında İzmir 6. Sulh Ceza Hakimliğinin 07.08.2017 tarih ve 2017/443 sorgu sayılı kararı ile tutuklulanmasına ilişkin ve İzmir 6. Sulh Ceza Hakimliğinin 30.08.2016 tarih ve 2016/362 Sorgu sayılı tutuklama kararını veren ... sicil numaralı hakim ... , mahkemenin Kanun'a uygun şekilde teşekkül ettirilmemesi sonucunu doğuracak biçimde İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesinde yapılan istinaf incelemesine üye hakim sıfatıyla katılmak suretiyle, 5271 sayılı 5271 sayılı Kanun'un 23/1 inci maddesine muhalefet edilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı sair yönleri incelenmeyen hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, bozma sebebi göz önünde bulundurularak dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.06.2025 tarihinde oy birliğiyle karar verildi.
