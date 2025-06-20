@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2025/416 Esas
+KARAR NO : 2025/402
+
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 18/06/2025
+KARAR TARİHİ : 20/06/2025
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili 18/06/2025 havale tarihli dilekçesi ile, ... plakalı aracın sürücüsü %100 kusurlu hareketle müvekkilin aracına çarparak müvekkil aracında hasar oluşmasına, bu hasar nedeniyle aracın serviste kalmasına ve aracın değer kaybına uğramasına sebep olduğundan, müvekkil aracının uğramış olduğu değer kaybı zararının faiziyle birlikte davalılardan tahsil edilmesini, işbu nedenle, 08/06/2024 tarihli kaza sebebiyle müvekkilin ... plakalı aracında meydana gelen değer kaybı bedelinin tespiti ile fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla, şimdilik belirsiz alacak olarak açtıkları 100,00 TL değer kaybı bedelinin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsili ile müvekkile ödenmesine dair karar verilmesini talep etmiştir.
+Dava; davacının aracında oluşan hasar sebebiyle, davalılardan araç değer kaybı bedelinin tahsiline ilişkindir.
+Usul kanunumuz gereğince açılan davalarda öncelikli işlem mahkemenin yargılamada görevli olmasıdır. Gerçek kişiler tarafından açılan davalarda; takibin ya da davanın açıldığı tarihte ilgili yıllarda bağlı olduğu vergi dairesinden, hangi esasa göre defter tuttuğu, ikinci sınıf tacir (esnaf) olup olmadığı, eğer ikinci sınıf tacir (esnaf) ise ve işletme defteri tutuyor ise; VUK'un 177/2 fıkrasında düzenlenen hadlere göre, faaliyetinin esnaf faaliyeti sınırını aşıp aşmadığına yönelik bir araştırma yapılması gerektiği bilinmektedir (İstanbul BAM 13. Hukuk Dairesinin 06/04/2023 Tarih, ... Esas ve... Karar sayılı kararı).
+6100 sayılı HMK’nın 2. maddesinin 1.fıkrası gereğince malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça Asliye Hukuk Mahkemesidir. Yine 2.maddenin 2.fıkrası uyarınca HMK’da ve diğer kanunlarda aksine düzenleme bulunmadıkça, Asliye Hukuk Mahkemesi diğer dava ve işler bakımından da görevlidir. Göreve ilişkin bu genel düzenlemeler yanında bazı kanunlarda belirli kişiler arasında çıkan uyuşmazlıklara veya belli bir çeşit uyuşmazlıklara bakmak üzere kurulmuş özel olarak görevli mahkemeler de belirlenmiştir. Bu anlamda uyuşmazlıkla ilgili olması bakımından 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde ticari davalar ve ticari nitelikteki çekişmesiz işlerin Ticaret Mahkemesinin görev alanına girdiği düzenlenmiştir.
+Ticari davalar TTK’nın 4/1.maddesinde tanımlanmıştır. Ticari davalar, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+Asıl olan bir davanın genel mahkemelerde görülmesidir. Yani özel mahkemede bakılacağına dair özel bir kanun hükmü bulunmayan her dava genel mahkemelerde görülür. Özel mahkemeler istisnai niteliktedir.
+Somut olayda; davacı taraf gerçek kişi şahıs olup, davalılardan biri şirket olup tacirdir. Davanın niteliği itibari ile mutlak ticari dava olmadığı, davacılardan birinin tacir olmasının da davanın ticari dava niteliğinde olduğunu göstermeyeceği değerlendirildiğinde; Asliye Hukuk Mahkemesi'nin görevli olması nedeniyle davanın görevsizlik nedeni ile reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Mahkememizin görevsizliğine, görevsizlik nedeniyle davanın usulden REDDİNE,
+2-Karar kesinleştiğinde ve talep halinde dosyanın görevli İstanbul Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine,
+3-HMK' nun 331/2 maddesi gereğince görevsizlik ve yetkisizlik kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderleri, harç ve vekalet ücretlerinin o mahkemenin hükmedeceği, gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkemenin dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkum edeceği ön görüldüğünden yargılama giderleri, harç ve vekalet ücretleri konusunda bu aşamada bir karar verilmesine yer olmadığına,
+4-Dosya üzerinden karar verildiğinden gerekçeli kararın resen taraflara tebliğine,
+Dair; tarafların yokluğunda gerekçeli kararın tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde, mahkememize ya da mahkememize gönderilmek üzere her hangi bir Asliye Ticaret Mahkemesine verilecek bir dilekçe ile İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere karar verildi. 20/06/2025
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
