@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/2807 E. , 2025/11940 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/2390 E., 2019/2415 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İlk Derece Mahkemesi kararları kaldırılarak yeni hükümler tesisi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanıklar hakkında kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi uyarınca temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık ... müdafiinin temyiz isteminin bilirkişi raporunun tarafsız olması gerektiğine, TCK'nın 62. maddesinin uygulanmama gerekçesinin yerinde olmadığı ile şüpheden sanık yararlanır ilkesinin uygulanması gerektiğine ve sanık ... müdafiinin temyiz isteminin de sanığı mahkûm etmeye yetecek somut delil bulunmadığına, hata hükümlerinin uygulanması gerektiğine ve suçun unsurlarının oluşmadığına yönelik olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, mahkûmiyet kararları hukuka uygun bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz istemlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 6. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Mersin 11. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2025 tarihinde oy birliğiyle karar verildi.
