@@ -1,0 +1,24 @@
+8. Ceza Dairesi 2024/4101 E. , 2025/5147 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1271 E., 2023/927 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddiyle hükmün onanması
+
+Sanık hakkında uyuşturucu madde ticareti yapma suçu yönünden kurulan hükmün yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı İskenderun 2. Ağır Ceza Mahkemesinin, 25.01.2023 tarihli ve 2022/477 Esas, 2023/31 Karar sayılı kararı ile sanık hakkında uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188/3, 58. maddeleri uyarınca 10 yıl hapis cezası ve 20.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrerlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 04.07.2023 tarihli ve 2023/1271 Esas, 2023/927 Karar sayılı kararı ile; sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık ve müdafinin istinaf başvurularının esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık ve Müdafiinin Temyiz İstemleri
+Eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturacağına, delillerin hatalı değerlendirildiğine, yeterli delil bulunmadığına, suçun unsurlarının oluşmadığına, tahliye ve beraat kararı verilmesi gerektiğine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Suç konusu uyuşturucu maddenin miktarına bağlı olarak önem ve değeri ile oluşturduğu tehlikenin ağırlığı dikkate alınarak 5237 sayılı Kanun'un 3. maddesindeki orantılılık ilkesi ile aynı Kanun'un 61. maddesindeki ölçütlere göre; temel hapis ve adli para cezasının alt sınırdan uzaklaşılması gerektiği gözetilmeden eksik ceza tayin edilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır. Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu anlaşılan sabıkalarından birinci kez mükerrir olduğu İskenderun 3. Asliye Ceza Mahkemesi'nin 2022/3 esas sayılı ilamı yerine mükerrerlik hükmünü içermeyen İskenderun 1. Ağır Ceza Mahkemesi'nin 2019/288 esas sayılı ilamının tekerrüre esas alınması, aleyhe temyiz bulunmadığından eleştiri konusu yapılmakla yetinilmiştir. Dava dosyası kapsamına göre, 24.03.2022 günü sanığın çevre illerden uyuşturucu madde getireceği yönünde alınan bilgi doğrultusunda başlatılan çalışmada, otogarda otobüsten inen sanığın durdurularak Cumhuriyet Başsavcılığından alınan arama kararı gereği yapılan detaylı üst aramasında pantolonun iç kısmında şeffaf renkli bant ile sıkıştırılarak sarılmış şeffaf renkli poşet içerisinde bulunan metamfetamin maddesine el konulduğu iddiasına ilişkin olarak; Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, olay tutanağı, ele geçirilen uyuşturucu madde, uzmanlık raporu ile dava dosyası kapsamındaki tüm deliller birlikte değerlendirildiğinde suçun vasfına, sübutuna, delillerin hukuka uygun olarak toplandığına ilişkin takdirlerinde isabetsizlik bulunmadığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, sanığın uyuşturucu madde ticareti yaptığı tespit edilmekle, sanık ve müdafiinin temyiz istemleri yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda hukuka aykırılık bulunmamıştır.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Adana Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin, 04.07.2023 tarihli ve 2023/1271 Esas, 2023/927 Karar sayılı kararında sanık ve müdafince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme talebinin REDDİNE, Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İskenderun 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2025 tarihinde karar verildi.
