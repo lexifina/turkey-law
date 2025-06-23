@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2024/11817 E. , 2025/11969 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/611 E., 2024/497 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibari ile 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Sanık hakkında ikinci kez mükerrirlik uygulamasına esas alınan Bolu 1. Asliye Ceza Mahkemesinin 2007/140 Esas, 2007/346 Karar sayılı kararının 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçuna ilişkin olduğu anlaşıldığından, 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alındığı nazara alındığında mükerrirlik uygulamasına esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın şikâyetçinin zararını karşılamak istediğini beyan ederek etkin pişmanlık iradesini ortaya koyduğunun anlaşılması karşısında; hakkında 5237 sayılı Türk Ceza Kanunu'nun 168. maddesinde düzenlenen etkin pişmanlık hükümlerinin değerlendirilmesi bakımından uygun süre verilerek, gerekirse mahkemece ödeme yeri belirlenip suçtan hasıl olan zararı ödeme imkanı tanınarak sonucuna göre sanık hakkında aynı Kanun'un 168/2. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı tartışılmadan, etkin pişmanlık koşullarının oluşmamasına rağmen, şikâyetçinin zararın karşılanmasını istememesi gerekçesiyle sanık hakkında 5237 sayılı TCK'nın 168/2. maddesinin uygulanması suretiyle eksik ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2025 tarihinde oy birliğiyle karar verildi.
