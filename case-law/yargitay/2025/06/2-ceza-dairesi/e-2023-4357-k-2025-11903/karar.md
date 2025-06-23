@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/4357 E. , 2025/11903 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/665 E., 2020/1659 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İlk Derece Mahkemesi mahkûmiyet kararları kaldırılarak beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir oldukları, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanunun 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz esebi ancak hükmün hukuki yönüne ilişkin olabilir." şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz isteminin, kurumun suça konu keçilerin zilyedi olduğuna, sanıkların keçilerin sahibi olmadıklarına, sanıkların hırsızlık suçunu işlediklerinin sabit olduğuna, sanıkların beyanının suçtan kurtulmaya yönelik olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında hırsızlık suçundan kurulan İlk Derece Mahkemesi mahkûmiyet kararları kaldırılarak verilen beraat kararlarında herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanıklar hakkında verilen kararlar hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Ceza Muhakemesi Kanunu'nun 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi uyarınca Söke 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2025 tarihinde oy birliğiyle karar verildi.
