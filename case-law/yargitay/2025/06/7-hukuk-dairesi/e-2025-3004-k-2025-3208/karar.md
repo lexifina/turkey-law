@@ -1,0 +1,12 @@
+7. Hukuk Dairesi 2025/3004 E. , 2025/3208 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+SAYISI : 2023/1303 E., 2025/397 K.
+İLK DERECE MAHKEMESİ : Tire 1. Asliye Hukuk Mahkemesi
+SAYISI : 2019/685 E., 2022/315 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, kadastro öncesi imar-ihya sebebine dayalı tapu iptali ve tescil istemine ilişkin olduğu anlaşılmıştır.
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 18.01.2024 tarihli ve 2024/1 sayılı kararı uyarınca dosyayı inceleme görevi Yargıtay 1. Hukuk Dairesine ait olduğundan, 2797 sayılı Kanun’un 60/3 hükmü uyarınca gerekli inceleme yapılmak üzere dosyanın ilgili daireye gönderilmesine karar vermek gerekir.
+KARAR
+Açıklanan sebeple;
+Dosyanın YARGITAY 1. HUKUK DAİRESİNE GÖNDERİLMESİNE,23.06.2025 tarihinde oy birliğiyle karar verildi.
