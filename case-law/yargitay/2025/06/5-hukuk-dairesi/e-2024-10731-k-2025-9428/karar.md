@@ -1,0 +1,83 @@
+5. Hukuk Dairesi 2024/10731 E. , 2025/9428 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2022/699 Esas, 2024/229 Karar
+KARAR : Kabul
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece Mahkeme kararının bozulmasına karar verilmiştir.
+
+Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
+
+Mahkeme kararı davalı idare vekilince temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verilerek, Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde özetle; müvekkilinin maliki olduğu ... ili, ... ilçesi, ... Mahallesi, 514, 540, 551, 559 ve 566 parsel sayılı taşınmazlara davalı idare tarafından müvekkil ve murislerine usulüne uygun herhangi bir kamulaştırma tebligatı yapılmadan ve el attığını, dava konusu taşınmazların el atma bedelinin tespiti ile dava tarihinden itibaren yasal faizi ile birlikte davalı idareden alınarak taraflarına ödenmesine karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı idare vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
+
+III. MAHKEME KARARI
+Mahkemenin 17.12.2013 tarihli, 2012/468 Esas ve 2013/647 Karar sayılı kararı ile davanın reddine karar verilmiştir.
+
+IV. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+A. Bozma Kararı
+1. Mahkemenin 17.12.2013 tarihli, 2012/468 Esas ve 2013/647 Karar sayılı kararına karşı süresi içinde davacı vekili temyiz isteminde bulunmuştur.
+
+2. Dairemizce yapılan inceleme sonucu; dava konusu taşınmazdaki davacı payının 2942 sayılı Kanun’un 17 nci maddesi uyarınca davalı idare adına tescil edildiği gerekçesiyle davanın reddine karar verilmiş ise de; 13.03.2015 tarihli ve 29294 sayılı Resmî Gazete’de yayınlanan Anayasa Mahkemesinin 13.11.2014 tarihli ve 2013/95-2014/176 sayılı kararının 14.09.2015 günü yürürlüğe girmesiyle; 6487 sayılı Kanun'un 22 nci maddesi ile 2942 sayılı Kamulaştırma Kanunu'na (2942 sayılı Kanun) eklenen geçici 7 nci maddesinin iptal edildiği anlaşılmakla bu maddenin uygulanmasının mümkün olmadığı, dosyada bulunan kanıt ve belgelerden; dava konusu taşınmazlara ilişkin olarak 1982 yılında kamu yararı kararı alındığı ve kamulaştırma tebligatlarının çıkarıldığı dosya kapsamından anlaşıldığı, dava konusu taşınmazlara ilişkin olarak yapılan kamulaştırma tebligatları getirtilip, davacıya veya murisine usulüne uygun olarak tebliğ edilip edilmediği, kamulaştırma bedellerinin davacılara ödenip ödenmediği değerlendirilerek, sonucuna göre hüküm kurulması gerekirken, eksik inceleme ve araştırma ile yazılı şekilde davanın reddine karar verilmesi doğru görülmediği gerekçesiyle kararın bozulmasına karar verilmiştir.
+
+B. Mahkemece Bozmaya Uyularak Verilen Birinci Karar
+Mahkemenin 24.06.2021 tarihli, 2018/369 Esas ve 2021/501 Karar sayılı kararı ile davanın reddine karar verilmiştir.
+
+C. İkinci Bozma Kararı
+1. Mahkemenin 24.06.2021 tarihli, 2018/369 Esas ve 2021/501 Karar sayılı kararına karşı süresi içinde davacı vekili temyiz isteminde bulunmuştur.
+
+2. Dairece yapılan inceleme sonucunda, 2942 sayılı Kanun'a eklenen Ek Madde 3, geçici 15 nci ve 17 nci maddeleri gözetilerek rapor alınıp sonucuna göre karar verilmesi gerektiğinden bahisle kararın kararın bozulmasına karar verilmiştir.
+
+D. Mahkemece Bozmaya Uyularak Verilen Son Karar
+Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Mahkemenin yukarıda belirtilen kararına karşı süresi içinde davalı idare vekili temyiz isteminde bulunmuştur.
+
+B.Temyiz Sebepleri
+Davalı idare vekili temyiz dilekçesinde özetle; dava konusu taşınmazlların usulüne uygun olarak kamulaştırıldığını, 30 günlük hak düşürücü sürede işbu dava açılmadığından davanın reddine karar verilmesi gerektiğini, davacı ölü olup ölü kişi hakkında karar verilmesinin hatalı olduğunu ileri sürerek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Mahkemelerin nihaî kararlarının bozulması 6100 sayılı Kanun'un Geçici 3 üncü maddesinin atfıyla 1086 sayılı Hukuk Usulu Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 26.09.2004 tarihli ve 5236 sayılı Kanun'la yapılan değişiklikten önceki 428 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki dava konusu taşınmazlara emsal incelemesi yapılarak dava tarihi itibarıyla değer biçilmesinde ve alınan rapora uyarınca tespit edilen bedelin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+
+3. 21.12.2019 tarihinde kabul edilerek 24.12.2019 tarihli 30988 sayılı Resmî Gazete'de yayımlanan 7201 sayılı Kanun'un 7 nci maddesi ile eklenen Geçici 15 inci maddesinin ikinci fıkrasında yer alan "Ek 3 üncü madde hükmü uygulanarak..." ibaresi 28.07.2023 tarihli ve 32262 sayılı Resmî Gazete'de yayımlanan Anayasa Mahkemesinin 04.05.2023 tarihli ve 2019/93 Esas. 2023/87 karar sayılı kararı ile iptal edilmiştir.
+
+4. Bu durumda Kanun'un yürürlük tarihinden önce açılan eldeki davada; Yargıtay İçtihadı Birleştirme Kurulunun "Her davada açıldığı tarihte tespit edilen vaziyet hükme ittihaz olunması iktiza eylemesine... " gerekçesini içeren 28.11.1956 tarihli ve 15/15 sayılı kararı ile; "Her dava açıldığı tarihteki fiili ve hukukî duruma göre karara bağlanır." genel hukukî prensibini hâvi Yargıtay Hukuk Genel Kurulunun 10.05.2017 tarihli ve 2017/3 , 990 Esas, 2017/954 karar sayılı kararları nazara alınarak Ek madde 3''ün uygulanma imkanı kalmadığından davalı idare vekilinin temyiz itirazları yerinde görülmemiştir.
+
+5. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukukî nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlere ve temyiz olunan kararda belirtilen gerekçelere göre; davalı idare vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR
+Açıklanan sebeple;
+Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+
+Davalı idare harçtan muaf olduğundan harç alınmasına yer olmadığına,
+
+23.06.2025 tarihinde oy çokluğuyla karar verildi.
+
+K A R Ş I O Y
+
+2019 yılında 7201 sayılı Kanun’un 6 ncı maddesi ile 2942 sayılı Kamulaştırma Kanunu’na (2942 sayılı Kanun) eklenen Ek Madde 3’ün birinci fıkrasının 1 inci ve 2 nci cümleleri mülga 6830 sayılı Kanun ve 2942 sayılı Kanun’un mülga 16 ncı ve 17 nci maddelerine göre usulüne uygun kamulaştırılıp, idareler adına tescil edilen ancak bedelleri eski malikleri adına bankaya yatırıldığı halde hak sahiplerine ödenmeyen taşınmazların kamulaştırma bedellerinin belirlenmesi yöntemini düzenlemektedir. 7201 sayılı Kanun’un 7 nci maddesi ile getirilen 2942 sayılı Kanun’un Geçici 15 inci maddesinin 2 nci fıkrası ise Ek Madde 3 ün birinci fıkrasının 1 inci ve 2 nci cümle hükümlerinin derdest davalarda da uygulanmasını öngörmektedir. Bu düzenleme Dairemizin de kabulünde olduğu üzere; hukuka uygun geçerli bir kamulaştırma bulunmadan ve mülga 16 ncı ve 17 nci maddelerde belirtilen şartlar yerine getirilmeden tescil kararı verilmiş taşınmazlara ilişkin olarak açılan kamulaştırmasız el atma nedenine dayalı davaları kapsamamaktadır (Yargıtay 5. Hukuk Dairesi, 16.01.2020 tarihli ve 2019/7050 Esas, 2020/577 Karar sayılı kararı).
+
+Yukarıda anılan Dairemiz kararından sonra bu tür kamulaştırmasız el atma sayılabilecek halleri de kapsamak üzere TBMM tarafından 2942 sayılı Kanun’un Ek 3 üncü maddesinin birinci fıkrasına 2021 yılında 7327 sayılı Kanun’un 20 nci maddesi ile eklenen, 3 üncü cümle ile usulsüz kamulaştırma işlemlerine rağmen idare adına tescil edilen taşınmazların değerinin tespitinde de 1 inci ve 2 nci cümlelerde belirtilen usulün uygulanacağı hüküm altına alınmıştır. Bununla birlikte 2942 sayılı Kanun’un Geçici Madde 17 hükmü de 7327 sayılı Kanun’un 22 nci maddesiyle ihdas edilmiş olup 2942 sayılı Kanun’un Ek Madde 3 hükmünün usulsüz kamulaştırmalarda bedel tespiti yöntemini düzenleyen birinci fıkrasının 3 üncü cümlesinin derdest davalarda da uygulanmasını hüküm altına almaktadır.
+
+Bir şeyin bütünü ifade edildiğinde, bütünü ile birlikte onun parçalarının da tek tek sayılması gerekmez. Eğer 2942 sayılı Kanun’un Ek 3 üncü maddesinin birinci fıkrasının 1 inci ve 2 nci cümleleri mülga 16 ncı ve 17 nci maddelere göre yapılan bütün tescil hallerini kapsıyor olsaydı, aynı maddeye 3 üncü cümle eklenmez ve 2942 sayılı Kanun’un geçici 17 nci maddesi ihdas edilmezdi.
+
+2942 sayılı Kanun’un geçici 15 inci ve geçici 17 nci maddelerinin her ikisinin de özel hüküm olduğu; Geçici Madde 17 nin sonraki hüküm olduğu da nazardan uzak tutulmamalıdır.
+
+Somut olayımızda nazara alınacak hükümlerden;
+
+2942 sayılı Kanun’un geçici 15 inci maddesinin ikinci fıkrasında yer alan “…ek 3 üncü madde hükmü uygulanarak…” ibaresi Anayasa Mahkemesi’nin 04.05.2023 tarihli ve 2019/93 Esas, 2023/87 Karar sayılı kararıyla iptal edilmek suretiyle, 2942 sayılı Kanun’un ek 3 üncü maddesinin birinci fıkrasının 1 inci ve 2 nci cümle hükümlerinin derdest davalarda uygulanamayacağı öngörülmüş ise de; bahse konu iptal kararından etkilenebilecek derdest davalar, mülga 16 ve 17 nci maddelere göre usulünce kamulaştırılıp da bedeli malikleri adına bankaya yatırılmış olduğu halde hak sahiplerine ödenmeyen bedellere ilişkin olanlardır.
+
+Bu yöntemin usulsüz kamulaştırmada bedel tespitine ilişkin derdest davalarda uygulanmasını engelleyecek bir iptal kararı ise söz konusu değildir. Zira “… dava tarihi itibariyle…” ibaresi hariç 2942 sayılı Kanun’un Ek Madde 3 hükmünün kalan kısmı yönünden bir iptal durumu söz konusu olmayıp Ek 3 üncü madde hükmü değer tespiti yöntemi yönünden halen yürürlüktedir. 2942 sayılı Kanun’un Geçici Madde 17 hükmü yönünden de herhangi bir iptal durumu söz konusu olmayıp bu madde hükmü de halen yürürlüktedir.
+
+Yukarıda yapılan açıklamalar çerçevesinde somut olaya baktığımızda davanın konusunun usulsüz kamulaştırmada bedel tespitine ilişkin olduğu ve bu davada da 2942 sayılı Kanun’un geçici 17 nci maddesi, aynı Kanun’un ek 3 üncü maddesinin birinci fıkrasının 3 üncü cümlesi ile bu cümlenin atfıyla aynı fıkranın 1 inci ve 2 nci cümle hükümlerinin uygulanması gerektiği düşünülmektedir.
+
+Hâl böyle iken eldeki davada uygulanmasına yer olmayan, 2942 sayılı Kanunun geçici 15 inci maddesinin ikinci fıkrasında yer alan “...ek 3 üncü madde hükmü uygulanarak…” ibaresinin, Anayasa Mahkemesi tarafından iptal edilmesi gerekçe gösterilerek onama cihetine gidilmesi hukuka uygun görülmediğinden sayın çoğunluğun görüşüne iştirak edilmemiştir. 23.06.2025
