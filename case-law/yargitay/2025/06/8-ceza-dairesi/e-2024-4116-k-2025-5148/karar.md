@@ -1,0 +1,24 @@
+8. Ceza Dairesi 2024/4116 E. , 2025/5148 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/2099 E., 2023/2074 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında uyuşturucu madde ticareti yapma suçu yönünden kurulan hükmün yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı Aksaray 1. Ağır Ceza Mahkemesinin, 08.06.2023 tarihli ve 2022/682 Esas, 2023/224 Karar sayılı kararı ile sanık hakkında uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188/3, 188/4-a, 58. maddeleri uyarınca 15 yıl hapis cezası ve 30.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın ikinci kez mükerrerlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 13.07.2023 tarihli ve 2023/2099 Esas, 2023/2074 Karar sayılı kararı ile; sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık ve müdafinin istinaf başvurularının esastan reddine karar verilmiştir.
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık Müdafiinin Temyiz İstemleri
+Delillerin hatalı değerlendirildiğine, yeterli delil bulunmadığına, suçun unsurlarının oluşmadığına, beraat kararı verilmesi gerektiğine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Sanığın uyuşturucu madde satın aldığını beyan ettiği ve haklarında suç duyurusunda bulunulan ... ve ...'in mahkûm olması halinde, sanık hakkında kovuşturma sonuçlarına göre her zaman yargılamanın yenilenmesi yolu ile etkin pişmanlık hükümlerinin uygulanmasının mümkün olduğu görülmüştür. Suç konusu uyuşturucu maddelerin çeşitliliği ve miktarına bağlı olarak önem ve değeri ile oluşturduğu tehlikenin ağırlığı dikkate alınarak 5237 Sayılı Kanun'un 3. maddesindeki orantılılık ilkesi ile aynı Kanunun 61. maddesindeki ölçütlere göre; temel hapis ve adli para cezasının alt sınırdan uzaklaşılması gerektiği gözetilmeden eksik ceza tayin edilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dava dosyası kapsamına göre, 26.07.2022 günü durumundan şüphelenilerek durdurulan sanığın başka suçlardan arama ve yakalama kaydının bulunduğu, sanığın yakalandığını yakınlarına haber vermek isteği ile yaptığı telefon konuşmasında eve gidilip çantaların yok edilmesini söylediği, ikametinde bulunan suç ve suç unsurlarını yok etmek istemiş olabileceği düşünülerek Cumhuriyet Başsavcılığından arama kararı alındığı, sanığın ikametinde yapılan aramada eroin maddesi, metamfetamin maddesi, esrar maddesi, 2 adet uyuşturucu kullanma aparatı, 1 adet Suboxone hap ve hassas teraziye el konulduğu iddiasına ilişkin olarak; Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, olay tutanağı, ikamet arama ve el koyma tutanağı, ele geçirilen uyuşturucu maddeler ve hassas terazi, uzmanlık raporu, bilirkişi raporu, HTS kayıtları, ... K.'nin hazırlık aşamasında alınan ifadesi, tutanak mümziilerinin tanık sıfatıyla alınan ifadeleri ile dava dosyası kapsamındaki tüm deliller birlikte değerlendirildiğinde suçun vasfına, sübutuna, delillerin hukuka uygun olarak toplandığına ilişkin takdirlerinde isabetsizlik bulunmadığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, sanığın uyuşturucu madde ticareti yaptığı tespit edilmekle, sanık müdafiinin temyiz istemleri yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda hukuka aykırılık bulunmamıştır.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Konya Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 13.07.2023 tarihli ve 2023/2099 Esas, 2023/2074 Karar sayılı kararında sanık müdafince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden; 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Aksaray 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2025 tarihinde karar verildi.
