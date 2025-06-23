@@ -1,0 +1,26 @@
+3. Ceza Dairesi 2022/23049 E. , 2025/18385 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/59 E., 2022/243 K.
+İLK DERECE MAHKEMESİ : Ankara 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/2069 E., 2020/302 K.
+SUÇ : Silahlı terör örgütüne üye olma, kamu kurum ve kuruluşları zararına dolandırıcılık, resmi belgede sahtecilik, terörizmin finansmanının önlenmesi hakkında kanuna muhalefet
+HÜKÜM : 1- Terörizmin finansmanının önlenmesi hakkında kanuna muhalefet suçundan; CMK'nın 223/2-e maddesi, resmi belgede sahtecilik suçundan; CMK'nın 223/2-a maddesi uyarınca ilk derece mahkemesince verilen beraat kararlarına ilişkin istinaf başvurusunun ayrı ayrı reddi
+2- Kamu kurum ve kuruluşlarının aleyhine dolandırıcılık suçundan; CMK'nın 223/2-e maddesi uyarınca ilk derece mahkemesince verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi
+3- TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63 maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : İade, ret, onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği reddine.
+1- Katılan ... vekilinin silahlı terör örgütüne üye olma, resmi belgede sahtecilik, terörizmin finansmanının önlenmesi hakkında kanuna muhalefet suçlarından kurulan hükümlere yönelik temyiz istemi yönünden yapılan incelemede;
+Bölge adliye mahkemesince silahlı terör örgütüne üye olma, resmi belgede sahtecilik, terörizmin finansmanının önlenmesi hakkında kanuna muhalefet suçlarından ...'nın istinaf başvurusunun, suçların nitelikleri itibariyle doğrudan doğruya zarar görmemesi ve bu nedenle de davaya katılma hakkının bulunmaması sebebiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 279 uncu maddesinin birinci fıkrasının (b) bendi uyarınca reddine karar verildiği, bahse konu kararın; 5271 sayılı Kanun’un 279 uncu maddesinin birinci fıkrasının son cümlesi uyarınca itiraz yoluna tabi olduğu (ve itiraz merciince de bu hususta bir karar verildiği) anlaşılmakla temyiz incelemesine yer olmadığına, dava dosyasının bu talepler yönünden tebliğnameye uygun olarak İNCELENMEKSİZİN İADESİNE,
+2- Katılan ... vekilinin kamu kurum ve kuruluşları zararına dolandırıcılık suçundan kurulan hükme yönelik temyiz istemi yönünden yapılan incelemede;
+Müsnet suç için 5237 sayılı TCK’nın 158/1-e, 2 maddelerinde öngörülen cezanın miktar ve türü gözetildiğinde 5271 sayılı CMK'nın 286/2-g maddesi uyarınca 10 yıl veya daha az hapis cezasına veya adli para cezasını gerektiren suçlarla ilgili ilk derece mahkemesince verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları kesin olup, temyizi mümkün bulunmadığından katılan vekilinin temyiz isteminin CMK'nın 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+3- Sanık müdafinin silahlı terör örgütüne üye olma suçundan kurulan hükme yönelik temyiz istemi yönünden yapılan incelemede;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A)Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve talimat ile dinlenen tanıklar ... .'nin, ... .'nın ve soruşturma ifade tutanakları gelen ... .'nin doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak ya da anılan Kanunun 181 inci maddesinin birinci fıkrasında öngörülen usule riayet edilmek suretiyle istinabe yoluyla dinlenip AİHS’nin 6 ncı maddesinin üçüncü fıkrasının (d) bendi ve Anayasanın 36 ncı maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınmasından sonra sonucuna göre bir karar verilmesi gerektiğinin gözetilmesi lüzumu,
+B) Kabul ve uygulamaya göre de;
+Anayasanın 138 inci maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun'un 61 inci maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3 üncü maddesinin birinci fıkrasında düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi ve kasta dayalı kusurun ağırlığı bağlamında, sanığın örgütteki konumu, kaldığı süre, faaliyetlerinin önem ve yoğunluğu ile faaliyet alanı göz önünde bulundurularak dosya kapsamına ve hakkaniyete uygun adil bir cezaya hükmedilmesi gerekirken, teşdidin derecesinde yanılgıya düşülerek yetersiz gerekçe ile fazla ceza tayini,
+Bozmayı gerekitrmiş, sanık müdafinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2025 tarihinde oy birliğiyle karar verildi.
