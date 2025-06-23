@@ -1,0 +1,24 @@
+1. Ceza Dairesi 2025/1425 E. , 2025/4969 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1260 E., 2024/1521 K.
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜM : Mahkûmiyet
+TEMYİZ EDENLER : Katılanlar vekili, sanık müdafii
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurularının esastan reddi ile hükmün onanması
+
+Sanık hakkında bozma üzerine kurulan hükmün; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1. Beylikova Asliye Ceza Mahkemesinin, 10.02.2021 tarihli ve 2018/269 Esas, 2021/47 Karar sayılı kararı ile sanık hakkında şikâyetçiye yönelik neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86/1, 86/3-e, 87/1-d, 87/1-son, 62, 53. maddeleri uyarınca 4 yıl 2 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına karar verilmiştir.
+2. Ankara Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 04.03.2022 tarihli ve 2021/411 Esas, 2022/597 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik katılanlar ...ve ... vekili ile sanık müdafiinin istinaf başvurularının kabulüne karar verilerek 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280/2. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanığın neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Kanun'un 86/1, 86/3-e, 87/1-d, 62, 53. maddeleri uyarınca 5 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ilişkin kararının katılanlar ...ve ... vekili ile sanık müdafii tarafından temyizi üzerine, Yargıtay 1. Ceza Dairesinin, 25.03.2024 tarihli ve 2022/13024 Esas, 2024/1991 Karar sayılı kararı ile sanık lehine koşulları oluştuğu hâlde haksız tahrik indirimi uygulanmaması nedeniyle bozulmasına ve dava dosyasının 5271 sayılı Kanun’un 304/2-b maddesi uyarınca Bölge Adliye Mahkemesine gönderilmesine karar verilmiştir.
+
+3. Ankara Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 04.10.2024 tarihli ve 2024/1260 Esas, 2024/1521 Karar sayılı kararı ile sanık hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan, 5237 sayılı Kanun'un 86/1, 86/3-e, 87/1-d, 29, 62, 53. maddeleri uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+1. Katılanlar ...ve ... vekilinin temyiz sebepleri özetle; sanık hakkında üst sınırdan ceza belirlenmesi ve takdirî indirim nedeni uygulanmaması gerektiğine ilişkindir.
+2. Sanık müdafiinin temyiz sebepleri özetle; sanığın beraatine karar verilmesi gerektiği ve sanığın lehine hükümlerin haksız olarak uygulanmadığına ilişkindir.
+III. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, hükme esas alınan adlî raporların yeterli olduğu, eyleme uyan suç vasfının doğru biçimde belirlendiği, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek alt sınırdan uzaklaşılarak belirlendiği, takdirî indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulandığı, sonuç ceza miktarının sanığın lehine hükümler olan cezanın ertelenmesine, seçenek yaptırımlara çevrilmesine ve hükmün açıklanmasının geri bırakılmasına karar verilmesinde kanunî engel teşkil ettiği anlaşıldığından, katılanlar vekili ve sanık müdafiinin temyiz sebeplerinin incelenmesinde hükümde hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 04.10.2024 tarihli ve 2024/1260 Esas, 2024/1521 Karar sayılı kararında katılanlar vekili ve sanık müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden aynı Kanun’un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Beylikova Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.06.2025 tarihinde karar verildi.
