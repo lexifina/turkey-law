@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/28118 E. , 2025/18591 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1709 E., 2021/76 K.
+İLK DERECE MAHKEMESİ : Antalya 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/414 E., 2019/393 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM:TCK'nın 314/2, TMK'nın 5, TCK'nın 62, 53, 58/9 ve 63 maddeleri uyarınca kurulan mahkumiyet hükmüne yönelik istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü:
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği reddine,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I. FETÖ/PDY silahlı terör örgütünün hiyerarşik yapısına dahil olup olmadığının tespiti ve örgütün görünen yüzü ortaya çıktıktan sonra da örgütsel bağının devam edip etmediğinin belirlenmesi bakımından; görev yapmış olduğu yerlerde sanık hakkında etkin pişmanlık kapsamında ifade ve teşhis işleminde bulunup bulunulmadığının, sanığın başkası adına oluşturulan operasyonel hat kullanıp kullanmadığının, operasyonel hat kullandığının belirlenmesi halinde bu hat ile örgütsel iletişim ağı Bylocka dahil olup olmadığının ilgili birimlerden sorularak tespit edilmesi,
+II. UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında araştırma yapılarak sanıkla ilgili herhangi bir beyan olup olmadığının tespiti ile varsa ifade sahiplerinin tanık sıfatıyla dinlenmeleri suretiyle tüm delillerin CMK'nın 217 nci maddesi uyarınca duruşmada okunup tartışılmasından sonra sanıkların hukuki durumunun takdir ve tayini gerekirken eksik araştırma neticesinde yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Antalya 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2025 tarihinde oy birliğiyle karar verildi.
