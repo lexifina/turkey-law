@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/16276 E. , 2025/7712 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/129 E., 2014/265 K.
+SUÇLAR : Kamu kurum ve kuruluşları, vb. tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A)Sanık ... Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Hüküm Yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+B)Sanık ... Hakkında Resmi Belgede Sahtecilik, Sanıklar ... ve Ramazan Kaya Hakkında Her İki Suçtan Kurulan Hükümler Yönünden
+Sanıklar ... ve ...'in UYAP üzerinden MERNİS aracılığıyla ulaşılan nüfus kaydına göre hükümden sonra 28.01.2019 ve 04.03.2019 tarihlerinde öldükleri anlaşılmakla, resmi belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından haklarındaki kamu davalarının 5237 sayılı TCK'nın 64/1 maddesi uyarınca; sanık ... hakkında resmi belgede sahtecilik suçu yönünden 5237 sayılı TCK’nın 204/1 maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66/1-e maddesi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, zamanaşımı süresini kesen son işlemin, 5237 sayılı TCK’nın 67/2-a maddesi gereği 05.06.2014 tarihli sorgu olduğu ve bu tarihten, temyiz incelemesi tarihine kadar, 8 yıllık olağan zamanaşımı süresinin gerçekleştiği anlaşılmakla hükümlerin, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321/1 maddesi gereği BOZULMASINA, bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1-1 maddesinin verdiği yetkiye dayanılarak sanıklar ... ve ... hakkında her iki suçtan açılan kamu davalarının ölüm nedeniyle, diğer sanık ... hakkında resmi belgede sahtecilik suçundan açılan kamu davasının, gerçekleşen zamanaşımı nedeniyle, 5271 sayılı CMK’nın 223/8 maddesi gereği Tebliğname’ye aykırı olarak, oy birliğiyle AYRI AYRI DÜŞMESİNE, 24.06.2025 tarihinde karar verildi.
