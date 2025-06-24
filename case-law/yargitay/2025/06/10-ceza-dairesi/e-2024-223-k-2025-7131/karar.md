@@ -1,0 +1,34 @@
+10. Ceza Dairesi 2024/223 E. , 2025/7131 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/279 E., 2022/308 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+İNCELEME KONUSU KARAR: Düşme
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Tunceli 1. Asliye Ceza Mahkemesinin yukarıda belirtilen kararı ile hükümlü hakkında, kullanmak için uyuşturucu madde bulundurma suçundan açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca "düşmesine" ilişkin ek kararın, istinaf edilmeksizin 15.06.2022 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı CMK'nın 309/1. maddesi uyarınca, 07.12.2023 tarihli ve 2023/25105 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 22.12.2023 tarihli ve KYB-2023/133126 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 22.12.2023 tarihli ve KYB-2023/133126 sayılı kanun yararına bozma isteminin;
+“1-Tunceli 1. Asliye Ceza Mahkemesinin 07/06/2022 tarihli düşme kararından önce, 28/06/2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. maddesinde değişiklik yapıldığı cihetle, sanığın hukukî durumunun yeniden belirlenmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde,
+2- 5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşmesine karar verilmesinde,
+İsabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+A. Şüpheli hakkında, 24.01.2007 tarihli eylemi nedeniyle kullanmak için uyuşturucu madde bulundurma suçundan yapılan soruşturma sonunda, Tunceli Cumhuriyet Başsavcılığının 18.05.2007 tarihli iddianamesi ile kamu davası açıldığı,
+B. Yargılama sonucunda, Tunceli (Kapatılan) Sulh Ceza Mahkemesinin 15.01.2008 tarihli ve 2007/146 Esas, 2008/2 Karar sayılı kararı ile sanığın 5237 sayılı TCK’nın 5560 sayılı Kanun ile değişik 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, aynı Kanun'un 191/6. maddesi gereğince sanık hakkında tedavi ve denetimli serbestlik tedbirine hükmedilmesine, hapis cezasının infazının ertelenmesine karar verildiği, kararın temyiz edilmeksizin kesinleştiği,
+C. Sanık hakkında verilen tedavi ve denetimli serbestlik tedbirinin infazının tamamlandığının anlaşılması üzerine, Tunceli 1. Asliye Ceza Mahkemesinin kanun yararına bozma istemine konu 07.06.2022 tarihli ve 2022/279 Esas, 2022/308 Karar sayılı kararı ile tedavi ve denetimli serbestliğe uyduğu gerekçesiyle 5237 sayılı TCK’nın 191/5. maddesi gereğince davanın düşmesine karar verildiği, kararın istinaf edilmeksizin kesinleştiği,
+
+Anlaşılmıştır.
+D. Dosya kapsamına göre;
+1. Sanık hakkında verilen 07.06.2022 tarihli düşme kararından önce, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'la 5237 sayılı TCK'nın 191. maddesinde değişiklik yapıldığı cihetle sanığın hukukî durumunun yeniden belirlenmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+2. 5237 sayılı TCK'nın 5560 sayılı Kanun'la değişik 191/1. maddesi uyarınca hapis cezasıyla birlikte aynı Kanun’un 191/2. maddesi uyarınca tedavi ve denetimli serbestlik tedbirine hükmedilen sanık hakkında aynı Kanun'un 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi düzenlenmesi gerektiği gözetilmeden, sanığın denetimli serbestlik tedbirine uyduğu gerekçesiyle kamu davasının düşmesine karar verilmesi, Kanun’a aykırı olup kanun yararına bozma istemi yerinde görülmüştür.
+III. KARAR
+A. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+B. Tunceli 1. Asliye Ceza Mahkemesinin 07.06.2022 tarihli ve 2022/279 Esas, 2022/308 Karar sayılı kararının 5271 sayılı CMK'nın 309/3. maddesi gereği, oy birliği ile KANUN YARARINA BOZULMASINA,
+5271 sayılı CMK'nın 309/4-a maddesi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+24.06.2025 tarihinde karar verildi.
