@@ -1,0 +1,28 @@
+6. Ceza Dairesi 2025/1057 E. , 2025/6659 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/575 E., 2020/3414 K.
+SUÇ : Nitelikli tehdit
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece
+Sanık hakkında Ankara 4. Asliye Ceza Mahkemesinin 28.12.2020 tarihli ve 2019/575 Esas, 2020/3414 Karar sayılı kararıyla 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 106/2-a, 43. maddeleri uyarınca açılan kamu davası hakkında 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 223/2-b maddesi uyarınca beraat kararı verilmiştir.
+
+B. İstinaf
+Ankara Bölge Adliye Mahkemesi 16. Ceza Dairesinin 28.12.2020 tarihli ve 2019/575 Esas, 2020/3414 Karar sayılı kararı ile o yer Cumhuriyet savcısının istinaf talebinin kabulüyle, sanık hakkındaki beraat kararının kaldırılarak sanığın 5237 sayılı Kanun'un 106/2-a, 43/2-1, 61. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık müdafiinin temyiz istemi, sanığın kastının bulunmadığına, mağdurların şikâyetten vazgeçtiklerine, şüphe nedeniyle beraat kararı verilmesi gerektiğine ilişkindir.
+
+B. Değerlendirme ve Gerekçe
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık müdafiinin temyiz istemleri yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda hukuka aykırılık bulunmamıştır.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenle, Ankara Bölge Adliye Mahkemesi 16. Ceza Dairesinin kararında, sanık müdafii tarafından öne sürülen temyiz sebepleri ve re'sen incelenmesi gereken hususlar yönünden 5271 sayılı Kanun’un 288. ve 289/1. maddeleri uyarınca yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanun’un 302/1. maddesi uyarınca Tebliğname’ye uygun olarak oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ankara 4. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 16. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,24.06.2025 tarihinde karar verildi.
