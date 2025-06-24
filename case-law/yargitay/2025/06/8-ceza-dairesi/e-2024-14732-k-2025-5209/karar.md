@@ -1,0 +1,25 @@
+8. Ceza Dairesi 2024/14732 E. , 2025/5209 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/451 E. 2014/354 K.
+SUÇLAR : Kullanmak için uyuşturucu madde bulundurma
+KARAR : Hükmün açıklanmasının geri bırakılması (ayrı ayrı)
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Hükümlüler hakkında Adana 24. Asliye Ceza Mahkemesinin 06.11.2014 tarih, 2014/451 Esas, 2014/354 Karar sayılı kararı ile, sanıklar hakkında, kullanmak için uyuşturucu madde bulundurma suçundan, hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın itiraz edilmeksizin sanık ... için 24.11.2014 tarihinde, sanık ... ve ... için 14.11.2014 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır. Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309/1. maddesi uyarınca, 02.05.2023 tarihli ve 2022/24744 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 02.06.2023 tarihli ve KYB-2023/52851 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+"Yargıtay Ceza Genel Kurulunun 10/04/2018 tarihli ve 2014/15-487 esas, 2018/151 sayılı kararında belirtildiği üzere, temyiz veya istinaf kanun yollarından geçmeksizin kesinleşen hükmün açıklanmasının geri bırakılmasına ilişkin kararların ülke sathında uygulama birliğine ulaşmak ve ciddî boyutlara ulaşan hukuka aykırılıkların toplum ve birey açısından hukuk yararına giderilmesi amacıyla olağanüstü bir kanun yolu olan kanun yararına bozma konusu yapılabileceği gözetilerek yapılan incelemede;
+Adana 24. Asliye Ceza Mahkemesince, sanıklar hakkında yapılan yargılama sonucunda, hükmün açıklanmasının geri bırakılmasına şeklinde bir ibareye yer verilmekle yetinilip, cezalandırmaya ilişkin maddeler yazılmadan hüküm kurulduğu anlaşılmış ise de; sanıkların denetimli serbestlik süresi içerisinde yükümlülüklere uygun davranmadığı veya aynı suçu yeniden işlemek suretiyle mahkûm olduğu takdirde mahkemenin açıklanmasını geri bıraktığı hükmü açıklayacağı, bu hâlde hüküm açıklanabilmesi için evvelce bir cezanın belirlenerek bir hüküm kurulması gerektiği, ortada açıklanacak bir hüküm bulunmaması hâlinde anılan hükmün nasıl işletileceğinin karışıklığa da yol açabileceği, öncelikle mahkemece 5271 sayılı Ceza Muhakemesi Kanunu’nun 232/6. maddesi uyarınca denetime imkân verecek biçimde bir hüküm kurulması gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. DEĞERLENDİRME VE GEREKÇE
+A. Sanıkların 08.04.2014 tarihli kullanmak için uyuşturucu madde bulundurma suçundan, Adana Cumhuriyet Başsavcılığının 06.06.2014 tarih, 2014/35777 Soruşturma, 2014/14977 Esas ve 2014/5465 İddianame numaralı iddianamesi ile açılan kamu davasında 24. Asliye Ceza Mahkemesinin 06.11.2014 tarih, 2014/451 Esas. 2014/354 Karar sayılı kararı ile, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetim süresi belirlenmesine karar verildiği, kararın sanık ... için 24.11.2014 tarihinde, sanık ... ve ... için 14.11.2014 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+B. Sanık ...'nın yapılan üst aramasında herhangi bir suç unsuruna rastlanılmadığı, bulunduğu araç içerisinde uyuşturucu madde bulunduğu, sanığın 24. Asliye Ceza Mahkemesinin 06.11.2014 tarih, 2014/451 Esas. 2014/354 Karar sayılı dosyasının 06.11.2014 tarihli duruşmasında suçlamayı kabul ettiğini beyan etmesi ile suçunun ortaya çıkmasına hizmet ve yardım etmesi nedeniyle hakkında etkin pişmanlıkla ilgili 5237 sayılı Kanun'un 192/3. maddesinin uygulanması gerektiğinin gözetilmemesi,
+C. Adana 24. Asliye Ceza Mahkemesince sanıklar hakkında yapılan yargılama sonucunda, hükmün açıklanmasının geri bırakılmasına karar verilmiş ise de, cezalandırmaya ilişkin kanun maddeleri ve hükmolunan ceza belirlenmeden doğrudan hükmün açıklanmasının geri bırakılmasına karar verildiği, sanıkların denetimli serbestlik süresi içerisinde yükümlülüklere uygun davranmadığı veya deneme süresi içerisinde kasıtlı bir suç işlemek suretiyle mahkûm olduğu takdirde mahkemenin açıklanmasını geri bıraktığı hükmü açıklayacağı, bu hâlde hüküm açıklanabilmesi için önce bir cezanın belirlenerek bir mahkûmiyet hükmü kurulması gerektiği gözetilmeden yazılı şekilde karar verilmesi Kanun’a aykırı olup kanun yararına bozma istemi kısmen değişik gerekçe ile yerinde görülmüştür.
+
+III. KARAR
+A. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+B. Adana 24. Asliye Ceza Mahkemesinin 06.11.2014 tarih, 2014/451 Esas. 2014/354 Karar sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA, 5271 sayılı Kanun’un 309/4-a maddesi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.06.2025 tarihinde karar verildi.
