@@ -1,0 +1,25 @@
+8. Hukuk Dairesi 2024/6491 E. , 2025/4900 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+SAYISI : 2023/380 E., 2024/2302 K.
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 2. Kadastro Mahkemesi
+SAYISI : 2020/61 E., 2022/139 K.
+
+Taraflar arasındaki kadastro tespitine itiraz davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+Kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+K A R A R
+3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) geçici 8. maddesi uyarınca yapılan kadastro çalışmaları sonucunda, ... ilçesi ... Mahallesi çalışma alanında bulunan 1434 ada 93 parsel sayılı ve 842,92 metrekare yüzölçümündeki taşınmaz, ham toprak vasfı ile Hazine adına tespit edilmiş, ... Belediyesince Kadastro Komisyonu’na yapılan itirazın kabul edilmesi ile malik sütunu iptal edilerek ... Belediyesi adına Belediye Hizmet Alanı olarak tespitine karar verilmiştir.
+Davacı Hazine vekili, İstanbul ili ... ilçesi ... Mahallesinde bulunan dava konusu 1434 ada 93 parsel sayılı taşınmazın zilyetlikle kazanım şartları gerçekleşmeden davalı adına tespit edildiğini belirterek, yapılan kadastro tespitinin iptali ile taşınmazın Hazine adına tespit ve tescilini istemiştir.
+İlk Derece Mahkemesince yapılan yargılama sonucunda, davalı taraf lehine zilyetlike kazanım şartlarının oluşmadığı gerekçesiyle davacı Hazine davasının kabulüne, dava konusu İstanbul ili ... ilçesi ... Mahallesi 1434 ada 93 nolu parselin davalı adına yapılan tespitinin iptali ile, tespitteki vasıf ve miktarla Hazine adına tapuya kayıt ve tesciline karar verilmiş olup; hüküm, davalı vekili tarafından istinaf edilmiş, Bölge Adliye Mahkemesince başvurunun esastan reddine dair verilen karar davalı vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1940 yılında 3116 sayılı Kanuna göre yapılan orman tahdidi, 26.03.1987 tarihinde ilân edilen herhangi bir şekilde sınırlama dışı kalmış ormanların kadastrosu ile bu ormanlarla evvelce sınırlaması yapılmış ormanların tümünde 6831 sayılı Kanun'un 332 sayılı Kanun ile değişik (2/b) uygulama çalışması vardır. Arazi kadastrosu ise 766 sayılı Kanuna göre 1967 yılında yapılmıştır.
+1. Davalı vekilinin aşağıdaki bent kapsamı dışında kalan temyiz itirazlarının incelenmesinde; Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile İlk Derece Mahkemesi ve Bölge Adliye Mahkemesi kararlarındaki gerekçelere, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 369/1. maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371. maddesinde yer alan sebeplerden biri de bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davalı vekilinin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+2. Dava konusu taşınmaz davacı Hazine adına ham toprak vasfı ile tespit edilmiş, davalı tarafından Komisyona yapılan itiraz kabul edilerek, taşınmazın malik sütunu iptal edilmiş ve ... Belediyesi adına belediye hizmet alanı olarak tespitine karar verilmiştir. Taşınmazın tespiti, Komisyon Kararı ile değiştirildiği halde, İlk Derece Mahkemesince tespitin iptaline karar verilmesi usul ve kanuna uygun bulunmadığından hükmün bu nedenle bozulması gerekir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, temyiz olunan Bölge Adliye Mahkemesi kararının kaldırılması ve İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin ikinci fıkrası gereğince düzeltilerek onanması gerekir.
+
+SONUÇ: Yukarıda (1) no.lu bentte açıklanan sebeplerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+Yukarıda (2) no.lu bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA, İlk Derece Mahkemesi kararının, hüküm fıkrasının (2) numaralı bendinde geçen "davalı adına" ibaresinden sonra "Komisyon tarafından" kelimelerinin yazılmasına, yine aynı bentte geçen "tespitteki" ibaresinden sonra gelen "vasıf ve miktarla" ibaresinin çıkartılarak yerine "ham toprak vasıf ve miktarı ile" kelimelerinin yazılması suretiyle DÜZELTİLEREK ONANMASINA,
+İstek halinde peşin harcın iadesine,
+Dosyanın İlk Derece Mahkemesine, karardan bir suretinin Bölge Adliye Mahkemesine gönderilmesine,
+25.06.2025 tarihinde oy birliğiyle karar verildi.
