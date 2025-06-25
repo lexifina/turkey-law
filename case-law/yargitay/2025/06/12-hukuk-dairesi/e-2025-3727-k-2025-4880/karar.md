@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/3727 E. , 2025/4880 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Karabük İcra Hukuk Mahkemesinin 11.12.2024 tarih ve 2024/57 E. 2024/203 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesinin 07.03.2025 tarih ve 2025/64 E.-2025/369 K. sayılı kararı ile; 6100 sayılı HMK'nın 353/1-b-2. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılmasına ve şikayetin reddine karar verildiği, bu karara karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilinin 13.06.2025 havale tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak temyizden feragat ettiği anlaşılmakla, temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ : Davacı vekilinin temyiz isteminin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 366 ve 349/2. maddeleri uyarınca (REDDİNE), 25.06.2025 tarihinde oy birliğiyle karar verildi.
