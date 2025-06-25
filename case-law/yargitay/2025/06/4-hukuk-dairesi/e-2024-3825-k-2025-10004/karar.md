@@ -1,0 +1,30 @@
+4. Hukuk Dairesi 2024/3825 E. , 2025/10004 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/177 D.İş, 2024/190 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalı nezdinde Zorunlu Mali Sorumluluk Sigorta poliçesi ile teminat altına alınan aracın karıştığı 08.09.2022 tarihli tek taraflı trafik kazası neticesinde yolcu konumunda bulunan davacının yaralanarak malul kaldığını ileri sürerek, Hukuk Muhakemeleri Kanunu'nun 107. maddesi gereğince belirsiz alacak olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 11.01.2024 tarihli değer artırım dilekçesiyle talebini fazlaya ilişkin hakları saklı kalmak kaydıyla 610.259,61 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; başvurunun öncelikle dava şartı eksikliği nedeniyle usulden reddi gerektiğini, davacı tarafından sunulan raporun Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olmadığını, sigortalı araç sürücüsünün kusurunun ispatlanması gerektiğini bu nedenle dosyanın kusur bilirkişisine verilmesini talep ettiklerini, olayda müterafik kusur durumunun araştırılması gerektiğini belirterek davanın reddini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararıyla; müterafik kusur indirimi uygulanmak suretiyle davanın kısmen kabulü ile 488.207,69 TL sürekli iş göremezlik tazminatının 07.09.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davalının itirazlarının vekalet ücretine yönelik olmak üzere kısmen kabulüne ve kararın düzeltilmesine, diğer itirazların reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; başvurunun öncelikle dava şartı eksikliği nedeniyle usulden reddi gerektiğini, davacı tarafından sunulan raporun Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine haiz olmadığından mevzuata uygun olarak alınmış bir maluliyet oranını ihtiva etmediğini, hükme esas alınan kusur oranına itiraz ettiklerini, sigortalı araç sürücüsünün kusurunun ispatlanması gerektiğinden tüm dosyanın Adli Tıp Trafik İhtisas Dairesi'ne gönderilerek buradan kusur raporu alınmasını talep ettiklerini, tazminat hesaplamasının TRH 2010 Kadın/Erkek Yaşam Tablosu ve %1,65 teknik faiz kullanılarak yapılması gerektiğini, hesaplanan tutardan müterafik kusur indirimi yapılması gerektiğini belirtmiştir.
+B. Değerlendirme ve Gerekçe:
+Uyuşmazlık, davalı sigorta şirketi tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile teminat altına alınan aracın karıştığı 08.09.2022 tarihli tek taraflı trafik kazası sonucu yaralanıp malul kalan davacı yolcunun sürekli iş göremezlik tazminatı talebine ilişkindir.
+1.Davaya konu kaza ve dava tarihi itibariyle yürürlükte olan 5510 sayılı Kanun'un 21. maddesinin 1.fıkrasında; "iş kazası ve meslek hastalığı, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketi sonucu meydana gelmişse, Kurumca sigortalıya veya hak sahiplerine bu Kanun gereğince yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri toplamı, sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere, Kurumca işverene ödettirilir. İşverenin sorumluluğunun tespitinde kaçınılmazlık ilkesi dikkate alınır" düzenlemesine; aynı maddenin 4. fıkrasında "iş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısı, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücu edilir" düzenlemesine yer verilmiştir.
+Somut olayda; davaya konu kazanın, işçi servisinde meydana geldiğine ilişkin ifadeler bulunmakta olduğu ancak dosya kapsamında bu hususa ilişkin herhangi bir araştırma yapılmadığı anlaşılmaktadır.
+Bu durumda; İtiraz Hakem Heyetince, SGK Başkanlığı'na müzekkere yazılarak davaya konu kazaya ilişkin olarak iş kazası yönünden araştırma yapılıp yapılmadığı ve olayın iş kazası olarak kabul edilip edilmediği; olayın iş kazası olarak kabulü suretiyle, davaya konu kazadaki kalıcı maluliyeti nedeniyle davacıya sürekli iş göremezliğine ilişkin herhangi bir ödeme yapılıp yapılmadığı, gelir bağlanıp bağlanmadığı; ödeme yapılmış veya gelir bağlanmış ise, rücuya tabi olup olmadığı ve rücu istemli dava açılıp açılmadığı; bağlanan gelirin ilk peşin sermaye değerinin ne olduğu hususlarının sorulması; yapılan ödeme veya bağlanan gelir rücuya tabi ise 5510 sayılı Kanun'un 21. maddesi hükmü değerlendirilerek tazminatın belirlenmesi gerekirken, eksik inceleme sonucu, yazılı şekilde hüküm kurulması isabetli olmamıştır.
+2. Bozma ilamının kapsam ve şekline göre davalı vekilinin diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+2.Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına,
+Peşin alınan temyiz harcının istek halinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+25.06.2025 tarihinde oy birliğiyle karar verildi.
