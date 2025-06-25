@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2022/3550 E. , 2025/7441 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2012/118 Esas, 2015/276 Karar
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi'nden (UYAP) temin edilen nüfus kayıt örneklerine göre sanıklardan ...'ın 24.12.2020, ...'un 01.05.2025 tarihlerinde hükümlerden sonra öldüklerinin tespit edilmiş olması karşısında, Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 sayılı Kararı da gözetilerek, sanıklar hakkında açılan kamu davalarının 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması ile diğer sanıklar yönünden davaya konu ihale nedeniyle kamu zararı oluşmadığı nazara alındığında; bu sanıklara isnat edilen eylemin sübutu halinde 5237 sayılı Kanun'un 6459 sayılı Kanun'un 12. maddesiyle değişik 235/3-b maddesi kapsamında düzenlenen ihaleye fesat karıştırma suçunu oluşturacağı, bu suçun söz konusu maddede öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, suç tarihi olan 14.01.2008 ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı Kanun'un 7/2 ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddeleri de gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereği sanıklar ... ile ...'un haklarında açılan kamu davalarının ölüm, diğer sanıklar hakkında açılan kamu davalarının ise zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 25.06.2025 tarihinde oy birliğiyle karar verildi.
