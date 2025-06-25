@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2022/14806 E. , 2025/12151 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/941 E., 2021/1098 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddine, ilk derece mahkemesi kararı kaldırılarak yeni hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I- Sanıklar hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükümlerin yapılan incelemesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurularının esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanıklar müdafilerinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II- Sanıklar hakkında hırsızlık suçundan kurulan hükümlerin yapılan incelemesinde;
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık ... müdafiinin temyiz isteminin şüphe olduğu, yeterli delil olmadığı, eksik araştırma yapıldığı, suçun unsurları ile somut delil olmadığı, sanık ... müdafiinin temyiz isteminin somut delil ve suç işleme kastının olmadığı, suçun maddi ve manevi unsurlarının bulumadığı, sanığın diğer sanıkla iştirak iradesinin olmadığına yönelik olduğu tespit edilerek yapılan incelemede;
+Sanıklar hakkında atılı suçtan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı ve hukuka uygun olduğu kabul edildiğinden, sanıklar müdafilerinin yerinde görülmeyen temyiz nedenlerinin reddiyle, TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304. maddesi uyarınca Torbalı 4. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.06.2025 tarihinde oy birliğiyle karar verildi.
