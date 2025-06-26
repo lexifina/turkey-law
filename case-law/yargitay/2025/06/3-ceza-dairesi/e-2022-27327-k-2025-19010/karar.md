@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2022/27327 E. , 2025/19010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI: 2021/305 E., 2022/67 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM: TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yargıtay (Kapatılan) 16. Ceza Dairesinin, 22.02.2021 tarihli ve 2019/10561 esas, 2021/1516 karar sayılı bozma ilamı sonrasında yapılan yargılama neticesinde, ilk derece mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatları, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Başkaca temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Temyiz kanun yolu aşamasında dosya içerisine geldiği anlaşılan, Balıkesir Cumhuriyet Başsavcılığının 20177643 CBS sayılı 30.05.2025 tarihli yazısı ekindeki 15.05.2025 tarihli Veri Analiz Raporu'nun 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunması ile bahse konu raporda zümre başkanı "..." ve öğretmen "..." ile "..." olarak kayıtlı şahısların açık kimliklerinin tespiti ile bu kişiler hakkında ilgili kuruluşlar nezdinde araştırma yapılarak haklarında soruşturma veya kovuşturma bulunup bulunmadığının, yakalanıp yakalanmadıklarının, ifadelerinin alınıp alınmadığının tespit edilmesinden sonra yakalanmış iseler ifade tutanaklarının onaylı örneklerinin dosyaya getirtilerek incelenmesi, gerektiğinde mahkemede tanık olarak dinlenmelerinin sağlanması ve bu kişilerin ByLock içeriklerinin bulunması halinde sanığın ByLock içeriklerinde adının geçip geçmediğinin araştırılması gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2. ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olabileceği karşısında, ilgili birimlerden ByLock tespitine ilişkin belgelerin ve ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi, ayrıca UYAP örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut ifade olup olmadığı araştırılıp bulunması halinde beyan ve ifadelerin onaylı örneklerinin dosya arasına getirtilip 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunarak, diyecekleri sorulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ve müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Balıkesir 3. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.06.2025 tarihinde oy birliğiyle karar verildi.
