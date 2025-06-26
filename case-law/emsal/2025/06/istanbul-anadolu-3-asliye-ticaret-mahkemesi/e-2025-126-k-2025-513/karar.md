@@ -1,0 +1,19 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/126 Esas
+KARAR NO : 2025/513
+DAVA : Kıymetli Evrak İptali (Bono İptali)
+DAVA TARİHİ : 10/02/2025
+KARAR TARİHİ : 26/06/2025
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Bono İptali) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle ;Keşidecisi ----------, lehtar ---------, hamili ------------ Şti. olan 20.01.2025 vade tarihli, 25.000,00 TL bedelli bononun kaybolduğunu, açıklanan nedenlerden dolayı işbu bonoya ödemeden men yasağı verilerek, iptaline karar verilmesini talep ettiği görülmüştür.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava Hukuki niteliği itibariyle; TTK. 818/s. maddesi yollamasıyla aynı Yasanın 757-765. maddelerine göre açılmış bir zayi nedeniyle bono iptali davasıdır.TTK.757-765.maddelerinde yer alan yasal düzenlemeye göre zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca hamile aittir. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibine iptal kararı alarak, hakkını senetsiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.(TTK.652.m.)Mahkememizde görülmekte olan davada bonoların zayi olması nedeniyle TTK.760-762. maddeleri uyarınca 3 kez ilan yapılmış, ilan süreleri dolmasına rağmen bonolar Mahkememize ibraz edilmemiştir. Dosya kapsamında yapılan araştırma ve toplanan delillere göre dava konusu bononun davacının elinde iken zayi olduğu sonucuna varıldığından davanın kabulüne karar verilmiştir.
+
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile; Keşidecisi ---------, lehtar -----------, hamili ----------- Şti. olan 20.01.2025 vade tarihli, 25.000,00 TL bedelli bononun ZAYİ OLMASI NEDENİYLE İPTALİNE,
+2-Alınması gerekli harç dava açılırken yatırıldığından tekrardan alınmasına yer olmadığına,
+3-Davacının yaptığı yargılama giderinin kendi üzerinde bırakılmasına,
+4-Davacı tarafça yatırılmış olan gider avansından artan bakiye ve teminatın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, gerekçeli kararın taraflara tebliğinden itibaren 2 hafta içerisinde İSTİNAF yolu açık olmak üzere davacı vekilinin yüzüne karşı, verilen karar açıkça okundu, usulen anlatıldı.26/06/2025
