@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/12482 E. , 2025/7495 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2019/371 Esas, 2020/379 Karar
+SUÇLAR : Tefecilik, nitelikli dolandırıcılık
+HÜKÜMLER : Beraat (sanık ... hakkında dolandırıcılık suçundan), mahkumiyet (sanıklar ... ve ... hakkında tefecilik ve dolandırıcılık suçlarından)
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Dairemizce de benimsenen Ceza Genel Kurulunun 14.02.2017 tarihli, 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, bu nedenle Hazinenin dolandırıcılık suçundan açılan kamu davasına 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237. maddesine göre katılma hakkının olmadığı anlaşıldığından, Hazine vekilinin anılan suç yönünden verilen beraat ve mahkumiyet hükümlerine yönelik vaki temyiz isteminin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 317. maddesi uyarınca REDDİNE, başvurularının kapsamına göre incelemenin katılan Hazine vekilinin tefecilik suçundan verilen mahkumiyet hükümlerine ilişkin temyiz itirazlarıyla SINIRLI OLARAK YAPILMASINA karar verildikten sonra gereği düşünüldü:
+Sanıkların üzerine atılı tefecilik suçunun suç tarihine nazaran lehe olan 7242 sayılı Kanun ile yapılan değişiklik öncesi 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 241. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, suç tarihi ile inceleme günü arasında bu sürenin gerçekleştiği tespit edildiğinden hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanıklar hakkındaki kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 26.06.2025 tarihinde oy birliğiyle karar verildi.
