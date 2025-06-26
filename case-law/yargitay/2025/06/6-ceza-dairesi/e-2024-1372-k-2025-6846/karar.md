@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2024/1372 E. , 2025/6846 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/2043 E., 2023/5122 K.
+SUÇLAR : Nitelikli yağma teşebbüs, yağma, kasten yaralama, tefecilik
+HÜKÜMLER : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Red-Onama-Bozma
+
+İlk Derece Mahkemesince nitelikli yağma suçundan verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286 ncı maddesinin birinci fıkrası uyarınca temyiz edilebilir olduğu, 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291 inci maddesinin birinci fıkrası gereği temyiz isteminin süresinde olduğu, 294 üncü maddesinin birinci fıkrası gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298 inci maddesinin birinci fıkrası gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I-Sanık hakkında mağdur ..'e yönelik nitelikli yağmaya teşebbüs ve kasten yaralama, mağdurlar ... , ..., ..., ..., ..., ..., ..., ... ve ...'e yönelik tefecilik suçlarından hükmolunan kararlara yönelik temyiz itirazlarının incelenmesinde;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz istemlerinin 5271 sayılı Kanun'un 298. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında mağdurlar ... ve ...'a yönelik yağma suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Oluş ve dosya kapsamına göre, sanığın olay günü mağdura ait iş yerine gelerek 'Hüseyin ile beni sen tanıştırdın, paramı öde, yoksa seni döverim, dükkanında rezil ederim' diyerek tehdit ettiği, mağdurun da arkadaşı Hüseyin'in yanına giderek parayı ne zaman ödeyeceğini sorduğu, Hüseyin'in kendini oyalaması üzerine sanığın tehdit söylemlerinden korkarak parayı verdiği olayda; tehdit eylemlerinin mağdurun dükkanında başladığı anlaşılmakla, 149/1.d bendinin uygulanmasında isabetsizlik görülmemiştir.
+İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin, 13.12.2023 tarihli ve 2022/2043 Esas, 2023/5122 Karar sayılı kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ile re’sen incelenmesi gereken konular yönünden 5271 sayılı Kanun'un 288 inci ve 289 uncu maddeleri kapsamında yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye kısmen uygun kısmen aykırı olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İzmir 11. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 26.06.2025 tarihinde karar verildi.
