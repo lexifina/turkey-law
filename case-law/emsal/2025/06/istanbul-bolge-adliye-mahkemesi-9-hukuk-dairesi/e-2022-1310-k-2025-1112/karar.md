@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+9.HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+ESAS NO: 2022/1310
+KARAR NO: 2025/1112
+İNCELENEN DOSYANIN
+MAHKEMESİ: İSTANBUL 4. ASLİYE TİCARET MAHKEMESİ
+KARAR TARİHİ: 16/02/2022
+NUMARASI: 2021/11 Esas - 2022/140 Karar
+DAVA: Sigorta (Trafik Sigortası Kaynaklı)
+KARAR TARİHİ: 26/06/2025
+Yukarıda yazılı İlk Derece Mahkemesi kararına karşı istinaf yasa yoluna başvurulması üzerine, Dairemiz Heyetince yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Dava, trafik kazasından kaynaklanan maddi tazminat istemine dayanmaktadır. HMK'nın 347. maddesine göre " (1) İstinaf dilekçesi, kararı veren mahkemece karşı tarafa tebliğ olunur. (2) Karşı taraf, tebliğden itibaren iki hafta içinde cevap dilekçesini kararı veren mahkemeye veya bu mahkemeye gönderilmek üzere başka bir yer mahkemesine verebilir.(3) Kararı veren mahkeme, dilekçeler verildikten veya bunun için belli süreler geçtikten sonra, dosyayı dizi listesine bağlı olarak ilgili bölge adliye mahkemesine gönderir."Somut uyuşmazlıkta ilk derece mahkemesince verilen karar, davacı vekili tarafından istinaf edildiği halde istinaf dilekçesi davalı ...'ya tebliğ edilmeksizin dosyanın istinaf incelemesi için dairemize gönderildiği anlaşılmaktadır. Bu nedenle, davalı ...'ya istinaf dilekçesi tebliği ile kanunda belirtilen süreler geçtikten sonra dosyanın istinaf incelemesi yapılmak üzere Dairemize gönderilmesi için HMK'nın 352. maddesi uyarınca dosyanın, kararı veren mahkemeye geri çevrilmesine karar verilmiştir.
+KARAR: Gerekçesi yukarıda açıklandığı üzere ; Dosyanın, yukarıda gösterilen biçimde işlem yapılmak üzere mahkemesine GERİ ÇEVRİLMESİNE, Dosya üzerinde yapılan inceleme sonucunda HMK'nın 352. maddesi gereğince kesin olmak üzere oy birliği ile karar verildi.26/06/2025
