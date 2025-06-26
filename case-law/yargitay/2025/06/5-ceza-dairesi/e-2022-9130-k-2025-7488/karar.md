@@ -1,0 +1,16 @@
+5. Ceza Dairesi 2022/9130 E. , 2025/7488 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2020/339 Esas, 2021/78 Karar
+SUÇLAR : Nitelikli dolandırıcılık, ikna suretiyle irtikap
+HÜKÜM : Mahkumiyet (nitelikli dolandırıcılık suçundan 3 kez, zincirleme şekilde ikna suretiyle irtikap suçundan 1 kez)
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yüklenen suçu 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanık hakkında aynı Kanun'un 53/5. maddesi gereğince hak yoksunluğuna hükmolunmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış, sanığın adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231/11. maddesi gereğince ele alınması için ilgili mahkemeye ihbarda bulunulması yönünden mahallinde işlem yapılması mümkün görülmüş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında mahkumiyet hükmü kurulmuş olması karşısında, kamu davasında kendisini vekille temsil ettiren katılan ... lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince maktu vekalet ücretine hükmedilmemesi,
+Kanuna aykırı, katılan vekilinin ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 321. maddesi uyarınca BOZULMASINA ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Katılan ... kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre takdir edilen 8.200,00 TL vekalet ücretinin sanıktan alınarak katılana verilmesine," ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+2-Sanık hakkında ikna suretiyle irtikap suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+Sanığın katılanlar ..., ..., ..., ... ve ...'ye yönelik eylemlerinin sübutu halinde ikna suretiyle irtikap suçunu oluşturabileceği, bu suçun 5237 sayılı Kanun'un 250/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddeleri gereğince 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, 26.01.2011 olan son suç tarihi ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından, 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 321. maddesi uyarınca hükmün BOZULMASINA ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 26.06.2025 tarihinde oy birliğiyle karar verildi.
