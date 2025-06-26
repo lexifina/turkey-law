@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2022/13918 E. , 2025/12302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/3002 E., 2021/464 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İlk derece mahkemesi kararları kaldırılarak yeni hükümler tesisi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin 31.03.2021 tarihli ve 2019/3002 Esas, 2021/464 Karar sayılı kararının sanıklar müdafiileri ve sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+İzmir Bölge Adliye Mahkemesi 8.Ceza Dairesinin, 31.03.2021 tarihli ve 2019/3002 Esas, 2021/464 Karar sayılı kararında yalnızca 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinde belirtilen 15 günlük temyiz süresine ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas, 2021/117 Karar sayılı kararında belirtildiği üzere 5271 sayılı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı, sanık ... müdafiinin 06.04.2021 tarihli dilekçesi ile süre tutum talebinde bulunarak gerekçeli kararın kendisine tebliğini talep ettiği, gerekçeli kararın 14.06.2021 tarihinde tebliğ edilmesine rağmen temyiz sebeplerini içeren dilekçe vermediğinin anlaşılması karşısında; İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesi tarafından sanık ... müdafiine, "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükmü gerekçeli olarak temyiz etmesi hâlinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması hâlinde ise mevcut hâliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.06.2025 tarihinde oy birliğiyle karar verildi.
