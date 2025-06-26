@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/20963 E. , 2025/8017 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2012/15 E. 2015/37 K.
+SUÇLAR : Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık, güveni kötüye kullanmak, özel belgede sahtecilik.
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A. Ana dava dosyasında, sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma, sanıklar ..., ... ve ... hakkında banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık suçlarından, birleşen dava dosyasında sanıklar ... ve ... hakkında banka veya kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık ve bilişim sistemlerinin, banka veya diğer kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından kurulan hükümler yönünden;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, Cumhuriyet savcısının ve katılan ... vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+B. Ana dava dosyasında sanıklar ..., ... ve ... ve birleşen dosyada sanıklar ... ve ... hakkında özel belgede sahtecilik suçlarından kurulan hükümler yönünden;
+Sanıklara yüklenen "özel belgede sahtecilik" suçlarının Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 15.06.2006 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla Cumhuriyet savcısı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE, 26.06.2025 tarihinde karar verildi.
