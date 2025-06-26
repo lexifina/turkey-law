@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/17686 E. , 2025/8039 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2012/219 E. 2015/70 K.
+SUÇ : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık hakkında kasıtlı suçtan hapis cezalarına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nın 53. maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK'nın 53/3. maddesinin birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen; “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin infaz aşamasında gözetilmesi mümkün görüldüğünden bu husus bozma nedeni yapılmamıştır.
+Sanığın, katılanlardan 12.000,00 TL değerinde yem aldığı ancak 19.800,00 TL değerinde suça konu çeki verdiği, iki gün sonra sanığın tekrar arayarak çekte sorun olmadığını söyleyen katılana bir kamyon yem sipariş daha verdiği ve kalan tutarı da elden vereceğini söylediği, sanığın suça konu çeki, bu şekilde farklı zamanlarda yem siparişine yönelik kullanması halinde iki farklı dolandırıcılık suçu oluşturacağı, sanığın ilk eylemini bankanın maddi varlığı olan çeki kullanmak suretiyle gerçekleştirdiği ancak daha sonraki eylemini önceki hileli hareketlerine devam ettirmek suretiyle gerçekleştirdiği, bu sebeple sanığın bir suç işleme kararının icrası kapsamında aynı suçu katılanlara yönelik birden fazla işlediği anlaşılmakla, 5271 sayılı Kanun'un 217 nci maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden Tebliğnamedeki zincirleme suç hükümlerinin uygulanamayacağından bahisle bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, suç vasıfının doğru biçimde belirlendiği, cezanın kanunî takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün Tebliğnameye ayakırı olarak oy birliğiyle ONANMASINA,
+
+26.06.2025 tarihinde karar verildi.
