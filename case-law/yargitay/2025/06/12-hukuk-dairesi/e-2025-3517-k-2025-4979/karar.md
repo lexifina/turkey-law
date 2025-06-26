@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/3517 E. , 2025/4979 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Davalı ...’nin, adli yardım talebiyle temyiz isteğinde bulunduğu; Dairemizin 10.02.2025 tarih, 2024/7657 E.-2025/927 K. sayılı kararı ile adli yardım talebinin reddine, harç ve yargılama masraflarının yatırılması için işlem yapılmak üzere dosyanın mahalline geri çevrilmesine karar verildiği, iş bu karara karşı adı geçen davalı tarafından itiraz edilmesi üzerine Yargıtay 1. Hukuk Dairesinin 08.05.2025 tarih, 2025/2229 E.-2025/2477 K. sayılı kararı ile davalının 6100 sayılı HMK′nın 336/2. maddesi çerçevesinde adli yardım talebine ilişkin bir delil ve belge sunulmadığı gerekçesi ile itirazın reddine kesin olarak karar verildiği görülmektedir.
+Temyiz harç ve masraflarının yatırılması için davalı ...’ne İİK'nın 366. maddesine istinaden HMK'nın 366. maddesi atfıyla HMK'nın 344. maddesi uyarınca, yöntemine uygun bir hafta kesin süre içeren muhtıra gönderilerek, muhtıranın tebliğinden itibaren belirtilen yasal süre beklendikten sonra, anılan madde uyarınca işlem yapılması, temyiz harç ve masraflarının süresi içinde yatırılması halinde, tebligat mazbatası ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 26.06.2025 tarihinde oy birliğiyle karar verildi.
