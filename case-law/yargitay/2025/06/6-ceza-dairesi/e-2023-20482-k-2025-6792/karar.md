@@ -1,0 +1,39 @@
+6. Ceza Dairesi 2023/20482 E. , 2025/6792 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/2706 E., 2023/2377 K.
+SUÇ : Silahla yağmaya teşebbüs
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece
+Karşıyaka 1. Ağır Ceza Mahkemesinin 02.06.2023 tarih, 2022/478 Esas 2023/224 sayılı kararı ile sanık hakkında silahla yağmaya teşebbüs suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 149/1.a, 35/2, 53. maddeleri uyarınca 5 yıl 3 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+B. İstinaf
+İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin 07.07.2023 tarih, 2023/2706 Esas, 2023/2377 Karar sayılı kararı ile, mahkemenin kararında esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığı, delillerde ve işlemlerde herhangi bir eksiklik olmadığı, ispat bakımından değerlendirmenin yerinde olduğu, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, cezanın kanuni bağlamda uygulandığı, anlaşılmakla, sanığın istinaf nedenleri yerinde görülmediğinden Ceza Muhakemesi Kanunu'nun 280/1-a maddesi uyarınca istinaf başvurusunun esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık ve müdafiinin Temyiz İstemi
+Müştekinin duruşmada ilk ifadesini tanık ...'in beyanlarından etkilenerek verdiği, şikayetinden vazgeçtiğinde beyanlarını değiştirmek istediğinde ise kolluğun mahkemede ifade verebileceğini söylediği, sanığın yetiştirdiği güvercinlerin zarar görmesi sebebiyle hukuken alacaklı konumda olduğu, tanığın husumetli oluşu nedeniyle abartılı beyanlarda bulunduğu, aleyhe kabul anlamına gelmemekle birlikte eylemin ancak Türk Ceza Kanunu'nun 150/1. madde kapsamında alacağın tahsili amacıyla basit yaralama suçu oluşturabileceği, suç vasfında hataya düşüldüğü, değer azlığı hükümlerinin tatbiki gerektiğine ilişkindir.
+
+B. Değerlendirme ve Gerekçe
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşıldığından, sanık müdafiinin temyiz sebeplerinin incelemesinde bozma nedeni dışında, hükümde hukuka aykırılık bulunmamıştır.
+
+Ancak;
+Yargıtay Ceza Genel Kurulu kararlarında istikrarla vurgulandığı üzere; "Amacı, somut olayda maddi gerçeğe ulaşarak adaleti sağlamak, suçu işlediği sabit olan faili cezalandırmak, kamu düzeninin bozulmasını önlemek ve bozulan kamu düzenini yeniden tesis etmek olan ceza muhakemesinin en önemli ve evrensel nitelikteki ilkelerinden biri de, öğreti ve uygulamada "suçsuzluk" ya da "masumiyet karinesi" olarak adlandırılan kuralın bir uzantısı olan ve Latincede "in dubio pro reo" olarak ifade edilen "şüpheden sanık yararlanır" ilkesidir. Bu ilkenin özü, ceza davasında sanığın mahkûmiyetine karar verilebilmesi bakımından göz önünde bulundurulması gereken herhangi bir soruna ilişkin şüphenin, mutlaka sanık yararına değerlendirilmesidir. Oldukça geniş bir uygulama alanı bulunan bu kural dava konusu suçun işlenip işlenmediği, işlenmişse sanık tarafından işlenip işlenmediği veya gerçekleştirilme biçimi konusunda bir şüphe belirmesi halinde de geçerlidir. Sanığın bir suçtan cezalandırılmasına karar verilebilmesinin temel şartı, suçun hiçbir şüpheye mahal bırakmayacak kesinlikle ispat edilebilmesidir. Gerçekleşme şekli şüpheli veya tam olarak aydınlatılamamış olaylar ve iddialar sanığın aleyhine yorumlanarak mahkumiyet hükmü kurulamaz. Ceza mahkûmiyeti; herhangi bir ihtimale değil, kesin ve açık bir ispata dayanmalıdır. Bu ispat, toplanan delillerin bir kısmına dayanılıp diğer kısmı göz ardı edilerek ulaşılan kanaate değil, kesin ve açık bir ispata dayanmalı ve hiçbir şüphe veya başka türlü oluşa imkân vermeyecek açıklıkta olmalıdır. Yüksek de olsa bir ihtimale dayanılarak sanığı cezalandırmak, ceza muhakemesinin en önemli amacı olan gerçeğe ulaşmadan hüküm vermek anlamına gelecektir."
+
+Yargıtay Ceza Genel Kurulu'nun 25.02.2014 gün ve 2013/678-2014/98 sayılı kararında ayrıntıları belirtildiği üzere; 5237 sayılı Kanun'un, 765 sayılı Türk Ceza Kanunu'nun (765 sayılı Kanun) 308. maddesindeki "kendiliğinden hak alma" suçuna benzer bağımsız bir suç tipine yer verilmemiş, onun yerine kanunda belirtilen bazı suçların bir hukuki ilişkiye dayanan alacağın tahsili amacıyla işlenmesi halinde failin daha az ceza ile cezalandırılması öngörülmüş, bu bağlamda hırsızlık suçunda 144, yağma suçunda 150/1, dolandırıcılık suçunda 159, belgede sahtecilik suçunda 211. maddeler düzenlenmiştir. Buna göre, 765 sayılı Kanun'un 308. maddesinde adliye aleyhine işlenen bir suç olarak koruma altına alınan eylemlerin bir kısmı, 5237 sayılı Kanun'un 150/1. maddesiyle malvarlığına ilişkin bir suç haline dönüştürülmüştür. Bu düzenlemeye göre, hukuki ilişkiye dayanan bir alacağın tahsili amacıyla cebir veya tehdit kullanılması halinde eylem yağma suçunu oluşturmakla birlikte, bu özel düzenleme nedeniyle fail kasten yaralama ve/veya tehdit suçundan cezalandırılacaktır. Böylece, hukuki ilişkiye dayanan bir alacağın tahsili amacıyla hareket edilmiş olması daha az ceza verilmesini gerektiren bir hal olarak kabul edilmiş, başka bir anlatımla failin saikine önem verilmiştir.
+
+Bu madde hükmünün uygulanabilmesi için fail ile mağdur arasında alacak hakkı doğuran herhangi bir hukuksal ilişkinin bulunması gereklidir. Bu hukuki ilişkinin, ilgili kanunda belirtilen şekil şartına uygun olarak kurulmuş olması zorunlu olmayıp, hukuk düzenince kabul edilebilir meşru bir ilişki olması yeterlidir. Başka bir anlatımla, şekil şartına uyulmadan kurulan bu ilişkinin ilgili kanun hükümleri uyarınca Özel Hukuk alanında hukuki sonuç doğurmayacak olması, ceza hukuku alanında dikkate alınmasına engel olmayacaktır. Burada önemli olan şekil şartına uyulsun veya uyulmasın meşru bir hukuki ilişkinin bulunup bulunmadığı ve bu hukuki ilişkiye dayanan alacağın tahsili amacıyla hareket edilip edilmediğidir.
+
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; Oluş ve dosya içeriğine göre, mağdurun daha sonra şikayetinden vazgeçerek, tek tanık olarak dinlenilen komşu ...'in beyanlarını dikkate alarak verdiğini söylemesi, tanık ...'in torununu sanığın köpeğinin ısırması sonucu aralarında husumet oluştuğu ve söz konusu olayda tarafsız olamayacağını sanığın ileri sürmesi ve sanığın güvercinlerin değerinin 1.000,00 TL olduğunu ve mağdurdan güvercinlerin değeri olan bedeli istediğini iddia etmesi, mağdurun ilk beyanında da bu şekilde doğrulanması karşısında; yağma suçunda daha az cezayı gerektiren hal başlıklı 5237 sayılı Kanun'un 150/1. maddesi kapsamında bir hukuki ilişkiye dayalı alacağın tahsili amacıyla yağma hususunun tartışılmaması/değerlendirilmemesi sonucu eksik inceleme ile yazılı şekilde uygulama yapılması hukuka aykırı bulunmuştur.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenle, sanık ve müdafiinin temyiz istemi yerinde görüldüğünden, İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararının 5271 sayılı Kanun'un 302/2. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/2-a. maddesi uyarınca Karşıyaka 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+26.06.2025 tarihinde karar verildi.
