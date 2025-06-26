@@ -1,0 +1,36 @@
+T.C.
+İZMİR
+4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/976
+KARAR NO : 2025/607
+DAVA : İşçilik Alacağının(Kıdem Tazminatının) Ödenmesinden Kaynaklanan Rücuen Tazminat
+DAVA TARİHİ: 20/11/2024
+KARAR TARİHİ: 26/06/2025
+Mahkememizde görülmekte olan tazminat davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesi ile özetle; Dava dışı ... idarede çalışmakta iken 29. 08. 2024 tarihinde emekli olduğunu,...ın idarenin yüklenici firmalarından olan davalı... Özel Güvenlik Limited Şirketi ve dava dışı ... A.Ş'nde çalıştığını, davalı şirkette çalışan ...'ın emeklilik nedeniyle işten ayrıldığını ve kendisine idarece kıdem tazminatı ödemesi yapıldığını, kıdem tazminatından dava dışı... A.Ş'nin sorumlu olduğu tutar olan 266.124,95-TL rücu edildiğini, davalı... Özel Güvenlik Limited Şirketinin sorumlu olduğu tutar için rücu edilmesi gerektiğini, ...ın idarede çalışmış olduğu süreler baz alınarak (... Güvenlik ... Ltd. Şti ve İzenerji A.Ş) SGK ve ücretsiz izin eksik günü ve...i A.Ş'nin ödediği bedel düştükten sonra kalan hizmeti karşılığı brüt 341.732,46-TL tutarından 2.593,75-TL damga vergisi düşüldükten sonra net 339.138,71-TL kıdem tazminatı ödemesinin idarece yapılmış olduğunu belirtmiş, idare tarafından dava dış...'a ödenen kıdem tazminatından davalının sorumlu olduğu kısım olan 339.138,71-TL'nin 16.10.2024 ödeme tarihinden itibaren işlemeye başlayacak avans faizi ile davalı şirketten tahsiline, yargılama giderleri ve vekalet ücretinin davalılara yüklenmesine karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalı yana dava dilekçesi usulüne uygun tebliğ edilmesine rağmen davaya cevap dilekçesi sunmadığı anlaşılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, özel güvenlik hizmet alım sözleşmeleri kapsamında davacı hizmet alan tarafından ödenen kıdem tazminatının davalıdan rücuen tahsili için başlatılan rücuen tahsili istemine ilişkindir.
+Hizmet alım sözleşmeleri; ihale şartları ile belirlenen işin sözleşmede kararlaştırılan bedel ile yapılmasının üstlenildiği sözleşmelerdir. Bu sözleşme türünde yüklenicinin edimi, hizmetin kendi işçisi ile yerine getirilmesi, işverenin edimi ise sözleşme bedelinin ödenmesidir. Sözleşme kapsamında yapılması gereken iş yüklenici işçisi tarafından yerine getirilecektir. İş aktinin yüklenici ile işçi arasında yapıldığı hususu ihtilaflı değildir. SGK kayıtları da bu hususu doğrulamaktadır. Hizmet alımı tip sözleşmelerinde işverenin, yüklenici tarafından çalıştırılan işçinin ücretinin ödenmesi, sosyal haklarının takibi gibi denetim dışında işçiye karşı bir sorumluluğu yoktur. İşveren ile yüklenicinin İş Kanununa göre işçiye karşı müteselsilen sorumlu olmasına rağmen rücu ilişkisinde taraflar arasında imzalanan sözleşmenin uygulanması sözleşme hukukunun en temel ilkelerindendir.
+İşçilik alacakları işveren tarafından ödenen işçinin; yüklenici işçisi olması, sözleşme ücretine işçinin ücret ve sosyal haklarının dahil olması, işverenin işçilik alacaklarından sorumlu olacağına dair sözleşmede bir hüküm bulunmaması hususları nazara alındığında davacı işverenin işçiyi çalıştıran yüklenicilerden ödediği bedeli ve fer'ilerinin tamamını talep etme hakkı bulunduğunun kabulü gerekir.
+Hizmet alım ihaleleri aynı yüklenici tarafından alındığı gibi, değişik yükleniciler tarafından da alınabilmektedir. Bu halde işyeri devri suretiyle işçiler yeni yükleniciye devredildiği için hizmet akitleri kesintiye uğramadan devam etmekte ve işçilik alacakları da bu doğrultuda hesaplanmaktadır.
+İşçiye ödenen kıdem tazminatı iş sözleşmesinin feshedildiği tarihteki giydirilmiş ücret üzerinden hesaplanmakta olup bu kıdem tazminatının tamamından işçiyi çalıştırdığı dönemle orantılı olarak yüklenici, işverene karşı sorumludur.
+Dosyadaki kayıt ve belgelerden; dava dışı işçi...ın, SGK hizmet döküm cetveli verilerine göre, 01.12.2009 - 31.07.2011, 01.10.2014 - 31.01.2015 ve 01.03.2015 - 01.04.2018 dönemlerinde davalı
+İşverenin adi ortağı bulunan dava dışı işveren... İnsan Kaynakları San ve Tic. AŞ nezdinde sigortalı çalıştığı, davacı yanca dava dışı işçiye 16/10/2024 tarihinde 605.263,65-TL kıdem tazminatı ödendiği, ödeme dekontunun dosyaya sunulduğu anlaşılmıştır.
+Mahkememizce iş müfettişi bilirkişiden alınan bilirkişi raporunda özetle; iki seçenekli hesap yapılmış, birinci seçenekte davalı işverene ilişkin sorumluluk hesabının 339.138,71-TL, ikinci seçenekte ise 169.569,36-TL olduğu mütala edilmiş, iş ortaklığı
+şeklinde iş yapılan dönemler için, tüm sorumluluk hesabının davalı işverene yapıldığı görülmüş, adi ortaklığın dış ilişkide üçüncü kişilere( işçi) karşı müteselsil sorumluluğu bulunduğundan, mahkememizce birinci seçenek, dosya kapsamına uygun bulunarak hükme dayanak yapılmıştır.
+Bu itibarla, davalı tarafça itiraza uğrayan bilirkişi raporu ile hesaplanan, davalı şirketin, davacının dava dışı işçiye ödediği kıdem tazminatından, yani 339.138,71-TL'den sorumlu olduğu anlaşıldığından, haklı ve yerinde görülen davanın kabulüne karar vermek gerekmiş, hüküm altına alınan tazminata tarafların tacir olmaları nedeniyle ödeme tarihi olan 16.10.2024 tarihinden itibaren avans faizi işletilmiş, HMK nın 326. maddesi uyarınca iş bu dava nedeniyle davacı yanca yapılan yargılama giderleri davalı üzerinde bırakılmış, davacı yararına, davalı aleyhine nispi vekalet ücreti takdir olunarak, aşağıdaki hükmün tesisi gerekmiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın kabulü ile 339.138,71-TL nin davalıdan 16/10/2024 tarihinden itibaren işleyecek avans faiziyle birlikte alınarak davacıya verilmesine,
+2-Kabul edilen miktar üzerinden alınması gereken 23.166,57-TL nispi harçtan, peşin alınan 5.791,65-TL harcın mahsubu ile bakiye 17.374,92-TL karar ve ilam harcının davalıdan alınarak Hazine'ye gelir kaydına,
+3-Davacı tarafça dava açılışı esnasında yatırılan 427,60-TL başvuru harcı, 5.791,65-TL peşin harç olmak üzere toplam 6.219,25- TL harcın davalıdan alınarak davacıya verilmesine,
+4-Davacının yapmış olduğu 820,00-TL'si tebligat-posta gideri, 4.000,00-TL'si bilirkişi ücreti olmak üzere toplam 4.820,00-TL yargılama giderinin davalıdan alınarak, davacıya verilmesine,
+5-Davalının yapmış olduğu bir yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+6-Dava şartı arabuluculuk ücreti olan ve 6325 sy Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-13 maddesi uyarınca tarafların anlaşamamaları nedeniyle Adalet Bakanlığı bütçesinden karşılanan 3.600,00-TL'nin, işbu davada haksız çıkan davalıdan alınarak Hazine'ye gelir kaydına,
+7-Davacı kendisini vekille temsil ettirdiğinden, hüküm tarihinde yürürlükte olan Avukatlık Kanunu ve Avukatlık Asgari Ücret Tarifesine göre hesaplanmış olan; 54.262,19-TL nispi vekalet ücretinin davalıdan alınarak, davacı tarafa verilmesine,
+8-HMK.nun 333.maddesi uyarınca davacı tarafından yatırılan gider avansının sarf edilmeyen kısmının karar kesinleştiğinde davacıya iadesine,
+Dair davacı vekilinin yüzüne karşı, davalının yokluğunda gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde, mahkememize veya bulunduğu yerde varsa Asliye Ticaret Mahkemesi'ne, yoksa Asliye Hukuk Mahkemesine verilecek istinaf dilekçesi ile, İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi nezdinde, istinaf kanun yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı. 26/06/2025
+
+Katip ... Hakim ...
+¸e-imzalıdır ¸e-imzalıdır
