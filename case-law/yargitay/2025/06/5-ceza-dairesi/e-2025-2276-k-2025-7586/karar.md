@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2025/2276 E. , 2025/7586 K.
+
+"İçtihat Metni"
+
+İnfaz kurumuna veya tutukevine yasak eşya sokma suçundan sanık ... hakkında yapılan yargılama sırasında; ... Bölge Adliye Mahkemesi 1. Ceza Dairesiyle ... Bölge Adliye Mahkemesi 2. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, 10.06.2022 tarihli ve 31862 sayılı Resmi Gazete'de yayımlanan ''..., ... ve ... Bölge Adliye Mahkemelerinin Kurulmasına İlişkin Karar'' ile ... Bölge Adliye Mahkemesinin faaliyete geçmesi, 25/08/2017 tarihli 694 sayılı Kanun Hükmünde Kararnamenin 136. maddesiyle 5235 sayılı Yasaya eklenen ek madde 1'in "Bölge adliye mahkemelerinin yargı çevresinin 25. maddesi uyarınca değişmesi halinde, bu değişikliğin uygulanması için Resmi Gazete'de belirlenen tarihten önce İlk Derece Mahkemelerince verilen kararların istinaf incelemesinde, karar tarihi itibarıyla yetkili bölge adliye mahkemelerince yargı çevresinin değiştiği gerekçesiyle yetkisizlik kararı verilemez. Yargı çevresinin değiştirilmesinden önce istinaf incelemesinden geçen dosyalar, yeniden istinaf incelemesine konu edilmesi halinde de ilk incelemeyi yapan bölge adliye mahkemesince sonuçlandırılır." hükmü ile ... Bölge Adliye Mahkemesi 2. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21.11.2024 tarihli ve 2024/1698 Esas, 2024/1620 sayılı YETKİSİZLİK Kararının KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.06.2025 tarihinde karar verildi.
