@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2025/4053 E. , 2025/12132 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/5088 E., 2021/1647 K.
+SUÇ : Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında verilen hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde sunulduğu ve temyiz dilekçesinde temyiz sebebine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+7201 sayılı Tebligat Kanunu’nun 10. maddesine uyarınca tebligatın, öncelikle muhatabın beyan ettiği en son adrese MERNİS şerhi olmadan yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatapın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek, 7201 sayılı Kanun'un 21/2. maddesine göre MERNİS şerhi bulunan tebligatın bu adrese yapılmasında zorunluluk bulunduğu, buna karşın sanığın yokluğunda verilen Ankara Batı 8. Asliye Ceza Mahkemesi'nin 28.02.2017 tarihli ve 2016/750 Esas, 2017/108 Karar sayılı hükmün açıklanmasının geri bırakılmasına dair gerekçeli kararın, MERNİS adresi bulunan sanığa 7201 sayılı Kanun'un 35. maddesine göre tebliğinin usulsüz olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiğinden bahsedilmeyeceği, Yargıtay Ceza Genel Kurulu'nun 04/10/2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında da açıklandığı üzere, verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı ve denetim süresinin başlamayacağı, denetim süresi ve açıklanması geri bırakılan hükmün açıklanma koşullarının bulunmadığı cihetle, Yerel Mahkemece verilen hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, bu suretle de mahkumiyet kararının zamanaşımını kesmeyeceği tespit edilmiştir.
+Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun'un 125/3-a. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun'un 66/1-e bendi gereği 8 yıllık olağan zamanaşımının öngörüldüğü anlaşılmıştır.
+5237 sayılı Kanun'un 67/2-a. maddesi uyarınca zamanaşımını kesen son işlemin 27.02.2017 tarihli sanığın savunması olduğu ve bu tarihten temyiz incelemesi tarihine kadar 8 yıllık olağan zamanaşımının gerçekleşmiş olduğu belirlenmiştir.
+Açıklanan nedenlerle sanığın temyiz istemi yerinde görüldüğünden HÜKMÜN, 5271 sayılı Kanun'un 302/2. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303/1-a maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının, 5271 sayılı Kanun'un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğnameye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, 5271 sayılı Kanun'un 304. maddesi uyarınca Ankara Batı 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.06.2025 tarihinde karar verildi.
