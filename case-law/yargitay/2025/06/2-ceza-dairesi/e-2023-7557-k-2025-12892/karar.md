@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/7557 E. , 2025/12892 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1018 E., 2021/2200 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İlk Derece Mahkemesi beraat kararları kaldırılarak mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık, konut dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafinin temyiz isteminin; kararın usul ve yasaya aykırı olduğuna, tanıkla sanık arasında husumet bulunduğuna, olaya ilişkin somut delil bulunmadığına ve ihtimale dayalı olarak karar verildiğine yönelik olduğu belirlenerek yapılan incelemede;
+15.04.2020 tarih ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla Bölge Adliye Mahkemesince verilen kararlar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz isteminin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Didim (Yenihisar) 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.06.2025 tarihinde oy birliğiyle karar verildi.
