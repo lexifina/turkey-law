@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2025/3008 E. , 2025/12514 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/863 E., 2024/2806 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+Adana Bölge Adliye Mahkemesi 7. Ceza Dairesinin 31.10.2024 tarihli ve 2023/863 Esas, 2024/2806 Karar sayılı kararının sanık ve müdafiinin temyizleri üzerine yapılan ön inceleme neticesinde;
+Sanık hakkında, Adana Bölge Adliye Mahkemesi 7. Ceza Dairesinin 31.10.2024 tarihli ve 2023/863 Esas, 2024/2806 Karar sayılı kararı ile hırsızlık suçundan verilen istinaf başvurusunun düzeltilerek esastan reddine dair karar verildiği, bu kararın sanık müdafii tarafından 13.11.2024 tarihinde, sanık tarafından ise 14.11.2024 tarihinde temyiz edildiği, sanığın 05.05.2025 tarihinde .... 1 Nolu T Tipi Kapalı Ceza İnfaz Kurumu aracılığıyla "dosyamın onaylanmasını istiyorum" şeklinde dilekçe sunduğu, 5271 sayılı Ceza Muhakemesi Kanunu'nun 266/3. maddesinde “aynı Kanunun 150/2. madde ve fıkrası uyarınca sanık ve müdafiinin iradesinin çelişmesi hâlinde müdafiinin iradesine üstünlük tanınması” gerektiği hususunun somut olayda bulunmadığı, zira 5271 sayılı Kanun'un 266/3. maddesinde atıf yapılan aynı Kanun'un 150/2. maddesinde "çocuk, kendisini savunamayacak derecede malul veya sağır ve dilsiz"lerin belirtildiği, aynı Kanun'un 150/3. maddesinde ifade edilen "alt sınırı beş yıldan fazla hapis cezasını gerektiren suç" nedeniyle zorunlu müdafii atanması durumunda ise, aynı Kanun'un 266/3. maddesinin uygulanmasının söz konusu olmayacağı ve bu itibarla temyiz isteminden feragat eden sanığın iradesine üstünlük tanınmasının gerekeceği anlaşılmakla,
+Sanığın 05.05.2025 tarihinde .... 1 Nolu T Tipi Kapalı Ceza İnfaz Kurumu aracılığıyla "dosyamın onaylanmasını istiyorum" şeklindeki dilekçe ile temyizden feragat iradesini ortaya koyduğu anlaşıldığından, 5271 sayılı Kanun'un 266/1. maddesi uyarınca temyiz isteminden vazgeçme nedeniyle dosyanın İNCELENMEKSİZİN İADESİNE, dava dosyasının, 5271 sayılı Kanun'un 304. maddesi uyarınca Mersin 18. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.06.2025 tarihinde oy birliğiyle karar verildi.
