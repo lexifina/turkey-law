@@ -1,0 +1,16 @@
+9. Hukuk Dairesi 2025/5214 E. , 2025/5562 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 48. Hukuk Dairesi
+SAYISI : 2023/577 E., 2025/703 K.
+İLK DERECE MAHKEMESİ : İstanbul 25. İş Mahkemesi
+SAYISI : 2021/121 E., 2022/535 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; davacının,
+1.19.07.2020 tarihinde ...Sendikasına üyelikten çekilip çekilmediği, üyeliğinin işkolu değişikliği nedeniyle düşüp düşmediği, üyelikten çekilmiş ya da işkolu değişikliği nedeniyle üyeliği düşmüş ise sözü edilen Sendikaya tekrar üye olup olmadığı,
+2. 19.07.2020 tarihinden sonra .......... İş Sendikasına üyeliği varsa, üyeliğinin işverene bildirilip bildirilmediği ve bildirilmişse tarihi,
+3. ... Sendikasına üye olmadığı uyuşmazlık konusu dönem bulunmakta ise bu dönem için toplu iş sözleşmesinden dayanışma aidatı ödeyerek yararlanma talebinin bulunup bulunmadığı,
+hususlarına ilişkin belgelerin fiziki dava dosyası ve UYAP ile oluşturulan elektronik ortamda yer almadığı belirlenmiştir.
+Bu itibarla sözü edilen belgeler eksiksiz temin edildikten ve bu şekilde eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekir.
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 30.06.2025 tarihinde oy birliğiyle karar verildi.
