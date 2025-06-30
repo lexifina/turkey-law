@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/5336 E. , 2025/12493 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/850 E., 2024/3571 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince sanıklar hakkında kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin sanık lehine vekalet ücretine hükmedilmesi gerektiğine, sanık ... müdafiinin temyiz isteminin ise istinaf taleplerinin dikkate alınmaksızın karar verildiğine yönelik olduğu belirlenerek incelemede;
+İstanbul 46. Asliye Ceza Mahkemesinin 09.11.2023 tarihli, 2022/1544 Esas, 2023/1591 Karar sayılı ilamına yönelik sanık ... müdafiinin istinaf talebinde bulunmasına rağmen, İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 05.11.2024 tarihli kararında sanık ... müdafiinin istinaf talebi değerlendirilmeksizin ve taraf teşkili sağlanmadan hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle, 5271 sayılı Kanun’un 302. maddesi gereği, Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, aynı Kanun'un 304/2-a. maddesi uyarınca İstanbul 46. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.06.2025 tarihinde oy birliğiyle karar verildi.
