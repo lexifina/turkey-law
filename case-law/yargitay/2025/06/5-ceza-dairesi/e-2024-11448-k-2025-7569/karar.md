@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2024/11448 E. , 2025/7569 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/210 Esas, 2024/380 Karar
+SUÇ : Tefecilik
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Bölge Adliye Mahkemesince verilen hükmün temyizi üzerine yapılan ön inceleme neticesinde, katılan Hazine vekilinin 16.04.2024 tarihli temyiz isteminin mağdurlar ... ve ...'e yönelik tefecilik suçundan kurulan beraat hükümlerine ilişkin istinaf başvurusunun esastan reddi kararına yönelik olduğu, mağdur ...'a yönelik eylem nedeniyle verilen karara ilişkin temyiz talebinin bulunmadığı gözetilerek gereği düşünüldü:
+Sanığın tefecilik suçundan (mağdurlar ... ve ...'e yönelik) beraatine dair ... 2. Asliye Ceza Mahkemesinin 23.11.2021 tarihli ve 2020/44 Esas, 2021/854 sayılı Kararının, Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesince bozularak ilk derece mahkemesine gönderilmesinden sonra anılan karara direnme yetkisi olmayıp, kanunen uyma zorunluluğu bulunan mahkemece bozma kararı doğrultusunda Hazinenin kamu davasına katılmasına karar verildikten sonra sanığın beraatine ilişkin 30.11.2023 tarihli ve 2023/608 Esas, 2023/952 sayılı Kararın verildiği, mahkemece bozmaya uyularak yapılan yargılama sonucunda önceki hükmün değişmediği hususları nazara alınarak; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/2-g maddesinde yer verilen; "On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararları"n temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu tefecilik suçunun, aynı Kanun'un 286/3. maddesi kapsamında da bulunmadığı anlaşılmakla; katılan Hazine vekilinin sanık hakkında tefecilik suçundan verilen istinaf başvurusunun esastan reddi hükmüne yönelik vaki temyiz isteminin, 5271 sayılı Kanun'un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi gereğince ... 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 30.06.2025 tarihinde karar verildi.
