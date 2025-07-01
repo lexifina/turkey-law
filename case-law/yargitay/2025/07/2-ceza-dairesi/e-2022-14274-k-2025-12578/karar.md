@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2022/14274 E. , 2025/12578 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+
+... Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 16.02.2021 tarihli ve 2020/2281 Esas, 2021/487 Karar sayılı kararının, sanık ... müdafii, sanık ..., katılan ... vekili, sanık ... Müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+Katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan şikayetçi ...'ın 5271 sayılı CMK.nun 260/1.maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, mağdura kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı CMK.nun 234/1-b-1.maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, zorla getirme kararı üzerine kolluk tarafından tutulan tutanaklarda ise mağdurun imzasının bulunmaması nedeniyle sanık hakkında açılan davadan haberdar edilmediğinin kabulü gerekeceği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen şikayetçiye hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın şikayetçiye usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması hâlinde temyiz dilekçesi de eklenerek incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere ... Cumhuriyet Başsavcılığına TEVDİİNE, 01.07.2025 tarihinde oy birliğiyle karar verildi.
