@@ -1,0 +1,25 @@
+T.C. İstanbul Anadolu 5. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/860 Esas
+KARAR NO : 2025/551
+DAVA: Tespit
+DAVA TARİHİ: 12/11/2024
+KARAR TARİHİ: 01/07/2025
+
+Mahkememizde görülmekte olan Tespit davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ
+DAVA:Davacı vekili dava dilekçesinde özetle; Davalı ---- ile sigortalı---- tarihinde müvekkiline ait ----- plakalı araca çarparak hasarlanmasına sebep olduğunu, bahse konu hasarın tazmini amacıyla ----- başvuru numarasıyla yapılan başvuruda ----- sayılı kararda, bilirkişi raporunda hasar miktarının 32.942,34-TL olduğu belirtildiğini, bu tutar üzerinden hüküm kurulduğunu, müvekkili, aracın kazalarını öğrenmek için Tramer sistemine mesaj gönderdiğini, gelen mesaj içeriğine göre aracın 04.09.2023 tarihinde geçirmiş olduğu kaza nedeniyle 32.942,34-TL olan hasar bedelinin ------ 34.713,41-TL olarak işlenmiş olduğunu öğrendiğini, sigorta şirketinin gerçekleşen kazaya ilişkin olarak----- (TRAMER)'e 04.09.2023 tarihinde gerçekleşen kaza sebebiyle oluşan hasar bedelini doğru bildirmeyip--------Yönetmeliğinin 23. Maddesini ihlal ederek müvekkile ait aracın değer kaybına sebep olduğunu, bu nedenle müvekkilinin mağdur olduğunu, davalı sigorta şirketine 21.10.2024 tarihinde bu hususta başvuru yapmalarına rağmen herhangi bir gelişme sağlanamadığını, sigorta şirketlerinin, gerçekleşen kazaları anılan yönetmeliğe göre doğru bir şekilde en geç 1 gün içerisinde ----- bildirmekle yükümlü olup yanlış kaydın düzeltilmesinde sorumluluk ve haliyle kaydın düzeltilmesi talebinde muhatap da ilgili sigorta şirketi olduğunu, -----bu sorumluluk yüklenemeyeceğini, davalı sigorta şirketinin, araçta meydana gelen hasar bilgilerini ---- doğru bildirim yapması hususunda yükümlülüğü olduğunu, ---- hasar miktarını sigorta şirketleri bildirdiğinden ve sigorta şirketlerinden gelen verileri veya dayanak belgeleri denetleme yükümlülüğü olmayan SBM verileri kendisine bildirildiği haliyle TRAMER'e işlediğinden husumetin davalı sigorta şirketine tevcihinde bir isabetsizlik bulunmadığını, TRAMER kaydında sigorta şirketi tarafından hasar için ödenenden daha fazla bedelin yazılı olması araç sahibinin mağduriyetine neden olacağını belirterek açıklanan nedenlerle; tespit davanın kabulü ile; 04.09.2023 tarihinde gerçekleşmiş olan kaza sebebiyle müvekkile ait ------ plakalı araçta oluşan ve davalı tarafça Tramer'e hatalı olarak bildirilen hasar kaydının 32.942,34-TL olduğunun tespitine, Karar kesinleştiğinde, kaydın düzeltilmesi amacıyla karardan bir örneğin ---- gönderilmesine, yargılama harç ve giderleri ile vekalet ücretinin davalı üzerinde bırakılmasına, karar verilmesini talep ve dava etmiştir.
+
+SAVUNMA :Davalıya usulüne uygun dava dilekçesinin tebliğine rağmen davaya cevap sunmadığı görülmüştür.
+
+DELİLLERİN DEĞERLERLENDİRİLMESİ VE GEREKÇE:Dava, davalı sigorta şirketi tarafından ---- yanlış bildirilen tramer kaydının düzeltilmesi talebine ilişkindir.Davacı, 04.09.2023 tarihinde gerçekleşmiş olan kaza sebebiyle müvekkiline ait davalı tarafça tramer'e hatalı olarak bildirilen hasar kaydının 32.942,34-TL olduğunun tespitine, karar kesinleştiğinde, kaydın düzeltilmesi amacıyla karardan bir örneğin ---- gönderilmesini talep etmiştir.Davanın açıldığı tarihte yürürlükte bulunan usul hükümleri doğrultusunda basit yargılama usulüne tabi olarak oluşturulan tensibe istinaden yargılamaya başlanmış yöntemine uygun ön inceleme duruşması açılarak öncelikle dava şartları ve ilk itirazlar incelenmiş, hukuki ihtilaf noktaları belirlenmek suretiyle tahkikat aşamasında deliller toplanmış---plakalı aracın ---- hasar kayıtlarının ve ------ üzerinden celp edilmiş ve dava sonuçlandırılmıştır.Taraf vekillerince tramer kaydının davalı tarafça düzeltildiği bildirilmiş, bu haliyle dava konusuz kaldığından karar verilmesine yer olmadığına dair aşağıdaki şekilde karar verilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Dava konusuz kaldığından KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Alınması gerekli karar harcı 615,40-TL'den davacı tarafça peşin olarak yatırılan 427,60-TL harcın mahsubu ile bakiye 187,80-TL harcın davalıdan tahsili ile hazineye irat kaydına,
+3-Davacı tarafça yatırılan 427,60-TL peşin harcın davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yapılan 427,60-TL başvuru harcı, 56,00-TL tebligat ve müzekkere gideri olmak üzere toplam 483,60-TL yargılama giderinin davalıdan tahsili ile davacıya ödenmesine,
+5-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+6-Davacı kendisini vekille temsil ettirdiğinden karar tarihinde geçerli A.A.Ü.T. 13 maddesindeki esaslara göre belirlenen 30.000,00-TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-Taraflarca dosyaya yatırılan ve sarf edilmeyen gider avansının karar kesinleştiğinde Hukuk Muhakemeleri Kanununun 333.maddesi uyarınca ilgili tarafa iadesine,
+Dair karar, davacı vekilinin yüzüne karşı ve davalı tarafın yokluğunda, karar gerekçesinin tebliğinden itibaren 2 hafta içinde----------- Adliye Mahkemesinde İstinaf yolu açık olarak verildi, açıkça okundu usulen tefhim olundu. 11/07/2025
