@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2021/20309 E. , 2025/8082 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2011/269 E. 2015/62 K.
+SUÇLAR :Kamu kurum ve kuruluşlarının zararına dolandırıcılık, özel belgede sahtecilik
+HÜKÜMLER : Beraat, mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama , bozma
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+A. Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., .. .., ..., ..., ..., ..., ..., ..., ... hakkında kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan kurulan hükümler yönünden;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suç açısından sanıkların kastının bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+B. Sanıklar ..., ..., ... ve ... hakkında kamu kurum ve kuruluşlarının zararına dolandırıcılık ile özel belgede sahtecilik; sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında özel belgede sahtecilik suçundan kurulan hükümler yönünden;
+Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'ün eylemine uyan TCK'nin 207. maddesindeki cezanın türü ve üst haddine göre, aynı Kanun'un 66/1-e ve 67/4 maddeleri gereği öngörülen 12 yıllık olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleşmiş olduğu; sanıklar ..., ... ve ... UYAP aracılığıyla MERNİS üzerinden temin edilen nüfus kaydına göre hükümden sonra sırasıyla 29.06.2018 , 29.12.2020 ve 20.06.2024 tarihinde öldüğü yine sanık ...'un UYAP aracılığıyla MERNİS üzerinden temin edilen nüfus kaydına göre hükümden önce 10.04.2011 tarihinde öldüğü anlaşılmakla ve bu itibarla katılan vekili ile sanık ... müdafinin temyiz nedenleri yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca gerçekleşen dava zamanaşımı nedeniyle, sanıklar ..., ..., ... ve ... nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca ölüm nedeniyle, Tebliğname’ye kısmen uygun kısmen aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+C.Sanık ... hakkında kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan kurulan hüküm yönünden;
+Toplanan deliller ve tüm dosya kapsamına göre; suça konu derneneğin gerçek olması, sanıkların katılan Kurum'un denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketlerinin bulunmaması, kurumun kendisine bildirilen iş yerlerini ve işe giriş bildirgelerini, belirtilen iş yerlerinde sigortalı çalışan olarak gösterilen kişilerin gerçekte bu iş yerlerinde çalışıp çalışmadığını, iş yeri sahibinin bilgisi dahilinde olup olmadığını denetleme yetkisinin her zaman bulunması ve oluşan kurum zararının tahsilinin mümkün olması nedeniyle yüklenen suçun yasal unsuru oluşmadığından sanığın beraati yerine delillerin takdirinde hataya düşülerek mahkumiyet hükmü kurulması,
+Yasaya aykırı, katılan vekili ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün Tebliğname'ye aykırı olarak oy birliğiyle BOZULMASINA,
+01.07.2025 tarihinde karar verildi.
