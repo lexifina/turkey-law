@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/6746 E. , 2025/12621 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SUÇLAR: Hırsızlık, konut dokunulmazlığının ihlâli
+
+I- Sanığın Temyiz İsteminin İncelenmesi,
+Ayrıntıları, Yargıtay Ceza Genel Kurulunun, 10.10.2019 tarihli ve 2019/9.MD-355 Esas, 2019/596 Karar sayılı kararında açıklandığı üzere; sanığın usûlüne uygun şekilde tebliğ edilen karara karşı, 5271 sayılı Kanun'un 291/1. maddesinde belirlenen kanunî süre içerisinde temyiz sebebi içermeyen dilekçe ile temyiz isteminde bulunduğu anlaşıldığından, temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE,
+II- Sanık müdafiinin Temyiz İsteminin İncelenmesi
+Sanık hakkında bozma üzerine verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin; suçun sanık tarafından işlendiğine dair mahkûmiyete yeterli delil bulunmadığına ve şüpheden sanık yararlanır ilkesi gereğince beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık ve konut dokunulmazlığının ihlâli suçlarından kurulan hükümler hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik temyiz istemlerinin esastan reddi ile hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca ... 19. Asliye Ceza Mahkemesine, kararın bir örneğinin de ... Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.07.2025 tarihinde oy birliğiyle karar verildi.
