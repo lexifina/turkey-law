@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/15842 E. , 2025/8252 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/192 E., 2014/397 K.
+SUÇLAR : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A. Sanık ... Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Hüküm Yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suç açısından sanığın kastının bulunmadığı Mahkemece kabul ve takdir kılınmış olmakla, .kakılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+B. Sanık ... hakkında Resmi Belgede Sahtecilik ve Nitelikli Dolandırıcılık Suçlarından, Sanık ... Hakkında Resmi Belgede Sahtecilik Suçundan Kurulan Hükümler Yönünden
+Sanık ...'e yüklenen "resmi belgede sahtecilik" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanığın sorgusunun yapıldığı 25.06.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği, sanık ...'nın ise Ulusal Yargı Ağı Bilişim Sistemi’nden temin olunan güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 07.04.2022 tarihinde vefat ettiğinin anlaşılması karşısında, olayın daha ziyade aydınlanmasını gerekli kılan müsadereye tabi eşya ve/veya maddi menfaatler hakkında da bir karar verilmesinin gerekmemesi, sanığın ölmediğine dair somut olgulara dayanan iddia ya da makul şüphenin bulunmaması, UYAP ortamından temin edilen nüfus kayıt örneğinin, yargılama aşamasında temin edilerek duruşmada sanığa vicahen okunan nüfus kaydı ile aynı bilgileri taşıması hususları birlikte değerlendirildiğinde; ölümle ilgili ayrıca mahallinde araştırma yapılmasına gerek olmaksızın sanık hakkındaki kamu davasının ölüm nedeniyle düşürülmesine karar verilmesi gerektiği anlaşıldığından; katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık ... hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle, sanık ... hakkındaki kamu davasının ise ölüm nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE, 02.07.2025 tarihinde karar verildi.
