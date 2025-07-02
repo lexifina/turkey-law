@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2025/1628 E. , 2025/8204 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak, nitelikli dolandırıcılık
+HÜKÜMLER : Esastan ret, mahkumiyet
+
+Temyiz incelemesine konu eylemler için Mahkeme kararındaki kanunî nitelendirmeye, uygulanan Kanun maddelerine ve temyizin kapsamına göre, Yargıtay Büyük Genel Kurulunun, 23.01.2024 tarihli ve 32438 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 18.01.2024 tarihli ve 2024/1 sayılı iş bölümünün ortak hükümlerinde "Temyiz kanun yoluna tabi olmaması nedeniyle ilk bakışta reddedilecek temyiz talepleri ile yalnızca sanık lehine vekâlet ücreti hükmedilmesi istemine yönelik temyiz talepleri görevli Dairenin belirlenmesinde göz önünde bulundurulmaz" düzenlemesi ve nitelikli dolandırıcılık suçundan kurulan hükmün 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesinde yer verilen “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları” nın temyiz incelemesine tabi olmadığına ilişkin düzenlemesi karşısında; sanığa yüklenen nitelikli dolandırıcılık suçunun temyize tabi olmadığı, iş bölümüne göre kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçunun temyiz inceleme görevinin Yargıtay 12. Ceza Dairesi'ne ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, oy birliğiyle, 02.07.2025 tarihinde karar verildi.
