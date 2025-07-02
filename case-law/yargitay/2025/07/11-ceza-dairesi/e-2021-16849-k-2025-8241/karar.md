@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/16849 E. , 2025/8241 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2011/317 E., 2014/517 K.
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanıkların... İnşaat Tic. Ltd. Şti iken daha sonra isim değişikliği yapılarak ... Konut Yapı Koparafiti ve S.S. ... Konut Yapı Koperatifi 'nin yöneticileri ve yetkilisi oldukları, müştekilerden taksitle ev yapmak üzere değişik miktarlarda para aldıkları ancak taahhüt ettikleri sürede müştekilerin evlerini yapıp teslim etmedikleri gibi müştekilere paralarının iade etmedikleri, bu şekilde dolandırcılık suçunu işledikleri iddiasıyla kamu davası açıldığı, suç tarihinin "2007" olarak belirtildiği, sanıkların eylemlerinin 5237 sayılı TCK'nin 158/1-h maddesinde düzenlenen suçunu oluşturma ihtimaline binaen görevsizlik kararı verildiği, yargılama sonucunda sanıkların beraatine karar verilmiş ise de, dolandırıcılık suçlarında haksız menfaatin temin edildiği tarihin suç tarihi olarak kabul edilmesi gerektiği gözetilerek yapılan inceleme neticesinde, katılanların beyanları, taraflar arasında görülen hukuk dava dosyalarının içeriği ve tüm dosya kapsamından suç tarihlerinin en aleyhe kabulle 04.02.2003 (mağdur ...), 15.08.2003 (mağdur ...), 20.08.2003 (mağdur ...), 05.09.2003 (mağdur ...) ve 24.03.2005 (mağdur ...) olarak kabul edilmesi gerektiği, gerekçeli karar başlığında "2007" şeklinde hatalı yazılan suç tarihinin, 04.02.2003, 15.08.2003, 20.08.2003, 05.09.20 03... .03.2005" şeklinde mahallinde düzeltilmesi mümkün görülmekle yapılan incelemede;
+
+5237 sayılı TCK’nın 7. ve 5252 sayılı TCK’nın Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri karşısında; sanıklara yüklenen 765 sayılı TCK’nin 503. (5237 sayılı TCK’nin 158/1-h) maddesinde düzenlenen "dolandırıcılık" suçunun Kanundaki cezasının miktarı ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nın 102/4. ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve kamu davalarının zamanaşımı nedeniyle düşmesine karar verilmesi gerektiği gözetilmeden yargılamaya devamla beraat hükümleri kurulması,
+
+Yasaya aykırı, katılanlar vekillerinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE, 02.07.2025 tarihinde karar verildi.
