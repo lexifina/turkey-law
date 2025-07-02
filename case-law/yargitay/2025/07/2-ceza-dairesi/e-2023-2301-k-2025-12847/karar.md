@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/2301 E. , 2025/12847 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI: 2018/2279 E., 2019/1544 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin 25.06.2019 tarihli ve 2018/2279 Esas, 2019/1544 Karar sayılı kararının sanık ... ve müdafii ile sanık ... müdafii tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+1. Yokluğunda verilen kararın, temyize gelmeyen sanık ... müdafiine tebliğ edildiği, sanık ... müdafiinin temyiz isteminde bulunmadığı anlaşılmış ise de; Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı ilâmında da bahsedildiği üzere, 7201 sayılı Tebligat Kanunu'nun 11/1. maddesinin son cümlesi ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/2. maddesi gereğince sanığın yokluğunda verilen hükmün müdafiden başka sanığa da ayrıca tebliğ edilmesinin gerektiği, ancak sanık ...'a kararın tebliğ edildiğine dair dava dosyasında herhangi bir tebligat belgesine rastlanılmadığından, 25.06.2019 tarihli kararın sanık ...'a usûlüne uygun olarak (sanığın cezaevinde olması hâlinde cezaevinde bizzat kendisine okunup anlatılmak suretiyle tebliği, aksi hâlde sanığın ifadesinde bildirdiği son bilinen adresine MERNİS şerhi yazılmaksızın kararın tebliği, bu adrese de tebliğ yapılamaması hâlinde güncel MERNİS adresine tebliğ yapılmak ve "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295/1. maddesinde belirtilen sürede gerekçeli temyiz dilekçesinin sunulması, aksi takirde temyiz isteminin reddolunacağı" ihtarı da belirtilmek suretiyle) tebliğ edilerek, tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesi ile;
+
+2. Sanık ...'ın 20.11.2019 tarihli ve 02.12.2019 tarihli temyiz istemlerinin ve sanık ... müdafiinin, 04.11.2019 tarihli ikinci dilekçesiyle sunduğu temyiz isteminin iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından verilen kararı da kapsadığı hâlde bu suçlar yönünden verilen istinaf başvurularının esastan reddi kararına ilişkin Tebliğname'de görüş belirtilmediği anlaşıldığından; sanık ...'ın ve sanık ... müdafiinin, iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere ilişkin temyiz istemleri ile ilgili olarak ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.07.2025 tarihinde oy birliğiyle karar verildi.
