@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/31548 E. , 2025/19488 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1784 E., 2021/489 K.
+İLK DERECE MAHKEMESİ : Ankara 22. Ağır Ceza Mahkemesi
+SAYISI : 2018/331 E., 2019/405 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca verilen mahkûmiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ayrıntıları ve hukuki mahiyeti Yargıtay (kapatılan) 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 esas, 2019/6842 karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek; Kullanımında bulunan GSM hattına ilişkin ..../Büfe analiz raporuna göre ardışık ve tekil arama kaydı bulunan sanığın görev yaptığı yerlerin tespiti ile ilgili yerlere yazı yazılmak suretiyle, görev yaptıkları yerler itibariyle hakkında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının yeniden saptanması, varsa buna ilişkin bilgi ve belgelerin getirtilmesi yine sanık ile birlikte ardışık arandığı tespit edilen şahısların tanık olarak dinlenmelerinin sağlanması, keza UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında araştırma yapılarak sanık ile ilgili herhangi bir beyan olup olmadığının tespiti ile varsa ifade sahiplerinin tanık sıfatıyla dinlenmeleri suretiyle tüm delillerin 5271 sayılı Kanun'un 217 nci maddesi uyarınca duruşmada okunup tartışılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma neticesinde yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de,
+1- Bölge adliye mahkemesinin ve ilk derece mahkemesinin gerekçeli karar başlıklarında, sanığın gözaltında kaldığı tarih olan "29.06.2018-06.07.2018" yerine "05.03.2019-08.03.2019" ve tutuklu kaldığı "06.07.2018-16.10.2018" yerine "08.03.2019-16.10.2018" olarak gösterilmesi,
+2- Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup sanığın yakalanması ile temadi kesileceğinden, bölge adliye mahkemesinin ve ilk derece mahkemesinin gerekçeli karar başlıklarında suç tarihinin, sanığın atılı suçtan ilk kez yakalandığı tarih olan "29.06.2018" yerine "05.03.2019" olarak gösterilmesi,
+Kanuna aykırı, sanık müdafinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 22. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.07.2025 tarihinde oy birliğiyle karar verildi.
