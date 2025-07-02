@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2021/29191 E. , 2025/8264 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/52 E., 2015/446 K.
+SUÇLAR : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik, hakaret
+HÜKÜMLER : Mahkûmiyet, hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : İade, ret, bozma
+
+Sanık ... hakkında kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından 5271 sayılı CMK'nin 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılması kararlarının aynı Kanun’un 231/12. maddesi gereği itiraz yoluna tabi oldukları; sanık ... hakkında hakaret suçundan neticeten hükmolunan 1.500,00 TL adlî para cezasına ilişkin mahkûmiyet kararının kesin nitelikte bulunduğu anlaşılmıştır.
+Sanık ... hakkında kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz isteklerinin süresinde olduğu, temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+A. Sanık ... hakkında kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen hükmün açıklanmasının geri bırakılması kararları yönünden
+Sanık hakkında 5271 sayılı CMK'nin 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılması kararlarının; Yargıtay Ceza Genel Kurulunun, 03.02.2009 tarihli ve 2008/11-250 Esas, 2009/13 Karar sayılı kararı ile 5271 sayılı Kanun’un 231/12. maddesi gereği itiraz yoluna tabi olduğu, temyizinin mümkün olmadığı ve aynı Kanun’un 264/1. maddesinde yer verilen; “Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz.” şeklindeki düzenleme dikkate alınarak kanun yolu incelemesinin itiraz merciince yapılması gerektiği anlaşılmakla, dava dosyasının, Tebliğname’ye uygun olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+B. Sanık ... hakkında hakaret suçundan kurulan mahkûmiyet hükmü yönünden
+Sanık hakkında hükmolunan netice cezanın türü ve miktarı gözetildiğinde, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarihli ve 6217 sayılı Kanun’un 26. maddesi ile 5320 sayılı Kanun’a eklenen geçici 2. maddesi uyarınca hükmün kesin nitelikte bulunduğu anlaşılmakla, sanık ...'nun temyiz isteğinin karar tarihi itibarıyla 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nin 317. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+C. Sanık ... hakkında kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından kurulan mahkûmiyet hükümleri yönünden
+Sanığın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 11.05.2018 tarihinde öldüğünün anlaşılması karşısında, kamu davasının düşürülmesinde zorunluluk bulunduğu, bu itibarla katılan vekili ve sanık ...'nun temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının ölüm nedeniyle, 5237 sayılı TCK'nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+02.07.2025 tarihinde karar verildi.
