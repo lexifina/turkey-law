@@ -1,0 +1,19 @@
+8. Hukuk Dairesi 2025/405 E. , 2025/5218 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+SAYISI : 2022/1488 E., 2024/1146 K.
+İLK DERECE MAHKEMESİ : Mersin Kadastro Mahkemesi
+SAYISI : 2021/236 E., 2022/84 K.
+
+Taraflar arasındaki davadan dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+K A R A R
+Davacı vekili özetle; Mersin ili ... ilçesi ... Mahallesinde kain (eski 37) yeni 135 ada 37 parsel sayılı taşınmazın kadastro yenileme çalışmaları sonrasında yüz ölçümünün eksildiğini, 136.00 m² iken uygulama kadastro çalışmaları sonrasında taşınmazın yüz ölçümünün 134.87 m²'ye düştüğünü, taşınmazın yüzölçümünde 1,13 m² 'lik fark oluştuğunu, sınırının yanlış olarak belirlendiğini ileri sürerek davalarının kabulünü talep etmiştir.
+Yapılan yargılama sonucunda İlk Derece Mahkemesince;"...Bilirkişiler tarafından hazırlanan 25.01.2022 tarihli raporda, taşınmazdaki yüz ölçüm eksikliğinin ilk tesis kadastrosunda kullanılan ölçü tekniği ve alan hesaplama yönteminin teknik yetersizliğinden kaynaklandığı, 3402 sayılı kanunun 22-a maddesi uygulama çalışmalarında sınırlandırmasının ve ölçüsünün doğru yapıldığı, dava konusu taşınmazın alanının azalmasının ölçü ve hesaplama yönteminden kaynaklandığının belirtildiği, bilirkişi raporunda tesis kadastrosunun hangi yöntem ve tekniklerle yapıldığı, uygulanan yöntemlerin hata paylarının ne olduğu, tersimat hatası, hesap hatası, ölçü hatası ve sınırlandırma hatası bulunup bulunmadığı gibi hususlara yer verildiği, bu bağlamda raporun teknik ve bilimsel verilere dayalı olduğu mahkememizce kabul edilmiştir.
+Dava konusu taşınmaza ait uygulama tutanağı, tesis kadastrosuna ait tespit tutanağı, çakıştırılmış pafta haritası, ölçü krokisi, sınırlandırma krokisi, hesap çizelgesi, yapılan keşif sırasındaki mahkeme gözlemi, mahalli bilirkişi beyanı, keşif sonucu düzenlenen bilirkişi raporu ile diğer belgelerin birlikte ele alınıp değerlendirilmesi sonucu; dava konusu Mersin ili, ... ilçesi, ... mahallesi, 135 ada 37 parsel sayılı taşınmaz ve komşu taşınmazlarla ilgili 3402 sayılı kanunun 22-a maddesi uygulama çalışmalarında sınırlandırmasının ve ölçüsünün doğru yapıldığı..." gerekçesiyle davanın reddine karar verilmiş; hükmün, davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiş ve iş bu karar, davacı vekili tarafından temyiz edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile İlk Derece Mahkemesi ve Bölge Adliye Mahkemesi kararlarındaki gerekçelere, 6100 sayılı Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri de bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+SONUÇ : Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA,
+427,60 TL peşin harcın onama harcına mahsubu ile kalan 187,80 TL'nin temyiz eden davacıdan alınmasına,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 03.07.2025 tarihinde oy birliğiyle karar verildi.
