@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/3454 E. , 2025/12930 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SUÇ: Hırsızlık
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, atılı suçu işlemediğine ve kararın bozulması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Suçta kullanılan... plakalı aracın değerini inceleme dışı sanık ...'ün 7.500,00 TL olarak belirttiği, çalınan kabloların değerinin ise katılan kurum tarafından 5.000,00 TL olarak belirlendiği, suçta kullanılan aracın gerçek değerinin tespit ettirilmesi ve çalınan kabloların değeri ile orantılı olup olmadığı hususları birlikte değerlendirilerek, müsadere kararının işlenen suça nazaran daha ağır ve hakkaniyete aykırı sonuçlar doğurup doğurmayacağı hususları, karar yerinde gösterilip tartışılması ve sonucuna göre hüküm kurulması gerektiği düşünülmeden, 5237 sayılı Kanun'un 54. maddesi uyarınca... plakalı aracın müsaderesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, 5271 sayılı Kanun’un 304/2. maddesi uyarınca ... Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.07.2025 tarihinde oy birliğiyle karar verildi.
