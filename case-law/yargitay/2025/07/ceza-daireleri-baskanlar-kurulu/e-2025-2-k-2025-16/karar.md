@@ -1,0 +1,25 @@
+Ceza Daireleri Başkanlar Kurulu 2025/2 E. , 2025/16 K.
+
+"İçtihat Metni"
+
+T.C.
+YARGITAY
+Ceza Daireleri Başkanlar Kurulu
+
+2025/Bşk-2 2025/16 2022/7493
+
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+
+Görevsizlik Kararı Veren
+Yargıtay Daireleri : 4 ve 12. Ceza
+Mahkemesi :Asliye Ceza
+
+Hakaret, var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak tehdit ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanık hakkında Edremit 3.Asliye Ceza Mahkemesince verilen 14.10.2014 tarihli ve 644-391 sayılı mahkûmiyet hükümlerinin, sanık müdafii tarafından temyiz edilmesi üzerine dosyanın gönderildiği Yargıtay 4. Ceza Dairesince 22.10.2020 tarih ve 9973-13263 sayı ile bozulmasına karar verildiği,
+Bozmaya uyan Yerel Mahkemece verilen 09.11.2021 tarihli ve 652-593 sayılı sanığın, hakaret, tehdit ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından mahkûmiyetine ilişkin hükümlerin de sanık müdafii tarafından temyiz edilmesi üzerine; Yargıtay 4. Ceza Dairesinin 21.03.2022 tarihli, 6274-7878 sayılı; Yargıtay 12. Ceza Dairesinin 09.09.2024 tarihli, 1765-3951 sayılı ve Yargıtay 4. Ceza Dairesinin 07.11.2024 tarihli, 10211-14324 sayılı kararları ile oluşan iş bölümü nedeniyle görev uyuşmazlığının, 2797 sayılı Yargıtay Kanunu'nun 17/3. maddesi gereğince kesin olarak karara bağlanması için dava dosyası Ceza Daireleri Başkanlar Kurulu huzuruna gönderilmiş olmakla; iddianame, gerekçeli karar ve Dairelerin görevsizlik gerekçeleri okunarak,
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+2797 sayılı Yargıtay Kanunu'nun Ceza Dairelerinin görevlerini düzenleyen 14. maddesinin üçüncü fıkrasının 28.06.2014 tarihli ve 29044 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik (a) bendinde; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır.", (b) bendinde de; "Çeşitli suçlara ait davalarda suçların en ağırını incelemeye yetkili olan daire görevlidir." hükmüne yer verilmiş olup,
+2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca hazırlanıp 28.01.2022 tarihinde yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 26.01.2022 tarihli ve 2022/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının birinci maddesinde; "Bu iş bölümündeki düzenlemeler, yürürlüğe girdiği tarih dâhil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup temyiz incelemesi bu iş bölümüne göre görevli bulunan ceza dairesi tarafından yapılır.'' , üçüncü maddesinde "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır.'', dördüncü maddesinde ''Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde yada olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." şeklinde düzenlenmekle,
+2022/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren bir suç ile birlikte geri gelmesi durumunda söz konusu olmasına nazaran,
+İncelemeye konu dosyada, katılanlara yönelik hakaret, verileri hukuka aykırı olarak yayma ve ele geçirme ile katılan ...’e yönelik var olan yahut var sayılan suç örgütlerinin oluşturduğu korkutucu güçten istifade ile gerçekleştirildiği iddia olunan tehdit suçlarından sanık hakkında kurulan 14.10.2014 tarihli mahkûmiyet hükümlerinin, sanık müdafii tarafından temyiz edilmesi üzerine, Yargıtay 4. Ceza Dairesinin 22.10.2020 tarihli ve 9973-13263 sayılı kararı ile verilen bozma ilamına uyularak yapılan yargılama neticesinde, Edremit 3. Asliye Ceza Mahkemesince 09.11.2021 tarih ve 652-593 sayı ile sanığın hakaret, verileri hukuka aykırı olarak verme veya ele geçirme ve tehdit suçlarından mahkûmiyetine karar verilmesi karşısında, daha önce Yargıtay 4. Ceza Dairesi tarafından bozma kararı verilen dosyada temyiz kapsamında Dairenin kendi görev alanına giren hakaret suçununda bulunduğu anlaşılmakla, temyiz incelemesinin 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ile 26.01.2022 tarihli ve 2022/1 sayılı iş bölümü uyarınca yetkili ve görevli olan Yargıtay 4. Ceza Dairesince yapılması gerekmektedir.
+SONUÇ: Açıklanan nedenlerle;
+Yargıtay 4. Ceza Dairesinin 21.03.2022 tarihli ve 6274-7878 sayılı görevsizlik kararı kaldırılarak dosyanın anılan Daireye GÖNDERİLMESİNE, 03.07.2025 tarihinde kesin olarak oy birliğiyle karar verildi.
