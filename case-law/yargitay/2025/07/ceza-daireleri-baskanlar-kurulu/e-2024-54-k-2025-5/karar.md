@@ -1,0 +1,17 @@
+Ceza Daireleri Başkanlar Kurulu 2024/54 E. , 2025/5 K.
+
+"İçtihat Metni"CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+
+Görevsizlik Kararı Veren
+Yargıtay Daireleri : 8 ve 5. Ceza
+Mahkemesi :Asliye Ceza Mahkemesi
+Sayısı : 343-738
+
+İhaleye fesat karıştırmak ve cebir, tehdit, hile kullanarak kişiyi hürriyetinden yoksun kılma suçlarından sanıklar hakkında Kaş Asliye Ceza Mahkemesince verilen 17.06.2015 tarihli ve 343-738 sayılı beraat hükümlerinin, katılan vekili tarafından temyiz edilmesi üzerine; Yargıtay 8. Ceza Dairesinin 22.09.2022 tarihli, 12156-12824 sayılı ve Yargıtay 5. Ceza Dairesinin 08.10.2024 tarihli, 8333-10197 sayılı kararları ile oluşan iş bölümü nedeniyle görev uyuşmazlığının 2797 sayılı Yargıtay Kanunu'nun 17/3. maddesi gereğince kesin olarak karara bağlanması için dava dosyası Ceza Daireleri Başkanlar Kurulu huzuruna gönderilmiş olmakla; iddianame, gerekçeli karar ve Dairelerin görevsizlik gerekçeleri okunarak,
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+2797 sayılı Yargıtay Kanunu'nun 28.06.2014 tarihli ve 29044 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile değişik, Ceza Dairelerinin görevlerini düzenleyen, 14. maddesinin üçüncü fıkrasının (a) bendinde; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır", (b) bendinde de; "Çeşitli suçlara ait davalarda suçların en ağırını incelemeye yetkili olan daire görevlidir." hükmüne yer verilmiştir.
+2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca hazırlanıp 01.02.2019 tarihinde yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 30.01.2019 tarihli ve 2019/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler" kısımının sekizinci maddesinde; "Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır. Çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır, üst sınırların eşit olması hâlinde ise alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu kabul edilir..." hükmü getirilmiştir.
+Yargıtay Ceza Daireleri Başkanlar Kurulunun istikrarlı kararlarıyla sürdürülen uygulamaya göre, temyiz incelemesine konu olan suçların yaptırım miktarlarında suç tarihinden sonra tebliğname tarihine kadar yapılan değişiklikler dikkate alınıp tebliğname tarihindeki yaptırım miktarları göz önünde bulundurularak görevli ceza dairesi belirlenmeli, çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır olarak kabul edilmeli, üst sınırların eşit olması hâlinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır.
+2797 sayılı Yargıtay Kanunu'nun 14. maddesi ile tebliğnamenin düzenlendiği 05.05.2019 tarihi itibarıyla uygulanması gereken 30.01.2019 tarihli ve 2019/1 sayılı iş bölümü uyarınca temyiz incelemesinin, temyiz kapsamındaki suçlardan müeyyidesi daha ağır olan ihaleye fesat karıştırma suçuna ilişkin temyiz davalarına bakmakla yetkili ve görevli bulunan Yargıtay 5. Ceza Dairesince yapılması gerekmektedir.
+SONUÇ: Açıklanan nedenlerle;
+Yargıtay 5. Ceza Dairesinin 08.10.2024 tarihli ve 8333-10197 sayılı görevsizlik kararı kaldırılarak dosyanın anılan Daireye GÖNDERİLMESİNE, 03.07.2025 tarihinde kesin olarak oy birliğiyle karar verildi.
