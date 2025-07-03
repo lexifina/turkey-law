@@ -1,0 +1,16 @@
+9. Hukuk Dairesi 2025/4116 E. , 2025/5808 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2022/475 E., 2023/309 K.
+
+Taraflar arasındaki alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesinin 19.09.2023 tarihli ve 2024/3155 Esas, 2024/6947 Karar sayılı kararı ile davanın kısmen kabulüne karar verilmiştir.
+İlk Derece Mahkemesi kararının taraf vekillerince istinaf edilmesi üzerine, İzmir Bölge Adliye Mahkemesi 15. Hukuk Dairesinin 06.12.2023 tarihli ve 2024/10816 Esas, 2024/14325 Karar sayılı kararı ile başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararının davalı-karşı davacı vekilince temyiz edilmesi üzerine, Dairece duruşmalı olarak yapılan temyiz incelemesi sonucunda 16.04.2024 tarihli ve 2024/3155 Esas, 2024/6947 Karar sayılı karar ile; Bölge Adliye Mahkemesi kararının ortadan kaldırılmasına ve İlk Derece Mahkemesi kararının düzeltilerek onanmasına karar verilmiştir.
+Davacı-karşı davalı vekili tarafından yargılamanın iadesi talebinde bulunulması üzerine İlk Derece Mahkemesince 11.02.2025 tarihinde temyiz yolu açık olmak üzere talebin reddine karar verilmiştir.
+İşbu karar, davacı-karşı davalı vekili vekili tarafından temyiz edilmiştir.
+31.03.2011 tarihinde kabul edilip 14.04.2011 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 30. maddesi gereğince 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen geçici 3/1 hükmünde; “Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” şeklinde düzenlenmiştir.
+07.11.2015 tarihli Resmî Gazete'de ilan edildiği üzere 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 2. ve 24. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 20.07.2016 tarihi itibarıyla tüm yurtta göreve başlaması nedeniyle bu tarih ve sonrasında verilen İlk Derece Mahkemesi kararları hakkında 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun temyize ilişkin hükümlerinin uygulanması olanağı kalmamıştır.
+İlk Derece Mahkemesince 11.02.2025 tarihli kararda temyiz yolunun açık olduğunun belirtilmesi üzerine davacı-karşı davalı vekili vekili tarafından temyiz dilekçesi verilmiş ve dosya incelenmek üzere Dairemize gönderilmiş ise de Bölge Adliye Mahkemelerinin göreve başladığı tarihten sonra verilen İlk Derece Mahkemesi kararının yargılamanın iadesi talebine ilişkin davanın yeni ve bağımsız bir dava olduğu da dikkate alındığında belirtilen kanuni düzenlemeler uyarınca Dairemizce incelenemeyeceği anlaşılmakla; istinaf yolu incelemesi için Bölge Adliye Mahkemesine gönderilmek üzere dosyanın İlk Derece Mahkemesine gönderilmesine karar vermek gerekmiştir.
+KARAR
+Açıklanan sebeplerle;
+Dava dosyasının Bölge Adliye Mahkemesine gönderilmek üzere İLK DERECE MAHKEMESİNE GÖNDERİLMESİNE, 03.07.2025 tarihinde oy birliğiyle karar verildi.
