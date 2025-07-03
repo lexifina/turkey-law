@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2024/12380 E. , 2025/13040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz istemlerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. Sanık ... hakkında konut dokunulmazlığının ihlâli suçundan kurulan hükmün temyiz incelemesinde:
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların, CMK'nın 231/12. maddesi uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığından, CMK'nın 264. maddesine göre de, kanun yolunun ve mercinin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanık müdafiinin dilekçesinin itiraz niteliğinde olduğu kabul edilerek, itirazın merciince incelenebilmesi için dosyanın incelenmeksizin Tebliğname'ye uygun olarak mahalline İADESİNE,
+II. Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde:
+14.04.2011 tarihli Resmî Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000 TL dahil adli para cezasına mahkumiyet hükmünün temyizi mümkün olmadığından sanık müdafiinin temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi gereğince Tebliğname'ye uygun olarak REDDİNE,
+III. Sanık ... hakkında hırsızlık suçundan, sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde:
+Bozmaya uyularak yapılan yargılamaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre kararda bir isabetsizlik görülmediğinden hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.07.2025 tarihinde oy birliğiyle karar verildi.
