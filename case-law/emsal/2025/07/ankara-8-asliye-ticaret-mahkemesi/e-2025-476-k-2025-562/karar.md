@@ -1,0 +1,43 @@
+T.C. ... 8. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2025/469 Esas - 2025/540
+TÜRK MİLLETİ ADINA YARGILAMA YAPMAYA VE HÜKÜM VERMEYE YETKİLİ
+T.C.
+...
+ASLİYE SEKİZİNCİ TİCARET MAHKEMESİ
+K A R A R
+ESAS NO : 2025/469 Esas
+KARAR NO : 2025/540
+
+BAŞKAN : .......
+ÜYE : .......
+ÜYE : .....
+KATİP : ......
+
+DAVACI : ......
+VEKİLİ : Av. .....
+DAVALILAR : 1- ......
+2- .....
+
+DAVA : İtirazın İptali
+DAVA TARİHİ : 01/07/2025
+KARAR TARİHİ : 01/07/2025
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 01.07.2025
+
+DAVA :Davacı vekili dava dilekçesinde; müvekkili ... .. Ltd Şti. arasında imzalanan kredi sözleşmesi kapsamında kredi kullandırıldığını, diğer davalının ise müteselsil kefil sıfatı ile kredi sözleşmesini imzaladığını, kredinin geri ödenmemesi üzerine kredi sözleşmesinin feshedildiğini ve hesabın katedilerek ... Noterliğinin 25.02.2025 tarih ve ... yevmiye numaralı ihtarnamesi keşide edildiğini, ihtarnameye rağmen kredinin borcunun ödenmemesi üzerine asıl borçlu ve kefil hakkında ... ... sayılı dosyasında icra takibine geçildiğini, başlatılan takibe davalılar tarafından itiraz edildiğini, itirazın haksız olduğunu belirterek davalıların takibe itirazının iptali ile alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesi isteğinde bulunmuştur.
+GEREKÇE :Dava; genel kredi sözleşmesine dayalı alacağın tahsili için geçilen icra takibine itirazın iptali isteğine ilişkindir.
+Birleştirme talebine konu mahkememizin ... esas sayılı dosyasının incelenmesinde; davacının .....Tic. Ltd. Şti. ile .... ve .... olduğu, davanın genel kredi sözleşmesine dayalı alacağın tahsili için geçilen icra takibine itirazın iptali isteğine ilişkin olduğu, davanın 30.06.2025 tarihinde açıldığı, derdest olduğu anlaşılmıştır.
+Mahkememizin ... esas sayılı dava dosyası ile yine mahkememizin ... esas sayılı dosyasında tarafların davalı ... dışında aynı olduğu, genel kredi sözleşmelerine dayalı alacağın tahsili isteğiyle geçilen icra takibine itirazın iptali isteğinde bulunulduğu nazara alındığında usul ekonomisi de gözetilerek davaların birlikte görülmesinin uygun olduğu anlaşılmakla, işbu dava dosyasının önceki tarihli mahkememizin .... esas sayılı dosyasıyla birleştirilmesine ilişkin aşağıdaki şekilde karar vermek gerekmiştir.
+GEREĞİ DÜŞÜNÜLDÜ: Yukarıda açıklanan nedenlerle;
+Mahkememizin .... esas sayılı dosyasının yine mahkememize ait ..... esas sayılı dosyası ile aralarındaki fiili ve hukuki irtibat nedeni ile HMK. 166. maddesi gereğince birleştirilmesine,
+Yargılamanın mahkememizin .... esas sayılı dosyası üzerinden yürütülmesine,
+Mahkememizin .... esas sayılı dosyanın esasının kapatılmasına,
+Esas hükümle birlikte ... Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucu oy birliği ile karar verildi. 01/07/2025
+
+Başkan ....
+¸e-imzalıdır.
+Üye ....
+¸e-imzalıdır.
+Üye ....
+¸e-imzalıdır.
+Katip ....
+¸e-imzalıdır.
