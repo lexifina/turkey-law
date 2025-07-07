@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2023/16367 E. , 2025/20721 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/895 E., 2022/491 K.
+İLK DERECE MAHKEMESİ : Zonguldak 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/77 E., 2020/463 K.
+SUÇ : Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, silahlı terör örgütüne üye olma, Terörizmin finansmanının önlenmesi hakkında kanuna muhalefet
+HÜKÜM : Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, terörizmin finansmanının önlenmesi hakkındaki kanuna muhalefet, silahlı terör örgütüne üye olma suçlarından CMK'nın 223/2-b maddesi gereğince beraat, silahlı terör örgütüne üye olma suçundan CMK'nın 223/2-e maddesi uyarınca verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddi ve CMK'nın 279/1-b maddesi gereğince reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama, iade
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+I. Türkiye Büyük Millet Meclisi Başkanlığı vekilinin Terörizmin Finansmanının Önlenmesi Hakkında Kanuna muhalefet ve silahlı terör örgütüne üye olma suçlarına yönelik temyiz isteminin incelemesinde,
+Bölge adliye mahkemesince, anılan suçların nitelikleri itibariyle TBMM 'nin doğrudan doğruya zarar görmemesi ve bu nedenle de davaya katılma hakkının bulunmaması sebebiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 279 uncu maddesi uyarınca reddine karar verildiği, bahse konu kararın; 5271 sayılı Kanun’un 279 uncu maddesinin birinci fıkrasının son cümlesi uyarınca itiraz yoluna tabi olduğu ve itiraz merciince de bu hususta bir karar verildiği anlaşılmakla temyiz incelemesine yer olmadığına, dava dosyasının bu talepler yönünden tebliğname’ye uygun olarak İNCELENMEKSİZİN İADESİNE,
+II. Türkiye Büyük Millet Meclisi Başkanlığı vekilinin Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, ... vekilinin Terörizmin Finansmanının Önlenmesi Hakkında Kanuna aykırı davranma ve silahlı terör örgütüne üye olma suçlarına yönelik temyiz istemlerinin incelenmesinde,
+Yargılama konusu suçların niteliği itibariyle doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakları bulunmayan T.C. ... ve TBMM 'nin davaya katılmasına ilişkin verilen karar hukuki değerden yoksun olup 5271 sayılı Kanun’un 260 ıncı maddesinin birinci fıkrası gereği anılan suçlar temyize hak ve yetkilerinin bulunmadığı dikkate alındığında anılan Kanun’un 298 inci maddesinin birinci fıkrası uyarınca temyiz taleplerinin tebliğnameye aykırı olarak REDDİNE,
+III. T.C. ... vekili ve Türkiye Büyük Millet Meclisi Başkanlığı vekilinin Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisini ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme suçlarına yönelik temyiz istemlerinin incelenmesinde,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yapılan yargılama sonunda yüklenen suçların sanık tarafından işlenmediğinin sabit olduğuna dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; katılanlar vekillerinin temyiz istemlerinde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükmün, tebliğname’ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Zonguldak 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.07.2025 tarihinde oy birliğiyle karar verildi.
