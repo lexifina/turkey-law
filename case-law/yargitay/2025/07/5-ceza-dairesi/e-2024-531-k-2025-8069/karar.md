@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2024/531 E. , 2025/8069 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI : 2018/359 Esas, 2022/118 Karar
+SUÇLAR : Zimmet, icrai davranışla görevi kötüye kullanma, 1163 sayılı Kooperatifler Kanunu'na (1163 sayılı Kanun) muhalefet
+HÜKÜMLER : Zimmet suçundan beraat, diğer suçlardan açılan kamu davalarının zamanaşımı nedeniyle düşmesine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14.02.2017 tarihli, 2015/5-95, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, katılan ...'ın tüm suçlar yönünden, Hazinenin ise sanığın üzerine atılı icrai davranışla görevi kötüye kullanma ve 1163 sayılı Kanun'a muhalefet suçlarından 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237. maddesine göre doğrudan zarar görmedikleri, bahsi geçen suçlar yönünden kamu davasına katılma ve hükümleri temyiz etme haklarının olmadığı, mahkemece usulsüz olarak verilen katılma kararlarının da temyiz hakkı vermeyeceği, bu itibarla ilgili suçlar yönünden 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi uyarınca ... ile Hazine vekillerinin temyiz istemlerinin ayrı ayrı REDDİNE, başvurularının kapsamına göre incelemenin katılan Hazine vekilinin zimmet suçundan verilen beraat hükmüne, katılan kooperatif vekilinin tüm hükümlere, sanık müdafiinin ise vekalet ücretine münhasır temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek ve gerekçesi gösterilmek suretiyle verilen icrai davranışla görevi kötüye kullanma ve 1163 sayılı Kanun'a muhalefet suçlarından açılan kamu davalarının zamanaşımı nedeniyle düşmesi ve zimmet suçundan verilen beraat hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılanlar Kooperatif ve Hazine vekilleri ile sanık müdafiinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA 07.07.2025 tarihinde oy birliğiyle karar verildi.
