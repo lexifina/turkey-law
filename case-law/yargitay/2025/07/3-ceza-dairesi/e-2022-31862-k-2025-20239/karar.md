@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/31862 E. , 2025/20239 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1049 E., 2021/183 K.
+İLK DERECE MAHKEMESİ : Adana 11. Ağır Ceza Mahkemesi
+SAYISI : 2017/51 E., 2019/143 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5237 sayılı TCK'nın 314/2, 3713 sayılı yasanın 5/1, TCK'nın 62, 53, 58/9. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1 inci maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığı görüldü,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+1. ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ByLock tespitine ilişkin belgelerin ve ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi ile; ekleyen, eklenen ve aynı grupta yer alan kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örnekleri getirtilerek incelenmesi ve ekli kişilerin tanık olarak ifadelerine başvurulması sanığın ByLock tespit ve değerlenditme tutanağında irtibatlı olduğu kişilerin HTS ve baz sinyal kayıtlarının getirtilerek sanık ile bahse konu kişilerin görüşme ve bir araya gelme durumlarının tespiti yönünden inceleme yapılması, gerekli görülmesi halinde bu konuda bilirkişi incelemesi yaptırılması neticesinde bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2. Oluş, iddia, mahkeme kabulü ve dosya kapsamına göre; gizli tanık ...’dan ele geçirilen micro SD kart üzerinde yapılan inceleme sonucunda Emniyet Genel Müdürlüğü .... Daire Başkanlığı tarafından düzenlenen veri inceleme raporunda emniyet amiri olan sanık hakkında “FETÖ mensubiyeti olan, teslimiyeti, sadakati ve bağlılığı en üst seviyede olan” kişileri ifade eden (A5) kodu ile kodlandığının belirtilmesi karşısında, sanığın FETÖ/PDY silahlı terör örgütünün kamuoyunca da bilinen operasyonel eylemlerinden sonraki tarihlerde örgütsel nitelikteki eylem ve faaliyetlerinin bulunup bulunmadığının tespiti bakımından ilgili makamlara yazı yazılarak gizli tanık ...’dan ele geçirilen micro SD kart üzerinde son dönemde yapılan çalışmalar neticesinde sanık hakkında güncel liste bilgilerinin bulunup bulunmadığı hususu araştırılarak varsa dosya içerisine getirtilmesi; UYAP örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut ifade olup olmadığı araştırılıp bulunması halinde beyan ve ifadelerin onaylı örneklerinin dosya arasına getirtilerek elde edilen tüm bilgi ve belgelerin 5271 sayılı CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyecekleri sorulduktan sonra bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Adana 11. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.07.2025 tarihinde oy birliğiyle karar verildi.
