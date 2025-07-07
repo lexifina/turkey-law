@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2025/582 Esas
+KARAR NO: 2025/545
+DAVA: Menfi Tespit (Kıymetli Evraktan Kaynaklanan)
+DAVA TARİHİ : 04/07/2025
+KARAR TARİHİ: 07/07/2025
+
+Mahkememizde görülmekte olan Menfi Tespit (Kıymetli Evraktan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+DAVA:Davacı vekilinin dava dilekçesinde özetle: müvekkil ile davalı taraf arasında ------kumaş satımı konusunda sözlü olarak anlaşmaya varıldığını, aynı tarihte davalıya --- düzenleme tarihli ---bedelli lehtarı davalı keşidecisi müvekkil olan, ---- çek keşide edilerek teslim edildiğini, davalı ------ tarihli e-faturayı müvekkile gönderdiğini, müvekkil söz konusu faturayı defterlerine işlediğini, müvekkile sipariş etmiş olduğu kumaşlar halihazırda halen teslim edilmemiş olduğunu, çek bedeli muaccel hale gelmesine sınırlı bir süre kaldığını, hakkımızda herhangi bir takip açılmadan önce, işbu menfi tespit davasını açmak zorunluluklarının doğduğunu, açılan menfi tespit davası açılacak icra takibini tek başına durdurmaya yeterli olmadığı veçhile, söz konusu çek bedelinin %15’ini temsil eden 142.920,00 TL’nin tarafımızca teminat gösterilmesi karşılığında, ivedi olarak ihtiyati tedbir kararı verilmesini talep ve dava etmiştir.
+
+İNCELEME VE GEREKÇE;Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan yargılama sonunda------- toplanan/sunulan deliller, iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; 6325 sayılı yasanın 18/A maddesinde;" İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." şeklinde yapılan düzenleme karşısında arabuluculuğun dava şartı olduğu uyuşmazlıklarda dava açılmadan önce arabuluculuğa başvurulmamış olması halinde davanın usulden reddine karar verilmesi gerekmektedir.6102 sayılı TTK'nın 7155 sayılı yasa ile eklenen 5/A maddesinin 1. Fıkrasında; " Bu kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." ifadelerine yer verilerek ticari davalar bakımından arabuluculuk özel bir dava şartı haline getirilmiştir.
+Davacının davayı açarken arabuluculuk tutanağının aslını veya arabulucu tarafından onaylanmış örneğini dosyaya sunmadığı, arabuluculuk dava şartı yerine getirilmeden eldeki davanın açıldığı anlaşılmakla davanın dava şartı yokluğu nedeniyle usulden reddine ilişkin aşağıdaki gibi hüküm kurmak gerekmiştir.
+
+HÜKÜM; (Yukarıda Açıklanan Nedenlerle)
+1-Davanın 6102 sayılı TTK'nın 5/A maddesi ve 6325 sayılı kanunun 18/A maddesinin 1. fıkrası uyarınca arabuluculuğa başvurulmasına ilişkin dava şartı noksanlığı nedeni ile USULDEN REDDİNE,
+2-Harçlar Yasasına göre alınması gereken 615,40 TL karar ve ilam harcının, başlangıçta alınan 16.271,45 TL peşin harçtan mahsubu ile bakiye kalan 15.656,05 TL'nin davacı tarafa iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Artan gider avansının karar kesinleştiğinde HMK Gider Avansı Tarifesinin 5. Maddesi uyarınca talep edene iadesine,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğinden itibaren iki hafta içerisinde dilekçe ile başvurulacak İSTİNAF yolu açık olmak üzere OYBİRLİĞİ ile karar verildi. 07/07/2025
