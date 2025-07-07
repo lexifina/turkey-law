@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/30332 E. , 2025/20318 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/816 E., 2021/248 K.
+İLK DERECE MAHKEMESİ : Kayseri 2. Ağır Ceza Mahkemesi
+SAYISI : 2019/201 E., 2019/259 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Dosya kapsamında tanık olarak dinlenilen ... isimli şahsın etkin pişmanlık kapsamında vermiş olduğu beyanlarda ismi geçen ....un açık kimlik bilgilerinin tespiti ile hakkında FETÖ/PDY silahlı terör örgütü ile iltisaklı soruşturma yürütülüp yürütülmediğinin araştırılarak, soruşturma yürütüldüğünün tespit edilmesi durumunda söz konusu dosyaların getirtilip incelenmesi ve mahkeme huzurunda tanık olarak dinlenmesinin sağlanılması ile 5271 sayılı Kanun’un 217 nci maddesi uyarınca sanık ve müdafiine diyeceklerinin sorulduktan sonra sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+2- Ayrıntıları ve hukuki mahiyeti Yargıtay (kapatılan) 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 esas, 2019/6842 karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ... hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek;
+Ülke genelinde .../kontörlü sabit hatlarla yapılan görüşmelerle ilgili olarak İstanbul Cumhuriyet Başsavcılığınca yürütülen 2017/.... soruşturma sayılı dosyasında oluşturulan .../sabit büfe HTS veri havuzunun 81 ildeki Emniyet Müdürlüğü TEM Şube Müdürlüklerince sorgulama yapılabilecek şekilde Ankesör/Büfe raporlama Modülü .... programı üzerinden kullanıma açıldığının belirtilmesi karşısında, sanık ile ilgili ... programı üzerinden sorgulama yapılarak, görev yaptığı yerlerde varsa ardışık ve tekil arama kayıtlarının talep edilmesi, ardışık aramalar kapsamında ardışık şekilde arandığı diğer asker şahısların duruşmada tanık olarak dinlenilmesi gerektiğinin gözetilmeyerek eksik araştırma ile hüküm kurulması,
+3- Hükümden sonra dosyaya geldiği anlaşılan ve sanığa ilişkin beyanlar içeren ihbarcıya ait ihbar tutanaklarının 5271 sayılı Kanun'un 217. maddesi uyarınca duruşmada sanık ve müdafine okunduktan ve diyecekleri sorulduktan ve ihbar eden şahsın tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Kayseri 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.07.2025 tarihinde oy birliğiyle karar verildi.
