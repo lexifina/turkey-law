@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2024/14186 E. , 2025/13994 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2020/529 E., 2024/24 K.
+SUÇLAR: Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İstanbul 55. Asliye Ceza Mahkemesinin 18.01.2024 tarihli ve 2020/529 Esas, 2024/24 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+20.07.2017 tarihli ve 7035 sayılı Kanun'un 21. maddesiyle yapılan değişiklik uyarınca 5271 sayılı Ceza Muhakemesi Kanunu'nun 291/1. maddesinde yedi gün olarak belirtilen temyiz süresinin on beş gün olarak değiştirildiği, ancak Bölge Adliye Mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtaydan geçen dosyalar hakkında 5320 sayılı Kanun'un 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 305-326. maddeleri uygulanmakta olduğundan, daha önce Yargıtay incelemesinden geçmiş dosyada temyiz süresine ilişkin bir değişiklik yapılmadığı dikkate alındığında; 18.01.2024 tarihli kararda temyiz süresinin 15 gün olduğu belirtilerek yanıltmaya neden olunmuş ise de, 18.01.2024 tarihinde tefhim edilen hükmü, 1412 sayılı Kanun'un 310/1-2. maddesinde öngörülen bir haftalık yasal ve yanıltıldığı 15 günlük süreden de sonra 10.06.2024 tarihinde temyiz ettiği anlaşılan sanığın temyiz isteminin Tebliğname'ye aykırı olarak REDDİNE, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.07.2025 tarihinde oy birliğiyle karar verildi.
