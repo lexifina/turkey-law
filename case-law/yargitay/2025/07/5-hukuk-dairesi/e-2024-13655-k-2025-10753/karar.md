@@ -1,0 +1,60 @@
+5. Hukuk Dairesi 2024/13655 E. , 2025/10753 K.
+
+"İçtihat Metni"MAHKEMESİ: Konya Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+SAYISI : 2024/1644 Esas, 2024/3999 Karar
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ: Konya 7. Asliye Hukuk Mahkemesi
+SAYISI : 2023/265 Esas, 2024/61 Karar
+
+Taraflar arasındaki 4650 sayılı Kanun'la değişik 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 10 uncu maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasında yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın taraf vekillerince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davacı idare vekilince temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı idare vekili dava dilekçesinde özetle; Konya ili, Karatay ilçesi, ... Mahallesi 34758 ada 2 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescilini talep etmiştir.
+II. CEVAP
+Davalılar vekili cevap dilekçesinde özetle; davacı idare tarafından belirlenen kıymet takdir bedelinin çok düşük olduğunu, idarenin belirlediği bedelin günümüz şartlarına göre emsallerinin çok altında kaldığını, bu bedeli kabul etmelerinin mümkün olmadığını, dava konusu taşınmazda irtifak değil, mülkiyet kamulaştırması yapıldığını belirterek taşınmazın gerçek ve rayiç bedelinin tespitine karar verilmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+1. Davacı idare vekili istinaf dilekçesinde özetle; kamulaştırma bedeline dava tarihinden itibaren en yüksek faiz işletilmesinin hatalı olduğunu belirterek kararın kaldırılmasını talep etmiştir.
+
+2. Davalılar vekili istinaf dilekçesinde özetle; bilirkişi raporunun eksik ve hatalı olduğunu, bedelin düşük belirlendiğini belirterek kararın kaldırılmasını talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu taşınmaza 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak, değer biçilmesinin yerinde olduğu belirtilerek taraf vekillerinin istinaf başvurularının esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı idare vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+1. Davacı idare vekili temyiz dilekçesinde özetle; dava tarihinden faiz uygulamasının yerinde olmadığını belirterek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki taşınmazın zeminine 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak, kamulaştırma bedelinin belirlenmesinde isabetsizlik görülmemiştir.
+
+3. 01.08.2023 tarihli ve 32266 sayılı Resmî Gazete'de yayımlanan Anayasa Mahkemesinin 05.04.2023 tarihli ve 2022/83 Esas, 2023/69 Karar sayılı kararı ile 04.11.1983 tarihli ve 2942 sayılı Kanun’un 24.04.2001 tarihli ve 4650 sayılı Kanun’un 5 inci maddesiyle değiştirilen 10 uncu maddesine 11.04.2013 tarihli 6459 sayılı Kanun’un 6 ncı maddesiyle eklenen dokuzuncu fıkrası iptal edilmiştir. Dava 01.08.2023 tarihinden sonra açılmıştır. Bu durumda; eldeki davada yazılı şekilde faiz uygulanması yerindedir.
+
+4. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukukî ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davacı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Davacı idareden peşin alınan temyiz harcının Hazineye irat kaydedilmesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+08.07.2025 tarihinde oy birliğiyle karar verildi.
