@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2022/12778 E. , 2025/14211 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI: 2020/1613 E., 2021/1792 K.
+SUÇ: Hırsızlık
+HÜKÜM: İlk derece mahkemesi kararı kaldırılarak yeniden hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ:Düzeltilerek onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, sanığın suçu işlediğine dair şüpheden uzak delil bulunmadığına, kararın yasaya aykırı olduğuna beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ançak;
+
+Sanık hakkında tekerrüre esas alınan Bartın 2. Asliye Ceza Mahkemesi'nin 2016/800 Esas, 2019/1009 Karar sayılı ilâmına konu mahkûmiyetin kesin nitelikli adlî para cezasına ilişkin olması nedeniyle tekerrüre esas teşkil etmediği; ancak sanığın adlî sicil kaydında bulunan TCK'nın 179. maddesinde düzenlenen suçtan verilen 1.000,00 TL adlî para cezasını içeren Bartın 1. Asliye Ceza Mahkemesince verilen 2016/438 Esas, 2016/538 Karar sayılı ilâmının tekerrüre esas alınması gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5271 sayılı Kanun'un 302/1. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, ancak, bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı Kanun'un 58. maddesinin uygulanmasına ilişkin bölümlerin çıkarılmasına ve yerine Bartın 1. Asliye Ceza Mahkemesince verilen 2016/438 Esas, 2016/538 Karar sayılı ilâmında alkol veya uyuşturucu madde etkisi altındayken araç kullanılması suçundan kurulan mahkûmiyet hükmünün tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi'' ibaresinin eklenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi uyarınca Bartın 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 64 Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.07.2025 tarihinde oy birliğiyle karar verildi.
