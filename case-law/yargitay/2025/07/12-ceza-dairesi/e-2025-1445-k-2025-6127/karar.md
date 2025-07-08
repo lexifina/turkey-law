@@ -1,0 +1,31 @@
+12. Ceza Dairesi 2025/1445 E. , 2025/6127 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/282 E. 2024/451 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Kısmen kabul
+TEBLİĞNAME GÖRÜŞÜ : Ret, Bozma
+
+Davacı hakkında Dairemizce verilen bozma ilamı üzerine Mahkemece kurulan hükmün; davalı vekili ile davacı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde, 6100 sayılı HMK'nın 373/4. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı ve tutuklama nedeniyle 23.596,00 TL maddi ve 1.000.000,00 TL manevi tazminatın 10/08/2010 tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile 14.903,64 TL maddi ve 25.000,00 TL manevi tazminatın gözaltı tarihi olan 24/05/2012 tarihinden tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı ... davalı vekillerinin istinaf başvuruları üzerine yapılan inceleme neticesinde; hükümdeki maddi tazminat miktarının " 15.581,40 TL" olarak düzeltilmesi sureti ile istinaf başvurularının düzeltilerek esastan reddine karar verilmiş, hükmün davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 11.07.2024 tarih ve 2021/8343 Esas - 2024/3887 Karar sayılı ilamıyla özetle; temyiz sınırı ve davalı aleyhine hükmedilen tazminat miktarına göre hükmün kesin olması nedeniyle davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince reddine karar verilerek yapılan incelemede; "Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda çok eksik manevi tazminata hükmolunmasının" kanuna aykırı olduğu gerekçesiyle hükmün bozulması üzerine ilk derece mahkemesince bozma ilamına uyularak yapılan yargılama neticesinde davanın kısmen kabulü ile 15.581,40 TL maddi ve 100.000,00 TL manevi tazminatın gözaltı tarihi olan 24/05/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı hazineden alınarak davacıya verilmesine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin temyiz isteminin hükmün davalı yönünden kesin olması nedeniyle reddine, davacı vekilinin temyiz istemi yönünden ise hükmedilen manevi tazminat miktarının eksik olması nedeniyle hükmün bozulması görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davalı vekilinin temyiz sebepleri; kararın hukuka aykırı olduğuna, tazminat şartlarının oluşmadığına, hükmedilen tazminat miktarlarının fazla olduğuna, davanın kısmen kabul edilmesi nedeniyle davalı lehine vekalet ücretine hükmedilmesi gerektiğine, davacı vekilinin temyiz sebepleri; hükmedilen tazminat miktarlarının yetersiz olduğuna ilişkindir.
+
+III. DAVANIN KONUSU
+Mahkemece, tazminat talebinin dayanağı olan İzmir 5. Ağır Ceza Mahkemesinin 2014/100 Esas ve 2016/37 Karar sayılı ceza dosyası kapsamında, davacının suç işlemek amacıyla kurulan örgüte üye olma ve devletin güvenliğine ilişkin gizli belgeleri temin etme suçundan 24/05/2012 - 29/01/2014 tarihleri arasında 614 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 21/10/2016 tarihinde kesinleştiği, kesinleşen beraat hükmünün davacıya tebliğ edilmediği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Yargıtay Hukuk Genel Kurulunun 05/07/2023 gün ve 2023/2-191 Esas, 2023/703 Karar sayılı kararında açıklandığı üzere, 6100 sayılı HMK'da ilk derece mahkemesince verilen kararların temyiz edilmesi hâlinde kesinlik sınırının tespitine dair açık bir hüküm bulunmadığından HMK’nın 341/2. fıkrasındaki düzenlemenin dikkate alınması gerektiği, kanun yolu başvuru sınırlarının, başvurulacak kanun yoluna göre değil kararı veren mahkemeye göre belirlenmesi gerektiği, bu halde hüküm tarihinde HMK'nın 341/2. maddesinde öngörülen kesinlik sınırının 28.250,00 TL olduğu, mahkemece davanın kısmen kabulü ile 15.581,40 TL maddi ve 100.000,00 TL manevi tazminata hükmedildiği anlaşıldığından, davalı aleyhine kabul edilen tazminat miktarına göre hükmün davalı yönünden kesin olmaması sebebiyle tebliğnamedeki düşünceye iştirak edilmemiştir.
+
+Dairemizce verilen bozma ilamı üzerine yapılan yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşıldığından, davalı vekilinin tüm, davacı vekilinin sair temyiz sebeplerinin reddine, ancak;
+
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+
+Hukuka aykırı olup, açıklanan nedenle davacı vekilinin temyiz istemi yerinde görüldüğünden hükmün 5271 sayılı CMK'nın 302/2. maddesi gereği Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+08.07.2025 tarihinde karar verildi.
