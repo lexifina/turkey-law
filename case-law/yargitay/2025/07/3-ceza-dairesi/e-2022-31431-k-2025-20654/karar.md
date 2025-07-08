@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/31431 E. , 2025/20654 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1810 E. - 2021/544 K.
+İLK DERECE MAHKEMESİ : Ankara 32. Ağır Ceza Mahkemesi
+SAYISI : 2019/38 E. - 2019/666 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 53, 58/9 yollamasıyla 58 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1.Ayrıntıları ve hukuki mahiyeti Yargıtay (Kapatılan) 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 esas, 2019/6842 karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek;
+Kullanımında bulunan GSM hattına ilişkin HTS dökümlerine göre birçok kez arandı kaydı bulunan sanığın bilirkişi raporunda yer alan ve birlikte ardışık arandığı tespit edilen şahısların, tüm aşama ifadelerinin getirtilerek, tanık olarak dinlenmelerinin sağlanması, ayrıca sanığın görev yaptığı yerlerin tespiti ile ilgili yerlere yazı yazılmak suretiyle, görev yaptığı yerler itibariyle hakkında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının saptanması, varsa buna ilişkin bilgi ve belgelerin getirtilmesi yine sanık ile birlikte ardışık arandığı tespit edilen diğer şahıslar var ise bu şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilerek gerekirse tanık olarak dinlenmelerinin sağlanması, keza UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında araştırma yapılarak sanık ile ilgili herhangi bir beyan olup olmadığının tespiti ile varsa ifade sahiplerinin tanık sıfatıyla dinlenmeleri suretiyle tüm delillerin 5271 sayılı Kanun'un 217 nci maddesi uyarınca duruşmada okunup tartışılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma neticesinde yazılı şekilde hüküm kurulması,
+2. Temyiz aşamasında dosya içerisine geldiği görülen, Mahrem/Hususi lise mesulü ve doktor konumunda bulunan kişilerce operasyonel hat olarak kullanılan hatlardan sanığın da arandığına dair tespitin ve buna ilişkin yapılacak araştırma doğrultusunda edinilen bilgi ve belgelerin, 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunması lüzumu,
+Kabul ve uygulamaya göre ise;
+Terör örgütü üyesi olma suçundan mahkumiyetine karar verilen sanık hakkında doğrudan ve yalnızca TCK’nın 58/9 uncu maddesi uyarınca tekerrür hükümlerinin uygulanmasına karar verilmesi gerekirken, uygulama maddesi olarak aynı Kanun'un 58 inci maddesinin de gösterilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Ankara 32. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.07.2025 tarihinde oy birliğiyle karar verildi.
