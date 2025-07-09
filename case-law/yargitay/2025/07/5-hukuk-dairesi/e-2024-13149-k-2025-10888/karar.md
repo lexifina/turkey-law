@@ -1,0 +1,60 @@
+5. Hukuk Dairesi 2024/13149 E. , 2025/10888 K.
+
+"İçtihat Metni"MAHKEMESİ: Van Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+SAYISI : 2023/1867 Esas, 2024/2500 Karar
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ: Malazgirt Asliye Hukuk Mahkemesi
+SAYISI : 2022/153 Esas, 2023/304 Karar
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemi davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+
+Kararın davalı idare vekilince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı idare vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde özetle; Muş ili, ..., ... köyü 536 parsel sayılı taşınmazın ... Nehri'nin bahar aylarında sularının yükselmesi ve taşması sonucunda zarar gördüğünü, büyük bir kısmının kullanılamaz hâle gelerek dere yatağı hâline geldiğini, el atılan taşınmaz bedelinin ve ecrimisilin davalı idareden tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı idare vekili cevap dilekçesinde özetle; davanın süresinde açılmadığından zamanaşımı itirazında bulunduklarını, dava konusu taşınmaza davalı idarenin herhangi bir müdahalesinin söz konusu olmadığını, kamulaştırmasız el atma koşullarının gerçekleşmediğini, sonuç olarak davanın reddine karar verilmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne ve el atma tazminatı ve ecrimisil bedelinin davalı idareden tahsil edilerek davacıya ödenmesine karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı idare vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı idare vekili istinaf dilekçesinde özetle; yeterli araştırma ve inceleme yapılmadan karar verildiğini, taşınmazdan kadastro ve tescil aşamasında da dere geçtiğini, davalı idarenin taşınmaza müdahalesinin bulunmadığını, kamulaştırmasız el atma şartlarının oluşmadığını, davanın idari yargıda görülmesi gerektiğini, karara dayanak olan bilirkişi raporunun hükme elverişli olmadığını, taşınmaz değerinin ve ecrimisilin yüksek hesaplandığını, toplulaştırmanın bekletici mesele yapılması gerektiğini, bu nedenlerle yerel mahkeme kararının kaldırılarak davanın reddine karar verilmesini talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile arazi niteliğindeki taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 11 inci maddesinin birinci fıkrası (f) bendi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değer biçilerek hesaplanmasında bir isabetsizlik görülmediği gerekçesiyle davalı idare vekilinin istinaf başvurusunun 6100 sayılı Kanun'un 353 üncü maddesinin birinci fıkrasının (b) bendinin bir numaralı alt bendi uyarınca esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı idare vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı idare vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar ederek davanın reddine karar verilmesi gerektiğini ileri sürmüştür.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukuki Nitelendirme
+Uyuşmazlık, ... olarak davacı tapu malikleri ile davalı idare arasındaki kamulaştırmasız el atılan taşınmazın değerinin biçilmesi ve bedelinin tahsili hususundadır.
+
+2. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arazi niteliğindeki dava konusu taşınmaza 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (f) bendi uyarınca gelir metodu esas alınarak değer biçilmesi ve tespit edilen bedelin ve ecrimisilin davalı tarafa ödenmesi, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile idare adına tesciline karar verilmesi yerindedir.
+
+3. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Davalı idare harçtan muaf olduğundan harç alınmasına yer olmadığına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+09.07.2025 tarihinde oy birliğiyle karar verildi.
