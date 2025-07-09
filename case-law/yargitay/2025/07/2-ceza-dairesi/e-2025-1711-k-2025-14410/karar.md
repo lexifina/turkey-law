@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2025/1711 E. , 2025/14410 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI: 2019/1107 E., 2019/1500 K.
+SUÇ: Hırsızlık
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Adana Bölge Adliye Mahkemesi 7. Ceza Dairesinin, 18.09.2019 tarihli ve 2019/1107 Esas, 2019/1500 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' şeklinde düzenlendiği de gözetilerek hırsızlık suçundan verilen karar temyiz edilirken herhangi bir gerekçe gösterilmediğinden ve Dairemizin 28.02.2024 tarihli ve 2023/2998 Esas, 2024/3266 Karar sayılı kararı uyarınca, sanığın açık adresi tüm araştırmalara rağmen tespit edilememekle birlikte, sanığın yasal vasisi olan ...'e "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılmasına rağmen temyiz nedenlerini içeren dilekçe ibraz edilmemesi karşısında; sanığın temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye aykırı olarak REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Adana 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.07.2025 tarihinde oy birliğiyle karar verildi.
