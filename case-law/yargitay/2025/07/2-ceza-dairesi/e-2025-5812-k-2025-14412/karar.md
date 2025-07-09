@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/5812 E. , 2025/14412 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SUÇ: Hırsızlık
+
+İlk Derece Mahkemesince bozma üzerine verilen kararın; 7165 sayılı Kanun'un 9. maddesi ile değişik 5271 sayılı Kanun'un 307/3. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafîinin temyiz isteminin; suçun sanık tarafından işlendiğine dair somut delil bulunmadığına, dinlenen tanığın tarafsız olmadığına, kabul sayılmamak kaydıyla sanığa zararı gidermek isteyip istemediğinin sorulmadığına, değer azlığı sebebiyle uygulama yapılması gerektiğine, sanığın savunmasının aksinin ispatlanamadığına ilişkin olduğu belirlenerek yapılan incelemede;
+
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında, adlî sicil kaydında yer alan Eskişehir 3. Asliye Ceza Mahkemesinin 14.03.2022 tarihli ve 2021/781 E, 2022/509 K. sayılı ilâmının suç tarihinden sonra 15.05.2023 tarihinde kesinleşmiş olduğu, sanığın adlî sicil kaydında başkaca tekerrüre esas alınabilecek nitelikte ilâmın da bulunmadığı anlaşıldığından, sanık hakkında tekerrür hükümlerinin uygulanmasına dair yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün 5271 sayılı Kanun'un 302/2. maddesi uyarınca Tebliğname’ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 303/1. maddesine göre hüküm fıkrasından tekerrür uygulamasına ilişkin kısım çıkarılmak suretiyle, diğer yönleri usul ve yasaya uygun olan Eskişehir 8. Asliye Ceza Mahkemesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/4. maddesi uyarınca Eskişehir 8. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.07.2025 tarihinde oy birliğiyle karar verildi.
