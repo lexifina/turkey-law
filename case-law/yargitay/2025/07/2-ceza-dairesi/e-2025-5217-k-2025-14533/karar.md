@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/5217 E. , 2025/14533 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SUÇ: Hırsızlık
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 12.12.2019 tarihli karar sanığın yüzüne karşı verilerek 31.12.2019 tarihinde ceza infaz kurumunda sanığa tebliğ edilmiş ise de, kararda yasa yolu bildiriminde 5271 sayılı CMK'nın 263. maddesine göre bulunduğu cezaevi aracılığıyla kararları temyiz edebileceğinin belirtilmemesi suretiyle yanıltıldığının anlaşıldığı, sanığın 27.04.2021 ve 03.02.2025 tarihli dilekçelerinde temyiz başvurusu ile birlikte eski hale getirme isteminde de bulunduğu, sanığın 27.04.2021 ve 03.02.2025 tarihli temyiz taleplerinin öğrenme üzerine1412 sayılı Kanun’un 310. maddesi uyarınca süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1)Suç tarihinin 08.03.2014 olması ve 5237 sayılı Türk Ceza Kanun'unda 142/1-b maddesini yürürlükten kaldırıp 142/2-h maddesini yürürlüğe koyan 6545 sayılı Kanun'un yürürlük tarihinin 28.06.2014 olması karşısında; sanık hakkında TCK'nın 142/1-b maddesi gereğince hüküm kurulması gerekirken, suç tarihi itibarıyla henüz yürürlükte bulunmayan ve daha fazla cezayı içeren TCK'nın 142/2-h maddesi gereğince hüküm kurulması suretiyle fazla ceza tayini,
+
+2) 11.06.2019 tarihli bozma öncesi hükümde sanığın sonuç ceza olarak 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına karar verildiği, hükmün sanık tarafından temyiz edildiği ve aleyhe temyiz bulunmadığı anlaşılmakla; bozma sonrası yapılan yargılama neticesinde sanık hakkında verilen hapis cezasının, CMUK'nın 326/son maddesi uyarınca kazanılmış hakka konu olan 1 yıl 11 ay 10 gün hapis cezası üzerinden infaz edilmesine karar verilmesi gerekirken, sanığın sonuç olarak 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmesi,
+
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebeplerden dolayı Tebliğname'ye uygun olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.07.2025 tarihinde oy birliğiyle karar verildi.
