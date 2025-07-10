@@ -1,0 +1,21 @@
+2. Ceza Dairesi 2023/2164 E. , 2025/14518 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI: 2019/204 E., 2019/1367 K.
+SUÇLAR: Hırsızlık, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddine, temyiz isteminin reddine
+TEBLİĞNAME GÖRÜŞÜ: Ek kararın onanması, onama
+
+I. Sanık hakkında mala zarar verme suçuna ilişkin temyiz isteminin reddine dair ek karara yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmaması karşısında; temyiz isteminin reddine dair, 20.06.2019 tarihli ve 2019/204 Esas, 2019/1367 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın Tebliğname'ye uygun olarak ONANMASINA,
+
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, suçla bir ilgisinin bulunmadığına, daha önceden beraat ettiği suçla ilgili daha sonra dinlenen polislerin ifadelerine dayanarak hakkında ceza verildiğine, ... Emniyet Müdürlüğü'nün geçmişte bunun gibi kendisine 41 hırsızlık olayını daha yüklediğine, aleyhine delil olabilecek parmak izi, görüntü kaydı vs bulunmadığına, hakkında beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+
+1-03.01.2016 tarihli CD izleme ve tespit tutanağında, kamera saatinin 60 dakika ileri olduğu ve kamera saatine göre suça konu olayın 05.31 ile 05.39 saatleri arasında gerçekleştiğinin belirtildiği ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde gece vaktinin saat 06.22'de sona erdiğinin anlaşılması karşısında; eylemin gece vakti işlendiğinin kabul edilmesi gerektiği gözetilmeden sanık hakkında hırsızlık suçundan hükmolunan cezadan 5237 sayılı TCK'nın 143/1. maddesi uyarınca artırım yapılması gerektiğinin gözetilmemesi suretiyle eksik ceza tayin edilmesi,
+
+2-5237 sayılı TCK’nın 142. maddesinde 6545 sayılı Kanun’un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen TCK’nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezaların alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli ve 2021/35 E., 2021/473 K. sayılı kararı dikkate alınarak, 5271 sayılı CMK’nın 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması, müdafii huzurunda savunmasının alınması ve müdafinin karar duruşmasında hazır bulunması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-h maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı Tebliğname'ye aykırı olarak BOZULMASINA, bozma sonrasında kurulacak hükümde 5271 sayılı CMK'nın 283. maddesinin gözetilmesine, dava dosyasının, aynı Kanun’un 304/2-b maddesi uyarınca İstanbul 35. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.07.2025 tarihinde oy birliğiyle karar verildi.
