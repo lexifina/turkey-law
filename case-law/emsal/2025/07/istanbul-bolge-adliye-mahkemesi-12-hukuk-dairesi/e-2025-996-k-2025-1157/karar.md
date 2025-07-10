@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+12. HUKUK DAİRESİ
+DOSYA NO: 2025/996
+KARAR NO: 2025/1157
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 13/05/2025 (Ara Karar)
+NUMARASI: 2025/406 Esas
+TALEP: Kayyım Atanması
+İSTİNAF KARAR TARİHİ: 10/07/2025
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili; davalı şirketin 20.03.2025 tarihli genel kurulda alınan (2), (3) ve (4) numaralı kararlarının iptali istemli davada; müvekkilinin şirkete girişi engellendiğini, yapılan iş ve işlemlere ilişkin bilgi verilmediğini, müvekkilinin bilgisi dışında şirket mal varlıklarının azaltılması tehlikesi ile karşı karşıya olduğunu, müvekkilinin şirketin banka hesaplarına girişinin de engellendiğini, zira tüm ortakların şirket hattına gelen şifre ile şirketin banka hesaplarına ulaşabildiğini, müvekkilinin şirket hattına da ulaşamadığını ve banka hesaplarını da takip edemediğini, bu nedenle şirketin banka hesapları üzerinden diğer ortaklar tarafından yapılan işlemlere ilişkin müvekkilinin bilgisi ve izni bulunmadığını, müvekkilinin davalı şirketin bütün hesaplarına, taşınır-taşınmaz malvarlığına, banka hesaplarına ve sair değerlerine erişiminin engellendiğinin davalı tarafça gönderilen ihtarname ile de ikrar edildiğini, bu nedenlerle öncelikle dava sonuçlanıncaya kadar müvekkilinin haklarının zarar görmesinin engellenmesi için şirketi temsil ve idare etmek üzere davalı şirkete tedbiren kayyum atanmasına karar verilmesini talep etmiştir.İlk derece mahkemesince, dosyaya sunulan delillerin kayyım atanmasını gerektirir nitelikte somut delil kabul edilip haklılık konusunda yaklaşık ispat ölçüsü kriterine uymadığı gerekçesiyle ara karar ile ihtiyati tedbir talebi red edilmiş, davacı vekili dava dilekçesindeki taleplerini tekrar ederek ihtiyati tedbir kararı verilmesini talep etmiştir.Davacı taraf ihtiyati tedbir talebini davacının şirkete alınmadığı, şirketin banka hesaplarına girişinin engellendiği, şirket hattına da ulaşamamakta ve banka hesaplarını da takip edemediği, şirketin banka hesapları üzerinden diğer ortaklar tarafından yapılan işlemlere ilişkin müvekkilin bilgisi ve izni bulunmaması vakıalarına dayandırmıştır. Elde ki dava genel kurul kararının iptali davası olup, koşulları var ise ancak TTK nın 449 maddesi kapsamında ihtiyati tedbir kararı verilebilir. Davalı şirkette organ boşluğu olmayıp ortaklar arasında ki uyuşmazlık kayyım tayinine sebeb değildir. Ayrıca yönetim yetkisi olmayan bir ortağın şirketin banka hesaplarına erişim yetkisi de sözkonusu olmaz. Davalı şirketin müdürü mevcut olup,organ soşluğu olmadığından açılan genel kurulunun iptali davasında yönetim yetkisini kısıtlar şekilde ihtiyati tedbir kararı verilemeyeceğinden ihtiyati tedbir isteminin reddine ilişkin ara kararında sonucu itibariyle isabetsizlik görülmemiştir.Açıklanan nedenlerle sonucu itibariyle doğru bulunan ara kararına yönelik istinaf nedenleri yerinde olmayan davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE, Peşin harcın karar harcına mahsubuna başkaca harç alınmasına yer olmadığına, Dosya üzerinde yapılan inceleme sonunda HMK 362(1)-f maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi.10/07/2025
