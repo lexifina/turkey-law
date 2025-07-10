@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2025/6088 E. , 2025/14579 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2022/707 E., 2023/329 K.
+SUÇ: Hırsızlık
+HÜKÜM: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteğinin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanun'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafinin temyiz isteminin mahkumiyete yeterli delil bulunmadığına, şüpheden sanık yararlanır ilkesinin uygulanması gerektiğine, sanığın beraatine ve hükmün bozulması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+
+Sanık hakkında açılan kamu davasının yapılan yargılaması sonucunda, Mersin 2. Asliye Ceza Mahkemesinin 06.07.2017 tarihli ve 2017/116 Esas, 2017/449 Karar sayılı kararı ile sanık hakkında hırsızlık suçundan mahkûmiyet kararı verildiği, o yer Cumhuriyet savcısının mezkur karara karşı istinaf başvurusu üzerine Bölge Adliye Mahkemesince duruşma açılarak İlk Derece Mahkemesince verilen hükmün kaldırılması suretiyle yeniden hüküm kurulduğu, ardından bu hükme yönelik sanığın temyiz isteminde bulunduğu ve Yargıtay 6. Ceza Dairesinin 04.10.2022 tarihli, 2021/18119 Esas - 2022/12982 Karar sayılı kararı ile hükmün bozulmasına karar verilmesi neticesinde, dosyanın gönderildiği ilk derece mahkemesi tarafından sanık hakkında mahkûmiyet kararı verildiğinin anlaşılması karşısında; temyiz incelemesinden önce 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanun'un 8. maddesiyle değişik 5271 sayılı Kanun'un 304/2. maddesi uyarınca bozma sonrası yargılamanın Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesince yapılarak bir karar verilmesi gerekirken 5271 sayılı CMK'nın 289/1-d maddesi kapsamında kesin hukuka aykırılık oluşturacak biçimde görevsiz mahkemece duruşma açılıp karar verilmesi,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, aynı Kanun'un 304/2. maddesi uyarınca Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinine, kararın bir örneğinin bilgi için Mersin 2. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.07.2025 tarihinde oy birliğiyle karar verildi.
