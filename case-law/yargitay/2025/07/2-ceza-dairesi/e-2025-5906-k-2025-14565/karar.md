@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2025/5906 E. , 2025/14565 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2024/650 E., 2025/19 K.
+SUÇ: Hırsızlık
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1.maddesi gereği temyiz isteğinin süresinde olduğu, 294/1.maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin ''kararın usul ve yasaya aykırı olduğuna, dosya kapsamında somut ve yeterli delil bulunmadığına, sanığın etkin pişmanlık hükümlerinden faydalanması için mahkemenin tebligat yaparak zarar miktarını bildirerek ilgili zararı ödemesi için sanığa süre verilmeden, mağdurun zararı giderilmediğinden etkin pişmanlık hükümlerinin uygulanmama gerekçesiyle mahkumiyete karar verilmesinin usul ve yasaya aykırı olduğuna, sanığın beraatine karar verilmesi gerektiğine'' ilişkin olduğu belirlenerek yapılan incelemede;
+
+5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde, 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması gerektiği, temyize konu yargılama bakımından sanığa zorunlu müdafii atandığı, ancak savunmasının müdafii huzurunda alınması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, aynı Kanun'un 304/4. maddesi uyarınca Antalya 13. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.07.2025 tarihinde oy birliğiyle karar verildi.
