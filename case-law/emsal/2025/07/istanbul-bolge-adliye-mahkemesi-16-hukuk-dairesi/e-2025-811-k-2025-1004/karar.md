@@ -1,0 +1,21 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO: 2025/811 Esas
+KARAR NO: 2025/1004
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ: 26/02/2025 (Ara Karar)
+NUMARASI: 2024/171 Esas
+DAVANIN KONUSU: Marka (Marka Hakkına Tecavüzden Kaynaklanan)
+KARAR TARİHİ: 14/07/2025
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. Maddesi gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+GEREĞİ DÜŞÜNÜLDÜ:
+İHTİYATİ TEDBİR TALEBİ: Davacı vekili İhtiyati tedbir talepli dava dilekçesinde özetle; davacının ''... Ticaret ticaret unvanının TK m.50 vd.hükümleri kapsamında koruma altında olduğunu, tescil ve ilan edilmiş ticaret unvanını kullanma hakkının münhasıran sahibi olan davacıya ait olduğunu, ''...'' esaslı unsur için hak sahibi kimse konumunda bulunduğunu, davacı şirketin tescilli markalarının dava dilekçesinde belirtildiğini, bunun yanı sıra ''https://...com/ alan adının da sahibi olduğunu, davalıların kullanımlarının davacı şirketin ticaret unvanına, markasına ve alan adına tecavüz teşkil ettiğini ileri sürerek, 'https://...com/ alan adına ve ... (https://www.instagram.com/.../) isimli İnstagram sayfasına erişimin dava sonuna kadar tedbiren engellenmesine, ..., ... şeklindeki kullanımların dava sonuna kadar tedbiren engellenmesine karar verilmesini talep etmiştir.
+İHTİYATİ TEDBİR TALEBİNİN REDDİ KARARI: İlk derece mahkemesince 26/02/2025 tarihli ara karar ile; dava konusuna ilişkin yaklaşık ispatın sağlanabilmesi için yargılama yapılması gerektiği, dosya kapsamı itibari ile henüz delil toplama faslının devam ettiği, alınmış bir bilirkişi raporunun bulunmadığı, yaklaşık ispatın bu aşamada sağlanmadığı gerekçesiyle, ihtiyati tedbir isteminin reddine karar verilmiştir.
+İSTİNAF İSTEMİ: Davacı vekili istinaf dilekçesinde; dava dilekçesindeki beyanlarını tekrar ederek, davalıların hukuka aykırı eylemlerinin yaratabileceği telafi edilemez zararlar sebebiyle ihtiyati tedbire hükmedilmesi gerektiğini, mahkemenin yaklaşık ispat şartının sağlanmadığı ve dosyada halihazırda bilirkişi raporu alınmamış olduğu gerekçesiyle talebimini reddetmişse de, bu kapsamda bilirkişi raporu alma yetkisinin mahkemeye ait olduğunu, ihlale ilişkin deliller dosyaya sunulduğunu, durumun dilekçeler kapsamında ayrıntılı olarak mahkemeye izah edildiğini, bu kapsamda durumun incelenmesi gerektiğini ve aldırmadığı bilirkişi raporunun yokluğuna dayanarak ihtiyati tedbir talebinin reddedilmiş olmasının adil olmadığını, müvekkilinin üzerine düşeni yaparak yaklaşık ispat şartını yerine getirdiğini ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.
+GEREKÇE: Dairemiz önüne gelen somut uyuşmazlık, davacının ihtiyati tedbir talebinin reddine dair 26/02/2025 tarihli ara karara ilişkindir.Karar, davacı vekili tarafından istinaf edilmiştir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, dava dilekçesinde delil tespit talebinde bulunulmadığı, bu nedenle ön inceleme duruşması yapılıp tahkikat aşamasına geçilmeden bilirkişi incelemesi yapılamayacağı, ihtiyati tedbir talebinin yargılamayı gerektirmesi nedeniyle bu aşamada tedbir talebinin reddine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla, davacı vekilinin yerinde görülmeyen istinaf isteminin reddine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE, 2-Harç peşin alındığından yeniden harç alınmasına yer olmadığına, 3-Davacı tarafından yapılan istinaf yargılama giderlerinin kendi üzerinde bırakılmasına, 4-İstinaf incelemesi duruşmalı yapılmadığından vekalet ücreti takdirine yer olmadığına, Dair, dosya üzerinden yapılan inceleme sonunda, oy birliğiyle kesin olarak karar verildi.14/07/2025
