@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2025/3991 E. , 2025/5325 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliyeukukahkemesi
+SAYISI :020/336.,022/409.
+
+2797ayılıargıtayanunu’nun2797ayılıanun)0.eargıtayçönetmeliği’nin8.addeleriyarıncaapılannncelemede;avaonusuyuşmazlığıniteliğieemyizinapsamının,721ayılıürkedenianunu'nun13/2.addesineayalıapuptalieescil
+steğinelişkinlduğunlaşılmıştır.
+Yargıtayüyükenelurulununairelerinşölümünelişkin6.06.2025arihlieayılıararıyarıncaosyayıncelemeöreviargıtay7).ukukairesineitlduğundan,797ayılıanun’un0.addesinin.ıkrasıyarıncaereklincelemeapılmakzereosyanınlgiliaireyeönderilmesineararermekerekir.
+KARAR
+Açıklananebeplerle;
+DosyanınARGITAY7).UKUKAİRESİNEÖNDERİLMESİNE,17.7.2025arihindeyirliğiyleararerildi.
