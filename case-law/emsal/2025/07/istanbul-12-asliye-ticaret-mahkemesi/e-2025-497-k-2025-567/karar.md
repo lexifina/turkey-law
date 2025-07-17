@@ -1,0 +1,33 @@
+T.C.
+İSTANBUL
+12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2025/497 Esas
+KARAR NO:2025/567
+
+DAVA:İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle)
+DAVA TARİHİ:17/11/2023
+KARAR TARİHİ:17/07/2025
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:Davacı vekili dava dilekçesinde özetle; 05/07/2022 tarihinde müvekkil şirket nezdinde kasko sigortalı ... plakalı otomobili ile seyir halinde iken meydana gelen kazada polis ekipleri tarafından tanzim edilen 05/07/2022 tarihli trafik kazası tespit tutanağı ile rögar kapağının yerinden çıkmış olması nedeniyle davalı kurumun kusurlu olduğunun tespit edildiğini, poliçe kapsamında 156.500 TL ödenmek suretiyle dava dışı sigortalının zararının tamamının karşılandığını belirterek fazlaya dair her türlü hakları saklı kalmak kaydı ile ve tespit edilecek miktarlara temerrüt/olmadığı takdirde dava tarihinden itibaren işleyecek yasal faizi ile olmak üzere takibin devamını, %20 icra inkar tazminatına hükmedilmesini talep etmiştir.
+CEVAP : Davalı vekili cevap dilekçesinde özetle; Davanın reddini savunmuştur.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava dilekçesi, sair tüm evraklar hep birlikte incelenmiştir.
+6102 sayılı Türk Ticaret Kanununun 11. maddesinin ikinci fıkrası "(2) Ticari işletme ile esnaf işletmesi arasındaki sınır, Cumhurbaşkanı kararıyla belirlenir." hükmünü amirdir. İlgili fıkrada her ne kadar ticari işletme ile esnaf işletmesi arasındaki sınırın Cumhurbaşkanı kararıyla belirleneceği ifade edilmişse de söz konusu fıkranın 2/7/2018 tarihli değişiklikten önceki hâlinde sınırın Bakanlar Kurulunca çıkarılacak kararnamede gösterileceği ifade edilmekteydi. Nitekim 21.07.2007 tarihli, 26589 sayılı Resmi Gazete'de yayımlanan Bakanlar Kurulu kararı ile söz konusu ayrımın ne şekilde yapılacağı açıklığa kavuşturulduğundan ve sonrasında Cumhurbaşkanlığı kararıyla bu hususta yeni bir düzenleme yapılmadığından, hâlen geçerliliğini koruyan Bakanlar Kurulu kararı doğrultusunda değerlendirme yapılmalıdır.
+Anılan Bakanlar Kurulu kararı uyarınca, esnaf ve tacir ayrımı, esnaf faaliyetinin türüne göre 213 sayılı VUK’nin 177. maddesindeki parasal sınırlar esas alınarak belirlenir. Anılan 2007/... sayılı Bakanlar Kurulu kararı uyarınca, sadece ikinci sınıf tacirlerin esnaf olarak kabulü söz konusu olabilir. Yani birinci sınıf tacirler hiç bir koşulda esnaf olarak kabul edilemez.
+213 sayılı Vergi Usul Kanunu'nun 176. maddesine göre tüccarlar, birinci sınıf ve ikinci sınıf olmak üzere ikiye ayrılır. Birinci sınıf tüccarlar, bilanço esasına göre defter tutanlardır. İkinci sınıf tüccarların ise işletme hesabına göre defter tutanlardır. VUK'nin 177. maddesinde ise kimlerin birinci sınıf tüccar olduğu açıklanmış olup birinci aşamada gelir esasına göre bir ayrım yapılmış, maddenin son fıkrasında ise tacirin gelirine hiç bakılmaksızın, ihtiyari olarak bilanço esasına göre defter tutmayı tercih eden tacirlerin de birinci sınıf tacir oldukları kabul edilmiştir. Bu yasal düzenlemelere göre, kanun gereği birinci sınıf tacir sayılan bir tacirin esnaf olarak kabulü mümkün değildir. Salt ticari işletmenin ticaret siciline kayıtlı olmaması, esnaf odasına kayıtlı olması bu işletme sahibinin tacir sayılmamasını gerektirmez.
+Dosyada mevcut bilgi ve belgelerden, davacı gerçek kişinin dava tarihi itibariyle, faaliyetinin VUK 177. madde 1. bent dahilinde olan işletme olduğu ve işletme defteri tuttuğunun ve 2.sınıf tacir olduğunun vergi dairesinden gelen müzekkere cevabında anlaşıldığı, tacir olmadığı ve esnaf kaydının bulunmadığının yine gelen müzekkere cevaplarından anlaşıldığı, 2.sınıf tacir sayılabilmesi için yıllık alım ve satımlarının VUK 177. madde 1. bent dahilinde miktarların yarısını aşması gerektiği, davacının işletmesinin 2024 yılı itibariyle bu tutarların yarısını aşmadığı anlaşılmıştır.
+6102 Sayılı Türk Ticaret Kanunu’nun 4. maddesine göre; bir davanın ticari dava sayılması için, uyuşmazlık konusu işin, taraflarının her ikisinin birden ticari işletmesiyle ilgili olması ya da tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesiyle ilgili olup olmamasına bakılmaksızın Türk Ticaret Kanunu veya diğer kanunlarda o davaya Asliye Ticaret Mahkemesi'nin bakacağı yönünde düzenleme olmalıdır. Yine, 6102 Sayılı Türk Ticaret Kanunu'nun 19. maddesinin ikinci fıkrası gereğince, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira, Türk Ticaret Kanunu, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir.
+Asliye Ticaret Mahkemesinin görev alanı ticari davalardır. Ticari davalar ise 6102 sayılı TTK'nın 4. maddesinde sayılmıştır. Maddenin 1. fıkrasında "Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri.." ifadesi ile her iki tarafın ticari işletmesini ilgilendiren hususlardan doğan davalar nispi ticari davalar olduğu belirtilmiştir. Davanın nispi ticari dava olması için, her iki tarafın tacir olması ve davanın konusunun her iki tarafın ticari işletmesi ile ilgili hususlardan doğması gerekmektedir. Somut olayda BAM geri çevirme kararında da açıklandığı üzere, davacının halef olduğu kişinin tacir olmadığı gibi sigortalanan aracında ticari mahiyette olmadığı, görüldüğünden davaya bakmakla görevli mahkemenin Asliye Hukuk Mahkemesi olduğu anlaşıldığından mahkememizin görevsizliğine dair aşağıdaki şekilde hüküm tesis edilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda ayrıntılı olarak izah edildiği üzere;
+1-Davanın Mahkememizin görevsizliği sebebiyle görev dava şartı yokluğundan HMK 114/1-c ve 115/2 maddeleri uyarınca usulden REDDİNE,
+2-HMK.nun 20. Maddesi gereğince kararın kesinleşmesinden itibaren 2 hafta içinde taraflardan birisinin başvurması halinde dava dosyasının görevli ve yetkili İSTANBUL ASLİYE HUKUK MAHKEMESİNE gönderilmesine, süresi içinde talep olmaması halinde dosyanın Mahkememizce resen ele alınarak davanın açılmamış sayılacağı hususunun ihtarına,
+3-Harç ve yargılama giderinin görevli mahkemece değerlendirilmesine,
+Dair, HMK 345 maddesi uyarınca kararın taraflara tebliğ edildiği tarihten başlayarak iki hafta içinde HMK 342 maddesi gereğince düzenlenmiş dilekçe ile HMK 343 maddesi uyarınca mahkememize veya başka bir mahkemeye yapılacak başvuru ile HMK 341/1 maddesi uyarınca İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olarak davacı vekilinin yüzüne karşı verilen karar açıkça okunup anlatıldı. 17/07/2025
+
+Katip ...
+
+Hakim ...
