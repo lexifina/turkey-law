@@ -1,0 +1,43 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA GEREKÇELİ KARAR
+
+ESAS NO : ...
+KARAR NO : ...
+HAKİM : ... ...
+KATİP : ... ...
+DAVACI : ....
+VEKİLİ : Av....
+DAVALI : 1- ...
+2- ....
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : ...
+
+Mahkememize açılanTazminat (Haksız Fiilden Kaynaklanan) davasının yapılan yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; müvekkilinin 38 ... plakalı aracın sahibi olduğunu, 24.08.2023 günü Kayseri ilinin Melikgazi ilçesinde davalı ... Otomotiv Sanayi ve Tic. A.Ş.'nin maliki ve ...'nın sürücüsü olduğu 51 ... plakalı araç ile müvekkiline ait 38 ... plakalı aracın çarpışması sonucu dava dışı 38 ... plakalı araca çarpması sonucu 3 araçlı maddi hasarlı trafik kazası meydana geldiğini, davacı müvekkilinin aracında oluşan hasar onarım bedelini davalı aracını ZMMS poliçesi kapsamında sigortalayan ... Sigorta A.Ş. tarafından 2023 ... numaralı hasar dosyası kapsamında eksper ataması yapılarak 326.608,4 TL hasar oluştuğu tespit edildiğini, ancak yüksek iskonto ve eş değer parça kullanılarak hasarın tespiti ve onarımı sağlandığından gerçek hasar bedelini yansıtmadığını, ayrıca sigorta şirketinin teminat limiti kapsamında 120.000,00 TL hasar bedeli ödemesi yaptığını, davanın kabulü ile tüm kalemlerdeki taleplerine dair fazlaya ilişkin talep ve dava hakları saklı kalmak kaydı ile tüm taleplerin HMK'nın 107'nci Maddesi uyarınca belirsiz alacak kapsamında şimdilik 100,00-TL hasar bedeli, 100,00-TL araç değer kaybı ve 100,00 TL hak mahrumiyeti bedeli olmak üzere toplam 300,00-TL'nin; 24.08.2023 tarihinden itibaren işleyecek yasal faizi ile davalılardan alınarak vekil edene ödenmesine, yargılama giderlerinin davalı tarafa tahmiline karar verilmesini dava ve talep etmiştir.
+YARGILAMA VE GEREKÇE:
+Dava, ticari alacak ve tazminat talebine ilişkindir.
+TTK’nın 4. maddesine göre; ticarî davaların iki grup altında incelenmesi mümkündür. Bunlar; tarafların sıfatına ve işin ticarî işletmeyle ilgili olup olmadığına bakılmaksızın ticarî sayılan davalar (mutlak ticari davalar) ile her iki taraf için de ticari sayılan hususlardan doğan davalar (nispi ticari davalar)dır.
+Mutlak Ticari Dava; tarafların tacir olup olmadıklarına ve dava konusu edilen işin ticari nitelikte olup olmadığına bakılmaksızın ticari dava olarak sayılan davalar olup, TTK’nın 4/1. maddesinde a ve f bentlerinde 6 bent halinde sayılan dava türleri mutlak ticari davadır.
+Nisbi ticari dava ise; her iki tarafı tacir olan ve tarafların ticari işletmesi ile ilgili olan uyuşmazlıklar nisbi ticari dava olarak adlandırılmaktadır.
+TTK’nın gerekçesinde; ticari davalar ile ticari olmayan hukuk davalarını ayırmada kullanılan kıstasın “bir yandan her iki tarafın tacir sıfatı ve uyuşmazlığın konusunu teşkil eden işin bu sebepten dolayı ticari sayılması keyfiyeti, diğer yandan tarafların sıfatına bakılmaksızın sadece işin ticari mahiyeti” olduğu açıklanmıştır.
+Bu anlamda bir davanın nisbi ticari dava sayılabilmesi için; uyuşmazlığın her iki tarafının tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olması gerekli ve zorunludur.
+TTK'nın 5. maddesine göre aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın, Asliye Ticaret Mahkemesi, ticari davalara bakmakla görevlidir. Dava konusu uyuşmazlık mutlak veya nispi ticari dava niteliğinde olmadığından, mahkememizin görevi içine girmemektedir. Uyuşmazlığın ticari dava olmaması nedeniyle genel görevli mahkeme olan Asliye Hukuk Mahkemesi bu davanın yargılamasını yapmakta görevlidir.
+HMK'nın 114. maddesinin 1. fıkrasının (c) bendine göre, görev dava şartıdır. Aynı Kanunun 115/1. maddesi gereği mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. HMK'nın 138. maddesine göre, mahkeme dava şartları ve ilk itirazlar hakkında dosya üzerinden karar verebilir.
+Dosya kapsamına göre, dava konusu edilen uyuşmazlığın TTK'nın 4. maddesine göre, ticari dava olmadığı, bu nedenle de mahkememizin görevi alanına girmediği, ayrıca uyap üzerinden yapılan incelemede kazaya konu araçların kullanım şekillerinin hususi olduğu sebepleri dikkate alınarak Asliye Hukuk Mahkemelerinin bu uyuşmazlığı çözmekte görevli olduğu, 6335 Sayılı Kanun ile yapılan değişiklikten sonra mahkememiz ile Asliye Hukuk Mahkemeleri arasındaki ilişkinin görev ilişkisi haline getirildiği, göreve ilişkin usul hükümlerinin uygulanmasının gerektiği, görevin kamu düzeniyle ilgili olduğu, HMK'nın 115. ve 138. maddeleri gereği mahkemenin görev hususunu kendiliğinden araştırmakla yükümlü olduğu ve davanın her aşamasında görev ile ilgili karar verilebileceği dikkate alındığında, mahkememizin görevsizliği nedeni ile, HMK.'nun 114/1-c ve 115/2 maddeleri gereğince göreve ilişkin dava şartı yokluğu nedeni ile davanın usulden reddine karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenler ile;
+1-H.M.K'nın 114/1-c ve 115/2 maddeleri gereğince göreve ilişkin dava şartı yokluğu nedeni ile davanın USULDEN REDDİNE,
+2-Hüküm kesinleştiğinde ve istek halinde dava dosyasının görevli KAYSERİ NÖBETÇİ ASLİYE HUKUK MAHKEMESİ'NE gönderilmesine,
+3-HMK.'nun 20. maddesi gereği kararın kesinleştiği tarihten veya kanun yoluna başvurulursa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde taraflardan birinin mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmemesi halinde, HMK'nın 331/2. maddesi gereğince dava dosyanın re'sen mahkememizce ele alınarak davanın açılmamış sayılmasına karar verilmesine,
+4-Davaya görevli mahkemede devam edilmesi halinde, harç, vekalet ücreti ve yargılama giderlerinin görevli mahkemede hüküm altına alınmasına,
+Dair, dosya üzerinden yapılan inceleme sonucu tarafların yokluğunda gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içinde Kayseri Bölge Adliye Mahkemesi'nde İstinaf kanun yolu açık olmak üzere karar verildi 01/08/2025
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
