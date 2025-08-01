@@ -1,0 +1,46 @@
+T.C.
+İSTANBUL
+2. FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİ
+
+ESAS NO : 2025/61 Esas
+KARAR NO : 2025/208
+
+DAVA : Tazminat (Fikir ve Sanat Eseri Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 04/04/2025
+KARAR TARİHİ : 01/08/2025
+
+Mahkememizde görülmekte bulunan Tazminat (Fikir ve Sanat Eseri Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılamasının sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili, müvekkilinin yapımcılığını davalılardan ... A.Ş.'nin üstlendiği, "..." isimli televizyon dizisinin başrol oyuncularından olduğunu, dizinin gösteriminin 2003 - 2005 yılları arasında yapıldığını, son bölümünün 13/06/2005 tarihi olduğunu, son yayından itibaren ... isimli televizyon kanalı üzerinden yeniden iletilmeye başlandığını, kanalın davalılardan ... A.Ş.'ye ait olduğunu, ayrıca dizinin ... kanalından da iletildiğini, müvekkilinin icracı sanatçı sıfatı ile sahip olduğu mali haklarını devrettiği kısmı ve aldığı bedel karşılığının dizinin 2003 - 2005 arasındaki ilk gösterimine yönelik olduğunu, bu tarihten sonraki gösterimlere ilişkin müvekkilinin gelir elde etmediğini, ayrıca bu kullanımlara müvekkilinin muvafakatinin de bulunmadığını belirterek davalıların haksız eylemleri nedeni ile müvekkilinin uğramış olduğu zararlara yönelik şimdilik 10.000,00 TL maddi ve 10.000,00 TL manevi tazminat istemlerinde bulunmuştur.
+Davalı ...A.Ş. vekili ile davalı ...A.Ş. Vekilleri sunmuş oldukları cevap dilekçelerinde; davanın arabuluculuk dava şartı yokluğundan usulden reddine karar verilmesini talep etmişlerdir.
+Davanın, davacının mali ve manevi haklarına sahip olduğunu iddia ettiği dizinin izinsiz olarak kullanımı nedeniyle hak ihlalinden doğan telif hakkı tazminatı ve manevi tazminat talepli olduğu anlaşılmıştır.
+6102 sayılı TTK m.4 uyarınca;
+"(1) Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın;
+a)Bu Kanunda,
+b)Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde,
+c)11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde,
+d)Fikrî mülkiyet hukukuna dair mevzuatta,
+e)Borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde,
+f)Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılır. Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır.
+Davalının tüzel kişi tacir niteliği ticari işletmesini ilgilendirdiğinden, somut davanın ticari dava niteliğinde olduğu ve istisna kapsamına girmediği anlaşılmıştır.
+TTK'nın 5/A maddesindeki düzenlemeye göre, "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir."
+6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A/2. maddesinde "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü düzenlenmiştir.
+Açıklanan hükümler karşısında davacının, arabuluculuğa tabi olan bu davayı açtığı tarih itibariyle arabuluculuğa başvurmadığı ve nitekim arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin sunulmasını dava tarihi itibariyle imkansız hale getirdiği ortaya çıkmıştır. Mahkememizde görülen dava öncesi bu tutanak mevcut olmadığından dava şartı eksikliğinin bu aşamada giderimi mümkün değildir.
+Yukarıda açıklanan kanun hükümlerinde de belirtilmiş olduğu üzere belirtilen eksiklik, dava şartı yokluğu nedeniyle davanın herhangi bir işlem yapılmaksızın usulden reddini gerektirmektedir.
+6102 Sayılı TTK 5/A maddesi uyarınca , Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar (Değişik ibare: 7445 - 28.3.2023 / m.31 / Yürürlük / m.43/1-a) “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.
+6325 Sayılı Kanunun 18/A.2 maddesinde ise, arabulucuya başvurulmadan dava açıldığının anlaşılması durumunda bir işlem yapılmaksızın davanın usulden reddine karar verilir düzenlemesi bulunmaktadır.
+Dava şartları, mahkemece davanın esası hakkında yargılama yapılabilmesi için gerekli olan koşullardır. Diğer bir anlatımla; dava şartları dava açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan “kamu düzeni” ile ilgili zorunlu koşullardır. Mahkeme, hem davanın açıldığı günde hem de yargılamanın her aşamasında dava şartlarının tamam olup olmadığını kendiliğinden araştırıp incelemek durumunda olup; bu konuda tarafların istem ve beyanları ile bağlı değildir. Dava şartlarının davanın açıldığı günde bulunmaması ya da bu şartlardan birinin yargılama aşamasında ortadan kalktığının öğrenilmesi durumunda, mahkemenin davayı mesmu (dinlenebilir) olmadığından reddetmesi gerekir. (İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesinin 10/07/2025 tarih, ...Esas, ... Karar sayılı)
+Davacı vekili davadan sonra usul ekonomisi gereğince dava tarihinden sonraki başvurunun arabuluculuk dava şartını yerine getirdiğini iddia etmiş ise de, 6325 sayılı Kanunun m.18/A.2 maddesindeki açık hükmü karşısında zorunlu arabuluculukta arabulucuya başvuruya ilişkin dava şartı davadan önce gerçekleştirilmek zorunda olduğuna yönelik Yargıtay 6.HD ... E., ...K.; Yargıtay 6.HD ...E., ... K.; Yargıtay 9.HD ... E., ...K.; Yargıtay 22.HD ...E., ... K.; Ankara BAM 6.HD ...E., ...K.; İstanbul BAM 44.HD... E., ... K., ; Samsun BAM 3.HD ... E.,... K.; Antalya BAM 3.HD ... E., ... K., sayılı ilamları uyarınca zorunlu arabuluculukta arabulucuya başvuruya ilişkin dava şartı davadan önce gerçekleştirilmek zorunda olup; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nda düzenlenen ticari nitelikteki davalar için zorunlu arabuluculuk dava şartının tamamlanabilir nitelikte bir dava şartı olmadığından yasal düzenleme çerçevesinde davacının arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorunda olduğu, yukarıdaki kanuni düzenlemeler doğrultusunda davacı tarafından dava tarihinden sonra arabulucuya başvurulduğu dava dilekçesi ile davalılar yönünden 7155 sayılı Kanuna eklenen 6102 sayılı TTK'nın 5/A maddesi hükmü uyarınca eldeki davanın zorunlu arabuluculuk kapsamında olması ve 6325 sayılı HUAK 18/A maddesi hükmü gereğince “arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini” dava dilekçesinin ekinde ve verilen kesin sürede sunulmadığından davanın dava şartı yokluğu nedeniyle usulden reddine dair aşağıdaki şekilde hüküm tesisi yoluna gidilmiştir.
+HÜKÜM: Yukarıda açıklandığı üzere;
+1-6102 sayılı TTK m.5/A, 6325 sayılı HUAK m.18/A-f.2, HMK m.114/f.2, HMK m.115/f.2 hükümleri karşısında davanın dava şartı yokluğundan ve usulden reddine,
+2-Karar tarihinde yürürlükte bulunan Harçlar Tarifesi gereğince 615,40 TL harç peşin alındığından yeniden alınmasına yer olmadığına,
+3-Davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+4-AAÜT'nin 7/2. ve 13/1. Maddeleri uyarınca hesaplanan 3.200,00 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine,
+5-Yatırılan gider avanslarından kullanılmayan kısımların karar kesinleştiğinde talep halinde yatıran tarafa iadesine,
+Dair, tarafların yokluğunda (HMK 345/1 md. gereğince) gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde Mahkememize veya başka bir yer mahkemesine dilekçe ile başvurmak ve istinaf harcı ile gerekli giderlerin tamamı ödenmek suretiyle İstanbul Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere karar verildi. 01/08/2025
+
+Katip
+¸
+
+Hakim
+¸
