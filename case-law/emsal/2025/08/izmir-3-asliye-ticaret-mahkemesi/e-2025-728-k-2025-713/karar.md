@@ -1,0 +1,22 @@
+T.C.
+İZMİR
+3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/728 Esas
+KARAR NO : 2025/713
+DAVA : Sözleşmenin İptali
+DAVA TARİHİ : 08/08/2025
+KARAR TARİHİ : 08/08/2025
+Mahkememizde görülmekte olan Sözleşmenin İptal davasının yapılan inceleme sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davaya konu uyuşmazlıkta davalı tacir tarafından, ticari işletmesinde kullanılmak üzere; tacir olan müvekkilim bankadan, bir kısım mallar kiralandığını, Finansal kiralama sözleşmeleri, her ne kadar isim olarak bir kira sözleşmesi gibi anlaşılsa da, gerek uygulama alanı gerekse özel bir kanun ile düzenlenmiş olması sebebiyle; ticari işlerden olup, bu sözleşme ile ilgili açılacak davalar da ticari dava niteliğinde olduğunu, .finansal kiralama sözleşme fesih davaları arabuluculuk şartına tabi olmadığını, Müvekkilinin ve davalı arasında ... sözleşme numaralı 17.11.2022 tarihli sözleşmenin ekinde belirtilen makineye dair Finansal Kiralama Sözleşmesi tanzim ve imza edildiğini, davalı, sözleşmedeki yükümlülüklerini yerine getirmemiş ve finansal kiralama bedellerini ödemediğini, Bu nedenle, müvekkilinin banka tarafından, davalıya kira bedellerinin 60 gün içinde ödenmesi, aksi halde sözleşmenin feshedileceğine dair, Gebze... Noterliğinde düzenlenen ...yevmiye numaralı 18.10.2024 tarihli ihtarname gönderildiğini, finansal kiralama sözleşmesinden kaynaklanan kira bedellerinden hiçbirini bugüne kadar ödemediğini, Mülkiyeti müvekkilim bankaya ait olup; finansal kiralama yoluyla davalı şirkete kiralanan malın, herhangi bir şekilde devrine veya nakline veyahut da borçlu davalı tarafından kaçırılmasına mani olmak bakımından; ayrıca; borçlu/davalının, şu anda ödeme güçlüğü içerisinde olması ve borçlu/davalının alacaklıları üçüncü kişilerin, her an tarafımıza ait mezkur malla haciz koydurma ve muhafaza altına aldırmalarına, dolayısıyla gereksiz istihkak davalarıyla uğraşma ve mahkemeleri meşgul etme ihtimaline karşı; mezkur malların, ihtiyati tedbir zımnında, tarafımıza teslimini talep etme zarureti doğduğunu, İhtiyati tedbir talebimizin, müvekkil bankanın içerisinde bulunduğu risk de göz önüne alınarak ise teminatsız olarak verilmesini Yukarıda arz ve izah edilen sebepler ve sayın mahkemenizce re’sen göz önüne alınacak sebeplerle; Taraflar arasındaki ... sözleşme numaralı 17.11.2022 tarihli sözleşmenin ekinde belirtilen 1 adet "... KAZIK ÇAKMA MAKİNASI"na dair finansal kiralama sözleşmesinin feshinin tespiti ve kiralanan makinelerin müvekkilime teslimine, Kiraya konu makinelerin dava süresince tedbiren, dava neticesinde de kesin olarak müvekkilim bankaya teslimine ya da mal teslimi mümkün olmaz ise bedellerin tahsiline, yargılama harç ve giderleri ile ücret-i vekaletin karşı tarafa tahmiline karar verilmesini talep dava etmiştir.
+Dosyanın incelenmesinde; Davacının... Bankası Anonim Şirketi Nezdindeki geriye dönük banka hesap hareketleri de dahil olmak üzere davacının banka hesap kayıtları, ortak veya tek başına sahip olduğu hesap kayıtları ve hesap hareketleri, banka mevduatları, fon hesapları, hisse senetleri, resmi kurumlardan olan hak edişleri ve aktif ve pasiflerinin tespiti talebinin bankacılık işlemleri kaynaklı olduğu anlaşılmakla; Hakimler ve Savcılar Kurulunun 25/11/2021 tarih ve 1232 sayılı kararı ile 6102 Sayılı TTK'nun 4. Maddesinin f bendinden ve bankacılık kanunundan kaynaklanan, 15/12/2021 tarihinden sonra açılacak davalarda İzmir 6. Asliye Ticaret Mahkemesi'nin ihtisas mahkemesi olarak belirlendiği, davanın 11.04.2025 tarihinde açıldığı, HSK'nun 25/11/2021 tarih ve 1232 sayılı kararı uyarınca açılan davada ihtisas mahkemesi olarak belirlenen İzmir 6. Asliye Ticaret Mahkemesi'nin görevli olduğu kanaatine varılmakla, belirtilen nedenlerle ve usul ekonomisi ilkesi de gözetilerek dosyanın HSK tarafından İhtisas mahkemesi olarak belirlenen İzmir 6. Asliye Ticaret Mahkemesi'ne gönderilmesine dair aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Dava konusu hakkında İzmir 6. Asliye Ticaret Mahkemesi'nin ihtisas mahkemesi olarak belirlendiği anlaşılmakla, dosyanın HSK'nın iş bölümü kararı gereği İzmir 6. Asliye Ticaret Mahkemesine GÖNDERİLMESİNE,
+2-Gönderme kararının mahiyeti gereği esasa yönelik değerlendirmenin ve yargılama giderlerinin esas davaya bakacak olan mahkemece değerlendirilmesine,
+3-Mahkememiz esasının bu şekilde kapatılmasına,
+Dosya üzerinde yapılan inceleme sonunda karar verildi.08.08.2025
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
