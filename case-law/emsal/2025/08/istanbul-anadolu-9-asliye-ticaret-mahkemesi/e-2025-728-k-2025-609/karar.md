@@ -1,0 +1,15 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/728 Esas
+KARAR NO: 2025/609
+DAVA: Menfi Tespit (Kıymetli Evraktan Kaynaklanan)
+DAVA TARİHİ : 19/08/2025
+KARAR TARİHİ: 21/08/2025
+
+DAVA:Davacı vekili mahkememize sunduğu 19/08/2025 tevzi tarihli ve aynı tarihte harçlandırdığı dava dilekçesinde özetle; ----nolu hesabına ait ------Sayılı dosyasına keşideci dahil ödeme yapılır ise icra veznesine yatan paranın takdiren teminatsız ya da takip konusu alacağın %15'i kadar teminat karşılığında davalıya ödenmesinin engellenmesi yönünde ihtiyati tedbir kararı verilmesi, akabinde müvekkili Şirket'in davalıya ne takip konusu çek ne de ----- Sayılı dosyası sebebiyle herhangi bir borcu olmadığının tespiti ve ayrıca çekin asıl hamili ve çeke bağlı alacağın da asıl sahibi müvekkil Şirket olduğundan TTK'nun 792 inci maddesi uyarınca kötü niyetli veya ağır kusurlu çeki elinde bulunduran davalıdan çekin istirdatı ile müvekkili Şirket'e verilmesi, davalının %20'den az olmamak kaydıyla kötü niyet tazminatına mahkum edilmesini talep ve dava etmiştir.Dava; ----- Sayılı dosyada davacı şirketin bir borcu olmadığının tespiti ve ------ bedelli çekin istirdatı ile davalının %20'den az olmamak kaydıyla kötü niyet tazminatına mahkum edilmesi istemine ilişkin olduğu anlaşıldı.Taraflar arasındaki uyuşmazlık; -----Sayılı dosyada davacı şirketin bir borcu olmadığının tespiti ve ----bedelli çekin istirdatı ile davalının %20'den az olmamak kaydıyla kötü niyet tazminatına mahkum edilmesi talep edildiği anlaşılmıştır.HMK 166/1. maddesi; "Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar..." hükmü düzenlenmiştir.Tüm dosya kapsamı, sunulan deliller birlikte değerlendirildiğinde;------- sayılı dava dosyasının------- sisteminden yapılan incelenmesinde taraflarının aynı olduğu ve farklı bankalara ait çeklere dayalı olarak açılan menfi tespit ve istirdat istemine ilişkin davalarda imza incelemesi ve defter incelemesi gibi hususların birlikte yapılmasının usul ekonomisi açısından gerekli olduğu anlaşılmakla işbu dava dosyasının daha önce dava açılan---- sayılı dava dosyalarının birleştirilmesine, yargılamanın bundan sonra ---- Esas sayılı dosyası üzerinden yürütülmesine, mahkememiz esasının bu şekilde kapatılması yönünde aşağıdaki şekilde karar verilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:
+1.Mahkememizin iş bu dava dosyasının HMK 166/1 ve HMK 166/4 maddeleri uyarınca aralarındaki hukuki ve fiili bağlantı nedeni ile ------Esas sayılı dava dosyası ile BİRLEŞTİRİLMESİNE,
+2- Yargılamanın bundan sonra ---------Esas Esas sayılı dosyası üzerinden yürütülmesine,
+3- Harç, masraf, vekalet ücreti hususunun esas hükümle birlikte değerlendirilmesine,
+4-Mahkememiz esasının bu şekilde KAPATILMASINA,
+Dair,tarafların yokluğunda esas hükümle birlikte kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 21/08/2025
