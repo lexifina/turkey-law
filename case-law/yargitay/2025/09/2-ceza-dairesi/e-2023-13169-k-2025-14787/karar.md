@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/13169 E. , 2025/14787 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1363 E., 2022/502 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin; tanık ve sanık beyanı doğrultusunda sanığın eyleminin TCK'nın 160. maddesi kapsamında kaldığına, sanığın etkin pişmanlık hükümlerinden faydalanması gerektiğine, kararın usul ve yasaya aykırı olduğuna ve bozulması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+Yaşı 18’den küçük olan katılanın beyanının alınması sırasında yasal zorunluluk nedeniyle bulundurulan sosyal çalışmacı bilirkişi ile kameraman bilirkişiye yapılan ödemenin yargılama gideri sayılmayacağı ve bu giderlerin Devlet Hazinesince karşılanacağı gözetilmeden sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303/1. maddesine göre düzeltilmesi mümkün olduğundan, hükümden sosyal hizmet uzmanı ve kameraman bilirkişi gideri olan 250,00 TL'nin tahsiline ilişkin kısmın çıkartılmasına karar verilmek suretiyle 5271 sayılı CMK'nın 302/1. maddesi uyarınca usul ve yasaya uygun bulunan Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Turhal 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.09.2025 tarihinde oy birliğiyle karar verildi.
