@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2025/3985 E. , 2025/5127 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+SAYISI : 2021/2403 Esas, 2025/492 Karar
+İLK DERECE MAHKEMESİ : Mersin 1. Asliye Ticaret Mahkemesi
+SAYISI : 2019/291 E., 2021/694 K.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-(b) hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Dosya içeriğine göre hüküm altına alınan ve temyize konu edilen toplam miktar icra dosyasına konu 125.293,33 TL olup Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 544.000,00 TL’nin altında kalmaktadır.
+
+KARAR
+Açıklanan sebeple;
+Davalı vekilinin temyiz dilekçesinin miktardan REDDİNE, Peşin alınan temyiz karar harcının istek hâlinde ilgiliye iadesine, Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, 08.09.2025 tarihinde oy birliğiyle karar verildi.
