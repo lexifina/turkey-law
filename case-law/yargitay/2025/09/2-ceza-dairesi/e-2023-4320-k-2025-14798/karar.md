@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/4320 E. , 2025/14798 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1359 E., 2020/1219 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk Derece Mahkemesi kararı kaldırılarak yeni hüküm kurulması
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında mala zarar verme suçundan verilen cezanın miktar itibarıyla kesin olması sebebiyle Bölge Adliye Mahkemesince sanık müdafiinin bu suça ilişkin temyiz isteminin reddine dair verilen 04.09.2020 tarihli ek kararın sanık müdafiine 12.09.2020 tarihinde tebliğ edildiği ve müdafiinin anılan bu ek karara ilişkin yeniden temyiz isteminin bulunmadığı anlaşılmakla; temyiz isteminin kapsamının sadece hırsızlık suçundan verilen mahkûmiyet hükmüne yönelik olduğu anlaşıldığından hırsızlık suçundan kurulan hükme hasren yapılan temyiz incelemesinde;
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, kararın usul ve yasalara aykırı olduğuna, eksik inceleme yapıldığına, delillerin yeterli olmadığına, sanığın beraat etmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla mahkûmiyet kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin kararına yönelik Tebliğname'ye uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ankara Batı 4. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.09.2025 tarihinde oy birliğiyle karar verildi.
