@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2025/4213 E. , 2025/8540 K.
+
+"İçtihat Metni"5607 sayılı Kanun'a muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Banaz Asliye Ceza Mahkemesiyle Bolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelenerek gereği düşünüldü:
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tâbi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayların anlatılış biçimine göre; Banaz Asliye Ceza Mahkemesince sanık hakkında, 13.09.2017 tarih ve 2017/110 Esas, 2017/258 sayılı Kararı ile yargılama konusu suçtan verilen mahkumiyet kararının İzmir Bölge Adliye Mahkemesi 11. Ceza Dairesinin 29.12.2017 tarih ve 2017/3997 Esas, 2017/2598 sayılı Kararıyla düzeltilerek istinaf başvurusunun reddine karar verilmek suretiyle kesinleştiği, bu bağlamda Banaz Asliye Ceza Mahkemesinin 2023/240 Esas sayılı dosyasının, 7242 sayılı Kanun ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nda yapılan değişiklikler uyarınca uyarlama yargılaması yapılması için açıldığı anlaşıldığından ve dosyada mevcut delillerin onaylı örneklerinin getirtilmesi olanağı da nazara alındığında; Banaz Asliye Ceza Mahkemesinin 2023/240 Esas sayılı davası ile Bolu 1. Asliye Ceza Mahkemesinin 2023/199 Esas sayılı davasının oy birliğiyle BİRLEŞTİRİLMESİNE YER OLMADIĞINA,
+Banaz Asliye Ceza Mahkemesinin, 31.01.2025 tarih ve 2023/240 Esas, 2025/93 sayılı ve Bolu 1. Asliye Ceza Mahkemesinin, 11.03.2025 tarih ve 2023/199 Esas, 2025/144 sayılı BİRLEŞTİRME KARARLARININ oy birliğiyle KALDIRILMASINA,
+Davaların her mahkemenin kendi dosyası üzerinden YÜRÜTÜLMESİNE,
+Dava dosyasının mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+08.09.2025 tarihinde karar verildi.
