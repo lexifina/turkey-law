@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2025/6623 E. , 2025/14643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/511 E., 2024/858 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık ... hakkında mala zarar verme suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara sanık müdafii tarafından itiraz edilmesi üzerine Şanlıurfa 11. Ağır Ceza Mahkemesinin 24.10.2024 tarihli ve 2024/124 Değişik İş sayılı kararı ile itirazın kabulü ile hükmün açıklanmasının geri bırakılması kararının kaldırılmasına karar verildiği belirlenerek yapılan incelemede;
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle ve sanık ... müdafiinin duruşmalı inceleme talebinin, 5320 sayılı Kanun’un 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nın 318. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+I. Sanık ... hakkında mala zarar verme suçundan kurulan mahkûmiyet hükmüne yönelik temyiz istemlerinin incelemesinde;
+Sanığın suç tarihinde şikâyetçiye ait iş yerine hırsızlık amaçlı girmesi ve iş yerinde buluna çelik kasayı delerek para çalması şeklindeki eylemine uyan ve 5237 sayılı Türk Ceza Kanunu'nun 151/1 maddesinde düzenlenen mala zarar verme suçu için öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e maddesinde öngörülen 8 yıllık olağan (aslî) dava zamanaşımı süresinin 26.01.2016 olan ilk mahkûmiyet tarihinden 08.05.2024 olan ikinci mahkûmiyet tarihine kadar dolduğu gözetilmeksizin kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde mahkûmiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında mala zarar verme suçundan açılan kamu davasının 5271 sayılı Kanun'un 223/8. maddesi gereğince zamanaşımı nedeniyle Tebliğname'ye aykırı olarak DÜŞMESİNE,
+II. Sanıklar hakkında hırsızlık suçundan kurulan mahkûmiyet hükümlerine yönelik temyiz istemlerinin incelemesinde;
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükümlerin Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.09.2025 tarihinde oy birliğiyle karar verildi.
