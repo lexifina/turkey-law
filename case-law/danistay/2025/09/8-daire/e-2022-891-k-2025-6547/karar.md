@@ -1,0 +1,55 @@
+Danıştay 8. Daire Başkanlığı 2022/891 E. , 2025/6547 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2022/891
+Karar No : 2025/6547
+
+TEMYİZ İSTEMİNDE BULUNAN (DAVALI): ... Valiliği
+
+KARŞI TARAF (DAVACI) : ...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E: ... , K: ... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Mardin ili, Midyat ilçesi, ... Mahallesi'nde güvenlik korucusu olarak görev yapan davacı tarafından, Güvenlik Korucuları Yönetmeliği'nin 17/ç.7 maddesinde yer alan "Uyuşturucu veya uyarıcı maddeleri imal etmek veya ticaretini yapmak, kullanılmasını kolaylaştırmak, kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu ve uyarıcı madde kullanmak" fiilini işlediğinden bahisle 13/09/2019 tarihli Valilik Olur'u ile görevine son verilmesine ilişkin işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E: ... , K: ... sayılı kararda; dosyada yer alan tıbbi tespitler, ikrar içerikli davacı ifadesi ile Midyat Cumhuriyet Başsavcılığı kararı ile diğer bilgi ve belgeler bir bütün olarak dikkate alındığında, davacının 05/06/2019 tarihinde uyuşturucu/uyarıcı madde kullanma fiilinin sübuta erdiği, davacının Güvenlik Korucuları Yönetmeliği'nin 17/ç.7 maddesinde yer alan "Uyuşturucu veya uyarıcı maddeleri imal etmek veya ticaretini yapmak, kullanılmasını kolaylaştırmak, kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu ve uyarıcı madde kullanmak" fiilini işlediğinden bahisle 13/09/2019 tarihli Valilik Olur'u ile görevine son verilmesine ilişkin işlemde hukuka ve mevzuata aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen kararda; dava konusu işlemin tesisinden önce davacı hakkında disiplin soruşturması açılması ve soruşturmacı tayin edilmesine ilişkin olarak 20/08/2019 tarihli karar alındığı, davacının sadece ifadesinin alındığı ancak son savunmasının alınmadığı ve soruşturma raporu düzenlenmediği anlaşıldığından, kamu görevlisi olan davacı hakkında görevden çıkarma işlemi tesis edilmeden önce son savunmasının alınması, usulüne uygun olarak soruşturma yapılıp soruşturma raporu hazırlanması gerekmekte iken, bu işlemler yapılmadan tesis edilen işlemde hukuka uyarlık bulunmadığı gerekçesiyle istinaf başvurusunun kabulüne, ... İdare Mahkemesi kararının kaldırılmasına, dava konusu işlemin iptaline karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, davacının hem sözlü hem de yazılı savunmasının alındığı, buna ilişkin belgelerin dosyaya sunulduğu, Mardin Valiliği İl Sağlık Müdürlüğü Midyat Devlet Hastanesince yapılan idari muayene test sonucunda "Marijuana/THC/POZİTİF" tespiti yapıldığı, davacının idari soruşturma kapsamında alınan ifadesinde uyuşturucu madde kullandığını ikrar ettiği belirtilerek temyize konu kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından, temyize konu kararın usul ve mevzuata uygun olduğu belirtilerek istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ ...'UN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Mardin ili, Midyat ilçesi, ... Mahallesi'nde güvenlik korucusu olarak görev yapan davacının, Güvenlik Korucuları Yönetmeliği'nin 17/ç.7 maddesinde yer alan fiili işlediğinden bahisle 13/09/2019 tarihli Valilik Olur'u ile görevine son verilmesi üzerine söz konusu işlemin iptali istemiyle bakılan dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+Türkiye Cumhuriyeti Anayasası'nın 129. maddesinde; memurlar ve diğer kamu görevlileri ile kamu kurumu niteliğindeki meslek kuruluşları ve bunların üst kuruluşları mensuplarına savunma hakkı tanınmadıkça disiplin cezası verilemeyeceği hükme bağlanmıştır.
+Dava konusu işlem tarihinde yürürlükteki mevzuat aşağıdaki şekilde düzenlenmiştir.
+442 sayılı Köy Kanunu'nun Ek 18. maddesinde; geçici köy korucuları ile korucu başlarının; görevlendirme şekilleri, göreve alınmalarında aranacak şartlar, görevleri, uygulanacak disiplin cezaları ve görevlerine son verilmesini gerektiren haller, disiplin amirleri, yararlanacakları giyim eşyaları ile bunların şekli ve verilme zamanları, eğitim ve denetim usûl ve esasları, sicil ve izinleri, ilk müracaatlarında sahip olmaları gereken sağlık şartları, başka bir işte çalışma hakları ile bu Kanunda yer alan diğer hususlara ilişkin uygulamaların Milli Savunma Bakanlığı ve Maliye Bakanlığının görüşü üzerine İçişleri Bakanlığınca hazırlanacak ve bu maddenin yayımı tarihinden itibaren altı ay içinde Bakanlar Kurulunca çıkarılacak bir yönetmelikle düzenleneceği hükme bağlanmıştır.
+Bu madde hükmü uyarınca 09/01/2008 tarih ve 2018/13105 sayılı Bakanlar Kurulu kararı ile yürürlüğe giren Geçici Köy Korucuları Yönetmeliği'nde yapılan 11/10/2018 tarih ve 182 sayılı Cumhurbaşkanı Kararı ile değiştirilen Güvenlik Korucuları Yönetmeliği'nin "Disiplin Cezaları" başlıklı 17. maddesinin (ç) 'görevden çıkarma' başlıklı 1. bendinde; '(1)Bir daha güvenlik korucusu olarak görevlendirilmemek üzere görevlendirilmelerindeki esas ve usullere uyularak görevle olan ilişiğin kesilmesidir. Göreve son verme cezasını gerektiren fiil ve haller şunlardır:' hükmü, aynı maddenin 7. alt bendinde; 'Uyuşturucu veya uyarıcı maddeleri imal etmek veya ticaretini yapmak, kullanılmasını kolaylaştırmak, kullanmak için uyuşturucu ve uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu ve uyarıcı madde kullanmak' hükmü, "Savunma Hakkı" başlıklı 20/A. maddesinde; '(1) Güvenlik Korucusu hakkında savunması alınmadan disiplin cezası verilemez. (2) Soruşturmayı yapanın veya komisyonun yedi günden az olmamak üzere verdiği süre içinde veya belirtilen bir tarihte savunmasını yapmayan güvenlik korucusu savunma hakkından vazgeçmiş sayılır.' hükümlerine yer verilmiştir.
+24/03/2022 tarihli 31788 sayılı Resmi Gazetede yayımlanan Anayasa Mahkemesi'nin 24/02/2022 tarihli E:2021/2, K:2022/20 sayılı kararı ile 442 sayılı Köy Kanunu'nun Ek 18. maddesinde yer alan "...uygulanacak disiplin cezaları..." ibaresinin iptaline, iptal kararının yürürlüğünün 9 ay ertelenmesine karar verilmiştir.
+Anayasa Mahkemesi tarafından iptal kararının yürürlüğünün 9 ay ertelenmesine ilişkin süre dolmadan, 30/11/2022 tarih ve 32029 sayılı Resmi Gazete'de yayımlanan 7422 sayılı Kanun ile 442 sayılı Köy Kanunu'na "Güvenlik korucularına verilecek disiplin cezalarının çeşitleri ile ceza uygulanacak fiil ve haller" başlıklı 74/A, "Ağırlaştırıcı ve hafifletici nedenler" başlıklı 74/B, "Uygulanacak hükümler" başlıklı 74/C maddelerinin eklendiği görülmüştür.
+442 sayılı Köy Kanunu'nun "Güvenlik Korucularına Verilecek Disiplin Cezalarının Çeşitleri ile Ceza Uygulanacak Fiil ve Haller" başlıklı 74/A maddesi ç) "Görevden Çıkarma" yan başlıklı (ç) / 7. bendi; 'Güvenlik korucularının görevlendirilmelerindeki esas ve usullere uyularak görevle olan ilişiğin kesilmesidir. Görevden çıkarma cezasını gerektiren fiil ve haller şunlardır: ... 7) Uyuşturucu veya uyarıcı maddeleri imal etmek ve ticaretini yapmak, kullanılmasını kolaylaştırmak, uyuşturucu veya uyarıcı madde satın almak, bulundurmak ya da uyuşturucu ve uyarıcı madde kullanmak,
+" şeklinde düzenlenmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+Dosyanın incelenmesinden, 05/06/2019 tarihinde Mardin ili, Midyat ilçesi'ne bağlı ... Mahallesi ... mevkinde 3 kişinin uyuşturucu veya uyarıcı madde içtiği yönünde gelen ihbar üzerine Merkez Jandarma Karakol Komutanlığı devriye ekiplerince olay yerine gidildiği, yapılan incelemede Mardin ili, Midyat ilçesi, ... Mahallesi'nde güvenlik korucusu olarak görev yapan davacı ...'ın olay yerinde olduğu, olay tarihinde Mardin Valiliği İl Sağlık Müdürlüğü Midyat Devlet Hastanesi'nce yapılan davacının idari muayenesi test sonucunda "Marijuana /THC/ POZİTİF" tespitinin yapıldığı, Midyat Cumhuriyet Başsavcılığı tarafından "Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak" şüphesiyle ... Soruşturma dosyası ile adli işlem başlatıldığı, ... Cumhuriyet Başsavcılığının ... tarih ve K: ... sayılı kararı ile davacı hakkında Türk Ceza Kanunu'nun 191/2 maddesi uyarınca 5 (beş) yıl süre ile kamu davasının açılmasının ertelenmesine, aynı Kanun'un 191/3 maddesi uyarınca "Bir (1) Yıl süre ile Denetimli Serbestlik Tedbirinin Uygulanmasına" ve davacının denetimli serbestlik tedbiri süresi içerisinde "Tedaviye Tabi Tutulmasına" karar verildiği, davalı idare tarafından da ayrıca davacı hakkında Güvenlik Korucuları Yönetmeliği'nin 17/ç.7 maddesinde yer alan "Uyuşturucu veya uyarıcı maddeleri imal etmek veya ticaretini yapmak, kullanılmasını kolaylaştırmak, kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu ve uyarıcı madde kullanmak" fiili kapsamında disiplin soruşturması başlatıldığı, davacının ifadesi ve yazılı savunmasının alındığı, davacıya isnat edilen fiilin sübuta erdiğinin anlaşılması sebebiyle 13/09/2019 tarihli Valilik oluru ile "görevden çıkarma" disiplin cezasının tesis edildiği, söz konusu işleminin iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
+Dosyanın incelenmesinden, davacı güvenlik korucusu hakkında usulüne uygun soruşturma yapılarak ve savunması da alınarak sübut bulan eylemi nedeniyle dava konusu işlemin tesis edildiği anlaşıldığından, dava konusu işlemde hukuka aykırılık görülmemiştir.
+Öte yandan, dava konusu işleme ilişkin temyiz incelemesinin yapıldığı tarihte yukarıda belirtilen Anayasa Mahkemesi iptal kararı ve bu karar uyarınca 442 sayılı Kanunda yapılan değişiklikle davacı lehine bir durum oluşmadığı zira; 442 sayılı Kanun 74/A maddesinin (ç) bendinin 7 numaralı alt bendinde yer alan "Uyuşturucu veya uyarıcı maddeleri imal etmek ve ticaretini yapmak, kullanılmasını kolaylaştırmak, uyuşturucu veya uyarıcı madde satın almak, bulundurmak ya da uyuşturucu ve uyarıcı madde kullanmak" eylemi görevden çıkarma gerektiren fillier arasında sayıldığından davacı hakkında verilecek disiplin cezasında bir değişiklik olmayacağı da açıktır.
+Bu itibarla, davanın reddi yönündeki ... İdare Mahkemesi kararına yönelik istinaf isteminin kabulüne, idare mahkemesi kararının kaldırılmasına, dava konusu işlemin iptaline ilişkin temyize konu Bölge Mahkemesi kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. Temyiz isteminin kabulüne,
+2. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E: ... , K: ... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın yukarıda belirtilen Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine,
+4. Kesin olarak, 08/09/2025 tarihinde oybirliği ile karar verildi.
