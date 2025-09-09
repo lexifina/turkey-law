@@ -1,0 +1,57 @@
+5. Hukuk Dairesi 2024/13427 E. , 2025/11202 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+SAYISI : 2023/3184 Esas, 2024/1888 Karar
+KARAR : Esastan ret / Düzeltilerek yeniden esas hakkında verilen karar
+İLK DERECE MAHKEMESİ : Bursa 12. Asliye Hukuk Mahkemesi
+SAYISI : 2021/332 Esas, 2023/125 Karar
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada yapılan yargılama sonunda İlk Derece Mahkemesince davalılardan ... yönünden açılan davanın pasif husumet yokluğu nedeniyle reddine,davalı ... yönünden davanın kabulüne karar verilmiştir.
+
+Kararın davacı ... davalı ... vekillerince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının esastan reddi ile kamu düzeni gereği İlk Derece Mahkemesi hükmü kaldırılarak düzeltilerek yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı ... vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde özetle; ... ili, ..., ... Mahallesi ... ada 1 parsel sayılı taşınmaz ile ilgili davalı ... ile uzlaşma tutanağı düzenlendiğini; ancak bedelin ödenmediğini, dava konusu taşınmazın 1/1000 ölçekli Uygulama İmar Planında .... alanında kaldığını, kamulaştırmasız el atma olgusunun gerçekleştiğini belirterek belirlenecek tazminat bedelinin davalı idareden tahsilini talep etmiştir.
+
+II. CEVAP
+Davalı idare vekili cevap dilekçesinde özetle; davanın reddini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davalılardan ... hakkında açılan davanın pasif husumet yokluğu nedeniyle reddine, davalı ... aleyhine açılan davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı ... davalı ... vekili temyiz isteminde bulunmuştur.
+
+B. İstinaf Sebepleri
+1. Davacı vekili istinaf dilekçesinde özetle; emsal seçiminin hatalı olduğunu, emlak vergi değerleri hesaplamasında hata yapıldığını, tazminat miktarının yüksek olduğunu belirterek İlk Derece Mahkemesi kararının kaldırılmasına karar verilmesini talep etmiştir.
+
+2. Davalı ... vekili istinaf dilekçesinde özetle; davalı idarece dava konusu taşınmaza fiili el atmanın söz konusu olmadığını, husumetin Çevre, Şehircilik ve İklim Değişikliği Bakanlığına ait olduğunu, emsal seçiminin hatalı olduğunu, tazminat miktarının yüksek olduğunu belirterek İlk Derece Mahkemesi kararının kaldırılmasına karar verilmesini talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; dava konusu taşınmazın tapuda arsa olarak kayıtlı olduğu, 1/1000 ölçekli Uygulama İmar Planında kültürel tesis alanında kaldığı, davalı idarece stabilize malzeme dökmek ve yaya kaldırımı yapmak suretiyle dava konusu taşınmaza fiilen el atıldığı, mahkemece dava konusu taşınmazın arsa vasfında kabul edilip emsal araştırması yapılarak değer belirlenmesinde bir isabetsizlik görülmediği belirtilerek 06.11.2022 tarihli ve 32025 sayılı Resmî Gazete'de yayımlanan 16.11.2022 tarihli ve 7421 Sayılı Vergi Usul Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 5 inci maddesi ile 2942 sayılı Kamulaştırma Kanunu (2942 sayılı Kanun) Ek Madde 4'ün üçüncü fıkrasının 04.11.1983 tarihinden sonra fiilen el atılan taşınmazlar için açılan davalarda uygulanma imkanı bulunmadığından, nispi harca hükmedilmesi gerektiğinden, İlk Derece Mahkemesi kararı kaldırılarak düzeltilerek yeniden esas hakkında karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı ... vekili vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı ... vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar ederek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki dava konusu taşınmaza 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesinde ve imar planında kültürel tesis alanı olarak ayrılan taşınmaza yol yapılmak suretiyle el atmaya başlanıldığı gözetildiğinde proje bütünlüğü gereği tamamının bedelinin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+
+3. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+
+Aşağıda yazılı kalan harcın davalı idareden alınmasına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+09.09.2025 tarihinde oy birliğiyle karar verildi.
