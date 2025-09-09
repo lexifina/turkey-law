@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/30691 E. , 2025/11064 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/359 E., 2015/238 K.
+SUÇ : Özel belgede sahtecilik
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü;
+Gerekçeli karar başlığında "dolandırıcılık" şeklinde yanlış yazılan suç adının, "5809 sayılı Kanun'a muhalefet" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanıkların üzerine atılı, mağdur adına sahte abonelik sözleşmesi düzenlemekten ibaret eylemlerinin, hüküm tarihinden önce, 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanun'un 1 04... . maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki “Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz veya yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenmez evrakta değişiklik yapılmaz ve bunlar kullanılmaz.” ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükümleri karşısında, sanıkların eylemlerinin özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki suçu oluşturduğu belirlenerek yapılan incelemede;
+Sanıkların yargılama konusu eylemleri için, "5809 sayılı Kanun'a muhalefet” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen olağan dava zamanaşımının, kesen son sebep olan sanık ... ...'ın sorgusunun yapıldığı 23.03.2015 ve sanık ...'in sorgusunun yapıldığı 29.05.2015 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla Cumhuriyet savcısının temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının 5271 sayılı Kanun’un 223/8. maddesi gereği gerçekleşen dava zamanaşımları nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE, 09.09.2025 tarihinde karar verildi.
