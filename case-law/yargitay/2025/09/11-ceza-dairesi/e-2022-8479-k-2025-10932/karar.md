@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2022/8479 E. , 2025/10932 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'', aynı Kanun’un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun’un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.' şeklinde düzenlemeler gözetilerek, sanık müdafiinin temyiz dilekçesinde hükmün hukuki yönüne ilişkin herhangi bir temyiz nedeni göstermediği, ancak “CMK 295/1 maddesi uyarınca temyiz nedenlerini bildirir ek dilekçenin gerekçeli kararın tebliğinden itibaren başlayan (7) gün içerisinde verilmesi halinde temyiz talebinin incelenebileceği aksi halde sebep yokluğundan temyiz talebinin reddedileceği” hususlarını içeren meşruhatlı tebligat ile gerekçeli kararın tebliğ edilmediği anlaşılmakla, sanık müdafiine bu şekilde meşruhatlı tebligat çıkarılmasından sonra dava dosyasının iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.09.2025 tarihinde karar verildi.
