@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2024/12355 E. , 2025/11547 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+SAYISI : 2014/467 E., 2018/235 K.
+
+Taraflar arasındaki iş kazasından kaynaklanan maddi ve manevi tazminat davasından dolayı yapılan yargılama sonunda Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Kararın davalı ... İşl. Ltd. Şti. vekilince temyiz edilmesi üzerine Yargıtay (Kapatılan) 21. Hukuk Dairesi’nin 25.02.2020 tarih, 2019/1009 Esas, 2020/1167 Karar tarihli kararı ile mahkeme kararının onanmasına karar verilmiştir.
+Davalı İflas Nedeniyle Tasfiye Halinde İflas Nedeniyle ... İşl. Ltd. Şti. vekilince mahkemeden müvekkili hakkında konusuz kalan ihtiyati haciz şerhinin kaldırılması için Maden ve Petrol İşleri Genel Müdürlüğüne müzekkere yazılmasına karar verilmesini talep ettiği, mahkemenin 16.05.2024 tarihli ek kararıyla talebin reddine karar verildiği anlaşılmıştır.
+Dosya kapsamından mahkemece davanın kısmen kabulüne karar verildiği, kararın davalı ... İşl. Ltd. Şti. vekilince temyiz edilmesi üzerine dosyanın Yargıtay (Kapatılan) 21. Hukuk Dairesi’nin 25.02.2020 tarih, 2019/1009 Esas, 2020/1167 Karar tarihli kararı ile mahkeme kararının onanmasına karar verildiği, davalı İflas Nedeniyle Tasfiye Halinde ... İşl. Ltd. Şti. vekili 15.05.2024 tarihli dilekçesi ile mahkemeden müvekkili hakkında konusuz kalan ihtiyati haciz şerhinin kaldırılması için Maden ve Petrol İşleri Genel Müdürlüğüne müzekkere yazılmasına karar verilmesini talep ettiği, mahkemece 16.05.2024 tarihli ek kararıyla talebin reddine karar verildiği, ek kararın davalı İflas Nedeniyle Tasfiye Halinde İflas Nedeniyle ... İşl. Ltd.Şti. vekilince istinaf edildiği, Ankara Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 02.07.2024 tarih, 2024/1837 Esas, 2024/2013 karar sayılı kararı ile dosyanın görevli Konya Bölge Adliye Mahkemesine gönderilmek üzere İlk Derece Mahkemesine gönderilmesine karar verildiği, adı geçen davalı vekilinin 03.06.2024 tarihli dilekçe ile Konya Bölge Adliye Mahkemesine hitaben yazdığı dilekçesi ile İlk Derece Mahkemesi ek kararının kaldırılmasını talep ettiği, ne var ki dosyanın İlk Derece Mahkemesince Yargıtay'a gönderildiği anlaşılmaktadır.
+Somut uyuşmazlıkta herhangi bir temyiz başvurusu söz konusu olmadığına göre Dairemizce yapılacak bir işlem bulunmadığından dosyanın Konya Bölge Adliye Mahkemesine gönderilmek üzere İlk Derece Mahkemesine gönderilmesine karar vermek gerekmiştir.
+KARAR
+Açıklanan sebeple;
+İncelemeye konu olan kararın kanun yolu denetimini yapmakla görevli olan merci Konya Bölge Adliye Mahkemesi olduğundan, dosyanın Bölge Adliye Mahkemesine gönderilmek üzere İlk Derece Mahkemesi'ne İADESİNE,09.09.2025 tarihinde oy birliğiyle karar verildi.
