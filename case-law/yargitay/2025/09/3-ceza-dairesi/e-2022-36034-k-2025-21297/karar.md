@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/36034 E. , 2025/21297 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/294 E., 2021/889 K.
+İLK DERECE MAHKEMESİ : Burdur Ağır Ceza Mahkemesi
+SAYISI : 2018/588 E., 2019/459 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : CMK’nın 223/2-e.maddesi uyarınca ilk derece mahkemesince kaldırılarak; TCK'nın 314/2, 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+1-) Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 Esas, 2017/970 Karar sayılı kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 Esas, 2017/3 Karar sayılı kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock kullanıcısı olmadığını bildiren sanığın savunmasının denetlenmesi, örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, bunların CMK'nın 217. maddesi gereğince duruşmada sanık ve müdafisine okunarak savunmaları alındıktan ve bu kişilerin tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-) Dosya içerisinde bulunan ... teşhis ve beyanında ...'nün kadınlardan sorumlu kişi olması ve sanığın bu kişi ile sohbet programı yaptığını belirtilmesi, yine dosya arasında bulunan ihbar tutanağında sanığın örgüt içerisinde kadınlardan sorumlu olduğunun belirtilmesi karşısında; tanık beyanında ismi geçen ... ile ihbarda bulunan ... 'nın açık kimlik bilgileri tespit edilerek bu kişiler hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak bulunması halinde birer örneği dosya arasına alınıp, bu kişilerin doğrudan aleni duruşmada sanık huzurunda veya 5271 sayılı Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3-d ve Anayasa'nın 36 ncı maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması, sanığın örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanlarının alınması gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması;
+Bozmayı gerektirmiş, sanık müdafinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.09.2025 tarihinde karar verildi.
