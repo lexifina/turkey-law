@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2025/3566 E. , 2025/8605 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Çorlu 1. Asliye Ceza Mahkemesiyle Kahta 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre; hakaret suçundan açılan davada; Çorlu 1. Asliye Ceza Mahkemesince Kahta Asliye Ceza Mahkemelerinin yetkili olduğu belirtilerek yetkisizlik kararı verildiği, dosyanın geldiği Kahta 1. Asliye Ceza Mahkemesince Sakarya Asliye Ceza Mahkemesinin yetkili olduğu belirtilerek yetkisizlik kararı verildiği, dosyanın Sakarya Asliye Ceza Mahkemesine gönderilmesi gerekirken uyuşmazlığın çözümü için dava dosyasının Dairemize gönderildiği, Sakarya Asliye Ceza Mahkemesince verilmiş usulüne uygun bir yetkisizlik kararı bulunmadığı bu aşamada olumsuz yetki ihtilafının henüz doğmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.09.2025 tarihinde oy birliğiyle karar verildi.
