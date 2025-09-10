@@ -1,0 +1,53 @@
+Danıştay 9. Daire Başkanlığı 2023/6359 E. , 2025/3415 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2023/6359
+Karar No : 2025/3415
+
+TEMYİZ EDEN (DAVALI) : ... Defterdarlığı-...
+VEKİLİ : Av....
+
+KARŞI TARAF (DAVACI):...
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi... Vergi Dava Dairesinin ...... tarih ve E:..., K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: Davacı adına, ... Makina Taahhüt İnşaat İmalat San. İth. İhr. ve Tic. Ltd. Şti'nin vergi borçlarının tahsili amacıyla şirket ortağı sıfatıyla düzenlenen ... tarih ve ... ... ... sayılı ödeme emirlerinin iptali istemine ilişkindir.
+
+İlk Derece Mahkemesi kararının özeti:... Vergi Mahkemesinin... tarih ve E:... K:... sayılı kararıyla; 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 35. maddesinde limited şirket ortaklarının şirket borçlarından sorumluluğunun düzenlendiği; aynı Kanun’un 58. maddesinde ise, kendisine ödeme emri tebliğ olunan şahsın böyle bir borcu olmadığı, kısmen ödediği veya zamanaşımına uğradığı hakkında dava açabileceğinin hükme bağlandığı; anılan yasal düzenlemelere göre, şirket adına usulüne uygun olarak tahakkuk ettirilen, vadesinde ödenmeyen ve tüm takip yolları tüketilmesine rağmen şirketten tahsil imkanı bulunmayan, zamanaşımına uğramamış kamu alacaklarının, borcun ilgili olduğu dönemde şirket ortağı olan kişiden tahsili yoluna gidilebileceği, davacının 22/01/2014 tarihli Türkiye Ticaret Sicili Gazetesi'nde ilan edilen ortaklar kurulu kararı ile tüm hisselerini devretmek suretiyle şirket ortaklığından ayrıldığı, davacının belirtilen tarihe kadar şirket ortağı olması nedeniyle, şirkete ait ve tahsil edilemeyen vergi borçlarından sorumlu olması kanun gereği olmakla birlikte, belirtilen tarihten sonra tahakkuk edecek vergiler nedeniyle herhangi bir sorumluluğu olmayacağı, bu sebeple de dava konusu ödeme emirlerinde yer alan vergi borçlarının 2015, 2016 ve 2017 yıllarında tahakkuk ettiğinden, söz konusu vergi borçlarının tahakkuk ve vade tarihleri, dolayısıyla amme alacağının doğduğu ve ödenmesi gerektiği zaman, davacının ortaklık sıfatını taşımadığı dönemlere rastladığından, ödeme emirlerinde hukuka uygunluk bulunmadığı gerekçesiyle davanın kabulüne, ödeme emirlerinin iptaline karar verilmiştir.
+
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu Vergi Mahkemesi Kararının hukuka ve usule uygun olduğu ve davalı idare tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: ... Makina Taahhüt İnşaat İmalat San. İth. İhr. ve Tic. Ltd. Şti'ne ait vergi borcunun doğduğu dönemde davacı şirket ortağı olduğundan, vergi borcunun tahsili amacıyla 6183 sayılı Kanunun 35. maddesi uyarınca ortak sıfatıyla düzenlenen ödeme emirlerinde hukuka aykırılık bulunmadığı iddiasıyla kararın bozulması istenilmektedir.
+
+KARŞI TARAFIN SAVUNMASI:Yasal dayanaktan yoksun olan temyiz isteminin reddi gerektiği yolundadır.
+
+DANIŞTAY TETKİK HÂKİMİ...'İN DÜŞÜNCESİ: Daire kararında belirtilen gerekçeyle Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dokuzuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY: Davacı adına, ... Makina Taahhüt İnşaat İmalat San. İth. İhr. ve Tic. Ltd. Şti'nin vergi borçlarının tahsili amacıyla şirket ortağı sıfatıyla düzenlenen ... tarih ve ... ... ... sayılı ödeme emirlerinin iptali istenilmektedir.
+
+İLGİLİ MEVZUAT:
+213 sayılı Vergi Usul Kanunu'nun 19. maddesinde; vergi alacağının, vergi kanunlarının vergiyi bağladıkları olayın vukuu veya hukuki durumun tekemmülü ile doğacağı, vergi alacağının mükellef bakımından vergi borcunu teşkil ettiği açıklanmış; 20. maddesinde; verginin tarhı, vergi alacağının kanunlarda gösterilen matrah ve nispetler üzerinden vergi dairesi tarafından hesaplanarak bu alacağı miktar itibarıyla tespit eden idari muamele olduğu, 21. maddesinde, tebliğin, vergilendirmeyi ilgilendiren ve hüküm ifade eden hususların yetkili makamlar tarafından mükellefe veya ceza sorumlusuna yazı ile bildirilmesi olduğu, 22. maddesinde, tahakkukun tarh ve tebliğ edilen bir verginin ödenmesi gereken bir safhaya gelmesi olduğu, 23. maddesinde de, verginin tahsilinin kanuna uygun suretle ödenmesi olduğu tanımlanmıştır.
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun, "Kanunun şümulü" başlıklı 1. maddesinde, devlete, vilayet özel idarelerine ve belediyelere ait vergi, resim, harç, ceza tahkik ve takiplerine ait mahkeme masrafı, vergi cezası, para cezası gibi asli, gecikme zammı, faiz gibi feri amme alacakları ile bunların takip masrafları hakkında bu kanun hükümlerinin tatbik olunacağı öngörülmüştür.
+Anılan Kanunun 35. maddesinde de limited şirket ortaklarının, şirketten tamamen veya kısmen tahsil edilemeyen veya tahsil edilemeyeceği anlaşılan amme alacağından sermaye hisseleri oranında doğrudan doğruya sorumlu olacakları ve bu Kanun hükümleri gereğince takibe tabi tutulacakları, ortağın şirketteki sermaye payını devretmesi halinde, payı devreden ve devralan şahısların devir öncesine ait amme alacaklarının ödenmesinden birinci fıkra hükmüne göre müteselsilen sorumlu tutulacağı, amme alacağının doğduğu ve ödenmesi gerektiği zamanlarda pay sahiplerinin farklı şahıslar olmaları halinde bu şahısların, amme alacağının ödenmesinden birinci fıkra hükmüne göre müteselsilen sorumlu tutulacağı hükümleri yer almaktadır.
+
+HUKUKİ DEĞERLENDİRME:
+Yukarıda yer verilen Kanun hükümlerinin değerlendirilmesinden; 6183 sayılı Kanunun 1. maddesine göre bir amme alacağı olan vergi alacağının anılan Kanun uyarınca tahsil edileceği, 213 sayılı Kanunun 19. maddesine göre de vergi alacağının, vergiyi doğuran olay ile doğacağı ve vergi alacağının doğmasının mükellef bakımından vergi borcunu teşkil edeceği, yani amme alacağı türlerinden birisi olan vergi alacağının, vergiyi doğuran olayla birlikte doğduğu, dolayısıyla vergiye ilişkin alacak ve borç ilişkisinin vergiyi doğuran olay ile gerçekleştiği ve vergiyi doğuran olayın gerçekleşmesiyle, mükellefin vergi borçlusu, devlet, vilayet özel idareleri ve belediyelerin de vergi alacaklısı sıfatına sahip olduğu, vergi alacağının doğmasından sonraki aşamada ise, kanunlarda gösterilen matrah ve nispetler üzerinden vergi dairesi tarafından hesaplanarak vergi alacağının tarh ettirildiği, tarh ettirilen verginin tebliğ edilmesi üzerine tahakkuk ederek ödenebilir aşamaya geldikten sonra verginin tahsili aşamasına geçilerek, kanunda belirtilen surette ödenmesiyle vergilendirme sürecinin tamamlandığı, ancak vergi borcunun vadesinde ödenmediği durumda ise kamu gücü kullanılarak, alacaklısı veya alacaklı adına kamu gücü kullanma konusunda yetkili makamlar tarafından cebren tahsil aşamasına geçildiği ve cebren tahsil esaslarının hüküm altına alındığı 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunda belirtilen esaslar çerçevesinde tahsilatın yapılacağı anlaşılmaktadır.
+213 sayılı Kanunun 19. maddesi uyarınca vergiyi doğuran olayın gerçekleşmesi ile vergiye ilişkin alacak ve borç ilişkisinin kurulduğu, mükellefin artık vergi borçlusu olduğu, tarh, tebliğ ve tahakkuk ettikten sonra vadesinde ödenmeyen vergi alacağının ise cebren tahsilata ilişkin esasların hüküm altına alındığı 6183 sayılı Kanunda belirtilen esaslar çerçevesinde yapıldığı, dolayısıyla, 6183 sayılı Kanun'un 35. maddesinde yer verilen "amme alacağının doğduğu zaman" kavramından kastedilenin "vergiyi doğuran olay" olduğu ve verginin tahakkuk edip vadesinde ödenmemesi durumunun ise vergi alacağının, cebren tahsil edilme şartlarının gerçekleşmesine işaret ettiği sonucuna ulaşılmıştır.
+Bu itibarla, 6183 sayılı Kanun'un 35. maddesinde değinilen amme alacağının doğduğu zaman kavramından anlaşılması gerekenin amme alacağının da konusu olan vergi alacağının doğduğu olay olduğu da açıktır. Aksine bir yorum anılan maddede yer alan; "Amme alacağının doğduğu ve ödenmesi gerektiği zamanlarda pay sahiplerinin farklı şahıslar olmaları halinde bu şahısların, amme alacağının ödenmesinden birinci fıkra hükmüne göre müteselsilen sorumlu tutulur." hükmünü de etkisiz kılar. Zira, amme alacağının doğduğu zamanı temyize konu kararda değinildiği gibi tahakkuk edip kesinleşen verginin kamu alacağı haline gelmesine indirgendiği durumda aynı tarihte ödenmesi de gerekli olan mezkur alacak için vade tarihi aramak anlamsız olacaktır. Nitekim kesinleşen ve kamu alacağı haline dönüşen bu alacak için sonrasında düzenlenen ödeme emrinde gecikme faiziyle birlikte yer alan gecikme zammı da bu tarih itibarıyla işletilmeye başlanır ve ödeme emri ile talep edilir. Bu nedenle; 6183 sayılı Kanun'un 35. maddesindeki düzenlemeden asıl borçlu şirkete ait amme alacaklarının doğduğu dönemde şirketin ortağı olan kişilerin ortak olunan dönemlerle sınırlı olarak amme alacağının ödenmesinden sermaye hisseleri oranında sorumlu olacağının anlaşılması gerekmektedir.
+Dosyanın incelenmesinden, davacının 12/04/2007-08/01/2014 tarihleri arasında ortağı olduğu ... Makina Taahhüt İnşaat İmalat San. İth. İhr. ve Tic. Ltd. Şti'ne ait 2013/Aralık dönemine ilişkin gelir (stopaj) vergisi ile muhtelif dönem 2008/Kasım ile 2011 muhtelif dönemleri katma değer vergisi, vergi ziyaı cezası ve gecikme faizinin tahsili amacıyla davacı adına ortak sıfatıyla dava konusu ödeme emrinin düzenlendiği anlaşılmıştır.
+Bu durumda, dava konusu ödeme emrine konu vergi borçlarının ilgili olduğu dönemlerde şirket ortağı olan davacının, 6183 sayılı Kanun'un 35. maddesi uyarınca amme alacağının ödenmesinden sorumluluğu bulunduğu açık olduğundan, yukarıda yazılı gerekçeyle davanın kabulü yolunda verilen Vergi Mahkemesi kararına karşı davalı idare tarafından yapılan istinaf başvurusunu reddeden Bölge İdare Mahkemesi kararında isabet görülmemiştir.
+Öte yandan, bozma kararı üzerine davacının sorumlu olduğu dönemlerdeki sermaye payı, amme alacağının asıl borçlu şirketten tahsili amacıyla yapılan takibin usulüne uygun olarak tamamlanıp tamamlanmadığı ve amme alacağının zamanaşımına uğrayıp uğramadığı gibi hususlar da değerlendirilerek yeniden bir karar verilmesi gerektiği tabiidir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+Davalının temyiz isteminin kabulüne,
+... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+Yeniden bir karar verilmek üzere dosyanın ... Bölge İdare Mahkemesi.... Vergi Dava Dairesine gönderilmesine, 10/09/2025 tarihinde kesin olarak oybirliğiyle karar verildi.
