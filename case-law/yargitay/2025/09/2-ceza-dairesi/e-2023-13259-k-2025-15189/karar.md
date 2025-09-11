@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/13259 E. , 2025/15189 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/4035 E., 2022/273 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I. Sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+Hükmolunan cezaların miktar ve türleri gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-b. maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanık müdafii ile Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz istemlerinin aynı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin "Temyiz ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kurulanın uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, dosya içerisinde mahkûmiyetinin yeterli somut delil bulunmadığı hâlde şüpheden sanık yararlanır ilkesine aykırı şekilde unsurları oluşmayan suçtan mahkûmiyet kararı verilmesinin hukuka aykırı olduğuna, O yer Cumhuriyet savcısının temyiz isteminin ise, TCK'nın 143. maddesinin uygulanması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerine görülmemiştir. Ancak;
+Mağdur ve sanık beyanları, kolluk görevlilerince tutulan tutanak içerikleri ve görüntü izleme tutanaklarına göre eylemin saat 00.02 ile 00.42 saatleri arasında işlendiğinin anlaşılması karşısında, yalnızca tutanaklarda kamera saatinin güncel olduğunun yazılmamasından bahisle hırsızlık suçunun gündüz sayılan zaman dilimi içerisinde işlendiğinin kabul edilmesi suretiyle eksik ceza tayin edilmesi,
+Bozmayı gerektirmiş, Bölge Adliye Mahkemesi Cumhuriyet savcısı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan sebeplerle Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının 5271 sayılı Kanun'un 304/2-b maddesi uyarınca bozma nedeni de dikkate alınarak gereği için Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesine, kararın bir örneğinin de Diyarbakır 13. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.09.2025 tarihinde oy birliğiyle karar verildi.
