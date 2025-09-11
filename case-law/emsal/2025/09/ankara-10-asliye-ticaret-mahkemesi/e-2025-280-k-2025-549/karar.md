@@ -1,0 +1,39 @@
+T.C. ... 10. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+YARGILAMA YETKİSİNİ KULLANAN
+T.C.
+...
+10. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2025/280
+KARAR NO : 2025/549
+BAŞKAN : ... ...
+ÜYE : ... ...
+ÜYE : ... ...
+KATİP : ... ...
+
+DAVACI : ....
+VEKİLİ : Av. ... -....
+DAVALI : ... - ......
+DAVA : Tazminat (Şirket Yöneticilerinin Sorumluluğundan
+Kaynaklanan)
+DAVA TARİHİ : 13/04/2025
+KARAR TARİHİ : 11/09/2025
+KARARIN YAZILDIĞI TARİH : 16/09/2025
+
+Mahkememizde görülmekte olan tazminat davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+1-Mahkememizce yukarıda esas numarası, tarafları ve niteliği yazılı davanın 28/05/2025 tarihli yapılan yargılamasında HMK'nın 150. maddesi uyarınca yasal süresinde yenileninceye kadar dosyanın işlemden kaldırılmasına karar verilmiş ve anılan düzenlemede açıklanan 3 aylık süre geçtiği halde yenilenmemiş olduğundan davanın AÇILMAMIŞ SAYILMASINA,
+
+2-492 Sayılı Harçlar Kanunu gereğince alınması gerekli 615,40 TL başvuru harcı, 615,40 TL maktu karar ve ilam harcı olmak üzere toplam 1.230,80 TL'nin davacıdan tahsili ile Hazineye irad kaydına,
+3-Arabulucu ücreti olarak suç üstü ödeneğinden karşılanan 4.600,00 TL'nin davacıdan tahsili ile Hazineye irad kaydına,
+4-Yargılama giderlerinin davacı üzerinde bırakılmasına,
+Dair, tarafların yokluğunda, kararın tebliği tarihinden itibaren 2 hafta içinde ... Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda 11/09/2025 tarihinde oy birliği ile karar verildi.
+Başkan ...
+✎ e-imzalıdır
+Üye ...
+✎ e-imzalıdır
+Üye ...
+✎ e-imzalıdır
+Katip ...
+✎ e-imzalıdır
