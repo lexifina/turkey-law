@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2024/2079 E. , 2025/11286 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1872 E., 2023/2638 K.
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : İstinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin,yukarıda tarih ve sayısı belirtilen kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 288 inci maddesindeki "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.", aynı Kanun'un 294 üncü maddesindeki "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." ve aynı Kanun'un 301 inci maddesindeki "Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar." şeklindeki düzenlemeler gözetilerek, sanığın temyiz dilekçesinde hükmün hukuki yönüne ilişkin herhangi bir temyiz nedeni göstermediği anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298 inci maddesinin birinci fıkrası uyarınca, Tebliğname’ye uygun olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Konya 5.Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.09.2025 tarihinde karar verildi.
