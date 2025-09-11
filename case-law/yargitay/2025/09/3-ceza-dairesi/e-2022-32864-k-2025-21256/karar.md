@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/32864 E. , 2025/21256 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1471 E., 2021/575 K.
+İLK DERECE MAHKEMESİ : Kayseri 2. Ağır Ceza Mahkemesi
+SAYISI : 2019/473 E., 2019/465 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5237 sayılı TCK'nın 314/2, 3713 sayılı Kanunu 5/1, TCK'nın 62/1, 53, 58/9, 63/1 maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+Temyiz aşamasında dosyaya geldiği anlaşılan 05.10.2022 tarihli Ankara Cumhuriyet Başsavcılığının 2023/673 ihbar nolu dosyasında sanıkla da alakası olduğu anlaşılan "2015 yılı Jandarma Astsubay Meslek Yüksek Okulu (...) Sınavı mülakatlarında aday numarası üzerinden kodlama yapılmak suretiyle örgüt mensuplarının kamu görevlerine sızdırıldığına" dair tespit içerir bilirkişi raporunun ve etkin pişmanlık kapsamında beyanda bulunan ...'ın beyanı ile bilgi ve belgelerin 5271 sayılı Kanun'un 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyecekleri sorduktan ve ilgili dosya getirtilip dosya arasına celbedildikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+FETÖ/PDY silahlı terör örgütünün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından yapılan aramalarla ilgili yapılan soruşturmalar neticesinde yeni kontörlü büfe hatlarının tespit edilmiş olmasına göre; sanığın eylemlerinin silahlı terör örgütünün hiyerarşik yapısına dahil olduğunu gösterir biçimde çeşitlilik, devamlılık ve yoğunluk içerip içermediği yönünden yapılacak değerlendirmede önem arz etmesi açısından; sanık hakkında yeni tespit edilen sabit hatlardan aranıp aranmadığı araştırılarak, arama tespiti halinde, bu aramaların periyodik olup olmadığı, bu hatlardan yapılan diğer aramalarla sanığa yapılan aramaların ardışık olup olmadığı, ardışık arama yapılan diğer kişiler hakkında silahlı terör örgütü üyeliği suçundan soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra varsa tüm aşama ifadelerinin getirtilerek doğrudan aleni duruşmada sanık ve müdafiinin huzurunda veya 5271 sayılı Kanun'un 180. maddesinin birinci, ikinci ve beşinci maddeleri gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181. maddesinin birinci fıkrasında öngörülen usule riayet edilmek suretiyle istinabe yoluyla tanık olarak dinlenmelerinin sağlanmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Kayseri 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.09.2025 tarihinde oy birliğiyle karar verildi.
