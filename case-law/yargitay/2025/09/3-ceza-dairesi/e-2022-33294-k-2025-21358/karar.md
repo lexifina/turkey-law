@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/33294 E. , 2025/21358 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1672 E., 2022/733 K.
+İLK DERECE MAHKEMESİ : İzmir 13. Ağır Ceza Mahkemesi
+SAYISI : 2016/34 E., 2017/106 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3713 sayılı Kanunun 3, 5/1, TCK'nın 221/4-son, 62, 53, 58/9, TCK'nın 63. maddeleri maddeleri uyarınca verilen mahkûmiyete ilişkin karar
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ByLock USER ID numaralarının tespitine yönelik çalışmaların devam ettiğinin bildirildiği de nazara alınarak ilgili birimlerden ByLock tespitine ilişkin belgelerin ve ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi ile; ekleyen, eklenen ve aynı grupta yer alan kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örneklerinin getirtilerek incelenmesi ve ekli kişilerin tanık olarak ifadelerine başvurulması,
+2-Temyiz aşamasında dosyaya gelen İzmir Cumhuriyet Başsavcılığı Terör Suçları Bürosunun 08.09.2022 tarihli yazı ve eklerinin duruşmada sanık ve müdafiine okunması ve bu evraka göre mahrem şahıs olarak değerlendirilen ... ve sanıkla ilgili ardışık aranan ..., .... ve ... ile ilgili şahısların dosyaların getirtilip incelenmesi ve mahkeme huzurunda tanık olarak dinlenmelerinin sağlanılması,
+3-Tanıklar ... ve ...'nin beyanlarının suçun sübutu açısından belirleyici delil olması karşısında, tanıkların duruşmaya getirilerek taraflara da soru sorma hakkı tanınmak suretiyle beyanlarının tespit edilmesi gerektiğinin gözetilmeyerek tanıkların talimatla alınan beyanlarının okunulmasıyla yetinilmesi,bu tanıkların etkin pişmanlık kapsamında verdikleri beyanlarında sanıkla birlikte örgütsel sohbet toplantılarına katılan kişiler ile ilgili ilgili birimlerden araştırma yapılarak açık kimlik bilgilerinin tespiti ile ilgili kuruluşlar nezdinde araştırma yapılarak, haklarında soruşturma veya kovuşturma bulunup bulunmadığının, yakalanıp yakalanmadıklarının, ifadelerinin alınıp alınmadığının tespit edilmesinden sonra şayet yakalanmış iseler ifade tutanaklarının onaylı örneklerinin dosyaya getirtilerek incelenmesi ile tanık sıfatıyla dinlenmeleri ve sanık hakkında bir beyanda bulunup bulunmadıklarının araştırılması ile sanık ile yüzleştirme yapılması,
+4-UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir bilgi ve beyan olup olmadığının da araştırılarak varsa beyanların aslı veya onaylı suretlerinin dosya kapsamına alınması, olanaklı ise sanık hakkında beyanda bulunan şahısların duruşmada tanık sıfatıyla dinlenilmeleri ile tüm bu delillerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafine okunup diyecekleri sorulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Kanuna aykırı, sanık ve müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak hükmün BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.09.2025 tarihinde oy birliğiyle karar verildi.
