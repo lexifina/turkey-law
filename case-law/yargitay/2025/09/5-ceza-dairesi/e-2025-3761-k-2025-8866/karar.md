@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2025/3761 E. , 2025/8866 K.
+
+"İçtihat Metni"5607 sayılı Kanun'a muhalefet ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Edirne 1. Ağır Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+Konya 1. Ağır Ceza Mahkemesinin, 27.12.2024 tarihli ve 2024/535 Esas, 2024/484 Karar sayılı ilamı ile verilen yetkisizlik kararına karşı müşteki vekili tarafından 09.01.2025 tarihli dilekçe ile itiraz edildiği ancak itirazın karara bağlanmadığı anlaşılmakla; 5271 sayılı Ceza Muhakemesi Kanunu'nun 18/3. maddesi uyarınca Konya 1. Ağır Ceza Mahkemesince verilen yetkisizlik kararının itirazı kabil kararlardan olduğu, yapılan itirazın merciince değerlendirilmesi gerektiği, bu cihetle yetkisizlik kararının henüz kesinleşmediği ve bu suretle ortada çözümü gereken yetki ihtilafının henüz doğmadığı anlaşılmakla;
+Dava dosyasının merciince değerlendirilip karar verilmek üzere incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.09.2025 tarihinde oy birliğiyle karar verildi.
