@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2025/2398 E. , 2025/10357 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/512 E., 2024/351 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Hükmün açıklanmasının geri bırakılması, suça konu eşyanın ve nakil aracının müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Zamanaşımı nedeniyle düşme
+
+Gerekçeli kararın tebliğine ilişkin mazbatada yer alan şerhte kanun yolu gösterilirken, sanığın yokluğunda verilen hükmün başka yer mahkemesine dilekçe vererek veya zabıt katibine beyanda bulunup zapta geçirilmek suretiyle de kanun yoluna başvurabileceği hususu belirtilmediğinden kanun yolunda yanıltıldığı anlaşılmakla; anılan sanığın öğrenme üzerine temyiz istemi süresinde kabul edilerek temyiz isteminin reddine dair mahkemenin ek kararının kaldırılarak, 06.06.2024 tarihli asıl karara yönelik sanık ve katılan ... İdaresi vekilinin temyiz istemlerinin incelenmesinde;
+
+Sanık hakkında bozma üzerine verilen hükmün açıklanmasının geri bırakılmasına dair kararın; 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'un 8. maddesindeki düzenleme uyarınca sanık hakkındaki hükmün daha önce Yargıtay temyiz incelemesinden geçmesi ve 01.06.2024 tarihinde yürürlüğe giren 7499 sayılı Kanunla 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231/12. maddesinde yapılan değişiklik nedeniyle karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenlerin kararı temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Sanığın yargılama konusu eylemi için belirlenecek cezanın türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 66/1-e bendi gereği 8 yıllık olağan, aynı Kanun'un 67/4. maddesi gereği ise 12 yıllık olağanüstü zamanaşımı süresinin öngörüldüğü, anılan Kanun'un 67/2- d bendi gereği zamanaşımını kesen son işlem olan, sanık hakkında mahkûmiyet kararının verildiği 16.12.2014 tarihinden hükmün açıklanmasını geri bırakılmasına karar verildiği 06.06.2024 tarihine kadar 5237 sayılı Kanun'un 66/1-e bendinde öngörülen 8 yıllık olağan zamanaşımı süresinin gerçekleşmesi nedeniyle davanın düşmesine karar verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle katılan ... İdaresi vekili ve sanığın temyiz istemleri yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1. maddesinin (1) numaralı bendinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı Kanun'un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE, davaya konu kaçak eşyanın 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 13/1. maddesinin yollamasıyla 5237 sayılı Kanun'un 54/4. maddesi uyarınca MÜSADERESİNE, nakil aracının trafik kaydı üzerindeki şerhin kaldırılarak sahibine iadesine, 15.09.2025 tarihinde karar verildi.
