@@ -1,0 +1,29 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/867
+KARAR NO : 2025/664
+DAVA : İtirazın İptali (Ticari Nitelikteki Taşınır Kira Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 19/07/2025
+KARAR TARİHİ : 15/09/2025
+Davacı tarafından davalı aleyhine açılan İtirazın İptali (Ticari Nitelikteki Taşınır Kira Sözleşmesinden Kaynaklanan) davasının mahkememizde yapılan açık yargılaması sonunda, tüm dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkil Şirket ile Davalı taraf arasında 25/04/2024 tarihinde forklift kiralama sözleşmesi imzalandığını, işbu sözleşme uyarınca müvekkil şirketçe davalı tarafa forklift teslim edildiğini, taraflar arasında akdedilen sözleşme kapsamında davalı taraf forklift kiralaması karşılığında 12 ay boyunca aylık 800,00 Euro bedeli ödemeyi kabul ve taahhüt ettiklerini, davalı taraf sözleşmenin imzalanması ile düzenli olarak kira bedellerini ödeyip 2024 yılının Temmuz ayı ile birlikte ödemeleri aksatmaya başladığını, davalı taraf müvekkile, forklifti teslim tarihine kadar olan 2024 yılı Temmuz, Ağustos, Eylül ve Ekim ayı kira bedellerini ödemediğini, ödenmeyen kira bedellerinin tahsili ve dilekçemizin devamında açıklayacağımız cezai şart kapsamında geriye kalan ayların kira bedellerinin tahsili amacı ile İzmir .... İcra Dairesi ... E. Sayılı dosyası ile icra takibi başlatıldığını, başlatılan icra takibine davalı taraf süresi içerisinde itiraz edildiğini ve takibin durduğunu beyan ederek davanın kabulüne karar verilmesini talep etmiştir.
+Dava dilekçesi davalı tarafa tebliğ edilmemiştir.
+DELİLLER VE GEREKÇE :
+01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 6335 sayılı Kanun ile değişik 4. maddesinde ticari davalar tanımlanmıştır. Buna göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile maddenin devamı fıkralarında belirtilen davalar ticari dava olarak nitelendirilmiştir. Yine aynı Kanunu'un 5/3. maddesinde “Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır” hükmüne yer verilmiştir.
+Anılan yasal düzenlemeler karşısında, Asliye Ticaret Mahkemelerinin özel mahkeme niteliğinde bulunduğu, bu niteliği gereği görev alanının 6102 sayılı Türk Ticaret Kanunu hükümlerine göre belirleneceği ve genel mahkemeler ile arasındaki ilişkinin önceki kanunun aksine görev ilişkisi olduğu açıktır. Asliye Ticaret Mahkemelerinin çekişmeli yargıdaki görev alanının TTK’de ve diğer özel kanunlarda ticari dava olduğu belirtilen davalarla sınırlı olduğu kuşkusuzdur.
+Öte yandan, 6102 sayılı Türk Ticaret Kanunu'nun 6335 sayılı Kanun ile değişik 4. maddesinde ticari davaların; mutlak ticari davalar ve nispi ticari davalar olarak iki gruba ayrıldığı anlaşılmaktadır. Mutlak ticari davalar, tarafların sıfatına veya bir ticari işletme ile ilgili olup olmamasına bakılmaksızın kanun gereği ticari sayılan davalar olup TTK’nin 4/1. maddesinin b, c, d, e, f fıkralarında ve özel kanunlarda düzenlenmiştir. Nispi ticari davalar ise, tarafların tacir sıfatına haiz olduğu ve her iki tarafın da ticari işletmesiyle ilgili uyuşmazlıklardan doğan davalardır. Bir başka ifade ile bu davalar ya bir ticari işletmeyi ilgilendirmeli ya da iki taraf için de ticari sayılan hususlardan doğmaları halinde ticari dava olarak nitelendirilebilirler.
+Gerek mutlak ve gerekse nispi ticari davaların Asliye Ticaret Mahkemelerinde görüleceği açıktır.
+Yukarıda yapılan açıklamalar ve tüm dosya kapsamı bir arada değerlendirildiğinde; Taraflar arasında forklift kiralama sözleşmesi imzalandığı, sözleşme uyarınca forkliftin davalı tarafa teslim edildiği, 12 ay boyunca aylık 800,00 Euro bedeli üzerinde anlaşıldığı, davalı tarafça 2024 yılı Temmuz, Ağustos, Eylül ve Ekim ayı kira bedellerinin ödenmediği iddiasıyla davacı tarafça icra takibine girişildiği, davalı şirketin icra takibine itirazı neticesinde takibin durduğu ve huzurdaki davanın ikame edildiği anlaşılmıştır. Taraflar arasındaki uyuşmazlığın kira sözleşmesi hükümlerine göre çözümlenmesi ve karara bağlanması gerektiği, bu durumda davaya bakma görevinin 6100 sayılı yasanın 4/1-a maddesine göre Sulh Hukuk mahkemesine ait olduğu, 6100 sayılı HMK'nın 114/1-c maddesi uyarınca görev hususunun dava şartı olduğu, mahkemece yargılamanın her aşamasında re'sen gözetilmesi gerektiği anlaşılmakla, mahkememizin görevsizliğine dair aşağıdaki şekilde karar vermek gerekmiştir.
+HÜKÜM:
+Yukarıda açıklanan nedenlerle:
+1-Davacının dava dilekçesinin 6100 sayılı HMK'nun 114/1-c ve 115/2. maddeleri uyarınca dava şartı yokluğundan USULDEN REDDİNE,
+2-Görevli mahkemenin İzmir Nöbetçi Sulh Hukuk Mahkemesi olması nedeniyle mahkememizin GÖREVSİZLİĞİNE,
+3-6100 sayılı HMK'nın 331/2. maddesi uyarınca dosyanın görevli İzmir Nöbetçi Sulh Hukuk Mahkemesine gönderilmesi halinde, yargılama harç ve giderlerinin görevli mahkemece değerlendirilmesine; aksi durumda resen dosyanın ele alınarak yargılama giderleri hususunda bir karar verilmesine,
+4-6100 sayılı HMK'nın 20. maddesi uyarınca görevsizlik kararına karşı taraflarca kanun yoluna başvurulmaması durumunda kararın kesinleştiği tarihten; kanun yoluna başvurulmuş ise bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içerisinde talep halinde dosyanın görevli ve yetkili İZMİR NÖBETÇİ SULH HUKUK MAHKEMESİ'NE GÖNDERİLMESİNE, tarafların belirtilen süre içerisinde mahkememize başvurmaması durumunda DAVANIN AÇILMAMIŞ SAYILMASINA karar verileceğine,
+Dair, 6100 sayılı yasanın 343. ve 345. maddeleri uyarınca gerekçeli kararın tebliği tarihinden itibaren iki haftalık kesin süre içerisinde mahkememize yahut mahkememize gönderilmek üzere başka yer mahkemesine verilecek bir dilekçe ile istinaf yasa yolu açık olmak üzere tarafların yokluğunda karar verildi. 17/09/2025
+Katip ...
+e-imzalı
+Hakim ...
+e-imzalı
