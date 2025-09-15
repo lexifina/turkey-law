@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/3990 E. , 2025/5281 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Antalya 1. İcra Hukuk Mahkemesinin 06.09.2024 tarih ve 2024/472 E. 2024/626 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 22.04.2025 tarih ve 2024/1933 E. 2025/889 K. sayılı istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 26.08.2025 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 15.09.2025 tarihinde oy birliğiyle karar verildi.
