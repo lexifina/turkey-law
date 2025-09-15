@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/3874 E. , 2025/5282 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Keşan İcra Hukuk Mahkemesinin 05.04.2023 tarih ve 2023/59 E. 2023/84 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 17.03.2025 tarih ve 2023/3591 E. 2025/619 K. sayılı istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 11.07.2025 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 15.09.2025 tarihinde oy birliğiyle karar verildi.
