@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2025/4089 E. , 2025/11805 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2024/117 E., 2024/264 K.
+
+Taraflar arasındaki Kurum işlemin iptali ile yurt dışı borçlanmasının 24.07.2019 tarihi itibariyle geçerli olduğunun tespiti istemine ilişkin davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
+Kararın davalı Kurum vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davalı Kurum vekili tarafından temyiz edilmiş ve Dairemizin 16.11.2023 tarihli ve 2023/3600 Esas, 2023/11412 Karar sayılı kararı ile bozulmuştur.
+Dairemiz bozma kararına İlk Derece Mahkemesince direnilmesi üzerine karar davalı vekili tarafından temyiz edilmekle 6100 sayılı Hukuk Mahkemeleri Kanunu’nun 373. maddesinin beşinci fıkrası gereğince Dairemizce yapılan incelemede;
+Dairemizin 16.11.2023 tarihli ve 2023/3600 Esas, 2023/11412 Karar sayılı kararına karşı direnilmiş ise de davacının 24.07.2019 tarihinde borçlanma talebinde bulunduğu, davalı Kurumun 10.02.2020 tarihli yazısıyla borçlanma talebinde ıslak imza bulunmadığından geçersiz kabul edildiğini bildirdiği, eldeki davanın 15.12.2020 tarihinde açıldığı, davacı, davalı Kuruma 24.07.2019 tarihinde borçlanma talebinde bulunmuş, süreli olan bu borçlanma işlemini başlattığı halde makul süre içinde takip etmeyip eldeki davayı 15.12.2020 tarihinde açmıştır. Makul süre geçtiğine göre davacı sigortalının 24.07.2019 tarihindeki borçlanma başvurusu geçersiz hale gelmiştir. Kuruma borçlanma için başvuran sigortalının, Kurumun işlem yapmaması halinde makul süre içinde işlemin iptali için dava açması gerekir. Borçlanma işlemleri başlatan ancak makul sürede takip etmeyen sigortalının kusurlu bulunduğu açıktır. Bu durumda Mahkemece, talep tarihi itibariyle geçerli bir yurt dışı borçlanmasının bulunmadığı gözetilerek, davacının da talep etmesi halinde, dava dilekçesinin geçerli bir borçlanma başvurusu olduğunun kabulü ile dava tarihinde yürürlükte bulunan mevzuat kapsamında, davacının 4/1-b sigortalılık ve 15.12.2020 tarihinde geçerli ve yine davacı tarafından seçilecek asgari ya da azami prime esas günlük kazanç miktarı üzerinden borçlanabileceğinin tespitine karar verilmesi gerekirken yazılı şekilde direnme kararı verilmesi yerinde görülmediğinden ve Dairemiz kararının usul ve kanuna uygun olduğu anlaşıldığından Dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+KARAR
+Açıklanan sebeple;
+Dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE, 15.09.2025 tarihinde oy birliğiyle karar verildi.
