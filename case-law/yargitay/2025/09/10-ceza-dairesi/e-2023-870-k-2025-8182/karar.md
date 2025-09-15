@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2023/870 E. , 2025/8182 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2016/8 E., 2021/30 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜMLER : 1. Sanıklar ... ve ... yönünden mahkûmiyet
+2. ... yönünden Beraat
+TEBLİĞNAME GÖRÜŞÜ 1. Sanık ... yönünden Onama
+2. Sanıklar ... ve ... yönünden incelenmeksizin iade
+
+İstanbul 13. Ağır Ceza Mahkemesinin yukarıda belirtilen kararın sanıklar ... ve ... müdafileri ile Cumhuriyet savcısı tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+İstanbul 13. Ağır Ceza Mahkemesinin 2014/170 Esas, 2015/81 Karar sayılı dosyasında sanık ... hakkındaki mahkûmiyet hükmünün, Yargıtay 9. Ceza Dairesinin 01.12.2015 tarihli ve 2015/16530 Esas, 2015/7346 Karar sayılı kararı ile bozulmasına karar verilmiş, İstanbul 13. Ağır Ceza Mahkemesince dosya yeniden esas numarası almış, sanıklar ... ve ... hakkında Uyuşturucu veya Uyarıcı Madde Ticareti Yapma veya Sağlama suçundan açılan kamu davası İstanbul 13. Ağır Ceza Mahkemesinin 2018/11 esas sırasında kaydolmuş Mahkemece 29.01.2018 tarihli karar ile İstanbul 13. Ağır Ceza Mahkemesinin 2016/8 Esas sayılı dosyası ile birleştirilmiş, yargılama sonucunda ... ile birlikte diğer sanıklar hakkında da hüküm verilmiş, sanıklar müdafileri ile Cumhuriyet savcısının temyiz talepleri ile dosya Dairemize gelmiş, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8. maddesinin birinci fıkrasının, ''Bölge Adliye Mahkemelerinin, 26.09.2004 tarihli ve 5235 sayılı Adlî, Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un geçici 2. maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu'nun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326. maddeleri uygulanır. (Ek cümle: 01.07.2016-6723/33 Md.) bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez.'' şeklinde düzenlendiği, sanık ... haricinde, incelemeye konu dosyadaki diğer sanıklar hakkındaki hükümlerin esasının daha önce Yargıtay incelenmesinden geçmemiş ve Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra ilk kez verilmiş hükümler olması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, sanıkların suç konusu uyuşturucu madde ile birlikte irtibatlı olması ile beraber sanık ... haricindeki sanıklar hakkında istinaf kanun yolu incelemesi yapıldıktan sonra, temyiz edilmesi halinde ek Tebliğname de düzenlenerek tüm sanıklar yönünden, temyiz edilmemesi halinde sadece sanık ... yönünden dosyanın Dairemize gönderilmesi amacıyla, yetkili ve görevli Bölge Adliye Mahkemesine iletilmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.09.2025 tarihinde oy birliğiyle karar verildi.
