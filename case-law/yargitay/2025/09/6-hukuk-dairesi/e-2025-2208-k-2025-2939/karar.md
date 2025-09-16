@@ -1,0 +1,34 @@
+6. Hukuk Dairesi 2025/2208 E. , 2025/2939 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+SAYISI : 2025/716 E., 2025/1078 K.
+İLK DERECE MAHKEMESİ : Samsun 6. Asliye Hukuk Mahkemesi
+SAYISI : 2024/132 E., 2024/255 K.
+
+Taraflar arasındaki inşaatçı ipoteği konulması davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın konusuz kalması sebebiyle karar verilmesine yer olmadığına karar verilmiştir.
+
+Kararın davalı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmiştir.
+
+Bölge Adliye Mahkemesince 28.05.2025 tarihli ek karar ile temyiz dilekçesinin süreden reddine karar verilmiştir.
+
+Ek karar davalı idare tarafından temyiz edilmekle; süre, temyiz şartları ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+Temyiz istemi, davalı vekilinin temyiz dilekçesinin süre yönünden reddine yönelik Bölge Adliye Mahkemesinin 28.05.2025 tarihli ek kararına ilişkindir.
+
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 361 inci maddesinin birinci fıkrası uyarınca bölge adliye mahkemesince verilen kararlara karşı tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabilir. Temyiz dilekçesinin süresinden sonra verilmesi hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (c) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+
+Bölge Adliye Mahkemesi tarafından verilen karar, davalı vekiline 12.05.2025 tarihinde tebliğ edilmiş; temyiz dilekçesi ise yasal süre geçirildikten sonra 27.05.2025 tarihinde verilmiştir.
+
+Temyiz dilekçesinin süre aşımı sebebiyle reddine ilişkin Bölge Adliye Mahkemesince verilen ek karar yukarıda anılan Kanun hükümlerine uygun olduğundan temyiz isteminin reddi ile söz konusu kararın onanması gerekir.
+
+KARAR
+Yukarıda açıklanan sebeple;
+Bölge Adliye Mahkemesince verilen 28.05.2025 tarihli ek kararın ONANMASINA,
+
+Davalı harçtan muaf olduğundan harç alınmasına yer olmadığına,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+16.09.2025 tarihinde oy birliğiyle karar verildi.
