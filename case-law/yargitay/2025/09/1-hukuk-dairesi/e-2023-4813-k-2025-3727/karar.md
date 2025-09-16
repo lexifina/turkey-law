@@ -1,0 +1,57 @@
+1. Hukuk Dairesi 2023/4813 E. , 2025/3727 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+SAYISI : 2020/799 E., 2023/1073 K.
+İLK DERECE MAHKEMESİ : İzmir 6. Asliye Hukuk Mahkemesi
+SAYISI : 2016/314 E., 2019/650 K.
+
+Bölge Adliye Mahkemesi kararı, davalı-karşı davacı vekili tarafından duruşma istekli olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 16.09.2025 Salı günü duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
+
+Belli edilen günde, temyiz eden davalı-karşı davacı ... ... Gıda Ambalaj ve Kim. Mad. İth. İhr. San. ve Tic. A.Ş. vekili Avukat ... ile temyiz edilen davacı-karşı davalı ... vekili Avukat ... geldiler. Gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. Temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı-karşı davalı; T.C. Başbakanlık ... Vakıflar Meclisinin 08.07.2013 tarihli ve 430/356 sayılı kararı ile 3 23... ve 83 23... parsel sayılı taşınmazların 5737 sayılı Kanun'un 12. maddesi ile 2886 sayılı Kanun'un ilgili hükümleri uyarınca gayrimenkul trampa ihalesine uygun bulunduğuna karar verildiğini, bunun üzerine 3 23... ve 83 23... parsel sayılı taşınmazlar ile 99 87... parsel sayılı taşınmazdaki 5, 6 ve 7 numaralı bağımsız bölümlerin trampa işleminin gerçekleştirildiğini, İzmir 5. İdare Mahkemesinin 2013/1327 Esas ve 2015/537 Karar sayılı davası ile trampa işlemine dayanak meclis kararının iptaline karar verildiğini, kararın İdareleri tarafından temyiz edildiğini, Danıştay tarafından aradan 5 ay geçmesine rağmen bir karar verilmemesi nedeniyle Genel Müdürlüğün talimatı üzerine temyiz talebinden vazgeçildiğini ve kararın kesinleştiğini, davalıdan kararın yerine getirilmesinin talep edilmesine rağmen taleplerinin kabul görmediğini ileri sürerek dava konusu 3 23... ve 83 23... parsel sayılı taşınmazların tapu kaydının iptali ile .. ... .. ... .. .. ... . ... .. Vakfı adına, 99 87... parsel sayılı taşınmazdaki 5, 6 ve 7 numaralı bağımsız bölümlerin de davalı adına tesciline karar verilmesini istemiş, karşı davanın reddini savunmuştur.
+
+II. CEVAP
+Davalı-karşı davacı; idari davanın kendilerine ihbar edilmediğini, anılan davada gerekli savunma ve itirazların yapılmadığını, davacının temyizden feragat etmekle rücu etme hakkından da feragat ettiğini, ortaya çıkan durumdan karşı tarafın usuli hatalarının yanında esas bakımından da haksızlığının açık olduğunu, trampa işlemine dair tüm sürecin davacı tarafından yürütüldüğünü, bu işlemlerdeki hata ve kusurun sorumluluğunun sadece davacıya ait olduğunu, İdare Mahkemesi davasında gerekli savunma ve itirazların yapılmayarak davanın aleyhe sonuç doğuracak şekilde kabulüne neden olunduğunu, tapudaki resmi şekilde yapılan devir işleminin geçerli ve sağlam bir hukuki işlem olduğunu belirterek davanın reddini savunmuş; karşı davada, İdareye dava konusu 99 87... parsel sayılı taşınmazdaki 8 numaralı bağımsız bölümü bağışladıklarını, ortaya çıkan hukuki durum nedeniyle davacı tarafa yaptıkları bağışlamadan rücu şartlarının oluştuğunu, İdarenin davasının kabul edilmesi halinde trampa işlemi için davalı tarafından ödenen yüksek miktarlı KDV ve tapu harçlarının iadesinin gerektiğini ve ortaya çıkan diğer tüm zararlardan İdarenin sorumlu olduğunu ileri sürerek bağış işleminin ve tapu kaydının iptali ile Şirketleri adına tesciline, asıl davanın kabulü halinde trampa ihalesi sonucu ödenen 1.679.400,00 TL KDV ile 433.025,00 TL tapu harcı ve 11.137,78 TL ihale masraflarının İdareden ticari faizi ile birlikte tahsiline ve fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL tutarındaki belirsiz alacağın İdareden alınmasına karar verilmesini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarihi ve sayısı belirtilen kararı ile; taraflar arasındaki trampa akdinin dayanağı olan ihale ve dayanağı Vakıflar Meclisinin 08.07.2013 tarih ve 430/356 sayılı kararının İdare Mahkemesince iptal edildiği, davacı Vakfın davayı ihbar etmemesi ya da temyizden feragat etmesinin TBK'nın 295/2 hükmü anlamında bağıştan rücu nedeni olarak kabul edilmediği, taraflar arasında tapuda düzenlenen akit tablosundan "okul veya sağlık tesislerinin inşası veya mevcut tesislerin faaliyetlerinin devamı için kullanılması amacıyla bedelsiz olarak" bağışlandığı görülmüş ise de şartın bağış konusu yerin eğitim alanı olarak kullanılması olmadığı, okul ya da sağlık tesislerinin inşası ya da mevcut tesislerin faaliyetlerinin devamı için kullanılması amacıyla yapıldığı, bunun gayrimenkulün kiralanması yoluyla da yapılabileceği, trampa ihalesi nedeniyle ödenen KDV, tapu harcı ve masrafların iadesi talep edilmiş ise de trampa sırasında aynı giderleri davacı Vakfın da ödediği, bu ödemelerin davacı-karşı davalı Vakfa yapılmadığı gerekçesiyle asıl davanın kabulüne, karşı davada tüm taleplerin reddine karar verilmiştir.
+
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacılar vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre İlk Derece Mahkemesince verilen karar usul ve esas yönünden hukuka uygun olduğu gerekçesiyle başvurunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı-karşı davacı vekili temyiz dilekçesinde özetle; dava konusu taşınmazları üretim yapmak için müvekkilinin uzun yıllardır kiraladığını, anılan taşınmazların müvekkili açısından çok değerli olduğunu, çevredeki parsellerin de müvekkil Şirkete ya da grup şirketlerine ait olduğunu, taşınmazların üzerindeki tesislerin sadece müvekkili için değerli olduğunu, müvekkilinin davacı İdareye muhtelif zamanlarda trampa için başvuruda bulunduğunu, ihale sürecinin yönetiminin davacı İdarede olduğunu, ihaleye dört bağımsız bölümü hazırlayarak teklif sunulduğunu, davacı İdarenin dört bağımsız bölümün değerinin çok yüksek olduğunu, elde edilen gelirden vakıf evlatlarına ödeme yapılması gerektiğini, taşınmazlardan birinin bağış yapılmasının uygun olacağını bildirmesi üzerine bu şekilde teklif hazırlanıldığını, trampaya konu üç taşınmazın %20, dört taşınmazın ise %50 dava konusu parsellerden daha değerli olduğunu, bağış ve trampa işlemlerinin eş zamanlı yapıldığını, İdare Mahkemesinin trampa sözleşmesini değil, ihale ve dayanağı meclis kararını iptal ettiğini, bu iptal kararının tapu iptal ve tescil sonucunu doğurmadığını, İdarenin davayı müvekkiline ihbar etmediğini, müvekkilinin kendi imkanları ile davayı öğrenmesi ve müdahale etmesi üzerine İdarenin kanun yolu başvurusundan feragat ettiğini, taşınmazların değerlerinin soyut değerlendirmeler ile hesaplandığını, rayiçlere aykırı olduğunu, İdarenin kendi kusurundan menfaat sağlamaya çalıştığını, idari dava müvekkiline ihbar edilmediği için rücu başvurusunda bulunulamayacağını, davacı İdarenin hatalı savunması nedeniyle davanın iptal ile sonuçlandığını, taşınmazların değerlendirmesini davacı İdarenin kendisinin yaptığını, tescil işleminin geçerli olduğunu, trampa işlemleri nedeniyle müvekkilinin yaptığı masrafların iadesi gerektiğini, İdare davayı ihbar etmeyerek kanundan doğan yükümlülüklerini ağır bir şekilde ihlal ettiğinden bağıştan rücu şartının gerçekleştiğini, İdarenin bağış şartlarına aykırı olarak taşınmazı pizzacıya kiraladığını, müvekkili tarafından ödenen KDV, tapu harçları ve diğer zararların tahsili gerektiğini ileri sürerek kararın bozulmasını istemiştir.
+
+B. Değerlendirme ve Gerekçe
+Asıl dava, yolsuz tescil hukuki nedenine dayalı tapu iptali ve tescil; karşı dava, bağıştan rücu hukuki nedenine dayalı tapu iptali ve tescil ile alacak istemine ilişkindir.
+
+Dosya içeriğinden; 09.10.2013 tarihinde .... Vakfı adına kayıtlı 3 23... ve 83 23... parsel sayılı taşınmazların ... Gıda adına kayıtlı 99 87... parsel sayılı taşınmazdaki 5, 6 ve 7 numaralı bağımsız bölümler ile trampa edildiği, aynı gün ... Gıda’nın, adına kayıtlı 8 numaralı bağımsız bölümü de okul veya sağlık tesislerinin inşası veya mevcut tesislerin faaliyetlerinin devamı için kullanılması amacıyla Vakıflar Genel Müdürlüğüne bağışladığı, İzmir 5. İdare Mahkemesinin 26.03.2015 tarihli ve 2013/1327 Esas, 2015/537 Karar sayılı kararı ile trampa işlemi için yapılan ihalenin ve ihale dayanağı Vakıflar Meclisinin 08.07.2013 tarihli ve 430/356 sayılı kararının iptaline karar verildiği ve kararın kesinleştiği görülmüştür.
+
+Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı-karşı davacı vekilinin aşağıdaki bent kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+
+Hemen belirtilmelidir ki, HMK'nın 297/2 hükmünde “Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir” düzenlemesi yer almaktadır. Kamu düzeninden olan doğru sicil oluşturma ilkesi gereğince hakimin infazı kabil karar verme yükümlülüğü vardır. Yasa maddesinin bu açık hükmüne göre mahkemelerce kurulan hükümler infaz sırasında tereddüt ve şüphe yaratmayacak nitelikte olmalıdır.
+
+Somut olayda; asıl davaya konu 5, 6 ve 7 numaralı bağımsız bölümlerin tapuda .... ... ....... ....... ... Vakfı adına kayıtlı olmasına rağmen hüküm kurulurken anılan bağımsız bölümlerin malikinin ... olarak yazılması suretiyle infazda tereddüt yaratacak şekilde hüküm kurulmuş olması doğru değildir.
+
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, Bölge Adliye Mahkemesi kararının kaldırılması ile İlk Derece Mahkemesinin hükme ilişkin kısmının düzeltilerek onanması HMK'nın 370. maddesinin ikinci fıkrası hükmü gereğidir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davalı-karşı davacı vekilinin asıl davanın esasına yönelik ve karşı davaya yönelik tüm temyiz itirazlarının reddine,
+
+Davalı-karşı davacı vekilinin temyizi üzerine ve re'sen yapılan inceleme sonucu temyiz itirazının değinilen yön itibariyle kabulü ile; İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+İlk Derece Mahkemesi kararının, hüküm fıkrasının “… 7 nolu gayrimenkulün” ifadesinden sonra gelen “davacı ...” ifadesinin hükümden çıkartılması ile yerine hükme ............... ... Vakfı” ifadesinin yazılması suretiyle DÜZELTİLEREK ONANMASINA,
+
+03.10.2024 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi uyarınca gelen temyiz eden asıl davada davalı vekili için 28.000,00 TL duruşma vekalet ücretinin temyiz edilen asıl davada davacıdan alınmasına,
+
+03.10.2024 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi uyarınca gelen temyiz edilen karşı davada davalı vekili için 28.000,00 TL duruşma vekalet ücretinin temyiz eden karşı davada davacıdan alınmasına,
+
+Peşin alınan harcın istek halinde temyiz edene iadesine,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+
+16.09.2025 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
