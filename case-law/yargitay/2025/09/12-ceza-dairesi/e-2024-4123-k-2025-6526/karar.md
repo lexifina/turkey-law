@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2024/4123 E. , 2025/6526 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/67 E., 2024/589 K.
+SUÇ : Kişilerin huzur ve sükununu bozma
+HÜKÜM : Temyiz isteminin reddine dair ek karar
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddine dair ek kararın onanması
+
+Kişilerin huzur ve sükununu bozma suçundan sanığın mahkûmiyetine yönelik temyiz isteminin reddine dair ek kararın; karar tarihi itibarıyla 6723 sayılı Kanun’un 33 üncü maddesiyle değişik 5320 sayılı Kanun’un 8 inci maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305 inci maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260 ıncı maddesinin birinci fıkrası gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310 uncu maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317 nci maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Yapılan yargılama sonucunda, İlk Derece Mahkemesince, sanık hakkında kişilerin huzur ve sükununu bozma suçundan 5237 Türk Ceza Kanunu'nun (5237 sayılı Kanun) 123/1, 62/1, 50/1-a ve 52. maddeleri gereğince 1.500,00 TL adli para cezası ile cezalandırılmasına 02.10.2023 tarihinde sanığın yokluğunda karar verilmiş, 18.10.2023 tarihinde usûlüne uygun şekilde tebliğ edilen karara karşı, 1412 sayılı Kanun’un 310 uncu maddesinin birinci fıkrasında belirlenen bir haftalık kanunî süre geçtikten sonra 31.10.2023 tarihinde temyiz isteğinde bulunulduğu,1412 sayılı Kanun’un 305 inci maddesinin birinci fıkrası gereği asıl kararın re’sen temyize de tabi olmadığı, aynı Kanun’un 315 inci maddesinin birinci fıkrasında yer verilen; “Temyiz isteği kanuni sürenin geçmesinden sonra yapılmış veya temyiz edilemeyecek bir hüküm temyiz edilmişse veya temyiz edenin buna hakkı yoksa, hükmü temyiz olunan mahkeme bir karar ile temyiz dilekçesini reddeder.” şeklindeki düzenleme birlikte değerlendirildiğinde, ek kararda herhangi bir hukuka aykırılık bulunmadığı anlaşıldığından, Antalya 24. Asliye Ceza Mahkemesinin, 01.11.2023 tarihli ve 2023/67 Esas, 2024/589 Karar sayılı ek kararında hukuka aykırılık görülmediğinden sanığın temyiz isteminin Tebliğname’ye uygun olarak, REDDİ İLE EK KARARIN ONANMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,16.09.2025 tarihinde oy birliğiyle karar verildi.
