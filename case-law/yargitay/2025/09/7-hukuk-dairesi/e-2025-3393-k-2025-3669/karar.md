@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2025/3393 E. , 2025/3669 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+SAYISI : 2024/1406 E., 2024/815 K.
+BİRLEŞTİRİLEN 2022/385 ESAS
+BİRLEŞTİRİLEN 2022/265 ESAS
+İLK DERECE MAHKEMESİ : Bakırköy 3. Tüketici Mahkemesi
+SAYISI : 2021/602 E., 2023/416 K.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmiştir.
+Bölge Adliye Mahkemesince 20.03.2025 tarihli ek karar ile temyiz dilekçesinin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/a-3 ve 362/1-a maddeleri uyarınca kesin olduğu gerekçesiyle reddine karar verilmiştir.
+Ek karar davacı vekili tarafından temyiz edilmekle; süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
+Temyiz istemi; temyiz konusu kararın kesin olduğu gerekçesiyle davacı vekilinin temyiz dilekçesinin reddine yönelik Bölge Adliye Mahkemesinin 20.03.2025 tarihli ek kararına ilişkindir.
+Bölge adliye mahkemelerinin, yargı çevresi içinde bulunan ilk derece mahkemelerinin görev ve yetkisi hakkında verdikleri kararlar ile yargı yeri belirlenmesine ilişkin kararları, 6100 sayılı Kanun'un 353/1-a maddesi uyarınca kesin olup aynı Kanun'un 362/1-c maddesi uyarınca temyiz edilemez.
+Her ne kadar Bölge Adliye Mahkemesince ilgili Kanun'un 362/1-a bendi uyarınca temyiz dilekçesinin reddine karar verilmiş ise de, bu husus maddi hataya ilişkin olup mahallinde yanlışlığın giderilebileceği anlaşılmakla temyiz dilekçesinin reddine ilişkin Bölge Adliye Mahkemesince verilen ek karar, yukarıda anılan Kanun hükümlerine uygun olduğundan temyiz isteminin reddi ile söz konusu kararın onanması gerekir.
+KARAR
+Açıklanan sebeple;
+Bölge Adliye Mahkemesince verilen 20.03.2025 tarihli ek kararın ONANMASINA,
+Davacı tüketici harçtan muaf olduğundan harç alınmasına yer olmadığına,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+16.09.2025 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
