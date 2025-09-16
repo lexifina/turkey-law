@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2025/4018 E. , 2025/5311 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+İ
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen direnme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Taraflar arasındaki dava sonucunda İlk Derece Mahkemesince verilen hükmün Dairemizce özet ve sonuç olarak "...hesap kat ihtarı tebliğinin usulsüzlüğü iddiasının süresiz olarak incelenmesi gerektiğinden bahisle şikayetin esasının incelenmesi gerektiği ... " gerekçesi ile bozulması üzerine, verilen direnme kararına ilişkin dava dosyası Dairemize gönderilmiş olmakla, dosyadaki belgeler okundu, gereği görüşülüp, düşünüldü:
+Direnme kararının 6100 sayılı Hukuk Mahkemeleri Kanunu’nun 373/5. maddesi gereğince değerlendirilmesinde; aynı konuda, aynı taraflar hakkında bozma karar tarihinden önce İstanbul Bölge Adliye Mahkemesi 21.Hukuk Dairesinin 2022/2423 E. 2023/1666 K. sayılı kararı ile verilmiş ve temyiz edilmemesi nedeni ile 18.07.2023 tarihinde kesinleşmiş kesin hüküm bulunduğu anlaşılmış olup, İlk Derece Mahkemesi'nin direnme kararının yerinde olduğu anlaşılmakla, esasa ilişkin yapılan temyiz incelemesinde;
+SONUÇ:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan İlk Derece Mahkemesi kararında yazılı gerekçelere göre şikayetçinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun İlk Derece Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 615,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenlerden tahsiline, 16.09.2025 gününde oy birliğiyle karar verildi.
