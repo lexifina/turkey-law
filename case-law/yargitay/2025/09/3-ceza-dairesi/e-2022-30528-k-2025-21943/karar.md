@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/30528 E. , 2025/21943 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/908 E., 2022/418 K.
+İLK DERECE MAHKEMESİ : Ankara 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/420 E., 2020/331 K.
+SUÇ : Silahlı terör örgütüne üye olma, kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Dolandırıcılık suçu yönünden; 5271 sayılı CMK’nın 223/2-e maddesi uyarınca ilk derece mahkemesince verilen beraat ve TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurularının CMK'nın 279/b maddesi uyarınca reddi ve esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma, Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği reddine karar verilmekle, gereği düşünüldü:
+1- Bölge adliye mahkemesi Cumhuriyet savcısının ve katılan vekilinin temyiz istemleri yönünden;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterdildiği anlaşılmakla; bölge adliye mahkemesi Cumhuriyet savcısının ve katılan vekilinin temyiz istemlerinde ileri sürdükleri nedenler yerinde görülmediğinden 5271 sayılı CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükmün tebliğnameye uygun olarak ONANMASINA,
+2- Sanık müdafiinin temyiz istemleri yönünden;
+UYAP'ta oluşturulan örgütlü suçlar bilgi havuzunda sanık hakkında bilgi ve beyan bulunup bulunmadığı araştırılıp, varsa aşama beyanlarının aslı veya onaylı suretleri getirtilerek, bunların CMK'nın 217. maddesi gereğince duruşmada sanık ... müdafiine okunarak savunmaları alındıktan ve bu kişilerin tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Ankara 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.09.2025 tarihinde oy birliğiyle karar verildi.
