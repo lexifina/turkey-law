@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2023/5264 E. , 2025/13565 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI: 2021/397 E., 2022/1436 K.
+SUÇ: Hakaret
+HÜKÜM: Beraat
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Yapılan ön inceleme neticesinde, sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+
+Ulusal Yargı Ağı Bilişim Sistemi'nden temin olunan güncel nüfus kayıt örneğine göre, sanığın hükümden sonra 20.07.2025 tarihinde vefat ettiği anlaşılmakla, Bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi yerinde görüldüğünden hükmün, 5271 sayılı Kanun'un 302/2. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303/1-a maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereği, Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, 5271 sayılı Kanun'un 304. maddesi uyarınca Mersin 20. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+16.09.2025 tarihinde karar verildi.
