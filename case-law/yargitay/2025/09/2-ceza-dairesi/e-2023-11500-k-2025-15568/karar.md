@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/11500 E. , 2025/15568 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/2841 E., 2021/2755 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin 24.11.2021 tarihli ve 2021/2841 Esas, 2021/2755 Karar sayılı kararının sanık tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+1. Yokluğunda verilen Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 24.11.2021 tarihli kararının katılana tebliğ edildiğine dair dosya içerisinde bilgi ve belgeye rastlanmadığı, yalnızca temyiz dilekçesinin katılana tebliğ edildiğine dair tebligat parçasının dosya arasında bulunduğu anlaşılmakla; 5271 sayılı Kanun'un 260/1. maddesi uyarınca sanık hakkında kurulan hükümleri temyize hakkı bulunan katılana gerekçeli kararın usulüne uygun olarak tebliği ve tebligat belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklenip ek Tebliğname düzenlenmesi,
+2. Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 24.11.2021 tarihli ve 2021/2841 Esas, 2021/2755 Karar sayılı kararında yalnızca 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinde belirtilen 15 günlük süreye ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulu 17.03.2021 tarihli ve 2019/9. MD-554 Esas, 2021/117 Karar sayılı kararında da belirtildiği üzere aynı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından sanığa "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içinde hükmü gerekçeli olarak temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Kayseri Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.09.2025 tarihinde oy birliğiyle karar verildi.
