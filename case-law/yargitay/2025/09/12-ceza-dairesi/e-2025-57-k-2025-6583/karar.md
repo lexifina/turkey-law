@@ -1,0 +1,29 @@
+12. Ceza Dairesi 2025/57 E. , 2025/6583 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/ 194 E., 2024/ 348 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Kısmen kabul
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama, ret
+
+Davacı hakkında Dairemizce verilen bozma ilamı üzerine İlk Derece Mahkemesi tarafından verilen kararın; davacı vekili ve davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı ve tutukluluk nedeniyle 50.000,00 TL maddi ve 150.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile 7434,55 TL maddi ve 13.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurularının düzeltilerek esastan reddine karar verilmiş, hükmün davacı vekili tarafından temyizi üzerine Dairemizce manevi tazminat miktarının yetersiz olduğu gerekçesiyle bozulmasına karar verilmiş, bozma ilamı üzerine Mahkemece davacının talebinin kısmen kabulü ile 6.860,32 TL maddi ve 50.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin temyiz isteminin reddine, davacı vekilinin temyiz isteminin vekalet ücreti bakımından düzeltilerek onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davalı vekilinin temyiz istemi; davanın reddine karar verilmesi gerektiğine, tazminat miktarlarının fazla olduğuna, lehlerine vekalet ücretine hükmedilmesi gerektiğine ve saire ilişkindir.
+Davacı vekilinin temyiz istemi; hükmedilen tazminat miktarlarının ve vekalet ücretinin yetersiz olduğuna ilişkindir.
+
+III. DAVANIN KONUSU
+İlk Derece Mahkemesince Dairemizce verilen bozma ilamı üzerine yapılan yargılama sonunda, tazminat talebinin dayanağı olan İzmir 13. Ağır Ceza Mahkemesinin 2016/31 Esas 2019/384 Karar sayılı ceza dosyası kapsamında, davacının terör örgütü propogandası yapmak ve terör örgütü üyesi olmak suçlarından 13.08.2016-17.01.2017 tarihleri arasında 157 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda her iki suçtan da beraatine hükmedildiği, beraat hükümlerinin 02.07.2019 tarihinde kesinleştiği, kesinleşen beraat hükmünün davacı vekiline 31.07.2019 tarihinde tebliğ edildiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142 nci maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı, tutukluluk süresinin infaz gördüğü ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Yargıtay Hukuk Genel Kurulunun 05.07.2023 gün ve 2023/2-191 Esas, 2023/703 Karar sayılı kararında açıklandığı üzere, 6100 sayılı HMK'da ilk derece mahkemesince verilen kararların temyiz edilmesi hâlinde kesinlik sınırının tespitine dair açık bir hüküm bulunmadığından HMK’nın 341/2. fıkrasındaki düzenlemenin dikkate alınması gerektiği, kanun yolu başvuru sınırlarının, başvurulacak kanun yoluna göre değil kararı veren mahkemeye göre belirlenmesi gerektiği, bu halde hüküm tarihinde HMK'nın 341/2. maddesinde öngörülen kesinlik sınırının 20.520 TL olduğu;davacı lehine hükmedilen toplam 19.680,32 TL tazminata ilişkin hükmün yalnızca davacı vekili tarafından temyiz edilmesi üzerine Dairemizce verilen bozma kararı üzerine İlk Derece Mahkemesince 56.860,32 TL tazminata hükmedildiği ve artırılan 37.180,00 TL bakımından hükmün davalı açısından kesin nitelikte olmadığı anlaşılmakla, davalı vekilinin temyiz isteminin miktar bakımından kesin olduğundan bahisle ret isteyen görüşe,
+
+15.08.2017 tarihli 694 sayılı KHK ile değişik, 01.02.2018 tarihli 7078 sayılı Kanunun 139 uncu maddesi ile aynen kabul edilen düzenleme ile 5271 sayılı Kanunun 142 inci maddesinin dokuzuncu fıkrası uyarınca, tazminat davaları nedeniyle Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan nisbî avukatlık ücreti ödeneceği, ancak, ödenecek miktarın tarifede sulh ceza hâkimliklerinde takip edilen işler için belirlenen maktu ücretten az, ağır ceza mahkemelerinde takip edilen davalar için belirlenen maktu ücretten fazla olamayacağı hususu dikkate alındığında, karar tarihinde yürürlükte bulunan AAÜT'ne göre mahkemece hükmedilen nisbi vekalet ücreti miktarında isabetsizlik bulunmadığından vekalet ücreti bakımından düzeltilerek onama isteyen görüşe iştirak edilmemiştir.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşılmakla, İzmir 4. Ağır Ceza Mahkemesinin kararında davacı vekili ve davalı vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca İzmir 4. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2025 tarihinde karar verildi.
