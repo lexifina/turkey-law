@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "Vergi Dava Daireleri Kurulu",
+  "chamber_as_listed": "Vergi Dava Daireleri Kurulu",
+  "esas_no": "2025/431",
+  "karar_no": "2025/675",
+  "decision_date": "2025-09-17",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1183922800",
+  "source_id": "1183922800",
+  "source_sha256": "e7bbf425711841c6e242c904c9230ef9246aa4b947a7a4b025f0e66b602db366",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1183922800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
