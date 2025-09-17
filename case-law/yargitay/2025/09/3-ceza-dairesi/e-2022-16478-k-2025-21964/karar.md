@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2022/16478 E. , 2025/21964 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/611 E., 2020/1064 K.
+İLK DERECE MAHKEMESİ : Ankara 13. Ağır Ceza Mahkemesi
+SAYISI : 2018/700 E., 2019/82 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2; 3713 sayılı Kanun'un 5/1; TCK’nın 53, 58/9 ve 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Ayrıntıları ve hukuki mahiyeti Yargıtay (kapatılan) 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 esas, 2019/6842 karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek;
+Sanığın görev yaptığı yerlerden sabit/ ankesörlü hatlardan aranıp aranmadığının tespiti ile yetinilmemesi, Türkiye geneli hakkında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının saptanması, varsa buna ilişkin bilgi ve belgelerin getirtilmesi, yine sanıkla birlikte ardışık arandığı tespit edilen şahıslar var ise bu şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilerek gerekirse tanık olarak dinlenmelerinin sağlanması,
+2. Sanığın görev yapmış olduğu yere bildirdiği cep telefonu haricinde operasyonel hat kullanıp kullanmadığının tespiti açısından ..., hesaplarının bulunduğu banka, elektrik ve su idaresi gibi kurumlara bildirmiş olduğu başkaca cep telefonu hattı bulunup bulunmadığı sorularak, var ise bu hatta ilişkin emniyet birimlerince düzenlenen kişiselleştirilmiş ayrıntılı analiz raporlarının temin edilmesi, bununla birlikte Emniyet kayıtlarının yanı sıra BTK’dan alınan baz istasyonunu gösterir HTS kayıtlarının “0” saniyeli çağrılar da dahil olmak üzere getirilmesi, söz konusu hatlarla herhangi bir örgütsel iletişim ağına dahil olup olmadığının belirlenebilmesi için ilgili birimlere yazı yazılması,
+3. Mahkeme tarafından sanık ile birlikte ardışık veya ardışık olamayacak şekilde ankesör ile arandığı kabul edilen şahısların tespit edilerek haklarında aynı suçtan soruşturma olup olmadığının saptanması varsa buna ilişkin bilgi ve belgelerin ve şahısların tüm aşama ifadelerinin getirtilmesi ile temyiz aşamasında dosyaya gönderildiği anlaşılan sanık hakkında beyanda bulunan ...'nin ifade ve teşhis tutanaklarının CMK'nın 217. maddesi kapsamında sanık ve müdafiine okunarak mahkemede tanık olarak dinlenmelerinin sağlanması ile tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+
+4. Kabul ve uygulamaya göre ise ;
+Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan, dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında yalnızca yazılı şekilde yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 13. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2025 tarihinde oy birliğiyle karar verildi.
