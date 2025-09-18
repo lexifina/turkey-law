@@ -1,0 +1,47 @@
+6. Ceza Dairesi 2023/19043 E. , 2025/7677 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/2036 E., 2023/102 K.
+SUÇLAR : Birden fazla kişi tarafından gece vakti birlikte yağma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk derece
+Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin 14.01.2019 tarihli ve 2018/177 E., 2019/22 K sayılı bozma ilamı üzerine Afyonkarahisar 1. Ağır Ceza Mahkemesinin 05.12.2019 tarihli ve 2019/196 E. 2019/543 K. Sayılı kararıyla sanık ...'in Türk Ceza Kanunu'nun 149/1-c maddesinde yer alan nitelikli yağma suçundan beraatine, Dolandırıcılık suçundan Türk Ceza Kanunu 157/1, 158/3, 62, 63. maddeleri gereğince 3 yıl 9 ay hapis ve 25.000 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+
+B. İstinaf
+Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 21.06.2021 tarihli ve 2021/656 E, 2021/969 Karar sayılı ilamı ile, sanığın tek olan eyleminin birden fazla kişi tarafından birlikte yağma suçunu oluşturduğu gözetilmeden, tek eylem vasıf yönünden ikiye bölünerek, bir vasfından beraat, diğer vasfından yazılı şekilde şekilde mahkumiyet hükmü kurulması suretiyle hükümde karışıklığa sebebiyet verilmesi hukuka aykırı bulunmakla bozma kararı verilmiştir.
+
+C. İlk derece
+Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 21.06.2021 tarihli ve 2021/656 E, 2021/969 Karar sayılı bozma ilamı üzerine, Afyonkarahisar 1. Ağır Ceza Mahkemesinin, 23.12.2021 tarihli ve 2021/450 E., 2021/721 Karar sayılı kararı ile sanık hakkında nitelikli yağma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 149/1-c, 62... . maddeleri uyarınca 10 yıl hapis cezası ile cezalandırılmasına ve hak yoksunluklarına, her ne kadar sanığa verilen netice hapis cezası 10 yıl hapis cezası ise de, aleyhe istinaf olmadığından ceza miktarı itibariyle sanığın kazanılmış hakkının korunarak, hapis cezasının 3 yıl 9 ay hapis ve 25.000 TL adli para cezası olarak uygulanmasına karar verilmiştir.
+
+D. İstinaf
+Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 24.01.2023 tarihli ve 2022/2036 E., 2023/102 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafiinin istinaf başvurusunun, 5271 sayılı Kanun'un 280/1-a maddesi uyarınca esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanığın temyiz istemi, aşamalarda suçlamayı kabul etmediğine, suça iştirak etmediğine, katılanın yaptığı teşhisin geçerli olmadığına, eksik soruşturma ile hüküm kurulduğuna, hakkında beraat kararı verilmesi gerektiğine ilişkindir.
+
+B. Değerlendirme ve Gerekçe
+5271 sayılı Kanun’un 280/1-e maddesinde Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği hâllerin sınırlı olarak sayıldığı, dosya içeriğine göre, Afyonkarahisar 1. Ağır Ceza Mahkemesinin 2019/1 96... /343 Karar sayılı dosyasında verilen hükme yönelik yapılan istinaf incelemesi neticesinde, Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin 21.06.2021 tarihli ve 2021/656 E, 2021/969 Karar sayılı kararında belirttiği gerekçe ile hükümlerin bozulmasına karar verildiği, ancak bu bozma kararının 5271 sayılı Kanunu’nun 280/1-e maddesinde sınırlı olarak sayılan bozma nedenleri arasında gösterilmediği, Bölge Adliye Mahkemesi Ceza Dairesinin davanın yeniden görülmesine karar verilerek yapılacak duruşma sonucunda hukuka aykırılığın giderilmesi yerine dosya üzerinden yapılan inceleme neticesinde bozma kararı vermesinin ve anılan karara yönelik direnme yetkisi bulunmayan İlk Derece Mahkemesince yeniden hüküm kurulmasının yasal dayanağının bulunmadığı, bölge adliye mahkemesince yapılan uygulama kanuna açıkça aykırılık teşkil ettiği gibi bazı hallerde sanığın temyiz hakkını ortadan kaldırılmasına yol açabildiği, her ne kadar temyize konu somut olayda, sanık hakkında nitelikli yağma suçundan verilen hükümler yönünden bölge adliye mahkemesince verilen ve yasaya aykırı olan bozma kararı sanığın temyiz hakkını etkilememiş ise de bölge adliye mahkemesince yasal olmayan bir bozma ilamı sanığın temyiz hakkının ortadan kaldırılmasına sebep olabilmektedir. Anayasa Mahkemesi bu konuda verdiği bir kararında "İstinaf Dairesinin 5271 sayılı Kanun'da sınırlı olarak sayılı hâller dışında bir nedenle bozma kararı vermesi başvurucu yönünden önemli sonuçlar doğurmaktadır. Nitekim İstinaf Dairesi, 5271 sayılı Kanun'un 280. maddesinin birinci fıkrasının (g) bendi uyarınca duruşma açarak ve tarafları da çağırarak delillerin değerlendirilmesi sonucunda bir karar vermesi gerekirken dosya üzerinden karar vermiş; başvurucuyu mahkemeye erişim hakkının yanında bölge adliye mahkemesi önünde sözlü yargılanmadan ve bununla bağlantılı diğer usul güvencelerinden yoksun bırakmıştır." değerlendirmeler bulunarak bölge adliye adliye mahkemesinin yasaya aykırı bozma kararının başvurucunun Anayasa'nın 36. Maddesinde düzenlenen adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkını ihlal ettiğine hükmetmiştir(... [GK], B. No: 2023/33667, 9/1/2025, § …). Aynı konuda Yargıtay Ceza Genel Kurulu ise "Bölge adliye mahkemelerinin hükmün bozulmasına karar verebileceği hâller, 5271 sayılı Kanun'un 280. maddesinin birinci fıkrasının (e) ve (f) bentlerinde tahdidi olarak sayılmıştır. Bu düzenlemelere göre istinaf mahkemeleri şu hâllerde hükmün bozulması kararı verebilecektir:
+
+1. İlk derece mahkemesinin kararında 5271 sayılı Kanun'un 289. maddesinin (1) numaralı fıkrasının (g) ve (h) bentleri hariç diğer bentlerinde belirtilen bir mutlak hukuka aykırılık nedeninin bulunması,
+
+2. Soruşturma veya kovuşturma şartının gerçekleşmediğinin veya ön ödeme ve uzlaştırma usulünün uygulanmadığının anlaşılması ya da davanın ilk derece mahkemesinde görülmekte olan bir dava ile birlikte yürütülmesinin zorunlu olması. ..........
+
+Açıkça görüldüğü gibi bölge adliye mahkemesinin bozma kararı verebileceği hâller, kati surette davanın esasına ilişkin değil ve fakat yargılamaya dair usul kurallarının ağır ve açık ihlalleri ile hükme müeessir usul kurumlarının ihmali suretiyle hüküm kurulması durumlarına münhasırdır. Nitekim Yargıtay kararlarına karşı direnme yetkisi bulunan ilk derece mahkemesinin, bölge adliye mahkemelerinin bozma kararlarına direnememesinin temelinde yatan düşünce de buna dayanmaktadır. Direnme yasağına ilişkin normun, maddi ceza adaletiyle doğrudan bir ilgisinin bulunmadığı, esas itibariyle makul sürede yargılanma hakkı bakımından bir teminat alanı oluşturduğu söylenmelidir.
+
+Hukuki düzenlemeler ve yapılan açıklamalar karşısında, mesele tartışmaya ihtiyaç bırakmayacak açıklıktadır. Buna rağmen uygulama, bölge adliye mahkemelerinin iş yoğunluğu gibi mülahazalarla kanunun kendisine tanımadığı bir yetkiyi kullanarak bozma kararları verilegeldiği bilinen bir gerçektir. Bu uygulamanın, yukarıda yer verilen tespitler yanında, görevli/teminatlı mahkemede yargılanma ve mahkemeye erişim/ kanun yoluna etkin başvuru hakları yönünden ciddi sorunlar taşıdığı da tartışmadan varestedir. CMK'nın 286. maddesinin birinci fıkrası uyarınca bölge adliye mahkemesi ceza dairelerinin bozma dışında kalan kararları temyiz edilebileceğinden, bölge adliye mahkemesinin Kanun'un açık hükmüne aykırı şekilde verdiği bozma kararının temyiz edilebilmesi de mümkün değildir. Bu nedenle ilk derece mahkemesi hükmünün hukuka aykırılık taşıdığının tespit edilmesi durumunda bölge adliye mahkemesi ceza dairesince ilk derece mahkemesi hükmünün kaldırarak yeniden hüküm kurulması gerektiği hâlde bozma kararı verilmesi nedeniyle sanığın temyiz hakkının kısıtlanması da söz konusu olabilmektedir." şeklinde değerlendirmelerde bulunarak bölge adliye mahkemelerinin, kanuni dayanağı bulunmayan (5271 sayılı Kanun'un 280. maddesinin birinci fıkrasının (e) ve (f) bentlerinde sayılanlar hariç) bozma kararları ile iş bu bozma kararına istinaden ilk derece mahkemesince tesis edilen kararların, görevsiz mahkeme tarafından verilmiş olmaları nedeniyle "hukuka açık ve ağır aykırılıkla malul olduklarından hükümsüz sayılmaları" gerektiğine hükmetmiştir (YCGK, T.:30.04.2025, E.: 2024/6-490, K.:2025/197).
+
+Bu açıklamalar ve tüm dosya kapsamı birlikte değerlendirildiğinde;
+Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 21.06.2021 tarihli ve 2021/656 E., 2021/969 K. sayılı bozma kararı üzerine verilen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 23.12.2021 tarihli ve 2021/4 50... /721 Karar sayılı kararının hukukî değerden yoksun olduğu, 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hükümlerin bozulmasına karar verilmesi, hukuka aykırı bulunmuştur.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, diğer yönleri incelenmeyen Konya Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararının 5271 sayılı Kanun'un 302/2. maddesi gereği Tebliğname’ye aykırı olarak oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca Konya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine,
+
+18.09.2025 tarihinde karar verildi.
