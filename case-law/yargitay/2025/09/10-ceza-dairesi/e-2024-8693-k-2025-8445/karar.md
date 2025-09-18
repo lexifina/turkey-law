@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2024/8693 E. , 2025/8445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/132 E., 2022/286 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bozma üzerine yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Hükümden önce 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Türk Ceza Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunla, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük Ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 7/2. maddesinde "Bu Kanunun yürürlüğe girdiği tarih itibarıyla 5237 sayılı TCK'nın 191. maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191. madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir."
+
+hükmü öngörülmüş, yine aynı Kanunla değişik 5237 sayılı TCK'nın 191/8. maddesinde, 188 veya 190 ncı maddelerde tanımlanan suçlardan dolayı yapılan kovuşturma evresinde, suçun 191. madde kapsamına girdiğinin anlaşılması halinde, sanık hakkında "hükmün açıklanmasının geri bırakılmasına" karar verilmesi hükme bağlanmış, 191/9. maddesinde ise "Bu maddede aksine düzenleme bulunmayan hâllerde, 5271 sayılı CMK'nın kamu davasının açılmasının ertelenmesine ilişkin 171. maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231. maddesi hükümleri uygulanır." denmiştir.
+Dolayısı ile 5320 sayılı Kanun'un geçici 7/2. maddesine göre, 5237 sayılı Kanun'un 191. maddesinde tanımlanan "kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu veya uyarıcı madde kullanmak" suçu nedeniyle 28.06.2014 tarihinden önce açılmış ve derdest olan davalarda kovuşturma aşamasında, hakkında daha önce müstakil şekilde doğrudan tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, suçu sabit görüldüğü takdirde, 5271 sayılı CMK'nın 231 inci maddesindeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilmesi zorunlu olup, yasanın amir hükmü olduğu için sanığın önceki hükümlülükleri bu geçici maddenin uygulanmasına engel teşkil etmeyeceğinden, bu suç nedeniyle mahkûmiyete bağlı olmaksızın doğrudan tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, 6545 sayılı Kanun'un 68. maddesi ile değişik 5237 sayılı TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7/2. maddesi uyarınca, 191. madde hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına”, karar verilmesi gerektiğinin gözetilmemesi,
+Kanun'a aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, Tebliğname'ye aykırı olarak hükmün BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2025 tarihinde oy birliğiyle karar verildi.
