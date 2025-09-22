@@ -1,0 +1,28 @@
+1. Ceza Dairesi 2025/617 E. , 2025/6273 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/627 E., 2023/1095 K.
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Çine 1. Asliye Ceza Mahkemesinin, 21.01.2016 tarihli ve 2015/591 Esas, 2016/38 Karar sayılı kararının, sanık tarafından temyizi üzerine, Yargıtay 1. Ceza Dairesinin, 15.04.2021 tarihli ve 2021/392 Esas, 2021/6954 Karar sayılı ilâmı ile özetle; ''Sanığın yargılama konusu eyleminin, 5237 sayılı TCK’nin 86/2. maddesi kapsamında yer alan 'Basit Kasten Yaralama' suçuna ilişkin olduğu, bahse konu
+eylem yönünden öngörülen ceza miktarının 'dört aydan bir yıla kadar hapis veya adli para cezası'na ilişkin olduğu anlaşılmakla; 17/10/2019 tarih ve 7188 sayılı Kanun’un 24. maddesi ile yeniden düzenlenen 5271 sayılı CMK’nin 251/1. maddesine göre, 'Asliye ceza mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir.' şeklindeki hükme, 7188 sayılı Kanun’un 31. maddesinde yer alan geçici 5/1-d maddesi ile '01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz.' şeklinde sınırlama getirilmiş ise de Anayasa Mahkemesinin, 19/08/2020 tarih ve 31218 sayılı Resmi Gazete’de yayımlanan, 25/06/2020 tarihli, 2020/16 Esas ve 2020/33 Karar sayılı iptal kararı ile '...kovuşturma evresine geçilmiş...' ibaresine ilişkin esas incelemenin aynı bentte yer alan '...basit yargılama usulü...' yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verildiği, böylece 'kovuşturma evresine geçilmiş basit yargılama usulü uygulanabilecek dosyalar yönünden iptal kararı' verildiği anlaşılmakla; her ne kadar Anayasa Mahkemesi kararları geriye yürümez ise de CMK’de yapılan değişikliklerin derhal uygulanması ilkesi geçerli olsa da iptal kararının sonuçları itibariyle Maddi Ceza Hukukuna ilişkin olduğu, zira CMK’nin 251/3. maddesinde “Basit yargılama usulü uygulanan dosyalarda sonuç ceza dörtte bir oranında indirilir.' şeklindeki düzenleme gereği maddi ceza hukuku anlamında sanık lehine sonuç doğurmaya elverişli olduğundan, Avrupa İnsan Hakları Mahkemesi Büyük Dairesinin (Scoppola v İtalya (No: 3 – GC), No: 126/05, 22... ) kararında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin 'Kanunsuz ceza olmaz.' başlıklı 7. maddesi, Türkiye Cumhuriyeti Anayasası'nın 'Suç ve cezalara ilişkin esaslar' başlıklı 38. maddesi ile 5237 sayılı TCK'nin 7. ve 5271 sayılı CMK’nin 251. maddeleri uyarınca dosyanın 'Basit Yargılama Usulü' yönünden değerlendirilmesinde zorunluluk bulunması, ve Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması, nedenleriyle bozulmasına karar verilmiştir.
+
+2.Çine 1. Asliye Ceza Mahkemesinin, 22.11.2023 tarihli ve 2021/627 Esas, 2023/1095 Karar sayılı kararı ile sanık hakkında kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-a, 62, 53... . maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezasının mükerirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanığın temyiz sebepleri özetle; verilen kararın usul ve yasaya aykırı olması nedeniyle bozulması istemine ilişkindir.
+III. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, hükme esas alınan adlî raporun yeterli olduğu, eksik incelemenin bulunmadığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç vasfının doğru biçimde belirlendiği, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği anlaşıldığından, hükümde hukuka aykırılık bulunmamıştır.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle Çine 1. Asliye Ceza Mahkemesinin, 22.11.2023 tarihli ve 2021/627 Esas, 2023/1095 Karar sayılı kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanığın temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+22.09.2025 tarihinde karar verildi.
