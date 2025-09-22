@@ -1,0 +1,44 @@
+T.C.
+İSTANBUL
+19. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2025/206 Esas
+KARAR NO :2025/599
+
+DAVA:Tazminat (Rücuen Tazminat)
+DAVA TARİHİ:24/03/2025
+KARAR TARİHİ:22/09/2025
+
+Mahkememizde görülmekte olan Tazminat (Rücuen Tazminat) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; davalı sirket İle müvekkili idare arasında Kamu İhale Kanunu'na tabi ihalelere istinaden yapılan süzleşineler kapsamında davalı şirketle hizmet akdiyle bağlı olarak çalışan dava dışı ... tarafından ödenmeyen bir kısım işçilik alacağının tahsiline karar verilmesi talebiyle, idareye karşı dava açıldığını, yapılan yargılama neticesinde .... İş Mahkemesinin 18/01/2018 tarih ... sayılı kararı ile, davanın Kabulüne ve bahsi geçen tüm alacak kalemlerin idarece ödenmesine karar verildiğini, kesinleşen kararın dava dışı ... tarafından icraya konu edildiğini, .... İcra Minlürlüğünün 2021/... Esas sayılı dosyasında İdare hesaplarından 52.189,20 TL tahsil edildiğini, fazla tahsil edilen 9.554,92 TL'nin idareye iade edildiğini, sonuç olarak 42.634,28 TL'nin idare tarafından ödendiğini, .... İcra Dairesinin 2021/... Esas sayılı dosyasına idareye ödenen meblağın, dava dışı ...'ın davalı şirketin idareden aldığı ihale kapsamında çalışması neticesinde ödenmiş olduğundan, dosyaya idarece ödenen tüm bedelin davalı şirket tarafından ödenmesi gerektiğini bildirip, fazlaya ilişkin hakları saklı kalmak kaydıyla, toplam 42.634,28 TL'nin 22/11/2021 tarihinden itibaren işleyecek ticari avans faiziyle birlikte davalıdan tahsiline karar verilmesini, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
+CEVAP:
+Davalıya usulüne uygun tebligat çıkartılmış, ancak davaya herhangi bir cevap dilekçesi sunmamıştır.
+DELİLLER:
+.... İş Mahkemesine müzekkere yazılarak, ... esas sayılı dosyasının gönderilmesi istenilmiş ve yazı cevabı dosyamız arasına alınmıştır.
+.... İcra Dairesine müzekkere yazılarak, 2021/... esas sayılı dosyasının gönderilmesi istenilmiş ve yazı cevabı dosyamız arasına alınmıştır.
+GEREKÇE:
+Dava, dava dışı işçiye ödenen tazminatın alt işverene rücu talebine ilişkindir.
+İş Kanunu md. 2/6’ya göre, “Bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir. Bu ilişkide asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak bu Kanundan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerinden alt işveren ile birlikte sorumludur.”
+Asıl ve alt işveren, işçiye karşı İş Kanunu’ndan doğan yükümlülükler bakımından müteselsilen sorumludurlar. Bu müteselsil sorumlulukta işçilere, haklarının korunması adına bir güvence teminatı sağlamak amaçlanmıştır. Dolayısıyla asıl ve alt işverenin müteselsil sorumluluğu sadece işçiye karşı geçerlidir. Kendi aralarındaki hukuki ilişkide ise Türk Borçlar Kanunu’nun uygulanması gerekmekte olup, sözleşme hükümlerine göre uyuşmazlığın çözülmesi gerekir.
+TBK md. 167’ye göre, “Aksi kararlaştırılmadıkça veya borçlular arasındaki hukuki ilişkinin niteliğinden anlaşılmadıkça, borçlulardan her biri, alacaklıya yapılan ifadan, birbirlerine karşı eşit paylarla sorumludurlar.
+Kendisine düşen paydan fazla ifada bulunan borçlunun, ödediği fazla miktarı diğer borçlulardan isteme hakkı vardır. Bu durumda borçlu, her bir borçluya ancak payı oranında rücu edebilir.
+Borçlulardan birinden alınamayan miktarı, diğer borçlular eşit olarak üstlenmekle yükümlüdürler.” Bu düzenlemeden de anlaşıldığı gibi, taraflar kendi iç ilişkilerinde sorumluluğun kime ait olduğu hususunda irade serbestisi ilkesi kapsamında anlaşabilirler. Kanunun 167. maddesinin bu noktada emredici değil düzenleyici bir hüküm olarak yorumlanması gerekir.
+Asıl işverenin iş yerinde çalışan işçiler, farklı alt işverenler nezdinde çalışmış olabilir. Böyle bir durumda asıl işveren tarafından ödenen tazminat, farklı alt işverenlerin dönemlerini kapsıyorsa, herbir alt işveren kendi dönemiyle sınırlı olarak sorumludur. Başka bir ifadeyle asıl işveren, herbir alt işvereni o alt işverenin dönemiyle sınırlı olmak üzere sorumlu tutabilir.
+Yüksek mahkeme kararları uyarınca İş Kanunu’nun 112. maddesinde öngörülen düzenleme, işçiyi güvence altına almak amacıyla konulmuş bir hüküm olup, emredici nitelikte bir hüküm değildir. Söz konusu yasal düzenleme, asıl ve alt işverenler yönünden, dış ilişki itibariyle işçiye karşı geçerli olup, asıl ve alt işverenler arasındaki iç ilişkideki sorumluluğu ortadan kaldıran bir düzenleme değildir. Düzenlemede asıl işverenin, ödemiş olduğu kıdem tazminatı nedeniyle, alt işverenlere rücu hakkı bulunmadığına dair bir düzenleme bulunmadığı gibi hükmün aksi yönünde taraflar her zaman sözleşme düzenleyebilirler.
+Somut olayda dava dışı işçi ..., taraflar arasındaki sözleşme uyarınca Davacı ...’de çalışmıştır. Dava dışı işçinin işten ayrılması ile açtığı .... İş Mahkemesi’nin ... Esas sayılı dosyası ile işçilik alacaklarına hak kazanmıştır. Hükmedilen işçilik alacakları .... İcra Müdürlüğü’nün ... Esas sayılı dosyası ile takibe konulmuş ve Davacı ... 22/11/2021 tarihinde 52.189,20 TL ödeme yaparak dosyayı kapatmıştır. 27/03/2024 tarihinde fazla yapılan ödeme miktarı olan 9.554,92 TL icra müdürlüğü tarafından davacıya iade edilmiştir. Davacı ... işbu dava ile ödediği 42.634,28 TL’nin alt işveren şirket olan davalıya rücunu talep etmiştir.
+.... İş Mahkemesi’nin ... Esas sayılı dosyasının incelenmesinde, dava dışı işçinin yalnızca 26/04/2014-20/08/2015 tarihleri arasında doğan alacaklarını talep ettiği, bu dönemde dava dışı işçinin davalı şirket bünyesinde sigortalı olarak bulunduğu anlaşılmıştır. İş Mahkemesi’nda yapılan yargılamada alacakların alanında uzman bilirkişi tarafından hesaplanarak hüküm altına alındığı ve kararın kesinleştiği görülmüştür. Dolayısıyla mahkememizce yeni bir hesaplama yapılmasına gerek duyulmamıştır. İşçiye ödenen alacakların doğduğu dönemde, davalı şirket bünyesinde çalışması sebebiyle davalı şirketin davacı ile birlikte müteselsil sorumluluğu bulunmaktadır. Ancak sorumluluk miktarının tespiti için taraflar arasındaki sözleşmenin incelenmesi gerekir. Zira yukarıda açıklandığı üzere tarafların TBK md. 167 uyarınca sorumluluğu eşit miktardadır. Taraflar bu kuralın aksini kararlaştırabilirler. Bu doğrultuda dosya kapsamında bulunan ihale evrakları, teknik şartnameler ve sözleşmenin incelenmesinde işçilik alacaklarından yüklenicinin tek başına sorumlu olacağına dair bir madde görülmemiştir. Davacı vekilinin iddia ettiği Genel Şartname’nin 34/5. maddesi, yüklenicinin çalıştırdığı alt yüklenicinin işçilerine ilişkin olup, davacının sorumluluğunu ortadan kaldıran bir düzenleme değildir. Dolayısıyla taraflar arasında kanunun aksine özel bir anlaşma bulunmadığından, TBK md. 167 uyarınca dava dışı işçiye ödenen bedelden eşit oranda sorumlu oldukları kanaatine varılmıştır.
+Yukarıda açıklanan sebeplerle, davacının ödediği 42.634,28 TL’nin eşit oranda sorumluluk gereği yarısı olan 21.317,14 TL yönünden davanın kısmen kabulü ile aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda izah edilen gerekçeye istinaden;
+1-Davanın kısmen kabul kısmen reddine, 21.317,14 TL’nin 22/11/2021 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine,
+2-Harçlar kanunu gereğince kabul edilen değer üzerinden alınması gereken toplam 1.456,17-TL harçtan daha önceden ödenen toplam 728,09-TL harç düşüldükten sonra eksik kalan 728,08-TL harcın davalıdan alınarak hazineye irad kaydına,
+3-Davacı tarafından yapılan; 615,40-TL Başvuru Harcı, 728,09-TL Peşin/nisbi Harcı, olmak üzere toplam 1.343,49TL harcın davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yapılan; 840,00-TL Tebligat, Posta ve diğer masraflar, olmak üzere toplam 840,00-TL yargılama giderinin kabul red oranı dikkate alınarak 420,00-TL lik kısmanın davalıdan alınarak davacıya verilmesine, bakiye yargılama giderinin ise Davacı üzerinde bırakılmasına,
+5-Davacı kendisini vekil ile temsil ettirdiginden A.A.Ü.T (Madde-13) göre hesaplanan 21.317,14-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+6-Zorunlu arabuluculuk başvurusu nedeniyle devletçe karşılanacak 4.600,00 TL arabuluculuk ücretinin kabul ve red oranları dikkate alınarak, 2.300,00 TL'sinin davalıdan tahsili ile hazineye irat kaydına, 2.300,00 TL'sinin davacıdan tahsili ile hazineye irat kaydına,
+7-Artan Gider Avansının karar kesinleştiğinde ve talep halinde yatırana iadesine,
+Dair, miktar itibariyle istinaf sınırı altında kaldığından KESİN olmak üzere verilen karar açıkça okunup, usulen anlatıldı. 22/09/2025
+
+Katip ...
+
+Hakim ...
