@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2023/5897 E. , 2025/11844 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/180 E., 2023/982 K.
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Temyiz isteminin reddi, beraat
+TEBLİĞNAME GÖRÜŞÜ : Kısmî Ret, kısmî düşme
+
+Sanıklar hakkında kurulan hükümlerin yapılan ön incelemesi neticesinde temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. Sanık ... Hakkında Kurulan Beraat Hükmüne Yönelik Katılan Vekilinin İstinaf Başvurusunun Reddine İlişkin Karara Karşı Temyiz Başvurusunun Reddine Dair Ek Karar Yönünden Katılan Vekilinin Temyiz İsteminin İncelenmesinde:
+5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/2-g maddesinde yer verilen “On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile 5271 sayılı Kanun’un 286/3. maddesinde belirtilen suçlar ve aynı Kanun’un 296/1. maddesinin ilgili bölümünde yer alan; “… temyiz edilemeyecek bir hüküm temyiz edilmiş … ise … hükmü temyiz olunan bölge adliye veya ilk derece mahkemesi bir karar ile temyiz istemini reddeder.” şeklindeki hüküm birlikte değerlendirildiğinde, Ankara Bölge Adliye Mahkemesi 25. Ceza Dairesinin, 16.06.2023 tarihli ek kararında hukuka aykırılık görülmediğinden, katılan vekilinin temyiz isteminin, 5271 sayılı Kanun’un 296/2. maddesi uyarınca Tebliğname’ye uygun olarak oy birliğiyle REDDİ İLE EK KARARIN ONANMASINA,
+II. Sanıklar ... ve ... Haklarında Kurulan Beraat Hükümlerine Yönelik Katılan Vekilinin Temyiz İsteminin İncelenmesinde:
+Sanıkların üzerine atılı suçun 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 2 53... . maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdi edildiği, ancak uzlaşmanın sağlanamadığı, mahkemece dosyanın uzlaştırma bürosuna gönderilmesinden sonra ilk uzlaştırma teklifinin yapıldığı tarihten uzlaşmanın sonuçsuz kaldığı tarihe kadar 5271 sayılı Kanun'un 253/21 ve Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 34. maddeleri uyarınca zamanaşımı süresinin durduğu belirlenerek yapılan incelemede;
+Sanıklara yüklenen dolandırıcılık suçu yönünden, 5237 sayılı Türk Ceza Kanunu'nun 157. maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre, aynı Kanun'un 66/1-e ve 67/4. maddeleri gereği 12 yıllık olağanüstü dava zamanaşım süresinin öngörüldüğü ve suç tarihinden temyiz inceleme tarihine kadar bu sürenin gerçekleştiği belirlenmiştir.
+Açıklanan nedenle katılan vekilinin temyiz isteği yerinde görüldüğünden, hükümlerin, 5271 sayılı Kanun'un 302/2. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303/1-a maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davalarının 5271 sayılı Kanun'un 223/8. maddesi gereği gerçekleşen olağanüstü dava zamanaşımı nedeniyle, tebliğnameye uygun olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Eskişehir 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 25. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.09.2025 tarihinde karar verildi.
