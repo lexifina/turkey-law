@@ -1,0 +1,29 @@
+8. Ceza Dairesi 2024/15386 E. , 2025/6825 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/3912 E., 2023/4591 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında uyuşturucu madde ticareti yapma suçu yönünden kurulan hükmün yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı anlaşılmakla gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı
+... 15. Ağır Ceza Mahkemesinin, 30.10.2023 tarihli ve 2023/187 Esas, 2023/325 Karar sayılı kararı ile sanık hakkında uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188/3, 188/4-a, maddeleri uyarınca 15 yıl hapis cezası ve 45.000,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı
+... Bölge Adliye Mahkemesi 26. Ceza Dairesinin, 18.12.2023 tarihli ve 2023/3912 Esas, 2023/4591 Karar sayılı kararı ile ''Mahkemenin kararında usule ve esasa ilişkin herhangi bir hukuka aykırılığın bulunmadığı, delillerde ve işlemlerde herhangi bir eksiklik olmadığı, ispat bakımından değerlendirmenin yerinde olduğu, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, cezaların kanuni bağlamda uygulandığı anlaşıldığından, istinaf başvurusunda bulunan sanığın ile sanık müdafinin ileri sürdüğü nedenler yerinde görülmemiş olmakla, Ceza Muhakemesi Kanunu'nun 280/1-a maddesi uyarınca istinaf başvurusunun esastan reddine'' karar verilmiştir.
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık ve Müdafinin Temyiz İstemi
+Delillerin hatalı değerlendirildiğine, yeterli ve somut delil bulunmadığına, adil yargılanma hakkının ihlal edildiğine, suçun unsurlarının oluşmadığına, etkin pişmanlık ile takdiri indirim hükümlerinin uygulanması gerektiğine, tahliye kararı verilmesine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Dava dosyası kapsamına göre, 31.12.2022 tarihinde durumundan şüphelenilerek kaba üst araması yapılacağı esnada sanığın kaçmaya başladığı ve bu esnada yere çorap attığı, sanığın yakalanması sonrası atmış olduğu çorabın incelenmesinde içinden ayrı ayrı paketlenmiş halde 20 adet eroin maddesi ile 6 adet yeşil reçete ile satışının mümkün olduğu hapların bulunarak muhafaza altına alındığı iddiasına ilişkin olarak;
+1.Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, olay tutanağı, uzmanlık raporu, tutanak mümziilerinin tanık sıfatıyla alınan ifadeleri ile dava dosyası kapsamındaki tüm deliller birlikte değerlendirildiğinde suçun vasfına, sübutuna, delillerin hukuka uygun olarak toplandığına ilişkin takdirlerinde bir isabetsizlik bulunmadığı, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımların yasal bağlamda ve gerekçesi gösterilerek belirlendiği, adil yargılanma hakkının ihlal edilmediği, etkin pişmanlık hükümlerinin uygulama koşullarının oluşmadığı, dosya kapsamıyla örtüşen gerekçelerle takdiri indirim hükmünün uygulama dışı bırakılmasının isabetli olduğu, sanığın uyuşturucu madde ticareti yaptığına dair kabulde bir isabetsizlik bulunmadığı tespit edilmekle, sanık ve müdafinin temyiz istemleri yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda düzeltme nedeni dışında hukuka aykırılık bulunmamıştır.
+2.... Cumhuriyet Başsavcılığı Adli Emanet Memurluğu'nun 2023/6204 sırasında kayıtlı ... numaralı bulgu poşeti içinde olduğu bildirilen muhtelif sayıda kilitli poşet parçalarının 5237 Sayılı Kanun'un 54. maddesinin birinci fıkrası uyarınca müsaderesi yerine sadece müsaderesine karar verilmesinin hukuka aykırı olduğu değerlendirilmiş; ancak bu hususun Yargıtay tarafından düzeltilmesi mümkün görülmüştür.
+3.Hüküm fıkrasının 2. maddesinin 9. fıkrasında ''Taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmının tamamının bir defada tahsil edileceğine'' karar verildikten sonra, kararda ödenmeyen adli para cezasının hapse "çevrileceği" ihtarı yerine "çevrilebileceğinin sanığa ihtarına" karar verilerek 5237 Sayılı Türk Ceza Kanunu'nun 52/4-son maddesine aykırı davranılmasının hukuka aykırı olduğu değerlendirilmiş, bu hususun Yargıtay tarafından düzeltilmesi mümkün görülmüştür.
+
+III. KARAR
+Gerekçe bölümünün (2) ve (3). maddelerinde açıklanan nedenlerle ... Bölge Adliye Mahkemesi 26. Ceza Dairesinin, 18.12.2023 tarihli ve 2023/3912 Esas, 2023/4591 Karar sayılı kararı sayılı kararının, 5271 sayılı Kanun’un 302/2-4. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden ve aynı Kanun’un 303/1. maddesi uyarınca İlk Derece Mahkemesi hükmünün; 2. maddesinin 9. fıkrasından "hapse çevrilebileceğinin" ibaresi çıkartılarak yerine "hapis cezasına çevrileceğinin ihtarına" ibaresinin eklenmesi, 2. maddesinin 17. Fıkrasına "... Türk Ceza Kanunu'nun 54/1. maddesi uyarınca müsaderesine" ibaresinin eklenmesi suretiyle Tebliğname’ye kısmen uygun olarak oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca ... 15. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 26. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.09.2025 tarihinde karar verildi.
