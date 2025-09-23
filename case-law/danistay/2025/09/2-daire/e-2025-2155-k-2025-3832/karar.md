@@ -1,0 +1,14 @@
+Danıştay 2. Daire Başkanlığı 2025/2155 E. , 2025/3832 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2025/2155
+Karar No : 2025/3832
+
+YETKİLİ YARGI YERİNİN BELİRLENMESİ KARARI
+
+Davacı ... vekili Av. ... tarafından; Ağrı İl Jandarma Komutanlığı bünyesinde sözleşmeli jandarma astsubay olarak görev yapan müvekkilinin, 2025 yılı sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş mülakat sınavına katılmak için yaptığı başvurunun reddine ilişkin işlemin iptali istemiyle İçişleri Bakanlığına karşı açılan davada; Ağrı İdare Mahkemesince; sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş işlemi ve bu süreçteki değerlendirmelerin Jandarma Genel Komutanlığı tarafından tesis edildiği, uyuşmazlığın görevde yükselme olarak değerlendirilmeyecek işlemden kaynaklandığı ve 2577 sayılı Kanun veya diğer ilgili kanunlarda düzenlenen özel yetki hallerine girmediği anlaşıldığından, davanın görüm ve çözümünde, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesi uyarınca işlemi tesis eden Jandarma Genel Komutanlığının bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili olduğu yolunda verilen 19/03/2025 günlü, E:2025/577, K:2025/382 sayılı karar ile Ankara 11. İdare Mahkemesince; uyuşmazlığın çözümünde, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrası uyarınca davacının görev yaptığı yer olan Ağrı ilinin idari yargı yetkisi yönünden bağlı bulunduğu idare mahkemesi olan Ağrı İdare Mahkemesi yetkili olduğu yolunda verilen 25/04/2025 günlü, E:2025/605, K:2025/610 sayılı karar üzerine ortaya çıkan yetki uyuşmazlığına ilişkin dosya 2577 sayılı Kanun'un 43/1-b maddesi uyarınca incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 33. maddesinin 3. fıkrasında; "Kamu görevlilerinin görevle ilişkisinin kesilmesi sonucunu doğurmayan disiplin cezaları ile ilerleme, yükselme, sicil, intibak ve diğer özlük ve parasal hakları ve mahalli idarelerin organları ile bu organların üyelerinin geçici bir tedbir olarak görevden uzaklaştırılmalarıyla ilgili davalarda yetkili mahkeme ilgilinin görevli bulunduğu yer idare mahkemesidir." hükmüne yer verildiği görülmektedir.
+Dosyanın incelenmesinden, Ağrı İl Jandarma Komutanlığı bünyesinde sözleşmeli jandarma astsubay olarak görev yapan davacının, 2025 yılı sözleşmeli astsubaylıktan muvazzaf astsubaylığa geçiş mülakat sınavına katılmak için yaptığı başvurunun reddi üzerine açılan davaya konu uyuşmazlığın çözümünde, 2577 sayılı Kanun'un 33. maddesinin 3. fıkrası uyarınca davacının görev yaptığı yer olan Ağrı ilinin idari yargı yetkisi yönünden bağlı bulunduğu idare mahkemesi olan Aağrı İdare Mahkemesi yetkili bulunmaktadır.
+Açıklanan nedenlerle; dava dosyasının, davanın görüm ve çözümünde yetkili olduğu belirlenen Ağrı İdare Mahkemesine gönderilmesine, kararın Ankara 11. İdare Mahkemesine ve taraflara bildirilmesine, 23/09/2025 tarihinde oybirliğiyle karar verildi.
