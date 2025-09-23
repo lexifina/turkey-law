@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2023/11394 E. , 2025/16140 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/1845 E., 2021/1763 K.
+SUÇ : İş yeri dokunulmazlığının ihlâli
+HÜKÜM : Beraat kararı verilmek suretiyle düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin 08.07.2021 tarihli ve 2020/1845 Esas, 2021/1763 Karar sayılı kararının katılan vekili tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+İlk derece mahkemesince sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan 5237 sayılı Türk Ceza Kanunu'nun 116/2 ve 62. maddeleri uyarınca 5 ay hapis cezasına hükmedildiği, sanığın istinaf talebi üzerine .. Bölge Adliye Mahkemesi 4. Ceza Dairesince ilk derece mahkemesinin mahkûmiyet hükmü kaldırılarak, sanığın iş yeri dokunulmazlığının ihlâli suçundan beraatine karar verildiği anlaşılmakla; ilk derece mahkemesince hükmolunan cezanın miktar ve türü gözetildiğinde 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-d. maddesi uyarınca, "İlk defa bölge adliye mahkemesince verilen ve aynı Kanun’un 272/3. maddesi kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dahil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü Bölge Adliye Mahkemesi kararları"nın temyizi mümkün olmadığı ve incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alınarak katılan vekilinin temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye aykırı olarak REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ayvalık 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise .. Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.09.2025 tarihinde oy birliğiyle karar verildi.
