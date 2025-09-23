@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/11976 E. , 2025/16257 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/75 E., 2022/30 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 07.01.2022 tarihli ve 2022/75 Esas, 2022/30 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+1. 7201 sayılı Tebligat Kanunu’nun 11. maddesi uyarınca vekil vasıtası ile takip edilen işlerde tebligatın vekile yapılması gerektiği belirtilmiş ise de Yargıtay Ceza Genel Kurulunun, 24.02.2022 tarih, 2019/573 Esas, 2022/119 Karar sayılı ilamında da bahsedildiği üzere; 7201 sayılı Kanun’un 11. maddesinde yapılan değişikliğe ilişkin (...Ancak, 5271 sayılı Ceza Muhakemesi Kanunu'nun, kararların sanıklara tebliğ edilmelerine ilişkin hükümleri saklıdır) gerekçede ortaya konan sakıncalı hâlin gerçekleşmiş olması nedeniyle, hakkında mahkumiyet hükmü kurulan sanık ...'ın yokluğunda verilen kararın usulüne uygun şekilde (sanığın ceza infaz kurumunda olması halinde cezaevinde karar içeriği kendisine okunup/anlatılmak ve 5271 sayılı CMK'nın 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği belirtilmek suretiyle tebliği, aksi halde son ifadesinde bildirdiği bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) sanığa da tebliğinin gerektiği;
+2. İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin temyize konu 07.01.2022 tarihli kararında 5271 sayılı CMK'nın 295/1. maddesi uyarınca "7 günlük yasal süre içinde ek gerekçeli temyiz dilekçesi sunulmadığı takdirde temyiz talebinin reddedileceğine ilişkin" ihtaratı ile tebliğ edilmesi zorunluluğuna uyulmaması ve sanık müdafiinin temyiz dilekçesinin gerekçe içermemesi nedeniyle, sanık müdafiine de usulüne uygun şekilde yeniden karar tebliğinin gerektiği,
+Anlaşıldığından, gerekçeli kararın sanığa ve müdafiine, usulüne uygun şekilde, 5271 sayılı CMK'nın 295/1 maddesinde düzenlenen ihtarı ile tebliğ edilerek, tebliğ belgeleri ve sunulması halinde temyiz dilekçeleri de eklenerek ve ek Tebliğname düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.09.2025 tarihinde oy birliğiyle karar verildi.
