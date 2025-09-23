@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2023/9032 E. , 2025/9498 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/844 Esas, 2022/2191 Karar
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge Adliye Mahkemesince verilen hükümlerin temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+İncelemeye konu Bölge Adliye Mahkemesi kararında İlk Derece Mahkemesince sanıklar hakkında ihaleye fesat karıştırma suçundan verilen beraat hükümlerine yönelik istinaf başvurusunun esastan reddi kararına karşı temyiz kanun yolunun açık olduğu bildirilmiş ise de; anılan suçun, suç tarihinde yürürlükte bulunan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 235. maddesinde öngörülen cezasının üst sınırının 12 yıl hapis olarak belirlenmesi ancak İlk Derece ve Bölge Adliye Mahkemesince verilen karar tarihleri itibarıyla 6459 sayılı Kanun ile değişik 5237 sayılı Kanun'un 235. maddesinde öngörülen cezanın üst sınırının 7 yıl hapis cezası olarak öngörülmesi, verilen kararın tabi olduğu kanun yolunun belirlenmesine ilişkin kuralların usul hükmü niteliğinde olup aksi kanunda açıkça düzenlenmiş bulunmadıkça hemen ve derhal uygulanma ilkesine tabi olması karşısında, temyiz incelemesine konu karar tarihinde ihaleye fesat karıştırma suçunun 5237 sayılı Kanun'un 235/1. maddesinde öngörülen cezasının üst sınırının on yıldan az olması, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/2-g maddesinde yer verilen; "On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararları"n temyiz incelemesine tabi olmadığına ilişkin düzenleme ile ihaleye fesat karıştırma suçunun, aynı Kanun'un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, bu suç yönünden İlk Derece Mahkemesince verilen beraat hükümlerine yönelik istinaf başvurusunun esastan reddi kararının kesin nitelikte olduğu anlaşıldığından, katılan vekilinin temyiz isteminin, 5271 sayılı Kanun'un 298/1. maddesi uyarınca, Tebliğname’ye aykırı olarak, oy birliğiyle REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi gereğince Adıyaman 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.09.2025 tarihinde karar verildi.
