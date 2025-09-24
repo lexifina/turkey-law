@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2025/2459",
+  "karar_no": "2025/3334",
+  "decision_date": "2025-09-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1168197100",
+  "source_id": "1168197100",
+  "source_sha256": "6ea0055a1b183fd23b44aa248febc060504960f625d7070caccf612581f9cb89",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1168197100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
