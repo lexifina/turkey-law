@@ -1,0 +1,41 @@
+4. Hukuk Dairesi 2024/5313 E. , 2025/13010 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+SAYISI: 2024/ 84... /87 Karar
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI: 2024/İHK-2905
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI: K-2023/353155
+
+İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 21.09.2020 tarihinde karıştığı çift taraflı trafik kazasında, motosiklet sürücüsü olan müvekkilinin yaralandığını, sürekli ve geçici iş göremezliğe uğradığını açıklayarak fazlaya dair hakları saklı kalmak kaydıyla 15.100,00 TL tazminat ile 2.500,00 TL rapor ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; usule uygun başvuru bulunmadığını, maluliyet raporunu kabul etmediklerini, kusur oranının tespit edilmesi gerektiğini, TRH 2010 Yaşam Tablosu ve %1.65 teknik faiz kullanılarak hesap yapılması gerektiğini ve vekalet ücretinin 1/5 olarak kabul edilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile hakem heyeti bilirkişileri tarafından düzenlenen 16.09.2023 tarihli heyet raporunda davacıda maluliyet bulunmadığının tespit edilmesi ve Hatay ilinde yaşayan davacının ... Üniversitesinden aldığı raporun bu nedenle yönetmeliğe aykırı olduğu gerekçesiyle davanın reddine karar verilmiştir.
+
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacı vekilinin itirazının reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; sunmuş oldukları maluliyet raporunun usule uygun olduğunu, dosyada bulunan maluliyet raporları arasındaki çelişkinin giderilmesi yönünde yeni bir rapor alınmadan esasa ilişkin değerlendirme yapılmasının ve davanın reddine karar verilmesinin hatalı olduğunu belirterek kararın bozulmasını talep etmiştir.
+
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalıya ZMSS poliçesi ile sigortalı bulunan aracın karıştığı trafik kazası sonucu yaralanan davacı sürücünün maddi tazminat talebine ilişkindir.
+
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının usulüne uygun şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise kaza tarihi 11.10.2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013-01.06.2015 tarihleri arası Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015-20.02.2019 tarihleri arası Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik, 20.02.2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+
+Somut olayda, davacıda el bileği, sağ tibia ve sol fibula kırığı nedeni ile oluşan maluliyet oranının tespitine yönelik olarak 02.06.2022 tarihli ... Üniversitesi tarafından Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri esas alınarak düzenlenen rapor bulunmakta olup, bu rapora göre davacıda %18,7 oranında maluliyet olduğu belirlenmiş ve Uyuşmazlık Hakem Heyetince Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri esas alınarak düzenlendiği belirtilen ve davacının engellilik oranının %0 olduğunu bildiren 16.09.2023 tarihli rapor esas alınarak karar verilmiş ise de; dosyada bulunan maluliyet raporları arasında çelişki bulunmaktadır.
+
+Buna göre, İtiraz Hakem Heyetince kaza tarihi itibari ile yürürlükteki Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri uyarınca davacının ikametgahına en yakın üniversite hastanesinden, davacının güncel film ve grafileri de çekilmek suretiyle, uzman hekimlerin bulunduğu üç kişilik heyetten; davacının muayenesi yapılarak, usulüne uygun, denetime ve karar vermeye elverişli olacak şekilde davacının maluliyet derecesi ve oranının belirlenmesi amacıyla, önceki raporların da irdelenerek çelişki de giderilmek suretiyle yeni bir rapor alınıp hasıl olacak sonuca göre, temyiz eden davalı lehine usuli kazanılmış haklar da gözetilmek suretiyle karar verilmek üzere kararın bozulmasına karar vermek gerekmiştir.
+
+VI. KARAR
+Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davacıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+24.09.2025 tarihinde oy birliğiyle karar verildi.
