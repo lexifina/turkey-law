@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2023/12471 E. , 2025/16340 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/749 E., 2021/2931 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 18.10.2021 tarihli ve 2021/749 Esas, 2022/2931 Karar sayılı kararının sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Her ne kadar 7201 sayılı Tebligat Kanunu’nun 11. maddesi uyarınca vekil vasıtası ile takip edilen işlerde tebligatın vekile yapılması gerektiği belirtilmiş ise de Yargıtay Ceza Genel Kurulunun 24.02.2022 tarih, 2019/573 Esas, 2022/119 Karar sayılı ilâmında da bahsedildiği üzere; 7201 sayılı Kanun’un 11. maddesinde yapılan değişikliğe ilişkin (...Ancak, 5271 sayılı Ceza Muhakemesi Kanunu'nun, kararların sanıklara tebliğ edilmelerine ilişkin hükümleri saklıdır) gerekçede ortaya konan sakıncalı hâlin gerçekleşmiş olması nedeniyle, hakkında mahkûmiyet hükmü kurulan sanık ...'ın yokluğunda verilen kararın usulüne uygun şekilde sanık ...'a (Ceza infaz kurumunda olması hâlinde cezaevinde karar içeriği kendisine okunup/anlatılmak ve Ceza Muhakemesi Kanunu'nun 263. maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği belirtilmek suretiyle tebliği, aksi hâlde son ifadesinde bildirdiği bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması hâlinde güncel MERNİS adresine tebliğ yapılmak; ayrıca "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takirde temyiz isteminin reddolunacağı" ihtarına da yer verilmek suretiyle) tebliğ edilerek, tebliğ belgesi ve sunulması hâlinde temyiz dilekçesi de eklenerek ve ek Tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.09.2025 tarihinde oy birliğiyle karar verildi.
