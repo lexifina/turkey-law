@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/26163 E. , 2025/12107 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2018/411 E., 2019/304 K.
+SUÇLAR : Nitelikli dolandırıcılık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma, düşme
+
+Yapılan ön incelemesi neticesinde; sanıklar hakkında bozma üzerine kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, bozma kararı sonrasında yapılan yargılamada verilecek hükmün yine Yargıtay temyiz incelemesine tabi olacağı ve temyiz süresinin bir hafta olduğu gözetilmeden, mahkemenin bozma sonrası verdiği hükme yönelik 15 gün temyiz süresi belirleyerek sanık ...'a tebliğ edilmesinde, kanun yolu başvuru süresi bakımından sanığın yanıltıldığı ve 15 gün içinde sanık müdafiinin dilekçesini verdiği anlaşılmakla,temyiz isteminin süresinde kabulü gerektiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+A.Nitelikli Dolandırıcılık Suçundan Kurulan Hükümlere Yönelik Sanıklar ... ve ...'ın Temyizleri Yönünden
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, sanıkların temyiz nedenleri yerinde görülmediğinden hükümlerin, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+B. Suç Eşyasının Satın Alınması Veya Kabul Edilmesi Suçundan Kurulan Hükme Yönelik Sanık ... Müdafiinin, Nitelikli Dolandırıcılık Suçundan Kurulan Hükme Yönelik Sanık ...'ın Temyizleri Yönünden
+Sanık ...'a yüklenen "suç eşyasının satın alınması veya kabul edilmesi" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 25.02.2008 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla sanık müdafiinin temyiz nedenleri yerinde görüldüğünden; sanık ...'ın UYAP aracılığıyla MERNİS üzerinden ulaşılan nüfus kaydına göre hükümden sonra 03.03.2020 tarihinde öldüğü anlaşılmakla, kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesinde zorunluluk bulunduğu, bu itibarla sanığın temyiz nedenleri yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık ... hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle, sanık ... hakkındaki kamu davasının ölüm nedeniyle 5271 sayılı CMK'nın 223/8. maddesi uyarınca Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜŞMESİNE, 24.09.2025 tarihinde karar verildi.
