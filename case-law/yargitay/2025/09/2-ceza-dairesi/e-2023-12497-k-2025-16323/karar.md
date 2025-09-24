@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/12497 E. , 2025/16323 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/978 E., 2021/2412 K.
+SUÇ : Hırsızlık
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı, sanık müdafiinin hükmü sadece beraat eden sanık lehine vekalet ücretine hükmedilmesi gerektiğine yönelik olduğu yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin "beraat eden sanık lehine vekalet ücretine hükmedilmesi gerektiğine " yönelik olduğu belirlenerek yapılan incelemede;
+Avukatlık Asgari Ücret Tarifesinin 14. maddesinin 4. fıkrası uyarınca, beraat eden sanık lehine maktu vekâlet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün, 5271 sayılı Kanun’un 302/2. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden ve anılan hukuka aykırılığın aynı Kanun'un 303/1-f maddesi gereğince düzeltilmesi mümkün olduğundan; “Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 4.080,00 TL maktu vekalet ücretinin Hazineden alınarak sanığa ödenmesine” cümlesinin eklenmesine karar verilmek suretiyle 5271 sayılı CMK'nın 302/1. maddesi uyarınca usul ve yasaya uygun bulunan Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Bursa 32. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.09.2025 tarihinde oy birliğiyle karar verildi.
