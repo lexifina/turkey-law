@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2025/5998 E. , 2025/5599 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı ile davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İstanbul Anadolu 11. İcra Hukuk Mahkemesinin 28.11.2024 tarih ve 2024/522 Esas-2024/915 Karar sayılı kararına karşı davacı ile davalılardan ... tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 22.04.2025 tarih ve 2025/427 Esas-2025/844 Karar  sayılı kararı ile; davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddine, davalı ...'un istinaf başvurusunun ise hukuki yarar yokluğundan reddine karar verildiği, bu karara karşı davacı ile davalılardan ... tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 06.09.2025 havale tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak davadan ve temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nın 20/09/1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ :
+Davacı vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, bu aşamada davalının temyiz isteminin incelenmesine yer olmadığına, 25.09.2025 tarihinde oybirliğiyle karar verildi.
