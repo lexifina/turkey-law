@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2025/3589 E. , 2025/5630 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Konya 4. İcra Hukuk Mahkemesinin 12.12.2024 tarih ve 2024/273 E. - 2024/539 K. sayılı kararına karşı taraflarca istinaf yoluna başvurulduğu, Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 14.04.2025 tarih ve 2025/400 E. - 2025/440 K. sayılı istinaf başvurusunun esastan reddi kararına karşı şikayetçi borçlu tarafından temyiz yoluna başvurulduktan sonra, borçlu vekilinin vekaletnamesindeki davadan veya kanun yollarından feragat etme yetkisine dayanarak 30.07.2025 havale tarihli dilekçesi ile hem davadan hem de temyizden feragat ettiği tespit edilmiştir.
+Şikayetçi borçlu vekilinin 30.7.2025 havale tarihli davadan ve temyizden feragatı dikkate alınarak, HGK'nın 20.09.1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Şikayetçi borçlu vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 25.09.2025 gününde oy birliğiyle karar verildi.
