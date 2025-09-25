@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2025/3950 E. , 2025/6988 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1054 E., 2023/847 K.
+SUÇLAR : Uyuşturucu madde ticareti yapma
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanıklar hakkında hükme esas alınan 5271 sayılı Kanun'un 1 35... . maddelerinde düzenlenen "İletişimin tespiti, dinlenmesi ve kayda alınması" ile "Teknik araçlarla izleme" şeklindeki koruma tedbirlerine ilişkin iletişimin tespiti çözüm tutanakları ve görüntü izleme tutanaklarının aslı veya onaylı örneklerinin getirtilerek denetime imkan verecek şekilde dosya içerisinde bulundurulması gerekirken eksik inceleme ile hüküm kurulması, ayrıca hükme esas alınan 13 adet olaya ilişkin fiziki takip tutanaklarının dosya içerisinde bulundukları ancak haklarında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yürütülen ve tanık olarak dinlenen ..., ..., ......, ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'nin yakalanmasına ilişkin olay tutanakları ve bu kişilerde ele geçirildiği belirtilen maddelere ilişkin ekspertiz raporlarının dosya içerisinde onaysız fotokopi şeklinde bulundukları ve ... Bölge Adliye Mahkemesinin 30.06.2022 tarihli, 2022/1103 Esas ve 2022/1245 Karar sayılı bozma ilamının 8 nolu bendine konu edinen bahsi geçen evrakların Mahkemece, ... Cumhuriyet Başsavcılığından ve Mahkemelerinden temini için yazılan müzekkereler uyarınca dosya arasına alınmaları sağlanmış ise de; dosya içerisine alınan suça konu evraklardan fiziki takip tutanakları hariç tümünün onaysız suret oldukları ve Ulusal Yargı Ağı Projesi (UYAP) sisteminde de taralı olarak bulunmadıkları anlaşılmakla, bahsi geçen eksik belgelerin aslı veya onaylı suretlerinin denetime olanak verecek şekilde dosya içerisine konulmasından sonra Dairemize iade edilmek üzere esası incelenmeyen dosyanın mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2025 tarihinde oy birliğiyle karar verildi.
