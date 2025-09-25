@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2024/16424 E. , 2025/16613 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/2112 E., 2024/2085 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine verilen kararın, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, ''sanığın hırsızlık suçuna yardım ettiğine dair dosyada delil bulunmadığından beraatine karar verilmesine, aksi halde sanık hakkında lehe hükümlerin uygulanması gerektiğine'' yönelik olduğu belirlenerek yapılan incelemede;
+Yargıtay Ceza Genel Kurulu'nun 2023/1-15 Esas, 2023/169 Karar sayılı kararında "... İstinaf Mahkemesi Ceza Dairesinin CMK’nın 280/2. maddesine göre İlk Derece Mahkemesi hükmünü kaldırarak kurduğu yeni hükmün temyiz edilmesi üzerine Özel Dairece bozulmasından sonra bozma üzerine Bölge Adliye Mahkemesi Ceza Dairesince yeniden hüküm kurulurken tekrar CMK’nın 280/2. fıkrası uyarınca İlk Derece Mahkemesi hükmünün kaldırılmasına yeniden karar verilmesi gerekli olmadığı.." açıkça hüküm altına alınmış olması karşısında; Tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanığın mahkûmiyetine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN Tebliğname'ye aykırı olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Antalya 22. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2025 tarihinde oy birliğiyle karar verildi.
