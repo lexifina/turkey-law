@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/9982 E. , 2025/16630 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2025/1763 E., 2025/1323 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Hükmen tutuklu sanık hakkında 13.11.2024 tarihli duruşma ile sanığın tutukluluk halinin devamına karar verildiği halde; hükmün verildiği son oturumda tutukluluğun devamı veya tahliye konusunda bir karar verilmemiş ise de; bu hususun tutanağa geçirilmesinin unutulduğu kabul edilerek yapılan incelemede;
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin ''verilen kararın eksik incelemeyle yeterince araştırma yapılmaksızın karar verildiğinden hukuka ve hakkaniyete aykırı olduğuna, olayın gerçekleştiği zaman diliminin açığa kavuşturulmadan, çelişki giderilmeden karar verilmiş olmasının hukuka aykırı olduğuna, kararın bozulması gerektiğine'' ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan .. Bölge Adliye Mahkemesi 29. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca .. 14. Asliye Ceza Mahkemesine Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 29.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2025 tarihinde oy birliğiyle karar verildi.
