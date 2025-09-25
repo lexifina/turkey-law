@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2025/4178 E. , 2025/3867 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2021/178 E., 2024/105 K.
+
+Erzurum 3. Asliye Hukuk Mahkemesinin 15.12.2024 tarih ve 2021/178 Esas 2024/105 Karar sayılı kararı, davalı ... Konut Yapı Koop. Mim. Müh. İnş. Taah. Tic. San. Ltd. Şti. kayyımı tarafından bir harç ya da masraf yatırılmaksızın temyiz edilmiş ve adli yardım talebinde bulunulmuştur.
+Yapılan inceleme sonucunda; Dairemizin 05.05.2025tarih, 2025/223 Esas 2025/2402 Karar sayılı kararı ile yasaya uygun bulunmaması nedeniyle adli yardım talebinin reddine karar verilmiş, verilen bu kararın adli yardım talep eden davalı Şirket kayyımına 12.08.2025 tarihinde tebliğinden sonra bu kez 13.08.2025 havale tarihli dilekçe ile karara itiraz edilmiştir.
+30.04.2013 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6459 sayılı İnsan Hakları ve İfade Özgürlüğü Bağlamında Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 23. maddesi ile değişik 6100 sayılı HMK'nın 337/2. maddesinde; "Adli yardım talebinin reddine ilişkin kararlara karşı, tebliğinden itibaren bir hafta içinde kararı veren mahkemeye dilekçe vermek suretiyle itiraz edilebilir. Kararına itiraz edilen mahkeme, itirazı incelemesi için dosyayı o yerde adli yardım talebi yapılan hukuk mahkemesinin birden fazla dairesinin bulunması halinde, numara olarak kendisini izleyen daireye, son numaralı daire için birinci daireye, o yerde adli yardım talebi yapılan hukuk mahkemesinin tek dairesi bulunması halinde ise aynı işlere bakmakla görevli en yakın mahkemeye gönderir. İtiraz incelemesi neticesinde verilen karar kesindir. Adli yardım talebi reddedilirse, ödeme gücünden sonradan gerçekleşen ciddi bir azalmaya dayanılarak tekrar talepte bulunulabilir." hükmü bulunmaktadır.
+HMK'nın 337/2 hükmü uyarınca davalı ... Konut Yapı Koop. Mim. Müh. İnş. Taah. Tic. San. Ltd. Şti.'nin itirazını incelemekle Yargıtay 8. Hukuk Dairesi görevli olduğundan davalının itirazının karara bağlanarak Dairemize iade edilmek üzere dosyanın Yargıtay 8. Hukuk Dairesine GÖNDERİLMESİNE,
+25.09.2025 tarihinde oy birliğiyle karar verildi.
