@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2022/12672 E. , 2025/7099 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ceza Dairesi
+KARAR TARİHİ : 24.06.2021
+SAYISI : 2020/1370 E., 2021/942 K.
+
+Bölge Adliye Mahkemesince verilen karar temyiz edilmekle dosya incelendi, gereği düşünüldü:
+Sanığın, Ulusal Yargı Ağı Bilişim Sisteminden temin edilen güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 22.05.2024 tarihinde vefat ettiği anlaşıldığından, sanık hakkında açılan kamu davasının 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 64/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 223/8. maddeleri uyarınca düşmesine karar verilmesinde zorunluluk bulunması bozmayı gerektirmekle, temyiz istemi bu itibarla yerinde görüldüğünden, Bölge Adliye Mahkemesinin kararının 5271 sayılı Kanun'un 302/2. maddesi gereğince BOZULMASINA, bu husus yeniden yargılamayı gerektirmeyip aynı Kanun'un 303. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ankara 31. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 27. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.09.2025 tarihinde karar verildi.
