@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2025/8799 E. , 2025/16796 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/783 E., 2019/1119 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İlk Derece Mahkemesi kararları kaldırılarak yeni hükümler tesisi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I. Sanık ...'ün hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' şeklinde düzenlendiği de gözetilerek hırsızlık suçundan verilen karar temyiz edilirken herhangi bir gerekçe gösterilmediğinden sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+
+II. Sanık ...'ün hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, sabıkasız oluşu da değerlendirilerek hakkında beraat kararı verilmesi gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanığın aşamalarda alınan savunmalarında, katılanın iş yerinde bir süre çalıştığını, alacağı olduğunu ve kendisine ödenmemesi sebebi ile alacağına karşılık olarak, katılanın bilgisi dahilinde bahse konu makineyi aldığını beyan etmekle, savunmaları doğrultusunda sanığın katılanın inşaatında çalışıp çalışmadığının araştırılarak, katılandan alacağı olup olmadığı hususu tespit edilip sonucuna göre eylemin 5237 sayılı Türk Ceza Kanunu'nun 144/1-b maddesinde düzenlenen suçu oluşturup oluşturmayacağı hususunun değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 5271 sayılı Kanun'un 307/5. maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, bozma nedeninin temyiz istemi reddedilen diğer sanık ...'e de sirayetine, dava dosyasının aynı Kanun'un 304/2. maddesi uyarınca Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.09.2025 tarihinde oy birliğiyle karar verildi.
