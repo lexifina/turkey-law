@@ -1,0 +1,23 @@
+12. Ceza Dairesi 2024/2406 E. , 2025/6811 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2023/321 E., 2024/17 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Kısmen kabul
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Dairemizce verilen bozma kararı üzerine İlk Derece Mahkemesi tarafından verilen kararın; davacı vekili ve katılma yoluyla davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 6100 sayılı HMK'nın 361/1. ve 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı, tutukluluk ve uzun yargılama nedeniyle 50.000,00 TL maddi ve 250.000,00 TL manevi tazminatın gözaltına alınma tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ile 8.470,41 TL maddi, 10.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince maddi tazminat miktarının 5.059,85 TL'ye indirilmesi ve vekalet ücretinin 1.807,18 TL olarak belirlenmesi suretiyle davacı vekilinin ve davalı vekilinin düzeltilerek istinaf başvurusunun esastan reddine karar verilmiş, Dairemizce maddi tazminatın son maaş üzerinden hesaplanması gerektiği ve eksik manevi tazminata hükmolunduğu gerekçesi ile kararın bozulması üzerine İlk Derece Mahkemesince 8.470,41 TL maddi, 20.000.00 TL manevi tazminatın gözaltına alınma tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş, Yargıtay Cumhuriyet Başsavcılığınca temyiz isteminin reddine karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davalı vekilinin temyiz sebepleri; hükmedilen tazminatın fahiş olduğuna, faiz başlangıcının hatalı olduğuna, davanın reddedilen kısmı bakımından davalı lehine vekalet ücretine hükmedilmesi gerektiğine ve davanın reddini talep ettiklerine, davacı vekilinin temyiz sebepleri; hükmedilen tazminat miktarlarının eksik olduğuna ilişkindir.
+
+III. DAVANIN KONUSU
+İlk Derece Mahkemesince, tazminat talebinin dayanağı olan İzmir 7. Ağır Ceza Mahkemesinin 2014/100 Esas – 2017/22 Karar sayılı ceza dosyası kapsamında, davacının suç işlemek amacıyla örgüt kurma suçundan 02.05.2011 - 21.12.2011 tarihleri arasında 233 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 12.10.2017 tarihinde kesinleştiği, gözaltı ve tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı, tutukluluk süresinin infaz gördüğü ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Yargıtay Hukuk Genel Kurulunun 05.07.2023 gün ve 2023/2-191 Esas, 2023/703 Karar sayılı kararında açıklandığı üzere, 6100 sayılı HMK'da ilk derece mahkemesince verilen kararların temyiz edilmesi hâlinde kesinlik sınırının tespitine dair açık bir hüküm bulunmadığından HMK’nın 341/2. fıkrasındaki düzenlemenin dikkate alınması gerektiği, kanun yolu başvuru sınırlarının, başvurulacak kanun yoluna göre değil kararı veren mahkemeye göre belirlenmesi gerektiği, bu halde hüküm tarihinde HMK'nın 341/2. Maddesinde öngörülen kesinlik sınırının 28.250,00 TL olduğu anlaşıldığından, hükmün reddedilen tazminat miktarına göre davacı yönünden kesin olmaması ve davalı vekilinin, davacı vekilinin temyiz başvuru dilekçesinin 27.02.2024 tarihinde kendisine tebliği üzerine 01.03.2024 tarihinde katılma yolu ile temyiz talebinde bulunması sebebiyle tebliğnamedeki davacı vekilinin ve davalı vekilinin temyiz istemlerinin kesinlikten reddine dair görüşe iştirak edilmemiştir.
+
+Bozma ilamına uyularak yapılan yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşıldığından, davacı vekilinin ve davalı vekilinin yukarıda ilgili bölümde ileri sürdüğü tüm temyiz sebeplerinin reddi ile hükmün, Tebliğname’ye aykırı olarak, oy birliğiyle ONANMASINA, Dava dosyasının, 5271 sayılı CMK'nın 304/4. maddesi uyarınca İzmir 1. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.09.2025 tarihinde karar verildi.
