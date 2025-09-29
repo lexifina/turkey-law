@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2025/5800 E. , 2025/5673 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul 40. İcra Hukuk Mahkemesi'nin 28/11/2024 tarih ve 2024/172 E. 2024/380 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi'nin 22/04/2025 tarih ve 2025/417 E. 2025/843 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 02/09/2025 havale tarihli dilekçesi ile davadan ve temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nun 20/09/1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : .Davacı vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 29.09.2025 gününde oybirliğiyle karar verildi.
