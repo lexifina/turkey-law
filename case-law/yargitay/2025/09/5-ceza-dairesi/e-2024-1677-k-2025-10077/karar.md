@@ -1,0 +1,30 @@
+5. Ceza Dairesi 2024/1677 E. , 2025/10077 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/2854 Esas, 2023/2676 Karar
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. HUKUKİ SÜREÇ
+1. Bursa 11. Asliye Ceza Mahkemesinin 12.11.2019 tarihli ve 2018/1049 Esas, 2019/877 sayılı Kararı ile sanıkların ihaleye fesat karıştırma suçundan 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 235/2-a-4 maddesi delaletiyle 235/1. maddesi uyarınca ayrı ayrı 2 yıl 6 ay hapis cezasıyla cezalandırılmalarına, haklarında aynı Kanun'un 53. maddesi uyarınca hak yoksunluklarına hükmolunmuştur.
+2. Sanıklar müdafii ile katılan ... Başkanlığının istinaf başvuruları üzerine Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesinin 13.09.2022 tarihli ve 2022/1207 Esas, 2022/2221 sayılı Kararı ile "...sanıkların suç kasıtlarının bulunup bulunmadığı ve ihaleye fesat karıştırma suçunun hile unsurunun ve diğer maddi unsurlarının gerçekleşip gerçekleşmediği tartışılmadan ve herhangi bir gerekçe gösterilmeden sanıkların olaya uygun düşmeyen TCK'nun 235/1-2-a.4 madde ve bendi uyarınca mahkumiyetlerine karar verilmiş olması..." gerekçeleriyle 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 280/1-e ve 289. maddeleri uyarınca hükümlerin bozulmasına karar verilmiştir.
+3. Bozma ilamına uyularak yapılan yargılama neticesinde, Bursa 11. Asliye Ceza Mahkemesinin 13.06.2023 tarihli ve 2022/864 Esas, 2023/485 sayılı Kararı ile sanıkların ihaleye fesat karıştırma suçundan 5271 sayılı Kanun 223/2-a maddesi gereğince ayrı ayrı beraatlerine hükmolunmuştur.
+4. Katılan Hazine vekilinin istinaf başvurusu üzerine Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesinin 23.10.2023 tarihli ve 2023/2854 Esas, 2023/2676 sayılı Kararı ile istinaf başvurusunun esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Katılan Hazine Vekilinin Temyiz İstemi
+Tanık anlatımları ve dosya muhteviyatından sanıkların üzerlerine atılı suçun tüm unsurları ile sübut bulduğuna, cezalandırılmaları gerektiğine ve sair hususlara ilişkindir.
+B. Değerlendirme ve Gerekçe
+5271 sayılı Kanun’un 280/1-e-f bentlerinde, Bölge Adliye Mahkemelerinin duruşma açmaksızın hükmün bozulmasına karar verebileceği haller sınırlı olarak şu şekilde belirlenmiştir:
+''Bölge adliye mahkemesi, dosyayı ve dosyayla birlikte sunulmuş olan delilleri inceledikten sonra; e) İlk derece mahkemesinin kararında 289 uncu maddenin birinci fıkrasının (g) ve (h) bentleri hariç (g-Hükmün 230. madde gereğince gerekçeyi içermemesi, h-Hüküm için önemli olan hususlarda mahkeme kararı ile savunma hakkının sınırlandırılmış olması) diğer bentlerinde belirtilen bir hukuka aykırılık nedeninin bulunması hâlinde hükmün bozulmasına ve dosyanın yeniden incelenmek ve hükmolunmak üzere hükmü bozulan ilk derece mahkemesine veya kendi yargı çevresinde uygun göreceği diğer bir ilk derece mahkemesine gönderilmesine,
+f) Soruşturma veya kovuşturma şartının gerçekleşmediğinin veya önödeme ve uzlaştırma usulünün uygulanmadığının anlaşılması ya da davanın ilk derece mahkemesinde görülmekte olan bir dava ile birlikte yürütülmesinin zorunlu olması hâlinde hükmün bozulmasına ve dosyanın yeniden incelenmek ve hükmolunmak üzere hükmü bozulan ilk derece mahkemesine veya kendi yargı çevresinde uygun göreceği diğer bir ilk derece mahkemesine gönderilmesine.... karar verir.''
+
+Yargıtay Ceza Genel Kurulunun 30.04.2025 tarihli ve 2024/6-490 Esas, 2025/197 sayılı Kararı ile bölge adliye mahkemelerinin, kanuni dayanağı bulunmayan (5271 sayılı Kanun'un 280. maddesinin birinci fıkrasının (e) ve (f) bentlerinde sayılanlar hariç) bozma kararları ile iş bu bozma kararına istinaden ilk derece mahkemesince tesis edilen kararların, görevsiz mahkeme tarafından verilmiş olmaları nedeniyle "hukuka açık ve ağır aykırılıkla malul olduklarından hükümsüz sayılmaları" gerektiğine hükmolunmuştur.
+Belirtilen mevzuat hükümleri ve Yargıtay Ceza Genel Kurulunun içtihadı gözetildiğinde; ilk derece mahkemesi kararlarının hangi hallerde bozulabileceği kanuni düzenleme ile sınırlı şekilde belirlenmiş olup Bölge Adliye Mahkemesince verilen bozma kararının 5271 sayılı Kanun'un 280. maddesinin birinci fıkrasının (e) ve (f) bentlerinde sınırlı olarak sayılan bozma nedenlerine uygun olmadığı anlaşılmıştır. Bölge Adliye Mahkemesi Ceza Dairesi tarafından 12.11.2019 tarihli hükme yönelik istinaf başvuruları üzerine 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşma açılarak ve taraflar çağırılarak delillerin değerlendirilmesi sonucunda anılan maddenin ikinci fıkrasına göre hüküm kurulması gerektiği halde kanunda sınırlı olarak sayılan bozma nedenleri göz ardı edilerek dosya üzerinden yapılan inceleme neticesinde verilen 13.09.2022 tarihli bozma kararı, 5271 sayılı Kanun’un 284. maddesi uyarınca direnme yetkisi bulunmayan İlk Derece Mahkemesince bu karara uyularak yeniden kurulan 13.06.2023 tarihli hüküm ve bu hükme yönelik istinaf incelemesine ilişkin 23.10.2023 tarihli karar hukuka aykırı bulunmakla, temyiz incelemesine konu kararın sair yönleri incelenmeksizin bozulmasına karar verilmiştir.
+III. KARAR
+Değerlendirme ve gerekçe bölümünde açıklanan nedenlerle katılan Hazine vekilinin temyiz istemi yerinde görüldüğünden, Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesinin sair yönleri incelenmeyen Kararının 5271 sayılı Kanun’un 302/2. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 12.11.2019 tarihli hüküm yönünden 5271 sayılı Kanun'un 280/1-g maddesi uyarınca istinaf incelemesi yapılmak üzere aynı Kanun'un 304. maddesi uyarınca Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.09.2025 tarihinde karar verildi.
