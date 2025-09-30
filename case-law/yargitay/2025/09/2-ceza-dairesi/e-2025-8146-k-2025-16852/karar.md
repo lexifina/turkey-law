@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/8146 E. , 2025/16852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/848 E., 2025/192 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteğinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır" ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, suç sanık tarafından işlenmediği halde sanığın cezalandırılmasına karar verildiğine, mahkemece delillerin takdirinde sanık aleyhine yanılgıya düşülerek mahkûmiyet hükmü kurulduğuna, sadece şüpheye dayalı mahkûmiyet kurulduğuna, eksik soruşturma nedeniyle delillerin tamamının toplanmadığına, sanığın olay tarihinde .. iline gitmediğine, HTS Kayıtları incelendiğinde iddialarının doğruluğunun görüleceğine, sanığın arabasında ele geçen maskenin motosiklet kullanırken kask altına takılan maske olduğuna, ayakkabıların ise işte kullanırken giydiği ayakkabılar olduğuna, alt sınırdan uzaklaşılarak ceza tayininin hukuka aykırı olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya kapsamında yer alan güvenlik kamera görüntülerine göre, sanığın eylemi, kimliği tespit edilemeyen diğer suç ortakları ile birlikte maske takarak gerçekleştirdiğinin anlaşılması karşısında: eylemin 5237 sayılı TCK'nın 142/2-f-h maddesine uyduğu gözetilmeden yazılı şekilde 5237 sayılı Kanun'un 142/2-h maddesi uyarınca hüküm kurulması, sonuca etkili olmadığından, bozma nedeni yapılmamıştır.
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan .. 8. Asliye Ceza Mahkemesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, aynı Kanun'un 304/4. maddesi uyarınca .. 8. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2025 tarihinde oy birliğiyle karar verildi.
