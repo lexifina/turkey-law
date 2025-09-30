@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2025/4831 E. , 2025/10110 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Bafra 3. Asliye Ceza Mahkemesiyle Ankara 65. Asliye Ceza Mahkemesi ve Kars 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Bafra 3. Asliye Ceza Mahkemesinin Ankara 65. Asliye Ceza Mahkemesine, Ankara 65. Asliye Ceza Mahkemesinin Kars 1. Asliye Ceza Mahkemesine, Kars 1. Asliye Ceza Mahkemesinin de Bafra Asliye Ceza Mahkemesine yönelik yetkisizlik kararı vermesi üzerine olumsuz yetki uyuşmazlığının doğduğu ve Bafra 1. Asliye Ceza Mahkemesinin, 10.02.2025 tarihli ve 2025/125 Esas, 2025/145 sayılı görevsizlik kararı ve Bafra 3. Asliye Ceza Mahkemesinin, 09.04.2025 tarihli ve 2025/267 Esas, 2025/363 sayılı ikinci kez verilen yetkisizlik Kararının hukuki değerden yoksun ve yok hükmünde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bafra 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 65. Asliye Ceza Mahkemesinin, 25.10.2024 tarihli ve 2024/642 Esas, 2024/679 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+30.09.2025 tarihinde karar verildi.
