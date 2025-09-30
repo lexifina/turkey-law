@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2025/9784 E. , 2025/16883 K.
+
+"İçtihat Metni" MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/3005 E., 2024/2602 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, bozma
+
+I. Sanık Hakkında İş Yeri Dokunulmazlığının İhlâli Suçundan Kurulan Hükme İlişkin Temyiz İstemi Yönünden
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık Hakkında Hırsızlık Suçundan Kurulan Hükme İlişkin Temyiz İstemi Yönünden
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, zararı gidermek istediğini belirttiği hâlde belirlenen zararı ödeme yeri belirlenerek makul süre tanındıktan sonra sonucuna göre hüküm kurulması gerektiği gözetilmememisine, ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir; Ancak;
+Sanığın 17.09.2024 tarihli duruşmada alınan savunmasında, zararı gidermek istediğini beyan ettiğinin anlaşılması karşısında, mahkemece şikâyetçinin soruşturma aşamasındaki beyanlarında belirttiği zararların tespiti ile makul bir süre tanınarak sanığın zararı ödeyip ödemeyeceğinin beklenmesi, şikâyetçiye ulaşılamadığı takdirde tevdi mahalli belirlenmesi ve ödemelerin yaptırılması gerektiği hâlde hatalı uygulama ile yazılı şekilde sanık hakkında etkin pişmanlık hükümlerinin uygulanmamasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının, aynı Kanun'un 304/2-b. maddesi uyarınca takdiren Kahramanmaraş 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise .. Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2025 tarihinde oy birliğiyle karar verildi.
