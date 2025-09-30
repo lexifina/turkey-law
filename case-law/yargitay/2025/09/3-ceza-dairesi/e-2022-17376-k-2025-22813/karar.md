@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/17376 E. , 2025/22813 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/949 E., 2020/304 K.
+İLK DERECE MAHKEMESİ : İstanbul 36. Ağır Ceza Mahkemesi
+SAYISI : 2017/269 E., 2018/251 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3713 sayılı Kanun'un 3-5/1, TCK'nın 62/1, 53/1-2-3, 58/9, 63. maddeleri uyarınca verilen mahkumiyet kararına yönelik istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1.Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 esas, 2017/970 sayılı kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 esas, 2017/3 sayılı kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte; sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından; ByLock tespit ve değerlendirme tutanağının ilgili birimlerden tekrardan istenerek temin edildiği takdirde ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak varsa sanık ile ilgili aşama beyanları dosyaya getirtilerek, bu şahısların tanık sıfatıyla beyanlarının alınması ile birlikte güncellenen UYAP örgütlü suçlar bilgi bankasında sanık hakkında aleyhe beyan olup olmadığının araştırılarak tespiti halinde beyan sahiplerininde tanık olarak dinlenmesinden sonra tüm deliller bir arada değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve inceleme sonucunda yazılı şekilde hüküm kurulması,
+2. FETÖ/PDY terör örgütü liderinin talimatı öncesi/sonrası ile ...’nın TMSF’ye devir tarihi olan 29.05.2015 tarihi sonrasını da kapsayacak şekilde sanığa ait ... hesap kayıtları üzerinde konusunda uzman bilirkişi marifetiyle inceleme yaptırılıp, aldırılacak ayrıntılı rapor sonucuna göre suç kastı da değerlendirilmek suretiyle örgüt liderinin talimatı doğrultusunda para yatırma, hesap açma vb. işlemlerinin olup olmadığı kuşkuya yer bırakmayacak şekilde tespit edildikten sonra sanığın hukukî durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Hukuka aykırı, sanık müdafiinin temyiz istemi bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İstanbul 36. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 27. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2025 tarihinde oy birliğiyle karar verildi.
