@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/9123 E. , 2025/16799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/487 E., 2022/772 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık ... müdafiinin, yüzüne karşı tefhim edilen kararı temyiz etmediği ve Ceza Genel Kurulunun, 24.02.2022 tarihli ve 2022/119 Karar sayılı ilâmında da bahsedildiği üzere; 7201 sayılı Tebligat Kanunu'nun 11/1. madde son cümlesi ve 5271 sayılı Kanun’un 35/2-3. maddeleri gereğince kararın sanığın kendisine de tebliğinin gerektiği hususları dikkate alındığında, yokluğunda verilen ve kendisine tebliğ edilmeyen hükmü öğrenme üzerine sunduğu 20.07.2023 tarihli dilekçe ile temyiz eden sanık ...'un temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteklerinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Hüküm tarihinde sanık ...'ın .. 1 No.lu Açık Ceza İnfaz Kurumu'nda, sanık ...'in .. E Tipi Açık Ceza İnfaz Kurumu'nda başka suçtan hükümlü olduklarının ve adı geçen sanıkların beyanlarının sanık ...'un hukukî durumunu etkileme ihtimalinin bulunduğunun anlaşılması karşısında; adı geçen sanıklara duruşmadan bağışık tutulmak isteyip istemedikleri sorulmadan ve bu hususta bir karar alınmadan, hükmün açıklandığı 22.12.2022 tarihli duruşmada hazır edilmeyerek hükümlülüklerine karar verilmesi suretiyle, 5271 sayılı Kanun'un 196. maddesine aykırı olarak savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafileri ile sanık ...'un temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2025 tarihinde oy birliğiyle karar verildi.
