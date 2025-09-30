@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2023/5752 E. , 2025/6858 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/1022 E., 2023/992 K.
+SUÇLAR : Hakaret, Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs
+HÜKÜM : Temyiz isteminin reddine dair ek karar
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddine dair ek kararın onanması
+
+Bölge Adliye Mahkemesi tarafından verilen temyiz isteminin reddine dair ek kararın, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle işin esasına geçildi, gereği düşünüldü:
+
+Yapılan yargılama sonucunda, İlk Derece Mahkemesince, sanık hakkında hakaret suçundan iki kez 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 125/3-a, 62/1, 53 ve 58. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçundan 5237 sayılı Kanunun 277/1, 62/1, 53 ve 58. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiş, kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiş, kararın temyiz istemi üzerine 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/2-a maddesi uyarınca, İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmaması karşısında, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesi tarafından 5271 sayılı Kanunun 296/1. maddesi gereğince verilen temyiz isteminin reddine dair 28.03.2023 tarihli ve 2023/1022 Esas, 2023/992 Karar sayılı ek kararında hukuka aykırılık görülmediğinden sanık müdafiinin temyiz isteminin 5271 sayılı Kanun'un 296/2. maddesi gereğince Tebliğname’ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA,Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca Aydın 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,30.09.2025 tarihinde oy birliğiyle karar verildi.
