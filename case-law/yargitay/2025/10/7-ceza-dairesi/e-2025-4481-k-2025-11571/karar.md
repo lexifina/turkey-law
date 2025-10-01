@@ -1,0 +1,23 @@
+7. Ceza Dairesi 2025/4481 E. , 2025/11571 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/182 E., 2025/197 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+KARAR : Hükmün açıklanmasının geri bırakılması, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine verilen hükmün açıklanmasının geri bırakılmasına dair kararın; 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'un 8. maddesindeki düzenleme uyarınca sanık hakkındaki hükmün daha önce Yargıtay temyiz incelemesinden geçmesi ve 01.06.2024 tarihinde yürürlüğe giren 7499 sayılı Kanunla 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231/12. maddesinde yapılan değişiklik nedeniyle karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin kararı temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia, savunma ve toplanan tüm delillerle birlikte 5271 sayılı Kanun'un 231/6. maddesinde yer alan koşulların varlığının gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, katılan ... İdaresi vekilinin yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.
+
+Sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 53. maddesindeki hak yoksunlukları uygulanmamış ise de, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+1.Suç tarihinde yürürlükte olan 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 5/2. maddesinin "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde, hakkında, bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz." hükmünü içerdiği, 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi gereği kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği, 5607 sayılı Kanun'un 5/2-son cümlesi kapsamında "Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği ve sanığa soruşturma aşamasında etkin pişmanlık hususunda ihtarat yapılmadığı anlaşılmakla, soruşturma aşamasında etkin pişmanlıktan faydalanma imkânı olduğu bildirilmeyen sanığın bozma ilâmından sonra suça konu eşyanın gümrüklenmiş değerinin iki katını yatırarak etkin pişmanlık hükümlerinden yararlanma iradesini ortaya koyduğu gözetilerek, 5607 sayılı Kanun'un 5/2. maddesi gereği sanığa verilen cezada 1/2 oranında indirim yapılması gerekirken, yazılı şekilde 1/3 oranında indirim yapılmak suretiyle sanık hakkında fazla ceza tayini,
+
+2.Dosyada tek sanık bulunmasına karşın katılan lehine hükmolunan vekalet ücretinin ''sanıklardan eşit miktarda" tahsiline karar verilmesi, hukuka aykırı bulunmuş ise de; bahse konu hukuka aykırılıklar Yargıtay tarafından düzeltilerek giderilmiştir.
+
+Açıklanan nedenlerle katılan ... İdaresi vekilinin temyiz istemi yerinde görüldüğünden kararın, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322. maddesi gereği;
+
+1.Hükmün 5607 sayılı Kanun'un 5/2. maddesinin uygulandığı bendinin hükümden çıkartılarak yerine gelmek üzere "Sanığın etkin pişmanlık göstererek gümrüklenmiş değerin iki katını ödediği anlaşılmakla, sanık hakkında 5607 sayılı Kanun'un 5/2-a bendi gereğince cezasında 1/2 oranında indirim yapılarak, sanığın 9 AY HAPİS ve 1 GÜN ADLÎ PARA CEZASI İLE CEZALANDIRILMASINA," ifadesinin eklenmesi, hükmün 5237 sayılı Kanun'un 62/1. maddesinin uygulandığı bendinden "10 AY" ifadesinin çıkartılarak yerine "7 AY 15 GÜN" ifadesinin eklenmesi,
+
+2.Hükmün vekalet ücretine hükmedilen bendinden "sanıklardan eşit miktarda" ifadesinin çıkartılarak yerine gelmek üzere "sanıktan" ifadesinin eklenmesi suretiyle usul ve esasa ilişkin hukuka aykırılık içermeyen hükmün açıklanmasının geri bırakılmasına dair kararın, Tebliğname'ye aykırı olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 01.10.2025 tarihinde karar verildi.
