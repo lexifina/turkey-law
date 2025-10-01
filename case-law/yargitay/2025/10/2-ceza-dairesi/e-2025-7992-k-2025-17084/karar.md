@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2025/7992 E. , 2025/17084 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/552 E., 2025/72 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz isteğinin süresinde olduğu, 1412 sayılı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Sanığın duruşma talebinin tayin olunan ceza süresi itibariyla 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı Kanun'un 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanığın 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hakka konu olan cezasının 1 yıl 13 ay hapis cezası olduğu ve infazın bu ceza üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, kazanılmış hak oluşturduğundan bahisle sanığın hırsızlık suçu için 1 yıl 13 ay hapis cezası ile cezalandırılmasına karar verilmesi ve ceza miktarı bakımından kazanılmış hak nedeniyle uygulama yapılırken, uygulama maddesinin 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 326/son maddesi yerine, 5271 sayılı CMK'nın 307/4. maddesi şeklinde hatalı gösterilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, 5 numaralı hüküm fıkrasından “... CMK 307/5 maddesi gereğince kazanılmış hakkı gözetilerek neticeten 1 YIL 13 AY HAPİS CEZASI İLE CEZALANDIRILMASINA," cümlesinin çıkarılarak yerine "1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hırsızlık suçu için hükmolunan 3 yıl 1 ay 15 gün hapis cezasının 1 yıl 13 ay hapis cezası üzerinden infazına” ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2025 tarihinde oy birliğiyle karar verildi.
