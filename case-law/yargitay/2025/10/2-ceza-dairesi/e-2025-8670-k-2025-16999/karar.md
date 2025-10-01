@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2025/8670 E. , 2025/16999 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/363 E., 2025/153 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin 291/1.maddesi gereği süresinde olduğu, 294/1.maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin “Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.” ve aynı Kanun’un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.” şeklinde düzenlendiği de gözetilerek, sanık ... ve müdafiinin temyiz istemlerinin, sanığın inceleme dışı sanık ...’le husumeti olduğuna, aracın sol ön kapısında ...’in de parmak izinin çıktığına, suç tarihiyle aynı tarihte diğer sanıklar tarafından farklı bir şikayetçiye karşı işlenen hırsızlık suçuna ilişkin İstanbul Anadolu 44. Asliye Ceza Mahkemesinde 2017/537 Esas numaralı dosya içinde bulunan kamera kayıtlarının incelenmesi gerektiğine ve sanığın atılı suçu işlediğine dair somut delil bulunmadığına; sanık ... 'ın temyiz isteminin ise olayda kullanılan kiralık aracı şahsi kullanım için kiraladığına ve bunun dışında atılı suçu işlediğine dair somut delil olmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanıklar hakkında hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla mahkûmiyet kararları hukuka uygun bulunduğundan, sanıklar ve sanık ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Anadolu 85. Asliye Ceza Mahkemesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, aynı Kanun'un 304/4. maddesi uyarınca İstanbul Anadolu 85. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2025 tarihinde oy birliğiyle karar verildi.
