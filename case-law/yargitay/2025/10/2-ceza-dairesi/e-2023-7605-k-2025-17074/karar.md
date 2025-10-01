@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/7605 E. , 2025/17074 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/9 E., 2021/1328 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurularının esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, bozma
+
+İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 06.10.2021 tarihli ve 2020/9 Esas, 2021/1328 Karar sayılı kararının sanıklar müdafileri tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi hâlinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkânsızlığı durumunda, tebligatın, Tebligat Kanunu’nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, katılan ...'ın yokluğunda verilen hükmün, katılanın bilinen en son adresi yerine doğrudan MERNİS adresine, MERNİS şerhi ile yapılan tebliğ işleminin geçersiz olması karşısında; gerekçeli kararın katılana usulüne uygun olarak (Öncelikle katılanın son bilinen adresine MERNİS şerhi yazılmaksızın tebliğ yapılması, bu adrese tebligat yapılamaması hâlinde güncel MERNİS adresine MERNİS şerhi yazılarak tebliğ yapılmak suretiyle) tebliğiyle, tebligat belgesi ile birlikte verilmesi hâlinde temyiz dilekçesi de eklenerek ve ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2025 tarihinde oy birliğiyle karar verildi.
