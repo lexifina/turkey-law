@@ -1,0 +1,24 @@
+3. Ceza Dairesi 2022/32302 E. , 2025/23117 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/491 E., 2021/350 K.
+İLK DERECE MAHKEMESİ : Uşak 2. Ağır Ceza Mahkemesi
+SAYISI : 2019/235 E., 2020/39 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 3 ve 5/1, TCK’nın 62, 53, 58/9 maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık ve müdafiinin duruşmalı inceleme taleplerinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği reddine karar verilmekle,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanı ve gerekçe içeriğine göre yapılan incelemede;
+
+Ayrıntıları ve hukuki mahiyeti Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı ilamında açıklandığı üzere;
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır.
+Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir.
+Silahlı örgüte üyelik suçunun oluşabilmesi için örgütle organik bağ kurulması ve kural olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylem ve faaliyetlerin bulunması aranmaktadır. Ancak niteliği, işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığı, örgütün amacı ve menfaatlerine katkısı itibariyle süreklilik, çeşitlilik ve yoğunluk özelliği olmasa da ancak örgüt üyeleri tarafından işlenebilen suçların faillerinin de örgüt üyesi olduğunun kabulü gerekir. Örgüte sadece sempati duymak ya da örgütün amaçlarını, değerlerini, ideolojisini benimsemek, buna ilişkin yayınları okumak, bulundurmak, örgüt liderine saygı duymak gibi eylemler örgüt üyeliği için yeterli değildir (Evik, Cürüm işlemek için örgütlenme, Syf 383 vd.).
+Örgüt üyesinin, örgüte bilerek ve isteyerek katılması, katıldığı örgütün niteliğini ve amaçlarını bilmesi, onun bir parçası olmayı istemesi, katılma iradesinin devamlılık arz etmesi gerekir. Örgüte üye olan kimse, bir örgüte girerken örgütün kanunun suç saydığı fiilleri işlemek amacıyla kurulan bir örgüt olduğunu bilerek üye olmak kastı ve iradesiyle hareket etmelidir. Suç işlemek amacıyla kurulmuş örgüte üye olmak suçu için de saikin "suç işlemek amacı" olması aranır (Toroslu özel kısım syf.263-266, Alacakaptan Cürüm İşlemek İçin Örgüt syf. 28, Özgenç Genel Hükümler syf.280).
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; bölge adliye mahkemesi tarafından duruşma açılmadan karar yazıldığı biçimde "sanığın örgüt içerisinde bölge talebe mesullüğü, mahrem asker mesullüğü görevleri yapmasına ve son dönemde ise; öğretmenler grubu sohbet anlatıcısı olup, örgüte eleman kazandıran konumda aktif olduğuna" yönelik dosya içeriğiyle uyumlu olmayacak biçimde sanık hakkında herhangi bir tanık veya belge olmayan ve mahallinde hukuka uygun olarak ikame olunup tartışılan delillere göre anılan örgütün sempatizanı olduğunda kuşku bulunmayan, örgütün hiyerarşik yapısına organik bağla katılarak çeşitlilik, yoğunluk ve süreklilik oluşturan faaliyetlerde bulunmak suretiyle üyesi olduğuna dair mahkumiyetine yeterli ve inandırıcı delil elde edilemediği gözetilmeden müsnet suçtan beraatine karar verilmesi gerekirken yerinde olmayan gerekçelerle mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık ve sanık müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304/2-a maddesi
+uyarınca .. 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise .. Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2025 tarihinde oy birliğiyle karar verildi.
