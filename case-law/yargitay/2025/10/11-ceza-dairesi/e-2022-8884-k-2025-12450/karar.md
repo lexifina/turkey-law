@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2022/8884 E. , 2025/12450 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/2361 E., 2021/1094 K.
+SUÇLAR : Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının,siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık, özel belgede sahtecilik
+HÜKÜMLER : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Esastan Ret
+
+Adana Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 02.06.2021 tarihli ve 2019/2361 Esas, 2021/1094 Karar sayılı kararının, sanık ... tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 294/1. Maddesindeki "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır." şeklindeki düzenleme ile aynı Kanun'un "Temyiz gerekçesi" başlığını taşıyan 295/1. maddesindeki "Temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir." şeklindeki düzenlemeler ve Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-554 Esas ve 2021/117 Karar sayılı kararı karşısında; sanığın yokluğunda verilip 29.09.2021 tarihinde kendisine tebliğ olunan hükümde 5271 sayılı Kanun'un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunması gerektiğine dair herhangi bir ihtar bulunmadığı gibi bu hususun meşruhatlı tebligat ile de bildirilmediği anlaşıldığından, Adana Bölge Adliye Mahkemesi 9. Ceza Dairesi tarafından sanığa usulüne uygun şekilde "5271 sayılı Kanun'un 295/1. Maddesi uyarınca gerekçeli temyiz nedenlerini bildirir ek dilekçenin tebliğden itibaren (7) gün içerisinde verilmesi halinde temyiz talebinin incelenebileceği, aksi halde sebep yokluğundan temyiz talebinin reddedileceği" ihtarını içeren meşruhatlı tebligat ile gerekçeli kararın tebliğ edilmesi, temyiz nedenlerini bildirir ek dilekçe verilmesi halinde bu hususta düzenlenecek ek tebliğname ile birlikte, temyiz isteminde bulunulmaması halinde ise, mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 01.10.2025 tarihinde karar verildi.
