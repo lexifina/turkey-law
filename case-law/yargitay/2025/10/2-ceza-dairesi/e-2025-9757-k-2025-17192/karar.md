@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2025/9757 E. , 2025/17192 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+EK KARAR TARİHİ : 11.09.2019
+SAYISI : 2019/1204 E., 2019/1197 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+SUÇLARIN TARİHİ : 02.06.2016
+HÜKÜMLER : İlk derece mahkemesi kararının kaldırılarak yeni hükümler tesisi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+Temyiz istemlerinin, Konya Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 11.09.2019 tarihli ve 2019/1204 Esas, 2019/1197 Karar sayılı ek kararına yönelik olduğu belirlenerek yapılan incelemede;
+I. Sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, katılan vekili ile sanık müdafiinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde
+İlk Derece Mahkemesince sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 142/1-a, 143. maddeleri uyarınca 6 yıl hapis cezası verildiği, sanık müdafii ile katılan vekilinin istinaf talebi üzerine Bölge Adliye Mahkemesince, duruşma açılıp İlk Derece Mahkemesi hükmü kaldırılıp, sanık hakkında 5237 sayılı Kanun'un 142/2-h, 143, 62. maddeleri uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına dair verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin, sanık hakkında alt sınırdan ceza verilmesinin hukuka aykırı olduğuna; sanık müdafiinin temyiz isteminin, katılana ait kabloların iade edilmesine ve katılanda bir zararın meydana gelmemesine rağmen etkin pişmanlık hükümlerinin uygulanmadığına; sanığın temyiz isteminin; lehe hükümlerin uygulanmasını talep ettiğine, ceza ehliyetinin araştırılmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesi kararının kaldırılarak verilen karar hukuka uygun bulunduğundan, katılan vekili ile sanık ve müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Konya Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ereğli (Konya) 3. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.10.2025 tarihinde oy birliğiyle karar verildi.
