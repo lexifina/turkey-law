@@ -1,0 +1,14 @@
+{
+  "court": "Tekirdağ Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Tekirdağ Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2025/986",
+  "karar_no": "2025/883",
+  "decision_date": "2025-10-02",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1174370700",
+  "source_id": "1174370700",
+  "source_sha256": "bdb0edf9801e03bc6a8bd2989d39ef12d2bc2713d2416729ac35ccea8f3e393f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1174370700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
