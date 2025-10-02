@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2025/5422 E. , 2025/7360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+SAYISI : 2025/13 E., 2025/64 K.
+
+Dairemiz bozma kararına Mahkemece direnilmesi üzerine, karar davalı vekilince temyiz edilmekle 25.10.2017 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu’nun "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır." şeklindeki 7/3 hükmü uyarınca uyarınca 6100 sayılı Hukuk Mahkemeleri Kanunu’nun 373/5 hükmü gereğince Dairemizce yapılan incelemede;
+24.10.2024 tarihli ve 2024/10547 Esas, 2024/14444 Karar sayılı bozma kararına Mahkemece direnilmiş ise de 4857 sayılı İş Kanunu'nun 26. maddesine göre altı iş günlük süre “iki taraftan birinin bu çeşit davranışlarda bulunduğunu diğer tarafın öğrendiği günden” itibaren başlar. Bu düzenleme karşısında derhal fesih hakkına sahip olan tarafın “öğrenme anı” önem arz etmektedir. Yargıtayın yerleşik uygulamasına göre işverenin tüzel kişi olması durumunda altı işgünlük süre feshe yetkili merciin öğrendiği günden başlar. Bu konuda müfettiş soruşturması yapılması, olayın disiplin kurulunca görüşülmesi süreyi başlatmaz. Olayın feshe yetkili kişi ya da kurula intikal ettirildiği gün altı iş günlük sürenin başlangıcını oluşturur. Bir yıllık süre ise her durumda olayın gerçekleştiği günden başlar. Kanun'da belirtilen altı iş günlük sürenin feshe yetkili merciin feshe konu olayı öğrendiği tarihten itibaren başlayacağı göz önüne alındığında davalı işyerinde disiplin kurulunun bulunması ve feshe konu olayın yetkili mercii tarafından tüm unsurlarıyla öğrenmesini mümkün kılacak soruşturma süresi gözetildiğinde davacının savunmasını sunduğu tarih ile disiplin kurulunun toplandığı tarih arasında geçen süre makul bir süre olup davacının iş sözleşmesinin altı iş günü içerisinde haklı nedenle feshedildiği değerlendirilmiştir. Dairemiz kararının usul ve kanuna uygun olduğu anlaşıldığından dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+KARAR
+Açıklanan sebeple;
+Dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE,
+02.10.2025 tarihinde oy birliğiyle karar verildi.
