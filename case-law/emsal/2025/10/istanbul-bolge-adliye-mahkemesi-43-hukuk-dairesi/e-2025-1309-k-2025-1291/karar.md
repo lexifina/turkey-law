@@ -1,0 +1,22 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+43. HUKUK DAİRESİ
+DOSYA NO: 2025/1309
+KARAR NO : 2025/1291
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+DAVA : Tazminat
+İSTİNAF KARAR TARİHİ: 02/10/2025
+Dairemizce UYAP sistemi ve dava dosyası üzerinde yapılan incelemede;
+GEREĞİ DÜŞÜNÜLDÜ;
+1- İlk Derece Mahkemesince istinafa konu kararın taraf vekillerine tebliğ edildiği ve davalı ...A.Ş'yi temsilen davayı takip ederek istinaf kanun yoluna başvuran Av. ...'ye davalı ... Taşımacılık Anonim Şirketi'nin (Eski Unvan: .. İşletmeleri Anonim Şirketi) unvan değişikliğinden sonra verilmiş bir vekaletnamenin bulunmadığı anlaşılmakla;
+İlk Derece Mahkemesi'nce davalı ... A.ş. tarafından Av. ...ye verilmiş bir vekaletname var ise vekaletnamenin dosyaya sunulması hususunda adı geçen vekile muhtıra çıkarılması, vekaletname sunulamazsa istinafa konu kararın, davalı ... .Taşımacılık A.ş.'ye usulüne uygun olarak tebliği ile kesin süreli olarak çıkarılacak tebligata; "verilen kesin süre içerisinde, HMK'nın 77/1. maddesi uyarınca .... Anonim Şirketi'nin unvan değişikliğinden sonra Av. ... tarafından iş bu davada yapılan işlemlere muvafakatinin olup olmadığının bildirilmesi, yapılan işlemlere muvafakat ettiğini dilekçeyle bildirmediği takdirde belirtilen tarihten sonra Av. M...tarafından işbu davada gerçekleştirilen tüm işlemlerin yapılmamış sayılacağına karar verileceği"nin ihtar olarak eklenmesi, tebliğden ve verilen süreler de dolduktan sonra dosyanın yeniden Dairemize gönderilmesi için bu aşamada İlk Derece Mahkemesine geri çevrilmesi gerektiği kanaatine varılmıştır.
+2- 6100 Sayılı HMK'nın 347/1.maddesi; "İstinaf dilekçesi kararı veren mahkemece karşı tarafa tebliğ olunur" hükmünü içermektedir.
+Dosya davalı ...A.ş. vekili Av. ... tarafından sunulan katılma yoluyla istinaf başvuru dilekçesinin davacı vekiline tebliğ edilmediği / tebliğ edildiğine ilişkin herhangi bir belge bulunmadığı anlaşıldığından, davalı ... Taşımacılık A.ş. vekili Av. ... tarafından gerekçeli karara yönelik sunulan katılma yoluyla istinaf başvuru dilekçesinin davacı tarafa (vekiline) tebliğ yapılmış ise tebligat parçasının dosya içerisine konması, tebligat yapılmamış ise davalı ...Taşımacılık A.ş. vekili Av. .. .tarafından gerekçeli karara yönelik sunulan katılma yoluyla istinaf başvuru dilekçesinin davacı tarafa (vekiline) usulüne uygun olarak tebliğ edilerek ve HMK'nın 347/2. maddesindeki süreler de dolduktan sonra yeniden gönderilmek üzere dosyanın ilk derece mahkemesine geri çevrilmesi gerektiği kanaatine varılmıştır.
+3- 6100 sayılı HMK'nın 344. maddesi; "İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir." hükmünü içermektedir.
+Dairemizce yapılan incelemede, istinaf kanun yoluna başvuran davalı ... A.ş. tarafından yatırılması gereken istinaf kanun yoluna başvuru harcı ve istinaf karar harcının yatırılmadığı anlaşılmakla;
+İlk Derece Mahkemesince HMK'nın 344. maddesi gereğince, davalı ...A.ş. vekiline eksik kalan 1.683,10 TL istinaf kanun yoluna başvuru harcı ve 615,40 TL istinaf karar harcını tamamlaması için kesin süreli muhtıra çıkartılması ve HMK'nın 344. maddesi gereğince davalı ...A.ş. vekiline verilecek kesin süreye rağmen harcın yatırılmaması halinde istinaf başvurusunun yapılmamış sayılması yönünde ek karar verilerek davalı ... A.ş. vekiline tebliğ edilmesi ve bu karara karşı da davalı... A.ş. vekilinin istinaf kanun yoluna başvurma hakkı olduğu hususu dikkate alınarak istinaf sürelerinin beklenmesi, verilecek ek kararın istinaf edilmesi halinde, ek karara yönelik istinaf harç ve giderleri de yatırıldıktan sonra davacı vekilinin de istinaf başvurusu bulunduğundan her halükarda yeniden Dairemize gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesi gerektiği kanaatine varılmıştır.
+KARAR :Yukarıda açıklanan nedenlerle:
+İstinaf eden Davalı ... A.ş. vekili bakımından HMK.'nın 344 gereği işlem yapılmak üzere dosyasının İlk derece MAHKEMESİNE GERİ ÇEVRİLMESİNE,
+HMK 352. Maddesi uyarınca yapılan ön inceleme sonucunda oy birliği ile kesin olarak karar verildi. 02/10/2025
