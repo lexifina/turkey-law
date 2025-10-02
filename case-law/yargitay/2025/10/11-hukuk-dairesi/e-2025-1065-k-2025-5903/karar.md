@@ -1,0 +1,33 @@
+11. Hukuk Dairesi 2025/1065 E. , 2025/5903 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+SAYISI : 2022/1736 Esas, 2024/1995 Karar
+HÜKÜM : Esastan ret
+İLK DERECE MAHKEMESİ : Ankara 5. Fikri ve Sınai Haklar Hukuk Mahkemesi
+SAYISI : 2021/102 E., 2022/65 K.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+KARAR
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin uzun yıllardır tanınmış “...” markası altında tüketicilere hizmet sunduğunu, bu markaları mesnet göstererek, davalı şahsın 2019/112610 sayılı ve "...." ibareli marka başvurusuna yaptıkları itirazın diğer davalı ...'in Yeniden İnceleme ve Değerlendirme Kurulu (YİDK) kararıyla nihai olarak reddedildiğini, oysa davaya konu markanın tüketici nezdinde müvekkilinin itiraza mesnet markaları ile iltibas meydana getirecek düzeyde benzer olduğunu, başvuru sahibinin, müvekkili markasını bilmesine rağmen iltibas düzeyinde böyle bir başvuruda bulunduğunu, başvurunun kötüniyetle yapıldığını, davalı ... başvurusunun aynı zamanda müvekkilinin ticari unvanı ile de iltibas oluşturduğunu, haksız rekabete de sebebiyet verdiğini ileri sürerek YİDK kararının iptaline, dava konusu markanın hükümsüzlüğüne karar verilmesini talep etmiştir.
+
+II. CEVAP
+1.Davalı ... vekili, müvekkili Kurum kararının usul ve yasaya uygun olduğunu savunarak davanın reddine karar verilmesini istemiştir.
+
+2.Diğer davalı şahıs, davaya cevap vermemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile mahkemece 22.10.2021 tarihli ön inceleme duruşmasında bilirkişi incelemesi yapılmasına karar verilerek, bilirkişi ücreti için eksik 1.750 TL'yi mahkeme veznesine yatırmak üzere davacı vekiline iki haftalık kesin süre verildiği, bu süre içerisinde eksik avansın ikmal edilmemesi, davalıların da bu eksikliği ikmal etmek istememesi halinde davacı tarafın bilirkişi incelemesinden vazgeçmiş sayılacağı hususunun ihtar edildiği, buna rağmen davacı vekilinin kendisine verilen yasal süre içinde bilirkişi incelemesine esas eksik delil avansını mahkeme veznesine ikame etmediği, davacı vekilinin 08.12.2021 tarihli duruşmada bilirkişi ücretini yatırmak üzere süre talep ettiği, davalı ... vekilinin ise aynı duruşmada davacı tarafın bilirkişi delilinden vazgeçmiş sayılmasına karar verilmesini, ücretin yatırılması için davacı tarafa yeni bir süre tanınması istemine muvafakatlerinin olmadığını beyan ettiği, bu nedeniyle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 324/2 hükmü uyarınca davacı tarafın bilirkişi delilinden vazgeçmiş sayıldığının tespitine karar verildiği, başvuru kapsamındaki 30. sınıf malların davacı markaları kapsamındaki mal ve hizmetlerle benzer olduğu; dava konusu markanın genel görünümü içinde, markayı oluşturan unsurlardan biri olan "..." kelimesinin markanın esaslı unsuru veya esaslı unsurlarından biri olduğunun söylenemeyeceği, zira, markasal mizanpajda ön plana çıkan unsurun şekil unsuru ile birlikte "..." kelimesinin olduğu, "..." ve "..." kelimelerinin kimsenin tekeline verilemeyecek markasal ayırt ediciliği bulunmayan tali unsurlar niteliği taşıdığı, yine ". ..." ibaresinin malın cinsini belirten tasviri bir ifade olduğu, markada yer alan "..." kelimesinin, "..." ibaresine göre görsel anlamda oldukça küçük puntolu olmasından kaynaklı olarak arka planda kaldığı, dolayısıyla davaya konu marka başvurusunun esas unsurunun "..." ibaresi olduğu; davacı markalarının esas unsurunun "..." ibaresinden oluştuğu; taraf markalarının görsel, işitsel ve kavramsal olarak benzer olmadıkları, dava konusu marka başvurusunda yer alan "..." ibaresinin markanın esaslı unsurunu oluşturmadığı, markasal mizanpajda arka planda kaldığı, karşılaştırılan markalar arasında 6769 sayılı Sınai Mülkiyet Kanunu (SMK) 6/1 hükmü uyarınca ilişkilendirilme ihtimali dahil karıştırılma tehlikesi bulunmadığı, taraf markaları arasında işaret benzerliği bulunmaması ve davacı yanın "..." esas unsurlu markalarının "tanınmışlık" mertebesine ulaştığına yönelik yeterli delil bulunmaması nedeniyle, SMK'nın 6/5 hükmü koşulunun somut olayda gerçekleşmediği, davacıya ait ticaret unvanının ayırt edici unsurunu oluşturan "..." ibaresi ile dava konusu marka başvurusunun esas unsurunu oluşturan "..." ibaresi arasında işaret benzerliği bulunmadığından SMK'nın 6/6 hükmünün somut olayda oluşmadığı, başvurunun kötüniyetle yapıldığının ispatlanamadığı gerekçesiyle YİDK kararının iptali isteminin reddine, dava konusu marka başvurusu tescil edilmediğinden markanın hükümsüzlüğü istemi hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm, davacı vekili tarafından istinaf edilmiştir.
+
+IV. İSTİNAF
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacının itiraza mesnet markalarıyla davalının başvurusu arasında biçim, düzenleme ve tertip tarzı itibariyle görsel, sescil ve anlamsal olarak ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik olmadığı, mahkemece delil avansının yatırılması için davacı vekiline yapılan ihtaratın ve kesin süre içerisinde belirlenen tutarın yatırılmaması nedeniyle bilirkişi delilinden vazgeçmiş sayıldığı yönündeki kararın HMK'nın 324/2 hükmüne uygun görüldüğü, İlk Derece Mahkemesince yapılan iltibas değerlendirmesinde de bir isabetsizlik bulunmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş, hüküm, davacı vekili tarafından temyiz edilmiştir.
+
+V. TEMYİZ
+A. Dava ve Hukuki Nitelendirme
+Dava, YİDK marka kararının iptali ile marka hükümsüzlüğü istemine ilişkindir.
+
+B. Değerlendirme ve Gerekçe
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/1-b(1) hükmü uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+
+VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA, aynı Kanun'un 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 02.10.2025 tarihinde kesin olarak oy birliğiyle karar verildi.
