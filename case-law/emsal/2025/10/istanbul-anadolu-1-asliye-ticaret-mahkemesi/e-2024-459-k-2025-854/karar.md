@@ -1,0 +1,19 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/459 Esas
+KARAR NO : 2025/854 Karar
+DAVA : İflas (Doğrudan Borçlu Tarafından Talep Edilen İflas (İİK 178))
+DAVA TARİHİ : 01/07/2024
+KARAR TARİHİ : 03/10/2025
+
+Mahkememizde görülmekte olan İflas (Doğrudan Borçlu Tarafından Talep Edilen İflas (İİK 178)) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:DAVA: Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin 2019 yılından bu yana belirli bir mala tahsis edilmiş mağazalarda tıbbi ve ortopedik ürünlerin perakende ticareti (gözlük hariç diğer medikal ürünler dahil) gibi ticari sektörlerinde faaliyet gösteren bir firma olduğunu, ancak son iki yıldır malzemelerde döviz bazında meydana gelen artış ve enflasyon farkı gerekse de alacakların tahsilinde yaşanan problemlerin ve gerekse de kredi kurumlarının kredileri tanımlamayarak yeni kredi imkanı tanımamaları nedeni ile müvekkili şirketin mali açığının her geçen gün artmış olduğunu ve şu an itibari ile borç tutarının sermayesinin iki katını geçmiş olduğunu, şirketin piyasaya iş yapmakta olduğunu ancak cari alacaklarını tahsil etmekte ciddi sıkıntı yaşamakta olduğunu ve son iki yıl içerisinde yapılan aile ve akrabalara ait taşınmazları kredi kurumlarına teminat göstermek suretiyle kredi kullandığını, ticari şartlara rağmen ayakta durmaya çaba gösterdiğini ancak cari açık ve banka dönem faiz yükü hayli arttığı gerekçesi ile ticari faaliyetine devam edemez hale düçar olmuş olduğunu, ayrıca, kredi kurumlarına ödenen devre ve dönem faizleri de ciddi bir yekün tutmakta olduğunu ve artık ödenemez hale gelmiş bulunduğunu, açıklanan nedenlerle İİK 193.madde uyarınca iflas işlemlerinin sağlıklı yürütülebilmesi ve iflas talep tarihi itibari ile şirketin malvarlığının korunması amacına matuf olarak ve bu malvarlığının iflasın devamı süresince münferit olarak icra yolu ile satılarak hukuka aykırı durum oluşmaması ve alacaklıklarının da hak kaybına uğramaması açısından İİK 193/1 uyarınca açılmış olan icra takiplerinin durdurulması yönünde ve işbu dava tarihi itibari ile açılacak icra dosyalarının da aynı mahiyette durdurulması yönünde ihtiyati tedbir kararı verilmesini, yine dava tarihinden sonraki tarihlere tekabül eden çeklere dair de ödemeden men yasağı koymak amacına matuf ve bankaların çek bedelleri nedeni ile alacaklı olarak mağduriyetini engellemek amacıyla ihtiyati tedbir kararı verilmesini, İİK uyarınca alacaklıların haklarının korunması amacı ile müvekkili şirketin iflasına karar verilmesini talep etmiştir.
+
+İNCELEME VE GEREKÇE: Dava, hukuki niteliği itibariyle; davacı --------- Şirketinin İİK'nın 178. Maddesi gereğince iflas kararı verilmesi istemine ilişkindir.Davacı ve davacı vekilinin Mahkememizin 25/06/2025 tarihli duruşmaya katılmamış ve HMK'nun 150. Maddesi gereğince dosyanın işlemden kaldırılmasına karar verilmiş olup; 3 aylık süre içinde dava yenilenmemiştir.HMK'nun 150/5. maddesi gereğince davanın işlemden kaldırıldığı tarihten itibaren 3 ay içerisinde yenilenmemesi halinde davanın açılmamış sayılmasına karar verilerek esas kaydının kapatılacağı düzenlenmiştir. Mahkememizin bu dosyası işlemden kaldırıldığı tarihten itibaren 3 ay içerisinde yenilenmediğinden davanın açılmamış saylmasına karar vermek gerekmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın AÇILMAMIŞ SAYILMASINA,
+2-Harçlar kanunu gereğince alınması gereken 187,80-TL eksik harcın davacıdan alınarak hazineye irad kaydına,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Kullanılmayan gider avansının bulunması halinde kararın kesinleşmesinden sonra HMK’nun 333. maddesi uyarınca resen yatırana İADESİNE,
+Dair, tarafların yokluğunda, kararın tebliğinden itibaren 2 haftalık süre içinde ----------- Bölge Adliye Mahkemesi'nde istinaf yolu açık olmak üzere dosya üzerinden oybirliğiyle verilen karar, açıkça okunup, usulen anlatıldı. 03/10/2025
