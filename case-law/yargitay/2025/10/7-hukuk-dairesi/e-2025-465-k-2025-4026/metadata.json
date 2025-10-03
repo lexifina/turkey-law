@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Hukuk Dairesi",
+  "chamber_as_listed": "7. Hukuk Dairesi",
+  "esas_no": "2025/465",
+  "karar_no": "2025/4026",
+  "decision_date": "2025-10-03",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1179967000",
+  "source_id": "1179967000",
+  "source_sha256": "436a05a1cc4fc8dcbc2e48d0de07a9279e8b09bfcb6450b61a6794bf14da0a11",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1179967000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
