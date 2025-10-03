@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2025/2245",
+  "karar_no": "2025/1719",
+  "decision_date": "2025-10-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1169534400",
+  "source_id": "1169534400",
+  "source_sha256": "1d31d3a9b31441adfdb4bbb8cd21d63937a7dd9b49226371bf0195247223c6fb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1169534400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
