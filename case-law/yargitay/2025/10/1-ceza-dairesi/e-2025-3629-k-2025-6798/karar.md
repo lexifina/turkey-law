@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2025/3629 E. , 2025/6798 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+EK KARAR SAYISI : 2024/2959 E. 2024/3082 K.
+SUÇ : Kasten yaralama
+KARAR : Temyiz isteminin kabule değer sayılmamasından dolayı reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi ile ek kararın onanması
+
+İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 20.02.2025 tarihli ve 2024/2959 Esas, 2024/3082 Karar sayılı ek kararın; katılan sanık ... müdafii tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+Sanık ... hakkında katılan sanık ...'e yönelik kasten yaralama suçundan verilen beraat kararına dair istinaf başvurusunun esastan reddi kararına ilişkin temyiz istemi yönünden; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/2-g maddesinde yer verilen; “On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ve aynı Kanun'un 286/2-d maddesinin ilgili bölümünde yer verilen; “…ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alınarak, yine katılan sanık ... hakkında katılan sanık ...'e yönelik kasten yaralama suçundan verilen bozma kararına ilişkin temyiz istemi yönünden; 5271 sayılı Kanun'un 286/1. maddesindeki "Bölge Adliye Mahkemeleri Ceza Dairelerinin bozma dışında kalan hükümleri temyiz edilebilir" şeklindeki bozma kararlarının temyiz incelemesine tabi olmadığına ilişkin düzenleme ve aynı Kanun’un 296/1. maddesinin ilgili bölümünde yer alan; “... temyiz edilemeyecek bir hüküm temyiz edilmiş ise, hükmü temyiz olunan bölge adliye veya ilk derece mahkemesi bir karar ile temyiz istemini reddeder.” şeklindeki hükümler birlikte değerlendirildiğinde; İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesinin 20.02.2025 tarihli ve 2024/2959 Esas, 2024/3082 Karar sayılı ek kararında hukuka aykırılık görülmediğinden, katılan sanık ... müdafinin temyiz isteminin, 5271 sayılı Kanun'un 296/2. maddesi uyarınca Tebliğname'ye uygun olarak oy birliğiyle REDDİ İLE EK KARARIN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Datça Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.10.2025 tarihinde karar verildi.
