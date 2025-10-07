@@ -1,0 +1,27 @@
+3. Hukuk Dairesi 2025/750 E. , 2025/4596 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+SAYISI : 2012/690 E., 2013/680 K.
+
+İlk Derece Mahkemesince; bozmaya uyularak verilen karar davacı vekili tarafından temyiz edilmekle kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili; davacının 1989 yılında ..’dan zorunlu göçe tabi tutularak Türkiye’ye geldiğini, Devlet Bakanlığınca hazırlanan ..-.. göçmen evleri projesi kapsamında borçlandırılarak konut satın aldığını, bu bağlamda 2.500.000 TL (eski para) peşinat ödediğini, bu ödemenin konut maliyetinden düşülmesi gerekirken düşülmediğini ileri sürerek; bu ödemenin güncelleştirilerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.500,00 TL’nin yasal faizi ile davalıdan tahsilini istemiş, ıslah ile talebini 3.747,34 TL’ye yükseltmiştir.
+II. CEVAP
+Davalı vekili; kendilerine husumet yöneltilemeyeceğini, zamanaşımı süresinin dolduğunu ve davanın haksız olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+III. MAHKEME KARARI
+Mahkemenin 07.12.2011 karar sayılı kararıyla; mahsubun yapılmadığı gerekçesiyle; toplam 3.747,34 TL alacağın, 1.500,00 TL'lik kısmına dava tarihinden, geri kalan kısmına ıslah tarihinden itibaren yasal faiz işletilmek suretiyle davalıdan tahsiline karar verilmiş; karara karşı, davalı vekili temyiz yoluna başvurmuştur.
+
+IV. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+1. Yargıtay (Kapatılan) 13. Hukuk Dairesinin 15.02.2012 tarihli ilamıyla; Mahkeme ve Yargıtay denetimine elverişli yeniden bilirkişi incelemesi yaptırılarak, borçlandırma işleminin başlangıcında mahsuplaşma yapılıp yapılmadığı, konutun maliyet bedeli, borçlandırma bedelinden yüksek olduğu takdirde davacının maliyet bedelinden borçlanmayı kabul ettiği halde daha düşük miktarda borçlandırılmasının kabul edilebilir açıklaması yaptırılmalı, ödenmesi gereken taksitlerden mahsup işlemi yapılıp yapılmadığı dosya içindeki ve emsal dosyalardaki listeler ve yazışmalar değerlendirilerek sonucuna uygun bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olduğundan bahisle karar bozulmuştur.
+2. Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; bozma ilamı doğrultusunda inceleme ve araştırma kapsamında, dosyadaki belgeler ile özellikle hesap cüzdanlarına göre peşinatın borçlandırma tutarından mahsup edildiği, bu bağlamda davacı tüketicinin davalıdan talep edebileceği bir alacağının mevcut olmadığı, davanın kanıtlanmadığı gerekçesiyle; davanın reddine karar verilmiş; karara karşı, davacı vekili temyiz yoluna başvurmuştur.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili; mahsuba ilişkin dosyaya delil olmadığını, emsal kararlara aykırı karar verildiğini, mahsup işleminin yapılmadığını ileri sürerek, kararın bozulmasını istemiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, sosyal konut projesinden konut sahibi olabilmek için yatırılan peşinatın konutun teslimi için yapılan sözleşmede belirlenen borçlanma miktarından mahsup edilmemesi nedeniyle alacağın tahsili istemine ilişkindir.
+Davacı ile dava dışı banka arasında imzalanan borçlanma sözleşmesinin 1. maddesinde; "... borçlu, yukarıda belirtilen miktarın kullandırılmış krediye göre saptanmış olduğunu, borçlanmaya esas kesin maliyetin, inşaatın tamamlanması aşamasından sonra yapılacak kesin hesaplardan sonra tespit edileceğini ve kesin hesap sonucu bulunacak maliyete göre borç miktarının artması halinde, artan miktar için de iş bu borçlanma sözleşmesinin aynen tatbik edileceğini, bankaca kesin hesap sonucu bulunacak hesaba eklenecek miktara, miktarın ve geri ödeme taksitlerinin belirlenmesi yöntemine, hesap şekline herhangi bir itirazı olmayacağını peşinatın ve taksit tutarlarının artış oranına göre yeniden belirlenecek bu sözleşme hükümlerine göre ödeneceğini, kabul beyan ve taahhüt eder." şeklinde düzenlenmeye yer verildiği, dosyadaki bilgi ve belgelere göre, davacının dava dışı bankadan kredi kullanıp ek borçlanma sözleşmesi ile 90.843.297 TL (eski para) kredi kullanıp ödeme yaptığı, ancak maliyet hesabı çıkarıldığında arada oluşacak farkı da aynı koşullarda ödemeyi taahhüt ettiği, borçlanma sözleşmelerinin ileride doğacak ilave maliyeti de kapsayacak şekilde düzenlendiği, Devlet Bakanlığınca konutun kesin maliyet hesabının her bir daire için 86.000.000 TL (eski para) olarak belirlendiği, kesin maliyet hesabının resmi verilere göre hazırlanması ve o tarihte taraflar arasında herhangi bir husumet bulunmaması nedeniyle bu kesin maliyet hesabına itibar edilmesi gerektiği, böylece davacının konut maliyetinin üstünde borçlandığı ve mahsup yapıldığına ilişkin kesin ve inandırıcı belgenin dosya içerisinde yer almadığı anlaşılmaktadır. Bu durumda Mahkemece, davacı tarafından yatırılan peşinatın borçtan mahsup edilmediği kabul edilerek sonucuna uygun bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'un Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi gereğince davacı yararına BOZULMASINA,
+1086 sayılı Kanun'un 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere,
+07.10.2025 tarihinde oy birliğiyle karar verildi.
