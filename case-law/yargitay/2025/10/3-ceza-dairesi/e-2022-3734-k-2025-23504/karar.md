@@ -1,0 +1,24 @@
+3. Ceza Dairesi 2022/3734 E. , 2025/23504 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1501 E., 2019/691 K.
+İLK DERECE MAHKEMESİ : Kocaeli 5. Ağır Ceza Mahkemesi
+SAYISI : 2017/163 E., 2018/192 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58... . maddeleri uyarınca verilen mahkûmiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi,
+Sanık ... müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94. maddesiyle değişik 5271 sayılı Kanun’un 299. maddesinin birinci fıkrası gereği ceza süresi yönünden yasal koşulları oluşmadığından REDDİNE karar verilmekle gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde ;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak eksiksiz yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin ileri sürdüğü temyiz sebepleri ve sair hususlar yerinde görülmediğinden reddine, ancak;
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde doğrudan ve yalnızca TCK’nın 58/9. maddesinin gösterilmesi gerekirken, anılan maddenin delalet maddesi olarak gösterilerek uygulama yeri bulunmayan TCK’nın 58/6. maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+Kanuna aykırı sanık müdafiinin temyiz istemi yerinde görüldüğünden belirtilen sebepten dolayı hükmün, 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı kanun’un 303 üncü maddesinin birinci fıkrası gereği ilk derece mahkemesi hükmündeki tekerrüre ilişkin kısmın çıkartılarak yerine ''sanık hakkında hakkında hükmolunan cezanın 5237 sayılı tck’nun 58/9.maddesi gereğince, mükerrirlere özgü infaz rejimine göre çektirilmesine ve sanık hakkındaki cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına'' ibaresinin eklenmesi suretiyle, tebliğnameye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+2. Sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde ;
+a. ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ByLock tespitine ilişkin belgelerin ve ayrıntılı ByLock tespit ve değerlendirme raporunun getirtilmesi ile; ekleyen, eklenen ve aynı grupta yer alan kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örnekleri getirtilerek incelenmesi ve ekli kişilerin tanık olarak ifadelerine başvurulduktan sonra tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+b. Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK'nın 58/9. maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK'nın 58/6. maddesi gereğince tekerrür uygulanmasına karar verilmesi
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak, BOZULMASINA,
+dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca, Kocaeli 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.10.2025 tarihinde oy birliğiyle karar verildi.
