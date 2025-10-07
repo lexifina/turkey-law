@@ -1,0 +1,29 @@
+8. Ceza Dairesi 2024/14625 E. , 2025/7385 K.
+
+"İçtihat Metni"T U T U K L U
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/232 E. 2022/557 K.
+HÜKÜMLÜ : ...
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+İNCELEME KONUSU
+KARAR : Kamu davasının durmasına
+KANUN YARARINA
+BOZMA YOLUNA
+BAŞVURAN: Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Hükümlü hakkında Alanya 11. Asliye Ceza Mahkemesinin 09.12.2022 tarihli ve 2022/232 Esas, 2022/557 Karar sayılı kararı ile kullanmak için uyuşturucu madde bulundurma suçundan açılan kamu davasında kamu davasının durmasına karar verildiği, kararın 17.12.2022 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309/1. maddesi uyarınca, 02.05.2023 gün ve 2023/1365 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 05.06.2023 tarihli ve KYB-2023/54799 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+"Dosya kapsamına göre, sanık hakkında Alanya Cumhuriyet Başsavcılığınca düzenlenen 04.12.2020 tarihli kamu davasının açılmasının ertelenmesine ilişkin kararın 08.07.2021 tarihinde tebliğ edilmesini müteakip, 22.03.2022 tarihinde sanığın kamu davasının açılmasının ertelenmesine ilişkin kararın ifası gereği denetimli serbestlik müdürlüğünce yapılan işlemlerde kontrol muayenesi neticesinde uyuşturucu madde kullandığının tespit edildiği bildirilmekle, sanığın daha önce verilen bir tedavi ve denetimli serbestlik tedbirini ihlâl ettiğinden bahisle değil yeniden uyuşturucu madde kullanmak ve bulundurmak suçunu işlediğinden bahisle söz konusu kamu davasının açıldığı, sanığın erteleme süresi içinde 22.03.2022 tarihinde tekrar uyuşturucu madde bulundurmak suçunu işlediğinin anlaşılması karşısında, 5237 sayılı Türk Ceza Kanunu’nun 191/5. maddesinde yer alan, “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.” şeklindeki düzenleme nazara alındığında, 5237 sayılı Türk Ceza Kanunu'nun 6545 sayılı Kanun ile değişik 191/4-b-c maddesi gereğince erteleme süresi zarfında tekrar kullanmak için uyuşturucu veya uyarıcı madde bulunduran sanık hakkında, mahkemesince yargılamaya devamla işin esasına girilerek hüküm kurulması gerekirken, yazılı şekilde durma kararı verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. DEĞERLENDİRME VE GEREKÇE
+A. Hükümlü hakkında, 19.08.2020 tarihinde işlediği iddia olunan kullanmak için uyuşturucu madde bulundurma suçundan yapılan soruşturma sonucunda, Alanya Cumhuriyet Başsavcılığının 04.12.2020 tarih, 2020/18716 Soruşturma, 2020/602 sayılı kararı ile 5237 sayılı Kanun’un 191/2. maddesi uyarınca beş yıl süreyle kamu davasının açılmasının ertelenmesine, aynı maddenin üçüncü fıkrası uyarınca bir yıl süreyle denetimli serbestlik tedbiri uygulanmasına, dördüncü fıkrası uyarınca erteleme süresi içerisinde kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi ya da tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması durumunda hakkında kamu davası açılacağının ihtarına karar verildiği, karar şüpheliye 08.07.2021 tarihinde tebliğ edilerek 24.07.2021 tarihinde kesinleştiği, hükümlünün 05.03.2021 tarihli kullanmak için uyuşturucu madde bulundurma eylemine ilişkin Alanya Cumhuriyet Başsavcılığının 2021/6427 Soruşturma numaralı dosyanın erteleme kararı verilen 2020/18716 Soruşturma numaralı dosya ile birleşmesine karar verildiği, şüphelinin 22.03.2022 tarihli kullanmak için uyuşturucu madde bulundurma eylemi ile erteleme kararı kaldırılarak Alanya Cumhuriyet Başsavcılığının 07.06.2022 tarihli ve 2020/18716 Soruşturma, 2022/3293 Esas, ... numaralı iddianamesi ile Alanya 11. Asliye Ceza Mahkemesine kamu davası açıldığı, Alanya 11. Asliye Ceza Mahkemesinin 09.12.2022 tarih, 2022/232 Esas, 2022/557 Karar sayılı kararı ile kamu davasının açılmasının ertelenmesi kararının ihlali niteliğinde eylem bulunmadığı belirtilerek kamu davasının durmasına karar verildiği, kararın 17.12.2022 tarihinde kesinleştiği,anlaşılmıştır.
+B. Dosya kapsamına göre, hükümlü hakkında Alanya Cumhuriyet Başsavcılığınca düzenlenen 04.12.2020 tarihli kamu davasının açılmasının ertelenmesi kararının 08.07.2021 tarihinde tebliğ edildiği, 05.03.2021 tarihli eylemin kamu davasının açılmasının ertelenmesi kararının kesinleşmesinden önce olduğu, bu durumun iddianame içeriğinde açıkça belirtildiği, kamu davasının açılmasının ertelenmesi kararının infazında, 22.03.2022 tarihinde şüphelinin denetimli serbestlik müdürlüğünce yapılan işlemlerde kontrol muayenesi neticesinde uyuşturucu madde kullandığının tespit edildiği, ihlal kabul edilerek kamu davasının açıldığının anlaşılması karşısında, mahkemesince yargılamaya devamla işin esasına girilerek hüküm kurulması gerekirken, yazılı şekilde durma kararı verilmesi, Kanun'a aykırı olup kanun yararına bozma istemi yerinde görülmüştür.
+III. KARAR
+A. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+B. Alanya 11. Asliye Ceza Mahkemesinin 09.12.2022 tarih, 2022/232 Esas, 2022/557 Karar sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 sayılı Kanun’un 309/4-a maddesi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.10.2025 tarihinde karar verildi.
