@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2025/3864 E. , 2025/11924 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/273 E., 2025/90 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜMLER : Sanık ... hakkında 06.01.2013 tarihli eylemden hükmün açıklanmasının geri bırakılması, sanık ... hakkında 06.01.20 13... .03.2013 tarihli eylemlerden zincirleme kaçakçılık suçundan mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Zamanaşımı nedeniyle düşme
+
+Sanık ... hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı, yine sanık ... hakkında bozma üzerine verilen hükmün açıklanmasının geri bırakılmasına dair kararın; 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'un 8. maddesindeki düzenleme uyarınca, sanık hakkındaki hükmün daha önce Yargıtay temyiz incelemesinden geçmesi ve 01.06.2024 tarihinde yürürlüğe giren 7499 sayılı Kanunla 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231/12. maddesinde yapılan değişiklik nedeniyle karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı, yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Hükmolunan cezanın nev'i ve miktarına göre, sanık ... müdafinin duruşmalı inceleme talebi yerinde görülmediğinden. 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte olan 1412 sayılı Ceza
+Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 318. maddesi uyarınca reddine karar verilmiştir.
+
+Sanıkların yargılama konusu eylemleri için, suç tarihinde yürürlükte bulunan ve lehe olan 6111 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3/5. maddesi uyarınca belirlenecek cezanın, türü ve üst haddine göre, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 66/1-e bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, sanık ... yönünden aynı Kanun'un 67/2-a bendi gereği zamanaşımını kesen son işlem olan sanık ...'ın 27.01.2016 tarihli mahkeme huzurunda savunma alma işlemi, sanık ... yönünden aynı Kanun'un 67/2-d bendi gereği zamanaşımını kesen son işlem olan, sanık ... hakkında mahkûmiyet kararının verildiği 21.10.2014 tarihinden, hüküm tarihine kadar olağan zamanaşımı süresinin gerçekleşmesi nedeniyle sanıklar hakkındaki davaların düşmesine karar verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması hukuka aykırı bulunmuştur.
+
+Açıklanan nedenle, sanık ... ve sanık ... müdafiin temyiz istemleri yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun'un 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanun’un 322/1. maddesinin (1) numaralı bendinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davalarının 5271 sayılı Kanun'un 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE, suça konu kaçak makaronların 5607 sayılı Kanun'un 13/1. maddesi yollamasıyla 5237 sayılı Kanun'un 54/4. maddesi gereğince MÜSADERESİNE, 07.10.2025 tarihinde karar verildi.
