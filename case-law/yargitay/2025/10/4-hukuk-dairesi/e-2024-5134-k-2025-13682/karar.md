@@ -1,0 +1,29 @@
+4. Hukuk Dairesi 2024/5134 E. , 2025/13682 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/281 Esas - 2024/284 Karar
+SAYISI : 2024/İHK-20113
+SAYISI : K-2024/102104
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I.DAVA
+Davacı vekili dava dilekçesinde; davacının sürücüsü olduğu motosiklet ile davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın 17.02.2022 tarihinde karıştığı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile 15.000,00 TL sürekli iş göremezlik tazminatının olay tarihinden itibaren işleyecek avans faiz ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslahla talebini 462.800,34 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; usule uygun olmayan başvuru nedeniyle usulden red kararı verilmesi gerektiğini, maluliyet raporunun hatalı olduğunu, hesaplamada TRH-2010 Yaşam Tablosu ve %1,8 teknik faizin uygulanması gerektiğini, davacıya ödeme yapıldığını, yapılan ödeme ile birlikte davacının başkaca bir alacağının bulunmadığını, davalının poliçe limiti ile sınırlı olarak sorumlu olduğunu, kabul anlamına gelmemek üzere davalının ancak dava tarihinden itibaren ve yasal faiz ile sorumlu olduğunu ve davacı lehine hükmedilecek vekalet ücretinin 1/5 oranında olması gerektiğini belirterek davanın reddini talep etmiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacı tarafından sunulan 07.06.2023 tarihli maluliyet raporunun usule uygun olduğu, davacıda %6 oranında sürekli maluliyet olduğu, sigortalı araç sürücüsünün %100 oranında kusurlu olduğu gerekçesiyle başvurunun kabulüne, 462.800,34 TL sürekli iş göremezlik tazminatının yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilinin itiraz başvurusunda bulunması üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacı lehine hükmedilen nisbi vekalet ücretinin hatalı olduğu gerekçesiyle davalının itirazlarının vekalet ücreti yönünden kabulüne, diğer itirazların reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; eksik evrakla başvuru nedeniyle usulden red kararı verilmesi gerektiğini, hesaplama raporunda TRH-2010 Yaşam Tablosu ve %1,65 teknik faizin uygulanması gerektiğini, davacının gelirinin asgari ücret olarak esas alınması gerektiğini, maluliyet raporunun usule uygun olmadığını, davalı tarafından sunulan bilimsel mütalaa ile çeliştiğini belirterek kararın bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davacının sürücüsü olduğu motosiklet ile davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı trafik kazası sonucu yaralanan davacının tazminat talebine ilişkindir.
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kurallarına, 07.06.2023 tarihli maluliyet raporunun usul ve yasaya uygun olmasına, hesap raporunda hesaplama yönteminin doğru olmasına, davacının gelirinin asgari ücret düzeyinde olmasına ve kararda belirtilen gerekçelere göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI.KARAR
+Açıklanan sebeplerle;
+Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA,
+Aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine,
+Dosyanın mahkemeye gönderilmesine,
+07.10.2025 tarihinde oy birliğiyle karar verildi.
