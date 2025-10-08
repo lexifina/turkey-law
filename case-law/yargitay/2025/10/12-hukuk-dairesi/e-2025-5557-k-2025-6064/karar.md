@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2025/5557 E. , 2025/6064 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Taraflar arasındaki tasarrufun iptali davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kabulüne karar verilmiş, kararın davalı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararının davacı vekili tarafından temyiz edilmesi üzerine, Bölge Adliye Mahkemesince 15.04.2025 tarihli ek karar ile temyiz dilekçesinin miktardan reddine karar verilmiştir.
+Temyiz istemi, temyiz konusu miktar veya değerin kesinlik sınırının altında olduğu gerekçesiyle davacı vekilinin temyiz dilekçesinin reddine yönelik Bölge Adliye Mahkemesinin 15.04.2025 tarihli ek kararına ilişkindir.
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Tasarrufun iptali davalarında dava değerini, takip konusu alacak ile dava konusu şeyin değerinden hangisi az ise o değer oluşturur. Dosya içeriğine göre davacının icra takibine konu toplam alacağı 1.490.349,59 TL, dava konusu taşınmazın tasarruf tarihindeki gerçek değeri ise 165.000,00 TL olup, temyize konu edilen bu miktar Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 544.000,00 TL’nin altında kalmaktadır.
+Temyiz dilekçesinin reddine ilişkin Bölge Adliye Mahkemesince verilen ek karar yukarıda anılan Kanun hükümlerine uygun olduğundan temyiz isteminin reddi ile söz konusu kararın onanması gerekir.
+
+SONUÇ : Yukarıda açıklanan sebeple; Bölge Adliye Mahkemesince verilen 15.04.2025 tarihli ek kararın ONANMASINA, davacıdan harç alınmasına yer olmadığına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, 08.10.2025 tarihinde oy birliğiyle karar verildi.
