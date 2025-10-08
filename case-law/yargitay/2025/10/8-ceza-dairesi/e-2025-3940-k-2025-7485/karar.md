@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2025/3940 E. , 2025/7485 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/296 Esas, 2019/585 Karar
+SUÇLAR : 5464 sayılı Kanun'a aykırılık, vergi usul Kanunu'na aykırılık
+SUÇ TARİHLERİ : 2008 - 2009 - 2010 - 2013
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Zamanaşımı nedeniyle düşme, onama
+
+Temyiz incelemesine konu eylemler için
+Mahkeme kararındaki kanunî nitelendirmeye, uygulanan Kanun maddelerine, temyizin kapsamına ve her ne kadar 5464 sayılı Kanun'a aykırılık suçundan incelemenin Yargıtay 8. Ceza Dairesinin 29.05.2019 tarihli ve 2018/11819 Esas, 2019/7757 Karar sayılı ilâmı ile incelenip sonuçlandırılmış ise de;Yargıtay bozma ilamı sonrası bozmaya uyularak yapılan yargılamada birleşen dava dosyasında sanık hakkında 213 sayılı Vergi Usul Kanunu'na Aykırılık suçundan da hüküm kurulduğu, Yargıtay Birinci Başkanlık Kurulunun, 09.07.2021 tarihli ve 31536 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 02.07.2021 tarih ve 2021/211 sayılı kararının 4. fıkrasında yer alan ''... Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtaya gelmesi hâlinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır. '' şeklindeki düzenleme ve 7. fıkrasında yer alan '' Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır.'' şeklindeki düzenlemeler dikkate alındığında 5464 sayılı Kanun'a aykırılık ve Vergi Usul Kanunu'na aykırılık suçlarından kurulan hükümlere yönelik temyiz başvurularının incelenmesine ilişkin görev ve yetkinin, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Birinci Başkanlık Kurulunun, 09.07.2021 tarihli ve 31536 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 02.07.2021 tarih ve 2021/211 sayılı kararının 4. ve 7. fıkraları uyarınca en ağır suç olan Vergi Usul Kanunu'na aykırılık suçuna bakmakla görevli Yüksek Yargıtay 11. Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, görev uyuşmazlığının giderilmesi amacıyla dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, oy birliğiyle 08.10.2025 tarihinde karar verildi.
