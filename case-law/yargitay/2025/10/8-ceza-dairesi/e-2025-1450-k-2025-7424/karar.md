@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2025/1450 E. , 2025/7424 K.
+
+"İçtihat Metni" MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/3572 E., 2024/3317 K.
+SUÇ : Uyuşturucu veya uyarıcı madde ticareti
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Yapılan ön inceleme neticesinde İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesinin 26.09.2024 tarihli ve 2024/3572 Esas, 2024/3317 Karar sayılı kararının sanık müdafii ve Cumhuriyet savcısı tarafından temyizi üzerine gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 06.11.2024 tarihli ve 2023/9-440 Esas, 2024/333 Karar sayılı ilamında belirtildiği üzere:
+"Hükümden sonra ve fakat temyiz aşamasında sanığın ölmesi durumunda, a. Müsadereye tabi eşya ve/veya maddi menfaatler hakkında da bir karar verilmesi gerekmeyen hallerde, özellikle sanığın ölmediğine dair somut olgulara dayanan iddia ya da makul şüphe yoksa ve yargılama aşamasında temin edilerek duruşmada sanığa vicahen okunan nüfus kaydı ile aynı bilgileri taşıyan, UYAP ortamından temin edeceği nüfus kayıt örneğine dayanarak Yüksek Ceza Genel Kurulunun ya da Özel Dairelerin kamu davasının düşürülmesine karar vermesi gerektiğinin,
+b. Düşme kararı ile birlikte müsadereye tabi eşya ve/veya maddi menfaatler hakkında da bir karar verilmesi gereken hallerde, olayın daha ziyade aydınlanması gerekmeden davanın düşmesine hükmolunmasının mümkün olması ve özellikle sanığın ölmediğine dair somut olgulara dayanan iddia ya da makul şüphenin bulunmaması hallerinde yargılama aşamasında temin edilerek duruşmada sanığa vicahen okunan nüfus kaydı ile aynı bilgileri taşıyan, UYAP ortamından temin edeceği nüfus kayıt örneğine dayanarak Yüksek Ceza Genel Kurulunun ya da Özel Dairelerin kamu davasının düşürülmesine karar vermesine yasal bir engelin bulunmadığının, kabulü gerekir."
+Sanığın Ulusal Yargı Ağı Bilişim Sistemi’nden (UYAP) temin olunan güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 10.07.2025 tarihinde vefat ettiğinin anlaşılması karşısında, olayın daha ziyade aydınlanmasını gerekli kılan müsadereye tabi eşya ve/veya maddi menfaatler hakkında da bir karar verilmesinin gerekmemesi, sanığın ölmediğine dair somut olgulara dayanan iddia ya da makul şüphenin bulunmaması, UYAP ortamından temin edilen nüfus kayıt örneğinin, yargılama aşamasında temin edilerek duruşmada sanığa vicahen okunan nüfus kaydı ile aynı bilgileri taşıması hususları birlikte değerlendirildiğinde; ölümle ilgili ayrıca mahallinde araştırma yapılmasına gerek olmaksızın sanık hakkındaki kamu davasının ölüm nedeniyle düşürülmesine karar verilmesi gerektiği anlaşıldığından;
+Açıklanan nedenle; sanık müdafiinin ve Cumhuriyet savcısının temyiz istemleri yerinde görüldüğünden hükmün, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 302/2. maddesi uyarınca BOZULMASINA, 10.07.2025 tarihinde öldüğü anlaşılan sanık hakkındaki kamu davasının aynı Kanun'un 303/1-a maddesinin verdiği yetkiye dayanılarak 5237 sayılı Türk Ceza Kanunu'nun 64. maddesi ile 5271 sayılı Kanun'un 223. maddesi uyarınca Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.10.2025 tarihinde karar verildi.
