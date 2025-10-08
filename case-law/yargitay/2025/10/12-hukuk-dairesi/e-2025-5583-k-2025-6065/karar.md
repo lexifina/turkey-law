@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2025/5583 E. , 2025/6065 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Menderes 3. Asliye Hukuk Mahkemesinin 01.11.2023 tarih ve 2022/225 E.-2023/279 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 15.01.2024 tarih ve 2024/102 E.-2024/146 K. sayılı kararı ile davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddine karar verildiği, anılan karara karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, vekâletnamesinde davadan feragat yetkisi bulunan davacı vekili Avukat ...'in 17.09.2025 tarihli dilekçesi ile davadan feragat ettiğini açıkça, kayıtsız ve şartsız olarak bildirdiği anlaşıldığından, davacı vekilinin davadan feragati hakkında, İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ:
+Davacı vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 08.10.2025 tarihinde oy birliğiyle karar verildi.
