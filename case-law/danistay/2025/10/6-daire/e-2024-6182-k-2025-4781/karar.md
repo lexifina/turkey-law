@@ -1,0 +1,30 @@
+Danıştay 6. Daire Başkanlığı 2024/6182 E. , 2025/4781 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2024/6182
+Karar No : 2025/4781
+
+DAVACI : ...
+
+DAVALI : ... Bakanlığı
+
+DAVANIN KONUSU : Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 13/10/2022 tarihinde onaylanan "Kentsel Yerleşik Alan" amaçlı Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin ... plan paftasına ilişkin kısmının iptaline karar verilmesi istenilmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince, Tetkik Hakimi ...' ın açıklamaları dinlendikten ve dosyadaki belgeler 2577 sayılı İdari Yargılama Usulü Kanununun 14. maddesi uyarınca incelendikten sonra işin gereği görüşüldü:
+Dava, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 13/10/2022 tarihinde onaylanan "Kentsel Yerleşik Alan" amaçlı Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin ... plan paftasına ilişkin kısmının iptali istemiyle açılmıştır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 7. maddesinde, dava açma süresinin, özel kanunlarında ayrı süre gösterilmeyen hallerde Danıştayda ve idare mahkemelerinde 60 gün olduğu belirtilmiş; aynı maddenin dördüncü fıkrasında, "İlanı gereken düzenleyici işlemlerde dava süresi, ilan tarihini izleyen günden itibaren başlar. Ancak bu işlemlerin uygulanması üzerine ilgililer, düzenleyici işlem veya uygulanan işlem yahut her ikisi aleyhine birden dava açabilirler. Düzenleyici işlemin iptal edilmemiş olması bu düzenlemeye dayalı işlemin iptaline engel olmaz." hükmüne; 11. maddesinde ise, "1. İlgililer tarafından idari dava açılmadan önce, idari işlemin kaldırılması, geri alınması, değiştirilmesi veya yeni bir işlem yapılması üst makamdan, üst makam yoksa işlemi yapmış olan makamdan, idari dava açma süresi içinde istenebilir. Bu başvurma, işlemeye başlamış olan idari dava açma süresini durdurur. 2. Otuz gün içinde bir cevap verilmezse istek reddedilmiş sayılır. (8/7/2021 tarihli ve 7331 sayılı Kanunun 2 nci maddesiyle bu fıkrada yer alan “Altmış” ibaresi “Otuz” şeklinde değiştirilmiştir.) 3. İsteğin reddedilmesi veya reddedilmiş sayılması halinde dava açma süresi yeniden işlemeye başlar ve başvurma tarihine kadar geçmiş süre de hesaba katılır." hükmüne yer verilmiştir.
+Aynı Kanun'un 8. maddesinin birinci fıkrasında, sürelerin tebliğ, yayın veya ilan tarihini izleyen günden itibaren işlemeye başlayacağı; 14. maddesinin üçüncü fıkrasının (e) bendinde, dava dilekçelerinin süre aşımı yönünden inceleneceği; aynı maddenin altıncı fıkrasında, ilk incelemeye ilişkin hususların tespit edilmesi halinde davanın her safhasında 15. madde hükümlerinin uygulanacağı; 15. maddesinde ise süre aşımı bulunduğu tespit edilen davaların reddedileceği kurala bağlanmıştır.
+Özel Kanun olan 3194 sayılı İmar Kanununun, "Planların Hazırlanması ve Yürürlüğe Konulması" başlıklı 8. maddesinin (b) bendinde ise, "İmar Planları; Nazım İmar Planı ve Uygulama İmar Planından meydana gelir. Mevcut ise bölge planı ve çevre düzeni plan kararlarına uygunluğu sağlanarak, belediye sınırları içinde kalan yerlerin nazım ve uygulama imar planları ilgili belediyelerce yapılır veya yaptırılır. Planlar, plan değişiklikleri ve plan revizyonları; kayıt altına alınmak ve arşivlenmek üzere Bakanlıkça oluşturulan elektronik ortama yüklenmek ve aynı sistem üzerinden Plan İşlem Numarası almak zorundadır. Planlar, belediye meclisince onaylanarak yürürlüğe girer. Bu planlar onay tarihinden itibaren belediye başkanlığınca tespit edilen ilan yerlerinde ve ilgili idarelerin internet sayfalarında bir ay süreyle eş zamanlı olarak ilan edilir. Bir aylık ilan süresi içinde planlara itiraz edilebilir. Belediye başkanlığınca belediye meclisine gönderilen itirazlar ve planları belediye meclisi onbeş gün içinde inceleyerek kesin karara bağlar." düzenlemesi mevcuttur. Anılan maddelerin birlikte değerlendirilmesinden, imar planlarına karşı, 3194 sayılı Kanunun 8/b maddesi ile özel bir itiraz süresi getirildiği anlaşılmaktadır.
+Bu durum karşısında, imar planlarına karşı, bir aylık askı süresi içinde 2577 sayılı Kanunun 11. maddesi kapsamında başvuruda bulunulması ve bu başvuruya idari dava açma süresinin başlangıç tarihi olan son ilan tarihinden itibaren 30 gün içinde cevap verilmeyerek isteğin reddedilmiş sayılması halinde, bu tarihi takip eden 60 günlük dava açma süresi içinde veya son ilan tarihini izleyen 30 gün içinde cevap verilmek suretiyle isteğin reddedilmesi halinde bu cevap tarihinden itibaren 60 günlük dava açma süresi içinde idari dava açılabileceği sonucuna varılmaktadır.
+Dosyanın incelenmesinden, Çevre, Şehircilik ve İklim Değiişkliği Bakanlığı tarafından 13/10/2022 tarihinde onaylanan Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin 01.11.2022- 01.12.2022 tarihleri arasında askıya çıkarıldığı, davacının askıda itirazı bulunmadığı, dava dışı 3. kişiler tarafından askıda 2 adet itiraz olduğu bu itirazların da Bakanlığın 05.01.2023 tarihli işlemi ile uygun görülmeyerek reddedildiği, davacı tarafından 06.09.2024 tarihli dilekçe ile görülmekte olan davanın açıldığı anlaşılmaktadır.
+Bu durumda, çevre düzeni planı değişikliğinin son ilan tarihi olan 01.12.2022 tarihinden itibaren altmış gün içerisinde dava açılması gerekirken bu süre geçirildikten sonra 06.09.2024 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenme olanağı bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin birinci fıkrasının (b) bendi uyarınca davanın süre aşımı nedeniyle reddine,
+2. Peşin alınan ve ayrıntısı aşağıda gösterilen toplam ...-TL yargılama giderlerinin davacı üzerinde bırakılmasına ve kullanılmayan ...-TL yürütmeyi durdurma harcının istemi hâlinde davacıya iadesine,
+3. Artan posta gideri avansının kararın kesinleşmesinden sonra davacıya iadesine,
+4. Bu kararın tebliğ tarihini izleyen 30 gün içerisinde Danıştay İdari Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 08/10/2025 tarihinde oybirliğiyle karar verildi.
