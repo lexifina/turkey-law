@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/5509 E. , 2025/6092 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Düzce 4. Asliye Hukuk Mahkemesi'nin 04.02.2021 tarih, 2020/88 Esas - 2021/35 Karar sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin 12.01.2022 tarih ve 2021/520 E - 2022/58 K sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 16.09.2025 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacı vekilinin davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3 maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 08.10.2025 tarihinde oy birliğiyle karar verildi.
