@@ -1,0 +1,32 @@
+4. Hukuk Dairesi 2024/4894 E. , 2025/13868 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/333 Değişik İş-2024/340 Karar
+SAYISI : İHK-2024/19306
+SAYISI : K-2024/60335
+
+İtiraz Hakem Heyeti kararı davacı vekilince temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 07.02.2022 tarihinde meydana gelen trafik kazasında karşı araçta yolcu olarak bulunan müvekkilinin yaralanarak malul kaldığını belirterek; sürekli ve geçici iş göremezlik ile geçici bakıcı gideri tazminatı olarak şimdilik 30.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiş, yargılama sırasında talebini toplam 1.000.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; kusur ve limit ile sınırlı şekilde sorumlu olunabileceğini, maluliyet raporunu kabul etmediklerini, hesaplamanın TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz oranına göre yapılması gerektiğini, geçici iş göremezlik ve geçici bakıcı gideri tazminatından sorumlu olmadıklarını, davacının gelir durumunun ve sosyal güvencesi olup olmadığının tespiti gerektiğini, müterafik kusur bulunduğunu, vekalet ücretinin 1/5 oranında olabileceğini belirtmiştir.
+III.UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararı ile; davanın kısmen kabulüne, toplam 998.000,00 TL'nin 07.09.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya ödenmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
+IV.İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; maluliyet raporunun hüküm kurmaya elverişli olmadığı, heyetin mevzuat ve uygulama görüşlerine uygun teşkil edilmediği, ayrıca stres bozukluğu tanısı konulabilmesi için kişinin en az altı ay ilgili poliklinikçe takip ve tedavisinin yapılması gerektiği gerekçesi ile itirazın kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, davanın başvuru şartı eksikliği nedeniyle usulden reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; sunulan maluliyet raporunun kaza tarihinde geçerli olan yönetmelik hükümlerine uygun şekilde tanzim edildiğini, başvuru şartının yerine getirilmediğine dair hangi sebeplerle kanaat getirildiğinin açıklanmadığını, müvekkilinin stres bozukluğu yaşamakta olduğunu, dosyada mübrez maluliyet raporunda durum bildirir tek hekim sağlık raporu fotokopisinde hastanın 20.07.2022 tarihinden itibaren poliklinikte travma sonrası stres bozukluğu tanısı ile takip edildiği ve ilaç tedavisi uygulandığı, düzenli olarak takiplere geldiği ve kazanın rahatsızlığı ile ilişkili olduğunun yazılı olduğunu, müvekkilinin en az altı ay ilgili poliklinikçe takibinin yapıldığının açık olduğunu belirtmiştir.
+B. Gerekçe
+Uyuşmazlık; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacının sürekli ve geçici iş göremezlik ile geçici bakıcı gideri tazminatı talebine ilişkindir.
+Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının tespiti açısından maluliyetin varlığı ve oranının doğru bir şekilde belirlenmesi gerekmektedir. Söz konusu belirlemenin ise ... Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşlarının çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden kaza tarihi 11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013-01.06.2015 tarihleri arası Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015-20.02.2019 tarihleri arası Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik, 20.02.2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda, davacıda oluşan maluliyet oranının tespitine yönelik olarak Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri esas alınarak rapor düzenlendiği ve davalıya işbu rapor ile başvuru yapıldığı anlaşılmış olmakla, başvuru şartının gerçekleşmiş olduğu anlaşılmaktadır. Ancak; davacıda oluşan maluliyetin tespitine yönelik olarak alınan 16.08.2023 tarihli raporda, davacıda sol el bileği eklem hareket kısıtlılığı ile birlikte travma sonrası stres bozukluğu nedeni ile de maluliyet oluştuğu belirtilmiş fakat maluliyet raporunda, travma sonrası stres bozukluğunun tedavi ile iyileşip iyileşmeyeceği, belirlenen oranın davacının bakiye ömrü boyunca devam edip etmeyeceğine ilişkin ayrıntılara yer verilmemiştir. Rapor bu haliyle karar vermeye elverişli değildir.
+
+Buna göre, İtiraz Hakem Heyetince kaza tarihi itibari ile yürürlükteki Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri uyarınca ve davacının psikolojik/fizyolojik tedavisine ilişkin tüm tedavi evrakı dosya arasına getirtildikten sonra Adli Tıp Kurumu'ndan; davacıdaki arazlar dikkate alınmak ve davacının bizzat muayenesi yapılmak suretiyle; kazadan sonra oluştuğu belirtilen psikolojik rahatsızlıkların kaza ile illiyet bağının olup olmadığı, maluliyet oranına etki edip etmediği, post travmatik stres bozukluğuna ilişkin tespit edilen maluliyet oranının davacının bakiye ömrü boyunca aynı oranda devam edip etmeyeceğinin de ayrıca değerlendirildiği, usulüne uygun, denetime ve karar vermeye elverişli olacak şekilde maluliyet derecesi ve oranının belirlenmesi amacıyla önceki maluliyet raporunun da irdelendiği yeni bir rapor alınıp hasıl olacak sonuca göre bir karar verilmek üzere kararın bozulmasına karar vermek gerekmiştir.
+VI. KARAR
+Açıklanan sebeplerle,
+Davacı vekilinin temyiz itirazlarının kabulüne, İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek halinde davacıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+
+09.10.2025 tarihinde oy birliğiyle karar verildi.
