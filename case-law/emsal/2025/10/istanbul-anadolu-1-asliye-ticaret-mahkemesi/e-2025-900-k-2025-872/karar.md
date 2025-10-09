@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/900 Esas
+KARAR NO : 2025/872
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 25/09/2025
+KARAR TARİHİ : 09/10/2025
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili dava dilekçesinde özetle; Müvekkili tarafından --------İcra Müdürlüğünün ----------- E. sayılı dosyası ile icra takibi başlatıldığını, davalı borçlu adına tanzim edilen ödeme emrine haksız ve kötü niyetli olarak itiraz edildiğini belirterek itirazların iptaline, takibin devamına, davalının yasal icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+
+İNCELEME VE GEREKÇE:Eldeki dava itirazın iptaline ilişkindir.İtirazın iptali davası icra takibine sıkı sıkıya bağlı, itiraz üzerine duran icra takibinin devam edebilmesini sağlayan ve takip hukuku içinde olmakla birlikte, maddi hukuk ilişkisinin incelenerek uyuşmazlığı kesin hükümle sonuçlandıran bir davadır. Davanın takibe bağlılığı alacağın miktarı bakımından söz konusu olduğu gibi alacağın kaynağı bakımından da geçerlidir İtirazın iptali davası açılabilmesinin koşullarından birisi de ortada geçerli bir ilamsız icra takibinin bulunmasıdır. Geçerli bir ilamsız icra takibinin mevcut olmaması halinde itirazın iptali davası açılamaz. Bu husus dava şartı olup, mahkemece re’sen gözetilmelidir.
+Türk Borçlar Kanunu'nun 99. maddesinin 3. fıkrasında; "Ülke parası dışında başka bir para birimiyle belirlenmiş ve sözleşmede aynen ödeme ya da bu anlama gelen bir ifade de bulunmadıkça, borcun ödeme gününde ödenmemesi üzerine alacaklı, bu alacağının aynen veya vade ya da fiili ödeme günündeki rayiç üzerinden Ülke parası ile ödenmesini isteyebilir." düzenlemesine yer verilmiştir.Yine 2004 sayılı İcra ve İflas Kanunu'nun 58. maddesinin 3. fıkrasında alacağın veya istenen teminatın Türk parasıyla tutarının ve faizli alacaklarda faizin miktarı ile işlemeye başladığı günün, alacak veya teminat yabancı para ise alacağın hangi tarihteki kur üzerinden talep edildiğinin ve faizinin, takip talebinde ve ödeme emrinde belirtilmesi gerektiği düzenlenmiştir. Buna göre; alacaklı, yabancı para alacağının TL karşılığını takip talebinde göstermek zorunda olup, buna bağlı olarak bu zorunluluğun ödeme emrinde de yerine getirilmesi gerekmektedir. Bu noksanlık kamu düzeni ile ilgili olup, takibin her safhasında re'sen göz önünde tutulmalıdır .Bu doğrultuda Mahkememizce yapılan incelemede; davacı tarafından ''Fatura alacağı bakiyesi'' açıklaması ile başlatılan ilamsız icra takibinde takip çıkış miktarlarının USD üzerinden gösterildiği, davalı tarafın takibe itirazı üzerine itirazın iptali davasının açıldığı, davacı alacaklının takibe konu takip talebinde ve ödeme emrinde asıl alacak miktarını döviz cinsinden gösterdiği görülmektedir. Buna göre; davacının, Türk Borçlar Kanunu'nun 99. maddesinin uyarınca seçimlik hakkını, yabancı para alacağının fiili ödeme günündeki Türk Lirası karşılığı olarak tahsil edilmesi yönünde kullandığı, ancak harç yönünden İİK'nın 58/3. maddesi uyarınca alacağın takip tarihindeki karşılığının gösterilmeyerek kanunun açık hükmünün yerine getirilmediği anlaşılmaktadır. Bu kapsamda usulüne uygun geçerli bir takip bulunmadığı sabit olduğundan asıl davanın özel dava şartı yokluğu nedeniyle HMK 114/2 ve 115/2 maddeleri gereğince usulden reddine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere:
+1-Davanın dava şartı yokluğundan usulden reddine,
+2-Harçlar kanunu gereğince alınması gereken 615,40-TL harcın mahsubu ile fazladan alınan 7.643,92-TL'nin yatıran tarafa iadesine,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Dava şartı olan arabuluculuk görüşmeleri neticesinde --------- Arabuluculuk Bürosu'nun ---------- sayılı dosyasında takdir edilen 4.600,00-TL arabuluculuk ücretinin davacıdan alınarak hazineye irad kaydına,
+5-Kullanılmayan gider avansının bulunması halinde kararın kesinleşmesinden sonra HMK’nun 333. maddesi uyarınca resen yatırana İADESİNE,
+Dair, dosya üzerinde yapılan inceleme sonucunda gerekçeli kararın tebliğden itibaren 2 hafta içinde ---------- Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere açıkça okunup usulen anlatıldı. 09/10/2025
