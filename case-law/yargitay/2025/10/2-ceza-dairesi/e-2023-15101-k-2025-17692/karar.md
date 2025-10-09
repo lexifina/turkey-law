@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/15101 E. , 2025/17692 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1525 E., 2022/1069 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I.Sanık hakkında konut dokunulmazlığının ihlâli suçuna ilişkin verilen karara yönelik temyiz isteminin incelenmesinde
+Trabzon Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 30.03.2022 tarihli ve 2021/1525 Esas, 2022/1069 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında konut dokunulmazlığının ihlâli suçundan kurulan hüküm ile ilgili olarak, 5271 sayılı Kanun'un 286/2-d maddesi uyarınca, "İlk defa Bölge Adliye Mahkemesince verilen ve 272/3. maddesi kapsamı dışında kalan mahkûmiyet kararları hariç olmak üzere, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adlî para cezalarına ilişkin her türlü bölge adliye mahkemesi kararları"nın temyizleri mümkün olmadığından; sanığın temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hüküm yönünden temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebebine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, atılı suçu işlemediğine, lehe hükümlerin uygulanması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+UYAP ortamından alınan nüfus kayıt örneğine göre, sanığın karar tarihinden sonra 14.09.2025 tarihinde öldüğü anlaşılmakla, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca, ölüm nedeniyle hakkında düşme kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5271 sayılı Kanun'un 303/1-a maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, aynı Kanun'un 223/8. maddesi gereğince ölüm nedeniyle DÜŞÜRÜLMESİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Trabzon 7. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin Trabzon Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.10.2025 tarihinde oy birliğiyle karar verildi.
