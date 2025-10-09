@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2022/5534 E. , 2025/6281 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+SAYISI : 2015/26 E., 2020/13 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede;
+1. Davalı ... adına çıkarılan gerekçeli karar tebligatlarının “Yurt Dışı “ şerhi düşülerek iade edildiği ve davalının yurtdışında yaşadığı anlaşılmasına rağmen 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğe göre yapılan gerekçeli karar tebliği usulüne uygun olmadığından davalının yurt dışı adresinin araştırılarak, tespit olunacak yurt dışı adresine 7201 sayılı Kanun hükümlerine uygun şekilde gerekçeli kararın tebliği sağlanarak temyiz süresinin beklenmesi,
+2. Dosya içinde, dava konusu ... köyünde bulunan 153, 158, 170, 945, 917, 1226, 263, 822, 17 82... parsel sayılı taşınmazlara ait kadastro tutanak asılları ve varsa eklerinin bulunmadığı anlaşılmakla, taşınmazlara ait kadastro tutanak asılları ve varsa eklerinin (kadastro komisyon kararı vs.) tamamının getirtilmesi, taşınmazlar başka bir dosyada davalı ise dava dosyalarının getirtilerek dosya içine konulması, taşınmazların kadastro tutanak asıllarının bulunamaması halinde sebebinin araştırılması, kadastro tutanak asıllarının bütün aramalara rağmen bulunamaması halinde yöntemine ise uygun şekilde yeniden ihya edilerek dosyaya konulması,
+3. Enez ilçesi ... köyünde bulunan 729, 153, 154, 158, 159, 170, 1217, 1868, 1227, 1249, 647, 649, 774, 775, 776, 777, 778, 779, 781, 782, 525, 945, 916, 917, 1226, 528, 472, 262, 263, 266, 267, 716, 810, 1782, 1439, 1376, 823, 822, 943, 944, 386, 391, 429, 432, 436, 1193, 1301, 7 62... parsel sayılı taşınmazlar ile ... köyünde bulunan 172, 174, 1 75... parsel sayılı taşınmazların ilk tesis tarihinden itibaren tüm maliklerini ve el değiştirmelerini gösterir güncel tapu kayıtlarının ve dayanağı tüm belgelerin (tapu kütük sayfası, tapulama tutanağı, tescil istem belgesi, özellikle hükmen tescil dosyası vb belgelerin) bütün geldi ve gittileri ile birlikte (birbirini takip edecek, denetlenecek şekilde) bulunduğu yerden temin edilip dosyaya eklenmesi, geri çevirme kararının gereklerinin yerine getirildiğinin ilgili hâkim tarafından kontrol edilmesi ve bundan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için İlk Derece Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+KARAR : Yukarıda açıklanan sebeplerle;
+Dosyanın hükmü veren İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE,
+09.10.2025 tarihinde oy birliğiyle karar verildi.
