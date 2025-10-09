@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2023/28152 E. , 2025/17675 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/225 E., 2022/362 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi gereği temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 1412 sayılı Kanun’un 310. maddesi gereği temyiz isteminin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+Yargıtay 6. Ceza Dairesinin 21.10.2021 tarihli ve 2021/1483 Esas, 2021/16149 Karar sayılı bozma ilâmı ile sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan 13.01.2016 tarihli mahkûmiyet hükmüne yönelik temyiz istemi üzerine hırsızlık suçu ile birlikte bozma kararı verildiği hâlde, bozma ilâmı sonrasında sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan hüküm kurulmadığı anlaşılmakla zamanaşımı süresi içinde bu konuda mahkemesince karar verilmesi mümkün kabul edilmiş, adlî sicil kayıtlarına göre tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK’nın 58. maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA,
+II. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+1-5271 sayılı CMK'nın 196/2. maddesinde yer alan “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.” şeklindeki düzenleme uyarınca, 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen hırsızlık suçuna ilişkin cezanın alt sınırının 5 yıl olması karşısında, bozma sonrası yapılan yargılamada sanığın istinabe suretiyle başka Mahkeme tarafından sorguya çekilemeyeceği gözetilmeden savunma hakkı kısıtlanarak yargılamaya devamla, mahkûmiyetine karar verilmesi,
+2- Bozma sonrası yapılan yargılamada; 5237 sayılı Türk Ceza Kanunu’nun 142. maddesinde 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığın eylemine uyan 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun, 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun’un 150/3. maddesi uyarınca atanan zorunlu müdafiinin huzurunda sanığın savunmasının alınması gerektiği gözetilmeden müdafii hazır bulundurulmadan sanığın savunması alınıp hüküm kurularak aynı Kanun’un 188/1 ve 289/1-e maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.10.2025 tarihinde oy birliğiyle karar verildi.
