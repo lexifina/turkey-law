@@ -1,0 +1,39 @@
+T.C.
+ANTALYA
+4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2024/929 Esas
+KARAR NO : 2025/560
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 26/11/2024
+KARAR TARİHİ : 09/10/2025
+
+Mahkememizde görülmekte bulunan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılamasının sonunda,
+DAVA:Davacı vekili dava dilekçesinde özetle; Müvekkil firma ve davalı ... ( ...) arasında meyve-sebze alım satımına dayalı ticari bir ilişki bulunduğunu, bu durumun tarafların ticari defterleriyle de sabit olduğunu, bir süredir devam eden bu alışveriş neticesinde düzenlenen faturalar ve elektronik veresiye defterinde görüleceği üzere davalının müvekkil firmaya ...-TL borcu bulunduğunu, borcun ödenmemesi sebebiyle alacağı tahsil edebilmek amacıyla, ... tarihinde Antalya Genel İcra Dairesi'nin .../... E. Sayılı dosyasıyla davalı aleyhine icra takibi başlatıldığını, davalı ... ( ... ) ... tarihinde böyle bir borcunun bulunmadığı gerekçesiyle icra dosyasındaki borca ve yetkiye itiraz ederek takibi haksız bir şekilde durduğunu, davanın kabulüne karar verilmesini, yargılama gideri ve vekalet ücretinin karşı tarafa yüklenmesini talep etmiştir.
+CEVAP:Davalı adına usulüne uygun tebligat yapıldığı, davalının cevap dilekçesi sunmadığı anlaşılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava, taraflar arasındaki ticari ilişkisinden kaynaklı fatura alacağının tahsili amacıyla Antalya Genel İcra Müdürlüğünün .../... esas sayılı dosyası ile yapılan takibe vaki itirazın iptali istemine ilişkindir.
+7155 sayılı Yasa ile 6102 sayılı Yasaya 5/A maddesi eklenerek ticari davalarda arabuluculuk dava şartı haline getirilmiş olup, mahkememizdeki dava 26/11/2024 tarihinde açılmakla davacının dava şartı arabuluculuk koşulunu yerine getirdiği görülmüştür.
+İtirazın iptali davası İcra İflas Kanunu'nun 67. maddesi ile "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir." şeklinde düzenlenmiş özel bir eda davasıdır. İtirazın iptali davasının dinlenmesi için; ilamsız icra takibinin olması, takip talebine yönelik süresinde yapılan geçerli bir itirazın bulunması, bu itirazın alacaklıya tebliğinden itibaren 1 yıl içinde davanın açılması, itirazın İcra Mahkemesince kaldırılmamış olması gerekmektedir.
+İtirazın iptali davalarında ispat yükü kural olarak davacıdadır. Davacı alacaklı olduğunu ispatla yükümlüdür. Bu ispat yükü HMK'daki delillerle ispatlanmalıdır. Davacı iddiasını ispatladıktan sonra davalı, borçlu olmadığını veya borcu ödediğini ispatla mükelleftir. Gerekli şartların bulunmaması veya davacının iddiasını ispatlayamaması halinde davanın reddine; şartların bulunması ve davanın ispatı halinde davanın kabulüne karar verilir. Davanın reddi halinde borçlunun (davalının), davanın kabulü halinde ise alacaklının (davacının) talebi üzerine tazminata hükmedilir. Borçlu lehine tazminata hükmetmek için; talebin bulunması, davacının takipte haksız ve kötü niyetli olması gerekmektedir. Alacaklı lehine tazminata hükmetmek için; talebin bulunması, itirazın haksız, alacağın ise likit olması gerekir.
+Antalya Genel İcra Müdürlüğünün .../... esas sayılı icra dosyasının incelenmesinde; alacaklısının ... olduğu, borçlunun ... olup borçlu tarafından itiraz edildiği, durdurma kararının davacıya tebliğ edilmediği, davanın 26/11/2024 tarihinde açılarak İİK nun 67. maddesi gereğince bir yıllık hak düşürücü sürede açılmış olduğu anlaşılmıştır.
+Mahkememizce her iki tarafın dava konusu talebi kapsayacak şekilde ilişkin tüm yasal ticari defterleri ve defterlerin bu uyuşmazlığa ilişkin dayanak kayıtları üzerinde inceleme yapılmasına karar verildiği, davacı tarafın ticari defter ve kayıtlarının incelendiği ancak davalı yanın ticari defter ve kayıtlarını sunmaması nedeniyle defterlerininin incelenemediği anlaşılmıştır.
+Uyuşmazlığın çözümü amacıyla SMMM bilirkişi vasıtasıyla davacının ticari defterleri üzerinde inceleme yapılmış olup ... havale tarihli bilirkişi raporunda özetle; davacının 2024 yılı ticari defter kayıtlarını (e-Defter) tuttuğu, bu hususla ilgili Mali Mühür, E İmza, Berat ve Elektronik Sisteme sahip olduğu, davacı tarafın tarafıma ibraz etmiş olduğu 2024 yılı ticari defter kayıtlarının TTK’na göre usulüne uygun tutulduğu, davacı şirketin ticari defter kayıtlarında Davalı ...’ya ilişkin carisi ... ... ... Hesap Kodundan takip ettiği, davacının 2024 yılı ticari defter kayıtlarında Davalıdan takip tarihi itibariyle ... TL Asıl Alacaklı olduğu görüş ve kanaatini bildirmiştir.
+Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; taraflara ticari defterlerini sunmaları için kesin süre verilmiş olup davacının ticari defterlerini sunduğu, davalının bilanço usulüne göre defter tuttuğu, tacir kabul edildiği, davalının inceleme gün ve saatinde ticari defterlerini ibraz etmediği ve mazeret sunmadığı anlaşılmıştır. Taraflar arasında cari hesap ilişkisinden kaynaklı ticari ilişki bulunduğu, takibe konu edime konu faturanın davacı defterinde kayıtlı olduğu ve faturaya konu işin yapıldığı, dosya kapsamında aldırılan gerekçeli ve hüküm kurmaya elverişli bilirkişi raporuna mahkememizce itibar edilerek ispat ile yükümlü olan davacının davasını usulüne uygun düzenlenmiş defter kayıtları, HMK'ın 222. maddesi kapsamında ispat ettiği, bu haliyle davalı tarafın takibe konu alacağı ödemediği sonuç ve kanaatine varılarak davanın kabulü ile Antalya Genel İcra Müdürlüğünün .../... esas sayılı dosyasına yapılan itirazın iptali ile takibin kaldığı yerden aynen devamına karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+Dava fatura alacağından kaynaklı icra takibine vaki itirazın iptali ile takibin devamına ilişkin olup alacağın davalı yönünden bilinebilir, hesap edilebilir, belirlenebilir yani likit alacak niteliğinde olduğu gözetilerek davacı yararına icra inkâr tazminatına hükmedilerek aşağıdaki gibi hüküm kurulmuştur. (YHGK.'nun 14.07.2010 gün ve 19-376 Esas 397 Karar sayılı ilamı)
+HÜKÜM: Ayrıntıları yukarıda açıklandığı üzere;
+1-Davanın KABULÜ İLE davalının Antalya Genel İcra Müdürlüğünün .../... Esas sayılı takip dosyasına yapmış olduğu İTİRAZIN İPTALİ ile ... TL asıl alacak ve asıl alacağa takip tarihinden itibaren işleyecek avans faizi üzerinden takibin aynen DEVAMINA,
+2-Hükmolunan asıl alacağın %20'si tutarındaki ... TL icra inkar tazminatının davalıdan alınarak davacıya VERİLMESİNE,
+3-Karar tarihinde yürürlükte bulunan harçlar tarifesine göre alınması gereken ... TL nisbi harçtan davacının yatırdığı ... TL peşin harcın mahsubu ile kalan ... TL karar ve ilam harcının davalıdan tahsili ile HAZİNEYE İRAT KAYDINA,
+4-Davacı tarafından yatırılan toplam peşin harç ... TL ve ... başvuru harcı olmak üzere ... TL’nin davalıdan alınarak davacıya ÖDENMESİNE,
+5-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/13 ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği 26/2. Maddeleri uyarınca, arabuluculuk gideri olan ... TL’nin davalıdan alınarak HAZİNEYE GELİR KAYDINA,
+6-Davacı tarafından yapılan toplam ... TL yargılama giderinin davalıdan alınarak davacıya VERİLMESİNE,
+7-Davacı kendini bir vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT ye göre hesaplanıp takdir olunan ...-TL nisbi vekalet ücretinin davalıdan alınarak davacıya ÖDENMESİNE,
+8-Artan gider avansının karar kesinleştikten sonra yatıran tarafa ÖDENMESİNE,
+Dair, davacı vekilinin yüzüne karşı, davalının yokluğunda kararın tebliğinden itibaren 6100 Sayılı Kanunun 345.maddesi gereğince 2 hafta içerisinde ilgili Antalya İstinaf Dairesi Başkanlığına sunulmak üzere Mahkememize verilecek dilekçe ile İstinaf yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.09/10/2025
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
