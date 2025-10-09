@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2023/14740 E. , 2025/17784 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1743 E., 2022/287 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık müdafiinin temyiz isteminin, sanığın sabıkası nedeniyle suçlandığına, araçtan su aldığı için parmak izinin çıktığına ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan İzmir 12. Asliye Ceza Mahkemesinin 10.09.2018 kesinleşme tarihli, 2017/748 Esas, 2017/545 Karar sayılı ilâmında, sanık hakkında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilâmın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hükümler kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5271 sayılı Ceza Muhakemesi Kanunu'nun 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılık 5271 sayılı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine "İzmir 12. Asliye Ceza Mahkemesinin 10.09.2018 kesinleşme tarihli, 2017/748 Esas, 2017/545 Karar sayılı ilamındaki, 5237 sayılı Kanun'un 142/2-h, 168/2, 62. maddeleri gereğince verilen 2 yıl 1 ay hapis cezasının tekerrüre esas alınarak hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına' cümlesinin eklenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKÜMLERİN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Torbalı 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.10.2025 tarihinde oy birliğiyle karar verildi.
