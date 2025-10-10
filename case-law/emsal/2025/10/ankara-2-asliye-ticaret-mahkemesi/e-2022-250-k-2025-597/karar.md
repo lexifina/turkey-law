@@ -1,0 +1,43 @@
+T.C. ... 2. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2022/250 Esas - 2025/597
+TÜRK MİLLETİ ADINA
+YARGILAMA YETKİSİNİ KULLANAN
+T.C.
+...
+2. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2022/250 Esas
+KARAR NO : 2025/597
+
+HAKİM : Dr. ......
+KATİP :.......
+
+DAVACI : 1- .......
+VEKİLLERİ : Av. ......
+Av. .....
+DAVACI : 2- ....
+VEKİLLERİ : Av. .....
+Av. .......
+Av.......
+DAVALI :......
+
+DAVA : Alacak (Eser Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 28/03/2022
+KARAR TARİHİ : 10/10/2025
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 10/10/2025
+
+Mahkememizde görülmekte olan Alacak (Eser Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+1-Mahkememizce yukarıda esas numarası, tarafları ve niteliği yazılı davanın 17/06/2025 tarihli yapılan yargılamasında 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 150. maddesi uyarınca yasal süresinde yenileninceye kadar işlemden kaldırılmasına karar verildiğinden ve anılan düzenlemede belirlenen 3 aylık süre geçtiği halde davanın yenilenmemiş olduğu anlaşıldığından davanın AÇILMAMIŞ SAYILMASINA,
+
+2-Alınması gerekli 615,40 TL harcın peşin alınan 2.561,63 harçtan mahsubu ile fazla yatan 1.946,23 TL harcın karar kesinleştiğinde ve talep halinde DAVACIYA İADESİNE,
+3-Davacı tarafça yapılan yargılama giderlerinin KENDİ ÜZERİNDE BIRAKILMASINA,
+4-Davacı tarafça yatırılan ve kullanılmayan gider avansının karar kesinleştikten sonra DAVACIYA İADESİNE,
+5-6325 Sayılı Kanunun 18/4-14 maddesi gereğince ... bütçesinden karşılanacak olan 1.320,00 TL arabuluculuk giderinin davacıdan tahsili ile HAZİNEYE İRAT KAYDINA,
+Dair, tarafların yokluğunda dosya üzerinde yapılan inceleme sonucu verilen kararın tebliği tarihinden itibaren 2 hafta içinde ... Bölge Adliye Mahkemesine istinaf yasa yolu açık olmak üzere karar verildi. 10/10/2025
+
+Katip ....
+¸
+
+Hakim .......
+¸
