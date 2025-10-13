@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2025/3219 E. , 2025/6304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2011/31 E., 2013/372 K.
+KARAR : Yargılamanın yenilenmesinin usulden reddine
+
+Taraflar arasındaki daha önce Karacabey 1. Asliye Hukuk Mahkemesi'nin 25.09.2013 tarihli ve 2011/31 Esas, 2013/372 Karar sayılı dosyasında karara bağlanan, Yargıtay denetiminden geçerek 29.04.2014 tarihinde kesinleşen Türk Medeni Kanunu'nun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkin davada davacı olan ... mirasçıları, ... vd. tarafından açılan yargılamanın iadesi davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın usulden reddine karar verilmiştir.
+Hükmün davacılar ... vd. vekili tarafından temyiz edilmesi üzerine tetkik hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) Geçici 3. maddesi gereği; Bölge Adliye Mahkemelerinin 26.09.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un Geçici 2. maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) temyize ilişkin yürürlükteki hükümlerinin, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun'un 26.09.2004 tarihli ve 5236 sayılı Kanun'la yapılan Değişiklikten önceki 427 ilâ 454. madde hükümlerinin uygulanmasına devam olunacağı, 341. maddesinde ise İlk Derece Mahkemelerinden verilen nihai kararlara karşı istinaf yoluna başvurulabileceği, 361. maddesinde de Bölge Adliye Mahkemesi Hukuk Dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı temyiz yoluna
+başvurulabileceği hükme bağlanmış; 07.11.2015 tarihli ve 29525 sayılı Resmi Gazete'de yayımlanan karara göre de Bölge Adliye Mahkemelerinin 20.07.2016 tarihinde göreve başlaması kararlaştırılmıştır.
+Dava, İlk Derece Mahkemesince yapılan yargılama sonucu verilen hüküm nedeniyle 6100 sayılı Kanun'un 374 ve devamı maddelerinde düzenlenen yargılamanın iadesi talebine ilişkin olup, yargılamanın iadesi talebi önceki davadan bağımsız, yeni bir dava olduğundan önceki kararın Yargıtay tarafından incelenmiş olmasının sonuca etkisi yoktur.
+Temyize konu İlk Derece Mahkemesinin kararı, Bölge Adliye Mahkemelerinin 20.07.2016 tarihinde göreve başlamasından sonra 12.11.2024 tarihinde verildiğine göre, kanun yoluna dair 1086 sayılı Kanun hükümleri değil 6100 sayılı Kanun hükümlerinin uygulanması gerektiğinden, 6100 sayılı Kanun'un 6723 sayılı Kanun'un 34. maddesi ile Değişik Geçici 3. maddesi gereği dosyanın incelenmeksizin Bölge Adliye Mahkemesine gönderilmek üzere Mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle;
+Dosyanın ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmek üzere İlk Derece Mahkemesine TETKİKSİZ İADESİNE,
+13.10.2025 tarihinde oy birliğiyle karar verildi.
