@@ -1,0 +1,52 @@
+Danıştay 8. Daire Başkanlığı 2021/3086 E. , 2025/7535 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2021/3086
+Karar No : 2025/7535
+
+TEMYİZ İSTEMİNDE BULUNAN (DAVALI) : ... Genel Müdürlüğü
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVACI) : ... San. ve Tic. A.Ş.
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Eskişehir ili, Merkez ilçesi hudutları dahilinde davacı şirket uhdesinde bulunan maden sahasına ait S:... sayılı II (a) grubu maden (kalker) işletme ruhsatının, 2018 yılı işletme ruhsat bedelinin yatırılmadığından bahisle iptaline ilişkin Maden ve Petrol İşleri Genel Müdürlüğünün ... tarih ve E... sayılı işleminin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacı tarafından Maden Yönetmeliği'nin Geçici 10. maddesi gereğince 2017 yılında idareye bildirilen KEP adresinin, PTT A.Ş. ile davacı arasında henüz imzalanmış bir sözleşme olmadığından 26/02/2018 tarihi itibarıyla aktif olmadığı, KEP adresini daha önce bildirenler bakımından KEP adresinin aktive edilmesi zorunluluğu bakımından 31/08/2018 tarihinin esas alındığı, idarece 31/08/2018 tarihinden önce KEP adresinin aktif olmadığının başka bir ifadeyle tebligata uygun bulunmadığının tespiti halinde 7201 sayılı Tebligat Kanunu'nun "Elektronik tebligat" başlığını taşıyan Ek 7/a. maddesinin 3. fıkrası uyarınca, elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde anılan Kanunda belirtilen diğer usullerle tebligat yapılması gerekeceği, Maden Kanunu'nun 13/1. maddesinde öngörülen bildirimin KEP adresi tebligata uygun olmadığı anlaşılan davacıya elektronik posta dışında bilinen adresine olağan tebligatla yapılması gerekirken, aktif olma zorunluluğu bulunmadığı ve aktif olmadığı bir tarihte KEP adresine tebliğ ile yetinildiği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: İstinaf başvurusuna konu kararın hukuka ve usule uygun olduğu ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, dava konusu işlemin 2018 yılında yürürlükte bulunan kanun hükmü uyarınca hukuka uygun olarak tesis edildiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davacı tarafından, bildirim yapılmaksızın ruhsatın iptal edildiği belirtilerek istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin kabulü ile Bölge İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Sekizinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+MADDİ OLAY :
+Dava; Eskişehir ili, Merkez ilçesi hudutları dahilinde davacı şirket uhdesinde bulunan maden sahasına ait S:... sayılı II (a) grubu maden (kalker) işletme ruhsatının, 2018 yılı işletme ruhsat bedelinin yatırılmadığından bahisle iptaline ilişkin Maden ve Petrol İşleri Genel Müdürlüğünün ... tarih ve E... sayılı işleminin iptali istemiyle açılmıştır.
+
+İLGİLİ MEVZUAT:
+3213 sayılı Maden Kanunu'nun "Ruhsat bedeli, cezalar ve diğer yaptırımlar" başlıklı 13. maddesinde (dava konusu işlemin tesis edildiği tarihte yürürlükte bulunan halinde) "Yürürlükteki ruhsatlar için her yıl ocak ayının sonuna kadar ruhsat bedelinin tamamının yatırılması zorunludur. İşletme ruhsat bedelinin %70’i genel bütçeye gelir kaydedilmek üzere ilgili muhasebe birimi hesabına, %30’u çevre ile uyum planı çalışmalarını gerçekleştirmek üzere ruhsatı veren idarenin muhasebe birimi hesabına aktarılmak üzere Bakanlığın belirlediği bankada açılacak teminat hesabına yatırılır. I. grup (a) bendi madenlerin ruhsat bedelleri ise, büyükşehir belediyesi dışındaki illerde il özel idaresi hesabına yatırılır. Ruhsat bedelinin yatırılmaması veya eksik yatırılması hâlinde 20.000 TL idari para cezası verilir ve ruhsat bedelinin üç ay içinde tamamlanması istenir. Bu süre içinde ruhsat bedelinin yatırılmaması durumunda ruhsat iptal edilir. Verilen sürede yatırılmayan ruhsat bedelinin %70’ine tekabül eden tutar 6183 sayılı Kanun hükümlerine göre takip ve tahsil edilmek üzere ilgili tahsil dairesine bildirilir. Kaynak tuzlalarından ruhsat bedeli alınmaz. Faaliyet sonrası sahanın çevre ile uyumlu hâle getirilmesini müteakip, çevre ile uyum bedeli iade edilir." hükmüne yer verilmiştir.
+3213 sayılı Maden Kanunu'na 02/07/2018 tarih ve 703 sayılı KHK'nın 118. maddesi ile eklenen ve 09/07/2018 tarihinde yürürlüğe giren Ek 18. maddesinde, "MAPEG görev alanına giren konulara ilişkin her türlü tebligatı, kayıtlı elektronik posta adresi (KEP) veya kurumsal elektronik tebligat sistemi (e-Tebligat) yoluyla ilgilisine tebliğ edebilir. Bu yollarla yapılan tebligatlar 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu uyarınca tebliğ edilmiş sayılır. 4/6/1985 tarihli ve 3213 sayılı Maden Kanunu ile 30/05/2013 tarihli ve 6491 sayılı Türk Petrol Kanunu kapsamında ruhsat ve hak sahibi olanların, aktif edilmiş tebligata esas kayıtlı elektronik posta adresi (KEP) kullanmaları zorunludur. Bu yükümlülüğü yerine getirmeyenlere, yükümlülüklerini yerine getirmedikleri her üç ay için 25.000 Türk Lirası idari para cezası uygulanır. Bu idari para cezası her yıl 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanunu uyarınca belirlenen yeniden değerleme oranı nispetinde artırılır." hükmü, aynı KHK ile eklenen Geçici 37. (mülga) maddede de, "4/6/1985 tarihli ve 3213 sayılı Maden Kanunu ile 30/5/2013 tarihli ve 6491 sayılı Türk Petrol Kanunu kapsamında ruhsat ve hak sahibi olanların 3213 sayılı Kanunun ek 18 inci maddesinde düzenlenen aktif edilmiş tebligata esas kayıtlı elektronik posta adresini (KEP) 31/8/2018 tarihine kadar MAPEG’e sunması zorunludur. Bu tarihe kadar sunmayanlar hakkında ek 18 inci maddesinin ikinci fıkrası uyarınca idari para cezası uygulanır." hükmü bulunmaktadır.
+21/09/2017 tarih ve 30187 sayılı Resmî Gazete'de yayımlanan Maden Yönetmeliği'nin "KEP adreslerinin bildirilmesi" başlıklı Geçici 10. maddesinde "Ruhsat sahiplerinin tebligata esas Kayıtlı Elektronik Posta (KEP) adreslerinin bu Yönetmeliğin yayımı tarihinden itibaren iki ay içerisinde Genel Müdürlüğe bildirilmesi zorunludur. Aksi halde Kanunun 10 uncu maddesinin dördüncü fıkrası gereğince işlem tesis edilir." hükmüne yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+3213 sayılı Maden Kanunu'nun 13. maddesinde, ruhsat bedelinin yatırılmaması veya eksik yatırılması hâlinde 20.000 TL idari para cezası verileceği ve ruhsat bedelinin üç ay içinde tamamlanmasının istenileceği, bu süre içinde ruhsat bedelinin yatırılmaması durumunda ruhsatın iptal edileceği düzenlemesi yer almakta olup; bakılan uyuşmazlık dava konusu işleme esas teşkil eden 2018 yılına ait ruhsat bedelinin 3 ay içerisinde ödenmesi, aksi halde ruhsatın iptal edileceğine ilişkin ihtarı içeren ... tarih ve E... sayılı işlemin davacıya usule uygun olarak tebliğ edilip edilmediğinden kaynaklanmaktadır.
+Yukarıda yer verilen mevzuat hükümlerinin değerlendirilmesinden, 3213 sayılı Maden Kanunu'na eklenen Ek 18. maddede, MAPEG'in görev alanına giren konulara ilişkin her türlü tebligatın, kayıtlı elektronik posta adresi (KEP) veya kurumsal elektronik tebligat sistemi (e-Tebligat) yoluyla ilgilisine tebliğ edilebileceği düzenlemesinin yer aldığı, dolayısıyla tebligatın yapılması konusunda davalı idareye KEP ya da e-Tebligat hususunda seçimlik hak tanındığı, her iki tebligatın da 7201 sayılı Tebligat Kanunu uyarınca tebliğ edilmiş sayılacağı, esasen KEP adresine yapılan tebliğin de elektronik tebligat yöntemlerinden biri olduğu ve bu sebeple 7201 sayılı Tebligat Kanunu'nun "Elektronik tebligat başlıklı" 7/a maddesinin 4. fıkrası gereği iletinin muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda tebliğin yapılmış sayılacağı anlaşılmaktadır.
+Dairemizin 14/05/2025 tarihli Ara Kararı ile davacıdan ve Posta Telgraf Teşkilatı Anonim Şirketi'nden (PTT) davacıya ait KEP adresinin hangi tarihte aktive edildiği; davacıdan ve davalı idareden ise davacıya ait KEP adresinin davalı idareye hangi tarihte bildirildiği sorulmuş olup; cevaben gelen bilgi ve belgelerden davacıya ait KEP adresinin 10/12/2014 tarihinde PTT'den temin edildiği,14/01/2015 tarihinde elektronik ortamda aktivasyon sözleşmesinin imzalanması suretiyle KEP adresinin aktive edildiği, 13/10/2017 tarihinde bu adresin davalı idareye bildirildiği, 12/07/2021 tarihinde kullanıcının sözleşmeden doğan yükümlülüklerini yerine getirmemesi nedeniyle kapatılan KEP adresinin 07/06/2023 tarihinde yeniden kullanıma açıldığı anlaşılmaktadır.
+Bu durumda; ... tarih ve E... sayılı işlemin davacının KEP adresine tebliğ edildiği tarihte davacının KEP adresinin aktif olduğu anlaşıldığından ihtar işleminin usulüne uygun tebliğ edildiği sonucuna varılmıştır. Diğer yandan; muhatabın kayıtlı elektronik posta adresine gönderilen iletinin muhatabı tarafından okunup okunmadığına kanun koyucu tarafından herhangi bir hukuki sonuç bağlanmadığından, sistemin "okunmadı" delil kaydı düşmesinin söz konusu tebligattan davacının haberdar olmadığı anlamına da gelmeyeceği açıktır.
+Bu itibarla, davacı şirket tarafından 2018 yılı ruhsat bedelinin yatırılmaması üzerine, tebliğ edilen ... tarih ve E... sayılı yazı ile ruhsat bedelinin 3 ay içinde yatırılmasının istenildiği ve yatırılmadığı takdirde ruhsatının iptal edileceği hususunun bildirildiği, fakat buna rağmen davacı şirket tarafından verilen 3 aylık süre içerisinde ruhsat bedelinin yatırılmadığı anlaşıldığından, dava konusu işlemde hukuka aykırılık, dava konusu işlemin iptaline ilişkin Mahkeme kararına karşı yapılan istinaf başvurusunun reddine ilişkin temyize konu Bölge İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan temyiz isteminin kabulüne,
+2. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA,
+3.Yeniden bir karar verilmek üzere dosyanın yukarıda belirtilen Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesine,
+4. Kesin olarak 13/10/2025 tarihinde oybirliği ile karar verildi.
