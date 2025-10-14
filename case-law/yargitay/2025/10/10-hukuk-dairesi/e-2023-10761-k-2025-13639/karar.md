@@ -1,0 +1,27 @@
+10. Hukuk Dairesi 2023/10761 E. , 2025/13639 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+SAYISI : 2023/1271 E., 2023/1018 K.
+İLK DERECE MAHKEMESİ : Tokat 2. İş Mahkemesi
+SAYISI : 2022/65 E., 2023/96 K.
+
+Taraflar arasındaki prim teşvik hükümlerinden yararlandırılmamasına dair Kurum işleminin iptali davasında yapılan yargılama sonunda İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Kararın davalı Kurum vekili tarafından istinaf edilmesi üzerine, İlk Derece Mahkemesi 10.05.2023 tarihli ek kararla istinaf dilekçesinin süreden reddine karar vermiştir.
+İlk Derece Mahkemesinin yukarıda belirtilen kararına ve ek kararına karşı süresi içinde davalı Kurum vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile gerekçeli kararın 24.04.2023 tarihinde davalı Kuruma tebliğ edilmesi ve 09.05.2023 tarihinde kararın istinaf edilmesi sonucu iki haftalık istinaf süresinin geçtiğinden bahisle İlk Derece Mahkemesi ek kararı yerinde görülerek istinaf isteminin reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı, davalı Kurum tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda; temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi ... tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+Davalı Kurum vekili temyiz dilekçesinde özetle; kararın Ramazan ayı arefesinde UETS ile gönderildiği, tebligatın Tebligat Kanun'un 7/a maddesine aykırı olduğu iddiasıyla temyiz isteminde bulunmuştur.
+Tebliğ, yargılamaya ilişkin işlemlerin taraflara ve ilgililere usulüne uygun olarak bildirilmesidir. Tebliğ, tarafların haklarını kullanabilmeleri, savunmalarını yapabilmeleri ve yargılamanın sağlıklı ilerleyebilmesi açısından hayati önemi haizdir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 438. maddesi uyarınca tebligat 7201 sayılı Tebligat Kanun'u hükümlerine göre yapılır.
+
+Tebliğ eksikliği ile tebliğ usulsüzlüğü, birbirine yakın ancak sonuçları bakımında farklı iki kavramdır. Tebliğ eksikliğinde, tebliğ işlemi hiç yapılmamıştır. Yani muhataba ulaşması gereken evrak hiç gönderilmemiş, yanlış adrese gönderilmiş ya da posta süreci tamamlanmamıştır. Bu durumda tebliğ hukuken hiç gerçekleşmemiş kabul edildiğinden yasal sonuç doğurmaz ve süreler işlemeye başlamaz. Dolayısıyla mahkeme o evrakın ilgili tarafa ulaştığını varsayamaz. Tebliğ usulsüzlüğünde ise tebliğ işlemi vardır ancak geçerli değildir. Bu nedenle Tebligat Kanunu'nun 32. maddesi uyarınca usulsüz tebliğe rağmen belge fiilen öğrenilmişse bu öğrenme tarihinde tarafa ulaştığı varsayılarak tebliğe bağlanan süreler işlemeye başlar.
+Tebligat Kanunu’nun 11. maddesinde “Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir. Eğer tebligat birden fazla vekile yapılmış ise, bunlardan ilkine yapılan tebliğ tarihi asıl tebliğ tarihi sayılır.” hükmü öngörülmüştür.
+Aynı Kanun'un “elektronik tebligat” başlıklı 7/a maddesi uyarınca "idareleri, kamu iktisadi teşebbüslerini veya sermayesinin yüzde ellisinden fazlası kamuya ait diğer ortaklıkları; adli ve idari mercileri, icra müdürlükleri veya hakemler nezdinde vekil sıfatıyla temsile yetkili olan kişilerin bağlı bulunduğu birim"lere tüzel kişi adına yapılacak tebligatın elektronik yolla yapılması zorunludur.
+
+Öte yandan; Elektronik Tebligat Yönetmeliği'nin 9. maddesinin (5) numaralı fıkrasında "Elektronik yolla tebligat, idareleri, kamu iktisadi teşebbüslerini veya sermayesinin yüzde ellisinden fazlası kamuya ait diğer ortaklıkları; adli ve idari yargı mercileri, icra müdürlükleri veya hakemler nezdinde vekil sıfatıyla temsile yetkili olan kişilerin bağlı bulunduğu birime yapılır. Temsile yetkili olan kişilerin ayrı bir elektronik tebligat adresinin bulunması bu kuralın uygulanmasına engel olmaz." düzenlemesi yer almaktadır.
+Anılan düzenlemeler birlikte değerlendirildiğinde davalı ...'na yapılan tebligatlarda Kurumun ilgili birimine elektronik yolla tebligat yapılması zorunludur. Eldeki davada kararlar vekil adı tebliğ mazbatasında belirtilmek suretiyle davalı Kurum ilgili birimine tebliğ edilmelidir.
+Davalı ... Kurumuna elektronik yolla tebliğ çıkarılmış ise de Kurum yerine doğrudan vekil UETS adresine tebligat yapıldığından posta sürecinin tamamlandığından bahsedilemez. Bu itibarla ortada bir tebliğ eksikliği bulunduğundan henüz istinaf süresi başlamamıştır ve davalı Kurumun kararı istinaf etmiş olması nedeniyle karardan haberdar olduğu da varsayılamaz. İlk Derece Mahkemesince yapılması gereken iş, öncelikle İlk Derece Mahkemesi kararının davalı Kurum UETS adresine usulüne uygun şekilde tebliğ edilmesini sağlamak ve böylelikle yasal istinaf süresini başlatmaktır. Dolayısıyla bu usuli eksiklik giderilmeden, henüz işlemeye başlamış bir istinaf süresi bulunmadığı nazara alınmaksızın, usule aykırı ek karara yönelik istinaf isteminin reddine karar verilmesi isabetsizdir. Tesis edilen hüküm usul ve yasaya açıkça aykırı olup bozma nedenidir.
+KARAR
+Açıklanan sebeplerle;
+1.Temyiz olunan İlk Derece Mahkemesi ek kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+2.İlk Derece Mahkemesi Ek Kararının BOZULMASINA,
+3.Usuli eksikliklerin giderilmesi için dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+14.10.2025 tarihinde oy birliğiyle karar verildi.
