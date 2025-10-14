@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/15595 E. , 2025/18770 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/472 E., 2022/99 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesi 31.01.2022 tarihli ve 2020/472 Esas, 2022/99 Karar sayılı kararın sanık müdafii tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+1- 7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerekirken, katılan ...'in yokluğunda verilen kararın en son bildirdiği adresten farklı olan MERNİS adresine doğrudan “MERNİS adresi” ibaresi ile çıkarılıp Tebligat Kanunu’nun 21/2. maddesi gereğince yapılan tebliğ işleminin geçersiz olduğunun anlaşılması karşısında; yokluğunda verilen kararın öncelikle katılanın kovuşturma aşamasında bildirdiği en son adresine başvurabileceği kanun yolları ve başvuru süresini bildirir biçimde usulüne uygun olarak tebliğinin yapılması, bu adresine tebliğ yapılamaması halinde katılanın güncel MERNİS adresine usulüne uygun olarak tebliğ edilmesi, tebliğ - tebellüğ evrakının ve hükümleri temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında,
+2- Sanık müdafinin temyiz isteminin mala zarar verme ve konut dokunulmazlığının ihlâli suçlarından kurulan hükümleri de kapsadığı halde bu suçlar yönünden kurulan hükümlere ilişkin Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan Tebliğname’de herhangi bir görüş bildirilmediği anlaşılmakla; mala zarar verme ve konut dokunulmazlığının ihlâli suçlarından kurulan hükümlere yönelik sanık müdafiinin temyiz istemine ilişkin ek Tebliğname düzenlenmesi için dava dosyasının, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.10.2025 tarihinde oy birliğiyle karar verildi.
