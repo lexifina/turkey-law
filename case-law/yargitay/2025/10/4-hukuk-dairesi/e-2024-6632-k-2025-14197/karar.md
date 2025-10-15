@@ -1,0 +1,34 @@
+4. Hukuk Dairesi 2024/6632 E. , 2025/14197 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/535 D.İş,2024/532 K.
+SAYISI : 2024/İHK-32953
+SAYISI : K-2024/183105
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; 18.08.2022 tarihinde davalının ZMSS'si olduğu aracın yaptığı tek taraflı kazada araçta yolcu konumunda olan müvekkilinin yaralandığını belirterek HMK 107. maddesi uyarınca fazlaya ilişkin hakları saklı kalmak kaydıyla 15.100,00 TL sürekli iş göremezlik tazminatının davalıdan tahsilini talep etmiş, ıslah dilekçesi talebini toplam 500.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; kusur raporu alınması gerektiğini, yeniden maluliyet raporu alınması gerektiğini, hatır ve müterafik kusur indirimi yapılması gerektiğini belirterek davanın reddini talep etmiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile başvurunun kabulü ile 500.000,00 TL sürekli iş göremezlik tazminatının 14.08.2023 tarihinden itibaren işletilecek yasal faizi ile ... Sigorta A.Ş.'den tahsili ile başvuru sahibi ...'e ödenmesine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; itirazın reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; başvuran tarafça tek taraflı olarak alınan maluliyet raporunun hükme esas alınamayacağını, hesaplamada %1,65 teknik faiz uygulanması gerektiğini, karara esas alınan kusur oranının fahiş olduğunu, faiz başlangıç tarihinin hukuki dayanaktan yoksun olduğunu, müterafik kusur indirimi yapılması gerektiğini belirterek İtiraz Hakem Heyeti kararının bozulmasını istemiştir.
+
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yaralanıp malul kalan davacı yolcunun sürekli iş göremezlik tazminatı talebine ilişkindir.
+1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2. Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur. Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.
+Somut olayda; ... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca düzenlenen 11.09.2023 tarihli raporda, davacının trafik kazası sonrası yaralanmasına bağlı sürekli iş göremezlik oranı multipl kot fraktürlerine bağlı gelişen kronik ağrı nedeniyle %5 olarak hesaplanmıştır. Söz konusu maluliyet raporu; kaza tarihinde yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre düzenlenmiş olmasına rağmen, raporda davacıda kaza nedeniyle meydana gelen kalıcı arazların ne olduğuna dair yeterli bilgi bulunmadığı, davacıda oluşan arazın zaman içerisinde düzelip düzelmeyeceğine ilişkin herhangi bir değerlendirme yapılmadığı anlaşılmakla söz konusu rapor denetime elverişli değildir.
+Bu durumda İtiraz Hakem Heyetince; davacıda oluşan arazlar dikkate alınarak kazaya ilişkin tüm tedavi evrakı eklenip (eksik varsa temini ile) dosyada bulunan sağlık kurulu raporu da irdelenmek ve davacı bizzat muayene edilmek suretiyle kaza tarihinde yürürlükte bulunan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak davacının ikametgahına en yakın üniversite hastanesinin adli tıp anabilim dalı bölümünden, ayrıntılı, gerekçeli ve denetime elverişli, kaza ile illiyet bağı kuran ve arazın süreklilik arz edip etmediği hususlarını kapsar şekilde rapor alınarak (usuli kazanılmış haklar gözetilmek suretiyle) sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi doğru görülmemiştir. Kararın bu nedenle bozulması gerekir.
+3.Sürekli iş gücü kaybı tazminatının belirlenmesinde, davacının muhtemel yaşam süresinin ve bu sürenin ne kadarında aktif çalışma hayatının devam edeceği, ne kadarında pasif dönemde bulunacağının tespiti önem arz etmektedir. Çalışma hayatının, aktif çalışma dönemi ve emeklilik dönemi olan pasif devre olarak ayrılması ve özel yasalarında çalışma süreleri ayrık olarak belirtilmemiş (asker, polis vb. gibi) kişiler yönünden 60 yaşın aktif çalışma devresini, bakiye yaşam süresi varsa kalan sürenin de pasif çalışma dönemini oluşturduğu; sürekli iş gücü kaybı nedeniyle tazminatın hesabında, pasif devrede de zararın oluşacağı ve bu zararın asgari ücret düzeyinde bir zarar olacağının kabulü gerektiği Dairemizin yerleşik içtihatlarındandır. Özel yasaları gereği çalışma süreleri ayrık olarak düzenlenenler dışında kalan kişiler yönünden, aktif-pasif devre ayrımı anılan şekilde yapılmakla birlikte; asker, polis gibi özel yasaları ile çalışma süreleri farklı belirlenen kişiler için sürelerin bu yasalardaki düzenlemelere göre belirlenmesi gerekmektedir.
+Somut olayda; hükme esas alınan hesap bilirkişi raporunda davacının 65 yaşına kadar aktif, 65 yaş sonrası pasif dönem ayrımı yapılarak muhtemel bakiye ömür süresine göre tazminatın belirlendiği görülmektedir. Oysaki Dairemizin yerleşik uygulaması gereği, davacının 60 yaşına kadar olan muhtemel yaşam süresinin aktif devre ve 60 yaşından sonraki muhtemel ömür süresinin pasif devre olarak belirlenmesinden sonra, pasif devre için AGİ dahil edilmemiş asgari ücret üzerinden hesaplama yapılması gerekmektedir. Bu yönüyle rapor hatalı olup, eksik inceleme ile karar verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
+VI. KARAR
+1. Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2. Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+15.10.2025 tarihinde oy birliğiyle karar verildi.
