@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2025/5848 E. , 2025/11046 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Yozgat 1. Ağır Ceza Mahkemesiyle Ankara Batı 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+Yozgat 1. Ağır Ceza Mahkemesiyle Ankara Batı 2. Ağır Ceza Mahkemesinin karşılıklı yetkisizlik kararları neticesinde dosyanın Ankara Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderildiği ve 03.03.2025 tarihli ve 2025/809 Esas, 2025/695 sayılı Kararla Yozgat 1. Ağır Ceza Mahkemesinin yetkisizlik kararının kaldırılmasına karar verildiği; Yozgat 1. Ağır Ceza Mahkemesi ise 25.03.2025 tarihli ve 2025/176 Esas ve 2025/138 sayılı Kararıyla uyuşmazlık çıkaran iki mahkemenin farklı Bölge Adliye
+
+Mahkemelerinin yargı çevrelerinde bulunmaları nedeniyle ortak yüksek yetkili mahkemenin Yargıtay olduğu gerekçesiyle durma kararı vererek dosyayı Yargıtay'a gönderdiği anlaşılmışsa da; Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23.05.2000 tarihli ve 111-117; 27.12.2011 tarihli ve 2010/1-158 Esas, 2011/296 sayılı Kararlarında vurgulandığı gibi merci tayini kararları kesin ve bağlayıcı nitelikte olduğu, Ankara Bölge Adliye Mahkemesi 5. Ceza Dairesinin 03.03.2025 tarihli ve 2025/809 Esas, 2025/695 sayılı Kararına karşı Ankara Bölge Adliye Mahkemesi Başsavcılığı tarafından maddi hatanın düzeltilmesi talebiyle başvurulup bu karar kaldırılmadıkça yetki hususunun tekrar değerlendirme konusu yapılamayacağı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+15.10.2025 tarihinde oy birliğiyle karar verildi.
