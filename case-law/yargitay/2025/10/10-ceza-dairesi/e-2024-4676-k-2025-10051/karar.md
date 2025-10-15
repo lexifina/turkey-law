@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2024/4676 E. , 2025/10051 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2019/499 E., 2019/724 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Kabul edilebilir bir temyiz başvurusu üzerine yapılan inceleme neticesinde; bozmaya uyulduğu ancak,
+1- Dairemizin 11.07.2019 tarihli bozma ilamından sonra yapılan yargılamada, bozma ilamına karşı diyeceklerinin sorulması için sanığa davetiye tebliğ edilmeden, 5271 sayılı CMK'nın 307/2. maddesi ve
+1412 CMUK'un 326/2. maddesine muhalefet edilmek suretiyle yargılamaya devamla hüküm kurulmak suretiyle savunma hakkının kısıtlanması,
+2- Suç tarihi itibarıyla yürürlükte bulunan 5237 sayılı TCK’nın 191. maddesinde sanığa isnat edilen suç için temel ceza miktarının "bir yıldan iki yıla kadar hapis cezası" olarak belirlendiği; hükümden sonra yürürlüğe giren 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24. maddesi ile başlığıyla birlikte yeniden düzenlenmiş olan 5271 sayılı CMK'nın "Basit Yargılama Usulü" başlıklı 251/1. maddesinde yer alan "Asliye Ceza Mahkemesince, iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl veya daha az süreli hapis cezasını gerektiren suçlarda basit yargılama usulünün uygulanmasına karar verilebilir." şeklindeki düzenlemeye, 7188 sayılı Kanun'un geçici 5. maddesinin 1-d bendinde yer alan "01.01.2020 tarihi itibarıyla kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz." şeklindeki düzenleme ile sınırlama getirilmiş ise de; Anayasa Mahkemesinin 19.08.2020 tarihli 31218 sayılı Resmi Gazetede yayımlanan, 25.06.2020 tarihli ve 2020/16 Esas, 2020/33 Karar sayılı iptal kararı ile, "...kovuşturma evresine geçilmiş..." ibaresinin, aynı bentte yer alan "... basit yargılama usulü..." yönünden Anayasaya aykırı bulunarak iptaline karar verilmesi sebebiyle kovuşturma evresine geçilmiş olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanun'un 5. maddesinin 1-d bendinde yer alan düzenlemenin iptal edildiği anlaşıldığından; Anayasa Mahkemesi kararlarının geriye yürümesi mümkün olmayıp, Ceza Muhakemesi Kanunu'nda yapılan değişikliklerin ise derhal uygulanması gerekmekle birlikte, basit yargılama usulü uygulanan olaylarda 5271 sayılı CMK'nın 251/3. maddesine göre; "mahkûmiyet kararı verildiği takdirde sonuç ceza dörtte bir oranında indirilir." şeklindeki düzenleme karşısında, Anayasa Mahkemesinin anılan iptal kararının neticeleri itibarıyla maddi ceza hukukuna ilişkin olduğunun ve 5271 sayılı CMK'nın 251/3. maddesinde yer alan düzenlemenin sanık lehine sonuç doğurabilecek nitelikte olduğunun anlaşılması karşısında, 5237 sayılı TCK'nın 7. maddesi ile 5271 sayılı CMK'nın 251. maddesi hükümleri gözetilmek suretiyle sanığın hukuki durumunun "Basit Yargılama Usulü" yönünden değerlendirilmesinde zorunluluk bulunması,
+Sanığa verilen adli para cezasının 5237 sayılı TCK'nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra “ödenmeyen adli para cezasının hapse çevrileceğinin" kararda belirtilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden Tebliğname'ye uygun olarak, hükmün BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.10.2025 tarihinde oy birliğiyle karar verildi.
