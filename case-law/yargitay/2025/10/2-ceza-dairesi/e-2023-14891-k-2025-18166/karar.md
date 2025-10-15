@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/14891 E. , 2025/18166 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2787 E., 2022/509 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı, yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin "sanığın cezalandırılabilmesine yeterli, kesin, somut, inandırıcı delil bulunmadığına, eksik inceleme ve kovuşturma ile hüküm kurulduğuna, sabıka kaydı dikkate alınarak sanığın cezalandırıldığına, beraate hükmedilmesi aksi hâlde ise lehe hükümlerin uygulanmasına karar verilmesi gerektiğine" yönelik olduğu belirlenerek yapılan incelemede;
+04.06.2025 tarihli Resmî Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7550 sayılı Kanun’un 14. maddesiyle değişik 5275 sayılı Ceza Ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 3. fıkrası uyarınca, ikinci defa tekerrür hükümlerinin uygulanması durumunda birinci fıkradaki koşullu salıverilme sürelerinin uygulanacağına ilişkin düzenleme dikkate alındığında, ikinci defa mükerrir sayılan sanık hakkında cezasının infazından sonra denetimli serbestlik tedbiri uygulanması ve koşullu salıverilme hükümlerinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, hüküm hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN İSTEM GİBİ ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İstanbul Anadolu 10. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.10.2025 tarihinde oy birliğiyle karar verildi.
