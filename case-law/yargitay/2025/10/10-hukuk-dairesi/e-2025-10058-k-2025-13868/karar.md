@@ -1,0 +1,39 @@
+10. Hukuk Dairesi 2025/10058 E. , 2025/13868 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+SAYISI : 2023/2287 E., 2025/1202 K.
+İLK DERECE MAHKEMESİ : Ankara 27. İş Mahkemesi
+SAYISI : 2019/286 E., 2023/187 K.
+
+Bölge Adliye Mahkemesi kararı taraf vekillerince temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi ... tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde, davacının 19.07.1989 tarihinde.... sicil numaralı ... İş. Ltd. Şti. unvanlı iş yerinde işçi olarak çalışmaya başladığını, 30.01.2013 tarihli dilekçe ile 19.07.1989 tarihinin ilk işe giriş tarihi ve 1 gün olarak gösterilmesini talep ettiğini, Kurumca 06.02.20 13... /19...sayılı yazıları ile ...İş Ltd. Şti. unvanlı ... iş yeri numaralı işe girişin mevcut olduğu, ancak iş yeri dönem bordrosunda ismine ve çalışmalarına rastlanmadığından gün tespiti yapılamadığının bildirildiğini, davacının 19.07.1989 tarihinden itibaren iş yerinde çalışmasına rağmen çalışmalarının Kuruma bildirilmediğini iddia ederek davacının 19.07.1989 tarihinde 1 gün süre ile asgari kazanç ile çalıştığının tespitine karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı Kurum vekili cevap dilekçesinde, Kurum işleminin usul ve yasaya uygun olduğunu beyanla haksız ve yersiz açılan davanın reddine karar verilmesini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+Davanın kısmen kabulü ile davacının ... sicil sayılı dosyada işlem gören "...İnşaat Taahhüt Ticaret Ltd. Şti." unvanlı işyerinde 19.07.1989 tarihinde bir gün süreyle günlük brüt asgari ücretle 506 sayılı Kanun'a tabi sigortalı olarak çalıştığı, 506 sayılı Kanun'un 60-G maddesi uyarınca davacının sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 02.12.1989 tarihi olduğunun tespitine, sigorta başlangıcının tespitine yönelik fazlaya ilişkin talebin reddine karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekillerince istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile istinaf isteminin esastan reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+1.Davacı vekili temyiz dilekçesinde özetle; taleplerinin müvekkilinin 19.07.1989 tarihinde 1 gün süre ile asgari kazançtan çalıştığının tespitine yönelik olduğunu, müvekkilinin sigorta başlangıcının ne olacağı ile ilgili bir talebinin olmadığını, müvekkilinin 19.07.1989 tarihinde 1 gün süreyle asgari kazançtan çalıştığının tespitinin kabulü halinde zaten Kurum tarafından aylık bağlanırken yasa gereği sigortalılık başlangıç tarihinin 18 yaşını doldurduğu tarih olarak esas alınacağını, bu tarihin tespiti ile birlikte Kurum lehine vekalet ücretine hükmedilmesinin hatalı olduğunu belirterekbelirterek kararın bozulmasını talep etmiştir.
+
+2.Davalı Kurum vekili temyiz dilekçesinde özetle; Kurum işlemlerinin usul ve yasaya uygun olduğunu belirterek kararın bozulmasını talep etmiştir.
+
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, (1) gün süre ile sigortalı çalıştığının tespitine ilişkindir.
+1. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114. maddesinin 2. fıkrasında, “Diğer Kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır.” şeklinde düzenleme gözetildiğinde, 6100 sayılı Hukuk Muhakemeleri Kanunu dışındaki kanunlar ile de dava şartı düzenlenebileceği anlaşılmaktadır.
+2.11.09.2014 tarihli Mükerrer Resmî Gazete'de yayımlanarak yürürlüğe giren 6552 sayılı Kanun'un 64. maddesi ile 5521 sayılı Kanun'un 7. maddesine üçüncü fıkra olarak “31.5.2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile diğer sosyal güvenlik mevzuatından kaynaklanan uyuşmazlıklarda, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talepleri hariç olmak üzere, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaat edilmesi zorunludur. Diğer kanunlarda öngörülen süreler saklı kalmak kaydıyla yapılan müracaata altmış gün içinde Kurumca cevap verilmezse talep reddedilmiş sayılır. Kuruma karşı dava açılabilmesi için taleplerin reddedilmesi veya reddedilmiş sayılması şarttır. Kuruma başvuruda geçirilecek süre zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz.” hükmü eklenmiştir.
+3.Dava şartları, mahkemenin davanın esası hakkında yargılamanın devamı için gerekli olan şartlardır. Diğer bir anlatımla; dava şartları, dava açılabilmesi için değil mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır. HMK’nın 115/2. maddesindeki kurala göre, “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder”. Düzenleme gereğince, eksik olan bir dava şartı, belirli bir süre verilerek giderilebilecek ise hâkim tarafından eksikliğin giderilmesi için kesin süre verilmesi gerekir. Bu süre içinde dava şartı eksikliği tamamlanmaz ise dava, dava şartı yokluğu sebebiyle usulden reddedilmelidir.
+4. Eldeki dava 08.10.2019 tarihinde, 6552 sayılı Kanun'un yürürlük tarihinden sonra açılmıştır. Davacı, 19.07.1989 tarihinde (1) gün süre ile sigortalı çalıştığının tespitini istemiştir. İlk Derece Mahkemesi, işin esasına girmek suretiyle davanın kısmen kabulüne karar vermiştir. Öte yandan dosya kapsamında davacının Kuruma 06.02.2013 tarihinde başvurusunun olduğu, anlaşılmakla anılan başvurunun 5521 sayılı Kanun'un 7/3. maddesinin yürürlük tarihi öncesi tarihi içerdiği ve güncel olmadığı da anlaşılmaktadır.
+5.Yukarıda belirtilen açıklamalar ışığında, 11.09.2014 tarihinde yürürlüğe giren 6552 sayılı Kanun'un 64. maddesi ile 5521 sayılı Kanun'un 7. maddesine 3. fıkra olarak eklenen düzenleme gereği, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaatın olması ve Kurumca müracaata konu istemin zımnen ya da açıkça reddedilmesi gerektiği dava şartı olarak düzenlenmiş olup, eldeki davada, davacı tarafından 5521 sayılı Kanun'un 7/3 maddesine uygun bir şekilde, davaya konu istem hakkında, Sosyal Güvenlik Kurumuna müracaat ve Kurum tarafından bu müracaata konu istemin reddine ilişkin bir işlem veya eylem bulunmadığı görülmekle, Mahkemece, davacı tarafa 6100 sayılı HMK.'nın 115/2. maddesi uyarınca, 6552 sayılı Kanun'un 64. maddesi ile 5521 sayılı Kanun'un 7. maddesine üçüncü fıkra olarak eklenen düzenleme doğrultusunda, davaya konu istemi hakkında Sosyal Güvenlik Kurumuna müracaat etmesi ve bu müracaat hakkında anılan yasal düzenleme uyarınca Kurumun ret iradesini gösterir işlem veya eyleminin olduğunun belgelenmesi için kesin süre ihtaratlı önel verilmeli, bu süre içerisinde dava şartı eksikliğinin tamamlanmaması halinde, dava, dava şartı yokluğu sebebiyle usulden reddedilmeli, Kuruma müracaat ve müracaatın reddine dair Kurum işlem veya eylemine ilişkin dava şartının tamamlanması halinde ise davanın esasına girilerek, varılacak sonuca göre karar verilmelidir.
+
+6. Açıklanan bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, Mahkemece eksik inceleme ve araştırma sonucu hüküm verilmesi, usul ve yasaya aykırı olup, sair hususlar incelenmeksizin bozma nedenidir.
+VII. KARAR
+Açıklanan sebeplerle;
+1. Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+2. İlk Derece Mahkemesi kararının sair hususlar incelenmeksizin BOZULMASINA,
+Temyiz harcının istek halinde temyiz eden ilgilisine iadesine,
+Dosyanın İlk Derece Mahkemesine, bozma kararının bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,15.10.2025 tarihinde oy birliğiyle karar verildi.
