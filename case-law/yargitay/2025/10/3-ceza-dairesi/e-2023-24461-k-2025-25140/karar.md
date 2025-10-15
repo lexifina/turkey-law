@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2023/24461 E. , 2025/25140 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/186 E., 2022/390 K.
+İLK DERECE MAHKEMESİ : Giresun 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/308 E., 2021/35 K.
+SUÇ : Silahlı terör örgütüne üye olma, Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Silahlı terör örgütüne üye olma suçu bakımından; 5237 sayılı TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi,
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçu bakımından 5271 sayılı CMK’nın 223/2-e maddesi uyarınca ilk derece mahkemesince verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+1. Katılan kurum vekili ile bölge adliye mahkemesi Cumhuriyet savcısının kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan verilen beraat hükmüne yönelik temyiz istemlerinin incelenmesinde;
+5271 sayılı Kanun’un 286. maddesinin ikinci fıkrasının (g) bendinde yer verilen; “On yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak (…) istinaf başvurusunun esastan reddine dair kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286. maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, katılan kurum vekili ile bölge adliye mahkemesi Cumhuriyet savcısının temyiz isteminin, 5271 sayılı Kanun’un 298. maddesinin birinci fıkrası uyarınca, tebliğnameye aykırı olarak REDDİNE,
+2. Sanık müdafiinin silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükmüne yönelik,
+a. Sanığın emniyet mahrem yapılanmasına ilişkin düzenlenen veri inceleme raporunda örgüt içerisinde "A5" derecesi ile kodlandığı da göz önünde bulundurulduğunda, emniyet mahrem yapılanmasına ilişkin düzenlenen güncel veri inceleme raporu olup olmadığı ilgili birimlerden araştırılarak, sanığın güncel veri inceleme raporu tespit edildiği takdirde, ilgili raporda zümre başkanı, öğretmen ve vekil belirtildiği takdirde bu kişilerin açık kimlik bilgilerinin tespit edilerek haklarında aynı suçtan soruşturma ve kovuşturma bulunması halinde ilgili dosyaların getirtilerek, bu kişilerin tanık olarak dinlenmesi,
+b. Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve talimat ile dinlenen tanıkların doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı Kanun'un 180. maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3-d ve Anayasa'nın 36. maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması ve sanığın örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanlarının alınması,
+c. UYAP örgütlü suçlar bilgi bankasında ve ilgili birimlere sorulup sanık hakkında herhangi bir beyan yahut ifade olup olmadığı araştırılıp, bulunması halinde beyan ve ifadelerin onaylı örneklerinin dosya arasına getirtilip elde edilen tüm bilgi ve belgelerin CMK'nın 217. maddesi uyarınca duruşmada sanık ... müdafiine okunarak diyecekleri sorulduktan, gerektiğinde ve mümkün olduğu takdirde ifade/beyan sahiplerinin tanık sıfatıyla beyanları alındıktan sonra bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün tebliğnameye aykırı olarak 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Giresun 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Trabzon Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.10.2025 tarihinde oy birliğiyle karar verildi.
