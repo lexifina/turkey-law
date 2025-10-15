@@ -1,0 +1,50 @@
+5. Hukuk Dairesi 2025/2129 E. , 2025/12879 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+SAYISI: 2022/3280 Esas, 2024/4298 Karar
+KARAR: Esastan ret
+İLK DERECE MAHKEMESİ: ... 1. Asliye Hukuk Mahkemesi
+SAYISI: 2020/303 Esas, 2022/153 Karar
+
+Taraflar arasındaki taşınmazın tapu sicilinin hatalı tutulmasından kaynaklanan zararın 4721 sayılı Türk Medenî Kanunu’nun (4721 sayılı Kanun) 1007 nci maddesi uyarınca tazmini davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
+Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde özetle; müvekkilinin, İzmir ili, ... ilçesi, ... Mahallesi 5 38... parsel numarası ile 332,23 m² yüzölçümlü müstakil konut imarlı taşınmazının çifte tapulama nedenine dayalı olarak mahkeme kararı ile mülkiyetini yitirdiği dikkate alınarak mahkeme kararının kesinleştiği tarihi itibari ile zemin ve muhtesatları ile birlikte tapusu iptal edilen taşınmazın değerinin tespiti ile bu değerin fazlaya ilişkin haklar, ıslah ve bilirkişi raporuna istinaden davanın niteliğinin belirsiz alacak davası olduğundan hiçbir yasal sınırlamaya tabi olmadan davanın değerini artırma hakları saklı kalmak kaydı ile Kadastro Mahkemesinin kararının kesinleşme tarihinden itibaren işleyecek en yüksek mevduat faizi ile birlikte şimdilik 1.000,00 TL’sının, davalı ... tarafından müvekkile ödenmesine bu şekilde müvekkillinin gerçek zararının tazminine, yargılama giderleri ile ücreti vekâletin davalıya yüklenmesine karar verilmesini talep ve dava etmiştir.
+
+II. CEVAP
+Davalı ... vekili cevap dilekçesinde özetle; öncelikle görev ve yetki itirazında bulunduklarını, ayrıca, dava yasal süresi içinde açılmadığından zamanaşımı nedeniyle davanın reddi gerektiğini, hiçbir şekilde davayı kabul anlamına gelmemekle birlikte, şayet sayın mahkeme aksi kanaatte olur ise, hukuka uygun bir tapu kaydı işleminde de hak dengesinin iyi bir şekilde kurulması gerektiğini, bu nedenlerden dolayı dava haksız ve yersiz olup hukuki dayanaktan da yoksun olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın reddine karar verilmiştir.
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davacı vekili istinaf dilekçesinde özetle; ... Kadastro Mahkemesinin 1993/43 esas (Bozma sonrası:2005/4 Esas, 2007/2 Karar) sayılı dosyası incelendiğinde, taşınmazın 25.05.2012 tarihinde hükmen tescil edildiği, mahkeme ilamında "...tapulama tutanaklarında kesinleşmenin hatalı olarak yapıldığı, bu doğrultuda usulsüz yapılan tescile göre çifte tapunun oluştuğu, bu halde iyi niyet iddiasına dayanarak tapu malikleri açısından yer kazanılmayacağı kanaatine varılmıştır." denildiğini, mahkemenin iptal gerekçesi incelendiğinde dava konusu taşınmazın geçerli ve sahih iki adet tapu kaydının mevcut olduğunu, kısacası çifte tapunun mevcut olduğunu, İlk Derece Mahkemesince olayda çifte tapulama olduğu gözden kaçırılarak hüküm kurulduğunu, dava konusu uyuşmazlığın özünün devletin tapu sicillerinin tutulmasından doğan zararlardan birinci derecede ve objektif sorumluluk esasına göre sorumlu bulunması ilkesini düzenleyen 4721 sayılı Kanun'un 1007 nci maddesinden kaynaklandığı, olayda çifte tapulama bulunması nedeni ile devletin sorumluluk durumunun duraksamaya yer olmayacak şekilde sabit olması karşısında hatalı hukuki değerlendirme ile davanın kabulü yerine reddine karar verilmesinin hatalı olduğunu, mahkeme kararlarına aykırı olarak satış işlemine bizzat katılmadığı satış işleminin vekâlet ile yapıldığı işbu halde tapu kütüğünü ve resmi senedi gördüğünden bu anlamda kötü niyetinden bahsedilemeyeceği gözden kaçırılarak ve durum incelenmeksizin hüküm kurulmasının hatalı olduğunu ileri sürmüştür.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile tazminata konu İzmir ili, ... ilçesi, ... Mahallesi, 5 38... parsel (kadastro yenilemesi sonucu 33 54... parsel oldu) sayılı taşınmazın 14.11.1994 tarihinde ... tarafından ...'a satıldığı, taşınmaz tam hisse ile ... adına kayıtlı iken 12.08.2011 tarihinde davacı ...'a satıldığı, işbu satışların yapıldığı tarihlerde taşınmazın Kadastro Mahkemesinin 1993/43 Esas (bozma sonrası 2005/4 Esas) sayılı dosyasında davalı olduğu, taşınmazın tapu kaydına Kadastro Mahkemesinin 1993/45 Esas sayılı dosyası üzerinden 30.09.2002 tarihinde "davalıdır" şerhinin konulduğu, taşınmazın ...'a satışı yapılmadan önce Tapu Müdürlüğü tarafından Kadastro mahkemesine satış işleminin yapılmasında bir sakınca bulunup bulunmadığının sorulması üzerine, Kadastro Mahkemesince söz konusu dosyanın karara çıktığı, bu karara göre taşınmazın 125800/... hissenin ... adına tesciline karar verildiği, dosyanın Yargıtayda olup kararın henüz kesinleşmediği, ... adına olan hissenin satışı halinde ilgili dava dosyasındaki bütün hak, yetki ve sorumlulukların yeni satın alan malike geçeceği, bu hissenin dava konusu olduğunun açıkça yeni satın alan kişiye izah edilerek tutanak düzenlenmesi ve imzasının alınması şartı ile hissenin satış ve devrinde bir sakınca bulunmadığının bildirildiği, ... Tapu Müdürlüğünün 12.08.2011 tarihli 4586 yevmiye nolu resmi satış senedinin incelenmesinde, 5 38... parselin tamamı ... adına kayıtlı iken ... adına ... vekaleten hareketle taşınmazın tamamını 9.000,00 TL bedelle davacı ...'a sattığını, satış bedelini nakden ve tamamen aldığını, alıcı ... bizzat hareketle 30.09.2002 tarihli 2687 yevmiye nolu "davalıdır" şerhinin bütün hukuki vecibeleri ile birlikte kabul ederek bu satışı aynı bedelle kabul ettiği anlaşıldığı, dava konusu taşınmazın da içinde bulunduğu ... Kadastro Mahkemesinin 1993/43 Esas sayılı dosyanın Yargıtayca bozulması üzerine 2005/4 Esas numarası alarak yapılan yargılama sonucunda verilen kararın 23.01.2012 tarihinde kesinleşmesi üzerine 25.05.2012 tarihinde tapuya tescil edildiği, Kadastro Mahkemesinin kesinleşen kararına göre davacının taşınmazı satın aldığı ... taşınmaza tam hisse ile malik iken 125800/... hisse ile taşınmazda hissedar olduğu, adı geçen kişinin mahkeme kararı ile adına tesciline karar verilen hisseyi 02.11.2016 tarihinde ... ... isimli bir kişiye sattığı, onun da 01.03.2017 tarihinde ...'e sattığı, ... tarafından ... Sulh Hukuk Mahkemesinin 2016/260 Esas sayılı dosyası ile açılan ortaklığın giderilmesi davasının sonucunda yapılan ihale ile taşınmazın tamamının ...'e satıldığı ve halen de bu kişi adına tapuda kayıtlı olduğunun tespit edildiği, tazminat istemine konu olan taşınmazın tapu kaydına ... Kadastro Mahkemesinin 1993/43 Esas sayılı dosyasından 30.09.2002 tarih ve 2687 yevmiye numarası ile davalı olduğuna dair tedbir şerhinin işlendiği, açılan bu davanın kadastro tespitine itiraz talepli tapu iptali davası olduğu, davacının taşınmazı satın aldığı tarihte, davalıdır şerhine konu mahkemenin bozma sonrası esası olan 2005/4 Esas sayılı dosyası üzerinden davalıdır şerhindeki koşullarla satılmasına izin verildiği ve davacının bu yazıya istinaden taşınmazı satın aldığı, resmi senette tüm koşullarının yazdığı ve davacının resmi senette imzasının bulunduğu dolayısıyla taşınmazın tapu kaydında bu şerhin mevcut olduğu, davacı tarafından şerhin getirdiği yükümlülük ile taşınmazın satın alınması ve hakların kazanılmasına ilişkin olan 4721 sayılı Kanun'un 3 üncü maddesinin 2 nci fıkrası uyarınca "durumun gereğine göre kendisinden beklenen özeni göstermeyen kimsenin iyiniyet iddiasında bulunamayacağı” hususu dikkate alındığında, kendi ağır kusuru nedeniyle uğradığı zarardan 4721 sayılı Kanun'un 1007 nci maddesi uyarınca devletin kusursuz sorumluluğunun kabulünün mümkün olmayacağı, davacının taşınmazı satın aldığı kişiden sebepsiz zenginleşme hükümleri uyarınca ödediği bedelin iadesini isteyebileceği anlaşıldığından, ilk derece mahkemesince davanın reddine yönelik verilen kararda bir isabetsizlik görülmediği gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili temyiz isteminde bulunmuştur.
+B. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürdüğü sebepleri tekrar etmiştir.
+
+C. Gerekçe
+1. Uyuşmazlık ve Hukukî Nitelendirme
+Uyuşmazlık, 4721 sayılı Kanun’un 1007 nci maddesi uyarınca tazminat istemine ilişkindir.
+2. Değerlendirme
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371 inci maddesi ile 369 uncu maddesinin birinci fıkrasında yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukukî ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre, usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA,
+Davacıdan peşin alınan temyiz harcının Hazineye irat kaydedilmesine,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+15.10.2025 tarihinde oy birliğiyle karar verildi.
