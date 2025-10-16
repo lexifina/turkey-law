@@ -1,0 +1,53 @@
+Danıştay 12. Daire Başkanlığı 2023/4927 E. , 2025/4445 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2023/4927
+Karar No : 2025/4445
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Bakanlığı
+VEKİLİ : Av. ...
+
+İSTEMİN KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Ağrı ili, Doğubayazıt ilçesi ... Mekanize ... Komutanlığında sözleşmeli uzman çavuş olarak görev yapan davacının, 3269 sayılı Uzman Erbaş Kanunu'nun 12. maddesinin dördüncü fıkrasının (ç) bendi ve 13. maddesinin üçüncü fıkrasının (d) bendi uyarınca sözleşmesinin feshedilmesine ilişkin ... tarih ve ... sayılı işlemin iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının 16/09/2017 tarihinde taksirle ölüme neden olma suçunu işlediği iddiasıyla açılan kamu davası sonucunda ... Asliye Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile 3 yıl 4 ay hapis cezası ile cezalandırılmasına karar verildiği, anılan karara karşı yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla esastan reddedilerek kesinleştiği, davacı hakkında kesinleşen 30 günden daha fazla süreli hürriyeti bağlayıcı bu mahkumiyet hükmü karşısında, mevzuattan kaynaklanan bağlı yetki nedeniyle davacının sözleşmesinin feshedildiği anlaşıldığından, 3269 sayılı Uzman Erbaş Kanunu'nun 12. maddesi uyarınca tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davacı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin üçüncü fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Ceza yargılaması ile ilgili olarak yargılamanın yenilenmesi talebinde bulunulduğu ve halen derdest olduğu, bu yargılamanın bekletici mesele yapılmasının hukuken zorunlu olduğu belirtilerek, kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Temyize konu kararın usul ve yasaya uygun olduğu belirtilerek, istemin reddi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin kabulü ile temyize konu kararın bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin, işin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+Ağrı ili, ... Mekanize ... Komutanlığında sözleşmeli uzman erbaş olarak görev yapan davacının, 16/09/2017 tarihinde taksirle ölüme neden olma suçunu işlediği iddiasıyla açılan kamu davası sonucunda, ... Asliye Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile 3 yıl 4 ay hapis cezası ile cezalandırılmasına karar verilmiş, anılan karara karşı yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla esastan reddedilerek kesinleştiğinden bahisle 3269 sayılı Kanun'un 12. maddesinin dördüncü fıkrasının (ç) bendi ve 13. maddesinin üçüncü fıkrasının (d) bendi uyarınca sözleşmesinin feshedilmesi üzerine, fesih işlemin iptali istemiyle temyizen incelenen dava açılmıştır.
+
+İLGİLİ MEVZUAT:
+3269 sayılı Uzman Erbaş Kanunu’nun dava konusu işlem tarihinde yürürlükte bulunan 12. maddesinin dördüncü fıkrasının (ç) bendinde, "Taksirli suçlar nedeniyle altı ay veya daha fazla süre ile hürriyeti bağlayıcı bir cezaya mahkûm olanların,... sözleşmeleri feshedilmek suretiyle Türk Silâhlı Kuvvetleri ile ilişikleri kesilir." hükmü düzenlenmiştir.
+
+HUKUKİ DEĞERLENDİRME:
+3269 sayılı Uzman Erbaş Kanunu’nun 12. maddesinin dördüncü fıkrasının (ç) bendinin itiraz yoluyla iptali istemiyle yapılan başvuruda, Anayasa Mahkemesinin 18/04/2024 tarih ve 32521 sayılı Resmi Gazete’de yayımlanan 14/03/2024 tarih ve E:2024/26, K:2024/83 sayılı kararıyla; " Kural, uzman erbaşın taksirle işlediği bir suçtan aldığı altı ay veya daha fazla süreli hürriyeti bağlayıcı cezanın kamu hizmetinde bulunmasına engel olduğunu hüküm altına almıştır. Suçun işleniş biçimleri olan kast veya taksir kavramları 5237 sayılı Kanun’da açıklanmıştır. Anılan Kanun’un 21. maddesine göre kast, “…suçun kanuni tanımındaki unsurların bilerek ve istenerek gerçekleştirilmesidir.” Taksir ise aynı Kanun’un 22. maddesinde “…dikkat ve özen yükümlülüğüne aykırılık dolayısıyla, bir davranışın suçun kanuni tanımında belirtilen neticesi öngörülmeyerek gerçekleştirilmesi…” şeklinde tanımlamıştır. Öte yandan 5237 sayılı Kanun’un 21. maddesinin (1) numaralı fıkrasında “Suçun oluşması kastın varlığına bağlıdır” denmek suretiyle suçların işlenmesinde asıl olanın kastın varlığı olduğu belirtilmiştir. Nitekim anılan Kanun’un 22. maddesinin (1) numaralı fıkrasında taksirle icra edilen fiillerin kanunda açıkça belirtildiği hâllerde cezalandırılabileceği hükme bağlanmıştır. Suçun taksirle işlenmesinde kasıt unsurunun bulunmadığı ve failin suçun neticesini öngörmesinin veya istemesinin söz konusu olmadığı açıktır. Uzman erbaşların taksirli bir suçtan mahkûm olmasının, bu kişilerin millî güvenliğin sağlanmasına yönelik olarak yürüttükleri kamu hizmetinin etkin ve verimli bir şekilde yerine getirilebilmesine yönelik olumsuz bir etki doğurabileceğini söylemek güçtür. Bu itibarla bireylerin hayatın olağan akışı içinde, kasıt olmaksızın gerçekleştirdikleri eylemlerden dolayı belirli bir kamu hizmetinde bulunmalarına son verilmesinin görevin niteliğinden kaynaklanan bir sınırlama olduğunu söylemek mümkün değildir (benzer yöndeki değerlendirmeler için bkz. AYM, E.2020/14, K.2020/58, 15/10/2020, §§ 23-25). Dolayısıyla taksirli suçlar nedeniyle altı ay veya daha fazla süre ile hürriyeti bağlayıcı bir cezaya mahkûm olan uzman erbaşların kamu görevinde bulunmalarına son veren kuralın anayasal bağlamda meşru bir amacının bulunduğu söylenemez." şeklindeki gerekçeyle, düzenlemenin, Anayasa'nın 13. ve 70. maddelerine aykırı olduğundan bahisle iptaline karar verilmiştir.
+Dava konusu işlemin dayanağını oluşturan yasa kuralı Anayasa Mahkemesince iptal edildiğinden, Anayasa Mahkemesi kararının geriye yürümesi ve söz konusu karardan önce yürürlükte olan Anayasa'ya aykırı kurala göre tesis edilen işlemlere karşı açılan ve halen görülmekte olan davaların Anayasa Mahkemesi kararından ne şekilde etkileneceği hususunun öncelikle açıklığa kavuşturulması gerekmektedir.
+Anayasa'nın 153. maddesinin üçüncü fıkrasında, "Kanun, Cumhurbaşkanlığı kararnamesi veya Türkiye Büyük Millet Meclisi İçtüzüğü ya da bunların hükümleri, iptal kararlarının Resmi Gazete'de yayımlandığı tarihte yürürlükten kalkar. Gereken hallerde Anayasa Mahkemesi iptal hükmünün yürürlüğe gireceği tarihi ayrıca kararlaştırabilir. Bu tarih, Resmi Gazete'de yayımlandığı günden başlayarak bir yılı geçemez"; beşinci fıkrasında, "İptal kararları geriye yürümez"; altıncı fıkrasında ise, "Anayasa Mahkemesi Kararları Resmi Gazete'de hemen yayımlanır ve yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar." kuralları yer almaktadır.
+Anayasa Mahkemesince bir kanunun veya Cumhurbaşkanlığı kararnamesinin tümünün ya da belirli hükümlerinin Anayasa'ya aykırı bulunarak iptal edilmiş olduğu bilindiği halde eldeki davaların Anayasa'ya aykırılığı saptanmış olan kurallara göre görüşülüp çözümlenmesi, Anayasa'nın üstünlüğü prensibine ve hukuk devleti ilkesine aykırı düşeceği için uygun görülemez. Aksine durum ise, Anayasa'nın 153. maddesinde yer alan Anayasa Mahkemesi kararlarının bağlayıcı olduğu yönündeki hükme aykırılık oluşturur.
+Yukarıda açık metinlerine yer verilen ve Anayasa'da düzenlenmiş olan kurallar ile Anayasa Mahkemesi kararlarında belirtilen hukuksal durumun doğal sonucu olarak, bir kanun ya da Cumhurbaşkanlığı kararnamesinin uygulanması nedeniyle dava açmak durumunda kalan ve Anayasa'nın 153. maddesi uyarınca itiraz yoluyla Anayasa Mahkemesine başvurma hakkına sahip olan kişilerin de, kendi hak ve menfaatlerini ihlal eden kuralın iptal davası veya itiraz yoluyla daha önce yapılan başvuru sonucunda Anayasa Mahkemesince iptal edilmiş olmasının hukuki sonuçlarından yararlanmaları gerektiği açıktır.
+Bu duruma göre, Anayasa Mahkemesinin yukarıda sözü edilen iptal kararı; gerekçesi dikkate alındığında, uzman erbaş olarak görev yapan personelin taksirli suçlar nedeniyle altı ay veya daha fazla süre ile hürriyeti bağlayıcı bir cezaya mahkûm olmaları durumunda kamu görevinde bulunmalarına son veren kuralın anayasal bağlamda meşru bir amacının bulunmadığını ortaya koymuştur.
+Bakılan uyuşmazlıkta, dava konusu işlemin yasal dayanağını oluşturan kanuni düzenlemenin Anayasa Mahkemesinin yukarıda anılan kararıyla iptal edildiği ve bu kararın da Resmi Gazete'de yayımlandığı 18/04/2024 tarihinde yürürlüğe girdiği anlaşıldığından; Anayasa'nın 153. maddesinde yer alan, Anayasa Mahkemesi kararlarının bağlayıcı olduğuna dair hüküm ile Danıştayın yerleşmiş içtihatlarıyla istikrarlı bir şekilde belirtildiği üzere, Anayasa'ya aykırı bulunarak iptal edilmiş olduğu bilindiği halde görülmekte olan davaların Anayasa'ya aykırılığı saptanmış hükümler dikkate alınarak çözümlenmesinin, Anayasa'nın üstünlüğü ve hukuk devleti ilkesine aykırı olacağı hususu göz önünde bulundurulduğunda; Anayasa'ya aykırılığı nedeniyle iptal edilmiş olan 3269 sayılı Kanun'un 12. maddesinin dördüncü fıkrasının (ç) bendi uyarınca davacı hakkında tesis edilen işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
+Bu itibarla, davanın reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi kararında hukuki isabet görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1. 2577 sayılı Kanun'un 49. maddesine uygun bulunan davacının temyiz isteminin kabulüne,
+2. Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3. Yeniden bir karar verilmek üzere dosyanın ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, kesin olarak, 16/10/2025 tarihinde oybirliğiyle karar verildi.
