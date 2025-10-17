@@ -1,0 +1,26 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+12. HUKUK DAİRESİ
+DOSYA NO: 2023/378
+KARAR NO : 2025/1649
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DAVA: İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 17/08/2020
+İSTİNAF KARAR TARİHİ:17/10/2025
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili, müvekkilinin faturadan kaynaklanan alacağının tahsili amacı ile icra takibi başlattığını, davalının itiraz dilekçesinde borcunun bulunmadığını ileri sürdüğünü, ancak davalının bu itirazının haksız olduğunu, 10/04/2018, 14/05/2018, 12/06/2018, 10/07/2018 ve 07/08/2018 tarihli faturalara ilişkin borcunu ödemediğini,ileri sürerek davalının İstanbul 5. İcra Müdürlüğünün ... esas sayılı dosyasına yaptığı itirazın iptali ile takibin devamına, %20'den aşağı olmamak üzere icra inkar tazminatına, yargılama giderlerinin davalıya tahmiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili; icra takibinin durması üzerine davacı işbu davayı ikame etmiş olsa da, müvekkilinin davaya konu bir borcunun bulunmadığını, davacının müvekkilinin temerrüde düştüğüne dair beyanlarının mesnetsiz ve hukuka aykırı olduğunu, müvekkili bakımından temerrüt koşulları gerçekleşmediğinden icra takibinden önce alacağa işletilmiş olan faizlerin de hukuka aykırılık teşkil ettiğini, buna göre kabul anlamına gelmemekle birlikte bir borcun borçlusu ancak alacaklının ihtarı ve ihtar beyanının kendisine ulaştığı tarihten itibaren mütemerrit olduğunu, icra takibinden önce alacağa faiz işletilebilmesi için temerrüt koşullarının gerçekleşmiş olmasının gerektiğini, davacı tarafça bu hususta müvekkiline herhangi bir ihtarname vs. gönderilmediğini beyan ederek davanın reddine, davacı taraf aleyhine %20 sinden aşağı olmamak üzere tazminata hükmedilmesine, yargılama giderleri ile vekâlet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.Mahkemece; davacı alacaklı tarafından davalı borçlu aleyhine fatura alacağından kaynaklanan 29.500-TL asıl alacak ve 8.010-TL işlemiş faiz olmak üzere toplam 37.510-TL alacağın tahsili amacı ile ilamsız icra takibi başlatıldığı, davacı tarafın düzenlediği faturaları kayıtlarına aldığı, davalının bağlı bulunduğu vergi dairesine verdiği BA-BS formlarının 4.sayfasında bu faturaların kaydının göründüğü, tarafların ticari defter kayıtlarının bitribirilerini doğruladığı, davacı taraf işlemiş faiz talep etmiş ise de, işlemiş faizi 2018 yılındaki faturalara uyguladığı, davalı cari hesabından 2018 yılı faturalarının ödemelerinin süresinde yapıldığının ve ödenmeyen faturaların 2019 yılına ait olduğunun tespit edildiği, dolayısıyla davacı tarafın temerrüt faizi uygulamayacağı, takip tarihi itibari ile davacı alacağının 29.500-TL olacağı gerekçesiyle davalı tarafından İstanbul 5. Dairesinin ... esas sayılı icra dosyasına yöneltilen itirazın 29.500-TL asıl alacak yönünden iptaline ve takibin bu miktar üzerinden devamına, asıl alacağın % 20'si oranında icra ve inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Davalı vekili; müvekkilin savunma hakkını ve adil yargılanma hakkını açıkça ihlal edilerek karar verildiğini, taraflarınca ticari defterlerin ve kayıtların kapsamlı olması nedeniyle HMK'nın 218 maddesi gereğince yerinde inceleme talep edildiği, bilirkişinin kendileriyle irtibat kurmadığını belirterek, sadece tek tarafla yargılama yapılması silahların eşitliği ilkesini ağır şekilde zedelediğini, eksik inceleme ve araştırmayla, hukuki dayanaklardan yoksun bir şekilde karar verildiğini, karar bu yönleriyle hukuka aykırı olduğunu, müvekkilinin davacıya borcu bulunmadığını ileri sürerek kararın kaldırılmasını talep etmiştir.
+İtirazın iptali davasından sonra davacı vekili tarafından verilen 01.11.2023 tarihli dilekçe ile icra takibinden feragat edildiği anlaşılmaktadır. Bu halde ilamda ki alacak ve ferilerinin tahsil edildiğinin kabulü gerekir. Takipten feragat edilmekle konusu kalmayan dava nedeniyle bir karar verilmesine yer olmadığına, taraflar yararına vekalet ücreti, yargı gideri ve icra inkar tazminatına hükmolunmasına yer olmadığına karar verilmiştir.
+HÜKÜM :Yukarıda açıklanan nedenlerle:
+Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 Tarih 2020/420 Esas 2022/579 Karar sayılı kararının HMK.'nın 353(1)b-2 gereği KALDIRILMASINA;
+"Konusu kalmayan dava nedeniyle bir karar verilmesine yer olmadığına,"
+İlamın icrasından sonra takipten feragat edildiğinden davacı yararına icra inkar tazminatına hükmedilmesine yer olmadığına,
+İlk derece yargılamasına ilişkin olarak ;
+"Alınması gereken 615,40-TL harcın davacı tarafından mahkeme veznesine yatırılan 453,03-TL,icra veznesine yatırılan 187,55-TL olmak üzere toplam 640,58-TL harçtan mahsubu ile fazla olan 25,18-TL harcın talebi halinde davacıya iadesine,
+Taraflarca yapılan yargı giderinin üzerlerinde bırakılmasına, vekalet ücreti takdir edilmesine yer olmadığına,
+Talep halinde kullanılmayan gider avansının yatıran tarafa iadesine,"
+Davalı tarafından yatırılan 503,80-TL peşin istinaf karar harcının istek halinde kendisine iadesine,
+Taraflarca yapılan istinaf yargı giderinin üzerlerinde bırakılmasına
+Dosya üzerinde yapılan inceleme sonunda HMK 362(1)-a maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi.17/10/2025
