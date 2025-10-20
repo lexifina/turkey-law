@@ -1,0 +1,28 @@
+3. Ceza Dairesi 2022/20532 E. , 2025/24515 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/985 E., 2020/924 K.
+İLK DERECE MAHKEMESİ : İstanbul 25. Ağır Ceza Mahkemesi
+SAYISI : 2017/142 E., 2019/132 K.
+SUÇ : Silahlı terör örgütüne üye olma(sanık ...)
+Silahlı terör örgütüne üye olmamakla birlikte bilerek ve isteyerek yardım etme(sanık ...)
+HÜKÜM : Sanık ... hakkında, TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53... /9. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararı ve
+Sanık ... hakkında; TCK’nın 314/2, 220/7, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanık ... yönünden;
+A-Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve soruşturma beyanı ile yetinilen tanık ..'un doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3-d ve Anayasa'nın 36 ncı maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması, sanığın örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanlarının alınması gerektiği gözetilmeden; ifade metinlerinin okunması ile yetinilerek 5271 sayılı Kanun'un 181 inci maddesinin birinci fıkrası ve 210 uncu maddelerine muhalefet edilmesi,
+B-Kabul ve uygulamaya göre ise;
+Anayasa'nın 138 inci maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun’un 61 inci maddesinin birinci fıkrasında düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanun'un 3 üncü maddesinin birinci fıkrası uyarınca; orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak işlenen fiilin ağırlığıyla orantılı olacak şekilde hakkaniyete uygun bir cezaya hükmedilmesi gerekirken teşdidin derecesinde hataya düşülerek yazılı şekilde fazla ceza tayin edilmesi,
+
+2-Sanık ... yönünden;
+Ayrıntıları ve hukuki mahiyeti Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Yargıtay (kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı ilamında açıklandığı üzere;
+Suç örgütünün tanımlanıp yaptırıma bağlandığı 5237 sayılı TCK'nın 220. maddesinin 7. fıkrasında yardım fiiline yer verilmişir. "Örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım eden kişinin, örgüt üyesi olarak" cezalandırılacağı belirtilmiş, anılan normun konuluş amacı, gerekçesinde; “örgüte hakim olan hiyerarşik ilişki içinde olmamakla beraber, örgütün amacına bilerek ve isteyerek hizmet eden kişi, örgüt üyesi olarak kabul edilerek cezalandırılır." şeklinde açıklanmış, fıkra içeriğinden ve gerekçeden de anlaşılacağı üzere örgüte yardım suçu ancak doğrudan kastla işlenebilir.
+Yardım fiilini işleyen failin, örgütün hiyerarşik yapısına dahil olmaması, yardımda bulunduğu örgütün TCK'nın 314. maddesi kapsamında silahlı terör örgütü olduğunu bilmesi, yardım ettiği kişinin örgüt yöneticisi ya da üyesi olması ve yapılan yardımın örgütün amacına hizmet eder nitelikte bulunması gereklidir. Yardımdan fiilen yararlanmak zorunlu değildir. Örgütün istifadesine sunulmuş olması ve üzerinde tasarruf imkanının bulunması suçun tamamlanması için yeterlidir. Yardım fiilleri, örgüte silah sağlama ve terörün finansmanı dışında tahdidi olarak sayılmamıştır. Her ne surette olursa olsun örgütün hareketlerini kolaylaştıran ve yaşantısını sürdürmeye yönelik eylemler yardım kapsamında görülebilir. (Yargıtay Ceza Genel Kurulu 11.11.1991 tarih, Esas 9-242, Karar 305). Yardım teşkil eden hareketin başlı başına suç teşkil etmesi gerekmez. Yardım faaliyeti bir kez gerçekleşebileceği gibi birden fazla da gerçekleşebilir. Ancak yardım teşkil eden faaliyetlerde devamlılık, çeşitlilik veya yoğunluk var ise, sanığın hukuki durumunun, örgüt üyeliği kapsamında değerlendirilmesi gerekebilir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Örgütün hiyerarşik yapısına dahil olduğuna dair herhangi bir bağlantı tespit edilemeyen sanığın, aşamalardaki savunmalarının aksine örgüt liderinin talimatı doğrultusunda ve terör örgütüne yardım etmek kastıyla ... Katılım Bankasına para yatırdığına veya diğer bankacılık işlemlerini yaptığına dair dosyaya yansıyan her türlü şüpheden uzak kesin, yeterli ve inandırıcı delil bulunmaması karşısında, mevcut şüphenin sanık lehine değerlendirilmesi gerektiği gözetilmeden atılı suçtan sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanıklar müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükümlerin 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak ayrı ayrı BOZULMASINA, dava dosyasının 5271 sayılı CMK’nın 304. maddesi uyarınca İstanbul 25. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.10.2025 tarihinde oy birliğiyle karar verildi.
