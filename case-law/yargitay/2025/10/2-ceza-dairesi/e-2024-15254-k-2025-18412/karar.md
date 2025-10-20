@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2024/15254 E. , 2025/18412 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2024/3052 E., 2024/1862 K.
+SUÇ : Konut dokunulmazlığının ihlâli
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesinin, 09.07.2024 tarihli ve 2024/3052 Esas, 2024/1862 Karar sayılı kararının sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+İlk Derece Mahkemesince sanık hakkında konut dokunulmazlığının ihlâli suçundan 5237 sayılı Türk Ceza Kanunu'nun 116/1, 62. maddeleri uyarınca 5 ay hapis cezasına hükmedildiği, sanığın istinaf talebi üzerine İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesince, konut dokunulmazlığının ihlâli suçunun birden fazla kimse ile birlikte işlenmesi nedeniyle 5237 sayılı Kanun'un 119/1-c maddesinin uygulanması gerektiği ifade edilerek hükmün bozulmasına karar verildiği, bozma üzerine ilk derece mahkemesi tarafından yapılan yargılamada, sanığın konut dokunulmazlığının ihlâli suçundan aynı Kanun'un 116/1, 119/1-c, 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına karar verilmek suretiyle İlk Derece Mahkemesince hükmedilen hapis cezasının artırıldığı, böylece sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan hükmün temyizi kabil olduğu belirlenerek yapılan incelemede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' şeklinde düzenlendiği de gözetilerek konut dokunulmazlığının ihlâli suçundan verilen karar temyiz edilirken herhangi bir gerekçe gösterilmediğinden sanığın temyiz isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye aykırı olarak REDDİNE, dava dosyasının, 5271 sayılı Kanun’un 304. maddesi uyarınca İstanbul 16. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 29. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.10.2025 tarihinde oy birliğiyle karar verildi.
