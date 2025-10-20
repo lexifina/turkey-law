@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2022/7356 E. , 2025/13302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1074 E., 2022/1076 K.
+KABAHAT : Kimliği hakkında gerçeğe aykırı beyanda bulunma
+KARAR : İdari para cezası verilmesine yer olmadığı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+Bursa Bölge Adliye Mahkemesi 14. Ceza Dairesinin, 17.06.2022 tarihli ve 2021/1074 Esas, 2022/1076 Karar sayılı kararının temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+Çanakkale Cumhuriyet Başsavcılığının, 19.09.2014 tarihli ve 2014/1080 İddianame sayılı iddianamesiyle resmi belgede sahtecilik suçundan, 5237 sayılı TCK'nın 204/1 maddesi uyarınca cezalandırılma talebiyle açılan kamu davası neticesinde Çanakkale 5. Asliye Ceza Mahkemesinin, 04.11.2020 tarihli ve 2020/309 Esas, 2020/302 Karar sayılı ilâmıyla kurulan mahkûmiyet hükmüne karşı temyiz edenin istinaf başvurusu üzerine Bölge Adliye Mahkemesinin inceleme konusu kararıyla; "... suça konu sınav cevap kağıdı belgesinin imzalanıp işleme alınmadan önce görevlilerce içeriği itibarıyla sahte olduğunun bilinmesi nedeniyle hukuki sonuç doğurmaya elverişli olmadığı, bu haliyle 5237 sayılı TCK'nın 204/1. maddesi kapsamında 'resmi belgede sahtecilik' suçunun unsurları itibarıyla oluşmayacağı, fiilin 5236 sayılı Kabahatler Kanunu 40. maddesi kapsamında kaldığı..." şeklindeki gerekçeyle İlk Derece Mahkemesi kararındaki hüküm fıkrası çıkarılarak yerine gelmek üzere;
+"Sanığın lehine bulunan ve eylemine uyan 5326 sayılı Yasanın 40/1. maddesinde öngörülen idari para cezasının miktarına göre aynı Yasanın 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 28/01/2014 tarihinden istinaf inceleme tarihine kadar gerçekleştiği anlaşıldığından, yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK’nun 322 ve Kabahatler Kanununun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanununun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA," karar verildiği anlaşılmıştır.
+
+5326 sayılı Kabahatler Kanunu'nun "Başvuru yolu"nu düzenleyen 27/7. maddesinde yer alan; “Kovuşturma konusu fiilin suç değil de kabahat oluşturduğu gerekçesiyle idari yaptırım kararı verilmesi hâlinde; fiilin suç oluşturmaması nedeniyle verilen beraat kararına karşı kanun yoluna gidildiği takdirde, idarî yaptırım kararına karşı itiraz da bu kanun yolu merciinde incelenir.” şeklindeki düzenleme karşısında; temyiz eden hakkında isnat edilen suç yönünden verilmiş beraat kararının bulunmaması ve 5271 sayılı CMK'nın 223. maddesi ile Dairemizce de benimsenen, Yargıtay Ceza Genel Kurulunun, 15.07.2008 tarihli ve 2008/3-174 Esas, 2008/191 Karar sayılı kararı karşısında, inceleme konusu kararın hüküm niteliği taşımaması sebebiyle temyizinin mümkün olmadığı, temyiz talebinin itiraz merciince karara bağlanması gerektiği anlaşılmakla, dava dosyasının, Tebliğname’ye aykırı olarak, oy birliğiyle, İNCELENMEKSİZİN İADESİNE,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Çanakkale 5. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.10.2025 tarihinde karar verildi.
