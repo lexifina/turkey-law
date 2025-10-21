@@ -1,0 +1,40 @@
+T.C.
+İSTANBUL
+12. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2025/302 Esas
+KARAR NO :2025/758
+
+DAVA:İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ:23/08/2024
+KARAR TARİHİ:21/10/2025
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle: müvekkili şirketin alacağının tahsili amacıyla taraflarınca .... İcra Müdürlüğü ... Esas sayılı dosyası üzerinden ... hakkında cari hesaptan kaynaklanan alacak sebebiyle ilamsız icra takibi başlatıldığını, davalı borçlu, borçlu olmadığını iddia ederek borca itiraz ettiğini ve takibi durdurduğunu, işbu itiraz sadece takibi sürüncemede bırakarak müvekkilin haklı alacağına kavuşmasını engellemek amacıyla yapılmış olduğunu haksız ve mesnetsiz olduğunu, 19.12.2018 tarihli resmi gazetede yayımlanan 7155 sayılı kanun ile Türk Ticaret Kanunu'na 5/A maddesi eklenmiş olup buna göre ticari davalarda, konusu belli bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuk yoluna başvurulması dava şartı haline getirildiğini, taraflarınca cari hesaptan doğan alacak için icra takibine karşı itirazın iptali amacıyla ... Adliyesi Arabuluculuk Bürosu'na başvuruda bulunulduğunu ve 2024/... büro dosya numaralı, 2024/... arabuluculuk numaralı dosya ile arabuluculuk süreci tarafımızca işletilmiş olduğunu bu süreçte taraflar arasında anlaşma sağlanamadığını ve bu husus 06.08.2024 tarihli arabuluculuk son tutanağında kayıt altına alındığı ve davacı yanın haksız ve mesnetsiz itirazının iptali amacıyla işbu davayı açma zorunluluğumuz hasıl olduğunu tüm bu nedenlerle davanın kabulünü, fazlaya ilişkin hak ve alacak talep etme hakkımız saklı kalmak kaydı ile; davalının haksız ve mesnetsiz itirazının 25.886,33 TL üzerinden iptaline ve takibin takip tarihi itibariyle işleyecek faiz, vekalet ücreti ve tüm ferileri ile birlikte devamını davalı aleyhine alacağın %20'sinden az olmamak üzere icra inkâr tazminatına hükmedilmesini, yargılama giderleri ve vekâlet ücretinin karşı taraf üzerine bırakılmasına, karar verilmesini talep ve dava etmiştir.
+Dava dilekçesi davalıya usulüne uygun tebliğ edilmiş, davalı tarafından cevap dilekçesi sunulmamıştır.
+İNCELEME ve GEREKÇE:
+Dosya, .... Asliye Hukuk Mahkemesi'nden görevsizlik ile gönderilmiş, mahkememizde iş bu esasa kaydedilmiştir.
+Dava, hukuki niteliği itibari ile; İİK.nun 67.maddesinde düzenlenen itirazın iptali davasıdır.
+7155 sayılı Yasa ile 6102 sayılı Yasaya 5/A maddesi eklenerek ticari davalarda arabuluculuk dava şartı haline getirilmiş olup, mahkememizdeki dava 23/08/2024 tarihinde açılmakla davacının dava şartı arabuluculuk koşulunu yerine getirdiği görülmüştür.
+Dilekçeler aşaması tamamlanmakla, mahkememizin ön inceleme duruşmasında dava şartları ve ilk itirazlar incelenmiş, tarafların sulh olma imkanının bulunmadığının tespiti ile uyuşmazlık noktaları belirlenerek tahkikat aşamasına geçilip, deliller toplanmıştır.
+Dosyamıza getirtilen .... İcra Müdürlüğünün ... Esas sayılı takip dosyasının incelenmesinde; davacı tarafından davalı aleyhine 25.886,33 TL asıl alacak ve 1.578,18 TL işlemiş faiz olmak üzere toplam 27.464,51 TL üzerinden icra takibi yapıldığı, davalının itirazı üzerine takibin durduğu, itirazın süresinde ve usulüne uygun yapıldığı, buna göre davanın, İİK.67.maddesinde yazılı 1 yıllık hak düşürücü süre içerisinde açıldığı anlaşılmıştır.
+Bilirkişi ...'den alınan 26/08/2025 tarihli bilirkişi raporunda özetle:" Davacının 2021, 2022, 2023 ve 2024 yıllarına ait ticari defterlerinin e-defter olduğu, beratlarının uygun ve suresinde tasdik ettirildiği, e-defter uygulamasında yalnız envanter defterinin noter tasdikine tabi olduğu, bu bab'da HMK. 222 md. ve 6102 sayılı TTK 64/3 md. Gereğince ve mevcut haliyle davacının 2021, 2022, 2023 ve 2024 yıllarına ait ticari defterlerinin suresinde tasdik ettirildiği ve usulüne uygun olduğu, Davacı Şirketin, davalı ... ile olan cari münasebetini 120.01.0849 no.lu Alıcılar hesabının alt hesap kodunda takip ettiği, davacının incelenen kendi ticari defterlerinde takip tarihi olan 03.07.2024 tarihi itibariyle davalıdan 27.808,85 TL alacaklı olduğu, bu alacağın 1.922,52 TL'lik kısmı muhasebe kayıtlarında masraf avansı adı altında kayıt altına alındığı, bu hususun takdiri sayın mahkemenize ait olacağı, Buna göre Davacının davalıdan (27.808,85 - 1.922,52)= 25.886,33 TL Asıl alacaklı olduğu, Sayın Mahkemece alacağın kabulü halinde davacının 3095 sayılı yasaya istinaden takip tarihi olan 03.07.2024 tarihinden tahsil tarihine kadar talebi ile bağlı olarak Değişen oranlarda Reeskont Avans faiz talep edebileceği " şeklinde rapor sunduğu görüldü.
+Yapılan yargılama, toplanan deliller ve alınan bilirkişi raporu ile sonucunda; tarafların tacir olması ve davacı tarafından ticari defterlere delil olarak dayanılması sonucunda defter inceleme günün tayin edilerek taraflara tebliğ edildiği, davalı tarafın inceleme günü mahkemede bulunmadığı ve kendi iktidarında bulunmasına rağmen kendi defterlerini ibraz külfetini yerine getirmediği, davalının ticari defterlerini TTK.80 ve HMK. 219. maddeleri gereğince ibrazdan kaçınmış sayıldığı, davacı tarafın, ticari defterlerini ibraz ettiği, davacının ibraz edilen ticari defterleri kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş olduğu, açılış ve kapanış tasdikleri yaptırıldığı ve defter kayıtlarının birbirini doğrulamış olduğu, görülmüş olup, mevcut tespitlere göre davacının ibraz edilen ticari defterlerinin TTK 64 ve HMK 222 maddelerine göre kendi lehine delil vasfı taşıdığı, davalı tarafa usulüne uygun ihtaratlı tebligat çıkartılmasına rağmen ticari defter ve belgelerini incelenmek ve değerlendirmek üzere gerek inceleme günü gerekse inceleme gününden sonraki günlerde ibraz etmediği, tarafların tacir olduğu, bu haliyle defterlerini ibrazdan kaçınan tarafın mahkememizce karşı tarafın ticari defterlerinin uygunluğunun kabul edildiği, alınan bilirkişi raporu ile davacının davalıdan 25.886,33 TL cari hesap alacağının bulunduğunun tespit edildiği, takip öncesi temerrüt oluşmadığından davacının işlemiş faiz talebini reddi gerektiği, alacak likit ve hesaplanabilir olduğundan davacı lehine icra inkar tazminatı hükmedilmesi gerektiği anlaşılmış aşağıdaki şekilde hüküm tesis edilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın kabulü ile .... İcra Dairesi'nin ... Esas sayılı dosyasına vaki itirazın asıl alacak bakımından iptali ile takibin 25.886,33 TL asıl alacak üzerinden devamına,
+2-Asıl alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-Karar harcı 1.768,30TL 'den davacı tarafça peşin olarak yatırılan 427,60 TL harcın mahsubu ile bakiye 1.340,70TL harcın davalı taraftan tahsili ile hazine adına irad kaydına
+4-Davacı tarafından dava açılırken peşin olarak yatırılan 427,60 TL başvurma harcı, 427,60 TL peşin nispi harç ve 60,80 TL vekalet harcı olmak üzere toplam 916,00 TL'nin davalı taraftan tahsili ile davacı tarafa ödenmesine,
+5-Davacı tarafından yapılan 2.660,00 TL tebligat ve müzekkere gideri, 7.000,00 TL bilirkişi ücreti olmak üzere toplam 9.660,00 TL yargılama giderinin davalı taraftan tahsili ile davacı tarafa ödenmesine,
+6-Davalı tarafından yapılan bir yargılama gideri olmadığından bu konuda karar verilmesine yer olmadığına,
+7-Davacı taraf kendisini vekille temsil ettirdiğinden karar tarihinde geçerli A.A.Ü.T'deki esaslara göre belirlenen 25.886,33 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+8-Arabuluculuk Ücret Tarifesi uyarınca hazine tarafından karşılanan 3.600,00 TL arabuluculuk ücretinin davalı taraftan tahsili ile hazine adına irad kaydına,
+9-Karar kesinleşene kadar yapılacak yargılama giderlerinin davacı gider avansından karşılanmasına, karar kesinleştikten sonra bakiye gider avansının istek halinde davacıya iadesine,
+Dair. Miktar itibariyle yasa yolu kapalı kesin olarak davacı vekilinin yüzüne karşı verilen karar açıkça okunup anlatıldı. 21/10/2025
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
