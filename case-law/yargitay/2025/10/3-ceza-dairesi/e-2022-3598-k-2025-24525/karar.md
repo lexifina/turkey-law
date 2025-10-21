@@ -1,0 +1,22 @@
+3. Ceza Dairesi 2022/3598 E. , 2025/24525 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/578 E., 2019/1753 K.
+İLK DERECE MAHKEMESİ : Isparta 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/4 E., 2018/477 K.
+SUÇ : Silahlı terör örgütüne yardım etme, silahlı terör örgütüne üye olma
+HÜKÜM : Sanık ... hakkında; TCK'nın 314/2, 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53, 58/9 ve 63. maddeleri uyarınca verilen mahkumiyet hükmüne ilişkin istinaf başvurusunun esastan reddi,
+Sanık ... hakkında; TCK'nın 314/3 ve 220/7 maddeleri delaletiyle aynı Kanun'un 314/2, 220/7, 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53... . maddeleri uyarınca verilen mahkumiyet hükmüne ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçeiçeriğine göre yapılan incelemede;
+I-Sanık ... hakkında; silahlı terör örgütüne yardım etme suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+1-Sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından temyiz aşamasında dosya arasına geldiği anlaşılan .. .... . ID sayılı güncel ByLock tespit ve değerlendirme tutanaklarının duruşmada sanık ve müdafiine okunarak; ekleyen, eklenen ve aynı grupta yer alan kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örnekleri getirtilerek incelenmesi ve ayrıca sanık ile ilgili UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak sanık hakkında herhangi bir şüpheli beyanı bulunup bulunmadığı araştırılarak varsa aşama beyanları dosyaya getirtilip tüm beyan sahiplerinin tanık sıfatıyla ifadelerine başvurulduktan sonra ''ceza miktarı ile kazanılmış hakkı korunarak'' tüm delillerin birlikte değerlendirilip sonucuna göre sanığın eylemlerinin yoğunluk, çeşitlilik ve süreklilik gösterip göstermediği, sanığın FETÖ/PDY silahlı terör örgütünün hiyerarşisine girip girmediği, eylemlerinin bir bütün halinde CMK'nın 283. maddesinde düzenlenen hükümleri de gözetilerek FETÖ/PDY silahlı terör örgütüne üye olma suçunu oluşturup oluşturmadığının takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+II-Sanık ... hakkında; silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, ByLock kullanıcısı olduğuna dair delilin atılı suçun sübutu açısından belirleyici nitelikte olması karşısında sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından temyiz aşamasında dosya arasına geldiği anlaşılan ... ID sayılı güncel ByLock tespit ve değerlendirme tutanağının duruşmada sanık ve müdafiine okunarak; ekleyen, eklenen ve aynı grupta yer alan kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örnekleri getirtilerek incelenmesi ve ayrıca sanık ile ilgili UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak sanık hakkında herhangi bir şüpheli beyanı bulunup bulunmadığı araştırılarak varsa aşama beyanları dosyaya getirtilip tüm beyan sahiplerinin tanık sıfatıyla ifadelerine başvurulduktan sonra tüm delillerin birlikte değerlendirilip sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye kısmen uygun olarak, BOZULMASINA,
+dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca, Isparta 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.10.2025 tarihinde oy birliğiyle karar verildi.
