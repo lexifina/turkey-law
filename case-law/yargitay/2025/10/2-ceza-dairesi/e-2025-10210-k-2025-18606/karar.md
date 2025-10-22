@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2025/10210 E. , 2025/18606 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2015/363 E., 2016/47 K.
+SUÇLAR : Hırsızlık, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜMLER: Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Dosya incelenerek gereği düşünüldü;
+Dairemizin 25.12.2024 tarihli ilâmında, "Yargıtay 6. Ceza Dairesinin, 30.03.20 21... .05.2022 tarihli ilâmlarıyla; dosyanın kesinleşme şerhleri, duruşma tutanakları ve okunaksız talimat evrakından ibaret olduğundan bahisle Yargıtay denetimine olanak sağlaması bakımından İstanbul Anadolu 16. Asliye Ceza Mahkemesinin 2012/762 Esas, 2013/443 Karar sayılı dosyasının soruşturma evrakları ile birlikte aslı veya onaylı fotokopisinin dosya arasına alınması amacıyla tevdii kararı verildiği, Mahkemece bu eksiklik giderilmeden, ayrıca bir bilgi de verilmeyerek UYAP içeriği çıktı alınarak gönderildiği gönderilen evraklar arasında soruşturma evraklarının bulunmadığı, ilgili evraklara UYAP'tan da ulaşılamadığı anlaşılmakla Yargıtay denetimine olanak sağlaması bakımından İstanbul Anadolu 16. Asliye Ceza Mahkemesinin 2012/762 Esas, 2013/443 Karar sayılı dosyasının soruşturma evrakları ile birlikte aslı veya onaylı fotokopisinin dosya arasına alınması amacıyla dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, " şeklinde karar verildiği, bu iademiz sonrası İstanbul Anadolu 16. Asliye Ceza Mahkemesinin, 20.06.2025 tarihli yazı cevabında "Dosya aslının 03.12.2014 tarihinde Kandıra 1. Asliye Ceza Mahkemesine gönderildiğinin" belirtildiği ve fiziki dosyada yapılan incelemede hırsızlık suçuna ilişkin soruşturma evraklarının hala bulunmadığı anlaşıldığından Kandıra 1. Asliye Ceza Mahkemesine de yazı yazılarak İstanbul Anadolu 16. Asliye Ceza Mahkemesinin 2012/762 Esas, 2013/443 Karar sayılı dosyasının soruşturma evrakları ile birlikte aslı veya onaylı fotokopisinin dosya arasına alınması amacıyla dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 22.10.2025 tarihinde oy birliğiyle karar verildi.
