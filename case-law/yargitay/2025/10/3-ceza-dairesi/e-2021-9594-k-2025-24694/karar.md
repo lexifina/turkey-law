@@ -1,0 +1,22 @@
+3. Ceza Dairesi 2021/9594 E. , 2025/24694 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/922 E., 2018/1740 K.
+İLK DERECE MAHKEMESİ : Antalya 2. Ağır Ceza Mahkemesi
+SAYISI : 2017/63 E., 2018/13 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2; 3713 sayılı Kanun’un 5/1; TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca verilen mahkumiyet kararlarına yönelik istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 esas, 2017/970 sayılı kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 esas, 2017/3 sayılı kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmalarında ByLock kullanıcısı olmadıklarını bildiren sanıkların savunmalarının denetlenmesi, örgütsel konumlarının ve örgütsel faaliyetlerinin tespiti bakımından;
+A. Sanık ... yönünden;
+Hükümden sonra dosyaya gelen ... ID numaralı ByLock tespit ve değerlendirme tutanağı, .. Cumhuriyet Başsavcılığının 20.06.20 18... .08.2018 tarihli Kovuşturmaya Yer Olmadığına Dair Kararları, bilgi sahibi sıfatıyla ..'in ve başka dosya şüphelileri .. ve ..'ün ifade tutanaklarının 5271 sayılı Kanun'un 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, ilgili şahısların tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması
+B. Sanık ... yönünden;
+Hükümden sonra dosyaya gelen .. ..... 0 ID numaralı ByLock tespit ve değerlendirme tutanakları ve başka dosya şüphelileri .. ve ..'ın ifade tutanaklarının 5271 sayılı Kanun'un 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, ByLock tespit ve değerlendirme tutanaklarında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, ilgili şahısların tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+C. Sanık ... yönünden;
+Hükümden sonra dosyaya gelen .. ..... 6 ID numaralı ByLock tespit ve değerlendirme tutanaklarının 5271 sayılı Kanun'un 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, ByLock tespit ve değerlendirme tutanaklarında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, ilgili şahısların tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükümlerin, 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Antalya 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2025 tarihinde oy birliğiyle karar verildi.
