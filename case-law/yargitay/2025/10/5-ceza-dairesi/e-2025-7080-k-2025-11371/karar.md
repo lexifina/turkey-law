@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2025/7080 E. , 2025/11371 K.
+
+"İçtihat Metni"Askeri Ceza Kanunu'na muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 3. Ağır Ceza Mahkemesiyle Sakarya Bölge Adliye Mahkemesi 5. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+
+Trabzon 2. Ağır Ceza Mahkemesince verilen karar verilmesine yer olmadığına dair kararın görevsizlik mahiyetinde olduğu gözetilerek yapılan incelemede; mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+
+İncelenen dosya içeriğine göre, sanık hakkında Askeri Ceza Kanunu'na muhalefet suçundan açılan davada basit yargılama usulü uygulanmak suretiyle Gebze 3. Asliye Ceza Mahkemesinin 04.04.2022 tarihli ve 2022/57 Esas, 2022/277 sayılı Kararı ile atılı suçtan hükmün açıklanmasının geri bırakılmasına karar verildiği, denetim süresi içinde kasıtlı suç işlediğinden bahisle gelen ihbar üzerine Gebze 3. Asliye Ceza Mahkemesinin 14.11.2023 tarihli ve 2023/744 Esas, 2023/804 sayılı Kararı ile hükmün açıklanarak sanığın Askeri Ceza Kanunu'na muhalefet suçundan mahkumiyetine karar verildiği, söz konusu karara karşı itiraz edilmesi üzerine Gebze 3. Ağır Ceza Mahkemesinin 29.04.2024 tarihli ve 2024/520 sayılı Değişik İş sayılı Kararı ile kararın itiraz yoluna değil istinaf yasa yoluna tâbi olduğu belirtilerek dosyanın mahal mahkemesine gönderilmesine karar verildiği, akabinde istinaf hususunu değerlendirmek üzere dosyanın gönderildiği Sakarya Bölge Adliye Mahkemesi 5. Ceza Dairesinin 27.05.2025 tarihli ve 2024/1955 Esas, 2025/1891 sayılı Kararı ile yasa yolunun itiraz olduğundan bahisle mahkumiyet kararını değerlendirme yetkisinin Gebze 3. Ağır Ceza Mahkemesinde olduğu gerekçesiyle karşı görevsizlik kararı verilerek dosyanın Dairemize gönderildiği anlaşılmakla;
+
+Sanık hakkında genel hükümlere göre yapılan yargılama neticesinde hüküm kurulmuş olması ve Gebze 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 27.05.2025 tarihli ve 2024/1955 Esas, 2025/1891 sayılı GÖREVSİZLİK olarak kabul edilen mahal mahkemesine gönderilmesine ilişkin kararının oy birliğiyle KALDIRILMASINA,
+
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+22.10.2025 tarihinde karar verildi.
