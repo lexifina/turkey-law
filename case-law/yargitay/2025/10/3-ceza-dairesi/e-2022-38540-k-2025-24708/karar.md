@@ -1,0 +1,25 @@
+3. Ceza Dairesi 2022/38540 E. , 2025/24708 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/605 E., 2021/1190 K.
+İLK DERECE MAHKEMESİ : Ankara 28. Ağır Ceza Mahkemesi
+SAYISI : 2019/360 E., 2020/140 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, 62, 53, 58/9 ve 63.
+maddeleri uyarınca verilen mahkûmiyet kararına ilişkin istinaf
+başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatları, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+1-Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu kanun dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır. 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/14 26... /12 92... .10.2015 tarih, 2015/1565-3464 K.).
+5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında, somut olay değerlendirildiğinde;
+Silahlı terör örgütüne üye olduğu ve 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanığın incelenen dosya kapsamı ve delillere göre, kovuşturma aşamalarında örgütte kaldığı süre ve konum itibarıyla, örgütün yapısı, örgütsel faaliyetleri ve örgüt mensupları ile ilgili verdikleri bilgilerin faydalılık derecesi, ve etkin pişmanlıkta bulunduğu aşama gözetilerek, 5237 sayılı Kanun'un 314 üncü maddesinin ikinci fıkrası, 3713 sayılı Kanun'un 5 inci maddesinin birinci fıkrası uyarınca verilen cezada üçte birden dörtte üçe kadar indirim öngören 5237 sayılı Kanun'un 221 inci maddesinin dördüncü fıkrasının ikinci cümlesi gereğince adalet ve hakkaniyete uygun makul oranda yapılması gerekirken fazla cezaya hükmedilmesi;
+2-Anayasanın 138 inci maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun’un 61 inci maddesinin birinci fıkrasında düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanun'un 3 üncü maddesinin birinci fıkrası uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun bir ceza tayini gerekirken temel cezanın belirlenmesinde suçun unsurlarının teşdit sebebi olarak nazara alınamayacağı da gözetilmeden, 5237 sayılı Kanun’un 61 inci maddesinin üçüncü fıkrasına aykırı olarak alt sınırdan uzaklaşılmak suretiyle hüküm kurulması,
+3- Kabul ve uygulamaya göre;
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece 5237 sayılı Kanun’un 58/9 uncu maddesi gösterilmesi gerekirken, sanık hakkında hükmolunan cezanın TCK'nın 58/7 nci ve 58/9 uncu maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+Hukuka aykırı; sanık müdafiinin ve bölge adliye mahkemesi Cumhuriyet savcısının temyiz talepleri bu itibarlarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, dava dosyasının 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine, Yargıtay ilâmının bir örneğinin ise Ankara 28. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2025 tarihinde oy birliğiyle karar verildi.
