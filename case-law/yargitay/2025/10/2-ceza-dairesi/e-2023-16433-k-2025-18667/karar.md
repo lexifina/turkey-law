@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/16433 E. , 2025/18667 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2022/482 E., 2022/1653 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, suça konu motosikletin park halinde bulunduğu yerin açık alan olduğuna, Mahkemenin suç vasfını hatalı değerlendirdiğine ve şüpheden sanık yararlanır ilkesinin gözetilmediğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık müdafiinin diğer temyiz nedenleri reddedilmiştir. Ancak;
+Katılanın, iş yerine ait motosikletin, çalışanı tarafından... AVM'nin otoparkına park edildiğini beyan ettiği, yine sanığın bu durumu ikrar ettiği, dosya kapsamında çalınan motosikletin bulunduğu yere ilişkin olay yeri raporu veya krokisinin bulunmadığı, hırsızlık eyleminin meydana geldiği yerin alışveriş merkezinin eklentisi niteliğinde bir yer olup olmadığının belirlenmesi amacıyla mahallinde keşif yapılarak bilirkişi raporu alındıktan veya kolluk görevlilerine olay yerine yönelik tespit yaptırıldıktan sonra sonucuna göre motosikletin eklenti niteliğinde bulunan yerden çalınması halinde eylemin 5237 sayılı Kanun'un 142/2-h maddesinde düzenlenen suçu oluşturacağı, aksi halde 5237 sayılı Kanun'un 142/1-e maddesinde düzenlenen suçu oluşturacağı gözetilmeden eksik kovuşturma ile yazılı şekilde 5237 sayılı Kanun'un 142/2-h maddesi uyarınca hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebepten dolayı 5271 sayılı Ceza Muhakemesi Kanunu'nun 302/2. maddesi gereği Tebliğname'ye uygun olarak BOZULMASINA, bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı Kanun'un 304/2-a maddesi uyarınca, dosyanın gereği için Çerkezköy 5. Asliye Ceza Mahkemesine, kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2025 tarihinde oy birliğiyle karar verildi.
