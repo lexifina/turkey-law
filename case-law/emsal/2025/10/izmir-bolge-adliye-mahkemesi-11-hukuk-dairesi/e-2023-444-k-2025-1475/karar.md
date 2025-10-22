@@ -1,0 +1,35 @@
+T.C.
+İZMİR
+BÖLGE ADLİYE MAHKEMESİ
+11. HUKUK DAİRESİ
+
+DOSYA NO : 2023/444
+KARAR NO : 2025/1475
+
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+
+İNCELENEN KARARIN
+MAHKEMESİ : İZMİR 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 06/12/2022
+NUMARASI : 2021/927 Esas - 2022/1158 Karar
+DAVANIN KONUSU : Tazminat
+KARAR TARİHİ : 22/10/2025
+KARAR YAZIM TARİHİ : 22/10/2025
+
+İzmir 5. Asliye Ticaret Mahkemesinin 06/12/2022 tarih 2021/927 Esas 2022/1158 Karar sayılı kararın Dairemizce incelenmesi davalı vekili tarafından istenmiş ve istinaf dilekçesinin süresi içinde verildiği anlaşılmış olmakla, üye .... tarafından düzenlenen rapor dinlenip ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili, 21.07.2021 tarihinde, davalı şirketin ZMMS sigortacısı, dava dışı ...'ın işleteni, dava dışı ...'ın sürücüsü olduğu ... plakalı aracın davacıya ait ... plakalı araca çarptığını, davacıya ait aracın hasarlandığını, kaza tespit tutanağında sigortalı araç sürücüsünün asli ve tam kusurlu bulunduğunu, davacı tarafından alınan ekspertiz raporunda araçta meydana gelen hasar tutarının 10.367,99 TL olarak tespit edildiğini, ekspertiz masrafı olarak 354,00 TL ödendiğini, davalı şirkete yapılan başvuru sonrasında herhangi bir ödeme yapılmadığını iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL hasar tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+CEVAP : Davalı vekili, sigortalı araç sürücüsünün kazanın meydana gelmesinde kusurunun bulunmadığını, müvekkili şirketin sorumluluğunun poliçe limiti ve sigortalının kusuru ile sınırlı olduğunu, davacı tarafından alınan eksper raporunun esas alınmaması gerektiğini, ekspertiz ücreti talebinin reddinin gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, kazanın oluşumunda sigortalı araç sürücüsünün etken olduğu, davacı tarafa ait araç sürücüsünün kusurunun bulunmadığı, davacıya ait araçta kaza nedeniyle yedek parça ve işçilik olmak üzere toplam 10.250,00 TL hasar meydana geldiği gerekçesiyle davanın kabulü ile 10.250,00 TL tazminatın 04.11.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Karara karşı davalı vekili tarafından istinaf yoluna başvurulmuştur.
+İSTİNAF NEDENLERİ : Davalı vekili, ilk derece mahkemesince Anayasanın 141. ile HMK’nın 297. Maddesine aykırı olarak, savunmalarının hiç tartışma konusu edilmediğini, neden reddedildiğine ilişkin bir gerekçe yazılmadığını, kusur raporunun somut olayın özellikleri ile bağdaşmadığını, 2918 sayılı KTK'nın 57/c maddesi gereğince, kazanın meydana geldiği kavşakta ilk geçiş hakkının yolun sağından kavşağa gelen ... plakalı aracın sürücüsününde olduğunu, davacı tarafın ilgili hükümlere aykırı davranarak davaya konu kazanın meydana gelmesine kendi kusuru ile sebep olduğunu, sigortalı araç sürücüsünün davaya konu kazanın meydana gelmesinde kusurunun bulunmadığını, müvekkili şirketin söz konusu parçaların tedarikinde iskonto yapma imkânı bulunduğunu, iskontosuz yapılan hesaplamanın yetersiz ve hukuka aykırı olduğunu, dava konusu aracın orijinal parça ile onarılması gerektiğine ilişkin tespitin sebepsiz zenginleşme yasağına aykırı olduğunu, müvekkili sigorta şirketinin KDV’den sorumlu tutulmasının mümkün olmadığını, davacının aracını haricen onardığına ve KDV ödediğine ilişkin delil bulunmadığını istinaf nedenleri olarak ileri sürmekle kararın kaldırılmasını istemiştir.
+GEREKÇE : Dava, trafik kazası nedeniyle davacıya ait araçta oluşan hasar bedelinin karşı aracın zorunlu mali sorumluluk sigortacısından tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
+Dairemizce HMK'nın 355. maddesi uyarınca istinaf nedenleriyle ve resen kamu düzenine ilişkin sebeplerle sınırlı olarak istinaf incelemesi yapılmıştır.
+Toplanan deliller ile hukuki ve maddi vakıalar karşısında; ilk derece mahkemesince hükme esas alınan bilirkişi raporunun dosya kapsamına uygun, hüküm kurmaya ve denetime elverişli olmasına, kusur oranlarının dosya kapsamına ve kaza tespit tutanağına uygun olarak belirlenmiş olmasına, hasarın benimsen ilke ve esaslar ile örtüşecek şekilde olayın oluş şekli ve dosya kapsamına uygun olarak tespit edilmesine, araçtaki hasarın kaza ile uyumlu ve zararın gerçekçi olmasına, aracında oluşan zarar dolayısıyla davacının ZMM sigorta poliçesi kapsamında hasar tazminatına hak kazanmasınına, zarar kalemlerinin olayın oluş şekli ve dosya kapsamına uygun olarak hesaplanmasına, gerçek zarar ilkesi gereğince sigorta şirketinin aracın onarımı yapılsın ya da yapılmasın onarıma ilişkin fatura olsun ya da olmasın hasar bedeli üzerinden hesaplanan KDV'yi de zarar görene ödemek zorunda olmasına, Yargıtay'ın yerleşmiş kararlarında belirtildiği üzere davalı sigorta şirketi ile anlaşmalı ya da yetkili servisleri arasında yapılan anlaşmalara göre iskonto uygulanmasının davacıyı bağlamamasına, davalı tarafın iskonto indirimi yapılmadan davacının gerçek zararından sorumlu olmasına, hasar bedelininden ZMMS poliçesi kapsamında sigorta şirketinin sorumluğun bulunmasına, hasar bedelinin poliçe limiti dahilinde hüküm altına alınmasına, zararın poliçe kapsamı dışında kaldığının, davacının ihbar yükümlülüğüne kasten aykırı davrandığının ve tenzili muafiyet koşullarının oluştuğunun davalı sigorta şirketi tarafından ispat edilememiş olmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazlarının reddi gerekmiştir.
+Bu durumda, istinaf kanun yoluna başvuranın dilekçesinde yer verdiği itirazların açıklanan gerekçe ışığında yerinde olmamasına, kararda kamu düzenine ilişkin bir aykırılık bulunmamasına, kararının usul ve esas yönünden hukuka uygun olmasına göre, duruşma açılmasına gerek görülmeyerek Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi gereğince istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle;
+1-Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE,
+2-Davalı yönünden istinaf karar harcı olan 700,18 TL'den peşin alınan 179,90 TL'nin mahsubu ile bakiye 520,28 TL harcın davalıdan alınarak hazineye gelir kaydına,
+3-İstinaf başvurusu nedeniyle davalı tarafından yapılan giderlerin kendi üzerinde bırakılmasına,
+Dosya üzerinden yapılan inceleme neticesinde, HMK'nın 362/1-a maddesi uyarınca miktar itibariyle kesin olmak üzere oy birliğiyle karar verildi.22/10/2025
