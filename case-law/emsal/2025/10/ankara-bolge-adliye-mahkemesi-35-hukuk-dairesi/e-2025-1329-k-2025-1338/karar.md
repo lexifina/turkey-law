@@ -1,0 +1,36 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ BAM 35. HUKUK DAİRESİ Esas-Karar No: 2025/1329 - 2025/1338
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+35. HUKUK DAİRESİ
+
+DOSYA NO : 2025/1329
+KARAR NO : 2025/1338
+
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA 8. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 07/05/2025
+NUMARASI : 2023/876 Esas - 2025/362 Karar
+
+DAVANIN KONUSU : Tazminat
+KARAR TARİHİ : 23/10/2025
+GEREKÇELİ KARAR
+YAZILMA TARİHİ : 23/10/2025
+
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne dair verilen karara karşı davacı vekili ile davalı ... vekili tarafından istinaf kanun yoluna başvurulmuştur.
+492 sayılı Harçlar Kanunu'nun 15. maddesinde "yargı harçları (1) sayılı tarifede yazılı işlemlerden değer ölçüsüne göre nispi esas üzerinden, işlemin nev'i ve mahiyetine göre maktu esas üzerinden alınır." 16. maddesinde ise "değer ölçüsüne göre harca tabi işlemlerde (1) sayılı tarifede yazılı değerler esastır." hükümleri yer almaktadır.
+HMK'nın 344. maddesinde ise, "(1) İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru için gerekli harçlar ve tebliğ giderleri de dâhil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi hâlde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması hâlinde, 346'ncı maddenin ikinci fıkrası hükmü kıyas yoluyla uygulanır." denilerek istinaf harç ve giderlerinin yatırılmamasının sonuçları düzenlemiştir.
+Ancak, davacı ... vekili tarafından istinaf dilekçesi verilirken 1.683,10 TL istinaf kanun yoluna başvurma harcı ile 615,40 TL (maktu) istinaf karar harcının yatırıldığına dair dosyada belge ve bilgiye rastlanılmamıştır.
+Bu durumda mahkemece; davacı ... vekili tarafından istinaf kanun yoluna başvurma harcı ile istinaf karar harcı (maktu) yatırılmış ise belgesinin dosyaya eklenmesinden sonra istinaf incelemesi yapılması için dosyanın yeniden gönderilmesi, yatırılmamış ise Mahkemece HMK'nın 344. maddesi uyarınca muhtıra çıkarılarak bahse konu harçların yatırılmasının istenilmesine, harç süresinde yatırılır ise dosyanın yeniden gönderilmesi, harç yatırılmaz ise, mahkemece başvurunun yapılmamış sayılmasına karar verilerek, kararın tebliği ile istinaf süresinin de beklenilmesinden sonra, karara karşı davalı ... vekili tarafından da istinaf kanun yoluna başvurulmuş olduğundan her halükarda yeniden gönderilmek üzere dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE,
+HMK'nın 352. maddesi gereğince dosya üzerinde yapılan inceleme sonucunda 23/10/2025 tarihinde oy birliği ile karar verildi.
+
+Başkan
+Üye
+Üye
+Katip
+
+* Bu belge, 5070 sayılı Kanun hükümleri gereğince elektronik imza ile imzalanmıştır.
