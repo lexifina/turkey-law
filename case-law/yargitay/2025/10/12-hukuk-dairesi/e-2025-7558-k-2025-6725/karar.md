@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2025/7558 E. , 2025/6725 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 16.09.2025 tarihli dosya gönderme formu ile birlikte gönderilen dava dosyası içerisindeki tüm belgeler okunup incelendikten sonra işin gereği düşünüldü:
+Şikayetçi borçlunun icra memur işlemin iptali istemi ile icra mahkemesine başvurduğu, Antalya 3. İcra Hukuk Mahkemesinin 11.03.2024 tarih ve 2023/833 Esas, 2024/112 Karar nolu kararı ile şikayetin kabulüne karar verildiği, iş bu karara karşı davalı alacaklı tarafından istinaf yoluna başvurulduğu, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 21.01.2025 tarihe ve 2024/1003 Esas-2025/113 Karar nolu kararı ile istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına yeniden esas hakkında hüküm kurularak takibin iptaline karar verildiği, iş bu kararın temyizen tetkiki davalı alacaklı tarafından istendiğinde, Dairemizin 05.05.2025 tarih, 2025/1746 E.-2025/3580 K. sayılı ilamı ile Bölge Adliye Mahkemesi kararının onanmasına karar verildiği, bu defa davalı alacaklı tarafından karar düzeltme yoluna başvurulduğu, Dairemizin 23.06.2025 tarih, 2025/4188 E.-2025/4749 K. nolu kararı ile de karar düzeltmeye ilişkin dilekçenin reddine, karar verilerek dosyanın mahalline gönderildiği görülmektedir.
+Yukarıda özetlenen yargılama sürecinden sonra davalı alacaklının 08.09.2025 tarihli dilekçesi üzerine bölge adliye mahkemesince, “Dosya Gönderme Formu”nda maddi hata kısmı işaretlenerek dosyanın tekrar Dairemize gönderilmiş olduğu anlaşıldığından bu aşamada Dairemizce yapılacak herhangi bir işlemi olmayan dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ:
+Dosyanın işlemsiz olarak mahalline iadesine, 23.10.2025 tarihinde oy birliğiyle karar verildi.
