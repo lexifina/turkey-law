@@ -1,0 +1,22 @@
+3. Ceza Dairesi 2022/20422 E. , 2025/24832 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/3171 E., 2020/953 K.
+İLK DERECE MAHKEMESİ : Ankara 22. Ağır Ceza Mahkemesi
+SAYISI : 2018/125 E., 2018/216 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1.ByLock'un suçun sübutu açısından belirleyici delil olması karşısında; ByLock kullanıcısı olmadığını bildiren sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından dosya içerisinde bulunan ByLock tespit ve değerlendirme tutanağına göre; ekli ve bağlı kişi listesinde yer alan ...'nın sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise bu kişilerin aşamalardaki ifade örnekleri getirtilerek incelenmesi ve ekli kişilerin tanık olarak ifadelerine başvurulduktan sonra tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2. ByLock içerik çözümleme ve kullanıcı tespit çalışmalarının devam ettiği de nazara alınarak öncelikle sanığa ait olduğu bildirilen ByLock tespit ve değerlendirme tutanağının güncel halinin celbi, ilgili kuruluşlar nezdinde yeniden araştırma yapılarak sanığa ait olduğu belirtilen ByLock tespit ve değerlendirme tutanağında ekli ve bağlı listede bulunan ancak kullanıcısı tespit edilemeyen User Id'lerin kullanıcılarının tespit edilip edilmediğinin, tespit edildi ise bahse konu kişilerin, sanık ile irtibatlı olup olmadığı, bu kişiler hakkında örgüt üyeliği sebebiyle ceza soruşturması yürütülüp yürütülmediğinin araştırılması, yürütülen bir ceza soruşturması mevcut ise aşamalardaki ifade örneklerinin getirtilerek incelenmesi ve ekli kişilerin tanık olarak ifadelerine başvurulması lüzumu,
+3. Maddi gerçeğin kuşkuya yer vermeyecek şekilde tayin edilmesi bakımından, hükümden sonra dosyaya gelen deliller kapsamında; -UYAP sistemi üzerinden 21.03.2023 tarihinde gelen- ...'nın beyan ve teşhisinin, fiziken gelen araştırma raporunun, 5271 sayılı CMK'nın 217 nci maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, ...'nın mahkeme huzurunda sanığa ve müdafiine soru sorma hakkı da tanınmak suretiyle tanık sıfatıyla beyanlarının alınması ve sonucuna göre bir karar verilmesi lüzumu,
+4. Maddi gerçeğin kuşkuya yer vermeyecek şekilde tayini bakımından, UYAP sisteminde bulunan örgütlü suçlar bilgi havuzunda sanık hakkında başkaca bir delil yahut beyanın bulunup bulunmadığının araştırılması, elde edilecek tüm delillerin, 5271 sayılı CMK'nın 217 nci maddesi uyarınca sanık ve müdafiine okunup diyeceklerinin sorulması, lüzumu halinde var ise beyanda bulunan şahısların tanık sıfatıyla beyanlarının alınması ve sonucuna göre bir karar verilmesi lüzumunun bulunması,
+Kabul ve uygulamaya göre de;
+A. Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nun 58/9 uncu maddesinin gösterilmesi gerekirken, ayrıca uygulama yeri bulunmayan TCK’nın 58/6 ncı maddesinin gösterilmesi,
+B. Duruşmada SEGBİS vasıtasıyla kaydedilen savunmalara ilişkin SEGBİS çözüm tutanağı düzenleyen bilirkişilere ödenen ücretin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerle hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 22. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2025 tarihinde oy birliğiyle karar verildi.
