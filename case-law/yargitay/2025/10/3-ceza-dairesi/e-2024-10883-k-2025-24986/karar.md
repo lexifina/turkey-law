@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2024/10883 E. , 2025/24986 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1204 E., 2023/35 K.
+İLK DERECE MAHKEMESİ : Diyarbakır 8. Ağır Ceza Mahkemesi
+SAYISI : 2018/710 E., 2021/149 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5271 sayılı CMK’nın 223/2-e maddesi uyarınca ilk derece mahkemesince verilen beraat kararına kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 06.11.2024 tarihli ve 2023/9-440 esas, 2024/333 karar sayılı ilâmında belirtildiği üzere: “Hükümden sonra ve fakat temyiz aşamasında sanığın ölmesi durumunda, a. Müsadereye tabi eşya ve/veya maddi menfaatler hakkında da bir karar verilmesi gerekmeyen hâllerde, özellikle sanığın ölmediğine dair somut olgulara dayanan iddia ya da makul şüphe yoksa ve yargılama aşamasında temin edilerek duruşmada sanığa vicahen okunan nüfus kaydı ile aynı bilgileri taşıyan, UYAP ortamından temin edeceği nüfus kayıt örneğine dayanarak Yüksek Ceza Genel Kurulunun ya da Özel Dairelerin kamu davasının düşürülmesine karar vermesi gerektiğinin,
+Düşme kararı ile birlikte müsadereye tabi eşya ve/veya maddi menfaatler hakkında da bir karar verilmesi gereken hâllerde, olayın daha ziyade aydınlanması gerekmeden davanın düşmesine hükmolunmasının mümkün olması ve özellikle sanığın ölmediğine dair somut olgulara dayanan iddia ya da makul şüphenin bulunmaması hâllerinde, yargılama aşamasında temin edilerek duruşmada sanığa vicahen okunan nüfus kaydı ile aynı bilgileri taşıyan, UYAP ortamından temin edeceği nüfus kayıt örneğine dayanarak Yüksek Ceza Genel Kurulunun ya da Özel Dairelerin kamu davasının düşürülmesine karar vermesine yasal bir engelin bulunmadığının, kabulü gerekir.”
+Sanığın, Ulusal Yargı Ağı Bilişim Sistemi’nden temin olunan güncel nüfus kayıt örneğine göre hüküm tarihinden sonra 20.01.2024 tarihinde vefat ettiğinin anlaşılması karşısında, olayın daha ziyade aydınlanmasını gerekli kılan müsadereye tabi eşya ve/veya maddi menfaatler hakkında da bir karar verilmesinin gerekmemesi, sanığın ölmediğine dair somut olgulara dayanan iddia ya da makul şüphenin bulunmaması, UYAP ortamından temin edilen nüfus kayıt örneğinin, yargılama aşamasında temin edilerek duruşmada sanığa vicahen okunan nüfus kaydı ile aynı bilgileri taşıması hususları birlikte değerlendirildiğinde; ölümle ilgili ayrıca mahallinde araştırma yapılmasına gerek olmaksızın sanık hakkındaki kamu davasının ölüm nedeniyle düşürülmesine karar verilmesi gerektiği anlaşıldığından;
+Açıklanan nedenle; bölge adliye mahkemesi Cumhuriyet savcısı temyiz istemi yerinde görüldüğünden, hükmün, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 302/2. maddesi uyarınca BOZULMASINA, 20.01.2024 tarihinde öldüğü anlaşılan sanık hakkındaki kamu davasının aynı Kanun’un 303/1-a maddesinin verdiği yetkiye dayanılarak 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 64. maddesi ile 5271 sayılı Kanun’un 223. maddesi uyarınca, tebliğnameye aykırı olarak DÜŞMESİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Diyarbakır 8. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Diyarbakır Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2025 tarihinde oy birliğiyle karar verildi.
