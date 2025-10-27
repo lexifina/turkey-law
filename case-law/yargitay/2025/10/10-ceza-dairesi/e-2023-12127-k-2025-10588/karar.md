@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2023/12127 E. , 2025/10588 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2022/188 E., 2023/266 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurmak
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1. Sanığın eylemi nedeniyle, bozma öncesi hükümde 10 ay hapis cezası ile cezalandırılmasına karar verildiği, 23.01.2015 tarihli hükmün sanık tarafından temyiz edilmesi üzerine 05.11.2020 tarihli bozma ilamı ile bozulduğunun anlaşılması karşısında, 1412 sayılı CMUK'un, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan 326/4. maddesinde; "Hüküm yalnız sanık tarafından veya onun lehine Cumhuriyet savcısı veya 291. maddede gösterilen kimseler tarafından temyiz edilmişse, yeniden verilen hüküm, evvelki hükümle tayin edilmiş olan cezadan daha ağır olamaz" şeklindeki düzenleme gereğince 23.01.2015 tarihli hükümle tayin edilen 10 ay hapis cezasının sonuç ceza açısından sanık bakımından kazanılmış hak olduğu gözetilmeden bozma sonrası yapılan yargılama sonucu 1 yıl hapis cezasına hükmedilmek suretiyle fazla ceza tayini,
+2. Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Bafra Asliye Ceza Mahkemesinin 2012/919 Esas, 2013/203 Karar sayılı ilamı uyarınca 5237 sayılı TCK'nın 141/1. maddesi uyarınca 1 yıl 2 ay hapis cezası verildiği, bahse konu hırsızlık suçunun 02.12.2016 tarihli Resmî Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi uyarınca uzlaştırma kapsamına alındığı ve UYAP'tan yapılan incelemeye göre uzlaşma sağlanarak Bafra Asliye Ceza Mahkemesinin 10.05.2017 tarihli ek kararı ile kamu davasının düşürülmesine karar verildiği, bu nedenle tekerrüre esas alınamayacağı, sanığın, incelemeye konu suç tarihi itibariyle, adli sicil kaydında başkaca tekerrüre esas ilamının da olmaması nedeniyle sanık hakkında tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+3. 5237 sayılı TCK'nın 53. maddesinin uygulanması ile ilgili olarak, 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, Tebliğname'ye aykırı olarak, hükmün BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2025 tarihinde oy birliğiyle karar verildi.
