@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/158",
+  "karar_no": "2025/744",
+  "decision_date": "2025-10-27",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1195778100",
+  "source_id": "1195778100",
+  "source_sha256": "0a9d7a2c18f21be5890d359729577c0f2d9b95487b409b1a3150faf8d5ce048a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1195778100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
