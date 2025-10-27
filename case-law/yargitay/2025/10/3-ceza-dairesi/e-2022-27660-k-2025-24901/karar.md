@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2022/27660 E. , 2025/24901 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/973 E., 2021/54 K.
+İLK DERECE MAHKEMESİ : Mersin 8. Ağır Ceza Mahkemesi
+SAYISI : 2017/74 E., 2019/44 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : 5237 sayılı TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, 5237 sayılı TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca İlk Derece Mahkemesince verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I. Sanık ... hakkında silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükmü yönünden;
+1. İstinaf kanun yolu aşamasında dosya içerisine geldiği anlaşılan, başka dosya şüphelileri .. .. ve .. ..’ın ifade ve teşhis tutanakları ile temyiz kanun yolu aşamasında dosya içerisine geldiği anlaşılan, başka dosya şüphelisi ..’ın ifade ve teşhis tutanaklarının 5271 sayılı CMK’nın 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyecekleri sorulup; ..ve ..’ın bizzat duruşmada tanık sıfatıyla ifadelerine başvurulduktan sonra yargılamaya devamla bir hüküm kurulması gerektiğinin gözetilmesi lüzumu,
+2. Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve talimat ile dinlenen tanıkların doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı CMK’nın 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3 üncü maddesinin (d) bendi ve Anayasanın 36 ncı maddesi ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması, sanığın örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanının alınması gerektiği gözetilmeden; .., ..., .. .., ..., ..., ... ve .. .’ın ifade metinlerinin okunması ile yetinilerek 5271 sayılı CMK’nın 181/1 ve 210 uncu maddelerine muhalefet edilmesi,
+II. Sanık ... hakkında silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükmü yönünden;
+1. İstinaf kanun yolu aşamasında dosya içerisine geldiği anlaşılan, başka dosya şüphelileri .. ve ..’ın ifade ve teşhis tutanakları ile temyiz kanun yolu aşamasında dosya içerisine geldiği anlaşılan, sanığın ByLock kullanıcısı olduğunu bildiren ayrıntılı ByLock tespit ve değerlendirme tutanağı ile başka dosya şüphelileri .. .. ve .. .’nin ifade ve teşhis tutanaklarının 5271 sayılı CMK’nın 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyecekleri sorulup; .. .., .. .. ve ..’nin bizzat duruşmada tanık sıfatıyla ifadelerine başvurulduktan sonra yargılamaya devamla bir hüküm kurulması gerektiğinin gözetilmesi lüzumu,
+2. Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve talimat ile dinlenen tanıkların doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı CMK’nın 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3 üncü maddesinin (d) bendi ve Anayasanın 36. maddesi ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması, sanığın örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanının alınması gerektiği gözetilmeden; ., ..., .. .. ve .. . ...’ın ifade metinlerinin okunması ile yetinilerek 5271 sayılı CMK’nın 181/1 ve 210 uhcu maddelerine muhalefet edilmesi,
+Hukuka aykırı, sanıklar müdafilerinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükümlerin 5271 sayılı CMK’nın 302/2 nci maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304 üncü maddesi uyarınca Mersin 8. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2025 tarihinde oy birliğiyle karar verildi.
