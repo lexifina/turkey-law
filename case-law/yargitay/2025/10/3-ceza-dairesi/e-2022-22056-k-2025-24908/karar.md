@@ -1,0 +1,50 @@
+3. Ceza Dairesi 2022/22056 E. , 2025/24908 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/589 E., 2020/924 K.
+İLK DERECE : Zonguldak 2. Ağır Ceza Mahkemesi
+SAYISI : 2017/21 E., 2017/134 K.
+SUÇ : Anayasayı ihlal, Hükümete karşı suç, Nitelikli dolandırıcılık, Silahlı
+terör örgütüne üye olma, Terörizmin Finansmanının Önlenmesi
+Hakkındaki Kanun'a muhalefet
+(Anayasayı ihlal, Hükümete karşı suç, Nitelikli dolandırıcılık,
+Terörizmin Finansmanının Önlenmesi Hakkındaki Kanun'a muhalefet
+suçları yönünden) Kararın niteliği itibariyle 5271 sayılı CMK’nın
+232/2-c maddesi uyarınca suç tarihi yazılmamıştır.
+HÜKÜMLER : 1.Sanıklar hakkında Terörizmin finansmanının önlenmesi hakkında
+kanuna muhalefet ve nitelikli dolandırıcılık suçlarından CMK'nın
+223/2-e maddesi uyarınca ayrı ayrı verilen beraat hükümlerine
+yönelik istinaf başvurusunun CMK'nın 279/1-b maddesi uyarınca
+reddi
+2.Sanıklar hakkında Hükümete karşı suç ve Anayasayı ihlal
+suçlarından CMK'nın 223/2-e maddesi uyarınca ayrı ayrı verilen
+beraat hükümlerine yönelik istinaf başvurusunun esastan reddi
+3.Sanık ... hakkında silahlı terör örgütüne üye olma suçundan;
+TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9,
+58/6 ve 63. maddeleri uyarınca verilen mahkûmiyet kararına ilişkin
+istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : İade, onama
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü:
+I. Katılan vekilinin sanıklar hakkında nitelikli dolandırıcılık ve Terörizmin Finansmanının Önlenmesi Hakkındaki Kanun'a muhalefet suçlarından verilen beraat hükümlerine yönelik temyiz istemi yönünden;
+Bölge adliye mahkemesince nitelikli dolandırıcılık ve Terörizmin Finansmanının Önlenmesi Hakkındaki Kanun'a muhalefet suçlarından T.C. ...nın istinaf başvurusunun, suçun niteliği itibariyle doğrudan doğruya zarar görmemesi ve bu nedenle de davaya katılma hakkının bulunmaması sebebiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 279 uncu maddesinin birinci fıkrasının (b) bendi uyarınca reddine karar verildiği, bahse konu kararın; 5271 sayılı Kanun’un 279 uncu maddesinin birinci fıkrasının son cümlesi uyarınca itiraz yoluna tabi olduğu ve itiraz merciince de bu hususta bir karar verildiği anlaşılmakla, temyiz incelemesinin tebliğnameye aykırı olarak REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+II. Katılan vekilinin sanıklar hakkında Hükümete karşı suç ve Anayasayı ihlal suçlarından verilen beraat hükümlerine yönelik temyiz istemi yönünden;
+Yapılan yargılama sonunda yüklenen suçların sanıklar tarafından işlendiğinin sabit olmadığına dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; katılan vekilinin temyiz isteminde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraate ilişkin hükümlerin Tebliğname'ye uygun olarak ONANMASINA,
+III. Sanık ... müdafiinin silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemi yönünden;
+Ayrıntıları Yargıtay (Kapatılan) 16. Ceza Dairesi'nin 2017/1809 esas ve 2017/5155 sayılı kararında ve Dairemizce de benimsenen, istikrar kazanmış yargısal kararlarda açıklandığı üzere;
+Örgüt üyesi, örgüt amacını benimseyen, örgütün hiyerarşik yapısına dahil olan ve bu suretle verilecek görevleri yerine getirmeye hazır olmak üzere kendi iradesini örgüt iradesine terk eden kişidir. Örgüt üyeliği, örgüte katılmayı, bağlanmayı, örgüte hakim olan hiyerarşik gücün emrine girmeyi ifade etmektedir. Örgüt üyesi örgütle organik bağ kurup faaliyetlerine katılmalıdır. Organik bağ, canlı, geçişken, etkin, faili emir ve talimat almaya açık tutan ve hiyerarşik konumunu tespit eden bağ olup, üyeliğin en önemli unsurudur. Örgüte yardımda veya örgüt adına suç işlemede de, örgüt yöneticileri veya diğer mensuplarının emir ya da talimatları vardır. Ancak örgüt üyeliğini belirlemede ayırt edici fark, örgüt üyesinin örgüt hiyerarşisi dahilinde verilen her türlü emir ve talimatı sorgulamaksızın tamamen teslimiyet duygusuyla yerine getirmeye hazır olması ve öylece ifa etmesidir.
+Silahlı örgüte üyelik suçunun oluşabilmesi için örgütle organik bağ kurulması ve kural olarak süreklilik, çeşitlilik ve yoğunluk gerektiren eylem ve faaliyetlerin bulunması aranmaktadır. Ancak niteliği, işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığı, örgütün amacı ve menfaatlerine katkısı itibariyle süreklilik, çeşitlilik ve yoğunluk özelliği olmasa da ancak örgüt üyeleri tarafından işlenebilen suçların faillerinin de örgüt üyesi olduğunun kabulü gerekir. Örgüte sadece sempati duymak ya da örgütün amaçlarını, değerlerini, ideolojisini benimsemek, buna ilişkin yayınları okumak, bulundurmak, örgüt liderine saygı duymak gibi eylemler örgüt üyeliği için yeterli değildir (Evik, Cürüm işlemek için örgütlenme, Syf . 383 vd.).
+Örgüt üyesinin, örgüte bilerek ve isteyerek katılması, katıldığı örgütün niteliğini ve amaçlarını bilmesi, onun bir parçası olmayı istemesi, katılma iradesinin devamlılık arz etmesi gerekir. Örgüte üye olan kimse, bir örgüte girerken örgütün kanunun suç saydığı fiilleri işlemek amacıyla kurulan bir örgüt olduğunu bilerek üye olmak kastı ve iradesiyle hareket etmelidir. Suç işlemek amacıyla kurulmuş örgüte üye olmak suçu için de saikin "suç işlemek amacı" olması aranır (Toroslu özel kısım Syf. 263-266, Alacakaptan Cürüm İşlemek İçin Örgüt Syf. 28, Özgenç Genel Hükümler Syf. 280).
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Kuruluş, amaç, örgüt yapılanması ve faaliyet yöntemleri (kapatılan) 16. Ceza Dairesi'nin 2015/3 esas 2017/3
+sayılı kararında anlatılan ve nihai amacı, Devletin Anayasal nizamını cebir ve şiddet kullanarak değiştirmek olduğu anlaşılan FETÖ/PDY terör örgütünün başlangıçta bir ahlak ve eğitim hareketi olarak ortaya çıkması ve toplumun her katmanının büyük bir kesimince de böyle algılanması, amaca ulaşmak için her yolu mübah gören, fakat sözde meşruiyetini sivil alanda dinden, kamusal alanda ise hukuktan aldığı izlenimi vermek için yeterli güce ulaşıncaya kadar alenen kriminalize olmamaya özen göstermesi gerçeği nazara alındığında,
+Örgütün sözde meşruiyet vitrini olarak kullanılan katlarla irtibatlı olduğu anlaşılan ve fakat örgütün nihai amacını bildiği yönünde hakkında yeterli delil bulunmayan, oluş, iddia, savunma, mahkeme kabulü, sanığın dosya kapsamına yansıyan eylemleri ve tanık beyanları nazara alındığında; suç tarihi itibariyle örgütsel bağını ortaya koyan herhangi bir kod adı kullandığı veya örgütsel iletişim ağına dahil olduğu saptanamayan, soruşturmanın en başından itibaren aksi kanıtlanamayan savunmalarında da görüleceği üzere içeriği belli olmayan sohbetlere katılması, .. ... tarafından köyünden sorumlu mütevelli olarak atanması ancak köyünden herhangi bir yardım toplamaması, il dışından fındık ve patates toplayıp ...'ye vermesi dışında hakkında delil bulunmayan sanığın bu haliyle dosya kapsamına yansıyan eylemleri hiyerarşik yapıya girip organik ilişki içinde olduğunu gösterir çeşitlilik, yoğunluluk ve süreklilik göstermediğinden, eylemlerinin sempati düzeyinde kaldığı anlaşılmakla, sanığın beraati yerine yazılı şekilde mahkumiyetlerine hükmedilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye aykırı olarak BOZULMASINA, Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesi uyarınca Zonguldak 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2025 tarihinde oy çokluğu ile karar verildi.
+
+KARŞI OY
+Sayın daire çoğunluğu ile oluşan görüş ayrılığı sanığın dosya kapsamına yansıyan eylemleri ile tanık anlatımlarının sanığın FETÖ/PDY silahlı terör örgütüne üye olma suçunun sabit olup olmadığı hususuna ilişkindir.
+Sanık ...'ın 2008 yılından 2016 yılının Haziran ayına kadar bu amaçla kiralan evlerde, farklı örgüt üyelerinin evlerinde ve örgüte ait öğrenci ev ve yurtlarında örgütün sohbet toplantılarına katıldığı, sonrasında İl imamı ..'ya bağlı olarak çalışan .. ... tarafından bulunduğu yerde sohbet toplantıları düzenlemek, deri, kurban eti, erzak ve burs parası toplamakla görevlendirilerek mütevelli yapıldığı, 2016 yılında da bu görevini sürdürdüğü, ..'ın sorumluluğunda mütevelliler için düzenlenen FETÖ/PDY'ye ait .. ve .. isimli yurtlarındaki sohbetlere katıldığı, örgüt içerisinde kendisinin de diğer mütevelliler gibi .. isimli kişiye bağlı olduğu, evindeki not kağıdına topladığı yardımları yazdığı, mütevelli olarak Dereköy köyünden sorumlu olduğu, il dışından yardım toplama görevi verilince .. ve .. illerine giderek örgüt için fındık ve patates topladığı ve üstü konumundaki ..'e teslim ettiği hususları, gerek sanığın soruşturma aşamasında müdafii eşliğindeki kolluk ve sulh ceza hakimliğindeki beyanlarından gerekse diğer şüpheli beyanları içeriği ile belirlenmiştir.
+Sayın çoğunluğun sanığın katıldığı sohbetlerin içeriğinin belirlenemediği değerlendirilmiş ise de; bu sohbetlerde örgüt liderinin görüntüsü duvara yansıtılarak sözde vaazlarının dinlediğinin dosya içeriği ile sabit olduğu gibi, FETÖ liderinin 2014 yılındaki sözde beddua vaazından sonra da il imamının talimatıyla sanığın bağlı olduğu .. tarafından kiralanan evde de yaklaşık on kadar sohbete katıldığı, sanığın eylemleri bir bütün olarak değerlendirildiğinde, sempati ve dini amaçla yapıldığının kabulünün mümkün olmadığı, 2008 yılından 2016 yılı Haziran ayına kadar devam eden eylemlerinin süreklilik arz ettiği gibi, örgüt hiyerarşisi içerisinde kendisine verilen emirleri sorgulamadan yerine getirip başka illerden yardım malzemeleri, burs vs toplayıp bağlı olduğu kişiye veren, örgütsel amaçla yapılan sohbetlere katılan sanığın eylemlerinin çeşitlilik ve yoğunluk gösterdiği hususları da göz önüne alındığında;
