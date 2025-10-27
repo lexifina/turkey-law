@@ -1,0 +1,40 @@
+T.C. SAKARYA ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2025/490 Esas - 2025/705
+T.C.
+SAKARYA
+ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : 2025/490 Esas
+KARAR NO : 2025/705
+
+BAŞKAN :
+ÜYE :
+ÜYE :
+KATİP :
+DAVACI :
+VEKİLİ :
+DAVALI : Hasımsız
+DAVA : Ayni sermaye değer tespiti
+DAVA TARİHİ : 10/07/2025
+KARAR TARİHİ : 27/10/2025
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 17/11/2025
+
+Ayni sermaye değer tespiti davasının yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili ayni sermaye olarak konulacak ......ada ...parselin TTK 343. md. uyarınca değerinin tespitini istemiş ise de 13/10/2025 tarihli dilekçesi ile talepten vazgeçtiklerini bildirdiklerinden davanın reddine dair aşağıdaki şekilde karar verilmiştir.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere,
+1-Davanın vazgeçme sebebiyle reddine,
+2-Harç peşin alındığından başkaca harç alınmasına yer olmadığına,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Gerekçeli kararın talep aranmaksızın davacı tarafa tebliğine,
+5-Karar tebliğ giderleri düşüldükten sonra artan gider avansının kararın kesinleşmesinden sonra davacıya iadesine,
+Dair; HMK 320 maddesi gereğince dosya üzerinden yapılan inceleme neticesinde, kararın tebliğinden itibaren iki hafta içerisinde mahkememize verilecek bir dilekçe ile Sakarya Bölge Adliyesi Mahkemesi nezdinde istinaf yolu açık olmak üzere tensiben oybirliği ile karar verildi.27/10/2025
+
+Başkan
+e-imza
+Üye
+e-imza
+Üye
+e-imza
+Katip
+e-imza
