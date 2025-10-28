@@ -1,0 +1,36 @@
+8. Ceza Dairesi 2024/4049 E. , 2025/8192 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2023/937 Esas, 2024/744 Karar
+SUÇLAR : Uyuşturucu veya uyarıcı madde ticareti
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle;
+Sanık ... müdafiinin duruşmalı inceleme taleplerinin, 7079 sayılı Kanun’un 94. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 299/1. maddesi gereği takdiren reddine karar verilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı
+Şanlıurfa 1. Ağır Ceza Mahkemesinin 25.01.2023 tarihli kararı ile sanıklar hakkında uyuşturucu veya uyarıcı madde ticareti suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188/3,4-a maddesi, 53. ve 58. maddeleri uyarınca 15 yıl hapis cezası, 30.000 TL adli para cezası ile cezalandırılmalarına, cezalarının mükerirlere özgü infaz rejimi uyarınca çektirilmesine ve hak yoksunluklarına karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı
+Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 25.05.2023 tarihli ve 2023/937 Esas, 2023/744 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanıklar müdafilerinin istinaf başvurularının 5271 sayılı Kanun’un 280/1-a. maddesi uyarınca esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+1.Sanık ... ve Müdafiinin Temyiz İstemi
+Uyuşturucu madde ticaretine ilişkin delil bulunmadığı, suçun kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğu, eksik inceleme ile hüküm kurulduğu gerekçelerine ilişkindir.
+2.Sanık ... ve Müdafilerinin Temyiz İstemi
+Uyuşturucu madde ticaretine ilişkin delil bulunmadığı, sanık hakkında etkin pişmanlık hükümlerinin uygulanması gerektiği, suçun kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğu, eksik inceleme ile hüküm kurulduğu, aramanın hukuka aykırı olduğu, sanık hakkında takdiri indirim sebeplerinin uygulanması gerektiği gerekçelerine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Dava dosyasının kapsamına göre; sanık ...'un kullandığı sanık ...'in yolcu koltuğunda olduğu araçta gerçekleştirilen arama sonucunda kişisel kullanım sınırının üzerinde eroinin ele geçirildiği olayda sanıkların uyuşturucu madde ticareti yaptığı iddiasına ilişkin olarak,
+1.Sanık ... Hakkında Kurulan Hüküm Yönünden
+1. Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç vasfının doğru biçimde belirlendiği, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği, ele geçirilen uyuşturucu madde miktarı, ele geçirilme biçimi ile dava dosyası kapsamındaki tüm deliller birlikte değerlendirildiğinde sanığın uyuşturucu madde ticareti yaptığına dair kabulde, dava dosyası kapsamındaki delillerin değerlendirilmesine ilişkin takdirlerinde bir hukuka aykırılık bulunmadığı anlaşıldığından, sanık ve müdafiinin temyiz sebeplerinin incelenmesinde düzeltme nedeni dışında hukuka aykırılık bulunmamıştır.
+2. Sanığa verilen adli para cezasının 5237 sayılı Kanun'un 52/4. maddesi uyarınca 24 eşit taksit halinde tahsiline, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğine karar verildikten sonra, kararda "ödenmeyen adli para cezasının hapse çevrileceğine" yer verilmeyerek 5237 sayılı Kanun'un 52/4. maddesinin son cümlesine aykırı davranılması, hukuka aykırı görülmüş ise de bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+2.Sanık ... Hakkında Kurulan Hüküm Yönünden
+1. Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç vasfının doğru biçimde belirlendiği, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği, ele geçirilen uyuşturucu madde miktarı, ele geçirilme biçimi ile dava dosyası kapsamındaki tüm deliller birlikte değerlendirildiğinde sanığın uyuşturucu madde ticareti yaptığına dair kabulde, dava dosyası kapsamındaki delillerin değerlendirilmesine, aramanın hukuka uygun olduğuna ilişkin takdirlerinde, yasal şartları oluştuğundan yargılamanın yenilenmesi yoluyla da etkin pişmanlık hükümlerinin uygulanabileceği gözetilmekle bu aşamada sanık hakkında etkin pişmanlık hükümlerinin uygulanmamasında, dava dosyasının kapsamıyla uyumlu gerekçelerle sanık hakkında takdiri indirim sebeplerinin uygulama dışı bırakılmasında bir hukuka aykırılık bulunmadığı anlaşıldığından, sanık ve müdafilerinin temyiz sebeplerinin incelenmesinde düzeltme nedeni dışında hukuka aykırılık bulunmamıştır.
+2. Sanığa verilen adli para cezasının 5237 sayılı Kanun'un 52/4. maddesi uyarınca 24 eşit taksit halinde tahsiline, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğine karar verildikten sonra, kararda "ödenmeyen adli para cezasının hapse çevrileceğine" yer verilmeyerek 5237 sayılı Kanun'un 52/4. maddesinin son cümlesine aykırı davranılması, hukuka aykırı görülmüş ise de bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+III. KARAR
+Gerekçe bölümünde (1) ve (2) numaralı bentlerde açıklanan nedenlerle sanıklar ve müdafilerinin temyiz istemleri yerinde görüldüğünden Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 25.05.2023 tarihli ve 2023/937 Esas, 2023/744 Karar sayılı kararının 5271 sayılı Kanun’un 302/2-4. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, Şanlıurfa 1. Ağır Ceza Mahkemesinin hüküm fıkrasının 5 numaralı bendine "tamamının tahsil edileceğinin" ibaresinden sonra gelmek üzere "ödenmeyen adli para cezasının hapse çevrileceğinin" ibaresinin eklenmesi suretiyle, Tebliğname’ye kısmen aykırı olarak oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN DÜZELTİLEREK ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanıklar hakkındaki salıverilme taleplerinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Şanlıurfa 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.10.2025 tarihinde karar verildi.
