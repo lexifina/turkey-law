@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/38224 E. , 2025/25075 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/555 E., 2021/1070 K.
+İLK DERECE MAHKEMESİ : Ankara 22. Ağır Ceza Mahkemesi
+SAYISI : 2017/221 E., 2018/260 K.
+SUÇ : Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Silahlı terör örgütüne üye olma
+HÜKÜM :Anayasal düzeni ortadan kaldırmaya teşebbüs etme suçundan CMK'nın 223/2-e maddesi gereğince verilen beraat kararı ve Silahlı terör örgütüne üye olma suçundan; TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca verilen mahkumiyet hükmüne ilişkin istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- TBMM Başkanlığı vekili, T.C. ... vekili ve bölge adliye mahkemesi Cumhuriyet savcısının sanık hakkında; Anayasal düzeni ortadan kaldırmaya teşebbüs etme suçundan verilen beraat hükmüne ilişkin temyiz istemleri yönünden yapılan inceleme neticesinde;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına dair gerekçenin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; katılanlar vekillerinin ve bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemlerinde ileri sürdükleri nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle, sanığın atılı suçtan beraatine ilişkin hükmün tebliğnameye uygun olarak ONANMASINA,
+2- Sanık müdafiinin ise sanık hakkında silahlı terör örgütüne üye olma suçundan verilen mahkumiyet hükmüne ilişkin temyiz istemi yönünden yapılan inceleme neticesinde;
+Polis memuru olarak görev yaparken FETÖ/PDY ile iltisakı nedeniyle ihraç edilen, ByLock kullanıcısı olduğu dosya içerisindeki ByLock tespit değerlendirme tutanağından anlaşılan, gizli tanık ... tarafından sunulan digital materyallerdeki örgütün emniyet mensupları arasındaki kendi üyelerine ilişkin listede hakkında SAYA kodlaması yapılan sanık hakkında; aşamalarda beyanları alınan tanıkların, FETÖ/PDY terör örgütü içerisinde yer alan mahrem imamlarla görüşerek sohbet toplantısı düzenlediği, 2009-2010 komiser yardımcılığı sınav sorularının örgüt mensuplarına dağıtılmasında etkin rol oynadığına ilişkin ifadeleri ve sanığın tüm faaliyetleri bir bütün olarak değerlendirildiğinde;
+Yargılama sürecindeki usûli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün tebliğnameye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 22. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.10.2025 tarihinde oy birliğiyle karar verildi.
