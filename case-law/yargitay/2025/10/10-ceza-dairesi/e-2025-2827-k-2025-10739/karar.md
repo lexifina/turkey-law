@@ -1,0 +1,55 @@
+10. Ceza Dairesi 2025/2827 E. , 2025/10739 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/498 E., 2021/286 K.
+SUÇ : Kullanmak için uyuşturucu madde bulundurma
+SUÇ TARİHLERİ : 30.09.2019, 13.03.2020, 15.08.2020, 08.09.2020
+İNCELEME KONUSU KARAR: Mahkûmiyet
+
+Ceylanpınar Asliye Ceza Mahkemesinin yukarıda belirtilen kararı ile hükümlü hakkında kullanmak için uyuşturucu madde bulundurma suçundan, 5237 sayılı TCK'nın 191/1, 43. ve 62. maddeleri uyarınca 2 yıl 1 ay hapis cezasına karar verildiği ve hükmün, istinaf edilmeksizin 21.04.2022 tarihinde usûlüne uygun şekilde kesinleştiği anlaşılmıştır.
+
+Adalet Bakanlığının, 5271 sayılı CMK'nın 309/1. maddesi uyarınca, 14.04.2025 tarihli ve 2024/16350 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet
+Başsavcılığının, 18.04.2025 tarihli ve KYB-2025/47887 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+
+Yargıtay Cumhuriyet Başsavcılığının, 18.04.2025 tarihli ve KYB-2025/47887 sayılı kanun yararına bozma isteminin;
+
+“Benzer bir konuya ilişkin olarak Yargıtay 10. Ceza Dairesinin 23/12/2019 tarihli ve 2019/5427 esas, 2019/8638 karar sayılı ve aynı Dairenin 05/10/2020 tarihli ve 2020/3684 esas, 2020/4900 karar sayılı ilâmlarında da değinildiği üzere, şüpheli hakkında verilen "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararların, şüpheliye tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı, somut olayda sanık hakkında Ceylanpınar Cumhuriyet Başsavcılığınca verilen 10/12/2019 tarihli kamu davasının açılmasının ertelenmesine ve 1 yıl süre denetimli serbestlik tedbiri uygulanmasına dair karar her ne kadar sanığa tebliğ edilmiş ise de, söz konusu karara karşı itiraz yoluna başvuru süresinin 15 gün yerine 7 gün olarak belirtilmek suretiyle sanığın yanıltıldığının anlaşılması karşısında, usulüne uygun bir kanun yolu bildirimi yapılmaması nedeniyle kamu davasının açılmasının ertelenmesine dair kararın kesinleşmediği ve kovuşturma şartının gerçekleşmediği cihetle, kamu davasının durması yerine mahkumiyet kararı verilmesinde isabet görülmemiştir.”
+
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+
+A. Şüpheli hakkında, 30.09.2019 tarihinde işlediği kullanmak için uyuşturucu madde bulundurma suçundan yapılan soruşturma sonunda, Ceylanpınar Cumhuriyet Başsavcılığının 10.12.2019 tarihli ve 2019/2114 Soruşturma, 2019/23 Karar sayılı kararı ile, 5237 sayılı TCK'nın 191/2. maddesi uyarınca beş yıl süre ile kamu davasının açılmasının ertelenmesine, aynı Kanun'un 191/3. maddesi uyarınca bir yıl süre ile denetimli serbestlik tedbiri uygulanmasına, erteleme süresi içerisinde kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi ya da tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması durumunda hakkında kamu davası açılacağının ihtarına karar
+
+verildiği, erteleme karar içeriğinde, karara karşı itiraz kanun yoluna başvuru süresinin, "15 gün" yerine "7 gün" olarak gösterildiği, şüphelinin 13.03.20 20... .08 2020 tarihli aynı nev'i suçtan başlatılan soruşturma dosyalarının birleştirildiği,
+
+B. Şüphelinin, erteleme süresi zarfında 15.08.2020 tarihli eylemi nedeniyle erteleme kararının kaldırılarak Ceylanpınar Cumhuriyet Başsavcılığının 25.09.2020 tarihli ve 2019/2114 Soruşturma, 2020/418 Esas, 2020/407 sayılı iddianamesi ile kamu davası açıldığı, 13.03.2020 tarihli eylem yönünden iddianamede anlatım bulunmaması nedeniyle Ceylanpınar Cumhuriyet Başsavcılığının 26.01.2021 tarihli ve 2021/198 Soruşturma, 2021/97 Esas, 2021/94 sayılı iddianamesi ile açılan kamu davasının Ceylanpınar Asliye Ceza Mahkemesinin 02.02.2021 tarihli ve 2021/122 Esas, 2021/68 Karar sayılı kararı ile aynı Mahkemenin 2020/498 Esas sayılı dosyası ile birleştirilmesine karar verildiği,
+
+C. Şüpheli hakkında, 08.09.2020 tarihli eylemi nedeniyle kullanmak için uyuşturucu madde bulundurma suçundan yapılan soruşturma sonunda, Ceylanpınar Cumhuriyet Başsavcılığının 07.12.2020 tarihli ve 2020/3441 Soruşturma, 2020/657 Esas ve 2020/638 sayılı birleştirme talepli iddianamesi ile açılan kamu davasının, Ceylanpınar Asliye Ceza Mahkemesinin 18.12.2020 tarihli ve 2020/673 Esas, 2020/611 Karar sayılı kararı ile aynı Mahkemenin 2020/498 Esas sayılı dosyası ile birleştirilmesine karar verildiği,
+
+D. Ceylanpınar Asliye Ceza Mahkemesinin kanun yararına bozma istemine konu 02.02.2021 tarihli ve 2020/498 Esas, 2021/286 Karar sayılı kararı ile sanık hakkında, kullanmak için uyuşturucu madde bulundurma suçundan 5237 sayılı TCK'nın 191/1, 43. ve 62. maddeleri uyarınca 2 yıl 1 ay hapis cezasına karar verildiği ve hükmün, istinaf edilmeksizin kesinleştiği,
+Anlaşılmıştır.
+
+E. Kamu davasının açılmasının ertelenmesi kararı ile bu karara bağlı olarak verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin kararlara yönelik TCK'nın 191. maddesinin ikinci fıkrasının ikinci cümlesinde yer alan "Cumhuriyet savcısı, bu durumda sanığa, erteleme süresi zarfında kendisine yüklenen yükümlülüklere uygun davranmadığı veya yasakları ihlal ettiği takdirde kendisi bakımından ortaya çıkabilecek sonuçlar konusunda uyarır." şeklindeki düzenleme gereği, "Kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen "tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına" ilişkin kararların itiraz yolu açık olmak üzere verilmesi ve şüpheliye tebliğ edilmesi gerektiği, şüpheliye hakkında verilen karara karşı itiraz hakkı tanınmadan ve kendisine tebliğ edilmeden tedavi ve denetimli serbestlik tedbirinin infazına başlanamayacağı gibi beş yıllık erteleme süresinin de işlemeye başlamayacağı,
+
+Sanık hakkında Ceylanpınar Cumhuriyet Başsavcılığınca verilen 10.12.2019 tarihli kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin karar içeriğinde, karara karşı itiraz kanun yoluna başvuru süresinin, "15 gün" yerine "7 gün" olarak belirtilmek suretiyle şüphelinin yanıltıldığı, Anayasanın Temel Hak ve Hürriyetlerin Korunması başlıklı 40. maddesindeki düzenleme ile 5237 sayılı TCK'nın 191/2. ve 5271 sayılı CMK'nın 171., 172. ve 173. maddeleri uyarınca, başvurulacak kanun yolunun, merciinin, başvuru şekli, süresi ve bu sürenin başlangıcının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerekmekte olup; "kamu davasının açılmasının ertelenmesi" kararı ve bu karar ile birlikte verilen "tedavi ve denetimli serbestlik tedbiri uygulanmasına" ilişkin kararda kanun yolu başvuru süresinin şüpheliyi yanıltacak biçimde "7 gün" olarak gösterildiği, bu nedenle erteleme kararının usûlüne uygun şekilde kesinleştiğinden söz edilemeyeceği, usûlüne uygun kesinleşmeyen kamu davasının açılmasının ertelenmesi kararı nedeniyle de denetimli serbestlik tedbirinin infazına başlanamayacağı gibi, beş yıllık erteleme süresinin de işlemeye başlamayacağı, kararın kesinleşmemesi nedeniyle beş yıllık erteleme süresi işlemeye başlamadığından ihlâl kabul edilen eylemin erteleme süresi içinde işlendiğinden ya da yükümlülük ihlâlinden söz edilemeyeceği anlaşıldığından;
+
+Mahkemesince; açılan kamu davası hakkında kovuşturma şartı gerçekleşmediğinden 5271 sayılı CMK'nın 223/8. maddesinin ikinci cümlesi uyarınca "durma" kararı verilerek, sanık hakkında kamu davasının açılmasının ertelenmesine ve denetimli serbestlik tedbiri uygulanmasına ilişkin kararın, karara karşı tebliğ tarihinden itibaren 5271 sayılı CMK'nın 173. maddesinin 7499 sayılı Kanun ile değişik haline göre "iki hafta" içinde ilgili sulh ceza hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte usûlüne uygun bir şekilde tebliğ edilmesinin sağlanması ve usûlüne uygun şekilde kesinleştirilmesini takiben geçerli tebligat işlemleri yapılarak erteleme ve denetimli serbestlik kararının infazının sonucunun beklenilmesi gerektiği gözetilmeden mahkûmiyet kararı verilmesi, Kanun’a aykırı ise de;
+
+Kanun yararına bozma incelemesi sırasında gelinen aşamada,
+
+Ulusal Yargı Ağı Bilişim Sisteminde (UYAP) ve adli sicilde yapılan incelemede, şüpheli hakkında kullanmak için uyuşturucu madde bulundurma eylemleri nedeniyle Ceylanpınar Cumhuriyet Başsavcılığınca 10.05.2024 tarihli ve 2024/1130 Soruşturma sayılı kararı ile kamu davasının açılmasının ertelenmesi kararı verildiği ve incelemeye konu suç tarihinden sonra sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan birden fazla açık ve kapalı kaydın bulunduğu anlaşılmakla,
+
+Dairemizin yerleşik uygulamalarına göre, kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan yürütülen soruşturmalarda, 5237 sayılı TCK'nın 191/6. maddesinde yer alan "Dördüncü fıkraya göre kamu davasının açılmasından sonra, birinci fıkrada tanımlanan suçun tekrar işlendiği iddiasıyla açılan soruşturmalarda ikinci fıkra uyarınca kamu davasının açılmasının ertelenmesi kararı verilemez" amir hükmü gereği, kamu davasının açılmasının ertelenmesi kararının sadece bir kez verilebileceği düzenlendiğinden, aynı şüpheli hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçu nedeniyle farklı tarihlerde işlediği eylemlerden dolayı birden fazla kamu davasının açılmasının ertelenmesi kararı verilmiş ise, bunlardan usûlüne uygun olarak verilip kesinleşen ilk kamu davasının açılmasının ertelenmesi kararının esas alınması gerektiği, bu durumda, erteleme kararının kesinleşmesine kadar işlenen tüm eylemlerin tek suç olarak ve 5237 sayılı TCK'nın 61. maddesi kapsamında alt sınırdan uzaklaşma gerekçesi olabileceği kabul edildiğinden, Cumhuriyet başsavcılığı ve/veya mahkemelerden ilgili dosyaların getirtilip dosya arasına alınıp, usûlüne uygun şekilde verilip kesinleşen kamu davasının açılmasının ertelenmesi kararının bulunup bulunmadığı belirlenip, dosyaların derdest ise incelemeye konu dava dosyası ile birleştirilmesi; hüküm verilmiş ve kesinleşmiş ise, gerektiğinde olağanüstü kanun yollarına başvurulabileceği, sonucuna göre, tüm deliller birlikte gözetilmek suretiyle, incelemeye konu eylem nedeniyle yeniden kamu davasının açılmasının ertelenmesi kararı verilip verilmeyeceği ya da incelemeye konu eylemin ihlâl niteliğinde eylem olup olmadığı veya eylemlerin tek suç, ayrı suç veya zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra hukukî durumun belirlenmesi gerektiğinin gözetilmemesi,
+Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+
+III. KARAR
+
+A. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+B. Ceylanpınar Asliye Ceza Mahkemesinin 02.02.2021 tarihli ve 2020/498 Esas, 2021/286 Karar sayılı kararının 5271 sayılı CMK'nın 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 sayılı CMK'nın 309/4-b maddesi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,28.10.2025 tarihinde karar verildi.
