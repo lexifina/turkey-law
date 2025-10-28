@@ -1,0 +1,25 @@
+3. Ceza Dairesi 2022/4141 E. , 2025/25080 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/728 E., 2020/364 K.
+İLK DERECE MAHKEMESİ : İstanbul 22. Ağır Ceza Mahkemesi
+SAYISI : 2017/48 E., 2019/58 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : Sanık ... hakkında: TCK'nın 314/2, 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53/1-2-3, 58/9, 63. maddeleri gereğince verilen mahkûmiyet,
+Sanık ... hakkında: CMK'nın 223/2-e maddesi uyarınca beraatine
+yönelik istinaf başvurularının esastan reddi
+Cumhuriyet savcısı
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+Bölge adliye mahkemesince verilen hüküm süre içinde temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Sanık ... hakkında verilen beraat kararına yönelik temyiz talebinin incelenmesi neticesinde;
+Dosya kapsamı ve mevcut deliller nazara alındığında, mahkemenin kabulünde bir isabetsizlik bulunmadığından tebliğnamedeki, sanık hakkında terör örgütüne yardım etme suçundan mahkûmiyetine karar verilmesi gerektiğine yönelik bozma talep eden görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda suçun sanık tarafından işlendiğinin kanıtlanamadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olmakla, sanık müdafiinin ve bölge adliye mahkemesi Cumhuriyet savcısının temyiz itirazları yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle, beraate ilişkin hükmün tebliğnameye aykırı olarak ONANMASINA,
+2- Sanık ... hakkında verilen mahkûmiyet hükmüne yönelik temyiz talebinin incelenmesi neticesinde;
+1- Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 esas, 2017/970 sayılı kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 esas, 2017/3 sayılı kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock kullanıcısı olmadığını bildiren sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, tanık sıfatıyla ifadelerine başvurulduktan, dosya sanığı ile ilgili beyanlarda bulunup bulunmadıklarının araştırılması ve var ise dosyalarının celp edilip incelenmesi ile tanık olarak duruşmaya çağrılıp dinlenilmeleri sağlanarak 5271 sayılı Kanun’un 217 nci maddesi uyarınca sanık ve müdafiine diyeceklerinin sorulduktan, yine tespiti halinde ByLock tespit ve değerlendirme tutanağında ekleyen, eklenen ve irtibatlı olduğu kişiler ile irtibatı olup olmadığının tespitine yönelik sanığın HTS ve baz kayıtları getirtilerek gerekirse bilirkişi raporu da alınarak, bunların CMK'nın 217. maddesi gereğince duruşmada sanık ve müdafiine okunarak savunmaları alındıktan ve bu kişilerin tanık sıfatıyla ifadelerine başvurulduktan sonra sonucuna göre bir karar verilmesi gerektiği,
+2- UYAP’ta oluşturulan örgütlü suçlar bilgi bankasından yapılacak araştırmaya göre başkaca kişilerin sanık hakkında bilgi ve beyanı olup olmadığı da araştırılarak, yapılacak tahkikat sonucunda varsa ilgili şahısların sanık hakkındaki beyanlarının aslı veya onaylı suretlerinin getirtilmesiyle CMK'nın 217. maddesi uyarınca okunarak beyanlara karşı sanık ve müdafiinin diyeceklerinin sorulması ve gerek görüldüğü mahkemede tanık olarak dinlenmelerinden sonra sanığın hukuki durumunun tayini gerektiği,
+3- Hükümden sonra dosya içerisine geldiği anlaşılan .'nin beyanlarının 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunarak tanık sıfatıyla mahkemede dinlendikten ve diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması gerektiği,
+Hukuka aykırı, sanık ... müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İstanbul 22. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.10.2025 tarihinde oy birliğiyle karar verildi.
