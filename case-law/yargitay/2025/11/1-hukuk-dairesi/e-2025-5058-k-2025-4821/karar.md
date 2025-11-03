@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2025/5058 E. , 2025/4821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2008/518 E., 2009/501 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dosya içeriğinde dava dosyasının 2018 yılında imha edilen dosyalar arasında olduğuna dair listenin bulunduğu ancak dosyanın ihyası için işlem yapıldığına dair evraka dosya arasında rastlanılamadığı görülmüştür.
+Bilindiği üzere, adliye dairelerinde bulunan derdest veya karara çıkmış herhangi (mahkemeler, Cumhuriyet Başsavcılığı veya icra dairelerine ait) bir dosyanın, doğal afet olarak nitelendirilen yangın, yersarsıntısı, seylap veya heyelan gibi nedenlerle kaybolması ya da belgelerinin zarara uğraması durumunda ne yapılması gerektiği 4473 sayılı Yangın, Yersarsıntısı, Seylap veya Heyelan Sebebiyle Mahkeme ve Adliye Dairelerinde Ziyaa Uğrayan Dosyalar Hakkında Yapılacak Muamelelere Dair Kanun ile belirlenmiştir. Anılan Kanun'un 1. maddesinde yangın, yersarsıntısı seylap veya heyelan sebebiyle mahkeme ve adliye dairelerinde ziyana uğrayan dosyaların yenilenmesinin bu Kanun hükümleri dairesinde yapılacağı; 2. maddesinde ise 1. maddede yazılan hallerde Kanun'un tatbik edilebilmesinin Adliye Vekaletinin kararına bağlı olduğu, kararın Resmi Gazete ve ayrıca mahallinde mütat vasıtalarla neşir ve ilan olunacağı, devam eden maddelerinde ise dosya ihyasının nasıl yapılacağı düzenlenmiştir. Ayrıca Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünün 30.01.2006 tarihli ve 107 sayılı “Zayi Olan Dosyaların Yenilenmesi” başlıklı Genelgesinde de ihya işlemlerinin nasıl yapılacağı detaylı olarak açıklanmıştır.
+Somut olayda, 4473 sayılı Yasa'da ve Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünün 30.01.2006 tarihli ve 107 sayılı “Zayi Olan Dosyaların Yenilenmesi” başlıklı Genelgesinde yer alan ihya işlemlerinin eksiksiz olarak yerine getirilmesi, öncesinde buna ilişkin işlem yapılmış olması halinde evrakın dosya arasına alınması, şimdiye kadar sunulan ve eksik olan tüm belgeler (dava dilekçesi, cevap dilekçeleri, vekaletnameler, düzenlenen tutanaklar, farklı kurumlardan getirtilen tüm belge ve yazı cevaplarının vb.) evraka eklenilmesi ondan sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerektiği kuşkusuzdur.
+Bu itibarla sözü geçen eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Nizip 1. Asliye Hukuk Mahkemesine GERİ ÇEVRİLMESİNE, 03.11.2025 tarihinde oy birliğiyle karar verildi.
