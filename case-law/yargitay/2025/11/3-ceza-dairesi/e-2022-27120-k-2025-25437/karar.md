@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2022/27120 E. , 2025/25437 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/579 E., 2020/627 K.
+İLK DERECE MAHKEMESİ : Ankara 15. Ağır Ceza Mahkemesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 62, 53/1, 58 /9-6 maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK’nın 299/1. maddesi gereğince REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+
+1- Temyiz aşamasında dosyaya gelen Ankara Cumhuriyet Başsavcılığı Terör Suçları Soruşturma Bürosunun tarihli yazı ve eklerinin duruşmada okunması ve yazı içeriğine göre adı geçen ....... ve ........'ın soruşturma veya kovuşturma dosyalarında yakalanıp yakalanmadıklarının, ifadelerinin alınıp alınmadığının tespit edilmesinden sonra şayet yakalanmış iseler ifade tutanaklarının onaylı örneklerinin dosyaya getirtilerek incelenmesi ile tanık sıfatıyla dinlenmeleri ve sanık hakkında bir beyanda bulunup bulunmadıklarının araştırılması ile sanık ile yüzleştirmelerinin yapılması,
+2- Yargıtay Ceza Genel Kurulunun 26.09.2017 tarihli ve 2017/16-956 esas, 2017/970 sayılı kararı ile onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarihli ve 2015/3 esas, 2017/3 sayılı kararı ile Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarihli ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, savunmasında ByLock kullanıcısı olmadığını bildiren sanığın örgütsel konumunun ve örgütsel faaliyetlerinin tespiti bakımından temyiz aşamasında dosyaya gelen sanığa ait olduğu belirtilen ..... ByLock tespit ve değerlendirme raporununduruşmada sanık ve müdafiine okunması ile; ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanları dosyaya getirtilip, tanık sıfatıyla ifadelerine başvurulması ve UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir bilgi ve beyan olup olmadığının da araştırılarak varsa beyanların aslı veya onaylı suretlerinin dosya kapsamına alınması, olanaklı ise sanık hakkında beyanda bulunan şahısların duruşmada tanık sıfatıyla dinlenilmeleri ile tüm bu delillerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak hükmün BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 15. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.11.2025 tarihinde oy birliğiyle karar verildi.
