@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2023/285 E. , 2025/25513 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/890 E., 2021/1079 K.
+İLK DERECE MAHKEMESİ : Edirne 3. Ağır Ceza Mahkemesi
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3713 sayılı Kanun'un 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan ve talimat ile dinlenen tanık ... Ş.nin doğrudan aleni duruşmada sanıkların huzurunda, bunun mümkün olmaması durumunda, 5271 sayılı Kanun'un 180 inci maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak suretiyle dinlenip AİHS’in 6/3-d ve Anayasa'nın 36 ncı maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması, sanıkların örgütteki konumu ve faaliyetleri ile ilgili olarak ayrıntılı beyanlarının alınması gerektiği gözetilmeden; ifade metinlerinin okunması ile yetinilerek 5271 sayılı Kanun'un 181 inci maddesinin birinci fıkrası ve 210 uncu maddelerine muhalefet edilmesi,
+2- Sanığın kullandığı bilinen veya kendisi tarafından bildirilen telefon hattı dışında bir hattı kullanıp kullanmadığının tespiti bakımından, sanığın hesabının bulunduğu bankalardan, üye olduğu dernek varsa bu derneklerden, ...'den alışveriş yaptığı çevrim içi internet sitelerinden, internet üzerinden ya da uydu üzerinden yayın yapan dijital platformlardan ve kargo şirketi gibi telefon numarasını verebileceği yerlerden araştırma yapılmak suretiyle kullandığı başka bir telefonu olup olmadığının tespiti, bilinen veya sonradan tespit edilen tüm GSM ve sabit hatlar yönünden ByLock kullanıp kullanmadığının ilgili mercilerden sorularak tespiti, bu hatlar üzerinden ByLock kullanmış ise, tespit ve değerlendirme tutanaklarının celbi, sanığın kullanmakta olduğu GSM hatlarına ilişkin HTS tespit ve analizleri yaptırılarak, sık iletişim içinde olduğu kişilerin ByLock kullanıcısı olup olmadıkları belirlenip, varsa ByLock tespit ve değerlendirme tutanakları celp edilerek bu hesaplarda ekli isimsiz ID numaralarına ait ByLock tespit ve değerlendirme tutanakları içerikleri incelenip, sanıkla ilgi ve irtibatı olup olmadığının araştırılması,
+3- Dosyada sanık hakkında beyan ve teşhisi bulunan ... Ü. isimli şahsın kimlik bilgilerinin tespitiyle duruşmaya davet edilerek tanık sıfatıyla dinlenmesi, UYAP'ta bulunan örgütlü suçlar bilgi havuzunda araştırma yapılarak sanık aleyhinde herhangi bir şüpheli beyanı bulunup bulunmadığının tespit edilmesi, bu yönde herhangi bir ifade var ise dosya içerisine alınması ve gerekirse ilgili şahısların da tanık olarak dinlenmelerinin sağlanması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA,dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Edirne 3. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 27.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.11.2025 tarihinde oy birliğiyle karar verildi.
