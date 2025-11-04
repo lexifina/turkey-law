@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2023/13024 E. , 2025/19500 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/595 E., 2022/872 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I) Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde
+Sanığın 16.03.2022 tarihinde yüzüne karşı açıklanan karara karşı, 5271 sayılı Kanun'un 291/1. maddesinde belirlenen kanunî süre içerisinde 18.03.2022 tarihli, temyiz sebebi içermeyen dilekçe ile süre tutum talebinde bulunduğu ve gerekçeli temyiz sebeplerini bildirmek üzere gerekçeli kararın tarafına tebliğini istediği, gerekçeli kararın 30.03.2022 tarihinde, 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal süre içerisinde gerekçeli temyiz dilekçesinin sunulması ihtarını içerecek şekilde usûlüne uygun olarak tebliğ edildiği, ancak sanık tarafından yasal süresi içinde gerekçeli temyiz dilekçesi sunulmadığı anlaşılmakla; sanığın temyiz isteminin 5271 sayılı Kanun’un 298/1. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II) Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanığın temyiz isteminin, atılı suçu işlediğine dair somut delil bulunmadığına, önceki sabıkaları esas alınarak hüküm kurulmasının hatalı olduğuna ve hakkında beraat kararı verilmesi gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında şikâyetçilere yönelik eylemi sebebiyle hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesince verilen beraat kararı kaldırılarak kurulan mahkûmiyet hükmü hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, Tebliğname'ye uygun olarak usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Kemalpaşa 3. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2025 tarihinde oy birliğiyle karar verildi.
