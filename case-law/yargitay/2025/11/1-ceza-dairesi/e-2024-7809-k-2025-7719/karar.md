@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2024/7809 E. , 2025/7719 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/3365 E., 2024/348 K.
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Ret, temyiz isteminin esastan reddi ile hükümlerin onanması
+
+Katılan sanıklar ... ve ... müdafiinin süre tutum dilekçesinin içeriğine göre temyiz isteminin katılanlar vekili sıfatıyla sanık ... hakkında kurulan hükümlere yönelik olduğu anlaşılmakla diğer hükümler inceleme dışı bırakılmıştır.
+Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 31.01.2024 tarihli ve 2023/3365 Esas, 2024/348 Karar sayılı kararının, katılanlar vekili tarafından temyizi üzerine yapılan ön incelemesi neticesinde gereği düşünüldü:
+Katılanlar vekilinin yüzüne karşı verilen kararı, 09.02.2024 tarihli süre tutum dilekçesi ile süresi içerisinde temyiz ettiği anlaşılmış ise de temyiz dilekçesinde sebep bildirmediği belirlenmiş olup, Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesinin kararında yalnızca 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 291. maddesinde belirtilen 15 günlük süreye ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun, 17.03.2021 tarihli ve 2019/9.MD-554 Esas ve 2021/117 Karar sayılı kararında da belirtildiği üzere, gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı ihtarının bulunmadığı ve gerekçeli karar tebliğine ilişkin tebligat evrakında da herhangi bir ihtarın bulunmadığı anlaşılmakla, Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından katılanlar vekiline "Gerekçeli kararın tebliğinden itibaren karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 295. maddesinde belirtilen 7 günlük yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükümleri gerekçeli olarak temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunmaması halinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 04.11.2025 tarihinde karar verildi.
