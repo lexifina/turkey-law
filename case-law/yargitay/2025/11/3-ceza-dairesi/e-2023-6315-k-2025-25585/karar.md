@@ -1,0 +1,26 @@
+3. Ceza Dairesi 2023/6315 E. , 2025/25585 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/893 E., 2021/1320 K.
+İLK DERECE MAHKEMESİ : Ankara 16. Ağır Ceza Mahkemesi
+SAYISI : 2018/335 E., 2019/3 K.
+SUÇ : Anayasal düzeni ortadan kaldırmaya teşebbüs etme, silahlı terör örgütüne üye olma, kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM :Anayasal düzeni ortadan kaldırmaya teşebbüs etme, kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik suçlarından; 5271 sayılı CMK'nın 223/2-e maddesi uyarınca verilen beraat kararlarına ilişkin ve silahlı terör örgütüne üye olma suçundan TCK’nın 314/2, 3713 sayılı Kanun’un 5, TCK’nın 62, 53, 58/7-9 ve 63. maddeleri uyarınca verilen mahkûmiyet kararına ilişkin istinaf başvurularının reddi ve esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : İade, onama, düzeltilerek onama
+
+Bölge adliye mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+1. Katılan T.C. ... vekilinin, silahlı terör örgütüne üye olma, kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik suçlarından kurulan kararlara yönelik temyiz istemlerinin incelenmesinde;
+Bölge adliye mahkemesince, silahlı terör örgütüne üye olma, kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik suçlarından, T.C. ...'nın istinaf başvurusunun suçun niteliği itibariyle doğrudan doğruya zarar görmemesi ve bu nedenle de davaya katılma hakkının bulunmaması sebebiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 279 uncu maddesinin birinci fıkrasının (b) bendi uyarınca reddine karar verildiği, bahse konu kararın; 5271 sayılı Kanun’un 279 uncu maddesinin birinci fıkrasının son cümlesi uyarınca itiraz yoluna tabi olduğu, itiraz merciince de karar verildiği anlaşılmakla temyiz incelemesine yer olmadığına, dava dosyasının bu talepler yönünden İNCELENMEKSİZİN İADESİNE,
+2.T.C. ... vekilinin, Anayasal düzeni ortadan kaldırmaya teşebbüs etme suçuna ilişkin verilen beraat kararına yönelik temyiz istemlerinin incelenmesinde;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına dair gerekçelerin karar yerinde dosya kapsamına uygun ve denetime elverişli biçimde gösterildiği anlaşılmakla; T.C. ... vekilinin temyiz isteminde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle, hükmün ONANMASINA,
+3.Sanık hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz isteminin incelenmesinde;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+a)Sanığın kullanımında bulunan GSM-operasyonel hatlarına ilişkin HTS kayıtları üzerinde yaptırılacak bilirkişi incelemesi sonucunda "gerçekleştirilen arama sayısı, aramaların ardışık ya da periyodik olup olmadığı, aramaların gerçekleştirildiği saatler, konuşma süreleri, sanığın farklı ankesörlü telefonlardan aranıp aranmadığı, ardışık aramaya dahil olan şahısların aynı kuvvete mensup ve aynı rütbede olup olmadıkları, aramaları gizlemek için herhangi bir şifreleme yönteminin kullanılıp kullanılmadığı" hususlarını gösterir bir analiz inceleme ve tespit raporunun düzenlettirilmesi, ayrıca sanığın görev yaptığı yerlerin tespiti ile ilgili yerlere yazı yazılmak suretiyle, görev yaptıkları yerler itibariyle haklarında ankesör veya sabit hatlardan periyodik ya da ardışık aramalarının olduğuna yönelik herhangi bir kayıt, soruşturma veya kovuşturmanın olup olmadığının saptanması, varsa buna ilişkin bilgi ve belgelerin getirtilmesi yine sanık ile birlikte ardışık arandığı tespit edilen diğer şahıslar var ise bu şahıslarla ilgili herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilerek, tanık olarak dinlenmelerinin sağlanması, keza UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında araştırma yapılarak sanık ile ilgili herhangi bir beyan olup olmadığının tespiti ile varsa ifade sahiplerinin tanık sıfatıyla dinlenmeleri suretiyle tüm delillerin 5271 sayılı Kanun'un 217 nci maddesi uyarınca duruşmada okunup tartışılması lüzumu,
+b) Hükümden sonra geldiği görülen ... Y. isimli kişinin beyan ve teşhisinin, 5271 sayılı Kanun’un 217 nci maddesi uyarınca duruşmada sanık ve müdafiine okunması ile mahkemece bizzat veya SEGBİS yoluyla dinlenilmesinin sağlanması lüzumu,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün, 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 16. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2025 tarihinde oy birliğiyle karar verildi.
