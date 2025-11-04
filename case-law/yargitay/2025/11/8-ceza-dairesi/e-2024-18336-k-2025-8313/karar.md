@@ -1,0 +1,29 @@
+8. Ceza Dairesi 2024/18336 E. , 2025/8313 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/529 E., 2024/347 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı
+Mersin 6. Ağır Ceza Mahkemesinin, 30.01.2024 tarihli ve 2023/338 Esas, 2024/31 Karar sayılı kararı ile sanığın uyuşturucu madde ticareti yapma suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188 inci maddesinin üçüncü fıkrası, 52 nci maddesinin ikinci fıkrası uyarınca 10 yıl hapis ve 20.000,00 TL adli para cezası ile cezalandırılmasına, 52 nci maddesinin dördüncü fıkrası uyarınca adli para cezasının 24 eşit taksitle tahsiline, 53 üncü maddesinin birinci ve ikinci fıkraları ile üçüncü fıkrasının birinci cümlesi uyarınca hak yoksunluklarına, 63 üncü maddesi uyarınca mahsuba, 58 inci maddesinin altıncı ve yedinci fıkraları uyarınca sanığın cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, adli emanetin 2023/9438 sırasında kayıtlı olanların 54 üncü maddesinin dördüncü fıkrası uyarınca müsaderesine, adli emanetin 2023/6680 sırasında kayıtlı olanların karar kesinleşince sahibine iadesine karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı
+Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 27.02.2024 tarihli ve 2024/529 Esas, 2024/347 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik hükmün adli para cezasının taksitlendirilmesine ilişkin 6 ncı maddesinde yer alan "5275 sayılı Yasanın 106/3 maddesi uyarınca işlem yapılabileceğinin" ibaresinin çıkarılarak yerine "hapse çevrileceğinin" ibaresinin yazılmasına, hükmün 3 üncü maddesinde yer alan "... 10. Ağır Ceza Mahkemesinin 2018/4 08... /86 Karar sayılı 10 yıl" ibarelerinin çıkarılarak "Silivri 3. Asliye Ceza Mahkemesinin 2021/5 Esas 2022/517 Karar sayılı 2 ay 15 gün" ibarelerinin paragraflara eklenerek düzeltilmesine, Cumhuriyet savcısı, sanık ve müdafiinin istinaf başvurularının 5271 sayılı Kanun’un 280 inci maddesinin birinci fıkrasının (d) bendi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık Müdafiinin Temyiz İstemi
+Kararın usul ve kanuna aykırı olduğuna, uyuşturucu maddenin başka şehirde kullanılacak olması sebebiyle sanık tarafından topluca alındığına, uyuşturucu ticaretine ilişkin başkaca yan delil olmadığına, sübuta, suçun vasfına, şüpheden uzak kesin, inandırıcı ve yeterli delil olmadığına, kararın gerekçesinde çelişkiye düşüldüğüne, şüpheden sanık yararlanır ilkesine, tutuklamaya ve masumiyet ilkesine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Dava dosyası kapsamına göre, uygulama noktasında durdurulan seyir halindeki otobüste yolcu olarak yer alan sanığın bagajdaki sırt çantasında net 768 gram esrar ele geçirilmesi olayına ilişkin olarak;
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği görülmekle; suçun işleniş biçimi, suçun işlenmesindeki özellikler, suç konusunun önem ve değeri, uyuşturucu maddenin ele geçiriliş şekli ve kulllanım sınırının çok üzerindeki miktarı nazara alınarak uyuşturucu madde ticaretine ilişkin kabulde bir isabetsizlik bulunmadığı anlaşıldığından, sanık müdafiinin temyiz istemi yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda düzeltilmesi gereken husus dışında hukuka aykırılık bulunmamıştır.
+04.06.2025 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7550 sayılı Kanun'un 14. maddesiyle değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un (5275 sayılı Kanun) 108/3. maddesi uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda birinci fıkradaki koşullu salıverilme sürelerinin uygulanacağının düzenlendiği dikkate alındığında, ilk derece mahkemesi hükmünde, ikinci kez mükerrir olan sanığın "5275 sayılı Kanunun 108/3 maddesi uyarınca sanık hakkında koşullu salıverme hükümlerinin uygulanmasına yer olmadığına," ibaresinin yazılması hukuka aykırı bulunmuş; ancak bu hususun Yargıtay tarafından düzeltilmesi mümkün görülmüştür.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 27.02.2024 tarihli ve 2024/529 Esas, 2024/347 Karar sayılı kararının 5271 sayılı Kanun'un 302/2. maddesi gereği BOZULMASINA; bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303. maddesi gereği İlk Derece Mahkemesi, hüküm fıkrasının tekerrür ile ilgili kısmından "5275 sayılı Kanunun 108/3 maddesi uyarınca sanık hakkında koşullu salıverme hükümlerinin uygulanmasına yer olmadığına," ibaresinin çıkartılması suretiyle İlk Derece Mahkemesi hükmündeki hukuka aykırılığın DÜZELTİLEREK, Tebliğname'ye kısmen uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Mersin 6. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2025 tarihinde karar verildi.
