@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2025/6486 E. , 2025/11961 K.
+
+"İçtihat Metni"
+
+Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 83. Asliye Ceza Mahkemesiyle Alanya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı tespit edilmekle gereği düşünüldü:
+Alanya 9. Asliye Ceza Mahkemesiyle Sakarya 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki ihtilafının Dairemizin 04.07.2022 tarihli ve 2022/3420 Esas, 2022/8445 Karar sayılı ilamı ile Alanya 9. Asliye Ceza Mahkemesinin yetkisizlik kararının kaldırılması suretiyle çözüldüğü, Alanya 9. Asliye Ceza Mahkemesince İstanbul Anadolu Asliye Ceza Mahkemelerinin yetkili olduğu gerekçesiyle yetkisizlik kararı verildiği, İstanbul Anadolu 83. Asliye Ceza Mahkemesince Alanya 9. Asliye Ceza Mahkemesinin yetkili olduğu gerekçesiyle karşı yetkisizlik kararı verilerek dosyanın yeniden Dairemize gönderildiği ancak halen geçerliliğini sürdüren 10.06.1942 tarihli ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23.05.2000 tarihli ve 111-117; 27.12.2011 tarihli ve 2010/1-158 Esas, 2011/296 sayılı Kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından merci tayini sonrasında verilen yetkisizlik kararlarının hukuken geçersiz ve yok hükmünde olduğu gözetilerek, yetki uyuşmazlığı hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Oy birliğiyle, 04.11.2025 tarihinde karar verildi.
