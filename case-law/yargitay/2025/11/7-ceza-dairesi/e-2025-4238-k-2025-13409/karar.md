@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2025/4238 E. , 2025/13409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/815 E., 2025/160 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, gümrük kaçağı eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1. 28.06.2014 tarih ve 29044 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 72. maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231. maddesinin 8. fıkrasında yapılan değişiklikten önce işlenen suçlarla ilgili olarak, 5271 sayılı Kanun'un 231.maddesi gereğince verilmiş hükmün açıklanmasının geri bırakılmasına ilişkin kararların sanık hakkında yeniden hükmün açıklanmasının geri bırakılması kararı verilmesine engel teşkil etmeyeceği gibi itiraz üzerine Ağır Ceza Mahkemesince hükmün açıklanmasının geri bırakılması kararının kaldırılmasına neden olan
+sanık hakkındaki Adana 1. Asliye Ceza Mahkemesinin, 13.06.2013 tarihli ve 2012/2210 Esas, 2013/1312 Karar ve Adana 1. Asliye Ceza Mahkemesinin, 13.05.2013 tarihli ve 2012/2173 Esas, 2013/1367 Karar sayılı dosyalarında uyarlama yargılaması neticesinde hükmün açıklanmasının geri bırakılmasına karar verilerek sırasıyla 07.12.20 22... .06.2022 tarihinde kesinleştiği anlaşılmakla, hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından suç tarihi itibarıyla engel hali bulunmadığı anlaşılan sanığın, kamu zararını 28.02.2022 tarihli makbuzla ödeyerek hükmün açıklanmasının geri bırakılmasını talep ettiği ve karar yerinde 5271 sayılı Kanun'un 231/6. maddesinin (b) bendinde düzenlenen sübjektif şarta ilişkin bir değerlendirme de yapılmadığı nazara alınarak; “Adana 9. Ağır Ceza Mahkemesi'nin 2024/551 D. İş sayılı kesin kararı nedeniyle” şeklindeki yerinde görülmeyen gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+
+2.15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 5/2. maddesi uyarınca, sanığın kovuşturma aşamasında etkin pişmanlık müessesesinden yararlanabilmesi için mahkemece kaçak eşyaya mahsus tespit varakasında yer alan dava konusu eşyanın gümrüklenmiş değerinin iki katı kadar tutarı ödemesi hususunda ihtarat yapılması ve ödeme yapması halinde, soruşturma aşamasında 5607 sayılı Kanun'un 5/2. maddesi uyarınca daha önce sanığa bu hususta ihtar yapılmamış olduğu da gözetilerek cezasında 1/2 oranında indirim yapılacağının bildirilmesi gerektiği cihetle; kovuşturma aşamasında yapılan ihtaratta indirim oranının 1/2 olarak bildirilmesi gerekirken 1/3 olarak bildirilerek ve hüküm verilinceye kadar ödeme yapabileceğinin ihtarı yerine belirli bir süre içerisinde ödeme yapması gerektiği ihtar edilerek sanığın yanıltılması ve ödeme yapılmadığından bahisle hakkında ilgili hükümlerin uygulanmaması,
+Açıklanan nedenlerle, katılan vekilinin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 04.11.2025 tarihinde karar verildi.
