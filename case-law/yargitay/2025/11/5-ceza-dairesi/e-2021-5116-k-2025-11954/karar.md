@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/5116 E. , 2025/11954 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/190 Esas, 2016/100 Karar
+SUÇLAR : Zimmet, özel belgeyi bozma, yok etme veya gizleme
+HÜKÜMLER : Zimmet suçundan mahkumiyet, özel belgeyi bozma, yok etme veya gizleme suçundan beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Tarım ve Orman Bakanlığının kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından 7417 sayılı Kanun'un yürürlük tarihi olan 05.07.2022 tarihinden önce temyiz edilmesi ile usul hükümlerinin derhal uygulanacağı hususu karşısında, 3628 sayılı Kanun'un 7417 sayılı Kanun'un 40. maddesiyle değişik 18/2. madde ve fıkra hükmü uyarınca başvuru tarihinde zimmet suçu yönünden müdahil sıfatını kazandığı gözetilerek, başvurularının kapsamına göre incelemenin sanık müdafiinin mahkumiyet, katılan kooperatif ile Bakanlık vekillerinin beraat ve mahkumiyet hükümlerine yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+1163 sayılı Kooperatifler Kanunu'nun Ek 2/2. maddesi gereğince, suçtan zarar gören Tarım ve Orman Bakanlığının kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma hakkının olduğu, bu sıfatının gereği olarak 5271 sayılı Kanun'un 2 33... . maddeleri gereğince özel belgeyi bozma, yok etme veya gizleme suçu bakımından da kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için dava ve duruşmalardan haberdar edilmesi gerektiği halde usulen dava ve duruşmalar bildirilmeden, davaya katılma ve 5271 sayılı Kanun'un mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanık müdafii, katılan kooperatif ile Bakanlık vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, sanığa isnat olunan tüm eylemler arasındaki hukuki ve fiili bağlantı da nazara alınarak sair yönleri incelenmeyen tüm hükümlerin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA 04.11.2025 tarihinde oy birliğiyle karar verildi.
