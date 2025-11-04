@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2021/32098 E. , 2025/13866 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Şikayetçinin, sanığın ....com online alışveriş sitesinde verdiği cep telefonunu siparişi üzerine bedelini kapıda ödeyerek kargoyu teslim aldığında kargo kutusu içinden telefon yerine oyuncak araba çıktığı, şikayet üzerine Cumhuriyet Savcılığı'nın müzekkeresi uyarınca yapılan ödemeye bloke konulup, bedelin katılana iade edildiği olayda, şikayetçinin ödediği paranın sanığın hesabına geçtikten sonra mı yoksa hesaba geçmeden mi bloke konulduğu, dolayısıyla eylemin teşebbüs aşamasında kalıp kalmadığı hususu kesin olarak tespit edilmeden, sanık hakkında teşebbüs hükümleri uygulanması aleyhe temyiz olmadığından bozma nedeni yapılmamış, gerekçede "Suçun işleniş biçimi ve suç konusu menfaat miktarı da gözetilerek alt sınırdan hapis cezası tayin edilmiş, ancak eylemin haksız menfaat ve ekonomik çıkar elde etmeye yönelik oluşu da gözetilerek alt sınırdan uzaklaşılmak suretiyle adli para cezasına hükmedilmiş" şeklinde hapis cezası alt sınırdan tayin edildiği halde, adli para cezası belirlenirken teşdit hükümleri uygulanması nedenleri açıklandığından Tebliğnamedeki düzeltilerek onama düşüncesine iştirak edilmemiştir.
+
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışıldığı, hukuka uygun yöntemlerle elde edilen delillerin değerlendirilerek fiilin sanık tarafından işlendiğinin tespit edildiği, eleştiri nedeni dışında suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı tüm dosya kapsamından anlaşılmakla, sanığın temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname’ye aykırı olarak, oy birliğiyle ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2025 tarihinde karar verildi.
