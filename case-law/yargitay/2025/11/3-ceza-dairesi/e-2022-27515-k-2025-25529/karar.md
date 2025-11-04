@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/27515 E. , 2025/25529 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1871 E., 2020/965 K.
+İLK DERECE MAHKEMESİ : Kayseri 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/745 E., 2018/972 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK'nın 62, 53, 58... .
+maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet
+kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ayrıntıları ve hukuki mahiyeti Yargıtay (Kapatılan) 16. Ceza Dairesinin 13.11.2019 tarih ve 2018/5526 esas, 2019/6842 sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek;
+Ülke genelinde ankesörlü/kontörlü sabit hatlarla yapılan görüşmelerle ilgili olarak İstanbul Cumhuriyet Başsavcılığınca yürütülen 2017/164168 soruşturma sayılı dosyasında oluşturulan ankesörlü/sabit büfe HTS veri havuzunun 81 ildeki Emniyet Müdürlüğü TEM Şube Müdürlüklerince sorgulama yapılabilecek şekilde ankesör/büfe raporlama modülü ATAÇ programı üzerinden kullanıma açıldığının belirtilmesi karşısında, sanık ile ilgili ATAÇ programı üzerinden sorgulama yapılarak, tüm görev yaptığı yerlerde varsa ardışık ve tekil arama kayıtlarının talep edilmesi, dosya arasında bulunan 12.10.2018 tarihli sanığın kendisi gibi asker şahıs ... isimli şahısla ardışık arandığına dair inceleme ve tespit tutanağı da dikkate alınarak "gerçekleştirilen arama sayısı, aramaların ardışık ya da periyodik olup olmadığı, aramaların gerçekleştirildiği saatler, konuşma süreleri, sanığın farklı ankesörlü telefonlardan aranıp aranmadığı, ardışık aramaya dahil olan şahısların aynı kuvvete mensup ve aynı rütbede olup olmadıkları, aramaları gizlemek için herhangi bir şifreleme yönteminin kullanılıp kullanılmadığı" hususlarını gösterir bir analiz inceleme ve tespit raporunun düzenlettirilmesi, sanık ile birlikte ardışık arandığı tespit edilen başka şahıs tespit edilmesi halinde tespit edilen şahıslar yönünden herhangi bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra şahısların tüm aşama ifadelerinin getirtilerek, UYAP örgütlü suçlar bilgi bankasından araştırma yapılıp sanık hakkında herhangi bir beyan olup olmadığının saptanması, bulunması halinde bilgi ve belgelerin onaylı örneklerinin dosya içerisine getirtilmesi sonrasında tüm ilgili şahısların tanık sıfatıyla doğrudan aleni duruşmada sanığın huzurunda veya 5271 sayılı Kanun’un 180/1-2-5. maddesi gereğince SEGBİS kullanılmak suretiyle dinlenmelerinden sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeksizin eksik araştırma ve yetersiz belgelere dayanarak yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, tebliğnameye aykırı olarak, BOZULMASINA, dava dosyasının 5271 sayılı CMK’nın 304. maddesi uyarınca Kayseri 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2025 tarihinde oy birliğiyle karar verildi.
