@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 2. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2023/52 Esas
+KARAR NO : 2025/797
+DAVA : İtirazın İptali (Taşıma Sözleşmesi Kaynaklı)
+DAVA TARİHİ : 08/12/2022
+KARAR TARİHİ : 05/11/2025
+
+Mahkememizde görülmekte olan İtirazın İptali (Taşıma Sözleşmesi Kaynaklı) davasının yapılan açık yargılaması sonunda,
+
+DAVA : Davacı vekili dava dilekçesi özetle ; Müvekkili şirketin iç ve dış ticaret işi ile iştigal ettiğini, çeşitli dünya markalarını yurt içi ve yurt dışına sattığını, davalı şirketin ise lojistik şirketi olup müvekkili şirketin ihracat yaparken malların limana getirilmesinden sonra gemiye yüklenerek alıcıya teslimine kadar gerekli işlemleri ve sorumluluğu üstlendiğini, davalı şirketin, müvekkilinin talimatlarına uymayarak, sözleşmeye aykırı şekilde, dava dışı alıcıya teslimat gerçekleştirmesi ve sözleşmeye aykırı davranmasından kaynaklı olarak müvekkili şirket malların ödemesini alamadığını, müvekkili tarafından -------- İcra Dairesi -------- esas numaralı takip dosyası ile 06/09/2022 tarihinde tarafınca icra takibi başlatıldığını, davalı/borçlunun itirazı üzerine takibin durduğunu, arabuluculuk görüşmelerinden sonuç alınamadığını beyan ederek, vaki itirazının iptali ile takibin kaldığı yerden devamına, haksız ve kötü niyetli olarak yapılmış itiraz nedeniyle davalı tarafın %20'den az olmamak üzere icra inkar tazminatına mahkum edilmesine, karar verilmesini talep ve dava etmiştir.
+
+CEVAP : Davalı vekili cevap dilekçesi özetle ; Usul Yönünden; dava konusu talep deniz taşıması kaynaklı olduğundan, görevli mahkemenin Deniz Ticareti İhtisas Mahkemesi olduğunu, müvekkilinin acente sıfatını haiz olmakla davanın donatana izafeten açılması gerektiğini, Esas Yönünden; müvekkilinin dava konusu olayda bir sorumluluğu bulunmadığını beyan ederek, davanın reddini ve davanın asıl taşımayı yapan --------Ş’ne ihbarını talep etmiştir.
+
+İNCELEME VE GEREKÇE :Dava ; Taraflar arasındaki Ticari ilişkiden kaynaklandığı bildirilen alacağın tahsili için başlatılan ilamsız icra takibine yönelik davalı itirazının İİK.nun 67/1-2 maddesi uyarınca iptali ile takibin devamına karar verilmesi istemine ilişkindir.HMK.'nun 115/1.maddesi uyarınca dava şartlarının bulunup bulunmadığı davanın her aşamasından resen araştırılır.HMK.'nun 114/c maddesi uyarınca mahkemenin görevli olması dava şartı olarak düzenlenmiştir.TTK.'nun 5/2 maddesi uyarınca, bir yerde birden fazla asliye ticaret mahkemesi varsa, iş durumunun gerekli kıldığı yerlerde Hakimler ve Savcılar Yüksek Kurulunca, asliye ticaret mahkemelerinden biri veya birkaçı münhasıran deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilebilir. Bu çerçevede, --------- Asliye Ticaret Mahkemeleri HSK tarafında deniz ticaretine ve deniz sigortasına ilişkin hukuk davalarına bakmakla görevlendirilmiş ve bu mahkemelerin yargı çerçevesi--------- ili olarak belirlenmiştir.Bu düzenleme bir görev düzenlemesidir.
+Somut olayda davacı vekili tarafından sunulan takibe dayanak faturalar incelendiğinde alacağın, konteyner navlun ücreti için düzenlenen deniz taşımasına ilişkin faturalardan kaynaklandığı, bir diğer ifade ile alacağın temelinin deniz taşımacılığından kaynaklandığı, uyuşmazlığın çözümünde TTK’nun 5.kitap kısmında yer alan Deniz Ticaretine ilişkin hükümler uygulanacağından Denizcilik Alanında İhtisas Mahkemelerinin görevli olduğu, TTK.5/2.maddesi uyarınca davaya bakma görevi deniz ticaretinden ve deniz sigortalarından doğan davalara bakmakla görevli--------- Asliye Ticaret Mahkemelerine ait olduğu anlaşılmakla HMK.'nun 114/c ve HMK.nun 20.maddeleri uyarınca mahkememizin görevsiz olduğuna kanaat getirilmiş ve aşağıdaki şekilde hüküm kurmak gerekmiştir.
+
+HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere :
+1-Mahkememizin 26.04.2023 Tarihli görev itirazının reddine ilişkin ara karardan rücuna,
+2-Mahkememizin görevsizliği nedeniyle davanın USULDEN REDDİNE,
+Dosyanın karar kesinleştiğinde ve talep halinde görevli -------- Asliye Ticaret Mahkemesine gönderilmesine,
+3-Kararın kesinleşmesinden itibaren HMK'nun 20/1-son cümle gereği dosyanın iki haftalık süre içerisinde görevli ve yetkili mahkemeye gönderilmesinin istenilmemesi halinde DAVANIN AÇILMAMIŞ SAYILMASINA karar verilmesi için dosyanın yeniden ele alınmasına,
+4-Yargılama gideri ve harçların görevli ve yetkili mahkemece değerlendirilmesine,
+Dair, hazır olan taraf vekillerinin yüzüne karşı, gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içinde Mahkememize veya Mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile --------- Bölge Adliye Mahkemesi'ne istinaf yasa yolunun açık olmak üzere oy birliği ile karar verildi. 05/11/2025
