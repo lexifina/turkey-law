@@ -1,0 +1,53 @@
+ANTALYA
+BÖLGE ADLİYE MAHKEMESİ TÜRK MİLLETİ ADINA
+DÖRDÜNCÜ HUKUK DAİRESİ İSTİNAF KARARI
+
+İNCELENEN KARARIN
+MAHKEMESİ:ANTALYA 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ:01/11/2021
+DAVA:Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+KARAR TARİHİ:05/11/2025
+KARAR YAZIM TARİHİ:05/11/2025
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda ilk derece mahkemesince verilen, yukarıda tarih ve numarası gösterilen kararına karşı istinaf başvurusunda bulunulmakla, dosyada duruşma yapılmasını gerektiren eksiklik görülmediğinden Hukuk Muhakameleri Kanunu'nun 353/1-a maddesi uyarınca istinaf incelemesinin duruşmasız yapılmasına karar verilerek, dosya incelendi;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; 22/10/2016 tarihinde sürücüsü davalılardan ..., işleteni ... olan ve davalı sigorta şirketi tarafından ZMSS poliçesi ile sigortalanan ... plakalı araç ile müvekkilinin sevk ve idaresindeki ... plakalı motorsikletin çarpışması sonucu müvekkilinin yaralandığını, motosikletinin de hasar gördüğünü ileri sürerek motosikletinde meydana gelen hasara karşı 1.260,00 TL, kazanç kaybından kaynaklanan zararı için 120,00 TL, çalışma gücü kaybından kaynaklanan zararı için 120,00 TL maddi tazminatı ile,20.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
+Davacı vekili 13.07.2021 tarihli ıslah dilekçesi ile; müvekkilinin kalıcı iş göremezlik talebini 20.288,06 TL'ye, geçici iş göremezlik talebinin 2.927,23 TL'ye çıkardıklarını, motorsikletin tamir masrafı ile birlikte toplam 24.475,29 TL maddi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan tahsilini istemiştir.
+CEVAP:
+Davalı sigorta şirketi vekili cevap dilekçesinde özetle: ... plakalı ...’a ait aracın müvekkili sigorta şirketi tarafından ZMMS poliçesi ile sigortalandığını, müvekkilinin manevi tazminat talebinden bu poliçe kapsamında sorumlu tutulamayacağını, kazanç kaybının da poliçe teminatı içinde olmadığını, kazanın davacı araç sürücüsünün kusuru ile meydana geldiğini savunarak davanın reddine karar verilmesini istemiştir.
+Davalı ... vekili cevap dilekçesinde özetle: Kazanın davacı araç sürücüsünün kusuru ile gerçekleştirdiğini, motorsiklet sürücüsü davacının kavşakta bekleyen müvekkilinin aracına çarptığını, 20-25 km bir hızla seyrettiği yönündeki davacı iddiasının yerinde olmadığını, önündeki aracı sağdan sollamak isterken trafik düzenini bozduğunu savunarak davanın reddine karar verilmesini istemiştir.
+Davalı ... davaya cevap vermemiştir.
+İ.D.M. KARARININ ÖZETİ:
+Mahkemece; "Davanın KISMEN KABULÜ ile; Davacının kazanç kaybından kaynaklanan zararı için 2.927,33 TL, çalışma gücü kaybından kaynaklanan zararı için 20.288,06 TL motorsikletinin tamir masrafından kaynaklanan zararı için 315 TL olmak üzere toplam 23.530,29 TL tazminatın sigorta şirketi yönünden dava, diğer davalılar yönünden kaza tarihi olan 20/02/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte tüm davalılardan müştereken ve müteselsilen tahsili ile davacıya VERİLMESİNE, Fazlaya ilişkin talebin REDDİNE, Davacının manevi tazminat talebinin Sigorta şirketi dışındaki davalılar yönünden KISMEN KABULÜ ile; 5.000 TL manevi tazminatın kaza tarihi olan 20/02/2016 tarihinden itibaren işleyecek yasal faizi ile müştereken ve müteselsilen tahsili ile Davacıya VERİLMESİNE fazlaya ve sigorta şirketine yönelik manevi tazminatın REDDİNE" şeklinde karar verilmiştir.
+İSTİNAF NEDENLERİ:
+Davacı vekili istinaf dilekçesinde özetle; Kaza neticesinde müvekkilinin çeşitli bölgelerinde ezilme ve lezyonlar oluştuğunu, ayak bileğinin motor hareketlerinde yavaşlama ve hareket kısıtlılığı meydana geldiğini, dosya kapsamında aldırılan ATK raporunda müvekkilinin %5 kalıcı sakatlığı ve 9 ay geçici sakatlığı olduğunun tespit edildiğini, yerel mahkemece hükmedilen 5.000,00 TL'lik manevi tazminatın müvekkilinin manevi yönden çöküntüsünü gideremeyecek kadar düşük olduğunu ileri sürerek ilk derece mahkemesinin kararının kaldırılmasını istemiştir. G E R E K Ç E
+Duruşma açılmasını gerektiren sebep bulunmadığından HMK'nın 353. ve 355. maddeleri gereğince inceleme ve müzakereler kamu düzeni ve istinaf nedenleriyle sınırlı biçimde dosya üzerinden yürütülmüştür.
+Dava, trafik kazası nedeniyle uğranılan maddi ve manevi zararın tazmini istemine ilişkindir.
+Türk Borçlar Kanunu'nun 49. maddesi gereğince kasten veya taksirle başkasına zarar veren bu zararı gidermekle yükümlüdür.Kişilik hakları zedelenenler aynı kanunun 56 maddesi gereğince manevi tazminat isteyebilirler.2918 Sayılı Karayolları Trafik Kanunu'nun 85. maddesi gereği motorlu araç işleteni doğan zararlardan sürücü ile birlikte müştereken ve müteselsilen sorumludur.
+Türk Borçlar Kanunu’nun 56. maddesi hükmüne göre hakimin olayın özelliklerini göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Somut olayda; 22/10/2016 tarihinde sürücüsü davalı ..., işleteni davalı ... olan ve davalı sigorta şirketi tarafından ZMSS poliçesi ile sigortalanan ... plakalı araç ile davacının sevk ve idaresindeki ... plakalı motorsikletin çarpışması sonucu meydana gelen trafik kazasında; mahkemece hükme esas alınan Karayolları Fen Heyeti ve ATK raporuna göre, kazanın meydana gelmesinde davacı araç sürücüsünün % 75 oranında, davalı ...'ın %25 oranında kusurlu olduğu, davacının çalışma gücünü % 5 oranında kaybettiği ve 9 ayda iyileşebileceği tespit edilmiştir.
+Davacı vekili manevi tazminat yönünden istinaf talebinde bulnmuştur.
+Mahkemece taktir edilen manevi tazminatın dağerlendirilmesinde; somut olayın oluş şekli, olay tarihi, davacının %5 oranında kalıcı sakatlığı ve 9 ay boyunca tedavi görmesi, paranın satın alma gücü, talep edilen tazminat miktarı, tarafların sosyal ve ekonomik durumu ve yukarıdaki ilkeler göz önüne alındığında davacı yararına hükmedilen manevi tazminat miktarı az bulunmuştur. Dairemizce talep edilen 20.000,00 TL manevi tazminat miktarının hakkaniyete uygun olduğu değerlendirilmiştir (TBK Md. 56, TMK Md. 4).
+Hal böyle olunca, belirtilen nedenlerle davacının istinaf başvurusunun kabulüne, HMK'nin 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına ve dairemizce aşağıdaki şekilde yeniden hüküm kurulmasına karar verilmesi gerekmiştir.
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1-Davacının istinaf başvurusun KABULÜNE,
+2-Antalya 2. Asliye Ticaret Mahkemesi'nin 01/11/2021 tarih, ... Esas ... sayılı kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA, ve dairemizce yeniden HÜKÜM KURULMASINA;
+1- Maddi Tazminat davasının KISMEN KABULÜ ile; Davacının kazanç kaybından kaynaklanan zararı için 2.927,33 TL, çalışma gücü kaybından kaynaklanan zararı için 20.288,06 TL motorsikletinin tamir masrafından kaynaklanan zararı için 315,00 TL olmak üzere toplam 23.530,29 TL tazminatın sigorta şirketi yönünden dava, diğer davalılar yönünden kaza tarihi olan 20/02/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte tüm davalılardan müştereken ve müteselsilen tahsili ile davacıya VERİLMESİNE, Fazlaya ilişkin talebin REDDİNE,
+Alınması gerekli 1.607,35.-TL harçtan, peşin olarak alınan 73,44.-TL ve tamamlama yolu ile alınan 150,00.-TL harcın mahsubu ile kalan 1.383,91.-TL harcın davalılardan alınarak hazineye irad kaydına,
+Davacı tarafça yapılan dava ilk masrafı 33,50.-TL, tebligat masrafı 638,10.-TL, müzekkere masrafı 25,20.-TL, Atk dosya gidiş ücreti 326,45.-TL, ATK faturası 562,00.-TL bilirkişi ücreti 2.185,00.-TL, olmak üzere toplam 3.770,25.-TL yargılama masrafının davada kabul ve reddedilen miktar dikkate alınarak hesaplanan 3.624,70.-TL ve mahkememizde peşin olarak alınan harç gideri 73,44.-TL ve tamamlama yolu ile alınan harç gideri 150,00-TL olmak üzere toplam 3.848,14.-TL'nin davalılardan alınarak davacıya VERİLMESİNE, fazlasının davacı üzerinde BIRAKILMASINA,
+Davacı tarafça yatırılan gider avansından arta kalanının karar kesinleştiğinde talebi halinde davacıya İADE EDİLMESİNE,
+Avukatlık Asgari Ücret tarifesi uyarınca davada kabul edilen miktar dikkate alınarak hesap edilen 4.080,00.-TL vekâlet ücretinin davalılardan alınarak davacı tarafa VERİLMESİNE,
+Avukatlık Asgari Ücret tarifesi uyarınca davada reddedilen miktar dikkate alınarak hesap edilen 945,00.-TL vekâlet ücretinin davacıdan alınarak davalılara VERİLMESİNE,
+2-Davacının manevi tazminat talebinin KABULÜNE;
+20.000,00 TL. manevi tazminatın, kaza tarihi olan 20/02/2016 tarihinden itibaren işletilecek yasal faiziyle birlikte davalılar ... ve ...'tan müştereken ve müteselsilen tahsili ile davacıya VERİLMESİNE,
+Davalı sigorta şirketine yönelik açılan manevi tazminat isteminin REDDİNE,
+Karar tarihi itibariyle alınması gereken 1.366,20-TL harcın davalılar ... ve ...'tan alınarak hazineye irad kaydına,
+Davacı kendisini vekil ile temsil ettirdiğinden karar tarihi itibariyle yürürlükte bulunan AAÜT göre kabul edilen miktar dikkate alınarak 20.000,00-TL vekâlet ücretinin davalılar ... ve ...'tan tahsili ile davacıya verilmesine
+Gider ve delil avansından kullanılmayan kısmın HMK'nın 333. maddesi gereğince yatıran taraflara iadesine,
+3-Davacı tarafından yatırılan istinaf karar harcının talebi halinde davacıya iadesine,
+4-Davacı tarafından yatırılan istinaf kanun yoluna başvuru harcının hazineye gelir kaydına,
+5-Davacı tarafından istinaf aşamasında yapılan 162,10 TL istinaf kanun yoluna başvurma harcı ile 166,10 TL PTT gideri olmak üzere toplam 328,20 TL istinaf yargılama giderinin davalılar ... ve ...'tan alınarak davacıya verilmesine,
+6-HMK'nın 359/4. maddesi gereğince, temyizi kabil olmayan kararın ilk derece mahkemesi tarafından resen tebliğe çıkarılmasına,
+Dosya üzerinden yapılan inceleme neticesinde, 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince kesin olmak üzere 05/11/2025 tarihinde oybirliğiyle karar verildi.
+...
