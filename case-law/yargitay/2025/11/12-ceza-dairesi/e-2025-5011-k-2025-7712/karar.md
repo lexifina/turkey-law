@@ -1,0 +1,28 @@
+12. Ceza Dairesi 2025/5011 E. , 2025/7712 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2025/928 E., 2025/1240 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Davanın kısmen kabulü
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Davacının tazminat talebi hakkında Dairemizce verilen bozma kararı üzerine kurulan hükmün; davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+14.11.2024 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7531 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile 04.06.2025 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7550 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un yürürlük tarihi arasında verilen kararlara ilişkin kesinlik sınırının belirlenmesinde, 7531 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un "12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun ek 1 inci maddesinin birinci fıkrasında yer alan “on” ibaresi “bin” şeklinde değiştirilmiş ve maddeye aşağıdaki fıkra eklenmiştir. (3) İstinaf ve temyiz kanun yoluna başvuruda esas alınan parasal sınırda yeniden değerleme nedeniyle meydana gelen artış, bölge adliye mahkemesinin kaldırma veya Yargıtayın bozma kararları üzerine yeniden verilen kararlar hakkında uygulanmaz, ilk karar tarihinde geçerli olan parasal sınırlar esas alınır.” şeklindeki 22. maddesinin yürürlükte olduğu,
+
+Temyize konu Bölge Adliye Mahkemesince verilen kararın, karar tarihi itibariyle yürürlükte bulunan 7531 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 22. maddesindeki düzenleme gereği miktar itibarıyla temyize tabi olduğu belirlenerek yapılan incelemede, 6100 sayılı HMK'nın 361/1. ve CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı ve tutukluluk nedeniyle 960.000,00 TL maddi tazminat ve 1.000.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile ödenmesine ilişkin talebinin kısmen kabulü ve kısmen reddi ile maddi tazminat talebinin reddine ve 212.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvuruları üzerine yapılan inceleme neticesinde; hükümdeki manevi tazminat miktarının 310.000,00 TL olarak değiştirilmesi suretiyle istinaf başvurularının düzeltilerek esastan reddine karar verilmiş, Dairemizce davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesince kurulan hükmün bozulmasına karar verilmiş, bozma üzerine yapılan yargılamada davanın kısmen kabulü ile 1.000.000,00 TL manevi tazminatın gözaltı tarihi olan 13.04.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin temyiz isteminin esastan reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davalı vekilinin temyiz sebepleri; hüküm altına alınmış manevi tazminat miktarının fahiş olduğundan kararın bozulması gerektiğine ilişkindir.
+
+III. DAVANIN KONUSU
+Bölge Adliye Mahkemesince, tazminat talebinin dayanağı olan İstanbul 4. Ağır Ceza Mahkemesinin 2017/ 16... /293 Karar sayılı ceza dosyası kapsamında, davacının Türkiye Cumhuriyeti Hükümetini ortadan kaldırma veya görevini yapmasını engellemeye teşebbüs etme, silahlı terör örgütüne üye olma suçlarından 13.04.2009 tarihinde gözaltına alındığı ve 17.04.2009 tarihinde tutuklandığı, 13.04.2009-20.02.2014 tarihleri arasında 1774 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 04.11.2019 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Bozma ilamına uyularak yapılan yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, tazminat miktarının doğru biçimde belirlendiği anlaşılmakla,
+Ankara Bölge Adliye Mahkemesi 26. Ceza Dairesinin kararında davalı vekili tarafından öne sürülen temyiz sebepleri ve CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, CMK'nın 304/1. maddesi uyarınca Ankara 8. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 26. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.11.2025 tarihinde karar verildi.
