@@ -1,0 +1,14 @@
+{
+  "court": "İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "chamber_as_listed": "İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "esas_no": "2023/713",
+  "karar_no": "2025/1592",
+  "decision_date": "2025-11-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1180852000",
+  "source_id": "1180852000",
+  "source_sha256": "4e6bfcf22d6cdf885b26b5a6c4c9c8f62c605a7bdc08e2679afc9db45c2ac22c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1180852000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
