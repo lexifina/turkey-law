@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2023/16800 E. , 2025/19925 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1102 E., 2022/444 K.
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin, 28.02.2022 tarihli ve 2021/1102 Esas, 2022/444 Karar sayılı kararının sanık müdafii ile ve katılan kurum vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+I- Sanık müdafiinin temyiz talebinin incelenmesinde
+Sanık müdafiinin yokluğunda verilip 09.03.2022 tarihinde usûlüne uygun şekilde e-tebligat yoluyla tebliğ edilen karara karşı, 5271 sayılı Ceza Muhakemesi Kanunu’nun 291/1. maddesinde belirlenen 15 günlük kanunî süre geçtikten sonra 21.04.2022 tarihinde temyiz isteminde bulunulduğu anlaşılmakla, sanık müdafiinin temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II- Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelemesinde
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizinin mümkün olmaması karşısında; incelemeye konu suçun, aynı Kanun’un 286. maddesinin üçüncü fıkrası kapsamında da bulunmadığı dikkate alındığında, katılan vekilinin temyiz isteminin 5271 sayılı Kanun’un 298. maddesinin birinci fıkrası uyarınca Tebliğname'ye uygun olarak REDDİNE,
+III- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde ise
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek katılan vekilinin temyiz isteminin, “suça konu akülerin kamu malı olduğuna, sanık hakkında üst sınırdan ve takdiri indirim uygulanmaksızın ceza verilmesi gerektiğine'' ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun esastan reddi kararı hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, aynı Kanun’un 304/1. maddesi uyarınca İzmir 48.Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.11.2025 tarihinde oy birliğiyle karar verildi.
