@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/376",
+  "karar_no": "2025/857",
+  "decision_date": "2025-11-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1179146500",
+  "source_id": "1179146500",
+  "source_sha256": "f7cff42439834c07ad22fcd9d47a4f7e4f2009c045cc9056e3bf9252c3ae805f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1179146500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
