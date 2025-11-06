@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2025/3416 E. , 2025/13964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/113 E., 2024/332 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜMLER : Mahkûmiyet, kaçak eşyanın müsaderesi, nakil aracı atların tasfiye bedellerinin irat kaydı
+TEBLİĞNAME GÖRÜŞÜ : Kısmî onama, kısmî bozma
+
+Sanıklar hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+1. Sanıkların yargılama konusu eylemi için, suç tarihinden sonra yürürlüğe giren ve lehe olan 6455 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanun’un (5607 sayılı Kanun) 3/10. maddesi gereği belirlenecek cezanın türü ve üst haddine göre 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 66/1. maddesinin (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü, 5237 sayılı Kanun’un 66/1. maddesinin (e) bendi ile aynı Kanun'un 67/2. maddesinin (d) bendi gereği zamanaşımını kesen en son işlem olan sanıkların mahkûmiyetine karar verildiği 09.02.2012 tarihi itibarıyla, öngörülen 8 yıllık asli dava zamanaşımı süresinin, hüküm tarihine kadar gerçekleşmiş olduğu gözetilerek davanın düşmesine karar verilmesi gerekirken, yargılamaya devamla yazılı şekilde karar verilmesi isabetsiz görülmüştür.
+
+Açıklanan nedenlerle katılan ... İdaresi vekilinin temyiz istemi yerinde görüldüğünden hükmün, karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 321/1. maddesi gereği BOZULMASINA, 5237 sayılı Kanun’un 66/1. maddesinin (e) bendi, 67/4. maddesi gereği temyiz inceleme tarihinde olağanüstü zamanaşımının süresinin dolduğu anlaşılmakla, bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı Kanun’un 322/1. maddesinin (1) numaralı bendinin verdiği yetkiye dayanılarak, sanıklar ... ile ... hakkındaki kamu davalarının 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle DÜŞMESİNE, davaya konu kaçak motorinin tasfiye edilmiş ise tasfiye bedelinin Hazine adına irat kaydına, tasfiye edilmemiş ise 5607 sayılı Kanun'un 13/1. maddesinin yollaması ile 5237 sayılı Kanun'un 54/4. maddesi uyarınca MÜSADERESİNE, 04.03.2010 tarihinde tasfiyesine karar verilen suçta kullanılan nakil vasıtası altı adet atın tasfiye bedelinin sahiplerine İADESİNE, Tebliğname’ye kısmen aykırı olarak, oy birliğiyle, 06.11.2025 tarihinde karar verildi.
