@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/16010 E. , 2025/12431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/674 Esas, 2014/165 Karar
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi
+EK TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14.02.2017 tarihli, 2015/5-95, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, sanıkların görevleri kapsamında işledikleri iddia edilen eylemlere ilişkin, haklarında atılı suçlardan açılan kamu davalarına 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237. maddesine göre suçtan doğrudan zarar görmeyen ...'ın katılma hakkının olmadığı, mahkemece usulsüz olarak verilen katılma kararının da temyiz hakkı vermeyeceği ayrıca adı geçenin 20.10.2014 tarihinde usulüne uygun olarak tebliğ edilen hükümleri 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun (1412 sayılı Kanun) 310. maddesinde öngörülen bir haftalık yasal süreden sonra 28.10.2014 havale tarihli dilekçe ile temyiz ettiği anlaşılmakla, temyiz isteminin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 317. maddesi uyarınca REDDİNE, incelemenin katılan ... vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklara isnat edilen ihmali davranışla görevi kötüye kullanma suçunun 5237 sayılı Türk Ceza Kanunu'nun 257/2. maddesinde öngörülen cezasının üst sınırına göre aynı Kanun'un 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 04.07.2014 tarihli sorgu ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE, 10.11.2025 tarihinde oy birliğiyle karar verildi.
