@@ -1,0 +1,60 @@
+Danıştay 10. Daire Başkanlığı 2022/4083 E. , 2025/5170 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2022/4083
+Karar No : 2025/5170
+
+TEMYİZ EDEN (DAVACI) : ...
+VEKİLİ : Av. ...
+
+KARŞI TARAF (DAVALI) : ... Valiliği
+VEKİLİ : Av. ...
+
+İSTEMİN_KONUSU : ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının davacı tarafından temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı tarafından, Muş ili, ... Mahallesi, ..., .. Sitesi, ... Blok, No:... ... adresinde eczane açmak istemiyle yapmış olduğu başvurunun, eczanenin muvazaalı olarak açılmak istenildiği gerekçesiyle reddine ilişkin işlemin yargı kararıyla iptal edilmesi ve anılan iptal kararının kesinleşmesi üzerine Temmuz 2016- Mart 2017 tarihleri arasında geçen 8 aylık sürede mahrum kaldığı gelir ve eczane kira bedeli olan 240.000,00 maddi tazminat ile 60.000,00 TL manevi tazminatın hukuka aykırılığı tespit edilen işlem tarihinden itibaren işleyecek yasal yasal faiziyle birlikte ödenmesine karar verilmesi istenilmektedir.
+İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; her ne kadar muvazaa olduğuna ilişkin işlem hakkında ... İdare Mahkemesi tarafından iptal kararı verilmiş ise de söz konusu iptal kararının, açılmak istenen eczanede muvazaa olduğu hususunun objektif bilgi ve belgelere dayandırılmadığı, başka bir anlatımla muvazaa olgusunun kanıtlanmadığı gerekçesiyle verildiği, dolayısıyla söz konusu karar ile davacının eczane açma talebinin muvazaalı olmadığının değil davalı idarenin muvazaa tespitinin yeterli olmadığının hüküm altına alındığı, eksik incelemeye dayalı olarak işlem tesis edildiği gerekçesiyle iptal kararı verildiği, Mahkeme kararının gerekçesiyle birlikte bir bütün olarak değerlendirilmesi neticesinde davalı idarece davacı hakkında muvazaa nedeniyle işlem tesisinde hataya düşülmesinde ağır bir hizmet kusuru bulunmadığı göz önüne alındığında, eczane açma talebinin muvazaa nedeniyle reddedilmesine ilişkin işlemden dolayı davalı idarece davacıya tazminat ödenmesini gerektirir hizmet kusuru bulunduğundan söz edilemeyeceği gibi davalı idarenin olayda tazminat ödemekle sorumlu tutulamayacağı gerekçesiyle maddi tazminat isteminin reddine, ayrıca dava konusu işlemin davacının kişilik haklarını ihlal eden bir yönünün bulunmadığı ve manevi tazminat ödenmesini gerektiren koşulların oluşmadığı gerekçesiyle manevi tazminat isteminin de reddine karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; iptal kararı sonrasında eczanenin açıldığı tarihten sonra 12/04/2017, 17/04/2017, 21/04/2017 ve 04/05/2017 tarihlerinde idare görevlilerince yapılan denetimde eczanenin aktif olarak işletilmediğinin tutanak altına alındığı, yargı kararı doğrultusunda eczane açma ruhsatının verildiği tarihten sonra belli tarihlerde yapılan denetimlerde davacının ihtiyarî olarak eczaneyi aktif olarak işletmediği bir zaman diliminin bulunduğu gözetildiğinde, eczanenin işletilememesi karşısında davacı tarafından varlığı ileri sürülen zararın soyut ve farazi kaldığı, diğer yandan zarar ile işlem arasında uygun bir illiyet bağının ortaya konulamadığı, manevi zarardan bahsedilebilmesi için ise idarenin hukuka aykırı bir işlemi sonucunda ağır bir elem ve üzüntünün duyulmuş veya şeref ve haysiyetinin zedelenmiş olması ya da kişinin fizik yapısını zedeleyen olayların meydana gelmiş olmasının gerektiği gerekçesine yer verilerek davacının istinaf başvurusunun gerekçeli olarak reddine, davalı idarenin vekalet ücretine yönelik istinaf başvurusunun ise reddine karar verilmiştir.
+
+TEMYİZ_EDENİN_İDDİALARI : Davacı tarafından, davalı idare tarafından düzenlenen tutanakların tamamının eczacılık faaliyetine başladığı tarihten sonra tutulduğu, görülmekte olan dava ile hiçbir ilgisinin olmadığı, davalı idarenin yargı kararıyla hukuka aykırı olduğu tespit edilen muvazaa kararı nedeniyle eczanesini geç açmasına sebebiyet verdiği için kusurlu olduğu, bu nedenle gelir kaybını ve zararlarını ödemekle yükümlü olduğu ileri sürülmektedir.
+
+KARŞI_TARAFIN_SAVUNMASI : Davalı idare tarafından savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : ...
+DÜŞÜNCESİ : Temyiz isteminin kısmen kabulü, kısmen reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+A- Temyize Konu Bölge İdare Mahkemesi Kararının; Manevi Tazminat İsteminin Reddine Yönelik İdare Mahkemesi Kararına Karşı Yapılan İstinaf Başvurusunun Reddine İlişkin Kısmının İncelenmesi:
+
+HUKUKİ DEĞERLENDİRME:
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür.
+Temyizen incelenen kararın, İdare Mahkemesi kararının manevi tazminat isteminin reddine ilişkin kısmına karşı davacı tarafından yapılan istinaf başvurusunun reddine dair kısmı usul ve hukuka uygun olup, davacının dilekçesinde ileri sürülen temyiz nedenleri kararın bu kısmının bozulmasını gerektirecek nitelikte görülmemiştir.
+B- Temyize Konu Bölge İdare Mahkemesi Kararının; Davacının Maddi Tazminat İsteminin Reddine Yönelik İdare Mahkemesi Kararına Karşı Yapılan İstinaf Başvurusunun Reddine İlişkin Kısımının İncelenmesi:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+Davacı, Muş ili, ... Mahallesi, ..., ... Kent Sitesi, ... Blok, No:... ... adresinde eczane açmak istemiyle Muş Valiliği İl Sağlık Müdürlüğüne ... tarihli dilekçe ile başvuruda bulunmuştur. Başvuru dosyası, muvazaa incelemesi yapılması ve oda uygunluk belgesi düzenlenmesi amacıyla ilgili Bölge Eczacı Odasına gönderilmiştir.
+... Bölge Batman-Siirt-Muş Eczacı Odası Muş Temsilciliğince düzenlenen ... tarihli muvazaa raporunun Muş İl Sağlık Müdürlüğünce değerlendirilmesi sonucunda, açılması talep edilen eczanenin muvazaalı olduğu gerekçesiyle Muş Valiliği İl Sağlık Müdürlüğünün ... tarih ve ... sayılı işlemi ile davacının eczane açma talebi uygun görülmemiştir.
+Davacı tarafından anılan işlemin iptali istemiyle açılan davada, ... İdare Mahkemesinin ... tarih ve E..., K... sayılı kararıyla; eczanenin muvazaalı olduğu yönündeki tespitin objektif bilgi ve belgelere dayandırılmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir. Bu karara karşı yapılan istinaf başvurusu ise ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E..., K... sayılı kararıyla kesin olarak reddedilmiştir.
+Bunun üzerine davacı; Temmuz 2016 – Mart 2017 tarihleri arasında geçen sekiz aylık süre boyunca eczanesinin kapalı kalması nedeniyle mahrum kaldığını ileri sürdüğü gelir ile eczane kira bedeline karşılık 240.000,00 TL maddi tazminatın ve 60.000,00 TL manevi tazminatın, hukuka aykırılığı tespit edilen işlem tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle işbu davayı açmıştır.
+
+İLGİLİ MEVZUAT VE HUKUKİ DEĞERLENDİRME
+Anayasanın 125. maddesinde, idarenin her türlü eylem ve işlemlerine karşı yargı yolunun açık olduğu belirtildikten sonra, aynı maddenin son fıkrasında, idarenin eylem ve işlemlerinden doğan (maddi ve manevi) zararı ödemekle yükümlü olduğu hükme bağlanmıştır.
+İdarenin hukuki sorumluluğundan söz edilebilmesi için, ortada bir zararın bulunmasının yanında, bunun idareye yüklenebilecek bir işlem veya eylemden doğması, zararla idari faaliyet arasında nedensellik bağının kurulabilmesi gerekir.
+Bu çerçevede, idare kural olarak, yürüttüğü kamu hizmetiyle nedensellik bağı kurulabilen zararları tazminle yükümlü olup; idari eylem ve/veya işlemlerden doğan zararlar, idare hukuku kuralları çerçevesinde, hizmet kusuru veya kusursuz sorumluluk ilkeleri gereği tazmin edilmektedir.
+Hukuk devleti ilkesi uyarınca faaliyetlerini hukuka uygun biçimde yürütmek zorunda olan idarenin hukuka aykırı eylemlerde bulunması veya hukuka aykırı işlem tesis etmesi kural olarak hizmet kusurudur. Hukuka aykırı işlem veya eylemiyle bir hakkın ihlaline neden olan idarenin hizmeti kusurlu işlettiğinin kabulüyle ortaya çıkan hak ihlalini gidermesi, doğan zararı tazmin etmesi idare hukukunun bilinen ilkelerindendir.
+Bununla birlikte, tazmin sorumluluğu gereğince ödenecek tazminat, idarenin belli bir işlem veya eyleminden dolayı kişilerin malvarlığında meydana gelen eksilmeyi önlemeye yöneliktir. İdarenin zarardan sorumlu tutulabilmesi için idari işlem nedeniyle meydana gelen zararın gerçekleşmiş olması ya da gerçekleşeceğinin kesin olması gerekmektedir. Bu nedenle gerçekleşmesi olası bulunan zararların idarenin tazmin sorumluluğunu doğurmayacağı açıktır.
+Olayda, eczane açmak amacıyla kiralanan taşınmaza ruhsat almak için yapılan 23/03/2016 tarihli başvurunun, Muş Valiliği İl Sağlık Müdürlüğünün ... tarih ve ... sayılı işlemi ile muvazaalı olduğundan bahisle reddedilmesi üzerine söz konusu işlemin iptali istemiyle açılan davada ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararında "...Olayda, muvazaa olduğu hususunun somut şüpheye yer vermeyecek hukuken geçerli bilgi ve belgelerle ortaya konulmadığı (objektif bilgi ve belgelere dayandırılmadığı) başka bir anlatımla muvazaa iddiasının kanıtlanamadığı anlaşılmakla davacının, eczane açma isteminin muvazaa kanaati oluştuğundan bahisle reddine ilişkin işlemde hukuka uyarlık görülmemiştir..." gerekçesiyle idari işlemin iptaline karar verildiği, davalı idarece yapılan istinaf başvurusunun, ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararı ile kesin olarak reddedildiği, böylece anılan işlemin hukuka aykırılığının kesinleşen yargı kararıyla ortaya konulduğu anlaşılmaktadır.
+Bu durumda, yargı kararıyla hukuka aykırılığı saptanan işlem nedeniyle davacının uğradığı zararın, davalı idarece tazmini, idarenin mali sorumluluğu ilkesi gereği zorunlu olduğundan, idarenin davacı tarafın gerçekleşmiş, hesaplanabilir, kesin bir zararın olup olmadığının öncelikle değerlendirilmesinin yapılması, değerlendirme sonucunda zararın varlığı söz konusu ise tazminata hükmedilmesi gerekmektedir.
+Her ne kadar, temyize konu Bölge İdare Mahkemesi kararında, eczanenin açıldığı tarihten sonraki döneme ilişkin olarak maddi zararın oluşmadığı değerlendirilmiş ise de, davacının Temmuz 2016 - Mart 2017 tarihleri arasındaki döneme ilişkin mahrum kalınan gelir ile eczane kira bedelinin talep edildiği, eczaneye ait kira sözleşmesinin başlangıç tarihinin 25/03/2016 olduğu, eczanenin muvazaalı işletildiğine dair işlemin 24/06/2016 tarihinde tesis edildiği, anılan işlemin İdare Mahkemesince 30/11/2016 tarihinde yürütmesinin durdurulduğu, eczane ruhsatının ise 01/03/2017 tarihinde düzenlendiği dikkate alındığında, Bölge İdare Mahkemesince değerlendirilmeyen bu süreçte de davacının maddi bir zararının bulunup bulunmadığının belgelendirilmesi şartıyla ortaya konulması gerektiği sonucuna varılmıştır.
+Buna göre Bölge İdare Mahkemesince, yukarıdaki açıklamalar doğrultusunda, davacının maddi tazminat istemi değerlendirilerek bir karar verilmesi gerektiğinden, maddi tazminat isteminin reddine ilişkin İdare Mahkemesi kararına karşı davacı tarafından yapılan istinaf başvurusunun reddine dair temyize konu kararın bu kısmında hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin kısmen KABULÜNE, kısmen REDDİNE,
+2. Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı tarafından yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, İdare Mahkemesi kararının manevi tazminat isteminin reddine ilişkin kısmına karşı davacı tarafından yapılan istinaf başvurusunun reddine dair kısmının ONANMASINA, İdare Mahkemesi kararının maddi tazminat isteminin reddine ilişkin kısmına karşı davacı tarafından yapılan istinaf başvurusunun reddine dair kısmının BOZULMASINA,
+3. Bozulan kısım hakkında yeniden bir karar verilmek üzere dosyanın ... Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesine, 10/11/2025 tarihinde oy birliğiyle kesin olarak karar verildi.
