@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/9778 E. , 2025/12851 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2015/276 Esas, 2016/110 Karar
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi:
+Suç tarihlerinde ... Belediyesinde başkan ve tekniker olarak görev yapan sanıklar hakkında ihmali davranışla görevi kötüye kullanma suçundan kamu davası açıldığı, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14.02.2017 tarihli, 2015/5-95, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, bu nedenle sanıklar hakkında ihmali davranışla görevi kötüye kullanma suçundan açılan kamu davasına 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237. maddesine göre suçtan doğrudan zarar görmeyen ...'ın katılma hakkının olmadığı, mahkemece usulsüz olarak verilen katılma kararının da temyiz hakkı vermeyeceği, bu itibarla hükmü temyiz yetkisi bulunmadığından 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 317. maddesi uyarınca temyiz isteminin REDDİNE, incelemenin O yer Cumhuriyet savcısının temyiz itirazıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıkların üzerine atılı ihmali davranışla görevi kötüye kullanma suçunun 5237 sayılı Türk Ceza Kanunu'nun 257/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesine göre 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 15.10.2015 tarihli sorgu ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davalarının aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince zamanaşımı sebebiyle ayrı ayrı DÜŞMESİNE 11.11.2025 tarihinde oy birliğiyle karar verildi.
