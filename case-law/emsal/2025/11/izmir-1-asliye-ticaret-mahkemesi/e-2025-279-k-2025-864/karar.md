@@ -1,0 +1,33 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/279 Esas
+KARAR NO : 2025/864
+DAVA : İtirazın İptali
+DAVA TARİHİ : 24/03/2025
+KARAR TARİHİ : 12/11/2025
+Davacı tarafından davalı aleyhine açılan İtirazın İptali davasının mahkememizde yapılan açık yargılaması sonunda, tüm dosya incelendi.
+İDDİA VE TALEP:
+Davacı vekili dava dilekçesinde özetle"; davalının davacı bankadan almış olduğu çeklere ilişkin ödeme yapmaması üzerine davalı aleyhine İzmir ... İcra Müdürlüğü'nün... Esas sayılı dosyası üzerinden icra takibi başlatıldığını, davalı tarafından borca itiraz edilmesi üzerine takibin durdurulmasına karar verildiğini, itirazın haksız ve hukuka aykırı olduğunu, davalı adına verilen çeklere ilişkin sorumluluk bedellerinin davalı tarafından kullanıldığını ancak ödenmesi gereken miktarın ödenmediğini, arabuluculuk görüşmelerinde anlaşma sağlanamadığını beyan ederek davanın kabulü ile itirazın iptali ile takibin devamına karar verilmesini, davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesini" talep etmiştir.
+CEVAP VE SAVUNMA:
+Davalı cevap dilekçesinde özetle; gönderilen ödeme emrine ek olarak herhangi bir takip dayanağı belge veya yenileme emrinin gönderilmediğini, alacaklıya ödeme emrinde bahsi geçen surette herhangi bir borcunun bulunmadığını, kaldı ki borcu kabul anlamına gelmemekle birlikte talep olunan alacağın zaman aşımına uğradığını, yine kabul anlamına gelmemekle birlikte talep olunan işlemiş ve işleyecek faiz oranlarının çok fahiş olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
+DAVA:
+Dava, alacağın tahsili amacıyla girişilen icra takibine vaki itirazın iptali istemine ilişkindir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Hakimler ve Savcılar Kurulu Başkanlığının 25/11/2021 tarih ve ... Karar nolu kararı ile 13/01/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunun 4.maddesinin 1.fıkrasının (f) bendinde belirtilen uyuşmazlıklarda 15/12/2021 tarihi itibariyle İzmir ilinde İzmir 6. Asliye Ticaret Mahkemesinin ihtisas mahkemesi olarak görevlendirildiği, davaya konu uyuşmazlığın temelde 19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanunundan kaynaklandığı, İzmir 6. Asliye Ticaret Mahkemesinin ihtisas alanına girdiği, inceleme ve değerlendirme yapmaya bu alanda ihtisas mahkemesi olarak görevlendirilen İzmir 6. Asliye Ticaret Mahkemesinin görevli olduğu, anılan mahkeme ile mahkememiz arasındaki ilişkinin iş dağılımı ilişkisi olduğu, iş bu davanın ihtisas mahkemesi olarak görevlendirilen mahkemece çözüme kavuşturulması gerektiği anlaşılmakla mahkememizin görevsizliğine karar vermek gerekmiştir.
+Her ne kadar Mahkememizin 12/11/2025 tarihli celsesi 3 sayılı ara kararında; "6100 sayılı HMK'nın 20. maddesi uyarınca görevsizlik kararının tebliğ tarihinden itibaren iki haftalık kesin süre içerisinde talep halinde dosyanın görevli ve yetkili İZMİR 6. ASLİYE TİCARET GÖNDERİLMESİNE, tarafların belirtilen süre içerisinde mahkememize başvurmaması durumunda DAVANIN AÇILMAMIŞ SAYILMASINA karar verileceğinin taraflara ihtarına ( İHTARAT YAPILDI)," şeklinde hüküm kurulduğu görülmüş ise de İzmir ... Asliye Ticaret Mahkemesinin... esas sayılı dosyası üzerinden yapılan inceleme sonucunda 25/02/2025 tarihli ve... sayılı görevsizlik kararı gereğince dosyanın mahkememize tevzi edilerek 2025/279 esasını aldığı, bu durumda her iki mahkeme arasında olumsuz görev uyuşmazlığı oluştuğu, dolayısı ile kararın kesinleşmesi halinde merci tayini için mahkememiz dosyasının İzmir Bölge Adliye Mahkemesi 6. veya 23. Hukuk Dairesine gönderilmesi gerektiği anlaşıldığından 6100 sayılı HMK'nun 304 maddesi dikkate alınarak işbu husus mahkememizce tashih kararı resen düzeltilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklanan nedenlerle:
+1-Davacının dava dilekçesinin 6100 sayılı HMK'nun 114/1-c ve 115/2. maddeleri uyarınca dava şartı yokluğundan USULDEN REDDİNE,
+Görevli mahkemenin İzmir 6. Asliye Ticaret Mahkemesi olması nedeniyle mahkememizin GÖREVSİZLİĞİNE,
+2-6100 sayılı HMK'nın 331/2. maddesi uyarınca dosyanın görevli İzmir 6. Asliye Ticaret Mahkemesine gönderilmesi halinde, yargılama harç ve giderlerinin görevli mahkemece değerlendirilmesine; aksi durumda resen dosyanın ele alınarak yargılama giderleri hususunda bir karar verilmesine,
+3-6100 sayılı HMK'nın 20. maddesi uyarınca görevsizlik kararının tebliğ tarihinden itibaren iki haftalık kesin süre içerisinde talep halinde dosyanın görevli ve yetkili İZMİR 6. ASLİYE TİCARET GÖNDERİLMESİNE, tarafların belirtilen süre içerisinde mahkememize başvurmaması durumunda DAVANIN AÇILMAMIŞ SAYILMASINA karar verileceğinin taraflara ihtarına (İHTARAT YAPILDI),
+Dair, karar HMK 341vd maddeleri gereğince tebliğ tarihinden itibaren iki hafta içerisinde Mahkememize veya aynı nitelikteki başka yer Mahkemesine verilecek dilekçe ile İzmir Bölge Adliye Mahkemeleri nezdinde istinaf yolu açık olmak üzere tarafların yüzlerine karşı açıkça okunup usulen anlatıldı. 12/11/2025
+
+Katip ... Hakim...
+E-İMZA E-İMZA
+
+TASHİH ŞERHİ
+Mahkememizin yukarıda numarası yazılı bulunan dava dosyasının 12/11/2025 tarihli celsesi 3 sayılı ara kararında; "6100 sayılı HMK'nın 20. maddesi uyarınca görevsizlik kararının tebliğ tarihinden itibaren iki haftalık kesin süre içerisinde talep halinde dosyanın görevli ve yetkili İZMİR... ASLİYE TİCARET GÖNDERİLMESİNE, tarafların belirtilen süre içerisinde mahkememize başvurmaması durumunda DAVANIN AÇILMAMIŞ SAYILMASINA karar verileceğinin taraflara ihtarına ( İHTARAT YAPILDI), " şeklinde hüküm kurulmuş ise de İzmir... Asliye Ticaret Mahkemesinin ...esas sayılı dosyası üzerinden yapılan inceleme sonucunda 25/02/2025 tarihli ve... sayılı görevsizlik kararı gereğince dosyanın mahkememize tevzi edilerek ... esasını aldığı, bu durumda her iki mahkeme arasında olumsuz görev uyuşmazlığı oluştuğu, dolayısı ile kararın kesinleşmesi halinde merci tayini için mahkememiz dosyasının İzmir Bölge Adliye Mahkemesi 6. veya 23. Hukuk Dairesine gönderilmesi gerektiği anlaşıldığından, mahkememizin 12/11/2025 tarihli gerekçeli kararının hüküm kısmının 3. maddesinin "3-Mahkememiz ile İzmir 6 Asliye Ticaret Mahkemesi arasında olumsuz görev uyuşmazlığı oluştuğundan taraflarca kanun yoluna başvurulmaması ve kararın kesinleşmesi halinde merci tayini için dosyanın İzmir Bölge Adliye Mahkemesi 6. veya 23. Hukuk Dairesine gönderilmesine," şeklinde TASHİHİNE, gerekçeli kararın henüz tebliğ edilmediği dikkate alınarak 6100 sayılı HMK'nun 304. maddesi uyarınca iş bu hatanın mahkememizce resen düzeltilmesine dair karar verilmiştir. 13/11/2025
+
+Katip ... Hakim ...
+E-İMZA E-İMZA
