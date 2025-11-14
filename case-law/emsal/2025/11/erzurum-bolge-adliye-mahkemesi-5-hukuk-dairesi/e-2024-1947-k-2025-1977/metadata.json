@@ -1,0 +1,14 @@
+{
+  "court": "Erzurum Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Erzurum Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2024/1947",
+  "karar_no": "2025/1977",
+  "decision_date": "2025-11-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1194814500",
+  "source_id": "1194814500",
+  "source_sha256": "c6b20f8c8987cb2352c11a5df8fc53bdfc0b2aff8b2ccb29deaba69c6da56272",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1194814500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
