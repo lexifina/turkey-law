@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2025/2864 E. , 2025/3897 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+SAYISI: 2023/97 E., 2023/1058 K.
+
+Davacı vekilince açılan asıl ve birleşen 1998/2334 E.,1999/262 E.,2000/409 E., 2001/368 E. sayılı davalarda menfi tespit, birleşen 2000/340 E., 2004/393 E. sayılı davalarda alacak davası sonucunda mahkemece 1998/2334 E.,1999/212 E.,1999/262 E., 2000/409 E. sayılı davalarda mahkemece açılmamış sayılmasına karar verildiğinden yeniden karar verilmesine yer olmadığına, birleşen 2000/340 E. sayılı davanın reddine, birleşen 2001/368 E. ve 2004/393 E. sayılı davaların kısmen kabulüne karar verilmiş olup, verilen kararın asıl ve birleşen 1999/262 E., 2001/368 E., 2004/393 E. sayılı davalarda davalı-bileşen 1999/262 E., 2001/368 E. 2004/393 E. sayılı davalarda davacı ... ... Ltd. Şti. vekili ile asıl ve birleşen 1999/262 E., 2001/368 E., 2004/393 E. sayılı davalarda davacı -birleşen 1999/262 E., 2001/368 E. 2004/393 E. sayılı davalarda davalı .... ... Konut Yapı Kooperatifi vekilince ayrı ayrı temyiz edilmesi üzerine Dairemizce 2024/1466 Esas, 2025/1646 Karar sayılı ilamı ile yerel mahkeme kararının bozulmasına karar verilmiştir.
+
+Bu kez Dairemiz kararına karşı asıl ve birleşen 1999/262 E., 2001/368 E., 2004/393 E. sayılı davalarda davacı -birleşen 1999/262 E., 2001/368 E. 2004/393 E. sayılı davalarda davalı .... ... Konut Yapı Kooperatifi vekilince vekilince karar düzeltme talebinde bulunulmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’un 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, karar düzeltme harcı karar düzeltme isteyen tarafından peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 3.000,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 17.11.2025 gününde oy birliğiyle karar verildi.
