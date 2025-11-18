@@ -1,0 +1,22 @@
+7. Ceza Dairesi 2022/4439 E. , 2025/13848 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/279 E. 2021/1636 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, gümrük kaçağı eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyanın mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1.Dosya kapsamındaki kaçak eşyaya mahsus tespit (KEMT) varakası ile dosya kapsamında alınan 09.01.2015 tarihli bilirkişi raporundaki değerlerin birbirinden farklı olduğu, sanığa KEMT varakasında belirtilen ve aleyhe olan değer üzerinden kamu zararı bildirimi yapıldığı gözetilerek, bilirkişi raporu ile KEMT varakasındaki çelişkinin giderilmesi suretiyle, sanığa yeniden tespit edilecek tutarlara göre kamu zararı bildirimi ve etkin pişmanlık ihtaratı yapılması gerektiğinin gözetilmemesi,
+
+2.Suç tarihinde yürürlükte olan 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 5/2. maddesinin "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi gereği kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği ve 5607 sayılı Kanun'un 5/2. maddesinin son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda usulüne uygun ihtarat yapılmayan sanığa, suça konu kaçak eşyaların gümrüklenmiş değerleri toplamının iki katı kadar parayı hüküm verilinceye kadar Devlet Hazinesine ödediği takdirde cezalarında yapılacak indirim oranının "1/2" olacağının bildirilmesi gerekirken, "1/3" oranında indirim yapılacağı bildirilmek suretiyle sanığın yanıltılması,
+
+3.Sanığın, kamu zararını ödemediğinden bahisle hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına yer olmadığına karar verilmiş ise de, 14.06.2021 tarihinde talimat yoluyla alınan savunmasında, hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep ettiği ve tarafına gümrük vergileri miktarı bildirilirse kamu zararını gidermek istediğini beyan ettiği, KEMT varakası talimat evraklarına ekli olmadığından sanığa kamu zararının bildirilemediği anlaşılmakla, bozma öncesi yargılamada ise KEMT varakasında belirtilen ve aleyhe olan değer üzerinden kamu zararı bildirimi yapıldığı gözetilerek, hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığa yeniden tespit edilecek değer üzerinden kamu zararı bildirimi yapılarak ve 5271 sayılı Kanun'un 231/9. maddesi hükmünün de gözetilerek bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi,
+
+4.28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi uyarınca adlî para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma tedbirine de karar verilebileceği gözetilmeksizin, sanık hakkında adli para cezasının taksitlendirilmesine ilişkin bentte infaz yetkisini de kısıtlar şekilde adlî para cezasının ödenmemesi halinde cezanın hapis cezasına çevrileceğinin belirtilmesi, hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, sanık müdafiin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, 18.11.2025 tarihinde karar verildi.
