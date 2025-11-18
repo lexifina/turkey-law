@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/5714 E. , 2025/13252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2013/217 Esas, 2016/523 Karar
+SUÇLAR : Tefecilik, kişiyi hürriyetinden yoksun kılma, tehdit
+HÜKÜMLER : Mahkumiyet (kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ... hakkında, tehdit suçundan sanıklar ..., ..., ..., ... ve ... hakkında, tefecilik suçundan ..., ..., ..., ..., ... ve ... hakkında, beraat (tefecilik suçundan sanık ... hakkında)
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılan Hazine vekilinin temyiz talebinin sanık ... hakkında tefecilik suçundan kurulan beraat hükmüne ilişkin olduğu gözetilerek yapılan incelemede;
+İddianamede yer alan; Mağdur ...'ün sanık ...’dan 2.700 TL olarak geri ödemek üzere aldığı 2.000 TL parayı ödeyememesi üzerine sanık ... ile birlikte karnına bıçak dayayarak öldürmekle tehdit ettikleri, sanık ...'in mağdur ...'ye faiz karşılığı verdiği paraya karşılık iki ay içinde hiç ödeme alamaması nedeni ile mağduru birden fazla kez arayarak "Seni öldürürüm." demek suretiyle tehdit ettiği, sanık ...'ın mağdur ...'a aylık 800 TL faiz karşılığında verdiği 2000 TL parayı geri ödemesi için telefon yoluyla "Seni öldürürüm, paramı vermezsen seni keserim." şeklinde tehditte bulunduğu iddialarının sübutu halinde 5237 sayılı Kanun'un 150/1. maddesi delaletiyle yağmaya teşebbüs suçunu oluşturabileceği anlaşılmakla, bu suçtan dolayı yargılama yapma, delilleri değerlendirme ve suç vasfını belirleme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu, sanıklara isnat olunan tefecilik ve kişiyi hürriyetinden yoksun kılma suçlarının da hukuki ve fiili bağlantı nedeniyle birlikte değerlendirilmesi gerektiği, bu nedenlerle 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 12. maddesi ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 4/1. maddesi gereğince görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hükümler kurulması,
+Kanuna aykırı, katılan Hazine vekili ile sanıklar ve müdafiilerin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 3 21... /son maddeleri uyarınca BOZULMASINA 18.11.2025 tarihinde oy birliğiyle karar verildi.
