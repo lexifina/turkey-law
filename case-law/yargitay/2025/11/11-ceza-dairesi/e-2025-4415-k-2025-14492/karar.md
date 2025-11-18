@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2025/4415 E. , 2025/14492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Düşme
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 21.06.2011 tarihli ve 6/94-133 sayılı kararında da belirtildiği üzere, Yargıtay (Kapatılan) 15. Ceza Dairesinin 24.06.2019 tarihli onama karar tarihi ile Yargıtay Cumhuriyet Başsavcılığının itirazının kabul edildiği 30.09.2021 tarih arasında zamanaşımı süresinin 2 yıl 3 ay 6 gün süreyle keza sanık ve vasisine yapılan 22.03.2022 tarihli uzlaştırma teklifinden itibaren teklife 3 gün içinde olumlu veya olumsuz dönüş yapmaması sebebiyle 26.03.2022 tarihinde teklifi reddetmiş sayılacağı ve uzlaştırma girişiminin sonuçsuz kaldığı anlaşılmakla 5271 sayılı CMK'nin 253/21 ve Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 34. maddeleri uyarınca zamanaşımı süresinin bu süreler arsasında 3 gün durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen “güveni kötüye kullanma” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddeleri gereği öngörülen 12 yıllık olağanüstü zamanaşımı süresinin suç tarihinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davasının düşmesine karar verilmesi gerektiği Mahkemece gerekçeleri gösterilerek kabul ve takdir kılınmış olmakla; katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA, Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.11.2025 tarihinde karar verildi.
