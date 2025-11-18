@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2025/7537 E. , 2025/7293 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Alacaklıyı zarara uğratmak için mevcudu eksiltmek
+HÜKÜM : Beraat
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelendi, gereği görüşülüp düşünüldü:
+Sakarya Bölge Adliye Mahkemesi 5. Ceza Dairesi tarafından yapılan inceleme sonucunda; sanık ... hakkında alacaklıyı zarara uğratmak amacıyla mevcudu eksiltmek suçundan, atılı suçun unsurlarının oluşmadığından bahisle CMK'nın 223/2-a maddesi uyarınca beraatine dair karar verilmiş ise de;
+Somut uyuşmazlıkta, sanığın üzerine atılı “Alacaklıyı Zarara Uğratmak Amacıyla Mevcudu Eksiltmek” suçunun takibi şikayete bağlı olup, alacaklı tarafça şikayete konu edilen ve muvazaalı olduğu iddia edilen sanık aleyhine başlatılan Mersin 1. İcra Müdürlüğünün 2015/12450 Esas sayılı icra dosyasında sanık ... hakkında 01.10.2015 tarihinde maaş haczi uygulandığı anlaşılmakla, 2004 sayılı İcra ve İflas Kanunu'nun 347. maddesinde düzenlenen "şikâyet hakkı, fiilin öğrenildiği tarihten itibaren üç ay ve her halde fiilin işlendiği tarihten itibaren bir yıl geçmekle düşer" hükmü karşısında şikayetçi vekilinin suça konu olayda suç tarihi olan 01.10.2015 tarihinden bir yıllık süre geçtikten sonra 27.12.2016 tarihinde şikayette bulunması nedeniyle sanık hakkında şikayet hakkının düşürülmesi yerine yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş ve müşteki vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, Sakarya Bölge Adliye Mahkemesi 5. Ceza Dairesinin 2023/3677 Esas, 2024/2903 Karar sayılı kararının 5271 sayılı CMK'nin 302/2 maddesi ve 28.02.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Yasa ile değişik CMK'nın 304. maddeleri gereğince tebliğnameye aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanarak karar verilmesi mümkün bulunduğundan, İİK'nın 347. maddesi uyarınca şikayet hakkının DÜŞMESİNE, 18.11.2025 tarihinde oy birliğiyle karar verildi.
