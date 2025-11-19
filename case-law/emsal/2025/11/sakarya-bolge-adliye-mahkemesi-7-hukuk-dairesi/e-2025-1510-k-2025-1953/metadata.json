@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Sakarya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2025/1510",
+  "karar_no": "2025/1953",
+  "decision_date": "2025-11-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1178409500",
+  "source_id": "1178409500",
+  "source_sha256": "8a3f0b7b0e4348a5be32a143886010f591827d394e64d9991b7e12a7340b064f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1178409500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
