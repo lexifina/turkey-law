@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/16953 E. , 2025/20524 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1043 E., 2022/937 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanığın, katılana borç para verdiği ancak katılanın borcunu ödemediği, katılanın ortak çevrelerinde ''Parasını yedim enayinin.'' gibi söylemlerde bulunması üzerine, sanığın borcuna karşılık bir anlık hırsla katılan uyuduğu sırada telefonunu aldığı, ancak aradan bir gün dahi geçmeden polislere telefonu teslim ettiği, henüz soruşturma aşamasında suçunu ikrar ederek pişmanlığını dile getirdiği, buna rağmen sanığın etkin pişmanlık hükümlerinden faydalandırılmadığı, ayrıca sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 141. maddesi uyarınca kamu davası açıldığı ve yargılama bu madde kapsamında devam ettiği halde mahkemenin 5237 sayılı Kanun'un 142/2-h maddesinden hüküm kurduğu, kararın hukuka aykırı olduğu, sanığın beraatine karar verilmesi gerektiğine, yönelik olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+
+Soruşturma evresinde, sanığın hakkındaki suçlamayı öğrenmesinin hemen ardından, suça konu cep telefonunu kendisinin aldığını kabul ederek, telefonu sakladığı kum yığını içinden çıkartarak içinde sim kart bulunmaksızın teslim ettiği bu haliyle sanığın kendi iradesiyle başka bir yerde sakladığı telefonu getirip teslim ettiği anlaşıldığından, gerçekleşen kısmî iade nedeniyle katılandan etkin pişmanlık hükümlerinin uygulanması konusunda rızasının bulunup bulunmadığının sorulup, sonucuna göre sanık hakkında etkin pişmanlık hükümlerinin uygulanma olanağının tartışılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle, 5271 sayılı Kanun’un 302. maddesi gereği, Tebliğname’ye uygun olarak BOZULMASINA, dava dosyasının aynı Kanun'un 304/2-a maddesi uyarınca Şırnak Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Diyarbakır Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.11.2025 tarihinde oy birliğiyle karar verildi.
