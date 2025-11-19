@@ -1,0 +1,24 @@
+11. Hukuk Dairesi 2025/4704 E. , 2025/6829 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/363 Esas, 2023/738 Karar
+
+Taraflar arasında görülen davada mahkemece verilen kararı kısmen onayan, kısmen bozan Dairenin kararı aleyhinde davacı vekili tarafından karar düzeltme talebinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup görüşüldü:
+
+KARAR
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin eski yönetim kurulu üyeleri olan davalıların bankacılık usul ve esaslarına aykırı işlemleri nedeniyle davacı Bankayı zarara uğrattıklarını ileri sürerek, şimdilik 245.738.541.977 TL'nin temerrüt faizi ile tahsilini talep etmiştir.
+
+II. CEVAP
+Davalılar vekilleri cevap dilekçelerinde; davanın usul ve esas yönünden reddini savunmuştur.
+
+III.MAHKEME KARARI
+Mahkemece bozma ilamına uyularak davanın, 6762 sayılı Türk Ticaret Kanunu'nun (6762 sayılı TTK) 336. maddesinde düzenlenen şirket yöneticilerinin sorumluğuna ilişkin olduğu, dava konusu zararlandırıcı eylemin meydana geldiği ve zararın doğduğu tarih itibariyle yürürlükte olan ve somut olaya uygulanması gereken 6762 sayılı TTK’nın 309. maddesi uyarınca 2 yıllık zamanaşımı süresinin başlangıcının şirketin dava açmaya yetkili organının zararı ve mesul olan kimseyi öğrendiği, 5 yıllık sürenin başlangıcının da zararı doğuran fiilin vuku bulduğu tarih olduğu, zararlandırıcı eyleminin dava dışı şirketlere olumsuz istihbarat raporlarına rağmen ve yeterli teminat alınmaksızın kredi kullandırılmasının onaylanmasına ilişkin 19.9.1996 tarihinde kararın alınmasıyla gerçekleştiği, bu durumda, zararı doğuran fiilin vuku bulduğu tarihin 19.9.1996 tarihi olup, dava tarihi olan 06.08.2002 tarihi gözetildiğinde yasada öngörülen 5 yıllık zamanaşımı süresinin dolduğu, davanın zamanaşımına uğradığı, davalılardan ..., ... mirasçıları ..., ..., ..., ... ve davalı ...'ün usulüne uygun olarak zaman aşımı defini yasal süresi içerisinde ileri sürdükleri, söz konusu davalılar yönünden davanın zaman aşımı sebebiyle reddinin gerektiği, davalı ...'ın miras bırakanı ...'ın davanın devamı sırasında öldüğü, davalı ...'ın cevap dilekçesinin süresinde verilmediğini, söz konusu davalı yönünden zaman aşımı def’inin reddinin gerektiği, sorumluluk davasına konu banka zararının asıl alacak miktarının 177.753,15 TL tutarında olduğu davalı ...'ın bu zararın tamamından sorumlu olduğu, davalının miras bırakanının haksız eylemleri ile bankayı zarara uğrattığı, davalıların davacı bankanın genel müdür ve yönetim kurulu üyesi oldukları, taraflar arasında konuya ilişkin olarak kararlaştırılan bir akdi temerrüt faiz oranının bulunmadığı, işin davacı açısından da ticari iş olduğu gözetilerek haksız fiil sorumluluğuna ilişkin ilkeler çerçevesinde davalıların avans faizi ile sorumlu tutulması gerektiği, davadan önce yapılan toplam 137.425,45 TL tahsilat yönünden davacının dava açmakta haksız olduğu, bu miktar yönünden davanın reddinin gerektiği, davanın devamı esnasında ise toplam 67.855,38 TL tahsilat yapıldığı, bu kısım yönünden de davanın konusuz kaldığı, söz konusu miktarın da asıl alacaktan mahsubu sonucu alacağın tamamının tahsil edilmiş olduğu, davalı ... yönünden davanın konusunun kalmadığı ancak ödemelerin bir kısmı dava tarihinden sonra yapıldığından davalı ...'ın yargılama gideri ve vekâlet ücretinden kısmen sorumlu tutulmasının gerektiği, davalılar ..., ..., ... mirasçısı ... ve ... miras şirketi yönünden 24.05.2018 tarihli kararın bozma ilamı kapsamı dışında kaldığı gerekçesiyle davalılar ..., ..., ... mirasçısı ... ve ... miras şirketi yönünden yeniden karar verilmesine yer olmadığına, davanın davalılar ..., ..., ... ve ... mirasçıları ..., ..., ... yönünden zamanaşımı sebebiyle reddine, davanın davalı ... yönünden konusunun kalmadığı anlaşıldığından bu davalı yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm, davacı vekili ve davalı ... mirasçısı ... vekili tarafından temyiz edilmiş, Dairemizin 27.03.2025 tarihli, 2024/6771 E. ve 2025/2183 K. sayılı kararı ile kısmen onanmasına, kısmen bozulmasına karar verilmiş, Dairemiz ilamına karşı davacı vekilince karar düzeltme yoluna başvurulmuştur.
+IV. KARAR DÜZELTME İNCELEMESİ
+A.Dava ve Hukuki Nitelendirme
+Dava, 6762 sayılı Kanun'un 336. maddesinde düzenlenen şirket yöneticilerinin sorumluğuna ilişkindir.
+
+B.Değerlendirme ve Gerekçe
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (HUMK) 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteminin reddi gerekir.
+
+V. SONUÇ: Davacı vekilinin karar düzeltme isteminin HUMK'un 442. maddesi gereğince REDDİNE, davacı harçtan muaf olduğundan harç alınmasına yer olmadığına, 3506 sayılı Kanun ile değiştirilen HUMK'un 442/3 hükmü uyarınca takdiren 3.605,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 19.11.2025 tarihinde oy birliğiyle karar verildi.
