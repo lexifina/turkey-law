@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi",
+  "esas_no": "2025/779",
+  "karar_no": "2025/1195",
+  "decision_date": "2025-11-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1178410000",
+  "source_id": "1178410000",
+  "source_sha256": "6b98e3a1029cb6e97844c934f22a7b84be5e13c8302d65aaff105755be0ae606",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1178410000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
