@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2023/16456 E. , 2025/20625 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1265 E., 2022/821 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 21.04.2022 tarihli ve 2021/1265 Esas, 2022/821 Karar sayılı ek kararı ile sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme ilişkin temyiz isteminin reddine karar verildiği, ek kararın sanık müdafiine tebliğ edildiği ve sanık müdafiinin ek kararı temyiz etmediği belirlenerek yapılan incelemede;
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin; sanığın söz konusu eylemi zorunluluk hali içerisinde gerçekleştirdiği, sanığın yargılama sürecindeki tutum ve davranışları dikkate alınmadan hakkında takdirî indirim nedenlerinin uygulanmadığı, sanığın savunmasının SEGBIS sistemi ile alınarak yüz yüze olma ilkesinin ihlâl edildiğine yönelik olduğu belirlenerek yapılan incelemede,
+Sanık hakkında hırsızlık suçundan verilen istinaf başvurusunun esastan reddine dair kararda herhangi bir isabetsizlik bulunmadığı anlaşılmakla, Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz isteminin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Balıkesir 5. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise, Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.11.2025 tarihinde oy birliğiyle karar verildi.
