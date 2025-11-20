@@ -1,0 +1,38 @@
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2025/
+KARAR NO : 2025/
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ : Av.
+DAVALI :
+
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 17/11/2025
+KARAR TARİHİ : 18/11/2025
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 18/11/2025
+
+Mahkememize tevzi edilen dava dilekçesi ve eklerinin mahkememiz esasının yukarıda belirtilen sırasına kaydı yapılmakla, gereği düşünüldü:
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı dava dilekçesiyle, dava konusu olan alacak davası ile ilgili ... 3. Asliye Ticaret Mahkemesi'nin 2025/... Esas sayılı davalar arasında sıkı bir bağlantı bulunduğunu beyan ederek iş bu davanın ... 3. Asliye Ticaret Mahkemesi'nin 2025/... Esas sayılı dosyası ile birleştirilmesini talep etmiştir. ... 3. Asliye Ticaret Mahkemesi'nin 2025/... Esas sayılı dosyasının incelenmesinde mahkememiz dosyası ile aralarında hukuki ve fiili irtibat bulunduğu tespit edilerek mahkememiz dosyasının bu dava dosyası ile birleştirilmesine karar vermek gerekmiştir.
+HÜKÜM:
+1-Mahkememizin 2025/... Esas sayılı dosyasıyla ... 3. Asliye Ticaret Mahkemesi'nin 2025/... Esas sayılı dosyaları arasında hukuki ve fiili irtibat bulunduğu tespit edilerek HMK nun 166. Maddesi uyarınca BİRLEŞTİRİLMESİNE,
+2-Yargılamanın ... 3. Asliye Ticaret Mahkemesi'nin 2025/... Esas sayılı dosyası üzerinden devam etmesine,
+3-Harç, masraf ücreti vekalet tayin ve takdirinin asıl davada nihai kararla değerlendirilmesine,
+4-Birleştime kararının asıl mahkemesine bildirilmesine,
+Dosya üzerinde yapılan inceleme sonunda esas kararla birlikte ... olmak üzere karar verildi. 18/11/2025
+
+Katip
+E-imzalıdır
+
+Hakim
+E-imzalıdır
