@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2025/2417 E. , 2025/11875 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/83 E., 2025/30 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Bozmaya uyulduğu, yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre,
+Mahkemenin, sanıkların atılı suçu işlediklerine dair yeterli delil bulunmadığına ilişkin takdirinde bir isabetsizlik görülmediğinden Cumhuriyet savcısının temyiz sebeplerinin reddiyle, hükümlerin, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.11.2025 tarihinde karar verildi.
