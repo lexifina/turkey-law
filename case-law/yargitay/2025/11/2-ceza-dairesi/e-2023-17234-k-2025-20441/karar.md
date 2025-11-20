@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2023/17234 E. , 2025/20441 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/716 E., 2022/667 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurularının esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanıklar hakkında hırsızlık suçundan kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık ... temyiz isteminin; nerdeyse alt hadden verilen cezanın kabul edilemeyeceğine, cezanın caydırıcılığı olmadığından sanıklar hakkında bozma kararı verilmesi gerektiğine, sanık ... müdafiinin temyiz isteminin; delillerin takdirinde hata edildiğine, lehe hükümlerin uygulanmadığına, kararın bozulması gerekliğine ilişkin olduğu belirlenerek yapılan incelemede;
+I. Sanık ... hakkında hırsızlık suçundan kurulan hüküm yönünden yapılan incelemede
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanığın adlî sicil kaydında yer alan ve tekerrüre esas alınan Turgutlu 4. Asliye Ceza Mahkemesinin 2015/790 Esas, 2016/523 Karar sayılı ilâmının kesinleşme tarihi 29.12.2022 olup, suçun işlendiği tarihten sonra olduğu, suç tarihinden sonra kesinleşen hükümlülüklerin tekerrüre esas alınamayacağı ve sanığa ait adli sicil kaydında tekerrüre esas alınabilecek başka bir sabıkasının olmaması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık ... hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN REDDİ ile HÜKMÜN DÜZELTİLEREK ONANMASINA,
+II. Sanık ... hakkında hırsızlık suçundan kurulan hüküm yönünden yapılan incelemede
+Hükmedilen cezanın miktarı itibari ile sanık ... müdafiinin duruşma talebinin, 1412 sayılı Kanun'un 318. maddesi uyarınca reddine karar verilerek yapılan incelemede,
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun esastan reddine ilişkin karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İzmir 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.11.2025 tarihinde oy birliğiyle karar verildi.
