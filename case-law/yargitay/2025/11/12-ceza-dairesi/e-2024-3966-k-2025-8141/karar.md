@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2024/3966 E. , 2025/8141 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI :2021/552 E., 2021/1092 K.
+SUÇ :Taksirle öldürme
+HÜKÜMLER :Temyiz isteminin reddine dair ek karar, İstinaf başvurusunun esastan reddine dair karar
+TEBLİĞNAME GÖRÜŞÜ : Temyiz istemlerinin esastan reddi ile hükmün onanması
+
+Bursa Bölge Adliye Mahkemesi 10. Ceza Dairesinin 02/06/2021 tarihli sanık ... hakkında verilen istinaf başvurusunun esastan reddine dair kararı ile 01/07/2021 tarihli temyiz isteminin reddine dair ek kararın katılanlar vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise Mernis adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi hâlinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, bu adrese tebliğ yapılması gerekirken, gerekçeli kararın sanık ...'ın, bilinen son adresinden farklı bir adreste tebliğ edilmesi nedeniyle yapılan tebliğ işleminin geçersiz olduğu ayrıca Dairemizin 26.06.2024 tarihli kararından sonra sanıklara çıkarılan tebligatlarda sanıkların kararı temyiz edebileceklerine dair ihtarın yer almadığı anlaşıldığından; gerekçeli kararın sanıklar ..., ... ve ...'a kararı temyiz edebileceklerine dair ihtar yapılmak suretiyle tebliğ edilerek tebliğ - tebellüğ evrakının ve hükmü temyiz etmeleri durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemi hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.11.2025 tarihinde karar verildi.
