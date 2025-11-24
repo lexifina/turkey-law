@@ -1,0 +1,35 @@
+9. Hukuk Dairesi 2025/8182 E. , 2025/9099 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2025/206 E., 2025/322 K.
+
+İlk Derece Mahkemesince bozmaya uyularak verilen karar; davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin davalı Bakanlığa bağlı işyerinde bakım personeli olarak asgari ücretin % fazlası ücretle çalışırken 02.04.2018 tarihinden itibaren asgari ücretin % fazlası ücretle daimi kadroya geçirildiğini, her yıl asgari ücretin belli bir oranda fazlası belirlendikten sonra toplu iş sözleşmesinde yazılı zam oranlarının uygulanması gerektiğini, dava konusu edilen dönemde davalı işverence bu hususlara uygun hareket edilmeyip ücretin eksik ödendiğini, ücretin düşürülmesine ilişkin muvafakat alınmadığını, davacının, işyerinde 24 saat usulü ile aralıksız olarak 1 hafta, sonra 15 gün aralıksız, daha sonra ise 10'ar günlük nöbetler suretiyle çalıştığını, 20.00-06.00 arası yapılan çalışmalar için gece zammı ödeneceğinin toplu iş sözleşmesinde düzenlendiğini, davacının 15... 'ar günlük nöbet dönemlerine denk gelen hafta tatili, ulusal bayram ve genel tatil günlerinde çalıştığını, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ile gece zammı alacaklarının 02.04.2018 tarihinden, diğer alacakların ise 01.01.2019 tarihinden itibaren hesaplanmasını talep ettiklerini ileri sürerek fazla çalışma, hafta tatili, ulusal bayram ve genel tatil, gece zammı ücreti ile ücret, ilave tediye ve ikramiye fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davacının ücretinin sürekli işçi kadrosuna geçirildikten sonra da ilgili düzenlemeler uyarınca eksiksiz ödendiğini, davacının ücret farkı ile buna bağlı ilave tediye ve ikramiye alacakları ile fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti ile gece çalışması ücreti alacaklarının bulunmadığını savunarak davanın reddini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 20.06.2023 tarihli kararı ile; kadroya geçiş aşamasında taraflar arasında imzalanan belirsiz süreli iş sözleşmesinde ücret ve ödeme şekline ilişkin düzenlemede davacının ücreti asgari ücretin belli bir oranı seviyesinde tespit edilmediğinden davacının ücret farkı, ikramiye ve ilave tediye fark alacağı taleplerinin reddi gerektiği; davalı tarafça puantaj kayıtları ve ücret bordrolarının dosyaya sunulduğu, hükme esas alınan bilirkişi raporunda davacının karşılığı ödenmeyen dava konusu alacaklarının tespit edildiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin 20.06.2023 tarihli kararına karşı süresi içinde taraf vekillerince istinaf başvurusunda bulunulması üzerine ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 23.10.2024 tarihli kararı ile; davacının kadroya alınması ile birlikte işverenle imzalanan iş sözleşmesinde asgari ücretin belli bir oranı seviyesinde ücret ödeneceği öngörülmediğinden fark ücret, ilave tediye, ikramiye taleplerinin reddinin yerinde olduğu, davacının kabule konu ücret alacakları, puantaj kaydı, bordro ve sair işyeri kayıtlarına göre doğru olarak tespit edildiğinden davacının istinaf isteminin isabetsiz olduğu, dosyada kabule konu miktar dikkate alındığında davalının istinaf talebinin miktardan reddi gerektiği gerekçesiyle davalı vekilinin istinaf başvurusunun miktardan reddine, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+Bölge Adliye Mahkemesinin 23.10.2024 tarihli kararının süresi içinde davacı vekili tarafından temyiz edilmesi üzerine Dairece, 15.01.2021 imza tarihli ve 01.11.2019-31.10.2021 yürürlük süreli davacının yararlandığı ... Sendikası ile davalı arasında imzalanan toplu iş sözleşmesinde hafta tatil günlerinde çalışan işçiye toplam üç yevmiye ödeneceğinin düzenlendiği, bir yevmiyenin maktu ücret içerisinde ödendiği anlaşıldığından çalışılan her bir hafta tatili günü için ilave iki yevmiye ücret üzerinden hesap yapılması gerekirken tek yevmiye üzerinden hesaplama yapılmasının hatalı olduğu, 15.01.2021 imza tarihli ve 01.11.2019-31.10.2021 yürürlük süreli toplu iş sözleşmesinin 19. maddesinde, hafta tatili günlerinde çalıştırılan işçilere o gün için imza tarihinden (15.01.2021) itibaren uygulanmak üzere toplam 3 (üç) günlük ücret ödeneceğinin kararlaştırıldığı, buna göre 01.12.20 20... .01.2021 arasındaki dönem bakımından hafta tatili ücreti hakkında 4857 sayılı İş Kanunu hükümlerine göre sonuca gidilmesi, 15.01.2021 tarihinden itibaren ise 15.01.2021 imza tarihli ve 01.11.2019-31.10.2021 yürürlük süreli toplu iş sözleşmesinin 19. maddesi hükümleri doğrultusunda hesaplama yapılması gerektiği gerekçesiyle İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ortadan kaldırılmasına, İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+İlk Derece Mahkemesinin ilâm başlığında tarih ve sayısı belirtilen kararı ile; bozmaya uyularak yapılan yargılamada, bozma doğrultusunda hesaplama yapılan bilirkişi raporu hükme esas alınarak ve davacının talebiyle bağlı kalınarak davanın kısmen kabulüne karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde;
+1. Davacının dayanışma aidatı ile toplu iş sözleşmesi hükümlerinden faydalanıp faydalanmadığı noktasında gerekli incelemenin yapılmadığını,
+2. Davalının eksik bilgi ve belge sunması nedeniyle hesaplamaların eksik yapıldığını,
+3. Davacının ücret alacaklarının ödenmediğini veya eksik ödendiğini,
+4. Ödemelerin sadece ödemenin yapıldığı o ayın alacağından mahsubu gerektiğini,
+5. Gece 7.5 saati aşan çalışmaların fazla çalışma hesabına dahil edilmesi gerektiğini, hesap dönemlerinin eksik olduğunu ileri sürmüştür.
+B. Değerlendirme ve Gerekçe
+Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık, 696 sayılı Kanun Hükmünde Kararname kapsamında sürekli işçi kadrosuna geçirilen davacının hafta tatili ücretinin hesaplanması hususunda uyuşmazlık bulunmaktadır.
+Temyiz olunan nihai kararların bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen İlk Derece Mahkemesi kararının bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VII. KARAR
+Açıklanan sebeple;
+Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+24.11.2025 tarihinde oy birliğiyle karar verildi.
