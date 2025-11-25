@@ -1,0 +1,32 @@
+10. Hukuk Dairesi 2025/5472 E. , 2025/16031 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2024/84 E., 2024/186 K.
+
+İlk Derece Mahkemesi kararı, davalı Kurum vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda; temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi ... tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I.DAVA
+Davacı vekili dava dilekçesinde özetle; davacı şirketin 6111 sayılı Kanun ile 4447 sayılı İşsizlik Sigortası Kanunu'na eklenen Geçici 10. madde ve Sosyal Sigorta İşlemleri Yönetmeliği md. 103/4.f hükümlerine dayanak geçmiş dönemlere ilişkin olarak sigorta prim teşvikinden yararlanmaya yönelik yaptığı başvurunun davalı Kurum tarafından zımmen reddedildiği iddiasıyla davalı T.C. Sosyal Güvenlik Kurumunun davacı şirketin 28.06.2016 tarih ve ... sayılı başvurusuna istinaden vermiş olduğu zımmi ret kararının iptaline, şirketin 61111 sayılı Kanun'la 4447 sayılı Kanun'a eklenen Geçici 10. maddesindeki sigorta prim teşvikinden yararlanmaya yönelik 28.06.2016 tarihli başvurusunun hukuka uygun olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+II.CEVAP
+Davalı Kurum vekili cevap dilekçesinde özetle; kendilerine husumet yöneltilemeyeceği, genelge gereği talebin kabul edilemeyeceği, Kurum işlemlerinin yerinde olduğu savunmasıyla davanın reddine karar verilmesini talep etmiştir.
+III.İLK DERECE MAHKEMESİ İLK KARARI
+İlk Derece Mahkemesi tarafından 19.12.2017 tarihli ve 2016/981 Esas, 2017/519 Karar sayılı kararla gerek 5510 sayılı Kanun'da gerekse 4447 sayılı Kanun'da herhangi bir yasal engel bulunmazken, bu kanunların, sosyal sigorta hükümleri ile getirilen hak ve yükümlülükleri ve sosyal sigorta işlemlerine ilişkin usul ve esasları düzenlemek amacıyla çıkarılan Sosyal Sigorta İşlem Yönetmeliğinin 103/4 maddesinde Kuruma belge türü veya kanun numarası hatalı seçilerek verilmiş olan aylık prim ve hizmet belgelerine ilişkin düzeltme amaçlı olarak yasal süresi dışında verilen aylık prim ve hizmet belgelerinin ayrıca incelemeye gerek kalmaksızın işleme alınacağı düzenlenmekle geriye dönük olarak işverene sağlanan teşvikten yararlanma hakkı sağlanmışken Kurumun, yasalar tarafından verilen hakları sınırlama sonucunu doğuracak şekilde söz konusu 2015/10 sayılı genelgeye dayanılarak davacının başvurusunu işleme almaması yönündeki işleminin hukuka aykırı olduğu gerekçesiyle davanın kabulü ile davalı Kurumun, davacının 28.06.2016 tarih ve ... kayıt sayılı başvurusunun reddine ilişkin işlemin iptali ile davacının 2014/03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 2015/01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11 aylarına ait iptal ve asıl aylık prim ve hizmet belgeleriyle 6111 sayılı Kanun ile 4447 sayılı Kanun'a eklenen Geçici 10. maddesindeki sigorta teşvik priminden yararlanmaya ilişkin başvurusunu işleme alınması gerektiğinin tespitine karar verilmiştir.
+IV.İSTİNAF
+İlk Derece Mahkemesinin 19.12.2017 tarihli ve 2016/981 Esas, 2017/519 Karar sayılı kararına karşı süresi içinde davalı Kurum vekili tarafından istinaf başvurusunda bulunulması üzerine ... Bölge Adliye Mahkemesi 33. Hukuk Dairesinin 20.04.2022 tarihli ve 2020/834 Esas, 2022/819 Karar sayılı kararı ile istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V.BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+1. Bölge Adliye Mahkemesinin 20.04.2022 tarihli ve 2020/834 Esas, 2022/819 Karar sayılı kararına karşı süresi içinde davalı Kurum vekili temyiz isteminde bulunmuş ve Dairemizce 21.11.2023 tarihli ve 2023/11013 Esas, 2023/11617 Karar sayılı ilamla aşağıdaki gerekçeyle Bölge Adliye Mahkemesi kararı ortadan kaldırılarak İlk Derece Mahkemesi kararı bozulmuştur:
+"...1.Dava açıldıktan sonra meydana gelen bir olay nedeniyle dava konusunun ortadan kalkması; eş söyleyişle tarafların, davanın esası hakkında karar verilmesinde hukuki yararının kalmaması halinde, bu olayın hükümde göz önüne alınması ve Mahkemenin, davanın konusuz kalması nedeniyle esas hakkında karar verilmesine yer olmadığına karar verilmesi gerekir. Dava tüm tarafları bakımından konusuz kalmadıkça inceleme yapılması ve uyuşmazlığın sonuçlandırılması gerekir.
+2.Eldeki davada, Dairemiz geri çevirme kararı ile davacı şirketin davalı Kurumdan ek 17 nci maddenin ikinci fıkrası kapsamında başvurusunun varlığı sorulmuş ve davalı Kurum'un cevabi yazısında davacı şirketin ek 17. Maddesinin ikinci fıkrası kapsamında 26.05.2018 tarihinde başvuruda bulunduğu ve davacının davaya konu ettiği tüm dönemler bakımından 4447 sayılı Kanun'un geçici 10 uncu maddesinden faydalandırılmaya dair kuruma verdiği belgelerin işleme alındığı hususu ile birlikte davacının 23.05.2019 tarihli mahsuplaşma talebine göre mahsup işlemlerinin de gerçekleştirilmiş olduğunun belirtilmesi karşısında, davacı şirketin açtığı bu dava ile 4447 sayılı Kanun'un geçici 10 uncu maddesi hükümlerinden faydalandırılmaya yönelik olarak kuruma verilen belgelerin işleme alınmasını talep ettiğine göre, dava konusu istem bakımından davanın konusuz kalıp kalmadığı hususunun değerlendirilmesi ile sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar tesisi usul ve yasaya aykırı olup, bozma nedenidir..."
+2.İlk Derece Mahkemesi tarafından bozma ilamına uyularak yukarıda tarih ve sayısı belirtilen kararı ile konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
+VI.TEMYİZ
+A. Temyiz Sebepleri
+Davalı Kurum vekili temyiz dilekçesinde özetle; Kurum işlemlerinin yerinde olduğu ve davaya Kurumun neden olmadığı iddiasıyla temyiz isteminde bulunmuştur.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, prim teşvik hükümlerinden yararlandırılması gerektiğinin tespitine ilişkindir.
+1.Temyiz olunan nihai kararlarının bozulması 6100 sayılı Kanun'un 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+2. Temyizen incelenen kararın, bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VII. KARAR
+Açıklanan sebeplerle;
+Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+25.11.2025 tarihinde oy birliğiyle karar verildi.
