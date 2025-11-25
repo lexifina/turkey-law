@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2025/3506 E. , 2025/21037 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2024/160 E., 2024/33 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Korkuteli 2. Asliye Ceza Mahkemesinin, 10.10.2024 tarihli ve 2024/160 Esas, 2024/33 Karar sayılı kararının sanık ve müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+Korkuteli 2. Asliye Ceza Mahkemesinin, 10.10.2024 tarihli ve 2024/160 Esas, 2024/33 Karar sayılı kararında yalnızca “5271 sayılı Ceza Muhakemesi Kanunu’nun 291. maddesinde belirtilen 15 günlük temyiz süresine” ilişkin ihtarın bulunduğu, Yargıtay Ceza Genel Kurulunun 17.03.2021 tarihli ve 2019/9.MD-495 Esas, 2021/116 Karar sayılı kararında belirtildiği üzere 5271 sayılı Kanun’un 294. maddesine uygun şekilde gerekçeli temyiz başvurusunda bulunulması gerektiğine dair herhangi bir ihtarın bulunmadığı anlaşılmakla, Korkuteli 2. Asliye Ceza Mahkemesi tarafından sanığa "gerekçeli kararın tebliğinden itibaren 5271 sayılı Kanun'un 291/1. maddesinde belirtilen iki haftalık yasal sürede gerekçeli temyiz dilekçesinin sunulması, aksi takdirde temyiz isteminin reddolunacağı" ihtarını içeren gerekçeli karar tebliğinin yapılması, süresi içerisinde hükmü gerekçeli olarak temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek olan ek Tebliğname ile birlikte, temyiz isteminde bulunulmaması hâlinde ise mevcut haliyle incelenmek üzere yeniden Dairemize gönderilmek kaydıyla, dava dosyasının Korkuteli 2. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2025 tarihinde oy birliğiyle karar verildi.
