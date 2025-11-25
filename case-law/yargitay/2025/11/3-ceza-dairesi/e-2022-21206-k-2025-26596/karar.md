@@ -1,0 +1,28 @@
+3. Ceza Dairesi 2022/21206 E. , 2025/26596 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1331 E., 2020/778 K.
+İLK DERECE MAHKEMESİ : Tokat 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/354 E., 2019/628 K.
+SUÇ : Silahlı terör örgütüne üye olmak
+HÜKÜM : TCK’nın 314/2, 3713 sayılı Kanun’un 5/1, TCK’nın 221/4,
+221/5, 53/1, 58/9, 62... . maddeleri uyarınca ilk derece
+mahkemesince verilen mahkûmiyet kararına ilişkin istinaf
+başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü:
+Sanık müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı CMK'nın 299/1. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usûli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün tebliğnameye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Tokat 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2025 tarihinde oy çokluğuyla karar verildi.
+
+MUHALEFET ŞERHİ
+
+1. Anayasa'nın 138. maddesinin birinci fıkrası hükmü, 5237 sayılı Kanun’un 61. maddesinin birinci fıkrasında düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanun'un 3. maddesinin birinci fıkrası uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun bir ceza tayini gerekirken temel cezanın belirlenmesinde suçun unsurlarının teşdit sebebi olarak nazara alınamayacağı da gözetilmeden sanığın sohbet düzenlemek ve sohbetlere katılmaktan ibaret eylemleri dolayısıyla 5237 sayılı Kanun’un 61. maddesinin üçüncü fıkrasına aykırı olarak alt sınırdan uzaklaşılmak suretiyle hüküm kurulması,
+2. Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu kanun dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır. 5237 sayılı Kanun'un 221. maddesinin dördüncü fıkrasının ikinci cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/14 26... /12 92... .10.2015 tarih, 2015/1565-3464 K.).
+5237 sayılı Kanun'un 221. maddesinin dördüncü fıkrasının ikinci cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında etkin pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında, somut olay değerlendirildiğinde;
+ByLock kullanıcısı olmayan ve kod adı bulunmayan sanığın sohbet düzenlemek ve sohbetlere katılmaktan ibaret eylemlerinin sanığın kendi beyanından anlaşılması karşısında; silahlı terör örgütüne üye olduğu ve 5237 sayılı Kanun'un 221. maddesinin dördüncü fıkrasının ikinci cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanığın incelenen dosya kapsamı ve delillere göre, örgütte kaldığı süre ve konum itibarıyla, örgütün yapısı, örgütsel faaliyetleri ve örgüt mensupları ile ilgili verdiği bilgilerin faydalılık derecesi de gözetilerek, 5237 sayılı Kanun'un 314. maddesinin ikinci fıkrası, 3713 sayılı Kanun'un 5. maddesinin birinci fıkrası uyarınca verilen cezada üçte birden dörtte üçe kadar indirim öngören 5237 sayılı Kanun'un 221. maddesinin dördüncü fıkrasının ikinci cümlesi gereğince üst hadden indirim yapılması gerekirken fazla cezaya hükmedilmesi bozmayı gerektirdiği halde mahkemece verilen mahkumiyet hükmünün onanması yönündeki sayın çoğunluğun görüşüne katılmıyorum.
