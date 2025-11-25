@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2024/6441 E. , 2025/16034 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2023/338 E., 2024/89 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede;
+Davacının, ... sicil numaralı iş yeri ile ilgili olarak davalı Kuruma 5510 sayılı Kanun'un Ek 17. maddesinin ikinci fıkrası uyarınca başvurusu kapsamında;
+Davalı Kurumca başvurunun işleme alınıp alınmadığı ve alınmış ise davacının talebine konu ... ila 12. aylar arası, ... ila 12 aylar arası, 20 15... ve 5. ay bakımından yapılan başvuruların tamamının işleme alınıp alınmadığı;
+Davacı lehine oluşan primler nedeniyle Ek 17. maddenin üçüncü fıkrası hükümlerine göre mahsuplaşma işlemi yapılıp yapılmadığı, davacı şirketin mahsuplaşmaya ilişkin istem ve başvurusuna ilişkin belgeler ile birlikte işlem sonucunun davalı Kurumdan sorulması ile alınacak ayrıntılı ve açıklamalı cevabi yazının dosyaya eklenmesi gerektiği anlaşılmaktadır.
+Bu itibarla sözü geçen eksiklik giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+KARAR
+Açıklanan sebeple;
+Belirtilen işlemin yerine getirilmesi için dosyanın hükmü veren İlk Derece Mahkemesine GERİ ÇEVRİLMESİNE,
+25.11.2025 tarihinde oy birliğiyle karar verildi.
