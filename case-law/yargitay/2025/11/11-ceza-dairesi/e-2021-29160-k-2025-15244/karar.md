@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2021/29160 E. , 2025/15244 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/30 Esas, 2015/268 Karar
+SUÇ : Dini inanç ve duyguların istismar edilmesi suretiyle dolandırıcılık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteklerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+Sanık ... yönünden tekerrüre esas alınan ilamda sanık hakkında 5237 sayılı Kanun'un 58 inci maddesinin uygulanmış olması karşısında, sanığın ikinci kez mükerrir olması nedeniyle 5275 sayılı Kanun'un 108 inci maddesinin üçüncü fıkrasında belirlenen ikinci defa tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi; yine ayrıntıları Yargıtay Ceza Genel Kurulunun, 18.06.2013 tarihli ve 2013/8 Esas, 151/304 Karar sayılı kararında açıklandığı üzere birden fazla tekerrüre esas alınabilecek hükümlülüğü bulunan sanık hakkında tekerrür hükümleri uygulanırken en ağır cezayı içeren ilâmın tekerrüre esas alınması gerekirken sanık ... yönünden adli sicil kaydında yer alan ve daha ağır cezayı içeren Sincan 1. Asliye Ceza Mahkemesinin 2008/747 Esas, 2009/4 Karar sayılı kararı ile sayılı ilâmı yerine daha az cezayı içeren İstanbul 9. Asliye Ceza Mahkemesinin 2007/276 Esas, 2008/990 Karar sayılı ilâmının tekerrüre esas alınması Cumhuriyet savcısının temyizinin lehe olduğu gözetildiğinde aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+Kasıtlı suçtan hapis cezasına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı Kanun'un 53 üncü maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde, yürürlüğe giren 7242 sayılı Kanun’un 10 uncu maddesi ile 5237 sayılı Kanun'un 53 üncü maddesinin üçüncü fıkrasının birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların eleştiriler dışında doğru biçimde belirlendiği anlaşılmakla, Cumhuriyet savcısı ile sanık ...'un temyiz nedenleri yerinde görülmediğinden hükümlerin, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,26.11.2025 tarihinde karar verildi.
