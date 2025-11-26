@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2023/18235 E. , 2025/20992 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1598 E., 2022/1625 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I) Sanık hakkında iş yeri dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde
+Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesinin 26.05.2022 tarihli ve 2022/1598 Esas, 2022/1625 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesinde yer verilen; “İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçların, 5271 sayılı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık müdafiinin temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II) Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin, erteleme kararının koşullarının bulunduğuna ve 5237 sayılı Türk Ceza Kanun'nun 168/1.maddesinin uygulanması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz sebepleri reddedilmiştir. Ancak;
+Katılanın, 05.11.2020 tarihli ilk duruşmada, sanığın ailesi tarafından 14.000,00TL'lik zararının 7.000,00TL'lik kısmının karşılandığını beyan ettiğinin anlaşılması karşısında, kısmi iadenin hangi aşamada gerçekleştiği ve gerçekleşen kısmi iade nedeniyle etkin pişmanlık hükümlerinin uygulanmasına rızasının bulunup bulunmadığının katılana sorularak sonucuna göre 5237 sayılı Türk Ceza Kanunu'nun 168/1 veya 168/2. maddesinin uygulanma koşullarının değerlendirilmesi gerekirken bu yönden araştırma yapılmadan eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan sebeple 5271 sayılı Kanun'un 302/2. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, dava dosyasının 5271 sayılı Kanun’un 304/1. maddesi uyarınca Elazığ 4. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Diyarbakır Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.11.2025 tarihinde oy birliğiyle karar verildi.
