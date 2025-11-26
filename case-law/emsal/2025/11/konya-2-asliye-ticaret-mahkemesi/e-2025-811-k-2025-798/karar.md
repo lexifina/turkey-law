@@ -1,0 +1,37 @@
+T.C. KONYA . ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KONYA TÜRK MİLLETİ ADINA
+. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO:
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ :
+DAVALI :
+DAVA : 3. Şahıs Tarafından Açılan Menfi Tespit
+DAVA TARİHİ :
+KARAR TARİHİ :
+KARAR YAZMA TARİHİ :
+Mahkememizde görülmekte olan 3. Şahıs Tarafından Açılan Menfi Tespit davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin mahkememize sunmuş olduğu dava dilekçesinde özetle; Müvekkili şirket, Konya . İcra Dairesi’nin ... E. sayılı dosyasında, borçlu ...’un işvereni olduğu varsayılarak UYAP üzerinden hatalı şekilde “üçüncü kişi işveren” olarak kaydedilmiş ve müvekkili şirket adına banka hesaplarına, taşınır ve taşınmaz mallarına haciz uygulandığını, icra dosyasına gönderilen SGK kayıtlarının incelenmesinden borçlu ...’un çalıştığı gerçek işyerinin vergi numarasının ... olduğu, müvekkili şirketin ise ... vergi numarası ile Şanlıurfa’da faaliyet gösterdiği açıkça anlaşıldığını, SGK Hizmet Dökümü incelendiğinde, borçlunun belirli dönemlerde ... Ticaret Limited Şirketi isim benzerliğine sahip başka bir şirkette çalıştığı görüldüğünü, davacı şirket ile asıl borçlu şirket tamamen farklı tüzel kişilikler olduğunu, davacı şirketin vergi kimlik numarası: ..., asıl borçlu şirketin vergi kimlik numarası: ..., farklı Mersis numaraları, farklı ortaklar, farklı adresler mevcut olduğunu, müvekkili şirket ile borçlu arasında hiçbir iş ilişkisi bulunmadığından maaş haczi müzekkeresi ve diğer tüm haciz işlemleri hukuka aykırı olduğunu, alacaklının kötü niyeti nedeniyle müvekkili şirketin Banka hesaplarının hacizi, Taşınır ve taşınmaz mallarına haciz şerhi, Ticari faaliyetinin aksaması, İtibar kaybı şeklinde menfi ve munzam zararları oluştuğunu, bu nedenlerle müvekkili ... Ticaret Ltd. Şti.’nin borçlu olmadığının tespitini, Konya . İcra Dairesi’nin ... E. sayılı dosyasında müvekkili şirket adına uygulanan tüm hacizlerin fekki için ilgili kurumlara müzekkere yazılmasını, davalı alacaklının kusurlu ve özensiz işlemleri nedeniyle müvekkili lehine %20’den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesini, davanın devamı süresince ihtiyati tedbiren hacizlerin durdurulmasına karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+I.DAVANIN NİTELENDİRİLMESİ
+Taraflar arasında görülmekte olan davanın; Davacı tarafından dava dışı ... hakkında başlatılan T.C. Konya . İcra Dairesinin ... Esas sayılı icra dosyasında 2004 Sayılı Kanunun 89/3 maddesi gereğince borçlu olarak kaydedilen davacının borçlu olmadığının tespiti talepli menfi tespit davası olduğu anlaşılmıştır.
+II.DEĞERLENDİRME VE NETİCE
+Her ne kadar eldeki davanın ticari dava olduğu kanaatiyle Mahkememizin görevli olduğu düşünülerek dava açılmış ise de Bölge Adliye Mahkemeleri Arasındaki Uyuşmazlığın Giderilmesine Dair T.C. Yargıtay . Hukuk Dairesinin 06/11/2023 Tarih ve ... Esas-... Karar sayılı ilamında;
+"2004 sayılı Kanun'un 89 uncu maddesinin üçüncü fıkrasına istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasında görevli mahkemenin; davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle Asliye Hukuk Mahkemesi olduğuna, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığına, yukarıda belirtilen Bölge Adliye Mahkemeleri arasındaki uyuşmazlığın bu şekilde giderilmesine, 06.11.2023 tarihinde 5235 sayılı Kanun’un 35 inci maddesinin dördüncü fıkrası gereğince oybirliğiyle kesin olarak karar verildi." denilmiştir.
+Yukarıda yapılan açıklamalar, amir kanun hükümleri, emsal mahiyetteki Yüksek Mahkeme ilamı ve somut olayımız bir bütün olarak değerlendirildiğinde; Eldeki davanın 2004 Sayılı Kanunun 89/3. Maddesi gereğince açılan menfi tespit davası olduğu, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığına, davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle eldeki davanın TİCARİ DAVA NİTELİĞİNDE OLMADIĞI anlaşılmakla davanın 6100 sayılı HMK m. 114/1-c maddesi gereğince mahkememizin görevli olmadığı anlaşıldığından dava şartı yokluğundan usulden reddine, davaya bakmakla görevli Mahkemenin T.C. Konya Nöbetçi Asliye Hukuk Mahkemesi olduğunun tespitine karar verilerek Mahkememizde oluşan vicdani kanaatin tezahürü olarak aşağıdaki hüküm tesis edilmiştir.
+TÜRK MİLLETİ ADINA
+HÜKÜM: Gerekçesi yukarıda izah edildiği üzere;
+1-Davanın 6100 sayılı HMK m. 114/1-c maddesi gereğince mahkememizin görevli olmadığı anlaşıldığından dava şartı yokluğundan USULDEN REDDİNE, davaya bakmakla görevli Mahkemenin T.C. KONYA NÖBETÇİ ASLİYE HUKUK MAHKEMESİ OLDUĞUNUN TESPİTİNE,
+2-Görevsizlik Kararımız Kesinleştiğinde ve Mahkememizin görevsiz olduğu yönünde hüküm kurulması durumunda; 6100 Sayılı Kanunun 20/1. Maddesi gereğince iki haftalık yasal süre içerisinde Mahkememize başvurularak dava dosyasının görevli mahkemeye gönderilmesini talepte bulunulması halinde DOSYANIN GÖREVLİ T.C. KONYA NÖBETÇİ ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE, aksi takdirde dava açılmamış sayılacağının ve bu konuda resen karar verileceğinin İHTARINA,
+3-6100 Sayılı Kanunun 331/2. Maddesi gereğince yargılama giderlerinin GÖREVLİ VE YETKİLİ MAHKEMECE DEĞERLENDİRİLMESİNE,
+4-Eldeki davanın basit yargılama usulüne tabi olması karşısında T.C. Ankara Bölge Adliye Mahkemesi . Hukuk Dairesinin 05/02/2025 Tarih ve ... Esas-... Karar sayılı ilamı da emsal alınarak 6100 Sayılı Kanunun 321/2. Maddesinde yer alan amir kanun hükmü gereğince gerekçeli kararın yazımı sonrasında TALEBE GEREK OLMAKSIZIN var ise dosya içerisinde yer alan masraftan karşılanmak suretiyle TEBLİĞE ÇIKARILMASINA,
+5-6100 Sayılı HMK'nın 323–333. maddeleri gereğince hükmün verilmesinden kesinleşmesine kadar olan dönemde davacının sorumlu olduğu yargılama giderleri de ödendikten sonra var ise karar kesinleştiğinde; Kullanılamayan ve bakiye kalan gider avansının Hukuk Muhakemeleri Kanunun Gider Avansı Tarifesinin 5. Maddesi gereğince hükmün kesinleşmesinden sonra talep eden tarafından hesap numarası bildirilmiş ise iade elektronik ortamda hesaba aktarmak suretiyle, talep eden tarafından hesap numarası bildirilmemiş ise masrafı avanstan karşılanmak suretiyle PTT merkez ve işyerleri vasıtasıyla adreste ödemeli olarak İADESİNE,
+DAİR; Dosya üzerinden yapılan inceleme neticesinde tarafların yokluğunda, kararın vekille temsil edilmeyen taraflar açısından kendilerine, vekille temsil edilen taraflar açısından ise 7201 Sayılı Kanununun 11. Maddesi gereğince taraf vekillerine tebliğinden itibaren 2 haftalık yasal süre içerisinde 04/06/2025 Tarih ve 7550 Sayılı Kanunun 20. Maddesi ile 6100 Sayılı Kanunun Ek-1 Maddesinin 2. Fıkrasına eklenen amir kanun hükmü gereğince DAVA TARİHİ İTİBARİYLE tayin olunan parasal sınırlar nazara alınarak T.C. KONYA BÖLGE ADLİYE MAHKEMESİ 7. HUKUK DAİRESİ NEZDİNDE İSTİNAF KANUN YOLUNA müracaat etme hakları açık olmak üzere Türk Milleti adına verilen karar duruşma tutanağına geçirilerek açıkça okunup usulen anlatıldı.26/11/2025
+
+Katip Hakim
