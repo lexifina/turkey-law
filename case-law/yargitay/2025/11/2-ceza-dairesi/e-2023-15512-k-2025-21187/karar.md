@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/15512 E. , 2025/21187 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/203 E., 2022/292 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanıklar müdafiinin temyiz isteminin; suçun niteliğinin tayininde ve kanıtların takdirinde yanılgıya düşüldüğüne, hırsızlık suçunun oluşmadığına, kanıtların mahkûmiyet kararı verilmesine elverişli olmadığına ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+İştirak hâlinde her bir sanığın sebebiyet verdiği yargılama giderlerinin ayrı ayrı, ortak yargılama giderlerinden ise paylarına düşen oranda sorumlu tutulmaları gerekirken yargılama giderlerinin eşit oranda alınmasına hükmedilmesi suretiyle 5271 sayılı Kanun'un 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi uyarınca Tebliğname'ye uygun olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303/1-h maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından yargılama giderine ilişkin bölümün çıkarılarak yerine, “toplam 70,00 TL yargılama gideri yönünden, sarfına neden oldukları yargılama giderinin ayrı ayrı, birlikte sarfına neden oldukları yargılama giderinin ise eşit olarak sanıklara yükletilmesine” karar verilmek suretiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKÜMLERİN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Çayeli Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.11.2025 tarihinde oy birliğiyle karar verildi.
