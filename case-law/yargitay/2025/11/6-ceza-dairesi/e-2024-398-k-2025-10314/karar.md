@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2024/398 E. , 2025/10314 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2023/2977 E., 2023/2639 K.
+SUÇ: Nitelikli yağma
+HÜKÜM: İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 20.10.2023 tarihli ve 2023/2977 Esas, 2023/2639 Karar sayılı kararının, katılan Aile ve Sosyal Hizmetler Bakanlığı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Bölge Adliye Mahkemesince verilen gerekçeli kararın, karar tarihinde cezaevinde bulunan sanığa tebliğ edilmediği, her ne kadar 7201 sayılı Tebligat Kanunu'nun 11 inci maddesi uyarınca vekil ile takip edilen işlerde tebligatların vekile yapılması gerektiği gözetilerek sanık müdafiine gerekçeli karar tebliğ edilmiş ise de; Yargıtay Ceza Genel Kurulu'nun 17.05.2023 tarihli ve 2023/11-49 Esas, 2023/277 Karar sayılı kararında "... kural olarak müdafii ile takip edilen işlerde kanun yollarına başvuruda bulunmak müdafiinin görevi kapsamında olduğu tartışmasız ise de; sadece müdafie tebliğ veya tefhim edilen hükümlere karşı süresi içinde temyiz kanun yoluna başvurmaması nedeniyle oluşan hukuki sonuçlardan, kendisine yapılan tebligata kadar hakkındaki mahkûmiyet hükümlerinden haberdar olmayan sanığın Ceza Muhakemesi Kanunu'nun 40/2 nci maddesi gereğince kusursuz sayılacağı, müdafinin süresi içinde temyiz yoluna başvurmaması nedeniyle hak kaybına uğraması, hak arama hürriyeti ve adil yargılanma ilkesi çerçevesinde etkin bir şekilde temyiz kanun yoluna başvurma hakkı ile bağdaşmayacağı da dikkate alındığında; ... Karar sayılı istinaf başvurusunun esastan reddi kararının, kamu davasının asli bir süjesi ve tarafı, diğer bir anlatımla cezanın sorumlusu olan sanığa, ayrıca tebliğ edilmesi gerektiğinin... ;" şeklinde yer alan kabul dikkate alındığında; sanığa gerekçeli kararın usulüne uygun şekilde tebliği ile tebliğ tebellüğ evrakının ve dilekçe sunması halinde temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek tebliğname düzenlenmesinden sonra dosyanın Dairemize gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+27.11.2025 tarihinde oy birliğiyle karar verildi.
