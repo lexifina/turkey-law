@@ -1,0 +1,33 @@
+9. Hukuk Dairesi 2025/8476 E. , 2025/9310 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 48. Hukuk Dairesi
+SAYISI : 2025/1612 E., 2025/1720 K.
+İLK DERECE MAHKEMESİ : İstanbul Anadolu 45. İş Mahkemesi
+SAYISI : 2024/507 E., 2025/125 K.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, ... Sendikası üyesi olup, Sendikanın tarafı olduğu toplu iş sözleşmelerinden yararlandığını, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini ancak davalı tarafından eksik ödeme yapıldığını ileri sürerek ödenmeyen 26.03.2020-31.12.2022 dönemi fark ücret ile 01.01.2019- 31.12.2022 dönemi fark ilave tediye, fark ikramiye, hizmet zammı ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, 696 sayılı KHK kapsamında kadroya geçiş sonrası işçi ücretlerinin Yüksek Hakem Kurulu tarafından düzenlenen toplu iş sözleşmesi dikkate alınarak belirlendiğini, davacının bir yandan bireysel iş sözleşmesindeki günlük brüt ücretin esas alınmasını bir yandan da toplu iş sözleşmesi ile öngörülen ücret kriterlerinin uygulanmasını istemesinin mümkün olmadığını, bu durumda işçilere hem asgari ücrete yapılan zammın hem de toplu iş sözleşmesinden kaynaklı zammın yapılması gibi (çifte zam) bir durum oluşacağını ve ücretlerin fahiş bir hâl alacağını,iddia edilenin aksine davacının ücretinin 2019 yılı asgari ücret seviyesine çekilerek bu ücrete %4 oranında ücret zammı uygulanmadığını, ücret bordrolarından anlaşılacağı üzere davacının 2018 yılı ücreti korunarak bu ücret üzerine %4 oranında ücret zammı yapıldığını, davacının ücretinin düşürülmesi gibi bir uygulama söz konusu olmadığından dava konusu alacaklara hak kazanamayacağını, talep edilen faiz oranı ile faiz başlangıç tarihlerinin de hatalı olduğunu savunarak davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; davacı ile; davalı İdare arasında imzalanan belirsiz süreli iş sözleşmesinde davacının ücretinin her ay asgari ücretin belirli bir oran fazlası olacağına dair açık düzenleme olduğundan hareketle belirsiz süreli iş sözleşmesinin ve Yüksek Hakem Kurulu tarafından karara bağlanan toplu iş sözleşmesinin ilgili hükümleri uyarınca, bilirkişi raporunda yapılan hesap tablosu baz alınarak, davalının ıslaha karşı zamanaşımı def’inde bulunduğu ve davacının talebinin net tutarlar üzerinden hüküm kurulması yönünde olduğu dikkate alınmak suretiyle resen yapılan hesaplama doğrultusunda hizmet zammı fark alacağı talebi reddedilmek suretiyle, ücret, ikramiye, ilave tediye ile ulusal bayram ve genel tatil ücreti fark alacakları yönünden davanın kısmen kabulüne karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; taraflar arasında imzalanmış belirsiz süreli iş sözleşmesinin ve uygulanan toplu iş sözleşmesinin ilgili hükümleri dikkate alındığında incelenen İlk Derece Mahkemesi kararının usul ve esas bakımından hukuka uygun olduğu gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde;
+1. Davacı işçinin sürekli işçi kadrosuna geçişinde yapılan belirsiz süreli iş sözleşmesi ile aylık ücretinin asgari ücret ile ilişiğinin kesilmiş olduğunu, dolayısıyla hizmet alım sözleşmeleri kapsamında alt işveren işçisi olarak çalıştığı dönemde uygulanan asgari ücretin yüzdelik fazlası oranın kıyas yoluyla toplu sözleşme hükümlerinin yanında kullanılmasının mümkün olmadığını,
+2. Davacı gibi sürekli işçi kadrosuna geçen işçilerin ücret ile diğer mali ve sosyal haklarının Yüksek Hakem Kurulu tarafından yürürlüğe konulan toplu iş sözleşmesinin uygulanması ile oluşan ücret ve diğer mali ve sosyal haklardan fazla olamayacağını,
+3. Bireysel sözleşmede kastedilen asgari ücretin 2018 yılı asgari ücreti olup kadroya geçiş ücretinin de davacının 2018 yılı ücreti korunarak belirlendiğini, davacının ücretinde herhangi bir indirime gidilmediğini,
+4. Davacıya ait ücret bordrolarının incelenmesinden davacının toplu iş sözleşmesinde belirlenen ücret zammından ve toplu iş sözleşmesinden kaynaklı diğer ücret eklerinden yararlandığının anlaşılacağını, bir yandan toplu iş sözleşmesi ile ücretinde artış olan davacının diğer yandan bireysel iş sözleşmesindeki günlük brüt ücretinin esas alınmasını isteme hakkının mümkün olmadığını, ileri sürmüştür.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçirilen davacı işçiye kadroya geçişte düzenlenen belirsiz süreli iş sözleşmesi hükümlerine göre ödenmesi gereken ücretin tespiti ile fark ücret, fark ikramiye, fark ilave tediye ile ulusal bayram ve genel tatil ücreti alacağının bulunup bulunmadığına ilişkindir.
+Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davalı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle ;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA,
+Davalı ... harçtan muaf olduğundan harç alınmasına yer olmadığına,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+27.11.2025 tarihinde oy birliğiyle karar verildi.
