@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2025/8747 E. , 2025/13797 K.
+
+"İçtihat Metni"Esas No : 2025/8747
+Karar No : 2025/13797
+Tebliğname No : 5 - 2025/100033
+
+Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; .. Asliye Ceza Mahkemesiyle .. Bölge Adliye Mahkemesi 6. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+Sanık hakkında atılı suçlardan Sındırgı Asliye Ceza Mahkemesince basit yargılama usulüne göre yapılan yargılamada 5271 sayılı Kanun'un 251/3. maddesi tatbik edilmek suretiyle kurulan hükmün açıklanmasının geri bırakılmasına 19.08.2021 tarihinde karar verildiği, sanığın denetim süresi içinde yeniden suç işlemesi nedeniyle açıklanması geri bırakılan hükmün 27.04.2023 tarihinde açıklandığı, sanığın bu karara karşı istinaf başvurusunda bulunması üzerine Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesince karar verilmesine yer olmadığı kararı üzerine Sındırgı Asliye Ceza Mahkemesinin görevsizlik kararı verdiği, Sındırgı Asliye Ceza Mahkemesi ile Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi için dosyanın Dairemize gönderildiği anlaşılmakla; basit yargılama usulü uygulanarak sanık hakkında kurulan 19.08.2021 tarihli ilk hükmün itirazı kabil kararlardan olduğu, ancak sanığın ilk hükme değil daha sonra verilen hükmün açıklanmasına dair 27.04.2023 tarihli hükme karşı kanun yoluna başvurduğu, sanığın başvurusunun 5271 sayılı Kanun'un 252/1-2. madde ve fıkraları kapsamında değerlendirilemeyeceği, genel hükümlerin uygulanması gerektiği nazara alındığında sanığın dilekçesinin istinaf mahiyetinde kabul edilerek Bölge Adliye Mahkemesince karara bağlanması gerektiğinden yerinde görülmeyen Bursa Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 11.03.2025 tarihli ve 2023/2045 Esas, 2025/1019 sayılı görevsizlik olarak kabul edilen karar verilmesine yer olmadığına ilişkin KARARIN oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+01.12.2025 tarihinde karar verildi.
