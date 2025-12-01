@@ -1,0 +1,27 @@
+3. Ceza Dairesi 2023/1416 E. , 2025/27124 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1366 E., 2021/913 K.
+İLK DERECE MAHKEMESİ : Kırşehir Ağır Ceza Mahkemesi
+SAYISI : 2019/68 E., 2019/169 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2; 3713 sayılı Kanun’un 5/1; TCK’nın 62, 53,
+58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Tanık .........'nün mahkemedeki beyanında sanığın serablalık yaptığı, dershanedeki bayan öğretmenlerden sorumlu olduğu, müdürden gelen örgütsel talimatları öğretmenlere bildirdiği ve müdür ...........'nın talimatıyla ...'ya yatırılmak üzere çeyrek altın verdiğini beyan etmesi karşısında; sanıkla aynı dershanede çalışan diğer öğretmenlerin tespiti ile aleni duruşmada sanığın huzurunda veya 5271 sayılı CMK’nın 180/1-2-5. maddesi gereğince ........ kullanılmak ya da anılan Kanun'un 181/1. maddesinde öngörülen usule riayet edilmek suretiyle sanığın başkaca örgütsel faaliyetinin olup olmadığı ve tanık .........'nün beyanlarının doğru olup olmadığının sorularak tanık olarak dinlenilmelerinin sağlanması lüzumu,
+2. Ayrıntıları ve hukuki mahiyeti Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı ilamı ve Dairemizin 15.03.2023 tarih, 2021/11368 esas, 2023/1293 karar sayılı ilamında açıklandığı üzere;
+5237 sayılı Kanun'un 221. maddesinin içeriği dikkate alındığında, kanun koyucunun, izlenen suç politikası gereğince suç örgütleriyle etkin mücadele edebilmek amacıyla, örgüt kurucu, yöneticiler ve üyelerinin örgütten ayrılmalarını ve örgütü deşifre ederek, örgüt bünyesinde işlenen suçların ve faaliyet gösteren faillerin yakalanmasını sağlamalarını, örgütten ayrılan bu kişilerin cezalandırılmasından daha faydalı gördüğü anlaşılmaktadır.
+Örgüt üyesi olan sanığın etkin pişmanlıkta bulunması halinde hakkında uygulanabilecek hükümler, 5237 sayılı Kanun'un 221. maddesinin ikinci, üçüncü ve dördüncü fıkralarıdır.
+5237 sayılı Kanun'un 221. maddesinin dördüncü fıkrasının birinci cümlesi açısından sanığın gönüllü olarak teslim olduktan sonra etkin pişmanlık kapsamında kendisinin örgütle olan bağını ve örgüt mensupları ile örgütün faaliyetleri ile bu faaliyetler kapsamında işlenen suçlara ilişkin bilgi verme yükümlülüğü bulunmaktadır, ancak 5237 sayılı Kanun'un 221. maddesinin ikinci fıkrasındaki etkin pişmanlık kapsamında sanıkların bu anlamda bilgi verme yükümlülükleri bulunmamaktadır.
+5237 sayılı Kanun'un 221. maddesinin dördüncü fıkrasının birinci cümlesine göre sanık hakkında yakalama kararı olup olmamasının bir önemi bulunmamaktadır. Bu fıkra hükümlerinin uygulanması bakımından gönüllü olarak mı bilgi verdiği yoksa yakalandıktan sonra mı bilgi verdiği önemlidir. Gönüllü olarak teslim olduktan sonra etkin pişmanlık kapsamında bilgi vermesi halinde 5237 sayılı Kanun'un 221 inci maddenin dördüncü fıkrasının birinci cümlesinin uygulanması; yakalandıktan sonra bilgi vermesi halinde ise 5237 sayılı Kanun'un 221. maddenin dördüncü fıkrasının ikinci cümlesi uygulanması gerektiği madde metni ve gerekçesinden açıkça anlaşılmaktadır.
+5237 sayılı Kanun'un 221. maddesinin dördüncü fıkrasının ikinci cümlesinin uygulanabilmesi için ise, sanık örgütün kurucusu, yöneticisi, üyesi ya da örgüte üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek ve isteyerek yardım eden konumunda olmalı, kendi gönüllü teslim olmayarak yakalanmalı ve örgütün yapısı ve faaliyeti çerçevesinde işlenen suçlarla ilgili bilgi vermelidir.
+Yukarıdaki açıklamalar çerçevesinde somut olay değerlendirildiğinde;
+Sanığın yakalama işleminden sonra kollukta kişisel faaliyetleri ile ilgili bir takım bilgiler vermesi karşısında; tüm deliller toplandıktan sonra sanığın duruşmada hazır edilerek etkin pişmanlığın şartları hatırlatılarak yeniden savunması alınmak suretiyle verdiği bilgilerin örgütte geçirdiği süre, konum ve faaliyetleri itibariyle yeterli olup olmadığı değerlendirilip, eldeki mevcut bilgiler ile örtüşüp örtüşmediği de ilgili birimlerden sorularak sonucuna göre uygulanan kanun maddesinin amaç ve gerekçesi ile orantılılık ilkesi göz önüne alınarak dosya kapsamına ve hakkaniyete uygun olarak hakkında 5237 sayılı Kanun’un 221. maddesinin dördüncü fıkrasının ikinci cümlesinde yazılı etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışıldıktan sonra bir karar verilmesi gerektiğinin gözetilmesi lüzumu,
+Hukuka aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün, 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Kırşehir Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.12.2025 tarihinde oy birliğiyle karar verildi.
