@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2024/5386 E. , 2025/10405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2023/53 E., 2024/510 K.
+SUÇLAR : Tehdit, hakaret, kasten yaralama, konut dokunulmazlığının ihlali
+HÜKÜMLER : Düşme
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Karar sanıklar müdafine tebliğ edildiğinden gerekçeli karar sanıklara tebliğ edilmemiş, sanıklar müdafi de süresinde temyiz talebinde bulunmamış ise de; Yargıtay Ceza Genel Kurulu'nun 17.05.2023 tarihli ve 2023/11-49 Esas, 2023/277 Karar sayılı kararında "... kural olarak müdafi ile takip edilen işlerde kanun yollarına başvuruda bulunmak müdafinin görevi kapsamında olduğu tartışmasız ise de; sadece müdafie tebliğ veya tefhim edilen hükümlere karşı süresi içinde temyiz kanun yoluna başvurmaması nedeniyle oluşan hukuki sonuçlardan, kendisine yapılan tebligata kadar hakkındaki mahkûmiyet hükümlerinden haberdar olmayan sanığın Ceza Muhakemesi Kanunu'nun 40/2 nci maddesi gereğince kusursuz sayılacağı, müdafinin süresi içinde temyiz yoluna başvurmaması nedeniyle hak kaybına uğraması, hak arama hürriyeti ve adil yargılanma ilkesi çerçevesinde etkin bir şekilde temyiz kanun yoluna başvurma hakkı ile bağdaşmayacağı da dikkate alındığında; Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesince verilen 27.12.2021 tarihli ve 244-1662 sayılı istinaf başvurusunun esastan reddi kararının, kamu davasının asli bir süjesi ve tarafı, diğer bir anlatımla cezanın sorumlusu olan sanığa, ayrıca tebliğ edilmesi gerektiğinin... ;" şeklinde yer alan kabul dikkate alındığında, sanıkların yokluğunda verilen kararın usulüne uygun şekilde sanıklara (Ceza infaz kurumunda olması halinde cezaevinde karar içeriği kendisine okunup/anlatılmak ve Ceza Muhakemesi Kanunu'nun 263 üncü maddesine göre bulunduğu cezaevi aracılığıyla vereceği dilekçe ile kararı temyiz edebileceği belirtilmek suretiyle tebliği, aksi halde son ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ve sunulması halinde temyiz dilekçeleri de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dava dosyasının, mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+01.12.2025 gününde oy birliğiyle karar verildi.
