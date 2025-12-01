@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/16065 E. , 2025/21370 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/86 E., 2022/1303 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, istinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama, bozma
+
+İlk Derece Mahkemesince hırsızlık suçundan verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi uyarınca temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı anlaşılmakla, gereği düşünüldü:
+5271 sayılı Kanun’un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık ... müdafiinin temyiz isteminin, sanığın atılı suçu işlediğine dair somut delil bulunmadığına ve manevi unsurun gerçekleşmediğine; sanık ... müdafiinin temyiz isteminin de değer azlığı hükümlerinin uygulanması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+I-Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun düzeltilerek esastan reddi kararı hukuka uygun bulunduğundan, sanık müdafiinin ve yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA,
+II-Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde
+UYAP ortamından alınan nüfus kayıt örneğine göre, sanığın karar tarihinden sonra 06.11.2022 tarihinde öldüğü anlaşılmakla, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca, ölüm nedeniyle hakkında düşme kararı verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5271 sayılı Kanun'un 303/1-a maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, aynı Kanun'un 223/8. maddesi gereğince ölüm nedeniyle DÜŞMESİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Tavas Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.12.2025 tarihinde oy birliğiyle karar verildi.
