@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2025/4857 E. , 2025/9557 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/3307 E., 2025/51 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Hükmün düzeltilerek istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Yapılan ön inceleme neticesinde Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 08.01.2025 tarihli ve 2024/3307 Esas, 2025/51 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine gereği düşünüldü:
+Sanık hakkında ilk derece mahkemesince verilen mahkûmiyet kararının, dosyada 09.12.2024 tarihli vekaletnamesi bulunan sanık müdafii Av. ... tarafından istinaf edildiği, istinaf incelemesi sonucu verilen istinaf başvurusunun düzeltilerek esastan reddi kararının Av. ...'ya 14.01.2025 tarihinde, sanığa 13.01.2025 tebliğ edildiği, ancak kararın Av. ... ve sanık tarafından temyiz edilmediği, kararın bu defa 20.01.2025 tarihinde dosyaya istinaf incelemesinden sonra 14.01.2025 tarihli vekaletname sunan Av. ...'e 04.02.2025 tarihinde tebliğ edildiği ve Av. ... tarafından 30.01.2025 tarihinde temyiz edildiği anlaşılmakla; 7201 sayılı Tebligat Kanununun 11. maddesinde "Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir. Eğer tebligat birden fazla vekile yapılmış ise, bunlardan ilkine yapılan tebliğ tarihi asıl tebliğ tarihi sayılır" şeklinde açık hüküm bulunması ve Av. ...'nun asil tarafından azledildiğine veya kendisinin istifa ettiğine dair dosyada bilgi ve belge bulunmaması karşısında, temyiz süresinin başlangıcı olarak Av. ...'na yapılan 14.01.2025 tarihli tebligatın esas alınması gerektiği, istinaf başvurusunun düzeltilerek esastan reddi kararına yönelik Av. ... tarafından 30.01.2025 tarihinde yapılan temyiz başvurusunun, Ceza Muhakemesi Kanunu'nun 291. maddesinde belirtilen iki haftalık kanuni temyiz süresinden sonra olduğu anlaşıldığından, sanık müdafiinin temyiz isteğinin Ceza Muhakemesi Kanunu'nun 298. maddesi uyarınca REDDİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Kadirli Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.12.2025 tarihinde karar verildi.
