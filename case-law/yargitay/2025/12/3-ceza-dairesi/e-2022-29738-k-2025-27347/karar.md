@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2022/29738 E. , 2025/27347 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2022/8 E., 2022/171 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3713 Sayılı Kanun'un 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri uyarınca mahkumiyet kararı.
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık ... müdafiinin duruşmalı inceleme talebinin, yasal şartları oluşmadığından 5271 sayılı Kanun’un 299 uncu maddesinin birinci fıkrası gereği reddine,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A. Sanık ... hakkında kurulan mahkumiyet hükmü yönünden sanık müdafinin temyiz talebinin incelenmesinde;
+Bozmaya uyularak yargılama sürecindeki usûli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden 5271 sayılı CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+A.Sanık ... hakkında kurulan mahkumiyet hükmü yönünden sanık müdafinin temyiz talebinin incelenmesinde;
+1. Yargıtay (Kapatılan) 16. Ceza Dairesinin, 04.03.20 20... /8598-2020/1724 ve Dairemizin 15.12.2021 tarih, 2021/12087-10655 sayılı kararları ile sanıkların ayrı ayrı müdafiler yerine ortak müdafii tarafından savunmalarının yapılması suretiyle 1136 sayılı Avukatlık Kanunu'nun 38/1 ve 5271 sayılı CMK’nın 152. maddelerine aykırı davranılması nedeniyle hükümlerin bozulduğu, kovuşturma aşamasında sanık ...'nin usulüne uygun savunmasının bulunmadığı, mahkemece bozma ilamına uyulmasına karar verilmesine rağmen sanık ...'nin müdafi huzurunda usulüne uygun savunması alınmadan yargılamaya devamla yazılı şekilde hüküm kurulmak suretiyle savunma hakkının kısıtlanması,
+2. Tanık......'ın beyanlarının temyiz aşamasında dosyaya geldiği anlaşıldığından tanığın duruşmaya celp edilerek dinlenip sanığın eylem ve faaliyetlerinin hangi tarihe kadar devam ettiği sorulmak suretiyle etraflıca beyanlarının alınması, ayrıca UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığının da araştırılarak varsa beyanların aslı veya onaylı suretlerinin dosya kapsamına alınması, gerekirse ilgili şahısların tanık olarak dinlenmelerinden sonra dosyanın bir bütün halinde değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+3. Dosya içerisinde bulunan bilirkişi raporunun yeterli olmadığı görülmekle; FETÖ/PDY terör örgütü liderinin talimatı öncesi/sonrası ile ...’nın TMSF’ye devir tarihi olan 29.05.2015 tarihi sonrasını da kapsayacak şekilde sanığa ait ... hesap kayıtları üzerinde konusunda uzman bilirkişi marifetiyle inceleme yaptırılıp, aldırılacak ayrıntılı rapor sonucuna göre suç kastı da değerlendirilmek suretiyle örgüt liderinin talimatı doğrultusunda para yatırma, hesap açma vb. işlemlerinin olup olmadığı kuşkuya yer bırakmayacak şekilde tespit edildikten sonra sanığın hukukî durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ... müdafiinin temyiz istemi bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İstanbul 29. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2025 tarihinde oy birliğiyle karar verildi.
