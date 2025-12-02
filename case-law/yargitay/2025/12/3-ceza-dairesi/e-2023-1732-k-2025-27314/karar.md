@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2023/1732 E. , 2025/27314 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/560 E., 2021/1622 K.
+İLK DERECE MAHKEMESİ : Manisa 4. Ağır Ceza Mahkemesi
+SAYISI : 2018/444 E., 2018/875 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2; 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3, 58/6-9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet kararının kaldırılarak; TCK’nın 314/2; 3713 sayılı Kanun’un 5/1, TCK’nın 62/1, 53/1-2-3, 58/9 ve 63. maddeleri uyarınca verilen mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Temyiz aşamasında dosya içerisine geldiği anlaşılan ve sanığın isminin geçtiği bylock yazışmalarına ait tutanağının 5271 sayılı Kanun’un 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak, diyeceklerinin sorulması ile bylock yazışmalarını yapan kişilerin açık kimlik bilgilerinin tespit edilerek hakkında FETÖ/PDY silahlı terör örgütü ile iltisaklı soruşturma yürütülüp yürütülmediğinin araştırılıp soruşturma yürütüldüğünün tespit edilmesi durumunda söz konusu dosyaların getirtilip incelenmesi ve bu kişilerin mahkeme huzurunda, bunun mümkün olmaması halinde ise, 5271 sayılı CMK’nın 180/1-2-5. maddesi gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181/1. maddesinde öngörülen usule riayet edilmek suretiyle istinabe yoluyla tanık olarak ifadelerine başvurulmasından sonra tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+
+2. Sanıktan ele geçirilen cep telefonunda ByLock programı yüklediğinde oluşan “ByLock downloads” isimli klasöre rastlandığının belirtilmesi karşısında, somut dosyada atılı suçun sübutu açısından belirleyici nitelikte olması nedeniyle, ilgili yerlerle yazışma yapılarak sanığın kendisi veya başkası adına kayıtlı GSM hattı üzerinden ByLock kullanıcısı olup olmadığının ve sanığın operasyonel hat kullanıp kullanmadığının araştırılması ve buna ilişkin evrakların denetime elverişli olacak şekilde dosya içerisine alınması ile UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında araştırma yapılarak sanık ile ilgili herhangi bir beyan olup olmadığının tespiti ile varsa ifade sahiplerinin tanık sıfatıyla dinlenmeleri suretiyle tüm delillerin 5271 sayılı Kanun'un 217. maddesi uyarınca duruşmada okunup tartışılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma neticesinde yazılı şekilde hüküm kurulması,
+
+3. Örgüte müzahir ...'da hesap açıp, para yatırmak şeklindeki eylemlerinin, ilk hesap açılış tarihinden itibaren, örgüt liderinin talimatı öncesi ve bu talimat sonrasını da kapsayacak şekilde, ayrıca ...'nın TMSF'ye devir tarihi olan 29.05.2015 tarihi sonrası da dahil olmak üzere ... kayıtları üzerinde konusunda uzman bilirkişi marifetiyle inceleme yaptırılıp, aldırılacak ayrıntılı rapor sonucuna göre, suç kastı da değerlendirilmek suretiyle, örgüt liderinin talimatı doğrultusunda para yatırma, hesap açma işlemlerinin olup olmadığı kuşkuya yer bırakmayacak şekilde tespit edildikten sonra sanığın hukukî durumunun takdir ve tayini gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin ve bölge adliye mahkemesi Cumhuriyet savcısının temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün, 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine, Yargıtay ilâmının bir örneğinin ise Manisa 4. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2025 tarihinde oy birliğiyle karar verildi.
