@@ -1,0 +1,35 @@
+10. Ceza Dairesi 2025/6448 E. , 2025/12631 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2025/875 E., 2025/761 K.
+SUÇ : Uyuşturucu madde ithal etme
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddiyle hükmün düzeltilerek onanması
+
+Sanık hakkında kurulan hükmün, yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+I. HUKUKİ SÜREÇ
+A. Doğubayazıt 2. Ağır Ceza Mahkemesince sanığın uyuşturucu madde ithal etme suçundan mahkûmiyetine karar verilmiştir.
+
+B. Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesinin yukarıda belirtilen kararı ile sanık hakkında İlk Derece Mahkemesince kurulan ve re'sen de istinafa tabi olan hükme yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle;
+1. Kararın kanuna aykırı olduğuna,
+2. Somut, maddi delil bulunmadığına,
+3. Sanık hakkında etkin pişmanlık hükümlerinin uygulanması gerektiğine,
+4. Delil değerlendirmesinin hatalı yapıldığına,
+5. Eksik inceleme ile karar verildiğine,
+6. 5237 sayılı TCK'nın 62. maddesinin sanık hakkında uygulanması gerektiğine,
+İlişkindir.
+III. GEREKÇE
+İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin, suçun vasfı ile sübutuna, delillerin değerlendirilmesine, sanık hakkında etkin pişmanlık hükümlerinin uygulanmamasına, delillerin hukuka uygun olarak toplandığına ilişkin takdirlerinde bir isabetsizlik bulunmadığı anlaşılmakla sanık müdafiinin temyiz sebepleri yerinde görülmemiş; hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usul ve yasaya uygun bulunarak, aşağıda belirtilen dışında hükümde hukuka aykırılık tespit edilmemiştir.
+Adli emanetin 2024/555 sırasında kayıtlı eşyaların 5237 sayılı TCK'nın 54/1. maddesi uyarınca müsaderesi yerine imhasına karar verilmesi,
+
+Hukuka aykırı olduğu, değerlendirilmiş; bu hususun Yargıtay tarafından düzeltilmesi mümkün görülmüştür.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle, sanık müdafiinin temyiz istemi yerinde görüldüğünden Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesi kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303. maddesi gereği İlk Derece Mahkemesi hükmünün,
+Hükmün ilgili bendinden "...karar kesinleştiğinde İMHASINA" ibaresinin çıkartılarak yerine "...5237 sayılı TCK'nın 54/1. maddesi uyarınca müsaderesine" ibaresinin eklenmesi,
+Suretiyle, İlk Derece Mahkemesi hükmündeki hukuka aykırılığın DÜZELTİLEREK, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki salıverilme talebinin REDDİNE,
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Doğubayazıt 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+02.12.2025 tarihinde karar verildi.
