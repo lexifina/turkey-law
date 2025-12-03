@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/18195 E. , 2025/21750 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1541 E., 2022/2100 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : İstinaf başvurusunun esastan reddi, hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : İade, temyiz isteminin esastan reddi ile hükmün onanması
+
+I.Sanık hakkında konut dokunulmazlığının ihlâli suçundan verilen karara yönelik temyiz isteminin incelenmesinde
+Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin 14.09.2022 tarihli ve 2022/1541 Esas, 2022/2100 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde,
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin kararlara karşı 5271 sayılı Kanun'un 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından aynı Kanun'un 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için dosyanın Tebliğname'ye uygun olarak, incelenmeksizin mahalline İADESİNE,
+II.Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince hırsızlık suçundan verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun'un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanık müdafiinin temyiz isteminin; sanığın atılı suçtan cezalandırılmasına yetecek somut delil olmadığına, sanık ve katılan arasında alacaklı borçlu ilişkisi olduğuna, hırsızlık suçunun maddi ve manevi unsurlarının oluşmadığına yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan verilen kararda herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi uyarınca Burdur 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2025 tarihinde oy birliğiyle karar verildi.
