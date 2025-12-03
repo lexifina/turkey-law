@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2025/8556 E. , 2025/21767 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2025/190 E., 2025/261 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Düzeltilerek onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Kanun'un 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz istemlerinin süresinde olduğu, 1412 sayılı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1.Sanık hakkında hırsızlık suçundan 1412 sayılı Kanun'un 326/son maddesi uyarınca kazanılmış hakka konu olan cezanın 1 yıl 6 ay hapis cezası olduğu ve infazın bu miktar üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, kazanılmış hak oluşturduğundan bahisle sanığın 1 yıl 6 ay hapis cezası ile cezalandırılmasına ve infazına karar verilmesi,
+2. 04.06.2025 tarihli Resmî Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7550 sayılı Kanun’un 14. maddesiyle değişik 5275 sayılı Ceza Ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 3. fıkrası uyarınca, ikinci defa tekerrür hükümlerinin uygulanması durumunda birinci fıkradaki koşullu salıverilme sürelerinin uygulanacağına ilişkin düzenleme dikkate alındığında, ikinci defa mükerrir sayılan sanık hakkında koşullu salıverilme hükümlerinin infaz aşamasında gözetilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle Tebliğname'ye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “sanığın kazanılmış hakkı korunarak sanığın sonuç olarak 1 yıl 6 ay hapis cezası ile cezalandırılmasına ve infazına," cümlesinin çıkarılarak yerine “1412 sayılı Kanun'un 326/son maddesi uyarınca sonuç cezanın 1 yıl 6 ay hapis cezası üzerinden infazına", "koşullu salıverme hükümlerinin uygulanmamasına" ilişkin kısım çıkartılarak "ikinci defa mükerrir sayılan sanık hakkında koşullu salıverilme hükümlerinin infaz aşamasında gözetilmesine" ibaresinin yazılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2025 tarihinde oy birliğiyle karar verildi.
