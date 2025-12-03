@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2023/26416 E. , 2025/27700 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/385 E., 2022/691 K.
+İLK DERECE MAHKEMESİ : Rize Ağır Ceza Mahkemesi
+SAYISI : 2022/18 E., 2022/211 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3713 sayılı Kanun'un 3. maddesi delaletiyle 5/1, TCK’nın 62/1, 53, 58/9. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 30.04.2025 tarihli ve 2024/6-490 esas, 2025/197 sayılı kararında da belirtildiği üzere Bölge adliye mahkemelerinin hükmün bozulmasına karar verebileceği hallerin 5271 sayılı Kanun'un 280/1-(e) ve (f) bentlerinde sınırlı olarak sayıldığı ve bozma kararına karşı ilk derece mahkemesinin direnme hakkının bulunmadığı, bu kapsamda Bölge adliye mahkemelerinin Kanunda sınırlı nedenlere münhasır kılınmış bozma yetkisinin, bu sınırın dışına çıkılarak kullanıldığı durumlarda ilk derece mahkemesinin yapacağı işlemlerin görevsiz mahkeme tarafından gerçekleştirilmiş kabul edileceği ve aynı Kanun'un 7. maddesi uyarınca yapılan işlemlerin hükümsüz olacağı belirlenerek;
+Bu açıklamalar ışığında; sanık hakkında, silahlı terör örgütüne üye olma suçundan yapılan yargılama sonucunda, Rize Ağır Ceza Mahkemesinin, 04.02.2021 tarihli ve 2019/84 esas ve 2021/44 sayılı kararı ile sanığın anılan suçtan cezalandırılmasına karar verildiği, bu kararın istinaf edilmesi üzerine, Trabzon Bölge Adliye Mahkemesi 2. Ceza Dairesinin 08.12.2021 tarihli ve 2021/183 esas, 2021/615 sayılı kararı ile bozulmasına karar verilerek dosyanın ilk derece mahkemesine gönderildiği, ilk derece mahkemesinin 04.02.2021 tarihli kararı ile; sanığın atılı suçtan yazılı şekilde mahkûmiyetine karar verildiği, yapılan istinaf başvurusunun ise Trabzon Bölge Adliye Mahkemesi 2. Ceza Dairesinin, 15.09.2022 tarihli ve 2022/385 esas, 2022/691 sayılı kararı ile esastan reddine karar verilmesi üzerine, sanık müdafiinin temyiz isteminde bulunduğu, bu kapsamda bölge adliye mahkemesi ceza dairesinin anılan bozma kararı ve bozma sonrası verilen hükümlerin hukuki değerden yoksun olduğu anlaşılmakla; 5271 sayılı Kanun'un 280/1-g maddesi uyarınca duruşma açılarak ve taraflar da çağrılarak delillerin değerlendirilmesi sonucunda anılan Kanun maddesinin 2. fıkrasına göre yeniden hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hükmün bozulmasına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebepten dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, Kanun’un 304 üncü maddesinin ikinci fıkrasının (b) bendi uyarınca Trabzon Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2025 tarihinde oy birliğiyle karar verildi.
