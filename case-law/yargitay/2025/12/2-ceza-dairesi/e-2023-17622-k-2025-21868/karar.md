@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/17622 E. , 2025/21868 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/488 E., 2022/1225 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I- Konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+Sanık hakkında, Gölcük 2. Asliye Ceza Mahkemesinin, 15.12.2021 tarihli ve 2020/272 Esas, 2021/923 Karar sayılı kararı ile konut dokunulmazlığının ihlâli suçundan, 5237 sayılı Türk Ceza Kanunu'nun 116/4 ve 62. maddeleri uyarınca kurulan 10 ay hapis cezası ile mahkûmiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-a maddesinde yer verilen; “İlk Derece Mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararları”nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık ve müdafiinin temyiz istemlerinin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II - Hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır" ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek sanık ve müdafiinin temyiz istemlerinin, sanığın kız arkadaşını korumak için suçu ikrar ettiğine, ikrarın tek başına delil olarak kabul edilemeyeceğine, eksik inceleme ve soyut iddialara göre karar verildiğine, kararın bozulması gerektiğine, ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanığın ve müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Gölcük 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2025 tarihinde oy birliğiyle karar verildi.
