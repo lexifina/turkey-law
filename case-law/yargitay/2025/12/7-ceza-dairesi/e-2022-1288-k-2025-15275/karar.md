@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2022/1288 E. , 2025/15275 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2020/339 E., 2021/380 K.
+SUÇ: 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM: Mahkûmiyet, müsadere, nakil aracının iadesi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Katılan vekilinin temyiz dilekçesinin kapsamına göre; nakil aracının iadesine ilişkin sınırlı temyiz isteminde bulunduğu kabul edilerek inceleme yapılmıştır.
+
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, katılan vekili ile sanık müdafiin yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.
+
+1.15.04.2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 5/2. maddesinin "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine; a) Soruşturma evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında, b) Kovuşturma evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza üçte bir oranında indirilir. Bu husus, soruşturma evresinde Cumhuriyet savcısı tarafından şüpheliye ihtar edilir. Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır." hükmünü içermesi karşısında; kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği, sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı cihetle, suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarı sanık tarafından kovuşturma evresinde ödendiği halde belirlenen ceza miktarında 5607 sayılı Kanun'un 5/2. maddesi gereği 1/2 oranında indirim yapılması gerekirken yazılı şekilde 1/3 oranında indirim yapılmak suretiyle fazla ceza tayini,
+
+2.Dava konusu kaçak eşyanın tamamının 5607 sayılı Kanun'un 13/1. maddesi yollamasıyla 5237 sayılı Türk Ceza Kanunu'nun 54/4. maddesi uyarınca müsaderesi gerekirken imha edilenler hariç tutularak kaçak eşyaların müsaderesine karar verilmesi, hukuka aykırı bulunmuş, söz konusu hukuka aykırılık Yargıtay tarafından düzeltilerek giderilmiştir
+
+Açıklanan nedenlerle katılan ... İdaresi vekili ile sanık müdafiin temyiz istemleri yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi gereği; hükmün beşinci bendinden ''...1/3 oranında indirim yapılarak 8 AY HAPİS...." ibaresi çıkarılarak yerine ''...1/2 oranında indirim yapılarak 6 AY HAPİS..." ibaresinin eklenmesi, hükmün altıncı bendinden ''...6 AY 20 GÜN...'' ibaresi çıkarılarak yerine '"..5 AY..." ibaresinin eklenmesi, hükmün onuncu bendinden ''...(200 gün için 2 00... TL olarak hesap edilmiştir) 4.000,00 TL...'' ibaresi çıkarılarak yerine ''...(150 gün için 1 50... TL olarak hesap edilmiştir) 3.000,00 TL..." ibaresinin eklenmesi, hükmün onüçüncü bendinden "...imha edilenler hakkında karar verilmesine yer olmadığına," ibaresinin çıkarılması ve diğer hususların aynen bırakılması suretiyle hükmün Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+04.12.2025 tarihinde karar verildi.
