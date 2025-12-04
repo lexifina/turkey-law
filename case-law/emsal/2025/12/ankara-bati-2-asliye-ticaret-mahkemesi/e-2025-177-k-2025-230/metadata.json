@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Batı 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara Batı 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/177",
+  "karar_no": "2025/230",
+  "decision_date": "2025-12-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1185497400",
+  "source_id": "1185497400",
+  "source_sha256": "e29de2890c5ad02ea53b6df78d2d953b5db5c4e134d8ebdf61f37831b698086d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1185497400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
