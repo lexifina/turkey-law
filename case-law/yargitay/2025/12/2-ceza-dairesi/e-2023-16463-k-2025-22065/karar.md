@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/16463 E. , 2025/22065 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2025/284 E., 2025/517 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz isteklerinin süresinde olduğu, 1412 sayılı Kanun'un 317. maddesi gereğince temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I. Sanık ... hakkında kurulan hükme yönelik temyiz istemlerinin incelenmesinde
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA,
+II. Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında bozma öncesi kurulan hükümde ikinci kez tekerrür hükümlerinin uygulanma koşulları oluştuğu hâlde birinci kez mükerrirliğe esas alınan İnegöl 2. Asliye Ceza Mahkemesinin, 06.12.2012 tarihli ve 2012/1068 Esas, 2012/952 Karar sayılı mahkûmiyet kararının tekerrüre esas olduğu kabul edilerek tekerrür hükümleri uygulandığı ve anılan hükme yönelik aleyhe bir temyiz istemi bulunmamasına ve bu hususun kazanılmış hak oluşturmasına rağmen, bozmadan sonra yapılan yargılama sonucunda İnegöl 3. Asliye Ceza Mahkemesinin 17.06.2014 tarihli ve 2013/2 Esas, 2014/356 Karar sayılı ilâmı tekerrüre esas alınarak ve sanığın ikinci kez mükerrir olduğu belirtilerek 1412 sayılı Kanun'un 326/son maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı Türk Ceza Kanunu'nun 58. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine "İnegöl 2. Asliye Ceza Mahkemesinin, 06.12.2012 tarihli ve 2012/1068 Esas, 2012/952 Karar sayılı ilâmında hırsızlık suçu nedeniyle hükmolunan 1 yıl 8 ay hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas olduğu belirlenmekle, 1412 sayılı Kanun'un 326/son maddesi gözetilerek sanığın cezasının 5237 sayılı Kanun'un 58. maddesi uyarınca birinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.12.2025 tarihinde oy birliğiyle karar verildi.
