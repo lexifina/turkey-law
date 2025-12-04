@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2023/5290 E. , 2025/15687 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI : 2017/47 Esas, 2023/133 Karar
+SUÇLAR: 5411 sayılı Yasaya aykırılık, resmi belgede sahtecilik, suç işlemek amacıyla örgüt kurma, örgüte üye olma, bilişim sistemlerinin, banka veya kredi kurumlarının araç
+olarak kullanılması suretiyle dolandırıcılık, kişisel verilerin ele geçirilmesi, müşteri sırlarının ifşası, hırsızlık, bilişim sistemine girme, özel belgede sahtecilik 08.06.2007 - 12.09.2007
+TEBLİĞNAME GÖRÜŞÜ: Ret, onama, düşme
+
+Temyiz incelemesine konu eylemler için iddianamelerdeki sevklere, Mahkeme kararındaki kanunî nitelendirmeye, uygulanan Kanun maddelerine, temyizin kapsamına, incelemenin daha önceden Yargıtay 7. Ceza Dairesinin, 04.11.2015 tarihli ve 2014/30465 Esas, 2015/21169 Karar ile 02.06.2014 tarihli, ... Karar sayılı ilâmları ile incelenip sonuçlandırılmış olmasına ve 5411 sayılı Yasaya aykırılık suçunun cezasının üst sınırına göre, 5411 sayılı Yasaya aykırılık, resmi belgede sahtecilik, suç işlemek amacıyla örgüt kurma, örgüte üye olma, bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, kişisel verilerin ele geçirilmesi, müşteri sırlarının ifşası, hırsızlık, bilişim sitemine girme ve özel belgede sahtecilik suçlarından açılan kamu davasında kurulan hükümlere yönelik temyiz başvurularının incelenmesine ilişkin görev ve yetkinin, 28.06.2014 tarihinde Resmî Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31 inci maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14 üncü maddesi ve Yargıtay Büyük Genel Kurulunun, 27.01.2023 tarihli ve 32086 sayılı Resmî Gazetede yayımlanarak yürürlüğe giren 25.01.2023 tarihli ve 2023/1 sayılı iş bölümü kararı uyarınca Yüksek Yargıtay 7. Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dava dosyasının ilgili Daireye GÖNDERİLMESİNE, oy birliğiyle 04.12.2025 tarihinde karar verildi.
