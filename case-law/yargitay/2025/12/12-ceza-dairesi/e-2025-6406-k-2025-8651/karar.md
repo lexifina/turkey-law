@@ -1,0 +1,18 @@
+12. Ceza Dairesi 2025/6406 E. , 2025/8651 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2025/160 E., 2025/1053 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+DAVA TARİHİ : 16.05.2019
+HÜKÜM : Davanın kısmen kabulü
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+Davacının tazminat talebi hakkında Dairemizce verilen bozma kararı üzerine kurulan hükmün; davacı vekili ve davalı vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+14.11.2024 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7531 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile 04.06.2025 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7550 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un yürürlük tarihi arasında verilen kararlara ilişkin kesinlik sınırının belirlenmesinde, 7531 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un "12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun ek 1 inci maddesinin birinci fıkrasında yer alan “on” ibaresi “bin” şeklinde değiştirilmiş ve maddeye aşağıdaki fıkra eklenmiştir. (3) İstinaf ve temyiz kanun yoluna başvuruda esas alınan parasal sınırda yeniden değerleme nedeniyle meydana gelen artış, bölge adliye mahkemesinin kaldırma veya Yargıtayın bozma kararları üzerine yeniden verilen kararlar hakkında uygulanmaz, ilk karar tarihinde geçerli olan parasal sınırlar esas alınır.” şeklindeki 22. maddesinin yürürlükte olduğu,
+
+Temyize konu Bölge Adliye Mahkemesi'nce verilen kararın, karar tarihi itibariyle yürürlükte bulunan 7531 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 22. maddesindeki düzenleme gereği
+temyiz kesinlik sınırının 78.630 TL olduğu; silahlı terör örgütüne üye olma suçundan 22.09.2006 - 14.12.2006 tarihleri arasında 83 gün gözaltı ve tutuklu kalan davacının haksız gözaltı ve tutukluluk nedeniyle 50.000 TL maddi ve 50.000 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan tahsiline yönelik talebinin yerel mahkemece kısmen kabulü ile 1.052,60 TL maddi ve 4.000 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurusu üzerine yapılan inceleme neticesinde; hükümdeki maddi ve manevi tazminat miktarlarının "1.034,19 TL" maddi ve "3.600 TL" manevi olarak düzeltilmesi sureti ile istinaf başvurularının düzeltilerek esastan reddine karar verilmiş, dairemizce davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesince kurulan hükmün bozulmasına karar verilmiş, bozma üzerine yapılan yargılamada davanın kısmen kabulü ile 1.034,19 TL maddi ve 25.000 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, kabul edilen toplam 26.034,19 TL tazminat miktarının davalı açısından, reddedilen toplam 73.965,81 TL tazminat miktarının ise davacı açısından kesin nitelikte olduğu anlaşılmıştır. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 24.11.2016 tarihli ve 6763 sayılı Kanun’un 42 nci maddesi ile değişik 362 nci maddesinin birinci fıkrasının (a) bendinde yer verilen temyiz sınırı ile reddedilen ve kabul edilen tazminat miktarlarına göre davacı vekilinin ve davalı vekilinin temyiz istemlerinin, 5271 sayılı Ceza Muhakemesi Kanununun 298 nci maddesinin birinci fıkrası gereği, Tebliğnameye uygun olarak, oy birliğiyle REDDİNE,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304 üncü maddesinin birinci fıkrası uyarınca İskenderun 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,04.12.2025 tarihinde karar verildi.
