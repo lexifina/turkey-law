@@ -1,0 +1,14 @@
+{
+  "court": "Denizli Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Denizli Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2025/1514",
+  "karar_no": "2025/1972",
+  "decision_date": "2025-12-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1184040700",
+  "source_id": "1184040700",
+  "source_sha256": "a8f0d0a238ba3c03e7e8d319726bdcfd1b67c6a8001de9e3831f406e9be07a11",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1184040700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
