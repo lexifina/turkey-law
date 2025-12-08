@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2025/4813 E. , 2025/7979 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın temyizen tetkiki davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İlk Derece Mahkemesinin kararına karşı davalı ...'ın istinaf başvurusunda bulunmadığı anlaşılmıştır.
+Kural olarak İlk Derece Mahkemesinin kararına karşı istinaf başvurusunda bulunmayan tarafın Bölge Adliye Mahkemesi kararını temyiz hakkı bulunmamaktadır. Ancak ilk kararı istinaf etmeyen taraf Bölge Adliye Mahkemesi tarafından İlk Derece Mahkemesinin kararı kaldırılarak yeni bir karar verilmesi halinde bu yeni kararı temyiz edebilecektir. Başka bir deyişle istinaf başvurusunun reddi halinde Bölge Adliye Mahkemesi kararına karşı temyiz hakkı sadece istinaf başvurusu reddedilen tarafa ait olup, İlk Derece Mahkemesi kararını istinaf etmeyen tarafın temyiz hakkı bulunmamaktadır.
+Somut uyuşmazlıkta, dosya davalısı ... İlk Derece Mahkemesi kararını istinaf etmemiş, ancak Bölge Adliye Mahkemesinin kararını temyiz etmiştir.
+Yukarıda açıklandığı üzere dosya davalısı ... İlk Derece Mahkemesinin kararına karşı istinaf başvurusunda bulunmadığından ve Bölge Adliye Mahkemesince aleyhine yeni bir karar verilmediğinden Bölge Adliye Mahkemesi kararını müstakilen ya da “katılma yoluyla" temyiz hakkı bulunmamaktadır. Aksi düşüncede istinaf başvurusunda bulunmayan tarafa İlk Derece Mahkemesi kararını istinaf kanun yolunu atlayarak temyiz etme hakkı tanınmış olur ki, bu durum 6100 sayılı HMK ile hayata geçirilen üç kademeli yargılama sistemini iki kademeli yargılama sistemine dönüştürür ve istinafın devre dışı bırakılmasına yol açar.
+Bu açıklamalar karşısında İlk Derece Mahkemesi kararını istinaf etmeyen dosya davalısı ...'ın Bölge Adliye Mahkemesi kararını temyiz hakkı bulunmadığından temyiz dilekçesinin REDDİNE, 08.12.2025 tarihinde oy birliğiyle karar verildi.
