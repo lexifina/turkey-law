@@ -1,0 +1,29 @@
+7. Ceza Dairesi 2022/8788 E. , 2025/15546 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2020/1510 E., 2021/940 K.
+ŞİKAYETÇİ : ...
+SUÇ: 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM: Mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ: Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1.Sanıktan ele geçen 976 karton kaçak sigara miktarına göre, sanık hakkında hapis cezası bakımından da 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 61. maddesi uyarınca hak ve nesafete uygun teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerekirken, alt sınırdan hüküm kurmak suretiyle eksik ceza tayini,
+
+2.Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3/18. maddesi kapsamında kaldığı, ancak suç tarihinden sonra ise 28/06/2014 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18-son cümlesi yollamasıyla anılan Kanun'un 3/5, 3/10. maddeleri kapsamında bulunduğu nazara alınarak; suç tarihinde yürürlükte olan 6455 sayılı Kanun'un 3/18. maddesi ile suç tarihinden sonra yürürlüğe giren 6545, 72 42... sayılı Kanunlar ile değişik 5607 sayılı Kanun'un 3/18-son cümlesi yollamasıyla 3/5, 3/10, 3/23, 5/2. maddelerinin somut olaya ayrı ayrı uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle denetime imkan verecek şekilde lehe olan kanunun belirlenmesi gerekirken, suç tarihinde yürürlükte bulunan 6455 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18. maddesinin sanık lehine olduğu kabul edilerek anılan Kanun uyarınca temel cezanın belirlenmesinden sonra uygulama olanağı bulunmayan 65 45... sayılı Kanunlar ile değişik 5607 sayılı Kanun'un 3/22. maddesinin hüküm fıkrasında tartışılarak uygulanmasına yer olmadığına karar verilmesi suretiyle karma uygulama yapılması,
+
+3.Suç tarihinde yürürlükte olan 5607 sayılı Kanun'un 5/2. maddesinin "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi gereği kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği ve 5607 sayılı Kanun'un 5/2. maddesinin son cümlesi kapsamında "Soruşturma evresinde, ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda usulünce ihtarat yapılmayan sanığa etkin pişmanlık ihtaratında suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine hüküm verilinceye kadar ödediği takdirde cezada yapılacak indirim oranının "1/2" olacağının bildirilmesi gerekirken, sanığa "1/3" oranında indirim yapılacağına dair ihtarat yapılmak suretiyle sanığın yanıltılması ve bu itibarla ödeme yapmadığından bahisle hakkında etkin pişmanlık hükmünün uygulanmaması,
+
+4.Dairemizce de kabul gören Yargıtay Ceza Genel Kurulunun, 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar, 16.05.2017 tarihli ve 2015/398 Esas, 2017/272 Karar sayılı kararlarında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında 5237 sayılı Kanun'un 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 02.08.2013, iddianame düzenleme tarihinin 06.08.2013 olduğu,
+Yapılan UYAP sorgulamasında, sanık hakkında derdest olduğu anlaşılan Nurdağı 2. Asliye Ceza Mahkemesinin 2024/97 Esas sayılı dosyasında suç tarihinin 16.07.2013, iddianame düzenleme tarihinin 27.09.2013 olduğu anlaşılmakla,
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihlerine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin 5237 sayılı Kanun'un 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde karar verilmesi,
+
+5.Gerekçeli karar başlığında sanığın gözaltında geçirdiği sürenin gösterilmemesi suretiyle 5271 sayılı Ceza Muhakemesi Kanunu'nun 232/2-d. maddesine muhalefet edilmesi,
+hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, sanığın temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, 08.12.2025 tarihinde karar verildi.
