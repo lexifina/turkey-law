@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/8589 E. , 2025/22139 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/263 E., 2025/95 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu’nun 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz istemlerinin süresinde olduğu, 1412 sayılı Kanun’un 317. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı Kanun'un 231 inci maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 12.02.2016 tarihi itibariyle duran zamanaşımının, sonraki mahkûmiyete konu suçun işlendiği 20.06.2019 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanığın yargılama konusu eylemi için, 5237 sayılı Kanun’un 141/1, 143. maddeleri uyarınca belirlenecek cezanın üst sınırına göre aynı Kanun’un 66/1-e maddesinde belirtilen 8 yıllık olağan dava zamanaşımının, 07.05.2013 olan ilk mahkûmiyet tarihi ile 17.03.2025 olan ikinci mahkûmiyet tarihi arasında geçmiş bulunduğu bulunduğu gözetilmeden, sanık hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle Tebliğname'ye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞMESİNE, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.12.2025 tarihinde oy birliğiyle karar verildi.
