@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2025/8651 E. , 2025/7998 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dairemizin 22.09.2025 tarih ve 2025/3510 E., 2025/5482 K. sayılı geri çevirme kararının gereğinin mahal mahkemesince yerine getirilmediği tespit edilmiştir.
+Dairemizin geri çevirme kararının gereğinin yerine getirilmemesi sorumluluk doğurabileceği gibi, işin uzamasına da neden olduğundan en kısa zamanda, adli yardım talebinin reddine dair Dairemiz kararına karşı şikayetçi borçlunun süresinde itiraz etmemesi nedeniyle temyiz harcının tamamlanması için mahal mahkemesince;
+Karara yönelik temyiz harçları ile masraflarının yatırılması için şikayetçi-borçluya İİK'nın 366. maddesine istinaden HMK'nın 366. maddesi atfıyla HMK'nın 344. maddesi uyarınca, yöntemine uygun bir hafta kesin süre içeren muhtıra gönderilerek, muhtıranın tebliğinden itibaren belirtilen yasal süre beklendikten sonra, anılan madde uyarınca işlem yapılması, temyiz harçları ile masrafının süresi içinde yatırılması halinde, tebligat mazbatası ile birlikte Dairemize gönderilmesi için dosyanın mahalline ikinci kez GERİ ÇEVRİLMESİNE, geri çevirme nedeniyle şikayetçi borçlunun temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 08.12.2025 tarihinde oy birliğiyle karar verildi.
