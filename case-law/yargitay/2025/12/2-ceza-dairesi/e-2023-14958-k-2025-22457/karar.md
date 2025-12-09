@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/14958 E. , 2025/22457 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1577 E., 2022/944 K.
+SUÇ : Hırsızlık
+HÜKÜM :Beraat kararı verilmek suretiyle düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz isteminin, atılı suç yönünden suçun maddi ve manevi unsurlarının gerçekleştiğine, sanığın orman emvalini çuvallayıp da aracına koyduktan sonra kolluk görevlileri tarafından suç üstü yakalandığına, bu durumda sanığın eylemine uyan TCK 142/1.e maddesinde düzenlenen adet gereği açıkta bırakılmış eşya hakkında hırsızlık suçunu işlediğinin sabit olduğuna, istinaf mahkemesince yerel mahkeme kararının bozulmasının tüm delil durumuna aykırı olduğuna ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında katılan kuruma yönelik hırsızlık suçundan verilen beraat kararında herhangi bir isabetsizlik bulunmadığı anlaşılmakla, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 6. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İskenderun 8. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.12.2025 tarihinde oy birliğiyle karar verildi.
