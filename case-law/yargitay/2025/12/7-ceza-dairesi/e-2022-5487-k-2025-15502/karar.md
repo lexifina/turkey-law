@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2022/5487 E. , 2025/15502 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2020/1684 E. 2021/1130 K.
+SUÇ: 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM: Mahkûmiyet, eşya müsaderesi
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyaların miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1-Bozma sonrası sanığın bozma ilamı ekli, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 307/2. maddesi gereği meşruhat içeren davetiye ile duruşmaya davet edilerek, bozmaya karşı beyanlarının sorulması gerektiği gözetilerek, talimat mahkemesince tensip zaptı ile duruşma günü belirlendiği halde duruşma tutanağının bulunmadığı, talimat evrakının usulüne uygun tebligat yapılarak ikmalen iade edildiği, yapılan tebligat evrakının dosyada bulunmaması nedeniyle tebligatın usulüne
+
+uygun olup olmadığının ve duruşma yapılıp yapılamadığının da tespit edilemediği cihetle, sanığın yokuluğunda yargılama yapılarak hüküm tesisi,
+2-Lehe olan 6545 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3/18. maddesinin delaletiyle aynı maddenin 5. ve 10. fıkraları uyarınca temel cezanın belirlenmesi ve eşyanın değerinin pek hafif olması nedeniyle indirim yapılması gerektiği gözetilmeden, suç tarihinde yürürlükte bulunan 6455 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18. maddesine göre belirlenen temel cezadan sonra 7242 sayılı Kanun'un 61. maddesi ile değişik 5607 sayılı Kanun'un 3/23. maddesinin uygulanması suretiyle karma uygulama yapılarak hüküm kurulması,
+
+3-5607 sayılı Kanun'un 5/3. maddesindeki ''İkinci fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde uygulanmaz'' şeklindeki düzenlemenin 5607 sayılı Kanun kapsamında işlenen kaçakçılık suçları nedeniyle mükerrir olmak şeklinde anlaşılması gerektiği, sanığın tekerrrüre esas sabıkasının 5237 sayılı Türk Ceza Kanunu'nun 142/1-a maddesinde düzenlenen hırsızlık suçuna ilişkin olması karşısında aynı Kanun'un 5/3. maddesinin uygulama koşullarının oluşmadığı gözetilerek; 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesi uyarınca kovuşturma aşamasında etkin pişmanlık uygulanmasının olanaklı hale geldiği sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı anlaşılmakla, talimat mahkemesince çıkartılan tebligat ekinde suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı tutarının sanık tarafından kovuşturma evresinde ödenmesi halinde 5607 sayılı Kanun'un 5/2. maddesi uyarınca cezasında yarı oranında indirim yapılacağının ihtar edilmesi gerektiği, ancak sanığın cezasında üçte bir oranda indirim yapılacağını içeren etkin pişmanlık ihtaratının tebligata eklendiği ve talimat mahkemesince yapılan tebligat evrakının dosyada bulunmaması nedeniyle tebligatın usulüne uygun olup olmadığının da tespit edilemediği cihetle; sanığa talimat mahkemesince yapılan tebligatın usulüne uygun tebliğ edilip edilmediğinin tespiti ile sonucuna göre sanığa usulüne uygun etkin pişmanlık ihtaratı yapılması gerektiğinin gözetilmemesi, hukuka aykırı bulunmuştur.
+Açıklanan nedenlerle, sanığın temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA, 09.12.2025 tarihinde karar verildi.
