@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2023/8225 E. , 2025/15896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2020/1413 E. 2021/823 K.
+SUÇ: 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+TEBLİĞNAME GÖRÜŞÜ : Kısmî onama, kısmî bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+1.Katılan Vekilinin Nakil Aracının İadesi Kararına Yönelik Temyiz İtirazlarının İncelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, katılan ... İdaresi vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden, katılan vekilinin temyiz sebeplerinin reddiyle nakil aracının iadesine ilişkin hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA,
+2.Katılan Vekilinin Mahkumiyet Hükmüne Yönelik Temyiz İtirazlarının İncelenmesinde;
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçen eşya miktarı ve tüm dosya kapsamı karşısında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1. Suç tarihinde yürürlükte olan 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun ) 5/2. fıkrasının "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içerdiği, 7242 sayılı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında da etkin pişmanlık uygulamasının olanaklı hale geldiği ve 5607 sayılı Yasanın 5/2-son cümlesi kapsamında "Soruşturma evresinde ihtar yapılmaması hâlinde kovuşturma evresinde hâkim tarafından sanığa ihtar yapılır" düzenlemesinin getirildiği cihetle, soruşturma aşamasında kendisine etkin pişmanlık hususunda ihtarat yapılmayan sanık hakkında, mahkemece suça konu kaçak eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde cezada yapılacak indirimin "yarı oranında" olacağının bildirilmesi gerekirken, bu konuda usulüne uygun bir ihtarname hazırlanmadan ve adresi itibariyle başka yer mahkemesinin yargı çevresinde bulunan sanık için talimat yazılması gerekirken davetiye çıkarılmak suretiyle hüküm tesis edilmesi,
+2. Sanık hakkında 5607 sayılı Kanun'un 3/1-1. madde ve fıkrası uyarınca cezalandırılması istemi ile dava açıldığı halde, 5271 sayılı Ceza Muhakemeleri Kanunu 226. maddesi uyarınca ek savunma hakkı tanınmadan, 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18-son maddesi yollaması ile aynı Kanun'un 3/5, 3/10, 3/10-son maddeleri uyarınca mahkûmiyetine karar verilmesi,
+3. Dava konusu ele geçen gümrük kaçağı sigaraların tamamının 5607 sayılı Kanun'un 13/1. maddesi delaletiyle Türk Ceza Kanunu'nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerektiği gözetilmeksizin, imha edilenler hariç tutularak yazılı şekilde hüküm tesisi hukuka aykırı bulunmuştur.
+Açıklanan nedenlerle, katılan vekilinin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321/1. maddesi gereği Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA 09.12.2025 tarihinde karar verildi.
