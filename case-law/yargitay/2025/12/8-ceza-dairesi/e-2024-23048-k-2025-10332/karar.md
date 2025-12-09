@@ -1,0 +1,28 @@
+8. Ceza Dairesi 2024/23048 E. , 2025/10332 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1044 Esas, 2024/983 Karar
+SUÇ : Uyuşturucu madde ticareti
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+A. İlk Derece Mahkemesi Kararı
+... 39. Ağır Ceza Mahkemesinin, 28.03.2024 tarihli kararı ile sanık hakkında uyuşturucu madde ticareti suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 188/3., 188/4-a,b 62/1., 53. Ve 58. maddeleri uyarınca 18 yıl hapis ve 36.000,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı
+... 39. Ağır Ceza Mahkemesinin, 28.03.2024 tarihli kararı hakkında sanık ve müdafii tarafından istinaf başvurusunda bulunulması üzerine, ... Bölge Adliye Mahkemesi 36. Ceza Dairesinin, duruşma açılmadan verilen 29.05.2024 tarihli kararı ile hükmün ikinci kez tekerrüre esas alınan ilamı değiştirilmesi suretiyle düzeltilerek istinaf başvurusunun esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A.Temyiz Sebepleri
+Sanık Müdafiinin Temyiz İstemi
+Suçun unsurlarının oluşmadığına, ele geçen maddelerin kullanım sınırları içerisinde kaldığına, sanık hakkında beraat ve tahliye kararı verilmesi gerektiğine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Dava dosyası kapsamına göre, kolluk görevlilerince yapılan çalışmalarda .... Sokak üzerinde uyuşturucu madde satışı yapıldığına dair duyumlar alınması üzerine bahse konu sokağa gidilip gözlem yapılmaya başlandığı, bu sırada sanığın, kimlik bilgileri olay nedeniyle sonradan tespit edilen M.B isimli kişiden bir şeyler alıp yanından ayrıldığının ve bir süre sonra gelip bu kişiye bir şeyler verdiğinin görüldüğü, uyuşturucu madde ticareti olabileceği değerlendirilerek M.B isimli şahsın ve sonrasında sanığın durdurulduğu, M.B isimli sahsın üzerinde ele geçen madde ile sanığın kolluk tarafından durdurulmadan hemen önce yere attığı maddenin aynı ağırlıkta ve aynı nitelikte uyuşturucu maddeler olduğunun görüldüğü, bu şekilde sanığın atılı suçu işlediği iddiasına ilişkin olarak;
+1. Kolluk tarafından uyuşturucu madde alışverişine ve sanık ile uyuşturucu kullanıcısı M.B isimli kişinin yakalanmasına dair tutanak, ele geçirilen suça konu uyuşturucu sentetik kannabinoidler sınıfında yer alan uyuşturucu maddelere ilişkin kriminal rapor, tutanak mümzilerinin tanık sıfatıyla alınan ve tutanağı doğrulayan savunmaları, uyuşturucu madde alışverişinin gerçekleştiği yerin 5237 sayılı Kanun'un 188/4-b maddesi kapsamında kalan yerlerden olup olmadığının tespitine dair keşif ve keşif sonrası düzenlenen bilirkişi raporu, sanığın cep telefonu üzerinde yapılan teknik inceleme ve bu inceleme sonrası düzenlenen bilirkişi raporları, sanığın olağan hayat tecrübelerine ve dosya kapsamına uygun düşmeyen savunmaları ve tüm dava dosyası kapsamına göre, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfının ve yaptırımın doğru biçimde belirlendiği anlaşıldığından, sanık müdafiinin temyiz talepleri yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda düzeltilmesi gereken husus dışında hukuka aykırılık bulunmamıştır.
+2. 04.06.2025 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7550 sayılı Kanun'un 14. maddesiyle değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108/3. maddesi uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda birinci fıkradaki koşullu salıverilme sürelerinin uygulanacağının düzenlendiği dikkate alındığında, ilk derece mahkemesi hükmünde, ikinci kez mükerrir olan sanığın ''5275 sayılı Yasa'nın 108/3. maddesi uyarınca ikinci kez tekerrür hükümlerinin uygulanması nedeniyle koşullu salıvermeden yararlanamayacağına," ibaresinin yazılması hukuka aykırı bulunmuş ancak bu hususun Yargıtay tarafından düzeltilmesi mümkün görülmüştür.
+
+III. KARAR
+Gerekçe bölümününde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden ... Bölge Adliye Mahkemesi 36. Ceza Dairesinin, 29.05.2024 tarihli, 2024/1044 Esas, 2024/983 Karar sayılı kararının 5271 sayılı Kanun'un 302/2. maddesi gereği, BOZULMASINA; bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303. maddesi gereği İlk Derece Mahkemesi hüküm fıkrasının tekerrür uygulanmasına ilişkin kısmından "5275 sayılı Yasa'nın 108/3. maddesi uyarınca ikinci kez tekerrür hükümlerinin uygulanması nedeniyle koşullu salıvermeden yararlanamayacağına," ibaresinin çıkartılması suretiyle İlk Derece Mahkemesi hükmündeki hukuka aykırılığın DÜZELTİLEREK, Tebliğname’ye kısmen uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca ... 39. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 36. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.12.2025 tarihinde karar verildi.
