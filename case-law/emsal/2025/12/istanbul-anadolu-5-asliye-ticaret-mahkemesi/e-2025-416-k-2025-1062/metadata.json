@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/416",
+  "karar_no": "2025/1062",
+  "decision_date": "2025-12-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1185264200",
+  "source_id": "1185264200",
+  "source_sha256": "d2461d5491d38379e00b437a5ad14216e43fe35148d6b3f7ccd9fcb701fc15cf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1185264200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
