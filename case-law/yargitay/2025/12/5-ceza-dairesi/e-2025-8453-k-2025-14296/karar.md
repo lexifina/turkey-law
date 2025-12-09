@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2025/8453 E. , 2025/14296 K.
+
+"İçtihat Metni"
+
+Konut dokunulmazlığının ihlali suçundan sanık ... hakkında yapılan yargılama sırasında; Zonguldak 1. Ağır Ceza Mahkemesiyle Sakarya Bölge Adliye Mahkemesi 9. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Sakarya Bölge Adliye Mahkemesi 9. Ceza Dairesi tarafından verilen mahal mahkemesine gönderilmesi kararının görevsizlik mahiyetinde olduğu gözetilerek yapılan incelemede; mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, sanık hakkında konut dokunulmazlığının ihlali suçundan açılan davada basit yargılama usulü uygulanmak suretiyle Zonguldak 3. Asliye Ceza Mahkemesinin 04.06.2021 tarihli ve 2020/687 Esas, 2021/442 sayılı Kararı ile atılı suçtan hükmün açıklanmasının geri bırakılmasına karar verildiği, denetim süresi içinde kasıtlı suç işlediğinden bahisle gelen ihbar üzerine Zonguldak 3. Asliye Ceza Mahkemesinin 15.10.2024 tarihli ve 2024/348 Esas, 2024/387 sayılı Kararı ile hükmün açıklanarak sanığın konut dokunulmazlığının ihlali suçundan mahkumiyetine karar verildiği, söz konusu karara karşı istinaf yasa yoluna başvurulması üzerine Sakarya Bölge Adliye Mahkemesi 9. Ceza Dairesinin 13.05.2025 tarihli ve 2024/2080 Esas, 2025/1273 sayılı Kararı ile kararın itiraz yasa yoluna tabi olduğu belirtilerek dosyanın mahal mahkemesine gönderilmesine karar verildiği, akabinde itiraz hususunu değerlendirmek üzere dosyanın gönderildiği Zonguldak 1. Ağır Ceza Mahkemesinin 24.06.2025 tarihli ve 2025/594 D. İş Kararı ile yasa yolunun istinaf olduğundan bahisle karşı görevsizlik kararı verilerek dosyanın Dairemize gönderildiği anlaşılmakla;
+Zonguldak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 13.05.2025 tarihli ve 2024/2080 Esas, 2025/1273 sayılı GÖREVSİZLİK olarak kabul edilen mahal mahkemesine gönderilmesine ilişkin kararının oy birliğiyle KALDIRILMASINA,
+
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.12.2025 tarihinde karar verildi.
