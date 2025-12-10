@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/21429 E. , 2025/22595 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1419 E., 2022/3663 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : Beraat hükümleri kaldırılarak mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek; sanığın temyiz isteminin "Çalıntı olduğunu bilmediği bir motosikleti tanımadığı birisinden satın almasının en büyük hatası olduğu, geçmişine dayanılarak mahkûmiyet kararı verildiği, suçu işlediğine dair kamera kaydı, tanık ya da başka bir delil bulunmadığına" ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında katılana yönelik eylemi sebebiyle hırsızlık, konut dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin beraat kararları kaldırılmak suretiyle kurulan mahkûmiyet hükümleri hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, Tebliğname'ye uygun olarak usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, dava dosyasının, aynı Kanun'un 304/1. maddesi uyarınca Akhisar 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.12.2025 tarihinde oy birliğiyle karar verildi.
