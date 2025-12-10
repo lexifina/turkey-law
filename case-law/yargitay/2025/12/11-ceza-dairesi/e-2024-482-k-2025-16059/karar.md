@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2024/482 E. , 2025/16059 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2017/347 E., 2023/250 K.
+SUÇ : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü;
+Gerekçeli karar başlığında "dolandırıcılık" olarak eksik gösterilen suç adının "bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık" olarak mahallinde düzeltilmesi hususu ile sanığın tekerrüre esas alınan ... 11.Asliye Ceza Mahkemesinin 2011/380 Esas, 2011/604 Karar sayılı ilamına konu 5237 sayılı Kanun'un 157/1. maddesinde düzenlenen dolandırıcılık suçunun 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesine göre uzlaştırma kapsamına alındığı anlaşılmakla, tekerrüre esas alınan mahkûmiyet yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, adli sicil kaydındaki diğer ilamlar esas alınarak tekerrür hükümlerinin uygulanıp uygulanmayacağı hususu ile sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28.06.2014 tarihli Resmi Gazete’de yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suçun vasfı ile yaptırımların eleştiri dışında doğru biçimde belirlendiği anlaşılmakla, sanık müdafiinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA, 10.12.2025 tarihinde karar verildi.
