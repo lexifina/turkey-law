@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+9. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/540 Esas
+KARAR NO : 2025/803
+
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 12/09/2024
+KARAR TARİHİ : 10/12/2025
+
+Mahkememizde görülmekte olan Tazminat davasının yapılan açık yargılamasının sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP: Davacı vekili mahkememize verdiği dava dilekçesinde özetle; müvekkili ... Ltd. Şti.’nin ... plakalı aracın maliki olduğunu, kazaya sebebiyet veren ... plakalı araç yönünden davalı ... Sigorta A.Ş.’nin İse ... poliçe numaralı zorunlu mali mesuliyet sigorta poliçesi çerçevesinde aracın zorunlu mali sorumluluk sigortacısı olduğunu, ... plaka numaralı aracın 06.06.2024 günü, ...’ın ... ilçesinde bir kazasına sebebiyet verdiğini, kusurun tamamının ... plakalı araç sürücüsüne ait olduğu kazada, ... plakalı araç sürücüsü ...’ın müvekkili ... Ltd. Şti.’nin maliki olduğu ... plakalı aracına çarpması sonucu aracında büyük oranda hasar meydana geldiğini, aracın görmüş olduğu hasarın yetkili servis tarafından tamir edildiğini, söz konusu kaza nedeniyle araçta meydana gelen hasarın tamir edilmesi neticesinde araçta yüksek oranda değer kaybı meydana geldiğini, fazlaya ilişkin talep hakları saklı kalmak kaydı ile davalarının kabulü ile değer kaybına ilişkin 1.000,00 TL' sı maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+CEVAP: Davalı vekili mahkememize verdiği cevap dilekçesinde özetle; uyuşmazlığa konu kazaya karışan ... plakalı aracın müvekkili şirket tarafından ... numaralı ve 16.01.2024-2025 vadeli Zorunlu Mali Sorumluluk Poliçesi Sigorta Poliçesi ile sigorta örtüsü altına alındığını, Huzurdaki dava konusu kazanın 06.06.2024 tarihinde meydana geldiğini, hiçbir surette kabul anlamına gelmemekle beraber, kaza tarihi itibariyle ZMM poliçe limitlerinin maddi hasar araç başına 200.000,00 TL olduğunu, müvekkili şirketin sorumluluğunun her şekilde sigortalısının kusuru ve poliçe limitleri ile sınırlı olacağını, Davacının ... plakalı aracının Müvekkil Sigorta Şirketi tarafından ... numaralı, 21/11/2023-2024 vadeli kasko poliçesi ile teminat altına alındığını, davacının sigorta şirketine başvurusu üzerine ... numaralı hasar dosyası açıldığını ve davacının aracının kendi kasko poliçesi üzerinden onarım gördüğünü, kasko ekspertiz raporundan da anlaşılacağı üzere toplamda 162.948,68 TL'lik bir onarım bedelinin tedarikçi firmaya ödendiğini, onarım faturalarından da anlaşılacağı üzere davacının aracının sigorta şirketi tarafından onartıldığı için sigorta şirketinin, aracı layıkıyla teslim etme yükümlülüğünü yerine getirdiğini; başka bir tazminat ödeme yükümlülüğü kalmadığını, müvekkili şirketin sorumluluğunun sigortalısının kusuru ile ve poliçe limitleri ile sınırlı olacağını, davanın reddine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Eldeki dava, trafik kazasına dayanan değer kaybı tazminatının tahsili talebine ilişkindir.
+Kusur Uzmanı Makine Mühendisi Bilirkişi tarafından düzenlenen 27/08/2025 tarihli bilirkişi raporuna göre; davalı ... Sigorta A.Ş.’nin ZMMS Sigortalısı Dava ... Şti. adına tescilli ... plakalı aracın sürücüsü dava dışı ...’ın, 06.06.2024 tarihli iki araçlı ve maddi hasarlı trafik kazasının oluşumunda; asli ve tam kusurlu olduğunu, kusur oranınının %100 olduğunu, davalı ... Sigorta A.Ş.’nin kasko sigortalısı davacı ... Şti. adına tescilli dava konusu ... plakalı aracın sürücüsü dava dışı ...’ın; 06.06.2024 tarihli iki araçlı ve maddi hasarlı trafik kazasının oluşumunda; Atfı kabil kusurunun bulunmadığı ve kusursuz olduğunu, dava konusu ... plakalı aracın kaza tarihi 06.06.2024 itibariyle değer kaybının, kadri marufunda 167.250,00TL olacağını, dosya kapsamında yer alan belgelerden, dava konusu aracın Kasko Sigortacısının da davalı ... Sigorta A.Ş. olduğu ve dava konusu aracın hasar onarımının kasko sigorta poliçesi kapsamında yapılmış olduğunu, ancak, kasko sigorta poliçesi kapsamında yapılan hasar onarım tutarının, dava açılışından önce, davalı sigorta şirketi tarafından düzenlenmiş ZMMS poliçesi kapsamında cari hesap mahsubu yapıldığına dair herhangi bir belgenin dosya kapsamında görülemediği, davacının talep ettiği değer kaybı tutarının davalı ... Sigorta A.Ş. tarafından dava dışı ...Tic. adına tescilli ... plakalı araç için düzenlenmiş ... Poliçe No ve 16/01/2024 - 2025 vadeli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta Poliçesinin teminat limiti olan 200.000,00 TL kapsamında kaldığı, talebin hukuki takdirinin Mahkemeye ait olacağını belirtmiştir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; davacının, trafik kazası nedeniyle aracında oluşan değer kaybı bedelinin tahsiline karar verilmesini talep ettiği, kusur uzmanı makine mühendisi bilirkişiden alınan raporla davaya konu kazada davacının maliki olduğu araç sürücüsünün kusursuz, davalının ZMMS sigortacısı olduğu araç sürücüsünün tam kusurlu olduğunun ve davalının sorumlu olacağı değer kaybı tutarının 167.250 TL olduğunun tespit edildiği, alınan raporun hüküm kurmaya elverişli görüldüğü, davacı vekili tarafından 27/10/2025 tarihinde sunulan ıslah dilekçesiyle davacının talebini 37.051,32 TL'ye artırdığı gözetilerek; geçirdiği kaza nedeniyle aracında değer kaybı zararı oluşan davacının bu zararını davalıdan isteyebileceği kanaatiyle taleple bağlı kalınarak davacının davasının kabulüne karar verilmiş, davacının davalı sigortaya 19/07/2024 tarihinde başvurduğu, temerrüdün 8 iş günü sonrası olan 30/07/2024 tarihinde oluştuğu kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
+KARAR : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın kabulü ile, 37.051,32 TL değer kaybı tazminatının 30/07/2024 temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine,
+2-Alınması gereken 2.530,97 TL harçtan peşin alınan harcın ve ıslah harcının mahsubu ile bakiye 1.479,63 TL harcın davalıdan tahsili ile hazineye irat kaydına,
+3-Davacı tarafından başlangıçta yatırılan 427,60 TL başvurma harcı, 427,60 TL peşin harç ve 623,74 TL ıslah harcının toplamı olan 1.478,94 TL'nin davalıdan alınarak davacıya verilmesine,
+4-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 37.051,32 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından yapılan 6.314 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+6-6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A-(11)-(13) maddesi ve Arabuluculuk Kanunu Yönetmeliği tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 3.600 TL arabuluculuk ücretinin tamamının davalıdan tahsiliyle hazineye irat kaydına,
+7-Artan avansın karar kesinleştiğinde ilgilisine iadesine,
+Davacı vekilinin yüzüne karşı; gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içinde Mahkememize sunulacak veya gönderilecek dilekçe ile İstinaf yolu açık olmak üzere karar verildi. 10/12/2025
+
+Katip
+¸e-imzalıdır
+
+Hakim
+¸e-imzalıdır
+
+* Bu evrak 5070 Sayılı Elektronik İmza Kanunu hükümlerine uygun olarak elektronik imza ile imzalanmıştır.
