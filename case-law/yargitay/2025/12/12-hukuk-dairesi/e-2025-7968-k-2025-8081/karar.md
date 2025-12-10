@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2025/7968 E. , 2025/8081 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalılardan ...Otomotiv Tic. ve San.A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre ilgilinin yerinde olmayan temyiz sebeplerinin reddiyle bozma gereğine ve usule uygun İlk Derece Mahkemesi kararının İİK'nın 366. ve HUMK'nın 438. maddeleri uyarınca (ONANMASINA), alınması gereken 7.732,69 TL onama harcı için peşin alınan 2.549,40 TL harcın mahsubu ile kalan 5.183,29 TL harcın temyiz eden davalılardan ... Otomotiv Tic. ve San.A.Ş.'den tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.12.2025 tarihinde oybirliğiyle karar verildi.
