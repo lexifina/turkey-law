@@ -1,0 +1,23 @@
+7. Ceza Dairesi 2025/1255 E. , 2025/15912 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2021/262 E., 2024/1081 K.
+SUÇ: 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜMLER : Sanık ... hakkında hükmün açıklanmasının geri bırakılması, sanık ... hakkında mahkûmiyet, eşya müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanık ... hakkında bozma üzerine verilen hükmün açıklanmasının geri bırakılmasına dair kararın; 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'un 8. maddesindeki düzenleme uyarınca, sanık hakkındaki hükmün daha önce Yargıtay temyiz incelemesinden geçmesi ve 01.06.2024 tarihinde yürürlüğe giren 7499 sayılı Kanunla 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 231/12. maddesinde yapılan değişiklik nedeniyle karar tarihi itibarıyla temyiz edilebilir olduğu, sanık ... hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+I-Sanık ... Hakkında Kurulan Hükmün Açıklanmasının Geri Bırakılması Kararı Açısından;
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia, savunma ve toplanan tüm delillerle birlikte 5271 sayılı Kanun'un 231/6. maddesinde yer alan koşulların varlığının gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, katılan ... İdaresi adına Hazine vekilinin yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.
+
+Sanık hakkında kurulan hükmün açıklanmasının geri bırakılması kararında netice hapis cezası doğru belirlenmiş olmakla birlikte 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3/10. maddesi gereğince yarı oranında artırım yapılırken hapis cezasının "1 yıl 15 ay hapis cezası" yerine "2 yıl 3 ay hapis cezası" olarak belirlenmesi hukuka aykırı bulunmuş ise de, bahse konu hukuka aykırılık Yargıtay tarafından düzeltilerek giderilmiştir.
+
+Açıklanan nedenlerle, katılan ... İdaresi adına Hazine vekilinin temyiz istemi yerinde görüldüğünden kararın, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322. maddesi gereği hükmün açıklanmasının geri bırakılması kararının 1. maddesinin ikinci bendinde yer alan "2 YIL 3 AY HAPİS" ibaresinin çıkarılarak yerine "1 YIL 15 AY HAPİS" ibaresinin eklenmesi suretiyle hükmün açıklanmasının geri bırakılması kararının, Tebliğname'ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA,
+
+II-Sanık ... Hakkında Kurulan Mahkûmiyet Hükmü Açısından;
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, katılan ... İdaresi adına Hazine vekilinin yerinde görülmeyen diğer temyiz sebepleri reddedilmiştir.
+
+Sanık hakkında kurulan hükümde netice hapis cezası doğru belirlenmiş olmakla birlikte 5607 sayılı Kanun'un 3/10. maddesi gereğince yarı oranında artırım yapılırken hapis cezasının "1 yıl 15 ay hapis cezası" yerine "2 yıl 3 ay hapis cezası" olarak belirlenmesi ve numune olup olmadıklarına ve imha edilip edilmediklerine bakılmaksızın dava konusu kaçak sigaraların tümünün müsaderesine karar verilmesi yerine yazılı şekilde hüküm tesisi, hukuka aykırı bulunmuş ise de, bahse konu hukuka aykırılıklar Yargıtay tarafından düzeltilerek giderilmiştir.
+
+Açıklanan nedenlerle, katılan ... İdaresi adına Hazine vekilinin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322. maddesi gereği hükmün 2. maddesinin ikinci bendinde yer alan "2 YIL 3 AY HAPİS" ibaresinin çıkarılarak yerine "1 YIL 15 AY HAPİS" ibaresinin eklenmesi, hükmün gümrük kaçağı eşyaların müsaderesine ilişkin bölümünden ''Numune olarak alınan" ibaresinin çıkarılarak yerine ''Suça konu'' ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün, Tebliğname'ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 10.12.2025 tarihinde karar verildi.
