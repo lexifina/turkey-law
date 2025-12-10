@@ -1,0 +1,14 @@
+{
+  "court": "Kayseri 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Kayseri 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2024/872",
+  "karar_no": "2025/1056",
+  "decision_date": "2025-12-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1182241600",
+  "source_id": "1182241600",
+  "source_sha256": "b7141a4fd2030e48d743fa037970a5696777c551fd9892d4f1aeb34ed879843b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1182241600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
