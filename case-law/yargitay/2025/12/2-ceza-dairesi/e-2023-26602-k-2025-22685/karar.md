@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/26602 E. , 2025/22685 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/223 E., 2023/879 K.
+SUÇ : Hırsızlık
+HÜKÜM : İlk Derece Mahkemesinin mahkûmiyet kararı kaldırılarak beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi uyarınca temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, "beraat eden sanık hakkında vekalet ücretine hükmedilmesi ve yargılama giderlerinin kamu üzerine bırakılması gerektiğine" yönelik olduğu belirlenerek incelemede;
+1-Hüküm tarihinde yürürlükte bulunan 1136 sayılı Avukatlık Kanunu'nun 168. maddesi ile Avukatlık Asgari Ücret Tarifesinin 14. maddesinin 4. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu vekâlet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+2-Beraat eden sanık hakkındaki yargılama giderlerinin kamu üzerinde bırakılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın 5271 sayılı Kanun’un 303/1-h maddesine göre düzeltilmesi olanaklı bulunduğundan; “Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 9.200,00 TL maktu vekâlet ücretinin hazineden alınarak sanığa ödenmesine, yapılan yargılama giderlerinin kamu üzerinde bırakılmasına” karar verilmek suretiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca usul ve yasaya uygun bulunan Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin kararın yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun'un 304/1. maddesi uyarınca Safranbolu 2. Asliye Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.12.2024 tarihinde oy birliğiyle karar verildi.
