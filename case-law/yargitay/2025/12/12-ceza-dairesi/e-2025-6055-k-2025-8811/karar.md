@@ -1,0 +1,18 @@
+12. Ceza Dairesi 2025/6055 E. , 2025/8811 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/282 E. - 2024/434 K.
+SUÇ : 2863 sayılı Kanuna aykırılık
+HÜKÜM : Hükmün açıklanmasının geri bırakılması
+TEBLİĞNAME GÖRÜŞÜ : Zamanaşımı nedeniyle düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında Dairemizin bozma ilamı üzerine verilen hükmün açıklanmasının geri bırakılması kararının, katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 1412 sayılı CMUK'un 317. maddesindeki temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle işin esasına geçildi, gereği düşünüldü:
+
+12.03.2024 tarihli Resmi Gazetede yayımlanarak 01.06.2024 tarihinde yürürlüğe giren, 7499 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 15. maddesi ile, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesinin on ikinci fıkrasında yapılan değişiklikle "CMK'nın 272. maddenin üçüncü fıkrası hükümleri saklı kalmak üzere, hükmün açıklanmasının geri bırakılması kararına karşı istinaf yoluna başvurulabilir. Bölge adliye mahkemesi tarafından verilen kararlar hakkında 286. madde hükümleri uygulanır. 272. maddenin üçüncü fıkrası hükümleri saklı kalmak üzere, hükmün açıklanmasının geri bırakılması kararının ilk derece mahkemesi sıfatıyla Bölge Adliye Mahkemesi veya Yargıtay tarafından verilmesi hâlinde temyiz yoluna gidilebilir. İstinaf ve temyiz yolunda karar ve hüküm, usul ve esasa ilişkin hukuka aykırılıklar yönünden incelenir." şeklinde düzenleme yapılarak, İlk Derece Mahkemeleri tarafından verilen hükmün açıklanmasının geri bırakılmasına dair kararların istinaf yasa yoluna tabi olduğu belirtilmiş ise de, 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'un 8.maddesindeki "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326. maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklindeki düzenleme uyarınca hükmün daha önce Yargıtay temyiz incelemesinden geçmesi nedeniyle, hükmün açıklanmasının geri bırakılmasına dair kararlar yönünden yasa yolunun temyiz olduğu ve esasa ilişkin inceleme yapılması gerektiği anlaşılmakla yapılan incelemede;
+
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 2863 sayılı Kanunun 74/1. maddesinde yaptırıma bağlanmış olup, anılan suç, 5237 sayılı TCK'nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, zamanaşımını kesen en son işlem, 14.06.2016 tarihli mahkûmiyet hükmü olup, anılan tarihten itibaren 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen 8 yıllık zamanaşımı karar tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de, 5271 sayılı CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, hükmün, gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA,
+
+1412 sayılı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanıklar hakkındaki kamu davasının isteme uygun olarak DÜŞMESİNE;
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.12.2025 tarihinde karar verildi.
