@@ -1,0 +1,14 @@
+{
+  "court": "Konya 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Konya 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2025/358",
+  "karar_no": "2025/868",
+  "decision_date": "2025-12-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1188123500",
+  "source_id": "1188123500",
+  "source_sha256": "9e1d4b42d9c0b5c8b8c24af4fc439d64e62cc42b0e3f8f90ef635c117f0413ae",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1188123500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
