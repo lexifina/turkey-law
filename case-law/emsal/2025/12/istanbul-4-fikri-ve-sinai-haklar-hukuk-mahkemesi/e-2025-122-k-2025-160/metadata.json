@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 4. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "esas_no": "2025/122",
+  "karar_no": "2025/160",
+  "decision_date": "2025-12-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1190487200",
+  "source_id": "1190487200",
+  "source_sha256": "91864d3e13cc38c5b23a523da025c7c46e3e48980fe55911f33b6fe6f8bb1e7f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1190487200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
