@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2025/8827 E. , 2025/9810 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+SAYISI : 2024/220 E., 2025/221 K.
+
+İlk Derece Mahkemesince bozmaya uyularak verilen karar davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin davalı ... (Belediye) bünyesinde dava dışı ... (...) sigortalısı olarak çalıştığını, davalı ... ile dava dışı Şirket arasındaki ilişkinin muvazaalı işleme dayandığı hususunun Çalışma ve Sosyal Güvenlik Bakanlığı İş Müfettişlerince dava dışı Şirket bünyesinde yapılan teftiş sonucunda düzenlenen 07.07.2014 tarihli ve 4687 sayılı muvazaa raporunda tespit edildiğini, davalının raporun iptali için İstanbul Anadolu 24. İş Mahkemesinin 2014/468 Esas sayılı dosyasında açtığı davada Bakanlığın tespit raporunun yerinde olduğunun tespiti ile davanın reddedildiğini, kesinleşmiş muvazaa olgusu nedeniyle müvekkilinin başlangıçtan itibaren davalı ... işçisi sayılarak geçmişe dönük ücret ve alacaklarının belirlenmesi gerektiğini ileri sürerek fark ücret, ikramiye, fazla çalışma ve toplu iş sözleşmesinden kaynaklanan alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; husumet itirazında bulunduklarını, dava dilekçesinde bahsi geçen muvazaa tespit raporunun iptaline ilişkin davanın kesinleşmediğini, bekletici mesele yapılması gerektiğini, davacının dava dışı Şirket çalışanı olduğunu, müvekkili Belediye ile dava dışı Şirket arasındaki ilişkinin geçerli bir asıl işveren alt işveren ilişkisi kapsamında değerlendirilmesi gerektiğini, zira söz konusu dava dışı Şirket ile yapılan ihalelerin 4734 sayılı Kamu İhale Kanunu'na uygun şekilde yapıldığını ve ihale konusu işlerin 5393 sayılı Belediye Kanunu'nun 67. maddesinde sayılan işlerden olduğundan üçüncü kişilere gördürülmesinde herhangi bir hukuka aykırılık bulunmadığını savunarak davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 11.04.2023 tarihli kararı ile; Yargıtayca onanarak kesin hüküm hâline gelen İstanbul Anadolu 24. İş Mahkemesinin 2016/130 Esas, 2017/432 Karar sayılı dosyasında verilen karar, emsal kararlar ve tüm dosya kapsamından 2009-2015 yılları arası hizmet alımlarına ilişkin tüm sözleşmelerin aynı içeriği haiz olduğu, davalı ile dava dışı ... arasında değişik hizmetlerin ifasına yönelik hizmet alım sözleşmeleri uyarınca asıl işveren alt işveren ilişkisinde dava dışı alt işverenin fiilî olarak işveren sıfatının bulunmadığı, gerçek işverenin davalı ... olduğu, görünürdeki alt işverenin fiilî görevinin çalışanlarının kayda geçirilmesinden ibaret olduğu, hukuka uygun olarak kurulmuş herhangi bir asıl işveren alt işveren ilişkisinin bulunmadığı, Belediye ile dava dışı ... arasındaki asıl işveren alt işveren ilişkisinin muvazaaya dayandığı ve davacının başlangıçtan itibaren ... Belediyesi işçisi sayılması gerektiği, ıslaha karşı yapılan zamanaşımı def'i doğrultusunda alınan ek raporun dosya kapsamına uygun olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+İlk Derece Mahkemesinin 11.04.2023 tarihli kararına karşı süresi içinde taraf vekillerince istinaf başvurusunda bulunulması üzerine, İstanbul Bölge Adliye Mahkemesi 27. Hukuk Dairesinin 27.12.2023 tarihli kararı ile; davalı ile dava dışı ... arasındaki asıl işveren alt işveren ilişkisinin muvazaaya dayandığı hususunda kesinleşmiş yargı kararları bulunduğu, dava tarihine kadar değişen bir şey olmadığı, davacının başka bir alt işverende çalışma kaydı bulunmadığı ve davalı ... işçisi sayılması gerektiği, davanın kısmi dava olarak açıldığı, İlk Derece Mahkemesinin bu yöndeki değerlendirmesinde bir hukuka aykırılık bulunmadığı, İlk Derece Mahkemesince denetime elverişli bilirkişi raporu doğrultusunda fark alacaklara hükmedilmesinin yerinde olduğu gerekçesiyle taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+Bölge Adliye Mahkemesinin 27.12.2023 tarihli kararının süresi içinde taraf vekillerince temyiz edilmesi üzerine Dairemizin 18.04.2024 tarihli kararı ile; davacının, muvazaalı olmadığı kabul edilen ve bu yöndeki tespit kesinleşmiş Atlas İnşaat San. Tic. Ltd. Şti. ile ... arasında yapılan 27.06.2012 tarihli ... İlçesi Dâhilindeki Cadde, Sokakların ve Pazar Yerlerinin Süpürülmesi, Yıkanması, Çöp Toplama ve Taşıma İşine İlişkin Hizmet Alım Sözleşmesi kapsamında çalışan işçilerin arasında olduğu, bu nedenle davanın reddine karar verilmesi gerektiği belirtilerek Bölge Adliye Mahkemesi kararının ortadan kaldırılmasına ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
+İlk Derece Mahkemesinin ilâm başlığında tarih ve sayısı belirtilen kararı ile; bozmaya uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+VI. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde; davalı ile dava dışı Şirket arasındaki ilişkinin muvazaalı olduğunu ileri sürmüştür.
+B. Değerlendirme ve Gerekçe
+Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık; davalının tarafı olduğu asıl işveren alt işveren ilişkisinin kanuna uygun kurulup kurulmadığı, muvazaaya dayanıp dayanmadığı ile bunun sonucu olarak da davacının dava konusu alacaklara hak kazanıp kazanmadığına ilişkindir.
+Temyiz olunan nihai kararların bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen İlk Derece Mahkemesi kararının bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı anlaşılmakla; temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VII. KARAR
+Açıklanan sebeple;
+Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA,
+Dosyanın İlk Derece Mahkemesine gönderilmesine,
+11.12.2025 tarihinde oy birliğiyle karar verildi.
