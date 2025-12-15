@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2025/4808 E. , 2025/8196 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı ile ..., ... ve ...Pen İnşaat Plastik San. ve Tic. Ltd. Şti. tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 Sayılı HMK'nın 370. maddesi uyarınca ONANMASINA, alınması gereken 10.900,65 TL harçtan peşin alınan 5.450,32 TL harcın mahsubu ile kalan 5.450,33 TL harcın temyiz eden davalılardan ..., ... ve ...Pen İnşaat Plastik San. Ve Tic. Ltd. Şti.'nden müştereken ve müteselsilen tahsiline, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 15.12.2025 tarihinde oy birliğiyle karar verildi.
