@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2025/13863 E. , 2025/23068 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/3545 E., 2025/1391 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : İlk Derece Mahkemesi mahkûmiyet kararı kaldırılarak beraat, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Ek kararın onanması, düzeltilerek onama
+
+I. Sanık ... hakkında hırsızlık suçundan verilen ek karara yönelik yapılan temyiz isteminin incelenmesinde
+Bölge Adliye Mahkemesi tarafından verilen 02.06.2025 tarihli ve 2024/3545 Esas, 2025/1391 Karar sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 298/1 maddesi uyarınca temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Temyiz isteminin reddine dair 02.06.2025 tarihli ve 2024/3545 Esas, 2025/1391 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, sanık müdafiinin bu karara yönelik temyiz isteminin reddiyle, temyiz isteminin reddine dair ek kararın Tebliğname'ye uygun olarak ONANMASINA,
+
+II. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz istemine gelince
+İlk Derece Mahkemesince sanık hakkında kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, "beraat eden sanık lehine eksik vekâlet ücretine hükmedildiğine" yönelik olduğu belirlenerek yapılan incelemede;
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14. maddesinin 4. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına Hazine aleyhine maktu vekâlet ücreti olan 30.000,00 TL. yerine 17.900,00 TL. vekâlet ücretine tayin olunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi gereğince Tebliğname'ye uygun olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında kurulan hüküm fıkrasından "17.900,00 TL'nin hazineden alınarak sanığa ödenmesine" ibaresinin çıkartılarak yerine “30.000,00 TL'nin hazineden alınarak sanığa verilmesine” ibaresinin eklenmesine karar verilmek suretiyle 5271 sayılı CMK'nın 302/1. maddesi uyarınca usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının aynı Kanun'un 304/1. maddesi uyarınca Alanya 8. Asliye Ceza Mahkemesine, kararın bir örneğinin de Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine GÖNDERİLMEK üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.12.2025 tarihinde oy birliğiyle karar verildi.
