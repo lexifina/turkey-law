@@ -1,0 +1,32 @@
+9. Hukuk Dairesi 2025/8916 E. , 2025/9912 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+SAYISI : 2025/357 E., 2025/934 K.
+İLK DERECE MAHKEMESİ : Manisa 4. İş Mahkemesi
+SAYISI : 2024/80 E., 2024/77 K.
+
+Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin ... bünyesinde hizmet alım sözleşmesi kapsamında alt işveren işçisi olarak çalışmakta iken 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında davalı İdarede sürekli işçi kadrosuna atandığını, kadroya geçiş sırasında davacı ile davalı arasında yapılan bireysel iş sözleşmesinde aylık ücretin, asgari ücretin belli bir yüzde fazlası olarak düzenlediğini; ancak davalı tarafça söz konusu yüzdelik kısmın uygulanmayıp ücretlerin eksik ödendiğini ileri sürerek fark ücret, ilave tediye ve ikramiye alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, kadroya geçiş sonrası ... tarafından karara bağlanan toplu iş sözleşmesi dikkate alınarak ücretin belirlendiğini, hukuka aykırı bir uygulamanın söz konusu olmadığını savunarak davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin 14.04.2022 tarihli kararının Bölge Adliye Mahkemesinin 13.07.2023 tarihli kararı ile ortadan kaldırılması üzerine yeniden yapılan yargılama neticesinde İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; Bölge Adliye Mahkemesi kararı doğrultusunda ceza davasının kesinleşmesinin beklenildiği, davacı ile davalı İdare arasında imzalanan belirsiz süreli iş sözleşmesinin ücrete ilişkin 7. maddesinde davacının ücretinin asgari ücretin belirli bir oran fazlası olacağına dair düzenleme olmadığı, yine dosyaya getirtilen ücret bordrolarından davacıya iş sözleşmesine ve belirlenen ücretine göre yapılması gereken ödemelerin yapıldığı, davacının fark alacaklarının bulunmadığının anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davacı ile kadroya geçirilirken imzalanan iş sözleşmesinde ücretin asgari ücretin belli oranda fazlası olarak ödeneceği yönünde bir düzenlemenin bulunmadığı, dosyaya gelen işyeri kayıtlarına göre davacının ücretinin taraflar arasında düzenlenen iş sözleşmesine uygun olarak ödenmiş olduğunun ve davacının ödenmemiş ücret alacağı bulunmadığının anlaşıldığı gerekçesiyle başvurunun esastan reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı vekili temyiz dilekçesinde;
+1. Kadroya geçerken davacıya iki adet sözleşme imzalatıldığını, birinde ücret kısmı boş bırakılırken diğerinde doldurulduğunu, davacı ile aynı Hastanede çalışan diğer işçilere ait bireysel iş sözleşmelerinin dolu olanlarının mahkemelere sunulduğunu, davacının görev yaptığı Hastaneden dolu olan sözleşmenin getirtilmesi gerektiğini,
+2. Davacının kadroya geçmeden önce ihale şartnamesinde yazılı olan asgari ücretin fazlası ile çalıştığını, kadroya geçirilirken ücretinde tek taraflı olarak indirime gidildiğini, daha önce açılan çok sayıda dosyada davacıların ihale şartnamesinde kararlaştırılan "asgari ücretin %... fazlası ile" çalışacakları şeklindeki kısmın doldurularak işleme konulduğunu, bireysel iş sözleşmesinde oran yazılmasa bile kadroya geçmeden önce asgari ücretin belli bir oran fazlası uygulanan işçinin ücretinin kadroya geçtikten sonra da rızası dışında düşürülemeyeceğini,
+3. Davacının 02.04.2018 tarihli kadroya geçiş sürecinde imzalamış olduğu bireysel iş sözleşmesinde herhangi bir oran belirtilmemişse de davacı ile aynı kapsamda aynı Bakanlık bünyesinde kadroya geçirilmiş olan başkaca işçilere yapılacak farklı muamelenin eşitlik ilkesine aykırılık teşkil ettğini ileri sürmüştür.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçirilen davacı işçiye kadroya geçişte düzenlenen belirsiz süreli iş sözleşmesi ve toplu iş sözleşmesi hükümlerine göre ödenmesi gereken ücretin tespiti ile talep edilen fark alacaklara hak kazanıp kazanmadığı hususlarındadır.
+Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeple;
+
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+15.12.2025 tarihinde oy birliğiyle karar verildi.
