@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2025/1580 E. , 2025/22957 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/1061 E., 2024/961 K.
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+Sanık hakkında bozma üzerine kurulan hükmün, 5271 sayılı Kanun'un 307/3. maddesi gereği temyiz edilebilir olduğu, aynı Kanun’un 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz isteminin süresinde olduğu, 5271 sayılı Kanun’un 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin "çalınan eşyalar üzerinde sanığa ait herhangi bir parmak izine rastlanmadığına, çalıntı malzemelerin diğer sanığın ikametinde ele geçirildiğine, diğer sanığın yargılamanın hiçbir aşamasında suça konu eylemi sanık ... ile birlikte gerçekleştirdiğine dair beyanda bulunmadığına, mahkûmiyete yeter, her türlü şüpheden uzak, kesin ve inandırıcı delilin bulunmadığına, şüpheden sanık yararlanır ilkesi gereğince, sanık hakkında beraat kararının verilmesi gerektiğine" yönelik olduğu belirlenerek yapılan incelemede;
+Sanığın tüm aşamalarda üzerine atılı suçu işlemediğini savunması karşısında; sanığın suça konu eşyaların ikametinde ele geçirildiği inceleme dışı sanık Süleyman Türkyılmaz ile olay günü birlikte alkol aldıklarına dayanan beyanları dışında, sanığın hırsızlık suçunu işlediğine dair, her türlü şüpheden uzak, mahkûmiyetine yeter nitelikte, kesin ve inandırıcı delil elde edilemediğinden beraatine karar verilmesi gerekirken yazılı şekilde mahkûmiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 5271 sayılı CMK'nın 302/2. maddesi uyarınca Tebliğname'ye aykırı olarak BOZULMASINA, 5271 sayılı Kanun'un 304. maddesi uyarınca gereği için dosyanın Balıkesir 1. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.12.2025 tarihinde oy birliğiyle karar verildi.
