@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2021/24179 E. , 2025/16129 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI : 2014/446 E., 2016/19 K.
+HÜKÜMLER: Beraat
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir oldukları, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteğinin süresinde olduğu, temyiz isteğinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. Hizmet Nedeniyle Güveni Kötüye Kullanma Suçu Yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre yüklenen suçun yasal unsurlarının oluşmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+II. Görevi Kötüye Kullanma Suçu Yönünden
+Yargılama konusu görevi kötüye kullanma suçu için 5237 sayılı TCK’nın 257/1 maddesi uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66/1-e maddesi gereği 8 yıllık olağan dava zamanaşımı süresinin öngörüldüğü, 5237 sayılı TCK’nın 67/2-a maddesi uyarınca zamanaşımı süresini kesen son işlemin 12.02.2015 tarihli sorgu olduğu, bu tarihten itibaren zamanaşımını durduran bir nedenin bulunmadığı da gözetildiğinde, son kesen işlem tarihinden temyiz inceleme tarihine kadar 8 yıllık olağan dava zamanaşımı süresinin gerçekleşmiş olduğu belirlenmekle, katılan vekilinin temyiz talebi bu itibarla yerinde görüldüğünden hükmün, 1412 sayılı CMUK’un 321/1 maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1-1 maddesinin verdiği yetkiye dayanılarak sanık hakkında görevi kötüye kullanma suçundan açılan kamu davasının 5271 sayılı CMK’nın 223/8 maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+15.12.2025 tarihinde karar verildi.
