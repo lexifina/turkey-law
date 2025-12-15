@@ -1,0 +1,26 @@
+4. Hukuk Dairesi 2023/9198 E. , 2025/16746 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+SAYISI : 2022/229 E., 2023/2140 K.
+İLK DERECE MAHKEMESİ : İstanbul 8. Asliye Hukuk Mahkemesi
+SAYISI : 2007/181 E., 2018/321 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; Bölge Adliye Mahkemesi kararının davalılardan ... vekili tarafından adli yardım talepli olarak temyiz edildiği, bu sebeple de temyiz dilekçesi verilirken gerekli harç ve giderlerin yatırılmadığı belirlenmiştir.
+Adli yardım talebi temyiz yoluna başvuru sırasında istendiğinden 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(6100 sayılı Kanun) 336 ncı maddesinin üçüncü fıkrası uyarınca, davalılardan ... vekilinin adli yardım talebini inceleme görevi Yargıtaya aittir.
+Adli yardım 6100 sayılı Kanun'un 334 ve devamı maddelerinde düzenlenmiştir. Anılan maddelere göre adli yardımın şartları, ödeme gücünden yoksun olma ve talebin açıkça dayanaktan yoksun olmamasıdır. Adli yardım talebinde bulunan kişinin yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgelerin de mahkemeye ibraz etmesi gerekir. Adli yardım talebinde bulunanın ödeme gücünden yoksun olup olmadığı, bu belgeler incelenerek belirlenecektir.
+Bu açıklamalar ışığında adli yardım talebini içeren dilekçe ve ekindeki belge ve bilgiler birlikte değerlendirildiğinde; adli yardım talebinde bulunan tarafın, kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin gereken temyiz yoluna başvuru giderlerini kısmen veya tamamen ödeme gücünden yoksun olduğuna dair herhangi bir belge sunulmadığından adli yardım talebinin reddine karar vermek gerekmiştir.
+Bu itibarla;
+1. Hükmü veren Mahkeme tarafından 6100 sayılı Kanun'un 337 nci maddesi uyarınca;
+a) Adli yardım talebinin reddine dair kararın, talebi reddedilen tarafa "6100 sayılı Hukuk Muhakemeleri Kanunu'nun 337 nci maddesinin ikinci fıkrası uyarınca tebliğinden itibaren iki hafta içinde mahkemeye dilekçe vermek suretiyle karara itiraz edebileceği" şerhini içeren davetiye ile tebliğ edilmesi,
+b) Adli yardım talebinde bulunan tarafın, ret kararına karşı itiraz etmesi halinde dosyanın itirazı incelemekle görevli Yargıtay 5. Hukuk Dairesine gönderilmek üzere Dairemize gönderilmesi,
+2. Adli yardım talebinin reddi kararına karşı itiraz edilmemesi veya itirazın Yargıtay tarafından reddedilmesi halinde, 6100 sayılı Kanun'un 366 ncı maddesi atfıyla aynı Kanun'un 344 üncü maddesi uyarınca;
+a) Temyiz harçlarının bir haftalık kesin süre içerisinde tamamlanması, aksi halde temyiz başvurusundan vazgeçmiş sayılacağı hususunun başvurana (davalı ... vekiline) yazılı olarak bildirilmesi,
+b) Verilen kesin süre içinde temyiz harçları tamamlanmadığı taktirde temyiz başvurusunun yapılmamış sayılmasına karar verilerek başvurana tebliğ edilmesi,
+3. Verilen kesin süre içinde;
+a) Temyiz harçlarının tamamlanması halinde,
+b) Temyiz harçlarının tamamlanmaması sebebi ile temyiz başvurusunun yapılmamış sayılmasına dair verilen kararın tebliğ tarihinden bir hafta içinde temyiz edilmesi durumunda ise temyiz harç ve giderleri de yatırıldıktan sonra, dosyanın temyiz incelemesi yapılmak üzere Daireye gönderilmesi gerekir.
+KARAR
+Açıklanan sebeplerle;
+1. Adli yardım talebinin REDDİNE,
+2. Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE,
+15.12.2025 tarihinde oy birliğiyle karar verildi.
