@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/23302 E. , 2025/23203 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/2297 E., 2023/709 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I- Konut dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin, 14.02.2023 tarihli ve 2022/2297 Esas, 2023/709 Karar sayılı kararının sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Sanık hakkında, Salihli 2. Asliye Ceza Mahkemesinin, 17.05.2022 tarihli ve 2021/296 Esas, 2022/338 Karar sayılı kararı ile konut dokunulmazlığının ihlâli suçundan, 5237 sayılı Türk Ceza Kanunu'nun 116/4, 62... /1-a. maddeleri uyarınca kurulan 6.000,00 TL adlî para cezası ile mahkûmiyet hükmüne konu cezanın türü ve miktarı ile istinaf incelemesi üzerine Bölge Adliye Mahkemesince verilen esastan ret kararı ve bu karara yönelik temyizin niteliği karşısında;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 286/2-c maddesinde yer verilen; “Hapis cezasından çevrilen seçenek yaptırımlara ilişkin İlk Derece Mahkemesi kararları ile ilgili olarak Bölge Adliye Mahkemesince verilen; seçenek yaptırımlara ilişkin her türlü kararlar ve istinaf başvurusunun esastan reddine dair kararları” nın temyiz incelemesine tabi olmadığına ilişkin düzenleme ile incelemeye konu suçun, aynı Kanun’un 286/3. maddesi kapsamında da bulunmadığı dikkate alındığında, sanık müdafiinin temyiz isteminin, aynı Kanun’un 298/1. maddesi uyarınca, Tebliğname’ye uygun olarak REDDİNE,
+II - Hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır" ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, "sanığın olayları oluş şekline göre samimi bir şekilde ikrarda bulunduğuna, verilen cezanın yüksek olduğuna ve lehe olan hükümlerin az takdir edildiğine" ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usûl ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Salihli 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.12.2025 tarihinde oy birliğiyle karar verildi.
