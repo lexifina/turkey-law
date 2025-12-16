@@ -1,0 +1,22 @@
+11. Ceza Dairesi 2025/3500 E. , 2025/16215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1736 E., 2025/255 K.
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM: Beraat
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Şikayetçi Milli Eğitim Bakanlığının, suçtan zarar gördüğü ve davaya katılma hakkı bulunduğundan, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 260/1. maddesi ve 237/2. uyarınca davaya katılmasına ve Bölge Adliye Mahkemesince şikayetçinin katılma talebinin reddine dair verilen kararın kaldırılmasına karar verilerek yapılan incelemede;
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle;
+I. HUKUKÎ SÜREÇ
+1. ... 20. Asliye Ceza Mahkemesinin 21.01.2016 tarihli, 2015/651 Esas ve 2016/56 Karar sayılı kararı ile resmi belgede sahtecilik suçundan,5237 sayılı Türk Ceza Kanun'unun (5237 sayılı Kanun) 204/1, 53. maddeleri ve 5271 sayılı Ceza Muhakemesi Kanun’un (5271 sayılı Kanun) 231/5. maddesi uyarınca 2 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve hükmün açıklanmasının geri bırakılmasına karar verilmiş, bu karar 11.02.2016 tarihinde kesinleşmiştir.
+2. Sanığın denetim süresi içerisinde 06.11.2016 tarihinde işlediği kasten yaralama suçundan dolayı, sanığın ... 4. Ağır Ceza Mahkemesinin 31.10.2019 tarihli ve 2017/28 Esas, 2024/492 Karar sayılı kararıyla verilen 1.500,00 Türk lirası adli para cezasının 31.10.2019 tarihinde kesinleşmesi nedeniyle hükmün açıklanması için ihbarda bulunulması üzerine duruşma açılıp yapılan yargılama sonucunda, ... 20. Asliye Ceza Mahkemesinin 26.09.2024 tarihli, 2024/557 Esas ve 2024/478 Karar sayılı kararı ile 5271 sayılı Kanun’un 231/11. maddesi uyarınca hükmün açıklanması ile sanık hakkında resmi belgede sahtecilik suçundan, 5237 sayılı Kanun’un 204/1., 62. ve 53. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+3. ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin yukarıda tarih ve sayısı belirtilen incelemeye konu kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafi ve katılan vekilinin istinaf başvurularının kabulü ile duruşma açılarak yapılan inceleme neticesinde 5271 sayılı Ceza Muhakemesi Kanun’unun (5271 sayılı Kanun) 280/2 maddesi uyarınca kaldırılmasına ve özel belgede sahtecilik suçundan, 5271 sayılı Kanun'un 223/2-e maddesi uyarınca sanığın beraatine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz isteği; katılma talebi hakkında karar verilmemesi, ilk derece mahkemesince sanığın mahkumiyetine ilişkin verilen yerinde kararın kaldırılarak, sanığın beraatine karar verilmesi nedenleriyle kararın usul ve yasaya aykırı olduğuna ilişkindir.
+III. GEREKÇE
+1. 5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 11.02.2016 tarihinden, denetim süresi içinde ikinci suçun işlendiği 06.11.2016 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+2. Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı anlaşılmakla atılı suçtan beraat kararı verilmesinde bir isabetsizlik görülmediğinden, katılan vekilinin temyiz sebeplerinin incelenmesinde, hükümde hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararında katılan vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca ... 20. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.12.2025 tarihinde karar verildi.
