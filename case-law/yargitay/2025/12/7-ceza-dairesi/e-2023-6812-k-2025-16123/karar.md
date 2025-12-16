@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2023/6812 E. , 2025/16123 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2020/315 E., 2022/256 K.
+SUÇ: 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM: Mahkûmiyet, suça konu kaçak telefonların müsaderesi, kaçak olmadığı anlaşılan telefonun iadesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1. 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 3/5. maddesinde yapılan değişiklik öncesi anılan maddede öngörülen hapis cezası üst haddinin 2 yıl olduğu gözetilerek;
+
+Anayasa Mahkemesinin 25.06.2020 tarihli, 2020/16 Esas ve 2020/33 Karar sayılı iptal kararı ile 17.10.2019 tarih ve 7188 sayılı Kanun'un 24. maddesi ile yeniden düzenlenen ve 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 251/1. maddesinde hüküm altına alınan basit yargılama usulüne ilişkin aynı Kanun'un Geçici 5 inci maddesinin birinci fıkrasının (d) bendinde yer alan “...kovuşturma evresine geçilmiş...” ibaresinin Anayasa'ya aykırı olduğuna ve iptaline karar verilmesi, aynı şekilde 16.03.2021 tarihli, 31425 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.01.2021 tarihli, 2020/81 Esas ve 2021/4 Karar sayılı kararı ile yargılama aşamasında olup, henüz kesinleşmiş hükümle sonuçlanmamış dosyalar yönünden, ceza miktarı üzerinde fail lehine etki doğuracağı, bu nedenle belirli bir tarih itibarıyla hükme bağlanmış olan dosyalarda basit yargılama usulünün uygulanmamasının Anayasa'nın 38 inci maddesine aykırı olduğu gerekçesiyle 7188 sayılı Kanun'un 31 inci maddesiyle eklenen Geçici 5 inci maddenin (d) bendinde yer alan "...hükme bağlanmış..." ibaresinin iptal edildiği de dikkate alınmak suretiyle, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 7. ve 5271 sayılı Kanun'un 251. maddeleri uyarınca sanığın eyleminin “ basit yargılama usulü” yönünden yeniden değerlendirilmesinde zorunluluk bulunması, bozmayı gerektirmiştir.
+
+Kabul ve uygulamaya göre;
+2. 05.05.2014 tarihli bilirkişi raporuna göre; sanıktan ele geçirilen 99 adet cep telefonundan 98 adetinin kaçak olduğunun tespit edilmesi karşısında, kaçak olduğu belirlenen 98 adet cep telefonu yönünden düzenlenecek Kaçak Eşyaya Mahsus Tespit varakalarında belirlenecek olan gümrüklenmiş değerinin 7423 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/23. maddesi uyarınca "pek hafif" veya "hafif" değer aralığında olduğu tespit edilmeden hazırlık aşamasında 99 adet cep telefonu yönünden alınan Kaçak Eşyaya Mahsus Tespit varakasında bildirilen gümrüklenmiş değerin esas alınması,
+
+3. Dosyada mevcut Kaçak Eşyaya Mahsus Tespit varakasının 99 adet cep telefonu yönünden düzenlendiği, 05.05.2014 tarihli bilirkişi raporuna göre; ele geçirilen 99 adet cep telefonundan 98 adetinin kaçak olduğunun tespit edilmesi karşısında, sanığa kaçak olduğu tespit edilen cep telefonları yönünden Gümrük İdaresince düzenlenecek olan Kaçak Eşyaya Mahsus Tespit varakasında bildirilen gümrüklenmiş değerin iki katı tutarını hüküm verilinceye kadar ödemesi halinde soruşturma aşamasında ihtar yapılmadığıda gözetilerek, cezasında 1/2 oranında indirim yapılacağını bildirir ihtar yapılmadan yazılı şekilde karar verilmesi,
+
+4. 5237 sayılı Kanun'un 52/4. maddesi gereği taksitlerden birisini zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceği ve ödenmeyen adlî para cezasının hapis cezasına çevrilebileceğine dair ihtar yapılması gerekirken adlî para cezasının ödenmemesi halinde ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, iki saat çalışılması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceği, günlük çalışma süresinin, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirleneceği, hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uyulmaması halinde, çalışılan günler hapis cezasından mahsup edilerek kalan kısmın tamamının açık ceza infaz kurumunda yerine getirilebileceğine dair ihtarda bulunmak suretiyle infazda yetkinin kısıtlanması, hukuka aykırı bulunmuştur.
+Açıklanan nedenlerle, sanık müdafiin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, 16.12.20225 tarihinde karar verildi.
