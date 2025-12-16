@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2023/23307 E. , 2025/23216 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1827 E., 2023/368 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin, 09.02.2023 tarihli ve 2022/1827 Esas, 2023/368 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun’un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkânsızlığı durumunda, tebligatın, Tebligat Kanunu’nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, katılan ...'ın yokluğunda verilen kararın doğrudan Tebligat Kanunu’nun 21/2. maddesi gereğince yapılan tebligat işleminin usule aykırı olmasından dolayı katılana usulüne uygun olarak gerekçeli kararın (bilinen en son adresine tebliğ yapılması, bu adreste tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilmesi, tebligat belgesi ve sunulması halinde temyiz dilekçesi de eklenerek, ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.12.2025 tarihinde oy birliğiyle karar verildi.
