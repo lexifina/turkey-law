@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 5. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/684 Esas
+KARAR NO: 2025/1114
+DAVA: Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 30/07/2025
+KARAR TARİHİ: 16/12/2025
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ
+DAVA:Davacı vekili dava dilekçesinde özetle; Müvekkiline ait ---- plaka numaralı aracın, ---- plaka numaralı araç ile ---- tarihli kaza nedeniyle hasarlandığını, sigorta şirketine yazılı başvuru yapılmış ise de süresinde taraflarına dönüş yapılmadığını, arabuluculuk görüşmelerinde de sonuç alınamadığını belirterek, HMK 107. maddesi uyarınca fazlaya ilişkin talep ve dava hakları saklı kalmak kaydı ile; müvekkiline ait araçta meydana gelen 100,00-TL hasar bedelinin kaza tarihinden itibaren işleyecek olan bankaların uyguladığı en yüksek ticari temerrüt faizi ile birlikte davalıdan tahsilini, yargılama giderleri ile vekalet ücretinin davalı yana tahmiline karar verilmesini talep ve dava etmiştir.
+
+DELİLLERİN DEĞERLERLENDİRİLMESİ VE GEREKÇE:Dava, taraflar arasında düzenlenen kasko poliçesine dayalı maddi tazminat istemine ilişkindir.6100 sayılı HMK'nın 1. maddesine göre; "Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir."HMK'nın 114/1-c bendine göre; "mahkemenin görevli olması" dava şartlarındandır.HMK'nın 115/1. maddesine göre; "Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler."6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 3.maddesine göre; (1) Bu Kanunun uygulanmasında; ... i) Satıcı: Kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla tüketiciye mal sunan ya da mal sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi,, ... k) Tüketici: Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, l) Tüketici işlemi: Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi). İfade eder " 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 73.maddesine göre; "Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir." Somut olayda, davacı ile davalı arasında -----düzenlenmiş olup davacı bu poliçeye dayalı olarak ---------- tarihli kaza nedeniyle kendisine ait poliçeye konu ----plaka sayılı araçta meydana gelen hasarın tazminini talep etmektedir. Davacı tacir değildir ve bahse konu araç da ticari bir araç olmadığından mahkememiz davaya bakmakla görevli olmayıp, taraflar arasında sözleşme ilişkisi bulunması ve davacının tüketici konumunda olması nedeniyle davaya bakma görevi Tüketici Mahkemelerine aittir. Bu nedenle mahkememizin görevsizliğine dair aşağıdaki şekilde karar verilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin görevsizliği nedeniyle davanın USULDEN REDDİNE,
+2-Davaya konu uyşmazlığı inceleme görevinin---- Mahkemesi'ne ait olduğundan MAHKEMİZİN GÖREVSİZLİĞİNE,
+3-Karara karşı 2 hafta süresi içinde kanun yoluna başvurulmaz ise kararın kesinleştiği tarihten; kanun yoluna başvurulur ise bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye talep edenin başvurup talepte bulunması halinde dosyanın görevli ---- Nöbetçi Tüketici Mahkemesi'ne gönderilmesine; süresi içerisinde talepte bulunulmazsa davanın açılmamış sayılmasına karar verileceğinin talep edene ihtarına (ihtar edildi)
+4-Kararın taraflara tebliğinin masrafının davacı tarafından yatırılan gider avansından karşılanmasına,
+5-6100 Sayılı Hukuk Muhakameleri Kanunu m.331/2 uyarınca yargılama giderleri konusunda görevli ve yetkili mahkemece karar verileceğinden bu konuda karar verilmesine yer olmadığına,
+6-Davaya görevli mahkemece devam edilmezse ve talepte bulunulursa yargılama giderleri ile ilgili karar verileceği hususunun talep edene ihtarına (ihtar edildi)
+7-Yargılama giderlerinin görevli mahkemece değerlendirilmesine,
+Dair, taraf vekillerinin yüzüne karşı, kararın tebliğinden itibaren 2 hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile ------Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi. Verilen karar açıkça okunup usulen anlatıldı.12/01/2026
