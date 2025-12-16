@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2022/15000 E. , 2025/16822 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+SAYISI : 2022/1961 E., 2022/1781 K.
+
+2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede;
+1. 7201 sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10. maddesinin 1. fıkrasına göre; tebligat, muhatabın bilinen en son adresinde yapılır. 6099 sayılı Kanun’un 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Aynı Kanun'un "Tebliğ imkansızlığı ve tebellüğden imtina" başlıklı 21. maddesine, 6099 sayılı Kanun’un 5. maddesi ile eklenen 2. fıkrasında; "gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır" hükmü yer almaktadır.
+7201 sayılı Kanun’un 10. maddesi ile ilgili değişikliğe ilişkin Kanun gerekçesinde, kişilere getirilen adres kayıt sistemi zorunluluğu ile birlikte işleyişin kolaylaştığı dile getirilmiş, yapılan yeni düzenlemeyle, öncelikle yine bilinen en son adrese tebligat yapılacağı, tebligatın yapılmasını isteyenin veya tebligatı çıkartan makamın bildirdiği adresin, tebligata elverişli olmadığının anlaşılması ya da bu adrese tebligat yapılamaması halinde, muhatabın 5490 sayılı Kanun'a göre adres kayıt sistemindeki adresinin bilinen en son adresi olarak kabul edileceği ve tebligatın buraya yapılacağı açıklanmış, değişiklik ile birlikte adres kayıt sistemi dışında başkaca adres araştırması yapılmasının gerekmeyeceği vurgulanmıştır.
+Somut olayda, davalı ...'na Bölge Adliye Mahkemesi karar ilamının doğrudan Tebligat Kanunu'nun 21/2. maddesi kapsamında adres kayıt sistemindeki adresine yapıldığı anlaşılmıştır. Oysa öncesinde bilinen son adresine tebligat çıkartılması oradan sonuç alınamazsa TK.'nın 21/2. maddesine göre tebligat yapılması gerekmektedir. Bu itibarla Bölge Adliye Mahkemesinin gerekçeli kararının davalı ...'na yukarıda belirtilen yasal düzenlemeler uyarınca usulüne uygun olarak tebliğ edilmesi ve yasal temyiz süresinin beklenmesi,
+2. Dosya ile bağlantılı İstanbul 2. İcra Müdürlüğünün 2014/19293 Esas, İstanbul 32.İcra Müdürlüğünün 2014/11189 Esas ve İstanbul 32. İcra Müdürlüğünün 2014/11190 Esas sayılı dosyalarının aslı ya da tam suretlerinin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
+Belirtilen usuli işlemler ve eksik evrak tamamlandıktan sonra (belirtilen dosyaların mümkünse aslı, değilse onaylı, sıralı ve eksiksiz tam suretleri FİZİKEN) temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın mahkemeye GERİ ÇEVRİLMESİNE.
+16.12.2025 tarihinde oy birliğiyle karar verildi.
