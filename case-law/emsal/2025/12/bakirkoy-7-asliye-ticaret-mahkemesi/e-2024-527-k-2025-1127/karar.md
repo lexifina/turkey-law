@@ -1,0 +1,37 @@
+T.C. BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2024/527 Esas
+KARAR NO : 2025/1127
+
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 04/06/2024
+KARAR TARİHİ : 17/12/2025
+KARAR YAZIM TARİHİ : 16/01/2026
+Mahkememizde görülmekte olan davanın yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkiline ait ... plakalı araç, 09.07.2023 tarihli kazada davalıların sahibi ve sürücüsü olduğu ... plakalı aracın çarpması sonucunda hasarlandığını, kazanın oluşumunda ... plakalı araç sürücü %100 kusurlu olduğunu, gerçekleşen kaza nedeniyle müvekkilinin aracında hasar meydana geldiğini ve müvekkili tamir süresi boyunca aracını kullanamadığından kazanç kaybına uğradığını, müvekkilinin ... plakalı 2014 model ... paket yolcu taşımacılığında kullandığı ticari aracı ile günlük yaklaşık 5.000,00 TL ile 5.500,00 TL arasında net kazanç elde ettiğini, hasar ekspertiz raporundan ve hasar resimlerinden de anlaşacağı üzere müvekkiline ait araç 10 gün süre ile serviste kalması gerektiğini bu nedenle kazanç kaybına uğradığını beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL kazanç kaybı bedelinin 09.07.2023 tarihinden itibaren işleyecek yasal faizden aşağı olmamak üzere enflasyon oranında faizi ile davalıdan tahsilini, yargılama gideri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini dava ve talep etmiştir.
+Davalı ... Limited Şirketi vekili cevap dilekçesinde özetle; huzurdaki davanın yetkisiz ve görevsiz mahkemede ikame edildiğini, müvekkili şirketin merkezi Ankara olduğunu, davanın mahiyeti de ticari nitelikte olmadığından dosyaya bakmaya görevli mahkeme Asliye Hukuk Mahkemeleri olduğunu, zamanaşımı itirazında bulunduklarını, müvekkiline ait aracın ... Sigorta A.Ş. Ve ... Sigorta A.Ş. İle sigortalı olduğunu, davanın belirtilen sigorta şirketlerine ihbarı gerektiğini, müvekkili kazanın meydana gelmesinde kusurlu olmadığını, davacı bir araç mahrumiyeti yaşamadığını, yaşamışsa dahi bunun ispatı gerektiğini, iddia edilen günlük 5.000,00 TL civarı kazanç sağladığı iddiasının fahiş bir tutar olduğunu, davacının kazanç kaybı iddiasına istinaden kazaya karışan kazadan önceki varsa gelirlerinin sunulması gerektiğini, kaldı ki davacının aracı kazanç kaynağı olarak kullanılan ticari bir araç olmadığını, bu nedenle ticari olarak bir kazanç kaybı da bulunmadığını beyanla davanın reddini, yargılama gideri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
+Davalı ... usulüne uygun meşruhatlı davatiyeye rağmen davaya cevap vermemiş, duruşmalara katılmamıştır.
+Dava, 09/07/2023 tarihinde meydana gelen trafik kazası sebebiyle davacının aracında oluşan kazanç kaybı bedelinin tazminine ilişkindir.
+Tarafların aktif ve pasif dava ehliyetleri denetlenip uyuşmazlık konuları re'sen belirlenerek taraflarca gösterilen deliller toplanmış ve konunun incelenmesinde uzmanlık gerektiren yönler olduğundan bilirkişi incelemesi yaptırılmak suretiyle dava sonuçlandırılmıştır.
+Makine Mühendisi bilirkişisi tarafından alınan 08/01/2025 havale tarihli raporunda; kusur durumu açısından değerlendirme sonucunda ... plakalı aracın dava dışı sürücüsünün olay sırasında nizami seyri dolayısıyla herhangi bir kusurunun bulunmadığını, ... plakalı aracın davalı sürücüsünün 2918 sayılı Karayolları Trafik Kanunun 84. maddesinin (D) bendi uyarında asli kusurlu bulunduğunu, kusur oranı irdelendiğinde; davacı firmanın maliki olduğu ... plakalı aracın dava dışı sürücüsünün herhangi bir kusurunun bulunmadığını (%0-sıfır- oranında kusurlu bulunduğu), davalı sürücünün asli ve tam oranında (%100-oranında) kusurlu bulunduğunu, mahrumiyeti dava konusu edilen aracın olay nedeniyle gördüğü hasara ilişkin incelemede arka tampon ve arka bombe kısmının hasar aldığı görülmekte olup aracın onarımının takribi olarak yedi gün süreceğini bildirmiştir.
+Genel Muhasebe bilirkişisi tarafından alınan 07/05/2025 havale tarihli raporunda; kazazede aracın gelir kaybının sigorta eksper raporuna göre hesaplanması gerektiği taktirde 1.019.356,62 TL davacının gelir kaybı olduğunu, bilirkişi raporuna göre hesaplanması gerektiği taktirde 713.549,63 TL davacının gelir kaybı olduğunu bildirmiştir.
+Genel Muhasebe bilirkişisi tarafından alınan 04/08/2025 havale tarihli ek raporunda; emsal gelir tespiti için başvurulan kurumlardan somut ve denetlenebilir bilgi elde edilemediğini, davacının ... plakalı araca ilişkin doğrudan gelir beyanı bulunmadığından sektör rayici ve kendi beyanı esas alındığını, günlük 5.500,00 TL üzerinden toplam 55.000,00 TL kazanç hesaplandığını bildirmiştir.
+Davacı vekili 27/10/2025 tarihli bedel arttırım dilekçesi ile dava dilekçesinde talep edilen 100,00-TL kazanç kaybı talebini 54.900,00 TL arttırarak toplam 55.000,00 TL talep ettiğini, talep edilen bedel üzerinden noksan harcın ikmal edildiği görülmüştür.
+İncelenen tüm dosya kapsamı, tarafların iddia ve savunmaları, bilirkişi raporu içeriğine göre; 09.07.2023 tarihinde meydana gelen maddi hasarlı trafik kazasında davalı araç sürücüsünün tam kusurlu olduğu, haksız fiil sonucu zarar gören davacının ticari kayıtları üzerinden yapılan incelemede salt bu aracın çalışamamasından doğan zararın net olarak belirlenemediği, emsal gelir tespiti için yazılan müzekkerelere olumlu cevap verilmediği, dava dilekçesinde yer alan davacı tarafın beyanı ve sektör rayici dikkate alınarak 55.000,00 TL kazanç kaybının bilirkişi ek raporuyla tespit edildiği, TBK 50/2. maddesinde de uğranılan zararın tam olarak tespit edilemediği hallerde hakimin zarar miktarını hakkaniyete göre belirleyeceğinin düzenlendiği anlaşılmakla hüküm altına alınan zarar miktarı somut olaya ve hakkaniyete uygun olarak değerlendirilerek aşağıdaki şekilde hüküm kurmak grekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+Davanın kabulü ile; 55.000,00 TL'nin kaza tarihi olan 09/07/2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine,
+Alınması gerekli 3.757,05 TL harçtan davacı tarafça yatırılan 427,60 TL peşin harç ve 939,00-TL tamamlama harcının mahsubuyla bakiye 2.390,45 TL harcın davalılardan müştereken ve müteselsilen alınarak hazineye irat kaydına,
+Davacı tarafından yapılan 427,60 TL başvurma harcı, 427,60 TL peşin harç ve 939,00 TL tamamlama harcı olmak üzere toplam 1.794,20 TL'nin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+Davacı tarafça posta / tebligat / bilirkişi gideri olarak yapılan (ayrıntısı uyapta kayıtlı) 12.801,00-TL yargılama giderinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+AAÜT gereğince hesap edilen 45.000,00 TL ücreti vekaletin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+Arabuluculuk ücreti olan 3.600,00 TL'nin davalılardan müştereken ve müteselsilen alınarak hazineye irat kaydına,
+Davalı ... Limited Şirketi tarafından yatırılan kullanılmayan gider avanslarının karar kesinleştiğinde talep halinde davalı ... Limited Şirketi'ne iadesine,
+Kararın kesinleşmesine kadar yapılan yargılama giderlerinin davacı tarafça peşin olarak yatırılan yargılama gider avansından mahsubu ile bakiye kısmın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, kararın tebliğden itibaren 2 haftalık süre içerisinde mahkememize verilecek dilekçe ile ilgili istinaf yolu açık olmak üzere verilen karar davacı vekili ve davalı ... vekilinin yüzüne karşı açıkça okunup, usulen anlatıldı.17/12/2025
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
