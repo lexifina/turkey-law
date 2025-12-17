@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2024/7034 E. , 2025/9167 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/2356 E., 2024/794 K.
+SUÇ : Neticesi sebebiyle ağırlaşmış yaralama
+HÜKÜM : İstinaf başvurusunun düzeltilerek (beraat kararı verilmek suretiyle) esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun düzeltilerek esastan reddi ile hükmün onanması
+
+İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesinin, 27.03.2024 tarihli ve 2023/2356 Esas, 2024/794 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinde yer alan, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” şeklindeki açıklamalar ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntemin benimsenmiş olduğu birlikte değerlendirildiğinde, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise mernis adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, anılan Kanun'un 21/1. maddesine göre normal tebligat çıkartılıp, çıkarılan tebligatın bilâ tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata 7201 sayılı Kanun'un 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği,
+
+Ancak, katılanın, 28.03.2023 tarihinde talimat mahkemesince alınan ifadesinde ".... Mahallesi .... Caddesi No:35 .../Tekirdağ" adresinde ikamet ettiğini beyan etmesine rağmen gerekçeli kararın doğrudan 7201 sayılı Tebligat Kanunu'nun 21/2. maddesine göre ".... Mahallesi .... Sokak No:10/1 .../Tekirdağ" adresine yapılması karşısında,
+
+Bölge Adliye Mahkemesi kararının usulüne uygun şekilde katılanın bilinen adresine tebliğ edildiğine dair dava dosyasında herhangi bir tebligat mazbatasına rastlanılmadığı, söz konusu eksikliğin giderilmesi amacıyla inceleme konusu gerekçeli kararın adı geçen katılana tebliğ edilmiş olması durumunda buna ilişkin tebligat parçasının dosyasına eklenmesi, aksi hâlde Bölge Adliye Mahkemesi kararının, katılanın bilenen son adresi olan "... Mahallesi ... Caddesi No:35 .../Tekirdağ" adresine tebliği ile tebliğ - tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Bölge Adliye Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 17.12.2025 tarihinde karar verildi.
