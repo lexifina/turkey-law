@@ -1,0 +1,34 @@
+1. Ceza Dairesi 2024/3832 E. , 2025/9189 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/263 E., 2024/460 K.
+SUÇ : Kasten yaralama
+HÜKÜMLER : İstinaf başvurusunun düzeltilerek esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+
+Sanık ...'ın duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94. maddesiyle değişik 5271 sayılı Kanun’un 299/1. maddesi gereği reddine karar verilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. Balıkesir 1. Asliye Ceza Mahkemesinin, 22.11.2022 tarihli ve 2019/1144 Esas, 2022/1933 Karar sayılı kararı ile sanıklar hakkında kasten yaralama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 86/1, 86/3-e, 87/2-b, 29/1, 62/1, 53/1. maddeleri uyarınca ayrı ayrı 7 yıl 10 gün hapis cezası ile cezalandırılmalarına, hak yoksunluklarına, sanık ... hakkında 5237 sayılı Kanun'un 58/6. maddesi uyarınca cezanın ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+2. Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 14.02.2024 tarihli ve 2023/263 Esas, 2024/460 Karar sayılı kararı ile sanıklar hakkında İlk Derece Mahkemesince kurulan hükümlere yönelik sanıklar ve müdafiilerinin istinaf başvurularının, 5271 sayılı Kanun’un 280/1-c, 303/1-c maddeleri uyarınca hesap hatası nedeniyle her iki sanık hakkındaki hüküm fıkralarının 5237 sayılı Kanun'un 29. maddesinin uygulandığı bölümdeki “8 yıl 5 ay 7 gün hapis cezası " ibaresi çıkartılarak yerine " 7 yıl 17... gün hapis cezası" ibaresi eklenmesi, aynı Kanun'un 62. maddesinin uygulandığı bölümdeki “7 yıl 10 gün hapis cezası " ibaresi çıkartılarak yerine " 6 yıl 12... gün hapis cezası " ibaresi eklenmesi, sanık ... hakkında verilen hükmün 5237 sayılı Kanun'un 58. maddesinin uygulandığı bende "sanık hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesi suretiyle düzeltilerek esastan reddine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+1. Sanık ... ve müdafiinin temyiz sebepleri özetle; eksik incelemeyle karar verildiğine, sanığın atılı suçu işlediğine dair somut, kesin, inandırıcı delil bulunmadığından beraatine karar verilmesi gerektiğine, sanığın eylemi ile işlev yitirilmesi niteliğindeki yaralanma arasında illiyet bağı bulunmadığına, meşru savunmaya ve haksız tahrikin derecesine ilişkindir.
+2. Sanık ... ve müdafiinin temyiz sebepleri özetle; gerekçenin yetersiz olduğuna, sanığın atılı suçu işlemediğinden beraatine karar verilmesi gerektiğine, zorunluluk hali ve meşru savunma hükümlerinin uygulanması gerektiğine, eylemin basit yaralama suçunu oluşturduğuna, fazla ceza tayin edildiğine ilişkindir.
+
+III. GEREKÇE
+1.Katılandan sanıklara yönelen ve haksız tahrik oluşturan eylemlerin niteliği ve ulaştığı boyut dikkate alındığında haksız tahrik nedeniyle belirlenen indirim oranının isabetli olduğu anlaşıldığından, Tebliğnamedeki haksız tahrik indirim oranına ilişkin bozma görüşüne iştirak edilmemiştir.
+2.Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükümlere esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, hükümlere esas alınan adlî raporların yeterli olduğu, eksik incelemenin bulunmadığı, eylemin sanıklar tarafından iştirak halinde gerçekleştirildiğinin saptandığı, eylemlere uyan suç vasıflarının doğru biçimde belirlendiği, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımlarının yasal bağlamda ve gerekçeleri gösterilerek belirlendiği, zorunluluk hali ve meşru savunmaya ilişkin hükümlerin yasal uygulanma koşullarının oluşmadığı anlaşıldığından, ileri sürülen temyiz sebeplerinin incelenmesinde sanık ... hakkında kurulan hükümdeki düzeltme nedeni dışında hükümlerde hukuka aykırılık bulunmamıştır.
+3.Hükümden sonra 04.06.2025 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7550 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 14. maddesi ile 5275 sayılı Kanun'un 108/3. maddesinde yer alan "...durumunda, hükümlü koşullu salıverilmez." ibaresi "...durumunda birinci fıkradaki koşullu salıverilme süreleri uygulanır." şeklinde değiştirilmiş olup sanık lehine yapılan bu değişikliğin gözetilmesinde yasal zorunluluk bulunması karşısında sanık ... hakkında yazılı şekilde ikinci kez mükerrir olması sebebiyle koşullu salıverilme hükümlerinin uygulanmamasına karar verilmesi, hukuka aykırı bulunmuş ise de söz konusu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+IV. KARAR
+A.Sanık ... Hakkında Kurulan Hüküm Yönünden
+Gerekçe bölümünde yer alan (2) numaralı paragrafta açıklanan nedenlerle Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 14.02.2024 tarihli ve 2023/263 Esas, 2024/460 Karar sayılı kararında sanık ve müdafiince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+B. Sanık ... Hakkında Kurulan Hüküm Yönünden
+Gerekçe bölümünde yer alan (3) numaralı paragrafta açıklanan nedenle sanık ve müdafiinin temyiz istemleri yerinde görüldüğünden Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 14.02.2024 tarihli ve 2023/263Esas, 2024/460 Karar sayılı kararının 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi gereği hüküm fıkrasında tekerrür hükümlerinin uygulanmasına ilişkin paragrafta yer alan, "dosyamızdaki mahkumiyet kararı dolayısıyla 5275 sayılı kanunun 108/3. maddesi gereğince koşullu salıverilme hükümlerinden faydalanmasına yer olmadığına," ibaresinin çıkartılması suretiyle Tebliğname’ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Balıkesir 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.12.2025 tarihinde karar verildi.
