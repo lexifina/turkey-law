@@ -1,0 +1,36 @@
+4. Hukuk Dairesi 2024/10597 E. , 2025/16925 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/1065 D. İş, 2024/1059 K.
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : 2024/İHK-59948
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2024/296109
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usûl eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalının Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortaladığı aracın, davacının yolcusu olduğu araca çarpması ile 02.07.2022 tarihinde yaralamalı iki taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının yaralanıp malul kaldığını, davalı tarafa başvuru yapıldığını beyanla belirsiz alacak davası olarak fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 100,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş, bedel arttırım dilekçesiyle talebini 1.000.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; müvekkilinin poliçe limitleri dahilinde ve sigortalı aracın kusuru ile sınırlı olmak üzere sorumlu olduğunu, davacı tarafça dava öncesinde müvekkiline usulüne uygun başvuru yapılmadığını, davacının sunmuş olduğu maluliyet raporunun usulüne uygun olmadığını, maluliyet oranının belirlenmesi için rapor alınması gerektiğini, TRH 2010 Yaşam Tablosu ve %1.65 teknik faiz yönteminin kullanılması suretiyle hesaplama yapılması gerektiğini, temerrüt tarihinden itibaren yasal faize karar verilebileceğini, müvekkilinin rapor ücretinden sorumlu olmadığını, davacı yararına hükmedilen vekalet ücretinin Avukatlık Asgari Ücret Tarifesine göre hesaplanan miktarın 1/5'i oranında olması gerektiğini beyanla başvurunun reddine karar verilmesini talep etmiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararıyla; davanın kabulüne; 1.000.000,00 TL sürekli iş göremezlik tazminatının 27.11.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, davacı vekil ile temsil olunduğundan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 28.000,00 TL vekalet ücretinin davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararıyla; hükme esas alınan maluliyet raporunun kaza tarihindeki yönetmelik hükümlerine uygun hazırlanmış olmasına, progresif rant yöntemi kullanılmak suretiyle hesaplama yapılmasının Yargıtay içtihatları gereği olmasına, kusur raporunun oluşa uygun olmasına, davacı lehine maktu vekalet ücretinin altında kalmamak ve kabul miktarını aşmamak üzere nispi hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine karar verilmiş olmasına göre davalının itirazlarının reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; hükme esas alınan maluliyet raporunun ve kusur raporunun hatalı olduğunu, müvekkili tarafından dava öncesinde yapılan ödemelerin dikkate alınmadan karar verilmesinin hatalı olduğunu, hesaplanan tazminattan müterafik kusur indirimi yapılması gerektiğini, faiz başlangıç tarihinin hatalı olarak belirlendiğini, müvekkilinin rapor ücretinden sorumlu olmadığını, davacı yararına hükmedilen vekalet ücretinin Avukatlık Asgari Ücret Tarifesine göre hesaplanan miktarın 1/5'i oranında olması gerektiğini belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın, davacının yolcusu olduğu araca çarpması suretiyle meydana gelen trafik kazası sonucunda davacının yaralanıp malul kalması nedeniyle sürekli iş göremezlik tazminatı istemine ilişkindir.
+1- Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına, hükme esas alınan maluliyet raporunun kaza tarihindeki yönetmelik hükümlerine uygun olmasına, kusur raporunun oluşa uygun olmasına, somut olayda müterafik kusur indirimi yapılmasını gerektirir bir durum veya olgunun bulunmamasına, hüküm altına alınan faiz başlangıç tarihine itiraz aşamasında açıkça itiraz edilmemiş olmasına ve temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+2- Davalı vekilinin diğer temyiz itirazlarına gelince;
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 27. maddesinde yer alan hukuki dinlenilme hakkındaki düzenleme, adil yargılanma hakkı kapsamında bulunan savunma hakkının etkin biçimde kullanılmasını teminen konulmuş olup hassasiyetle üzerinde durulmalıdır. Bu yasal düzenlemede, davada taraf olanların haklarının korunması amaçlanmış olup, tarafların yargılama süreçlerine etkin bir şekilde katılımı ise yapılan tüm tebligatların usulüne uygun olması ile sağlanabilecektir.
+Somut olayda; Uyuşmazlık Hakem Heyeti yargılaması sırasında davacının sunduğu bedel arttırrım dilekçesinin, davalı vekiline bildirilmediği anlaşılmakla, davalı tarafın bedel arttırımına karşı cevap verme ve savunmalarını yapma imkanından yoksun bırakıldığı görülmektedir.
+Yukarıda açıklanan yasal düzenlemeler gereği, davacı tarafın bedel arttırım dilekçesinin davalı ... şirketine bildirilmesi gerekirken usulünce yapılmış tebligat olmadan ve davalının savunma hakkı ile hukuki dinlenilmesi hakkını kısıtlar biçimde yargılamaya devam edilip yazılı şekilde hüküm tesisi doğru görülmemiştir.
+3- Geçici iş göremezlik zararı bedensel zarar niteliğinde bir zarar türü olup kaza tarihinde trafik sigorta poliçesinin sakatlanma ve ölüme ilişkin teminat limitinin 1.000.000,00 TL, sağlık gideri teminat limitinin 1.000.000,00 TL olarak belirlendiği görülmektedir.
+Dosyanın incelemesinde, davalı tarafça davacıya 6.187,90 TL geçici iş göremezlik zarar kalemine ilişkin ödeme yapıldığı anlaşılmakla, yapılan bu ödemenin sürekli sakatlık teminat limiti içinde değerlendirilmesi gerekirken, iş bu ödeme dikkate alınmadan karar verilerek limit aşımı yapıldığı anlaşılmaktadır. Bu durumda, İtiraz Hakem Heyetince sürekli iş göremezlik ve geçici iş göremezlik tazminatı toplamının kaza tarihindeki 1.000.000,00 TL sürekli sakatlık teminatını aşmayacak şekilde ele alınması ve bu doğrultuda karar verilmesi gerekirken yanılgılı değerlendirmeyle yazılı şekilde karar verilmesi doğru görülmemiş bozmayı gerektirmiştir.
+VI. KARAR
+1. Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2. Yukarıda (2) ve (3) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+17.12.2025 tarihinde oy birliğiyle karar verildi
