@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2023/24427 E. , 2025/23434 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/2223 E., 2023/2012 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince verilen hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı Kanun'un 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır" ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek sanık ve müdafiinin temyiz istemlerinin, sanığın hırsızlık suçuna yönelik bir kastının bulunmadığına ve kararın bozulması talebine ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+04.06.2025 tarihli Resmî Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7550 sayılı Kanun’un 14. maddesiyle değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 3. fıkrası uyarınca, ikinci defa tekerrür hükümlerinin uygulanması durumunda birinci fıkradaki koşullu salıverilme sürelerinin uygulanacağına ilişkin düzenleme dikkate alındığında, ikinci defa mükerrir sayılan sanık hakkında 5275 sayılı Kanun'un 108/3. maddesi gereğince "koşullu salıverilmemesine" karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan hükmün bu sebeple 5271 sayılı Kanun'un 302/2. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, tekerrür hükümlerinin uygulanmasına ilişkin hüküm fıkrasından "5275 sayılı Kanunun 108/3 maddesi gereğince, ikinci kez mükerrir olan sanık hakkında koşullu salıverilme hükümlerinin uygulanmamasına,” ibaresinin çıkartılmasına, karar verilmek suretiyle, diğer yönleri usûl ve yasaya uygun bulunan karara yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Bergama 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.12.2025 tarihinde oy birliğiyle karar verildi.
