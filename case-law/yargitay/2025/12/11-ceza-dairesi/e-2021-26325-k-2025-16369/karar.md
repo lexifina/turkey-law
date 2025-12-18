@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/26325 E. , 2025/16369 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/409 E., 2015/432 K.
+SUÇ :Kamu kurum ve kuruluşlarının vb. tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜMLER : Mahkûmiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ: Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 04.10.2018 tarihli ve 2015/8-656 Esas, 2018/404 Karar sayılı içtihadında belirtildiği üzere; 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma tedbirine de karar verilebileceği gözetilerek, sanık ... hakkında kurulan hükümde infaz yetkisini de kısıtlar şekilde adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmiş olması ile 5237 sayılı Kanun'un 53 üncü maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma nedeni yapılmamış ve gerekçeli karar başlığında 01.07.2014 şeklinde gösterilen suç tarihinin eylemin gerçekleştirildiği tarih olan 01.07.2013 tarihi olarak, gerekçeli karar başlığında "bankayı araç olarak kullanmak suretiyle nitelikli dolandırıcılık" şeklinde gösterilen suçun "kamu kurum ve kuruluşlarının vb. tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık "olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanık ...'ya yüklenen "nitelikli dolandırıcılık" suçu yönünden, yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği; sanık ...'e yüklenen "nitelikli dolandırıcılık" suç yönünden ise, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olmakla sanık ... müdafii ve katılan vekilinin temyiz nedenleri yerinde görülmediğinden mahkûmiyet ve beraate ilişkin hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+18.12.2025 tarihinde karar verildi.
