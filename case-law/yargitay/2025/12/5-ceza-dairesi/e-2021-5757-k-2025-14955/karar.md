@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2021/5757 E. , 2025/14955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2014/71 Esas, 2015/552 Karar
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sisteminden temin edilen nüfus kayıt örneğine göre, hükümden sonra sanık ...'ın 12.10.2018 tarihinde öldüğünün tespit edilmiş olması karşısında, Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 sayılı Kararı da gözetilerek, adı geçen sanık hakkında açılan kamu davasının 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunduğu ayrıca diğer sanıklara isnat edilen eylemlerin sübutu halinde ihaleye fesat karıştırma suçunu oluşturabileceği, dava konusu ihale nedeniyle ilgili kamu kurum veya kuruluşu açısından bir zarar oluşmadığı da gözetilerek, 5237 sayılı Kanun'un 6459 sayılı İnsan Hakları ve İfade Özgürlüğü Bağlamında Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 12. maddesiyle değişik 235/3-b maddesi kapsamında düzenlenen ve lehe olan ihaleye fesat karıştırma suçunun cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 19.12.2013 tarihli sorgu ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı Kanun'un 7/1 ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddeleri de gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereğince sanık ... hakkındaki kamu davasının ölüm, diğer sanıklar hakkındaki kamu davalarının ise zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 18.12.2025 tarihinde oy birliğiyle karar verildi.
