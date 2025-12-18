@@ -1,0 +1,28 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/1168
+KARAR NO : 2025/1026
+DAVA : Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan)
+DAVA TARİHİ : 03/12/2025
+KARAR TARİHİ : 18/12/2025
+Mahkememizde görülmekte olan menfi tespit davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesi ile özetle, müvekkilinin tarım işi ile iştigal eden bir şirket olduğu, şirket yetkilisi tarafından dolandırıldığı, dava dışı şirket yetkilisi tarafından müvekkiline Milas İlçesinde davalı şirkete ait tapu verileceği vaadiyle müvekkilinin çalışanı ...'a vekaletname tanzim edildiği, tapunun satışı için çeklerin verildiği, ancak dava dışı şirket yetkilisi tapu satışı için aldığı çekleri aldıktan sonra vekili azlettiği ve tapu satışından kaçındığı, müvekkilinin tapuya karşılık olarak 20.000.000,00 TL olacak şekilde sıralı çekler verdiği, bu hususta Foça CBS'ye suç duyurusunda bulunulduğu, davalının dava dışı şirketin maşası gibi hareket ettiği, dava dışı şirket ile davalının çeke mevzu olacak ticari bir hayatı bulunmadığı, müvekkilinin taşınmazın bedeline mahsuben vermiş olduğu çeklerin, taşınmazın müvekkiline devredilmemesinden dolayı bedelsiz olduğu ve davalının açıkça müvekkili aleyhine kötüniyetli hareket ettiğinden bahisle müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
+01/01/2019 tarihinde yürürlüğe giren 6102 Sayılı TTK'nın 5.maddesine eklenen 5/A maddesiyle "Bu kanunun 4.maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." şeklinde düzenleme getirilmiştir.
+6325 Sayılı kanuna eklenen 18/A- maddesiyle ise "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmişse arabuluculuk sürecine aşağıdaki hükümler uygulanır.
+Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması halinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içerisinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceğinin ihtarını içeren davetiye gönderilir. İhtarın gereğini yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkartılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir. " şeklinde düzenleme getirilmiştir.
+Yukarıda belirtilen bu yasal düzenlemeler kapsamında 05.04.2023 tarihli ve 32154 Sayılı Resmi Gazete'de yayımlanan 7445 Sayılı "İcra Ve İflas Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun"un 31.maddesinde "6102 sayılı Kanunun 5/A maddesinin birinci fıkrasında yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir." şeklinde yasal düzenleme mevcuttur.
+Mahkemece dava şartı noksanlığının tespit edilmesi halinde ise 6100 Sayılı HMK'nın 115/2. maddesi gereğince ise dava şartı yokluğundan davanın usulden reddine karar verileceği düzenlenmiştir.
+Mahkememizce yapılan yargılama sırasında oluşturulan 04.12.2025 tarihli ara kararıyla "Dosyanın incelenmesinden davacı vekili tarafından dava dilekçesi ekine 6325 Sayılı Yasa' ya eklenen 18/A-2 maddesi gereğince arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış örneğini eklemediğinden, davacı vekiline meşruhatlı davetiye çıkartılarak, davadan evvel arabuluculuğa başvurulmuş ise arabuluculuk faaliyeti sonunda düzenlenen anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış örneğini tebliğden itibaren geçerli olmak üzere 1 haftalık kesin süre içerisinde sunması, aksi halde TTK 5/A maddesine göre dava şartı yokluğundan davanın reddedileceğinin ihtarına" şeklindeki ara karar kapsamında davacı vekiline ihtaratlı tebligatın 09.12.2025 tarihinde tebliğ edildiği, mahkememizce verilen kesin süreye rağmen davacı tarafça arabuluculuğa başvurulup başvurulmadığı ve son tutanağın bir örneğine ilişkin olarak beyanda bulunulmadığı görülmüştür.
+Yukarıda belirtilen yasal düzenlemeler kapsamında ticari davalarda konusu bir miktar paranın ödenmesi olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında talepleri hakkında dava açılmadan önce arabuluculuğa başvurulmuş olmasının dava şartı olarak kabul edildiği, işbu davanın ise arabuluculuğa başvurulmadan açılmış olduğu anlaşıldığından dava şartı yokluğundan davanın usulden reddine karar verme gereği doğmuştur. (Yargıtay 3.Hukuk Dairesi'nin 2021/8174 Esas, 2022/2962 Karar sayılı kararı, İzmir BAM 20. Hukuk Dairesi'nin 2021/578 Esas, 2021/461 Karar sayılı kararı, İzmir BAM 17.Hukuk Dairesi'nin 2021/1062 Esas, 2021/1118 Karar sayılı kararları da bu yöndedir.)
+HÜKÜM: Yukarıda açıklanan gerekçelerle;
+6102 Sayılı TTK'nın 5/A-1 maddesi ve 6325 Sayılı Arabuluculuk Kanunun 18/A maddesi gereğince Arabuluculuğa başvurulmaksızın işbu davanın açılmış olduğu anlaşılmakla dava şartı yokluğundan davanın reddine,
+Harç peşin olarak alındığından yeniden alınmasına yer olmadığına,
+Davacının yapmış olduğu masrafların kendi üzerine bırakılmasına,
+Karar kesinleştiğinde ve talep halinde kullanılmayan gider avansının davacı tarafa iadesine,
+Dair, gerekçeli kararın tebliğinden itibaren iki hafta içerisinde İzmir Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi. 18/12/2025
+Katip ...
+e-imzalı
+Hakim ...
+e-imzalı
