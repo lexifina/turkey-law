@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2025/2434 E. , 2025/16491 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI: 2019/441 E., 2022/831 K.
+SUÇ: 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜMLER: Mahkûmiyet, eşya müsaderesi
+TEBLİĞNAME GÖRÜŞÜ: Zamanaşımı nedeniyle düşme
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin, karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkilerinin bulunduğu, temyiz isteklerinin süresinde olduğu, temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+Suça konu kaçak eşyanın, gümrük kapısından veya sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında yakalanması halinde, eylemin 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) kapsamında kalacağı, olay tutanağına göre sanıkların, hudut komutanlığı tarafından yapılan gözetleme faaliyeti sırasında, İran sınırından beraberlerindeki kaçak eşya ve bunların taşınmasında kullanılan atlarla yurda yasa dışı giriş yaptıktan hemen sonra yakalandıklarının anlaşılması karşısında, sanıklara atılı eylemlerin kül halinde 5607 sayılı Kanun'un 3/1-2. cümlesi kapsamında kaldığı, sanıkların bahse konu eylemlerinin suç tarihlerinden sonra yürürlüğe giren ve lehe olan 6455 sayılı Kanun ile değişik 5607 sayılı Kanun’un 3/10. maddesinde düzenlendiği cihetle;
+
+5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 7. ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanıkların 5607 sayılı Kanun’un 3/1-2. cümlesi kapsamındaki eylemlerinin, suç tarihlerinden sonra yürürlüğe giren ve lehe olan 6455 sayılı Kanun ile değişik 5607 sayılı Kanun’un 3/10. maddesindeki cezanın miktarına göre, tabi olduğu 5237 sayılı Kanun’un 66/1-e bendi ve 67/4. maddesine göre zamanaşımı hususunun belirlenmesinin gerektiği, buna göre; suç tarihleri olan 15.10.20 08... .12.2008 tarihlerinden itibaren anılan maddelerde öngörülen 12 yıllık olağanüstü dava zamanaşımının hüküm tarihinde gerçekleştiği anlaşılmış olup sanıklar hakkında zamanaşımından düşme kararı verilmesi gerektiği halde yargılamaya devamla mahkûmiyet kararı verilmesi bozmayı gerektirmiştir.
+
+Açıklanan nedenlerle katılan ... İdaresi vekilinin ve sanık ... müdafiin temyiz istekleri yerinde görüldüğünden hükümlerin, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321/1. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1. maddesinin (1) numaralı bendinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddesi gereği gerçekleşen zamanaşımı nedeniyle, Tebliğname’ye uygun olarak, oy birliğiyle DÜŞMESİNE, ele geçen kaçak eşyanın 5607 sayılı Kanun'un 13/1. maddesi delâletiyle 5237 sayılı Kanun'un 54/4. maddesi uyarınca MÜSADERESİNE, suçun işlenmesinde kullanılan nakil vasıtası atların tasfiye edilmemişlerse hak sahiplerine iadesine, tasfiye edilmişlerse bedelinin hak sahiplerine iadesine, 18.12.2025 tarihinde karar verildi.
