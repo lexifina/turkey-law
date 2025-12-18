@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2021/5901 E. , 2025/15020 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/71 Esas, 2014/239 Karar
+SUÇ : Rüşvet verme
+HÜKÜM : Değişen suç vasfına göre icrai davranışla görevi kötüye kullanma suçundan mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+EK TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi, bozma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İçişleri Bakanlığı vekilinin 17.06.2019 tarihinde usulüne uygun olarak tebliğ edilen hükmü 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 310. maddesinde öngörülen bir haftalık yasal süreden sonra verdiği 05.07.2019 tarihli dilekçe ile temyiz ettiği, diğer yandan Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14.02.2017 tarihli, 2015/5-95, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 237. maddesine göre suçtan doğrudan zarar görmeyen ... ile .. Belediye Başkanlığının katılma haklarının olmadığı, bu itibarla hükmü temyiz yetkilerinin bulunmadığı nazara alınarak 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 317. maddesi uyarınca temyiz istemlerinin ayrı ayrı REDDİNE, incelemenin sanık müdafiinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Kamu görevlisi olmayan sağına isnat olunan eylemlerin sübutu halinde icrai davranışla görevi kötüye kullanma suçuna azmettirme olarak değerlendirilmesi gerektiği, buna dair 5237 sayılı Türk Ceza Kanunu'nun 38/1. ve 257/1. maddelerinde öngörülen cezanın üst sınırı itibarıyla aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerinin öngörüldüğü, son suç tarihi olan 30.12.2009 ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından, hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Kanun'un 321/1. maddesi uyarınca BOZULMASINA ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 18.12.2025 tarihinde oy birliğiyle karar verildi.
