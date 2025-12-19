@@ -1,0 +1,14 @@
+{
+  "court": "Diyarbakır Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "chamber_as_listed": "Diyarbakır Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "esas_no": "2025/2158",
+  "karar_no": "2025/1871",
+  "decision_date": "2025-12-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1187842400",
+  "source_id": "1187842400",
+  "source_sha256": "027c6d74cd7c46257a9e67a0ac34c3d207d78c8ced8a01a15e1b6189c1fa9895",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1187842400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
