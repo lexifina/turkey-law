@@ -1,0 +1,30 @@
+4. Ceza Dairesi 2025/9787 E. , 2025/21072 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Ceza Hakimliği
+SUÇ : Hakaret
+İNCELEME KONUSU KARAR: İtirazın reddi
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Hakaret suçundan şüpheli ... hakkında yapılan soruşturma evresi sonunda, Kahramanmaraş Cumhuriyet Başsavcılığınca verilen 30.07.2024 tarihli ve 2023/38161 soruşturma, 2024/10835 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii Kahramanmaraş 1. Sulh Ceza Hâkimliğinin 04.11.2024 tarihli ve 2024/5353 değişik iş sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 14.10.2025 gün ve 2025/116413 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin;
+“Dosya kapsamına göre, müşteki vekilinin şüphelinin iş kazası geçirdikten sonra şirketin ticari itibarını zedeleyerek ve şirket yetkilisinin onur ve şerefine hakaret ettiğinden bahisle şikayetçi olunması üzerine başlatılan soruşturma neticesinde, Kahramanmaş Cumhuriyet Başsavcılığınca yapılan soruşturma sonucunda soruşturmaya konu suçun 6 aylık şikayet süresine tabi olduğu, eylemin gerçekleştiği tarih ile şikayet tarihi arasında 6 aylık sürenin dolduğu, şikayetin yasal süresi içerisinde yapılmadığından bahisle şüpheli hakkında kovuşturmaya yer olmadığına dair karar verilmiş ise de;
+Söz konusu suçun zamanaşımı süresi dolmadığı sürece fiili ve faili öğrenme tarihinden itibaren 6 ay içinde şikayet edilebileceği, kovuşturmaya yer olmadığına dair kararda da belirtildiği üzere fiili öğrenme tarihinin 30.07.2023 olduğu, müşteki vekilinin 06.12.2023 tarihinde şikayet dilekçesini verdiği, 6 aylık sürenin 30.01.2024 tarihinde dolduğu hususu dikkate alındığında, şikayetin süresinde yapıldığı gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.”
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+II. GEREKÇE
+5271 sayılı Kanun'un 160/1. maddesinde, "Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya haşlar.", 160/2. maddesinde "Cumhuriyet Savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için. emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür.'' 170. maddesinin 2. fıkrasında, "Soruşturma evresi sonunda toplanan deliller, suçun işlendiği hususunda yeterli şüphe oluşturuyorsa; Cumhuriyet Savcısı, bir iddianame düzenler. 172. maddesinin 1. fıkrasında, "Cumhuriyet savcısı, soruşturma evresi sonunda, kamu davasının açılması için yeterli şüphe oluşturacak delil elde edilememesi veya kovuşturma olanağının bulunmaması hâllerinde kovuşturmaya yer olmadığına karar verir." hükümleri düzenlenmiştir.
+Kovuşturmaya yer olmadığına dair kararı itiraz üzerine inceleyen mahkeme, kamu davası açılması için yeterli delil bulunmaması durumunda itirazın reddine, yeterli delil bulunması durumunda itirazın kabulüne veya eksik soruşturma nedeniyle soruşturmanın genişletilmesine karar verebilecektir.
+CMK'nın 170/2. maddesine göre kamu davası açılabilmesi için soruşturma aşamasında toplanan delillere göre suçun işlendiğine dair yeterli şüphe bulunması gerekir. Suç ihbar veya şikayeti yoluyla soruşturma yaparak maddi gerçeğe ulaşma yükümlülüğü ve yetkisi bulunan Cumhuriyet savcısı, soruşturma sonucunda elde edilen delilleri değerlendirerek kamu davası açmayı gerektirir nitelikte yeterli şüphe olup olmadığını takdir edecektir. Ancak soruşturma aşamasında Cumhuriyet savcısının delil değerlendirmesiyle, kovuşturma aşamasında hakimin delilleri değerlendirmesi birbirinden farklı özelliklere sahiptir. CMK'nın 170/2. maddesine göre soruşturma aşamasında toplanan deliller kamu davası açılması için yeterli şüphe oluşturup oluşturmadıkları çerçevesinde incelemeye tabi tutulurken, kovuşturma aşamasında, isnad edilen suçun işlenip işlenmediği hususunda mahkumiyete yeter olup olmadığı ve tam bir vicdani kanaat oluşturup oluşturmadığı çerçevesinde değerlendirilmektedir.
+Ayrıca 5237 sayılı Kanun'un 73. maddesinde, "(1) Soruşturulması ve kovuşturulması şikâyete bağlı olan suç hakkında yetkili kimse altı ay içinde şikâyette bulunmadığı takdirde soruşturma ve kovuşturma yapılamaz.
+(2) Zamanaşımı süresini geçmemek koşuluyla bu süre, şikâyet hakkı olan kişinin fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar." hükümlerine yer verilmiştir.
+İncelenen somut olayda; şikayetin paylaşımdan itibaren 6 aylık şikayet süresi dolduktan sonra yapıldığı gerekçesiyle kovuşturmaya yer olmadığına karar verilmişse de,
+Şikayetçinin Kahramanmaraş Cumhuriyet Başsavcılığına 06.12.2023 tarihinde suç duyurusunda bulunduğu, Kahramanmaraş Cumhuriyet Başsavcılığının tespitine göre suç tarihinin 30.07.2023 olduğu, şikayetçi tarafından sunulan yorumlara ait çıktıların alındığı tarihin, paylaşım tarihinden 5 ay sonra olduğu dolayısıyla öğrenme tarihinin de suç tarihinden 5 ay sonra olduğu anlaşılması karşısında, şikayetçinin 6 aylık şikayet süresi içinde şüpheliden şikayetçi olduğu anlaşılmakla kovuşturmaya yer olmadığına dair karar verilmesi ve bu karara yapılan itirazın reddedilmesi Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. Kahramanmaraş 1. Sulh Ceza Hakimliğinin, 04.11.2024 tarihli ve 2024/ 5353 Değişik iş sayılı kararının 5271 sayılı Kanun’un 309/3. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+5271 sayılı Kanun’un 309. maddesinin dördüncü fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.12.2025 tarihinde karar verildi.
