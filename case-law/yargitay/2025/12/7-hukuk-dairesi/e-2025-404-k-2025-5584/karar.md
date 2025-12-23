@@ -1,0 +1,37 @@
+7. Hukuk Dairesi 2025/404 E. , 2025/5584 K.
+
+"İçtihat Metni"MAHKEMESİ: Gaziantep Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+SAYISI: 2024/2293 E., 2024/1479 K.
+İLK DERECE MAHKEMESİ: Suruç 1. Asliye Hukuk Mahkemesi
+SAYISI: 2023/1035 E., 2023/1646 K.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin maliki olduğu 364 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine "6200 sayılı Hukuk Muhakemeleri Kanunu'nun Ek 9. maddesi gereğince arazi toplulaştırma kapsamındadır. (Şablon:6200 sayılı Kanun'un Ek 9. maddesine göre toplulaştırma belirtmesi)" belirtmesinin yazılmasının dava konusu taşınmazın toplulaştırma sahası içerisinde olmaması nedeniyle mevzuata aykırı olduğunu, müvekkilinin mülkiyet hakkını kısıtladığını belirterek, söz konusu belirtmenin taşınmazın tapu kaydından terkinine karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; müvekkili Kurum tarafından tapu müdürlüğüne yazılan 05.10.2023 tarihli yazıyla davaya konu belirtmenin terkininin istendiğini, bu yazının yazılmasının ardından bir hafta içerisinde 157 adet dava açıldığını, davacıların müvekkili Kuruma başvurmadan bu davayı açtıklarını, davacıların kötüniyetli olduklarını beyan ederek, davaya konu belirtme kaldırılmış ise davanın reddine, yargılama sırasında kaldırılırsa dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmesini istemiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla davalının davaya konu belirtmenin sehven konulduğunu belirttiği ve taşınmazın toplulaştırma kapsamında olmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+İlk Derece Mahkemesinin belirtilen kararına karşı süresi içinde davalı vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla davalının usulüne uygun bir kabul beyanı olmadığından Avukatlık Asgari Ücret Tarifesi'nin 6. maddesinin uygulanamayacağı, davalı harçtan muaf olduğundan harçların davacıya iadesi gerekirken bu hususun göz ardı edildiği gerekçesiyle davalı vekilinin istinaf başvurusunun kabulüne, kararın kaldırılmasına, davanın kabulüne karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; dosyayı takip eden vekillerin amacının daha fazla vekâlet ücretine hükmedilmesi olduğunu, hakkın kötüye kullanılmasının korunmaması gerektiğini, aynı davacı asillerin farklı vekillerce temsil edildiğini, bu hususun dürüstlük ilkesine aykırı olduğunu, davacı vekillerinin şerhin terkini dosyalarında örtülü olarak avukatlık yaptığını, dava açılmadan önce tapu müdürlüğüne belirtmelerin kaldırılması için yazı yazıldığından müvekkilinin davanın açılmasına sebebiyet vermediğini ve davacıların bu davaları açmasında hukuki yararlarının bulunmadığını, davanın yazının gereğini yapmayan tapu müdürlüğüne yöneltilmesi gerektiğini; bu temyiz taleplerinin kabul edilmemesi hâlinde aynı idari işleme dayanan bu dosyalar birleştirilerek tek bir vekâlet ücretine hükmedilmesi gerektiğini ifade ederek kararın bozulmasını istemiştir.
+
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; tapu sicilinin düzeltilmesi istemine ilişkindir.
+Bölge Adliye Mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davalı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA,
+Davalı kurum ... harçtan muaf olduğundan harç alınmasına yer olmadığına,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+23.12.2025 tarihinde kesin olmak üzere oy birliğiyle karar verildi.
