@@ -1,0 +1,20 @@
+9. Hukuk Dairesi 2025/8094 E. , 2025/10249 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+SAYISI : 2024/2258 E., 2025/1832 K.
+İLK DERECE MAHKEMESİ : ... 47. İş Mahkemesi
+SAYISI : 2023/219 E., 2024/382 K.
+
+Bölge Adliye Mahkemesi kararı taraf vekillerince temyiz edilmekle; yapılan ön inceleme sonucunda gereği düşünüldü:
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan 6100 sayılı Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-(b) hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Dairemiz uygulamasına göre temyiz kesinlik sınırı belirlenirken yalnız alacağın değeri dikkate alınır. Faiz, icra inkar tazminatı, vekâlet ücreti ve yargılama giderleri hesaba katılmaz.
+6100 sayılı Kanun'un 362/2 hükmü uyarınca alacağın tamamının dava edilmesi hâlinde, kararda asıl talebinin kabul edilmeyen bölümü kesinlik sınırını aşmayan tarafın temyiz hakkı bulunmamaktadır. Bu nedenle talebinin kabul edilmeyen bölümü kesinlik sınırını aşmayan tarafın, icra inkar tazminatı, vekâlet ücreti, yargılama giderleri veya gerekçeye yönelik temyizi de incelenmez. Ancak, talebin kabul edilmeyen bölümü kesinlik sınırını aşmamakla birlikte, temyiz konusu yapılan icra inkar tazminatı, yargılama gideri veya vekâlet ücretinin değerinin tek başına kesinlik sınırını aşması hâlinde, dava değerine ilişkin kesinlik sınırı kıyas yoluyla uygulanarak temyiz incelemesi yapılabilir (Baki Kuru, Hukuk Muhakemeleri Usulü, Cilt IV, İstanbul, İlaveli Beşinci Bası, 1991, s. 4217).
+Diğer taraftan 6100 sayılı Kanun'un 362/2 maddesinin açık hükmü karşısında; davanın kabulüne dair karar davacı bakımından, reddine dair karar ise davalı bakımından kesindir. Ancak tarafların, kesinlik hesabında dikkate alınmayan vekâlet ücreti, yargılama gideri, icra inkar tazminatı veya gerekçeyi temyiz konusu yapmaları hâlinde, davanın değerinin (dava konusu edilen alacak veya tazminatın tamamı) veya temyiz konusu yapılan icra inkar tazminatı, yargılama gideri veya vekâlet ücreti değerinin tek başına kesinlik sınırını aşıp aşmadığına bakılmalıdır. Bu iki durumdan birinin gerçekleşmesi hâlinde 6100 sayılı Kanun'un 361/2 hükmüne göre hukuki yararın mevcut olup olmadığı incelenebilir. Böylece davada haklı çıkmış olan tarafın da dava değerinin veya temyiz konusu yapılan icra inkar tazminatı, yargılama gideri veya vekâlet ücretinin tek başına kesinlik sınırını aşması kaydıyla, temyiz hakkı bulunduğu kabul edilmelidir.
+Yukarıda yapılan açıklamalar doğrultusunda dosya içeriğine göre; davacının taleplerinin Sağlık Kuralları Bakımından Günde Azami Yedi Buçuk Saat veya Daha Az Çalışılması Gereken İşler Hakkında Yönetmelik gereği günlük 7,5 saat çalışılması gerekirken 8,5 saat çalıştırılması nedeniyle kısa çalışma primi ve fazla çalışma ücreti alacaklarına ilişkin olduğu, talebin 01.02.2022 tarihine kadar olan dönemi kapsadığı ve bu tarihten sonraki dönemin uyuşmazlık konusu olmadığı anlaşılmakla; somut davada verilen hükmün, temyiz kesinlik sınırını aşacak şekilde ileriye yönelik bir etkisinin bulunmadığı anlaşılmaktadır.
+Davalı temyizi yönünden hüküm altına alınan ve temyize konu edilen miktar ile davacı temyizi yönünden dava değeri, Bölge Adliye Mahkemesinin karar tarihi dikkate alındığında, 04.06.2025 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7550 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 20. maddesi ile değiştirilen 6100 sayılı Kanun'un ek madde 1/2 hükmü uyarınca dava tarihi itibarıyla kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
+KARAR
+Açıklanan sebeple;
+Taraf vekillerinin temyiz dilekçelerinin miktardan REDDİNE,
+Peşin alınan temyiz karar harcının istek hâlinde davacı tarafa iadesine,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+23.12.2025 tarihinde oy birliğiyle karar verildi.
