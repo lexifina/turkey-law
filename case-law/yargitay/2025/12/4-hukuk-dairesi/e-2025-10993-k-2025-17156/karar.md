@@ -1,0 +1,37 @@
+4. Hukuk Dairesi 2025/10993 E. , 2025/17156 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/136 Değişik İş – 2024/134 Karar
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : İHK-2024/6989
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2023/356872
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; 08.06.2020 tarihinde davacının sevk ve idaresindeki motosiklet ile sigorta şirketi tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazasında davacının yaralandığını ve malul kaldığını, davalı ... şirketine yapılan başvuruya olumlu yanıt verilmediğini ileri sürerek açtığı belirsiz alacak davasında fazlaya ilişkin hakları saklı kalmak kaydıyla 50,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsilini talep etmiş, talebini 11.12.2023 tarihli dilekçesi ile 229.305,34 TL'ye artırmış, 04.01.2024 tarihinde ise talebini 334.222,68 TL'ye ıslah etmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davacının yürürlükte bulunan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun maluliyet raporu ile başvuru yapmadığını, maluliyet oranının Adli Tıp Kurumunca (ATK) belirlenmesi gerektiğini, hesaplamanın TRH-2010 Yaşam Tablosu ve %1,8 teknik faiz ile aktif pasif dönem ayrımı yapılarak yapılması gerektiğini, müterafik kusur indirimi yapılması gerektiğini, sigorta şirketinin geçici iş göremezlik tazminatı ve geçici bakıcı giderinden sorumluluğu bulunmadığını, Sosyal Güvenlik Kurumu (SGK) tarafından davacıya rücuya tabi ödeme yapılıp yapılmadığının araştırılması gerektiğini, avans faizi talebinin yerinde olmadığını, aleyhe hüküm kurulacak olması halinde davacı lehine hükmedilecek vekalet ücretinin Avukatlık Asgari Ücret Tarifesi'ne (AAÜT) göre belirlenen rakamın 1/5'i oranında olması gerektiğini savunarak davanın reddini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne, 334.222,68 TL sürekli iş göremezlik tazminatının 07.04.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekili tarafından itiraz başvurusunda bulunulması üzerine; itirazın kabulüne, davacı lehine hükmedilen vekalet ücretinin AAÜT'ye göre belirlenen rakamın maktunun altında kalmayacak şekilde 1/5'i oranında belirlenmesine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; bilirkişi raporuna yaptıkları itirazların değerlendirilmemesinin yerinde olmadığını, sigorta şirketinin sigortalı araç sürücüsünün kusuru oranında zarardan sorumlu olduğunu, ATK' dan kusur raporu alınmadan karar verilmesinin yerinde olmadığını, geçici iş göremezlik ve geçici bakıcı gideri taleplerinin poliçe teminatı kapsamında olmadığını, SGK tarafından davacıya yapılan rücuya tabi ödemenin miktarının öğrenilmesi gerektiğini, hesaplamanın TRH-2010 Yaşam Tablosu ve %1,8 teknik faiz ile yapılması gerektiğini, sigorta şirketinin dolaylı zararlardan dolayısıyla geçici bakıcı giderinden sorumlu olmadığını, kaza tarihinde yürürlükte bulunan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun rapor alınmadığını, müterafik kusur indirimi yapılması gerektiğini, vekalet ücretinin hatalı belirlendiğini belirterek kararın bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalıya zorunlu mali sorumluluk sigortalı aracın karıştığı trafik kazasında yaralanıp malul kalan davacı sürücünün sürekli iş göremezlik tazminatı talebine ilişkindir.
+1.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen diğer temyiz itirazlarının reddine karar vermek gerekmiştir.
+2.Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporların, haksız fiil; 11.10.2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü 11.10.20 08... .09.2013 tarihleri arasında ise Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği 01.09.2013 tarihinden sonra ise Maluliyet Tespiti İşlemleri Yönetmeliği 01.06.2015 tarihinden sonra ise Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik, 20.02.2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda, davacı ... ... Üniversitesi Sağlık Uygulama Araştırma Hastanesi Adli Tıp Ana Bilim Dalı Başkanlığınca kaza tarihinde yürürlükte bulunan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre düzenlenmiş ve maluliyet oranını %13 olarak gösteren raporu sunmuştur. Uyuşmazlık Hakem Heyeti bu rapora rağmen bir adli tıp uzmanı bilirkişiden yeniden rapor almış bu rapor da Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre düzenlenmiş ise de maluliyet oranını %7 olarak belirlemiştir. Bu durumda raporlar arasında çelişki olduğu anlaşılmıştır.
+İtiraz Hakem Heyetince; raporlar arasındaki çelişkinin giderilmesi ve davacının maluliyet oranının tespiti için tüm tedavi evrakları temin edilerek başka üniversitelerin adli tıp ana bilim dalı bölümünden davacının bizzat muayenesi de yapılarak, kaza tarihinde yürürlükte bulunan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre davacının kaza nedeniyle uğradığı çalışma gücü kaybı bulunup bulunmadığı ve varsa oranı konusunda ayrıntılı, gerekçeli ve denetime elverişli rapor alınarak (kararın davacı tarafından temyiz edilmediği göz önüne alındığında davalının usuli kazanılmış hakları da gözetilerek) sonucuna göre karar verilmesi gereklidir.
+
+Maluliyet raporunda geçici iş göremezlik süresinin de belirlenmesi ve tekrar tazminat hesabı yapılırken sürekli iş göremezlik tazminatının geçici iş göremezlik süresinin sonundan itibaren hesaplanması gerektiği gözden kaçırılmamalıdır.
+VI. KARAR
+1-Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE,
+2-Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+23.12.2025 tarihinde oybirliğiyle karar verildi.
