@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2025/8194 E. , 2025/24025 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/1398 E., 2024/1448 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Ek kararın onanması, onama
+
+I- Suçtan zarar gören ... vekilinin temyiz isteminin incelenmesinde
+20.07.2017 tarihli ve 7035 sayılı Kanun'un 21. maddesiyle yapılan değişiklik uyarınca 5271 sayılı CMK’nın 291/1. maddesinde yedi gün olarak belirtilen temyiz süresinin on beş gün olarak değiştirildiği, ancak Bölge Adliye Mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtaydan geçen dosyalar hakkında 5320 sayılı Kanun'un 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nın 305-326. maddeleri uygulanmakta olduğundan, daha önce Yargıtay incelemesinden geçmiş dosyada temyiz süresine ilişkin bir değişiklik yapılmadığı dikkate alındığında; 12.11.2024 tarihli kararda temyiz süresinin tebliğden tarihinden itibaren iki hafta gün olduğu belirtilerek yanıltmaya neden olunmuş ise de; 26.11.2024 tarihinde tebliğ edilen hükmü 1412 sayılı CMUK'nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 27.12.2024 tarihinde temyiz eden suçtan zarar gören ... vekilinin süresinde olmayan temyiz isteminin süreden reddine ilişkin 15.01.2025 tarihli ek kararı yasaya uygun bulunduğundan temyiz isteminin reddine dair ek kararın Tebliğname'ye uygun olarak ONANMASINA,
+II-Sanık ...'in temyiz isteminin incelenmesinde
+12.03.2024 tarihinde Resmî Gazete'de yayımlanarak 01.06.2024 tarihinde yürürlüğe giren 7499 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 15. maddesiyle değişik 5271 sayılı Kanun'un 231/12. maddesi uyarınca 01.06.2024 ve sonrasında verilen hükmün açıklanmasının geri bırakılmasına dair kararların kanun yolu denetiminin istinaf yolu olduğu anlaşılmakla birlikte, 5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'un 8. maddesindeki düzenleme dikkate alındığında, sanık hakkında verilen kararın daha önce Yargıtay temyiz incelemesinden geçmesi nedeniyle Yerel Mahkemece bozma üzerine 12.11.2024 tarihinde verilen hükmün açıklanmasının geri bırakılmasına dair kararın temyiz yoluna tabi olduğu, yapılan ön inceleme neticesinde; temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle gereği düşünüldü:
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre sanığın temyiz nedenleri yerinde olmadığından reddiyle, hükmün Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.12.2025 tarihinde oy birliğiyle karar verildi.
