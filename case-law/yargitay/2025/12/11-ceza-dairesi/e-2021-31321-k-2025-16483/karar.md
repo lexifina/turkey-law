@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2021/31321 E. , 2025/16483 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI:2014/403 E., 2016/51 K.
+SUÇLAR:Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER :Beraat
+TEBLİĞNAME GÖRÜŞÜ :Onama, bozma
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A. Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Hükümler Yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun yasal unsurları itibarıyla oluşmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+B. Sanıklar ..., ... ve ... hakkında Nitelikli Dolandırıcılık ve Resmi Belgede Sahtecilik Suçlarından, Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... Hakkında Resmi Belgede Sahtecilik Suçundan Kurulan Hükümler Yönünden
+Ulusal Yargı Ağı Bilişim Sistemi’nden temin olunan güncel nüfus kayıt örneklerine göre hüküm tarihinden sonra 28.08.2017 tarihinde sanık ...'nin, 08.10.2024 tarihinde ...'ün, 10.06.2022 tarihinde ...'ün vefat ettikleri; sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'ya yüklenen "resmi belgede sahtecilik" suçunun TCK'nin 207. Maddesinde düzenlenen özel belgede sahtecilik suçuna vucut vereceği ve bu suçun ise Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı Kanun'un 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla; katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin Sanıklar ..., ... ve ... yönünden 5237 sayılı Türk Ceza Kanunu’nun 64. maddesinin birinci fıkrası uyarınca, Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... yönünden ise gerçekleşen olağanüstü zamanaşımı nedeniyle 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının 5271 sayılı CMK’nin 223/8. maddesi uyarınca Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE, 24.12.2025 tarihinde karar verildi.
