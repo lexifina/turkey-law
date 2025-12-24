@@ -1,0 +1,42 @@
+4. Hukuk Dairesi 2024/10438 E. , 2025/17246 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2024/749 E., 2024/749 K.
+SİGORTA TAHKİM KOMİSYONU İTİRAZ HAKEM HEYETİ
+SAYISI : 2024/İHK-38998
+
+SİGORTA TAHKİM KOMİSYONU UYUŞMAZLIK HAKEM HEYETİ
+SAYISI : K-2024/220421
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacılar vekili dava dilekçesinde; davacıların desteğinin yolcusu olduğu davalıya Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortalı motosikletin dava dışı kamyon ile çarpışmasıyla oluşan 12.09.2023 tarihli trafik kazası sonucunda desteğin hayatını kaybettiğini, davacıların destekten yoksun kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini 1.200.000,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; kendilerine gerekli belgeler ile başvuru yapılmadığını, tüm hak sahiplerinin hesaplamaya dahil edilmesi gerektiğini, hesaplamanın TRH 2010 Yaşam Tablosu ve 1.65 teknik faiz yöntemine göre yapılması gerektiğini, kusur durumunun tespiti gerektiğini, müterafik kusur indirimi uygulanması gerektiğini, davacının hatır için taşındığını, poliçe limiti ile sınırlı sorumlu olduğunu, beşte bir oranında vekalet ücretine hükmedilmesi gerektiğini ileri sürerek davanın reddine karar verilmesini istemiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile davacıların desteğinin meydana gelen kaza nedeni ile hayatını kaybettiğini, davacıların destekten yoksun kaldığını, davalı şirketin sigortalı aracın Zorunlu Mali Mesuliyet sigortacısı olması nedeni ile işletene düşen hukuki sorumluluğu üstlendiği ve sorumluluğu bulunduğu gerekçesi ile davanın kabulü ile ... için 728.379,24 TL, oğlu ............için 107.371,45 TL, ...........için 232.658,21 TL, baba ............. için 131.591,10 TL olmak üzere toplam 1.200.000,00 TL tazminatın 12.12.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile itirazın reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; kendilerine usulüne uygun başvuru yapılmadığını, hesaplamanın TRH 2010 Yaşam Tablosu ile %1.8 teknik faiz yöntemine göre yapılması gerektiğini, bilirkişi raporunda hesaplama başlangıcının 12.09.2023 olarak gösterildiğini, ancak desteğin 13.09.2023 günü hayatını kaybettiğini, hatalı rapora itibar edilmesinin usul ve yasaya aykırı olduğunu, desteğin sigortalı araç sürücüsü ile arkadaş olması nedeni ile hatır taşıması indirimi yapılması gerektiğini, beşte bir oranında vekalet ücretine hükmedilmesi gerektiğini
+ileri sürerek İtiraz Hakem Heyeti kararının bozulmasını talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalı ... şirketi tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu hayatını kaybeden desteğin yakınlarının destekten yoksun kalma tazminatı talebine ilişkindir.
+1. Davalı vekilinin davacılardan oğul ........., .......... ve baba .........'a yönelik temyiz itirazlarının incelenmesinde;
+28.02.2023 tarihli ve 32118 sayılı Resmi Gazetede yayımlanan Sigortacılık Kanunu'nun 30 uncu Maddesinin On İkinci ve On Beşinci Fıkralarında Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ gereğince, tebliğin yürürlüğe girdiği 28.02.2023 tarihinden itibaren verilen İtiraz Hakem Heyeti kararları bakımından geçerli olmak üzere; tebliğin 2. maddesi “...Sigorta Tahkim Komisyonuna yapılan iki yüz otuz sekiz bin yedi yüz otuz Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen hakem kararları için temyize gidilebilir...” şeklinde düzenlenmiştir.
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun'un 366. maddesi atfıyla aynı Kanun'un 352. maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+İhtiyari dava arkadaşı olan davacılar bakımından temyiz sınırı davalının her bir davacıya yönelik temyizi bakımından ayrı ayrı belirlenecektir.
+Dosya içeriğine göre Sigorta Tahkim Komisyonuna yapılan başvuruda hüküm altına alınan ve temyize konu edilen toplam miktar oğlu ......... için 107.371,45 TL, anne .......... için 232.658,21 TL, baba ... ... için 131.591,10 TL olup İtiraz Hakem Heyetinin karar tarihi itibari ile kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
+2. Davalı vekilinin davacılardan ...'a yönelik temyiz itirazlarının incelenmesinde;
+a.Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+b. 2918 sayılı Karayolları Trafik Kanunu’nun 87 nci maddesinin birinci fıkrası yollamasıyla 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 51 inci maddesi uyarınca hatır için karşılıksız yolcu taşıma veya aracı kullandırmada genel hükümlere göre tazminattan uygun bir indirim yapılması, doktrinde ve Yargıtay içtihatlarında benimsenmiş ve yerleşmiştir.
+Hatır için yolcu taşıma veya aracı kullandırmadan söz edebilmek için, ölen veya yaralananın bir menfaat karşılığı olmaksızın taşınması veya aracın kullanılması, diğer bir deyişle taşıma veya kullanmada ölen veya yaralananın menfaatinin bulunması gerekir. Bu nedenle taşıma veya kullanmada işletenin veya eylemlerinden sorumlu olduğu kişilerin bir menfaatinin bulunması hâlinde hatır taşımasından söz edilemez. Bu bakımdan hatır ilişkisinin değerlendirilmesinde taşıma veya kullanmanın kimin menfaatine olduğunun belirlenmesi önemlidir. Taşıma veya kullandırma, ekonomik yarar için olabileceği gibi ortak toplumsal değerler nedeniyle de olabilir. Ancak yakın akrabaların ve eşin taşınmasında bir menfaatten söz edilemeyeceği için hatır için taşımadan da bahsedilemez. Hâkim, gerekçesini kararında tartışmak ve nedenlerini göstermek koşuluyla tazminattan mutlaka indirim yapmak zorunda da değildir.
+Somut olayda; davalı vekilince başvuruya cevap ve itiraz dilekçelerinde hatır için taşıma def’inde bulunulmuştur. Kaza nedeniyle yürütülen soruşturmada, desteğin eşi ve desteğin yolcusu olduğu motosiklet sürücüsünün eşinin alınan ifadesinde, sigortalı motosiklet sürücüsünün iş yerinden araç almak için destek ile yola çıktıklarını ve bir süre sonra kazanın meydana geldiğini beyan etmişlerdir. Desteğin davalı şirkete sigortalı araçta yolcu olarak bulunduğu ve sürücü ile arkadaş oldukları sabit olup davacının taşıma için arkadaşına ücret ödemesinin hayatın olağan akışına aykırı olduğu kabul edilmelidir. Bu durumun aksi ispat edilemediğinden davalı ... şirketinin süresinde yapılan hatır için taşıma savunmasına itibar edilerek TBK’nın 51 inci maddesi gereğince Dairemizin yerleşik uygulamasına göre %20 oranında hatır taşıması indirimi yapılmak suretiyle davalının sorumlu olduğu tazminat miktarının belirlenmesi gerekirken yazılı şekilde hüküm tesisi doğru görülmemiştir.
+VI. KARAR
+1.Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin davacılardan oğul ........ anne ... ... ve baba .......... yönelik temyiz dilekçesinin miktardan REDDİNE,
+2.Yukarıda (2.a.) numaralı bentte açıklanan nedenlerle davalı vekilinin davacı ...'a yönelik diğer temyiz itirazlarının REDDİNE,
+3.Yukarıda (2.b.) numaralı bentte açıklanan nedenlerle davalı vekilinin davacı ...'a yönelik temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,
+24.12.2025 tarihinde oy birliğiyle karar verildi.
