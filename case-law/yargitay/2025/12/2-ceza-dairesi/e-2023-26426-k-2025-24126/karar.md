@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2023/26426 E. , 2025/24126 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1462 E., 2023/1207 K.
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+I) Sanık ...'ün temyiz isteminin incelenmesinde
+Gaziantep Bölge Adliye Mahkemesinin 6. Ceza Dairesinin 12.06.2023 tarihli ve 2021/1462 Esas, 2023/1207 Karar sayılı kararın sanık tarafından temyiz edilmesi üzerine yapılan ön inceleme neticesinde gereği düşünüldü;
+Gaziantep H Tipi Kapalı Ceza İnfaz Kurumunda bulunan sanığa, 13.06.2025 tarihinde 5271 sayılı Ceza Muhakemesi Kanunu'nun 35/3. maddesindeki usûle uygun şekilde tefhim edilen karara karşı, sanığın 5271 sayılı Kanunu’nun 291/1. maddesinde belirlenen iki haftalık kanunî süre geçtikten sonra 05.07.2023 tarihinde temyiz isteminde bulunulduğu anlaşılmakla, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1. maddesi uyarınca Tebliğname'ye aykırı olarak REDDİNE,
+II) Sanık hakkında hırsızlık suçundan kurulan hükme yönelik sanık müdafiinin temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince sanık hakkında hırsızlık suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır" ve aynı Kanun'un 294. maddesinin ise; “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukukî yönüne ilişkin olabilir” şeklinde düzenlendiği de gözetilerek sanık müdafîinin temyiz isteminin, yeterli araştırma yapılamadan delillerin sanık aleyhine değerlendirildiğine, hukuka aykırı yöntemlerle ele geçen delillerin hükme esas alındığına, muhafaza altına alma tutanağında sanığa ait olduğu belirtilen beyanların hükme esas alınamayacağına, zararı gidermeye çalışan sanık hakkında TCK’nın 168. maddesinin uygulanması gerektiğine, değer azlığının uygulanması gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafîinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usûl ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Gaziantep 19. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.12.2025 tarihinde oy birliğiyle karar verildi.
