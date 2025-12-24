@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/31569 E. , 2025/16480 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI: 2015/37 E., 2016/1 K.
+SUÇLAR:Kamu görevlisinin resmi belgede sahteciliği, nitelikli dolandırıcılık
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+A. Nitelikli Dolandırıcılık Suçundan Kurulan Hükümler Yönünden
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun yasal unsurları itibarıyla oluşmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+B. Kamu Görevlisinin Resmi Belgede Sahteciliği Suçundan Kurulan Hükümler Yönünden
+Mali müşavir olan ve suça konu işe giriş bildirgelerini düzenleyen sanık ... ile sanık ...'in oğlu olan ve ona muhasebe işlerinde yardımcı olan sanık ...'un eyleminin 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu'nun 2-A maddesinde belirtilen "muhasebecilik ve mali müşavirlik mesleğinin konusu" kapsamındaki işlerden olmadığı, aynı Kanun'un 47 nci maddesinde sözü edilen meslek mensuplarının görevleri sırasında veya görevleri sebebiyle işledikleri suçlardan da sayılmadığı belirlenerek yapılan incelemede;
+Sanıkların yargılama konusu eylemleri için, 5237 sayılı Kanun’un 204 üncü maddesinin birinci fıkrası uyarınca belirlenecek cezanın türü ve üst haddine göre aynı Kanun’un 66 ncı maddesinin birinci fıkrasının (e) bendi gereği 8 yıllık olağan zamanaşımı süresinin öngörüldüğü; aynı Kanun’un 67 nci maddesinin ikinci fıkrasının (a) bendi uyarınca zamanaşımı süresini kesen son işlemin iştirak durumu da dikkate alınarak 10.06.2015 tarihli sorgu olduğu ve bu tarihten, temyiz incelemesi tarihine kadar, 8 yıllık olağan zamanaşımı süresinin gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye uygun olarak, oy birliğiyle DÜŞMESİNE, 24.12.2025 tarihinde oy birliğiyle karar verildi.
