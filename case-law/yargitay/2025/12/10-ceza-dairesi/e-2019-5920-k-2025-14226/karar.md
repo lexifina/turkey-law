@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2019/5920 E. , 2025/14226 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/306 E., 2015/177 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği, anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Dosya ve UYAP sistemi üzerinden yapılan incelemede; Siirt 1. Ağır Ceza Mahkemesinin 07.10.2016 tarihli ve 2014/359 Esas, 2016/398 Karar sayılı dosyasında, suç tarihi 31.08.2013 ve iddianame tanzim tarihi 19.09.2014 olan uyuşturucu madde ticareti yapma suçu nedeniyle sanık hakkında mahkûmiyet hükmü kurulduğu, istinaf başvurusu üzerine Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin 2017/831 Esas, 2018/155 Karar sayılı ilamı ile kesin olarak istinaf başvurusunun esastan reddine karar verildiği; temyize konu iş bu dosyada ise sanık hakkında 15.03.2013 tarihli eylemi nedeniyle 12.08.2014 tarihli iddianame ile kamu davası açıldığı, suç tarihlerine göre, Siirt 1. Ağır Ceza Mahkemesinin 07.10.2016 tarihli ve 2014/359 Esas, 2016/398 Karar sayılı dosyasının aslı veya onaylı örneğinin dosya içine alınarak her iki dosyadaki tüm deliller birlikte incelenip, eylemlerin tek suç, iki ayrı suç ya da zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra, zincirleme suç oluşturduğunun kabul edilmesi durumunda; ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle 5237 sayılı TCK'nın 43. maddesi gereğince artırılması ve böylece bulunacak sonuç cezanın, kesinleşen hükümdeki sonuç cezadan “fazla olması halinde” 5237 sayılı TCK'nın 43. maddesi uygulanmak suretiyle kurulan hükümde “kesinleşen cezanın sonuç cezadan mahsup edilerek ek cezaya karar verilmesi", aksi halde “ceza verilmesine yer olmadığına" karar verilmesi gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, Tebliğname'ye aykırı olarak hükmün BOZULMASINA,
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+25.12.2025 tarihinde oy birliğiyle karar verildi.
