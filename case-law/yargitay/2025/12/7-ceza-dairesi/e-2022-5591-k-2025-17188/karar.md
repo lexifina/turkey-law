@@ -1,0 +1,24 @@
+7. Ceza Dairesi 2022/5591 E. , 2025/17188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2021/504 E., 2021/772 K.
+SUÇ : 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na muhalefet
+HÜKÜM : Mahkûmiyet, kaçak eşyanın müsaderesi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Sanık hakkında bozma üzerine kurulan hükmün; karar tarihi itibarıyla temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+Olayın oluş biçimi, sanığın aşamalardaki savunması, ele geçirilen kaçak eşyanın miktar ve mahiyeti ile eşyanın yakalanma şekli göz önüne alındığında, atılı suçun sanık tarafından işlendiğine dair sübuta yönelik Mahkeme kabulünde bir isabetsizlik görülmemiştir.
+
+Ancak;
+1. Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 11.09.2014, iddianame düzenleme tarihinin 07.01.2015 olduğu, sanık hakkında temyiz edilmeden kesinleşen Bakırköy 1. Asliye Ceza Mahkemesinin 2023/258 Esas, 2023/558 Karar sayılı dosyasında suç tarihinin 31.10.2013, iddianame düzenleme tarihinin ise 11.11.2014 olduğu anlaşılmakla;
+Sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulunun 08.04.2014 tarihli ve 2013/7-5 91... /171 Karar sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle sanığın eylemlerinin 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından, kesinleşen dosyanın getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması, eylemin 5237 sayılı Kanun'un 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezanın mahsubunun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+2.7242 sayılı Kanunun 62. maddesi ile değiştirilen 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun (5607 sayılı Kanun) 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği ve sanığa soruşturma aşamasında etkin pişmanlık konusunda ihtarat yapılmadığı cihetle, suça konu kaçak sigaraların gümrüklenmiş değerinin iki katındaki tutarın sanık tarafından kovuşturma evresinde ödendiği halde belirlenen ceza miktarında 5607 sayılı Kanun’un 5/2. maddesi uyarınca 1/2 oranında indirim yapılması gerekirken yazılı şekilde 1/3 oranında indirim yapılmak suretiyle fazla ceza tayini, hukuka aykırı bulunmuştur.
+
+Açıklanan nedenlerle, sanığın temyiz istemi yerinde görüldüğünden hükmün, 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye uygun olarak, oy çokluğuyla BOZULMASINA, 25.12.2025 tarihinde karar verildi.
+
+KARŞI OY
+Yargıtay Ceza Genel Kurulunun 2024/3 60... /151 karar ve 2024/3 60... /259 sayılı kararlarında da vurgulandığı üzere, CMK'nın 119/4. maddesinin "Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur." açık, amir hükmüne aykırı olarak sanığın iş yerindeki aramanın, o yer ihtiyar heyetinden veya komşulardan iki kişi hazır bulundurulmaksızın yapılması nedeniyle icrası bakımından hukuka aykırı ve bu arama işlemi sırasında ele geçirilen suça konu eşyanın hukuka aykırı yöntemle elde edilmiş delil niteliğinde olduğu, CMK'nın 217. maddesinde hâkimin ancak hukukun izin verdiği yöntemlerle elde edilen delilleri dikkate alabileceğinin hüküm altına alındığı, anılan Kanun'un
+
+206. maddesinin 2. fıkrasının (a) bendinde de ortaya konulmak istenen delilin kanuna aykırı olarak elde edilmiş olması hâlinde reddolunacağı belirterek hukuka uygun elde edilmeyen delillerin ispat aracı olarak kabul edilmeyeceği ve hükme esas alınmayacağının açıkça düzenlenmiş olması karşısında; sanığın iş yerindeki arama işleminin ve bu işlem sonucunda elde edilen delillerin de hukuka aykırı olarak elde edildiğinin kabulü gerekmektedir.
+
+Sanığın iş yerinde yapılan aramada iki işlem tanığı bulundurulmadan arama yapıldığı ve deliller usulüne uygun elde edilmediğinden sanığın beratına karar verilmesi gerekir. Hükmün belirttiğimiz gerekçeyle bozulmasına karar verilmesi gerektiğini düşündüğümüzden heyetimizin sayın çoğunluğunun görüşlerine katılmıyoruz. 25.12.2025
