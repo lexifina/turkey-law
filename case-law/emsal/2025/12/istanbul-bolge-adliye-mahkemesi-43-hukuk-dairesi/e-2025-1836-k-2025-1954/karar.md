@@ -1,0 +1,19 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+43. HUKUK DAİRESİ
+DOSYA NO: 2025/1836
+KARAR NO : 2025/1954
+T Ü R K M İ L L E T İ A D I N A
+B Ö L G E A D L İ Y E M A H K E M E S İ K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 16/01/2025
+NUMARASI : 2023/956 Esas - 2025/50 Karar
+DAVA: Ticari Şirket (Şirkete Özel Denetçi Tayin Edilmesi)
+İSTİNAF KARAR TARİHİ: 25/12/2025
+Taraflar arasında görülen özel denetçi atanması talebinin ilk derece mahkemesince yapılan yargılaması sonucunda, ilamda yazılı nedenlerle davanın kabulüne ilişkin verilen karardan sonra 08.09.2025 tarihli ek karara karşı, davacılar vekili tarafından istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyası incelendi.
+İNCELEME VE GEREKÇE
+İlk derece mahkemesince ... Kontrplak Fabrikası Anonim Şirketi'ne Türk Ticaret Kanunu'nun (TTK) 439.maddesi uyarınca özel bağımsız denetçi olarak atanmasına kesin olarak karar verilmiş, bu kararın davalı vekili tarafından istinaf edilmesi üzerine ilk derece mahkemesince kararın miktar itibari ile kesin olup, istinaf kanun yoluna başvurulmasının mümkün olmadığı gerekçesiyle 29/04/2025 tarihli ek karar istinaf dilekçesinin reddine karar verilmiş, bu ek karara karşı istinaf yoluna başvurulması üzerine Dairemizce yapılan istinaf incelemesi sonunda 2025/934 Esas ve 2025/961 Karar sayılı 09.07.2025 tarihli ilam ile ilk derece mahkemesince verilen kararın kesin olması nedeniyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.İlk derece mahkemesince 08.09.2025 tarihli ek karar ile TTK 442/2 maddesi gereğince denetim raporunun şirket sırları kapsamında değerlendirildiğinden mahkeme kasasında saklanmasına karar verilmiş, verilen bu ek karara karşı davacılar vekili istinaf kanun yoluna başvurmuştur.Davanın yasal dayanağı 6102 sayılı TTK'nın 438. vd. maddelerine dayanan özel denetim isteme hakkıdır. Söz konusu hukuk normlarına göre, genel kurulun özel denetçi atanması talebini reddi halinde pay sahipleri, koşulları varsa, ticaret mahkemesinden özel denetçi atanmasını isteyebilir. TTK'nın 439/2 maddesine göre dilekçe sahiplerinin kurucuların ve şirket organların kanuni ve esas sözleşmeyi ihlal ederek şirketi veya pay sahiplerini zararar uğrattıklarını ikna edici bir şekilde ortaya koymaları halinde özel denetçi atanır. TTK 'nın 440/2. maddesinin son cümlesi uyarınca da mahkemenin kararı kesin olup ilk derece mahkemesinin kararına karşın kanun yoluna başvurulması mümkün değildir (Yargıtay 11.HD'nin 11/06/2014 tarihli, 2013/16879 E- 2014/11122 K sayılı kararı).Diğer yandan 6100 sayılı HMK'nın 341/1. maddesinde, ilk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü hâlinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabilineceği, şeklindeki açık düzenleme karşısında, ara kararların, istisnalar hariç olmak üzere, istinafı mümkün değildir.Bu hukuki açıklamalara göre, ilk derece mahkemesinin özel denetçi atanmasına dair kararı TTK'nın 440/2.maddesi uyarınca kesin olduğundan, kararın kesin olduğu davada verilen ek kararlar da kesin mahiyette olduğu gibi istinaf başvurusuna konu 08.09.2025 tarihli ek kararın, HMK 341.madde kapsamında istinafı kabil kararlardan olmadığı anlaşılmakla davacılar vekilinin bu ek karara yönelik istinaf başvurusunun usulden reddine karar verilmesi gerekmiştir.
+KARAR : Gerekçesi yukarıda ayrıntılı olarak açıklandığı üzere;
+1-Davacılar vekilinin 08.09.2025 tarihli ek karara yönelik istinaf başvurusunun HMK'nun 341-(2)madde gereğince USULDEN REDDİNE,2-Davacı tarafından istinaf yoluna başvuru sırasında yatırılan istinaf karar harcı ile istinaf başvuru harcının istemi halinde iadesine,3-İstinaf aşamasında davacı tarafından yapılan yargılama giderinin kendi üzerinde bırakılmasına,Dair, dosya üzerinden yapılan ön inceleme sonunda HMK 362(1)-a maddesi gereğince kesin olmak üzere oy birliği ile karar verildi. 25.12.2025
