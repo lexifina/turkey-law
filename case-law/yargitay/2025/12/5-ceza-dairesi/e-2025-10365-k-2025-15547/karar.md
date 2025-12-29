@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2025/10365 E. , 2025/15547 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Aksaray 3. Ağır Ceza Mahkemesiyle İzmir 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen İzmir 5. Ağır Ceza Mahkemesinin, 23.06.2025 tarihli ve 2025/470 Esas, 2025/316 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+29.12.2025 tarihinde karar verildi.
