@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2023/16556 E. , 2025/24816 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2023/103 E., 2023/272 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli, mala zarar verme
+HÜKÜMLER : İstinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I.Sanık hakkında konut dokunulmazlığının ihlâli ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz başvurusunun incelenmesinde
+Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin, 06.02.2023 tarihli ve 2023/103 Esas, 2023/272 Karar sayılı kararının, sanık müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+Hükmolunan cezaların miktar ve türleri gözetildiğinde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararının temyizi mümkün olmadığından sanık müdafiinin isteminin 5271 sayılı Kanun'un 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz başvurusunun incelenmesine gelince
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin "sanığın atılı suçu işlemediğine, mahkûmiyete yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine" yönelik olduğu belirlenerek yapılan incelemede;
+UYAP ortamından alınan nüfus kayıt örneğine göre; sanığın karar tarihinden sonra 15.11.2024 tarihinde öldüğü anlaşılmakla, 5237 sayılı Türk Ceza Kanunu'nun 64/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri uyarınca, ölüm nedeniyle sanık hakkındaki kamu davalarının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş,sanık müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5271 sayılı Ceza Muhakemesi Kanunu’nun 302/2. maddesi gereği, Tebliğname’ye aykırı olarak BOZULMASINA, ancak bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5271 sayılı Kanun'un 303. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının aynı Kanun'un 303/1-a ve 223/8. maddesi gereğince ölüm nedeniyle DÜŞMESİNE, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ankara 10. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.12.2025 tarihinde oy birliğiyle karar verildi.
