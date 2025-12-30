@@ -1,0 +1,18 @@
+T.C.
+ANTALYA
+BÖLGE ADLİYE MAHKEMESİ TÜRK MİLLETİ ADINA
+DÖRDÜNCÜ HUKUK DAİRESİ İSTİNAF KARARI
+
+İNCELENEN KARARIN
+MAHKEMESİ: ALANYA ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 19/12/2023
+DAVA: Tazminat (Haksız Fiilden Kaynaklanan)
+KARAR TARİHİ: 31/12/2025
+KARAR YAZIM TARİHİ: 31/12/2025
+
+Yukarıda tarih ve sayısı yazılı kararın istinaf edilmesi üzerinde dosya incelendi, gereği görüşülüp düşünüldü;
+Dairemiz heyetince; Serik 3. Asliye Ceza Mahkemesi dosyasının fiziki olarak incelenmesi gerektiği sonucu, incelenmesi gerek görülen; Serik 3. Asliye Ceza Mahkemesinin ....Esas sayılı dosya aslının mahallinden temin edilerek istinaf incelenmesi için yeniden Dairemize gönderilmek üzere dava dosyasının ilk derece mahkemesine iadesine karar verilmesi gerektiği kanaatine varılarak aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜ M:Yukarıda açıklanan nedenlerle;
+Hukuk Muhakemeleri Kanununun 352. maddesi gereğince;
+Serik 3. Asliye Ceza Mahkemesinin ...Esas sayılı dosya ASLININ temini için dava dosyasının ilk derece mahkemesine GERİ ÇEVRİLMESİNE, sair istinaf itirazlarının bundan sonra incelenmesine,
+Dair, dosya üzerinde yapılan ön inceleme sonunda 31/12/2025 tarihinde oy birliği ile KESİN olarak karar verildi.
