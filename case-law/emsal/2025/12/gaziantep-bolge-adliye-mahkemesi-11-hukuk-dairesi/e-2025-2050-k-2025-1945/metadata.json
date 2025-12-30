@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "chamber_as_listed": "Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "esas_no": "2025/2050",
+  "karar_no": "2025/1945",
+  "decision_date": "2025-12-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1185735600",
+  "source_id": "1185735600",
+  "source_sha256": "f4e4b3c69129684b66a512ad0fbff85ab70e7aa62f59b3481b43cefa9f235b57",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1185735600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
