@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2023/23685 E. , 2025/25025 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/1813 E., 2022/3568 K.
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : İlk derece mahkemesinin kararı kaldırılarak mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+İlk Derece Mahkemesince sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Kanun’un 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz isteminin, sanığın asgari hadden cezalandırılmaması gerektiğine, sanık müdafiinin temyiz isteminin ise; sanığın suç işleme kastı olmadığına, dosya kapsamında sanığın mahkûmiyetine yeterli somut bir delil bulunmadığına ve kararın bozulması gerektiğine ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, ilk derece mahkemesinin hükmü kaldırılarak yeni kurulan karar hukuka uygun bulunduğundan, sanık müdafii ve katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ankara Batı 6. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.12.2025 tarihinde oy birliğiyle karar verildi.
