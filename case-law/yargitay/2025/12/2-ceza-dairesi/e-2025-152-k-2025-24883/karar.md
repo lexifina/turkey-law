@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2025/152 E. , 2025/24883 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SAYISI : 2024/242 E., 2024/377 K.
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar hakkında bozma üzerine kurulan hükümlerin; karar tarihi itibarıyla 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8. maddesi gereği yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305. maddesi uyarınca temyiz edilebilir olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 7499 sayılı Kanun'un 22. maddesi ile 5271 sayılı Kanun'a eklenen geçici 6. maddenin 1. fıkrasının (d) bendi uyarınca temyiz isteğinin süresinde olduğu, aynı Kanun’un 317. maddesi gereği temyiz isteğinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü:
+I. Sanık ... Hakkında Kurulan Hüküm Yönünden
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz nedenleri yerinde olmadığından reddiyle hükmün Tebliğname'ye uygun olarak ONANMASINA,
+II. Sanık ... Hakkında Kurulan Hüküm Yönünden
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında bozma kararından önce kurulan 08.06.2016 tarihli ilk kararda, sanığın adlî sicil kaydında yer alan ve nitelikli hırsızlık suçundan verilen 10 ay hapis cezasını içeren Batman 1. Asliye Ceza Mahkemesinin 19.04.2012 tarihli ve 2011/1615 Esas, 2012/747 Karar sayılı ilâmının tekerrüre esas alınmasına karar verildiği ve ilk hükmün sadece sanık müdafii tarafından temyiz edilmiş olması karşısında, bozmadan sonra kurulan 23.10.2024 tarihli kararda, sanığın adlî sicil kaydında yer alan daha ağır cezayı içeren Kızıltepe 3. Asliye Ceza Mahkemesinin 02.11.2012 tarihli ve 2012/38 Esas, 2012/6 Karar sayılı ilâmıyla nitelikli nitelikli hırsızlık suçundan verilen 3 yıl hapis cezasına dair ilâmı tekerrüre esas alınırken, koşullu salıvermeye eklenecek sürenin hesabında 1412 sayılı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış hakkının korunması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmü bu sebepten dolayı 1412 sayılı Kanun'un 321. maddesi gereğince Tebliğname'ye aykırı olarak BOZULMASINA, ancak, bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin paragrafındaki “...denetimli serbestlik tedbirinin uygulanmasına,” ibaresinden sonra gelmek üzere “ancak karşı temyiz bulunmaması nedeni ile 1412 sayılı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Batman 1. Asliye Ceza Mahkemesinin 19.04.2012 tarihli ve 2011/1615 Esas, 2012/747 Karar sayılı ilâmına konu hırsızlık suçundan verilen 10 ay hapis cezası esas alınarak belirlenmesine" karar verilmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, dava dosyasının Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.12.2025 tarihinde oy birliğiyle karar verildi.
