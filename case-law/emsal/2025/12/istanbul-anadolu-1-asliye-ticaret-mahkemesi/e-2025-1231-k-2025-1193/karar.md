@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/1231 Esas
+KARAR NO : 2025/1193
+DAVA : Kıymetli Evrak İptali
+DAVA TARİHİ : 29/12/2025
+KARAR TARİHİ : 31/12/2025
+
+Mahkememizde görülmekte olan kıymetli evrak iptali (zayi nedeniyle) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:DAVA: Davacı vekilince verilen dava dilekçesinde özetle; davaya konu ---------Ş --------- şubesi muhataplı 31/01/2026 keşide tarihli --------- seri numaralı 60.000,00 TL bedelli çekin müvekkilin yedinde bulunduğu sırada kaybolduğunu, söz konusu çekin kaybolmuş olması sebebiyle tahsilatının mümkün olmadığını, dava konusu çekin kötüniyetli üçüncü şahısların eline geçmesi ve vadesi geldiğinde muhatap banka tarafından karşılığının ödenmesinin müvekkilin mağduriyetine neden olacak olması sebebiyle dava konusu çekin iptaline ve çek hakkında ödeme yasağı konulmasına karar verilmesini, talep ve dava etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, TTK m.757, 763 ve 764/1 hükümlerine dayalı zayi sebebiyle çek iptaline karar verilmesi isteminden ibarettir.
+TTK nun 757-765 maddelerinde yer alan hükümler uyarınca çek keşidecisinin zayi nedeniyle iptal davası açma hakkı bulunmamaktadır. Zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK 651/2. maddesi uyarınca çek hamiline aittir. Bu itibarla davacı tarafından dava açılırken iptali istenen çeke ait dava dilekçesi ekinde fotokopisi veya çeke ilişin bir görüntü sunulmadığı görülmekle davacının yetkili hamil olup olmadığının bu aşamada anlaşılamadığından davanın reddine dair aşağıdaki gibi karar verilmiştir.
+
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın reddine,
+2-Alınması gerekli harç tam alındığından başkaca harç alınmasına yer olmadığına,
+3-Yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer ve gerek olmadığına,
+4-Davacı tarafından yatırılan gider avansından kullanılmayan bakiye kalan kısmın karar kesinleştiğinde HMK'nun 333. maddesi uyarınca talep halinde davacıya iadesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda kararın tebliğinden itibaren 2 hafta içinde--------- Bölge Adliye Mahkemesinde istinaf kanun yolu açık olmak üzere karar verildi. 31/12/2025
