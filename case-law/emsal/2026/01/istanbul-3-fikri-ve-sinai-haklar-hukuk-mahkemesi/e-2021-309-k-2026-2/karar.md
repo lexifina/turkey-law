@@ -1,0 +1,24 @@
+T.C.
+İSTANBUL
+3. FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİ
+
+ESAS NO:2021/309 Esas
+KARAR NO :2026/2
+
+DAVA:Marka (Marka İtibarının Kaybı Nedeniyle Tazminat İstemli)
+DAVA TARİHİ:23/07/2020
+KARAR TARİHİ:06/01/2026
+
+Davanın işlemden kaldırıldığı (başvuruya bırakıldığı) 17/09/2025 tarihinden itibaren üç aylık yasal süre içinde yenilenmediği anlaşıldığından, dosya incelendi.
+HÜKÜM:
+1-Davanın 17/09/2025 tarihli duruşmada HMK 150/1. maddesi gereğince işlemden kaldırılmasına karar verildiği, işlemden kaldırıldığı tarihten sonra yenilenmediği ve aradan üç ayı aşkın bir zaman geçtiğinden, HMK'nın 150/5 maddesi gereği 06/01/2026 tarihi itibariyle DAVANIN AÇILMAMIŞ SAYILMASINA,
+2-Alınması gereken 732,00 TL harçtan, yatırılan 87,10 TL harcın çıkarılarak eksik 644,90 TL harcın davacıdan alınarak hazineye irat kaydına,
+3-Avukatlık Asgari Ücret Tarifesi uyarınca 55.000,00 TL vekalet ücretinin davacıdan alınarak, davalıya verilmesine,
+4-Davacı tarafın yaptığı yargılama giderinin üzerinde bırakılmasına,
+5-Davacı tarafça fazla yatırılan gider avansının karar kesinleştiğinde ve talep halinde iadesine,
+Dair tarafların/vekillerinin yokluğunda, HMK 345/1.maddesi gereğince kararın tebliğinden itibaren iki hafta içerisinde Mahkememize veya başka bir yer mahkemesine dilekçe ile başvurmak ve İstinaf harcı ile gerekli giderlerin tamamı ödenmek sureti ile İstanbul Bölge Adliye Mahkemesine İSTİNAF YOLU AÇIK olmak üzere karar verildi. 06/01/2026
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
