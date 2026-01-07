@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2022/32465 E. , 2026/322 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/566 E., 2021/721 K.
+İLK DERECE MAHKEMESİ : Afyonkarahisar 2. Ağır Ceza Mahkemesi
+SAYISI : 2018/710 E., 2021/91 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3713 sayılı TMK'nın 5/1, TCK'nın 62, 53, 58/9 ve 63. maddeleri uyarınca ilk derece mahkemesince verilen mahkûmiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair temyiz istemlerinin reddine, ancak;
+1- Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih ve 2017/16-956 E., 2017/970 K. sayılı kararıyla onanarak kesinleşen Yargıtay (Kapatılan) 16. Ceza Dairesinin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih ve 2015/3 E., 2017/3 K. sayılı kararıyla Anayasa Mahkemesinin ... başvurusuna ilişkin 04.06.2020 tarih ve 2018/15231 başvuru numaralı kararında belirtildiği üzere; ByLock iletişim sisteminin .... silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle, örgüt talimatyla bu ağa dâhil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını ortaya koyan bir delil olacağında şüphe bulunmamakla birlikte, aşamalarda ByLock kullandığını inkâr eden sanığın örgütsel konumunun ve faaliyetlerinin tespiti bakımından, ByLock tespit ve değerlendirme tutanaklarında ekleyen, eklenen ve irtibatlı bulunduğu kişiler olarak gözüken şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığı araştırılarak, varsa sanık ile ilgili aşama beyanlarının dosyaya getirtilmesi; ayrıca, UYAP'ta bulunan örgütlü suçlar bilgi havuzunda sanık hakkında başkaca bir beyan yahut delil bulunup bulunmadığı araştırılarak bulunması halinde ifade tutanaklarının 5271 sayılı CMK'nın 217. maddesi uyarınca duruşmada okunup tartışılması, tespit halinde beyan sahiplerinin tanık sıfatıyla usulüne uygun şekilde dinlenmelerinden sonra tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve yetersiz gerekçe ile yazılı şekilde mahkûmiyet hükmü kurulması; kanuna aykırı,
+2- Temyiz kanun yolu aşamasında Afyonkarahisar Cumhuriyet Başsavcılığı Anayasal Düzene Karşı İşlenen Suçlar Soruşturma Bürosunun 18.07.2023 tarih ve 2018/4660 soruşturma sayılı yazısı ekinde alınan, sanıkla eşleştiği tespit edilen ... ID nolu ByLock hesabına ilişkin tespit ve değerlendirme tutanağının duruşmada 5271 sayılı CMK'nın 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulmasından sonra yargılamaya devamla bir hüküm kurulması gerektiğinin gözetilmesi lüzumu;
+Bozmayı gerektirmekle, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan belirtilen sebeplerden dolayı hükmün 5271 sayılı CMK’nın 302/2. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Afyonkarahisar 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.01.2026 tarihinde oy birliğiyle karar verildi.
