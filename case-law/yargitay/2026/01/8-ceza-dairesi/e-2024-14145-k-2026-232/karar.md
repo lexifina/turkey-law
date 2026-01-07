@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2024/14145 E. , 2026/232 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2018/1109 E., 2019/883 K.
+SUÇ : Kişinin Hatırasına Hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Red
+
+Temyiz incelemesine konu eylemler için 2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkûmiyet kararlarındaki veya mahkûmiyet dışındaki kararlarda iddianame, varsa görevsizlik kararı ya da diğer dava açan belgedeki nitelendirmeye, tebliğname tarihi ve temyizin kapsamına göre,
+Sanık hakkında hakaret ile halkı kin ve düşmanlığa alenen tahrik suçlarından kamu davası açıldığı, Kangal Asliye Ceza Mahkemesinin 05.12.2017 tarihli, 2016/333 Esas, 2017/282 Karar sayılı dosyasında;sanık hakkında her iki suçtan yapılan yargılamada; ''... suçun hukuki nitelendirmesi mahkemeye ait olmakla, sanığın "ne şehittir ne gazi bok yoluna gitt ..." şeklindeki sözleri ancak TCK'nun 130/1. maddesinde düzenlenen Kişinin Hatırasına Hakaret suçuna vücut vereceği, ancak söz konusu suçun kanunen en az üç kişiyle ihtilat edilmesi gerektiği, yukarıda anlatılan sözleri telefonda yalnızca bir kişiye söylediği, bu sebeple suçun yasal unsurlarının oluşmadığı'' gerekçesiyle sanığın üzerine atılı suçtan 5271 sayılı CMK'nın 223/2-a ve 223/2-e maddeleri gereğince beraatine karar verildiği, Kangal Asliye Ceza Mahkemesinin 05.12.2017 tarihli, 2016/333 Esas, 2017/282 Karar sayılı kararının Cumhuriyet savcısı ve katılan vekili tarafından istinaf edilmesi üzerine Ankara Bölge Adliye
+
+Mahkemesi 19. Ceza Dairesinin 31.12.2019 tarihli, 2018/1109 Esas, 2019/883 Karar sayılı kararı ile kişinin hatırasına hakaret suçundan verilen beraat kararına yönelik istinaf talepleri değerlendirilerek istinaf başvurusunun esastan reddine karar verildiği,sanık hakkında halkı kin ve düşmanlığa alenen tahrik etme suçundan verilen herhangi bir kararın bulunmadığı, 28.06.2014 tarihinde Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Birinci Başkanlık Kurulunun, 09.07.2021 tarihli ve 31536 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 02.07.2021 tarih ve 2021/211 sayılı kararının 5. fıkrası uyarınca ''Kişinin Hatırasına Hakaret'' suçuna bakmakla görevli Yüksek Yargıtay 4. Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, görev uyuşmazlığının giderilmesi amacıyla dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, oy birliğiyle 07.01.2026 tarihinde karar verildi.
