@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2025/12017 E. , 2026/842 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/4107 E., 2025/2777 K.
+SUÇ : Hakaret
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Yapılan ön inceleme neticesinde;
+İlk Derece Mahkemesince hakaret suçundan verilen karar, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 272/3-a maddesi uyarınca miktar yönünden kesin nitelikte olup, Bölge Adliye Mahkemesi Ceza Dairesince, bu karara yönelik istinaf başvurusunun reddine karar verilmesi yerine esastan inceleme yapılmasının, anılan kararı temyize açık hale getirmeyeceği anlaşıldığından, dava dosyasının, Tebliğname'ye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, 5271 sayılı Kanun'un 304. maddesi uyarınca Ankara 44. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+08.01.2026 tarihinde karar verildi.
