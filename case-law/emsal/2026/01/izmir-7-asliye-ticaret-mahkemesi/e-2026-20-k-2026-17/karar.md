@@ -1,0 +1,37 @@
+T.C.
+İZMİR 7. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2026/20 Esas
+KARAR NO : 2026/17
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 07/01/2026
+KARAR TARİHİ : 09/01/2026
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA :
+Davacı vekili dava dilekçesinde özetle; 18.01.2024 tarihinde dava dışı ...evk ve idaresind... plaka sayılı çekicinin İzmir/Bornova Pınarbaşı Kemalpaşa Caddesinde sol şeritte seyir halinde iken, trafik lambalarına yaklaştığı sırada sağ şeride geçmesi nedeniyle sağ şeritte seyir halinde olan mülkiyeti müvekkile ait ... sevk ve idaresindeki ... plaka sayılı araçlar arasında trafik kazası meydana geldiğini, bu kaza sonrası yine sağ şeritte en arkadan gelen davalı...'a ait ve davalı sürücü...’in sevk ve idaresindeki...plaka sayılı aracın müvekkile ait... plaka sayılı araca arkadan çarpması neticesinde maddi hasarlı trafik kazası meydana geldiğini, meydana gelen trafik kazasında müvekkiline ait aracın sürücüsünün kusuru bulunmamakta olup... plakalı araç sürücüsü asli ve tam kusurlu olduğunu, müvekkilinin aracında çarpma nedeniyle maddi hasar meydana geldiğini, dolayısıyla müvekkilinin aracında meydana gelen maddi hasar bedelinden davalıların müştereken ve müteselsilen sorumlu olduğunu, müvekkilinin, hasar gören aracını istediği yerde onarabilme hakkı bulunmakta, davalının doğan gerçek zararı karşılama yükümlülüğü bulunduğunu, bakiye hasar bedelinden sorumlu olduğunu, her ne kadar sigorta şirketine başvuru yapılmışsa da sigorta şirketince her hangi bir ödeme yapılmadığını, İzmir ... Asliye Ticaret Mahkemesi ... E. Sayılı dosya kapsamında dava dışı... plakalı araç ruhsat sahibi...ve araç sürücüsü...'e karşı değer kaybı bedeli ve ikame araç bedeli istemleri ile dava açılmış olup; iş bu dosya içerisinde kusura ve tazminat hesabına ilişkin bilirkişi raporları alınmıştır. Sayın mahkemenizce İzmir... Asliye Ticaret Mahkemesi... E. Sayılı dosyasının celbini talep etiklerini, davanın HMK 107 maddesine göre belirsiz alacak davası olarak açıldığını, yapılan yargılama ve alınacak bilirkişi raporlarına göre tazminat alacağımız belirli hale geldiğinde dava değerini artıracaklarını, bu sebeplerle, müvekkiline ait araçta oluşan 50,00-TL hasar bedelinin davalı ...Anonim Şirketi poliçe limitiyle sınırlı olmak kaydıyla temerrüt tarihinden itibaren avans faiziyle birlikte tahsiline, işbu dava nedeniyle sarf edilen ekspertiz ücreti dahil yargılama giderleri ve vekalet ücretinin de davalıdan tahsiline karar verilmesini talep etmiştir.
+DELİLLER :
+1-Davacı tarafın iddia ve beyanları,
+2-İzmir ... Asliye Ticaret Mahkemesinin ... Esas sayılı dosyası,
+3-Sair deliller.
+DAVA KONUSU :
+Açılan dava, 18/01/2024 tarihinde meydana gelen maddi hasarlı trafik kazası neticesinde davacı ...ya ait ... plakalı araçta meydana gelen hasar bedelinin belirlenmesi ile belirlenecek hasar bedelinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte... plakalı aracın Zorunlu Mali Sorumluluk Sigortası poliçesini tanzim eden davalı ...Şirketinden tahsili ile davacıya verilmesi talebine ilişkindir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Davaların birleştirilmesi, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166. maddesinde; ''Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar.
+Davalar, ayrı yargı çevrelerinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış ise bağlantı sebebiyle birleştirme ikinci davanın açıldığı mahkemeden talep edilebilir. Birinci davanın açıldığı mahkeme, talebin kabulü ile davaların birleştirilmesine ilişkin kararın kesinleşmesinden itibaren, bununla bağlıdır.
+Birleştirme kararı, derhâl ilk davanın açıldığı mahkemeye bildirilir.
+Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda, bağlantı var sayılır.
+İstinaf incelemesi ayrı dairelerde yapılması gereken davaların da bu madde hükmüne göre birleştirilmesine karar verilebilir. Bu hâlde istinaf incelemesi, birleştirilen davalarda uyuşmazlığı doğuran asıl hukuki ilişkiye ait kararı inceleyen bölge adliye mahkemesi dairesinde yapılır.'' şeklinde düzenlenmiştir.
+Yine 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 168. maddesinde ise; ''Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde görülmekte olan davalar yönünden verilen birleştirme ve ayırma hususundaki ilk derece mahkemesi kararlarına karşı istinaf yoluna; bölge adliye mahkemesi kararları hakkında ise temyiz yoluna, ancak hükümle birlikte gidilebilir. Şu kadar ki, bu husus tek başına, bölge adliye mahkemesinde hükmün kaldırılarak esastan incelenme; Yargıtayda ise bozma sebebi teşkil etmez.'' hükmüne yer verilerek, birleştirme kararına karşı ancak esas hakkındaki hükümle birlikte istinaf ve temyiz yasa yollarına başvurulabileceği belirtilmiştir.
+Tüm dosya kapsamı, davacı vekilinin iddiası, İzmir... Asliye Ticaret Mahkemesinin... Esas sayılı dosyası ve sair deliller birlikte değerlendirildiğinde; davaya konu uyuşmazlığın, 18/01/2024 tarihinde meydana gelen maddi hasarlı trafik kazası neticesinde davacı...ya ait... plakalı araçta meydana gelen hasar bedelinin belirlenmesi ile belirlenecek hasar bedelinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte ...plakalı aracın Zorunlu Mali Sorumluluk Sigortası poliçesini tanzim eden davalı ...Şirketinden tahsili ile davacıya verilmesi talebine ilişkin olduğu, iş bu dosya ile İzmir.... Asliye Ticaret Mahkemesinin... Esas sayılı dosyasının davacısı ile dava konusunun, davaya dayanak trafik kazasının aynı olduğu, buna göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166/4. maddesinde belirtilen şekilde davaların aynı nedenlerden doğduğu ve biri hakkında verilecek hükmün diğerini de etkileyecek nitelikte bulunması nedeniyle davalar arasında fiili ve hukuki bağlantı bulunduğu, davaların birlikte görülmesinde gerek usul ekonomisi gerekse delillerin birlikte değerlendirilmesi ve birbiri ile çelişmeyen hükümlere ulaşılması yanında yargılamanın hızı ve bütünlüğü açısından yarar ve zorunluluk bulunduğu anlaşılmakla, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166. maddesi uyarınca mahkememizin ... Esas sayılı dosyasının İzmir... Asliye Ticaret Mahkemesinin...Esas sayılı dosyası ile birleştirilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin ... Esas sayılı dosyasının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 166. maddesi uyarınca aralarında fiili ve hukuki bağlantı bulunan İzmir... Asliye Ticaret Mahkemesinin ... Esas sayılı dosyası ile BİRLEŞTİRİLMESİNE,
+2-Mahkememizin...sayılı Esasının birleştirme nedeniyle kapatılmasına,
+3-Yargılamaya İzmir... Asliye Ticaret Mahkemesinin...Esas sayılı dosyası üzerinden devam edilmesine,
+4-Yargılama harç ve giderlerinin birleştirilen dosyada hükümle birlikte değerlendirilmesine,
+Dair, tarafların yokluğunda, 6100 sayılı Hukuk Muhakemeleri Kanununun 168. maddesi uyarınca nihai kararla birlikte istinaf yolu açık olmak üzere bu aşamada kesin olmak üzere karar verildi. 09/01/2026
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
