@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2023/25433 E. , 2026/305 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2022/654 E., 2023/380 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığını ihlâli
+HÜKÜMLER : İstinaf başvurularının esastan reddi, temyiz isteminin reddi
+TEBLİĞNAME GÖRÜŞÜ : Ek kararın onanması, onama
+
+I. İş yeri dokunulmazlığının ihlâli suçuna ilişkin olarak yapılan incelemede
+Bölge Adliye Mahkemesi tarafından verilen 25.04.2023 tarihli ve 2022/654 Esas, 2023/380 Karar sayılı ek kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 296/2. maddesi gereği temyiz isteminin süresinde olduğu, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü.
+Hükmolunan cezaların miktarı ve türleri gözetildiğinde, 5271 sayılı Kanun'un 286/2-a maddesi uyarınca, "İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmaması karşısında; temyiz isteminin reddine dair 25.04.2023 tarihli ek kararda bir isabetsizlik görülmediğinden sanık müdafiinin temyiz isteminin, aynı Kanun'un 296/2. maddesi gereği Tebliğname'ye uygun olarak REDDİ İLE EK KARARIN ONANMASINA,
+
+II- Hırsızlık suçuna ilişkin olarak ise
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz isteklerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteklerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." şeklinde düzenlendiği de gözetilerek sanık ve müdafiinin temyiz istemlerinin "yapılan kriminal incelemede sanığın teşhis edilemediğine, atfı cürüm hususunun değerlendirilmesi gerektiğine, eksik inceleme ve araştırmayla varsayıma dayalı olarak karar verildiğine, sanığın lehine olan bir kısım delillerin dikkate alınmadığına, delillerin taktirinde hataya düşüldüğüne, müvekkili hakkında verilen cezanın yerinde olmadığına ve şüpheden sanık yararlanır ilkesi gereği dosyanın detaylı incelenerek sanığın beraat etmesi gerektiğine" yönelik olduğu belirlenerek yapılan incelemede;
+23.02.2021 olan suç tarihinin gerekçeli karar başlığında "22.02.2021" olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurularının esastan reddine dair karar hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının aynı Kanun'un 304/1. maddesi uyarınca Osmaniye 7. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.01.2026 tarihinde oy birliğiyle karar verildi.
