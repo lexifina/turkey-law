@@ -1,0 +1,24 @@
+1. Ceza Dairesi 2024/5254 E. , 2026/58 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2024/676 E., 2024/1174 K.
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM: Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. ... 1. Ağır Ceza Mahkemesinin, 09.11.2023 tarihli ve 2023/67 Esas, 2023/255 Karar sayılı kararı ile sanık hakkında mağdura yönelik kasten öldürmeye teşebbüs suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 81/1, 35/2, 29/1, 62/1, 53/1 ve 58. maddeleri uyarınca 6 yıl 3 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+2. ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 24.04.2024 tarihli ve 2024/676 Esas, 2024/1174 Karar sayılı kararı ile İlk Derece Mahkemesince kurulan hükme ilişkin sanık, sanık müdafii ve Cumhuriyet savcısının (lehe) istinaf başvurularının kabulüne karar verilerek 5271 sayılı Kanun’un 280/1-g maddesi uyarınca duruşmalı yapılan inceleme neticesinde; aynı Kanun’un 280/2. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılması ile; sanık hakkında mağdura yönelik kasten öldürmeye teşebbüs suçundan 5237 sayılı Kanun'un 81/1, 35/2, 29/1, 62/1, 53/1 ve 58. maddeleri uyarınca 5 yıl 6 ay 20 gün hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık ve müdafiinin temyiz sebepleri özetle; sanığın öldürme kastı ile hareket etmediğinden bahisle suç vasfına, haksız tahrikin derecesine, eksik incelemeye, mahkemenin delil değerlendirmesinin hatalı olduğuna, meşru savunmaya ilişkindir.
+
+III. GEREKÇE
+1.Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eksik incelemenin bulunmadığı, alınan raporların yeterli ve hüküm kurmaya elverişli olduğu, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, meşru savunmanın yasal koşullarının bulunmadığı, mağdurdan sanığa yönelen ve haksız tahrik oluşturan eylemlerin niteliği ve ulaştığı boyut dikkate alındığında belirlenen indirim oranının isabetli olduğu anlaşıldığından temyiz sebeplerinin incelenmesinde bozma nedeni dışında hükümde hukuka aykırılık bulunmamıştır.
+2.Oluşa ve dosya kapsamına göre; akraba olan sanık ve mağdurun olay günü tarafların ilçe merkezinde karşılaştıkları, mağdurun sanığa ve annesi ile kız kardeşine yönelik devam eden haksız davranışları ve sözleri nedeniyle tartışmaya başladıkları, sanığın ele geçirilemeyen çakı bıçağı ile mağduru aldırılan doktor raporlarına göre, göğüs ön yüz 7. kosta altından, sol ön kolun 1/3 üst kısım ulnar tarafından dirseğe yakın düzeyden sağlı sollu 2 kez, sağ kalçadan ve sol bacaktan 2 kez yaraladığı, her bir yaranın müstakilen ve müştereken kesik vasıfta olup cilt altı derin dokulara invaze olmadığından hayati tehlikeye neden olmadıklarının ve basit tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olduklarının belirtildiği, sanığın olay sonrasında mağduru bırakarak eve gittiğinin anlaşıldığı olayda, tanıkların beyanları ile mağdurdaki yaralanmaların niteliği dikkate alınarak, eylemine bağlı olarak ortaya çıkan kastının öldürmeye yönelik olduğuna dair her türlü şüpheden uzak, kesin ve inandırıcı deliller bulunmayan sanığın "kasten yaralama" suçundan, 5237 sayılı Kanun'un 86/2 ve 86/3-e maddelerinin uygulanması sırasında, aynı Kanun'un 61. maddesi uyarınca, suçun işleniş biçimi, tehlikenin ve kasta dayalı kusurunun ağırlığı göz önünde bulundurularak, üst sınıra yakın bir ceza ile cezalandırılması yerine, suç niteliğinde yanılgıya düşülerek, yazılı biçimde "kasten öldürmeye teşebbüs" suçundan cezalandırılması hukuka aykırı bulunmuştur.
+IV. KARAR
+Gerekçe bölümünde (2) numaralı paragrafta açıklanan nedenlerle sanık ve müdafiinin temyiz sebepleri "suç vasfı" yönünden yerinde görüldüğünden ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin, 24.04.2024 tarihli ve 2024/676 Esas, 2024/1174 Karar sayılı kararının 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/2. maddesi uyarınca ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.01.2026 tarihinde karar verildi.
