@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2023/7509 E. , 2026/667 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2021/1804 E., 2021/1939 K.
+İLK DERECE MAHKEMESİ : Aksaray 2. Ağır Ceza Mahkemesi
+SAYISI : 2020/417 E., 2021/283 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK’nın 314/2; 3713 sayılı Kanun’un 5/1; TCK’nın 62/1, 53/1-2-3,58/9 ve 63. maddeleri uyarınca verilen mahkûmiyet kararına ilişkin istinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1. Mahkumiyete esas alınan, suçun sübutu ve cezanın kişiselleştirilmesi bakımından belirleyici delil olan, talimat ile beyanları alınan yahut beyanları hiç alınmayan tanıkların, doğrudan aleni duruşmada sanığın huzurunda, bunun mümkün olmaması halinde ise, 5271 sayılı Kanun'un 180. maddesinin birinci, ikinci ve beşinci fıkraları gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181. maddesinin birinci fıkrasında öngörülen usule riayet edilmek suretiyle dinlenip AİHS’in 6/3-d ve Anayasa'nın 36. maddeleri ile teminat altına alınan “iddia/kamu tanıklarını sorguya çekmek veya çektirmek” hakkı tanınması gerektiği gözetilmeden; tanıklar ....'nin, ....'nın, ....'nın ve ....'nin ifade metinlerinin okunması ile yetinilmek, tanık ....'nin ifade metinleri ise duruşmada hiç okunmamak suretiyle hüküm kurulması,
+2. Maddi gerçeğin kuşkuya yer vermeyecek şekilde tayin edilmesi bakımından, UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında herhangi bir beyan yahut bilgi olup olmadığının araştırılması, elde edilecek tüm delillerin ve temyiz aşamasında dosyaya UYAP sistemi üzerinden 20.09.2023 tarihinde gelen kovuşturmaya yer olmadığına dair karar ile eklerinin, 5271 sayılı CMK’nın 217. maddesi uyarınca sanık ve müdafiine okunarak diyeceklerinin sorulması, temyiz aşamasında dosyaya gelen kovuşturmaya yer almadığına dair kararın eki itibarıyla, .... olduğu değerlendirilen ... ID numaralı ve .... olduğu değerlendirilen ... ID numaralı ByLock kullanıcılarının sanık hakkında yazışma yaptıklarının iddia edilmesi karşısında, öncelikle söz konusu ByLock kullanıcılarının, ilaveten yargılama aşamasında sanık ile aynı örgütle iltisaklı evde kaldıkları ve yurt dışı gezilerine katıldıkları belirtilen şahısların açık kimlikleri tespit edilmeye çalışılarak, bu şahıslar hakkında soruşturma yahut kovuşturma bulunup bulunmadığının araştırılması, varsa şahısların aşama beyanlarının dosyaya getirtilmesi, söz konusu şahısların ve var ise beyanda bulunan diğer şahısların tanık sıfatıyla beyanlarının alınması sağlandıktan sonra sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan, belirtilen sebeplerden dolayı hükmün, 5271 sayılı CMK’nın 302/2. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Aksaray 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.01.2026 tarihinde oy birliğiyle karar verildi.
