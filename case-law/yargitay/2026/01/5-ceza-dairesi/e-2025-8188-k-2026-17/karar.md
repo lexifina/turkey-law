@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2025/8188 E. , 2026/17 K.
+
+"İçtihat Metni"Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma, anayasal düzeni ortadan kaldırmaya teşebbüs etme, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme, silahlı terör örgütüne üye olma, silahla yağma, resmi belgede sahtecilik, korku, kaygı veya panik yaratabilecek tarzda patlayıcı madde kullanma, örgütün faaliyeti çerçevesinde tehlikeli maddeleri bulundurma veya el değiştirme, silahla tehdit ve basit yaralama suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara 5. Ağır Ceza Mahkemesiyle Tokat 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 1. Ağır Ceza Mahkemesinin, 08.07.2025 tarihli ve 2025/204 Esas, 2025/211 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.01.2026 tarihinde karar verildi.
