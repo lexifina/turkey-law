@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2023/18802 E. , 2026/124 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2769 E., 2021/1909 K.
+SUÇ : Hırsızlık
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret
+
+İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin 31.05.2021 tarihli kararının, sanık ve müdafiinin yokluğunda verildiği, kararın sanığın zorunlu müdafii Av. ...'a 09.05.2021 tarihinde tebliğ edildiği ancak müdafii tarafından temyiz edilmediği anlaşılmış ise de, Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı kararında belirtildiği üzere, müdafii bulunsa bile sanığın da temyiz hakkı bulunduğundan ve kararın daha önce ayrıca sanığa tebliğ edilmediği belirlenmekle, sanığın öğrenme üzerine 14.09.2022 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi gereği temyiz edilebilir olduğu, 260/1. maddesi uyarınca temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği yukarıda açıklanan gerekçeyle temyiz isteminin süresinde olduğu, 294/1. maddesi uyarınca temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin; "lehine maddelerin uygulanmadığına, olay yerinde tesadüfen bulunduğu ve olay yerini gören kamera ya da tanık bulunmadığı hâlde kolluk görevlilerin beyanına dayanılarak hakkında mahkûmiyet hükmü kurulduğuna" ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Hükümden sonra 04.06.2025 tarihli Resmî Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7550 sayılı Kanun’un 14. maddesiyle değişik 5275 sayılı Ceza Ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 3. fıkrası uyarınca, ikinci defa tekerrür hükümlerinin uygulanması durumunda birinci fıkradaki koşullu salıverilme sürelerinin uygulanacağına ilişkin düzenleme dikkate alındığında, sanık hakkında koşullu salıverme hükümlerinin uygulanmasına yer olmadığına karar verilemeyecek olması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı Kanun'un 302/2. maddesi gereği Tebliğname'ye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasında Bölge Adliye Mahkemesince çıkarılan, cezanın 2. kez mükerrirlere özgü infaz rejimine göre çektirilmesine cümlesinden sonra gelecek şekilde "ikinci defa mükerrir sayılan sanık hakkında cezasının infazından sonra denetimli serbestlik tedbiri uygulanması ve koşullu salıverilme hükümlerinin infaz aşamasında gözetilmesine" ilişkin kısım eklenmek suretiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN DÜZELTİLEREK ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca İstanbul 9. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,12.01.2026 tarihinde oy birliğiyle karar verildi.
