@@ -1,0 +1,25 @@
+1. Ceza Dairesi 2024/5096 E. , 2026/50 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI: 2024/1421 E., 2024/1090 K.
+SUÇ : Kasten öldürme
+HÜKÜM: İstinaf başvurularının düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ: Temyiz istemlerinin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/1 ve 286/2-a maddeleri uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin, 7079 sayılı Kanun’un 94. maddesi ile değişik 5271 sayılı Kanun’un 299/1. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1.Bölge Adliye Mahkemesi bozma ilamı üzerine, ... 2. Ağır Ceza Mahkemesinin, 21.02.2024 tarihli ve 2022/517 Esas, 2024/118 Karar sayılı kararı ile, sanık hakkında maktule karşı kasten öldürme suçundan, 5237 sayılı Türk Ceza Kanunu’nun 81/1 ve 53. maddeleri uyarınca müebbet hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiştir.
+2.... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 24.04.2024 tarihli ve 2024/1421 Esas, 2024/1090 Karar sayılı kararı ile sanık hakkında maktule yönelik kasten öldürme suçundan ilk derece mahkemesince kurulan resen de istinaf yoluna tabi olan hükme yönelik katılanlar vekili ve sanık müdafinin istinaf başvurularının 5271 sayılı Kanun’un 280/1-a-son maddesi uyarınca ''vekalet ücreti'' yönünden düzeltilerek esastan reddine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+1.Katılanlar vekilinin temyiz sebepleri özetle; tasarlama hükümlerinin uygulanması gerektiğine, katılanlar yönünden ayrı ayrı vekalet ücretine hükmedilmesi gerektiğine ilişkindir.
+2.Sanık müdafiinin temyiz sebepleri özetle; eksik incelemeye, haksız tahrik indiriminin ve takdiri indirim nedenlerinin uygulanması gerektiğine, kastın yokluğuna ilişkindir.
+III. GEREKÇE
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, eksik inceleme bulunmadığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından kasten gerçekleştirildiğinin saptandığı, sanığın eylemine uyan suç vasfının doğru biçimde belirlendiği, hükme esas alınan adli raporların yeterli olduğu, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği, maktulden sanığa yönelen haksız tahrik oluşturan söz ve davranışın bulunmadığı, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmamasına karar verildiği, tasarlama hükümlerinin uygulanma koşullarının oluşmadığı, vekalet ücretine ilişkin uygulamada isabetsizlik bulunmadığı anlaşıldığından katılanlar vekili ve sanık müdafiinin temyiz sebeplerinin incelenmesinde hükümde hukuka aykırılık bulunmamıştır.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin, 24.04.2024 tarihli ve 2024/1421 Esas, 2024/1090 Karar sayılı kararında katılanlar vekili ve sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca ... 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+12.01.2026 tarihinde karar verildi.
