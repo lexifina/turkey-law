@@ -1,0 +1,36 @@
+T.C. ANKARA 9. ASLİYE TİCARET MAHKEMESİ
+Türk Milleti Adına Yargılama Yapmaya ve Hüküm Vermeye Yetkili
+ANKARA 9. ASLİYE TİCARET MAHKEMESİ
+KARAR
+
+ESAS NO : 2025/909 Esas
+KARAR NO : 2026/18
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ... (T.C....)
+VEKİLİ : Av. ... ....
+DAVALI : ... - ...
+
+DAVA : 3. Şahıs Tarafından Açılan Menfi Tespit
+DAVA TARİHİ : 01/12/2025
+KARAR TARİHİ : 12/01/2026
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİHİ : 12/01/2026
+
+Mahkememizde görülmekte olan 3. Şahıs Tarafından Açılan Menfi Tespit davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin 15/12/2025 tarihli dilekçesinde; davanın .... Nöbetçi Asliye Hukuk Mahkemelerine açılması gerekir iken sehven UYAP portaldan.... Nöbetçi Asliye Ticaret Mahkemeleri'ne açıldığını belirtip esasın kapatılarak dosyanın Nöbetçi Asliye Hukuk Mahkemeleri'ne gönderilmesini talep ettiği görüldü.
+Dosya üzerinde yapılan inceleme sonucu, davacı vekilinin dava dilekçesini .... Nöbetçi Asliye Hukuk Mahkemeleri'ne ithafen hazırladığı ve davayı UYAP üzerinden sehven Asliye Ticaret Mahkemeleri'ne tevzi ettiği anlaşılmış olup, dosyanın esasının kapatılarak Asliye Hukuk Mahkemeleri'ne tevzi edilmek üzere .... Mahkemeleri Tevzi Bürosu'na gönderilmesine karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Dosyanın esasının kapatılarak, ....Nöbetçi Asliye Hukuk Mahkemeleri'ne tevzi edilmek üzere ...... Mahkemeleri Tevzi Bürosu'na gönderilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucu karar verildi. 12/01/2026
+
+Katip ...
+¸e-imzalıdır.
+
+Hakim ...
+¸e-imzalıdır.
+
+Not : Bu evrak 5070 sayılı Elektronik imza yasası kapsamında imzalanmıştır.
