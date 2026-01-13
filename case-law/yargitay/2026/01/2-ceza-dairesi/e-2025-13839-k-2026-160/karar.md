@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2025/13839 E. , 2026/160 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1267 E., 2020/1461 K.
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlâli
+HÜKÜMLER : İlk Derece Mahkemesinin kararları kaldırılarak yeni hükümler tesisi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Sanıklar müdafiinin hırsızlık ve konut dokunulmazlığının ihlâli suçlarından kurulan hükümleri temyiz ettiği belirlenerek yapılan incelemede;
+İlk Derece Mahkemesince kurulan hükümlere yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararların; 5271 sayılı Ceza Muhakemesi Kanunu’nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle gereği düşünüldü;
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanıklar müdafiinin temyiz isteminin "sanıkların atılı suçu gece vakti işlediğine dair soyut iddia ve beyanlar dışında yeterli, kesin, inandırıcı, her tür şüpheden uzak hiçbir somut delil elde edilemediğine, sanıkların atılı suçu işlediğine dair, soyut iddia ve bayanlardan öte, suçu işlediklerini ispata yeter nitelikte, her tür şüpheden uzak, kesin inandırıcı hiçbir somut delil bulunmadığına, caza tayininin hatalı olduğuna, yasal ve takdiri sanıklar lehine olan hükümlerin uygulanmadığına, sanıkların çaldığı iddia edilen malların değerinin az olması dikkate alınmadan ceza tayin edildiğine, beraat kararı verilmesi gerekirken, yasal unsurları oluşmayan atılı suçtan dolayı mahkûmiyet kararı verildiğine" ilişkin olduğu belirlenerek yapılan incelemede;
+Konut dokunulmazlığının ihlâli suçunun birden fazla kişi ile birlikte işlenmesi nedeniyle sanıklar hakkında 5237 sayılı Kanun'un 119/1-c maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanıklar hakkında hırsızlık ve konut dokunulmazlığının ihlâli suçlarından verilen kararlarda herhangi bir isabetsizlik bulunmadığı anlaşılmakla, İlk Derece Mahkemesinin kararları kaldırılarak yeni hükümler tesisine dair kararlar hukuka uygun bulunduğundan, sanıklar müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Ceza Muhakemesi Kanunu'nun 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin kararlarına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Şereflikoçhisar 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.01.2026 tarihinde oy birliğiyle karar verildi.
