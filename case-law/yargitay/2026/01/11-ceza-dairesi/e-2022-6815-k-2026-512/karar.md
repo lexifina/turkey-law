@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2022/6815 E. , 2026/512 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2021/461 E., 2022/13 K.
+SUÇ : Kamu kurum ve kuruluşları, vb. tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, sanığın temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanık tarafından suça konu 2 telefon hattının da 27.07.2006 tarihinde düzenlettirildiği ancak, sanığın bu hatları 11.09.20 06... .12.2006 tarihlerinde kullanmaya devam ettiği ve farklı tarihlerde menfaat elde ettiği anlaşılmakla, aynı suç işleme kararı ile katılan ...Ş.'den birden fazla kez menfaat temin eden sanık hakkında 5237 sayılı Türk Ceza Kanun'unun 43/1. maddesi gereğince zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi hukuka aykırı bulunmuş ise de; aleyhe temyiz bulunmadığından, bu husus bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık hakkında bozma öncesinde kurulan hükmün yalnızca sanık tarafından temyiz edildiği ve sanık lehine kazanılmış hak teşkil ettiği gözetilmeksizin, bozma öncesi hükümde sanığın 10 ay hapis ve 560,00 Türk lirası adli para cezası ile cezalandırılmasına karar verilmesine ve tekerrür hükümlerinin uygulanmamasına rağmen, mevcut hükümde sanığın 1 yıl 3 ay hapis ve 240,00 Türk lirası adli para cezası ile cezalandırılmasına karar verilmesi suretiyle, hükmedilen hapis cezası ve tekerrür hükümlerinin uygulanması yönünden 1412 sayılı Kanun'un 326/son maddesine aykırı davranılarak sanığın kazanılmış hakkının ihlal edilmiş olması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan sonuç cezanın belirlendiği paragraftan sonra gelmek üzere "bozma öncesi aleyhe temyiz bulunmadığı gözetilerek, 1412 sayılı Kanun’un 326/son. maddesi uyarınca sonuç ceza miktarı açısından sanığın kazanılmış hakkının dikkate alınması suretiyle 10 ay hapis ve 560,00 Türk lirası adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, tekerrür hükümlerinin uygulanmasına ilişkin 9. paragrafın tamamen çıkartılması ve devam eden paragrafların buna göre teselsül ettirilmesi suretiyle hükmün, Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 13.01.2026 tarihinde karar verildi.
