@@ -1,0 +1,23 @@
+1. Ceza Dairesi 2025/1704 E. , 2026/111 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1855 E., 2024/1848 K.
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+I. HUKUKÎ SÜREÇ
+1.... 1. Ağır Ceza Mahkemesinin, 21.03.2024 tarihli ve 2022/242 Esas, 2024/100 Karar sayılı kararı ile sanığın katılana yönelik kasten öldürmeye teşebbüs suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 81/1, 35, 53, 58. maddeleri uyarınca 9 yıl hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+2.... Bölge Adliye Mahkemesi 24. Ceza Dairesinin, 13.09.2024 tarihli ve 2024/1855 Esas, 2024/1848 Karar sayılı kararı ile İlk Derece Mahkemesince kurulan hükme ilişkin Cumhuriyet savcısı ve sanık müdafiilerinin istinaf başvurularının 5271 sayılı Kanun'un 280/1-a maddesi uyarınca esastan reddine karar verilmiştir.
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle; eylemin kasten öldürme olmadığından bahisle suç vasfına, haksız tahrik ve takdiri indirim hükümlerinin uygulanmamasının hukuka aykırı olduğuna ilişkindir.
+
+III. GEREKÇE
+1. İnceleme konusu hükmün temyiz aşaması sırasında ilk derece mahkemesince dosyanın yeniden ele alınarak ... 1. Ağır Ceza Mahkemesinin, 05.12.2024 tarihli ve 2022/242 Esas, 2024/100 Karar sayılı ek kararı ile "Sanığın ... Asliye Ceza Mahkemesinin 2019/21 Esas, 2019/195 Karar sayılı tekerrüre esas 1 yıl 8 ay hapis cezasına ilişkin sabıkasının bulunduğu anlaşılmakla 5237 sayılı Kanun'un 58. maddesi ve 5275 sayılı Yasa'nın 108. maddesi gereğince hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra hakkında denetimli serbestlik tedbiri uygulanmasına" şeklindeki kısmın hükümden çıkarılmasına ve yerine "Hükümlünün ... Asliye Ceza Mahkemesinin, 2016/606 Esas ve 2020/26 Karar sayılı tekerrüre esas 3.360,00 TL adli para cezasına ilişkin sabıkasının bulunduğu anlaşılmakla 5237 sayılı Kanun'un 58. maddesi ve 5275 sayılı Yasa'nın 108. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimli serbestlik tedbiri uygulanmasına" kısmının eklenmesine karar verilmiş ise de tekerrüre esas alınan kararın değiştirilmesine yönelik anılan ek kararın hukuki değerden yoksun yok hükmünde bulunduğu belirlenmiştir.
+
+2. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, eksik incelemenin bulunmadığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından öldürme kastı ile gerçekleştirildiğinin saptandığı, alınan raporların yeterli ve hüküm kurmaya elverişli olduğu, katılandan sanığa yönelen haksız bir saldırı bulunmadığından somut olayda haksız tahrik hükümlerinin uygulanmamasında bir isabetsizlik bulunmadığı, takdiri indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle sanık lehine uygulanmamasına karar verildiği anlaşılmakla, temyiz sebeplerinin incelenmesinde hükümde hukuka aykırılık bulunmamıştır.
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenlerle ... Bölge Adliye Mahkemesi 24. Ceza Dairesinin, 13.09.2024 tarihli ve 2024/1855 Esas, 2024/1848 Karar sayılı kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca ... 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise ... Bölge Adliye Mahkemesi 24. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+13.01.2026 tarihinde karar verildi.
