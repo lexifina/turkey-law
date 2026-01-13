@@ -1,0 +1,29 @@
+12. Ceza Dairesi 2025/3557 E. , 2026/352 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Ceza Mahkemesi
+SAYISI : 2022/547 E., 2023/887 K.
+SUÇLAR : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+Yapılan ön inceleme neticesinde; sanık hakkında bozma üzerine kurulan hükmün temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince, sanık hakkında defter, kayıt ve belgeleri gizleme suçundan 213 sayılı Kanun'un 359/a-2, 5237 sayılı Kanun'un 62. ve 53. maddeleri uyarınca 15 ay hapis cezasıyla cezalandırılmasına ve hak yoksunluklarına, karar verilmiş, sanık müdafiinin temyizi üzerine Yargıtay 11. Ceza Dairesi'nin 30.05.20 22... /8968 Esas ve 2022/10433 Karar sayılı ilamı ile "Hükümden sonra 15.04.2022 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren, 7394 sayılı Kanun’un 4. ve 5. maddeleriyle değişik 213 sayılı Kanun’un 359. maddesinin 3, 4, 5. ve 6. fıkra hükümleri uyarınca 5237 sayılı TCK'nIn 7/2. maddesi de gözetilerek öncelikle lehe Kanun’un tespit edilip uygulama yapılması ve her iki Kanunla ilgili uygulamanın gerekçeleriyle birlikte denetime olanak verecek şekilde ayrıntılı olarak kararda gösterilmesi suretiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması," gerekçesi ile bozulması kararı verildiği, bozma üzerine İlk Derece Mahkemesince, sanık hakkında defter, kayıt ve belgeleri gizleme suçundan 213 sayılı Kanun'un 359/a-2, 359/3, 5237 sayılı Kanun'un 62. ve 53. maddeleri uyarınca 10 ay hapis cezasıyla cezalandırılmasına ve hak yoksunluklarına, karar verilmiş, sanık müdafiinin temyizi üzerine, Yargıtay Cumhuriyet Başsavcılığınca 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün bozulmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz istemi; müvekkilinin savunmasında, iş yerinin çalışmadığı ve kapalı bulunması nedeni ile söz konusu defter ve belgelerin ibraz edilemediğini samimiyetle ifade ettiğine, İlk derece Mahkemesinin verilen cezanın paraya çevrilerek ertelenmesine ilişkin savunmayı nazara almamamış olmasının bozma gerektirdiğine ilişkindir.
+
+III. OLAY VE OLGULAR
+İlk Derece Mahkemesince, dosyada mevcut belge ve bilgiler ve sanığın savunması dikkate alınarak yapılan değerlendirmede; olay tarihinde iş yeri faal durumda olmayan sanığın yapılan tebligata rağmen şirkete ait defter ve belgeleri incelenmek üzere süresinde ibraz etmediği ayrıca etkin pişmanlık göstermemiş ise de Yargıtay 11. Ceza Dairesi kararlarına göre sırf defter ve belgelerin ibraz edilmemesi nedeniyle somut maddi zarar oluşmadığı, kesilse dahi usulsüzlük, özel usulsüzlük, cezalarının idari yaptırım niteliğinde cezalar olduğu gibi defter ve belgelerin ibraz zorunluluğundan kaynaklı tarh edilen vergi ve vergi aslına bağlı olarak kesilen bir cezanın bulunmadığı gerekçesi ile mahkumiyet kararı verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+
+15.04.2022 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7394 sayılı Kanun’un 4. maddesi ile 213 sayılı Vergi Usul Kanunu'nun (213 sayılı Kanun) 359/son maddesinden önce gelmek üzere; “Bu maddede yazılı fiillerle verginin ziyaa uğratıldığının tespit edilmesine bağlı olarak tarh edilen verginin, gecikme faizi ve gecikme zammının tamamı ile kesilen cezaların yarısı ve buna isabet eden gecikme zammının; soruşturma evresinde ödenmesi halinde verilecek ceza yarı oranında, kovuşturma evresinde hüküm verilinceye kadar ödenmesi halinde ise verilecek ceza üçte bir oranında indirilir. Tarh edilen vergi ve vergi aslına bağlı olarak kesilen cezanın bulunmadığı durumlarda verilecek ceza yarı oranında indirilir.” fıkralarının eklendiği ve 7394 sayılı Kanun’un 6. maddesi ile 213 sayılı Kanun'a eklenen geçici 34'üncü maddesinde; "Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, 359'uncu maddede yazılı fiillerle verginin ziyaa uğratıldığının tespit edilmesine bağlı olarak tarh edilen verginin, gecikme faizi ve gecikme zammının tamamı ile kesilen cezaların yarısı ve buna isabet eden gecikme zammını, bu maddeyi ihdas eden Kanunun yürürlüğe girdiği tarihten itibaren bir yıl içinde Hazineye ödedikleri takdirde 359'uncu maddede bu maddeyi ihdas eden Kanunla soruşturma evresi için yapılan etkin pişmanlık düzenlemesinden faydalanabilir.” hükmünün getirildiği anlaşılmakla; defter, kayıt ve belgelerin ibraz edilmemesi hâlinde bir vergi ziyaı oluşmadığı gibi tarh edilen vergi ve vergi aslına bağlı olarak kesilen bir cezanın da bulunmadığı, yine özel usulsüzlük cezasının aynı Kanun'un 359. ve 371. maddelerinde belirtilen tarh edilen vergi ve vergi aslına bağlı olarak kesilen bir ceza olmadığı nazara alındığında; 213 sayılı Kanun'un 359. maddesine 7394 sayılı Kanun'un 4. maddesi ile eklenen "Tarh edilen vergi ve vergi aslına bağlı olarak kesilen cezanın bulunmadığı durumlarda verilecek ceza yarı oranından indirilir." şeklindeki hüküm uyarınca sanık hakkında, alt sınırdan tayin edilen temel ceza üzerinden 1/2 oranında indirim yapılması gerektiğinin gözetilmemesi,
+
+Hukuka aykırı olup, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8 inci maddesinin birinci fıkrası gereğince uygulanması gereken 1412 sayılı CMUK'nın 321'inci maddesi uyarınca hükmün Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+13.01.2026 tarihinde karar verildi.
