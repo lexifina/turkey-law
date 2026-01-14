@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO : 2024/1127 Esas
+KARAR NO : 2026/20
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL 4. FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİ
+TARİHİ: 25/04/2024
+NUMARASI: 2022/54 Esas, 2024/85 Karar
+DAVANIN KONUSU: Endüstriyel Tasarım (Maddi Tazminat İstemli)
+KARAR TARİHİ: 14/01/2026
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. Maddesi gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:
+Davacı vekili dava dilekçesinde özetle; dava dilekçesi ekinde sunulan 2 adet ayakkabı tasarımının müvekkili adına TPMK nezdinde tescilli olduğunu, davalı tarafından müvekkile ait tescilli tasarımlara tecavüz teşkil eden kullanımların kendi mağazasında ve internet adresinde satışa sunulunarak müvekkiline maddi ve manevi zarar verildiğini, davalı tarafından müvekkilinin tasarımlarının hükümsüzlüğüne ilişkin olarak Ankara 2.FSHHM 2020/... Esas sayılı dosyası ile açılan davanın reddine karar verildiğini, müvekkilinin tasarımlarına tecavüz edildiğinin alınan bilirkişi raporları ve mahkeme kararları ile sabit olduğunu belirterek, tasarımdan doğan haklara tecavüz fiillerinin durdurulması, önlenmesi, 1.000-TL maddi ve 50.000- TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+CEVAP:
+Davalı cevap dilekçesi vermemiştir.
+İLK DERECE MAHKEMESİ KARARI:
+İlk derece mahkemesince yapılan yargılama sonucunda, ... numaralı tasarımın davacı adına tescilli ve iki adet ayakkabı tasarımına ilişkin olduğunun anlaşıldığı, mahkemece yapılan delil tespitinde davacının tescilli tasarımındaki iki adet ayakkabıya benzer 480 adet üretimi tamamlanmış satışa hazır ayakkabı bulunduğunun tespit edildiğini, bilirkişi raporunda davalının iş yerinde tespit edilen ayakkabılar ile davacının tasarımlarının teknik yönden kapsamlı bir şekilde karşılaştırıldığı, alınan rapor denetime elverişli olup mahkememizce hükme esas alındığı, davacının tasarımlarına karşı davacının açtığı hükümsüzlük davasının Ankara 2. FSHHM'nin 2020/... E. 2021/300 Karar sayılı kararı ile reddine karar verildiği, verilen kararın kesinleştiği, davalı iş yerinde tespit edilen ayakkabılar ile davacının tescilli tasarımı karşılaştırıldığında ortalama tüketici nezdinde karıştırılma ihtimali bulunacak şekilde benzer oldukları, davalının bu kullanımlarının davacının tescilli tasarımından kaynaklı haklarına tecavüz oluşturduğunun anlaşıldığı, davacı tarafça tazminat talebinde bulunabilineceği, davacı tarafça SMK'nın 151/2-c maddesi uyarınca lisans bedeli kapsamında maddi tazminat talebinde bulunulduğu, bilirkişilerce raporlarında bu madde kapsamında yapılan hesaplama neticesinde davacının davalıdan 4.608-TL talep edebileceğinin belirtildiği, davalının eyleminde kusurlu olduğu, davacı lehine 30.000-TL manevi tazminata hükmedilmesinin uygun olacağı gerekçesiyle, davanın kısmen kabulü ile; davalı tarafın kullanımlarının davacıya ait ... numaralı tescilli tasarım haklarına tecavüz oluşturduğunun tespitine, önlenmesine, durdurulmasına ve tecavüze konu ürünlere el konulmasına, 4.608-TL maddi tazminatın 3.608-TL'lik kısmına ıslah tarihi olan 14/07/2023 tarihinden itibaren işleyecek yasal faizi ile birlikte, davalıdan alınarak davacıya verilmesine, 30.000-TL manevi tazminatın davalıdan alınarak davacıya verilmesine karar verilmiştir.
+İSTİNAF İSTEMİ:
+Davalı vekili istinaf dilekçesinde; davaya konu ayakkabıların ilk önce tasarımı kendisine ait olan müvekkil tarafından üretildiğini, davacının ayakkabıları müvekkilinden görüp tescil başvurusu yaptığını, hükümsüzlük davasında hatalı karar verildiğini, taraflar vergi mükellefi olmadığı için defter incelemesi yapılamadığını, dosyaya sunulan emsal lisans sözleşmesinin her zaman düzenlenebileceğini, lisans sözleşmesi sonuna kara lisans verenin banka hesabına lisans bedeli açıklamalı ödemenin gönderilmesi gerektiği aksi takdirde dosyaya sunulan emsal lisans sözleşmesinin kanıt olarak değerlendirilemeyeceğinin bilirkişi raporu ile tespit edildiğin, damga vergisi ve lisans bedeli ödenmeyen sonradan düzenlenmiş emsal lisans sözleşmesinin delil değeri olmadığını, davaya konu ayakkabılar zaten üretilmediğini, davaya konu ayakkabıları önce müvekkilinin ürettiği sabit olmasına rağmen, davacı lehine 30.000-TL manevi tazminata hükmedilmesinin usul ve yasaya aykırı olduğunu ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.
+GEREKÇE:
+Dava, tasarım hakkına tecavüzün durdurulması, önlenmesi ile maddi ve manevi tazminat talebine ilişkindir.
+İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
+İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazılı şekilde davanın kısmen kabulüne karar verilmiştir. Karar davalı vekili tarafından istinaf edilmiştir.
+Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davalının ürettiği ayakkabılar ile davacının tescilli tasarımlarının benzer olduğu, davalının iş yerinde tespit edilen ayakkabılar ile davacının tescilli tasarımı karşılaştırıldığında ortalama tüketici nezdinde karıştırılma ihtimali bulunacak şekilde benzer olduklarının, davalının bu kullanımlarının davacının tescilli tasarımından kaynaklı haklarına tecavüz oluşturduğunun anlaşıldığı, somut olayda maddi ve manevi tazminat koşullarının oluştuğu, davalının davaya cevap dilekçesi vermediği, bu nedenle davalı vekilinin istinaf dilekçesinde ileri sürdüğü davalı adına tescilli tasarıma konu ayakkabıları önce davacının ürettiği yönündeki iddiasının istinaf aşamasında dikkate alınamayacağı gibi, bu hususta davacının YİDK kararına yaptığı itirazın reddine dair Ankara 2. FSHHM'nin 2020/... E. 2021/300 Karar sayılı kararının da kesinleştiği, ilk derece mahkemesince yazılı şekilde davanın kısmen kabulüne karar verilmesinin yerinde olduğu, hükmedilen maddi ve manevi tazminat tutarlarında isabetsizlik bulunmadığı, anlaşılmakla, davalı vekilinin yerinde görülmeyen istinaf talebinin reddine karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE,
+2-Alınması gereken 2.364,07 TL harçtan, peşin alınan 592,00 TL harcın mahsubu ile bakiye 1.772,07 TL harcın davalıdan alınarak hazineye irat kaydına,
+3-Davalı tarafından yapılan istinaf yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-İstinaf incelemesi duruşmalı yapılmadığından vekalet ücreti takdirine yer olmadığına,
+Dair, dosya üzerinde yapılan inceleme sonucunda, HMK'nun 361.maddesi uyarınca tebliğden itibaren iki haftalık süre içerisinde Yargıtay ilgili hukuk dairesinde temyiz yolu açık olmak üzere oy birliği ile karar verildi.14/01/2026
