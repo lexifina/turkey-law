@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2021/2408 E. , 2026/283 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2013/161 Esas, 2014/290 Karar
+SUÇ : İhaleye fesat arıştırma
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin reddi, onama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar ..., ve ... müdafiinin 09.09.2014 tarihinde tefhim edilen hükmü, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 310. maddesinde öngörülen bir haftalık yasal süreden sonra verdiği 04.11.2014 tarihli dilekçe ile temyiz ettiği anlaşılmakla, temyiz isteminin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Kanun'un 317. maddesi uyarınca REDDİNE, incelemenin katılan vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık ...'nün hükümden sonra 13.02.2018 tarihinde vefat ettiği Ulusal Yargı Ağı Bilişim Sisteminden temin edilen nüfus kaydından anlaşıldığından, Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 sayılı Kararı da gözetilerek, bu hususta bir karar verilmesi lüzumu ile dava konusu ihaleler nedeniyle ilgili kamu kurumu veya kuruluşu açısından bir zarar oluşmadığının anlaşılması karşısında, diğer sanıklara yüklenen eylemlerin sübutu halinde 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 6459 sayılı Kanun'un 12. maddesiyle değişik 235/3-b maddesi kapsamında düzenlenen ihaleye fesat karıştırma suçunu oluşturabileceği, bu suçun ilgili maddede öngörülen cezasının üst sınırı itibarıyla aynı Kanun'un 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 28.06.20 13... .12.2013 tarihli sorgular ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1, 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereğince sanık ... hakkındaki kamu davasının ölüm, diğer sanıklar hakkındaki kamu davalarının ise zamanaşımı sebebiyle ayrı ayrı DÜŞMESİNE 14.01.2026 tarihinde oy birliğiyle karar verildi.
