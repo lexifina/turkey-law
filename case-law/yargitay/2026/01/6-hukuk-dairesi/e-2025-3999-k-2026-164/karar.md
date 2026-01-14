@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2025/3999 E. , 2026/164 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+SAYISI : 2022/276 E., 2022/902 K.
+
+Taraflar arasında arsa payı karşılığı inşaat sözleşmesinin geriye etkili feshi, tapu iptal ve tescil ile dava konusu taşınmazlardaki haciz, rehin, ipotek gibi bütün takyidatların terkini istemine ilişkin asıl ve birleşen davalarda arsa payı karşılığı inşaat sözleşmesinin ve ek sözleşmenin geriye etkili olarak feshine, bir kısım davalılar yönünden açılan davanın feragat nedeniyle reddine, diğer davalılar yönünden tapu iptal ve tescil istemlerinin kabulüne, tapu kayıtlarındaki takyidatların kaldırılmasına, asli müdahale davasının reddine karar verilmiş olup, verilen kararın davalılar Gelir İdaresi Başkanlığı, ..., ..., ..., ..., ..., ..., ..., ... ve ... vekilleri ile asli müdahiller vekilince temyiz edilmesi üzerine Dairemizin 02.07.2025 tarihli, 2023/2056 E., 2025/2728 K. sayılı ilamıyla yerel mahkeme kararının bozulmasına karar verilmiştir.
+Bu kez Dairemiz kararına karşı davacılar vekili, davalılar Gelir İdaresi Başkanlığı vekili, ..., ... ve ... vekili tarafından karar düzeltme talebinde bulunulmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’un 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, Davalı SGK harçtan muaf olduğundan karar düzeltme harcı alınmasına yer olmadığına, 243,10 TL harç ve takdiren 3.760,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 14.01.2026 gününde oy birliğiyle karar verildi.
