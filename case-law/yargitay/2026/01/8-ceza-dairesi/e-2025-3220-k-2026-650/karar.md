@@ -1,0 +1,28 @@
+8. Ceza Dairesi 2025/3220 E. , 2026/650 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/2525 Esas, 2025/78 Karar
+SUÇ : Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükmün temyiz edilebilir olduğu, temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz dilekçelerinde temyiz sebeplerine yer verildiği, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. İlk Derece Mahkemesi Kararı
+Ankara 36. Ağır Ceza Mahkemesinin, 15.11.2024 tarihli ve 2022/253 Esas, 2024/417 Karar sayılı kararı ile sanık hakkında uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 188/3, 188/4-a, 43, 62, 52, 53, 58, 63, 54. maddeleri uyarınca 15... ay 15 gün hapis cezası ve 31.240,00 TL adli para cezası ile cezalandırılmasına, hak yoksunluklarına ve cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiştir.
+B. Bölge Adliye Mahkemesi Kararı
+Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 22.01.2025 tarihli ve 2024/2525 Esas, 2025/78 Karar sayılı kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik re'sen, sanık ve sanık müdafiinin istinaf başvurularının 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 280/1.a maddesi uyarınca esastan reddine karar verilmiştir.
+
+II. TEMYİZ
+A. Temyiz Sebepleri
+Sanık ve sanık müdafiinin temyiz istemi;
+Sanığın atılı suçu işlediğine yönelik her türlü şüpheden uzak, kesin ve yeterli delil bulunmadığına, sanığın kullanıcı olduğuna, adil yargılama yapılmadığına, savunma hakkının kısıtlandığına, delillerin eksik ve hatalı değerlendirildiğine, şüpheden sanık yararlanır ilkesinin uygulanması gerektiğine, kolluk tutanaklarının gerçekleri yansıtmadığına, beraat kararı verilmesi istemine ilişkindir.
+B. Değerlendirme ve Gerekçe
+Dava dosyası kapsamına göre; kolluk ekiplerince yapılan istihbari çalışma ve fiziki takip sonucunda sanığın 04.03.2022 tarihinde tanık C.D.'ye uyuşturucu madde sattığı, sanığın üzerinde bulunan uyuşturucu maddeyi rızası ile kolluk ekibine teslim ettiği, ikametinde yapılan aramada hassas terazi, mavi renkli poşet, makas, sentetik ecza hapı ve uyuşturucu maddelerin ele geçirildiği, yine kolluk ekiplerince yapılan istihbari çalışma ve yapılan fiziki takip sonucunda 08.05.2022 tarihinde sanığın üzerinde bulunan ve ikamet merdiven altında sakladığı toplam 11 parça halinde uyuşturucu maddeyi kolluk ekiplerine rızası ile teslim ettiği, ikamet aramasında ise sentetik ecza haplarının ele geçirildiği ve sanığın uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçunu işlediği iddiasına ilişkin olarak;
+Sanığın 04.03.2022 tarihli eylemi sonrası ifadesinin alındığı ve adli kontrol kararı ile serbest bırakılmasının ardından yeniden suç işlemesi nedeniyle 08.05.2022 tarihli ikinci eylemi arasında fiili kesintinin gerçekleşmiş olması, sanığın iki eyleminin aynı suç işleme kararının icrası kapsamında değerlendirilemeyeceği, bu bağlamda sanığın eylemlerinin ayrı ayrı suçları oluşturduğu ve zincirleme suç hükümlerinin uygulanma şartlarının bulunmadığı, her iki suça konu eylemlere ilişkin olay tutanakları ve iddianame içeriğindeki anlatım dikkate alınarak her bir eylemden dolayı ayrı ayrı cezalandırılması yerine 5237 sayılı Kanun'un 43. maddesi uyarınca zincirleme şekilde cezalandırılmak suretiyle eksik ceza tayin edilmesi hukuka aykırı ise de aleyhe temyiz olmadığından, bu husus bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin usul ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanaatin dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği, usule uygun yapılan aramalar, kolluk tutanakları içeriği, kriminal uzmanlık ve adli tıp raporlarına göre ele geçirilen maddelerin EROİN, 6-MAM, METAMFETAMIN olduğunun tespiti, hassas terazi üzerinde uyuşturucu maddenin bulaşık olduğunun tespiti, ele geçirilen uyuşturucu maddelerin çeşitliliği, sayısı ve benzer gramajlarda paketlenmesi, tanık beyanları ve tüm dosya kapsamı birlikte değerlendirildiğinde sanığın uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçunu işlediğine dair kabulde ve sanık hakkında kurulan hükümde bir isabetsizlik bulunmadığı, hukuka uygun olarak toplanan delillere dayanarak mahkumiyet hükmünün kurulduğu, araştırılacak başka bir hususun bulunmadığı anlaşıldığından sanık ve sanık müdafiinin temyiz istemi yerinde görülmemiş, Bölge Adliye Mahkemesince verilen kararda eleştiri nedeni dışında hukuka aykırılık bulunmamıştır.
+
+III. KARAR
+Gerekçe bölümünde açıklanan nedenle Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 22.01.2025 tarihli ve 2024/2525 Esas, 2025/78 Karar sayılı kararında sanık ve sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanun’un 302/1. maddesi uyarınca Tebliğname’ye uygun olarak oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Ankara 36. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.01.2026 tarihinde karar verildi.
