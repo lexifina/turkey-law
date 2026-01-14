@@ -1,0 +1,67 @@
+9. Hukuk Dairesi 2025/9743 E. , 2026/118 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 47. Hukuk Dairesi
+SAYISI : 2024/614 E., 2025/1668 K.
+İLK DERECE MAHKEMESİ : İstanbul 17. İş Mahkemesi
+SAYISI : 2016/614 E., 2019/198 K.
+
+Bölge Adliye Mahkemesince bozmaya uyularak verilen karar taraf vekillerince temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçelerinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili dava dilekçesinde; müvekkilinin 31.07.2012-30.03.2014 tarihleri arasında davalı Şirkete ait Kosova inşaat şantiyesinde gıda teknikeri olarak çalıştığını, en son net 1.400,00 Euro ücret aldığını, iş bitimi sebebiyle davacının işine son verildiğini ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık ücretli izin, fazla çalışma ücreti, hafta tatili ücreti ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davacının taleplerinin zamanaşımına uğradığını, davacı ile imzalanan iş sözleşmesinden doğan uyuşmazlığa yabancı hukukun uygulanması gerektiğini, tüm ücretlerin banka kanalıyla ödendiğini savunarak davanın reddini istemiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İstanbul 17. İş Mahkemesinin 06.03.2019 tarihli kararı ile; davanın kısmen kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+İlk Derece Mahkemesinin 06.03.2019 tarihli kararına karşı süresi içinde taraf vekillerince istinaf başvurusunda bulunulması üzerine İstanbul Bölge Adliye Mahkemesi 47. Hukuk Dairesinin 11.07.2023 tarihli kararı ile; davalı vekilinin istinaf başvurusunun esastan reddine, davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kısmen kabulüne karar verilmiştir.
+
+V. BOZMA VE BOZMADAN SONRAKİ YARGILAMA SÜRECİ
+İstanbul Bölge Adliye Mahkemesi 47. Hukuk Dairesinin 11.07.2023 tarihli kararının süresi içinde taraf vekillerince temyiz edilmesi üzerine Dairece; davacı işçinin 31.07.2012-30.03.2014 tarihleri arasında davalı Şirketin Kosova'da bulunan işyerinde çalıştığı, hukuk seçimi anlaşması bulunmayan ve daha sıkı ilişkili hukukun Türk hukuku olmadığı anlaşılan ilgili çalışma döneminde mutad işyeri hukuku olarak Kosova hukukunun uyuşmazlıkta uygulanması gerektiği gerekçesiyle bozulmasına karar verilmiştir.
+
+Bölge Adliye Mahkemesinin ilâm başlığında tarih ve sayısı belirtilen kararı ile; bozmaya uyularak yapılan yargılama sonunda, Anayasa Mahkemesinin 05.11.2024 tarihli ve 2023/158 Esas, 2024/187 Karar sayılı kararı ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (5718 sayılı Kanun) 27/1 hükmünün iptal edildiği, Anayasa Mahkemesi iptal kararı sonrasında 5718 sayılı Kanun'un 27. maddesinin yeniden düzenlendiği, Anayasa Mahkemesinin iptal kararı ve bu iptal kararı doğrultusunda yapılan Kanun değişikliği sebepleri ile istisnai bir durum oluştuğundan Yargıtay bozma kararına uyulmasına karar verilmesiyle oluşmuş bir usuli kazanılmış haktan söz edilemeyeceği ve yeni duruma göre karar verilmesi gerektiği, Anayasa Mahkemesinin iptal kararında da belirtildiği üzere sözleşmenin daha sıkı ilişkili hukuka tâbi olacağının öngörülmesi yerine işin yapıldığı yer hukukunun işin yapıldığı sırada uygulanmak zorunda olan hükümleri hariç olmak üzere bu hususta hâkime yetki tanınmasının amacının işçiyi korumak olduğu, izah olunan nedenlerle somut uyuşmazlığa Türk hukukunun uygulanması gerektiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+
+VI. TEMYİZ
+A. Temyiz Sebepleri
+1. Davacı vekili temyiz dilekçesinde;
+a. Yıllık ücretli izin alacağının hüküm altına alınması gerektiğini,
+b. Fazla çalışma ücretinin hatalı hesaplandığını,
+c. Vekâlet ücretinin eksik hesaplandığını,
+d. Alacaklardan indirim yapılmaması gerektiğini ileri sürmüştür.
+2. Davalı vekili temyiz dilekçesinde;
+a. Uyuşmazlıkta yabancı hukukunun uygulanması gerektiğini, aksi yöndeki karar ile hukuka ve Yargıtay kararlarına aykırı hareket edildiğini,
+b. Davacı tanıklarının görgüye dayalı bilgileri olmamasına rağmen ifadelerine itibar edilmesinin hatalı olduğunu,
+c. Fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının hatalı hesaplandığını ileri sürmüştür.
+
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; iş sözleşmesine uygulanacak hukuk ile dava konusu alacaklara hak kazanılıp kazanılmadığına ilişkindir.
+Somut uyuşmazlıkta; bozma kararında, hukuk seçimi anlaşması bulunmayan çalışma döneminde mutad işyeri hukuku olan Kosova hukukunun uyuşmazlıkta uygulanması gerektiği ifade edilmiş, Bölge Adliye Mahkemesince bozmaya uyulmasına karar verilmesine rağmen Türk hukukuna göre yargılama sonuçlandırılmıştır.
+
+Hükmün Yargıtay tarafından bozulması üzerine bozma kararına gerek iradi ve gerekse kanuni şekilde uymuş olan mahkeme, bozma kararı doğrultusunda inceleme yapmak ve hüküm kurmak zorundadır. Bozma ilâmına uyulduğunda, bozma kararı lehine olan taraf için usuli kazanılmış hak oluştuğundan, Mahkemece bozma gereklerinin yerine getirilerek karar verilmesi zorunludur.
+Usuli kazanılmış hak kavramına ilişkin yerleşik ilke ise Dairemizin 14.12.2022 tarihli ve 2022/16498 Esas, 2022/16753 Karar sayılı kararında;
+"...
+Bilindiği üzere 6100 sayılı Kanun'da usuli kazanılmış hak kavramına ilişkin açık bir hüküm bulunmamaktadır. Bu kurum, davaların uzamasını önlemek, hukuki alanda istikrar sağlamak ve kararlara karşı genel güvenin sarsılmasını önlemek amacıyla Yargıtay uygulamaları ile geliştirilmiş, öğretide kabul görmüş ve usul hukukunun vazgeçilmez, ana ilkelerinden biri hâline gelmiştir. Anlam itibarıyla bir davada, mahkemenin ya da tarafların yapmış olduğu bir usul işlemi ile taraflardan biri lehine doğmuş ve kendisine uyulması zorunlu olan hakkı ifade etmektedir.
+
+Mahkemenin, Yargıtayın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usuli kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usuli kazanılmış hak gerçekleşebilir (Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu, 09.05.1960 tarihli ve 1960/21 Esas, 1960/9 Karar sayılı karar). Hükmün bir kısmının bozma kapsamı dışında bırakılmasının amacı bu kısımların doğru olduğunu belirlemek, bozmanın sınırlarını çizmek ve bu şekilde usuli kazanılmış hakları oluşturup, korumaktır. Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur (Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu, 04.02.1959 tarihli ve 1959/13 Esas, 1959/5 Karar sayılı karar).
+..." şeklinde açıklanmıştır.
+
+Diğer yandan, Anayasa Mahkemesinin 5718 sayılı Kanun'un 27/1 hükmünün iptaline dair 10.03.2025 tarihli ve 32837 sayılı Resmî Gazete'de yayımlanan 05.11.2024 tarihli ve 2023/158 Esas, 2024/187 Karar sayılı iptal kararının uyuşmazlığa etkisinin ele alınması gereklidir.
+Anayasa'nın 153/1 hükmünde herhangi bir denetim yolu tanınmamış ve Anayasa Mahkemesi kararlarının kesin olduğu belirtilmiş, 153/5 hükmünde ise "İptal kararları geriye yürümez." kuralına yer verilmiştir.
+
+Türk anayasal sisteminde, Devlete güven ilkesini sarsmamak ve ayrıca Devlet yaşamında bir kargaşaya neden olmamak, kazanılmış hakları korumak için iptal kararlarının geriye yürümezliği kuralı kabul edilmiştir. Böylece hukuksal ve nesnel alanda etkilerini göstermiş, sonuçlarını doğurmuş bulunan durumların, iptal kararlarının yürürlüğe gireceği güne kadar olan dönem için geçerli sayılması sağlanmıştır.
+
+Anayasa'nın 153. maddesine göre Anayasa Mahkemesi iptal hükmünün yürürlüğe gireceği tarihi ayrıca kararlaştırabilir. Anayasa Mahkemesinin 05.11.2024 tarihli iptal kararında kararın Resmî Gazete’de yayımlanmasından başlayarak altı ay sonra yürürlüğe girmesine karar verilmiş olup iptal kararında öngörülen yürürlük tarihinden önce 04.06.2025 tarihli ve 7550 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 18. maddesi ile 5718 sayılı Kanun'un 27. maddesinde değişiklik yapılmak suretiyle herhangi bir yasal boşluk gerçekleşmemiştir. Ayrıca belirtmek gerekir ki yapılan kanun değişikliği niteliği itibarıyla maddi hukuka ilişkin bir düzenleme olduğundan yalnızca yürürlüğe girmesinden sonra ortaya çıkan hukuki olgu ve ilişkilere uygulanabilir. Yürürlüğünden önce ortaya çıkan olaylar ve hukuki ilişkiler, ortaya çıktıkları tarihte yürürlükte bulunan kanun hükümlerine tâbidir.
+Yukarıda belirtildiği üzere Anayasa'nın 153. maddesinde düzenlenen geriye yürüme yasağına ilişkin hükmün amacı, kazanılmış hakların korunması ve hukuki güvenliğin sağlanmasıdır. Bununla birlikte ceza ve vergi gibi birey ile devlet arasındaki ilişkilerde bireyin lehine olarak geriye yürümeden söz edilebilir ise de özel hukuk ilişkilerinde özellikle sona ermiş bir iş sözleşmesinden doğan hak ve borçları ortadan kaldıracak veya önemli ölçüde değiştirecek şekilde geriye yürüme, kazanılmış hakları ortadan kaldıracağı gibi hukuki güvenlik ilkesini ve mülkiyet hakkını da ihlal edecektir. Ayrıca, Anayasa'nın 153. maddesine göre Anayasa Mahkemesi bir kanun hükmünü iptal ederken kanun koyucu gibi hareketle yeni bir uygulamaya yol açacak biçimde hüküm tesis edemez. Bu nedenle Anayasa Mahkemesi kararının gerekçesinin kanun hükmü olarak uygulanması da mümkün değildir.
+
+Kaldı ki bir an için Anayasa Mahkemesinin sözü edilen iptal kararı sonucu 5718 sayılı Kanun'un 27. maddesinin 1. fıkrasının uygulanmasının mümkün olmadığı düşünülse bile, aynı Kanun'un 24. maddesi ve 27/2 hükmü uyarınca da hukuk seçimi imkânı bulunduğundan ve 27. maddenin iptal edilmeyen 4. fıkrası da dikkate alındığında; daha sıkı ilişkili hukukun uygulanması söz konusu olamayacaktır.
+Yukarıda açıklanan hukuki ve maddi olgulara göre; Bölge Adliye Mahkemesince 30.04.2024 tarihli duruşmada hükmüne uyulan bozma kararı doğrultusunda uyuşmazlık konusu olan 31.07.2012-30.03.2014 tarihleri arasındaki çalışma döneminde Kosova hukuku hükümlerinin uygulanması suretiyle bir karar verilmesi gerekirken, bozma gereği yerine getirilmeksizin yanılgılı değerlendirme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+
+VII. KARAR
+Açıklanan sebeple;
+Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA,
+Bozma sebebine göre tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına,
+Peşin alınan temyiz karar harcının istek hâlinde ilgililere iadesine,
+Dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+14.01.2026 tarihinde oy birliğiyle karar verildi.
