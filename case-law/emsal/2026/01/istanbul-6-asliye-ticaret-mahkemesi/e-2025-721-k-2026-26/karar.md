@@ -1,0 +1,108 @@
+T.C.
+İSTANBUL
+6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2025/721 Esas
+KARAR NO : 2026/26
+
+DAVA :MALIN İADESİ-İSTİRDAT
+DAVA TARİHİ : 02/10025
+KARAR TARİHİ : 15/01/2026
+
+Mahkememizde görülmekte olan Malın İadesi, İstirdat davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile ... Şirketi arasında 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu çerçevesinde; Finansal Kurumlar Birliği nezdinde tescil edilen 12.01.2022 tarih ve ... sayılı sözleşme numaralı Finansal Kiralama Sözleşmesi akdedildiğini, davalıya, finansal kiralama sözleşmesi kapsamında; 74 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ASPİRATÖR 1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ASPİRATÖR 48 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ASPİRATÖR 8 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI 18 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI 35 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI 41 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI 1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ...ÜRÜN NUMARALI, BULAŞIK MAKİNASI, 6 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI 2 ADET, .... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI 1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI 32 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, .... ÜRÜN NUMARALI, BUZDOLABI 3 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 9 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 5 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 37 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 18 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 1 ADET, ... FATURA NUMARALI,2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 18 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 6 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI 99 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI 4 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI 2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI 6 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, WGA141X1TR ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI 3 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI 148 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, DAVLUMBAZ 12 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, DAVLUMBAZ 2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, DAVLUMBAZ 135 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 5 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 7 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 8 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 48 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 5 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 74 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK 2 ADET, .... FATURA NUMARALI, 2021 MODEL YILI, .... ÜRÜN NUMARALI, FIRIN 29 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 7 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 12 ADET, ... FATURA NUMARALI, 2021MODEL YILI, ... ÜRÜN NUMARALI,FIRIN 80 ADET, .... FATURA NUMARALI,2021MODEL YILI, ... NUMARALI, FIRIN 68 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 72 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 12 ADET, ... NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 1 ADET, .... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ...ÜRÜN NUMARALI, FIRIN 1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN 8 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, .. ÜRÜN NUMARALI, PİŞİRİCİ ALTI BUZDOLAPLARI 16 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ...ÜRÜN NUMARALI, PİŞİRİCİ ALTI BUZDOLAPLARI 500 ADET, .... FATURA NUMARALI, SANDALYE 1.400 ADET, ... FATURA NUMARALI, SANDALYE 180 ADET, ... FATURA NUMARALI, DOLAP 180 ADET, ... FATURA NUMARALI, MASA 400 ADET,... FATURA NUMARALI, MASA 180 ADET, ... FATURA NUMARALI, MASA 400 ADET, ... FATURA NUMARALI, KOMODİN 180 ADET, ... FATURA NUMARALI, KONSOL, 180 ADET, ... FATURA NUMARALI, BAZA (YATAK) 180 ADET, ... FATURA NUMARALI, ŞİFONYER 180 ADET, ... FATURA NUMARALI, TELEVİZYON ÜNİTESİ finansal kiralama yoluyla kiralandığını, sözleşmeye konu yukarıda dökümü bulunan makine, aksesuar ve ekipmanlar kullanımı için davalı finansal kiracıya teslim edildiğini, davalının, Finansal Kiralama Sözleşmesinden doğan kira bedelleri toplamını vadesinde ödemediğinden temerrüde düşmüş ve bu nedenle aleyhine, Beşiktaş 27. Noterliği’nden gönderilen 22.05.2025 tarih ve 29129 yevmiye numaralı ihtarname keşide edilmiş, ihtarname ile vadesi gelmiş tüm borçların, temerrüt faizleriyle birlikte yasal sürede ödemeleri, ödemelerin 60 günlük yasal sürede ödenmediği takdirde takdirde sözleşmenin 60 günlük süre sonunda fesih olacağı, sözleşmenin fesholması halinde de vadesi gelmemiş borçların da muaccel olacağı, bu nedenle 60 ncı günü takip eden 3 gün içinde sözleşme konusu malların müvekkil şirkete teslim edilmesi ve tüm borçların bu süre içinde ödenmesi ihtar edildiğini, ihtarnamenin davalıya tebliğ edilmiş olmasına rağmen, 60 günlük yasal sürede (60+3 günlük yasal süre dolmuştur) müvekkil şirkete olan borçlar ödenmediğinden finansal kiralama sözleşmesinin fesih olduğunu, işbu davadan önce mahkemeden, 6361 sayılı Finansal Kiralama Kanunu’nun 23.maddesi ve Finansal Kiralama Sözleşmesinin 6. maddesi gereğince mülkiyeti müvekkilimiz şirkete ait kiralanan malların ihtiyati tedbirle müvekkilimiz şirkete teslim edilmesine karar verilmesi talebinde bulunulduğunu, ... 7. Asliye Ticaret Mahkemesi’nin ... tarih ve ... D. İş sayılı kararı ile kiralamaya konu malların ihtiyati tedbirle müvekkili şirkete teslimine karar verildiğini, dava konusu finansal kiralama sözleşmesine konu malların güncel piyasa rayiç değerini gösterir uzman değerleme raporunda, dava konusu malların güncel toplam değeri 828.000 TL tespit edildiğini, bu itibarla deva değerinin 828.000 TL olarak kabul edilmesini belirterek finansal kiralama sözleşmelerinin feshinin tespitine, finansal kiralamaya konu makinalar ve ekipmanları üzerinde davalı kiracının haksız ve kötü niyetli zilyetliğine son verilmesine, mülkiyeti müvekkilimiz şirkete ait olan malların teslim alındığı şekilde iadesine,
+karar verilmesini talep etmiştir.
+CEVAP :Davalı vekili cevap dilekçesinde özetle, Müvekkili şirketin yerleşim yeri adresinin İstanbul Anadolu Yakası’nda olduğunu, genel yetkili mahkemenin, ...Asliye Ticaret Mahkemeleri olduğunu, ayrıca dava konusu talep “kiralananların aynen iadesi/teslimi” mahiyetinde olduğundan, ifa yeri de kiralananların bulunduğu yer veya borçlunun yerleşim yeri olduğunu, bu yönüyle de İstanbul Anadolu mahkemeleri öncelikli yetkili olduğunu, davacı dava dilekçesinde sözleşmeye dayalı özel bir yetki şartı ileri sürmediğini, yetkisizlik kararı vererek dosyanın görevli ve yetkili İstanbul Anadolu Asliye Ticaret Mahkemeleri’ne gönderilmesini talep ettiklerini, teslim edilmeyen ürünlerin kira bedeli muaccel olmayacağından temerrüt şartları gerçekleşmediğini, iki tarafa borç yükleyen finansal kiralama sözleşmelerinde kiracının, kiralayanın yerine getirmemiş olduğu edimlerden mütevellit kira bedellerini ödemekten kaçınma hakkının mevcut olduğunu, söz konusu kiralamaya ilişkin ödemelerin müvekkili şirket tarafından yerine getirildiğini, davacının teslimini gerçekleştirmemiş olduğu mallara ilişkin müvekkili şirketin henüz muaccel olan bir borcunun mevcut olmadığını, müvekkilinin muaccel olmayan borçlarından dolayı görülen bu davanın reddinin gerektiğini, temerrüde düşen borçlunun müvekkili şirkete taşınır malları teslim etmesi halinde gereken ödemelerin gerçekleştirileceğini, ancak bu süreçte inşaat sektöründe adını duyurduğunu, bugüne kadar birçok projeye imza attığını ve atmaya da devam edecek bir şirket olan müvekkili şirketin söz konusu gecikmelerden kaynaklı birçok taşınmazı müşterilerine eksik ifa ile teslim etmek zorunda kalmasıyla meydana gelen zarardan kiraya veren davacının sorumlu olduğunu belirterek hukuki dayanaktan yoksun işbu haksız davanın usul ve esastan tüm talepler bakımından reddine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE : Dava, finansal kiralama sözleşmesinin feshi ve sözleşme konusu malların davalı kiracıdan alınarak davacı kiralayana verilmesi istemine ilişkindir.
+Dosyada tarafların bildirdiği belgeler, ticaret sicil kayıtları, ... 7. Asliye Ticaret Mahkemesi’nin 23.09.2025 tarih ve... D. İş sayılı dosyası, Finansal Kiralama Sözleşmesi, hesap özetleri, hesap özetlerinin davalıya tebliğini gösterir belge, teslim tesellüm belgeleri, faturalar, ihtarnameler ve ihtarnamelerin tebliğ şerhleri delil olarak değerlendirilmiştir.
+Sözleşme tarihi itibari ile yürürlükte bulunan 6361 sayılı Yasanın 23 ve 24. maddeleri uyarınca, finansal kiralama konusu malın mülkiyeti kiralayana aittir. Ancak taraflar sözleşmede, sözleşme süresi sonunda kiracının, malın mülkiyetini satın alma hakkını haiz olacağını kararlaştırabilir. Kiracı, sözleşme süresince finansal kiralama konusu malın zilyedi olup, sözleşmenin amacına uygun olarak her türlü faydayı elde etme hakkına sahiptir. Kiracı, finansal kiralama konusu malı sözleşmede öngörülen şart ve hükümlere göre itinayla kullanmak zorundadır. Sözleşmede aksine hüküm yok ise kiracı, malın her türlü bakımından ve korunmasından sorumlu olup, bakım ve onarım masrafları kiracıya aittir.
+Aynı Yasanın 30 ve devam maddeleri uyarınca Sözleşmede aksi kararlaştırılmadıkça, sözleşme süresinin dolması, kiracının iflası, ölümü veya fiil ehliyetini kaybetmesi hâllerinde kendiliğinden sona erer. Kiracının tasfiye sürecine girmesi veya tasfiyeye girmeksizin finansal kiralama konusu malın tahsis edildiği işletmesini tasfiye etmesi hâlinde kiracının talebi üzerine sözleşmede aksine hüküm yoksa sözleşme, süresinden önce feshedilebilir. Sözleşmenin taraflarından her biri sürenin bitiminden en az üç ay önce bildirmek kaydıyla, mevcut veya yeni şartlar ile sözleşmenin uzatılmasını talep edebilir. Sözleşmenin uzatılması tarafların anlaşmasına bağlıdır.
+Kiralayan, finansal kiralama bedelini ödemede temerrüde düşen kiracıya verdiği otuz günlük süre içinde de bu bedelin ödenmemesi hâlinde, sözleşmeyi feshedebilir. Ancak, sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz. Bir yıl içinde sözleşmede yer alan kira bedellerinden üçünü veya üst üste ikisini zamanında ödememesi nedeniyle ihtara muhatap olan kiracılarla yapılan sözleşmeler kiralayan tarafından feshedilebilir.
+Taraflardan birinin sözleşmeye aykırı harekette bulunduğu hâllerde, bu aykırılık nedeniyle diğer tarafın sözleşmeyi devam ettirmesinin beklenemeyeceği durumlarda sözleşme feshedilebilir. Kiracı ve kiralayan arasında finansal kiralama sözleşmesi ile ilgili ihtilaflarda, mahkemece finansal kiralama konusu malın ihtiyati tedbir kararı alınarak kiralayana veya üçüncü bir kişiye bırakılması durumunda kiralayan, mahkemeye malın rayiç değeri kadar teminat yatırmak suretiyle mal üzerinde tasarruf edebilir. Şu kadar ki; sözleşmenin feshinin haksız olduğuna karar verilmesi hâlinde kiralayan, kiracının zararını tazminle yükümlüdür.
+Sözleşme sona erdiğinde, sözleşmeden doğan satın alma hakkını kullanmayan veya bu hakkı bulunmayan kiracı finansal kiralama konusu malı derhâl geri vermekle mükelleftir. Sözleşmenin kiralayan tarafından feshi ile kiracı tarafından feshi hâllerinde, kiracı malı iade ile yükümlüdür. İade edilen malın üçüncü kişilere satılması hâlinde sözleşmede aksi bir değer kararlaştırılmadıkça satış bedelinin, vadesi gelmemiş finansal kiralama bedelleri ile varsa kiralayanın bunu aşan zararı toplamından düşük olması durumunda aradaki fark kiracı tarafından kiralayana ödenir. Sözleşmede aksi bir değer kararlaştırılmadıkça iade edilen malın satış bedelinin, vadesi gelmemiş finansal kiralama bedelleri ile varsa kiralayanın bunu aşan zararı toplamından yüksek olması durumunda aradaki fark kiralayan tarafından kiracıya ödenir. İade alınan malın üçüncü kişilere finansal kiralama yöntemiyle kiralanması hâlinde de aynı esaslar uygulanır.
+Kiracının bu Kanunda belirtilen süreler içinde borcunu ödememesinden dolayı kiralayan tarafından noter aracılığıyla kiracıya gönderilen fesih ihtarnameleri hakkında 2004 sayılı Kanunun 68/b maddesi hükümleri uygulanır.
+Bu yasal çerçevede somut duruma bakıldığında, ... tarih ve ... sayılı Finansal Kiralama Sözleşmesi akdedildiği, sözleşmeye konu malların 6361 Sayılı yasanın 23/1 Maddesi gereğince kiralayan şirketin mülkiyetinde olduğu, Anılan yasanın 24/1-2 maddesi gereğince de, kiracı sözleşmeler süresinde finansal kiralama konusu malların zilyedi olup, malları sözleşmede öngörülen şart ve hükümlere göre özenle kullanmak zorunda olup, 6361 sayılı yasanın 30. maddesine göre sözleşme süresinin dolması ve sözleşmenin diğer sebeplerle sona ermesi, 31. Maddesi hükmüne göre de, sözleşmenin ihlali hallerinde, 6361 sayılı yasanın 32. Ve 33. Maddeleri gereğince kiracı finansal Kiralama konusu mal yahut malları, kiralayana derhal geri vermekle mükellef olduğundan, dava konusu Finansal Kiralama Sözleşmesi gereği davalı kiracının kira taksitlerini üst üste 2 kez ve daha çok ödememesi yüzünden, 6361 sayılı FKK. 33/1 madde hükmü uyarınca davacının kiralanan malın iadesini talep edebileceği yönünde yasal tüm koşulların oluştuğundan, davacı şirketin, davalıdan dava konusu malın iadesi talebinde bulanabileceği taraflar arasındaki sözleşme uyarınca, kiralayanın sözleşmeyi fesih etmesi halinde malın kiracı tarafından kiralayana iade ve teslim etmesi gerektiği ve bu kapsamda malın aynen iade yükümlülüğünün davalıya ait olduğu anlaşılmakla sözleşmenin feshinin geçerli olduğu anlaşılmakla davanın kabulüne karar vermek gerektiği kanaatine varılarak ve davaya konu finansal kiralama konusu malın değerinin 828.000,00-TL olduğu, bu nedenle dava değerinin de 828.000,00-TL olduğu kanaatine varılarak bu miktar üzerinden davalı aleyhine vekalet ücretine ve yargılama giderlerine hükmedilmesi gerektiği değerlendirilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda izah olunduğu üzere;
+1-Davanın KABULÜ İLE;
+-Dava konusu Finansal Kurumlar Birliği nezdinde tescil edilen ... tarih ve ... sayılı sözleşme numaralı Finansal Kiralama Sözleşmesinin davacı tarafından haklı nedenle feshedildiğinin TESPİTİNE,
+-Taraflar arasında akdedilen ...Birliği nezdinde tescil edilen 12.01.2022 tarih ve ... sayılı sözleşme numaralı Finansal Kiralama Sözleşmesine konu ve mülkiyeti davacı şirkete ait bulunan;
+74 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ASPİRATÖR
+1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ASPİRATÖR
+48 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ASPİRATÖR
+8 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+18 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+35 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+41 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+6 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BULAŞIK MAKİNASI
+32 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+3 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+9 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+5 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+37 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+18 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+1 ADET, ... FATURA NUMARALI,2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+18 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+6 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, BUZDOLABI
+99 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI
+4 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI
+6 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI
+3 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ÇAMAŞIR YIKAMA VE SIKMA MAKİNASI
+148 ADET, .. FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, DAVLUMBAZ
+12 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, DAVLUMBAZ
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, DAVLUMBAZ
+135 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+5 ADET, .... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+7 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+8 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+48 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+5 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+74 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, ELEKTRİKLİ OCAK
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+29 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+7 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ... NUMARALI, FIRIN
+12 ADET, ... FATURA NUMARALI, 2021MODEL YILI, ... ÜRÜN NUMARALI,FIRIN
+80 ADET, ... FATURA NUMARALI,2021MODEL YILI, ... NUMARALI,FIRIN
+68 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+72 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+12 ADET, ... NUMARALI, 2021 MODEL YILI, ... NUMARALI, FIRIN
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+2 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+1 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, FIRIN
+8 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, PİŞİRİCİ ALTI BUZDOLAPLARI
+16 ADET, ... FATURA NUMARALI, 2021 MODEL YILI, ... ÜRÜN NUMARALI, PİŞİRİCİ ALTI BUZDOLAPLARI
+500 ADET, ... FATURA NUMARALI, SANDALYE
+1.400 ADET, ... FATURA NUMARALI, SANDALYE
+180 ADET, ... FATURA NUMARALI, DOLAP
+180 ADET, ... FATURA NUMARALI, MASA
+400 ADET,... FATURA NUMARALI, MASA
+180 ADET, ... FATURA NUMARALI, MASA
+400 ADET, ... FATURA NUMARALI, KOMODİN
+180 ADET, ... FATURA NUMARALI, KONSOL
+180 ADET, ... FATURA NUMARALI, BAZA (YATAK)
+180 ADET, ... FATURA NUMARALI, ŞİFONYER
+180 ADET, ... FATURA NUMARALI, TELEVİZYON ÜNİTESİ olarak geçen menkul malların davalıdan alınarak davacı şirkete AYNEN İADE VE TESLİMİNE,
+2-... 7. Asliye Ticaret Mahkemesi’nin ...tarih ve ... D. İş Esas,...D.İş Karar sayılı ihtiyati tedbir kararının Mahkememiz kararının kesinleşmesine kadar DEVAMINA,
+3-Karar tarihinde yürürlükte bulunan Harçlar Tarifesi gereğince alınması gereken 56.560,68-TL nispi karar ve ilam harcından peşin olarak alınan 14.140,17-TL peşin harcın mahsubu ile bakiye 42.420,51-TL harcın davalıdan tahsili ile hazineye gelir kaydına,
+4-Davacı tarafından yapılan 14.140,17-TL peşin harç, 615,40-TL başvurma harcı, 435,00-TL posta giderleri olmak üzere toplam 15.190,57-TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine,
+5-Davacı taraf kendisini vekille temsil ettirdiğinden kabul edilen miktar üzerinden, karar tarihinde geçerli A.A.Ü.T.'deki esaslara göre belirlenen 130.200,00-TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+6-Artan gider/delil avansından artan avans olması halinde, hüküm kesinleştiğinde ve talep edildiğinde yatırana iadesine,
+Dair, davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren iki hafta içerisinde İstanbul Bölge Adliye Mahkemeleri nezdinde istinaf kanun yolu açık olmak üzere karar verildi.15/01/2026
+
+Katip
+¸e-imzalıdır
+
+Hakim
+¸e-imzalıdır
+
+*Bu belge 5070 sayılı Elektronik İmza Kanunu kapsamında elektronik imza ile imzalanmıştır.*
