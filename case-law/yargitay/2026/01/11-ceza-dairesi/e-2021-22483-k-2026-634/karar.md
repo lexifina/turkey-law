@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2021/22483 E. , 2026/634 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2015/65 E., 2015/216 K.
+SUÇLAR : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanık hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+5271 sayılı CMK’nın 231/8-son cümlesi uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 30.04.2010 tarihinden, denetim süresi içinde ikinci suçun işlendiği 01.11.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+
+I. Nitelikli Dolandırıcılık Suçundan Kurulan Hüküm Yönünden
+Sanık hakkında kasıtlı suçtan hapis cezasına mahkûmiyetin kanunî sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin, 24.11.2015 tarihli ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren, 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nın 53. maddesindeki bazı hükümlerin iptal edilmesi ve hükümden sonra, 15.04.2020 tarihinde yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK'nın 53/3. maddesinin birinci cümlesine; “... ertelenen veya” ibaresinden sonra gelmek üzere eklenen; “... denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ...” ibarelerinin infaz aşamasında gözetilmesi mümkün görüldüğünden bu husus bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, sanık müdafiinin temyiz nedenleri yerinde görülmediğinden hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+II. Resmi Belgede Sahtecilik Suçundan Kurulan Hüküm Yönünden
+Sanığın yargılama konusu eylemi için 5237 sayılı TCK’nın 204/1 maddesinde öngörülen cezanın türü ve üst haddine göre aynı Kanun’un 66/1-e hükmü gereği 8 yıllık olağan ve 67/4 maddesi uyarınca 12 yıllık olağanüstü dava zamanaşımı sürelerinin öngörüldüğü, sanık hakkında 5271 sayılı CMK'nın 231/5 maddesi gereği hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği 30.04.2010 tarihi ile denetim süresi içinde yeni bir kasıtlı suç işlediği tarih olan 01.11.2013 arasında dava zamanaşımının durduğu da gözetildiğinde, suç tarihinden temyiz inceleme tarihine kadar 12 yıllık olağanüstü dava zamanaşımı süresinin gerçekleşmiş olduğu anlaşılmakla, sanık müdafiinin temyiz talebi bu sebeple yerinde görüldüğünden hükmün,1412 sayılı CMUK'un 321/1 maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322/1-1 maddesinin verdiği yetkiye dayanılarak sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davasının 5271 sayılı CMK'nın 223/8 maddesi gereği zamanaşımı süresi nedeniyle, Tebliğname’ye aykırı olarak, oy birliğiyle DÜŞMESİNE, 15.01.2026 tarihinde karar verildi.
