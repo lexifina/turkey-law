@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2021/22920 E. , 2026/633 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2014/51 E., 2015/255 K.
+SUÇLAR : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜMLER : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama - Düzelterek Onama
+
+Yapılan ön inceleme neticesinde;sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenlerin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı, sanık ... müdafiinin temyiz isteminin vekalet ücretiyle sınırlı olduğu tespit edilmekle, gereği düşünüldü:
+A.Sanıklar Hakkında Nitelikli Dolandırıcılık Suçundan Kurulan Hükümlere Yönelik Katılan Vekili ile Sanık ... Müdafiinin Temyizleri Yönünden;
+Sanık ... hakkında aynı davada yargılandığı resmi belgede sahtecilik suçundan verilen beraat kararının temyiz incelemesi sırasında zamanaşımı nedeniyle düşmesine karar verildiği anlaşılmakla, ayrıntıları Yargıtay Ceza Genel Kurulunun 19.02.2013 tarihli ve 2011/5-137 Esas, 2013/58 Karar sayılı kararında da açıklandığı üzere sanık müdafii tarafından sunulan avukatlık hizmetinin bölünmesi mümkün olmadığından sanık ... lehine vekalet ücretine hükmedilmemesinde bir isabetsizlik bulunmadığından, tebliğnamede düzeltilerek onama isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun yasal unsurları itibarıyla oluşmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekili ile sanık ... müdafiinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+B.Sanıklar Hakkında Resmi Belgede Sahtecilik Suçundan Kurulan Hükümlere Yönelik Katılan Vekili ile Sanık Sanık ... Müdafiinin Temyizleri Yönünden;
+Sanıklara yüklenen “resmi belgede sahtecilik” suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı Türk Ceza Kanunu’nun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekili ile sanıklar ... müdafiinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı Ceza Muhakemeleri Usul Kanunu’nun 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak, oy birliğiyle, DÜŞMESİNE, 15.01.2026 tarihinde karar verildi.
