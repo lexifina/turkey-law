@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2025/11533 E. , 2026/682 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Şırnak 2. Asliye Ceza Mahkemesiyle İdil Asliye Ceza Mahkemesi ve Sürmene Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, Şırnak 2. Asliye Ceza Mahkemesinin Sürmene Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verdiği, dosyanın sehven İdil Asliye Ceza Mahkemesine geldiği, İdil Asliye Ceza Mahkemesinin Sürmene Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verdiği, Sürmene Asliye Ceza Mahkemesinin Şırnak Asliye Ceza Mahkemesine yönelik yetkisizlik kararı vermesi üzerine olumsuz yetki uyuşmazlığının doğduğu ve İdil Asliye Ceza Mahkemesince verilen 14.03.2025 tarihli ve 2025/160 Esas, 2025/182 sayılı ikinci yetkisizlik Kararının hukuki değerden yoksun ve yok hükmünde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sürmene Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şırnak 2. Asliye Ceza Mahkemesinin, 02.01.2025 tarihli ve 2025/8 Esas, 2025/5 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+19.01.2026 tarihinde karar verildi.
