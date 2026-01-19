@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2025/11594 E. , 2026/439 K.
+
+"İçtihat Metni"Cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma ve nitelikli yağma suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 16. Ağır Ceza Mahkemesiyle Tekirdağ 3. Ağır Ceza Mahkemesi ve Çerkezköy Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, İstanbul Anadolu 16. Ağır Ceza Mahkemesinin Tekirdağ 3. Ağır Ceza Mahkemesine, Tekirdağ 3. Ağır Ceza Mahkemesinin Çerkezköy Ağır Ceza Mahkemesine, Çerkezköy Ağır Ceza Mahkemesinin de İstanbul Anadolu 16. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı vermesi üzerine olumsuz yetki uyuşmazlığının doğduğu ve İstanbul Anadolu 27. Ağır Ceza Mahkemesince verilen, 02.10.2025 tarihli ve 2025/134 Esas, 2025/13 sayılı yetkisizlik Kararının hukuki değerden yoksun ve yok hükmünde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çerkezköy Ağır Ceza Mahkemesinin, 27.06.2025 tarihli ve 2025/425 Esas, 2025/214 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+19.01.2026 tarihinde karar verildi.
