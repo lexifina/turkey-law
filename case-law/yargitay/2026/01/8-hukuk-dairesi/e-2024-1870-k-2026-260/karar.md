@@ -1,0 +1,32 @@
+8. Hukuk Dairesi 2024/1870 E. , 2026/260 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+SAYISI : 2022/1709 E., 2024/13 K.
+İLK DERECE MAHKEMESİ : Milas Kadastro Mahkemesi
+SAYISI : 2021/93 E., 2022/100 K.
+
+Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+1. Muğla ili ... ilçesi ... Mahallesi çalışma alanında 3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) geçici 8. maddesi uyarınca yapılan kadastro çalışmaları sırasında, 2 36... parsel sayılı 8.304,23 m² yüzölçümündeki taşınmaz çalılık vasfıyla Hazine adına tespit edilmiş iken, ...'un itirazı üzerine komisyon kararıyla taşınmazın zeytinli tarla vasfıyla davalı ... adına tespitine karar verilmiştir.
+Dava konusu taşınmazın bulunduğu yörede orman kadastro çalışması ilk defa 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 1. maddesi uyarınca 1965 yılında Gelinöldü serisi olarak 4 no.lu orman tahdit komisyonu tarafından fotogrametrik ve yersel metot kombinasyonuyla yapılmıştır. ... Mahallesi mülki sınırları içinde bulunan tahdidi kesinleşmiş ormanlarda 6831 sayılı Kanun'un 2896 sayılı Kanun ile değişik 2. madde çalışmaları ve ilk orman tahdidinin aplikasyonu 1 no.lu orman kadastro komisyonunca 1985 yılında yapılmış ancak ilan edilmediğinden kesinleşmemiştir. Aynı köyde 1987 yılında 6831 sayılı Kanun'un 3302 sayılı Kanun ile değişik 2/B madde çalışmaları yapılmış ve 30.10.1987 tarihinde ilan edilerek yasal ilan süresi sonunda kesinleşmiştir. Aynı köyde 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 9. maddesi kapsamında "orman tahdit veya kadastrosu yapılıp kesinleşmiş yerlerde, vasıf ve mülkiyet değişikliği dışında aplikasyon, ölçü, çizim ve hesaplamalardan kaynaklanan yüzölçümü ve fenni hatalar" düzeltme çalışmaları, 98 no.lu orman kadastro komisyonu tarafından 2015 yılında bitirilmiş, 26.05.2015 tarihinde ilan edilmiş ve yasal ilan süresi sonunda kesinleşmiştir.
+2. Davacı Hazine vekili dava dilekçesinde özetle; dava konusu taşınmaz üzerinde davalı lehine zilyetlikle iktisap koşullarının oluşmadığını ileri sürerek, taşınmazın kadastro tespitinin iptali ile Hazine adına tesciline karar verilmesini talep etmiştir.
+3. Birleşen dosyada davacı vekili dava dilekçesinde özetle; dava konusu taşınmazın 30 yılı aşkın bir zamandan beridir nizasız fasılasız malik sıfatıyla davacı müvekkilinin zilyetliğinde olduğunu, taşınmaz üzerindeki zeytin ve diğer ağaçların 1989-1990 yıllarında dikildiğini, ağaçları dikenin ve taşınmazı imar-ihya edenin de müvekkili olan ... olduğunu, 3402 sayılı Kanun'un 14. maddesinde belirtilen kazandırıcı zamanaşımı şartları ve 17. maddesinde düzenlenen imar ve ihya yolu ile kazanma şartlarının gerçekleştiğini, bu nedenle kadastro tespitine itirazın kabulü ile taşınmazın davacı müvekkili adına tesciline karar verilmesini talep etmiştir.
+II. CEVAP
+Davalı cevap dilekçesi sunmamıştır.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu taşınmazın imar ihyasının tamamlanmadığı ve parselin zeytinli tarla vasfını kazanmadığı, nitekim %12'den fazla eğimli olması nedeniyle orman ve su rejimi açısından korunması gereken makilik alanlardan olduğu, davalı ve birleşen dosya davacısı yönünden ekonomik amaca uygun iktisap sağlayıcı nitelikte ve de kanunda öngörülen süreye ilişkin zilyetlikten söz etme olanağının bulunmadığı, birleşen dosya davacısı ve davalı yararına 3402 sayılı Kanun'un 14... . maddelerinde belirtilen mülkiyet edinme şartlarının gerçekleşmediği gerekçesiyle asıl davanın kabulüne, birleşen davanın reddine, dava konusu taşınmazın kadastro komisyon tutanağını tespitinin iptali ile tarla vasfıyla Hazine adına tapuya tesciline karar verilmiştir.
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı davalı ... vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile kadastro tespitinde zeytinli tarla niteliği ile davalı adına tespiti yapılan taşınmazın uzun zamandan beri tarımsal amaçla kullanılmadığı, uzun süre toprak işlemesi yapılmamış üzerinde ekili-dikili kültür bitkisi bulunmayan taşınmaz üzerinde ekonomik amaca uygun zilyetliğin bulunmadığı ve taşınmazda, davalı lehine 3402 sayılı Kanun'un 14... . maddelerinde belirtilen mülkiyet edinme şartlarının gerçekleşmediği ve taşınmaz üzerinde muhdesat niteliğinde yapı ve ağacın bulunmadığı belirtilerek, istinaf başvurusunun esastan reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; kararın usul, kanun ve maddi gerçeğe aykırı olduğunu, eksik inceleme sonucu düzenlenen bilirkişi raporuna karşı ileri sürdükleri itirazlarının Mahkemece değerlendirilmediğini, dava konusu taşınmazın davalı ve öncesinde bayileri tarafından imar-ihya faaliyetleri yapılarak nizasız fasılasız malik sıfatıyla kullanıldığının ve zilyetliğin terk edilmediğinin
+toplanan deliller ve dinlenen tanık beyanları ile ispatlanmasına rağmen, davanın kabulüne karar verilmesinin hatalı olduğunu belirterek, kararın bozulmasına karar verilmesini talep etmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, dava konusu taşınmaz üzerinde davalı lehine zilyetlikle iktisap koşullarının oluşup oluşmadığına ilişkindir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile İlk Derece Mahkemesi ve Bölge Adliye Mahkemesi kararlarındaki gerekçelere, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369/1. maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371. maddesinde yer alan sebeplerden biri de bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davalı vekilinin temyiz dilekçesinde ileri sürdüğü nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1. maddesi uyarınca ONANMASINA,
+427,60 TL peşin harcın onama harcına mahsubu ile kalan 304,40 TL'nin temyiz eden davalıdan alınmasına,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+19.01.2026 tarihinde oy birliğiyle karar verildi.
