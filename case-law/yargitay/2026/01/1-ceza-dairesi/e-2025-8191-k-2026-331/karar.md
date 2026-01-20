@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2025/8191 E. , 2026/331 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI: 2024/105 E., 2025/195 K.
+SUÇLAR: Kasten öldürme, kasten öldürmeye teşebbüs ve bu suçlara yardım etme
+HÜKÜMLER : Mahkûmiyet
+TEBLİĞNAME GÖRÜŞÜ : İncelenmeksizin iade
+
+... Ağır Ceza Mahkemesinin, 19.06.2025 tarihli ve 2024/105 Esas, 2025/195 Karar sayılı kararının sanık ... müdafii, sanık ... müdafii, sanık ... müdafii ve sanık ... müdafii tarafından temyizi üzerine yapılan ön inceleme neticesinde gereği düşünüldü:
+
+Sanık ... hakkında kasten öldürme ve kasten öldürmeye teşebbüs, sanıklar ... ve ... hakkında kasten öldürmeye yardım etme ve kasten öldürmeye teşebbüse yardım etme suçlarından verilen mahkûmiyet hükümlerinin temyizi üzerine Dairemizin 29.02.2024 tarihli ve 2022/2536 Esas, 2024/1326 Karar sayılı ilamı ile bozulmasından sonra yapılan yargılama sırasında, daha önce yakalama emri infaz edilemediğinden dosyası tefrik edilen sanık ...'un yakalanması ile dava birlikte görülerek, sanıklar hakkında temyiz incelemesine konu kararın verildiği anlaşılmakla;
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 07.11.2015 tarihli ve 29525 sayılı Resmî Gazete'de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığı, bu tarihten sonra verilen kararların istinaf kanun yoluna tabi olduğu, sanık ... hakkındaki mahkûmiyet kararlarının, 19.06.2025 tarihinde verildiği, dava dosyasının, anılan hükümler yönünden daha önceden Yargıtay incelemesinden geçmediği, 6723 sayılı Kanun’un 33. maddesi ile değiştirilen 5320 sayılı Kanun'un 8/1. maddesinin uygulanma koşullarının bulunmadığı ve inceleme konusu hükümlerin, 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 272. maddesi ve devamı uyarınca istinaf kanun yoluna tabi olduğu, kanun yolunun re’sen dikkate alınacağı anlaşılmakla,
+Sanıklar ..., ... ve ... hakkında kasten öldürme ve öldürmeye teşebbüs suçlarından kurulan mahkumiyet hükümleri ile ilgili dosyanın daha öncesinde Yargıtayca temyiz incelemesi yapıldığı nazara alınarak sanık ... hakkında maktule ve katılanlara yönelik kasten öldürme ve kasten öldürmeye teşebbüs suçlarından kurulan hükümlere ilişkin dosyanın Bölge Adliye Mahkemesi tarafından istinaf incelemesi yapıldıktan sonra sanık ... hakkındaki hükümlerin temyiz edilmesi halinde dosyanın bir bütün halinde temyiz edilmemesi durumunda ise sanıklar ..., ... ve ... hakkındaki ilgili dosya aslının sanık ... hakkında Bölge Adliye Mahkemesince kurulan hükümlere ilişkin dosyanın onaylı örneğinin Yargıtay'a gönderilmek üzere 5271 sayılı Kanun'un 272 ve devamı maddeleri uyarınca inceleme yapılmak üzere dava dosyasının Tebliğname'ye uygun olarak oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Esası incelenmeyen dava dosyasının, Mahkemesince yetkili ve görevli Bölge Adliye Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.01.2026 tarihinde karar verildi.
