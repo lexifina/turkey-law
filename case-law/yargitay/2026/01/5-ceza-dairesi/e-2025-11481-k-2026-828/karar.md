@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2025/11481 E. , 2026/828 K.
+
+"İçtihat Metni"6222 sayılı Kanun'a muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 3. Asliye Ceza Mahkemesiyle Şiran Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, İstanbul 3. Asliye Ceza Mahkemesinin Şiran Asliye Ceza Mahkemesine, Şiran Asliye Ceza Mahkemesinin de İstanbul 3. Asliye Ceza Mahkemesine yönelik yetkisizlik kararı vermesi üzerine olumsuz yetki uyuşmazlığının doğduğu ve İstanbul 3. Asliye Ceza Mahkemesince verilen, 24.10.2025 tarihli ve 2025/1062 Esas, 2025/1274 sayılı ikinci yetkisizlik Kararının hukuki değerden yoksun ve yok hükmünde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı Ceza Muhakemesi Kanunu'nun 18/2. maddesine ve İstanbul 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şiran Asliye Ceza Mahkemesinin, 19.06.2025 tarihli ve 2023/228 Esas, 2025/148 sayılı YETKİSİZLİK Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+20.01.2026 tarihinde karar verildi.
