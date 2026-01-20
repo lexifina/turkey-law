@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/7706 E. , 2026/242 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Davacı ...’in, adli yardım talebiyle temyiz isteğinde bulunduğu; Dairemizin 18.02.2025 tarih, 2024/8327 E.-2025/1325 K. sayılı kararı ile adli yardım talebinin reddine, harç ve yargılama masraflarının yatırılması için işlem yapılmak üzere dosyanın mahalline geri çevrilmesine karar verildiği, iş bu karara karşı adı geçen davacı tarafından itiraz edilmesi üzerine Yargıtay 1. Hukuk Dairesinin 09.09.2025 tarih, 2025/3290 E.-2025/3650 K. sayılı kararı ile davacının 6100 sayılı HMK′nın 336/2. maddesi çerçevesinde adli yardım talebine ilişkin bir delil ve belge sunulmadığı gerekçesi ile itirazın reddine kesin olarak karar verildiği görülmektedir.
+Temyiz harç ve masraflarının yatırılması için davacı ...’e İİK'nın 366. maddesine istinaden HMK'nın 366. maddesi atfıyla HMK'nın 344. maddesi uyarınca, yöntemine uygun bir hafta kesin süre içeren muhtıra gönderilerek, muhtıranın tebliğinden itibaren belirtilen yasal süre beklendikten sonra, anılan madde uyarınca işlem yapılması, temyiz harç ve masraflarının süresi içinde yatırılması halinde, tebligat mazbatası ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.01.2026 tarihinde oy birliğiyle karar verildi.
