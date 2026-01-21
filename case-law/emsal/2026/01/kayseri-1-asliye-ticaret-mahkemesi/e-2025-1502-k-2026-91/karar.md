@@ -1,0 +1,53 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+BAŞKAN : ...
+ÜYE :...
+ÜYE : ...
+KATİP :...
+
+DAVACI :...
+DAVALI : ...
+
+DAVA : İflas (Adi Takipten Doğan İtirazın Kaldırılması Ve İflas (İİK 156))
+DAVA TARİHİ : ...
+KARAR TARİHİ :...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : ...
+
+Mahkememizde görülmekte olan İflas (Adi Takipten Doğan İtirazın Kaldırılması Ve İflas (İİK 156)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; daha önce huzurdaki davanın Kayseri 1. Asliye Ticaret Mahkemesi'nin ... Esas ... Karar sayılı dosyası ile açıldığını ve mahkemece Kayseri İcra Müdürlüğü olmadığı gerekçesiyle davanın usulden reddine karar verildiğini, Kayseri Genel İcra Dairesi ...cra Dosyası üzerinden yapılmış borçlu vekili aracılığıyla yeniden itirazda bulunduklarını, mülkiyeti ... Sanayi Ve Ticaret Limited Şirketi (VKN: ...) şirkete ait olan Kayseri Melikgazi ...parsel sayılı adresinde mukim taşınmazın dış cephe imalat yapım işlerinden kaynaklı olarak davalı iflası istenen ... 1000.000,00-TL yine iflası istenen ...150.000,00-TL toplamda banka kanalıyla 1.150.000,00-TL'nin tarafımızca ödendiğini yine bu ödemeye binaen müflis tarafından 13.03.2023 tarihli 520.006,65-TL bedelli faturanın keşide edildiğini, karşı tarafın Kayseri 2 Asliye Ticaret Mahkemesi ...9 ikrar ettiği üzere sunulan faturadan anlaşılacağı üzere 629.993,40-TL fazla ödeme yapıldığını, ödemeyi yapan kurumun tüm hak ve alacaklarını huzurdaki davacıya devir ve temlik ettiğini, davacıya devir temlik ile birlikte davacının hak sahibi olduğu, müflis davalıların bu fazla ödemeye ilişkin geri herhangi bir ödeme yapmadıkları gibi Medeni Kanun Madde 2'de belirtilen "Herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır acıkça bu ilkeye aykırı davrandıkları müflis davalılar, bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz" ilkesi gereği dürüst olmadıklarını Kayseri 2.Asliye Ticaret Mahkemesi ...esas sayılı dava dosyasında açıkça görüldüğünün sabit olduğunu, alacak konusu belge ve dekontların dava dilekçesi ekinde sunulduğunu, borçlu davalılar adına ... ... ...'ın 26.08.2025 tarihinde Kayseri Genel İcra Dairesi ...Esas nolu dosyası ile iflas takibi yaptıklarını, borçluların vekili aracılığıyla, dosyaya koyduğu 28.08.2025 tarihli dilekçe ile borcunun olmadığını bildirdiğini, borçluların bu itirazlarının yersiz olduğunu, borçlunun dosyaya yapmış olduğu itirazın kaldırılmasına, borçlunun iflasına karar verilmesini, Kayseri Genel İcra Dairesi...Esas nolu dosyasından alacaklı oldukları 629.993,40-TL ve ferilerinin nakit belgeli ve ikrarlı olması nedeniyle miktarda davalı borçluya ait taşınmaz ve bankalara üzerine duruşma yapılmaksızın ihtiyati tedbir/haciz İİK159/muhafaza tedbirleri kararın verilmesini yargılama giderlerinin davalıya yükletilmesine karşı taraf vekalet ücretinin avukat olarak adımıza hükmedilmesine karar verilmesini talep etmiştir.
+DELİLLER, YARGILAMA VE GEREKÇE:
+Dava, İİK 156.maddesi gereğince adi takipten dolayı iflas kararı verilmesi istemine ilişkindir.
+2025/769 esas sayılı asıl dava dosyasında dava dilekçesinin incelenmesinde, davacının ... olduğu, davalılar ... ... ... aleyhine iflas talepli dava açıldığı, mahkememizce yapılan inceleme sonucunda ... aleyhine açılan davanın ... esas sayılı dava dosyasından tefrikine karar verilerek işbu esas sırasına kaydı yapılmıştır.
+Mahkememizce verilen karar davacı tarafın istinaf kanun yoluna başvurması üzerine, Kayseri Bölge Adliye Mahkemesi 6.Hukuk Dairesi'ne gönderilmiş, 11/12/2025 tarih ...esas ... karar sayılı ilam ile "..Davacının istinaf başvurusunun KABULÜ ile, Kayseri 1.Asliye Ticaret Mahkemesi' nin 08/09/2025 tarih ve...Esas ve ...Karar sayılı kararının HMK' nın 353/1-a,6 maddesi uyarınca KALDIRILMASINA, HMK'nın 353/1.a.6 maddesi gereğince Mahkemece, uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış ve değerlendirilmemiş olması nedeniyle yukarıda belirtilen eksiklikler giderildikten sonra sonucuna göre bir karar verilmek üzere davanın yeniden görülmesi için dosyanın kararı veren mahkemeye geri GÖNDERİLMESİNE,.." karar verilerek dosya mahkememize iade edilmiştir.
+Kaldırılan mahkememiz kararı nedeniyle dosya mahkememizin işbu esas sırasına kaydedilmiştir.
+Davacı asil 16/01/2026 tarihli dilekçesi ile; "...Üçüncü kişiler adına düzenlenmiş, taraflar arasındaki asli ilişkiyle doğrudan bağ kurmayan, İçeriği, tarihi ve tarafları itibarıyla dosya içi diğer belgelerle çelişen protokoller bulunduğu, Bu protokollerin ispat faaliyeti kapsamında delil yaratma amacına hizmet ettiği izlenimi verdiği, Söz konusu belgelerin tek elden hazırlanıp sunulduğu, sürecin vekili tarafından koordine edildiği yönünde kuvvetli emareler bulunduğu görülmüştür. Bu görünüm karşısında, uyuşmazlığın daha fazla derinleştirilmemesi ve yargısal kaynakların israf edilmemesi amacıyla ilk adım tarafımdan atılarak feragat yoluna gidilmiştir..." şeklinde beyanda bulunmuştur.
+HMK’nun 311. maddesi gereğince davadan feragat kesin hüküm gibi hukuki sonuç doğurur.
+HMK'nın 307-312. maddelerinde düzenlenen, davacının feragati nedeni ile davanın reddine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Kesin hüküm gibi hukuki sonuç doğuran, HMK'nun 307-312. maddelerinde düzenlenen DAVACININ FERAGAT NEDENİ İLE DAVANIN REDDİNE,
+2-492 sayılı Harçlar Kanunu'nun alınması gerekli 732,00-TL başvuru harcı ve 732,00 TL peşin harcının davacıdan tahsili ile Hazine'ye gelir kaydına,
+3-Davacı tarafından yapılan tüm yargılama giderlerinin davacı üzerinde bırakılmasına,
+4-Davalı tarafından yapılan yargılama gideri olmadığından bu konuda karar verilmesine yer olmadığına,
+5-6100 sayılı HMK'nun 120 ve 333. maddeleri gereğince davacı tarafça yatırılan gider avansının kalan kısmının kararın kesinleşmesi halinde davacı tarafça numarası bildirilen veya bildirilecek hesaba, hesap numarası bildirilmediği takdirde adreslerine ödemeli olarak re'sen gönderilmesine, davalı tarafça yatıralan gider veya delil avansı bulunmadığından bu konuda karar verilmesine yer olmadığına,
+6-Davadan feragati nedeniyle davacı lehine vekalet ücreti takdirine yer olmadığına,
+7-Davalı tarafın vekili olmadığından bu konuda bir karar verilmesine yer olmadığına,
+8-Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra istinaf incelemesine gönderilmesine veya mahkememiz arşivine kaldırılmasına,
+Dair, tarafların yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren 2 haftalık süre içerisinde Kayseri Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi.21/01/2026
+
+Başkan ...
+E-imzalıdır
+Üye ...
+E-imzalıdır
+Üye ...
+E-imzalıdır
+Katip ...
+E-imzalıdır
