@@ -1,0 +1,44 @@
+T.C. BAKIRKÖY 8. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/356 Esas
+KARAR NO : 2026/41
+
+İŞ : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+TALEP TARİHİ : 28/04/2025
+KARAR TARİHİ : 21/01/2026
+GER. KARAR TARİH : 03/02/2026
+
+İlgili tarafından mahkememizde açılan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) çekişmesiz yargı işinin yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+İlgili vekili talep dilekçesinde; Müvekkili Davacı .... Pazarlama Gıda Kimya Kozmetik Temizlik Sanayi Ve Ticaret Limited Şirketi'nin ".... Bankası A.Ş... Şubesi'ne ait, keşidecisi ... GIDA LİMİTED ŞİRKETİ (VKN ...), Keşide Yeri Batman, Keşide tarihi 19.05.2025 olan, .... seri numaralı, 562.950,00 TL bedelli çek,"- ".... Bankası A.Ş. .... Şubesi'ne ait Keşidecisi ... İnşaat Gıda Sanayi ve Ticaret Limited Şirketi (VKN..., Keşide yeri Şanlıurfa, Keşide Tarihi 31.05.2025 olan ... seri numaralı, 246.960,00 TL bedelli çek" - ".... Bankası A.Ş. .... Şubesine ait Keşidecisi ... GIDA VE DIŞ TİCARET LİMİTED ŞİRKETİ (VKN ....) lehtar /cirantası ... (TC....) Keşide yeri Cizre Keşide Tarihi 07.06.2025 olan .... seri nolu 258.000,00 TL bedelli çek"- ".... Bankası A.Ş. .... Şubesine ait Keşidecisi .... (VKN....) cirantası ... (TC....) Keşide Yeri Uludere, Keşide tarihi 14.06.2025 olan .... seri nolu 162.500,00 TL bedelli çek," - ".... Bankası A.Ş. ... Şubesine ait Keşidecisi ... REKLAM SANAYİ VE TİCARET LİMİTED ŞİRKETİ (VKN ...) Keşide Yeri Tekirdağ, Keşide tarihi 17.05.2025 olan ... seri nolu 636.588,03 TL bedelli çek," - "... Bankası A.Ş. .... Şubesine ait Keşidecisi .... REKLAM SANAYİ VE TİCARET LİMİTED ŞİRKETİ (VKN ...., keşidecisi ... Gıda İnşaat Temizlik Ve Kozmetik San. Ve Tic. Ltd. Şti. (VKN ....), Keşide Yeri İstanbul, Keşide tarihi 04.06.2025 olan, ... seri numaralı, 120.200,00 TL bedelli çek," lehtarı ve yetkili hamili konumunda iken iş yerinde meydana gelen hırsızlık olayı neticesinde çalındığını, çeklerin müvekkilinin elinden iradesi dışında çıktığından ve çekin ileri tarihli olması nedeniyle, çekin üçüncü kişilerce bulunması halinde davacı açısından telafisi güç ve imkansız zararlar oluşacağından söz konusu çekin muhatap bankaya ibrazı halinde ödenmemesine ilişkin ihtiyati tedbir kararı verilerek muhatap bankaya müzekkere yazılmasına ve çeklerin 6102 sayılı Türk Ticaret Kanunu madde 757 kapsamında zayi olmaları nedeniyle iptaline karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+İstem; 6102 Sayılı TTK'nın 818/1-s maddesinin atfı ile aynı kanunun 757/1 ve 759/1 maddeleri kapsamında düzenlenen zayi nedeniyle çek iptaline ilişkin çekişmesiz yargı işidir.
+Anılan yasa hükmü gereğince zayi nedeniyle çek iptali davası açma hakkı lehtar veya hamile tanınmış bir haktır. Keşidecinin bu hakkı yoktur. İlanı yaptırılan çekler yönünden davacının lehdar - hamil sıfatında olması (çek görüntüleri ve tahsilat makbuzları dikkate alındığında) nedeniyle aktif husumet ehliyetinin varlığı kabul edilmiştir.
+Çeklerde de kıyasen uygulanması gereken TTK.nın 759. maddesi uyarınca çeki eline geçiren bilinmiyorsa, çekin iptaline karar verilmesi istenebilir. İptal isteminde bulunan kişi, çek elinde iken zıyaa uğradığını inandırıcı bir şekilde gösteren delilleri mahkemeye sağlamak ve çekin suretini ibraz etmek veya çekin esas içeriği hakkında bilgi vermekle yükümlüdür.
+Talebe konu ... Bankası A.Ş.'nin ... seri nolu çek ile ... Bankası A.Ş.'nin .... seri nolu çekler yönünden % 30'u tutarı teminat karşılığında, diğer çekler yönünden % 15'i oranında çekler üzerine ödeme yasağı konulmuştur.
+TTK 760 maddesine uygun olarak aynı yasanın 762 maddesi hükmünde öngörülen Türkiye Ticaret Sicil Gazetesi'nde zayii olduğu iddia edilen çeklerle ilgili 3 defa ilan yapılmış, TTK 761 maddesi uyarınca Bahse konu ... seri nolu 162.500,00 TL bedelli çek yönünden hamiline olması sebebiyle 6 aylık ve diğer çekler yönünden 3 aylık yasal süre içinde yapılan ilanlara rağmen ... Bankası A.Ş. ... Şubesi'ne ait Keşide Tarihi 31.05.2025 olan ... seri numaralı, 246.960,00 TL bedelli çek ile ... Bankası .... Şubesi'ne ait, Keşide tarihi 04.06.2025 olan, ... seri numaralı, 120.200,00 TL bedelli çekleri bulan veya meşru hamili olduğunu iddia eden olmamış, işbu çeklerin başkasının elinde haklı olarak bulunduğuna dair hiçbir beyan veya delil dosyaya sunulmamış, çeklerin ödeme için bankaya ibraz edilmediği görülmüştür.
+Talebe konu ... Bankası A.Ş. ... Şubesi'ne ait, Keşide tarihi 19.05.2025 olan, .... seri numaralı, 562.950,00 TL bedelli çek yönünden çek istirdatı davası açması için ilgili tarafa 2 haftalık kesin süre verilmiş olup Bakırköy ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası ile çek istirdatı davası açılmıştır.
+Talebe konu ... Bankası A.Ş. ... Şubesine ait, Keşide Tarihi 07.06.2025 olan .... seri nolu 258.000,00 TL bedelli çek yönünden çek istirdatı davası açması için ilgili tarafa 2 haftalık kesin süre verilmiş olup Cizre .... Asliye Hukuk Mahkemesi'nin ... Esas sayılı dosyası ile çek istirdatı davası açılmıştır.
+Talebe konu ... Bankası A.Ş. ...Şubesine ait, Keşide tarihi 14.06.2025 olan ... seri nolu 162.500,00 TL bedelli çek yönünden çek istirdatı davası açması için ilgili tarafa 2 haftalık kesin süre verilmiş olup İstanbul ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası ile çek istirdatı davası açılmıştır.
+Talebe konu ... Bankası A.Ş. .... Şubesine ait, Keşide tarihi 17.05.2025 olan ... seri nolu 636.588,03 TL bedelli çek yönünden çek istirdatı davası açması için ilgili tarafa 2 haftalık kesin süre verilmiş olup İstanbul Anadolu ... Asliye Ticaret Mahkemesi'nin .... Esas sayılı dosyası ile çek istirdatı davası açılmıştır.
+Talebe konu .... Bankası A.Ş. ... Şubesine ait, Keşide tarihi 21.06.2025 olan ... seri nolu 660.000,00 TL bedelli çek yönünden çek istirdatı davası açması için ilgili tarafa 2 haftalık kesin süre verilmiş olup Bakırköy ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası ile çek istirdatı davası açılmıştır.
+Tüm dosya içeriğine göre; ilgilinin adresi itibariyle mahkememizin yetkisinde bulunan ve ilanları yaptırılan talep konusu "... Bankası A.Ş. ... Şubesi'ne ait Keşide Tarihi 31.05.2025 olan ... seri numaralı, 246.960,00 TL bedelli çek" ile "... Bankası .... Şubesi'ne ait, Keşide tarihi 04.06.2025 olan, .... seri numaralı, 120.200,00 TL bedelli çek" çeklerin, belirlenip ilan olunan süresi içinde muhatap banka şubesine veya mahkememize sunulmaması nedeniyle iptaline karar verilmesi gerektiği; talebe konu diğer çeklerin bulunduğu ve haklarında istirdat davaları açılmış olduğundan, çekler yönünden açılan talebin konusuz kaldığı anlaşılmış ve aşağıdaki şekilde karar verilmesine yer olmadığına dair karar verilmiş ve hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-İlgilinin ... Bankası'na ait ... Seri numaralı ve .... Bankası'na ait ... Seri numaralı çekler yönünden talebinin KABULÜ İLE;
+-... Bankası A.Ş. ... Şubesi'ne ait Keşidecisi ... İnşaat Gıda Sanayi ve Ticaret Limited Şirketi (VKN:...), Keşide yeri Şanlıurfa, Keşide Tarihi 31.05.2025 olan ... seri numaralı, 246.960,00 TL bedelli çek,
+-... Bankası .... Şubesi'ne ait, keşidecisi ... Gıda İnşaat Temizlik Ve Kozmetik San. Ve Tic. Ltd. Şti. (VKN ...), Keşide Yeri İstanbul, Keşide tarihi 04.06.2025 olan, ... seri numaralı, 120.200,00 TL bedelli ÇEKLERİN ZAYİ NEDENİYLE İPTALİNE,
+2-İlgilinin "... Bankası'na ait ... Seri Numaralı", " ... Bankası'na ait .... Seri numaralı", ".... Bankası'na ait .... Seri numaralı", ".... Bankası'na ait ... Seri numaralı" ve "... Bankası'na ait ... Seri numaralı çekler yönünden taleplerinin konusuz kalması sebebiyle KARAR VERİLMESİNE YER OLMADIĞINA,
+3-1 nolu maddede geçen çekler yönünden ödeme yasaklarının karar kesinleşinceye kadar DEVAMINA,
+4-2 nolu maddede geçen çekler yönünden mahkememizce koyulan ödeme yasaklarına ilişkin tedbir ve bu tedbirlere ilişkin teminat hakkında, çek istirdat davaları açılan mahkemelerce değerlendirme YAPILMASINA,
+5-Harçlar tarifesi uyarınca alınması gereken 732,00-TL harçtan davacı tarafça peşin yatırılan 615,40-TL peşin harcın mahsubu ile bakiye 116,60-TL harcın davacıdan tahsili ile hazineye irat KAYDINA,
+6-İlgili tarafından yapılan yargılama giderlerinin kendisi üzerinde BIRAKILMASINA,
+-İlgili tarafça yatırılan gider avansından arta kalan miktarın karar kesinleştiğinde ilgili tarafa İADESİNE, (Gerekçeli kararın tebliğe çıkarılma masraflarının kalan gider avansından karşılanmasına)
+7-HMK'nın uygulanmasına dair yönetmeliğin 58/1 maddesi gereğince ilgilinin talebi halinde gerekçeli kararın taraflara TEBLİĞİNE,
+Dair; 6100 sayılı HMK.'nun 341. ve devamı maddeleri gereğince gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere tarafların yokluğunda dosya üzerinden oy birliği ile karar verildi.21/01/2026
+Başkan ...
+¸e-imza
+Üye ...
+¸e-imza
+Üye ....
+¸e-imza
+Katip ....
+¸e-imza
