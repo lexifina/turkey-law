@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/7701 E. , 2026/372 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Manavgat İcra Hukuk Mahkemesi'nin 09/03/2023 tarih ve 2022/23 E. 2023/125 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu, Antalya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 17/06/2025 tarih ve 2023/1581 E. 2025/1099 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı vekilin 15/12/2025 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında İlk Derece Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 22.01.2026 gününde oybirliğiyle karar verildi.
