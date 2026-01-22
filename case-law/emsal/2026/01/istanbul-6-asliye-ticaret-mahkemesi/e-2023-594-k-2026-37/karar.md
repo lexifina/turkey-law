@@ -1,0 +1,45 @@
+T.C.
+İSTANBUL
+6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2023/594 Esas
+KARAR NO : 2026/37
+
+DAVA : Ticari Bankacılık İşlemlerinden Kaynaklanan Davalar (İstirdat)
+DAVA TARİHİ : 21/03/2023
+KARAR TARİHİ : 22/01/2026
+
+Balıkesir Asliye Ticaret Mahkemesi'nin 14/07/2023 tarih,... Esas ve ... sayılı yetkisizlik kararı ile Mahkememizde görülmekte olan Ticari Bankacılık İşlemlerinden Kaynaklanan Davalar (İstirdat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ -İSTEM /
+Davacı vekili dava dilekçesinde özetle; müvekkili banka müşterileri tarafından tahsil olunmak üzere müvekkili bankaya teslim edilmiş bir kısım çek ve senedin ... kargo firması tarafından taşıma işi esnasında kaybedildiğini, dava konusu keşidecisi ...Tic. A.Ş., lehdarı ... Ltd. Şti., 28/09/2022 düzenleme tarihli, 31/01/2023 vade tarihli, keşide yeri ... olan ve 6.300,00-TL bedelli ile keşidecisi ...Tic. A.Ş., lehdarı .... Şti., 28/09/2022 düzenleme tarihli, 28/02/2023 vade tarihli, keşide yeri ... olan ve 6.300,00-TL bedelli senetlerin iptali için ... Asliye Ticaret Mahkemesine senet iptali davası açıldığını ancak dava konusu senetlerin tahsili için icra takibine başlatıldığını, davalı bu senetlerin yetkili hamili olmayıp bu kambiyo senetlerini ne suretle ele geçirdiğini bilinmemekte olduğunu, bu senetlerin bankaya teslim edildiği tarihte yetkili hamilinin davalı olmadığını, müvekkili banka olduğunu, senetlerin ... kargo tarafından kaybedilmesinden sonra kötüniyetli kişilerce ciro edildiğini, haksız bir şekilde başlatılmış olan icra takibine istinaden senetler tahtında herhangi bir borcu söz konusu olmayan müvekkili banka müşterilerinin haciz tehdidi altında borcu ödeme yükümlülüğü doğmayacağı gibi dava sonuçlanıncaya kadar mezkur senetlerin yetkili hamili olmayan bir kimseye (davalıya) haciz tehdidi altında ödeme yapılması ve bu kimsenin sebepsiz zenginleşmesi riskinin önüne geçilmesi amacıyla ... 17.İcra Dairesi'nin ... Esas sayılı dosyalarına, uygun görülecek bir miktarla karar verilinceye kadar dosya alacaklarına ödenmemesi, icra takibinin durdurulması ve varsa hacizlerin kaldırılması için ihtiyati tedbir talebinin kabulüne, davanın kabulü ile takibe konu edilen kambiyo senetlerinin iadesine ve istirdadına, yargılama gideri ile vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini vekaleten talep ve dava etmiştir.
+SAVUNMA /
+Davalı vekili cevap dilekçesinde özetle; çek istirdat davalarında yetkili mahkemelerin genel yetki kuralı uyarınca davalının dava açıldığı tarihteki yerleşim yeri mahkemeleri olduğunu, müvekkilinin yerleşim yeri...olduğundan yetkili mahkemelerin de İstanbul Asliye Ticaret Mahkemeleri olduğunu, bu nedenle mahkemenin yetkisine itiraz ettiklerini ve yetkisizlik kararı verilmesini talep ettiklerini, dava konusu bononun müvekkiline ciro yoluyla geçtiğinden müvekkilinin söz konusu olaydan bir bilgisi bulunmadığını, bu nedenle iyi niyetli olduğunu, müvekkiliyle ilgili paylaşılan haberlerin gerçekleri yansıtmadığını, bu yalan haberler dışında herhangi bir delil sunulmadığını beyanla öncelikle yetkisizlik kararı verilmesini, akabinde davanın reddine, davacının %20'den az olmamak üzere tazminata mahkum edilmesine, vekalet ücreti ile yargılama giderlerinin davacıya yükletilmesine karar verilmesini vekaleten talep ettiği anlaşılmıştır.
+KANITLAR /
+Taraflarca gösterilen deliller toplanmış, davacı bankanın ve dava dışı ... Şirketi'nin İTO kayıtları çıkartılarak dosyamız arasına alınmış, davalının nüfus kayıt örneği UYAP üzerinden çıkarılmış, davalı hakkında esnaf-tacir araştırması yapılmış, ... Asliye Ticaret Mahkemesinin ... Esas, ... Esas,... Esas ve ... Esas, ...17.İcra Müdürlüğünün... Esas, ... Cumhuriyet Başsavcılığının... soruşturma, ... Cumhuriyet Başsavcılığının ...soruşturma, ... Cumhuriyet Başsavcılığının.... soruşturma, ... Cumhuriyet Başsavcılığının ... soruşturma, ... Cumhuriyet Başsavcılığının ...soruşturma, ... 14.Asliye Ceza Mahkemesi'nin...Esas ve ... 36.Asliye Ceza Mahkemesi'nin ... Esas dosyaları UYAP üzerinden dosyamız arasına alınmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE/
+Dava, istirdat davasıdır.
+Taraflar arasındaki uyuşmazlık konularının; kayıp-çalıntı iddiasına dayalı dava ve takip konusu kambiyo senetlerinin istirdatı istemine ilişkin olduğu tespit edilmiştir.
+Medeni Yasa'nın 6. maddesine göre "Kanunda aksine bir hüküm bulunmadıkça taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür." Medeni Yasa'nın bu hükmü 6100 sayılı Hukuk Yargılama Yasası'nın 190. maddesi 1. fıkrasında bir başka biçimde yinelenmiş olup; " İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir" denilmiştir. Bu bağlamda kural olarak davanın taraflarından her biri iddiasını dayandırdığı olguların varlığını ispatla yükümlüdür.
+6102 sayılı TTK’nın 792. maddesine göre: "Çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790'ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür.'' Anılan kanunun 790. Maddesi gereğince cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır düzenlemesi bulunmaktadır.
+4721 sayılı Türk Medeni Kanunu'nun 2.maddesi: ''Herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır.
+Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz.'' şeklindedir.
+İddia, savunma, yukarıdaki yasal düzenlemeler, dosya içeriği deliller ve tüm dosya kapsamına göre; davacının istirdadını talep ettiği senetlerin sonuç olarak ...Ltd. Şti. Tarafından ...'e ciro edildiği, ...tarafından da ...'e ciro edildiği ve ...tarafından ibraz edildiği anlaşılmaktadır. Dosyaya sunulan ... T.A.Ş. Tarafından tutulan tutanaklar, Teftiş Kurulu Başkanlığı Raporu, dosyaya celbedilen ceza dosyaları ve davalı aleyhine açılan diğer istirdat davaları nazara alındığında davaya konu senetlerin iktisabında davalının kötü niyetli olduğu ispat edilmiştir. UYAP ekranından ve Bölge Adliye Mahkemeleri kararlarından yapılan incelemeler sırasında, ciro zincirinde bulunan bazı şirketlerin pek çok dosyada davalı sıfatını haiz olduğu ve istirdat davalarının davalısı oldukları tesbit edildiğinden, davalı da sorgulandığında pek çok soruşturma ve benzer dava dosyalarının bulunduğu tesbit edilmiştir. (İstanbul Bölge Adliye Mahkemesi 12.Hukuk Dairesinin ... Esas, ...Karar sayılı,... Esas,... Karar sayılı ilamları) Bu durumda kaybolan senetlerin/çekin başka dosyalarda yer alan aynı veyahut benzer ciro zinciriyle davalıya geçmesi ve benzer olaylar nedeniyle pek çok soruşturmaya muhatap olmak tesadüf ile izah edilemeyeceğinden Mahkememizce davanın kabulüne, davaya konu ve .... 17.İcra Dairesinin ... Esas sayılı takibine dayanak; keşidecisi .... A.Ş., lehdarı ...Şti., 28/09/2022 düzenleme tarihli, 31/01/2023 vade tarihli, keşide yeri ... olan ve 6.300,00-TL bedelli, keşidecisi ... Tic. A.Ş., lehdarı ... Ltd. Şti., 28/09/2022 düzenleme tarihli, 28/02/2023 vade tarihli, keşide yeri ... olan ve 6.300,00-TL bedelli senetlerin davalıdan istirdadı ile davacıya verilmesine karar verilmiştir.
+Tüm bu nedenlerle Mahkememizce aşağıda yazılı bulunan hüküm tesis olunmuştur.
+Yukarıda açıklanan nedenlerle;
+H Ü K Ü M /
+1-Davanın KABULÜNE, davaya konu ve ... 17.İcra Dairesinin ... Esas sayılı takibine dayanak;
+-Keşidecisi ... A.Ş., lehdarı ... Ltd. Şti., 28/09/2022 düzenleme tarihli, 31/01/2023 vade tarihli, keşide yeri ... olan ve 6.300,00-TL bedelli,
+-Keşidecisi ... Tic. A.Ş., lehdarı ...Ltd. Şti., 28/09/2022 düzenleme tarihli, 28/02/2023 vade tarihli, keşide yeri ... olan ve 6.300,00-TL bedelli,
+Senetlerin davalıdan istirdadı ile davacıya verilmesine,
+2-Karar tarihinde yürürlükte bulunan Harçlar Tarifesi gereğince hesap olunan 860,70-TL nispi karar ve ilam harcının davalıdan tahsiline, peşin alınan 215,18-TL harcın mahsubuna, eksik kalan 645,52-TL karar ve ilam harcının davalıdan tahsili ile hazineye irat kaydına,
+3-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesap olunan 12.600,00-TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yapılan 179,90-TL başvuru harcı, 215,18-TL peşin harç ve 152,50-TL posta gideri olmak üzere toplam 547,58-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-Davalı tarafından yapılan yargılama gideri ve yatırılan delil avansı bulunmadığından bu konuda hüküm kurulmasına yer olmadığına,
+6-HMK 333.maddesi gereğince davacı tarafça yatırılan delil avansından geriye kalan kısmının hüküm kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğinden itibaren iki haftalık yasal süresi içerisinde İstanbul Bölge Adliye Mahkemeleri nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı. 22/01/2026
+
+Katip
+¸
+
+Hakim
+¸
