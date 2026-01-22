@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2023/20476 E. , 2026/1146 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ceza Dairesi
+EK KARAR TARİHİ : 09.01.2023
+SAYISI : 2022/353 E., 2022/280 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+SUÇLARIN TARİHİ : 04.10.2017
+HÜKÜMLER : Düzeltilerek istinaf başvurusunun esastan reddine
+TEBLİĞNAME GÖRÜŞÜ : Ret, onama
+
+I. Sanık hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan hükme yönelik temyiz istemlerinin incelenmesinde
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin 28.02.2022 tarihli kararının, sanık ve müdafinin yokluğunda verildiği, kararın sanık müdafiine tebliğ edildiği, ancak müdafii tarafından temyiz edilmediği, sanığın kararı öğrenmesi üzerine verdiği 12.12.2022 tarihli olan temyiz talebi hakkında, Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin 09.01.2023 tarihli ek kararı ile temyiz süresi geçtikten sonra karar temyiz edildiğinden sanığın temyiz isteminin reddine karar verildiği, akabinde sanığın bu ek kararı süresinde temyiz ettiği anlaşılmakla, Yargıtay Ceza Genel Kurulunun 24.02.2022 tarihli ve 2019/16-573 Esas, 2022/119 Karar sayılı kararında belirtildiği üzere, müdafii bulunsa bile sanığın da temyiz hakkı bulunduğundan ve kararın daha önce ayrıca sanığa tebliğ edilmediği belirlenmekle, sanığın öğrenme üzerine 12.12.2022 tarihli temyiz isteminin süresinde olduğunun kabulüyle Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin 09.01.2023 tarihli olan ek kararının hukuki değerden yoksun olması sebebiyle anılan ek karar kaldırılarak yapılan incelemede;
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenlerin hükmü temyize hak ve yetkilerinin bulunduğu, 291/1. maddesi gereği temyiz istemlerinin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçelerinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin; zararın bir kısmını ödediğine, infazının durdurulması hâlinde kalan kısmını da ödeyeceğine, ilişkin olduğu belirlenerek yapılan incelemede;
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanığın yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN Tebliğname'ye uygun olarak ONANMASINA, dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Gaziantep 16. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2026 tarihinde oy birliğiyle karar verildi.
