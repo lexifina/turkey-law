@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2023/9489 E. , 2026/887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2019/1285 Esas, 2019/1947 Karar
+SUÇLAR : Zincirleme basit zimmet (sanıklar ... ve ... hakkında), zincirleme basit zimmet suçuna yardım etme (sanık ... hakkında)
+HÜKÜM : İlk Derece Mahkemesince sanıkların üzerlerine atılı suçlardan kurulan beraat hükümlerine yönelik istinaf başvurularının esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+Sanıklardan ...'ün hükümden sonra 15.04.2020 tarihinde vefat ettiği Ulusal Yargı Ağı Bilişim Sisteminden temin edilen nüfus kaydından anlaşılmakla, Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 sayılı Kararı da gözetilerek, bu hususta bir karar verilmesi lüzumu ile diğer sanıklara isnat edilen basit zimmet suçu ve basit zimmet suçuna yardım etmenin suç tarihinde yürürlükte bulunan ve zamanaşımı yönünden lehe hükümler içeren 765 sayılı Türk Ceza Kanunu'nun 202/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanun’un 102/3 ve 104/2. maddelerinde belirtilen 10 yıllık asli ve 15 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, suç tarihi olan 08.04.2004 ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 7/2. maddesi de gözetilmek suretiyle 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 302/2. maddesi gereği BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303/1-a maddesinin verdiği yetkiye dayanılarak 5237 sayılı Kanun'un 64/1 ve 5271 sayılı Kanun'un 223/8. maddeleri gereğince sanık ... hakkındaki kamu davasının ölüm, diğer sanıklar hakkındaki kamu davalarının ise zamanaşımı nedeniyle Tebliğname'ye aykırı olarak, oy birliğiyle ayrı ayrı DÜŞMESİNE,
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Antalya 4. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Antalya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+22.01.2026 tarihinde karar verildi.
