@@ -1,0 +1,23 @@
+2. Ceza Dairesi 2024/14263 E. , 2026/1160 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ceza Dairesi
+EK KARAR : 08.04.2021
+SAYISI : 2020/833 E., 2021/276 K.
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlâli
+HÜKÜMLER : İstinaf başvurusunun esastan reddine, temyiz isteminin reddine
+TEBLİĞNAME GÖRÜŞÜ :Ek kararın onanması, ret, bozma
+
+I. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+Adana Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 16.02.2021 tarihli ve 2020/833 Esas, 2021/276 Karar sayılı kararının, sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde;
+
+5271 sayılı CMK'nın 294. maddesinde düzenlenen, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' şeklindeki düzenleme de gözetilerek sanık ...'nun temyiz talebinde herhangi bir sebep göstermediğinin anlaşılması karşısında; sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca Tebliğname'ye uygun olarak REDDİNE,
+II. Sanık ... hakkında iş yeri dokunulmazlığının ihlâli suçundan kurulan hükme ilişkin temyiz isteminin reddine dair 08.04.2021 tarihli ek karara yönelik temyiz isteminin incelenmesinde
+Adana Bölge Adliye Mahkemesi 6. Ceza Dairesinin, 08.04.2021 tarihli ve 2020/833 Esas, 2021/276 Karar sayılı ek kararının 5271 sayılı Kanun'un 296/2. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin ek kararı temyize hak ve yetkisinin bulunduğu, 296/2. maddesi uyarınca temyiz isteminin süresinde olduğu, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları"nın temyizi mümkün olmaması karşısında; temyiz isteminin reddine dair, 08.04.2021 tarihli ve 2020/833 Esas, 2021/276 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın Tebliğname'ye uygun olarak ONANMASINA,
+III. Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu'nun 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmiştir.
+5271 sayılı Kanun'un 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, mahkûmiyete yeterli delil bulunmadığına, eksik inceleme ile hüküm kurulduğuna,, ilişkin olduğu belirlenerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 142. maddesinde 6545 sayılı Kanun’un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığa yüklenen TCK’nın 142/2-h, 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırının 5 yıldan fazla olması ve Yargıtay Ceza Genel Kurulunun 14.10.2021 tarihli ve 2021/35 Esas, 2021/473 Karar sayılı kararı dikkate alınarak, 5271 sayılı Kanun'un 150/3. maddesi uyarınca sanığa zorunlu müdafii atanması ve müdafi huzurunda savunmasının alınması gerektiği gözetilmeden, yargılamaya devam edilerek aynı Kanun’un 188/1 ve 289/1-(h) maddelerine aykırı davranılması suretiyle savunma hakkının kısıtlanması,
+
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle Tebliğname'ye uygun olarak BOZULMASINA, dava dosyasının aynı Kanun'un 304/2-a maddesi uyarınca Dörtyol 1. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Adana Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2026 tarihinde oy birliğiyle karar verildi.
