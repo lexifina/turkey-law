@@ -1,0 +1,42 @@
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ BAŞKANLIĞI
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2026/
+KARAR NO : 2026/
+
+BAŞKAN :
+ÜYE :
+ÜYE :
+KATİP :
+
+TALEP EDEN :
+BORÇLU VE MÜFLİS :
+
+DAVA : İflas (İflasın Kapanması (İİK 254)
+DAVA TARİHİ : 15/01/2026
+KARAR TARİHİ : 23/01/2026
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 29/01/2026
+
+Mahkememizde görülmekte olan İflas (İflasın Kapanması (İİK 254) davasında;
+GEREĞİ DÜŞÜNÜLDÜ:
+Talep eden ... İcra/İflas Dairesinin 14/01/2026 tarih ve 2018/ İflas sayılı talep dilekçesinde özetle;
+... 2. Asliye Hukuk Mahkemesi'nin 18/09/2018 tarih ve 2015/ Esas 2018/ sayılı kararları ile ... Ticaret Sicil Memurluğunun ... sicil numarasında kayıtlı, ... mersis nolu ... ... Mukavva Kutu Ambalaj Sanayi ve Ticaret Limited Şirketi'nin iflasına, iflasın 18/09/2018 tarih ve saat ... açılmasına karar verildiğini, iflas tasfiyesi işlemlerinin dosyalarından yürütülmeye başlanıldığını, bu defa tasfiye işlemlerinde sona gelindiğini ancak ... 'nun 07.07.2021 tarih ve ... sayılı kararı ile "... Asliye Tic. Mah. Yargı çevresinin ... ilinin Mülki Sınırları " olarak belirlenmesi nedeniyle yerel ve ulusal gazetelerde iflasın açıldığının ilan edildiğini, gerekli sorgulamaların ve tespitler yapıldığını, müflise ait gayrimenkule rastlanmadığı müflise ait araç sorgulamalarında ise 5 adet aracının olduğu tespit edildiğini, kayıtların iflas ve yakalama şerhlerin işlendiği bunlardan ... plakalı aracın rehin dosyasından satışının yapıldığını, ... plakalı aracın iseMüdürlükleri dosyasından 5.000,00TL ye satışının yapıldığını, tescil evrakı düzenlenen tescil işlemleri ihale alıcısı tarafından devam eden aracın halen müflis adına kayıtlı olarak göründüğünü, ... plakalı araçların otopark sorgulaması yapıldığını ve henüz yakalanmadığının anlaşıldığını, yine yapılan sorgulamada müflise ait 2001/ Sayılı "..." marka tespit edildiğini, marka ve paten bilirkişisine kıymet takdirinin yaptırılarak 8.500,00 TL bedelle "..." markasının satışının yapıldığını, Müdürlüklerince iflas kararının bankalara bildirilmekle müflisin ... A.Ş. hesabında 1.115,92 TL ve ... Bankası A.Ş 4.435,78 TL bakiyenin bulunduğu ilgili bakiyelerin bankalardan istenildiği ve müdürlüğümüz hesabına aktarıldığını, defteri tutulan 4 adet makinanın (Baskı , Dikiş ,Karton Yapıştırma ve Çember makinası ) hurda halinde satışının 97.000,00 TL'ye satışının yapıldığını, SMMM tarafından yapılan defter incelemesi neticesinde raporunda İİK 310-311 Maddesinde sayılan hallerin bulunmadığının raporlandığını, yapılan sorgu ve tespitler neticesinden 11.02.2019 tarihinde tasfiye işlemlerinin adi tasfiye usulü ile gerçekleştirilmesine karar verildiğini, bu doğrultuda 11/03/2019 tarihinde ilk alacaklılar toplantısının yapıldığı ancak İİK 221/2 Maddesi gereği toplantı nisabı oluşmadığını 2. Alacaklılar toplantısına kadar iflas dairesinin masayı idare etmesi hususunda karar alındığını, ... Anonim Şirketi tarafından 1 adet 2025 model ... Makinanın finansal kiralama sözleşmesi fesh edildiği malın kendilerine teslim edilmesini talep ettiğini 04/11/2019 tarihli tensipte ise talepte belirtilen makinanın muhafaza defterinde kayıtlı olmadığını böyle bir makinanın bulunmadığı hususunda tensip kurulduğu yine üçüncü şahıs tarafından 30/09/2021 tarihinde müflisin taraflarına olan borcunun ödemesi nedeniyle alacaklarının kalmadığını bildirmiştir.İflas kararının 26/12/2019 Tarihinde kesinleşmesi ile dosyamızda yukarıda belirtilen satış işlemleri tesis edilmiştir. 2024 yılı dosya tarafıma tevdii edilmekle ... sisteminde yapılan 28/11/2024 tarihli güncel sorgularda müflisin alacaklı olduğu dosyaların sorgulamasında dosya bulunmaz iken ... 12. İcra Dairesinin 20/09/2018 tarihli yazısında müflisin ... önccsi döneme ait 8 adet 2009 yılına ait alacaklı olduğu dosyasının bulunduğunu ancak takipsizlik ile kapalı bulunduğu bildirildiğini, yine bu dönemde henüz yakalaması gerçekleşmeyen araçlar için ... İlçe Emniyet Müdürlüğüne müzekkere yazılarak araçların akıbetinin sorulduğunu, müflise araçların akıbeti ve tarafımıza teslimi hususunda muhtıra gönderildiğini, Muhtıra üzerine müflis yetkilisi vekili tarafından araçların bulunduğu otoparkların beyan edildiğini ancak defter tanzimi için gidildiğinde söz konusu otoparklarda bulunmadıklarının tespit edildiğini, Emniyet Müdürlüğüne yazı yazılması ve ... otopark sorgulamaları da olumsuz sonuçlandığını, müflis tarafından da teslimi yapılmadığını, İflas tasfiyesi işlemleri kapsamında 21.01.2025 tarihinde İ.İ.K. 230. Mad. Uyarınca müflisin beyanları alınmış beyan ve itirazları ve dosya tetkiki gereği alacak kaydı yaptıranlara muhtıralar çıkartılarak sıra cetveli hazırlıkları yapılmış ve 21.07.2025 tarihinde sıra cetveli düzenlenerek gerekli ilanlar yapıldığını, bulunmaya davet edilmiş 18.09.2018 günü iflas ilanı hazırlandığını, 2. Alacaklılar toplantısı günü verilerek ve ulusal yerel ve ticari gazetelerde ilan edildiğini, 28.08.2025 günü yapılan 2. Alacaklılar toplantısında hiç bir katılım olmadığı için gündem maddelerinin görüşülemediğini, bunun üzerine müflise ait bulunamayan araçlar ile ilgili ; marka ve model yılı göz önünde bulundurulduğunda piyasa rayici (2. El internet fiyat arştırması) 300.000,00 TL ile 500.000,00 TL arasında olduğunu, sınırlı miktarda avans bulunduğu söz konusu araçların yakalamasının yapılıp satılamaması iflasın kapatılmasına engel teşkil ettiğinden tasfiye sürecinin uzamasına ve bu nedenle masa borçları ve giderlerinin artmasına sebebiyet verecek ve masaya menfaat sağlamaktan çok ek külfet getirecek olması nedeniyle "söz konusu araçların şimdilik tasfiyeden ari tutularak atiye bırakılmasına, ... plakalı araçların iflas kapandıktan sonra dahi bulunması halinde satışının yapılarak parasının tüm alacaklılara paylaştırılabileceğine" karar verilerek kararın tüm alacaklılara tebliğ edildiğini, itiraz vuku bulmaması nedeniyle şimdilik bu araçlar hakkında işlem yapılmayıp İ.i.K. 255 Mad. Uycrınca işlem tesis edildiğini, ayrıca söz konusu aracın teslim edilmemesi masa mal varlığını eksiltme kapsamında değerlendirilerek İ.İ.K. 310- 311 Mad. Uyarınca C. Savcılığına suç duyurusunda bulunulduğunu, müflisin başkaca mal varlığı tespit edilememiş olup, tasfiye edilecek menkul veya gayrimenkul herhangi bir malı kalmadığını, devam eden herhangi bir davanın da bulunmadığı da tespit edilmekle dosyada mevcut para miktarı tekrar tetkik edildiğini, dosyada mevcut miktarın alacaklıların alacaklarına dağıtımı yapılabilecek bir meblağ olmaması, iflas tasfiyesinin tamamlanmasına ve iflas kapama işlemlerine dahi yetmeyeceği anlaşılmakla 02.01.2026 da pay cetveli yapılmasına yer olmadığına karar verildiğini ve alacağını alamayan bu alacaklılara aciz vesikaları düzenlenmesine karar verilerek düzenlenen aciz vesikaları tüm alacaklılara tebliğ edildiğini ve tebliğlerin kesinleştiğini, İflas dosyasında tasfiyeye dair yapılacak başkaca bir işlem kalmadığından İ.İ.K 254. Mad. Uyarınca borçlu olarak kapatılmasına karar verilmesini talep etmiştir.Dosyanın ve talep evrakının yapılan incelenmesi neticesinde; müflis hakkındaki iflas kararı verildikten sonra iflasın açıldığının ilan edildiği, müflis hakkındaki gerekli tespitlerin yapıldığı, defter tanzim işlemlerinin yapıldığı, basit tasfiye usulüne göre iflas tasfiyesinin yapıldığı, tasfiye edilen aktif varlıkların alacaklılara sıra cetveline uygun dağıtımının yapıldığı, 3 adet araç için yakalama ve iflas şerhine rağmen ulaşılamadığı, şirket yetkilisi hakkında da suç duyurusunda bulunulduğu, aradan geçen zaman ve bundan sonraki süreçte de araçların bulunabilme ihtimali ve iflas tasfiyesinde olan etkisi ile İİK 255. Maddesi de dikkate alındığında ... İcra Dairesinin 14/01/2026 tarih ve 2018/ İflas sayılı yazıları gereğince İİK 254. Mad. gereğince ... ... Mukavva Kutu Ambalaj Sanayi ve Ticaret Limited Şirketi hakkında verilen iflasın kapatılmasına karar verilmesi gerekmiştir.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-... Ticaret Sicil Memurluğunun ... sicil numarasında kayıtlı ... ... Mukavva Kutu Ambalaj Sanayi ve Ticaret Limited Şirketi'nin (Mersis No : ...-Vergi Numarası ...) yönünden İcra İflas Kanunun 254. Maddesi uyarınca iflasının KAPATILMASINA,
+2-Karardan bir örneği iflas dosyasına ve Ticaret Sicil Müdürlüğüne bildirilmesine
+3-İflasın kapandığına ilişkin ilanın iflas müdürlüğü tarafından yerine getirilmesine,
+Dair; tarafların yokluğunda kararın tebliğinden itibaren 2 haftalık yasal süre içerisinde ... Bölge Adliye Mahkemesinde ... olmak üzere oy birliğiyle verilen karar açıkça okunup usulen anlatıldı 23/01/2026
+
+Başkan
+E-imzalı
+Üye
+E-imzalı
+Üye
+E-imzalı
+Katip
+E-imzalı
