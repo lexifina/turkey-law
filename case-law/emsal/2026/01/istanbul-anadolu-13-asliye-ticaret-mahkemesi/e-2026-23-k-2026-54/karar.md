@@ -1,0 +1,15 @@
+T.C. İstanbul Anadolu 13. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2026/23
+KARAR NO: 2026/54
+DAVA: Menfi Tespit (Taşınmaz Kira Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 03/06/2025
+KARAR TARİHİ: 23/01/2026
+
+-------- Karar sayılı görevsizlik kararına bağlı olarak Mahkememizin başlıktaki esasına tevzi edilen ve tarafları yukarıda belirtilen davanın tensip aşamasında söz konusu görevsizlik kararının kesinleştirilmesi işleminde hata olduğu, kararın henüz kesinleşmediği anlaşıldığından ve dosyanın işlemsiz iade edilmesi gerektiğinden bu doğrultuda yapılan inceleme sonunda:
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davacı vekili tarafından tedbir talepli olarak ibraz edilen dava dilekçesinde özetle; müvekkillerinden ---- tarafından düzenlenen ve diğer müvekkillerinin kefil olarak yer aldıkları--- vade tarihli ve ---- bedelli, kira bedelinin teminatı olarak verilen ve fakat yangın olayı sebebiyle bedelsiz kalmış olan işbu teminat senedi nedeniyle müvekkillerinin borçlu olmadıklarının tespiti, iadesi ve bu senedin iptaline, telafisi mümkün olmayan zararların meydana gelmesinin engellenmesi bakımından mahkemece dava konusu -----bedelli teminat senedinden bahisle haksız ve hukuka aykırı şekilde icra haciz işlemlerine başlanılamaması ve icra takibine konu edilmemesi amacıyla İİK madde 72/2 ve HMK madde 389 vd. ilgili hükmü gereği ihtiyati tedbir kararı verilmesine, yargılama giderleri ve vekalet ücretinin karşı taraf üzerinde bırakılmasına, karar verilmesi talep ve dava edilmesi üzerine ------ Esas sayılı dosyası üzerinden verilen görevsizlik kararına bağlı olarak dosya Mahkememizin başlıktaki esasına tevzi edilmiş ise de dosyanın fiziki kapsamına, ----- içeriğine ve söz konusu Mahkemenin kalemiyle gerçekleştirilen iletişime göre davalı şirketin adresinin yukarıda karar başlığında belirtilen yurt dışı adresi olduğu halde dosya kapsamına yansıyan şekilde ilgisiz bir adrese çıkarılan davetiyenin bila tebliğ iadesine bağlı olarak bu kez 35. Maddeye göre yapılan tebligat doğrultusunda kararın şeklen kesinleştirilmiş olduğu, davalı yönünden karar başlığında belirtilen adrese tebligat yapılmak suretiyle usulüne uygun olarak yapılmış bir tebligata bağlı olarak geçerli kesinleşme işleminin söz konusu olmadığı ve söz konusu hatalı kesinleştirmeye bağlı olarak dosyanın zuhulen Mahkememizin bu ------Esasına tevzi edilmiş olduğu belirlendiğinden görevsizlik kararının davalı yönünden söz konusu Mahkemece usulünce tebliği sağlanarak akibetine göre işlem yapılması için dosyanın görevsizlik kararını veren Mahkemeye işlemsiz iade edilmesi gerektiği anlaşıldığından sonuçta görevsizlik kararının kesinleşmeden Mahkememizin esasına yanlışlıkla tevzi edilmiş olması karşısında dosyanın ----Sulh Hukuk Mahkemesine işlemsiz iadesine ve esasın bu şekilde kapatılmasına yönelik olarak aşağıdaki karar verilmiştir.
+
+KARAR:Yukarıda açıklanan nedenlerle;
+Dosyanın---------Sulh Hukuk Mahkemesi'ne işlemsiz olarak iade edilmesine,
+Mahkememiz esasının bu şekilde kapatılmasına,
+İlişkin olmak üzere dosya üzerinden yapılan inceleme sonucunda oy birliğiyle karar verildi.23/01/2026
