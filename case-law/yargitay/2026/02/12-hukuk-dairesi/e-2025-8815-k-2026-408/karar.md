@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/8815 E. , 2026/408 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için tetkik hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dairemizin 05.01.20 26... .01.2026 tarihli eksiklik talep yazılarında, ilgili icra müdürlüğüne müzekkere yazılarak Küçükçekmece İcra Dairesi'nin 2023/35797 Esas sayılı takip dosyasında Örnek 9 takibe dayanak genel kredi sözleşmesi ile temlik sözleşmesinin UYAP'a taranarak UYAP üzerinden gönderilmesi defaten istenmesine karşın sadece ipotek senetleri ile temlik sözleşmesinin gönderildiği görülmekle;
+Daha önceki yazılarımız da dikkate alınarak eksiklik talep yazıları gereğince takibe dayanak evrakların tamamının gönderilmesi, ayrıca kat ihtarnamesi ile 02.02.2015 tanzim ve 3824 yevmiye nolu ipotek senedinde ipoteğe konu ... ili, ... ilçesi, ... Mah., 8649 parselde kain 1. kat 11 nolu ve 1. kat 15 nolu bağımsız bölümlere ilişkin tapu kaydının gönderilmesi ile taşınmazlar üzerindeki ipotekler terkin edilmişse terkin tarihi hakkında bilgi verilmesi aksi halde yazı gereğini ifa etmeyen ilgililer hakkında suç duyurusunda bulunacağı ihtarı ile gereğinin ifası için dosyanın İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi'ne GERİ ÇEVRİLMESİNE, 02.02.2026 gününde oybirliğiyle karar verildi.
