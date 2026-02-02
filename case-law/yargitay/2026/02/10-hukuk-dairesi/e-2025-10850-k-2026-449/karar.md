@@ -1,0 +1,35 @@
+10. Hukuk Dairesi 2025/10850 E. , 2026/449 K.
+
+"İçtihat Metni"MAHKEMESİ: İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+SAYISI: 2025/579 E., 2025/505 K.
+İLK DERECE MAHKEMESİ: Çorlu 3. İş Mahkemesi
+SAYISI: 2022/376 E., 2024/115 K.
+
+Bölge Adliye Mahkemesi kararı davacı Kurum vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi ... tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacı vekili, davalıya fazla ödenen aylıkların tahsili için yapılan icra takibine vaki itirazın iptalini, icra inkar tazminatına hükmedilmesini talep etmiştir.
+
+II. CEVAP
+Davalı vekili, Kuruma borçlu olmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davanın kısmen kabulü ile davalının... Müdürlüğünün 2022/12932 Esas sayılı dosyasına yapmış olduğu itirazın kısmen iptali ile 859,19 TL yersiz ödeme miktarı üzerinden takibin devamına, fazlaya ilişkin istemin reddine, 859,19 TL yersiz ödeme miktarına 01.12.2023 tarihinden itibaren yasal faiz uygulanmasına, asıl alacağın %20'si olan 171,83 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+
+IV. İSTİNAF
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davacı Kurum vekili tarafından istinaf başvurusunda bulunulması üzerine, Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile istinaf isteminin miktar yönünden reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davacı Kurum vekili, faiz talebinin yerinde olduğunu, icra inkar tazminatının toplam alacak üzerinden verilmesi gerektiğini, ret kararının yerinde olmadığını belirterek kararın bozulmasını talep etmiştir.
+
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık, ıtırazın iptali istemine ilişkindir.
+Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup, dosyada yer alan tüm bilgi ve belgelerin incelenmesinde verilen hükmün yerinde olduğu anlaşılmakla davacı Kurum vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA,
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+02.02.2026 tarihinde oy birliğiyle karar verildi.
