@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2026/175 E. , 2026/392 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen 16.10.2025 tarihli kararın ve 27.10.2025 tarihli ek kararın müddeti içinde temyizen tetkiki davalılardan ... vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Ereğli (Konya) 2. Asliye Hukuk Mahkemesinin 16.01.2025 tarih ve 2023/398 E.-2025/15 K. sayılı kararına karşı davalı ... vekili tarafından istinaf yoluna başvurulduğu, Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesinin 16.10.2025 tarih ve 2025/2002 E.-2025/2017 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddine ilişkin kesin kararına karşı davalı ... vekilinin temyiz talebinde bulunduğu, Bölge Adliye Mahkemesinin 27.10.2025 tarihli ek kararıyla kararın temyiz edilmemiş sayılmasına karar verildiği, ek karara karşı davalı ... vekili Av. ... tarafından temyiz yoluna başvurulduktan sonra, vekâletnamesinde kanun yolundan feragat yetkisi bulunan vekilin UYAP sistemi aracılığıyla 08.01.2026 tarihinde sunduğu dilekçe ile temyiz isteminden feragat ettiklerini açıkça, kayıtsız ve şartsız olarak bildirdiği anlaşılmakla, temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ :
+Davalı ... vekilinin temyiz isteminin feragat nedeniyle 6100 sayılı HMK'nın 366. ve 349/2. maddeleri uyarınca REDDİNE, 02.02.2026 tarihinde oy birliğiyle karar verildi.
