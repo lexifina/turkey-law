@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2021/26790 E. , 2026/1011 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+1 1 . C E Z A D A İ R E S İ
+İNCELENEN KARARIN
+MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI : 2015/396 E., 2019/487 K.
+SUÇLAR : Nitelikli dolandırıcılık, dolandırıcılık, suç eşyasının satın alınması
+HÜKÜMLER: Mahkûmiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ: Düşme, onama
+
+1. Sanıklardan ... hakkında katılanlar ...ve ...'ya yönelik dolandırıcılık suçundan, sanıklar ..., ..., ... hakkında ise katılan ...'e ait dolandırıcılık konusu malları satın alarak suç eşyasının satın alınması suçundan İzmir Cumhuriyet Başsavcılığının 12.09.2010 tarih ve 2010/10405 sayılı iddianamesi ile açılan kamu davalarının yargılaması sonucunda İzmir 14. Asliye Ceza Mahkemesinin 16.06.2011 tarihli ve 2010/585 Esas, 2011/455 Karar sayılı mahkûmiyet ve beraat hükümlerinin temyiz edilmesi üzerine; Yargıtay (Kapatılan) 15. Ceza Dairesinin 21.04.2015 tarihli, 2013/9733 esas, 2015/24003 karar sayılı ilamı ile görevsizlik kararı verilmesi gerektiğinden bahisle bozulduğu ve 2015/396 Esas numarasına kaydedildiği, bilahare sanıklar ..., ... ve ... hakkında sanık ...'nin katılan ...'e karşı dolandırıcılık eylemlerine iştirak ettiklerinden bahisle İzmir Cumhuriyet Başsavcılığının 06.04.2016 tarih ve 2016/801 sayılı iddianamesi neticesinde ikame edilen kamu davaları ile Yargıtay bozmasından geçen ve 2015/396 Esas numarasını alan dosyanın hukuki ve fiili bağlantı nedeniyle birleştirildiği ve İzmir 1. Ağır Ceza Mahkemesinde yapılan yargılama sonunda tüm sanıklar hakkında beraat ve mahkûmiyet hükümleri kurulduğu, dolayısıyla sanık ... hakkında katılanlar ...ve ...'ya yönelik dolandırıcılık suçundan, sanıklar ..., ..., ... hakkında ise katılan ...'e ait dolandırıcılık konusu malları satın alarak suç eşyasının satın alınması suçundan kurulan beraat ve mahkumiyet hükümlerinin daha önceden Yargıtay denetiminden geçtiği, sanıklar ..., ... ve ... hakkında katılan ...'e yönelik eylemleriyle ilgili İlk Derece Mahkemesince kurulan hükümlerin daha önce Yargıtay incelemesinden geçmediği, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 inci ve geçici 2 nci maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 07.11.2015 tarihli ve 29525 sayılı Resmî Gazete'de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığı, bu tarihten sonra verilen kararların istinafa tabi olduğu nazara alındığında; Yargıtay denetiminden geçmeyen hükümler bakımından esası incelenmeyen dava dosyasının İlk Derece Mahkemesince yetkili ve görevli Bölge Adliye Mahkemesine GÖNDERİLMESİNE,
+
+2. Sanıklardan ... hakkında katılanlar ...ve ...'ya yönelik dolandırıcılık suçundan, sanıklar ..., ..., ... hakkında ise katılan ...'e ait dolandırıcılık konusu malları satın alarak suç eşyasının satın alınması suçlarından açılan kamu davası neticesinde kurulan mahkûmiyet ve beraat hükümlerinin daha önce Yargıtay denetiminden geçmiş olması karşısında istinafa tabi olan diğer tüm hükümlerin istinaf incelemesi yapıldıktan sonra, bu hükümlerin temyiz edilmesi durumunda dosyanın kül hâlinde; temyiz edilmemesi hâlinde ise, yukarıda belirtilen ve Yargıtay incelemesinden geçen hükümler yönünden temyiz incelemesi yapılmak üzere dosya aslı ile istinafa tabi hükümlere yönelik Bölge Adliye Mahkemesince verilen karara ilişkin dosyanın onaylı örneğinin Yargıtay 11. Ceza Dairesi Başkanlığına gönderilmesi için dava dosyasının, Tebliğname’ye aykırı olarak, oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+Oy birliğiyle, 02.02.2026 tarihinde karar verildi.
