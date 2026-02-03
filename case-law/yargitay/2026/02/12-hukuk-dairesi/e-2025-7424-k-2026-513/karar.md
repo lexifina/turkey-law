@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2025/7424 E. , 2026/513 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı ile davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre ilgililerin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 732,00 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz eden davacıdan tahsiline, alınması gerekli olan 28.815,96 TL onama harcı için peşin alınan 615,40 TL harcın mahsubu ile kalan 28.200,56 TL harcın temyiz eden davalılardan ...'tan tahsiline, 03.02.2026 tarihinde oy birliğiyle karar verildi.
