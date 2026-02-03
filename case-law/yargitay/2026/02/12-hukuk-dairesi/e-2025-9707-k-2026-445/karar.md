@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2025/9707 E. , 2026/445 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Maddi hata incelemesinin duruşmalı yapılmasına işin ivediliği ve niteliği nedeniyle 5311 Sayılı Kanunla değişik İİK'nın 366. maddesi hükmü uygun bulunmadığından bu yöndeki isteğin reddine oy birliği ile karar verildikten sonra işin esası incelendi:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesinin 2. fıkrasında; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz başvurusunda bulunulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 26.09.2004 tarih ve 5236 sayılı Kanunla yapılan değişiklikten önceki 4 27... . madde hükümlerinin uygulanmasına devam olunacağı düzenlemesine yer verilmiş olup, Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra anılan mahkemelerce verilen kararların temyizi üzerine Yargıtayca tesis edilen kararlar hakkında Hukuk Muhakemeleri Kanununda karar düzeltme yoluna başvurulabileceğine dair bir düzenleme bulunmamaktadır.
+Somut olayda; İlk Derece Mahkemesi kararına karşı alacaklı tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiş, kararın alacaklı tarafından temyiz edilmesi üzerine Dairemizin 15.10.2025 tarih, 2025/6819 Esas - 2025/6344 Karar sayılı kararı ile hükmün onanmasına karar verildiği anlaşılmaktadır.
+Davalı alacaklı vekili tarafından onama kararının tebliği üzerine, maddi hata nedeniyle onama kararının düzeltilmesi talebinde bulunulmuştur.
+Bölge Adliye Mahkemesi kararına karşı borçlu tarafından yapılan temyiz istemi üzerine, Dairemizce, temyiz dilekçesi doğrultusunda yapılan inceleme ve sonucunda verilen kararda maddi hata bulunmadığı anlaşılmaktadır.
+SONUÇ : Yukarıda yazılı nedenlerle maddi hatanın düzeltilmesine yönelik 17.11.2025 tarihli dilekçenin REDDİNE, 03.02.2026 tarihinde oy birliğiyle karar verildi.
