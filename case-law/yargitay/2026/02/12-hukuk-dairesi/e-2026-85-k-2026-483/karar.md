@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2026/85 E. , 2026/483 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlunun İcra Mahkemesine başvurusunda, İİK'nın 133. maddesine göre yapılan 26.04.2022 tarihli taşınmaz ihalesinin feshini talep ettiği, İlk Derece Mahkemesince şikayetin reddine karar verildiği, kararın borçlu tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine hükmedildiği görülmektedir.
+İİK'nın 133. maddesine göre yapılan ihalelerde, fesih isteminin reddi halinde para cezası öngörülmemiş olup, bu hususta para cezasının uygulandığı 134. maddeye yapılan bir atıf da bulunmamaktadır.
+O halde, İlk Derece Mahkemesinin fesih isteminin reddine dair kararı isabetli olmakla birlikte para cezası tayini yerinde olmayıp kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından Bölge Adliye Mahkemesi kararının kaldırılmasına, İlk Derece Mahkemesi kararının para cezası yönünden düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:
+1-Şikayetçinin temyiz itirazlarının kısmen kabulü ile Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 16.10.2025 tarih ve 2025/401 E. 2025/1952 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddeleri uyarınca (KALDIRILMASINA),
+2- Edremit İcra Hukuk Mahkemesinin 24.10.2024 tarih ve 2024/82 E. 2024/477 K. sayılı kararının hüküm fıkrasının para cezasına ilişkin ikinci bendinin tamamen silinerek karar metninden çıkarılmasına, İlk Derece Mahkemesi kararının düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2 ve 7343 sayılı Yasa'nın 33.maddesi ile eklenen GEÇİCİ MADDE 18/4. maddelerinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, harç alınmasına yer olmadığına, kararın bir örneğinin Bölge Adliye Mahkemesine, dava dosyasının İlk Derece Mahkemesine gönderilmesine, 03.02.2026 tarihinde oy birliği ile karar verildi.
