@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Hukuk Dairesi",
+  "chamber_as_listed": "10. Hukuk Dairesi",
+  "esas_no": "2025/7473",
+  "karar_no": "2026/750",
+  "decision_date": "2026-02-04",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1202109900",
+  "source_id": "1202109900",
+  "source_sha256": "f4f9c69a08b8bd355c5e58b82d5bec32db9a87e191403c39fa12e13855f6ddad",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1202109900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
