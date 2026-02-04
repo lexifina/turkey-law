@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2025/9799 E. , 2026/514 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlunun ihalenin feshi istemiyle İcra mahkemesine başvurduğu, İlk Derece Mahkemesince şikayetin reddi ile borçlu aleyhine para cezasına hükmedildiği, borçlu tarafından istinaf yoluna başvurulduğu, İlk Derece Mahkemesince; 26.03.2025 tarihli ek karar ile istinaf harç ve giderlerinin muhtıraya rağmen süresinde yatırılmadığı gerekçesiyle "davacı tarafın istinaf başvuru talebinden vazgeçmiş sayılmasına" karar verildiği, ek karara karşı da istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince ek karara yönelik istinaf başvurusu hakkında olumlu olumsuz bir karar verilmeksizin asıl karara yönelik istinaf başvurusunun esastan reddedildiği anlaşılmaktadır.
+Bölge Adliye Mahkemesince, borçlunun istinaf başvurusundan vazgeçmiş sayılmasına ilişkin 26.03.2025 tarihli ek karara yönelik istinaf başvurusu incelenip, olumlu olumsuz bir karar verilmeksizin, esasa yönelik istinaf başvurusunun incelenip sonuçlandırılması isabetsiz olup, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ:
+Yukarıda yazılı nedenlerle, Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 30.09.2025 tarih ve 2025/10 64... /1277 Karar sayılı kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddesi uyarınca BOZULMASINA, peşin alınan harcın istek halinde ilgiliye iadesine, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 04.02.2026 tarihinde oy birliğiyle karar verildi.
