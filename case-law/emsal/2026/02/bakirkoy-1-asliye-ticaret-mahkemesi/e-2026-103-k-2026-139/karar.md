@@ -1,0 +1,34 @@
+T.C. BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2026/103 Esas
+KARAR NO : 2026/139
+
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 03/02/2026
+KARAR TARİHİ : 05/02/2026
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 09/02/2026
+
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı şirket temsilcisi dava dilekçesinde özetle; Şirketin Genel Müdürü ...'nın Şirkete ait ... Plaka no'lu aracı 23.01.2026 tarihinde ... Mahalle ... sokakta saat 12,30 sıralarında park ettiğini, daha sonra 16,30 gibi aracının başına geldiğinde, içinde Şirkete ait Ortaklık Pay defterinin ve muhtelif evrakın da bulunduğu bilgisayar çantasının çalındığını gördüğünü, akabinde ... Amirliğine Otodan Hırsızlıkla ilgili müracaatta bulunduğunu, dolayısıyla anılan olay nedeniyle bilgisayar çantası içinde bulunan şirkete ait şirket ortaklık pay defterinin de zayi olduğunu, bu nedenlerle müvekkili şirkete ait Ortaklık Pay Defterinin zayi olduğuna dair belgenin verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE YARGILAMANIN ÖZETİ:
+Dava, TTK'nın 82.maddesine dayalı zayi belgesi verilmesi istemine ilişkindir.
+6102 sayılı TTK'nın 82/7 maddesine göre; Bir tacirin saklamakla yükümlü olduğu defterler ve belgeler; yangın, su baskını veya yer sarsıntısı gibi bir afet veya hırsızlık sebebiyle ve kanuni saklama süresi içinde zıyaa uğrarsa tacir zıyaı öğrendiği tarihten itibaren otuz gün içinde ticari işletmesinin bulunduğu yer yetkili mahkemesinden kendisine bir belge verilmesini isteyebilir. Bu dava hasımsız açılır. Mahkeme gerekli gördüğü delillerin toplanmasını da emredebilir.(1/7/2022 tarihli ve 7417 sayılı Kanunun 55 inci maddesiyle, bu fıkrada yer alan ‘’onbeş’’ ibaresi ‘’otuz’’ şeklinde değiştirilmiştir.)
+Söz konusu hükümde "yangın, su baskını, veya yer sarsıntısı gibi bir afet sebebiyle" defter ve belgelerin ziyaa uğramasından söz edildiği dikkate alınarak, sınırlayıcı bir düzenleme yapılmadığı kabul edilmelidir. Bu nedenle hükümdeki "gibi" sözcüğünden de anlaşılacağı üzere, tacirin elinde olmayan benzer olaylar da maddenin kapsamında düşünülmüştür. Bu nedenle tacirin, söz konusu hükümdeki defter ve belgelerin korunması amacıyla gereken dikkat ve ihtimamı göstermiş bulunması, diğer taraftan da ziyaa uğramanın onun iradesi dışında, elinde olmayan bir nedenle meydana gelmiş olması zorunludur (Yargıtay HGK'nın 25/09/1985, E. 1984/11-12, K. 1985/728 tarih ve sayılı kararı). Bundan ayrı olarak, ticari defter ve belgelerin kaybedilmiş olduğu iddiasının, samimi ve inandırıcı bulunması da lâzımdır (Arkan, Sabih: Ticarî İşletme Hukuku, 24. Basıdan Tıpkı Basım, Ankara 2018, s. 382).
+6102 TTK'nın 82/7 maddesinde; zayi belgesi verilebilecek haller tahdidi olarak sayılmıştır. Tacirin, anılan yasa maddesinden yararlanabilmesi için bir taraftan ticari defterlerin ve belgelerin korunması amacıyla gereken dikkat ve ihtimamı göstermiş bulunması, diğer taraftan da ziyaa uğramanın onun iradesi dışında, elinde olmayan bir nedenle meydana gelmiş olması zorunludur. Mücbir nedenlerin ispatı, bunu iddia eden tacire aittir. İleri sürülen mücbir nedenin dayandığı olayların defter ve belgelerin yok olması veya elden çıkması sonucunu doğuracak nitelik ve yoğunlukta olup olmadığı araştırılmalı ve irade dışında defter ve vesikaların tamamen veya kısmen kaybı yahut yok olması sonucu oluştuğunda mücbir neden kabul edilmektedir. Davacı tutmak ve saklamakla yükümlü olduğu defter ve belgeleri özenle korumakla yükümlüdür.
+Ticari defterlerin zayi olması davalarında; ticari defter sahibinin, defterinin kaybolduğunu ve defterin muhafazası hususunda gerekli özeni gösterdiğini ispat etmesi gerekir.
+Somut olay, yukarıda anlatılan tespit, sunulan ve toplanan deliller ve yasal düzenlemeler çerçevesinde değerlendirildiğinde, şirket müdürü ... tarafından şirkete ait ... plaka sayılı aracın 23/01/2026 tarihinde ... Mahalle ... sokakta saat 12:30 sıralarında park ettiği, daha sonra aracın başına saat 16:30 sularında geldiğinde şirkete ait Ortaklık Pay defterinin ve muhtelif evrakın da bulunduğu bilgisayar çantasının çalındığını gördüğü, olaya ilişkin ... Amirliği'ne hırsızlık olayıyla ilgili müracaatta bulunduğu, bilgisayar çantası içinde bulunan şirkete ait ortalık pay defterinin zayi olduğunu beyan ederek zayi belgesi verilmesini talep etmiş ise de; tacirin TTK'nın 82/7. maddesindeki düzenlemeden faydalanabilmesi için öncelikle ticari defterlerin korunması amacıyla gerekli dikkat ve ihtimamı göstermiş olması gerekmektedir. Somut olayda ise, dosyaya ibraz edilen şikayetçi ifade tutanağında şirket müdürü ...'nın "aracın kapısını kilitlemeyi unuttuğumu düşünüyorum" şeklinde beyanda bulunduğu, davacı tarafın dava dilekçesinde ilgili evrakların zayi olduğunu iddia etmiş ise de talebi yönünden yukarıda yer verilen 6102 sayılı TTK m. 82/7 hükmünde düzenlenen koşulların gerçekleşmediği, davacının TTK'nun 82/7. Maddesindeki düzenlemeden faydalanabilmesi için öncelikle ticari defter ve ticari belgelerini korunması amacıyla gerekli dikkat ve ihtimamı göstermiş olması gerektiği, (Yargıtay 11.Hukuk Dairesi'nin 2015/15129 Esas, 2017/2533 Karar ve 02/05/2017 tarihli kararı) kural olarak basiretli tacirin ticari defter ve belgelerinin muhafaza ve korunması için gereken önlemleri alması gerektiği, bu itibarla, ticari evrakları korumada gerekli dikkat ve özeni göstermediği anlaşılan davacıya zayii belgesi verilmesi koşullarının somut olayda mevcut olmadığı anlaşılmakla, davanın reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: yukarıda açıklanan nedenlerle;
+1-DAVANIN REDDİNE,
+2-Harç peşin alındığından başkaca harç alınmasına YER OLMADIĞINA,
+3-Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde BIRAKILMASINA,
+4-Karar kesinleştiğinde kullanılmayan gider avansının HMK m.333 hükmü gereği ilgilisine iadesine,
+
+5-HMK'nın uygulanmasına dair yönetmeliğin 58/1 maddesi gereğince taraflardan birinin talebi halinde gerekçeli kararın TEBLİĞİNE,
+Dair; 6100 sayılı HMK.'nun 341. ve devamı maddeleri gereğince gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere davacının yokluğunda dosya üzerinde yapılan inceleme neticesinde karar verildi. 05/02/2026
+Katip ...
+¸e-imza
+
+Hakim ...
+¸e-imza
