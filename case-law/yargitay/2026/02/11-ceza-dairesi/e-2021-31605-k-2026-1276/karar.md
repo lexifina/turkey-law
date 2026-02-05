@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2021/31605 E. , 2026/1276 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SAYISI : 2010/129 E., 2016/162 K.
+SUÇLAR :Kamu görevlisinin resmi belgede sahteciliği, görevi kötüye kullanma suçu
+HÜKÜMLER : Mahkumiyet, beraat
+TEBLİĞNAME GÖRÜŞÜ: Onama, düşme, bozma
+
+Yapılan ön inceleme neticesinde; sanıklar hakkında kurulan hükümlerin temyiz edilebilir olduğu, temyiz edenin hükümleri temyize hak ve yetkisinin bulunduğu, temyiz istemlerinin süresinde olduğu, temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, gereği düşünüldü:
+
+A.Sanıklar ... ve ... ...haklarında Kamu görevlisinin Resmi Belgede Sahtecilik Suçlarından Kurulan Hükümlere Yönelik Yapılan İncelmede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen ve değerlendirilen delillere, Mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, hukuka uygun, yasal ve yeterli olarak dosya içeriğine uygun şekilde açıklanan gerekçeye göre; yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı Mahkemece kabul ve takdir kılınmış olmakla, katılan vekilinin temyiz nedenleri yerinde görülmediğinden hükümlerin Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA,
+
+B.Sanıklar ..., ..., ... ..., ..., ... Haklarında Görevi Kötüye Kullanma Suçlarından Kurulan Hükümlere Yönelik Yapılan İncelmede;
+Sanıklara yüklenen "görevi kötüye kullanma" suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 13.07.2007 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye uygun olarak, oy birliğiyle DÜŞMESİNE,
+
+C. Sanık ... hakkında Kamu Görevlisinin Resmi Belgede Sahtecilik Suçundan Kurulan Hüküm Yönünden Yapılan İncelemede;
+TCK'nın 204/2. maddesinde "Görevi gereği düzenlemeye yetkili olduğu resmî bir belgeyi sahte olarak düzenleyen, gerçek bir belgeyi başkalarını aldatacak şekilde değiştiren, gerçeğe aykırı olarak belge düzenleyen veya sahte resmî belgeyi kullanan kamu görevlisi üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır" hükmüne yer verildiği, bu suçun özgü suç olduğu, sanık ...'ın TCK'nın 40/2. maddesi gereğince bu suça ancak azmettiren ya da yardım eden olarak iştirak edebileceği gözetildiğinde, suça konu raporu ve reçeteyi asıl düzenleyen sanıkların beraat etmesi karşısında; sanığın " aslı gibidir" kaşesi vurulmuş raporu ve reçeteyi kullanmaktan ibaret eyleminin, TCK'nın 204/1 maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturduğu belirlenerek yapılan incelmede;
+Sanığın eylemine uyan, " resmi belgede sahtecilik " suçunun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 13.07.2007 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca Tebliğname'ye aykırı olarak, oy birliğiyle DÜŞMESİNE, 05.02.2026 tarihinde karar verildi.
