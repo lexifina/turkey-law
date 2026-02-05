@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 22. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 22. Asliye Ticaret Mahkemesi",
+  "esas_no": "2026/98",
+  "karar_no": "2026/72",
+  "decision_date": "2026-02-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1191156200",
+  "source_id": "1191156200",
+  "source_sha256": "9b9c4487c6f4c89e6777e0e958e79d6aa66d35ef20f7dc5ba0ca8ece7af275bc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1191156200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
