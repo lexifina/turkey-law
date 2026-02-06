@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 14. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 14. Asliye Ticaret Mahkemesi",
+  "esas_no": "2026/96",
+  "karar_no": "2026/94",
+  "decision_date": "2026-02-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1194317400",
+  "source_id": "1194317400",
+  "source_sha256": "2ed746fa9ed5827ad296b9bcf9c46d11c920e7122bc3f56cdf931b7fc12d04b5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1194317400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
