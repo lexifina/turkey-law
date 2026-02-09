@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2025/12420 E. , 2026/1439 K.
+
+"İçtihat Metni"
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesiyle Karşıyaka 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Karşıyaka 4. Ağır Ceza Mahkemesince verilen karar verilmesine yer olmadığına dair kararın görevsizlik mahiyetinde olduğu gözetilerek yapılan incelemede; mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı, kararların sonucunda da uyuşmazlığın doğduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, Dairemizin 12.12.2022 tarihli ve 2022/8282 Esas, 2022/14480 sayılı Kararında belirtildiği üzere seri muhakeme usulünün kendine özgü ve normal yargılama usulünden farklı olduğunun ve tüm sürecin anılan usul için yasada öngörülen hükümler çerçevesinde başlatılıp bitirilmesi gerektiğinin anlaşılmasına, 7499 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun hükümlerinde seri muhakeme usulünün uygulanmasına dair değişiklik bulunmamasına ve İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 4. Ağır Ceza Mahkemesinin, 30.07.2025 tarihli ve 2025/1210 sayılı Değişik İş Kararının oy birliğiyle KALDIRILMASINA,
+Dava dosyasının, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.02.2026 tarihinde karar verildi.
