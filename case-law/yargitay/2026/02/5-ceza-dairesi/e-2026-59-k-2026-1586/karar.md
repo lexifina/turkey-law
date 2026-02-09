@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2026/59 E. , 2026/1586 K.
+
+"İçtihat Metni"
+Suçtan kaynaklanan malvarlığı değerlerini aklama suçundan sanık ... hakkında yapılan yargılama sırasında; Nazilli 2. Asliye Ceza Mahkemesiyle İzmir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+İnceleme konusu olayda yetki ihtilafı meydana getiren İzmir 2. Asliye Ceza Mahkemesince verilen kararın, 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 ve Geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20.07.2016 tarihinden sonraya ait olmasına ve anılan Yasa'nın 37. maddesinin ikinci fıkrası gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında yargı çevresi içerisinde bulunan adlî yargı ilk derece ceza mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmenin de bulunmasına göre;
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan İzmir 2. Asliye Ceza Mahkemesiyle Nazilli 2. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yeri 5271 sayılı Ceza Muhakemesi Kanunu'nun 17. maddesi uyarınca ortak yüksek görevli İzmir Bölge Adliye Mahkemesi ilgili Ceza Dairesi olduğundan dosyanın oy birliğiyle İNCELENMEKSİZİN İADESİNE,
+Dava dosyasının, İzmir Bölge Adliye Mahkemesi ilgili Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+09.02.2026 tarihinde karar verildi.
