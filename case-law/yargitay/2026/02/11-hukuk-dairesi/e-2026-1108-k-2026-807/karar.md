@@ -1,0 +1,40 @@
+11. Hukuk Dairesi 2026/1108 E. , 2026/807 K.
+
+"İçtihat Metni"MAHKEMESİ: Diyarbakır Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+SAYISI : 2025/937 Esas, 2025/857 Karar
+İLK DERECE MAHKEMESİ: Diyarbakır 1. Tüketici Mahkemesi
+SAYISI : 2025/82 E., 2025/247 K.
+
+Taraflar arasındaki tazminat davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın usulden reddine karar verilmiştir.
+
+Kararın davacı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararının davacı asıl tarafından temyiz edilmesi üzerine Mahkemesince 22.10.2025 tarihli ek karar ile temyiz dilekçesinin süreden reddine karar verilmiştir.
+
+Ek kararın davacı tarafından temyizi üzerine Dairemizin 08.12.205 tarihli ve 2025/6582 E., 2025/7344 K. sayılı kararıyla ek kararın onanmasına karar verilmiştir.
+
+Davacı asıl tarafından kararın düzeltilmesi istenilmiş olmakla; yapılan ön inceleme sonucunda gereği düşünüldü:
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nda (6100 sayılı Kanun), 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'ndan (1086 sayılı Kanun) farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiştir.
+
+Yukarıda açıklandığı üzere bölge adliye mahkemelerinin faaliyete geçmesinden sonra Yargıtay tarafından 6100 sayılı Kanun uyarınca yapılan temyiz incelemesi sonucunda verilen kararlara karşı tarafların karar düzeltme hakkı bulunmadığından davacı asılın karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+
+6100 sayılı Kanun'da, istinaf ve temyiz olma üzere iki olağan kanun yolu öngörülmüştür. Mülga 1086 sayılı Kanun'da düzenlenen karar düzeltme müessesine ise yer verilmemiştir. Buna rağmen birçok birçok dosyanın, varolmayan bu yöntem üzerinden yeniden Yargıtay’a gönderildiği sıklıkla karşılaşılan bir durumdur.
+
+Hak arama hürriyeti veyahut mahkemeye erişim hakkı kapsamında Dairemize intikal ettirilen bu tür dosyalar, Dairemiz esasına kaydedilmekle; müteakiben gelen birçok dosyanın, temyiz inceleme sırasını ötelemenin yanı sıra, kararın kesinleşme sürecini de akamete uğratarak; lehine karar verilen tarafı da mağdur etmektedir.
+
+“Dürüst Davranma” başlıklı 4721 sayılı Türk Medeni Kanunun 2. maddesi “herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır” hükmünü amirdir.
+
+Dolayısıyla Bölge Adliye Mahkemelerinin fiilen devreye girmesinden sonra istinaf ve temyiz denetiminden geçen bir kararın her ne ad altında olursa olsun yeniden Yargıtay gündemine taşınması kötüniyetli kanun yolu başvurusu addedilip, talep reddinin yanısıra, para cezası tayinini de gerektirir.
+
+Tartışmalar esnasında; “karar düzeltme ve buna bağlı kötüniyetli başvuruyla ilgili bir yaptırım düzenlenmediğinden disiplin para cezası tayininin” kanunilik ilkesine aykırı olup olmadığı değerlendirilmesi de yapılmıştır. Neticede, olağan kanunyollarından olan temyiz ve istinaf taleplerinin kötüniyetli yapılması halinde bile ceza öngören kanun koyucunun, kanunda hiç yer almayan “karar düzeltme” yoluna özel yaptırım getirmemiş olmasının yegane sebebinin müessesenin kanun metninde yer almamasından kaynaklandığı sonucuna varılmıştır. Doğal olarak kanun metinleri, bünyesinde düzenleyip tarif ettiği hususlara ilişkin düzenlemeler içerir. Dolayısıyla kanunda hiç yer almayan ve dolayısıyla kötüniyetin en bariz şekilde tezahür ettiği bu halin yaptırımdan muaf tutulduğu sonucuna varmanın kanunun özü ve ruhuyla bağdaşmayacağı izahten varestedir.
+
+O halde, kötüniyetle istinaf yoluna başvurmaya dair 6100 sayılı Kanunun 351. ve kötüniyetle temyiz başlıklı 368. maddelerinin atıfta bulunduğu, aynı kanunun 329. madde metinlerinin özünde, mahkemeye erişim hakkının kötüye kullanıldığı tüm halleri kapsadığı kanaatine varılmakla; haksız ve yersiz talep reddinin yanısıra disiplin para cezasını içeren aşağıdaki hükmün tesisi yoluna gidilmiştir.
+
+KARAR
+Açıklanan sebeple;
+Davacı asılın karar düzeltme talepli dilekçesinin REDDİNE,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine,
+
+09.02.2026 tarihinde oy birliğiyle karar verildi.
