@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/7727 E. , 2026/817 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+2004 sayılı İcra ve İflas Kanunu’nun 97/son, aynı Kanunun 18/1. ve 366/1. maddesinin atfıyla 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 369/7. maddesi de gözetildiğinde icra mahkemesinde görülen işler ivedi işlerden sayıldığından temyiz incelemesinin duruşmalı yapılması talebinin oybirliği ile reddine karar verildikten sonra işin esası incelendi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre ilgilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 31.238,23 TL onama harcı için peşin alınan 615,40 TL harcın mahsubu ile kalan 30.622,83 TL harcın temyiz eden davalılardan ...'dan tahsiline, 11.02.2026 tarihinde oy birliğiyle karar verildi.
