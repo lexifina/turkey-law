@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/8269 E. , 2026/837 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İlk Derece Mahkemesi'nin hüküm fıkrasının (2) numaralı bendinde; ihtilafa konu icra takip dosyasına ait bilgilerin tefhim edilen kısa kararda doğru şekilde ''... . İcra Müdürlüğü'nün 2023/19327 sayılı'' dosyası olarak yazılmasına rağmen hükümde ''... . İcra müdürlüğünün 2023/17702 sayılı'' şeklinde yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA, alınması gereken 732,00 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 11.02.2026 tarihinde oy birliğiyle karar verildi.
