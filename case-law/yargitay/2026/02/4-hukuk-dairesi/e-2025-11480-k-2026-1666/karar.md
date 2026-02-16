@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2025/11480 E. , 2026/1666 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2025/923- 2025/926
+
+Davacı vekili Avukat ... 12.01.2025 tarihli dilekçesi ile; yargılama aşaması devam ederken davalı ... şirketiyle yapılan görüşmeler neticesinde başvuruya esas taleplerle ilgili olmak üzere Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 2025.E... başvuru sayılı, 20.07.2025 tarihli ve 2025/İHK-62122 sayılı dosyası ve ferileri bakımından tazminat konusunda mutabık kalındığını, ibranamenin taraflarınca imzalandığını ve ardından davalı ... şirketinin bahse konu tutarı taraflarına ait banka hesabına yatırdığını, davalı ... şirketinin 2025.E... başvuru sayılı, 20.07.2025 tarihli ve 2025/İHK-62122 sayılı dosya açısından bir borcu kalmadığını, davaya ilişkin başvurularının konusuz kaldığını belirterek davadan feragat ettiklerini bildirdiği, bununla birlikte söz konusu dilekçede feragat sebebiyle davalı ... şirketinin lehine doğacak karşı vekalet ücretinden feragat etmesi şartıyla uzlaşıldığını, bu hususta davalı ... vekili tarafından beyanda bulunulacağını beyan ettiği, ancak dosyanın incelenmesinde davalı ... vekili tarafından karşı vekalet ücreti hakkında beyanda bulunulmadığı anlaşılmıştır.
+6100 sayılı HMK'nın 309 maddesinin 4 üncü bendine göre; feragatin kayıtsız ve şartsız olması gerektiği hüküm altına alınmıştır.
+7251 sayılı Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun’un 29 maddesiyle 6100 sayılı Hukuk Muhakemeleri Kanununun 310/3 maddesine göre feragatin, dosyanın temyiz incelemesine gönderilmesinden sonra yapılması hâlinde, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.
+Buna göre İtiraz Hakem Heyetince; davalı vekiline, davacı vekilinin feragat beyanı hakkında beyanda bulunması için süre verilmesi, davalı vekilinin taraflar arasındaki mutabakat sonucunda davalı lehine doğacak karşı vekalet ücretinden feragat edip etmediği hususlarının sorulması suretiyle, temyiz incelemesi aşamasında ortaya çıkan feragat hususunda İtiraz Hakem Heyetince ek karar verilmesi, davalı vekili tarafından karşı vekalet ücretinden feragat edilmediğinin anlaşılması halinde ise dosyanın Dairemize temyiz incelemesi yapılması için iade edilmesi gerekir.
+KARAR
+Açıklanan sebeple;
+Dosyanın İtiraz Hakem Heyetine iletilmek mahkemeye GÖNDERİLMESİNE,16.02.2026 tarihinde oy birliğiyle karar verildi.
