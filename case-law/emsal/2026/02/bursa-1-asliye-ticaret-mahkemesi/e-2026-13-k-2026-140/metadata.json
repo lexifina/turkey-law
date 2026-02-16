@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2026/13",
+  "karar_no": "2026/140",
+  "decision_date": "2026-02-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1199246600",
+  "source_id": "1199246600",
+  "source_sha256": "e6916c45c05e56ecf6304267b96dac9c6345448c251efb9230ac075bda6161bf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1199246600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
