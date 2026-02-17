@@ -1,0 +1,27 @@
+12. Ceza Dairesi 2025/7618 E. , 2026/1481 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2025/359 E. 2025/532 K.
+DAVA : Koruma tedbirleri nedeniyle tazminat
+HÜKÜM : Davanın kısmen kabulü
+TEBLİĞNAME GÖRÜŞÜ : Red, Onama
+
+Davacının tazminat talebi hakkında Dairemizce verilen bozma kararı üzerine kurulan hükmün; davacı vekili ve davalı vekili tarafından temyizleri üzerine yapılan ön inceleme neticesinde;
+
+Temyize konu Bölge Adliye Mahkemesince verilen kararın, karar tarihi itibariyle yürürlükte bulunan 04.06.2025 tarihli 7550 sayılı Kanun'un 20. maddesinde yer alan; ''12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun ek 1 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve üçüncü fıkrası yürürlükten kaldırılmıştır. (2) 200'üncü ve 201'inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341'inci, 362'nci ve 369'uncu maddelerdeki parasal sınırların uygulanmasında davanın açıldığı tarihteki miktar esas alınır.” maddesi ile HMK'nın ek 1. maddesinde temyiz kesinlik sınırlarına ilişkin yapılan değişiklik kapsamında, hükmün 27.06.2025 tarihli olması sebebiyle dava tarihindeki temyiz sınırı gözetilerek yapılan incelemede, 6100 sayılı HMK'nın 361/1. ve CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince davacı vekilinin haksız gözaltı ve tutukluluk nedeniyle 80.500 TL maddi ve 500.000 TL manevi tazminatın tutuklama tarihinden tahliye tarihine kadar işleyecek faiziyle ödenmesine ilişkin talebinin kısmen kabulü ile 3.544.95 TL maddi ve 4.000 TL manevi tazminatın taleple bağlı kalınarak tutuklama tarihinden tahliye tarihine kadar işleyecek faiziyle davalıdan alınarak davacıya ödenmesine karar verilmiş, Bölge Adliye Mahkemesince davacı vekilinin ve davalı vekilinin istinaf başvurusunun, maddi tazminat miktarı 3.498.09 TL'ye indirilip, manevi tazminat miktarı 5.000 TL'ye yükseltilmek suretiyle düzeltilerek esastan reddine karar verilmiş, Dairemizce davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesince kurulan hükmün bozulmasına karar verilmiş, bozma üzerine yapılan yargılamada davanın kısmen kabulü ile 3.498,09 TL maddi ve 75.000 TL manevi tazminatın taleple bağlı kalınarak tutuklama tarihinden tahliye tarihine kadar işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca davalı vekilinin temyiz isteminin kesinlik nedeniyle reddine, davacı vekilinin temyiz isteminin esastan reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Davacı vekilinin temyiz sebepleri; müvekkil hakkında verilen maddi ve manevi tazminatın eksik olduğuna ilişkin, davalı vekilinin temyiz sebepleri; tazminat şartlarının oluşmadığına, hükmedilen tazminat miktarının fazla olduğuna ilişkindir.
+
+III. DAVANIN KONUSU
+Bölge Adliye Mahkemesince, tazminat talebinin dayanağı olan Konya 6. Ağır Ceza Mahkemesinin 2017/516 Esas – 2019/53 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 03.11.2016 - 22.01.2017 tarihleri arasında 80 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 06.03.2019 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı, davacı hakkında aynı konuda açılan davanın bulunmadığı, tutukluluk süresinin infaz gördüğü ve mahsuba konu yapılmadığı, kanunda öngörülen yasal şartların oluştuğu belirlenerek davanın kısmen kabulüne karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Temyize konu Bölge Adliye Mahkemesince verilen kararın, karar tarihi itibariyle yürürlükte bulunan 04.06.2025 tarihli 7550 sayılı Kanun'un 20. maddesi ile HMK'nın ek 1. maddesinde temyiz kesinlik sınırlarına ilişkin yapılan değişiklik kapsamında, hükmün 17/09/2025 tarihli olması sebebiyle dava tarihindeki temyiz kesinlik sınırının 58.800 TL olduğu ve davacı lehine hükmedilen tazminat miktarının 78.498,09 TL olması nedeniyle hükmün davalı açısından kesin olmaması nedeniyle tebliğnamedeki davalı vekilinin temyiz isteminin miktar itibariyle kesinlikten reddine ilişkin görüşe iştirak edilmemiştir.
+
+Bozma ilamına uyularak yapılan yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, tazminat şartlarının oluştuğunun saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, taleple bağlı kalınarak tutuklama tarihinden tahliye tarihine kadar işleyecek faizi ile birlikte hesaplanan tazminat miktarının doğru biçimde belirlendiği anlaşılmakla, Konya Bölge Adliye Mahkemesi 2. Ceza Dairesinin kararında davacı vekili ve davalı vekili tarafından öne sürülen temyiz sebepleri ve CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden CMK'nın 302/1. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, CMK'nın 304/1. maddesi uyarınca Ereğli (Konya) 1. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.02.2026 tarihinde karar verildi.
