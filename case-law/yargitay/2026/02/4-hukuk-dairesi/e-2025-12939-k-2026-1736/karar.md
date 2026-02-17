@@ -1,0 +1,29 @@
+4. Hukuk Dairesi 2025/12939 E. , 2026/1736 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+SAYISI : 2022/972 D.İş -2022/919 K.
+
+İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usûl eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+I. DAVA
+Davacı vekili dava dilekçesinde; davalının ZMSS poliçesi ile sigortaladığı aracın, yaya olan davacıya çarpması ile 09.06.2017 tarihinde yaralamalı iki taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, davalı tarafa başvuru yapıldığını beyanla belirsiz alacak davası olarak fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 5.100,00 TL sürekli iş göremezlik tazminatının 02.02.2021 tarihinden itibaren işleyecek faizi ile birlikte tahsilini talep etmiş ve bedel arttırım dilekçesiyle talebini 270.213,00 TL'ye yükseltmiştir.
+II. CEVAP
+Davalı vekili cevap dilekçesinde; davacı tarafça dava öncesinde müvekkiline usulüne uygun başvuru yapılmadığını, müvekkilinin poliçe limitleri dahilinde ve sigortalı aracın sürücüsünün kusuru oranında sorumlu olduğunu, hesaplanan tazminattan müterafik kusur indirimi yapılması gerektiğini, davaya konu taleplerin zamanaşımına uğradığını, davacının sunmuş olduğu maluliyet raporunun usulüne uygun olmadığını, maluliyet oranının belirlenmesi için rapor alınması gerektiğini, TRH 2010 Yaşam Tablosu ve %1.8 teknik faiz yönteminin kullanılması suretiyle hesaplama yapılması gerektiğini, hesaplanan tazminattan hatır taşıması indirimi yapılması gerektiğini, ceza dosyasında uzlaşma sağlanıp sağlanmadığının tespit edilmesi gerektiğini, temerrüt tarihinden itibaren yasal faize karar verilebileceğini, davacı yararına hükmedilen vekalet ücretinin Avukatlık Asgari Ücret Tarifesine göre hesaplanan miktarın 1/5'i oranında olması gerektiğini beyanla başvurunun reddine karar verilmesini talep etmiştir.
+III. UYUŞMAZLIK HAKEM HEYETİ KARARI
+Uyuşmazlık Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararıyla; davanın kabulüne; 270.213,00 TL sürekli iş göremezlik tazminatının 26.01.2022 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine, davacı vekil ile temsil olunduğundan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 27.364,91 TL vekalet ücretinin davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+
+IV. İTİRAZ
+Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyeti'nin yukarıda tarih ve sayısı belirtilen kararıyla; davaya konu taleplerin zamanaşımına uğramamış olmasına, hükme esas alınan maluliyet raporunun kaza tarihindeki yönetmelik hükümlerine uygun hazırlanmış olmasına, progresif rant yöntemi kullanılmak suretiyle hesaplama yapılmasının Yargıtay içtihatları gereği olmasına, hesaplanan tazminattan müterafik kusur indirimini ve hatır taşıması indirimi yapılmasını gerektirir bir durum veya olgunun somut olayda bulunmamasına göre davalının itirazlarının reddine karar verilmiştir.
+V. TEMYİZ
+A. Temyiz Sebepleri
+Davalı vekili temyiz dilekçesinde; davacı tarafça dava öncesinde müvekkiline usulüne uygun başvuru yapılmadığını, davaya konu taleplerin zamanaşımına uğradığını, hükme esas alınan maluliyet raporunun hatalı olduğunu, kusur raporu alınması gerektiğini, hesaplanan tazminattan müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini, TRH 2010 Yaşam Tablosu ve %1.8 teknik faiz yönteminin kullanılması suretiyle hesaplama yapılması gerektiğini,davacı yararına hükmedilen vekalet ücretinin Avukatlık Asgari Ücret Tarifesine göre hesaplanan miktarın 1/5'i oranında olması gerektiğini belirtmiştir.
+B. Değerlendirme ve Gerekçe
+Uyuşmazlık; davalının ZMSS poliçesi ile sigortaladığı aracın, yaya olan davacıya çarpması suretiyle meydana gelen iki taraflı yaralamalı trafik kazası sonucunda davacının yaralanıp malul kalması nedeniyle sürekli iş göremezlik tazminatı istemine ilişkindir.
+1- Dosya kapsamında yer alan ve kolluk görevlilerince tutulan kaza tespit tutanağında davacının, davalı tarafından sigortalanan araçta yolcu olarak bulunduğu ve meydana gelen tek taraflı trafik kazası sonucunda yaralandığı, olay anlatımında da davacının yolcu olduğunun ifade edildiği görülmüştür.
+Davaya konu kazaya ilişkin olarak yürütülen soruşturma kapsamında bilgi sahibi olarak ifadeleri alınan kişilerden davalı tarafından sigortalanan aracın yolcusu ve yine görgü tanığı olan başka bir kişi ifadelerinde davacının yaya olduğuna dair beyanda bulundukları görülmüştür.
+Tarafların iddia ve savunmaları, toplanan delillerin, bilgi ve belgelerin mahiyetine göre tüm diğer hususlar birlikte değerlendirildiğinde davacının davaya konu kazada yaya mı yoksa yolcu mu olduğunun açıklığa kovuşturulması gerektiği ve bu kapsamda uyuşmazlığın hakemlik tarafından çözümünün mümkün olmayacağı, mahkemece sonuca bağlanmasının daha isabetli olacağı anlaşılmakla İtiraz Hakem Heyetince dosyadan el çekme kararı verilmesi gerekirken işin esası hakkında inceleme yapılması doğru görülmemiş kararın bu nedenle bozulması gerekmiştir.
+2- Bozma ilamının kapsam ve şekline göre, davalı vekilinin diğer temyiz itirazları şimdilik incelenmemiştir.
+VI. KARAR
+1. Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile, temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA,
+2. Yukarıda (2) numaralı bentte açıklanan sebeplerle bozma ilamının kapsam ve şekline göre davalı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına,
+Peşin alınan temyiz harcının istek hâlinde davalıya iadesine,
+Dosyanın mahkemeye gönderilmesine,17.02.2026 tarihinde oy birliğiyle karar verildi.
