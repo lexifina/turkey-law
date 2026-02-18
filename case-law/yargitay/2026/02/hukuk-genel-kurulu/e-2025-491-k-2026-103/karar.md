@@ -1,0 +1,19 @@
+Hukuk Genel Kurulu 2025/491 E. , 2026/103 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi
+SAYISI : 2024/5021 E., 2025/148 K.
+
+Taraflar arasındaki itirazın kaldırılması ve tahliye isteminden dolayı yapılan inceleme sonunda İlk Derece Mahkemesince istemin reddine karar verilmiştir.
+Kararın alacaklılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı alacaklılar vekili tarafından temyiz edilmesi üzerine Yargıtay 12. Hukuk Dairesince yapılan inceleme sonunda bozularak dosya Bölge Adliye Mahkemesine gönderilmiş, Bölge Adliye Mahkemesi tarafından Özel Daire bozma kararına karşı direnilmiştir. Direnme kararı alacaklılar vekili tarafından temyiz edilmiştir.
+Hukuk Genel Kurulunca dosya üzerinde yapılan ön inceleme sonunda gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 03.06.2022 tarihli ve 2021/1 Esas, 2022/3 Karar sayılı kararı ile "İcra takibine maruz kalan borçlu, vekil marifetiyle takibe itiraz ettiğinde, itiraz üzerine duran icra takibinin devamını sağlamak için alacaklının açacağı itirazın iptali davasında dava dilekçesinin asıla tebliğ edilmesi gerekmektedir" şeklinde karar verilmiştir.
+2797 sayılı Yargıtay Kanunu'nun 45. maddesi uyarınca içtihadı birleştirme kararları benzer hukuki konularda Yargıtay Genel Kurullarını, dairelerini ve adliye mahkemelerini bağlar. Bu yasal düzenleme gereğince, içtihadı birleştirme kararlarının benzer hukuki konularda Yargıtay Genel Kurulları, daireleri ve adliye mahkemeleri için gerekçeleri ile açıklayıcı, sonucu ile bağlayıcı olduğunda kuşku bulunmamaktadır.
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 03.06.2022 tarihli ve 2021/1 Esas, 2022/3 Karar sayılı kararının gerekçesinde belirtildiği üzere 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 4. maddesi gereğince icra mahkemesi, icra ve iflas dairelerinin işlemlerine karşı yapılan şikâyetlerle, itirazları incelemeye görevli olup takip hukukuna ilişkin kararlar verir. Vekâletnamenin icra dosyasına ibrazı ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 73. maddesine kıyasen bir kül (bütün) olan icra takibinin sonuna kadar takip hukuku ile ilgili tüm işlemler vekile tebliğ edilir. İtirazın kaldırılması borçlunun itirazı ile duran ilâmsız icra takibine (ilâmsız icra prosedürü içinde) devam edilmesini sağlayan bir yoldur. İtirazın iptali gibi bir dava olmadığından, itirazın kaldırılması istemini içeren dilekçe asıla değil borçlunun vekiline tebliğ edilir ve itirazın kaldırılması istemi İİK hükümlerine göre incelenir.
+Somut olayda alacaklılar vekili tarafından borçlu aleyhine başlatılan tahliye talepli ilâmsız takipte ödeme emrinin borçluya tebliği üzerine borçlu vekili Avukat ... tarafından 29.04.2022 tarihinde vekâletname sunularak takibe itiraz edilmiştir. Alacaklılar vekili icra mahkemesine başvurarak itirazın kaldırılması ve tahliye talebinde bulunmuştur. Dosya kapsamında ve UYAP sisteminde Avukat ...'ın azli veya istifasına ilişkin bir bilgi veya belge bulunmamasına rağmen İlk Derece Mahkemesince ve Bölge Adliye Mahkemesince tebligatlar borçlunun vekili yerine borçlu asıla çıkarılmıştır.
+Bu durumda vekil varken borçlu asıla yapılan tebliğ işlemi usulsüz olup Bölge Adliye Mahkemesinin 22.01.2025 tarihli direnme kararının ve alacaklılar vekilinin 18.02.2025 tarihli temyiz dilekçesinin borçlu vekili Av. ...'a 7201 sayılı Tebligat Kanunu ve ilgili mevzuat dikkate alınarak usulüne uygun tebliğ edilmeli ve yasal süresi beklenildikten sonra dosya Hukuk Genel Kurulu Başkanlığına gönderilmelidir.
+O hâlde belirtilen eksikliğin tamamlanması için dosyanın mahkemesine geri çevrilmesi gerekir.
+KARAR
+Açıklanan sebeplerle;
+Yukarıda belirtilen eksiklik tamamlandıktan sonra temyiz incelemesi için Hukuk Genel Kurulu Başkanlığına gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE,
+18.02.2026 tarihinde oy birliğiyle karar verildi.
