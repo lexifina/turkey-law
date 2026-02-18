@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/8905 E. , 2026/1052 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kalecik Sulh Hukuk Mahkemesi'nin 18/02/2025 tarih ve 2024/233 E. 2025/92 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesi'nin 20/10/2025 tarih ve 2025/1302 E. 2025/1397 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalılardan ... vekili tarafından temyiz yoluna başvurulduktan sonra, davacı vekili tarafından 19/12/2025 tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 18.02.2026 gününde oybirliğiyle karar verildi.
