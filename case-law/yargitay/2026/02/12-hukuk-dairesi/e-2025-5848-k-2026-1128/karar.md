@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2025/5848 E. , 2026/1128 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı İlk Derece Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun İlk Derece Mahkemesi kararının 6100 Sayılı HMK'nın 370. maddesi uyarınca ONANMASINA, alınması gereken temyiz harçlarının mahkemesince temyiz edenden tahsiline, 19.02.2026 tarihinde oy birliğiyle karar verildi.
