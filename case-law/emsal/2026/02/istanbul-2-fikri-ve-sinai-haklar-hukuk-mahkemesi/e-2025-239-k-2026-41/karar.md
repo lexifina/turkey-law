@@ -1,0 +1,30 @@
+T.C.
+İSTANBUL
+2. FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİ
+
+ESAS NO : 2025/239 Esas
+KARAR NO : 2026/41
+
+DAVA : Fikir ve Sanat Sanat Eseri Sahipliğinden Kaynaklanan Haklara Tecavüzün Ref'i, Önlenmesi ve Tazmini
+DAVA TARİHİ : 19/12/2025
+KARAR TARİHİ : 19/02/2026
+
+Mahkememizde görülmekte bulunan Fikir ve Sanat Sanat Eseri Sahipliğinden Kaynaklanan Haklara Tecavüzün Ref'i, Önlenmesi ve Tazmini davasının yapılan açık yargılamasının sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili, müvekkili murisi ...’un icracı sanatçı ve başrol olduğu birçok yapımın ve bu yapımlardan elde edilen kesitlerin, komşu haklara dair yasal düzenlemenin vazedilmesinden sonra çeşitli internet veya televizyon mecraları başta olmak üzere, ... gibi formatlarda çoğaltım sureti dahil olmak üzere yayınlandığını, çoğaltıldığını, satıldığını, umuma arz edildiğinı, erişime açıldığını ve davalı yanca bu doğrultuda çok ciddi gelirler elde edildiğini, müvekkili murisi ile davalı yan arasında anılan yapımlarla ilgili olarak yazılı bir sözleşme bulunmadığından, var olduğu öne sürülse dahi ...'un ileride ortaya çıkmış komşu haklarının bu sözleşmenin yapıldığı tarihte devredilmiş olması mümkün olmadığını, ayrıca TBK m. 19 kapsamında gerçek iradenin gözetilmesi bakımından bugün elde edilen gelir biçimlerini kapsayamayacak olmasından ve dahi hakkaniyet ile genel ahlaka aykırılıkla hükümsüz olacağını, dolayısıyla komşu haklara dair yasal düzenlemenin vazedilmesinden sonra müvekkili murisinin bu hakları bakımından icracı sanatçı sıfatıyla vermiş olması gereken izinler alınmadan yapılan kullanımların hukuka aykırı olduğunu, maddi ve manevi tazminata, iadeye, bedel talebine, FSEK m. 71 bağlamında cezai süreçlere başvurulmasına, vekaletsiz iş görme hükümlerine ve her türlü fazlaya dair haklarının saklı kalmak kaydıyla öncelikle davanın kabulüne, müvekkili murisinin icralarının içerildiği yapımların, komşu hakların devredildiği bir sözleşmenin yokluğundan yahut varsa dahi bu sözleşmenin geçersizliğinden ötürü herhangi bir surette davalı yanca kullanılmasının hukuka aykırılığının tespitine, müvekkili murisinin icralarının içerildiği yapımların, komşu hakların devredildiği bir sözleşmenin yokluğundan yahut varsa dahi bu sözleşmenin geçersizliğinden ötürü herhangi bir surette davalı yanca kullanılmasının ref'ine ve menine, müvekkili murisinin icracı sanatçısı olduğu eser işletim belgelerinden görülebilen yapımlardan, davalının uhdesinde veya tasarruf yetkisinde bulunanların, bunların üçüncü kişilere devrinin, ruhsat/lisanslanmasının ve tasarruf mahiyetinde sair biçimlerde kullandırılmasının tedbiren durdurulmasına ve önlenmesine, yargılama giderleri ve avukatlık ücretinin davalı yana tahmiline karar verilmesini talep ve dava etmiştir.
+Davacı vekilinin 19/12/2025 tarihli dava dilekçesi ile işbu dava dosyanın yine mahkememizin 2025/26 Esas sayılı dosyası ile birleştirilmesini talep ettiği anlaşılmıştır.
+Mahkememizde açılan dava; davacının murisinin icracı sanatçı olarak yer aldığı yapımların davalı tarafından hukuka aykırı olarak kullanıldığının tespiti, durdurulması, önlenmesi, ortadan kaldırılması, maddi ve manevi tazminat istemlerine ilişkindir.
+Bilindiği üzere 6100 sayılı HMK'nın 166. maddesi uyarınca "(1)Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar. (2)Davalar, ayrı yargı çevrelerinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış ise bağlantı sebebiyle birleştirme ikinci davanın açıldığı mahkemeden talep edilebilir. Birinci davanın açıldığı mahkeme, talebin kabulü ile davaların birleştirilmesine ilişkin kararın kesinleşmesinden itibaren, bununla bağlıdır. (3)Birleştirme kararı, derhâl ilk davanın açıldığı mahkemeye bildirilir." denilmektedir.
+Davacı tarafından birleştirme talep olunan ve aralarında hukuki ve fiili irtibat bulunduğu anlaşılan mahkememizin 2025/26 Esas sayılı dosyasının incelenmesinde, anılan dosyada davacının hak sahibi olduğunu iddia ettiği fikri haklara ilişkin davalının eylemlerinin FSEK'ten kaynaklanan hakların ihlali niteliğinde olup olmadığı ihlal var ise men'i ve ref'ine dair talep olunduğu, işbu davada davacının murisinin icracı sanatçı olarak yer aldığı yapımların davalı tarafından hukuka aykırı olarak kullanıldığının tespiti, durdurulması, önlenmesi, ortadan kaldırılması, maddi ve manevi tazminat istemlerinde bulunulduğu, davalardan biri hakkında verilecek hükmün diğerini etkileyeceği, iki davanın birlikte görülmesinde, gerek usûl ekonomisi ve gerekse de birbirleriyle çelişkili kararların çıkmasının önlenmesi bakımından fayda bulunduğu anlaşılmakla, usul ve dava ekonomisi göz önünde bulundurularak dava dosyalarının birleştirilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Yukarıda ayrıntısı ve gerekçesi açıklandığı üzere;
+1-Dosyamızda görülen dava ile mahkememizin 2025/26 Esas sayılı dosyasında görülen davaların birbirine benzer sebeplerden doğduğu, aralarında hukuki ve fiili irtibat bulunduğu anlaşılan davaların birlikte görülmesinde gerek usûl ekonomisi ve gerekse de birbirleriyle çelişkili kararların çıkmasının önlenmesi bakımından fayda bulunduğu anlaşılmakla işbu esas sayılı dosyanın mahkememizin 2025/26 Esas sayılı dosyası ile BİRLEŞTİRİLMESİNE,
+2-Esasımızın bu şekilde kapatılarak yargılamanın birleştirilen mahkememizin 2025/26 Esas sayılı dosyası üzerinden yürütülmesine,
+3-Harç ve yargılama gideri talebinin birleşen davada değerlendirilmesine,
+3-Birleştirme kararının derhal mahkemesine bildirilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucunda (HMK 345/1 md. gereğince) gerekçeli kararın tebliğinden itibaren esas hükümle birlikte 2 hafta içerisinde Mahkememize veya başka bir yer mahkemesine dilekçe ile başvurmak ve istinaf harcı ile gerekli giderlerin tamamı ödenmek suretiyle, İstanbul Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere tensiben karar verildi. 19/02/2026
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
