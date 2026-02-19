@@ -1,0 +1,31 @@
+12. Ceza Dairesi 2025/6659 E. , 2026/1647 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2020/2958 E., 2022/2817 K.
+SUÇ : 2863 sayılı Kanuna aykırılık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAME GÖRÜŞÜ : Bozma
+
+İlk derece mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın, katılan vekili ve sanık tarafından temyizi üzerine yapılan ön inceleme neticesinde, 5271 sayılı CMK'nın 298/1. maddesindeki temyiz istemlerinin reddini gerektirir bir durumun bulunmadığı tespit edilmekle işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk derece mahkemesince sanık hakkında 2863 sayılı Kanuna aykırılık suçundan, CMK'nın 223/2-c maddesi gereğince beraatine dair kurulan hükme yönelik katılan vekilinin istinaf başvurusunun kabulü ile 5271 sayılı CMK'nın 280/1-g bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280/2. fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanığın 2863 sayılı Kanun'un 65/1-2. cümle, 5237 sayılı TCK'nın 62, 52/2-4, 51... . maddeleri uyarınca mahkumiyetine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan bozma görüşlü Tebliğname ile dava dosyası Dairemize tevdi olunmuştur.
+
+Dairemizin 13.03.20 25... /21 97... /2740 Karar sayılı kararı ile "sanığa yapılacak meşruhatlı tebligatla 5271 sayılı CMK'nın 295/1. maddesi uyarınca tebliğden itibaren 7 günlük ek süre içerisinde yasal düzenlemeye uygun şekilde temyiz sebebi bildirilmesi gerektiği, aksi hâlde sebep yokluğundan temyiz talebinin reddedilebileceği ihtarı ile usûlüne uygun şekilde gerekçeli kararın tebliği ile tebliğ - tebellüğ evrakının ve verilmesi durumunda gerekçeli temyiz dilekçesinin dava dosyasına eklenmesi, verilmemesi durumunda mevcut hâliyle süre tutum dilekçesine dayalı olarak inceleme yapılması amacıyla dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine," karar verildiği, sanığın denetim süresi içerisinde gerekçelerini içerir dilekçe sunduğu anlaşılmakla;
+
+II. TEMYİZ SEBEPLERİ
+A.Sanığın temyiz nedenleri; Suça konu alanın sit özelliğini bilmediğine, zarar verme kastının olmadığına, kolluk görevlilerinin uyarısı üzerine kendilerinin büzleri kaldırdıklarına, herhangi bir zarar bulunmadığına ilişkindir.
+
+B.Katılan vekilinin temyiz nedenleri; Eksik araştırma ile karar verildiğine, erteleme şartlarının oluşmadığına ve sair nedenlere ilişkindir.
+
+III. OLAY VE OLGULAR
+İlk derece mahkemesince dosyada mevcut bilgi ve belgeler, soruşturma ve kovuşturma evrelerinde alınan beyanlarla birlikte dikkate alınarak yapılan değerlendirmede, mahallinde yapılan keşif sırasındaki gözlemde suça konu parsel üzerinde bulunan büzlerin kaldırıldığı ve müdahalenin sonlandırıldığı dolayısıyla sanıklara ait geçici yapı kaldırıldığından bu alana ait hiçbir iz ve emare kalmayıp, bu husustaki bilirkişi raporunun dosya arasına alındığı, bu alandaki yapının derhal kaldırılabilir nitelikte bulunduğu, bu şekilde kabul edilen eylemde ise 2863 sayılı Kanunun 65/1 maddesindeki unsurlarının oluşmadığı ve herhangi bir fiziki ve inşai müdahalenin bulunmadığı kabul ve değerlendirilmesi ile sanıklar hakkında 2863 sayılı Yasaya muhalefet suçundan 2863 sayılı Kanunun 65/1 maddesi gereğince cezalandırılmaları talebiyle kamu davası açılmış ise de; yapılan yargılama sonucunda yüklenen suç açısından sanıkların kastının bulunmadığı ve atılı suçun yasal unsurlarının oluşmadığı kanaatine varılmakla; 5271 sayılı CMK’nın 223/2-c maddesi gereğince, sanıkların müsnet suçtan ayrı ayrı beraatlerine karar verilmiştir.
+
+Bölge Adliye Mahkemesi tarafından katılan vekilinin istinaf başvurusu üzerine yapılan inceleme neticesinde dosyanın incelenmesinde; Türk Medeni Kanununda yer alan “iyi niyet” kuralının genel bir hukuk ilkesi olarak kabul edilip, 2863 sayılı Kanunun 65. maddesinde düzenlenen suç tiplerine yönelik sübut değerlendirmesinde de dikkate alınmasının zorunlu olduğu, hukuka aykırı zeminde gerçekleştirilen fiiller bakımından failin iyi niyetinden bahsetmenin mümkün bulunmadığı, bu bağlamda hazineye ait veya devletin hüküm ve tasarrufundaki taşınmazlar üzerinde inşai ve fiziki müdahale yapılması durumunda failin hukuka uygun şekilde yararlanma hakkını elde etmediği taşınmaza müdahalede bulunduğunu ve fiilinin hukuki korumadan yoksun olduğunu bildiğinin kabulü gerektiği, bu kapsamda kastın var olduğu kabulle somut olay değerlendirildiğinde; eylemin fiziki müdahale niteliğinde olup, bilirkişi raporlarına göre zarar oluşmadığının tespiti nedeniyle sanıkların eylemlerine uyan 2863 sayılı Yasa 65/1-2.cümle maddesinde düzenlenen suçtan mahkumiyetlerine dair karar verilmiştir.
+
+IV. GEREKÇE VE KARAR
+Sanıklar hakkında I. Derece doğal sit alanında bulunan arazi üzerinde izinsiz olarak ağaç dikmek amacıyla düzleme çalışması yaptıkları ve su kanalına büz attıkları iddiasıyla kamu davası açıldığı, sanıkların alınan savunmalarında aynı gün suça konu büzleri kaldırdıklarını beyan ettikleri, soruşturma aşamasında alınan ve kovuşturma aşamasında keşif akabinde alınan bilirkişi raporlarında suça konu uygulamaların kaldırıldığının ve doğal sit alanına herhangi bir müdahalenin olmadığının, sit alanında herhangi bir zararın bulunmadığının belirtilmesi karşısında; 2863 sayılı Kanuna aykırılık suçunda, sit alanında gerçekleştirilen izinsiz inşai ve fiziki müdahalenin eski hale getirilmesi ve sit alanında zarar meydana gelmemiş olması halinde manevi unsur (kast) yokluğundan sanıkların beraatine karar verilmesi gerektiği, alınan raporlara göre müdahalenin sonlandırılmış olması ve sit alanında herhangi bir zararın meydana gelmemiş olması göz önünde bulundurularak sanık hakkında beraat kararı verilmesi gerekirken mahkumiyetine dair hüküm tesisi,
+
+Hukuka aykırı olup, sanığın ve katılan vekilinin temyiz istemi yerinde görüldüğünden İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA, hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanığa hüküm açıklandığında sirayetine,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/2. maddesi uyarınca İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.02.2026 tarihinde karar verildi.
