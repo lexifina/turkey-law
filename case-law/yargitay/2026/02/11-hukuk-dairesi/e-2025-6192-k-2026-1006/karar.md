@@ -1,0 +1,23 @@
+11. Hukuk Dairesi 2025/6192 E. , 2026/1006 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+SAYISI : 2021/278 Esas, 2025/422 Karar
+HÜKÜM : Kabul
+BİRLEŞEN DAVA: İstanbul 2. Asliye Ticaret Mahkemesinin 2011/128 E. sayılı dosyası
+
+2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; Mahkeme kararının, temyiz yoluna başvurmayan ve karar tebliğinden önce vefat eden ... mirasçılarına tebliğine dair belgenin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda yer almadığı belirlenmiştir.
+
+Bu itibarla kararın;
+1.Temyiz yoluna başvurmayana tebliğ edilip edilmediği araştırılarak,
+a)Tebliğ edilmiş ise tebliğ belgesinin eklenmesi,
+
+b)Tebliğ belgesi yok ise dayanak kayıtlar getirtilerek tebliğ tarihinin saptanması,
+
+2.Karar tebliğ edilmemiş ise tebliğ edilerek;
+a)Temyiz süresinin beklenmesi,
+
+b)Kararın süresinde temyiz edilmesi hâlinde ise 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 366. maddesi atfıyla aynı Kanun’un 344. maddesinde belirtilen usuli işlemlerin yapılması ve temyiz dilekçesinin karşı tarafa tebliğ edilmesi suretiyle belirtilen usûli işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
+
+KARAR
+Açıklanan sebeplerle;
+Belirtilen işlemlerin yerine getirilmesi için dosyanın hükmü veren Mahkemesine GERİ ÇEVRİLMESİNE, 23.02.2026 tarihinde oy birliğiyle karar verildi.
