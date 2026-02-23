@@ -1,0 +1,30 @@
+10. Ceza Dairesi 2025/9713 E. , 2026/1945 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/320 E., 2024/3142 K.
+SUÇ : Uyuşturucu madde ticareti yapma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz isteminin esastan reddiyle hükmün onanması
+
+Sanık hakkında kurulan hükmün, yapılan ön inceleme neticesinde temyiz edilebilir olduğu, temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, temyiz isteminin süresinde olduğu, temyiz dilekçesinde temyiz sebeplerine yer verildiği, temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmiştir.
+Sanık müdafiinin duruşmalı inceleme talebinin, 5271 sayılı CMK'nın 299/1. maddesi gereği takdîren reddine karar verilmekle, gereği düşünüldü:
+
+I. HUKUKİ SÜREÇ
+A. Gaziantep 5. Ağır Ceza Mahkemesince sanığın uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verilmiştir.
+B. Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin yukarıda belirtilen kararı ile sanık hakkında İlk Derece Mahkemesince kurulan hükme yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle;
+1. Yeterli delil bulunmadığına, beraat kararı verilmesi gerektiğine,
+2. Eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturacağına, ilişkindir.
+
+III. GEREKÇE
+İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin, suçun vasfı ile sübutuna, delillerin değerlendirilmesine ilişkin takdirlerinde bir isabetsizlik bulunmadığı anlaşılmakla sanık müdafiinin temyiz sebepleri yerinde görülmemiş; hükümde açıklanan gerekçeler, tüm dosya kapsamına göre usul ve yasaya uygun bulunarak, aşağıda belirtilen dışında hükümde hukuka aykırılık tespit edilmemiştir.
+04.06.2025 tarihli ve 7550 sayılı Yasa'nın 14. maddesi ile değişik 5275 sayılı Kanun'un 108/3. maddesi uyarınca ikinci defa tekerrür hükümlerinin uygulanması sırasında sanığın koşullu salıverilme hükümlerinden yararlanabileceğine dair yasal düzenleme karşısında, sanık hakkında kurulan hükümde koşullu salıverilmemesine karar verilmiş olmasının, hukuka aykırı olduğu, değerlendirilmiş; bu hususun Yargıtay tarafından düzeltilmesi mümkün görülmüştür.
+
+IV. KARAR
+Gerekçe bölümünde açıklanan nedenle, sanık müdafiinin temyiz istemi yerinde görüldüğünden Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 303. maddesi gereği İlk Derece Mahkemesi hükmünün,
+Hüküm fıkrasının 8 numaralı paragrafında yer alan "tekerrüre esas alınan mahkumiyette de tekerrüre ilişkin hükümlerin uygulanmış olduğu ve sanığın ikinci kez mükerrir olduğu anlaşılmakla 5275 SAYILI YASANIN 108 (3) MADDESİ GEREĞİNCE SANIĞIN KOŞULLU SALIVERMEDEN YARARLANDIRILMAMASINA," ibaresinin çıkarılması,
+Suretiyle, İlk Derece Mahkemesi hükmündeki hukuka aykırılığın DÜZELTİLEREK, Tebliğname'ye kısmen uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Gaziantep 5. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.02.2026 tarihinde karar verildi.
