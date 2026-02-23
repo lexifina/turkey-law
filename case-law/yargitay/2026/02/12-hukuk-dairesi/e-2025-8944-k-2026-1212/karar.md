@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2025/8944 E. , 2026/1212 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı/alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2.3.2005 tarihli ve 5311 sayılı Kanunun 25. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 364/1. maddesine göre Bölge Adliye Mahkemesi Hukuk Dairesince verilen ve miktar ve değeri On bin Türk Lirası’nı geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı,01.01.2023 tarihinden itibaren iki yüz otuz sekiz bin yedi yüz otuz Türk Lirası’na, 01.01.2024 tarihinden itibaren üç yüz yetmiş sekiz bin iki yüz doksan Türk Lirası'na, 01.01.2025 tarihinden itibaren de beş yüz kırk dört bin Türk Lirası'na çıkarılmıştır.
+Bununla birlikte, iş bu temyize konu Bölge Adliye Mahkemesi karar tarihi itibariyle yürürlükte bulunan 2004 sayılı İcra ve İflas Kanunun ek madde 1/2. fıkrasına göre, 3 63... üncü maddelerdeki parasal sınırların uygulanmasında şikayet başvurusunun yapıldığı tarihteki (dava tarihindeki) miktar esas alınır.
+Uyuşmazlık, ihale bedeli olarak dosyaya gönderilen 444.718,53 TL'nin bir sonraki alacaklıya gönderilmemesi, gönderilmiş ise iadesinin istenmesi ile taraflarına iadesi talebine ilişkin talebin reddine yönelik memur işlemini şikayete ilişkindir
+Somut olayda, şikayet başvurusunun yapıldığı tarihe (27.01.2025) göre uyuşmazlık konusu değerin, yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından, anılan Bölge Adliye Mahkemesi kararının temyiz kabiliyeti yoktur.
+5311 sayılı Kanunla değişik İİK'nin 364/1-2. maddeleri ve 6100 sayılı HMK'nin 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 23.02.2026 tarihinde oy birliyle karar verildi.
