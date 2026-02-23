@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2025/8838 E. , 2026/1195 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen 18.05.2023 tarihli kararın müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Karşıyaka 1. Asliye Hukuk Mahkemesinin 19.01.2022 tarih ve 2021/155 E.-2022/7 K. sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 18.05.2023 tarih ve 2022/1314 E.-2023/1592 K. sayılı istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacı tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin bila tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nın 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 23.02.2026 tarihinde oy birliğiyle karar verildi.
