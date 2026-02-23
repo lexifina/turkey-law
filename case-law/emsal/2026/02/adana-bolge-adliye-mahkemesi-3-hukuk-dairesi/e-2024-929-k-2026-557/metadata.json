@@ -1,0 +1,14 @@
+{
+  "court": "Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2024/929",
+  "karar_no": "2026/557",
+  "decision_date": "2026-02-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1194791300",
+  "source_id": "1194791300",
+  "source_sha256": "28a86273e99bbf2603b21d1a03ddbd02aae772f14b65b19bc63df6576da6283a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1194791300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
