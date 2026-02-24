@@ -1,0 +1,14 @@
+{
+  "court": "Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "chamber_as_listed": "Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi",
+  "esas_no": "2026/231",
+  "karar_no": "2026/162",
+  "decision_date": "2026-02-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1198410400",
+  "source_id": "1198410400",
+  "source_sha256": "b7243fc22c26b73813a80f9d3be82dc9c49937d897c6fd2443dc3d49e6cbd5f4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1198410400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
