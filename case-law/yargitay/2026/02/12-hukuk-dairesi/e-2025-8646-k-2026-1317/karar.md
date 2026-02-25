@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2025/8646 E. , 2026/1317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Mahkemesince verilen karar dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay 1. Hukuk Dairesi tarafindan temyiz inceleme görevinin Dairemize ait olduğu gerekçesiyle gönderilen dava dosyası üzerinde, 2797 sayılı Yargıtay Kanunu'nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği'nin 18 inci maddeleri uyarınca yapılan ön incelemede; davacı vekilinin dava dilekçesinde, dava konusu taşınmaz hisselerini davalı ... anlaşarak, geçici olarak ve bedelsiz olarak devrettiğini, kendisine tekrar iade edilmesi gerektiğini beyan ederek tapunun iptali ile kendisi adına tescilini talep ettiği dikkate alındığında dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, taraf muvazaası ile birlikte mülkiyet hakkından kaynaklanan ve inanç sözleşmesine dayalı tapu iptali ve tescil istemine ilişkin olduğu, dosyanın Yargıtay 1. Hukuk Dairesince daha önce 2 kez duruşmalı olarak temyizen incelendiği, her ne kadar 06.11.2018 tarihli bozma içeriğinde, taraf muvazaası hukuki nedenine dayalı tapu iptali ve tescil hukuki nitelendirmesinin yapıldığı belirtilmişse de, bunun üzerine 27.01.2022 tarihinde duruşmalı olarak yine bozma kararı verildiği anlaşılmıştır.
+Tüm bu hususlar dikkate alındığında Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 26.06.2025 tarih ve 2025/1 sayılı kararı uyarınca dosyayı inceleme görevi Yargıtay 1. Hukuk Dairesine aittir.
+Bu durumda, 2797 sayılı Kanun'un 60 ıncı maddesinin üçüncü fıkrasına göre temyiz incelemesini yapacak dairenin Hukuk İş Bölümü İnceleme Kurulu tarafindan belirlenmesi gerekir.
+KARAR; Açıklanan sebeple; dosyanın YARGITAY HUKUK İŞ BÖLÜMÜ İNCELEME KURULUNA GÖNDERİLMESİNE, 25.02.2026 tarihinde oy birliğiyle karar verildi.
