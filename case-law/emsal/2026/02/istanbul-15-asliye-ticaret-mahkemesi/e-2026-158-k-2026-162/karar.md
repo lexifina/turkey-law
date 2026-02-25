@@ -1,0 +1,36 @@
+T.C.
+İSTANBUL
+15. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2026/158 Esas
+KARAR NO : 2026/162
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 25/02/2026
+KARAR TARİHİ : 25/02/2026
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin dava dilekçesi özetle; Müvekkilinin ..., Bankası /... Şubesi'nin ... seri numaralı, 25/02/2026 keşide tarihli, keşide yeri ... olan,1.000.000,00-TL bedelli çekin zilyedi olduğunu, söz konusu çekin müvekkilinin İstanbul'a gezmek için geldiğinde metrobüste kaybolmak suretiyle zayi olduğunu, dava konusu çekin bedelinin ödenmemesi için ödeme yasağı konulmasını ve dava konusu çekin zayi nedeniyle iptaline karar verilmesini dava ve talep etmiştir.
+GEREKÇE:
+Tüm dosya kapsamı birlikte değerlendirildiğinde;
+Dava, ..., Bankası /... Şubesi'nin ... seri numaralı, 25/02/2026 keşide tarihli, keşide yeri ... olan,1.000.000,00-TL bedelli çekin iptali isteminden ibarettir.
+Davacının adresinin kayıtlarında "..." şeklinde görüldüğü ve dava konusu çekin ... Bankası ... Şubesine ait olduğunun beyan edildiği görülmüştür.
+Davanın yasal dayanağı, TTK.'nun 757, 764. maddeleri ile TTK.'nun 818/1-s. maddesi delaleti ile TTK.'nun 764. maddesi olup, huzurdaki dava çekişmesiz yargı kapsamına giren hasımsız davalardandır. Bu nitelikteki davalarda kural olarak duruşma yapılması zorunlu değildir.
+6102 Sayılı Türk Ticaret Kanununun 757. ve izleyen maddeleri hükümlerine dayalı olarak açılan eldeki davada, yetkili mahkeme Türk Ticaret Kanunun 818/1-s bendi ve 757/1. maddesi gereği, çekin ödeme yeri veya hamilin yerleşim yerindeki asliye ticaret mahkemeleridir.
+Dosyanın incelenmesinden; Dava konusu çekin ... Bankası ... Şubesine ait olduğu ve davacının adresinin de "..." olduğu görüldüğünden, Mahkememizin yetkili olmadığı açıkça anlaşılmaktadır.
+HMK.nun 114/1-ç bendi uyarınca; dava şartı olan bu husus, HMK.nun 115/1 maddesi gereğince mahkemece davanın her aşamasında kendiliğinden araştırılır. Bu dava şartının sonradan giderilmesi de mümkün olmamakla, davanın saptanan dava şartı noksanlığı nedeni ile HMK.nun 115/2 maddesi uyarınca usulden reddine, talep halinde dava dosyasının görevli ve yetkili ... Asliye Ticaret Mahkemesine gönderilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle;
+1-Dava dosyasında MAHKEMEMİZİN YETKİSİZLİĞİNE, davanın HMK'nun 114/1-ç ve 115 maddesi gereğince dava şartı yokluğundan USULDEN REDDİNE
+2-Davaya bakmaya ... Asliye Ticaret Mahkemelerinin YETKİLİ OLDUĞUNA,
+3-6100 Sayılı HMK'nun 20. maddesi gereğince yetkisizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde dava dosyasının yetkili mahkemeye gönderilmesinin talep edilmesi gerektiğinin, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin İHTARATINA,
+4-HMK'nun 20. maddesi uyarınca kararın kesinleşmesini müteakip yasal iki haftalık sürede talepte bulunulduğunda dosyanın yetkili ... Asliye Ticaret Mahkemesine tevzi edilmek üzere ... Hukuk Mahkemeleri Tevzi Müdürlüğü’ne GÖNDERİLMESİNE,
+5-Mahkememizce verilen yetkisizlik kararının kesinleşmesinden sonra davaya yetkili ve görevli mahkemede devam edilmemesi ve talep halinde yargılama giderlerinin değerlendirilerek HMK'nun 331/2. maddesi gereğince bir karar verileceğinin İHTARATINA,
+6-Harç ve masrafların yetkili mahkemede nazara ALINMASINA
+Dair, dosya üzerinde yapılan inceleme sonunda Davacının yokluğunda, kararın tebliğinden itibaren iki haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesinde istinafı kabil olmak üzere verildi. 25/02/2026
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
