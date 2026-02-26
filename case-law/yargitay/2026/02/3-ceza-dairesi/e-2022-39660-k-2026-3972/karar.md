@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2022/39660 E. , 2026/3972 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ:Ceza Dairesi
+SAYISI: 2019/1694 E., 2021/1252 K.
+İLK DERECE MAHKEMESİ : Ankara 16. Ağır Ceza Mahkemesi
+SAYISI : 2019/224 E., 2019/529 K.
+SUÇ : Silahlı terör örgütüne üye olma
+HÜKÜM : TCK'nın 314/2, 3713 sayılı Kanun'un 5, TCK'nın 62/1, 53/1-2-3, 58/9-7 ve 63. maddeleri uyarınca verilen mahkûmiyet hükmüne yönelik istinaf başvurusunun düzeltilerek esastan reddi
+
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Bölge adliye mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ayrıntıları ve hukuki mahiyeti Yargıtay (Kapatılan) 16. Ceza Dairesinin 13.11.2019 tarihli ve 2018/5526 esas, 2019/6842 karar sayılı ilamında ve Dairemizin müstakar kararlarında açıklandığı üzere; asker bir şahsın; örgütün gizlilik ve deşifre olmamak kuralına riayetle, örgütün talimatı ile ve örgütsel irtibatı sağlamak maksadıyla kamuya açık ve birbirinden bağımsız market, büfe, kırtasiye, lokanta vb. gibi sair işletmelerde kurulu bulunan, ücret karşılığı kullanılan sabit hat veya ankesörlü hatlar ile mahrem imam tarafından arandığı, "her türlü şüpheden uzak, kesin kanaate ulaştıracak somut olgu ve teknik verilerle tespit edilmesi ve yargılama yapan mahkemenin de tam bir vicdani kanaate ulaşması halinde, kişinin örgütle bağlantısını gösteren hukuka uygun delil olacağı" hususu gözetilerek;
+Ülke genelinde ankesörlü/kontörlü sabit hatlarla yapılan görüşmelerle ilgili olarak İstanbul Cumhuriyet Başsavcılığınca yürütülen 2017/164168 soruşturma sayılı dosyasında oluşturulan ankesörlü/sabit büfe HTS veri havuzunun 81 ildeki Emniyet Müdürlüğü TEM Şube Müdürlüklerince sorgulama yapılabilecek şekilde ankesör/büfe raporlama modülü ATAÇ programı üzerinden kullanıma açıldığının belirtilmesi karşısında, sanık ile ilgili ATAÇ programı üzerinden sorgulama yapılarak, görev yaptığı yerlerde varsa ardışık ve tekil arama kayıtlarının yeniden talep edilerek getirtilmesi sonrasında sanığın HTS kayıtları üzerinde yaptırılacak bilirkişi incelemesi sonucunda “gerçekleştirilen arama sayısı, aramaların ardışık ya da periyodik olup olmadığı, aramaların gerçekleştirildiği saatler, konuşma süreleri, sanığın farklı ankesörlü telefonlardan aranıp aranmadığı, ardışık aramaya dahil olan şahısların aynı kuvvete mensup ve aynı rütbede olup olmadıkları, aramaları gizlemek için herhangi bir şifreleme yönteminin kullanılıp kullanılmadığı” hususlarını gösterir bir analiz inceleme ve tespit raporunun düzenlettirilmesi, ayrıca sanık ile birlikte ardışık arandığı tespit edilen şahıslar var ise bu şahıslarla sanık arasında HTS kaydının ve ardışık aranma tarihlerine yakın tarihlerde aralarında BAZ çakışması olup olmadığının ve şahıslarla ilgili bir soruşturma ya da kovuşturma olup olmadığı belirlendikten sonra varsa bu kişilerin tüm aşama ifadeleri getirtilip mahkeme huzurunda, bunun mümkün olmaması halinde ise, 5271 sayılı CMK’nın 180/1-2-5. maddesi gereğince SEGBİS kullanılmak ya da anılan Kanun'un 181/1. maddesinde öngörülen usule riayet edilmek suretiyle istinabe yoluyla tanık olarak ifadelerine başvurulması; ayrıca UYAP’ta bulunan örgütlü suçlar bilgi havuzunda sanık hakkında başkaca bir beyan yahut delil bulunup bulunmadığının araştırılarak tespit edilmesi halinde temyiz aşamasında gelen takipsizlik kararında ifadesine yer verilen ..... ile birlikte tüm beyan sahiplerinin belirtilen usule uygun şekilde tanık sıfatıyla dinlenilmelerindan sonra tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz istemi bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı Kanun'un 302 nci maddesinin ikinci fıkrası uyarınca tebliğnameye aykırı olarak BOZULMASINA, dava dosyasının, 5271 sayılı CMK’nın 304. maddesi uyarınca Ankara 16. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.02.2026 tarihinde oy birliğiyle karar verildi.
