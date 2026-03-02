@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2026/1760 E. , 2026/3622 K.
+
+"İçtihat Metni"Suçu ve suçluyu övme suçundan sanık ... hakkında yapılan yargılama sırasında; Bursa 27. Asliye Ceza Mahkemesiyle Fethiye 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabi olmadığı Bursa 14. Ağır Ceza Mahkemesinin 2025/770 Değişik İş sayılı kararının yetkisizlik kararına itirazın kabulü mahiyetinde olduğu tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre; Bursa 27. Asliye Ceza Mahkemesinin yetkisizliğine dair 27.05.2025 gün ve 2025/361 Esas, 2025/493 sayılı kararına yapılan itiraz üzerine, itirazın kabulüne dair Bursa 14. Ağır Ceza Mahkemesinin 2025/770 Değişik İş sayılı Kararının CMK'nın 271/4. maddesi uyarınca kesin nitelikte ve bağlayıcı olduğu, bu itibarla ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE, 02.03.2026 tarihinde karar verildi.
