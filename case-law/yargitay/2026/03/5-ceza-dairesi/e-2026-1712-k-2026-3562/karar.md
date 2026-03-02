@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2026/1712 E. , 2026/3562 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Hatay 1. Ağır Ceza Mahkemesiyle Kdz. Ereğli Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığınca tebliğname ile Daireye verilmekle incelendi;
+Dosyanın mahiyeti itibarıyla ön inceleme denetimine tabî olmadığı tespit edilmekle gereği düşünüldü:
+İncelenen dosya içeriğine göre, Hatay 10. Asliye Ceza Mahkemesinin görevsizlik kararı üzerine dosyayı ele alan Hatay 1. Ağır Ceza Mahkemesince Kdz. Ereğli Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın anılan Mahkemeye gönderilmesi yerine Dairemize gönderildiği, Kdz. Ereğli Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına oy birliğiyle TEVDİİNE, 02.03.2026 tarihinde karar verildi.
