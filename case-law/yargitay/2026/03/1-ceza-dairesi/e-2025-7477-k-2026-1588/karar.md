@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2025/7477 E. , 2026/1588 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/1476 E.,2024/1746 K.
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyet (sanık ... hakkında asıl karar), istinaf başvurusunun esastan reddi kararı (sanık ... hakkında ek karar)
+TEBLİĞNAME GÖRÜŞÜ : İncelenmeksizin iade
+
+Katılan ...'ya yönelik sanıklar ... ve ... hakkında kasten yaralama suçundan açılan kamu davası sonunda Bolu 2. Asliye Ceza Mahkemesinin 14.01.2021 tarihli ve 2019/299 Esas, 2021/21 Karar sayılı kararı ile sanık ... hakkında atılı suçtan beraat, sanık ... hakkında atılı suçtan verilen mahkumiyet hükümlerine yönelik katılan vekili ve sanık ... müdafiinin istinaf başvurularının Sakarya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 13.11.2024 tarihli ve 2024/1476 Esas, 2024/1746 Karar sayılı kararı ile sanık ... yönünden incelendiği, sanık ... hakkında verilen beraat hükmünün incelenmesinin unutulduğu, Dairemizin 02.07.2025 tarihli ve 2025/3793 Esas, 2025/5409 Karar sayılı ilamı ile "sanık ... hakkında verilen beraat hükmüne yönelik katılan vekilinin istinaf istemi üzerine inceleme yapılması gerektiğinden bahisle" dosyanın istinaf merciine tevdii edildiği, istinaf merciince yapılan inceleme sonucunda sanık ... hakkında Sakarya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 02.09.2025 tarihli ve 2024/1476 Esas, 2024/1746 Karar sayılı ek kararı ile istinaf başvurusunun esastan reddine dair karar verildiği ve bu kararın katılana tebliğ edilmediği dosyanın incelenmesinden anlaşılmakla;
+
+Sakarya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 02.09.2025 tarihli ve 2024/1476 Esas, 2024/1746 Karar sayılı ek kararına dair gerekçeli kararın adı geçen katılana usûlüne uygun şekilde tebliği ile tebliğ ve tebellüğ evrakının ve hükmü temyiz etmesi durumunda temyiz dilekçesinin dava dosyasına eklenmesi ve bu durumda ileri sürülen yeni temyiz istemleri ile Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 26.05.2025 tarihli ve 2025/5364 sayılı Tebliğnamede görüş bildirilmeyen sanık ... hakkındaki hükme yönelik katılan vekili ve sanık ... müdafiinin temyiz istemleri hakkında ek Tebliğname düzenlenmesinden sonra dava dosyasının, geri gönderilmek kaydıyla, Mahkemesine iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Oy birliğiyle, 04.03.2026 tarihinde karar verildi.
