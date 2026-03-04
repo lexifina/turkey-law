@@ -1,0 +1,69 @@
+5. Hukuk Dairesi 2025/17974 E. , 2026/3779 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+SAYISI : 2025/2795 Esas, 2025/4098 Karar
+KARAR : Esastan ret
+İLK DERECE MAHKEMESİ : Ankara 12. Asliye Hukuk Mahkemesi
+SAYISI : 2024/909 Esas, 2025/357 Karar
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin asıl ve birleştirilen davada yapılan yargılama sonunda İlk Derece Mahkemesince asıl ve birleştirilen davaların kabulüne karar verilmiştir.
+
+Kararın davalı idare vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
+
+Bölge Adliye Mahkemesi kararı davalı idare vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda,
+
+Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
+Davacılar ... ve ... yönünden hüküm altına alınan bedel, 04.06.2025 tarihli Resmî Gazete’de yayımlanarak yürürlüğe giren 7550 sayılı Kanun’la değişik 6100 sayılı Kanun’un Ek Madde 1'inin ikinci fıkrasında yer alan düzenleme karşısında dava tarihi itibarıyla kesinlik sınırı olan 378.290,00 TL'nin altında kaldığı anlaşılmakla, işbu davacılar yönünden davalı idare vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+
+Davalı idare vekilinin davacılar ... ve ... yönünden gerekli şartları taşıdığı anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
+
+I. DAVA
+Davacılar vekili asıl ve birleştirilen davalarda dava dilekçelerinde özetle; Ankara ili, ..., ... Mahallesi 253 04... parsel sayılı taşınmazın 1/1000 ölçekli Uygulama İmar Planı ile okul alanı olarak ayrıldığını, davalı tarafça kamulaştırma işlemi yapılmadığını ileri sürerek kamulaştırmasız el atılan taşınmazın bedelinin davalı idareden tahsilini talep etmiştir.
+
+II. CEVAP
+Davalı idare vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
+
+III. İLK DERECE MAHKEMESİ KARARI
+İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile asıl ve birleştirilen davaların kabulüne karar verilmiştir.
+
+IV. İSTİNAF
+A. İstinaf Yoluna Başvuranlar
+İlk Derece Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı idare vekili istinaf başvurusunda bulunmuştur.
+
+B. İstinaf Sebepleri
+Davalı idare vekili istinaf dilekçesinde özetle; husumet ve esastan davanın reddine karar verilmesi gerektiğini, davacı lehine nispi vekâlet ücreti takdir edilmesinin hatalı olduğunu, dava konusu taşınmazın değerinin yüksek belirlendiğini, ıslah tarihinden itibaren faiz işletilmesi gerektiğini ileri sürerek kararın kaldırılmasını talep etmiştir.
+
+C. Gerekçe ve Sonuç
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu taşınmazın 1/1000 ölçekli Uygulama İmar Planında okul alanı olarak belirlendiği, taşınmazın boş arsa görünümünde olup üzerinde herhangi bir yapı ve tesis bulunmadığı anlaşıldığı, uzun yıllar programa alınmayan imar planının hayata geçirilmemesi nedeniyle kamulaştırma ya da takas cihetine gitmeyen davalı idarece pasif ve suskun kalınmak ve işlem tesis edilmemek suretiyle taşınmaza müdahale edildiği, bu haliyle idarenin mülkiyet hakkının özüne dokunan ve bu eylemi ile kamulaştırmasız el koyma olgusunun gerçekleştiğinin kabulü gerektiği, arsa niteliğindeki taşınmaza emsal karşılaştırması yapılmak suretiyle bedelinin tespit edilip davalı idareden tahsiline, taşınmazdaki davacı taraf payının iptali ile Hazine adına tapuya tesciline ve davanın konusunun para olması nedeniyle hükmedilen miktar üzerinden davacı lehine nispi vekâlet ücreti verilmesine dair kararda isabetsizlik bulunmadığı gerekçesiyle davalı idare vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+
+V. TEMYİZ
+A. Temyiz Yoluna Başvuranlar
+Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde davalı idare vekili temyiz isteminde bulunmuştur.
+
+B. Temyiz Sebepleri
+Davalı idare vekili temyiz dilekçesinde özetle; istinaf nedenlerini tekrar ederek kararın bozulmasını talep etmiştir.
+
+C. Gerekçe
+1. Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun'un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+
+2. Arsa niteliğindeki dava konusu taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 11 inci maddesinin birinci fıkrasının (g) bendi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesinde ve 2942 sayılı Kanun'un Ek Madde 1 inci maddesi uyarınca bedelin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+
+3. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukukî nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre davalı idare vekilinin aşağıdaki paragrafın kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
+
+4. Dava konusu taşınmaza fiilen el atılmamış olduğu, taşınmazın tasarrufunun hukuken kısıtlandığı gözetildiğinde, 7421 sayılı Kanun ile 2942 sayılı Kanun'a eklenen Ek Madde 4'ün üçüncü fıkrası uyarınca ve Dairemizin yerleşik uygulamaları gereği maktu vekâlet ücretine hükmedilmesi gerekirken nispi vekâlet ücretine hükmedilmesi bozmayı gerektirir.
+
+Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 sayılı Kanun'un 370 inci maddesinin ikinci fıkrası hükmü uyarınca İlk Derece Mahkemesi kararının düzeltilerek onanması gerekir.
+
+VI. KARAR
+Açıklanan sebeplerle;
+A. Davalı İdare Vekilinin Davacılar ... ve ...'a İlişkin Temyizi Yönünden;
+Davalı idare vekilinin temyiz dilekçesinin miktar yönünden REDDİNE,
+
+B. Davalı idare Vekilinin Davacılar ... ve ...'a İlişkin Temyizi Yönünden;
+1.Davalı idare vekilinin diğer temyiz itirazlarının reddine,
+
+2.Davalı idare vekilinin temyiz itirazlarının kısmen kabulü ile İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA,
+
+3. İlk Derece Mahkemesi kararının hüküm fıkrasının vekâlet ücretine ilişkin (7) numaralı bendinde yer alan "450.633,60 TL" ibaresinin çıkartılması, yerine "30.000,00 TL maktu" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA,
+
+Dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,04.03.2026 tarihinde oy birliğiyle karar verildi.
