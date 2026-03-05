@@ -1,0 +1,17 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/80 Esas
+KARAR NO : 2026/212
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 27/01/2025
+KARAR TARİHİ : 10/03/2026
+
+DAVA:Davacı vekili mahkememize sunduğu 05/03/2026 tevzi tarihli ve aynı tarihte harçlandırdığı dava dilekçesinde özetle; keşidecisi -------- olan ------- Bankası--------- Şubesi'nden alınmış 31/07/2025 vade tarihli 340.000,00 TL bedelli --------- seri numaralı ve keşidecisi ---------- olan --------- Bankası ---------- Şubesi'nden alınmış 31/08/2025 keşide tarihli 340.000,00 TL bedelli ---------- seri numaralı çeklerin müvekkilin uhdesinde kaybolması nedeniyle çeklerin ödenmesini önlemek üzere tedbir kararı verilerek ödeme yasağı konulmasına ve çekin iptaline karar verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava; keşidecisi --------- olan ---------Bankası ----------Şubesi'nden alınmış 31/07/2025 vade tarihli 340.000,00 TL bedelli ---------- seri numaralı ve keşidecisi --------- olan ---------- Bankası ------------ Şubesi'nden alınmış 31/08/2025 keşide tarihli 340.000,00 TL bedelli ---------- seri numaralı çeklerin iptali istemine ilişkindir.Dosyanın incelenmesinde, davacı vekilinin çekilme dilekçesi sunduğu, davacı asile 10/03/2025 tarihinde tebliğ edildiği , duruşmanın 04/12/2025 günü saat 09:30'a bırakıldığı, usulüne uygun şekilde davet edilmiş olan davacının, duruşmaya gelmediği veya gelip de davayı takip etmediğini bildirdiği takdirde dosyanın işlemden kaldırılmasına karar verileceği hususunun ihtar edildiği ,duruşmanın alındığı 09:51 itibari davacının duruşmada hazır olmadığı ve mazeret dilekçesi sunmadığı, kendisini vekil ile temsil ettirmediği görülmekle davacı tarafça usulüne uygun olarak takip edilmeyen iş bu dava dosyasının 6100 sayılı HMK'nın 150 maddesi uyarınca işlemden kaldırılmasına karar verildiği anlaşılmıştır. HMK 150/5 maddesinde ise işlemden kaldırıldığı tarihten başlayarak üç ay içinde yenilenmeyen davanın, sürenin dolduğu gün itibarıyla açılmamış sayılacağına ve mahkemece kendiliğinden karar verilerek kaydının kapatılacağı düzenlenmiş olup iş bu davanın HMK 150 maddesi gereğince işlemden kaldırılmasına karar verildiği 04/12/2025 tarihinden itibaren üç aylık yasal süre içerisinde yenilenmediği anlaşılmakla HMK 150/5 madde hükmü gereğince davanın açılmamış sayılmasına dair aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:
+1-Davanın H.M.K.'nun 150. maddesi uyarınca AÇILMAMIŞ SAYILMASINA,
+2-Harçlar Kanunu gereğince alınması gerekli 732,00 TL harçtan başlangıçta peşin olarak alınan 615,40 TL harcın mahsubu ile bakiye 116,60 TL harcın davacıdan alınarak hazineye irat kaydına,
+3-Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Karar kesinleştiğinde HMK Gider Avansı Tarifesi'nin 5. maddesi uyarınca artan gider avansının yatıran tarafa iadesine,
+Dair, dosya üzerinden yapılan inceleme gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile---------Bölge Adliye Mahkemesi'ne istinaf yolunun açık olduğu, istinaf dilekçesinde istinaf edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde kararın istinaf edilmemesi halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle dosya üzerinden karar verildi. 10/03/2026
