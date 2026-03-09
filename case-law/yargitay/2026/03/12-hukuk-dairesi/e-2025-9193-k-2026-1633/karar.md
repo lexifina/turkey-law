@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2025/9193 E. , 2026/1633 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı/alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte, borçlunun icra mahkemesine başvurusunda, takip dayanağı bonodaki imzanın kendisine ait olmadığını ileri sürerek takibin iptali isteminde bulunduğu, İlk Derece Mahkemesince, davanın kabulü ile takibin iptaline karar verildiği, karara karşı alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince esastan reddine karar verildiği anlaşılmaktadır.
+Borçlunun başvurusu bu hali ile İİK'nın 168/4. maddesine dayalı imzaya itiraz niteliğindedir. Bu durumda, itiraz hakkında İİK'nın 170. maddesinin uygulanması gerekmekte olup; anılan maddenin 3. fıkrasında “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiştir.
+Hal böyle olunca, mahkemece, borçlunun imzaya itirazı kabul edildiğine göre, İİK'nın 170/3. maddesi uyarınca; borçlu hakkındaki takibin durdurulmasına karar verilmesi gerekirken, takibin iptali yönünde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesince; HMK'nın 353/1-b-2 ve 356 maddeleri gereğince, ilk derece mahkemesi kararı bu yönden düzeltilerek yeniden esas hakkında bir karar verilmesi gerekirken, bu hususta karar verilmediği anlaşılmış olmakla, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, ilk derece mahkemesi kararının düzeltilerek onanması gerekmiştir.
+SONUÇ:
+Alacaklının temyiz itirazlarının kısmen kabulü ile Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 17.09.2025 tarih ve 2024/2230 E. - 2025/1646 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddeleri uyarınca KALDIRILMASINA,
+Orhangazi İcra Hukuk Mahkemesinin 03.05.2024 tarih ve 2022/135 E. - 2024/49 K. sayılı kararının hüküm fıkrasının 2. Bendinde yer alan “İPTALİNE” kelimesinin karar metninden çıkartılarak yerine “DURDURULMASINA” kelimesinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin
+
+göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca (ONANMASINA) karar düzeltilerek onandığından harç alınmasına yer olmadığına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 09.03.2025 tarihinde oy birliğiyle karar verildi.
