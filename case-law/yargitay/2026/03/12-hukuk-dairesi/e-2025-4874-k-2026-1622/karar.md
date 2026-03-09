@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2025/4874 E. , 2026/1622 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılardan ... ile ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-Davalılardan ...'nun temyiz isteminin incelenmesinde;
+Muğla 1. Asliye Hukuk Mahkemesinin 16.09.2020 tarih ve 2019/226 Esas-2020/273 Karar sayılı kararına karşı tarafından istinaf yoluna başvurulduğu, İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 06.07.2022 tarih ve 2021/16 Esas-2022/2215 K. sayılı istinaf başvurularının kısmen kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında karar verilen karar karşı davalılardan ... ile ... tarafından temyiz yoluna başvurulduktan sonra, davalılardan ... vekilinin 07.03.2023 tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak temyizden feragat ettiği anlaşılmakla, temyiz isteminin reddine karar vermek gerekmiştir.
+Davalılardan ... vekilinin temyiz isteminin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 3 66... /2. maddeleri uyarınca (REDDİNE),
+2-Davalılardan ...'ın temyiz isteminin incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 Sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA, alınması gereken 12.084,35 TL onama harcı için peşin alınan 2.850,25 TL harcın mahsubu ile kalan 9.234,10 TL harcın temyiz eden davalılardan ...'dan tahsiline, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 09.03.2026 tarihinde oy birliğiyle karar verildi.
