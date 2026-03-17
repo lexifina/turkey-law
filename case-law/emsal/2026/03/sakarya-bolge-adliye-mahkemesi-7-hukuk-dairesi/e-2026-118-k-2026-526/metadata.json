@@ -1,0 +1,14 @@
+{
+  "court": "Sakarya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "Sakarya Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2026/118",
+  "karar_no": "2026/526",
+  "decision_date": "2026-03-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1202318600",
+  "source_id": "1202318600",
+  "source_sha256": "e0d71f6eeb80b24c2f906c479ad6d971acda08358aab7802e5f9db65dc2e0ace",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1202318600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
