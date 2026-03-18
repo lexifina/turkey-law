@@ -1,0 +1,24 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO:2022/2130
+KARAR NO:2026/333
+İNCELENEN KARARIN
+MAHKEMESİ:İstanbul Anadolu 11. Asliye Ticaret Mahkemesi
+TARİHİ:28/6/2022
+NUMARASI:2020/152 (E) - 2022/453 (K)
+DAVANIN KONUSU:Maddi Tazminat
+KARAR TARİHİ:18/3/2026
+Yukarıda yazılı ilk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulması üzerine, Dairemiz Heyetince yapılan müzakere sonucunda,
+GEREĞİ DÜŞÜNÜLDÜ:Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.İlk derece mahkemesince, davanın kısmen kabulüne, 64.752,51 TL'nin 31/5/2018 gününden itibaren işleyecek ticari temerrüt tarihi ile birlikte davlıdan tahsil edilerek davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.Bu karara karşı istinaf kanun yoluna başvuran davalı ... AŞ vekili dilekçesinde özetle; davacının ıslah talebine karşın ileri sürdükleri zamanaşımı defi nedeniyle reddine karar verilmesi gerektiğini; geriye dönük rayiç değeri tespit edilemeyen aracın rayiç değeri bakımından tahmine dayalı tespitte bulunulduğunu; avans faizi uygulanmasının hatalı olduğunu belirterek ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.Davacı vekili istinaf başvuru dilekçesinde özetle; 16/11/2021 günü sundukları dilekçenin talep arttırım dilekçesi olduğunu, 10/11/2021 tarihli bilirkişinin ikinci ek raporunda ise talep edilebilecek dava değerinin 36.239,16 TL olarak belirlenmesi sebebiyle davalıdan 67.239,16 TL'nin tahsiline karar verilmesi gerektiğini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede:Davacı vekilinin istinaf başvurusunun incelenmesinde:Davacı vekilinin 16/11/2021 günü sunduğu dilekçeyle 67.239,16 TL maddi tazminat talep etmesi, ilk derece mahkemesi tarafından ise davacı lehine 64.752,51 TL maddi tazminata hükmolunması, böylece talep edilen maddi tazminat ile hükmolunan maddi tazminat arasındaki farktan ibaret 2.486,65 TL maddi tazminat isteminin HMK'nin ek 1'inci maddesinin 1'inci fıkrası uyarınca hesaplanan ve aynı maddenin 2'nci fıkrası gereğince davanın açıldığı tarih itibarıyla istinaf başvuru sınırı olan 5.390 TL'den az olması nedeniyle istinaf yoluyla incelenmesinde yasal olanak bulunmadığından, davacı vekilinin kesin nitelikteki maddi tazminat istemine ilişkin hükme yönelik istinaf dilekçesinin, HMK'nin 341'inci maddesinin 2'nci fıkrası uyarınca reddine karar verilmesi gerekmiştir.Davalı ... AŞ vekilinin istinaf başvurusu üzerine yapılan incelemede:Davacıya ait otomobilin kaza tarihi itibarıyla piyasa rayiç değerinin HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan makine mühendisi bilirkişinin raporuyla belirlendiğinin anlaşılması karşısında, anılan raporun hükme esas alınmasında isabetsizlik görülmemiş; hükmolunan maddi tazminatın kasko poliçesinden kaynaklandığı nedeniyle, maddi tazminata avans faizi uygulanmasına karar verilmesinin yerinde olduğu anlaşılmış; davacı vekilinin, 24/2/2021 günü sunduğu dilekçesinin, belirsiz alacak davası niteliğinde olduğu anlaşılan davada verilen dava değerini belirleme dilekçesi olduğunun anlaşılması karşısında, davalı ... AŞ'nin aleyhine hükmolunan maddi tazminatın tamamına faiz uygulanmasına karar verilmesinde isabetsizlik görülmemiştir.
+KARAR:Gerekçesi yukarıda açıklandığı üzere;
+1-Davacı ... AŞ vekilinin ilk derece mahkemesinin nihai kararına yönelik istinaf dilekçesinin HMK'nin 352/1-b maddesi uyarınca reddine,
+2-Davalı ... AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine,
+3-Harçlar Kanunu uyarınca alınması gereken 4.423,24 TL istinaf karar ve ilam harcından, peşin ödenen 1.106 TL mahsup edilerek, bakiye 3.317,24 TL istinaf karar ve ilam harcının davalı ... AŞ'den tahsili ile Hazine'ye gelir kaydına,
+4-İstinaf dilekçesinin reddine karar verilen davacı ... AŞ'nin istinaf başvurusu sırasında peşin ödediği istinaf karar ve ilam harcının istekte bulunulması durumunda ilk derece mahkemesince geri verilmesine,
+5-Davacı avacı ... AŞ ve davalı ... AŞ'nin istinaf kanun yolu başvurusu nedeniyle harcadıkları yargılama giderlerinin üzerlerinde bırakılmasına,
+6-Duruşmalı yapılmayan istinaf incelemesi kapsamında vekâlet ücretine hükmedilmesine yer olmadığına,
+7-İstinaf kanun yolu incelemesi için yatırılan gider avansından artan tutarın, HMK'nin 333'üncü maddesinin, 1'inci fıkrası uyarınca ilk derece mahkemesince kendiliğinden yatıran tarafa geri verilmesine,Dair, dosya üzerinde yapılan inceleme sonucunda, HMK'nin 362/1-a maddesi gereğince kesin olmak üzere oy birliğiyle karar verildi. 18/3/2026
