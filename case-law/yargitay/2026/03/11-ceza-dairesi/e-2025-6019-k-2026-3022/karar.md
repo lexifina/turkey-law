@@ -1,0 +1,31 @@
+11. Ceza Dairesi 2025/6019 E. , 2026/3022 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/313 E., 2024/628 K.
+SUÇ : Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+İzmir 12. Ağır Ceza Mahkemesinin, 29.11.2024 tarihli ve 2024/313 Esas, 2024/628 Karar sayılı kararı ile sanık hakkında bilişim sistemlerinin banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 158/1-f, 52, 62. maddeleri uyarınca 3 yıl 4 ay hapis ve 3.240,00 TL adli para cezası ile cezalandırılmasına ilişkin hükmün, istinaf edilmeksizin 06.02.2025 tarihinde kesinleştiği anlaşılmıştır.
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 309/1. maddesi uyarınca, 04.12.2025 tarihli ve 2025/9845 sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 17.12.2025 tarihli ve KYB-2025/144152 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü:
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 17.12.2025 tarihli ve KYB-2025/144152 sayılı kanun yararına bozma isteminin;
+"Somut olayda sanık hakkında hükmedilen 130 gün karşılığı adli para cezası üzerinden anılan Kanun'un 62. maddesi gereğince 1/6 oranında indirim yapıldığında, 108 gün karşılığı adli para cezasına hükmedilmesi ve bunun sonucunda da 5237 sayılı Kanun'un 52. maddesi gereğince günlüğü 20,00 Türk lirası üzerinden 2.160,00 Türk lirası adli para cezasına hükmedilmesi gerekirken 3.240,00 Türk lirası adli para cezasına hükmedilerek fazla ceza tayininde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendinin; “Hükümlünün cezasının kaldırılmasını gerektiriyorsa cezanın kaldırılmasına, daha hafif bir cezanın verilmesini gerektiriyorsa bu hafif cezaya Yargıtay ceza dairesi doğrudan hükmeder.” şeklinde düzenlendiği belirlenmiştir.
+
+2. 5237 sayılı Kanun 158 inci maddesinin birinci fıkrasının (f) bendinde; " Dolandırıcılık suçunun, bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle işlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur." ve aynı fıkranın son cümlesinde; "Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz." hükümleri yer almakta olup, 02.12.2016 tarihli ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 14 üncü maddesi ile bu fıkrada yer alan “iki yıldan yedi yıla” ibaresinin “üç yıldan on yıla” şeklinde, “(j) ve (k)” ibaresinin “(j), (k) ve (l)” şeklinde ve “üç yıldan” ibaresinin “dört yıldan” şeklinde değiştirildiği anlaşılmıştır.
+
+3. Suç tarihinde yürürlükte bulunan 5237 sayılı Kanun’un adli para cezası başlıklı 52 nci maddesinin birinci, ikinci ve üçüncü ve dördüncü fıkraları; " (1) Adlî para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hallerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir." (2) En az yirmi ve en fazla yüz Türk Lirası olan bir gün karşılığı adlî para cezasının miktarı, kişinin ekonomik ve diğer şahsi halleri göz önünde bulundurularak takdir edilir. (3) Kararda, adlî para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktar ayrı ayrı gösterilir. (4) Hakim, ekonomik ve şahsi hallerini göz önünde bulundurarak, kişiye adlî para cezasını ödemesi için hükmün kesinleşme tarihinden itibaren bir yıldan fazla olmamak üzere mehil verebileceği gibi, bu cezanın belirli taksitler halinde ödenmesine de karar verebilir. Taksit süresi iki yılı geçemez ve taksit miktarı dörtten az olamaz. Kararda, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adlî para cezasının hapse çevrileceği belirtilir." şeklinde düzenlenmiştir.
+4. Bu kapsamda inceleme konusu dava dosyası değerlendirildiğinde; Adalet Bakanlığının 04.12.2025 tarihli ve 2025/9845 sayılı evrakı ile Yargıtay Cumhuriyet Başsavcılığının, 17.12.2025 tarihli ve KYB-2025/144152 sayılı Tebliğnamesinde, bozulması talep olunan Mahkeme isminin İzmir 12. Ağır Ceza Mahkemesi yerine "İzmir 2. Ağır Ceza Mahkemesi" şeklinde yanlış yazılmasının maddi hata olduğu değerlendirilerek yapılan incelemede; sanık hakkında bilişim sistemlerinin banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçuna ilişkin adli para cezası yönünden hüküm kurulurken, 5237 sayılı Kanun'un 158/1-f-son ve 62. maddeleri uyarınca tayin olunan 108 gün adli para cezasının, bir gün karşılığı takdir edilen 20,00 TL üzerinden paraya çevrilmesi neticesinde, sonuç cezanın 2.160,00 TL yerine, hatalı olarak 3.240,00 TL olarak belirlenmesi suretiyle fazla ceza tayin edilmesi Kanun'a aykırı olup kanun yararına bozma talebi yerinde görülmekle, 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca bahse konu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+2. İzmir 12. Ağır Ceza Mahkemesinin, 29.11.2024 tarihli ve 2024/313 Esas, 2024/628 Karar sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+3. 5271 sayılı Kanun’un 309 uncu maddesinin dördüncü fıkrasının (d) bendi uyarınca bozma nedeninin daha hafif bir cezayı gerektirdiği belirlendiğinden; "hüküm fıkralarında yer alan "3.240,00 TL" ibaresinin çıkartılarak, yerlerine "2.160,00 TL" ibaresinin yazılmasına; hukuka aykırılığın bu şekilde giderilmesine, infazın belirlenen şekilde yapılmasına, kararın diğer kısımlarının yerinde bırakılmasına,”
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+23.03.2026 tarihinde karar verildi.
