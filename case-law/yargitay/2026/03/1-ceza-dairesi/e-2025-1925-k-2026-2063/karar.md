@@ -1,0 +1,29 @@
+1. Ceza Dairesi 2025/1925 E. , 2026/2063 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SAYISI : 2024/2537 E., 2024/2782 K.
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+TEBLİĞNAME GÖRÜŞÜ : Temyiz başvurusunun esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince kurulan hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; 5271 sayılı Ceza Muhakemesi Kanunu’nun (5271 sayılı Kanun) 286/1. maddesi uyarınca temyiz edilebilir olduğu, 260/1. maddesi gereği temyiz edenin hükmü temyize hak ve yetkisinin bulunduğu, 291/1. maddesi gereği temyiz isteminin süresinde olduğu, 294/1. maddesi gereği temyiz dilekçesinde temyiz sebeplerine yer verildiği, 298/1. maddesi gereği temyiz isteminin reddini gerektirir bir durumun bulunmadığı yapılan ön inceleme neticesinde tespit edilmekle, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+1. İstinaf bozma kararı üzerine verilen; Aksaray 2. Ağır Ceza Mahkemesinin 13.06.2024 tarihli ve 2023/590 Esas, 2024/330 Karar sayılı kararı ile, sanık hakkında mağdura yönelik kasten öldürmeye teşebbüs suçundan, 5237 sayılı Türk Ceza Kanunu’nun 81/1, 35, 62/1, 53/1-2-3, 58. maddeleri uyarınca 9 yıl 2 ay hapis cezası ile cezalandırılmasına, hak yoksunluklarına ve cezanın ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine ancak 5271 sayılı Kanun'un 283/1 maddesi uyarınca sanığın kazanılmış hakkının gözetilmesi suretiyle cezasının 1 yıl 9 ay 25 gün olarak belirlenmesine karar verilmiştir.
+
+2. Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.11.2024 tarihli ve 2024/2537 Esas, 2024/2782 Karar sayılı kararı ile, sanık hakkında İlk Derece Mahkemesince verilen hükme yönelik mağdur vekili ve sanık müdafiinin istinaf başvurularının 5271 sayılı Kanun’un 280/1-a maddesi uyarınca düzeltilerek esastan reddine karar verilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Sanık müdafiinin temyiz sebepleri özetle; meşru savunma ya da sınırın aşılması hükümlerinin uygulanması gerektiğine, aksi kanaatte sanığın öldürme kastı bulunmadığından bahisle suç vasfına, haksız tahrik hükümlerinin uygulanması gerektiğine ilişkindir.
+
+III. GEREKÇE
+1. Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, hükme esas alınan adli raporların yeterli ve hüküm kurmaya elverişli olduğu, eylemin sanık tarafından kasten gerçekleştirdiğinin saptandığı, suçta kullanılan silahın elverişliliği, atış mesafesi ve sayısı, hedef alınan vücut bölgeleri ile meydana gelen tehlikenin ağırlığı nazara alındığında sanığın eyleme bağlı olarak açığa çıkan kastının öldürmeye yönelik olduğu, meşru savunma ya da sınırın aşılması hükümlerinin uygulanma koşullarının oluşmadığı, mağdurdan sanığa yönelen haksız söz veya eylem bulunmaması karşısında sanık lehine haksız tahrik hükümlerinin uygulanmamasında isabetsizlik bulunmadığı, meydana gelen zarar ve tehlikenin ağırlığı dikkate alınarak yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği anlaşıldığından sanık müdafiinin temyiz sebeplerinin incelenmesinde hükümde düzeltme nedenleri hukuka aykırılık bulunmamıştır.
+
+2. Sanık hakkında mağdur karşı kasten öldürmeye teşebbüs suçundan kurulan hükümde, 5271 sayılı Kanun'un 283/1. maddesi uyarınca kazanılmış hakka konu cezada infazın belirlenen süre üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, kazanılmış hak oluşturduğundan bahisle sanığın "cezasının 1 yıl 9 ay 25 gün olarak belirlenmesine" şeklinde karar verilmesi, hukuka aykırı bulunmuş ise de söz konusu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+3. Hükümden sonra 04.06.2025 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7550 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 14. maddesi ile 5275 sayılı Kanunun 108/3. maddesinde yer alan "...durumunda, hükümlü koşullu salıverilmez." ibaresi "...durumunda birinci fıkradaki koşullu salıverilme süreleri uygulanır." şeklinde değiştirilmiş olup sanık lehine yapılan bu değişikliğin gözetilmesinde yasal zorunluluk bulunması karşısında sanık hakkında yazılı şekilde ikinci kez mükerrir olması sebebiyle koşullu salıverilme hükümlerinin uygulanmamasına karar verilmesi, hukuka aykırı bulunmuş ise de söz konusu hukuka aykırılık Yargıtay tarafından giderilmiştir.
+
+IV. KARAR
+Gerekçe bölümünde yer alan (2) ve (3) numaralı paragraflarda açıklanan nedenlerle sanık müdafiinin temyiz istemi lehe hükümlerin uygulanması yönünden yerinde görüldüğünden Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.11.2024 tarihli ve 2024/2537 Esas, 2024/2782 Karar sayılı kararının 5271 sayılı Kanun’un 302/2. maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322. maddesi gereği hüküm fıkrasında kazanılmış hak hükümlerinin uygulanmasına ilişkin paragrafta yer alan "cezasının 1 yıl 9 ay 25 gün olarak belirlenmesine" ibaresinin çıkarılarak "cezasının 1 yıl 9 ay 25 gün hapis cezası üzerinden infazına" ibaresinin eklenmesi; tekerrür hükümlerinin uygulanmasına ilişkin paragrafta yer alan "koşullu salıverilme hükümlerinin uygulanmasına yer olmadığına" ibaresinin çıkartılması suretiyle Tebliğname’ye kısmen uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN DÜZELTİLEREK ONANMASINA,
+
+Dava dosyasının, 5271 sayılı Kanun’un 304/1. maddesi uyarınca Aksaray 2. Ağır Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise Konya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.03.2026 tarihinde karar verildi.
