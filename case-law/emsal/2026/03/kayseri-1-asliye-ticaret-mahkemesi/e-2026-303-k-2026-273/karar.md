@@ -1,0 +1,39 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO :...
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ...
+VEKİLİ : Av. ....
+DAVALI : .....
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : ...
+KARAR TARİHİ :...
+KARAR YAZIM TARİHİ : ...
+
+Mahkememize açılan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; meydana gelen trafik kazasında yaralanan müvekkili için şimdilik 100,00-TL maddi tazminatın olay tarihi olan 23.08.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, ayrıca müvekkilinin yaşadığı acı, elem, üzüntünün telafisi için 500.000,00-TL manevi tazminatın kaza tarihi olan 23.08.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, yargılama giderlerinin davalı tarafa tahmiline karar verilmesini dava ve talep etmiştir.
+Mahkememizin ... esas sayılı dosyasından tefrik edilmesine karar verilen dosyanın mahkememizin ...esas sırasına kaydı yapılmış ve yargılamasına bu esas üzerinden devam edilmiştir.
+YARGILAMA VE GEREKÇE:
+Dava, meydana gelen trafik kazası nedeniyle bir kısım maddi ve manevi tazminat talebine ilişkindir.
+Davalı ...'ne çıkarılan davetiyenin tebliğ edilemediği, ticaret sicilinden yapılan araştırmada adı geçen şirketin 18/12/2024 tarihli tasfiye kapanışı ile terkin olduğunun bildirildiği, bunun üzerine davacı tarafa ihya davası açmak için 1 aylık kesin süre verildiği, davacı vekilinin 24/03/2026 tarihli dilekçe ile davalı ... yönünden açtıkları davadan feragat ettiklerini bildirdiği görüldü.
+Davacı vekilinin vekaletnamesinde davadan feragat etme yetkisinin bulunduğu görüldü.
+HMK'nun 307-312. maddelerinde düzenlenen, davacının feragati nedeni ile davanın reddine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın FERAGAT NEDENİYLE REDDİNE,
+2-492 sayılı Harçlar Kanunu'nun 22. maddesi uyarınca feragat ilk celseden önce vuku bulduğundan, alınması gerekli (732,00-TL / 3) 244,00-TL ilam harcının davacıdan alınarak hazineye gelir kaydına,
+3-Davacı tarafın yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+4-6100 sayılı HMK 120 ve 333. maddeleri gereğince taraflarca yatırılan gider avansının kalan kısmının kararın kesinleşmesi halinde tarafça numarası bildirilen veya bildirilecek hesaba, hesap numarası bildirilmediği takdirde adreslerine ödemeli olarak re'sen gönderilmesine,
+Dair, dosya üzerinden yapılan inceleme sonucunda gerekçeli kararın tebliğ tarihinden itibaren yasal iki haftalık süresi içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf kanun yolu açık olmak üzere karar verildi. 25/03/2026
+
+Katip ...
+
+Hakim ...
