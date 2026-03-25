@@ -1,0 +1,28 @@
+12. Ceza Dairesi 2026/753 E. , 2026/2872 K.
+
+"İçtihat Metni"B O Z M A Ü Z E R İ N E
+MAHKEMESİ:Ceza Dairesi
+SAYISI : 2025/2241E. - 2025/2421K.
+SUÇ : 2863 sayılı Kanuna aykırılık
+HÜKÜM : Beraat
+TEBLİĞNAME GÖRÜŞÜ : Onama
+
+Dairemiz bozma ilamı üzerine Bölge Adliye Mahkemesi tarafından verilen kararın, katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde, 5271 sayılı CMK'nın 298/1. maddesindeki temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+Bucak 2. Asliye Ceza Mahkemesinin 04.03.2021 tarihli ve2020/437 (E) ve 2021/220 (K). sayılı ilamıyla sanık hakkında yürütülen yargılama neticesinde atılı suçun sanık tarafından işlendiğinin sabit olmaması gerekçesiyle CMK'nın 223/2-e maddesi gereğince, sanığın müsnet suçtan beraatine karar verilmiş, karara karşı katılan vekili ve o yer cumhuriyet savcısı tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile duruşmalı yapılan yargılama neticesinde; Yerel Mahkeme hükmü kaldırılarak sanığın 2863 sayılı Kanunun 70/1, TCK'nın 62, 52/2,53. maddeleri uyarınca takdiren ve teşdiden 10 ay hapis ve 80 TL adli para cezası ile cezalandırılmasına karar verilmiş, karara karşı sanık ve katılan vekili tarafından temyiz başvurusunda bulunulması üzerine Dairemizin 19.06.2025 tarihli ve 2023/3611 Esas, 2025/5477 Karar sayılı ilamıyla "Tüm dosya kapsamından eserlerin ele geçirildiği ikametin annesine ait olduğu ve sanığın arama yapılan evde sürekli ikamet ettiğine dair dosya kapsamında bir delil bulunmadığı, sanığın aşamalarda değişmeyen savunmalarında suçlamaya konu sikkelerin vefat eden ve çobanlık işleriyle uğraşan babası tarafından yıllar öncesi bulunarak getirildiğini savunduğu, annesinin tanık olarak alınan beyanının da sanığı doğruladığı, sanığın annesine ait ikamette ele geçirilen sikkelerin bulunduğu plaket üzerinde yazan yazı nedeniyle plaketin sanığa ait olduğu ve sanığın sikkeleri sahiplendiğini kabulün mümkün olmadığı şüpheden sanık yararlanır ilkesi gereğince sanığın mahkumiyetine yeterli her türlü şüpheden uzak, kesin, yeterli ve inandırıcı delil elde edilemediği gözetilmeksizin delillerin değerlendirmesinde hataya düşülerek sanığın mahkumiyetine karar verilmesi," gerekçesiyle hükmün bozulmasına karar verilmiş, bozma üzerine Bölge Adliye Mahkemesince yürütülen yargılama neticesinde 5271 sayılı CMK'nın 223/2-e maddesi gereğince beraat kararı verilmiş, karara karşı katılan vekili tarafından temyiz başvurusunda bulunulması üzerine Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan onama görüşünü içerir tebliğname ile dava dosyası Dairemize tevdi edilmiştir.
+
+II. TEMYİZ SEBEPLERİ
+Katılan vekilinin temyiz isteği; sanığın üzerine atılı suçu işlediğine, dört adet sikkenin babasından kaldığına yönelik beyanı karşısında cezalandırılması gerektiğine, sair nedenlere ilişkindir.
+
+III. OLAY ve OLGULAR
+Tüm dosya kapsamından olay günü sanığın eşi tarafından sanığın uyuşturucu madde kullandığı ve sattığı yönüyle müracaatta bulunması nedeniyle başlatılan soruşturma işlemleri kapsamında sanığın annesine ait ikamette yapılan arama neticesinde 27.06.2019 tarihli arama tutanağına göre televizyon vitrini içerisindeki plaket kutusu içerisinde 4 adet sikkenin bulunduğu, Bucak Sulh Ceza hakimliğinin 2019/546 değişik iş nolu kararı ile sikkelere el konulduğu, 2863 sayılı Kanun kapsamında oldukları tespit olunan 4 adet sikkenin ele geçirilmesi üzerine sanığın 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu 67/1 ve 5237 sayılı TCK'nın 53, 58 maddeleri gereğince cezalandırılması istemiyle açılan kamu davası kapsamında;
+
+Bölge Adliye Mahkemesince bozma ilamına uyularak yürütülen yargılama neticesinde; "Yargıtay bozma ilamından sonra duruşma açılarak yapılan istinaf incelemesi sonucunda; tüm dosya kapsamından suça konu tarihi eserlerin ele geçirildiği ikametin sanığın annesine ait olduğu ve sanığın arama yapılan evde sürekli ikamet ettiğine dair dosya kapsamında bir delil bulunmadığı, sanığın aşamalarda değişmeyen savunmalarında suçlamaya konu sikkelerin vefat eden ve çobanlık işleriyle uğraşan babası tarafından yıllar öncesi bulunarak getirildiğini savunduğu, annesinin tanık olarak alınan beyanının da sanığı doğruladığı, sanığın annesine ait ikamette ele geçirilen sikkelerin bulunduğu plaket üzerinde yazan yazı nedeniyle plaketin sanığa ait olduğu ve sanığın sikkeleri sahiplendiğini kabulün mümkün olmadığı şüpheden sanık yararlanır ilkesi gereğince sanığın mahkumiyetine yeterli her türlü şüpheden uzak, kesin, yeterli ve inandırıcı delil elde edilemediği anlaşılmakla" gerekçesiyle CMK'nın 223/2-e maddesi gereğince beraat kararı verildiği anlaşılmıştır.
+
+IV. GEREKÇE ve KARAR
+Bozma üzerine yürütülen yargılama sürecindeki işlemlerin usûl ve Kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı sanığın müsnet suçu işlediğine dair yeterli delil bulunmadığından bahisle verilen beraat hükmünde, katılan vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanunun 302/1. maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/1. maddesi uyarınca Bucak 2. Asliye Ceza Mahkemesine, Yargıtay ilâmının bir örneğinin ise, Antalya Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+25.03.2026 tarihinde karar verildi.
