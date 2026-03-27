@@ -1,0 +1,39 @@
+1. Ceza Dairesi 2025/4937 E. , 2026/2261 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SAYISI : 2024/1158 değişik iş
+HÜKÜMLÜ : ...
+İNCELEME KONUSU KARAR : İtirazın reddine
+KANUN YARARINA BOZMA
+YOLUNA BAŞVURAN : Adalet Bakanlığının istemi üzerine Yargıtay Cumhuriyet Başsavcılığı
+TEBLİĞNAME GÖRÜŞÜ : İlgili kararın kanun yararına bozulması
+
+Nitelikli hırsızlık ve konut dokunulmazlığını ihlal etme suçlarından Sungurlu İnfaz Hakimliğinin 29.06.2022 tarihli ve 2022/1137 Esas, 2022/1122 Karar sayılı içtima kararı ile 59... gün hapis cezasına hükümlü ...'in, işbu cezasının infazı sırasında, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 105/A ve geçici 6. maddeleri uyarınca, 05.08.2022 tarihi itibarıyla cezasının koşullu salıverilme tarihine kadar olan kısmının denetimli serbestlik tedbiri uygulanmak suretiyle infaz edilmesinin uygun olduğuna ilişkin Sungurlu İnfaz Hâkimliğinin 05.08.2022 tarihli ve 2022/1369 Esas, 2022/1355 Karar sayılı kararı akabinde, denetim süresi içerisinde 18.04.2024 tarihinde yeni bir hükmün kesinleştiğinden bahisle 01.07.2024 tarihi itibarıyla yeniden cezaevine alınması üzerine, neticeten Sungurlu İnfaz Hâkimliğinin 18.07.2024 tarihli ve 2024/1545 Esas, 2024/1541 Karar sayılı içtima kararıyla 5 yıl 66... gün hapis cezasını infaz etmekte iken Çorum Cumhuriyet Başsavcılığınca düzenlenen 22.07.2024 tarihli müddetnameye karşı hükümlünün, denetimli serbestlikte geçirmiş olduğu sürelerin ... izni kapsamında sayılması gerektiği gerekçesiyle yaptığı itirazın kısmen kabulü ile 05.08.2022 tarihi ile 31.07.2023 tarihleri arasındaki sürenin ... izni kapsamında olduğundan bahisle denetimli serbestlik tedbirinde geçen süreler bölümünün iptaline dair Çorum İnfaz Hâkimliğinin 03.10.2024 tarihli ve 2024/5040 Esas, 2024/5057 Karar sayılı kararına yönelik itirazın reddine ilişkin mercii Çorum 1. Ağır Ceza Mahkemesinin 21.10.2024 tarihli ve 2024/1158 değişik iş sayılı kararı ile ilgili olarak;
+
+Adalet Bakanlığının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin birinci fıkrası uyarınca, 02.06.2025 tarihli ve 94660652-105-19-37207-2024-Kyb sayılı evrakı ile kanun yararına bozma istemine istinaden düzenlenen, Yargıtay Cumhuriyet Başsavcılığının, 27.06.2025 tarihli ve 2025/71302 sayılı Tebliğnamesi ile dava dosyası Daireye gönderilmekle, gereği düşünüldü;
+
+I. İSTEM
+Yargıtay Cumhuriyet Başsavcılığının, 27.06.2025 tarihli ve 2025/71302 sayılı kanun yararına bozma isteminin;
+"5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un Geçici 9/5. (Ek:14/4/2020-7242/53 md.) maddesinde bulunan, ''..... salgın hastalığının ülkemizde görülmüş olması sebebiyle, açık ceza infaz kurumlarında bulunanlar ile kapalı ceza infaz kurumunda bulunup da açık ceza infaz kurumlarına ayrılmaya hak kazanan hükümlüler, 105/A maddesi kapsamında denetimli serbestlik tedbiri uygulanarak cezasının infazına karar verilen hükümlüler ve 106 ncı madde veya diğer kanunlar uyarınca denetimli serbestlik tedbirinden yararlanan hükümlüler, 31/5/2020 tarihine kadar izinli sayılır. Salgının devam etmesi hâlinde bu süre, Sağlık Bakanlığının önerisi üzerine Adalet Bakanlığı tarafından her defasında iki ayı geçmemek üzere ondokuz kez uzatılabilir. Bu fıkra uyarınca izinli sayılanlar hakkında 95... nci madde hükümleri uygulanır..'' şeklindeki düzenleme nazara alındığında, anılan madde uyarınca hakkında denetimli serbestlik tedbiri uygulanan ve ... sebebiyle izinli sayılan hükümlülerin izinde geçirdikleri sürenin denetimli serbestlik tedbiri kapsamında kaldığı anlaşılmakla, somut olayda da hükümlünün ... izninde geçirdiği 05.08.2022 tarihi ile 31.07.2023 tarihleri arasında infaz ettiği sürenin denetimli serbestlik kararı kapsamında kaldığı gözetilmeksizin yazılı şekilde karar verilemeyeceği, dolayısıyla itirazın kabulü yerine şekilde reddine karar verilmesinde isabet görülmemiştir."
+Şeklindeki gerekçeye dayandığı anlaşılmıştır.
+
+II. GEREKÇE
+1. 5271 sayılı Ceza Muhakemesi Kanunu’nun 309 uncu maddesinin, (1), (2) ve (3) üncü fıkraları;
+(1) Hâkim veya mahkeme tarafından verilen ve istinaf veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümde hukuka aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet Başsavcılığına yazılı olarak bildirir.
+(2) Yargıtay Cumhuriyet Başsavcısı, bu nedenleri aynen yazarak karar veya hükmün bozulması istemini içeren yazısını Yargıtayın ilgili ceza dairesine verir.
+(3) Yargıtayın ceza dairesi ileri sürülen nedenleri yerinde görürse, karar veya hükmü kanun yararına bozar.
+
+2. 7242 sayılı Kanun’un 53 üncü maddesi ile 5275 sayılı Kanun’a eklenen geçici 9 uncu maddesinin beşinci fıkrası;
+(5) ... salgın hastalığının ülkemizde görülmüş olması sebebiyle, açık ceza infaz kurumlarında bulunanlar ile kapalı ceza infaz kurumunda bulunup da açık ceza infaz kurumlarına ayrılmaya hak kazanan hükümlüler, 105/A maddesi kapsamında denetimli serbestlik tedbiri uygulanarak cezasının infazına karar verilen hükümlüler ve 106 ncı madde veya diğer kanunlar uyarınca denetimli serbestlik tedbirinden yararlanan hükümlüler, 31/5/2020 tarihine kadar izinli sayılır. Salgının devam etmesi hâlinde bu süre, Sağlık Bakanlığının önerisi üzerine Adalet Bakanlığı tarafından her defasında iki ayı geçmemek üzere ondokuz kez uzatılabilir. Bu fıkra uyarınca izinli sayılanlar hakkında 95... nci madde hükümleri uygulanır.
+Şeklinde düzenlenmiştir.
+
+3. Cezasının infazı amacıyla ceza infaz kurumuna alınan hükümlünün, tabi olduğu infaz rejimine göre belirlenen muhtemel şartla tahliye tarihine kadar iyi halli olarak kapalı ceza infaz kurumunda, açık ceza infaz kurumunda ve denetimli serbestlikte geçirmesi gereken sürenin infaz mevzuatına göre belirlenmesi gerektiği, kapalı ceza infaz kurumundan, açık ceza infaz kurumuna, açık ceza infaz kurumundan denetimli serbestliğe ayrılabilmesi için yetkili ve görevli adli ve idari birimler tarafından alınması gereken kararlar ile yapılması gereken işlemlerin ne olduğunun infaz kanunu ve bu kanunun uygulanması ile ilgili çıkartılan yönetmeliklerde gösterildiği, alınan kararların ve yapılan işlemlerin mevzuata ve hukuka aykırı olduğu yönünde verilmiş bir kesin karar ile kaldırılmadığı sürece geçerli olduğunun ve uygulanması gerektiğinin kabul edilmesi, yasal mevzuatta öngörülen istisnalar dışında hükümlünün cezasının infazı sırasında infazın bir aşamasında geçirdiği sürenin başka bir infaz aşamasında geçen süre olarak sayılmasının mümkün olmadığı kabul edilmelidir.
+
+4. Somut olayda, İnfaz hakimliğince hükümlü hakkında cezasının infazı sırasında şartla tahliye tarihine kadar olan cezasının denetimli serbestlik tedbiri uygulanmak suretiyle infazına karar verildiği, hakkında denetimli serbestlik tedbiri uygulanmasına karar verilen hükümlünün Covid 19 izninde olması nedeniyle kendisine herhangi bir yükümlülük yüklenmemesinin hakkında verilen denetimli serbestlik kararının yok sayılmasını ve denetimli serbestlikte geçirdiği sürenin dikkate alınmamasını gerektirmeyeceği, hükümlünün izinde geçen ve infazdan sayılan süreyi denetimli serbestlik kararı kapsamında infaz ettiği kabul edilerek, müddetnamede denetimli serbestlikte geçen süreye ilişkin yaptığı şikayetin reddine karar verilmesi gerekirken kabulüne dair İnfaz hakimliğince verilen karara karşı yapılan itirazın reddine ilişkin itiraz merciince verilen karar Kanun'a aykırı olup, kanun yararına bozma talebi yerinde görülmüştür.
+
+III. KARAR
+1. Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin KABULÜNE,
+
+2. Çorum 1. Ağır Ceza Mahkemesince verilean 21.10.2024 tarihli ve 2024/1158 değişik iş sayılı kararın 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA,
+
+Dava dosyasının, Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,27.03.2026 tarihinde karar verildi.
