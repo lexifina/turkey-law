@@ -1,0 +1,23 @@
+12. Ceza Dairesi 2025/5572 E. , 2026/3075 K.
+
+"İçtihat Metni"MAHKEMESİ:Ceza Dairesi
+SAYISI : 2025/426 E., 2025/444 K.
+SUÇ : Verileri hukuka aykırı olarak verme veya ele geçirme
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi kararı
+TEBLİĞNAME GÖRÜŞÜ: Temyiz isteminin esastan reddi ile hükmün onanması
+
+İlk Derece Mahkemesince verilen hükme yönelik istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından verilen kararın; katılan vekili tarafından temyizi üzerine yapılan ön inceleme neticesinde 5271 sayılı CMK'nın 298/1. maddesindeki temyiz isteminin reddini gerektirir bir durumun bulunmadığı tespit edilmekle, işin esasına geçildi, gereği düşünüldü:
+
+I. HUKUKÎ SÜREÇ
+İlk Derece Mahkemesince sanık hakkında verileri hukuka aykırı olarak verme veya ele geçirme suçundan, 5237 sayılı TCK'nın 136/1, 137/1-a, 62, 53/1. maddeleri uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluklarına karar verilmiş, Bölge Adliye Mahkemesince sanık müdafiinin istinaf başvurusunun esastan reddine karar verilmesi üzerine uyuşmazlığın giderilmesi talebine dayalı olarak verilen Dairemizin 25.04.2024 tarihli ve 2022/7038 Esas, 2024/1950 Karar sayılı uyuşmalığın giderilmesine dair kararı sonrası Bölge Adliye Mahkemesi Cumhuriyet Başsavcılığının 5271 sayılı CMK'nın 308/A maddesi uyarınca yaptığı itirazının kabulüne karar verilerek sanık hakkında beraat kararı verilmesi gerekçesi ile CMK'nın 2 89... /1-d maddeleri uyarınca hükmün bozulmasına ve dosyanın İlk Derece Mahkemesine gönderilmesine karar verilmiş, İlk Derece Mahkemesince sanık hakkında verileri hukuka aykırı olarak verme veya ele geçirme suçundan CMK'nın 223/2-e maddesi uyarınca beraat kararı verilmiş, Bölge Adliye Mahkemesince katılan vekilinin istinaf başvurusu üzerine " 1. bendinde yer alan '223/2-e' ibaresinin çıkarılarak yerine '223/2-a' ibaresinin eklenmesi suretiyle ve 2. bendinden sonra gelmek üzere yeni bir fıkra ihdas edilerek '3-Yargılama giderlerinin hazine üzerine bırakılmasına,' ibaresinin eklenmesi ve sonraki paragrafların buna göre teselsül edilmesi suretiyle" ibareleri ile hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca katılan vekilinin temyiz isteminin esastan reddi ile hükmün onanmasına karar verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
+
+II. GEREKÇE VE KARAR
+Bölge Adliye Mahkemesinin bozma kararı verdiği 24.12.2024 tarihinde yürürlükte bulunan 5271 sayılı CMK'nın 280/1-e maddesinde "İlk derece mahkemesinin kararında 289 uncu maddenin birinci fıkrasının (g) ve (h) bentleri hariç diğer bentlerinde belirtilen bir hukuka aykırılık nedeninin bulunması hâlinde hükmün bozulmasına ve dosyanın yeniden incelenmek ve hükmolunmak üzere hükmü bozulan ilk derece mahkemesine veya kendi yargı çevresinde uygun göreceği diğer bir ilk derece mahkemesine gönderilmesine," ve aynı Kanun'un 280/1-f maddesinde "Soruşturma veya kovuşturma şartının gerçekleşmediğinin veya önödeme ve uzlaştırma usulünün uygulanmadığının anlaşılması ya da davanın ilk derece mahkemesinde görülmekte olan bir dava ile birlikte yürütülmesinin zorunlu olması hâlinde hükmün bozulmasına ve dosyanın yeniden incelenmek ve hükmolunmak üzere hükmü bozulan ilk derece mahkemesine veya kendi yargı çevresinde uygun göreceği diğer bir ilk derece mahkemesine gönderilmesine," karar verilebileceği belirtilmiş olup; aynı Kanun'un 280/1-g maddesinde ise "Diğer hâllerde, gerekli tedbirleri aldıktan sonra (…) davanın yeniden görülmesine ve duruşma hazırlığı işlemlerine başlanmasına, karar verir" şeklinde düzenlemeye yer verilmiştir.
+
+Anılan maddeler kapsamında İlk Derece Mahkemesince verilen ilk hükme yönelik istinaf talebi hakkında Bölge Adliye Mahkemesinin bozma yetkisi bulunmamasına rağmen vermiş olduğu ilk bozma kararı, karar tarihi itibariyle yürürlükte olan kanuni düzenlemeler uyarınca hukuka aykırı olup bu karara istinaden verilen sonraki kararların da hukuki değerden yoksun olması karşısında, İlk Derece Mahkemesinin kararına karşı istinaf başvurusu üzerine Bölge Adliye Mahkemesince duruşma açılarak yeniden yargılama yapıldıktan sonra karar verilmesi gerekirken, İlk Derece Mahkemesince Bölge Adliye Mahkemesinin bozma kararına uyularak yazılı şekilde karar verilmesi,
+
+Hukuka aykırı olup, açıklanan nedenle katılan vekilinin temyiz istemi yerinde görüldüğünden sair yönleri incelenmeyen Erzurum Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA,
+
+Dava dosyasının, 5271 sayılı CMK'nın 304/2. maddesi uyarınca Erzurum Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+30.03.2026 tarihinde karar verildi.
