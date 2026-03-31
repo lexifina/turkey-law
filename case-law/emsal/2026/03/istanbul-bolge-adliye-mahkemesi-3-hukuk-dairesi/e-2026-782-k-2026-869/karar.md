@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+ESAS NO : 2026/782
+KARAR NO : 2026/869
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+İNCELENEN ARA KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 20/12/2025
+NUMARASI : 2025/1182 E -
+DAVANIN KONUSU: Menfi Tespit
+KARAR TARİHİ: 31/03/2026
+Yukarıda tarafları ve konusu yazılı bulunan dava ile ilgili olarak, ilk derece mahkemesince verilen kararın istinaf edilmesi sebebiyle , dava dosyası üzerinde yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkili .... Ltd. Şti.,nin 14.07.2025 tarihinde Ferhatpaşa Mah. ... Cad. ... Blok No: .. İç Kapı No: ... Ataşehir / İSTANBUL adresinde yeni elektrik aboneliği tesis ettiğini, bu abonelikte hiçbir borcu bulunmadığını, davalı şirketin, müvekkilinin elektriğini 27.11.2025 tarihinde kesmiş olduğunu, kesinti gerekçesi olarak, aynı adreste geçmişte faaliyet gösteren ... adlı firmanın borcunun gösterilmiş ve iki şirket arasında "organik bağ" iddiasında bulunulmuş olduğunu, ancak müvekkili ile eski şirket arasında hiçbir organik, ekonomik veya hukuki bağ bulunmadığını beyanla,elektrik kesilmesinin hukuka aykırılığının tespiti ile müvekkili şirketin abonesi olduğu ... tesisat numaralı elektrik hizmetinin kesilmesi işleminin İptaline, öncelikle açıkça hukuka aykırı şekilde kesilen elektrik hizmetinin tedbiren açılmasına karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde ;Şirket çalışanlarınca davaya konu ... nolu tesisat adresinde çeşitli tarihlerde yapılan kontrollerde, tesisatta kullanıcı durumunda bulunan ... Ltd. Şti. tarafından EPTHY'nin ilgili hukumlerine aykırı olarak kaçak elektrik kullanıldığı tespit edilerek durum tutanak altına alınmış ve bu tespitler doğrultusunda kaçak faturaları tahakkuk ettirilerek muhatapla paylaşılmış olduğunu, faturaların ödenmemesi sebebiyle Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin 43. Maddesince elektriğin kesilmiş olduğunu, ödeme olmadan elektriğin açılmasının mevzata aykırı olduğu beyan edilmiştir.
+Mahkemece 20/12/2025 tarihli ara karar ile ; mevcut delillere göre bu aşamada yaklaşık ispat koşulu oluşmadığı gerekçesiyle ihtiyati tedbir talebinin reddine karar verilmiştir.
+Mahkemece verilen kararı,davacı vekili istinaf etmiştir.
+Davacı vekilince verilen istinaf dilekçesinde özetle; yaklaşık ispat" koşulunun dosyadaki resmi belgelerle gerçekleştiğini, müvekkili şirkete ait ticaret sicil gazetesi kayıtları, vergi levhası ve onaylı abonelik sözleşmesinin dosyaya sunulduğunu, müvekkili şirketin bir üretim atölyesi olduğu, elektriğin kesik olmasının makinelerin durması, personelin çalışamaması, siparişlerin yetişmemesi ve ticari itibarın sıfırlanması demek olduğu, telafisi imkansız zarar doğacağını,atedbir kararının davanın esasını çözmediği, ihtiyati tedbir kararı ile elektriğin açılması, davayı sona erdirmemekte; sadece yargılama süresince müvekkilin "yaşamını/üretimini" devam ettirmesini sağlamakta olduğu, "Organik bağ" olduğunu ispat külfeti davalı şirkette olup,bunun ispatının uzun bir yargılama gerektirebileceği, bu yargılama süresinin faturasının müvekkiline kesilmesi, ara kararın usul ve hukuka aykırı olduğu ileri sürülmüştür.
+HMK.nun 355. maddesi uyarınca, kamu düzeni yönünden ve ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda;
+Dava , muarazanın giderilmesi (menfi tesbit) ve tedbir talebine ilişkindir.... tarafından davacı şirkete gönderilen 31.10.2025 tarihli yazıda ; ... numaralı tesisatta ... Sanayi tarafından Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin ilgili hükümlerinin yasakladığı şekilde elektrik enerjisi kullanılıyor olması nedeniyle kaçak elektrik tespit tutanağı düzenlenmiş olup, tutanak gereğince tahakkuk eden bedeller ödenmeyerek yükümlülüklerin yerine getirilmediği, enerji arzının sonlandırılmasını gerektiren düzenleme hükmüne rağmen tarafınızdan aynı kullanım yeri için tedarik şirketi ile Perakende Satış Sözleşmesi imzalanmış ise de, yapılan incelemeler ve saha araştırmaları neticesinde ilgili düzenlemelere uyarlı olmayan ve aynı zamanda muvazaa amacını güder şekilde borçluyla birlikte enerji kullanmaya devam edildiği tespit edilmiştir.Bu itibarla iş bu yazımızın tebliğinden itibaren 5 gün içerisinde bahse konu kaçak elektrik kullanımları gereğince tahakkuk eden borçlar ödenerek veya yapılandırılarak yükümlülüklerin yerine getirilmesi gerektiğini, aksi durumda ... numaralı tesisatın enerji arzının sonlandırılmak durumunda kalınacağı " şeklinde ihtar içerdiği görülmektedir.
+Dosya kapsamı ve yukarıdaki yazı içeriğine göre ,önceki abonenin borcu ve organik bağ gerekçesiyle davacının elektriğinin kesildiği anlaşılmaktadır.
+Davacı şirket hakkında tutulan bir kaçak tutanağı ve şirkete ait herhangi bir borç kaydı ibraz edilmemiştir.
+Dava ve talebin niteliğine göre ; somut olayda davacının menfi tespit talebine ilişkin olarak ve davalı tarafın muvazaa iddiası hakkındaki uyuşmazlık yargılamaya muhtaç olup, davanın henüz devam ettiği, dava konusu yerin işyeri vasfında olması ve işyeri faaliyetinin devamı yönünden, elektriğin kesilmesi halinde ciddi bir zararın doğacağı hususunda yaklaşık ispat koşulunun yerine getirildiği, elektriğinin kesilmesinin, tedbir talep eden açısından telafisi zor ya da imkansızlık halinin bulunması karşısında, somut olayda HMK. 389 ve devamı maddelerde düzenlenen ihtiyati tedbir karar verilmesi için gerekli şartların mevcut olduğu anlaşılmakla, tedbir kararı verilmesi gerekirken talebin reddine karar verilmesi usul ve hukuka aykırı bulunmuştur.
+Bu sebeple, davacı vekilinin istinaf talebinin kabulü ile, HMK' un 353/1-b-2 maddesi gereğince karar kaldırılıp, HMK 389.md. uyarınca, dava sonuna dek elektriğin kesilmemesi için ihtiyati tedbir kararı verilmesi gerekmiştir.
+K A R A R : Yukarıda açıklanan nedenlerle;
+Davacının istinaf başvurusunun kabulü ile,istinaf konusu karar HMK 353/1-b-2 maddesi uyarınca kaldırılarak, yeniden esas hakkında;
+1-Davacının ihtiyati tedbir talebinin kabulü ile, dava konusu adresinde bulunan davacıya ait Ferhatpaşa Mah. ... Cad. ... Blok No:.. İç Kapı No: ... Ataşehir / İSTANBUL adresindeki işyeri ile ilgili olarak, (tahakkuk edecek normal tüketim fatura borçlarının ödenmesi koşulu ile) HMK 389.md. uyarınca, dava sonuna dek işyeri elektriğin kesilmesinin ihtiyati tedbir yolu ile önlenmesine , elektrik kesilmiş ise açılmasına ve elektrik enerjisinin sağlanmasına,
+2- HMK 87. maddesine uygun nakit veya kesin ve süresiz banka teminat mektubu olarak takdiren 10.000,00 TL teminatın davacı tarafça tebliğden itibaren 1 hafta içerisinde yatırılmasına
+3-Teminatın ilk derece mahkemesince alınmasına, teminat yatırıldığında kararın infazının ilk derece mahkemesince yerine getirilmesine,
+Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine,
+İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine,
+Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 31/03/2026
