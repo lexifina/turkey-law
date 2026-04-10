@@ -1,0 +1,14 @@
+{
+  "court": "Tekirdağ Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "chamber_as_listed": "Tekirdağ Bölge Adliye Mahkemesi 2. Hukuk Dairesi",
+  "esas_no": "2026/1076",
+  "karar_no": "2026/747",
+  "decision_date": "2026-04-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1206292200",
+  "source_id": "1206292200",
+  "source_sha256": "21dd9db364bced70dfc6102828972cdf3ab7e1e87a39c4ac50b12b0790b16d4e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1206292200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
