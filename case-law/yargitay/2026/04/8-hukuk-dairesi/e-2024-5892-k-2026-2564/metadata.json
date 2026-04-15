@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Hukuk Dairesi",
+  "chamber_as_listed": "8. Hukuk Dairesi",
+  "esas_no": "2024/5892",
+  "karar_no": "2026/2564",
+  "decision_date": "2026-04-15",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1208596300",
+  "source_id": "1208596300",
+  "source_sha256": "9582fb7b022ed203c651e342cc98ae28b7c3cf042b07fdb50957d3bbc7b5fecd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1208596300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
