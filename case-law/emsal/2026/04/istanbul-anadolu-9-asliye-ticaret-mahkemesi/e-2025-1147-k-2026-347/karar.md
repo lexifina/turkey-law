@@ -1,0 +1,17 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2025/1147 Esas
+KARAR NO : 2026/347
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 11/12/2025
+KARAR TARİHİ : 16/04/2026
+
+DAVA:Davacı vekili mahkememize sunduğu 11/12/2025 tevzi tarihli ve aynı tarihte harçlandırdığı dava dilekçesinde özetle; müvekkili şirkete ait olan defter, kayıt ve belgeler şirketin mali müşavirinin ofisinde saklanmakta iken son mali müşavir değişikliğinden sonra eski mali müşavirin ofisinden taşınırken; genel kurul toplantı ve müzakere defteri ile pay defterinin kaybolduğunu, yapılan tüm aramalara rağmen defterler bulunamadığını, TTK. 82. maddesi gereği, bir ticari defterin zayi olması halinde, tacirin (şirketin), zayi olduğunu öğrendiği tarihten itibaren on beş gün içinde mahkemeden zayi belgesi talep etmesi gerekmekte olduğunu, müvekkili şirket adına bu yasal süre içinde işbu başvuruyu yapma zarureti hasıl olduğunu belirterek zayi olan genel kurul toplantı ve müzakere defteri ile pay defterinin durumunun tespit edilerek zayi belgesi verilmesini talep etmiştir.
+
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava, hukuki niteliği itibariyle zayi belgesi verilmesi isteğine ilişkindir.Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir (HMK m.307). Feragat, dilekçeyle veya yargılama sırasında sözlü olarak yapılabileceği gibi, hüküm ifade edebilmesi de karşı tarafın ve mahkemenin muvafakatine bağlı değildir, ancak feragat kayıtsız ve şartsız olmalıdır(HMK m.309). Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir(HMK m.310) ve kesin hüküm gibi hukuki sonuç doğurur. (HMK m.311)Vekilin davadan feragat etmesi halinde, bu konuda vekaletnamesinde özel yetki bulunmalıdır. (HMK m.74) Feragat beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir. (HMK m.312)Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan deliller, feragat, iddia ve beyanlar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı vekili 16/04/2026 tarihli dilekçe ile yargılama sırasında davasından feragat ettiğini bildirdiğinden, feragat beyanının yasal şartları taşıdığı, vekaletnamede feragat özel yetkisinin bulunduğu görülmekle davanın feragat nedeniyle reddine daie aşağıdaki şekilde hüküm tesis edilmiştir.
+
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:
+1-Davanın feragat nedeniyle REDDİNE,
+2-Harçlar Kanunu gereğince alınması gerekli 732,00 TL harcın başlangıçta peşin olarak alınan 615,40 TL harçtan mahsubu ile bakiye 116,60 TL'nin davacı taraftan tahsili ile hazineye irat kaydına,
+3-Davacı tarafça yapılan yargılama giderinin üzerinde bırakılmasına,
+4-Artan gider avansının karar kesinleştiğinde HMK Gider Avansı Tarifesinin 5. Maddesi uyarınca davacıya iadesine,
+Dair, davacı vekilinin yokluğunda gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile --------- Bölge Adliye Mahkemesi'ne istinaf yolunun açık olduğu, istinaf dilekçesinde istinaf edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde kararın istinaf edilmemesi halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle ile verilen karar açıkça okunup usulen anlatıldı. 16/04/2026
