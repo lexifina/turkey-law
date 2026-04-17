@@ -1,0 +1,39 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ... Esas - ...
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA GEREKÇELİKARAR
+ESAS NO : ...
+KARAR NO :...
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ... ...
+DAVALI : ...
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ :...
+KARAR TARİHİ : ...
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : ...
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ: Davacı...dava dilekçesinde özetle; yırtılmış çeklerin tamamının iptali edilmesini ve bir daha kullanılmamasını, bu çeklerin üçüncü kişilere verilmediğini, kaybolmadığını ya da kötüye kullanılmadığını, sadece çeklerin iptal edilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, zayi nedeni ile çek iptali istemine ilişkindir.
+Davacı...taraf, dava dilekçesinde belirttiği 3 adet çek yaprağının iptaline ilişkin olarak işbu davayı açmıştır.
+TTK'nun 651. maddesi hükmüne göre; kıymetli evrakın zayi olduğu veya ziyanın ortaya çıktığı anda çek üzerinde hak sahibi olan kişi çekin iptaline karar verilmesini isteyebilir. Bu hükme göre kıymetli evrakın iptali için dava açabilecek olan kişi çekin yetkili hamilidir. Keşidecinin kıymetli evrakın iptali için dava açması mümkün değildir. Nitekim Yargıtay 11. H.D. Başkanlığı'nın 18/10/2010 tarih, 2009/4583 Esas - 2010/10471 Karar ve 29/11/2010 tarih, 2009/81 Esas sayılı kararlarında çek iptali davası açma hakkının hamile ait olduğu, keşidecinin çek iptali davası açmasında hukuki yararının bulunmadığı belirtilmektedir.
+Ayrıca davacının iptalini talep ettiği söz konusu çek yaprağı henüz kullanılmamıştır. Boş çek yaprakları kıymetli evrak vasfını haiz olmayıp kıymetli evrakın zayi ve iptali talebine konu edilemezler. Nitekim Yargıtay 11. Hukuk Dairesi Başkanlığı'nın 08/11/2010 tarih ve 2009/5094 esas - 2010/11357 karar sayılı bir kararında; "Boş çek yapraklarının kıymetli evrak niteliği bulunmadığını, kıymetli evrakın iptali hükümlerine de tabi tutulamayacağını" belirtmektedir.
+Yukarıda yazılı yasa maddeleri ve Yargıtay içtihatları bir bütün halinde değerlendirildiğinde; davacının dava dilekçesinde iptalini talep ettiği çeklerin hiç bir şekilde 3. Kişilere verilmediği ya da kaybolmadığı, sadece çeklerin hepsini iptal etmek istediği, mahkememizce ... Bankası Beyazşehir/Kayseri Şubesi'ne yazılan yazıya gelen cevabında, ...'e 21/03/2023 ve 26/08/2024 tarihinde teslim edilen çek karnelerinin müşterilerine boş halde verildiği, sonraki sürece ilişkin olarak çek görüntüsünün bulunmadığı bildirildiği anlaşılmakla, davacının keşideci olması ve keşidecinin bu davayı açma hakkının bulunmaması, ayrıca boş çek yaprağı kıymetli evrak vasfını taşımadığından zayi olması nedeniyle çeklerin iptalinin istenemeyeceği kanaatine varıldığından davanın reddine ilişkin aşağıdaki hüküm kurulmuştur
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1- Sübut bulmayan davanın REDDİNE,
+2-492 sayılı Harçlar Kanunu'na ekli (1) sayılı tarife gereğince alınması gerekli harç peşin alındığından yeniden harç alınmasına yer olmadığına
+3-Davacı...tarafından yapılan tüm yargılama giderlerinin davacı...taraf üzerine bırakılmasına,
+4-6100 sayılı HMK 120 ve 333. maddeleri gereğince taraflarca yatırılan gider avansının kalan kısmının kararın kesinleşmesi halinde tarafça numarası bildirilen veya bildirilecek hesaba, hesap numarası bildirilmediği takdirde adreslerine ödemeli olarak re'sen gönderilmesine,
+5-Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına,
+Dair, davacının yokluğunda, gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içinde Kayseri Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere dosya üzerinden yapılan inceleme sonucunda karar verildi. 25/03/2026
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
