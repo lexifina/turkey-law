@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+19. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2026/284 Esas
+KARAR NO : 2026/278
+
+DAVA : İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 30/03/2026
+KARAR TARİHİ : 20/04/2026
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; müvekkili şirketin sahibi olduğu ... portalı faaliyete geçtiği 2008 yılından bugüne ... sektöründe faaliyet gösteren müşterilerine yıllık hizmet bedeli karşılığı internet üzerinden tanıtım ve reklam hizmeti verdiğini, işbu reklam ve tanıtım hizmeti, ... internet portalında reklam ve tanıtımının yapılmasını isteyen firma için bir sayfa oluşturularak gerçekleştirildiğini, ... ünvanlı işletmesinin reklam ve ilanını portalında yayınlamak isteyen davalı ile 16.05.2023 tarihinde ACT ... Sayılı sözleşme imzalandığını, sözleşme kapsamında borçludan toplam 73.087,00 ödeme sağlandığını, kalan bakiye ödemelerinin davalı tarafından yerine getirilmemesi üzerine alacağın tahsili talebi ile .... İcra Müdürlüğü 2025/... E. Sayılı dosyası ile icra takibi başlatıldığını, borçlu icra takibinde borca, faize ve tüm ferilerine itiraz etmiş olup itiraz ile icra takibi durduğunu, sözleşme yapılmasına müteakip e-faturalar davalılar adına müvekkil şirket tarafından tanzim edildiğini, taraflar arasında imzalanan sözleşmenin 12.7. “Taraflar, İşbu sözleşmeden kaynaklanan uyuşmazlıkların çözümünde ...’un defter ve muhasebe kayıtlarının ve belgelerinin kesin delil olduğunu gayri kabili rücu ve kesin olarak kabul beyan ve taahhüt eder.” hükmü gereğince davalılar müvekkili şirketin defter ve muhasebe kayıt ve belgelerini kesin delil olarak kabul ettiğini, müvekkili şirketin, sözleşmeye uygun olarak sözleşme imzalandıktan sonra davalıların işletmesi olan “...”ye kendi internet sitesi ... portalında "Söz, Nişan Mekanları" kategorisinde oluşturduğu sayfa üzerinden reklam ve tanıtım hizmeti vermeye başladığını, davalıya sözleşme süresi boyunca hizmet verilen sayfaların internet adresi uzantısı ve sayfaların görüntüleri aşağıda ve dilekçemizin ekinde mevcut olduğunu, müvekkili şirketle davalılar arasında imzalanan sözleşme davalıların ticari işletmesiyle alakalı olduğundan aradaki ilişki ticari bir iş olduğunu, talep edilen faiz de ticari işlerde uygulanan avans faizi olup hiçbir şekilde yasaya ve usule aykırı olmadığını bildirip, borçlunun .... İcra Müdürlüğü 2025/... Esas Sayılı icra takibine itirazının iptali ile takibin devamına karar verilmesini, davalının aleyhine, alacağın %20’si olmak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini, yargılama giderleri ve vekalet ücretinin davalı taraflara yükletilmesine,
+karar verilmesini talep etmiştir.
+DELİLLER:
+... Ticaret Sicil Müdürlüğüne müzekkere yazılarak,Mahkememiz davalısı ... ( T.C.:... ) Vergi Usul Kanunu 176. ve 177. Maddeleri gereğince 1. Sınıf tacir olup olmadığı, bilanço usulüne göre defter tutup tutmadığı, tacir mi esnaf mı olduğu, tacir ise hangi defterleri tuttuğu hususunda kayıtlarının araştırılarak gönderilmesi istenilmiştir.
+...Odaları Birliği Başkanlığı' na müzekkere yazılarak, Mahkememiz davalısı ... ( T.C.:... ) Vergi Usul Kanunu 176. ve 177. Maddeleri gereğince 1. Sınıf tacir olup olmadığı, bilanço usulüne göre defter tutup tutmadığı, tacir mi esnaf mı olduğu, tacir ise hangi defterleri tuttuğu hususunda kayıtlarının araştırılarak gönderilmesi istenilmiştir.
+... Vergi Dairesine müzekkere yazılarak,Mahkememiz davalısı ... ( T.C.:... ) Vergi Usul Kanunu 176. ve 177. Maddeleri gereğince 1. Sınıf tacir olup olmadığı, bilanço usulüne göre defter tutup tutmadığı, tacir mi esnaf mı olduğu, tacir ise hangi defterleri tuttuğu hususunda kayıtlarının araştırılarak gönderilmesi istenilmiştir.
+GEREKÇE:
+Dava, .... İcra Müdürlüğünün 2025/... esas sayılı icra dosyasına yapılan itirazın iptali ve takibin devamı talebine ilişkindir.
+Görev, HMK md. 114 uyarınca dava şartıdır ve mahkeme tarafından re'sen gözetilir. Ticaret mahkemelerinin görevi TTK md. 4'te düzenlenmiştir. Bu maddeye göre her ticari dava ticaret mahkemesinin görevinde değildir. Bir davanın ticaret mahkemesinde görülebilmesi için mutlak veya nispi ticari dava olması gerekir. Mutlak ticari davalar TTK'da düzenlenen konulara ilişkin olup, davanın taraflarının tacir olup olmaması önemli değildir. Nispi ticari davalar ise, her iki tarafın da tacir olduğu ve her iki tarafın da ticari işletmesiyle ilgili olan davalardır. Yargıtay 20. HD'nin 2019/391 Esas ve 2019/1391 Karar sayılı ilamında "Bu maddeye göre bir davanın ticari dava sayılabilmesi için tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın maddede altı bent halinde sayılan davalardan olması gerekir. Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ticari işletmeyle ilgisi yoksa ticari davanın varlığından söz edilemez." şeklinde karar verilmiştir. Yine aynı kararda "Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, Kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez." şeklinde ticari davaların ve ticari işlerin ayrımına vurgu yapılmıştır.
+Somut olayda davalı hakkında tacir araştırılması yapılmış ve davalının tacir sınırını aşan gelirinin bulunmadığı, tacir olmadığı anlaşılmıştır. Dava konusu itibariyle mutlak ticari davalardan değildir. Açıklanan sebeplerle dava, mutlak veya nispi ticari davalardan olmadığından mahkememizin görevsiz olduğu anlaşılmış ve asliye hukuk mahkemelerinin görevli olduğu yönünde aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda izah edilen gerekçeye istinaden;
+1-Mahkememizin görevsizliği sebebi ile davanın usulden REDDİNE, görevli mahkemenin İSTANBUL ASLİYE HUKUK MAHKEMELERİ olduğunun tespitine,
+2-Karar kesinleştiğinde ve iki haftalık süre içerisinde taraflarca mahkememize başvurulması halinde dosyanın görevli İSTANBUL ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE,
+3-6100 sayılı yasanın 20. madde uyarınca süresi içinde kanun yoluna başvurulmadığı takdirde, kararın kesinleştiği tarihten; kanun yoluna başvurulması durumunda başvurunun reddi kararının tebliğden itibaren iki haftalık süre içerisinde taraflarca mahkememize başvurarak dosyanın görevli mahkemeye gönderilmesinin talep edilmemesi halinde dosyanın re'sen ele alınarak açılmamış sayılmasına karar verilmesine,
+4-6100 sayılı HMK'nın 331. maddesi uyarınca yargılama gideri ve vekalet ücretinin görevli mahkemece nazara alınmasına,
+Dair, kararın tebliğinden itibaren 2 haftalık süre içerisinde istinaf yolu (İstanbul Bölge Adliye Mahkemesine başvuru yolu) açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 20/04/2026
+
+Katip ...
+¸
+
+Hakim ...
+¸
