@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 55. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 55. Hukuk Dairesi",
+  "esas_no": "2026/1674",
+  "karar_no": "2026/1824",
+  "decision_date": "2026-04-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1207359900",
+  "source_id": "1207359900",
+  "source_sha256": "e1a9191171d01f2fbc8ab25982e7fc0f322fe60fa4d14ad1e8fa60468c3f1f43",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1207359900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
