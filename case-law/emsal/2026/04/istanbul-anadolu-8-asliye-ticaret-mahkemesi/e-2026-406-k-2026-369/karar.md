@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 8. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2026/406 Esas
+KARAR NO : 2026/369
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 20/04/2026
+KARAR TARİHİ : 24/04/2026
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA:Davacı vekili dava dilekçesinde özetle; Keşidecisi :---------- Şirketi Olan --------- Bankası ---------- Şubesi Ait 15.04.2026 Ödeme Tarihli 30.500 Bedelli --------- Çek Numaralı; Keşidecisi :---------- Şirketi Olan ----------Bankası ----------- Şubesi Ait 30.04.2026 Ödeme Tarihli 30.500 Bedelli ---------- Çek Numaralı; Keşidecisi :--------- Olan -------- Bankası -------- Şubesi Ait 15.04.2026 Ödeme Tarihli 30.500 Bedelli --------- Çek Numaralı; Keşidecisi :---------- Şirketi Olan --------- Bankası ---------- Şubesi Ait 28.04.2026 Ödeme Tarihli 30.500 Bedelli ------- Çek Numaralı ; Keşidecisi :--------- Olan --------- Bankası ---------- Şubesi Ait 27.04.2026 Ödeme Tarihli 30.500 Bedelli ---------- Çek Numaralı ; Keşidecisi :-------- Şirketi Olan -------- Bankası -------- Şubesi Ait 22.04.2026 Ödeme Tarihli 30.500 Bedelli --------- Çek Numaralı; Keşidecisi :---------- Olan --------- Bankası ---------- Şubesi Ait 30.04.2026 Ödeme Tarihli 31.500 Bedelli --------- Çek Numaralı ; Keşidecisi :----------- Şirketi Olan ---------- Bankası ----------- Şubesi Ait 28.04.2026 Ödeme Tarihli 30.500 Bedelli ---------- Çek Numaralı ; Keşidecisi :-------- Şirketi Olan --------- Bankası ----------- Şubesi Ait 18.04.2026 Ödeme Tarihli 31.100 Bedelli ------------ Çek Numaralı ; Keşidecisi :--------- Şirketi Olan --------- Bankası -------- Şubesi Ait 28.04.2026 Ödeme Tarihli 31.200 Bedelli ---------- Çek Numaralı ; Keşidecisi: ---------- Şirketi Olan --------- Bankası ----------- Şubesi 30.000tl Bedelli 25.04.2026 Tarihli --------- Çek Numaralı ; Keşidecisi:--------- Şirketi Olan --------- Bankası--------- Şubesi 30.000tl Bedelli 18.04.2026 Tarihli ---------- Çek Numaralı ; Keşidecisi :----------Şirketi Olan ---------- Bankası ------- Şubesi Ait 18.04.2026 Ödeme tarihli 31.500 bedelli ------------ numaralı çeklerin, ev taşıması esnasında kayıp olduğunu, kayıp olan ve iptalini talep edilen çeklerin üçüncü şahısların eline geçmesi halinde telafisi imkansız şekilde mağduriyet yaşaması ihtimali olduğunu belirterek, kötü niyetli üçüncü kişilerin haksız şekilde yararlanarak sebepsiz zenginleşmesine mahal vermemek mağduriyet yaşanmaması adına ilgili çekler üzerine tedbir uygulanması ile çekin kayıp nedeni ile iptaline karar verilmesini talep ve dava etmiştir.
+
+İNCELEME VE GEREKÇE: Dava hukuki niteliği itibariyle zayi nedeniyle çek iptal talebine ilişkindir.Davanın ön inceleme duruşması henüz yapılmamıştır.
+Davacı 20/04/2026 tarihli beyan dilekçesi ile davadan feragat ettiğini beyan etmiştir. Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir. (HMK 307. md.) Feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. Feragat ve kabul, kayıtsız ve şartsız olmalıdır. (HMK 309. md.) Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. (HMK 310. md.) Feragat ve kabul, kesin hüküm gibi hukuki sonuç doğurur. (HMK 311. md.) Dâvadan feragat veya dâvayı kabul veya sulh muhakemenin ilk celsesinde vuku bulursa, karar ve ilâm harcının üçte biri, daha sonra olursa üçte ikisi alınır. (Harçlar Kanunu 22/1. md.) Feragat beyanı belirtilen kurallarla birlikte değerlendirildiğinde davanın feragat nedeniyle reddi gerektiği sonucuna varılmış ve aşağıdaki şekilde karar vermek gerekmiştir.
+
+H Ü K Ü M :Yukarıda açıklanan nedenlerle;
+Davanın FERAGAT NEDENİYLE REDDİNE,
+Yargılamanın ilk oturumu geçmeden davadan feragat edilmekle 1/3 oranında hesap olunan 244,00 TL karar harcının peşin harç olarak alınan 732,00 TL'den mahsubuyla kalan 488,00 TL harcın karar kesinleştiğinde davacı tarafa iadesine,
+Davacı tarafından yapılan yargılama gideri masrafı ile harç masrafının davacı üzerinde bırakılmasına,
+Davanın niteliği gereği vekalet ücreti takdirine yer olmadığına,
+Gider avansından sarf edilmeyen fazla yatan miktarın karar kesinleştiğinde IBAN/hesap numarası bildirilmesi halinde buraya, aksi halde -------- ile konutta ödemeli olarak davacıya İADESİNE,
+Dair, davacı tarafın yokluğunda tebliğinden 2 haftalık süre içinde istinaf yolu açık olmak üzere oy birliği ile karar verildi. 24/04/2026
