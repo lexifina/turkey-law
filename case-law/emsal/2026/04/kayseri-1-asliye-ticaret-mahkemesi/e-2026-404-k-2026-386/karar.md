@@ -1,0 +1,39 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ Esas-Karar No: ...Esas -...
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA GEREKÇELİ KARAR
+
+ESAS NO :...
+KARAR NO :...
+HAKİM : ...
+KATİP : ...
+
+DAVACI : ...
+DAVALI : ...
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : ...
+KARAR TARİHİ : ...
+KARAR YAZIM TARİHİ : ...
+
+Mahkememize açılan Zayi Belgesi Verilmesi davasının yapılan yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle; " Davacı şirketine ait genel kurul toplantı ve müzakere defterini 16.03.2026 tarihinde şube işlemlerinin yapılması için Develi Ticaret Odası'nda ... isimli şahsa elden teslim ettiğini, ancak defteri bir hafta sonrasında teslim almak için Develi Ticaret Odası'na gittiğinde defterin bulunamadığını, akabinde 06 /04/2026 tarihinde kolluğa giderek şikayetçi olduğunu, kaybolan defterlerin şirketin saklamakla yükümlü olduğu defterlerden olduğunu, bu nedenlerle şirkete ait genel kurul toplantı ve müzakere defterinin iptali ile zayi belgesi verilmesini " talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ, YARGILAMA VE GEREKÇE:
+Mahkememizce davacı şirkete ait Türkiye Ticaret Sicil Gazetesi 27/12/2024 tarih 11238 sayılı ilan çıkarılıştır. Davacı şirket yetkilisinin... olduğu anlaşılmıştır.
+Davacı şirket yetkilisi ...'in 30/04/2026 tarihli dilekçe ile; " açılan davadan feragat ettiklerini, feragat nedeniyle karar verilmesini " talep etmiştir.
+Davadan feragat HMK'nun 307/1 maddesinde" davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir." şeklinde düzenlenmiştir. Feragat kesin hüküm sonuçları doğuran ve karşı tarafın kabulüne bağlı olmayan, uyuşmazlığı sona erdiren taraf işlemidir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; Davacının açmış olduğu davadan kesin ve şarta bağlı olmaksızın feragat ettiği, davanın tarafların üzerinde serbestçe tasarruf edebileceği davalardan olduğu anlaşılmakla davanın feragat nedeniyle reddine yönelik aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenler ile;
+1-Davanın FERAGAT NEDENİYLE REDDİNE,
+2-492 sayılı Harçlar Kanunu'nun 22. maddesi uyarınca feragat ilk celseden önce vuku bulduğundan, alınması gerekli (732,00-TL/3) 244,00-TL ilam harcının, dava açılışı sırasında tahsil edilen 732,00-TL peşin harcın mahsubu ile artan 488,00-TL harcın karar kesinleştiğinde ve talep halinde yatıran davacıya iadesine,
+3-Davacı tarafından yapılan tüm yargılama giderlerinin davacı üzerinde bırakılmasına,
+4-6100 sayılı HMK 120 ve 333. maddeleri gereğince taraflarca yatırılan gider avansının kalan kısmının kararın kesinleşmesi halinde tarafça numarası bildirilen veya bildirilecek hesaba, hesap numarası bildirilmediği takdirde adreslerine ödemeli olarak re'sen gönderilmesine,
+5-Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra istinaf incelemesine gönderilmesine veya mahkememiz arşivine kaldırılmasına,
+Dair, dosya üzerinden yapılan inceleme sonucunda gerekçeli kararın tebliğ tarihinden itibaren yasal iki haftalık süresi içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf kanun yolu açık olmak üzere karar verildi. 04/05/2026
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
