@@ -1,0 +1,50 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2026/51
+KARAR NO : 2026/346
+
+DAVA : Finansal Kiralamaya Konu Malın İadesi
+DAVA TARİHİ : 21/01/2026
+KARAR TARİHİ : 30/04/2026
+
+Mahkememizde görülmekte olan finansal kiralamaya konu malın iadesi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesi ile; müvekkili şirket ile davalı arasında 6361 sayılı Finansal Kiralama, Faktoring Ve Finansman Şirketleri Kanunu çerçevesinde, Finansal Kurumlar Birliğinde tescillenen ... tarihli ve ... sayılı;... tarihli ve ... sayılı; ... tarihli ve ... sayılı; ...tarih ve ... sayılı finansal kiralama sözleşmeleri akdedildiğini, davalı tarafa ... sayılı finansal kiralama sözleşmesi kapsamında 1 adet, 2021 model yılı, ... Makine, ... Model, ... seri numaralı Mermer Köprü Kesme Makinesi; ... sayılı finansal kiralama sözleşmesi kapsamında 1 adet, 2022 model yılı, ... Makine, ... Model, ... seri numaralı ... Mermer Kesme Makinesi; ... sayılı finansal kiralama sözleşmesi kapsamında 1 adet, 2024 model, ... plakalı, ... Marka, ... model, ... seri numaralı, ... şasi numaralı, ... motor numaralı Dizel Forklift; ... sayılı finansal kiralama sözleşmesi kapsamında 1 adet, 2024 model yılı, ...Model,...seri numaralı, ... Otomatik Su Jeti Kesim Makinesinin davalı tarafa teslim edildiğini, davalının kira bedellerini vadelerinde ödememesi nedeniyle temerrüde düştüğünü, bu kapsamda davalı tarafa ... 27. Noterliğinin... tarihli; .... yevmiye numaralı ihtarnamelerinin gönderilerek, vadesi gelmiş tüm borçların temerrüt faizleri ile birlikte yasal süresinde ödenmesi; 60 günlük yasal sürede ödenmediği takdirde sözleşmelerin 60 günlük süre sonunda fesih olacağı ve sözleşmenin münfesih olması durumunda müteakip 3 gün içinde sözleşme konusu malların müvekkili şirkete teslim edilmesi hususlarının ihtar edildiğini, akabinde tarafların talebi üzerine, ... 7. Asliye Ticaret Mahkemesinin... değişik iş sayılı dosyasından, finansal kiralama konusu malların taraflarına teslimi yönünde ihtiyati tedbir kararı verildiğini, tüm bu nedenlerle finansal kiralama sözleşmelerinin feshinin tespiti ile, mülkiyeti müvekkili şirkete ait 1 adet, 2021 model yılı, ... Makine, ...Model,.. seri numaralı Mermer Köprü Kesme Makinesi; 1 adet, 2022 model yılı, ... Makine, ... Model, ....seri numaralı ... Mermer Kesme Makinesi; 1 adet, 2024 model, ... plakalı, ... Marka, ... model, ... seri numaralı, ... şasi numaralı, ... motor numaralı Dizel Forklift; 1 adet, 2024 model yılı, ... Model,... seri numaralı, ... 5 Eksen Full Otomatik Su Jeti Kesim Makinesinin alındığı şekilde iadesini ve ihtiyati tedbir kararının karar kesinleşinceye kadar devamını talep etmiştir.
+Davalı taraf, kendisine usulüne uygun davetiye tebliğ edilmiş olmasına rağmen davaya cevap vermemiştir.
+Dava, finansal kiralamaya konu malların iadesi istemine ilişkin bulunmaktadır.
+Mahkememizce taraflar arasında akdedilen Finansal Kurumlar Birliğinde tescillenen ... tarihli ve ... sayılı; ... tarihli ve ... sayılı; ... tarihli ve ... sayılı; ...tarih ve ... sayılı finansal kiralama sözleşmeleri ile ekleri, ... 27. Noterliğinin ... tarihli; ... yevmiye numaralı ihtarnameleri ile tebliğ mazbataları, faturalar, ödeme planları, teslim ve tesellüm belgeleri, cari hesap kayıtları, muavin defterler, ruhsatlar, ekspertiz raporu, ... 7. Asliye Ticaret Mahkemesinin ...değişik iş sayılı dosyası vs. dosyamız arasına alınarak hep birlikte incelenmiştir.
+Somut olayda hukuki ihtilaf, 6361 sayılı yasanın 31. maddesi koşullarının oluşup oluşmadığı noktasında toplanmıştır.
+Dosyada mübrez bulunan davacı tarafından davalı şirkete gönderilen ... 27. Noterliğinin... tarihli; ... sözleşme numaralı sözleşmeye ilişkin olarak... sözleşme numaralı sözleşmeye ilişkin olarak ... sözleşme numaralı sözleşmeye ilişkin olarak ... ve ... sözleşme numaralı sözleşmeye ilişkin olarak ise ... yevmiye numaralı ihtarnameleri ile borç bakiyelerinin 60 gün içinde ödenmesi; aksi takdirde finansal kiralama sözleşmelerinin feshedileceğinin ve müteakip 3 günlük süre içerisinde malların iadesinin gerektiği hususunun borçluya ihtar edildiği anlaşılmıştır.
+Finansal kiralama sözleşmesi sözleşme taraflarına tam borç yükleyen bir sözleşmedir. Bu kapsamda TBK'nın 123 ve FFFK'nın 31. maddeleri birlikte değerlendirilerek, kiralayanın finansal kiralama bedelini ödemede temerrüde düşen kiracıya ihtarname çekerek ifa için otuz günlük süre vermesi gerekir. Ancak, sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz. Aynı zamanda bir yıl içinde kira bedellerinden üçünü veya üst üste ikisini zamanında ödemeyen kiracılarla yapılan finansal kiralama sözleşmesi kiralayan tarafından derhal feshedilebilir.
+Finansal kiralama konusu mal, 6361 sayılı kanunun 12. ve 23. maddeleri (3226 sayılı kanunun 17. maddesi) gereğince kiralayan şirketin mülkiyetindedir. 6361 sayılı Kanun 24/1. maddesi (mülga 3226 sayılı Kanun 13. maddesi) hükmü gereğince de kiracı, sözleşme süresince finansal kiralama konusu malın zilyedi olup, malı sözleşmede öngörülen şart ve hükümlere göre özenle kullanmak zorundadır. 6361 sayılı kanun 30. maddesi sözleşmenin sona ermesi, 31. maddesi sözleşmenin ihlali (finansal kiralama bedelini ödemede temerrüde düşme), 32. maddesinde de sözleşmenin feshinin sonuçları düzenlenmiş; (mülga 3226 sayılı yasanın 21. maddesine göre, sözleşme süresinin dolması, 22. maddesine göre sözleşmenin diğer sebeplerle sona ermesi ve 23. maddesi hükmüne göre de sözleşmenin ihlali hallerinde aynı yasanın 24. ve 25. maddesi gereğince) ve 6361 sayılı kanunun 33/1. maddesinde de sözleşmenin kiralayan tarafından feshi halinde (ve yine 30/2. maddede öngörülen “kiracının tasfiye sürecine girmesi gibi” hallere ilişkin olarak sözleşmenin kiracı tarafından feshi halinde de), kiracı finansal kiralama konusu mal yahut malları kiralayana geri vermek ve teslim etmekle yükümlüdür.
+Mahkememizce tüm dosya kapsamı hep birlikte değerlendirilmiştir. Buna göre; Davalı/kiracının, ihtarnameler ile kendisine verilen 60 günlük süre sona ermesine rağmen, ihtarnameler ile kendisine tebliğ edilen ödeme tabloları dahilinde kira borçlarını ödemediği, bu nedenle davalıya tebliğ edilen ihtarnameler ile 6361 sayılı Finansal Kiralama Kanunu ve taraflar arasındaki sözleşmelerin davacıya verdiği haklar kullanılarak finansal kiralama sözleşmelerinin feshedildiği, ancak davalının, sözleşmelerin feshinin yasal sonucu olan ve ihtarnameler ile kendisinden talep olunan finansal kiralamaya konu malları verilen sözleşmesel süre içerisinde davacı şirkete iade etmediği, davalı şirketçe ayrıca kira bedelinin ödendiğine ilişkin olarak herhangi bir delil de sunulmadığı, 6361 sayılı kanunun 23/1. maddesi uyarınca finansal kiralama konusu mallarıun mülkiyetinin kiralayana ait olduğu ve yine 6361 sayılı kanunun 33/1. maddesi hükmüne nazaran da sözleşmelerin kiralayan tarafından feshi halinde kiracının malları iade ile yükümlü olduğu, bu haliyle yapılan değerlendirmede de davalının, finansal kiralama bedelini ödediğini veya ödememesi gerektiğini ve yahut bedelin istenebilir olmadığını, Türk Medeni Kanunu'nun 6. maddesi ve HMK'nın 200. ve devamı maddeleri hükümleri uyarınca yasal delillerle kanıtlayamadığı anlaşıldığından, davalının sözleşme hükümlerine göre malların aynen iadesi ile yükümlü olduğu sonuç ve kanaatine ulaşılarak, davanın kabulüne karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜNE, davaya konu ...tarih ve ... numaralı Finansal Kiralama Sözleşmesi,... tarih ve ... numaralı Finansal Kiralama Sözleşmesi, ... tarih ve ... numaralı Finansal Kiralama Sözleşmesi ile ... tarih ve ... numaralı Finansal Kiralama Sözleşmesi 'nin davacı tarafça haklı nedene dayalı olarak feshedildiğinin TESPİTİNE,
+2-Dava konusu;
+"... sayılı finansal kiralama sözleşmesi kapsamında,
+- 1 ADET, 2021 MODEL YILI, ... MAKİNE, ... MODEL, MERMER KÖPRÜ KESME MAKİNESİ (SERİ NO: ...),
+... sayılı finansal kiralama sözleşmesi kapsamında,
+- 1 ADET, 2022 MODEL YILI, ... MAKİNE, ... MODEL, ... MERMER KESME MAKİNESİ (SERİ NO: ...),
+... sayılı finansal kiralama sözleşmesi kapsamında,
+- 1 ADET, 2024 MODEL, ... PLAKALI, ... MARKA, ... MODEL DİZEL FORKLİFT (SERİ NO: ..., ŞASİ NO: ..., MOTOR NO: ...),
+... sayılı finansal kiralama sözleşmesi kapsamında,
+- 1 ADET, 2024 MODEL YILI, ... MODEL,... 5 EKSEN FULL OTOMATİK SU JETİ KESİM MAKİNESİ (SERİ NO: ...)
+" emtiaların davalıdan alınarak davacıya HÜKMEN TESLİMİNE,
+3-... 7. Asliye Ticaret Mahkemesi'nin...tarih ve ...D. İş Esas, ... D. İş Karar sayılı ihtiyati tedbir kararının hüküm kesinleşinceye kadar devamına,
+4-Aynen ifada fiili imkansızlık olması halinde İİK 24. maddesinin İcra Müdürlüğünce resen dikkate alınmasına,
+5-Harçlar Kanunu gereğince alınması gerekli 464.754,11-TL karar ve ilam harcından, davacı tarafından peşin olarak yatırılan 116.188,53-TL harcın mahsubu ile bakiye 348.565,58-TL harcın davalı taraftan alınarak Hazineye gelir kaydına; davacı tarafından peşin olarak yatırılan 116.188,53-TL harcın davalı taraftan alınarak davacı tarafa verilmesine,
+6-Davacı taraf kendini vekille temsil ettirdiğinden, karar tarihi Avukatlık Asgari Ücret Tarifesi gereğince belirlenen 820.288,23-TL vekâlet ücretinin davalı taraftan alınarak davacı tarafa verilmesine,
+7-Davacı tarafından yapılan 732,00-TL başvurma harcı ve 1.615,00-TL müzekkere ve davetiye posta masrafı olmak üzere toplam 2.347,00-TL yargılama giderinin, davalı traftan alınarak davacı tarafa verilmesine,
+8-6100 sayılı HMK'nın 333. maddesi gereğince davacı tarafından yatırılan ve bakiye kalan gider avansının, kararın kesinleşmesi sonrası yatıran tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalının yokluğunda, gerekçeli kararın tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde, mahkememize ya da mahkememize gönderilmek üzere her hangi bir Asliye Ticaret Mahkemesine verilecek bir dilekçe ile İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere oy birliğiyle verilen karar, açıkça okunup usulen anlatıldı. 30/04/2026
+
+Başkan ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Üye ...
+e-imzalıdır
+Katip ...
+e-imzalıdır
