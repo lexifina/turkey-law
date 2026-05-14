@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2026/540",
+  "karar_no": "2026/270",
+  "decision_date": "2026-05-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1207638600",
+  "source_id": "1207638600",
+  "source_sha256": "e4c5e9822f51b1490857aa1c58596650c92bba4ab557453ba702a4b4c05ca9dc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1207638600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
