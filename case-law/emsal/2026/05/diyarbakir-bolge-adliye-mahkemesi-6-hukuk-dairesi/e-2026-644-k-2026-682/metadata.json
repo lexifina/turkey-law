@@ -1,0 +1,14 @@
+{
+  "court": "Diyarbakır Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "Diyarbakır Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2026/644",
+  "karar_no": "2026/682",
+  "decision_date": "2026-05-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1207244500",
+  "source_id": "1207244500",
+  "source_sha256": "49911d42f4ddc7cda4a5ba59b99f6e41f3d51acd3e8932c989b40c053bdd11cc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1207244500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
