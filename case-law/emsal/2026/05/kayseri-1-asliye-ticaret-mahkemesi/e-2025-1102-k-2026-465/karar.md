@@ -1,0 +1,39 @@
+T.C. KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ
+T.C.
+KAYSERİ
+1. ASLİYE TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : ...
+KARAR NO : ...
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ...
+VEKİLİ : Av....
+DAVALI :...
+DAVA : İstirdat (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : ...
+KARAR TARİHİ :...
+KARAR YAZIM TARİHİ :...
+
+Mahkememize açılan İstirdat (Ticari Satımdan Kaynaklanan) davasının yapılan yargılaması sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA : Davacı vekili dava dilekçesinde özetle: ... A.Ş. Kayseri Sahabiye Şubesine ait, 06/10/2025 keşide tarihli, ... seri numaralı, 500.000,00-TL bedelli çekin davalıdan istirdadı ile müvekkiline iadesine, yargılama giderlerinin davalı tarafa tahmiline karar verilmesini dava ve talep etmiştir.
+CEVAP : Davalı asil dosyaya sunduğu cevap dilekçesinde: davacı tarafın açtığı davada haksız ve kötü niyetli olduğunu, çeki davacıya teslim etmesi gereken bir durum olmadığını, çek alacaklısı olarak alacağının kendisine ödenmediğini, haksız davanın reddine karar verilmesini talep etmiştir.
+YARGILAMA VE GEREKÇE:
+Dava, istirdat talebine ilişkindir.
+Davacı vekili 04/05/2026 tarihli dilekçesinde; çekin müvekkiline iade edildiğini, bu nedenle açtıkları davadan feragat ettiklerini bildirmiştir.
+HMK'nın 307-312. maddelerinde düzenlenen, davacının feragati nedeni ile davanın reddine karar vermek gerekmiştir. Davanın, feragat nedeniyle reddine karar verilmesi hususu nazara alınarak arabuluculuk ücretinin davacıya yüklenmesinin uygun olacağı kanaatine varılmış ve aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın, HMK'nın 307. vd. maddeleri uyarınca FERAGAT NEDENİYLE REDDİNE,
+2-492 sayılı Harçlar Kanunu'na ekli (1) sayılı tarifenin 22. maddesi uyarınca (2/3 oranında) alınması gerekli 488,00-TL'nin, dava açılışı sırasında tahsil edilen 8.538,75-TL harçtan mahsubu ile artan 8.050,75-TL'nin karar kesinleştiğinde ve talep halinde yatıran davacıya iadesine,
+3-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-13. maddesi uyarınca ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanlığı bütçesinden ödenen 4.600,00-TL arabuluculuk ücretinin davacıdan tahsili ile hazineye gelir kaydına,
+4-Davacı tarafın yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+5-6100 sayılı HMK 120 ve 333. maddeleri gereğince taraflarca yatırılan gider avansının kalan kısmının kararın kesinleşmesi halinde tarafça numarası bildirilen veya bildirilecek hesaba, hesap numarası bildirilmediği takdirde adreslerine ödemeli olarak re'sen gönderilmesine,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğ tarihinden itibaren yasal iki haftalık süresi içerisinde Kayseri Bölge Adliye Mahkemesi'nde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 20/05/2026
+
+Katip ...
+
+Hakim ...
