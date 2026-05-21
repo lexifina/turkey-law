@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 4. Fikri ve Sınai Haklar Hukuk Mahkemesi",
+  "esas_no": "2026/98",
+  "karar_no": "2026/65",
+  "decision_date": "2026-05-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1209286300",
+  "source_id": "1209286300",
+  "source_sha256": "2d94f185fce0c508be58b032487104dcec69aa3874f04d8a4bc3fdd6cb0f8d67",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1209286300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
