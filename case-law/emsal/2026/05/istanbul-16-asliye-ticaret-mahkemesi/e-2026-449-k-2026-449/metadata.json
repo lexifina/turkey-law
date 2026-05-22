@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 16. Asliye Ticaret Mahkemesi",
+  "esas_no": "2026/449",
+  "karar_no": "2026/449",
+  "decision_date": "2026-05-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1208097500",
+  "source_id": "1208097500",
+  "source_sha256": "929c72ad2a8c73a24430605fbe16edba15073ec432693e9c74f013cf27f7bdfa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1208097500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
