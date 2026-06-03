@@ -1,0 +1,14 @@
+{
+  "court": "Tekirdağ Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "Tekirdağ Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2026/1008",
+  "karar_no": "2026/636",
+  "decision_date": "2026-06-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1209291400",
+  "source_id": "1209291400",
+  "source_sha256": "d295e813961c586154e6ffcf03a4b7f9e64be54b85ce69f549ba9e180770a46a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1209291400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
