@@ -73,4 +73,4 @@ Two builds from the same retrieved files give the same `git rev-parse HEAD`.
 
 ## What AI did and did not do
 
-The scripts, documentation and checks were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`), following Lexifina's shared rules for these repositories. No AI model wrote or changed any legal text, and no model runs during fetching, converting, building or checking: the text is the publisher's, converted by Microsoft Word and split by fixed rules.
+The scripts, documentation and checks were written by an AI model, following Lexifina's shared rules for these repositories. No AI model wrote or changed any legal text, and no model runs during fetching, converting, building or checking: the text is the publisher's, converted by Microsoft Word and split by fixed rules.
