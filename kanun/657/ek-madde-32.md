@@ -1,3 +1,0 @@
-Ek Madde 32 – (Ek: 9/4/1990 - KHK - 418/12 md.; İptal: Ana. Mah'nin 5/12/1992 tarih ve E. 1990/22, K. 1992/6 sayılı Kararı ile, Yeniden düzenleme: 18/5/1994 - KHK - 527/11 md.) (1)(2)
-Eğitim ve öğretim Hizmetleri Sınıfına dahil öğretmen unvanlı kadrolarda görevli olup;fiilen öğretmenlik yapanlara (ilköğretim ve okul müdürleri ile yardımcıları,cezaevi okullarında çalışan öğretmenler, yönetici,eğitim uzmanı ve eğitim uzman yardımcıları dahil (…)(2) ) her öğretim yılında bir defaya mahsus olmak üzere ve öğretim yılının başladığı ay içinde Milli Eğitim Bakanı tarafından belirlenecek tarihte Bakanlar Kurulunca belirlenecek miktarda,öğretim yılına hazırlık ödeneği ödenir.
-Bu ödenek damga vergisi hariç diğer vergi ve kesintilere tabi tutulmaz.

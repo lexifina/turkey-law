@@ -1,6 +1,0 @@
-Ek Geçici Madde 59 – (Ek: 28/12/1994 - 4065/2 md.)
-Bu kanuna tabi kurumlarda halen sürekli işçi statüsü veya sözleşmeli statüde çalışmakta olan Ahıska Türkleri ve Bulgaristan'dan zorunlu göçe tabi tutulan soydaşlardan Türk vatandaşlığına geçmiş olup bu Kanunun yayımı tarihinden itibaren 1995 yılı sonuna kadar memurluğa geçmek için yazılı olarak başvuranlar, öğrenim durumlarına göre yükselebilecekleri tavanı aşmamak kaydı ile bu Kanunun Ek Geçici 1, 2 ve 3 üncü maddeleri hükümlerine göre; 458 sayılı Kanun Hükmünde Kararname hükümleri de dikkate alınarak derece ve kademeleri tespit edilmek suretiyle sınav şartı aranmaksızın boş memur kadrolarına intibak ettirilebilirler.
-Bu Kanunun yayımı tarihinden sonra hizmete alınan Ahıska Türkleri ve Bulgaristan'dan zorunlu göçe tabi tutulan soydaşlardan Türk vatandaşlığına geçmiş olanlardan göreve başladıkları tarihten itibaren 6 ay içinde memurluğa geçmek için yazılı olarak başvuranlar hakkında da yukarıdaki fıkra hükmü uygulanır.
-4270/4272
-Ek Geçici Madde – (Ek: 9/4/1990 - KHK - 418/15 md.; İptal: Ana. Mah'nin 5/2/1992 tarih ve E. 1990/22, K. 1992/6 sayılı Kararı ile.)
-Ek Geçici Madde – (Ek : 22/9/1991 - KHK - 458/1 md.; Mülga: 13/2/2011-6111/117 md.)
